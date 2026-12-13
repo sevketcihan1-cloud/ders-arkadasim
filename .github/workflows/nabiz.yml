@@ -1,0 +1,15 @@
+# Ucretsiz veritabani bir hafta kullanilmazsa uyur; haftada iki kez yoklanir.
+name: nabiz
+on:
+  schedule:
+    - cron: "17 6 * * 1,4"
+  workflow_dispatch:
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sf -m 30 -X POST "https://omwpvkvxxbdjgmrmlmge.supabase.co/rest/v1/rpc/ea_al" \
+            -H "apikey: sb_publishable_aviOVQBbpROngjQZuMfWLw_8Aj8KO7N" \
+            -H "Authorization: Bearer sb_publishable_aviOVQBbpROngjQZuMfWLw_8Aj8KO7N" \
+            -H "Content-Type: application/json" -d '{"p_jeton":"nabiz"}'
