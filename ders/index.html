@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İlkokul ders çalışma programı</title>
+<meta name="claude:search" content="İlkokul 3. ve 4. sınıf öğrencileri için Türkçe ders çalışma programı. Matematik, Fen Bilimleri, Hayat Bilgisi, Sosyal Bilgiler, Türkçe, İnsan Hakları, Trafik Güvenliği ve Din Kültürü derslerinde resimli konu anlatımı okunur, ardından çoktan seçmeli testler çözülür ve yıldız kazanılır. Renkli, çocuklara uygun bir eğitim uygulaması; konu anlatımlı soru bankası, test kitabı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Düzen fikri: defter sayfası gibi tek sütun; her dersin kendi rengi sol şeritte ve düğmelerde taşınır. */
+:root{
+  --zemin:#eef3fb; --kagit:#ffffff; --kagit2:#f6f8fd; --murekkep:#1c2540; --soluk:#58627f; --cizgi:#d5ddee;
+  --vurgu:#2457d6; --dogru:#1b8048; --dogru-zemin:#e3f5ea; --yanlis:#c23434; --yanlis-zemin:#fbe6e6; --sari:#f2b01e;
+  --mat:#2457d6; --fen:#1b8048; --hay:#cf6a12; --sos:#7440bf; --tur:#c22c4d; --ihv:#0c8585; --trf:#a97a05; --din:#5c6f14;
+  --ders:var(--vurgu);
+  --baslik:"Baloo 2","Nunito","Segoe UI",system-ui,sans-serif;
+  --govde:"Nunito","Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --zemin:#10162a; --kagit:#1a2138; --kagit2:#212a45; --murekkep:#eaeefa; --soluk:#a5afcb; --cizgi:#313c5e;
+    --vurgu:#7fa2ff; --dogru:#5fd08e; --dogru-zemin:#173a2a; --yanlis:#ff8b8b; --yanlis-zemin:#472024; --sari:#ffc94a;
+    --mat:#7fa2ff; --fen:#5fd08e; --hay:#ffa55c; --sos:#b995f5; --tur:#ff8aa3; --ihv:#56d0d0; --trf:#e9bd4b; --din:#c5d86d;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --zemin:#10162a; --kagit:#1a2138; --kagit2:#212a45; --murekkep:#eaeefa; --soluk:#a5afcb; --cizgi:#313c5e;
+  --vurgu:#7fa2ff; --dogru:#5fd08e; --dogru-zemin:#173a2a; --yanlis:#ff8b8b; --yanlis-zemin:#472024; --sari:#ffc94a;
+  --mat:#7fa2ff; --fen:#5fd08e; --hay:#ffa55c; --sos:#b995f5; --tur:#ff8aa3; --ihv:#56d0d0; --trf:#e9bd4b; --din:#c5d86d;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--zemin);color:var(--murekkep);font-family:var(--govde);font-size:18px;line-height:1.55}
+h1,h2,h3{font-family:var(--baslik);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem} h2{font-size:1.45rem} h3{font-size:1.15rem}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--vurgu)}
+:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
+.ust{background:var(--kagit);border-bottom:2px solid var(--cizgi)}
+.ust-ic,.sayfa{max-width:860px;margin:0 auto;padding:0 16px}
+.ust-ic{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap}
+.marka{font-family:var(--baslik);font-weight:800;font-size:1.35rem;background:none;border:0;padding:6px 0;display:flex;align-items:center;gap:8px}
+.marka span{font-size:1.5rem}
+.yol{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:.9rem;color:var(--soluk);margin-left:auto}
+.yol button{background:none;border:0;padding:4px 6px;color:var(--vurgu);font-weight:700;border-radius:6px}
+.sayfa{padding-top:22px;padding-bottom:60px;display:flex;flex-direction:column;gap:20px}
+.soluk{color:var(--soluk)}
+.kucuk{font-size:.88rem}
+
+.sinif-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.sinif-kart{background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.sinif-no{font-family:var(--baslik);font-weight:800;font-size:1.7rem;display:flex;align-items:baseline;gap:10px}
+.sinif-no small{font-family:var(--govde);font-size:.85rem;font-weight:600;color:var(--soluk)}
+.ders-liste{display:flex;flex-direction:column;gap:8px}
+.ders-dugme{--ders:var(--vurgu);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;text-align:left;background:var(--kagit2);border:2px solid var(--cizgi);border-left:8px solid var(--ders);border-radius:12px;padding:10px 12px;width:100%}
+.ders-dugme:hover{border-color:var(--ders)}
+.ders-dugme .sim{font-size:1.6rem}
+.ders-dugme b{display:block;font-weight:800}
+.ilerleme{height:8px;background:var(--cizgi);border-radius:8px;overflow:hidden;margin-top:4px}
+.ilerleme i{display:block;height:100%;background:var(--ders);border-radius:8px}
+.ok{font-weight:800;color:var(--ders)}
+
+.ders-bas{--ders:var(--vurgu);background:var(--kagit);border:2px solid var(--cizgi);border-top:8px solid var(--ders);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.ders-bas .satir{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ders-bas .buyuk{font-size:2.6rem;line-height:1}
+.dugmeler{display:flex;gap:10px;flex-wrap:wrap}
+.dugme{background:var(--ders);color:var(--kagit);border:0;border-radius:12px;padding:11px 18px;font-weight:800;font-size:1rem}
+.dugme.ikincil{background:var(--kagit2);color:var(--murekkep);border:2px solid var(--cizgi)}
+.dugme:hover{filter:brightness(1.08)}
+.unite{display:flex;flex-direction:column;gap:10px}
+.unite h2{font-size:1.2rem;color:var(--ders);padding-top:6px}
+.konu-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.konu-kart{background:var(--kagit);border:2px solid var(--cizgi);border-radius:14px;padding:12px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;text-align:left;align-content:start}
+.konu-kart:hover{border-color:var(--ders)}
+.konu-kart .sim{font-size:1.9rem;grid-row:span 2;align-self:start}
+.konu-kart b{font-weight:800;line-height:1.25}
+.konu-kart .alt{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--soluk)}
+.yildiz{letter-spacing:1px;color:var(--sari);font-size:1rem}
+.yildiz .bos{color:var(--cizgi)}
+
+.anlatim{background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.anlatim>*{max-width:68ch}
+.anlatim h3{color:var(--ders);font-size:1.25rem;margin-top:6px}
+.anlatim ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.kutu{border-radius:12px;padding:12px 14px;border:2px solid var(--cizgi);background:var(--kagit2)}
+.kutu .et{display:block;font-weight:800;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
+.kutu.ornek{border-left:8px solid var(--ders)} .kutu.ornek .et{color:var(--ders)}
+.kutu.ipucu{border-left:8px solid var(--sari)}
+.resim{margin:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.resim figcaption{font-size:.88rem;color:var(--soluk)}
+.cizim{background:var(--kagit2);border:2px solid var(--cizgi);border-radius:12px;padding:10px;max-width:100%;overflow-x:auto}
+.cizim svg{display:block;max-width:100%;height:auto}
+.emoji-sahne{font-size:2.3rem;line-height:1.35;letter-spacing:2px;word-break:break-word;white-space:pre-line}
+.tablo-sar{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border:2px solid var(--cizgi);padding:6px 12px;text-align:left}
+th{background:var(--kagit2);font-weight:800}
+.basamak td{font-family:var(--baslik);font-size:1.5rem;font-weight:700;text-align:center}
+.basamak th{font-size:.78rem;text-align:center}
+
+.test{background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.test-ust{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:.92rem;color:var(--soluk)}
+.rozet{background:var(--sari);color:#1c2540;border-radius:20px;padding:2px 10px;font-size:.78rem;font-weight:800}
+.soru{font-size:1.2rem;font-weight:700;max-width:66ch;white-space:pre-line}
+.siklar{display:grid;gap:10px}
+.sik{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;text-align:left;background:var(--kagit2);border:2px solid var(--cizgi);border-radius:12px;padding:12px 14px;font-weight:600}
+.sik .harf{font-family:var(--baslik);font-weight:800;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--kagit);border:2px solid var(--cizgi)}
+.sik:not(:disabled):hover{border-color:var(--ders)}
+.sik:disabled{cursor:default}
+.sik.dogru{background:var(--dogru-zemin);border-color:var(--dogru)} .sik.dogru .harf{background:var(--dogru);border-color:var(--dogru);color:var(--kagit)}
+.sik.yanlis{background:var(--yanlis-zemin);border-color:var(--yanlis)} .sik.yanlis .harf{background:var(--yanlis);border-color:var(--yanlis);color:var(--kagit)}
+.geri-bildirim{border-radius:12px;padding:12px 14px;font-weight:600}
+.geri-bildirim.iyi{background:var(--dogru-zemin);border:2px solid var(--dogru)}
+.geri-bildirim.kotu{background:var(--yanlis-zemin);border:2px solid var(--yanlis)}
+.geri-bildirim b{display:block;font-family:var(--baslik);font-size:1.1rem}
+.sonuc{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.sonuc .puan{font-family:var(--baslik);font-weight:800;font-size:3rem;line-height:1;color:var(--ders)}
+.sonuc .yildiz{font-size:2.4rem}
+.yanlislar{display:flex;flex-direction:column;gap:10px}
+.yanlis-kart{border:2px solid var(--cizgi);border-left:8px solid var(--yanlis);border-radius:12px;padding:12px;background:var(--kagit2);display:flex;flex-direction:column;gap:4px}
+.yanlis-kart .dc{color:var(--dogru);font-weight:800}
+.bilgi-not{background:var(--kagit);border:2px dashed var(--cizgi);border-radius:14px;padding:12px 16px;font-size:.9rem;color:var(--soluk)}
+@media (max-width:480px){body{font-size:17px}.anlatim,.test{padding:16px}h1{font-size:1.6rem}}
+@media (prefers-reduced-motion:no-preference){.dugme,.sik,.konu-kart,.ders-dugme{transition:border-color .15s,filter .15s}}
+</style>
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<header class="ust"><div class="ust-ic">
+  <button class="marka" data-git="ana" type="button"><span aria-hidden="true">🎒</span>Ders Arkadaşım</button>
+  <nav class="yol" id="yol" aria-label="Neredeyim"></nav>
+  <span id="ea-yer" style="margin-left:auto;display:flex;gap:8px;align-items:center"><a href="../" style="font-weight:800;text-decoration:none;color:inherit;padding:8px 4px" aria-label="Ana sayfa">🏠</a></span>
+</div></header>
+<main class="sayfa" id="sayfa"></main>
+
+<script>
+"use strict";
+var VERI = {};
+window.DERS_EKLE = function (d) { (VERI[d.sinif] = VERI[d.sinif] || {})[d.ders] = d; };
+var EK = {};
+window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] = (EK[id] || []).concat(d[id]); }); };
+</script>
+<script src="data/3-matematik.js"></script>
+<script src="data/3-fen.js"></script>
+<script src="data/3-hayat.js"></script>
+<script src="data/3-turkce.js"></script>
+<script src="data/4-matematik.js"></script>
+<script src="data/4-fen.js"></script>
+<script src="data/4-sosyal.js"></script>
+<script src="data/4-turkce.js"></script>
+<script src="data/4-insanhaklari.js"></script>
+<script src="data/4-trafik.js"></script>
+<script src="data/4-din.js"></script>
+<script src="data/ek-3-matematik.js"></script>
+<script src="data/ek-3-fen.js"></script>
+<script src="data/ek-3-hayat.js"></script>
+<script src="data/ek-3-turkce.js"></script>
+<script src="data/ek-4-matematik.js"></script>
+<script src="data/ek-4-fen.js"></script>
+<script src="data/ek-4-sosyal.js"></script>
+<script src="data/ek-4-turkce.js"></script>
+<script src="data/ek-4-insanhaklari.js"></script>
+<script src="data/ek-4-trafik.js"></script>
+<script>
+"use strict";
+var DERSLER = {
+  matematik: { ad: "Matematik", sim: "🔢", renk: "--mat" },
+  turkce: { ad: "Türkçe", sim: "📖", renk: "--tur" },
+  fen: { ad: "Fen Bilimleri", sim: "🔬", renk: "--fen" },
+  hayat: { ad: "Hayat Bilgisi", sim: "🏡", renk: "--hay" },
+  sosyal: { ad: "Sosyal Bilgiler", sim: "🌍", renk: "--sos" },
+  insanhaklari: { ad: "İnsan Hakları, Vatandaşlık ve Demokrasi", sim: "🤝", renk: "--ihv" },
+  trafik: { ad: "Trafik Güvenliği", sim: "🚦", renk: "--trf" },
+  din: { ad: "Din Kültürü ve Ahlak Bilgisi", sim: "🕌", renk: "--din" }
+};
+var SIRA = ["matematik", "turkce", "fen", "hayat", "sosyal", "insanhaklari", "trafik", "din"];
+var SINIF_NOT = { 3: "Türkiye Yüzyılı Maarif Modeli", 4: "MEB öğretim programı" };
+var KONULAR = {};
+Object.keys(VERI).forEach(function (s) {
+  Object.keys(VERI[s]).forEach(function (d) {
+    VERI[s][d].uniteler.forEach(function (u) {
+      u.konular.forEach(function (k) { if (EK[k.id]) k.sorular = k.sorular.concat(EK[k.id]); KONULAR[k.id] = { konu: k, unite: u, sinif: +s, ders: d }; });
+    });
+  });
+});
+
+/* ---------- kayıt (yalnız bu tarayıcıda) ---------- */
+var ANAHTAR = "ders-arkadasim-v1";
+var kayit = { konu: {} };
+try { var ham = localStorage.getItem(ANAHTAR); if (ham) kayit = JSON.parse(ham) || kayit; if (!kayit.konu) kayit.konu = {}; } catch (e) {}
+function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)); } catch (e) {} }
+function yildizSay(oran) { return oran >= 0.9 ? 3 : oran >= 0.7 ? 2 : oran >= 0.5 ? 1 : 0; }
+function testler(k) {
+  var n = Math.max(1, Math.round(k.sorular.length / 12)), boy = Math.ceil(k.sorular.length / n), l = [];
+  for (var i = 0; i < n; i++) l.push(k.sorular.slice(i * boy, (i + 1) * boy));
+  return l;
+}
+function testEn(id, i) { var k = kayit.konu[id]; if (!k) return null; if (k.t && typeof k.t[i] === "number") return k.t[i]; return i === 0 && !k.t && typeof k.en === "number" ? k.en : null; }
+function konuOran(id) { var K = KONULAR[id]; if (!K) return 0; var n = testler(K.konu).length, t = 0; for (var i = 0; i < n; i++) t += testEn(id, i) || 0; return t / n; }
+function konuYildiz(id) { return yildizSay(konuOran(id)); }
+
+/* ---------- yardımcılar ---------- */
+function kac(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function metin(s) { return kac(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+function karistir(d) { var a = d.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function rast(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+function yildizHtml(n) { var h = '<span class="yildiz" aria-label="' + n + ' yıldız">'; for (var i = 0; i < 3; i++) h += i < n ? "★" : '<span class="bos">★</span>'; return h + "</span>"; }
+function dersListe(sinif) { return SIRA.filter(function (d) { return VERI[sinif] && VERI[sinif][d]; }); }
+function dersKonulari(sinif, ders) { var l = []; VERI[sinif][ders].uniteler.forEach(function (u) { u.konular.forEach(function (k) { l.push(k); }); }); return l; }
+
+/* ---------- resimler ---------- */
+var CZ = "var(--murekkep)", DL = "var(--ders)";
+function svg(w, h, ic) { return '<svg viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h + '" role="img" font-family="Nunito,sans-serif">' + ic + "</svg>"; }
+function resimHtml(r) {
+  if (!r) return "";
+  var ic = "";
+  try {
+    if (r.tur === "emoji") return '<div class="cizim"><div class="emoji-sahne">' + kac(r.m) + "</div></div>";
+    if (r.tur === "basamak") return '<div class="cizim">' + basamakHtml(r.sayi) + "</div>";
+    if (r.tur === "kesir") ic = kesirSvg(r);
+    else if (r.tur === "saat") ic = saatSvg(r);
+    else if (r.tur === "dogru") ic = dogruSvg(r);
+    else if (r.tur === "sekil") ic = sekilSvg(r);
+    else if (r.tur === "grafik") ic = grafikSvg(r);
+    else if (r.tur === "aci") ic = aciSvg(r);
+  } catch (e) { ic = ""; }
+  return ic ? '<div class="cizim">' + ic + "</div>" : "";
+}
+function basamakHtml(sayi) {
+  var ad = ["Birler", "Onlar", "Yüzler", "Binler", "On binler", "Yüz binler"], rk = String(sayi).split(""), b = "", g = "";
+  rk.forEach(function (c, i) { b += "<th>" + ad[rk.length - 1 - i] + "</th>"; g += "<td>" + c + "</td>"; });
+  return '<table class="basamak"><tr>' + b + "</tr><tr>" + g + "</tr></table>";
+}
+function kesirSvg(r) {
+  var n = r.payda, p = r.pay, ic = "";
+  if (r.sekil === "cubuk") {
+    var w = 260 / n;
+    for (var i = 0; i < n; i++) ic += '<rect x="' + (10 + i * w) + '" y="10" width="' + w + '" height="56" fill="' + (i < p ? DL : "var(--kagit)") + '" stroke="' + CZ + '" stroke-width="2"/>';
+    return svg(280, 76, ic);
+  }
+  var cx = 80, cy = 80, R = 68;
+  if (n === 1) return svg(160, 160, '<circle cx="80" cy="80" r="68" fill="' + (p ? DL : "var(--kagit)") + '" stroke="' + CZ + '" stroke-width="2"/>');
+  for (var k = 0; k < n; k++) {
+    var a1 = (k / n) * 2 * Math.PI - Math.PI / 2, a2 = ((k + 1) / n) * 2 * Math.PI - Math.PI / 2;
+    ic += '<path d="M' + cx + " " + cy + " L" + (cx + R * Math.cos(a1)).toFixed(1) + " " + (cy + R * Math.sin(a1)).toFixed(1) + " A" + R + " " + R + " 0 " + (n === 2 ? 1 : 0) + " 1 " + (cx + R * Math.cos(a2)).toFixed(1) + " " + (cy + R * Math.sin(a2)).toFixed(1) + ' Z" fill="' + (k < p ? DL : "var(--kagit)") + '" stroke="' + CZ + '" stroke-width="2"/>';
+  }
+  return svg(160, 160, ic);
+}
+function saatSvg(r) {
+  var cx = 90, cy = 90, ic = '<circle cx="90" cy="90" r="82" fill="var(--kagit)" stroke="' + CZ + '" stroke-width="4"/>';
+  for (var i = 1; i <= 12; i++) { var a = (i / 12) * 2 * Math.PI - Math.PI / 2; ic += '<text x="' + (cx + 66 * Math.cos(a)).toFixed(1) + '" y="' + (cy + 66 * Math.sin(a) + 6).toFixed(1) + '" text-anchor="middle" font-size="16" font-weight="800" fill="' + CZ + '">' + i + "</text>"; }
+  for (var m = 0; m < 60; m++) { if (m % 5 === 0) continue; var b = (m / 60) * 2 * Math.PI; ic += '<circle cx="' + (cx + 78 * Math.sin(b)).toFixed(1) + '" cy="' + (cy - 78 * Math.cos(b)).toFixed(1) + '" r="1" fill="' + CZ + '"/>'; }
+  var ad = (r.dakika / 60) * 2 * Math.PI, as = (((r.saat % 12) + r.dakika / 60) / 12) * 2 * Math.PI;
+  ic += '<line x1="90" y1="90" x2="' + (cx + 40 * Math.sin(as)).toFixed(1) + '" y2="' + (cy - 40 * Math.cos(as)).toFixed(1) + '" stroke="' + CZ + '" stroke-width="6" stroke-linecap="round"/>';
+  ic += '<line x1="90" y1="90" x2="' + (cx + 60 * Math.sin(ad)).toFixed(1) + '" y2="' + (cy - 60 * Math.cos(ad)).toFixed(1) + '" stroke="' + DL + '" stroke-width="4" stroke-linecap="round"/>';
+  return svg(180, 180, ic + '<circle cx="90" cy="90" r="5" fill="' + CZ + '"/>');
+}
+function dogruSvg(r) {
+  var n = Math.round((r.son - r.bas) / r.adim), W = 360, x0 = 24, dx = (W - 48) / n, ic = '<line x1="8" y1="34" x2="' + (W - 8) + '" y2="34" stroke="' + CZ + '" stroke-width="3"/>';
+  var is = r.isaret || [];
+  for (var i = 0; i <= n; i++) {
+    var v = +(r.bas + i * r.adim).toFixed(4), x = x0 + i * dx, sec = is.indexOf(v) >= 0;
+    ic += '<line x1="' + x + '" y1="26" x2="' + x + '" y2="42" stroke="' + CZ + '" stroke-width="2"/>';
+    if (sec) ic += '<circle cx="' + x + '" cy="34" r="8" fill="' + DL + '"/>';
+    ic += '<text x="' + x + '" y="62" text-anchor="middle" font-size="' + (String(v).length > 4 ? 10 : 13) + '" font-weight="' + (sec ? 800 : 600) + '" fill="' + CZ + '">' + v + "</text>";
+  }
+  return svg(W, 72, ic);
+}
+function cokgen(n, cx, cy, R, don) { var p = []; for (var i = 0; i < n; i++) { var a = (i / n) * 2 * Math.PI + don; p.push((cx + R * Math.cos(a)).toFixed(1) + "," + (cy + R * Math.sin(a)).toFixed(1)); } return p.join(" "); }
+function sekilSvg(r) {
+  var f = ' fill="color-mix(in srgb, var(--ders) 22%, var(--kagit))" stroke="' + CZ + '" stroke-width="3" stroke-linejoin="round"', ic = "", W = 180, H = 150;
+  var kes = ' fill="none" stroke="' + CZ + '" stroke-width="2" stroke-dasharray="5 5"';
+  switch (r.ad) {
+    case "kare": ic = '<rect x="35" y="20" width="110" height="110"' + f + "/>"; break;
+    case "dikdortgen": ic = '<rect x="15" y="35" width="150" height="80"' + f + "/>"; break;
+    case "ucgen": ic = '<polygon points="90,9 160,130 20,130"' + f + "/>"; break;
+    case "daire": ic = '<circle cx="90" cy="75" r="58"' + f + "/>"; break;
+    case "besgen": ic = '<polygon points="' + cokgen(5, 90, 78, 62, -Math.PI / 2) + '"' + f + "/>"; break;
+    case "altigen": ic = '<polygon points="' + cokgen(6, 90, 75, 62, 0) + '"' + f + "/>"; break;
+    case "kup": ic = '<polygon points="40,50 110,50 110,120 40,120"' + f + '/><polygon points="40,50 70,22 140,22 110,50"' + f + '/><polygon points="110,50 140,22 140,92 110,120"' + f + "/>"; break;
+    case "dikdortgenprizma": ic = '<polygon points="15,60 125,60 125,120 15,120"' + f + '/><polygon points="15,60 45,34 155,34 125,60"' + f + '/><polygon points="125,60 155,34 155,94 125,120"' + f + "/>"; break;
+    case "silindir": ic = '<path d="M45 35 V115 A45 14 0 0 0 135 115 V35"' + f + '/><ellipse cx="90" cy="35" rx="45" ry="14"' + f + "/>"; break;
+    case "koni": ic = '<path d="M90 15 L40 118 A50 15 0 0 0 140 118 Z"' + f + '/><path d="M40 118 A50 15 0 0 1 140 118"' + kes + "/>"; break;
+    case "kure": ic = '<circle cx="90" cy="75" r="58"' + f + '/><ellipse cx="90" cy="75" rx="58" ry="16"' + kes + "/>"; break;
+  }
+  if (r.simetri) ic += '<line x1="90" y1="4" x2="90" y2="146" stroke="var(--yanlis)" stroke-width="3" stroke-dasharray="7 6"/>';
+  return svg(W, H, ic);
+}
+function grafikSvg(r) {
+  var v = r.veri, en = Math.max.apply(null, v.map(function (x) { return x[1]; })) || 1, W = 60 + v.length * 62, H = 210, ic = "";
+  if (r.baslik) ic += '<text x="' + W / 2 + '" y="16" text-anchor="middle" font-size="13" font-weight="800" fill="' + CZ + '">' + kac(r.baslik) + "</text>";
+  ic += '<line x1="40" y1="28" x2="40" y2="170" stroke="' + CZ + '" stroke-width="2"/><line x1="40" y1="170" x2="' + (W - 8) + '" y2="170" stroke="' + CZ + '" stroke-width="2"/>';
+  v.forEach(function (x, i) {
+    var h = (x[1] / en) * 124, bx = 54 + i * 62;
+    ic += '<rect x="' + bx + '" y="' + (170 - h).toFixed(1) + '" width="40" height="' + h.toFixed(1) + '" rx="4" fill="' + DL + '"/>';
+    ic += '<text x="' + (bx + 20) + '" y="' + (164 - h).toFixed(1) + '" text-anchor="middle" font-size="13" font-weight="800" fill="' + CZ + '">' + x[1] + "</text>";
+    var ad = String(x[0]);
+    ic += '<text x="' + (bx + 20) + '" y="188" text-anchor="middle" font-size="' + (ad.length > 8 ? 9 : 11) + '" font-weight="700" fill="' + CZ + '">' + kac(ad.length > 11 ? ad.slice(0, 10) + "…" : ad) + "</text>";
+  });
+  return svg(W, H, ic);
+}
+function aciSvg(r) {
+  var a = (r.derece * Math.PI) / 180, ox = 50, oy = 130, L = 120, x2 = ox + L * Math.cos(a), y2 = oy - L * Math.sin(a), k = 34;
+  var ic = '<line x1="' + ox + '" y1="' + oy + '" x2="' + (ox + L) + '" y2="' + oy + '" stroke="' + CZ + '" stroke-width="4" stroke-linecap="round"/>';
+  ic += '<line x1="' + ox + '" y1="' + oy + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '" stroke="' + CZ + '" stroke-width="4" stroke-linecap="round"/>';
+  if (r.derece === 90) ic += '<path d="M' + (ox + 22) + " " + oy + " V" + (oy - 22) + " H" + ox + '" fill="none" stroke="' + DL + '" stroke-width="3"/>';
+  else ic += '<path d="M' + (ox + k) + " " + oy + " A" + k + " " + k + " 0 0 0 " + (ox + k * Math.cos(a)).toFixed(1) + " " + (oy - k * Math.sin(a)).toFixed(1) + '" fill="none" stroke="' + DL + '" stroke-width="3"/>';
+  var ox2 = r.derece > 90 ? 70 : 0;
+  return '<svg viewBox="' + -ox2 + ' 0 ' + (190 + ox2) + ' 145" width="' + (190 + ox2) + '" height="145" role="img">' + ic + "</svg>";
+}
+
+/* ---------- ekranlar ---------- */
+var sayfa = document.getElementById("sayfa"), yol = document.getElementById("yol");
+function yolYaz(parcalar) {
+  yol.innerHTML = parcalar.map(function (p, i) { return (i ? "<span>›</span>" : "") + (p[1] ? '<button type="button" data-git="' + p[1] + '">' + kac(p[0]) + "</button>" : "<span>" + kac(p[0]) + "</span>"); }).join("");
+}
+function dersIlerleme(sinif, ders) {
+  var l = dersKonulari(sinif, ders), y = 0;
+  l.forEach(function (k) { y += konuYildiz(k.id); });
+  return { yildiz: y, toplam: l.length * 3, konu: l.length };
+}
+function anaEkran() {
+  yolYaz([]);
+  var h = '<div><h1>Bugün hangi dersi çalışıyoruz?</h1><p class="soluk">Sınıfını ve dersini seç. Önce konuyu oku, sonra testi çöz, yıldızları topla.</p></div><div class="sinif-izgara">';
+  [3, 4].forEach(function (s) {
+    if (!VERI[s]) return;
+    h += '<section class="sinif-kart"><div class="sinif-no">' + s + ". Sınıf <small>" + SINIF_NOT[s] + '</small></div><div class="ders-liste">';
+    dersListe(s).forEach(function (d) {
+      var m = DERSLER[d], il = dersIlerleme(s, d);
+      h += '<button type="button" class="ders-dugme" style="--ders:var(' + m.renk + ')" data-git="s' + s + "-" + d + '"><span class="sim" aria-hidden="true">' + m.sim + "</span><span><b>" + m.ad + '</b><span class="kucuk soluk">' + il.konu + " konu · " + il.yildiz + " / " + il.toplam + ' yıldız</span><span class="ilerleme"><i style="width:' + Math.round((il.yildiz / il.toplam) * 100) + '%"></i></span></span><span class="ok" aria-hidden="true">›</span></button>';
+    });
+    h += "</div></section>";
+  });
+  h += '</div><p class="bilgi-not">Yıldızların bu cihazda saklanır. 3. sınıf konuları 2026-2027 Türkiye Yüzyılı Maarif Modeli temalarına, 4. sınıf konuları yürürlükteki MEB programına göre sıralandı. Beceri soruları özel okullarda da sorulan yeni nesil soru tarzındadır.</p>';
+  sayfa.innerHTML = h;
+}
+function dersEkrani(sinif, ders) {
+  var D = VERI[sinif] && VERI[sinif][ders]; if (!D) return anaEkran();
+  var m = DERSLER[ders], il = dersIlerleme(sinif, ders), toplamSoru = 0;
+  dersKonulari(sinif, ders).forEach(function (k) { toplamSoru += k.sorular.length; });
+  yolYaz([[sinif + ". Sınıf", "ana"], [m.ad, ""]]);
+  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><section class="ders-bas"><div class="satir"><span class="buyuk" aria-hidden="true">' + m.sim + "</span><div><h1>" + sinif + ". Sınıf " + m.ad + '</h1><p class="soluk">' + il.konu + " konu · " + toplamSoru + " soru · " + il.yildiz + " / " + il.toplam + ' yıldız</p></div></div><div class="dugmeler"><button type="button" class="dugme" data-git="karma-' + sinif + "-" + ders + '">Karışık test çöz (15 soru)</button>' + (ders === "matematik" ? '<button type="button" class="dugme ikincil" data-git="islem-' + sinif + '">Dört işlem alıştırması</button>' : "") + "</div></section>";
+  D.uniteler.forEach(function (u) {
+    h += '<section class="unite"><h2>' + kac(u.ad) + '</h2><div class="konu-izgara">';
+    u.konular.forEach(function (k) {
+      var kk = kayit.konu[k.id];
+      h += '<button type="button" class="konu-kart" data-git="konu-' + k.id + '"><span class="sim" aria-hidden="true">' + kac(k.simge) + "</span><b>" + kac(k.ad) + '</b><span class="alt">' + yildizHtml(konuYildiz(k.id)) + "<span>" + testler(k).length + " test · " + k.sorular.length + " soru" + (kk ? " · %" + Math.round(konuOran(k.id) * 100) : "") + "</span></span></button>";
+    });
+    h += "</div></section>";
+  });
+  sayfa.innerHTML = h + "</div>";
+}
+function blokHtml(b) {
+  switch (b.t) {
+    case "p": return "<p>" + metin(b.m) + "</p>";
+    case "baslik": return "<h3>" + metin(b.m) + "</h3>";
+    case "liste": return "<ul>" + b.m.map(function (x) { return "<li>" + metin(x) + "</li>"; }).join("") + "</ul>";
+    case "ornek": return '<div class="kutu ornek"><span class="et">Örnek</span>' + metin(b.m) + "</div>";
+    case "ipucu": return '<div class="kutu ipucu"><span class="et">💡 Unutma</span>' + metin(b.m) + "</div>";
+    case "tablo": return '<div class="tablo-sar"><table><tr>' + b.bas.map(function (x) { return "<th>" + metin(x) + "</th>"; }).join("") + "</tr>" + b.sat.map(function (s) { return "<tr>" + s.map(function (x) { return "<td>" + metin(x) + "</td>"; }).join("") + "</tr>"; }).join("") + "</table></div>";
+    case "resim": return '<figure class="resim">' + resimHtml(b.r) + (b.alt ? "<figcaption>" + metin(b.alt) + "</figcaption>" : "") + "</figure>";
+  }
+  return "";
+}
+function konuEkrani(id) {
+  var K = KONULAR[id]; if (!K) return anaEkran();
+  var m = DERSLER[K.ders], k = K.konu;
+  yolYaz([[K.sinif + ". Sınıf", "ana"], [m.ad, "s" + K.sinif + "-" + K.ders], [k.ad, ""]]);
+  var liste = dersKonulari(K.sinif, K.ders), i = liste.indexOf(k), sonraki = liste[i + 1];
+  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div><article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article><div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + "</div></div>";
+  sayfa.innerHTML = h;
+}
+
+/* ---------- test ---------- */
+var T = null;
+function soruHazirla(q) {
+  var sira = karistir([0, 1, 2, 3]);
+  return { s: q.s, a: q.a, r: q.r, zor: q.zor, sec: sira.map(function (i) { return q.sec[i]; }), d: sira.indexOf(q.d) };
+}
+function testBaslat(o) {
+  T = { baslik: o.baslik, renk: o.renk, geri: o.geri, konuId: o.konuId, testNo: o.testNo || 0, sorular: o.sorular.map(soruHazirla), i: 0, dogru: 0, yanlislar: [], secim: null };
+  yolYaz(o.yol);
+  soruCiz();
+}
+function soruCiz() {
+  var q = T.sorular[T.i], harf = "ABCD", bitti = T.secim !== null;
+  var h = '<div style="--ders:var(' + T.renk + ');display:contents"><section class="test"><div class="test-ust"><span>' + kac(T.baslik) + "</span><span>Soru " + (T.i + 1) + " / " + T.sorular.length + (q.zor ? ' <span class="rozet">Beceri sorusu</span>' : "") + '</span></div><div class="ilerleme"><i style="width:' + Math.round(((T.i + (bitti ? 1 : 0)) / T.sorular.length) * 100) + '%"></i></div><p class="soru">' + metin(q.s) + "</p>" + resimHtml(q.r) + '<div class="siklar">';
+  q.sec.forEach(function (s, j) {
+    var c = bitti ? (j === q.d ? " dogru" : j === T.secim ? " yanlis" : "") : "";
+    h += '<button type="button" class="sik' + c + '" data-sik="' + j + '"' + (bitti ? " disabled" : "") + '><span class="harf">' + harf[j] + "</span><span>" + metin(s) + "</span></button>";
+  });
+  h += "</div>";
+  if (bitti) {
+    var iyi = T.secim === q.d;
+    h += '<div class="geri-bildirim ' + (iyi ? "iyi" : "kotu") + '" role="status"><b>' + (iyi ? "Doğru! 🎉" : "Bu sefer olmadı. Doğru cevap: " + harf[q.d]) + "</b>" + metin(q.a) + '</div><div class="dugmeler"><button type="button" class="dugme" id="ileri">' + (T.i + 1 < T.sorular.length ? "Sonraki soru" : "Sonucu gör") + "</button></div>";
+  }
+  sayfa.innerHTML = h + "</section></div>";
+  if (bitti) document.getElementById("ileri").focus();
+}
+function sonucCiz() {
+  var n = T.sorular.length, oran = T.dogru / n, y = yildizSay(oran);
+  if (T.konuId) { var k = kayit.konu[T.konuId] || {}; if (!k.t) { k.t = {}; if (typeof k.en === "number") k.t[0] = k.en; } k.t[T.testNo] = Math.max(k.t[T.testNo] || 0, oran); k.deneme = (k.deneme || 0) + 1; kayit.konu[T.konuId] = k; kaydet(); }
+  var soz = y === 3 ? "Harikasın! Bu konuyu çok iyi öğrenmişsin." : y === 2 ? "Çok iyi! Birkaç soruya daha bakarsan tamamdır." : y === 1 ? "Fena değil. Konuyu bir daha okuyup yeniden dene." : "Konuyu birlikte bir daha okuyalım, sonra tekrar deneriz.";
+  var h = '<div style="--ders:var(' + T.renk + ');display:contents"><section class="test"><div class="sonuc"><h1>' + kac(T.baslik) + '</h1><div class="yildiz">' + yildizHtml(y) + '</div><div class="puan">' + T.dogru + " / " + n + "</div><p>" + soz + '</p><div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="yeniden">Yeniden çöz</button><button type="button" class="dugme ikincil" data-git="' + T.geri + '">Geri dön</button></div></div>';
+  if (T.yanlislar.length) {
+    h += '<h2>Yanlış yaptığın sorular</h2><div class="yanlislar">';
+    T.yanlislar.forEach(function (q) { h += '<div class="yanlis-kart"><p style="white-space:pre-line"><b>' + metin(q.s) + "</b></p>" + resimHtml(q.r) + '<p class="dc">Doğru cevap: ' + metin(q.sec[q.d]) + "</p><p>" + metin(q.a) + "</p></div>"; });
+    h += "</div>";
+  }
+  sayfa.innerHTML = h + "</section></div>";
+  window.scrollTo(0, 0);
+}
+function islemSorulari(sinif) {
+  var l = [];
+  for (var i = 0; i < 12; i++) {
+    var tur = i % 4, a, b, c, s;
+    if (tur === 0) { a = sinif === 3 ? rast(120, 590) : rast(1200, 48000); b = sinif === 3 ? rast(45, 380) : rast(800, 39000); c = a + b; s = a + " + " + b; }
+    else if (tur === 1) { a = sinif === 3 ? rast(300, 990) : rast(5000, 90000); b = sinif === 3 ? rast(45, a - 20) : rast(900, a - 200); c = a - b; s = a + " − " + b; }
+    else if (tur === 2) { a = sinif === 3 ? rast(2, 10) : rast(12, 240); b = sinif === 3 ? rast(2, 10) : rast(3, 25); c = a * b; s = a + " × " + b; }
+    else { b = sinif === 3 ? rast(2, 10) : rast(3, 9); c = sinif === 3 ? rast(2, 10) : rast(14, 110); a = b * c; s = a + " ÷ " + b; }
+    var sec = [c], adim = [1, -1, 10, -10, 2, -2, 100, -100, b, -b];
+    karistir(adim).forEach(function (d) { if (sec.length < 4 && c + d > 0 && sec.indexOf(c + d) < 0) sec.push(c + d); });
+    var k = karistir(sec);
+    l.push({ s: s + " = ?", sec: k.map(String), d: k.indexOf(c), a: s + " = " + c });
+  }
+  return l;
+}
+
+/* ---------- yön bulma ---------- */
+function git(ad) { if (location.hash === "#" + ad) yonlendir(); else location.hash = ad; }
+function yonlendir() {
+  var h = location.hash.replace(/^#/, ""), m;
+  T = null;
+  window.scrollTo(0, 0);
+  if ((m = /^s([34])-([a-z]+)$/.exec(h))) return dersEkrani(+m[1], m[2]);
+  if ((m = /^konu-(.+)$/.exec(h))) return konuEkrani(m[1]);
+  if ((m = /^test-(.+?)(?:-t(\d+))?$/.exec(h)) && KONULAR[m[1]]) {
+    var K = KONULAR[m[1]], md = DERSLER[K.ders], tl = testler(K.konu), tn = Math.min(tl.length, +(m[2] || 1)) - 1;
+    return testBaslat({ baslik: K.konu.ad + " · Test " + (tn + 1), renk: md.renk, geri: "konu-" + K.konu.id, konuId: K.konu.id, testNo: tn, sorular: karistir(tl[tn]), yol: [[K.sinif + ". Sınıf", "ana"], [md.ad, "s" + K.sinif + "-" + K.ders], [K.konu.ad, "konu-" + K.konu.id], ["Test " + (tn + 1), ""]] });
+  }
+  if ((m = /^karma-([34])-([a-z]+)$/.exec(h)) && VERI[m[1]] && VERI[m[1]][m[2]]) {
+    var tum = []; dersKonulari(+m[1], m[2]).forEach(function (k) { tum = tum.concat(k.sorular); });
+    var d2 = DERSLER[m[2]];
+    return testBaslat({ baslik: m[1] + ". Sınıf " + d2.ad + " karışık test", renk: d2.renk, geri: "s" + m[1] + "-" + m[2], sorular: karistir(tum).slice(0, 15), yol: [[m[1] + ". Sınıf", "ana"], [d2.ad, "s" + m[1] + "-" + m[2]], ["Karışık test", ""]] });
+  }
+  if ((m = /^islem-([34])$/.exec(h))) {
+    return testBaslat({ baslik: m[1] + ". Sınıf dört işlem alıştırması", renk: "--mat", geri: "s" + m[1] + "-matematik", sorular: islemSorulari(+m[1]), yol: [[m[1] + ". Sınıf", "ana"], ["Matematik", "s" + m[1] + "-matematik"], ["Dört işlem", ""]] });
+  }
+  anaEkran();
+}
+document.addEventListener("click", function (e) {
+  var g = e.target.closest("[data-git]");
+  if (g) return git(g.getAttribute("data-git"));
+  var s = e.target.closest("[data-sik]");
+  if (s && T && T.secim === null) {
+    var q = T.sorular[T.i]; T.secim = +s.getAttribute("data-sik");
+    if (T.secim === q.d) T.dogru++; else T.yanlislar.push(q);
+    return soruCiz();
+  }
+  if (e.target.closest("#ileri") && T) { T.i++; T.secim = null; if (T.i < T.sorular.length) { soruCiz(); window.scrollTo(0, 0); } else sonucCiz(); return; }
+  if (e.target.closest("#yeniden")) yonlendir();
+});
+window.addEventListener("hashchange", yonlendir);
+yonlendir();
+</script>
+<script src="../hesap.js?v=1"></script>
+<script>Hesap.baslat({ sayfa: "ders", yer: "#ea-yer" });</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ders Arkadaşım</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Nunito:wght@600..800&display=swap">
+<style>
+:root{--zemin:#eef4ff;--kart:#fff;--yazi:#1e293b;--soluk:#5b6b82;--cizgi:#dbe4f3}
+@media (prefers-color-scheme:dark){:root{--zemin:#0f172a;--kart:#1b2540;--yazi:#eef2ff;--soluk:#a8b4cc;--cizgi:#2b3858}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:700 17px/1.45 "Nunito","Trebuchet MS",system-ui,sans-serif;min-height:100vh}
+.ic{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 22px) 16px 48px}
+h1{font:800 clamp(30px,7vw,42px)/1.05 "Baloo 2","Trebuchet MS",sans-serif;margin:0;text-wrap:balance}
+.alt{color:var(--soluk);margin:6px 0 0;font-weight:600}
+.hesap{background:var(--kart);border:1px solid var(--cizgi);border-radius:20px;padding:14px 16px;margin:20px 0 6px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hesap p{margin:0;flex:1 1 220px;font-size:15.5px}
+.hesap small{display:block;color:var(--soluk);font-weight:600;font-size:13.5px}
+.dugmeler{display:flex;gap:8px;flex-wrap:wrap}
+.d{border:0;border-radius:14px;padding:11px 16px;font:800 16px/1 "Nunito",sans-serif;cursor:pointer;background:#3b82f6;color:#fff;box-shadow:0 3px 0 #1d4ed8}
+.d.ikinci{background:var(--zemin);color:var(--yazi);box-shadow:0 0 0 1px var(--cizgi)}
+.kutular{display:grid;gap:14px;margin-top:18px}
+@media (min-width:620px){.kutular{grid-template-columns:1fr 1fr}}
+.kutu{display:flex;gap:14px;align-items:center;background:var(--kart);border:1px solid var(--cizgi);border-radius:22px;padding:18px;text-decoration:none;color:inherit;box-shadow:0 5px 0 rgba(15,23,42,.08);transition:transform .08s}
+.kutu:active{transform:translateY(3px)}
+.kutu:focus-visible,.d:focus-visible{outline:3px solid #fb923c;outline-offset:2px}
+.sim{font-size:44px;width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;flex:none}
+.kutu b{font:800 22px/1.1 "Baloo 2",sans-serif;display:block}
+.kutu span{color:var(--soluk);font-weight:600;font-size:14.5px}
+.s1{background:#dbeafe}.s2{background:#dcfce7}.s3{background:#fef3c7}
+@media (prefers-color-scheme:dark){.s1{background:#1e3a8a}.s2{background:#14532d}.s3{background:#713f12}}
+.dip{color:var(--soluk);font-weight:600;font-size:13.5px;margin-top:26px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="ic">
+  <h1>📚 Ders Arkadaşım</h1>
+  <p class="alt">Dersler, İngilizce ve oyun bir arada.</p>
+
+  <section class="hesap" aria-live="polite">
+    <p id="h-yazi"></p>
+    <div class="dugmeler">
+      <button class="d" id="h-giris">Giriş yap</button>
+      <button class="d ikinci" id="h-kayit">Kayıt ol</button>
+      <button class="d ikinci" id="h-hesap" hidden>Hesabım</button>
+    </div>
+  </section>
+
+  <div class="kutular">
+    <a class="kutu" href="ders/"><div class="sim s1">📘</div><div><b>Dersler</b><span>3. ve 4. sınıf: konu anlatımı ve testler</span></div></a>
+    <a class="kutu" href="ingilizce/"><div class="sim s2">🔤</div><div><b>İngilizce</b><span>Kelimeler, dinleme ve alıştırmalar</span></div></a>
+    <a class="kutu" href="https://bizim-mahalle.onrender.com/" id="oyun"><div class="sim s3">🏡</div><div><b>Bizim Mahalle</b><span>Oyun · parola ile girilir</span></div></a>
+  </div>
+
+  <p class="dip">Giriş yapmadan da her şeyi kullanabilirsin. Giriş yaparsan yıldızların ve kaldığın yer saklanır.</p>
+</main>
+<script src="hesap.js?v=1"></script>
+<script>
+Hesap.baslat({ sayfa: null, dugme: false });
+var y = document.getElementById("h-yazi"), g = document.getElementById("h-giris"), k = document.getElementById("h-kayit"), h = document.getElementById("h-hesap");
+g.onclick = function () { Hesap.ac("giris"); };
+k.onclick = function () { Hesap.ac("kayit"); };
+h.onclick = function () { Hesap.ac(); };
+Hesap.degisince(function (ad) {
+  g.hidden = k.hidden = !!ad; h.hidden = !ad;
+  y.innerHTML = "";
+  var b = document.createElement("b"), s = document.createElement("small");
+  b.textContent = ad ? "👋 Merhaba " + ad : "👤 Giriş yapmadın";
+  s.textContent = ad ? "Yıldızların ve kaldığın yer kaydediliyor." : "İlerlemen yalnız bu cihazda duruyor.";
+  y.appendChild(b); y.appendChild(s);
+});
+</script>
+</body>
+</html>
