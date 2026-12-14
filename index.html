@@ -7,7 +7,8 @@
 <meta name="theme-color" content="#6cc3ff">
 <meta name="description" content="3. ve 4. sınıflar için konu anlatımı, testler, İngilizce ve oyun. Ücretsiz ve reklamsız.">
 <title>Ders Arkadaşım</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E📚%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="logo/logo.svg">
+<link rel="apple-touch-icon" href="logo/simge-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Nunito:wght@600..800&display=swap">
 <style>
@@ -38,7 +39,7 @@ a{color:inherit}
 .gok{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--gok1),var(--gok2));padding-top:env(safe-area-inset-top,0px)}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 0;position:relative;z-index:3}
 .marka{display:flex;align-items:center;gap:10px;font:800 24px/1 "Baloo 2",sans-serif;color:#fff;text-decoration:none;text-shadow:0 2px 0 rgba(0,0,0,.14)}
-.marka i{font-style:normal;background:#fff;border-radius:14px;width:42px;height:42px;display:grid;place-items:center;font-size:24px;box-shadow:0 3px 0 rgba(0,0,0,.14);text-shadow:none}
+.marka img{width:42px;height:42px;display:block;border-radius:50%;box-shadow:0 0 0 3px #fff}
 .ust-d{display:flex;gap:8px;align-items:center}
 .hap{border:0;border-radius:999px;padding:10px 16px;font:800 15px/1 "Nunito",sans-serif;cursor:pointer;background:#fff;color:#17233b;box-shadow:0 3px 0 rgba(0,0,0,.16);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
 .hap.dolu{background:var(--turuncu);color:#fff;box-shadow:0 3px 0 var(--turuncu-k)}
@@ -88,7 +89,7 @@ a{color:inherit}
 @keyframes pir{50%{transform:scale(1.35) rotate(18deg);opacity:.65}}
 .tepe{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:170px;z-index:2;display:block}
 @media (max-width:560px){
-  .marka{font-size:19px;gap:8px}.marka i{width:36px;height:36px;font-size:20px}
+  .marka{font-size:19px;gap:8px}.marka img{width:36px;height:36px}
   #u-giris{display:none}
   .hap{padding:9px 13px;font-size:14px}
   .gunes{width:58px;height:58px;top:78px;right:14px;box-shadow:0 0 0 9px rgba(255,255,255,.16),0 0 0 20px rgba(255,255,255,.09)}
@@ -197,7 +198,7 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
 
   <div class="ic">
     <div class="ust">
-      <a class="marka" href="./"><i>📚</i>Ders Arkadaşım</a>
+      <a class="marka" href="./"><img src="logo/logo.svg" alt="" width="42" height="42">Ders Arkadaşım</a>
       <div class="ust-d">
         <button class="hap" id="u-giris">Giriş yap</button>
         <button class="hap dolu" id="u-kayit">Kayıt ol</button>
