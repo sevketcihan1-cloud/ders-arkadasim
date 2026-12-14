@@ -69,6 +69,9 @@ a{color:var(--vurgu)}
 .ders-bas .satir{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .ders-bas .buyuk{font-size:2.6rem;line-height:1}
 .dugmeler{display:flex;gap:10px;flex-wrap:wrap}
+.dinle{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:12px 16px}
+.dinle audio{flex:1;min-width:220px;height:40px}
+.dinle .soluk{margin:0}
 .dugme{background:var(--ders);color:var(--kagit);border:0;border-radius:12px;padding:11px 18px;font-weight:800;font-size:1rem}
 .dugme.ikincil{background:var(--kagit2);color:var(--murekkep);border:2px solid var(--cizgi)}
 .dugme:hover{filter:brightness(1.08)}
@@ -166,6 +169,7 @@ window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] 
 <script src="data/ek-4-turkce.js"></script>
 <script src="data/ek-4-insanhaklari.js"></script>
 <script src="data/ek-4-trafik.js"></script>
+<script src="ses/liste.js?v=1"></script>
 <script>
 "use strict";
 var DERSLER = {
@@ -372,8 +376,17 @@ function konuEkrani(id) {
   var m = DERSLER[K.ders], k = K.konu;
   yolYaz([[K.sinif + ". Sınıf", "ana"], [m.ad, "s" + K.sinif + "-" + K.ders], [k.ad, ""]]);
   var liste = dersKonulari(K.sinif, K.ders), i = liste.indexOf(k), sonraki = liste[i + 1];
-  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div><article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article><div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + "</div></div>";
+  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div>' + ((window.SESLER || {})[k.id] ? '<div class="dinle"><button type="button" class="dugme" id="dinle">🔊 Dinle</button><span class="soluk kucuk" id="dinle-yazi">Konuyu sesli dinleyebilirsin.</span><audio id="ses" controls preload="none" hidden src="ses/' + k.id + '.mp3?v=1"></audio></div>' : "") + '<article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article><div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + "</div></div>";
   sayfa.innerHTML = h;
+  var ses = document.getElementById("ses"), dd = document.getElementById("dinle");
+  if (ses && dd) {
+    var yz = document.getElementById("dinle-yazi");
+    dd.addEventListener("click", function () { ses.hidden = false; if (yz) yz.hidden = true; if (ses.paused) { var p = ses.play(); if (p && p.catch) p.catch(function () {}); } else ses.pause(); });
+    ses.addEventListener("play", function () { dd.textContent = "⏸ Durdur"; });
+    ses.addEventListener("pause", function () { dd.textContent = "🔊 Dinle"; });
+    ses.addEventListener("ended", function () { dd.textContent = "🔊 Yeniden dinle"; });
+    ses.addEventListener("error", function () { dd.disabled = true; ses.hidden = true; if (yz) { yz.hidden = false; yz.textContent = "Ses şu an açılamadı."; } });
+  }
 }
 
 /* ---------- test ---------- */
@@ -434,6 +447,7 @@ function islemSorulari(sinif) {
 /* ---------- yön bulma ---------- */
 function git(ad) { if (location.hash === "#" + ad) yonlendir(); else location.hash = ad; }
 function yonlendir() {
+  var eskiSes = document.getElementById("ses"); if (eskiSes) eskiSes.pause();
   var h = location.hash.replace(/^#/, ""), m;
   T = null;
   window.scrollTo(0, 0);
