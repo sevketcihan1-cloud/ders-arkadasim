@@ -25,6 +25,8 @@ def metinler():
     k = io.open(os.path.join(ING, "kelimeler.js"), encoding="utf8").read()
     for r in SATIR.findall(k):
         ekle(r[0]); ekle(r[3])
+    for w in re.findall(r'\["([A-Za-z\' ]+)", "[^"]*", "[^"]*"\]', io.open(os.path.join(ING, "harfler.js"), encoding="utf8").read()):
+        ekle(w)
     for dosya in ("kelimeler.js", "kurallar.js"):
         s = io.open(os.path.join(ING, dosya), encoding="utf8").read()
         for dizgi in re.findall(r'"((?:[^"\\]|\\.)*\*(?:[^"\\]|\\.)*)"', s):

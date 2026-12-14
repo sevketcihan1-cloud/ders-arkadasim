@@ -89,7 +89,7 @@ button:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
 .ben{position:absolute;left:-46px;top:14px;font-size:40px;animation:hop 1.4s infinite}
 @keyframes hop{50%{transform:translateY(-6px)}}
 .alt-menu{display:flex;justify-content:space-around;padding:8px 6px calc(env(safe-area-inset-bottom) + 8px);background:#fff;border-top:2px solid var(--cizgi)}
-.alt-menu button{display:flex;flex-direction:column;align-items:center;font-size:12px;font-weight:800;color:var(--gri);padding:4px 10px;border-radius:12px;min-width:68px}
+.alt-menu button{display:flex;flex-direction:column;align-items:center;font-size:12px;font-weight:800;color:var(--gri);padding:4px 4px;border-radius:12px;min-width:54px;flex:1;max-width:84px}
 .alt-menu button .emo{font-size:26px}
 .alt-menu button.secili{color:var(--mavi);background:#eff6ff}
 /* Uyarı ve pencere */
@@ -177,6 +177,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 .kural-secenek .btn{font-size:22px}
 .btn.dogru-btn{background:#dcfce7;color:#15803d;box-shadow:0 5px 0 var(--yesil);border:3px solid var(--yesil)}
 .kon{display:flex;flex-direction:column;gap:10px;width:100%;max-width:330px;margin:0 auto}.kon-s{display:flex;align-items:flex-end;gap:8px}.kon-s.sag{flex-direction:row-reverse}.kon-c{width:74px;flex:none}.kon-b{position:relative;flex:1;background:#fff;border:3px solid #7c3aed;border-radius:16px;padding:10px 12px;font-size:19px;line-height:1.3;text-align:left;font-family:Nunito,sans-serif;font-weight:700;color:#1e293b;margin-bottom:22px}.kon-s.sag .kon-b{border-color:#2563eb;background:#eff6ff}.kon-b:after{content:"";position:absolute;left:-11px;bottom:10px;border:8px solid transparent;border-right-color:#7c3aed;border-left:0}.kon-s.sag .kon-b:after{left:auto;right:-11px;border:8px solid transparent;border-left-color:#2563eb;border-right:0}.kon-b small{display:block;font-size:15px;color:#7c3aed;font-weight:700;margin-top:2px}.kon-b .emo{font-size:30px;vertical-align:middle}
+.harf-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin-top:8px}.harf-tas{border-radius:18px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 4px 0 rgba(15,23,42,.1);position:relative;min-height:92px;justify-content:center}.harf-tas b{font-family:"Baloo 2",sans-serif;font-size:30px;line-height:1;color:var(--koyu)}.harf-tas small{font-size:12px;font-weight:700;color:var(--gri);line-height:1.15}.harf-tas .tik{position:absolute;top:4px;right:6px;font-size:16px}.harf-kel{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:360px;margin-top:14px}.harf-kel button{background:#fff;border-radius:18px;padding:10px 6px;box-shadow:0 4px 0 rgba(15,23,42,.1);display:flex;flex-direction:column;align-items:center}.harf-kel .emo{font-size:44px}.harf-kel b{font-size:24px;font-family:"Baloo 2",sans-serif}.harf-kel b i{font-style:normal;color:#dc2626;text-decoration:underline}.harf-kel small{font-size:14px;color:var(--gri);font-weight:700}.harf-sec{display:flex;flex-direction:column;gap:12px;width:100%;max-width:340px;margin-top:18px}
 .cumle-yuva{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px;max-width:360px}
 .yuva2{min-width:56px;height:42px;border:3px dashed #c4b5fd;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;font-weight:800;font-size:17px}
 .yuva2.d{border:3px solid var(--mor);background:#fff}
@@ -213,6 +214,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 <canvas id="konfeti"></canvas>
 <script src="kelimeler.js?v=8"></script>
 <script src="kurallar.js?v=1"></script>
+<script src="harfler.js?v=1"></script>
 <script src="../hesap.js?v=2"></script>
 <script>
 "use strict";
@@ -322,7 +324,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // yoksa ya da çalınamazsa telefonun kendi okuma sesine geçilir.
   let SES_DOSYA = {}, calan = null;
   try {
-    fetch("/ingilizce/ses/liste.json?v=1").then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.dosyalar) SES_DOSYA = j.dosyalar; }).catch(() => {});
+    fetch("/ingilizce/ses/liste.json?v=2").then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.dosyalar) SES_DOSYA = j.dosyalar; }).catch(() => {});
   } catch (e) { /* ses dosyası yoksa telefonun sesi kullanılır */ }
   const sesDosyasi = (dil, metin) => SES_DOSYA[dil + "|" + String(metin).trim()];
   function dosyaCal(ad, hiz, bitti, yedek) {
@@ -562,14 +564,90 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       <button data-m="harita" class="${secili === "harita" ? "secili" : ""}"><span class="emo">🗺️</span>Harita</button>
       <button data-m="kutu" class="${secili === "kutu" ? "secili" : ""}"><span class="emo">📦</span>Kutularım</button>
       ${KURAL.some((r) => r.sinif === S.sinif) ? `<button data-m="kural" class="${secili === "kural" ? "secili" : ""}"><span class="emo">🧩</span>Kurallar</button>` : ""}
+      <button data-m="harf" class="${secili === "harf" ? "secili" : ""}"><span class="emo">🔤</span>Harfler</button>
       <button data-m="veli" class="${secili === "veli" ? "secili" : ""}"><span class="emo">👨‍👩‍👧</span>Veli</button>
       ${MAHALLE ? '<button data-m="mahalle"><span class="emo">🏠</span>Ana sayfa</button>' : ""}</nav>`;
   }
   function menuBagla() {
     dokun("[data-m]", (e) => {
       const m = e.currentTarget.dataset.m;
-      if (m === "harita") harita(); else if (m === "kutu") kutular(); else if (m === "kural") kuralKosesi(); else if (m === "veli") veliKapi(); else tost("Önizlemede mahalle yok. Gerçek sitede buradan mahalleye dönülür.");
+      if (m === "harita") harita(); else if (m === "kutu") kutular(); else if (m === "kural") kuralKosesi(); else if (m === "harf") harfKosesi(); else if (m === "veli") veliKapi(); else tost("Önizlemede mahalle yok. Gerçek sitede buradan mahalleye dönülür.");
     });
+  }
+  // ======================================================================
+  // Harfler ve sesleri (phonics)
+  // ======================================================================
+  const HARF = window.ING_HARF || [], HARF_HEPSI = HARF.flatMap((g) => g.l);
+  function harfVurgu(h, w) {
+    const ara = h.ara || [h.harf], k = w.toLowerCase();
+    for (const a of ara) { const i = h.son ? k.lastIndexOf(a) : k.indexOf(a); if (i >= 0) return esc(w.slice(0, i)) + "<i>" + esc(w.slice(i, i + a.length)) + "</i>" + esc(w.slice(i + a.length)); }
+    return esc(w);
+  }
+  function harfKosesi() {
+    aktif = false;
+    S = oku();
+    const bitti = S.harf || {}, say = HARF_HEPSI.filter((h) => bitti[h.id]).length;
+    goster(`<div class="kaydir" style="background:linear-gradient(180deg,#fef9c3,#fffbeb);${ustBosluk}">
+      <h1 class="baslik" style="font-size:30px">🔤 Harfler ve sesleri</h1>
+      <p class="not">İngilizcede harfler her zaman yazıldığı gibi okunmaz. Bir karta dokun, sesini öğren, sonra kulağını dene. ${say}/${HARF_HEPSI.length} tamam.</p>
+      ${HARF.map((g) => `<h2 class="baslik" style="font-size:20px;margin-top:16px">${esc(g.grup)}</h2><div class="harf-izgara">${g.l.map((h) => `<button class="harf-tas" style="background:${g.renk}" data-harf="${h.id}">${bitti[h.id] ? '<span class="tik">⭐</span>' : ""}<b>${esc(h.etiket || h.harf)}</b><small>${esc(h.tr)}</small></button>`).join("")}</div>`).join("")}
+    </div>${altMenu("harf")}`);
+    menuBagla();
+    dokun("[data-harf]", (e) => harfKart(HARF_HEPSI.find((h) => h.id === e.currentTarget.dataset.harf)));
+  }
+  function harfKart(h) {
+    goster(`<div class="ders-ust"><button class="kapat" data-kapat aria-label="Geri">✖</button><span class="rozet">🔤 Harfler</span></div>
+      <div class="kaydir orta" style="background:#fffbeb">
+        <div class="kart" style="margin-top:10px;padding:10px 26px"><div class="baslik" style="font-size:${h.harf.length > 5 ? 40 : 72}px;color:#dc2626">${esc(h.harf)}</div></div>
+        <div class="baslik" style="font-size:24px;margin-top:10px;color:var(--mor)">${esc(h.tr)}</div>
+        <p style="font-size:18px;line-height:1.4;max-width:360px;margin:8px 0 0">${esc(h.ipucu)}</p>
+        <div class="harf-kel">${h.k.map((k, i) => `<button data-kel="${i}"><span class="emo">${k[1]}</span><b>${harfVurgu(h, k[0])}</b><small>${esc(k[2])} 🔊</small></button>`).join("")}</div>
+        <p class="not" style="margin-top:10px">Kelimelere dokun, dinle ve yüksek sesle tekrar et!</p>
+        <button class="btn genis" style="margin-top:auto;max-width:340px" data-ileri>Kulağını dene ▶</button></div>`);
+    ekran.style.background = "#fffbeb";
+    dokun("[data-kapat]", harfKosesi);
+    dokun("[data-kel]", (e) => soyle(h.k[+e.currentTarget.dataset.kel][0]));
+    dokun("[data-ileri]", () => harfOyun(h));
+    setTimeout(() => konus(h.k.map((k) => [k[0], "en"])), 300);
+  }
+  function harfOyun(h) {
+    const baska = HARF_HEPSI.filter((x) => x !== h).flatMap((x) => x.k), kendi = h.k.map((k) => k[0]);
+    const sorular = karis(h.k.slice()).map((k) => ({ k, sec: karis([k].concat(karis(baska.filter((b) => !kendi.includes(b[0]))).slice(0, 2))) }));
+    let i = 0, dogru = 0;
+    function ciz() {
+      const q = sorular[i];
+      goster(`<div class="ders-ust"><button class="kapat" data-kapat aria-label="Çık">✖</button><div class="cubuk"><i style="width:${Math.round(i / sorular.length * 100)}%"></i></div><span class="rozet">${i + 1}/${sorular.length}</span></div>
+        <div class="kaydir orta" style="background:#fffbeb">
+          <div class="baslik" style="font-size:26px;margin-top:16px">Dinle ve doğru kelimeyi seç!</div>
+          <button class="ses" style="width:96px;height:96px;font-size:44px;margin-top:16px" data-dinle aria-label="Dinle">🔊</button>
+          <div class="not" style="margin-top:6px">Tekrar dinlemek için düğmeye bas</div>
+          <div class="harf-sec">${q.sec.map((s, j) => `<button class="btn beyaz" data-j="${j}">${esc(s[0])}</button>`).join("")}</div></div>`);
+      ekran.style.background = "#fffbeb";
+      dokun("[data-kapat]", () => harfKart(h));
+      dokun("[data-dinle]", () => soyle(q.k[0]));
+      let bitti = false;
+      dokun("[data-j]", (e) => {
+        if (bitti) return; bitti = true;
+        const s = q.sec[+e.currentTarget.dataset.j], iyi = s === q.k;
+        if (iyi) dogru++;
+        e.currentTarget.classList.add(iyi ? "dogru-btn" : "turuncu");
+        altSayfa(iyi, iyi ? ovgu() : "Olmadı 😕", `<span class="emo">${q.k[1]}</span> <b>${esc(q.k[0])}</b> = ${esc(q.k[2])}`, i < sorular.length - 1 ? "Devam ▶" : "Bitir 🏁", () => { i++; i < sorular.length ? ciz() : son(); });
+        if (!iyi) soyle(q.k[0]);
+      });
+      setTimeout(() => soyle(q.k[0]), 300);
+    }
+    function son() {
+      const tam = dogru >= sorular.length - 1;
+      if (tam) degistir((s) => { s.harf = s.harf || {}; s.harf[h.id] = 1; });
+      goster(`<div class="kaydir orta" style="background:#fffbeb;justify-content:center">
+        <div class="emo" style="font-size:90px">${tam ? "⭐" : "💪"}</div>
+        <div class="baslik" style="font-size:30px;margin-top:8px">${dogru}/${sorular.length} doğru</div>
+        <p style="font-size:18px;max-width:320px">${tam ? "Bu sesi öğrendin! Kartına yıldız kondu." : "Biraz daha dinleyelim. Kartı bir kez daha aç, kelimeleri dinle."}</p>
+        <button class="btn genis" style="max-width:340px;margin-top:14px" data-tamam>${tam ? "Harflere dön ▶" : "Kartı yeniden aç ▶"}</button></div>`);
+      ekran.style.background = "#fffbeb";
+      dokun("[data-tamam]", () => tam ? harfKosesi() : harfKart(h));
+    }
+    ciz();
   }
   function harita() {
     aktif = false;
