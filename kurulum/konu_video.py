@@ -138,6 +138,9 @@ def paket(k):
     em = [e for x in em for e in x.split() if not re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü0-9=?+×÷−➕➖➗✖❓➡→]", e) and e != k["simge"]]
     uf = []
     for e in em:
+        e = re.match(r"(?:[\U0001F1E6-\U0001F1FF]{2}|[^\W_]?[\u2000-\U0001FAFF]\uFE0F?[\U0001F3FB-\U0001F3FF]?(?:\u200d[\u2000-\U0001FAFF]\uFE0F?[\U0001F3FB-\U0001F3FF]?)*)", e)
+        e = e[0] if e and e[0] not in "•–—−=…" and e[0] != k["simge"] else ""
+        if not e: continue
         if e not in uf: uf.append(e)
     return {"id": k["id"], "ad": k["ad"], "simge": k["simge"], "ders": k["ders"], "ust": ust, "kisaUst": ust, "not": "Sesli ve resimli anlatım", "ufak": " ".join(uf[:3]), "sahneler": sah, "adet": len(par)}, par
 
