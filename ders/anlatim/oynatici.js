@@ -79,10 +79,19 @@
     return svg(b * kare, a * kare, ic);
   };
 
-  HA.kur = function (yer, A, sesAdres) {
-    var S = A.sahneler, i = 0, oynuyor = false, basla = 0, gecen = 0, zam = null, bekliyor = false, canli = {};
+  HA.kur = function (yer, A, kid) {
+    var SL = window.HA_SES || {}, sesli = true, ses = null, sesAd = "";
+    var S = A.sahneler.map(function (x, n) { var d = SL[kid + "-" + n]; if (!d) return x; var y = {}; for (var k in x) y[k] = x[k]; y.s = Math.max(4, d + 1.2); y.ses = kid + "-" + n; return y; });
+    var varSes = S.some(function (x) { return x.ses; });
+    function sus() { if (ses) { ses.pause(); ses = null; } sesAd = ""; }
+    function cal(ad, bastan) {
+      if (!sesli || !ad || !SL[ad]) { sus(); return; }
+      if (ses && sesAd === ad && !bastan) { var p = ses.play(); if (p && p.catch) p.catch(function () {}); return; }
+      sus(); sesAd = ad; ses = new Audio("anlatim/ses/" + ad + ".mp3?v=1"); var q = ses.play(); if (q && q.catch) q.catch(function () {});
+    }
+    var i = 0, oynuyor = false, basla = 0, gecen = 0, zam = null, bekliyor = false, canli = {};
     var toplam = S.reduce(function (a, x) { return a + x.s; }, 0);
-    yer.innerHTML = '<div class="ha"><div class="ha-sahne"' + (A.arka ? ' style="background:' + A.arka + '"' : "") + '></div><div class="ha-alt" aria-live="polite"></div><div class="ha-sor" hidden></div><div class="ha-cubuk"><i></i></div><div class="ha-dug"><button type="button" data-ha="oynat">▶ Oynat</button><button type="button" class="ik" data-ha="geri">◀ Önceki</button><button type="button" class="ik" data-ha="ileri">Sonraki ▶</button><button type="button" class="ik" data-ha="bastan">↺ Baştan</button></div></div>';
+    yer.innerHTML = '<div class="ha"><div class="ha-sahne"' + (A.arka ? ' style="background:' + A.arka + '"' : "") + '></div><div class="ha-alt" aria-live="polite"></div><div class="ha-sor" hidden></div><div class="ha-cubuk"><i></i></div><div class="ha-dug"><button type="button" data-ha="oynat">▶ Oynat</button><button type="button" class="ik" data-ha="geri">◀ Önceki</button><button type="button" class="ik" data-ha="ileri">Sonraki ▶</button><button type="button" class="ik" data-ha="bastan">↺ Baştan</button>' + (varSes ? '<button type="button" class="ik" data-ha="ses">🔊 Ses açık</button>' : "") + '</div></div>';
     var sahne = yer.querySelector(".ha-sahne"), alt = yer.querySelector(".ha-alt"), sorK = yer.querySelector(".ha-sor"), cub = yer.querySelector(".ha-cubuk i"), oyn = yer.querySelector('[data-ha="oynat"]');
     function ciz() {
       var x = S[i], yeni = {};
@@ -99,7 +108,7 @@
       bekliyor = false; sorK.hidden = true; sorK.innerHTML = "";
       if (x.sor) {
         bekliyor = true; sorK.hidden = false;
-        x.sor.sec.forEach(function (m, j) { var b = document.createElement("button"); b.type = "button"; b.textContent = m; b.addEventListener("click", function () { if (j === x.sor.d) { b.className = "dogru"; alt.textContent = x.sor.iyi || "Doğru! 🎉"; bekliyor = false; setTimeout(function () { if (S[i] === x) sonraki(true); }, 1600); } else { b.className = "yanlis"; alt.textContent = x.sor.kotu || "Bir daha düşün. İpucu sahnede!"; } }); sorK.appendChild(b); });
+        x.sor.sec.forEach(function (m, j) { var b = document.createElement("button"); b.type = "button"; b.textContent = m; b.addEventListener("click", function () { if (j === x.sor.d) { b.className = "dogru"; alt.textContent = x.sor.iyi || "Doğru! 🎉"; bekliyor = false; cal(x.ses + "-iyi", true); setTimeout(function () { if (S[i] === x) sonraki(true); }, sesli && SL[x.ses + "-iyi"] ? SL[x.ses + "-iyi"] * 1000 + 700 : 1600); } else { b.className = "yanlis"; alt.textContent = x.sor.kotu || "Bir daha düşün. İpucu sahnede!"; cal(x.ses + "-kotu", true); } }); sorK.appendChild(b); });
       }
       ilerle();
     }
@@ -107,13 +116,15 @@
     function ilerle() { var g = oynuyor && !bekliyor ? gecen + (Date.now() - basla) / 1000 : gecen; cub.style.width = Math.min(100, ((onceki() + Math.min(g, S[i].s)) / toplam) * 100) + "%"; }
     function dugme() { oyn.textContent = oynuyor ? "⏸ Duraklat" : i === S.length - 1 && gecen >= S[i].s ? "↺ Yeniden izle" : "▶ Oynat"; }
     function kur() {
-      clearTimeout(zam); if (!oynuyor || bekliyor) return;
+      clearTimeout(zam); if (!oynuyor) { if (ses) ses.pause(); return; }
+      cal(S[i].ses, gecen === 0);
+      if (bekliyor) return;
       basla = Date.now();
       zam = setTimeout(function () { sonraki(false); }, Math.max(0, S[i].s - gecen) * 1000);
     }
     function sonraki(zorla) {
       gecen = 0;
-      if (i < S.length - 1) { i++; ciz(); if (zorla) oynuyor = true; kur(); } else { oynuyor = false; gecen = S[i].s; ilerle(); }
+      if (i < S.length - 1) { i++; ciz(); if (zorla) oynuyor = true; kur(); } else { oynuyor = false; gecen = S[i].s; ilerle(); sus(); }
       dugme();
     }
     function git(n) { i = Math.max(0, Math.min(S.length - 1, n)); gecen = 0; ciz(); kur(); dugme(); }
@@ -121,12 +132,13 @@
       var b = e.target.closest("[data-ha]"); if (!b) return;
       var ne = b.getAttribute("data-ha");
       if (ne === "oynat") {
-        if (oynuyor) { gecen += (Date.now() - basla) / 1000; oynuyor = false; clearTimeout(zam); }
+        if (oynuyor) { if (!bekliyor) gecen += (Date.now() - basla) / 1000; oynuyor = false; clearTimeout(zam); if (ses) ses.pause(); }
         else { if (i === S.length - 1 && gecen >= S[i].s) { i = 0; gecen = 0; ciz(); } oynuyor = true; kur(); }
         dugme();
-      } else if (ne === "geri") git(i - 1); else if (ne === "ileri") git(i + 1); else git(0);
+      } else if (ne === "ses") { sesli = !sesli; b.textContent = sesli ? "🔊 Ses açık" : "🔇 Ses kapalı"; if (sesli) { if (oynuyor) cal(S[i].ses, true); } else sus(); }
+      else if (ne === "geri") git(i - 1); else if (ne === "ileri") git(i + 1); else git(0);
     });
-    var sayac = setInterval(function () { if (!document.body.contains(sahne)) { clearInterval(sayac); clearTimeout(zam); return; } ilerle(); }, 200);
+    var sayac = setInterval(function () { if (!document.body.contains(sahne)) { clearInterval(sayac); clearTimeout(zam); sus(); return; } ilerle(); }, 200);
     ciz(); oynuyor = true; kur(); dugme();
   };
 })();
