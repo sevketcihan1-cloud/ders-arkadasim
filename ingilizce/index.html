@@ -724,7 +724,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       ust = `<div style="display:flex;align-items:center;gap:12px;justify-content:center;margin-top:16px"><button class="ses" style="width:72px;height:72px;font-size:34px" data-dinle>🔊</button><span class="baslik" style="font-size:26px;text-align:left">Dinle ve<br>dokun!</span></div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 3, 0))); izgara = "izgara"; sesli = () => soyle(k[0]);
     } else if (q.tip === "resim") {
-      ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Bu ne?</div><div class="kart emo" style="width:170px;height:170px;margin:12px auto 0;display:flex;align-items:center;justify-content:center;font-size:100px">${k[1]}</div>`;
+      ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Bunun İngilizcesi hangisi?</div><div class="kart" style="width:100%;max-width:300px;margin:12px auto 0;padding:14px 12px"><div class="emo" style="font-size:88px">${k[1]}</div><div class="baslik" style="font-size:24px;color:var(--mor);margin-top:4px">${esc(k[2])}</div></div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 2, 0)));
     } else if (q.tip === "bosluk") {
       ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Boşluğu doldur!</div><div class="kart" style="padding:16px;margin:12px auto 0;max-width:340px;background:#f5f3ff"><div class="emo" style="font-size:64px">${k[1]}</div><div style="font-size:24px;font-weight:800;line-height:1.35">${bosluklu(k)}</div></div>`;
@@ -735,7 +735,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     }
     alan.innerHTML = ust + `<div class="${izgara}">` + secenekler.map((s, i) =>
       izgara === "liste" ? `<button class="secim yazi" data-i="${i}">${esc(s[0])}</button>`
-        : `<button class="secim resimli" data-i="${i}" aria-label="${esc(s[0])}"><span class="emo">${s[1]}</span><span class="etiket">${esc(s[0])}</span></button>`).join("") + "</div>";
+        : `<button class="secim resimli" data-i="${i}" aria-label="${esc(s[0])}"><span class="emo">${s[1]}</span><span class="etiket">${esc(s[0])}</span><span style="font-family:Nunito,sans-serif;font-size:14px;font-weight:700;color:var(--gri);line-height:1.15">${esc(s[2])}</span></button>`).join("") + "</div>";
     if (sesli) { $("[data-dinle]", alan).onclick = sesli; setTimeout(sesli, 250); }
     let ilk = true, bitmis = false;
     alan.querySelectorAll("[data-i]").forEach((b) => b.addEventListener("click", () => {
