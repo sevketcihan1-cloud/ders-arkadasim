@@ -139,7 +139,7 @@
       bloklar: [
         { t: "p", m: "Paydaları eşit kesirleri toplamak, sayı doğrusunda **aynı boyda adımlarla** yürümek gibidir. Payda adımın boyunu söyler, o yüzden **hiç değişmez**. Yalnızca adımları sayarız." },
         resim(cizgi(esit(8, function (i) { return i === 0 ? "0" : i === 8 ? "1" : i + "/8"; }, [5]), [{ a: 0, b: 0.25, e: "2/8" }, { a: 0.25, b: 0.625, e: "3/8" }]), "Önce 2 adım, sonra 3 adım: toplam 5 adım. 2/8 + 3/8 = 5/8."),
-        { t: "p", m: "Çıkarma da aynı yolun tersidir: 5/8'den **geriye** 3 adım gidersen 2/8'e varırsın." },
+        { t: "p", m: "Çıkarma da aynı yolun tersidir: 5/8'ten **geriye** 3 adım gidersen 2/8'e varırsın." },
         { t: "ipucu", m: "Paydaları toplamayız! 2/8 + 3/8, 5/16 etmez. Adımın boyu hâlâ sekizde birdir." }
       ],
       soru: { s: "1/6 + 4/6 işleminin sonucu kaçtır?", sec: ["5/6", "5/12", "4/6"], d: 0, a: "Adım boyu altıda bir. 1 adım + 4 adım = 5 adım, yani 5/6." }

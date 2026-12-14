@@ -84,7 +84,7 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
 </style>
 </head>
 <body>
-<header class="ust"><div class="ust-ic"><a href="../ders/">← Derslere dön</a><span class="soluk kucuk">✖️ Çarpım Tablosu Ustası</span></div></header>
+<header class="ust"><div class="ust-ic"><a href="../ders/">← Derslere dön</a><button type="button" class="dugme ikincil" id="ses-dugme" style="min-height:0;padding:6px 12px;font-size:.9rem">🔊 Ses açık</button></div></header>
 <main id="sayfa"></main>
 <script>
 (function () {
@@ -145,8 +145,17 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
   function karistir(d) { var x = d.slice(); for (var i = x.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = x[i]; x[i] = x[j]; x[j] = t; } return x; }
   var zamanlar = [];
   function sonra(f, ms) { zamanlar.push(setTimeout(f, ms)); }
-  function temizle() { zamanlar.forEach(clearTimeout); zamanlar = []; if (H && H.sayac) { clearInterval(H.sayac); H.sayac = null; } tusDinle = null; }
-  var tusDinle = null, H = null;
+  function temizle() { sus(); zamanlar.forEach(clearTimeout); zamanlar = []; if (H && H.sayac) { clearInterval(H.sayac); H.sayac = null; } tusDinle = null; }
+  var tusDinle = null, H = null, sesNesne = null, sesDugme = document.getElementById("ses-dugme");
+  function sus() { if (sesNesne) { sesNesne.pause(); sesNesne = null; } }
+  function cal(ad, zorla) {
+    sus(); if (S.sessiz && !zorla) return;
+    var s = new Audio("ses/" + ad + ".mp3?v=1"); sesNesne = s;
+    var p = s.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function sesYaz() { sesDugme.textContent = S.sessiz ? "🔇 Ses kapalı" : "🔊 Ses açık"; }
+  sesDugme.addEventListener("click", function () { S.sessiz = !S.sessiz; if (S.sessiz) sus(); kaydet(); sesYaz(); });
+  sesYaz();
   document.addEventListener("keydown", function (e) { if (tusDinle) tusDinle(e); });
 
   /* ---- ana ekran ---- */
@@ -169,13 +178,14 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
     sayfa.innerHTML = h;
     document.getElementById("gunluk").addEventListener("click", function () { var s = siradaki(); if (s >= 0 && ADIM_CIFT[s].every(function (c) { return kutu(c) < 0; })) adimEkrani(s); else oturumBaslat(null); });
     document.getElementById("hiz").addEventListener("click", hizBaslat);
-    document.getElementById("sifirla").addEventListener("click", function () { if (confirm("Bütün ilerleme silinsin mi? Bu geri alınamaz.")) { S = { f: {}, o: 0, hiz: 0 }; secili = null; kaydet(); anaEkran(); } });
+    document.getElementById("sifirla").addEventListener("click", function () { if (confirm("Bütün ilerleme silinsin mi? Bu geri alınamaz.")) { S = { f: {}, o: 0, hiz: 0, sessiz: S.sessiz }; secili = null; kaydet(); anaEkran(); } });
     Array.prototype.forEach.call(sayfa.querySelectorAll("[data-adim]"), function (b) { b.addEventListener("click", function () { adimEkrani(+b.getAttribute("data-adim")); }); });
     document.getElementById("izgara").addEventListener("click", function (e) {
       var t = e.target.closest("[data-h]"); if (!t) return;
       secili = t.getAttribute("data-h");
       Array.prototype.forEach.call(sayfa.querySelectorAll(".hucre.sec"), function (x) { x.classList.remove("sec"); });
       t.classList.add("sec"); document.getElementById("ipucu-yer").innerHTML = ipucuHtml(secili);
+      var cc = secili.split("-"); cal(Math.min(+cc[0], +cc[1]) + "x" + Math.max(+cc[0], +cc[1]));
     });
     window.scrollTo(0, 0);
   }
@@ -202,9 +212,10 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
     var A = ADIM[n];
     var h = '<div><p class="soluk kucuk">' + (n + 1) + ". adım · " + ADIM_CIFT[n].length + ' işlem</p><h1><span aria-hidden="true">' + A.sim + "</span> " + kac(A.ad) + "</h1></div>";
     h += '<section class="kart"><p>' + metin(A.yol) + "</p><div>" + noktalar(A.cizim) + "</div>" + A.ornek.map(function (o) { return '<div class="ornek">' + kac(o) + "</div>"; }).join("") + '<p class="soluk kucuk">Unutma: 3 × 7 ile 7 × 3 aynıdır. Birini bilirsen ikisini de bilirsin.</p></section>';
-    h += '<div class="dugmeler"><button type="button" class="dugme" id="basla">▶️ Alıştırmaya başla</button><button type="button" class="dugme ikincil" id="don">← Tabloya dön</button></div>';
+    h += '<div class="dugmeler"><button type="button" class="dugme" id="basla">▶️ Alıştırmaya başla</button><button type="button" class="dugme ikincil" id="dinle">🔊 Dinle</button><button type="button" class="dugme ikincil" id="don">← Tabloya dön</button></div>';
     sayfa.innerHTML = h;
     document.getElementById("basla").addEventListener("click", function () { oturumBaslat(n); });
+    document.getElementById("dinle").addEventListener("click", function () { if (sesNesne && !sesNesne.paused) sus(); else cal("adim-" + n, true); });
     document.getElementById("don").addEventListener("click", anaEkran);
     window.scrollTo(0, 0);
   }
@@ -255,6 +266,7 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
         kt.classList.add("yanlis");
         document.getElementById("alt").innerHTML = '<div class="yanlis-kutu"><div><b>' + x + " × " + y + " = " + x * y + "</b></div><div>💡 " + kac(ipucu(q.c.a, q.c.b)) + '</div><button type="button" class="dugme" id="anladim">Anladım, devam</button></div>';
         gb.textContent = ilkGorus ? "Bunu yeni öğreniyorsun. Yoluna bak:" : "Olur böyle. Yoluna bir daha bak:";
+        cal(q.c.k);
         var an = document.getElementById("anladim"); an.focus();
         an.addEventListener("click", function () { T.i++; soruCiz(); });
       }
@@ -306,10 +318,11 @@ main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-dire
       kt.textContent = yazi;
     }
     Array.prototype.forEach.call(sayfa.querySelectorAll("[data-t]"), function (b) { b.addEventListener("click", function () { bas(b.getAttribute("data-t")); }); });
-    document.getElementById("cik").addEventListener("click", function () { H = null; anaEkran(); });
+    document.getElementById("cik").addEventListener("click", function () { anaEkran(); H = null; });
     tusDinle = function (e) { if (/^[0-9]$/.test(e.key)) bas(e.key); else if (e.key === "Backspace") { e.preventDefault(); bas("sil"); } else if (e.key === "Enter") { e.preventDefault(); bas("ok"); } };
     yeni();
     H.sayac = setInterval(function () {
+      if (!H) return;
       H.kalan--; var s = document.getElementById("sure"); if (s) s.textContent = H.kalan;
       if (H.kalan <= 0) {
         var skor = H.dogru, rekor = skor > (S.hiz || 0); if (rekor) { S.hiz = skor; kaydet(); }

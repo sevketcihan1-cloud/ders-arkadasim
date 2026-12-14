@@ -87,6 +87,7 @@ def kesir(m):
 
 def cevir(t):
     t = t.replace("**", "")
+    t = re.sub(r"(?<=\w) ➡️? (?=\w)", "→", t)
     t = EMOJI.sub("", t)
     t = t.replace("’", "'").replace("‘", "'")
     t = t.replace("T.C.", "Te ce").replace("TBMM", "Te be me me").replace("5N1K", "beş ne bir ka").replace("DNA", "de-ne-a")
@@ -124,6 +125,13 @@ def nokta(t):
     t = t.strip()
     return t if not t or t[-1] in ".!?:…" else t + "."
 
+def cetele(x):
+    """'卌 卌 ll' -> 'beşli demet artı beşli demet artı iki çizgi'"""
+    if not re.fullmatch(r"[卌l ]+", x.strip()) or not x.strip(): return x
+    p = ["beşli demet"] * x.count("卌")
+    if x.count("l"): p.append(say(x.count("l")) + " çizgi")
+    return " artı ".join(p)
+
 def konu_metni(k):
     par = [nokta(cevir(re.sub(r":\s", ", ", k["ad"])))]
     for b in k["anlatim"]:
@@ -135,22 +143,31 @@ def konu_metni(k):
         elif tt == "ipucu": par.append("Unutma! " + nokta(cevir(b["m"])))
         elif tt == "tablo":
             bas = [cevir(x) for x in b["bas"]]; sat = []
+            n2 = len(bas) // 2
             for r in b["sat"]:
-                h = [cevir(x) for x in r]
-                if len(h) == 2: sat.append(nokta(h[0].rstrip(".") + ": " + h[1]))
-                else: sat.append(nokta(h[0].rstrip(".") + ". " + "; ".join(bas[i] + ": " + h[i] for i in range(1, len(h)) if h[i].strip())))
+                h = [cevir(cetele(x)) for x in r]
+                if b["bas"][0].strip() in ("×", "x", "+", "−", "-", "÷"):
+                    # işlem tablosu: "altı kere yedi kırk iki"
+                    ek = {"×": "kere", "x": "kere", "+": "artı", "−": "eksi", "-": "eksi", "÷": "bölü"}[b["bas"][0].strip()]
+                    sat.append(nokta(", ".join("%s %s %s %s" % (h[0], ek, bas[i], h[i]) for i in range(1, len(h)) if h[i].strip())))
+                elif len(bas) >= 4 and len(bas) % 2 == 0 and bas[:n2] == bas[n2:]:
+                    # yan yana tekrarlanan sütunlar: her çifti ayrı oku
+                    for j in range(0, len(h), n2):
+                        if h[j].strip(): sat.append(nokta(h[j].rstrip(".") + ": " + ", ".join(x for x in h[j + 1:j + n2] if x.strip())))
+                elif len(h) == 2: sat.append(nokta(h[0].rstrip(".") + ": " + h[1]))
+                else: sat.append(nokta(h[0].rstrip(".") + ". " + " ".join((bas[i] + (" " if bas[i].endswith("?") else ": ") if bas[i].strip() else "") + nokta(h[i]) for i in range(1, len(h)) if h[i].strip())))
             par.append(" ".join(sat))
     return "\n\n".join(p for p in par if p)
 
 if __name__ == "__main__":
-    cik = os.path.join(KOK, "ses-metin"); os.makedirs(cik, exist_ok=True)
+    cik = os.path.join(KOK, "ses-metin-yeni" if "--hepsi" in sys.argv else "ses-metin"); os.makedirs(cik, exist_ok=True)
     hazir = set(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(KOK, "ders", "ses", "*.mp3")))
     top = 0; n = 0; supheli = []
     for f in sorted(glob.glob(os.path.join(KOK, "ders", "data", "[34]-*.js"))):
         d = js_oku(f)
         for u in d["uniteler"]:
             for k in u["konular"]:
-                if k["id"] in hazir: continue
+                if k["id"] in hazir and "--hepsi" not in sys.argv: continue
                 m = konu_metni(k)
                 io.open(os.path.join(cik, k["id"] + ".txt"), "w", encoding="utf8").write(m)
                 top += len(m); n += 1

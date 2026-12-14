@@ -410,26 +410,40 @@ function blokHtml(b) {
 function baskaYolHtml(id) {
   var B = (window.BASKA_YOL || {})[id]; if (!B) return "";
   var sira = karistir(B.soru.sec.map(function (x, i) { return i; }));
-  return '<section class="anlatim baska"><h2>💡 Başka bir yoldan düşün</h2><h3>' + kac(B.ad) + "</h3>" + B.bloklar.map(blokHtml).join("") +
-    '<div class="kutu baska-soru"><span class="et">Şimdi sen dene</span><p>' + metin(B.soru.s) + '</p><div class="dugmeler">' +
+  baskaSus();
+  return '<section class="anlatim baska"><h2>💡 Başka bir yoldan düşün</h2><h3>' + kac(B.ad) + '</h3><div><button type="button" class="dugme ikincil" data-bses="' + id + '-a">🔊 Bu bölümü dinle</button></div>' + B.bloklar.map(blokHtml).join("") +
+    '<div class="kutu baska-soru"><span class="et">Şimdi sen dene</span><p>' + metin(B.soru.s) + ' <button type="button" class="dugme ikincil" data-bses="' + id + '-s" style="min-height:0;padding:4px 10px;font-size:.9rem" aria-label="Soruyu dinle">🔊</button></p><div class="dugmeler">' +
     sira.map(function (i) { return '<button type="button" class="dugme ikincil" data-baska="' + (i === B.soru.d ? 1 : 0) + '">' + kac(B.soru.sec[i]) + "</button>"; }).join("") +
-    '</div><p class="baska-cvp" hidden data-acik="' + kac(B.soru.a) + '"></p></div></section>';
+    '</div><p class="baska-cvp" hidden data-kid="' + id + '" data-acik="' + kac(B.soru.a) + '"></p></div></section>';
 }
+var baskaSes = null, baskaDugme = null;
+function baskaSus() { if (baskaSes) { baskaSes.pause(); baskaSes = null; } if (baskaDugme) { baskaDugme.textContent = baskaDugme.getAttribute("data-yazi"); baskaDugme = null; } }
+function baskaCal(ad, dugme) {
+  var ayni = dugme && dugme === baskaDugme; baskaSus(); if (ayni) return;
+  var s = new Audio("baskases/" + ad + ".mp3?v=1"); baskaSes = s;
+  if (dugme) { baskaDugme = dugme; dugme.setAttribute("data-yazi", dugme.textContent); if (dugme.textContent.length > 3) dugme.textContent = "⏸ Durdur"; }
+  s.addEventListener("ended", function () { if (baskaSes === s) baskaSus(); });
+  s.addEventListener("error", function () { if (baskaSes === s) baskaSus(); });
+  var p = s.play(); if (p && p.catch) p.catch(function () {});
+}
+window.addEventListener("hashchange", baskaSus);
 function konuEkrani(id) {
   var K = KONULAR[id]; if (!K) return anaEkran();
   var m = DERSLER[K.ders], k = K.konu;
   yolYaz([[K.sinif + ". Sınıf", "ana"], [m.ad, "s" + K.sinif + "-" + K.ders], [k.ad, ""]]);
   var liste = dersKonulari(K.sinif, K.ders), i = liste.indexOf(k), sonraki = liste[i + 1];
-  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div>' + ((window.SESLER || {})[k.id] ? '<div class="dinle"><button type="button" class="dugme" id="dinle">🔊 Dinle</button><span class="soluk kucuk" id="dinle-yazi">Konuyu sesli dinleyebilirsin.</span><audio id="ses" controls preload="none" hidden src="ses/' + k.id + '.mp3?v=1"></audio></div>' : "") + ((window.ANLATIM || {})[k.id] ? '<div class="dinle" id="ha-kutu"><button type="button" class="dugme" id="ha-ac">🎬 Hareketli anlatımı izle</button><span class="soluk kucuk">' + kac(window.ANLATIM[k.id].ad) + ' · yaklaşık ' + Math.round(window.ANLATIM[k.id].sahneler.reduce(function (a, x) { return a + x.s; }, 0) / 60 * 2) / 2 + ' dakika</span></div><div id="ha-yer"></div>' : "") + '<article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article>' + baskaYolHtml(k.id) + '<div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + ((window.URETEC || {})[k.id] ? '<button type="button" class="dugme ikincil" data-git="alistir-' + k.id + '">🎲 Yeni sorularla alıştır (10 soru)</button>' : "") + (window.CESIT ? '<button type="button" class="dugme ikincil" data-git="cesit-' + k.id + '">🧩 Farklı türde sorular (10 soru)</button>' : "") + (k.id === "3mat-11" || k.id === "4mat-05" ? '<a class="dugme ikincil" style="text-decoration:none;display:inline-flex;align-items:center" href="../carpim/">✖️ Çarpım Tablosu Ustası</a>' : "") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + '<button type="button" class="dugme ' + (islendi(k.id) ? "yesil" : "ikincil") + '" data-isaret="' + k.id + '">' + (islendi(k.id) ? "✅ Okulda işledik" : "☐ Okulda işledik diye işaretle") + "</button></div></div>";
+  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div>' + ((window.SESLER || {})[k.id] ? '<div class="dinle"><button type="button" class="dugme" id="dinle">🔊 Dinle</button><span class="soluk kucuk" id="dinle-yazi">Konuyu sesli dinleyebilirsin.</span><audio id="ses" controls preload="none" hidden src="ses/' + k.id + '.mp3?v=2"></audio></div>' : "") + ((window.ANLATIM || {})[k.id] ? '<div class="dinle" id="ha-kutu"><button type="button" class="dugme" id="ha-ac">🎬 Hareketli anlatımı izle</button><span class="soluk kucuk">' + kac(window.ANLATIM[k.id].ad) + ' · yaklaşık ' + Math.round(window.ANLATIM[k.id].sahneler.reduce(function (a, x) { return a + x.s; }, 0) / 60 * 2) / 2 + ' dakika</span></div><div id="ha-yer"></div>' : "") + '<article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article>' + baskaYolHtml(k.id) + '<div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + ((window.URETEC || {})[k.id] ? '<button type="button" class="dugme ikincil" data-git="alistir-' + k.id + '">🎲 Yeni sorularla alıştır (10 soru)</button>' : "") + (window.CESIT ? '<button type="button" class="dugme ikincil" data-git="cesit-' + k.id + '">🧩 Farklı türde sorular (10 soru)</button>' : "") + (k.id === "3mat-11" || k.id === "4mat-05" ? '<a class="dugme ikincil" style="text-decoration:none;display:inline-flex;align-items:center" href="../carpim/">✖️ Çarpım Tablosu Ustası</a>' : "") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + '<button type="button" class="dugme ' + (islendi(k.id) ? "yesil" : "ikincil") + '" data-isaret="' + k.id + '">' + (islendi(k.id) ? "✅ Okulda işledik" : "☐ Okulda işledik diye işaretle") + "</button></div></div>";
   sayfa.innerHTML = h;
   Array.prototype.forEach.call(sayfa.querySelectorAll("[data-baska]"), function (b) {
     b.addEventListener("click", function () {
       var kt = b.closest(".baska-soru"), c = kt.querySelector(".baska-cvp"), dogru = b.getAttribute("data-baska") === "1";
       Array.prototype.forEach.call(kt.querySelectorAll("[data-baska]"), function (x) { x.classList.remove("yesil", "yanlis"); x.classList.add("ikincil"); if (dogru) x.disabled = true; });
       b.classList.remove("ikincil"); b.classList.add(dogru ? "yesil" : "yanlis");
+      if (dogru) baskaCal(c.getAttribute("data-kid") + "-c", null);
       c.hidden = false; c.textContent = dogru ? "✅ Doğru! " + c.getAttribute("data-acik") : "Bir daha düşün. Çizime yeniden bak ve tekrar dene.";
     });
   });
+  Array.prototype.forEach.call(sayfa.querySelectorAll("[data-bses]"), function (b) { b.addEventListener("click", function () { baskaCal(b.getAttribute("data-bses"), b); }); });
   var haAc = document.getElementById("ha-ac");
   if (haAc) haAc.addEventListener("click", function () { document.getElementById("ha-kutu").hidden = true; var hy = document.getElementById("ha-yer"); window.HA.kur(hy, window.ANLATIM[k.id], k.id); hy.scrollIntoView({ block: "start", behavior: "smooth" }); });
   var ses = document.getElementById("ses"), dd = document.getElementById("dinle");
