@@ -322,7 +322,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // yoksa ya da çalınamazsa telefonun kendi okuma sesine geçilir.
   let SES_DOSYA = {}, calan = null;
   try {
-    fetch("/ingilizce/ses/liste.json").then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.dosyalar) SES_DOSYA = j.dosyalar; }).catch(() => {});
+    fetch("/ingilizce/ses/liste.json?v=1").then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.dosyalar) SES_DOSYA = j.dosyalar; }).catch(() => {});
   } catch (e) { /* ses dosyası yoksa telefonun sesi kullanılır */ }
   const sesDosyasi = (dil, metin) => SES_DOSYA[dil + "|" + String(metin).trim()];
   function dosyaCal(ad, hiz, bitti, yedek) {
@@ -345,9 +345,10 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     motorla(metin, tur, bitti);
   }
   function motorla(metin, tur, bitti) {
+    if (!KONUSMA) return bitti();
     const dil = tur === "tr" ? "tr" : "en", v = sesSec(dil);
     if (dil === "tr" && !v && sesListe.length) return bitti(); // Türkçe ses yoksa atla
-    if (dil === "en" && !v && sesListe.length) sesUyar("🔇 Bu cihazda İngilizce okuma sesi yok. Cihaz ayarlarında Konuşma/Metin okuma bölümünden İngilizce ses yüklenebilir.");
+    if (dil === "en" && !v && sesListe.length && !Object.keys(SES_DOSYA).length) sesUyar("🔇 Bu cihazda İngilizce okuma sesi yok. Cihaz ayarlarında Konuşma/Metin okuma bölümünden İngilizce ses yüklenebilir.");
     const u = new SpeechSynthesisUtterance(metin);
     u.lang = dil === "tr" ? "tr-TR" : "en-GB"; u.volume = 1; u.rate = HIZ[tur] || HIZ.en; u.pitch = 1.05;
     if (v) try { u.voice = v; u.lang = v.lang; } catch (e) { /* ses seçilemezse dil yeterli */ }
@@ -367,12 +368,12 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   function konus(parcalar) {
     parcalar = parcalar.filter((q) => q && q[0] && String(q[0]).trim());
     if (!parcalar.length) return;
-    if (!KONUSMA) return sesUyar("🔇 Bu tarayıcı kelimeleri sesli okuyamıyor. Chrome ya da Safari ile açmayı deneyin.");
+    if (!KONUSMA && !parcalar.some((q) => sesDosyasi(q[1] === "tr" ? "tr" : "en", q[0]))) return sesUyar("🔇 Bu tarayıcı kelimeleri sesli okuyamıyor. Chrome ya da Safari ile açmayı deneyin.");
     const no = ++konusNo;
     clearTimeout(konusZ);
     if (calan) { try { calan.pause(); } catch (e) { /* geç */ } calan = null; }
     let bekle = 0;
-    try { if (speechSynthesis.speaking || speechSynthesis.pending) { speechSynthesis.cancel(); bekle = 120; } } catch (e) { /* geç */ }
+    try { if (KONUSMA && (speechSynthesis.speaking || speechSynthesis.pending)) { speechSynthesis.cancel(); bekle = 120; } } catch (e) { /* geç */ }
     let i = 0;
     const sirada = () => { if (no !== konusNo || i >= parcalar.length) return; const [m, t] = parcalar[i++]; birTane(m, t, () => setTimeout(sirada, 150)); };
     if (bekle) konusZ = setTimeout(sirada, bekle); else sirada();
