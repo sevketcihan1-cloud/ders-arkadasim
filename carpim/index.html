@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çarpım Tablosu Ustası · Ders Arkadaşım</title>
+<meta name="description" content="Çarpım tablosunu adım adım, kısa günlük alıştırmalarla öğren.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --zemin:#eef3fb; --kagit:#ffffff; --kagit2:#f6f8fd; --murekkep:#1c2540; --soluk:#58627f; --cizgi:#d5ddee;
+  --vurgu:#2457d6; --dogru:#1b8048; --dogru-zemin:#e3f5ea; --yanlis:#c23434; --yanlis-zemin:#fbe6e6; --sari:#f2b01e; --sari-zemin:#fdf1cf;
+  --baslik:"Baloo 2","Nunito","Segoe UI",system-ui,sans-serif; --govde:"Nunito","Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --zemin:#10162a; --kagit:#1a2138; --kagit2:#212a45; --murekkep:#eaeefa; --soluk:#a5afcb; --cizgi:#313c5e;
+    --vurgu:#7fa2ff; --dogru:#5fd08e; --dogru-zemin:#173a2a; --yanlis:#ff8b8b; --yanlis-zemin:#472024; --sari:#ffc94a; --sari-zemin:#4a3c12;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--zemin);color:var(--murekkep);font-family:var(--govde);font-size:18px;line-height:1.5}
+h1,h2,h3{font-family:var(--baslik);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:1.9rem} h2{font-size:1.35rem} h3{font-size:1.1rem}
+p{margin:0}
+.ust{background:var(--kagit);border-bottom:2px solid var(--cizgi)}
+.ust-ic{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+.ust a{color:var(--vurgu);font-weight:800;text-decoration:none;font-family:var(--baslik)}
+main{max-width:860px;margin:0 auto;padding:18px 16px 60px;display:flex;flex-direction:column;gap:18px}
+.kart{background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.soluk{color:var(--soluk)} .kucuk{font-size:.9rem}
+.dugme{font:inherit;font-weight:800;border:0;border-radius:14px;padding:12px 18px;background:var(--vurgu);color:#fff;cursor:pointer;min-height:48px}
+.dugme.ikincil{background:var(--kagit2);color:var(--murekkep);border:2px solid var(--cizgi)}
+.dugme:disabled{opacity:.45;cursor:not-allowed}
+.dugme:focus-visible,.tus:focus-visible,.hucre:focus-visible,.adim:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
+.dugmeler{display:flex;flex-wrap:wrap;gap:10px}
+.sayac{display:flex;flex-wrap:wrap;gap:10px}
+.sayac div{background:var(--kagit2);border:2px solid var(--cizgi);border-radius:12px;padding:8px 14px;font-weight:800}
+.sayac b{font-family:var(--baslik);font-size:1.3rem;color:var(--vurgu)}
+/* tablo */
+.tablo-sar{overflow-x:auto}
+.izgara{display:grid;grid-template-columns:repeat(11,minmax(26px,1fr));gap:3px;min-width:300px}
+.izgara .bas{font-weight:800;text-align:center;color:var(--soluk);font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.hucre{font:inherit;font-weight:800;font-size:.85rem;aspect-ratio:1;border-radius:7px;border:2px solid var(--cizgi);background:var(--kagit2);color:var(--soluk);padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.hucre.calis{background:var(--sari-zemin);border-color:var(--sari);color:var(--murekkep)}
+.hucre.usta{background:var(--dogru-zemin);border-color:var(--dogru);color:var(--murekkep)}
+.hucre.sec{outline:3px solid var(--vurgu);outline-offset:1px}
+.aciklama{display:flex;flex-wrap:wrap;gap:14px;font-size:.88rem;color:var(--soluk)}
+.aciklama span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;border:2px solid var(--cizgi);background:var(--kagit2);vertical-align:-2px;margin-right:6px}
+.aciklama .c::before{background:var(--sari-zemin);border-color:var(--sari)} .aciklama .u::before{background:var(--dogru-zemin);border-color:var(--dogru)}
+.ipucu-kutu{background:var(--kagit2);border:2px solid var(--cizgi);border-left:8px solid var(--sari);border-radius:12px;padding:10px 14px}
+/* adımlar */
+.adimlar{display:flex;flex-direction:column;gap:8px}
+.adim{font:inherit;text-align:left;display:flex;align-items:center;gap:12px;background:var(--kagit2);border:2px solid var(--cizgi);border-radius:14px;padding:10px 14px;cursor:pointer;color:var(--murekkep)}
+.adim.sirada{border-color:var(--vurgu);background:var(--kagit)}
+.adim.bitti{border-color:var(--dogru)}
+.adim .sim{font-size:1.6rem} .adim .orta{flex:1;min-width:0} .adim .ad{font-weight:800} .adim .et{font-weight:800;font-size:.85rem;white-space:nowrap}
+.cubuk{height:8px;background:var(--cizgi);border-radius:8px;overflow:hidden;margin-top:6px}
+.cubuk i{display:block;height:100%;background:var(--dogru);border-radius:8px}
+/* anlatım */
+.ornek{background:var(--kagit2);border:2px solid var(--cizgi);border-left:8px solid var(--vurgu);border-radius:12px;padding:10px 14px;font-weight:700}
+.noktalar{display:inline-grid;gap:5px;padding:10px;background:var(--kagit2);border:2px solid var(--cizgi);border-radius:12px}
+.noktalar i{width:16px;height:16px;border-radius:50%;background:var(--vurgu);display:block}
+.noktalar i.b{background:var(--sari)}
+/* soru */
+.soru-kart{align-items:center;text-align:center}
+.islem{font-family:var(--baslik);font-size:3rem;font-weight:800;line-height:1.1}
+.cevap{font-family:var(--baslik);font-size:2.4rem;font-weight:800;min-width:130px;min-height:64px;border:3px solid var(--cizgi);border-radius:14px;background:var(--kagit2);display:flex;align-items:center;justify-content:center;padding:0 16px}
+.cevap.dogru{border-color:var(--dogru);background:var(--dogru-zemin)} .cevap.yanlis{border-color:var(--yanlis);background:var(--yanlis-zemin)}
+.tuslar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:320px}
+.tus{font:inherit;font-family:var(--baslik);font-size:1.6rem;font-weight:800;min-height:58px;border-radius:14px;border:2px solid var(--cizgi);background:var(--kagit2);color:var(--murekkep);cursor:pointer}
+.tus.tamam{background:var(--vurgu);color:#fff;border-color:var(--vurgu);font-size:1.1rem}
+.tus.sil{font-size:1.1rem}
+.ilerleme{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:800;color:var(--soluk);font-size:.95rem}
+.geri-bildirim{min-height:1.6em;font-weight:800}
+.yanlis-kutu{width:100%;background:var(--yanlis-zemin);border:2px solid var(--yanlis);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center}
+.yildiz{font-size:2.4rem;letter-spacing:6px}
+@media (max-width:480px){ body{font-size:16.5px} .islem{font-size:2.5rem} .kart{padding:14px} .hucre{font-size:.72rem;border-width:1.5px} }
+@media (prefers-reduced-motion:no-preference){ .cevap.dogru{animation:zip .35s} @keyframes zip{50%{transform:scale(1.08)}} }
+</style>
+</head>
+<body>
+<header class="ust"><div class="ust-ic"><a href="../ders/">← Derslere dön</a><span class="soluk kucuk">✖️ Çarpım Tablosu Ustası</span></div></header>
+<main id="sayfa"></main>
+<script>
+(function () {
+  "use strict";
+  var ANAHTAR = "carpim-usta-1", sayfa = document.getElementById("sayfa");
+  var KARE = { 3: "2 × 3 = 6, bir 3 daha: 9", 4: "İki katının iki katı: 4 → 8 → 16", 6: "5 × 6 = 30, bir 6 daha: 36", 7: "5 × 7 = 35, iki 7 daha (14): 49", 8: "İki katı, iki katı, iki katı: 8 → 16 → 32 → 64" };
+  var ADIM = [
+    { ad: "1'ler ve 10'lar", sim: "🌱", yol: "**1 ile çarpınca** sayı hiç değişmez: 1 × 7 = 7. **10 ile çarpınca** sayının sonuna bir sıfır gelir: 10 × 7 = 70.", ornek: ["1 × 8 = 8", "10 × 4 = 40", "10 × 9 = 90"], cizim: [1, 7, 0] },
+    { ad: "2'ler: iki katı", sim: "👯", yol: "2 ile çarpmak, sayıyı **kendisiyle toplamaktır**. Yani iki katını alırız: 2 × 6 = 6 + 6 = 12.", ornek: ["2 × 7 = 7 + 7 = 14", "2 × 8 = 8 + 8 = 16", "2 × 9 = 9 + 9 = 18"], cizim: [2, 6, 0] },
+    { ad: "5'ler: on katının yarısı", sim: "🖐️", yol: "5'ler beşer sayarak bulunur: 5, 10, 15, 20… Daha hızlı yol: sayının **10 katını al, yarısını bul**. 5 × 8 → 10 katı 80, yarısı 40.", ornek: ["5 × 6 → 10 katı 60, yarısı 30", "5 × 7 → 10 katı 70, yarısı 35", "5 × 9 → 10 katı 90, yarısı 45"], cizim: [5, 6, 0] },
+    { ad: "9'lar: on katından bir eksik", sim: "🎩", yol: "9 tane almak, **10 tane alıp bir tanesini geri vermektir**. 9 × 7 → 70 − 7 = 63. Kontrol et: sonucun rakamlarını topla, hep **9** eder (6 + 3 = 9).", ornek: ["9 × 4 → 40 − 4 = 36", "9 × 6 → 60 − 6 = 54", "9 × 8 → 80 − 8 = 72"], cizim: [7, 10, 9] },
+    { ad: "Kareler: sayı kendisiyle", sim: "🟦", yol: "Bir sayının kendisiyle çarpımı bir **kare** oluşturur: 6 sıra, 6 sütun. Kareler az sayıdadır ve akılda kolay kalır.", ornek: ["3 × 3 = 9", "4 × 4 = 16", "6 × 6 = 36", "7 × 7 = 49", "8 × 8 = 64"], cizim: [6, 6, 0] },
+    { ad: "4'ler: iki katının iki katı", sim: "✌️", yol: "4 ile çarpmak için sayının **iki katını al, sonra bir daha iki katını al**. 4 × 7 → 14 → 28.", ornek: ["4 × 3 → 6 → 12", "4 × 6 → 12 → 24", "4 × 8 → 16 → 32"], cizim: [4, 7, 0] },
+    { ad: "3'ler: iki katı artı kendisi", sim: "🔺", yol: "3 ile çarpmak için sayının **iki katını al, üstüne kendisini ekle**. 3 × 7 → 14 + 7 = 21.", ornek: ["3 × 6 → 12 + 6 = 18", "3 × 7 → 14 + 7 = 21", "3 × 8 → 16 + 8 = 24"], cizim: [3, 7, 0] },
+    { ad: "6'lar: beş katı artı kendisi", sim: "🎲", yol: "6 tane almak, **5 tane alıp bir tane daha eklemektir**. 6 × 7 → 35 + 7 = 42.", ornek: ["6 × 7 → 35 + 7 = 42", "6 × 8 → 40 + 8 = 48"], cizim: [6, 7, 5] },
+    { ad: "Son işlem: 7 × 8", sim: "👑", yol: "Tabloda geriye **tek bir işlem** kaldı! Sırayla say: **5, 6, 7, 8**. İşte cevap: **56 = 7 × 8**.", ornek: ["7 × 8 = 56", "8 × 7 = 56"], cizim: [7, 8, 0] }
+  ];
+  function adimNo(a, b) {
+    if (a === 1 || b === 10) return 0;
+    if (a === 2) return 1;
+    if (a === 5 || b === 5) return 2;
+    if (b === 9) return 3;
+    if (a === b) return 4;
+    if (a === 4 || b === 4) return 5;
+    if (a === 3) return 6;
+    if (a === 6) return 7;
+    return 8;
+  }
+  function ipucu(a, b) {
+    var n = adimNo(a, b), o;
+    if (n === 0) return a === 1 ? "1 ile çarpınca sayı aynı kalır." : "10 ile çarpınca sayının sonuna 0 gelir: " + a + " → " + a * 10;
+    if (n === 1) return "İki katı: " + b + " + " + b + " = " + 2 * b;
+    if (n === 2) { o = a === 5 ? b : a; return "10 katının yarısı: 10 katı " + o * 10 + ", yarısı " + o * 5; }
+    if (n === 3) return "10 katından bir tane çıkar: " + a * 10 + " − " + a + " = " + a * 9;
+    if (n === 4) return KARE[a];
+    if (n === 5) { o = a === 4 ? b : a; return "İki katının iki katı: " + o + " → " + 2 * o + " → " + 4 * o; }
+    if (n === 6) return "İki katı artı kendisi: " + 2 * b + " + " + b + " = " + 3 * b;
+    if (n === 7) return "5 katı artı kendisi: " + 5 * b + " + " + b + " = " + 6 * b;
+    return "Sırayla say: 5, 6, 7, 8 → 56 = 7 × 8";
+  }
+  var CIFT = [], ADIM_CIFT = ADIM.map(function () { return []; });
+  for (var a = 1; a <= 10; a++) for (var b = a; b <= 10; b++) { var c = { a: a, b: b, k: a + "x" + b, n: adimNo(a, b) }; CIFT.push(c); ADIM_CIFT[c.n].push(c); }
+
+  /* ---- kayıt ---- */
+  var S = { f: {}, o: 0, hiz: 0 };
+  try { var ham = JSON.parse(localStorage.getItem(ANAHTAR) || "null"); if (ham && ham.f) S = ham; } catch (e) {}
+  function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(S)); } catch (e) {} }
+  function durum(c) { return S.f[c.k] || null; }
+  function kutu(c) { var d = durum(c); return d ? d.k : -1; }
+  function usta(c) { return kutu(c) >= 3; }
+  function adimBitti(n) { return ADIM_CIFT[n].every(usta); }
+  function adimOran(n) { var t = 0; ADIM_CIFT[n].forEach(function (c) { t += Math.max(0, Math.min(3, kutu(c))); }); return t / (ADIM_CIFT[n].length * 3); }
+  function siradaki() { for (var i = 0; i < ADIM.length; i++) if (!ADIM_CIFT[i].every(function (c) { return kutu(c) >= 2; })) return i; return -1; }
+  function kutuSay() { var u = 0, c = 0; CIFT.forEach(function (x) { var w = x.a === x.b ? 1 : 2; if (usta(x)) u += w; else if (kutu(x) >= 0) c += w; }); return { usta: u, calis: c }; }
+
+  function kac(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function metin(s) { return kac(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+  function karistir(d) { var x = d.slice(); for (var i = x.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = x[i]; x[i] = x[j]; x[j] = t; } return x; }
+  var zamanlar = [];
+  function sonra(f, ms) { zamanlar.push(setTimeout(f, ms)); }
+  function temizle() { zamanlar.forEach(clearTimeout); zamanlar = []; if (H && H.sayac) { clearInterval(H.sayac); H.sayac = null; } tusDinle = null; }
+  var tusDinle = null, H = null;
+  document.addEventListener("keydown", function (e) { if (tusDinle) tusDinle(e); });
+
+  /* ---- ana ekran ---- */
+  var secili = null;
+  function anaEkran() {
+    temizle();
+    var say = kutuSay(), sr = siradaki(), ustaCift = CIFT.filter(usta).length;
+    var h = '<div><h1>✖️ Çarpım Tablosu Ustası</h1><p class="soluk">Tabloyu ezberlemek zorunda değilsin. Her adımda bir yol öğren, günde birkaç dakika alıştır.</p></div>';
+    h += '<section class="kart"><div class="sayac"><div><b>' + say.usta + '</b> / 100 kutu senin</div><div><b>' + (100 - say.usta) + "</b> kutu kaldı</div>" + (S.hiz ? "<div>⏱ En iyi hız: <b>" + S.hiz + "</b></div>" : "") + "</div>";
+    h += '<div class="dugmeler"><button type="button" class="dugme" id="gunluk">' + (sr < 0 ? "🔁 Bugünkü tekrar" : "▶️ Bugünkü alıştırma") + ' (yaklaşık 5 dakika)</button><button type="button" class="dugme ikincil" id="hiz"' + (ustaCift < 8 ? " disabled" : "") + ">⏱ Hız turu (1 dakika)</button></div>";
+    if (ustaCift < 8) h += '<p class="soluk kucuk">Hız turu, yeşil kutuların çoğalınca açılır. Önce doğru yap, hız sonra gelir.</p>';
+    h += "</section>";
+    h += '<section class="kart"><h2>Tablon</h2><div class="tablo-sar"><div class="izgara" id="izgara">' + izgaraHtml() + '</div></div><div class="aciklama"><span>Henüz bakmadın</span><span class="c">Çalışıyorsun</span><span class="u">Artık senin</span></div><div id="ipucu-yer">' + (secili ? ipucuHtml(secili) : '<p class="soluk kucuk">Bir kutuya dokun, o işlemin kolay yolunu göstereyim.</p>') + "</div></section>";
+    h += '<section class="kart"><h2>Adımlar</h2><p class="soluk kucuk">Her adımda işlem sayısı azalır. Son adımda yalnızca bir işlem kalır!</p><div class="adimlar">';
+    ADIM.forEach(function (A, i) {
+      var bt = adimBitti(i), n = ADIM_CIFT[i].length, o = Math.round(adimOran(i) * 100);
+      h += '<button type="button" class="adim' + (bt ? " bitti" : i === sr ? " sirada" : "") + '" data-adim="' + i + '"><span class="sim" aria-hidden="true">' + A.sim + '</span><span class="orta"><span class="ad">' + (i + 1) + ". " + kac(A.ad) + '</span><span class="soluk kucuk"> · ' + n + ' işlem</span><span class="cubuk"><i style="width:' + o + '%"></i></span></span><span class="et">' + (bt ? "✅ Tamam" : i === sr ? "👉 Sıradaki" : "") + "</span></button>";
+    });
+    h += '</div></section><p class="soluk kucuk">İlerlemen yalnızca bu cihazda saklanır. <button type="button" class="dugme ikincil" id="sifirla" style="min-height:0;padding:4px 10px;font-size:.85rem">İlerlemeyi sıfırla</button></p>';
+    sayfa.innerHTML = h;
+    document.getElementById("gunluk").addEventListener("click", function () { var s = siradaki(); if (s >= 0 && ADIM_CIFT[s].every(function (c) { return kutu(c) < 0; })) adimEkrani(s); else oturumBaslat(null); });
+    document.getElementById("hiz").addEventListener("click", hizBaslat);
+    document.getElementById("sifirla").addEventListener("click", function () { if (confirm("Bütün ilerleme silinsin mi? Bu geri alınamaz.")) { S = { f: {}, o: 0, hiz: 0 }; secili = null; kaydet(); anaEkran(); } });
+    Array.prototype.forEach.call(sayfa.querySelectorAll("[data-adim]"), function (b) { b.addEventListener("click", function () { adimEkrani(+b.getAttribute("data-adim")); }); });
+    document.getElementById("izgara").addEventListener("click", function (e) {
+      var t = e.target.closest("[data-h]"); if (!t) return;
+      secili = t.getAttribute("data-h");
+      Array.prototype.forEach.call(sayfa.querySelectorAll(".hucre.sec"), function (x) { x.classList.remove("sec"); });
+      t.classList.add("sec"); document.getElementById("ipucu-yer").innerHTML = ipucuHtml(secili);
+    });
+    window.scrollTo(0, 0);
+  }
+  function ciftBul(x, y) { var a = Math.min(x, y), b = Math.max(x, y); return CIFT.filter(function (c) { return c.a === a && c.b === b; })[0]; }
+  function izgaraHtml() {
+    var h = '<span class="bas">×</span>', i, j;
+    for (j = 1; j <= 10; j++) h += '<span class="bas">' + j + "</span>";
+    for (i = 1; i <= 10; i++) {
+      h += '<span class="bas">' + i + "</span>";
+      for (j = 1; j <= 10; j++) { var c = ciftBul(i, j), k = kutu(c); h += '<button type="button" class="hucre' + (k >= 3 ? " usta" : k >= 0 ? " calis" : "") + (secili === i + "-" + j ? " sec" : "") + '" data-h="' + i + "-" + j + '" aria-label="' + i + " çarpı " + j + '">' + (k >= 3 ? i * j : "") + "</button>"; }
+    }
+    return h;
+  }
+  function ipucuHtml(s) { var p = s.split("-"), x = +p[0], y = +p[1], c = ciftBul(x, y); return '<div class="ipucu-kutu"><b>' + x + " × " + y + " = " + x * y + "</b><br>" + kac(ipucu(c.a, c.b)) + '<br><span class="soluk kucuk">' + (c.n + 1) + ". adım: " + kac(ADIM[c.n].ad) + "</span></div>"; }
+
+  /* ---- adım anlatımı ---- */
+  function noktalar(r) {
+    var sira = r[0], sutun = r[1], ayir = r[2], h = '<div class="noktalar" style="grid-template-columns:repeat(' + sutun + ',16px)" role="img" aria-label="' + sira + " sıra, " + sutun + ' sütun nokta">';
+    for (var i = 0; i < sira; i++) for (var j = 0; j < sutun; j++) h += '<i' + ((sutun === 10 && ayir === 9 && j === 9) || (ayir === 5 && i === sira - 1) ? ' class="b"' : "") + "></i>";
+    return h + "</div>";
+  }
+  function adimEkrani(n) {
+    temizle();
+    var A = ADIM[n];
+    var h = '<div><p class="soluk kucuk">' + (n + 1) + ". adım · " + ADIM_CIFT[n].length + ' işlem</p><h1><span aria-hidden="true">' + A.sim + "</span> " + kac(A.ad) + "</h1></div>";
+    h += '<section class="kart"><p>' + metin(A.yol) + "</p><div>" + noktalar(A.cizim) + "</div>" + A.ornek.map(function (o) { return '<div class="ornek">' + kac(o) + "</div>"; }).join("") + '<p class="soluk kucuk">Unutma: 3 × 7 ile 7 × 3 aynıdır. Birini bilirsen ikisini de bilirsin.</p></section>';
+    h += '<div class="dugmeler"><button type="button" class="dugme" id="basla">▶️ Alıştırmaya başla</button><button type="button" class="dugme ikincil" id="don">← Tabloya dön</button></div>';
+    sayfa.innerHTML = h;
+    document.getElementById("basla").addEventListener("click", function () { oturumBaslat(n); });
+    document.getElementById("don").addEventListener("click", anaEkran);
+    window.scrollTo(0, 0);
+  }
+
+  /* ---- alıştırma ---- */
+  var T = null;
+  function oturumBaslat(adim) {
+    var hedef = adim === null ? siradaki() : adim, sec = [], var_ = {};
+    function ekle(c) { if (c && !var_[c.k] && sec.length < 12) { var_[c.k] = 1; sec.push(c); } }
+    if (hedef >= 0) ADIM_CIFT[hedef].slice().sort(function (x, y) { return kutu(x) - kutu(y); }).slice(0, adim === null ? 6 : 10).forEach(ekle);
+    var gorulen = CIFT.filter(function (c) { return kutu(c) >= 0; });
+    gorulen.filter(function (c) { return (durum(c).s || 0) <= S.o; }).sort(function (x, y) { return kutu(x) - kutu(y); }).forEach(ekle);
+    karistir(gorulen).forEach(ekle);
+    if (sec.length < 6) CIFT.filter(function (c) { return c.n <= Math.max(0, hedef); }).forEach(ekle);
+    var sorular = karistir(sec).map(function (c) { return { c: c, ilk: true }; });
+    T = { adim: adim, sira: sorular, i: 0, dogru: 0, toplam: sorular.length, yeni: [], yanlis: [] };
+    soruCiz();
+  }
+  function soruCiz() {
+    temizle();
+    if (T.i >= T.sira.length) return sonucCiz();
+    var q = T.sira[T.i], ters = Math.random() < 0.5 && q.c.a !== q.c.b, x = ters ? q.c.b : q.c.a, y = ters ? q.c.a : q.c.b, yazi = "", kilit = false;
+    var h = '<section class="kart soru-kart"><div class="ilerleme"><button type="button" class="dugme ikincil" id="cik" style="min-height:0;padding:6px 12px;font-size:.9rem">✕ Bırak</button><span>' + Math.min(T.i + 1, T.sira.length) + " / " + T.sira.length + '</span></div><div class="islem" aria-live="polite">' + x + " × " + y + '</div><div class="cevap" id="cevap" aria-label="Cevabın"></div><div class="geri-bildirim" id="gb" aria-live="polite"></div><div id="alt" style="width:100%;display:flex;justify-content:center"><div class="tuslar">';
+    [1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(function (n) { h += '<button type="button" class="tus" data-t="' + n + '">' + n + "</button>"; });
+    h += '<button type="button" class="tus sil" data-t="sil">⌫ Sil</button><button type="button" class="tus" data-t="0">0</button><button type="button" class="tus tamam" data-t="ok">Tamam</button></div></div></section>';
+    sayfa.innerHTML = h;
+    var kt = document.getElementById("cevap"), gb = document.getElementById("gb");
+    function bas(t) {
+      if (kilit) return;
+      if (t === "sil") yazi = yazi.slice(0, -1);
+      else if (t === "ok") { if (yazi !== "") kontrol(); return; }
+      else if (yazi.length < 3) yazi += t;
+      kt.textContent = yazi;
+    }
+    function kontrol() {
+      kilit = true;
+      var dogru = +yazi === x * y, d = S.f[q.c.k] || (S.f[q.c.k] = { k: 0, s: 0 }), ilkGorus = kutu(q.c) < 0 || !S.f[q.c.k].g;
+      d.g = (d.g || 0) + 1;
+      if (dogru) {
+        if (q.ilk) { d.k = Math.min(4, d.k + 1); d.s = S.o + [1, 1, 2, 4, 7][d.k]; T.dogru++; if (d.k === 3) T.yeni.push(q.c); }
+        else { d.k = Math.max(d.k, 1); d.s = S.o + 1; }
+        kaydet(); kt.classList.add("dogru"); gb.textContent = ["✅ Doğru!", "✅ Harika!", "✅ Aynen öyle!", "✅ Süper!"][Math.floor(Math.random() * 4)];
+        sonra(function () { T.i++; soruCiz(); }, 750);
+      } else {
+        d.k = 0; d.s = S.o; kaydet();
+        if (q.ilk && T.yanlis.indexOf(q.c) < 0) T.yanlis.push(q.c);
+        T.sira.splice(Math.min(T.sira.length, T.i + 3), 0, { c: q.c, ilk: false });
+        kt.classList.add("yanlis");
+        document.getElementById("alt").innerHTML = '<div class="yanlis-kutu"><div><b>' + x + " × " + y + " = " + x * y + "</b></div><div>💡 " + kac(ipucu(q.c.a, q.c.b)) + '</div><button type="button" class="dugme" id="anladim">Anladım, devam</button></div>';
+        gb.textContent = ilkGorus ? "Bunu yeni öğreniyorsun. Yoluna bak:" : "Olur böyle. Yoluna bir daha bak:";
+        var an = document.getElementById("anladim"); an.focus();
+        an.addEventListener("click", function () { T.i++; soruCiz(); });
+      }
+    }
+    Array.prototype.forEach.call(sayfa.querySelectorAll("[data-t]"), function (b) { b.addEventListener("click", function () { bas(b.getAttribute("data-t")); }); });
+    document.getElementById("cik").addEventListener("click", anaEkran);
+    tusDinle = function (e) {
+      if (/^[0-9]$/.test(e.key)) bas(e.key);
+      else if (e.key === "Backspace") { e.preventDefault(); bas("sil"); }
+      else if (e.key === "Enter" && !kilit) { e.preventDefault(); bas("ok"); }
+    };
+  }
+  function sonucCiz() {
+    temizle();
+    S.o++; kaydet();
+    var oran = T.toplam ? T.dogru / T.toplam : 0, yildiz = oran >= 0.9 ? 3 : oran >= 0.7 ? 2 : oran >= 0.4 ? 1 : 0, say = kutuSay();
+    var h = '<section class="kart soru-kart"><h1>Alıştırma bitti!</h1><div class="yildiz" aria-label="' + yildiz + ' yıldız">' + "⭐".repeat(yildiz) + "☆".repeat(3 - yildiz) + "</div><p><b>" + T.toplam + "</b> işlemden <b>" + T.dogru + "</b> tanesini ilk denemede bildin.</p>";
+    if (T.yeni.length) h += "<p>🎉 Artık senin olanlar: <b>" + T.yeni.map(function (c) { return c.a + " × " + c.b; }).join(", ") + "</b></p>";
+    if (T.yanlis.length) h += '<div class="ipucu-kutu" style="text-align:left;width:100%"><b>Bir daha bakalım:</b><br>' + T.yanlis.map(function (c) { return c.a + " × " + c.b + " = " + c.a * c.b + " · " + kac(ipucu(c.a, c.b)); }).join("<br>") + "</div>";
+    h += '<p class="soluk">Tabloda <b>' + say.usta + "</b> kutu senin. " + (oran >= 0.7 ? "Yarın birkaç dakika daha çalışırsan akılda daha iyi kalır." : "Acele etme; yolları bir daha oku ve yarın yeniden dene.") + '</p><div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="don">Tabloya dön</button><button type="button" class="dugme ikincil" id="yine">Bir tur daha</button></div></section>';
+    sayfa.innerHTML = h;
+    var ad = T.adim;
+    document.getElementById("don").addEventListener("click", anaEkran);
+    document.getElementById("yine").addEventListener("click", function () { oturumBaslat(ad); });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---- hız turu ---- */
+  function hizBaslat() {
+    temizle();
+    var havuz = CIFT.filter(usta); if (havuz.length < 8) return anaEkran();
+    H = { kalan: 60, dogru: 0, havuz: havuz, son: null, sayac: null };
+    var h = '<section class="kart soru-kart"><div class="ilerleme"><button type="button" class="dugme ikincil" id="cik" style="min-height:0;padding:6px 12px;font-size:.9rem">✕ Bırak</button><span>⏱ <span id="sure">60</span> sn · ✅ <span id="skor">0</span></span></div><div class="islem" id="islem" aria-live="polite"></div><div class="cevap" id="cevap"></div><div class="geri-bildirim" id="gb" aria-live="polite"></div><div class="tuslar">';
+    [1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(function (n) { h += '<button type="button" class="tus" data-t="' + n + '">' + n + "</button>"; });
+    h += '<button type="button" class="tus sil" data-t="sil">⌫ Sil</button><button type="button" class="tus" data-t="0">0</button><button type="button" class="tus tamam" data-t="ok">Tamam</button></div></section>';
+    sayfa.innerHTML = h;
+    var kt = document.getElementById("cevap"), gb = document.getElementById("gb"), yazi = "", x, y, c, kilit = false;
+    function yeni() { do { c = H.havuz[Math.floor(Math.random() * H.havuz.length)]; } while (c === H.son && H.havuz.length > 1); H.son = c; var t = Math.random() < 0.5; x = t ? c.b : c.a; y = t ? c.a : c.b; yazi = ""; kt.textContent = ""; kt.className = "cevap"; document.getElementById("islem").textContent = x + " × " + y; kilit = false; }
+    function bas(t) {
+      if (kilit || !H) return;
+      if (t === "sil") yazi = yazi.slice(0, -1);
+      else if (t === "ok") {
+        if (yazi === "") return;
+        kilit = true;
+        if (+yazi === x * y) { H.dogru++; document.getElementById("skor").textContent = H.dogru; kt.classList.add("dogru"); gb.textContent = ""; sonra(yeni, 250); }
+        else { kt.classList.add("yanlis"); gb.textContent = x + " × " + y + " = " + x * y; var d = S.f[c.k]; d.k = 2; d.s = S.o; kaydet(); H.havuz = H.havuz.filter(function (z) { return z !== c; }); if (H.havuz.length < 2) H.havuz = CIFT.filter(usta).concat(H.havuz); sonra(yeni, 1500); }
+        return;
+      } else if (yazi.length < 3) yazi += t;
+      kt.textContent = yazi;
+    }
+    Array.prototype.forEach.call(sayfa.querySelectorAll("[data-t]"), function (b) { b.addEventListener("click", function () { bas(b.getAttribute("data-t")); }); });
+    document.getElementById("cik").addEventListener("click", function () { H = null; anaEkran(); });
+    tusDinle = function (e) { if (/^[0-9]$/.test(e.key)) bas(e.key); else if (e.key === "Backspace") { e.preventDefault(); bas("sil"); } else if (e.key === "Enter") { e.preventDefault(); bas("ok"); } };
+    yeni();
+    H.sayac = setInterval(function () {
+      H.kalan--; var s = document.getElementById("sure"); if (s) s.textContent = H.kalan;
+      if (H.kalan <= 0) {
+        var skor = H.dogru, rekor = skor > (S.hiz || 0); if (rekor) { S.hiz = skor; kaydet(); }
+        temizle(); H = null;
+        sayfa.innerHTML = '<section class="kart soru-kart"><h1>⏱ Süre doldu!</h1><p>Bir dakikada <b>' + skor + "</b> işlem bildin.</p>" + (rekor ? "<p>🏆 Yeni rekorun!</p>" : '<p class="soluk">En iyi sonucun: ' + S.hiz + "</p>") + '<div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="don">Tabloya dön</button><button type="button" class="dugme ikincil" id="yine">Bir daha</button></div></section>';
+        document.getElementById("don").addEventListener("click", anaEkran);
+        document.getElementById("yine").addEventListener("click", hizBaslat);
+      }
+    }, 1000);
+  }
+
+  window.CARPIM_TEST = { S: function () { return S; }, CIFT: CIFT, ADIM_CIFT: ADIM_CIFT, ipucu: ipucu };
+  anaEkran();
+})();
+</script>
+</body>
+</html>
