@@ -176,6 +176,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 .kural-secenek{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;width:100%;max-width:360px;margin-top:20px}
 .kural-secenek .btn{font-size:22px}
 .btn.dogru-btn{background:#dcfce7;color:#15803d;box-shadow:0 5px 0 var(--yesil);border:3px solid var(--yesil)}
+.kon{display:flex;flex-direction:column;gap:10px;width:100%;max-width:330px;margin:0 auto}.kon-s{display:flex;align-items:flex-end;gap:8px}.kon-s.sag{flex-direction:row-reverse}.kon-c{width:74px;flex:none}.kon-b{position:relative;flex:1;background:#fff;border:3px solid #7c3aed;border-radius:16px;padding:10px 12px;font-size:19px;line-height:1.3;text-align:left;font-family:Nunito,sans-serif;font-weight:700;color:#1e293b;margin-bottom:22px}.kon-s.sag .kon-b{border-color:#2563eb;background:#eff6ff}.kon-b:after{content:"";position:absolute;left:-11px;bottom:10px;border:8px solid transparent;border-right-color:#7c3aed;border-left:0}.kon-s.sag .kon-b:after{left:auto;right:-11px;border:8px solid transparent;border-left-color:#2563eb;border-right:0}.kon-b small{display:block;font-size:15px;color:#7c3aed;font-weight:700;margin-top:2px}.kon-b .emo{font-size:30px;vertical-align:middle}
 .cumle-yuva{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px;max-width:360px}
 .yuva2{min-width:56px;height:42px;border:3px dashed #c4b5fd;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;font-weight:800;font-size:17px}
 .yuva2.d{border:3px solid var(--mor);background:#fff}
@@ -717,6 +718,27 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     const r = new RegExp("(^|[^A-Za-z])(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z])", "i");
     return r.test(k[3]) ? k[3].replace(r, "$1<span style=\"display:inline-block;min-width:80px;border-bottom:4px solid var(--mor)\">&nbsp;</span>") : null;
   }
+  // ---- Konuşan çocuk çizimi: cümle ve kalıp kartlarında tek başına duran simge yerine kullanılır ----
+  const COCUK = {
+    k: '<svg viewBox="-46 -36 92 100" class="kon-c"><circle cx="0" cy="0" r="26" fill="#fcd9b6" stroke="#1e293b" stroke-width="3"/><path d="M-26 -4 Q-24 -34 0 -32 Q24 -34 26 -4 Q14 -18 0 -16 Q-14 -18 -26 -4Z" fill="#7c2d12" stroke="#1e293b" stroke-width="3"/><circle cx="-34" cy="6" r="9" fill="#7c2d12" stroke="#1e293b" stroke-width="3"/><circle cx="34" cy="6" r="9" fill="#7c2d12" stroke="#1e293b" stroke-width="3"/><circle cx="-9" cy="2" r="3.5" fill="#1e293b"/><circle cx="9" cy="2" r="3.5" fill="#1e293b"/><path d="M-8 12 Q0 20 8 12" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><path d="M-24 62 Q-24 28 0 28 Q24 28 24 62Z" fill="#f472b6" stroke="#1e293b" stroke-width="3"/></svg>',
+    e: '<svg viewBox="-46 -36 92 100" class="kon-c"><circle cx="0" cy="0" r="26" fill="#fcd9b6" stroke="#1e293b" stroke-width="3"/><path d="M-26 -6 Q-22 -34 2 -32 Q26 -30 26 -6 Q10 -20 -26 -6Z" fill="#1e293b"/><circle cx="-9" cy="2" r="3.5" fill="#1e293b"/><circle cx="9" cy="2" r="3.5" fill="#1e293b"/><path d="M-8 12 Q0 20 8 12" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><path d="M-24 62 Q-24 28 0 28 Q24 28 24 62Z" fill="#60a5fa" stroke="#1e293b" stroke-width="3"/></svg>',
+  };
+  // Büyük harfle başlayan, birden çok kelimeli kartlar birinin söylediği sözdür: "What's your name?", "My name is"
+  const konusmaMi = (k) => /^[A-Z]/.test(k[0]) && k[0].includes(" ");
+  const kimSoyler = (k) => (k[0].length % 2 ? "k" : "e");
+  const balon = (kim, ic, sag) => `<div class="kon-s${sag ? " sag" : ""}">${COCUK[kim]}<div class="kon-b">${ic}</div></div>`;
+  // Kartın resmi: söz ise konuşan çocuk ve Türkçesi yazan balon, değilse simge
+  function gorsel(k, px) {
+    if (!konusmaMi(k)) return `<div class="emo" style="font-size:${px}px">${k[1]}</div>`;
+    return `<div class="kon">${balon(kimSoyler(k), `<span class="emo">${k[1]}</span> <b>${esc(k[2])}</b>`)}</div>`;
+  }
+  // Örnek cümle iki cümleyse (soru ve cevap) iki çocuk karşılıklı konuşur
+  function diyalog(k, vurgu) {
+    const en = k[3].match(/[^.?!]+[.?!]+/g), tr = k[4].match(/[^.?!]+[.?!]+/g);
+    if (!en || !tr || en.length !== 2 || tr.length !== 2) return "";
+    const ilk = kimSoyler(k), iki = ilk === "k" ? "e" : "k";
+    return `<div class="kon">${balon(ilk, `<b>${vurgu(en[0].trim())}</b><small>${esc(tr[0].trim())}</small>`)}${balon(iki, `<b>${vurgu(en[1].trim())}</b><small>${esc(tr[1].trim())}</small>`, true)}</div>`;
+  }
   function soruCiz(alan, q, havuz, mod, bitti) {
     const k = q.k;
     let ust = "", secenekler = [], izgara = "liste", sesli = null;
@@ -724,13 +746,13 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       ust = `<div style="display:flex;align-items:center;gap:12px;justify-content:center;margin-top:16px"><button class="ses" style="width:72px;height:72px;font-size:34px" data-dinle>🔊</button><span class="baslik" style="font-size:26px;text-align:left">Dinle ve<br>dokun!</span></div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 3, 0))); izgara = "izgara"; sesli = () => soyle(k[0]);
     } else if (q.tip === "resim") {
-      ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Bunun İngilizcesi hangisi?</div><div class="kart" style="width:100%;max-width:300px;margin:12px auto 0;padding:14px 12px"><div class="emo" style="font-size:88px">${k[1]}</div><div class="baslik" style="font-size:24px;color:var(--mor);margin-top:4px">${esc(k[2])}</div></div>`;
+      ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Bunun İngilizcesi hangisi?</div><div class="kart" style="width:100%;max-width:300px;margin:12px auto 0;padding:14px 12px">${gorsel(k, 88)}${konusmaMi(k) ? "" : `<div class="baslik" style="font-size:24px;color:var(--mor);margin-top:4px">${esc(k[2])}</div>`}</div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 2, 0)));
     } else if (q.tip === "bosluk") {
       ust = `<div class="baslik" style="font-size:24px;margin-top:14px">Boşluğu doldur!</div><div class="kart" style="padding:16px;margin:12px auto 0;max-width:340px;background:#f5f3ff"><div class="emo" style="font-size:64px">${k[1]}</div><div style="font-size:24px;font-weight:800;line-height:1.35">${bosluklu(k)}</div></div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 2, 0)));
     } else { // turkce
-      ust = `<div class="baslik" style="font-size:24px;margin-top:18px">İngilizcesi hangisi?</div><div class="kart" style="padding:18px;margin:14px auto 0;max-width:340px"><div class="emo" style="font-size:54px">${k[1]}</div><div class="baslik" style="font-size:30px;color:var(--mor)">“${esc(k[2])}”</div></div>`;
+      ust = `<div class="baslik" style="font-size:24px;margin-top:18px">İngilizcesi hangisi?</div><div class="kart" style="padding:18px;margin:14px auto 0;max-width:340px">${konusmaMi(k) ? gorsel(k, 54) : `<div class="emo" style="font-size:54px">${k[1]}</div><div class="baslik" style="font-size:30px;color:var(--mor)">“${esc(k[2])}”</div>`}</div>`;
       secenekler = karis([k].concat(celdiriciler(k, havuz, 2, 0)));
     }
     alan.innerHTML = ust + `<div class="${izgara}">` + secenekler.map((s, i) =>
@@ -841,7 +863,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       } else if (a.tip === "tanis") {
         const alan = cerceve("#eff6ff");
         alan.innerHTML = `<div class="not" style="margin-top:6px">Yeni kelime! ✨ ${d.k.indexOf(k) + 1}/${d.k.length}</div>
-          <button class="kart emo" data-dinle style="width:min(70vw,250px);aspect-ratio:1;margin:12px auto 0;display:flex;align-items:center;justify-content:center;font-size:min(36vw,150px)">${k[1]}</button>
+          ${konusmaMi(k) ? `<button class="kart" data-dinle style="width:100%;max-width:340px;margin:12px auto 0;padding:14px 12px 0">${gorsel(k)}</button>` : `<button class="kart emo" data-dinle style="width:min(70vw,250px);aspect-ratio:1;margin:12px auto 0;display:flex;align-items:center;justify-content:center;font-size:min(36vw,150px)">${k[1]}</button>`}
           <div class="baslik" style="font-size:${k[0].length > 12 ? 38 : 54}px;margin-top:16px;color:var(--mavi)">${esc(k[0])}</div>
           <div style="font-size:24px;margin-top:2px">${esc(k[2])}</div>
           <div style="display:flex;gap:18px;margin-top:16px;justify-content:center"><button class="ses" data-dinle aria-label="Dinle">🔊</button><button class="ses yavas" data-yavas aria-label="Yavaş dinle">🐢</button></div>
@@ -855,11 +877,13 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         const w = k[0].replace(/[.?!]$/, "");
         const r = new RegExp("(^|[^A-Za-z])(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z])", "i");
         const cumle = esc(k[3]).replace(r, '$1<span style="background:var(--sari);border-radius:10px;padding:0 7px">$2</span>');
+        const sar = (m) => esc(m).replace(r, '$1<span style="background:var(--sari);border-radius:8px;padding:0 5px">$2</span>');
+        const dy = diyalog(k, sar);
         alan.innerHTML = `<div class="not" style="margin-top:6px">Cümlede gör 👀</div>
           <div class="kart" style="width:100%;max-width:340px;padding:20px 16px;margin:14px auto 0">
-            <div class="emo" style="font-size:90px">${k[1]}</div>
+            ${dy || `<div class="emo" style="font-size:90px">${k[1]}</div>
             <div style="font-size:27px;font-weight:800;margin-top:12px;line-height:1.35">${cumle}</div>
-            <div class="not" style="margin-top:8px;font-size:17px">${esc(k[4])}</div>
+            <div class="not" style="margin-top:8px;font-size:17px">${esc(k[4])}</div>`}
             <div style="display:flex;gap:18px;margin-top:16px;justify-content:center"><button class="ses" data-dinle>🔊</button><button class="ses yavas" data-yavas>🐢</button></div>
           </div>
           <button class="btn genis" style="margin-top:auto;max-width:340px" data-ileri>Anladım 👍</button>`;
@@ -1004,7 +1028,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         goster(`<div class="ders-ust"><button class="kapat" data-kapat aria-label="Çık">✖</button><div class="cubuk"><i style="width:${Math.round(i / sira.length * 100)}%;background:var(--turuncu)"></i></div><span class="rozet">📦 ${i + 1}/${sira.length}</span></div>
           <div class="kaydir orta" style="background:#eff6ff">
             <span class="rozet" style="margin-top:8px;background:#dbeafe">🔙 ${KEL_SINIF[q.w]}. sınıftan hatırlayalım</span>
-            <button class="kart emo" data-dinle style="width:min(60vw,210px);aspect-ratio:1;margin:12px auto 0;display:flex;align-items:center;justify-content:center;font-size:min(30vw,120px)">${k[1]}</button>
+            ${konusmaMi(k) ? `<button class="kart" data-dinle style="width:100%;max-width:340px;margin:12px auto 0;padding:14px 12px 0">${gorsel(k)}</button>` : `<button class="kart emo" data-dinle style="width:min(60vw,210px);aspect-ratio:1;margin:12px auto 0;display:flex;align-items:center;justify-content:center;font-size:min(30vw,120px)">${k[1]}</button>`}
             <div class="baslik" style="font-size:44px;margin-top:12px;color:var(--mavi)">${esc(k[0])}</div>
             <div style="font-size:22px">${esc(k[2])}</div>
             <div class="kart" style="padding:12px 16px;margin-top:12px;max-width:340px"><b style="font-size:19px">${esc(k[3])}</b><div class="not">${esc(k[4])}</div></div>
