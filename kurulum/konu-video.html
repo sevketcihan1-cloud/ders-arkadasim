@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>Konu videosu</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800;900&family=Noto+Color+Emoji&display=block">
+<style>
+/* Sesli konu anlatimini 1920x1080 video karesi olarak cizer. kurulum/konu_video.py kullanir. */
+:root{--murekkep:#22303f;--kagit:#fff;--soluk:#5b6777;--cizgi:#dfe5ee;--yanlis:#e5484d;--ders:#2563eb;--koyu:#1e4fc0;--acik:#eaf1ff}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:"Nunito","Noto Color Emoji",sans-serif;color:var(--murekkep);background:var(--acik)}
+body{background:radial-gradient(circle at 8% 12%,color-mix(in srgb,var(--ders) 16%,transparent) 0 190px,transparent 191px),radial-gradient(circle at 96% 78%,color-mix(in srgb,var(--ders) 13%,transparent) 0 240px,transparent 241px),var(--acik)}
+.ust{position:absolute;left:0;top:0;width:1920px;height:92px;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:0 60px;font-weight:900;font-size:32px;white-space:nowrap}
+.ust .marka{font-family:"Baloo 2","Noto Color Emoji";font-size:40px;color:var(--koyu)}
+.ust .konu{color:var(--soluk);overflow:hidden;text-overflow:ellipsis}
+#kart{position:absolute;left:60px;top:100px;width:1800px;height:812px;background:#fff;border:5px solid color-mix(in srgb,var(--ders) 35%,#fff);border-radius:44px;padding:40px 56px;display:flex;flex-direction:column;gap:26px;box-shadow:0 14px 0 color-mix(in srgb,var(--ders) 16%,transparent)}
+#kart h2{margin:0;font-family:"Baloo 2","Noto Color Emoji";font-size:62px;line-height:1.1;color:var(--koyu)}
+#orta{flex:1;min-height:0;display:flex;gap:48px;align-items:center}
+#yazi{flex:1;min-width:0;max-height:100%;line-height:1.5;font-weight:700}
+#yazi p,#yazi ul{margin:0}
+#yazi b{color:var(--koyu);font-weight:900}
+.b{border-radius:12px;padding:.04em .16em;margin:0 -.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.b.simdi{background:#ffefae}
+.gizli{visibility:hidden}
+ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:.38em}
+li{display:flex;gap:.5em;align-items:flex-start;border-radius:18px;padding:.1em .4em}
+li:before{content:"";flex:none;width:.5em;height:.5em;margin-top:.5em;border-radius:50%;background:var(--ders)}
+li.simdi{background:#ffefae}
+.dize{display:block}.dize.kita{margin-top:.7em}
+ul.iki{display:grid;grid-template-columns:1fr 1fr;gap:.38em 1.2em}
+#emoji.ufak{padding:6px 24px}#emoji.ufak .e{font-size:60px!important}#emoji.ufak .alt{display:none}
+table.t{width:100%;border-collapse:separate;border-spacing:0;border:4px solid var(--ders);border-radius:24px;overflow:hidden;line-height:1.3}
+table.t th{background:var(--ders);color:#fff;font-weight:900;text-align:left;padding:.4em .6em}
+table.t td{padding:.4em .6em;border-top:3px solid var(--cizgi)}
+table.t td:first-child{font-weight:900;color:var(--koyu)}
+table.t tr.simdi td{background:#ffefae}
+.et{display:inline-block;font-family:"Baloo 2","Noto Color Emoji";font-size:44px;line-height:1;border-radius:22px;padding:16px 30px 12px;align-self:flex-start;color:#fff;background:var(--ders)}
+.et.ipucu{background:#f59e0b}
+#yan{flex:none;width:520px;display:flex;flex-direction:column;gap:20px;align-items:center;max-height:100%}
+#yan svg{width:500px;height:auto;max-height:430px}
+.alt{font-size:30px;font-weight:800;color:var(--soluk);text-align:center;line-height:1.25}
+#emoji{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--acik);border-radius:30px;padding:16px 24px}
+#emoji .e{font-size:88px;line-height:1.2;font-weight:900;white-space:nowrap}
+table.basamak{border-collapse:collapse;font-size:30px;font-weight:900}table.basamak th,table.basamak td{border:4px solid var(--ders);padding:10px 12px;text-align:center}table.basamak td{font-size:60px}
+#emoji.genis svg{width:1240px;height:auto;max-height:260px}.buyuksimge{font-size:300px;line-height:1.2}
+#yol{position:absolute;left:150px;top:1018px;width:1620px;height:14px;border-radius:9px;background:color-mix(in srgb,var(--ders) 25%,#fff)}
+#son{position:absolute;left:1780px;top:976px;font-size:72px;line-height:1.1}
+.kapak{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(150deg,var(--ders),var(--koyu));color:#fff}
+.kapak.ac{display:flex}
+.kapak h1{font-family:"Baloo 2","Noto Color Emoji";font-size:124px;line-height:1.08;margin:16px 110px;text-wrap:balance}
+.kapak .kucuk{font-size:46px;font-weight:800}
+.kapak .sari{font-size:52px;font-weight:900;background:#ffe066;color:#22303f;border-radius:26px;padding:14px 44px;margin-top:26px}
+.kapak .simge{font-size:170px;line-height:1.15}
+#kucuk{position:absolute;inset:0;width:1280px;height:720px;display:none;background:linear-gradient(150deg,var(--ders),var(--koyu));color:#fff;padding:44px 50px;gap:30px}
+#kucuk.ac{display:flex}
+#kucuk .sol{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}
+#kucuk .cip{background:#fff;color:var(--koyu);font-weight:900;font-size:32px;border-radius:40px;padding:8px 28px}
+#kucuk h1{font-family:"Baloo 2","Noto Color Emoji";line-height:1.02;margin:0;width:100%}
+#kucuk .not{background:#ffd43b;color:#22303f;font-weight:900;font-size:34px;border-radius:20px;padding:10px 26px}
+#kucuk .sag{flex:none;width:440px;background:#fff8e6;border-radius:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px}
+#kucuk .sag .buyuk{font-size:250px;line-height:1.15}#kucuk .sag .ufak{font-size:88px;line-height:1.15;color:#22303f;font-weight:900}
+</style></head><body>
+<div class="ust"><span class="marka">✏️ Ders Arkadaşım</span><span class="konu" id="konu"></span></div>
+<div id="kart"></div><div id="yol"></div><div id="son">⭐</div>
+<div class="kapak" id="giris"></div>
+<div class="kapak" id="cikis"><div class="simge">⭐</div><h1>Şimdi sıra sende!</h1><div class="kucuk">Bu konunun testlerini çöz, yıldızları topla.</div><div class="sari">eysaneliz.com</div></div>
+<div id="kucuk"></div>
+<script>
+var RENK={matematik:["#2f6fed","#1d48b8","#eaf1ff"],turkce:["#e0476b","#a82549","#ffeef2"],fen:["#1f9d63","#0f6b45","#e8f8ef"],hayat:["#ea7a1c","#b4530a","#fff1e2"],sosyal:["#8a55dd","#5c2fae","#f3ecff"],insanhaklari:["#149a9a","#0b6a6e","#e4f7f7"],trafik:["#c98a06","#8c5c00","#fff6dc"],din:["#5f8f1f","#3f650d","#f1f7e2"]};
+var K=null,son=-1;
+function M(x){return metin(String(x).replace(/(\d) (?=\d{3}(?!\d))/g,"$1\u00a0").replace(/ ([−×÷=+]) (?=[\d*])/g,"\u00a0$1 "))}
+function $(i){return document.getElementById(i)}
+function KUR(k){K=k;var r=RENK[k.ders],s=document.documentElement.style;s.setProperty("--ders",r[0]);s.setProperty("--koyu",r[1]);s.setProperty("--acik",r[2]);
+  $("konu").textContent=k.ust+" · "+k.ad;
+  $("giris").innerHTML='<div class="simge">'+k.simge+'</div><div class="kucuk">'+kac(k.ust)+"</div><h1>"+kac(k.ad)+"</h1>";
+  var h=$("giris").querySelector("h1"),f=124;while(h.offsetHeight>440&&f>60){f-=4;h.style.fontSize=f+"px"}
+  son=-1;return 1}
+function birim(x,n,etk){return "<"+etk+' class="b gizli" data-n="'+n+'">'+x+"</"+etk+">"}
+function sahneKur(i){var S=K.sahneler[i],h="",n=S.ilk;
+  if(S.baslik){h+='<h2 class="gizli" data-n="'+n+'">'+M(S.baslik)+"</h2>";n++}
+  if(S.tur==="ornek")h+='<div class="et">✏️ Örnek</div>';if(S.tur==="ipucu")h+='<div class="et ipucu">💡 Unutma</div>';
+  var y="";
+  if(S.tur==="liste")y="<ul>"+S.parca.map(function(p,j){return '<li class="gizli" data-n="'+(n+j)+'"><span>'+M(p)+"</span></li>"}).join("")+"</ul>";
+  else if(S.tur==="tablo")y='<table class="t"><tr>'+S.bas.map(function(x){return "<th>"+M(x)+"</th>"}).join("")+"</tr>"+S.parca.map(function(p,j){return '<tr class="gizli" data-n="'+(n+j)+'">'+p.map(function(x){return "<td>"+M(x)+"</td>"}).join("")+"</tr>"}).join("")+"</table>";
+  else y="<p>"+S.parca.map(function(p,j){return S.siir?'<span class="dize'+(S.kita&&S.kita.indexOf(j)>=0?" kita":"")+'">'+birim(M(p),n+j,"span")+"</span>":birim(M(p),n+j,"span")}).join(" ")+"</p>";
+  var yan="",em="";(S.resim||[]).forEach(function(r){var alt=r.alt?'<div class="alt">'+metin(r.alt)+"</div>":"";if(r.r.tur==="dogru"||r.r.tur==="kesir"&&r.r.sekil==="cubuk")em+='<div id="emoji" class="genis">'+resimHtml(r.r)+alt+"</div>";else if(r.r.tur==="emoji")em+='<div id="emoji"><div class="e">'+kac(r.r.m)+"</div>"+alt+"</div>";else yan+=resimHtml(r.r)+alt});
+  if(!yan&&!em&&S.tur!=="liste"&&S.tur!=="tablo"&&S.parca.length&&S.parca.join("").length<260)yan='<div class="buyuksimge">'+K.simge+'</div>';
+  h+='<div id="orta"><div id="yazi">'+y+"</div>"+(yan?'<div id="yan">'+yan+"</div>":"")+"</div>"+em;
+  $("kart").innerHTML=h;
+  document.querySelectorAll("#emoji .e").forEach(function(e){var f=88;while(e.scrollWidth>1600&&f>30){f-=4;e.style.fontSize=f+"px"}});
+  var o=$("orta"),z=$("yazi"),f=S.parca.join(" ").length<150?72:S.parca.join(" ").length<230?60:54;z.style.fontSize=f+"px";
+  var ust0=f;function sig(){var g=ust0;z.style.fontSize=g+"px";while(g>20&&(z.scrollHeight>o.clientHeight||z.scrollWidth>z.clientWidth+1)){g-=1;z.style.fontSize=g+"px"}return g}
+  f=sig();var u=z.querySelector("ul");
+  if(f<42&&u&&S.parca.length>4){u.classList.add("iki");var f2=sig();if(f2<=f+1){u.classList.remove("iki");f2=sig()}f=f2}
+  if(f<42&&$("emoji")&&!$("emoji").classList.contains("genis")){document.querySelectorAll("#emoji").forEach(function(x){x.classList.add("ufak")});f=sig()}
+  S.f=f;return f}
+/* DURUM: kacinci konusma parcasindayiz; p: gecis orani 0..1 */
+function DURUM(n,p){
+  var e=1-Math.pow(1-p,3);$("giris").classList.toggle("ac",n===0);$("cikis").classList.toggle("ac",n===K.adet);
+  if(n===0){var g=$("giris");g.querySelector(".simge").style.transform="scale("+(0.4+0.6*e)+")";g.querySelector("h1").style.opacity=e;return 1}
+  if(n===K.adet){$("cikis").style.opacity=e;return 1}
+  var i=0;K.sahneler.forEach(function(s,j){if(n>=s.ilk)i=j});
+  var yeni=i!==son;if(yeni){sahneKur(i);son=i}
+  var kart=$("kart"),ilk=K.sahneler[i].ilk===n;
+  kart.style.transform=ilk?"translateX("+(1-e)*220+"px)":"";kart.style.opacity=ilk?e:1;
+  kart.querySelectorAll("[data-n]").forEach(function(x){var m=+x.dataset.n;x.classList.toggle("gizli",m>n);x.classList.toggle("simdi",m===n&&x.tagName!=="H2");x.style.opacity=m===n&&!ilk?e:""});
+  return 1}
+function KUCUK(k){KUR(k);["kart","yol","son"].forEach(function(i){$(i).style.display="none"});document.querySelector(".ust").style.display="none";$("giris").classList.remove("ac");
+  var q=$("kucuk");q.classList.add("ac");q.innerHTML='<div class="sol"><div class="cip">'+kac(k.kisaUst)+"</div><h1>"+kac(k.ad)+'</h1><div class="not">'+kac(k.not)+'</div></div><div class="sag"><div class="buyuk">'+k.simge+"</div>"+(k.ufak?'<div class="ufak">'+k.ufak+"</div>":"")+"</div>";
+  var h=q.querySelector("h1"),f=124;h.style.fontSize=f+"px";while(f>40&&(h.offsetHeight>440||h.scrollWidth>h.clientWidth+1)){f-=2;h.style.fontSize=f+"px"}return f}
+</script></body></html>
