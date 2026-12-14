@@ -194,11 +194,25 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 
 
 <div id="uygulama"><main id="ekran" aria-live="polite"></main></div>
+<script>
+/* Büyük ekranda (tablet, bilgisayar) dar sütun yerine tam ekran: arka plan yayılır, içerik ekrana göre büyür. */
+(function () {
+  var e = document.getElementById("ekran");
+  function ayarla() {
+    var g = window.innerWidth, y = window.innerHeight;
+    if (g < 700 || window.matchMedia("print").matches) { e.style.zoom = ""; e.style.maxWidth = ""; return; }
+    var z = Math.max(1, Math.min(g / 400, y / 640, 2));
+    e.style.maxWidth = "none"; e.style.zoom = z.toFixed(2);
+  }
+  window.addEventListener("resize", ayarla); window.addEventListener("beforeprint", function () { e.style.zoom = ""; }); window.addEventListener("afterprint", ayarla);
+  ayarla();
+})();
+</script>
 <div id="tost" role="status"></div>
 <canvas id="konfeti"></canvas>
 <script src="kelimeler.js?v=8"></script>
 <script src="kurallar.js?v=1"></script>
-<script src="../hesap.js?v=1"></script>
+<script src="../hesap.js?v=2"></script>
 <script>
 "use strict";
 (function () {
@@ -547,7 +561,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       <button data-m="kutu" class="${secili === "kutu" ? "secili" : ""}"><span class="emo">📦</span>Kutularım</button>
       ${KURAL.some((r) => r.sinif === S.sinif) ? `<button data-m="kural" class="${secili === "kural" ? "secili" : ""}"><span class="emo">🧩</span>Kurallar</button>` : ""}
       <button data-m="veli" class="${secili === "veli" ? "secili" : ""}"><span class="emo">👨‍👩‍👧</span>Veli</button>
-      ${MAHALLE ? '<button data-m="mahalle"><span class="emo">🏘️</span>Mahalle</button>' : ""}</nav>`;
+      ${MAHALLE ? '<button data-m="mahalle"><span class="emo">🏠</span>Ana sayfa</button>' : ""}</nav>`;
   }
   function menuBagla() {
     dokun("[data-m]", (e) => {

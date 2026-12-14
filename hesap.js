@@ -131,6 +131,7 @@
   stil.textContent =
     ".ea-dugme{font:800 15px/1 'Nunito','Trebuchet MS',system-ui,sans-serif;border:0;border-radius:999px;padding:9px 14px;background:#fff;color:#1e293b;box-shadow:0 2px 0 rgba(15,23,42,.18),0 0 0 1px rgba(15,23,42,.08);cursor:pointer;white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}" +
     "body:has(.alt-menu) .ea-yuzen,body:has(.ders-ust) .ea-yuzen{display:none}" +
+    ".ea-ev{right:auto!important;left:10px;text-decoration:none;display:inline-block}" +
     ".ea-yuzen{position:fixed;z-index:9000;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);opacity:.96}" +
     ".ea-perde{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px;font:700 16px/1.4 'Nunito','Trebuchet MS',system-ui,sans-serif;color:#1e293b}" +
     ".ea-kutu{background:#fff;border-radius:22px;padding:20px;width:100%;max-width:360px;max-height:92vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.3)}" +
@@ -221,7 +222,11 @@
         dugmeEl = el('<button type="button" class="ea-dugme"></button>');
         dugmeEl.onclick = function () { pencere(); };
         var yer = s.yer && document.querySelector(s.yer);
-        if (yer) yer.appendChild(dugmeEl); else { dugmeEl.classList.add("ea-yuzen"); document.body.appendChild(dugmeEl); }
+        if (yer) yer.appendChild(dugmeEl); else {
+          dugmeEl.classList.add("ea-yuzen"); document.body.appendChild(dugmeEl);
+          var ev = el('<a class="ea-dugme ea-yuzen ea-ev" href="../" aria-label="Ana sayfaya dön">🏠 Ana sayfa</a>');
+          document.body.appendChild(ev);
+        }
       }
       ciz();
       if (!oturum()) return;
