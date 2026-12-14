@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>Video sahnesi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@700;800;900&display=swap">
+<style>
+/* Hareketli anlatımı 1920x1080 video karesi olarak çizer. kurulum/video_uret.py bu sayfayı kare kare çeker. */
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff7e6;font-family:"Nunito",system-ui,sans-serif;color:#22303f}
+.ust{position:absolute;left:0;top:0;width:1920px;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;box-sizing:border-box;font-weight:900;font-size:34px}
+.ust .marka{display:flex;align-items:center;gap:14px;font-family:"Baloo 2",sans-serif;font-size:40px;color:#7a4fd6}
+.ust .konu{color:#5b6777}
+#yer{position:absolute;left:260px;top:92px;width:1400px}
+#yer .ha{margin:0}
+#yer .ha-alt{font-size:40px;border-radius:22px;padding:18px 28px;margin-top:14px;min-height:124px;line-height:1.3;box-sizing:border-box}
+#yer .ha-sor{margin-top:0;position:absolute;left:0;right:0;top:690px;gap:28px;z-index:5}
+#yer .ha-sor button{font-size:44px;padding:16px 40px;border-width:6px;border-radius:22px;min-width:200px;box-shadow:0 8px 0 rgba(0,0,0,.15)}
+#yer .ha-cubuk,#yer .ha-dug{display:none}
+.kapak{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(160deg,#7a4fd6,#4f8df7);color:#fff;z-index:20;transition:opacity .6s}
+.kapak.gizli{opacity:0;pointer-events:none}
+.kapak .kucuk{font-size:46px;font-weight:800;opacity:.92}
+.kapak h1{font-family:"Baloo 2",sans-serif;font-size:128px;line-height:1.05;margin:18px 80px}
+.kapak .alt{font-size:52px;font-weight:900;background:#ffe066;color:#22303f;border-radius:26px;padding:14px 40px;margin-top:20px}
+.kapak .simge{font-size:150px;line-height:1}
+</style></head><body>
+<div class="ust"><span class="marka">📚 Ders Arkadaşım</span><span class="konu" id="konu"></span></div>
+<div id="yer"></div>
+<div class="kapak" id="giris"><div class="simge" id="g-simge"></div><div class="kucuk" id="g-ust"></div><h1 id="g-ad"></h1><div class="alt" id="g-alt"></div></div>
+<div class="kapak gizli" id="cikis"><div class="simge">⭐</div><h1>Şimdi sıra sende!</h1><div class="kucuk">Bu konunun testlerini çöz, yıldızları topla.</div><div class="alt">eysaneliz.com</div></div>
+<script>window.DERS_EKLE = function (d) { (window.VERI = window.VERI || {}); (VERI[d.sinif] = VERI[d.sinif] || {})[d.ders] = d; };</script>
+<script src="../ders/data/3-matematik.js"></script><script src="../ders/data/4-matematik.js"></script><script src="../ders/data/4-fen.js"></script>
+<script src="../ders/anlatim/ses/liste.js"></script><script src="../ders/anlatim/oynatici.js"></script><script src="../ders/anlatim/veri.js"></script>
+<script>
+var kid = new URLSearchParams(location.search).get("id"), A = ANLATIM[kid], konu = null, dersAd = "";
+Object.keys(VERI).forEach(function (s) { Object.keys(VERI[s]).forEach(function (d) { VERI[s][d].uniteler.forEach(function (u) { u.konular.forEach(function (k) { if (k.id === kid) { konu = k; dersAd = s + ". Sınıf " + (VERI[s][d].ad || (d === "fen" ? "Fen Bilimleri" : "Matematik")); } }); }); }); });
+document.getElementById("konu").textContent = dersAd + " · " + konu.ad;
+document.getElementById("g-simge").textContent = konu.simge || "📘";
+document.getElementById("g-ust").textContent = dersAd;
+document.getElementById("g-ad").textContent = konu.ad;
+document.getElementById("g-alt").textContent = A.ad;
+window.OLAY = []; window.VIDEO_BITTI = false;
+/* Kendi saatimiz: zamanlayıcılar ve hareketler yalnız ILERLE(ms) çağrılınca ilerler; böylece her kare aynı çıkar. */
+(function () {
+  var saat = 0, liste = [], sn = 1, T0 = Date.now(), gorulen = new Map();
+  window.setTimeout = function (f, ms) { liste.push({ id: sn, t: saat + (ms || 0), f: f }); return sn++; };
+  window.setInterval = function (f, ms) { liste.push({ id: sn, t: saat + ms, f: f, ar: ms }); return sn++; };
+  window.clearTimeout = window.clearInterval = function (id) { liste = liste.filter(function (z) { return z.id !== id; }); };
+  Date.now = function () { return T0 + saat; };
+  window.ILERLE = function (ms) {
+    var hedef = saat + ms, guv = 0;
+    while (guv++ < 5000) {
+      var z = null; liste.forEach(function (x) { if (x.t <= hedef && (!z || x.t < z.t)) z = x; });
+      if (!z) break;
+      saat = Math.max(saat, z.t);
+      if (z.ar) z.t += z.ar; else liste = liste.filter(function (x) { return x !== z; });
+      z.f();
+    }
+    saat = hedef;
+    document.getAnimations().forEach(function (a) { if (!gorulen.has(a)) { gorulen.set(a, saat); a.pause(); } try { a.currentTime = saat - gorulen.get(a); } catch (e) {} });
+    return JSON.stringify([OLAY.splice(0), VIDEO_BITTI]);
+  };
+})();
+window.BASLA = function () {
+  setTimeout(function () {
+    document.getElementById("giris").classList.add("gizli");
+    HA.kur(document.getElementById("yer"), A, kid, {
+      olay: function (ad) { OLAY.push(ad); },
+      bitti: function () { setTimeout(function () { document.getElementById("cikis").classList.remove("gizli"); setTimeout(function () { VIDEO_BITTI = true; }, 5000); }, 1200); }
+    });
+  }, 3000);
+};
+</script></body></html>

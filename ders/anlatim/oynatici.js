@@ -79,12 +79,13 @@
     return svg(b * kare, a * kare, ic);
   };
 
-  HA.kur = function (yer, A, kid) {
+  HA.kur = function (yer, A, kid, V) {
     var SL = window.HA_SES || {}, sesli = true, ses = null, sesAd = "";
     var S = A.sahneler.map(function (x, n) { var d = SL[kid + "-" + n]; if (!d) return x; var y = {}; for (var k in x) y[k] = x[k]; y.s = Math.max(4, d + 1.2); y.ses = kid + "-" + n; return y; });
     var varSes = S.some(function (x) { return x.ses; });
     function sus() { if (ses) { ses.pause(); ses = null; } sesAd = ""; }
     function cal(ad, bastan) {
+      if (V) { if (ad && SL[ad] && bastan !== false) V.olay(ad); return; }
       if (!sesli || !ad || !SL[ad]) { sus(); return; }
       if (ses && sesAd === ad && !bastan) { var p = ses.play(); if (p && p.catch) p.catch(function () {}); return; }
       sus(); sesAd = ad; ses = new Audio("anlatim/ses/" + ad + ".mp3?v=1"); var q = ses.play(); if (q && q.catch) q.catch(function () {});
@@ -107,7 +108,7 @@
       alt.textContent = x.t;
       bekliyor = false; sorK.hidden = true; sorK.innerHTML = "";
       if (x.sor) {
-        bekliyor = true; sorK.hidden = false;
+        bekliyor = !V; sorK.hidden = false;
         x.sor.sec.forEach(function (m, j) { var b = document.createElement("button"); b.type = "button"; b.textContent = m; b.addEventListener("click", function () { if (j === x.sor.d) { b.className = "dogru"; alt.textContent = x.sor.iyi || "Doğru! 🎉"; bekliyor = false; cal(x.ses + "-iyi", true); setTimeout(function () { if (S[i] === x) sonraki(true); }, sesli && SL[x.ses + "-iyi"] ? SL[x.ses + "-iyi"] * 1000 + 700 : 1600); } else { b.className = "yanlis"; alt.textContent = x.sor.kotu || "Bir daha düşün. İpucu sahnede!"; cal(x.ses + "-kotu", true); } }); sorK.appendChild(b); });
       }
       ilerle();
@@ -120,11 +121,21 @@
       cal(S[i].ses, gecen === 0);
       if (bekliyor) return;
       basla = Date.now();
-      zam = setTimeout(function () { sonraki(false); }, Math.max(0, S[i].s - gecen) * 1000);
+      zam = setTimeout(function () {
+        var x = S[i];
+        if (V && x.sor) { // videoda soru: biraz düşünme süresi, sonra doğru cevap gösterilir
+          zam = setTimeout(function () {
+            sorK.children[x.sor.d].className = "dogru"; alt.textContent = x.sor.iyi || "Doğru!"; cal(x.ses + "-iyi", true);
+            zam = setTimeout(function () { sonraki(false); }, ((SL[x.ses + "-iyi"] || 2) + 1.2) * 1000);
+          }, 3500);
+          return;
+        }
+        sonraki(false);
+      }, Math.max(0, S[i].s - gecen) * 1000);
     }
     function sonraki(zorla) {
       gecen = 0;
-      if (i < S.length - 1) { i++; ciz(); if (zorla) oynuyor = true; kur(); } else { oynuyor = false; gecen = S[i].s; ilerle(); sus(); }
+      if (i < S.length - 1) { i++; ciz(); if (zorla) oynuyor = true; kur(); } else { oynuyor = false; gecen = S[i].s; ilerle(); sus(); if (V) V.bitti(); }
       dugme();
     }
     function git(n) { i = Math.max(0, Math.min(S.length - 1, n)); gecen = 0; ciz(); kur(); dugme(); }
