@@ -493,7 +493,7 @@ DERS_EKLE({
           ozet: "Saat, dakika, saniye, gün, hafta, ay ve yıl arasındaki ilişkileri kullanarak problem çözeriz.",
           anlatim: [
             {t:"p", m:"Zamanı ölçmek için saat ve takvim kullanırız. Kısa süreleri saniye ve dakikayla, uzun süreleri gün, hafta, ay ve yılla ölçeriz."},
-            {t:"tablo", bas:["Zaman ölçüsü","Eşiti"], sat:[["1 dakika","60 saniye"],["1 saat","60 dakika"],["1 gün","24 saat"],["1 hafta","7 gün"],["1 yıl","12 ay = 52 hafta = 365 gün"]]},
+            {t:"tablo", bas:["Zaman ölçüsü","Eşiti"], sat:[["1 dakika","60 saniye"],["1 saat","60 dakika"],["1 gün","24 saat"],["1 hafta","7 gün"],["1 yıl","12 ay = 365 gün (yaklaşık 52 hafta)"]]},
             {t:"resim", r:{tur:"saat", saat:4, dakika:30}, alt:"Saat 4.30 (dört buçuk). Yelkovan 6’nın üzerinde."},
             {t:"baslik", m:"Dönüştürme"},
             {t:"ornek", m:"150 dakika kaç saat kaç dakikadır? 60 + 60 = 120 dakika 2 saat eder. 150 − 120 = 30. Cevap: **2 saat 30 dakika**."},
