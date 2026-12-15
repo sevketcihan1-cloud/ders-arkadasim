@@ -132,6 +132,9 @@ class Tarayici:
     async def cek(self, yol, png=False, w=1920, h=1080):
         r = await self.g("Page.captureScreenshot", **({"format": "png"} if png else {"format": "jpeg", "quality": 94})); open(yol, "wb").write(base64.b64decode(r["data"]))
 
+# Kapakta cocuga uygun durmayan konu simgeleri (sitedeki simge degismez)
+SIMGE_DEGIS = {"3tur-09": "🤝"}
+
 def paket(k):
     sah, par = sahnele(k); ust = "%d. Sınıf %s" % (k["sinif"], DERS[k["ders"]])
     em = [b["r"]["m"] for b in k["anlatim"] if b["t"] == "resim" and b["r"].get("tur") == "emoji"]
@@ -142,7 +145,7 @@ def paket(k):
         e = e[0] if e and e[0] not in "•–—−=…" and e[0] != k["simge"] else ""
         if not e: continue
         if e not in uf: uf.append(e)
-    return {"id": k["id"], "ad": k["ad"], "simge": k["simge"], "ders": k["ders"], "ust": ust, "kisaUst": ust, "not": "Sesli ve resimli anlatım", "ufak": " ".join(uf[:3]), "sahneler": sah, "adet": len(par)}, par
+    return {"id": k["id"], "ad": k["ad"], "simge": SIMGE_DEGIS.get(k["id"], k["simge"]), "ders": k["ders"], "ust": ust, "kisaUst": ust, "not": "Sesli ve resimli anlatım", "ufak": " ".join(uf[:3]), "sahneler": sah, "adet": len(par)}, par
 
 async def yap(t, k):
     t0 = time.time(); P, par = paket(k); mp3 = os.path.join(KOK, "ders", "ses", k["id"] + ".mp3")

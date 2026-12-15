@@ -24,6 +24,7 @@ li{display:flex;gap:.5em;align-items:flex-start;border-radius:18px;padding:.1em 
 li:before{content:"";flex:none;width:.5em;height:.5em;margin-top:.5em;border-radius:50%;background:var(--ders)}
 li.simdi{background:#ffefae}
 .dize{display:block}.dize.kita{margin-top:.7em}
+.ikitab{display:flex;gap:28px;align-items:flex-start}.ikitab table.t{flex:1}
 ul.iki{display:grid;grid-template-columns:1fr 1fr;gap:.38em 1.2em}
 #emoji.ufak{padding:6px 24px}#emoji.ufak .e{font-size:60px!important}#emoji.ufak .alt{display:none}
 table.t{width:100%;border-collapse:separate;border-spacing:0;border:4px solid var(--ders);border-radius:24px;overflow:hidden;line-height:1.3}
@@ -73,12 +74,13 @@ function KUR(k){K=k;var r=RENK[k.ders],s=document.documentElement.style;s.setPro
   var h=$("giris").querySelector("h1"),f=124;while(h.offsetHeight>440&&f>60){f-=4;h.style.fontSize=f+"px"}
   son=-1;return 1}
 function birim(x,n,etk){return "<"+etk+' class="b gizli" data-n="'+n+'">'+x+"</"+etk+">"}
+function tab(S,n,a,b){return '<table class="t"><tr>'+S.bas.map(function(x){return "<th>"+M(x)+"</th>"}).join("")+"</tr>"+S.parca.slice(a,b).map(function(p,j){return '<tr class="gizli" data-n="'+(n+a+j)+'">'+p.map(function(x){return "<td>"+M(x)+"</td>"}).join("")+"</tr>"}).join("")+"</table>"}
 function sahneKur(i){var S=K.sahneler[i],h="",n=S.ilk;
   if(S.baslik){h+='<h2 class="gizli" data-n="'+n+'">'+M(S.baslik)+"</h2>";n++}
   if(S.tur==="ornek")h+='<div class="et">✏️ Örnek</div>';if(S.tur==="ipucu")h+='<div class="et ipucu">💡 Unutma</div>';
   var y="";
   if(S.tur==="liste")y="<ul>"+S.parca.map(function(p,j){return '<li class="gizli" data-n="'+(n+j)+'"><span>'+M(p)+"</span></li>"}).join("")+"</ul>";
-  else if(S.tur==="tablo")y='<table class="t"><tr>'+S.bas.map(function(x){return "<th>"+M(x)+"</th>"}).join("")+"</tr>"+S.parca.map(function(p,j){return '<tr class="gizli" data-n="'+(n+j)+'">'+p.map(function(x){return "<td>"+M(x)+"</td>"}).join("")+"</tr>"}).join("")+"</table>";
+  else if(S.tur==="tablo")y=tab(S,n,0,S.parca.length);
   else y="<p>"+S.parca.map(function(p,j){return S.siir?'<span class="dize'+(S.kita&&S.kita.indexOf(j)>=0?" kita":"")+'">'+birim(M(p),n+j,"span")+"</span>":birim(M(p),n+j,"span")}).join(" ")+"</p>";
   var yan="",em="";(S.resim||[]).forEach(function(r){var alt=r.alt?'<div class="alt">'+metin(r.alt)+"</div>":"";if(r.r.tur==="dogru"||r.r.tur==="kesir"&&r.r.sekil==="cubuk")em+='<div id="emoji" class="genis">'+resimHtml(r.r)+alt+"</div>";else if(r.r.tur==="emoji")em+='<div id="emoji"><div class="e">'+kac(r.r.m)+"</div>"+alt+"</div>";else yan+=resimHtml(r.r)+alt});
   if(!yan&&!em&&S.tur!=="liste"&&S.tur!=="tablo"&&S.parca.length&&S.parca.join("").length<260)yan='<div class="buyuksimge">'+K.simge+'</div>';
@@ -89,6 +91,7 @@ function sahneKur(i){var S=K.sahneler[i],h="",n=S.ilk;
   var ust0=f;function sig(){var g=ust0;z.style.fontSize=g+"px";while(g>20&&(z.scrollHeight>o.clientHeight||z.scrollWidth>z.clientWidth+1)){g-=1;z.style.fontSize=g+"px"}return g}
   f=sig();var u=z.querySelector("ul");
   if(f<42&&u&&S.parca.length>4){u.classList.add("iki");var f2=sig();if(f2<=f+1){u.classList.remove("iki");f2=sig()}f=f2}
+  if(f<42&&S.tur==="tablo"&&S.parca.length>5&&S.bas.length<=3){var eski=z.innerHTML,y2=Math.ceil(S.parca.length/2);z.innerHTML='<div class="ikitab">'+tab(S,n,0,y2)+tab(S,n,y2,S.parca.length)+"</div>";var f3=sig();if(f3<=f+1){z.innerHTML=eski;f3=sig()}f=f3}
   if(f<42&&$("emoji")&&!$("emoji").classList.contains("genis")){document.querySelectorAll("#emoji").forEach(function(x){x.classList.add("ufak")});f=sig()}
   S.f=f;return f}
 /* DURUM: kacinci konusma parcasindayiz; p: gecis orani 0..1 */
