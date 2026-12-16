@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@700;800;900&family=Noto+Color+Emoji&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:Nunito,"Noto Color Emoji";color:#22303f}
+:root{--ders:#2f6fed;--koyu:#1d48b8;--acik:#eaf1ff;--kagit:#fff;--cizgi:#e3e8ef}
+body{background:linear-gradient(160deg,var(--acik),#fff8e6)}
+#cizim{position:absolute;left:90px;top:110px;width:900px;height:900px;display:none;align-items:center;justify-content:center}
+#cizim .ic{width:100%;display:flex;align-items:center;justify-content:center;transform-origin:center}
+#cizim svg{width:840px;height:auto;max-height:860px}
+.buyukemoji{font-family:"Noto Color Emoji";font-size:240px;line-height:1.15;text-align:center;word-break:break-word}
+.yazikart{background:#fff;border-radius:44px;padding:50px 56px;font-family:"Baloo 2","Noto Color Emoji";font-weight:800;font-size:96px;line-height:1.2;text-align:center;box-shadow:0 10px 0 color-mix(in srgb,var(--ders) 30%,#fff);max-width:880px}
+.yazikart b{color:var(--koyu);background:#ffef9e;border-radius:16px;padding:0 10px}
+.kartlar{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+.kartlar div{background:#fff;border-radius:34px;padding:26px 40px;font-family:"Baloo 2","Noto Color Emoji";font-weight:800;font-size:76px;box-shadow:0 8px 0 color-mix(in srgb,var(--ders) 30%,#fff)}
+.kartlar div.on{background:#ffef9e}
+.cizim{display:flex;justify-content:center}.emoji-sahne{font-family:"Noto Color Emoji";font-size:200px;text-align:center;line-height:1.2}
+table.basamak{border-collapse:collapse;font-size:44px;font-weight:900}table.basamak th,table.basamak td{border:5px solid var(--ders);padding:16px 22px;text-align:center}table.basamak td{font-size:110px}
+.ust{position:absolute;left:0;right:0;top:0;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;font-weight:900;font-size:34px;color:var(--koyu)}
+.ust .konu{color:#5b6b80;font-size:30px}
+#saat{position:absolute;left:90px;top:110px;width:900px;height:900px}
+#sag{position:absolute;left:1060px;top:110px;width:780px;height:900px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center}
+#resim{font-size:210px;line-height:1.1;font-family:"Noto Color Emoji"}
+#et{font-family:"Baloo 2","Noto Color Emoji";font-weight:800;font-size:104px;line-height:1.05;color:var(--koyu)}
+#alt{font-size:54px;font-weight:800;line-height:1.25;color:#3a4a5f}
+#liste{display:flex;flex-direction:column;gap:22px;align-items:stretch;width:100%}
+#liste div{background:#fff;border-radius:28px;padding:20px 30px;font-size:50px;font-weight:900;text-align:left;box-shadow:0 6px 0 #d6e2fb}
+#dijital{font-family:"Baloo 2","Noto Color Emoji";font-weight:800;font-size:90px;text-align:center;max-width:780px;background:#22303f;color:#7dffa5;border-radius:30px;padding:6px 48px;letter-spacing:4px}
+.cip{display:inline-flex;align-items:center;gap:18px;background:#fff;border-radius:40px;padding:14px 34px;font-size:52px;font-weight:900;box-shadow:0 6px 0 #d6e2fb}
+.nokta{width:44px;height:44px;border-radius:50%}
+#sira{display:none;flex-direction:column;align-items:center;gap:20px}
+#sira .yazi{font-family:"Baloo 2","Noto Color Emoji";font-weight:800;font-size:96px;color:#e0473b}
+#sira .soru{font-size:54px;font-weight:900}
+.kapak{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(150deg,var(--ders),var(--koyu));color:#fff}
+.kapak h1{font-family:"Baloo 2","Noto Color Emoji";font-size:130px;line-height:1.05;margin:10px 120px}
+.kapak .k{font-size:50px;font-weight:800}
+.kapak .s{font-size:200px;line-height:1.1;font-family:"Noto Color Emoji"}
+.kapak .sari{font-size:56px;font-weight:900;background:#ffe066;color:#22303f;border-radius:26px;padding:14px 44px;margin-top:26px}
+.gizli{display:none!important}
+</style></head><body>
+<div class="ust"><span>✏️ Ders Arkadaşım</span><span class="konu" id="konu"></span></div>
+<svg id="saat" viewBox="0 0 1000 1000"></svg><div id="cizim"><div class="ic" id="cizimic"></div></div>
+<div id="sag">
+  <div id="resim"></div><div id="et"></div><div id="alt"></div>
+  <div id="cipler"></div><div id="dijital"></div><div id="liste"></div>
+  <div id="sira"><div class="yazi">Sıra sende! 🗣️</div><div class="soru" id="sirasoru"></div><svg width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" fill="#fff" stroke="#f1d3cf" stroke-width="22"/><circle id="halka" cx="150" cy="150" r="130" fill="none" stroke="#e0473b" stroke-width="22" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="817" stroke-dashoffset="0"/><text id="sayac" x="150" y="190" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="130" fill="#e0473b">5</text></svg></div>
+</div>
+<div class="kapak" id="giris"></div>
+<div class="kapak" id="cikis"><div class="s">⭐</div><h1>Şimdi sıra sende!</h1><div class="k">Bu konunun testlerini çöz, yıldızları topla.</div><div class="sari">eysaneliz.com</div></div>
+<script>
+var V=null,T=null;
+function $(i){return document.getElementById(i)}
+function yumusak(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+// v: sabit deger ya da [[oran,deger],...]; sayilar aradan gecilir, yazilar son gecen secilir
+function kf(v,f){if(!Array.isArray(v)||!Array.isArray(v[0]))return v;var o=v[0][1];
+  for(var i=0;i<v.length;i++){if(f>=v[i][0]){o=v[i][1];if(typeof o==="number"&&i+1<v.length&&typeof v[i+1][1]==="number"&&f<v[i+1][0]){var a=v[i],b=v[i+1];return a[1]+(b[1]-a[1])*yumusak((f-a[0])/(b[0]-a[0]))}}}
+  return o}
+var RENK={matematik:["#2f6fed","#1d48b8","#eaf1ff"],turkce:["#e0476b","#a82549","#ffeef2"],fen:["#1f9d63","#0f6b45","#e8f8ef"],hayat:["#ea7a1c","#b4530a","#fff1e2"],sosyal:["#8a55dd","#5c2fae","#f3ecff"],insanhaklari:["#149a9a","#0b6a6e","#e4f7f7"],trafik:["#c98a06","#8c5c00","#fff6dc"],din:["#5f8f1f","#3f650d","#f1f7e2"]};
+var gk="",gt=0,ek="";
+function M(x){return String(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+function KUR(v,t){V=v;T=t;gk="";ek="";var r=RENK[v.ders||"matematik"],s=document.documentElement.style;s.setProperty("--ders",r[0]);s.setProperty("--koyu",r[1]);s.setProperty("--acik",r[2]);$("konu").textContent=v.ust;
+  $("giris").innerHTML='<div class="s">'+(v.simge||"🕗")+'</div><div class="k">'+v.ust+'</div><h1>'+v.ad+'</h1>';var h=$("giris").querySelector("h1"),f=130;h.style.fontSize=f+"px";while(h.offsetHeight>420&&f>60){f-=4;h.style.fontSize=f+"px"}return 1}
+function sigdir(e,bas,enaz,yuk,gen){var f=bas;e.style.fontSize=f+"px";while(f>enaz&&(e.offsetHeight>yuk||e.scrollWidth>gen)){f-=2;e.style.fontSize=f+"px"}}
+function gorselHtml(g){if(g.tur==="emoji")return '<div class="buyukemoji">'+g.m+'</div>';if(g.tur==="yazi")return '<div class="yazikart">'+M(g.m)+'</div>';
+  if(g.tur==="kartlar")return '<div class="kartlar">'+g.m.map(function(x,j){return '<div'+((g.on||[]).indexOf(j)>=0?' class="on"':'')+'>'+M(x)+'</div>'}).join("")+'</div>';
+  return resimHtml(g)}
+function gorselCiz(g,t){var k=JSON.stringify(g),ic=$("cizimic");if(k!==gk){gk=k;gt=t;ic.innerHTML=gorselHtml(g);var b=ic.querySelector(".buyukemoji");if(b)sigdir(b,240,60,860,880);var y=ic.querySelector(".yazikart");if(y)sigdir(y,96,40,860,900);var c=ic.querySelector(".kartlar");if(c){var f=76;while(f>30&&c.offsetHeight>860){f-=4;c.querySelectorAll("div").forEach(function(d){d.style.fontSize=f+"px"})}}}
+  var a=Math.min(1,(t-gt)/0.35),e=1-Math.pow(1-a,3);ic.style.transform="scale("+(0.85+0.15*e)+")";ic.style.opacity=e}
+function dilim(a,b,r,renk,op){if(b-a>=359.9)return '<circle cx="500" cy="500" r="'+r+'" fill="'+renk+'" opacity="'+op+'"/>';
+  function p(d){var x=(d-90)*Math.PI/180;return (500+r*Math.cos(x)).toFixed(1)+" "+(500+r*Math.sin(x)).toFixed(1)}
+  return '<path d="M500 500 L'+p(a)+' A'+r+' '+r+' 0 '+(b-a>180?1:0)+' 1 '+p(b)+' Z" fill="'+renk+'" opacity="'+op+'"/>'}
+function kol(aci,boy,en,renk,op){return '<g transform="rotate('+aci.toFixed(2)+' 500 500)" opacity="'+op+'"><line x1="500" y1="'+(500+40)+'" x2="500" y2="'+(500-boy)+'" stroke="'+renk+'" stroke-width="'+en+'" stroke-linecap="round"/></g>'}
+function saatCiz(S,f,tt){var z=kf(S.z!=null?S.z:0,f),ak=kf(S.ak!=null?S.ak:1,f),yk=kf(S.yk!=null?S.yk:1,f),h='';
+  h+='<circle cx="500" cy="500" r="470" fill="#fff" stroke="#1d48b8" stroke-width="22"/>';
+  var pa=kf(S.pasta||"",f),ya=(z%60)*6;
+  if(pa==="tur")h+=dilim(0,Math.max(ya,0.01)+(z%60===0&&z>0&&f>.5?360:0),448,"#ffd43b",.45);
+  if(pa==="yarim")h+=dilim(0,180,448,"#ffd43b",.55);
+  if(pa==="ceyrek")h+=dilim(0,90,448,"#ffd43b",.55);
+  if(pa==="ceyrekvar")h+=dilim(270,360,448,"#ffd43b",.55);
+  if(pa==="sagsol"){h+=dilim(0,180,448,"#3bc47a",.22)+dilim(180,360,448,"#ff9f43",.25)+'<text x="690" y="735" font-family="Baloo 2" font-weight="800" font-size="64" fill="#1f9d63" text-anchor="middle">geçiyor</text><text x="310" y="735" font-family="Baloo 2" font-weight="800" font-size="64" fill="#d9730d" text-anchor="middle">var</text>'}
+  if(pa==="yarim"||pa==="ceyrek"||pa==="ceyrekvar"||pa==="dort"||pa==="sagsol"){h+='<line x1="500" y1="52" x2="500" y2="948" stroke="#c9a227" stroke-width="6" stroke-dasharray="18 14"/>';if(pa!=="yarim"&&pa!=="sagsol")h+='<line x1="52" y1="500" x2="948" y2="500" stroke="#c9a227" stroke-width="6" stroke-dasharray="18 14"/>'}
+  var dk=S.dakika?kf(S.dakika,f):0;
+  for(var i=0;i<60;i++){var a=i*6*Math.PI/180,b=i%5===0,r1=b?420:438;var vur=dk&&i>0&&i<=dk;
+    h+='<line x1="'+(500+r1*Math.sin(a))+'" y1="'+(500-r1*Math.cos(a))+'" x2="'+(500+455*Math.sin(a))+'" y2="'+(500-455*Math.cos(a))+'" stroke="'+(vur?"#2f6fed":"#22303f")+'" stroke-width="'+(b?9:(vur?7:4))+'" stroke-linecap="round"/>'}
+  var say=kf(S.sayi||[],f)||[];
+  for(var n=1;n<=12;n++){var a=n*30*Math.PI/180,x=500+355*Math.sin(a),y=500-355*Math.cos(a);
+    if(say.indexOf(n)>=0){var p=1+.08*Math.sin(tt*6);h+='<circle cx="'+x+'" cy="'+y+'" r="'+(62*p)+'" fill="#ffe066"/>'}
+    h+='<text x="'+x+'" y="'+(y+30)+'" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="92" fill="#22303f">'+n+'</text>'}
+  var be=S.bes?kf(S.bes,f):0; // besli sayma etiketleri: yelkovanin gectigi sayilarin disina 5,10,15...
+  for(var n=1;n<=be;n++){var a=n*30*Math.PI/180;h+='<circle cx="'+(500+520*Math.sin(a)*0.86)+'" cy="'+(500-520*Math.cos(a)*0.86)+'" r="0"/>'}
+  var vu=S.vurgu?kf(S.vurgu,f):"",nab=1+.06*Math.sin(tt*7);
+  h+=kol(z/2,230,vu==="akrep"?44*nab:34,"#e0473b",ak);
+  h+=kol(ya,370,vu==="yelkovan"?30*nab:20,"#2f6fed",yk);
+  h+='<circle cx="500" cy="500" r="30" fill="#22303f"/>';
+  $("saat").innerHTML=h}
+function goster(id,v){var e=$(id);if(v===undefined||v===""||v===null){e.classList.add("gizli");return}e.classList.remove("gizli");return e}
+function CIZ(t){var G=T.giris,S=T.seg,n=S.length;
+  $("giris").style.display=t<G?"flex":"none";$("cikis").style.display=t>=T.cikis?"flex":"none";
+  if(t<G||t>=T.cikis)return 1;
+  var i=0;while(i+1<n&&S[i+1].bas<=t)i++;
+  var s=S[i],sp=V.sahne[i]||{},f=Math.max(0,Math.min(1,(t-s.bas)/(s.son-s.bas)));
+  var g=kf(sp.g,f);if(!g&&sp.z!=null)g={tur:"saat"};
+  if(g&&g.tur==="saat"){$("saat").style.display="block";$("cizim").style.display="none";saatCiz(sp,f,t)}
+  else{$("saat").style.display="none";$("cizim").style.display=g?"flex":"none";if(g)gorselCiz(g,t)}
+  var bek=s.bekle&&t>=s.son&&t<s.son+5;
+  $("sira").style.display=bek?"flex":"none";
+  if(bek){var k=s.son+5-t;$("sayac").textContent=Math.ceil(k);$("halka").setAttribute("stroke-dashoffset",(817*(1-k/5)).toFixed(1));$("sirasoru").textContent=sp.soru||"Saat kaç?";
+    ["resim","et","alt","cipler","dijital","liste"].forEach(function(x){$(x).classList.add("gizli")});return 1}
+  var e;
+  if(e=goster("resim",kf(sp.resim,f)))e.textContent=kf(sp.resim,f);
+  var et=kf(sp.et,f),al=kf(sp.alt,f),ku=kf(sp.kutu||sp.dijital,f);
+  if(e=goster("et",et)){if(ek!==et+"|"+al){e.innerHTML=M(et)}}
+  if(e=goster("alt",al)){if(ek!==et+"|"+al)e.innerHTML=M(al)}
+  if(ek!==et+"|"+al){ek=et+"|"+al;if(et)sigdir($("et"),104,50,330,780);if(al)sigdir($("alt"),54,32,260,780)}
+  if(e=goster("dijital",ku))e.textContent=ku;
+  var c=kf(sp.cip,f);if(e=goster("cipler",c?1:""))e.innerHTML='<div style="display:flex;flex-direction:column;gap:22px;align-items:center"><div class="cip"><span class="nokta" style="background:#e0473b"></span>akrep = kısa kol</div>'+(c===2?'':'<div class="cip"><span class="nokta" style="background:#2f6fed"></span>yelkovan = uzun kol</div>')+'</div>';
+  var L=sp.liste;if(e=goster("liste",L?1:"")){var g=sp.listeZaman||L.map(function(_,j){return j/L.length});e.innerHTML=L.filter(function(_,j){return f>=g[j]}).map(function(x){return "<div>"+x+"</div>"}).join("")}
+  return 1}
+</script></body></html>

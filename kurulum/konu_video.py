@@ -130,7 +130,7 @@ class Tarayici:
         return r["result"].get("value")
     async def boy(self, w, h): await self.g("Emulation.setDeviceMetricsOverride", width=w, height=h, deviceScaleFactor=1, mobile=False)
     async def cek(self, yol, png=False, w=1920, h=1080):
-        r = await self.g("Page.captureScreenshot", **({"format": "png"} if png else {"format": "jpeg", "quality": 94})); open(yol, "wb").write(base64.b64decode(r["data"]))
+        r = await self.g("Page.captureScreenshot", **({"format": "png"} if png else {"format": "jpeg", "quality": 88, "optimizeForSpeed": True})); open(yol, "wb").write(base64.b64decode(r["data"]))
 
 # Kapakta cocuga uygun durmayan konu simgeleri (sitedeki simge degismez)
 SIMGE_DEGIS = {"3tur-09": "🤝"}
