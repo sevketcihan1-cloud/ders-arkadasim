@@ -205,6 +205,7 @@ window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] 
 <script src="detay/4-trafik.js?v=1"></script>
 <script src="detay/4-din.js?v=1"></script>
 <script src="ses/liste.js?v=3"></script>
+<script src="detayses/liste.js?v=1"></script>
 <script src="uretec.js?v=1"></script><script src="cesit.js?v=1"></script>
 <script src="baskayol.js?v=1"></script>
 <script src="anlatim/ses/liste.js?v=1"></script><script src="anlatim/oynatici.js?v=3"></script>
@@ -429,14 +430,18 @@ function blokHtml(b) {
   }
   return "";
 }
+function detayDugme(ad, yazi) {
+  if (!(window.DETAY_SES || {})[ad]) return "";
+  return '<div style="margin:6px 0"><button type="button" class="dugme ikincil" data-bses="detayses/' + ad + '">' + yazi + "</button></div>";
+}
 function detayHtml(id) {
   var D = (window.DETAY || {})[id]; if (!D) return "";
   var h = '<section class="anlatim detay"><h2>📚 Daha ayrıntılı çalış</h2>';
   if (D.derin && D.derin.length) h += '<details><summary>📖 Daha ayrıntılı anlatım</summary><div class="detay-ic">' + D.derin.map(function (p) { return "<p>" + metin(p) + "</p>"; }).join("") + "</div></details>";
   if (D.ornekler && D.ornekler.length) h += "<details><summary>✏️ Adım adım çözümlü örnekler (" + D.ornekler.length + ')</summary><div class="detay-ic">' + D.ornekler.map(function (o, i) {
-    return '<div class="kutu ornek"><span class="et">Örnek ' + (i + 1) + "</span><p><b>" + metin(o.soru) + "</b></p><ol>" + o.adimlar.map(function (a) { return "<li>" + metin(a) + "</li>"; }).join("") + '</ol><p class="detay-sonuc">✅ ' + metin(o.sonuc) + "</p></div>";
+    return '<div class="kutu ornek"><span class="et">Örnek ' + (i + 1) + "</span>" + detayDugme(id + "-o" + (i + 1), "🔊 Örneği dinle") + "<p><b>" + metin(o.soru) + "</b></p><ol>" + o.adimlar.map(function (a) { return "<li>" + metin(a) + "</li>"; }).join("") + '</ol><p class="detay-sonuc">✅ ' + metin(o.sonuc) + "</p></div>";
   }).join("") + "</div></details>";
-  if (D.hatalar && D.hatalar.length) h += '<details><summary>⚠️ Sık yapılan hatalar</summary><div class="detay-ic">' + D.hatalar.map(function (x) {
+  if (D.hatalar && D.hatalar.length) h += '<details><summary>⚠️ Sık yapılan hatalar</summary><div class="detay-ic">' + detayDugme(id + "-h", "🔊 Hataları dinle") + D.hatalar.map(function (x) {
     return '<div class="kutu hata"><p><span class="hata-y">✘ Yanlış:</span> ' + metin(x.yanlis) + '</p><p><span class="hata-d">✔ Doğrusu:</span> ' + metin(x.dogru) + "</p></div>";
   }).join("") + "</div></details>";
   return h + "</section>";
@@ -454,7 +459,7 @@ var baskaSes = null, baskaDugme = null;
 function baskaSus() { if (baskaSes) { baskaSes.pause(); baskaSes = null; } if (baskaDugme) { baskaDugme.textContent = baskaDugme.getAttribute("data-yazi"); baskaDugme = null; } }
 function baskaCal(ad, dugme) {
   var ayni = dugme && dugme === baskaDugme; baskaSus(); if (ayni) return;
-  var s = new Audio("baskases/" + ad + ".mp3?v=1"); baskaSes = s;
+  var s = new Audio((ad.indexOf("/") < 0 ? "baskases/" : "") + ad + ".mp3?v=1"); baskaSes = s;
   if (dugme) { baskaDugme = dugme; dugme.setAttribute("data-yazi", dugme.textContent); if (dugme.textContent.length > 3) dugme.textContent = "⏸ Durdur"; }
   s.addEventListener("ended", function () { if (baskaSes === s) baskaSus(); });
   s.addEventListener("error", function () { if (baskaSes === s) baskaSus(); });
