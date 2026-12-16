@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """'Daha ayrintili calis' bolumundeki adim adim cozumlu ornekleri ve sik yapilan hatalari seslendirir.
-Cikti: ders/detayses/<konu>-o<n>.mp3 (her ornek), ders/detayses/<konu>-h.mp3 (konunun butun hatalari)
+Cikti: ders/detayses/<konu>-o<n>.mp3 (her ornek), ders/detayses/<konu>-h.mp3 (konunun butun hatalari),
+       --derin ile ders/detayses/<konu>-d.mp3 (Daha ayrintili anlatim)
 Kullanim:
   python -X utf8 kurulum/detay_ses.py --say
   python -X utf8 kurulum/detay_ses.py --goster --yalniz 3mat-01
@@ -20,11 +21,15 @@ def duzelt(m):
     return oku(m)
 
 
-def parcalar():
+def parcalar(derin=False):
     cikti = []
     for f in sorted(glob.glob(os.path.join(KOK, "ders", "detay", "*.js"))):
         s = io.open(f, encoding="utf8").read()
         for kid, D in json.loads(s[s.index("(") + 1:s.rindex(")")]).items():
+            if derin:
+                if D.get("derin"):
+                    cikti.append((kid, "%s-d" % kid, duzelt(" ".join(["Daha ayrıntılı anlatım."] + [nokta(x) for x in D["derin"]]))))
+                continue
             for i, o in enumerate(D.get("ornekler", []), 1):
                 a = ["Örnek %d." % i, nokta(o["soru"])]
                 a += ["%d. adım. %s" % (n, nokta(re.sub(r"^\s*\d+\.\s*[aA]d[ıi]m\s*[:.]?\s*", "", x))) for n, x in enumerate(o["adimlar"], 1)]
@@ -54,9 +59,12 @@ if __name__ == "__main__":
     p.add_argument("--yalniz", default="")
     p.add_argument("--bol", default="1/1")
     p.add_argument("--liste", action="store_true")
+    p.add_argument("--derin", action="store_true", help="ornek/hata yerine 'Daha ayrintili anlatim' (-d)")
+    p.add_argument("--sinif", default="", help="3 ya da 4")
     a = p.parse_args()
     if a.liste: sys.exit(print(liste_yaz(), "parca listede"))
-    hepsi = parcalar()
+    hepsi = parcalar(a.derin)
+    if a.sinif: hepsi = [x for x in hepsi if x[0].startswith(a.sinif)]
     if a.yalniz:
         sec = set(a.yalniz.split(","))
         hepsi = [x for x in hepsi if x[0] in sec]

@@ -205,7 +205,7 @@ window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] 
 <script src="detay/4-trafik.js?v=1"></script>
 <script src="detay/4-din.js?v=1"></script>
 <script src="ses/liste.js?v=3"></script>
-<script src="detayses/liste.js?v=1"></script>
+<script src="detayses/liste.js?v=2"></script>
 <script src="uretec.js?v=1"></script><script src="cesit.js?v=1"></script>
 <script src="baskayol.js?v=1"></script>
 <script src="anlatim/ses/liste.js?v=1"></script><script src="anlatim/oynatici.js?v=3"></script>
@@ -437,7 +437,7 @@ function detayDugme(ad, yazi) {
 function detayHtml(id) {
   var D = (window.DETAY || {})[id]; if (!D) return "";
   var h = '<section class="anlatim detay"><h2>📚 Daha ayrıntılı çalış</h2>';
-  if (D.derin && D.derin.length) h += '<details><summary>📖 Daha ayrıntılı anlatım</summary><div class="detay-ic">' + D.derin.map(function (p) { return "<p>" + metin(p) + "</p>"; }).join("") + "</div></details>";
+  if (D.derin && D.derin.length) h += '<details><summary>📖 Daha ayrıntılı anlatım</summary><div class="detay-ic">' + detayDugme(id + "-d", "🔊 Bu anlatımı dinle") + D.derin.map(function (p) { return "<p>" + metin(p) + "</p>"; }).join("") + "</div></details>";
   if (D.ornekler && D.ornekler.length) h += "<details><summary>✏️ Adım adım çözümlü örnekler (" + D.ornekler.length + ')</summary><div class="detay-ic">' + D.ornekler.map(function (o, i) {
     return '<div class="kutu ornek"><span class="et">Örnek ' + (i + 1) + "</span>" + detayDugme(id + "-o" + (i + 1), "🔊 Örneği dinle") + "<p><b>" + metin(o.soru) + "</b></p><ol>" + o.adimlar.map(function (a) { return "<li>" + metin(a) + "</li>"; }).join("") + '</ol><p class="detay-sonuc">✅ ' + metin(o.sonuc) + "</p></div>";
   }).join("") + "</div></details>";
