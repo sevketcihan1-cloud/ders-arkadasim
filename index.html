@@ -169,6 +169,29 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
 .son h2{font-size:clamp(28px,5.4vw,42px);text-shadow:0 3px 0 rgba(0,0,0,.14)}
 .son .cta{margin-top:18px}
 .son small{display:block;margin-top:26px;font-weight:600;opacity:.9;font-size:14px}
+
+/* ---- taslak: hızlı giriş, hikâye, video, iletişim, alt bağlantılar ---- */
+.hizli{display:grid;gap:10px;margin:18px 0 0}
+@media (min-width:700px){.hizli{grid-template-columns:repeat(3,1fr)}}
+.hizli a{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:16px 14px;text-decoration:none;font:800 20px/1 "Baloo 2",sans-serif;box-shadow:0 5px 0 rgba(15,35,80,.1)}
+.hizli a:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(15,35,80,.1)}
+.hizli .h3{color:var(--mavi)}.hizli .h4{color:var(--yesil)}.hizli .hi{color:var(--turuncu)}
+.hikaye{background:var(--kart);border:1px solid var(--cizgi);border-radius:26px;padding:26px 22px;display:grid;gap:14px}
+.hikaye h2{font-size:clamp(26px,4.4vw,36px)}
+.hikaye p{color:var(--soluk);font-weight:600;font-size:16.5px}
+.hikaye .imza{color:var(--yazi);font-weight:800;font-style:normal;background:var(--bant);border-radius:14px;padding:12px 14px}
+.bos{background:var(--bant);border:2px dashed var(--cizgi);border-radius:20px;padding:20px;text-align:center;color:var(--soluk);font-weight:700}
+.video-izgara{display:grid;gap:14px}
+@media (min-width:760px){.video-izgara{grid-template-columns:repeat(2,1fr)}}
+.video-izgara iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}
+.video-izgara p{font-weight:800;margin-top:6px}
+.iletisim{display:grid;gap:10px}
+.iletisim div{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px 16px}
+.iletisim b{display:block;font-weight:800}
+.iletisim span{color:var(--soluk);font-weight:600}
+.alt-baglanti{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:16px;font-weight:800}
+.alt-baglanti a{text-decoration:underline;text-underline-offset:3px}
+.taslak-not{display:block;margin:14px auto 0;max-width:640px;background:#fff7df;color:#5b4300;border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700}
 </style>
 </head>
 <body>
@@ -225,6 +248,12 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
 </header>
 
 <main class="ic">
+  <nav class="hizli" aria-label="Hızlı giriş">
+    <a class="h3" href="ders/?sinif=3">📘 3. sınıf dersleri</a>
+    <a class="h4" href="ders/?sinif=4">📗 4. sınıf dersleri</a>
+    <a class="hi" href="ingilizce/">🔤 İngilizce</a>
+  </nav>
+
   <div class="hesap" aria-live="polite">
     <p id="h-yazi"></p>
     <div class="dugmeler">
@@ -296,6 +325,15 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
     </div>
   </section>
 
+  <section id="hikaye">
+    <div id="hikaye-kutu"></div>
+  </section>
+
+  <section id="videolar">
+    <div class="bas"><h2>Videolar</h2><p>Önce izle, sonra çöz.</p></div>
+    <div id="video-kutu"></div>
+  </section>
+
   <section id="veliler">
     <div class="veli">
       <div>
@@ -321,6 +359,10 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
       <details><summary>Bizim Mahalle neden parola istiyor?</summary><p>Oyun yalnız arkadaş grubumuz içindir. Parolayı veli girer; parolası olmayan giremez.</p></details>
     </div>
   </section>
+  <section id="iletisim">
+    <div class="bas"><h2>İletişim</h2><p>Soru ve görüşleriniz için.</p></div>
+    <div class="iletisim" id="iletisim-kutu"></div>
+  </section>
 </main>
 
 <footer class="son">
@@ -330,6 +372,7 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
       <a class="btn iki" href="ders/">📘 Dersler</a>
       <a class="btn iki" href="ingilizce/">🔤 İngilizce</a>
     </div>
+    <div class="alt-baglanti" id="alt-baglanti"></div>
     <small>Ders Arkadaşım · eysaneliz.com · Ücretsiz ve reklamsız</small>
   </div>
 </footer>
@@ -351,6 +394,62 @@ Hesap.degisince(function (ad) {
   s.textContent = ad ? "Yıldızların ve kaldığın yer kaydediliyor." : "İlerlemen yalnız bu cihazda duruyor. Kayıt olursan her cihazda saklanır.";
   y.appendChild(b); y.appendChild(s);
 });
+</script>
+<script src="site-ayarlari.js"></script>
+<script>
+(function () {
+  var A = window.SITE_AYARLARI || {};
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function bos(x) { return !x || (typeof x === "string" && !x.trim()); }
+
+  // Hikâye
+  var h = A.hakkimizda, hk = document.getElementById("hikaye-kutu");
+  if (h && hk) {
+    hk.className = "hikaye";
+    var html = "<h2>" + esc(h.baslik || "Hikâyemiz") + "</h2>";
+    (h.paragraflar || []).forEach(function (p) { html += "<p>" + esc(p) + "</p>"; });
+    if (!bos(h.imza)) html += "<p class=\"imza\">" + esc(h.imza) + "</p>";
+    hk.innerHTML = html;
+  }
+
+  // Videolar
+  var vk = document.getElementById("video-kutu");
+  if (vk) {
+    var v = A.videolar || [];
+    if (v.length) {
+      vk.className = "video-izgara";
+      vk.innerHTML = v.map(function (x) {
+        return "<div><iframe src=\"https://www.youtube-nocookie.com/embed/" + esc(x.id) + "\" title=\"" + esc(x.baslik || "Video") + "\" loading=\"lazy\" allowfullscreen></iframe><p>" + esc(x.baslik || "") + "</p></div>";
+      }).join("");
+    } else {
+      vk.className = "bos";
+      vk.innerHTML = "Videolar yakında burada.<br>" + (A.youtubeKanalUrl ? "<a href=\"" + esc(A.youtubeKanalUrl) + "\" target=\"_blank\" rel=\"noopener\">YouTube kanalımız</a>" : "");
+    }
+  }
+
+  // İletişim
+  var ik = document.getElementById("iletisim-kutu");
+  if (ik) {
+    var satirlar = [];
+    if (!bos(A.eposta)) satirlar.push(["E-posta", A.eposta]);
+    if (!bos(A.whatsapp)) satirlar.push(["WhatsApp", A.whatsapp]);
+    if (!bos(A.calismaSaatleri)) satirlar.push(["Cevap saatleri", A.calismaSaatleri]);
+    if (!bos(A.adres)) satirlar.push(["Adres", A.adres]);
+    if (!bos(A.sirketAdi)) satirlar.push(["Şirket", A.sirketAdi]);
+    ik.innerHTML = satirlar.length
+      ? satirlar.map(function (s) { return "<div><b>" + esc(s[0]) + "</b><span>" + esc(s[1]) + "</span></div>"; }).join("")
+      : "<div><b>İletişim bilgileri yakında eklenecek</b><span>Bu alan hazır olunca e-posta, WhatsApp ve cevap saatleri burada görünecek.</span></div>";
+  }
+
+  // Alt bağlantılar (yalnız tanımlı olanlar)
+  var ab = document.getElementById("alt-baglanti"), y = A.yasal || {}, bag = [];
+  if (!bos(y.gizlilik)) bag.push(["Gizlilik politikası", y.gizlilik]);
+  if (!bos(y.kullanimKosullari)) bag.push(["Kullanım koşulları", y.kullanimKosullari]);
+  if (!bos(y.cerez)) bag.push(["Çerez politikası", y.cerez]);
+  if (!bos(y.sss)) bag.push(["SSS", y.sss]);
+  if (ab) ab.innerHTML = bag.map(function (b) { return "<a href=\"" + esc(b[1]) + "\">" + esc(b[0]) + "</a>"; }).join("");
+
+})();
 </script>
 </body>
 </html>
