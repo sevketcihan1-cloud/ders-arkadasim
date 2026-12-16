@@ -115,14 +115,38 @@ async def video_yap(t, konu, v, vid, K):
     return toplam
 
 
+def kilit_al(ad):
+    k = os.path.join(CIKTI, ad + ".kilit")
+    if os.path.exists(k) and time.time() - os.path.getmtime(k) > 3600: os.remove(k)  # eski (yarim kalmis) kilit
+    try: os.close(os.open(k, os.O_CREAT | os.O_EXCL)); return k
+    except FileExistsError: return None
+
+
 async def video(arg):
-    os.makedirs(CIKTI, exist_ok=True); KB = konu_bilgi(); yeniden = "--yeniden" in arg
+    """--dongu: hepsi bitene kadar tekrar tekrar tarar (ses eksikse sonra yeniden dener). Kilit dosyasiyla birden cok isci ayni anda calisabilir."""
+    os.makedirs(CIKTI, exist_ok=True); KB = konu_bilgi(); yeniden = "--yeniden" in arg; dongu = "--dongu" in arg
     async with Adim() as t:
-        for konu in dosyalar(arg):
-            for v, vid in enumerate(oku(konu)["videolar"], 1):
-                if not yeniden and os.path.exists(os.path.join(CIKTI, "%s-y%d.mp4" % (konu, v))): continue
-                try: await video_yap(t, konu, v, vid, KB[konu])
-                except Exception as e: print("HATA", konu, v, repr(e)[:400], flush=True)
+        while True:
+            yapilan = eksik = 0
+            for konu in dosyalar(arg):
+                KB = konu_bilgi() if konu not in KB else KB
+                for v, vid in enumerate(oku(konu)["videolar"], 1):
+                    ad = "%s-y%d" % (konu, v)
+                    if not yeniden and os.path.exists(os.path.join(CIKTI, ad + ".mp4")): continue
+                    k = kilit_al(ad)
+                    if not k: continue
+                    try:
+                        r = await video_yap(t, konu, v, vid, KB[konu])
+                        if r is None: eksik += 1
+                        else: yapilan += 1
+                    except Exception as e: print("HATA", konu, v, repr(e)[:400], flush=True)
+                    finally:
+                        try: os.remove(k)
+                        except OSError: pass
+            if not dongu or (yapilan == 0 and eksik == 0): break
+            yeniden = False
+            if yapilan == 0: print("Ses bekleniyor:", eksik, "video", flush=True); await asyncio.sleep(180)
+    print("Video isi bitti.", flush=True)
 
 
 async def kapak(arg):
