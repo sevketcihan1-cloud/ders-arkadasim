@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>English School</title>
+<title>Ders Arkadaşım · İngilizce</title>
 <link rel="icon" type="image/svg+xml" href="../logo/logo.svg">
 <link rel="apple-touch-icon" href="../logo/simge-180.png">
 <meta name="robots" content="noindex,nofollow">
@@ -74,6 +74,39 @@ button:focus-visible{outline:3px solid var(--turuncu);outline-offset:2px}
 .tas[disabled]{background:#e0e7ff;color:#c7d2fe;box-shadow:none}
 .tas.ipucu{animation:parla 1s infinite}
 @keyframes parla{50%{background:var(--sari);color:var(--koyu)}}
+/* Masam: kitaplık + temalar */
+.m-devam,.m-bas,.m-raf,.m-akis,.m-grup{flex-shrink:0}
+.m-devam{width:100%;margin-top:8px;border-radius:22px;padding:14px 14px;background:linear-gradient(135deg,#22c55e,#14b8a6);color:#fff;box-shadow:0 5px 0 #0f766e;display:flex;align-items:center;gap:12px;text-align:left}
+.m-devam .emo{font-size:40px}.m-devam small{display:block;font-size:13px;opacity:.95}
+.m-devam b{display:block;font-family:"Baloo 2","Trebuchet MS",sans-serif;font-size:20px;line-height:1.15}
+.m-devam .git{margin-left:auto;background:#fff;color:#0f766e;border-radius:14px;padding:10px 12px;font-weight:900;white-space:nowrap}
+.m-devam.bitti{background:linear-gradient(135deg,#8b5cf6,#ec4899);box-shadow:0 5px 0 #6d28d9}
+.m-bas{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:800;font-size:19px;margin:18px 4px 8px}
+.m-raf{background:linear-gradient(180deg,#fde68a,#fbbf24);border-radius:20px;padding:12px 10px 0;box-shadow:inset 0 -14px 0 #b45309;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:end}
+.m-raf.iki{grid-template-columns:repeat(2,1fr)}
+.m-kitap{border-radius:8px 16px 16px 8px;padding:10px 8px 12px 14px;color:#fff;min-height:148px;box-shadow:inset 8px 0 0 rgba(0,0,0,.15),0 5px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;text-align:left;margin-bottom:14px;transition:transform .15s}
+.m-kitap.sec{outline:4px solid #fff;outline-offset:-2px;transform:translateY(-5px)}
+.m-kitap .emo{font-size:32px}.m-kitap b{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-size:17px;line-height:1.05;margin-top:4px}
+.m-kitap .m-cubuk{margin-top:auto;background:rgba(255,255,255,.35);border-radius:99px;height:10px;overflow:hidden}.m-kitap .m-cubuk i{display:block;height:100%;background:#fff}
+.m-kitap small{font-size:11px;margin-top:5px}
+.k-okul{background:#2563eb}.k-yrd{background:#db2777}.k-test{background:#7c3aed}
+.m-akis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12px;color:var(--gri);margin:0 2px 8px}
+.m-akis span{background:#fff;border-radius:9px;padding:3px 7px}
+.m-grup{background:#fff;border-radius:18px;box-shadow:0 4px 0 rgba(15,23,42,.08);overflow:hidden;margin-bottom:10px}
+.m-satir{padding:10px 12px}
+.m-satir .ust{display:flex;align-items:center;gap:10px;width:100%;text-align:left}
+.m-satir .ust .emo{font-size:30px}.m-satir .ust b{display:block;font-size:16px}.m-satir .ust small{display:block;font-size:12px;color:var(--gri)}
+.m-satir.kilit .ust{opacity:.6}
+.m-adim{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.adm{border-radius:12px;padding:9px 8px;font-size:13.5px;background:#f1f5f9;color:#475569;font-weight:800}
+.adm.ok{background:#dcfce7;color:#166534}.adm.su{background:#fef08a;color:#854d0e;box-shadow:0 0 0 3px #facc15}
+.m-satir.yrd{background:#fdf2f8;border-top:2px dashed #f9a8d4;padding-left:28px;position:relative}
+.m-satir.yrd::before{content:"↳";position:absolute;left:10px;top:13px;color:#db2777;font-size:17px}
+.m-satir.yrd.tek{border-top:0;padding-left:12px}.m-satir.yrd.tek::before{content:none}
+.m-satir.yrd b{color:#9d174d}.m-satir.yrd .adm{background:#fce7f3;color:#9d174d}.m-satir.yrd .adm.ok{background:#dcfce7;color:#166534}
+.m-satir.yrd .adm.su{background:#fef08a;color:#854d0e}
+.m-satir.yrd .adm.yeni{background:#db2777;color:#fff;box-shadow:0 0 0 3px #fbcfe8}
+.m-satir.yrd.sirada{background:#f8fafc;border-top-color:#e2e8f0}.m-satir.yrd.sirada b{color:#64748b}.m-satir.yrd.sirada .adm{background:#f1f5f9;color:#64748b}
 /* Harita */
 .harita-ust{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:calc(env(safe-area-inset-top) + 14px) 14px 8px;background:linear-gradient(180deg,#bbf7d0,rgba(187,247,208,0))}
 .yol{position:relative;display:flex;flex-direction:column;align-items:center;padding-bottom:30px}
@@ -214,7 +247,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 </script>
 <div id="tost" role="status"></div>
 <canvas id="konfeti"></canvas>
-<script src="kelimeler.js?v=8"></script>
+<script src="kelimeler.js?v=9"></script>
 <script src="kurallar.js?v=1"></script>
 <script src="harfler.js?v=1"></script>
 <script src="../hesap.js?v=2"></script>
@@ -238,7 +271,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // ---------- Kayıt ----------
   // İlerleme yalnız bu cihazda tutulur. Oyun da aynı anahtarı okur, ödülleri oradan alır.
   const IK = "bizim-mahalle-ingilizce", OK = "bizim-mahalle-v1";
-  const bos = () => ({ v: 1, sinif: 0, d: {}, t: {}, k: {}, gun: {}, odul: { altin: 0, puan: 0, gorev: 0 }, pk: {}, tg: 0, og: { g: 0, n: 0 }, mik: false, efekt: true });
+  const bos = () => ({ v: 1, sinif: 0, d: {}, t: {}, k: {}, gun: {}, odul: { altin: 0, puan: 0, gorev: 0 }, pk: {}, tg: 0, og: { g: 0, n: 0 }, tk: {}, mik: false, efekt: true });
   function oyunOku() { try { return JSON.parse(localStorage.getItem(OK)) || {}; } catch (e) { return {}; } }
   function oku() {
     let s = null;
@@ -459,9 +492,8 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 
   // ---------- İlerleme kuralları ----------
   const temalar = (s) => YOL.filter((t) => t.sinif === s && !t.kitap);   // MEB temaları: sırayla açılır
-  const kitapTemalar = (s) => YOL.filter((t) => t.sinif === s && t.kitap); // yardımcı kitap (Bonny): hep açık
-  const sayfaYazi = (d) => d.sayfa ? " · s." + d.sayfa : "";
-  const temaGecti = (t) => (S.t[t.anahtar] || 0) >= GECME;
+  const kitapTemalar = (s) => YOL.filter((t) => t.sinif === s && t.kitap); // yardımcı kitap: hep açık
+    const temaGecti = (t) => (S.t[t.anahtar] || 0) >= GECME;
   function temaAcik(t) {
     if (t.kitap) return true;
     const l = temalar(t.sinif), i = l.indexOf(t);
@@ -507,8 +539,8 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     aktif = false;
     goster(`
       <div class="kaydir orta" style="background:linear-gradient(180deg,#38bdf8,#a5f3fc 58%,#86efac 58%);padding-top:calc(env(safe-area-inset-top) + 40px)">
-        <div class="baslik" style="font-size:20px;color:#fff;text-shadow:0 2px 0 #0284c7">Bizim Mahalle</div>
-        <h1 class="baslik" style="font-size:46px;color:#fff;text-shadow:0 3px 0 #0369a1">English<br>School</h1>
+        <div class="baslik" style="font-size:20px;color:#fff;text-shadow:0 2px 0 #0284c7">Ders Arkadaşım</div>
+        <h1 class="baslik" style="font-size:46px;color:#fff;text-shadow:0 3px 0 #0369a1">İngilizce</h1>
         <div class="emo" style="font-size:110px;margin-top:14px">🏫</div>
         <div class="emo" style="font-size:44px;margin-top:-8px">${BEN}📚🐶</div>
         <div class="kart" style="width:100%;max-width:300px;padding:16px;margin-top:20px">
@@ -563,8 +595,8 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // ======================================================================
   function altMenu(secili) {
     return `<nav class="alt-menu yazdirma">
-      <button data-m="harita" class="${secili === "harita" ? "secili" : ""}"><span class="emo">🗺️</span>Harita</button>
-      <button data-m="kutu" class="${secili === "kutu" ? "secili" : ""}"><span class="emo">📦</span>Kutularım</button>
+      <button data-m="harita" class="${secili === "harita" ? "secili" : ""}"><span class="emo">🏠</span>Masam</button>
+      <button data-m="kutu" class="${secili === "kutu" ? "secili" : ""}"><span class="emo">🃏</span>Kelimeler</button>
       ${KURAL.some((r) => r.sinif === S.sinif) ? `<button data-m="kural" class="${secili === "kural" ? "secili" : ""}"><span class="emo">🧩</span>Kurallar</button>` : ""}
       <button data-m="harf" class="${secili === "harf" ? "secili" : ""}"><span class="emo">🔤</span>Harfler</button>
       <button data-m="veli" class="${secili === "veli" ? "secili" : ""}"><span class="emo">👨‍👩‍👧</span>Veli</button>
@@ -651,45 +683,103 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     }
     ciz();
   }
+  // Masam: üstte "kaldığın yerden devam", ortada kitaplık (Okul Kitabı · Yardımcı Kitap · Testler),
+  // altta seçilen kitabın temaları. Her temada sıra: konu anlatımı → test → tekrar;
+  // okul kitabındaki tema bitince yardımcı kitabın aynı konusu hemen altında öne çıkar.
+  let RAF = "okul";
+  const TEMA_BUL = (a) => YOL.find((x) => x.anahtar === a);
+  const temaNo = (t) => { const m = /Tema (\d)/.exec(t.tema); return m ? +m[1] : 0; };
+  const eslesen = (t) => kitapTemalar(t.sinif).find((k) => temaNo(k) && temaNo(k) === temaNo(t));
+  const onTekrar = (sn) => kitapTemalar(sn).find((k) => !temaNo(k)); // "başlamadan önce tekrar"
+  const bitenDers = (t) => t.dersler.filter((d) => S.d[d.id]).length;
+  const tekrarYapildi = (t) => !!(S.tk && S.tk[t.anahtar]);
+  const temaBaslik = (t) => t.kitap ? (temaNo(t) ? "Yardımcı Kitap · " + t.tr : "Başlamadan önce tekrar") : t.tema;
+  function siradaki(t) {
+    const d = t.dersler.find((x) => !S.d[x.id]);
+    if (d) return { tur: "ders", d };
+    if (!temaGecti(t)) return { tur: "test" };
+    if (!tekrarYapildi(t)) return { tur: "tekrar" };
+    return null;
+  }
+  function devamBul(sn) {
+    for (const t of temalar(sn)) {
+      for (const x of [t, eslesen(t)]) {
+        if (!x) continue;
+        const s = siradaki(x);
+        if (s) return { t: x, s };
+      }
+    }
+    return null;
+  }
+  function devamYap(dv) {
+    if (dv.s.tur === "ders") dersAc(dv.s.d.id);
+    else if (dv.s.tur === "test") testAc(dv.t.anahtar);
+    else temaTekrar(dv.t);
+  }
+  function temaTekrar(t) {
+    if (bitenDers(t) < t.dersler.length) return tost("Tekrar için önce bu temanın konu anlatımını bitir. 📖");
+    const kutu = (w) => S.k[w] ? S.k[w][0] : 0;
+    const l = temaKelime(t).map((k) => k[0]).sort((a, b) => kutu(a) - kutu(b)).slice(0, 8);
+    tekrarBasla(l, () => { degistir((s) => { s.tk[t.anahtar] = gunNo(); }); harita(); }, t.tr + " temasının kelimelerini hatırlayalım:");
+  }
+  function adimlar(t, su, yeni) {
+    const n = t.dersler.length, b = bitenDers(t), puan = S.t[t.anahtar], gecti = temaGecti(t), tk = tekrarYapildi(t);
+    const anl = yeni ? `<button class="adm yeni" data-anl="${t.anahtar}">📖 Şimdi bunu çalış ▶</button>`
+      : `<button class="adm ${b === n ? "ok" : su === "ders" ? "su" : ""}" data-anl="${t.anahtar}">📖 Anlatım${b === n ? " ✓" : b ? " " + b + "/" + n : ""}</button>`;
+    return `<div class="m-adim">${anl}
+      <button class="adm ${gecti ? "ok" : su === "test" ? "su" : ""}" data-t="${t.anahtar}">📝 Test${puan != null ? " " + puan + "/10" : ""}${gecti ? " ✓" : ""}</button>
+      <button class="adm ${tk ? "ok" : su === "tekrar" ? "su" : ""}" data-tkr="${t.anahtar}">🔁 Tekrar${tk ? " ✓" : ""}</button></div>`;
+  }
+  // tur: "okul" | "yrd" (okul temasının altında) | "tek" (yardımcı kitap listesinde tek başına)
+  function temaSatir(t, tur, dv, durum) {
+    const su = dv && dv.t === t ? dv.s.tur : "", kilit = !temaAcik(t), bitti = !siradaki(t);
+    const emo = bitti ? "🏆" : kilit ? "🔒" : t.kitap ? "📘" : t.dersler[0].k[0][1];
+    const alt = durum === "sirada" ? "Okul kitabındaki tema bitince sıra buna gelir"
+      : durum === "yeni" ? "Aynı konu, daha çok örnek ve alıştırma"
+      : (t.kitap ? "" : t.tr + " · ") + t.dersler.length + " ders";
+    return `<div class="m-satir ${t.kitap ? "yrd" : ""} ${tur === "tek" ? "tek" : ""} ${durum === "sirada" ? "sirada" : ""} ${kilit ? "kilit" : ""}">
+      <button class="ust" data-yol="${t.anahtar}"><span class="emo">${emo}</span><span style="flex:1"><b>${esc(temaBaslik(t))}</b><small>${esc(alt)}</small></span><span style="font-size:22px;color:var(--gri)">›</span></button>
+      ${adimlar(t, su, durum === "yeni")}</div>`;
+  }
   function harita() {
     aktif = false;
     S = oku();
-    const sn = S.sinif, liste = temalar(sn), vade = tekrarListesi(), eskiSay = vade.filter((w) => !S.k[w]).length;
+    const sn = S.sinif, liste = temalar(sn), kitaplar = kitapTemalar(sn), vade = tekrarListesi(), eskiSay = vade.filter((w) => !S.k[w]).length;
     const ogr = Object.keys(S.k).filter(ogrenildi).length;
-    let simdiBulundu = false, html = "";
-    const kay = [0, 64, 0, -64];
-    let n = 0;
-    const kitaplar = kitapTemalar(sn);
-    liste.concat(kitaplar).forEach((t, ti) => {
-      if (t === kitaplar[0]) html += `<div class="tema-bas" style="margin-top:34px;background:#fef3c7;border:3px solid var(--sari)"><span class="emo" style="font-size:34px">📘</span>
-        <span style="flex:1"><span class="baslik" style="font-size:21px;display:block">${esc(t.kitap)}</span><span class="not" style="font-size:13px">Yardımcı kitap · öğretmenin "şu sayfaya çalışın" dediği yer</span></span></div>`;
-      const acik = temaAcik(t), gecti = temaGecti(t);
-      html += `<div class="tema-bas ${acik ? "" : "kilit"}"><span class="emo" style="font-size:34px">${gecti ? "🏆" : acik ? t.dersler[0].k[0][1] : "🔒"}</span>
-        <span style="flex:1"><span class="baslik" style="font-size:19px;display:block">${esc(t.tr)}</span><span class="not" style="font-size:13px">${esc(t.tema)}</span></span>
-        ${gecti ? `<span class="rozet" style="background:#dcfce7">${S.t[t.anahtar]}/10 ✅</span>` : ""}</div>`;
-      const dugumler = t.dersler.map((d) => ({ d })).concat([{ test: t }]);
-      for (const q of dugumler) {
-        const x = kay[n++ % 4];
-        if (q.d) {
-          const d = q.d, y = S.d[d.id] || 0, ac = dersAcik(d), simdi = ac && !y && !simdiBulundu;
-          if (simdi) simdiBulundu = true;
-          html += `<button class="dugum ${ac ? "" : "kilit"} ${simdi ? "simdi" : ""}" style="transform:translateX(${x}px)" data-d="${d.id}">
-            ${simdi ? `<span class="ben emo">${BEN}</span>` : ""}
-            <span class="daire emo">${ac ? d.k[0][1] : "🔒"}</span>
-            <span class="dugum-ad">${esc(d.ad)}${oneriDers(d.id) ? " 📌" : ""}</span>${d.sayfa ? `<span class="not" style="font-size:11px">📘 s.${esc(d.sayfa)}</span>` : ""}
-            <span class="yildizlar">${y ? "⭐".repeat(y) + "☆".repeat(3 - y) : ""}</span></button>`;
-        } else {
-          const ac = testAcik(t), simdi = ac && !gecti && !simdiBulundu;
-          if (simdi) simdiBulundu = true;
-          html += `<button class="dugum test ${ac ? "" : "kilit"} ${simdi ? "simdi" : ""}" style="transform:translateX(${x}px)" data-t="${t.anahtar}">
-            ${simdi ? `<span class="ben emo">${BEN}</span>` : ""}
-            <span class="daire emo">${ac ? "🏆" : "🔒"}</span>
-            <span class="dugum-ad">Tema testi${oneriTest(t.anahtar) ? " 📌" : ""}</span>
-            <span class="yildizlar">${gecti ? "✅ Geçti" : ""}</span></button>`;
-        }
-      }
-    });
+    if (RAF === "yrd" && !kitaplar.length) RAF = "okul";
     const bitti = liste.length && liste.every(temaGecti);
+    const dv = devamBul(sn);
+    const tum = liste.concat(kitaplar), yuzde = (a, b) => b ? Math.round(a * 100 / b) : 0;
+    const okulBiten = liste.filter((t) => !siradaki(t)).length, yrdBiten = kitaplar.filter((t) => !siradaki(t)).length, testBiten = tum.filter(temaGecti).length;
+    const kitap = (k, cls, emo, ad, a, b, yazi) => `<button class="m-kitap ${cls} ${RAF === k ? "sec" : ""}" data-raf="${k}"><span class="emo">${emo}</span><b>${ad}</b><span class="m-cubuk"><i style="width:${yuzde(a, b)}%"></i></span><small>${yazi}</small></button>`;
+    const raf = `<div class="m-raf ${kitaplar.length ? "" : "iki"}">
+      ${kitap("okul", "k-okul", "🏫", "Okul Kitabı", okulBiten, liste.length, `${liste.length} tema · ${okulBiten} bitti`)}
+      ${kitaplar.length ? kitap("yrd", "k-yrd", "📘", "Yardımcı Kitap", yrdBiten, kitaplar.length, `${kitaplar.length} bölüm · ${yrdBiten} bitti`) : ""}
+      ${kitap("test", "k-test", "📝", "Testler", testBiten, tum.length, `${tum.length} test · ${testBiten} geçti`)}</div>`;
+    let ic = "";
+    if (RAF === "okul") {
+      const on = onTekrar(sn);
+      if (on) ic += `<div class="m-grup">${temaSatir(on, "tek", dv)}</div>`;
+      ic += liste.map((t) => {
+        const h = eslesen(t);
+        const durum = !h ? "" : !siradaki(h) ? "" : !siradaki(t) ? "yeni" : "sirada";
+        return `<div class="m-grup">${temaSatir(t, "okul", dv)}${h ? temaSatir(h, "yrd", dv, durum) : ""}</div>`;
+      }).join("");
+    } else if (RAF === "yrd") {
+      ic = kitaplar.map((t) => `<div class="m-grup">${temaSatir(t, "tek", dv)}</div>`).join("");
+    } else {
+      ic = tum.map((t) => {
+        const gecti = temaGecti(t), ac = testAcik(t), b = bitenDers(t), n = t.dersler.length, puan = S.t[t.anahtar];
+        const durum = gecti ? `✅ Geçti · ${puan}/10` : ac ? (puan != null ? `Son puan ${puan}/10 · yeniden dene` : "Hazır · 10 soru") : `Önce konu anlatımını bitir (${b}/${n})`;
+        return `<div class="m-grup"><div class="m-satir ${t.kitap ? "yrd tek" : ""}"><button class="ust" data-t="${t.anahtar}"><span class="emo">${gecti ? "🏆" : ac ? "📝" : "🔒"}</span><span style="flex:1"><b>${esc(temaBaslik(t))}</b><small>${esc(durum)}</small></span>${ac && !gecti ? '<span class="adm su">Başla ▶</span>' : ""}</button></div></div>`;
+      }).join("");
+    }
+    const rafAd = { okul: "🏫 Okul Kitabı · temalar", yrd: "📘 Yardımcı Kitap · bölümler", test: "📝 Testler" }[RAF];
+    const akis = RAF === "test" ? `<div class="m-akis">Her temanın testi 10 sorudur. 8 doğru yapan temayı geçer. 🏆</div>`
+      : `<div class="m-akis">Her temada sıra: <span>📖 Konu anlatımı</span>→<span>📝 Test</span>→<span>🔁 Tekrar</span>${RAF === "okul" && kitaplar.length ? '→<span style="background:#fce7f3;color:#9d174d">📘 Yardımcı kitapta aynı konu</span>' : ""}</div>`;
+    const dvAd = dv ? (dv.s.tur === "ders" ? "📖 Konu anlatımı: " + dv.s.d.ad : dv.s.tur === "test" ? "📝 Tema testi · 10 soru" : "🔁 Kelime tekrarı · 8 kelime") : "";
+    const devam = dv ? `<button class="m-devam" data-devam><span class="emo">🎒</span><span><small>Kaldığın yerden devam et</small><b>${dv.t.kitap ? "Yardımcı Kitap" : "Okul Kitabı"} · ${esc(dv.t.tr)}</b><small>${esc(dvAd)}</small></span><span class="git">Devam ▶</span></button>`
+      : `<div class="m-devam bitti"><span class="emo">🎉</span><span><b>Bütün temaları bitirdin!</b><small>İstediğin temayı tekrar çalışabilirsin.</small></span></div>`;
     goster(`
       <div class="harita-ust yazdirma">
         ${ogrenciMi() ? `<span class="rozet">${SINIF_EMO[sn]} ${esc(HESAP.sinif.ad)}</span>` : `<button class="rozet" data-sinif>${SINIF_EMO[sn]} ${sn}. Sınıf ▾</button>`}
@@ -697,28 +787,82 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         <span class="rozet" title="İyice öğrenilen kelime">⭐ ${ogr}</span>
         ${ogrenciMi() ? `<button class="rozet" data-hesap aria-label="Hesabım">👤</button>` : ""}
       </div>
-      <div class="kaydir" style="background:linear-gradient(180deg,#dcfce7,#bbf7d0)">
+      <div class="kaydir" style="background:linear-gradient(180deg,#e0f2fe,#fef9c3)">
         ${oneriKarti()}
+        ${devam}
         ${maceraSerit()}
-        ${vade.length ? `<button class="kart" data-tekrar style="margin-top:6px;padding:12px 14px;display:flex;align-items:center;gap:10px;background:#fef3c7;border:3px solid var(--sari);text-align:left">
+        ${vade.length ? `<button class="kart" data-tekrar style="margin-top:10px;padding:12px 14px;display:flex;align-items:center;gap:10px;background:#fef3c7;border:3px solid var(--sari);text-align:left">
           <span class="emo" style="font-size:34px">📚</span><span style="flex:1"><span class="baslik" style="font-size:20px;display:block">Tekrar zamanı!</span><span style="color:#92400e;font-size:14px">${vade.length} kelime seni bekliyor${eskiSay ? ` · ${eskiSay} tanesi ${tekrarSiniflari(sn).filter((x) => x < sn).join(" ve ")}. sınıftan` : ""}</span></span>
           <span class="btn turuncu" style="font-size:17px;padding:6px 14px">Başla</span></button>` : ""}
+        <div class="m-bas">📚 Kitaplığım</div>
+        ${raf}
+        <div class="m-bas">${rafAd}</div>
+        ${akis}
+        ${ic}
         ${bitti ? `<button class="btn mor" style="margin-top:12px" data-sertifika>🎓 ${sn}. sınıf sertifikam</button>` : ""}
-        <div class="yol">${html}</div>
-        ${sn < 4 && bitti && !ogrenciMi() ? `<button class="btn mavi" data-ust>${SINIF_EMO[sn + 1]} ${sn + 1}. sınıfa geç</button>` : ""}
+        ${sn < 4 && bitti && !ogrenciMi() ? `<button class="btn mavi" style="margin-top:12px" data-ust>${SINIF_EMO[sn + 1]} ${sn + 1}. sınıfa geç</button>` : ""}
       </div>
       ${altMenu("harita")}`);
     menuBagla();
+    temaDugmeleri();
+    dokun("[data-raf]", (e) => { RAF = e.currentTarget.dataset.raf; harita(); });
+    dokun("[data-devam]", () => dv && devamYap(dv));
     dokun("[data-sinif]", () => sinifSec());
     dokun("[data-tekrar]", () => tekrarBasla(vade, harita));
     dokun("[data-sertifika]", sertifika);
     dokun("[data-ust]", () => { degistir((s) => { s.sinif = sn + 1; }); harita(); });
-    dokun("[data-d]", (e) => dersAc(e.currentTarget.dataset.d));
-    dokun("[data-t]", (e) => testAc(e.currentTarget.dataset.t));
     dokun("[data-hesap]", () => sor(AD + " olarak girdin. Çıkış yapılsın mı?", "Çıkış yap", "Vazgeç", cikis));
+  }
+  function temaDugmeleri() {
+    dokun("[data-anl]", (e) => { const t = TEMA_BUL(e.currentTarget.dataset.anl); if (!t) return; const d = t.dersler.find((x) => !S.d[x.id]); d ? dersAc(d.id) : temaYolu(t); });
+    dokun("[data-t]", (e) => testAc(e.currentTarget.dataset.t));
+    dokun("[data-tkr]", (e) => { const t = TEMA_BUL(e.currentTarget.dataset.tkr); if (t) temaTekrar(t); });
+    dokun("[data-yol]", (e) => { const t = TEMA_BUL(e.currentTarget.dataset.yol); if (t) temaYolu(t); });
+    dokun("[data-d]", (e) => dersAc(e.currentTarget.dataset.d));
+  }
+  // Bir temanın içi: dersler sırayla, sonra tema testi ve tekrar
+  function temaYolu(t) {
+    aktif = false;
+    S = oku();
+    let simdiBulundu = false, html = "", n = 0;
+    const kay = [0, 64, 0, -64], gecti = temaGecti(t);
+    const dugumler = t.dersler.map((d) => ({ d })).concat([{ test: t }]);
+    for (const q of dugumler) {
+      const x = kay[n++ % 4];
+      if (q.d) {
+        const d = q.d, y = S.d[d.id] || 0, ac = dersAcik(d), simdi = ac && !y && !simdiBulundu;
+        if (simdi) simdiBulundu = true;
+        html += `<button class="dugum ${ac ? "" : "kilit"} ${simdi ? "simdi" : ""}" style="transform:translateX(${x}px)" data-d="${d.id}">
+          ${simdi ? `<span class="ben emo">${BEN}</span>` : ""}
+          <span class="daire emo">${ac ? d.k[0][1] : "🔒"}</span>
+          <span class="dugum-ad">${esc(d.ad)}${oneriDers(d.id) ? " 📌" : ""}</span>
+          <span class="yildizlar">${y ? "⭐".repeat(y) + "☆".repeat(3 - y) : ""}</span></button>`;
+      } else {
+        const ac = testAcik(t), simdi = ac && !gecti && !simdiBulundu;
+        if (simdi) simdiBulundu = true;
+        html += `<button class="dugum test ${ac ? "" : "kilit"} ${simdi ? "simdi" : ""}" style="transform:translateX(${x}px)" data-t="${t.anahtar}">
+          ${simdi ? `<span class="ben emo">${BEN}</span>` : ""}
+          <span class="daire emo">${ac ? "🏆" : "🔒"}</span>
+          <span class="dugum-ad">Tema testi${oneriTest(t.anahtar) ? " 📌" : ""}</span>
+          <span class="yildizlar">${gecti ? "✅ Geçti" : ""}</span></button>`;
+      }
+    }
+    goster(`
+      <div class="harita-ust yazdirma"><button class="rozet" data-geri>◀ Masam</button><span class="rozet">${t.kitap ? "📘 Yardımcı Kitap" : "🏫 Okul Kitabı"}</span></div>
+      <div class="kaydir" style="background:linear-gradient(180deg,#dcfce7,#bbf7d0)">
+        <div class="tema-bas" style="margin-top:6px"><span class="emo" style="font-size:34px">${gecti ? "🏆" : t.kitap ? "📘" : t.dersler[0].k[0][1]}</span>
+          <span style="flex:1"><span class="baslik" style="font-size:19px;display:block">${esc(t.tr)}</span><span class="not" style="font-size:13px">${esc(temaBaslik(t))}</span></span>
+          ${gecti ? `<span class="rozet" style="background:#dcfce7">${S.t[t.anahtar]}/10 ✅</span>` : ""}</div>
+        <div class="m-akis" style="justify-content:center">Önce dersler (konu anlatımı) → sonra 🏆 tema testi → en son 🔁 tekrar</div>
+        <div class="yol">${html}</div>
+        <button class="btn ${tekrarYapildi(t) ? "beyaz" : "turuncu"}" style="margin:0 auto 10px;max-width:300px;width:100%" data-tkr="${t.anahtar}">🔁 Tekrar${tekrarYapildi(t) ? " ✓" : ""}</button>
+      </div>
+      ${altMenu("harita")}`);
+    menuBagla();
+    temaDugmeleri();
+    dokun("[data-geri]", harita);
     const s = $(".dugum.simdi");
-    // Bitmemiş öğretmen önerisi varsa kart en üstte görünsün diye kaydırılmaz
-    if (s && !(ONERI() && !oneriTamam())) setTimeout(() => s.scrollIntoView({ block: "center", behavior: "smooth" }), 150);
+    if (s) setTimeout(() => s.scrollIntoView({ block: "center", behavior: "smooth" }), 150);
   }
 
   function dersAc(id) {
@@ -748,7 +892,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         if (!r) return "";
         const simdi = !p.bitti && ilkBekleyen;
         if (simdi) ilkBekleyen = false;
-        return `<button class="oneri-satir ${p.bitti ? "bitti" : simdi ? "simdi" : ""}" data-okr="${p.id}">${p.bitti ? "✅" : "🧩"} Kural: ${esc(r.ad)} <small style="color:var(--gri)">📘 s.${esc(r.sayfa)}</small>
+        return `<button class="oneri-satir ${p.bitti ? "bitti" : simdi ? "simdi" : ""}" data-okr="${p.id}">${p.bitti ? "✅" : "🧩"} Kural: ${esc(r.ad)}
           <span style="margin-left:auto">${p.bitti ? MADALYA[kuralMadalya(p.id)] : simdi ? '<span class="rozet" style="background:var(--mavi);color:#fff">Başla</span>' : ""}</span></button>`;
       }
       if (p.tip === "d") {
@@ -1025,7 +1169,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         ${oneriKutla(oneriOnce)}
         ${hazirTest ? `<div class="kart" style="width:100%;max-width:330px;padding:12px;margin-top:12px;display:flex;gap:10px;align-items:center;text-align:left"><span class="emo" style="font-size:38px">🔓</span><span><b>Tema testi açıldı!</b><br><span class="not">Geçersen yeni tema açılır.</span></span></div>` : ""}
         ${macera() && macera().o.dersler.includes(d.id) ? '<button class="btn mor genis" style="max-width:330px;margin-top:16px" data-macera>🗺️ Maceraya dön</button>' : ""}
-        <button class="btn mavi genis" style="max-width:330px;margin-top:16px" data-harita>Haritaya dön 🗺️</button>
+        <button class="btn mavi genis" style="max-width:330px;margin-top:16px" data-harita>Masama dön 🏠</button>
         ${MAHALLE ? '<a href="../" class="btn beyaz genis" style="max-width:330px;margin-top:14px;text-decoration:none">🏠 Ana sayfa</a>' : ""}
       </div>`);
       dokun("[data-harita]", harita);
@@ -1090,7 +1234,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       }).join("")}</div>
       <button class="btn turuncu genis" style="max-width:330px;margin-top:20px" data-basla>Hadi başlayalım! ▶</button>
       <p class="not" style="margin-top:10px;color:#92400e">⏱ yaklaşık ${Math.max(1, Math.round(liste.length / 4))} dakika</p>
-      <button class="rozet" style="margin-top:14px" data-geri>🗺️ Haritaya dön</button></div>`);
+      <button class="rozet" style="margin-top:14px" data-geri>🏠 Masama dön</button></div>`);
     dokun("[data-basla]", () => tekrarSorular(liste, sonra));
     dokun("[data-geri]", harita);
   }
@@ -1215,7 +1359,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         ${sinifBitti ? `<button class="btn mor genis" style="max-width:330px;margin-top:14px" data-sertifika>🎓 Sertifikamı göster</button>` : ""}
         ${!gecti && yanlislar.length ? `<button class="btn turuncu genis" style="max-width:330px;margin-top:16px" data-calis>Yanlışları çalış, sonra yeniden dene</button>` : ""}
         ${!gecti ? `<button class="btn mavi genis" style="max-width:330px;margin-top:14px" data-yeniden>Testi yeniden çöz 🔁</button>` : ""}
-        <button class="btn ${gecti ? "mavi" : "beyaz"} genis" style="max-width:330px;margin-top:14px" data-harita>Haritaya dön 🗺️</button>
+        <button class="btn ${gecti ? "mavi" : "beyaz"} genis" style="max-width:330px;margin-top:14px" data-harita>Masama dön 🏠</button>
       </div>`);
       dokun("[data-harita]", harita);
       dokun("[data-sertifika]", sertifika);
@@ -1336,12 +1480,12 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         <div class="baslik" style="font-size:34px;color:#a16207">Certificate</div>
         <div class="not" style="font-size:16px">Başarı Belgesi</div>
         <div class="baslik" style="font-size:38px;margin-top:14px">${esc(AD)}</div>
-        <p style="font-size:18px;margin-top:8px;line-height:1.4">Bizim Mahalle English School'da<br><b>${sn}. sınıf İngilizce</b> yolculuğunu tamamladı.<br>${n} kelime · ${temalar(sn).length} tema</p>
+        <p style="font-size:18px;margin-top:8px;line-height:1.4">Ders Arkadaşım İngilizce'de<br><b>${sn}. sınıf İngilizce</b> yolculuğunu tamamladı.<br>${n} kelime · ${temalar(sn).length} tema</p>
         <div class="emo" style="font-size:40px;margin-top:10px">⭐⭐⭐</div>
         <p class="not" style="margin-top:8px">${bugun}</p>
       </div>
       <button class="btn mavi genis yazdirma" style="max-width:330px;margin-top:18px" data-yazdir>🖨️ Yazdır</button>
-      <button class="btn beyaz genis yazdirma" style="max-width:330px;margin-top:14px" data-harita>Haritaya dön 🗺️</button></div>`);
+      <button class="btn beyaz genis yazdirma" style="max-width:330px;margin-top:14px" data-harita>Masama dön 🏠</button></div>`);
     dokun("[data-yazdir]", () => window.print());
     dokun("[data-harita]", harita);
   }
@@ -1502,7 +1646,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     aktif = false;
     sekme = sekme || "ogr";
     goster(`<div class="kaydir orta" style="background:linear-gradient(180deg,#38bdf8,#a5f3fc 300px,#f8fafc 300px);padding-top:calc(env(safe-area-inset-top) + 30px)">
-      <h1 class="baslik" style="font-size:42px;color:#fff;text-shadow:0 3px 0 #0369a1">English School</h1>
+      <h1 class="baslik" style="font-size:42px;color:#fff;text-shadow:0 3px 0 #0369a1">İngilizce</h1>
       <div style="color:#075985">${esc(BILGI.okul || "")}</div>
       <div class="emo" style="font-size:76px;margin-top:4px">🏫</div>
       <form class="form" data-form>
@@ -1605,7 +1749,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     const t = HESAP;
     goster(`<div class="kaydir" style="background:#f8fafc;${ustBosluk}">
       <div style="display:flex;align-items:center;gap:8px"><h1 class="baslik" style="font-size:28px;flex:1">Merhaba ${esc(t.gorunen)} 👋</h1><button class="rozet" data-cikis>Çıkış</button></div>
-      <p class="not">${esc(t.okul)} · English School öğretmen paneli</p>
+      <p class="not">${esc(t.okul)} · İngilizce öğretmen paneli</p>
       ${t.siniflar.length ? "" : '<div class="kart" style="padding:16px;margin-top:14px">Henüz sınıfınız yok. Aşağıdan sınıf ekleyin.</div>'}
       ${t.siniflar.map((s) => `<div class="kart" style="padding:14px;margin-top:14px">
         <div style="display:flex;align-items:center;gap:8px"><span class="baslik" style="font-size:30px">${esc(s.ad)}</span><span class="rozet" style="margin-left:auto">👧 ${s.ogrenci} öğrenci</span></div>
@@ -1647,7 +1791,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       </div>`).join("")}
       ${KURAL.some((r) => r.sinif === s.seviye) ? `<div class="kart" style="padding:10px 14px;margin-top:12px;background:#f0f9ff;border:2px solid #0ea5e9">
         <div class="not" style="font-size:13px">🧩 Kural kartları · haftalık maceranın 4. gününe eklenir</div>
-        ${KURAL.filter((r) => r.sinif === s.seviye).map((r) => `<label class="secim-satir"><input type="checkbox" data-ders="${r.id}" ${once.dersler.includes(r.id) ? "checked" : ""}><span class="emo">🧩</span> ${esc(r.ad)} <small>· s.${esc(r.sayfa)}</small> <small style="margin-left:auto;color:var(--gri)">${esc(r.tr)}</small></label>`).join("")}
+        ${KURAL.filter((r) => r.sinif === s.seviye).map((r) => `<label class="secim-satir"><input type="checkbox" data-ders="${r.id}" ${once.dersler.includes(r.id) ? "checked" : ""}><span class="emo">🧩</span> ${esc(r.ad)} <small style="margin-left:auto;color:var(--gri)">${esc(r.tr)}</small></label>`).join("")}
       </div>` : ""}
       <div class="form" style="max-width:none"><label>Öğrencilere notunuz <small>(isteğe bağlı)</small><textarea id="o-not" maxlength="300" rows="3" placeholder="Kitapta 24-27. sayfaları işledik. Bu kelimeleri sesli tekrar edin 🙂">${esc(once.not || "")}</textarea></label></div>
       <p class="hata" data-hata role="alert"></p>
@@ -1869,7 +2013,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         ${d === "acik" ? '<span class="btn mor" style="font-size:15px;padding:5px 12px">Başla</span>' : ""}</button>`;
     };
     goster(`<div class="kaydir" style="background:linear-gradient(180deg,#ede9fe,#f5f3ff);${ustBosluk}">
-      <div style="display:flex;justify-content:space-between;align-items:center"><button class="rozet" data-geri>🗺️ Harita</button><button class="rozet" data-kartlar>🃏 Kartlarım · 🥇 ${altin}/${mc.W.length}</button></div>
+      <div style="display:flex;justify-content:space-between;align-items:center"><button class="rozet" data-geri>🏠 Masam</button><button class="rozet" data-kartlar>🃏 Kartlarım · 🥇 ${altin}/${mc.W.length}</button></div>
       <h1 class="baslik" style="font-size:28px;margin-top:14px">📌 Haftanın macerası</h1>
       <p style="color:#5b21b6;font-size:15px">${esc(HESAP.ogretmen || "Öğretmenin")} · ${oDersler(mc.o).map((id) => { const d = DERS_TEMA[id].dersler.find((x) => x.id === id); return esc(d.ad) + (d.sayfa ? " (📘 s." + esc(d.sayfa) + ")" : ""); }).concat(oKurallar(mc.o).map((id) => "🧩 " + esc(KURAL_BUL(id).ad))).join(", ")}</p>
       <div class="cubuk" style="flex:none;margin-top:10px;height:12px"><i style="width:${Math.round(altin / mc.W.length * 100)}%;background:var(--mor)"></i></div>
@@ -2173,7 +2317,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
           ${altin < mc.W.length ? '<p class="not" style="margin-top:6px">Altın olmayan kartlar Tekrar zamanında gelmeye devam edecek. Onları da altın yapabilirsin!</p>' : '<p style="margin-top:6px">Bütün kartlar altın! Süpersin! 🌟</p>'}
         </div>
         <button class="btn mor genis" style="max-width:340px;margin-top:16px" data-kartlar>🃏 Kartlarıma bak</button>
-        <button class="btn beyaz genis" style="max-width:340px;margin-top:12px" data-devam>Haritaya dön 🗺️</button></div>`);
+        <button class="btn beyaz genis" style="max-width:340px;margin-top:12px" data-devam>Masama dön 🏠</button></div>`);
       dokun("[data-kartlar]", kartKoleksiyonu);
       dokun("[data-devam]", harita);
     }
@@ -2225,7 +2369,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
         const m = kuralMadalya(r.id), son = Math.max(0, ...((S.kr && S.kr[r.id]) || [0])), tekrar = m > 0 && m < 3 && bugun - son >= (m === 1 ? 2 : 5);
         return `<button class="kural-satir ${on.includes(r.id) ? "oneri" : ""}" data-kural="${r.id}">
           <span class="kural-ikon">${esc(r.ikon).replace(/\n/g, "<br>")}</span>
-          <span style="flex:1;text-align:left"><b>${esc(r.ad)}</b><br><span class="not" style="font-size:12px">${esc(r.tr)} · 📘 s.${esc(r.sayfa)}${on.includes(r.id) ? " · 📌 öğretmenin önerisi" : ""}</span></span>
+          <span style="flex:1;text-align:left"><b>${esc(r.ad)}</b><br><span class="not" style="font-size:12px">${esc(r.tr)}${on.includes(r.id) ? " · 📌 öğretmenin önerisi" : ""}</span></span>
           ${tekrar ? '<span class="rozet" style="background:#fef3c7;color:#b45309">🔁 Tekrar</span>' : ""}<span style="font-size:24px">${MADALYA[m]}</span></button>`;
       }).join("") : '<div class="kart" style="padding:16px;margin-top:14px">Bu sınıfın kural kartları yakında eklenecek.</div>'}
     </div>${altMenu("kural")}`);

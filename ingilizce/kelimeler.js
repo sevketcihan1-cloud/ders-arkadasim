@@ -280,11 +280,11 @@ window.ING_YOL = [
       ["penguin", "🐧", "penguen", "The penguin lives in the cold.", "Penguen soğukta yaşar."]],
       tek: [["🦁", "The lion says roar,"], ["🐒", "the monkey says ooh-ooh,"], ["🐻", "the bear is big,"], ["🐧", "the penguin is cool!"]] } ] },
 
-  // ---- Bonny English 3 (yardımcı kitap) ----
-  // Kelimeler ve kalıplar kitaptan; cümleler, tekerlemeler ve anlatımlar programa özgüdür.
-  // "sayfa": öğretmenin "Bonny'nin şu sayfasına çalışın" dediği sayfalar.
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Revision · 2. sınıf tekrarı", tr: "Kitabın başındaki tekrar", dersler: [
-    { id: "3-b0-1", ad: "Kendimi tanıtıyorum", sayfa: "6-7", anlat: "Kendimizi İngilizce tanıtıyoruz. *My name is Tom.* Benim adım Tom. *I'm eight years old.* Sekiz yaşındayım. *My favourite pet is a cat.* En sevdiğim evcil hayvan kedi.", k: [
+  // ---- Yardımcı Kitap (3. sınıf) ----
+  // Kelimeler ve kalıplar 3. sınıf müfredatından; cümleler, tekerlemeler ve anlatımlar programa özgüdür.
+  // Okul kitabındaki aynı numaralı temanın yanında, daha çok örnek ve alıştırma için açılır.
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Başlamadan önce tekrar", tr: "Kitabın başındaki tekrar", dersler: [
+    { id: "3-b0-1", ad: "Kendimi tanıtıyorum", anlat: "Kendimizi İngilizce tanıtıyoruz. *My name is Tom.* Benim adım Tom. *I'm eight years old.* Sekiz yaşındayım. *My favourite pet is a cat.* En sevdiğim evcil hayvan kedi.", k: [
       ["My name is", "🏷️", "Benim adım", "Hello! My name is Tom.", "Merhaba! Benim adım Tom."],
       ["My school is", "🏫", "Benim okulum", "My school is very big.", "Benim okulum çok büyük."],
       ["My class is", "🚪", "Benim sınıfım", "My class is 3/A.", "Benim sınıfım 3/A."],
@@ -294,7 +294,7 @@ window.ING_YOL = [
       ["Today is", "📅", "Bugün", "Today is Monday.", "Bugün pazartesi."],
       ["Who are you?", "❓🧒", "Sen kimsin?", "Who are you? I am Emma.", "Sen kimsin? Ben Emma."]],
       tek: [["🏷️", "My name is Tom,"], ["🏫", "this is my school,"], ["💖", "my favourite pet is a cat,"], ["😎", "I think that's cool!"]] },
-    { id: "3-b0-2", ad: "Okul ve sınıf tekrarı", sayfa: "8-10", anlat: "2. sınıfta öğrendiğimiz okul kelimelerini hatırlıyoruz. *What is this?* Cevap: *It is a pencil case.* Soru: *Is it a book?* Cevap: *Yes, it is.* ya da *No, it isn't.*", k: [
+    { id: "3-b0-2", ad: "Okul ve sınıf tekrarı", anlat: "2. sınıfta öğrendiğimiz okul kelimelerini hatırlıyoruz. *What is this?* Cevap: *It is a pencil case.* Soru: *Is it a book?* Cevap: *Yes, it is.* ya da *No, it isn't.*", k: [
       ["teacher's room", "☕", "öğretmenler odası", "The teachers are in the teacher's room.", "Öğretmenler öğretmenler odasında."],
       ["playground", "🛝", "oyun parkı", "We play in the playground.", "Oyun alanında oynarız."],
       ["canteen", "🥪", "kantin", "I buy a sandwich at the canteen.", "Kantinden sandviç alırım."],
@@ -310,7 +310,7 @@ window.ING_YOL = [
       ["desk", "🪑", "sıra", "My desk is white.", "Sıram beyaz."],
       ["Is it a book?", "📕", "Bu kitap mı?", "Is it a book? Yes, it is.", "Bu kitap mı? Evet."]],
       tek: [["🛝", "A playground, a canteen,"], ["🍽️", "a lunch hall, too,"], ["✏️", "a sharpener, a rubber,"], ["🖍️", "a crayon for you!"]] },
-    { id: "3-b0-3", ad: "Evim ve evcil hayvanlar", sayfa: "12-14", anlat: "Evin bölümlerini ve bir şeyin yerini söylüyoruz. *Where is the sofa?* Kanepe nerede? Cevap: *It's in the sitting room.* *in* içinde, *on* üstünde demektir: *The cat is on the bed.*", k: [
+    { id: "3-b0-3", ad: "Evim ve evcil hayvanlar", anlat: "Evin bölümlerini ve bir şeyin yerini söylüyoruz. *Where is the sofa?* Kanepe nerede? Cevap: *It's in the sitting room.* *in* içinde, *on* üstünde demektir: *The cat is on the bed.*", k: [
       ["bathroom", "🛁", "banyo", "The towel is in the bathroom.", "Havlu banyoda."],
       ["bedroom", "🛏️", "yatak odası", "Where is the bed? It's in the bedroom.", "Yatak nerede? Yatak odasında."],
       ["sitting room", "🛋️", "oturma odası", "Where is the sofa? It's in the sitting room.", "Kanepe nerede? Oturma odasında."],
@@ -325,8 +325,8 @@ window.ING_YOL = [
       ["paw", "🐾", "pati", "The dog has got a big paw.", "Köpeğin büyük bir patisi var."],
       ["fur", "🐻", "kürk, tüy", "The rabbit has got soft fur.", "Tavşanın yumuşak tüyleri var."]],
       tek: [["🛋️", "In the sitting room,"], ["🛏️", "on the bed,"], ["🐾", "four little paws,"], ["🐱", "and whiskers on its head!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 1 · School Life", tr: "Okulum", dersler: [
-    { id: "3-b1-1", ad: "Okulumuzda yerler", sayfa: "20-27, 43, 49", anlat: "Okulumuzdaki yerleri öğreniyoruz. Bir yeri gösterirken *This is a gym.* yani bu bir spor salonu deriz.", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 1 · School Life", tr: "Okulum", dersler: [
+    { id: "3-b1-1", ad: "Okulumuzda yerler", anlat: "Okulumuzdaki yerleri öğreniyoruz. Bir yeri gösterirken *This is a gym.* yani bu bir spor salonu deriz.", k: [
       ["gym", "🏀", "spor salonu", "This is a gym. We play basketball here.", "Bu bir spor salonu. Burada basketbol oynarız."],
       ["music room", "🎼", "müzik odası", "We sing in the music room.", "Müzik odasında şarkı söyleriz."],
       ["art room", "🎨", "resim odası", "We paint in the art room.", "Resim odasında boya yaparız."],
@@ -337,7 +337,7 @@ window.ING_YOL = [
       ["sports field", "🏟️", "spor alanı", "We run on the sports field.", "Spor alanında koşarız."],
       ["classroom", "🏫", "sınıf", "I have many classmates in my classroom.", "Sınıfımda çok sınıf arkadaşım var."]],
       tek: [["🏀", "A gym, a library,"], ["🎼", "a music room,"], ["🎨", "an art room,"], ["❤️", "I love my school!"]] },
-    { id: "3-b1-2", ad: "Okulumuzdaki insanlar", sayfa: "20-27, 43, 50", anlat: "Okulumuzdaki insanları tanıtıyoruz. Bir kadını tanıtırken *She is*, bir erkeği tanıtırken *He is* deriz. *She is a headteacher.* O bir okul müdürü.", k: [
+    { id: "3-b1-2", ad: "Okulumuzdaki insanlar", anlat: "Okulumuzdaki insanları tanıtıyoruz. Bir kadını tanıtırken *She is*, bir erkeği tanıtırken *He is* deriz. *She is a headteacher.* O bir okul müdürü.", k: [
       ["headteacher", "👩‍💼", "okul müdürü", "She is a headteacher.", "O bir okul müdürü."],
       ["school nurse", "👩‍⚕️", "okul hemşiresi", "She is a school nurse.", "O bir okul hemşiresi."],
       ["caretaker", "🧹", "hizmetli", "He is a caretaker.", "O bir hizmetli."],
@@ -347,7 +347,7 @@ window.ING_YOL = [
       ["art teacher", "🧑‍🎨", "resim öğretmeni", "Mr. Brown is the art teacher.", "Bay Brown resim öğretmeni."],
       ["music teacher", "🧑‍🎤", "müzik öğretmeni", "Mrs. Green is the music teacher.", "Bayan Green müzik öğretmeni."]],
       tek: [["👩‍💼", "She is a headteacher,"], ["👩‍⚕️", "she is a nurse,"], ["👫", "she is my classmate,"], ["🧒", "and I am a pupil!"]] },
-    { id: "3-b1-3", ad: "Aylar", sayfa: "32-33, 43", anlat: "Yılın aylarını öğreniyoruz. Ay adları büyük harfle başlar. *What month is it?* Hangi aydayız? Cevap: *It is October.*", k: [
+    { id: "3-b1-3", ad: "Aylar", anlat: "Yılın aylarını öğreniyoruz. Ay adları büyük harfle başlar. *What month is it?* Hangi aydayız? Cevap: *It is October.*", k: [
       ["January", "❄️", "Ocak", "It is cold in January.", "Ocakta hava soğuktur."],
       ["February", "⛄", "Şubat", "It is snowing in February.", "Şubatta kar yağıyor."],
       ["March", "🌱", "Mart", "My birthday is in March.", "Doğum günüm martta."],
@@ -361,7 +361,7 @@ window.ING_YOL = [
       ["November", "🍂", "Kasım", "Leaves fall in November.", "Kasımda yapraklar düşer."],
       ["December", "🎄", "Aralık", "December is the last month.", "Aralık son aydır."]],
       tek: [["❄️", "January, February,"], ["🌷", "March, April, May,"], ["🏖️", "June, July, August,"], ["🍂", "September to December, hooray!"]] },
-    { id: "3-b1-4", ad: "Doğum günü partisi", sayfa: "35-39, 45-46", anlat: "Doğum günü kelimelerini öğreniyoruz. Var demek için tekil şeylerde *There is*, çoğul şeylerde *There are* deriz: *There is a big cake.* *There are six balloons.* Soru: *Is there a cake?* Cevap: *Yes, there is.*", k: [
+    { id: "3-b1-4", ad: "Doğum günü partisi", anlat: "Doğum günü kelimelerini öğreniyoruz. Var demek için tekil şeylerde *There is*, çoğul şeylerde *There are* deriz: *There is a big cake.* *There are six balloons.* Soru: *Is there a cake?* Cevap: *Yes, there is.*", k: [
       ["birthday party", "🥳", "doğum günü partisi", "There is a surprise birthday party.", "Sürpriz bir doğum günü partisi var."],
       ["gift", "🎁", "hediye", "There is a gift for Emily.", "Emily için bir hediye var."],
       ["candle", "🕯️", "mum", "Blow out the candle!", "Mumu üfle!"],
@@ -373,7 +373,7 @@ window.ING_YOL = [
       ["Happy birthday!", "🎉", "İyi ki doğdun!", "Happy birthday, Sindy!", "İyi ki doğdun Sindy!"],
       ["What a lovely surprise!", "😍", "Ne güzel bir sürpriz!", "A party for me? What a lovely surprise!", "Benim için parti mi? Ne güzel bir sürpriz!"]],
       tek: [["🎂", "There is a cake,"], ["🎈", "there are balloons,"], ["🎁", "gifts and candles,"], ["🎉", "happy birthday to you!"]] },
-    { id: "3-b1-5", ad: "Kaç yaşındasın?", sayfa: "34-35, 37", anlat: "Yaş sormak için *How old are you?* deriz. Cevap: *I am nine years old.* ya da kısaca *I am nine.* Erkek için *He*, kız için *She* deriz. Doğum günü sormak için *When is your birthday?* Cevap: *It is in March.* *Whose?* kimin demektir.", k: [
+    { id: "3-b1-5", ad: "Kaç yaşındasın?", anlat: "Yaş sormak için *How old are you?* deriz. Cevap: *I am nine years old.* ya da kısaca *I am nine.* Erkek için *He*, kız için *She* deriz. Doğum günü sormak için *When is your birthday?* Cevap: *It is in March.* *Whose?* kimin demektir.", k: [
       ["How old are you?", "🎂❓", "Kaç yaşındasın?", "How old are you? I am nine years old.", "Kaç yaşındasın? Dokuz yaşındayım."],
       ["How old is he?", "👦❓", "O kaç yaşında? (erkek)", "How old is he? He is seven years old.", "O kaç yaşında? Yedi yaşında."],
       ["How old is she?", "👧❓", "O kaç yaşında? (kız)", "How old is she? She is eight years old.", "O kaç yaşında? Sekiz yaşında."],
@@ -382,7 +382,7 @@ window.ING_YOL = [
       ["Who is she?", "🙋‍♀️", "O kim?", "Who is she? She is the librarian.", "O kim? O kütüphaneci."],
       ["years old", "🔢", "yaşında", "My brother is six years old.", "Erkek kardeşim altı yaşında."]],
       tek: [["🎂❓", "How old are you?"], ["🔢", "I am nine years old!"], ["📅", "When is your birthday?"], ["🎁❓", "It's in June, I'm told!"]] },
-    { id: "3-b1-6", ad: "Faydalı ifadeler", sayfa: "40", anlat: "Birine yardım teklif ederken *Do you need help?* deriz. Cevap: *Yes, please.* ya da *No, thanks.* Birinin derdini sormak için *What's the matter?* deriz.", k: [
+    { id: "3-b1-6", ad: "Faydalı ifadeler", anlat: "Birine yardım teklif ederken *Do you need help?* deriz. Cevap: *Yes, please.* ya da *No, thanks.* Birinin derdini sormak için *What's the matter?* deriz.", k: [
       ["Do you need help?", "🤝", "Yardıma ihtiyacın var mı?", "Your bag is heavy. Do you need help?", "Çantan ağır. Yardıma ihtiyacın var mı?"],
       ["Yes, please.", "👍", "Evet, lütfen.", "Do you want some cake? Yes, please.", "Biraz pasta ister misin? Evet, lütfen."],
       ["No, thanks.", "🙅", "Hayır, teşekkürler.", "Do you want some milk? No, thanks.", "Biraz süt ister misin? Hayır, teşekkürler."],
@@ -393,7 +393,7 @@ window.ING_YOL = [
       ["Cool!", "😎", "Harika!", "A new bike? Cool!", "Yeni bir bisiklet mi? Harika!"],
       ["See you later!", "👋", "Sonra görüşürüz!", "Goodbye! See you later!", "Hoşça kal! Sonra görüşürüz!"]],
       tek: [["🤝", "Do you need help?"], ["👍", "Yes, please!"], ["😟", "What's the matter?"], ["🏃", "Let's go, it's a breeze!"]] },
-    { id: "3-b1-7", ad: "Bu ne? Okulda ne yaparız?", sayfa: "22, 26-27", anlat: "Yakındaki bir şey için *What is this?*, uzaktaki için *What is that?* deriz. Cevap: *This is a classroom.* ya da *That is a gym.* Sessiz harfle başlayan kelimelerden önce *a*, sesli harfle başlayanlardan önce *an* deriz: *a corridor, an office.*", k: [
+    { id: "3-b1-7", ad: "Bu ne? Okulda ne yaparız?", anlat: "Yakındaki bir şey için *What is this?*, uzaktaki için *What is that?* deriz. Cevap: *This is a classroom.* ya da *That is a gym.* Sessiz harfle başlayan kelimelerden önce *a*, sesli harfle başlayanlardan önce *an* deriz: *a corridor, an office.*", k: [
       ["What is this?", "👇", "Bu nedir?", "What is this? This is a classroom.", "Bu nedir? Bu bir sınıf."],
       ["What is that?", "👉", "Şu nedir?", "What is that? That is a gym.", "Şu nedir? Şu bir spor salonu."],
       ["an", "🅰️", "bir (sesli harften önce)", "This is an art room.", "Bu bir resim odası."],
@@ -404,14 +404,14 @@ window.ING_YOL = [
       ["read books", "📖", "kitap okumak", "We read books in the library.", "Kütüphanede kitap okuruz."],
       ["clean the school", "🧹", "okulu temizlemek", "We clean the school together.", "Okulu birlikte temizleriz."]],
       tek: [["✏️", "Draw pictures,"], ["🎤", "sing songs,"], ["⚽", "play football,"], ["📖", "read books all day long!"]] },
-    { id: "3-b1-8", ad: "Okul kuralları", sayfa: "28", anlat: "Okul kurallarını söylüyoruz. Yapılması gerekenler için *must*, yapılmaması gerekenler için *mustn't* deriz. *You must be quiet.* Sessiz olmalısın. *You mustn't run in the corridor.* Koridorda koşmamalısın.", k: [
+    { id: "3-b1-8", ad: "Okul kuralları", anlat: "Okul kurallarını söylüyoruz. Yapılması gerekenler için *must*, yapılmaması gerekenler için *mustn't* deriz. *You must be quiet.* Sessiz olmalısın. *You mustn't run in the corridor.* Koridorda koşmamalısın.", k: [
       ["must", "✅", "-meli, -malı", "You must listen to the teacher.", "Öğretmeni dinlemelisin."],
       ["mustn't", "⛔", "-memeli, -mamalı", "You mustn't run in the corridor.", "Koridorda koşmamalısın."],
       ["be quiet", "🤫", "sessiz olmak", "You must be quiet in the library.", "Kütüphanede sessiz olmalısın."],
       ["be careful", "⚠️", "dikkatli olmak", "You must be careful on the stairs.", "Merdivende dikkatli olmalısın."],
       ["run", "🏃", "koşmak", "You mustn't run in the classroom.", "Sınıfta koşmamalısın."]],
       tek: [["🤫", "You must be quiet,"], ["⚠️", "you must be careful,"], ["⛔", "you mustn't run,"], ["✅", "school is fun!"]] },
-    { id: "3-b1-9", ad: "Selamlaşmalar", sayfa: "29-31", anlat: "Günün saatine göre selamlaşıyoruz. Sabah *Good morning*, öğleden sonra *Good afternoon*, akşam *Good evening*, yatarken *Good night* deriz. Ayrılırken *Goodbye*, *See you later* ya da *Take care!* deriz.", k: [
+    { id: "3-b1-9", ad: "Selamlaşmalar", anlat: "Günün saatine göre selamlaşıyoruz. Sabah *Good morning*, öğleden sonra *Good afternoon*, akşam *Good evening*, yatarken *Good night* deriz. Ayrılırken *Goodbye*, *See you later* ya da *Take care!* deriz.", k: [
       ["Hi", "👋", "Selam", "Hi, Emma! How are you?", "Selam Emma! Nasılsın?"],
       ["good afternoon", "🌞", "iyi öğleden sonralar", "It's one o'clock. Good afternoon!", "Saat bir. İyi öğleden sonralar!"],
       ["good evening", "🌇", "iyi akşamlar", "It's seven o'clock. Good evening!", "Saat yedi. İyi akşamlar!"],
@@ -421,8 +421,8 @@ window.ING_YOL = [
       ["Have a nice weekend!", "🎈", "İyi hafta sonları!", "It's Friday. Have a nice weekend!", "Bugün cuma. İyi hafta sonları!"],
       ["It's good to see you.", "🤗", "Seni görmek güzel.", "Hello, Tom! It's good to see you.", "Merhaba Tom! Seni görmek güzel."]],
       tek: [["🌞", "Good afternoon,"], ["🌇", "good evening,"], ["💚", "take care,"], ["🌈", "have a nice day, everywhere!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 2 · Classroom Life", tr: "Sınıf, sayılar, günler, hava", dersler: [
-    { id: "3-b2-1", ad: "Sınıf eşyaları", sayfa: "52-56", anlat: "Sınıftaki eşyaları öğreniyoruz. *What is this?* Bu ne? Cevap: *It is a map.* Birden fazlaysa *What are they?* deriz. Cevap: *They are pencils.*", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 2 · Classroom Life", tr: "Sınıf, sayılar, günler, hava", dersler: [
+    { id: "3-b2-1", ad: "Sınıf eşyaları", anlat: "Sınıftaki eşyaları öğreniyoruz. *What is this?* Bu ne? Cevap: *It is a map.* Birden fazlaysa *What are they?* deriz. Cevap: *They are pencils.*", k: [
       ["bin", "🗑️", "çöp kutusu", "Put the paper in the bin.", "Kâğıdı çöp kutusuna at."],
       ["coursebook", "📘", "ders kitabı", "My coursebook is light blue.", "Ders kitabım açık mavi."],
       ["duster", "🧽", "tahta silgisi", "It is a red duster.", "Bu kırmızı bir tahta silgisi."],
@@ -437,7 +437,7 @@ window.ING_YOL = [
       ["school bag", "🎒", "okul çantası", "I have got a dark blue school bag.", "Koyu mavi bir okul çantam var."],
       ["workbook", "📓", "çalışma kitabı", "Open your workbook, please.", "Lütfen çalışma kitabını aç."]],
       tek: [["🗑️", "A bin, a map,"], ["🖌️", "a paintbrush, a pen,"], ["🎒", "my school bag,"], ["📓", "open your workbook again!"]] },
-    { id: "3-b2-5", ad: "Sınıf mobilyaları ve cihazlar", sayfa: "52-55", anlat: "Sınıftaki mobilyaları ve cihazları öğreniyoruz. Renklerden önce *dark* koyu, *light* açık demektir: *a light blue locker* açık mavi bir dolap. Soru: *Is it a keyboard?* Cevap: *Yes, it is.* ya da *No, it isn't.*", k: [
+    { id: "3-b2-5", ad: "Sınıf mobilyaları ve cihazlar", anlat: "Sınıftaki mobilyaları ve cihazları öğreniyoruz. Renklerden önce *dark* koyu, *light* açık demektir: *a light blue locker* açık mavi bir dolap. Soru: *Is it a keyboard?* Cevap: *Yes, it is.* ya da *No, it isn't.*", k: [
       ["teacher's desk", "🗄️", "öğretmen masası", "There is a computer on the teacher's desk.", "Öğretmen masasında bir bilgisayar var."],
       ["teacher's chair", "💺", "öğretmen sandalyesi", "The teacher's chair is blue.", "Öğretmen sandalyesi mavi."],
       ["locker", "🔐", "eşya dolabı", "This is a light blue locker.", "Bu açık mavi bir eşya dolabı."],
@@ -452,7 +452,7 @@ window.ING_YOL = [
       ["dark", "🌑", "koyu", "We have got a dark green bin.", "Koyu yeşil bir çöp kutumuz var."],
       ["light", "🌕", "açık (renk)", "My coursebook is light blue.", "Ders kitabım açık mavi."]],
       tek: [["🖥️", "A computer, a mouse,"], ["⌨️", "a keyboard, too,"], ["🔐", "a locker, a bookshelf,"], ["⬜", "a whiteboard for you!"]] },
-    { id: "3-b2-6", ad: "Sınıf komutları", sayfa: "57", anlat: "Öğretmenin sınıfta söylediği komutları öğreniyoruz. *Come in!* içeri gel, *Take your seat!* yerine otur demektir. Kibarca söylerken sonuna *please* ekleriz.", k: [
+    { id: "3-b2-6", ad: "Sınıf komutları", anlat: "Öğretmenin sınıfta söylediği komutları öğreniyoruz. *Come in!* içeri gel, *Take your seat!* yerine otur demektir. Kibarca söylerken sonuna *please* ekleriz.", k: [
       ["Come in.", "🚶", "İçeri gel.", "Come in, please!", "İçeri gel, lütfen!"],
       ["Take your seat.", "🪑", "Yerine otur.", "Good morning, children. Take your seat.", "Günaydın çocuklar. Yerinize oturun."],
       ["Open your book.", "📖", "Kitabını aç.", "Open your book, please.", "Kitabını aç, lütfen."],
@@ -463,7 +463,7 @@ window.ING_YOL = [
       ["Spell the word.", "🔠", "Kelimeyi harf harf söyle.", "Spell the word: C-A-T.", "Kelimeyi harf harf söyle: C-A-T."],
       ["Repeat after me.", "🔁", "Benden sonra tekrar et.", "Repeat after me: hello!", "Benden sonra tekrar et: hello!"]],
       tek: [["🚶", "Come in, take your seat,"], ["📖", "open your book,"], ["📢", "speak louder,"], ["🔁", "repeat after me, look!"]] },
-    { id: "3-b2-7", ad: "Benim, senin, onun", sayfa: "58", anlat: "Bir şeyin kimin olduğunu söylüyoruz. *my* benim, *your* senin, *his* onun (erkek), *her* onun (kız), *our* bizim, *their* onların, *its* onun (hayvan, eşya) demektir. *This is Sude. Her locker is pink.*", k: [
+    { id: "3-b2-7", ad: "Benim, senin, onun", anlat: "Bir şeyin kimin olduğunu söylüyoruz. *my* benim, *your* senin, *his* onun (erkek), *her* onun (kız), *our* bizim, *their* onların, *its* onun (hayvan, eşya) demektir. *This is Sude. Her locker is pink.*", k: [
       ["my", "🙋", "benim", "I have got a ruler. My ruler is blue.", "Bir cetvelim var. Benim cetvelim mavi."],
       ["your", "👉", "senin", "You have got a mouse. Your mouse is black.", "Bir faren var. Senin faren siyah."],
       ["his", "👦", "onun (erkek)", "This is my friend. His name is Cem.", "Bu benim arkadaşım. Onun adı Cem."],
@@ -472,7 +472,7 @@ window.ING_YOL = [
       ["their", "👥", "onların", "Those are their pencils.", "Şunlar onların kalemleri."],
       ["its", "🐶", "onun (hayvan, eşya)", "It's a dog. Its home is red.", "Bu bir köpek. Onun evi kırmızı."]],
       tek: [["🙋", "My pencil, your pencil,"], ["👦", "his pencil, her pencil,"], ["👨‍👩‍👧", "our pencils, their pencils,"], ["🐶", "and its home!"]] },
-    { id: "3-b2-3", ad: "Dersler ve günler", sayfa: "59-61", anlat: "Okul derslerini ve haftanın günlerini öğreniyoruz. *What lesson is it now?* Şimdi hangi ders? Cevap: *It is English.* Günlerden önce *on* deriz: *We have English lesson on Monday.*", k: [
+    { id: "3-b2-3", ad: "Dersler ve günler", anlat: "Okul derslerini ve haftanın günlerini öğreniyoruz. *What lesson is it now?* Şimdi hangi ders? Cevap: *It is English.* Günlerden önce *on* deriz: *We have English lesson on Monday.*", k: [
       ["Art", "🎨", "resim dersi", "What lesson is it now? It is Art.", "Şimdi hangi ders? Resim."],
       ["Music", "🎵", "müzik dersi", "There is a Music lesson on Sunday.", "Pazar günü müzik dersi var."],
       ["Sports", "⚽", "spor dersi", "We have Sports lesson on Saturday.", "Cumartesi günü spor dersimiz var."],
@@ -490,7 +490,7 @@ window.ING_YOL = [
       ["Saturday", "6️⃣📅", "cumartesi", "I play football on Saturday.", "Cumartesi günü futbol oynarım."],
       ["Sunday", "7️⃣📅", "pazar", "We visit Grandma on Sunday.", "Pazar günü büyükanneme gideriz."]],
       tek: [["1️⃣📅", "Monday, Tuesday,"], ["3️⃣📅", "Wednesday, Thursday,"], ["5️⃣📅", "Friday, Saturday,"], ["7️⃣📅", "Sunday, hooray!"]] },
-    { id: "3-b2-8", ad: "Saat kaç?", sayfa: "62, 68", anlat: "Saati sormak için *What time is it?* deriz. Cevap: *It is nine o'clock.* yani saat dokuz. Sınıfta sık duyduğumuz ifadeleri de öğreniyoruz: *Let's start!* hadi başlayalım, *Time is over!* süre bitti.", k: [
+    { id: "3-b2-8", ad: "Saat kaç?", anlat: "Saati sormak için *What time is it?* deriz. Cevap: *It is nine o'clock.* yani saat dokuz. Sınıfta sık duyduğumuz ifadeleri de öğreniyoruz: *Let's start!* hadi başlayalım, *Time is over!* süre bitti.", k: [
       ["What time is it?", "🕰️", "Saat kaç?", "What time is it? It is ten o'clock.", "Saat kaç? Saat on."],
       ["six o'clock", "🕕", "saat altı", "It is six o'clock.", "Saat altı."],
       ["seven o'clock", "🕖", "saat yedi", "It is seven o'clock.", "Saat yedi."],
@@ -504,7 +504,7 @@ window.ING_YOL = [
       ["He is on time.", "⌚", "Zamanında geldi.", "Look! He is on time.", "Bak! Zamanında geldi."],
       ["Look outside!", "🪟", "Dışarı bak!", "Look outside! It is snowing.", "Dışarı bak! Kar yağıyor."]],
       tek: [["🕰️", "What time is it?"], ["🏁", "Let's start!"], ["⏳", "Last five minutes,"], ["⏰", "time is over, perfect!"]] },
-    { id: "3-b2-4", ad: "Hava ve mevsimler", sayfa: "63-64, 67", anlat: "*How is the weather?* Hava nasıl? diye sorarız. Cevap: *It is sunny.* *What is the season?* Mevsim ne? Cevap: *It is summer.* Çok soğuksa *It's freezing!* deriz.", k: [
+    { id: "3-b2-4", ad: "Hava ve mevsimler", anlat: "*How is the weather?* Hava nasıl? diye sorarız. Cevap: *It is sunny.* *What is the season?* Mevsim ne? Cevap: *It is summer.* Çok soğuksa *It's freezing!* deriz.", k: [
       ["hot", "🥵", "sıcak", "It is hot in summer.", "Yazın hava sıcaktır."],
       ["warm", "🌤️", "ılık", "It is nice and warm.", "Hava güzel ve ılık."],
       ["cold", "🥶", "soğuk", "It is cold and snowing.", "Hava soğuk ve kar yağıyor."],
@@ -520,7 +520,7 @@ window.ING_YOL = [
       ["autumn", "🍂", "sonbahar", "It is windy and raining. It is autumn.", "Rüzgârlı ve yağmurlu. Sonbahar."],
       ["winter", "⛄", "kış", "We make a snowman in winter.", "Kışın kardan adam yaparız."]],
       tek: [["🌸", "Spring is warm,"], ["🏖️", "summer is hot,"], ["🍂", "autumn is raining,"], ["⛄", "winter is freezing a lot!"]] },
-    { id: "3-b2-2", ad: "Sayılar 20-50", sayfa: "65-66", anlat: "Onar onar sayıyoruz: *twenty, thirty, forty, fifty.* Aradaki sayıları tire ile birleştiririz: *forty-four* kırk dört. *How many maps are there?* Kaç harita var? Cevap: *There are ten maps.*", k: [
+    { id: "3-b2-2", ad: "Sayılar 20-50", anlat: "Onar onar sayıyoruz: *twenty, thirty, forty, fifty.* Aradaki sayıları tire ile birleştiririz: *forty-four* kırk dört. *How many maps are there?* Kaç harita var? Cevap: *There are ten maps.*", k: [
       ["twenty", "2️⃣0️⃣", "yirmi", "There are twenty students.", "Yirmi öğrenci var."],
       ["twenty-three", "2️⃣3️⃣", "yirmi üç", "They have got twenty-three rulers.", "Yirmi üç cetvelleri var."],
       ["thirty", "3️⃣0️⃣", "otuz", "My mother is thirty.", "Annem otuz yaşında."],
@@ -533,8 +533,8 @@ window.ING_YOL = [
       ["plus", "➕", "artı", "Ten plus ten is twenty.", "On artı on yirmi eder."],
       ["minus", "➖", "eksi", "Fifty minus ten is forty.", "Elli eksi on kırk eder."]],
       tek: [["2️⃣0️⃣", "Twenty, thirty,"], ["4️⃣0️⃣", "forty, fifty,"], ["🔢", "how many, how many?"], ["➕", "count with me, nifty!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 3 · Personal Life", tr: "Görünüş, giysiler, sevdiklerim", dersler: [
-    { id: "3-b3-1", ad: "Vücudumuz", sayfa: "80-82, 99", anlat: "Vücudumuzun bölümlerini öğreniyoruz. Birini anlatırken *I've got long hair.* yani uzun saçım var deriz. *What colour hair has she got?* Saçı ne renk? diye sorarız.", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 3 · Personal Life", tr: "Görünüş, giysiler, sevdiklerim", dersler: [
+    { id: "3-b3-1", ad: "Vücudumuz", anlat: "Vücudumuzun bölümlerini öğreniyoruz. Birini anlatırken *I've got long hair.* yani uzun saçım var deriz. *What colour hair has she got?* Saçı ne renk? diye sorarız.", k: [
       ["hair", "💇", "saç", "I've got long dark hair.", "Uzun koyu renk saçlarım var."],
       ["ear", "👂", "kulak", "Touch your ear.", "Kulağına dokun."],
       ["leg", "🦵", "bacak", "I hurt my leg.", "Bacağımı incittim."],
@@ -549,7 +549,7 @@ window.ING_YOL = [
       ["foot", "🦶", "ayak", "Stamp your foot.", "Ayağını yere vur."],
       ["mouth", "👄", "ağız", "Open your mouth.", "Ağzını aç."]],
       tek: [["💇", "Hair and ears,"], ["👃", "nose and chin,"], ["💪", "arms and hands,"], ["🦶", "feet, let's begin!"]] },
-    { id: "3-b3-2", ad: "Giysiler ve takılar", sayfa: "88-92, 95, 105", anlat: "Giysileri öğreniyoruz. Bugün ne giydiğimizi söylerken *I'm wearing a red dress today.* deriz. Soru: *What are you wearing today?*", k: [
+    { id: "3-b3-2", ad: "Giysiler ve takılar", anlat: "Giysileri öğreniyoruz. Bugün ne giydiğimizi söylerken *I'm wearing a red dress today.* deriz. Soru: *What are you wearing today?*", k: [
       ["coat", "🧥", "mont", "It's cold. I'm wearing a coat.", "Hava soğuk. Mont giyiyorum."],
       ["jacket", "🥼", "ceket", "She is wearing a pink jacket.", "Pembe bir ceket giyiyor."],
       ["jumper", "🧶", "kazak", "I've got a yellow jumper.", "Sarı bir kazağım var."],
@@ -566,7 +566,7 @@ window.ING_YOL = [
       ["necklace", "📿", "kolye", "This is my necklace.", "Bu benim kolyem."],
       ["earrings", "💎", "küpe", "She has got small earrings.", "Onun küçük küpeleri var."]],
       tek: [["🧥", "A coat, a jacket,"], ["👗", "a dress, a skirt,"], ["🧦", "socks and shoes,"], ["🕶️", "sunglasses, cool!"]] },
-    { id: "3-b3-3", ad: "Nasıl biri?", sayfa: "84-86, 97, 101", anlat: "Birini anlatıyoruz. *What does he look like?* Nasıl biri? Cevap: *He is tall and strong.* Zıt anlamlıları birlikte öğrenelim: *tall* uzun, *short* kısa.", k: [
+    { id: "3-b3-3", ad: "Nasıl biri?", anlat: "Birini anlatıyoruz. *What does he look like?* Nasıl biri? Cevap: *He is tall and strong.* Zıt anlamlıları birlikte öğrenelim: *tall* uzun, *short* kısa.", k: [
       ["tall", "🦒", "uzun boylu", "Luna is tall and thin.", "Luna uzun boylu ve zayıf."],
       ["short", "🐿️", "kısa boylu", "My brother is short.", "Erkek kardeşim kısa boylu."],
       ["fat", "🐷", "şişman", "The cat is fat.", "Kedi şişman."],
@@ -583,7 +583,7 @@ window.ING_YOL = [
       ["good", "👍", "iyi", "You are a good friend.", "Sen iyi bir arkadaşsın."],
       ["bad", "👎", "kötü", "Rainy weather is bad for a picnic.", "Yağmurlu hava piknik için kötü."]],
       tek: [["🦒", "Tall and short,"], ["🏋️", "strong and weak,"], ["📚", "hardworking, lazy,"], ["🌹", "beautiful, unique!"]] },
-    { id: "3-b3-6", ad: "Saçı, gözleri nasıl?", sayfa: "83, 87", anlat: "Sahip olduklarımızı söylerken *I have got* deriz, kısası *I've got*. He ve she için *has got* deriz: *She has got green eyes.* Birinin nasıl göründüğünü *What does she look like?*, saçını *What is her hair like?* diye sorarız.", k: [
+    { id: "3-b3-6", ad: "Saçı, gözleri nasıl?", anlat: "Sahip olduklarımızı söylerken *I have got* deriz, kısası *I've got*. He ve she için *has got* deriz: *She has got green eyes.* Birinin nasıl göründüğünü *What does she look like?*, saçını *What is her hair like?* diye sorarız.", k: [
       ["have got", "🙋‍♀️", "sahip olmak (I, you, we, they)", "I have got small ears.", "Küçük kulaklarım var."],
       ["has got", "👦", "sahip olmak (he, she, it)", "She has got green eyes.", "Onun yeşil gözleri var."],
       ["curly", "👩‍🦱", "kıvırcık", "He's got curly hair.", "Onun kıvırcık saçı var."],
@@ -593,7 +593,7 @@ window.ING_YOL = [
       ["What does she look like?", "🔍", "O nasıl görünüyor?", "What does she look like? She's tall and pretty.", "O nasıl görünüyor? Uzun boylu ve tatlı."],
       ["What is his hair like?", "💈", "Saçı nasıl?", "What is his hair like? He's got short brown hair.", "Saçı nasıl? Kısa kahverengi saçı var."]],
       tek: [["👩‍🦱", "Curly hair,"], ["💁‍♀️", "straight hair,"], ["👱‍♀️", "blonde and long,"], ["🔍", "what does she look like? Sing along!"]] },
-    { id: "3-b3-4", ad: "Kimin? Sevdiklerim", sayfa: "91, 93", anlat: "Bir şeyin kimin olduğunu sormak için *Whose is this?* deriz. Cevap: *This is Tom's jumper.* Sevdiklerimiz için *like* ve *love*, sevmediklerimiz için *dislike* ve *hate* deriz.", k: [
+    { id: "3-b3-4", ad: "Kimin? Sevdiklerim", anlat: "Bir şeyin kimin olduğunu sormak için *Whose is this?* deriz. Cevap: *This is Tom's jumper.* Sevdiklerimiz için *like* ve *love*, sevmediklerimiz için *dislike* ve *hate* deriz.", k: [
       ["Whose is this?", "❓🧥", "Bu kimin?", "Whose is this? This is Tom's coat.", "Bu kimin? Bu Tom'un montu."],
       ["Whose are these?", "❓👟", "Bunlar kimin?", "Whose are these? They are Emma's shoes.", "Bunlar kimin? Bunlar Emma'nın ayakkabıları."],
       ["like", "👍", "sevmek", "I like small earrings.", "Küçük küpeleri severim."],
@@ -601,7 +601,7 @@ window.ING_YOL = [
       ["dislike", "👎", "sevmemek", "I dislike cold weather.", "Soğuk havayı sevmem."],
       ["hate", "💔", "nefret etmek", "I hate windy weather.", "Rüzgârlı havadan nefret ederim."]],
       tek: [["❓🧥", "Whose is this?"], ["👍", "I like it,"], ["❤️", "I love it,"], ["💔", "I hate rainy days!"]] },
-    { id: "3-b3-5", ad: "Faydalı ifadeler", sayfa: "96", anlat: "Teşekkür edene *It's my pleasure!* ya da *Anytime!* deriz. Heyecanlıysak *I'm so excited!*, birine *Be careful!* yani dikkatli ol deriz.", k: [
+    { id: "3-b3-5", ad: "Faydalı ifadeler", anlat: "Teşekkür edene *It's my pleasure!* ya da *Anytime!* deriz. Heyecanlıysak *I'm so excited!*, birine *Be careful!* yani dikkatli ol deriz.", k: [
       ["It's my pleasure!", "😊", "Benim için bir zevk.", "Thank you! It's my pleasure!", "Teşekkürler! Benim için bir zevk!"],
       ["Anytime!", "🤗", "Her zaman!", "Thanks for the pen. Anytime!", "Kalem için teşekkürler. Her zaman!"],
       ["I'm so excited!", "🤩", "Çok heyecanlıyım!", "Today is my birthday. I'm so excited!", "Bugün doğum günüm. Çok heyecanlıyım!"],
@@ -611,8 +611,8 @@ window.ING_YOL = [
       ["Be careful!", "⚠️", "Dikkatli ol!", "Don't run! Be careful!", "Koşma! Dikkatli ol!"],
       ["Thanks for your help!", "🙏", "Yardımın için teşekkürler!", "You are kind. Thanks for your help!", "Çok naziksin. Yardımın için teşekkürler!"]],
       tek: [["🤩", "I'm so excited!"], ["⚠️", "Be careful, calm down,"], ["😍", "you look great,"], ["🙏", "thanks for your help!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 4 · Family Life", tr: "Aile, günlük işler, hobiler", dersler: [
-    { id: "3-b4-1", ad: "Ailem", sayfa: "108-111, 133", anlat: "Ailemizi tanıtıyoruz. Birini sormak için *Who is he?* deriz. Cevap: *He is my uncle.* Kimin nesi olduğunu söylerken isme 's ekleriz: *This is my father's brother.* Soru: *Is Tom your brother?* Cevap: *Yes, he is.* ya da *No, he isn't.*", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 4 · Family Life", tr: "Aile, günlük işler, hobiler", dersler: [
+    { id: "3-b4-1", ad: "Ailem", anlat: "Ailemizi tanıtıyoruz. Birini sormak için *Who is he?* deriz. Cevap: *He is my uncle.* Kimin nesi olduğunu söylerken isme 's ekleriz: *This is my father's brother.* Soru: *Is Tom your brother?* Cevap: *Yes, he is.* ya da *No, he isn't.*", k: [
       ["mother", "👩", "anne", "This is my mother.", "Bu benim annem."],
       ["father", "👨", "baba", "This is my father.", "Bu benim babam."],
       ["sister", "👧", "kız kardeş", "I love my sister.", "Kız kardeşimi severim."],
@@ -633,7 +633,7 @@ window.ING_YOL = [
       ["man", "👨‍💼", "adam", "The man is tall.", "Adam uzun boylu."],
       ["woman", "👩‍💼", "kadın", "The woman is a teacher.", "Kadın öğretmen."]],
       tek: [["👩", "Mother, father,"], ["👧", "sister, brother,"], ["🧔", "aunt and uncle,"], ["❤️", "I love my family!"]] },
-    { id: "3-b4-2", ad: "Günlük işlerim", sayfa: "112-115", anlat: "Her gün yaptıklarımızı anlatıyoruz. *What do you do every morning?* Her sabah ne yaparsın? Cevap: *I wash my face every morning.* Birine *Do you wake up early?* diye sorarsak cevap *Yes, I do.* ya da *No, I don't.* olur.", k: [
+    { id: "3-b4-2", ad: "Günlük işlerim", anlat: "Her gün yaptıklarımızı anlatıyoruz. *What do you do every morning?* Her sabah ne yaparsın? Cevap: *I wash my face every morning.* Birine *Do you wake up early?* diye sorarsak cevap *Yes, I do.* ya da *No, I don't.* olur.", k: [
       ["wake up", "⏰", "uyanmak", "I wake up at seven.", "Yedide uyanırım."],
       ["wash my face", "🧼", "yüzümü yıkamak", "I wash my face every morning.", "Her sabah yüzümü yıkarım."],
       ["brush my teeth", "🪥", "dişlerimi fırçalamak", "I brush my teeth at night.", "Geceleri dişlerimi fırçalarım."],
@@ -647,7 +647,7 @@ window.ING_YOL = [
       ["watch TV", "📺", "televizyon izlemek", "After dinner, I watch TV.", "Akşam yemeğinden sonra televizyon izlerim."],
       ["go to bed", "🛌", "yatmak", "I go to bed at nine o'clock.", "Saat dokuzda yatarım."]],
       tek: [["⏰", "Wake up, wash my face,"], ["🥣", "have breakfast, go to school,"], ["📝", "do my homework,"], ["🛌", "go to bed, good night!"]] },
-    { id: "3-b4-3", ad: "Ev işleri", sayfa: "116-118", anlat: "Evde yardım ettiğimiz işleri öğreniyoruz. İşi kimin yaptığını sormak için *Who sets the table?* deriz. Cevap: *I set the table.*", k: [
+    { id: "3-b4-3", ad: "Ev işleri", anlat: "Evde yardım ettiğimiz işleri öğreniyoruz. İşi kimin yaptığını sormak için *Who sets the table?* deriz. Cevap: *I set the table.*", k: [
       ["make my bed", "🛏️", "yatağımı yapmak", "I make my bed every day.", "Her gün yatağımı yaparım."],
       ["prepare breakfast", "🍳", "kahvaltı hazırlamak", "Mum and I prepare breakfast.", "Annemle kahvaltı hazırlarız."],
       ["cook dinner", "🍲", "akşam yemeği pişirmek", "I cook dinner with Dad at six o'clock.", "Babamla saat altıda akşam yemeği pişiririm."],
@@ -658,7 +658,7 @@ window.ING_YOL = [
       ["wash the dishes", "🍽️🧽", "bulaşık yıkamak", "We wash the dishes after dinner.", "Akşam yemeğinden sonra bulaşık yıkarız."],
       ["help", "💪", "yardım etmek", "I help my parents at home.", "Evde anne babama yardım ederim."]],
       tek: [["🛏️", "Make the bed,"], ["🍴", "set the table,"], ["🍽️🧽", "wash the dishes,"], ["💪", "help, I'm able!"]] },
-    { id: "3-b4-4", ad: "Hobilerim", sayfa: "120-122", anlat: "Hobilerimizi anlatıyoruz. Yapabildiklerimiz için *can*, yapamadıklarımız için *can't* deriz. *I can swim, but I can't play the violin.* *but* ama demektir. Çalgılardan önce *the* deriz: *play the guitar.*", k: [
+    { id: "3-b4-4", ad: "Hobilerim", anlat: "Hobilerimizi anlatıyoruz. Yapabildiklerimiz için *can*, yapamadıklarımız için *can't* deriz. *I can swim, but I can't play the violin.* *but* ama demektir. Çalgılardan önce *the* deriz: *play the guitar.*", k: [
       ["play basketball", "🏀", "basketbol oynamak", "My brother can play basketball.", "Erkek kardeşim basketbol oynayabilir."],
       ["play football", "⚽", "futbol oynamak", "We play football every weekend.", "Her hafta sonu futbol oynarız."],
       ["play volleyball", "🏐", "voleybol oynamak", "We play volleyball at school.", "Okulda voleybol oynarız."],
@@ -668,7 +668,7 @@ window.ING_YOL = [
       ["play the violin", "🎻", "keman çalmak", "My uncle can play the violin.", "Amcam keman çalabilir."],
       ["swim", "🏊", "yüzmek", "Can you swim well? Yes, I can.", "İyi yüzebilir misin? Evet, yüzebilirim."]],
       tek: [["⚽", "I can play football,"], ["🎸", "I can play the guitar,"], ["🎻", "but I can't play the violin,"], ["🏊", "and I can swim far!"]] },
-    { id: "3-b4-5", ad: "Ne sıklıkla?", sayfa: "119, 127", anlat: "Bir işi ne sıklıkla yaptığımızı söylüyoruz. *always* her zaman, *often* sık sık, *sometimes* bazen, *never* asla demektir. Soru: *How often do you brush your teeth?* Cevap: *I always brush my teeth.*", k: [
+    { id: "3-b4-5", ad: "Ne sıklıkla?", anlat: "Bir işi ne sıklıkla yaptığımızı söylüyoruz. *always* her zaman, *often* sık sık, *sometimes* bazen, *never* asla demektir. Soru: *How often do you brush your teeth?* Cevap: *I always brush my teeth.*", k: [
       ["always", "⭐⭐⭐", "her zaman", "My father always wakes up early.", "Babam her zaman erken kalkar."],
       ["often", "⭐⭐", "sık sık", "I often play games with my cousin.", "Kuzenimle sık sık oyun oynarım."],
       ["sometimes", "⭐", "bazen", "I sometimes cook with Mum.", "Bazen annemle yemek yaparım."],
@@ -676,7 +676,7 @@ window.ING_YOL = [
       ["How often?", "🔁", "Ne sıklıkla?", "How often do you read a book?", "Ne sıklıkla kitap okursun?"],
       ["every day", "📅", "her gün", "I drink milk every day.", "Her gün süt içerim."]],
       tek: [["⭐⭐⭐", "Always, always,"], ["⭐⭐", "often, often,"], ["⭐", "sometimes, sometimes,"], ["☆", "never, never, no!"]] },
-    { id: "3-b4-6", ad: "Faydalı ifadeler", sayfa: "124", anlat: "Yardım isterken *Could you help me, please?* deriz. Cevap: *Of course!* ya da *No problem!* Birlikte yemek için *Let's eat together!* deriz.", k: [
+    { id: "3-b4-6", ad: "Faydalı ifadeler", anlat: "Yardım isterken *Could you help me, please?* deriz. Cevap: *Of course!* ya da *No problem!* Birlikte yemek için *Let's eat together!* deriz.", k: [
       ["Could you help me, please?", "🙏", "Bana yardım edebilir misin, lütfen?", "This box is big. Could you help me, please?", "Bu kutu büyük. Bana yardım edebilir misin, lütfen?"],
       ["Of course!", "👍", "Elbette!", "Can I play with you? Of course!", "Seninle oynayabilir miyim? Elbette!"],
       ["Do me a favour!", "🤝", "Bana bir iyilik yap!", "Do me a favour! Close the door.", "Bana bir iyilik yap! Kapıyı kapat."],
@@ -684,8 +684,8 @@ window.ING_YOL = [
       ["No problem!", "😊", "Sorun değil!", "Sorry, I'm late. No problem!", "Özür dilerim, geç kaldım. Sorun değil!"],
       ["Let's eat together!", "🍽️👨‍👩‍👧", "Hadi birlikte yiyelim!", "Dinner is ready. Let's eat together!", "Akşam yemeği hazır. Hadi birlikte yiyelim!"]],
       tek: [["🙏", "Could you help me, please?"], ["👍", "Of course, no problem!"], ["✋", "Give me a hand,"], ["🍽️👨‍👩‍👧", "let's eat together!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 5 · Homes & Houses & Neighbourhoods", tr: "Çiftlik", dersler: [
-    { id: "3-b5-1", ad: "Çiftlik hayvanları", sayfa: "136-139, 145, 148", anlat: "Çiftlikteki hayvanları öğreniyoruz. Tavuğa *chicken* ya da *hen* deriz. Kaç tane olduğunu sormak için *How many ducks are there?* deriz. Cevap: *There are five ducks.*", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 5 · Homes & Houses & Neighbourhoods", tr: "Çiftlik", dersler: [
+    { id: "3-b5-1", ad: "Çiftlik hayvanları", anlat: "Çiftlikteki hayvanları öğreniyoruz. Tavuğa *chicken* ya da *hen* deriz. Kaç tane olduğunu sormak için *How many ducks are there?* deriz. Cevap: *There are five ducks.*", k: [
       ["duck", "🦆", "ördek", "The duck swims in the pond.", "Ördek gölette yüzer."],
       ["chicken", "🐔", "tavuk", "The chicken has got three chicks.", "Tavuğun üç civcivi var."],
       ["turkey", "🦃", "hindi", "The turkey is big and brown.", "Hindi büyük ve kahverengi."],
@@ -697,7 +697,7 @@ window.ING_YOL = [
       ["dog", "🐶", "köpek", "The dog runs on the farm.", "Köpek çiftlikte koşar."],
       ["goat", "🐐", "keçi", "The goat is on the rock.", "Keçi kayanın üstünde."]],
       tek: [["🦆", "Quack, quack, the duck,"], ["🐄", "moo, moo, the cow,"], ["🐐", "a goat and a donkey,"], ["🐑", "how many sheep now?"]] },
-    { id: "3-b5-2", ad: "Çiftlikte neler var?", sayfa: "136-138, 145-146", anlat: "Çiftlikteki yerleri öğreniyoruz. Bir yerde ne olduğunu sormak için *What is there on the farm?* deriz. Cevap: *There is a red barn.*", k: [
+    { id: "3-b5-2", ad: "Çiftlikte neler var?", anlat: "Çiftlikteki yerleri öğreniyoruz. Bir yerde ne olduğunu sormak için *What is there on the farm?* deriz. Cevap: *There is a red barn.*", k: [
       ["farm", "🌻", "çiftlik", "My uncle lives on a farm.", "Amcam bir çiftlikte yaşıyor."],
       ["farmer", "🧑‍🌾", "çiftçi", "The farmer gets up early.", "Çiftçi erken kalkar."],
       ["farmhouse", "🏡", "çiftlik evi", "The farmhouse has got a green door.", "Çiftlik evinin yeşil bir kapısı var."],
@@ -710,7 +710,7 @@ window.ING_YOL = [
       ["flower", "🌸", "çiçek", "There is a yellow flower in the garden.", "Bahçede sarı bir çiçek var."],
       ["garden", "🏡🌷", "bahçe", "We have got a big garden.", "Büyük bir bahçemiz var."]],
       tek: [["🌻", "On the farm, on the farm,"], ["🚜", "a tractor in the field,"], ["🛖", "cows in the barn,"], ["🧑‍🌾", "and a happy farmer!"]] },
-    { id: "3-b5-3", ad: "Çiftlikte işler", sayfa: "140-147, 149, 151", anlat: "Çiftlikte yapılan işleri öğreniyoruz. Şu an ne yaptığımızı söylerken *I am feeding the hens.* deriz. Her gün yaptığımızı söylerken *I feed the hens every day.* deriz.", k: [
+    { id: "3-b5-3", ad: "Çiftlikte işler", anlat: "Çiftlikte yapılan işleri öğreniyoruz. Şu an ne yaptığımızı söylerken *I am feeding the hens.* deriz. Her gün yaptığımızı söylerken *I feed the hens every day.* deriz.", k: [
       ["feed", "🐔🌽", "beslemek", "I feed the hens in the morning.", "Sabahları tavukları beslerim."],
       ["milk the cow", "🐄🪣", "ineği sağmak", "Grandpa can milk the cow.", "Dedem ineği sağabilir."],
       ["collect the eggs", "🧺🥚", "yumurtaları toplamak", "We collect the eggs after breakfast.", "Kahvaltıdan sonra yumurtaları toplarız."],
@@ -721,7 +721,7 @@ window.ING_YOL = [
       ["clean", "🧽", "temizlemek", "I clean the barn with Dad.", "Babamla ahırı temizlerim."],
       ["help", "💪", "yardım etmek", "I help the farmer.", "Çiftçiye yardım ederim."]],
       tek: [["🐔🌽", "Feed the hens,"], ["🐄🪣", "milk the cow,"], ["🧺🥚", "collect the eggs,"], ["💪", "help me now!"]] },
-    { id: "3-b5-4", ad: "Faydalı ifadeler", sayfa: "150", anlat: "Şaşırınca *What a surprise!*, bir şeyi çok beğenince *How beautiful!* deriz. Bilmiyorsak *No idea!*, inanamıyorsak *No way!* deriz.", k: [
+    { id: "3-b5-4", ad: "Faydalı ifadeler", anlat: "Şaşırınca *What a surprise!*, bir şeyi çok beğenince *How beautiful!* deriz. Bilmiyorsak *No idea!*, inanamıyorsak *No way!* deriz.", k: [
       ["What a surprise!", "🎁", "Bu ne sürpriz!", "A cake for me? What a surprise!", "Benim için pasta mı? Bu ne sürpriz!"],
       ["Why not?", "🤷", "Neden olmasın?", "Let's go to the farm. Why not?", "Hadi çiftliğe gidelim. Neden olmasın?"],
       ["Help me!", "🆘", "Bana yardım et!", "This bag is heavy. Help me!", "Bu çanta ağır. Bana yardım et!"],
@@ -729,8 +729,8 @@ window.ING_YOL = [
       ["No idea!", "🤔", "Fikrim yok!", "Where is my cap? No idea!", "Şapkam nerede? Fikrim yok!"],
       ["No way!", "😲", "Hadi canım!", "A horse in the kitchen? No way!", "Mutfakta at mı? Hadi canım!"]],
       tek: [["🎁", "What a surprise!"], ["😍", "How beautiful!"], ["🤔", "No idea, no idea,"], ["😲", "no way, no way!"]] } ] },
-  { sinif: 3, kitap: "Bonny English 3", tema: "Bonny · Theme 6 · Life in the City & in the World", tr: "Yiyecekler ve restoran", dersler: [
-    { id: "3-b6-1", ad: "Kahvaltıda", sayfa: "161-163", anlat: "Yiyecekleri öğreniyoruz. Kahvaltı İngilizcede *breakfast* demektir. *For breakfast, I have bread and cheese.* Kahvaltıda ekmek ve peynir yerim.", k: [
+  { sinif: 3, kitap: "Yardımcı Kitap", tema: "Yardımcı Kitap · Tema 6 · Life in the City & in the World", tr: "Yiyecekler ve restoran", dersler: [
+    { id: "3-b6-1", ad: "Kahvaltıda", anlat: "Yiyecekleri öğreniyoruz. Kahvaltı İngilizcede *breakfast* demektir. *For breakfast, I have bread and cheese.* Kahvaltıda ekmek ve peynir yerim.", k: [
       ["bread", "🥖", "ekmek", "Can I have some bread?", "Biraz ekmek alabilir miyim?"],
       ["butter", "🧈", "tereyağı", "I put butter on my bread.", "Ekmeğime tereyağı sürerim."],
       ["cheese", "🧀", "peynir", "I like white cheese.", "Beyaz peyniri severim."],
@@ -739,7 +739,7 @@ window.ING_YOL = [
       ["toast", "🍞", "kızarmış ekmek", "I want a toast with cheese.", "Peynirli bir tost istiyorum."],
       ["pancake", "🥞", "krep", "Dad makes a pancake on Sunday.", "Babam pazar günü krep yapar."]],
       tek: [["🥖", "Bread and butter,"], ["🧀", "cheese and olives,"], ["🥚", "an egg, a toast,"], ["🥞", "and pancakes, the most!"]] },
-    { id: "3-b6-2", ad: "Öğle ve akşam yemeği", sayfa: "161-165", anlat: "Öğle yemeği *lunch*, akşam yemeği *dinner* demektir. *What is for dinner?* Akşam yemeğinde ne var? diye sorarız.", k: [
+    { id: "3-b6-2", ad: "Öğle ve akşam yemeği", anlat: "Öğle yemeği *lunch*, akşam yemeği *dinner* demektir. *What is for dinner?* Akşam yemeğinde ne var? diye sorarız.", k: [
       ["meat", "🥩", "et", "We have meat and rice for dinner.", "Akşam yemeğinde et ve pilav var."],
       ["chicken", "🍗", "tavuk", "I like chicken with salad.", "Salatayla tavuğu severim."],
       ["fish", "🐟", "balık", "We eat fish by the sea.", "Deniz kenarında balık yeriz."],
@@ -749,7 +749,7 @@ window.ING_YOL = [
       ["salad", "🥗", "salata", "A green salad, please.", "Yeşil salata, lütfen."],
       ["cake", "🍰", "pasta", "We eat cake after dinner.", "Akşam yemeğinden sonra pasta yeriz."]],
       tek: [["🍲", "Soup for lunch,"], ["🍚", "rice and meat,"], ["🍝", "pasta for dinner,"], ["🍰", "cake is sweet!"]] },
-    { id: "3-b6-3", ad: "Meyve, sebze, fast food", sayfa: "162, 176", anlat: "Meyve *fruits*, sebze *vegetables* demektir. Pizza, hamburger ve sandviç *fast food* olarak bilinir. Sağlıklı olmak için daha çok meyve ve sebze yeriz!", k: [
+    { id: "3-b6-3", ad: "Meyve, sebze, fast food", anlat: "Meyve *fruits*, sebze *vegetables* demektir. Pizza, hamburger ve sandviç *fast food* olarak bilinir. Sağlıklı olmak için daha çok meyve ve sebze yeriz!", k: [
       ["strawberry", "🍓", "çilek", "The strawberry is red and sweet.", "Çilek kırmızı ve tatlı."],
       ["apple", "🍎", "elma", "I eat a red apple.", "Kırmızı bir elma yerim."],
       ["banana", "🍌", "muz", "Monkeys love a banana.", "Maymunlar muzu çok sever."],
@@ -761,7 +761,7 @@ window.ING_YOL = [
       ["hamburger", "🍔", "hamburger", "I don't eat a hamburger every day.", "Her gün hamburger yemem."],
       ["sandwich", "🥪", "sandviç", "I have a sandwich for lunch.", "Öğle yemeğinde sandviç yerim."]],
       tek: [["🍓", "Strawberry, apple,"], ["🍌", "banana, yum!"], ["🥦", "broccoli, spinach,"], ["🍅", "tomato in my tum!"]] },
-    { id: "3-b6-4", ad: "İçecekler ve öğünler", sayfa: "162, 181", anlat: "İçecekleri öğreniyoruz. *a glass of water* bir bardak su, *a cup of tea* bir fincan çay demektir. Öğünler: *breakfast, lunch, dinner.*", k: [
+    { id: "3-b6-4", ad: "İçecekler ve öğünler", anlat: "İçecekleri öğreniyoruz. *a glass of water* bir bardak su, *a cup of tea* bir fincan çay demektir. Öğünler: *breakfast, lunch, dinner.*", k: [
       ["water", "💧", "su", "I drink a glass of water.", "Bir bardak su içerim."],
       ["tea", "🍵", "çay", "Grandma drinks tea after dinner.", "Büyükannem akşam yemeğinden sonra çay içer."],
       ["fruit juice", "🧃", "meyve suyu", "I want some fruit juice, please.", "Biraz meyve suyu istiyorum, lütfen."],
@@ -773,7 +773,7 @@ window.ING_YOL = [
       ["lunch", "🍱", "öğle yemeği", "We have lunch at school.", "Okulda öğle yemeği yeriz."],
       ["dinner", "🍽️", "akşam yemeği", "We have dinner with the family.", "Akşam yemeğini aileyle yeriz."]],
       tek: [["💧", "Water, water,"], ["🍵", "tea or milk?"], ["🍳", "Breakfast, lunch,"], ["🍽️", "and dinner, yummy!"]] },
-    { id: "3-b6-5", ad: "Ne istersin?", sayfa: "166-172", anlat: "Ne istediğini sormak için *What do you want?* deriz. Cevap verirken *I want some soup.* deriz. Sipariş verirken *I'll take a sandwich.* da diyebiliriz. Acıktıysak *I'm hungry.*, susadıysak *I'm thirsty.*, doyduysak *I'm full.* deriz.", k: [
+    { id: "3-b6-5", ad: "Ne istersin?", anlat: "Ne istediğini sormak için *What do you want?* deriz. Cevap verirken *I want some soup.* deriz. Sipariş verirken *I'll take a sandwich.* da diyebiliriz. Acıktıysak *I'm hungry.*, susadıysak *I'm thirsty.*, doyduysak *I'm full.* deriz.", k: [
       ["What do you want?", "🤔", "Ne istersin?", "Emma, what do you want for lunch?", "Emma, öğle yemeğinde ne istersin?"],
       ["I want some soup.", "🍲", "Biraz çorba istiyorum.", "It's cold today. I want some soup.", "Bugün hava soğuk. Biraz çorba istiyorum."],
       ["I'll take a sandwich.", "🥪", "Bir sandviç alacağım.", "I'm not very hungry. I'll take a sandwich.", "Çok aç değilim. Bir sandviç alacağım."],
@@ -783,7 +783,7 @@ window.ING_YOL = [
       ["waiter", "🤵", "garson (erkek)", "The waiter brings the soup.", "Garson çorbayı getirir."],
       ["waitress", "🤵‍♀️", "garson (kadın)", "The waitress says hello.", "Kadın garson merhaba der."]],
       tek: [["🤔", "What do you want?"], ["🍲", "I want some soup!"], ["😋", "I'm hungry, I'm thirsty,"], ["😌", "now I'm full, whoop!"]] },
-    { id: "3-b6-6", ad: "Restoranda", sayfa: "170-178", anlat: "Restoranda kullanılan ifadeleri öğreniyoruz. Menüyü istemek için *Can I see the menu, please?*, hesabı istemek için *Can I have the bill, please?* deriz. Yemekten önce *Enjoy your meal!* yani afiyet olsun deriz.", k: [
+    { id: "3-b6-6", ad: "Restoranda", anlat: "Restoranda kullanılan ifadeleri öğreniyoruz. Menüyü istemek için *Can I see the menu, please?*, hesabı istemek için *Can I have the bill, please?* deriz. Yemekten önce *Enjoy your meal!* yani afiyet olsun deriz.", k: [
       ["Have you got any eggs?", "❓🥚", "Hiç yumurtanız var mı?", "Have you got any eggs? Yes, we have.", "Hiç yumurtanız var mı? Evet, var."],
       ["Can I see the menu, please?", "📋", "Menüyü görebilir miyim, lütfen?", "Hello! Can I see the menu, please?", "Merhaba! Menüyü görebilir miyim, lütfen?"],
       ["Can I have the bill, please?", "🧾", "Hesabı alabilir miyim, lütfen?", "Thank you! Can I have the bill, please?", "Teşekkürler! Hesabı alabilir miyim, lütfen?"],
