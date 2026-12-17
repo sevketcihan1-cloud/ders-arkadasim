@@ -49,6 +49,13 @@ if __name__ == "__main__":
             yakin = difflib.get_close_matches(temiz(b), list(tb), n=1, cutoff=0.9)
             if yakin:
                 e = tb[yakin[0]]; print("YAKIN ESLESME:", b, "->", e[0])
+        if not e:  # baslik kisaltilmis olabilir: ayni "N. Sinif Ders" icinde yalniz konu adini karsilastir
+            par = [x.strip() for x in b.split("|")]
+            if len(par) >= 2:
+                aday = {temiz(v[2].split("|")[0]): v for k2, v in tb.items() if temiz(par[1]) in k2}
+                yakin = difflib.get_close_matches(temiz(par[0]), list(aday), n=1, cutoff=0.75)
+                if yakin:
+                    e = aday[yakin[0]]; print("YAKIN ESLESME (konu adi):", b, "->", e[0])
         if not e:
             eslesmeyen.append(b); continue
         vid, tur, baslik = e
