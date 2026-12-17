@@ -22,7 +22,12 @@ window.SITE_AYARLARI = {
   // ---- YouTube ----
   youtubeKanalUrl: "https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA",
   // Videolar: { id: "YouTube video kodu", baslik: "..." } listesi. Boşken "yakında" kutusu görünür.
-  videolar: [],
+  videolar: [
+    { id: "TSVhCKO6j1w", baslik: "Saatleri Öğreniyorum · 3. Sınıf Matematik" },
+    { id: "PZb3l3Rx944", baslik: "Basamak Değeri Nedir? · 3. Sınıf Matematik" },
+    { id: "KJavAv38zMY", baslik: "Kesirler: Yarım ve Çeyrek · 3. Sınıf Matematik" },
+    { id: "FnwGJ-gN3JA", baslik: "Maddenin Hâlleri · 4. Sınıf Fen Bilimleri" }
+  ],
 
   // ---- Hakkımızda (taslak metin; onaylanınca güncellenir) ----
   hakkimizda: {

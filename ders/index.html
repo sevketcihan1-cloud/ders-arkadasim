@@ -111,6 +111,12 @@ a{color:var(--vurgu)}
 .detay-ic{padding:14px;display:flex;flex-direction:column;gap:12px;background:var(--kagit);border-radius:0 0 10px 10px}
 .detay-ic ol{margin:6px 0;padding-left:1.4em;display:flex;flex-direction:column;gap:4px}
 .detay-sonuc{font-weight:800;color:var(--dogru)}
+.videolar-konu{margin:14px 0}.videolar-konu h2{font-size:1.15rem;margin-bottom:8px}
+.yt-izgara{display:grid;gap:12px}@media (min-width:700px){.yt-izgara{grid-template-columns:repeat(2,1fr)}}
+.yt-oynat,.yt-kart iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;overflow:hidden;background:#000;padding:0;cursor:pointer}
+.yt-oynat img{width:100%;height:100%;object-fit:cover;display:block}
+.yt-dugme{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:48px;border-radius:14px;background:#e62117;color:#fff;font-size:1.5rem;display:flex;align-items:center;justify-content:center}
+.yt-kart p{margin-top:6px}
 .kutu.hata{border-left:8px solid var(--yanlis)} .hata-y{font-weight:800;color:var(--yanlis)} .hata-d{font-weight:800;color:var(--dogru)}
 .anlatim.baska{border-style:dashed;border-color:var(--ders)}
 .anlatim.baska h2{font-size:1.05rem;color:var(--ders);letter-spacing:.02em}
@@ -205,6 +211,7 @@ window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] 
 <script src="detay/4-trafik.js?v=1"></script>
 <script src="detay/4-din.js?v=1"></script>
 <script src="ses/liste.js?v=3"></script>
+<script src="videolar.js?v=1"></script>
 <script src="detayses/liste.js?v=3"></script>
 <script src="uretec.js?v=1"></script><script src="cesit.js?v=1"></script>
 <script src="baskayol.js?v=1"></script>
@@ -430,6 +437,23 @@ function blokHtml(b) {
   }
   return "";
 }
+var VIDEO_TUR = { hikaye: "Hikâyeli video", anlatim: "Konu anlatımı videosu", adim: "Adım adım video" };
+function videoHtml(id) {
+  var L = (window.VIDEOLAR || {})[id]; if (!L || !L.length) return "";
+  var adimNo = 0;
+  return '<section class="videolar-konu"><h2>🎬 Bu konunun videoları</h2><div class="yt-izgara">' + L.map(function (v) {
+    var tur = VIDEO_TUR[v.tur] || "Video"; if (v.tur === "adim") tur += " " + (++adimNo);
+    return '<div class="yt-kart"><button type="button" class="yt-oynat" data-yt="' + kac(v.id) + '" aria-label="' + kac(v.ad) + ' videosunu oynat"><img src="https://i.ytimg.com/vi/' + kac(v.id) + '/hqdefault.jpg" alt="" loading="lazy"><span class="yt-dugme">▶</span></button><p><b>' + kac(tur) + '</b><br><span class="soluk kucuk">' + kac(v.ad) + '</span></p></div>';
+  }).join("") + '</div></section>';
+}
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-yt]"); if (!b) return;
+  var f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(b.getAttribute("data-yt")) + "?autoplay=1&rel=0";
+  f.title = b.getAttribute("aria-label") || "Video"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+  var s = document.getElementById("ses"); if (s) s.pause(); if (typeof baskaSus === "function") baskaSus();
+  b.replaceWith(f);
+});
 function detayDugme(ad, yazi) {
   if (!(window.DETAY_SES || {})[ad]) return "";
   return '<div style="margin:6px 0"><button type="button" class="dugme ikincil" data-bses="detayses/' + ad + '">' + yazi + "</button></div>";
@@ -471,7 +495,7 @@ function konuEkrani(id) {
   var m = DERSLER[K.ders], k = K.konu;
   yolYaz([[K.sinif + ". Sınıf", "ana"], [m.ad, "s" + K.sinif + "-" + K.ders], [k.ad, ""]]);
   var liste = dersKonulari(K.sinif, K.ders), i = liste.indexOf(k), sonraki = liste[i + 1];
-  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div>' + ((window.SESLER || {})[k.id] ? '<div class="dinle"><button type="button" class="dugme" id="dinle">🔊 Dinle</button><span class="soluk kucuk" id="dinle-yazi">Konuyu sesli dinleyebilirsin.</span><audio id="ses" controls preload="none" hidden src="ses/' + k.id + '.mp3?v=2"></audio></div>' : "") + ((window.ANLATIM || {})[k.id] ? '<div class="dinle" id="ha-kutu"><button type="button" class="dugme" id="ha-ac">🎬 Hareketli anlatımı izle</button><span class="soluk kucuk">' + kac(window.ANLATIM[k.id].ad) + ' · yaklaşık ' + Math.round(window.ANLATIM[k.id].sahneler.reduce(function (a, x) { return a + x.s; }, 0) / 60 * 2) / 2 + ' dakika</span></div><div id="ha-yer"></div>' : "") + '<article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article>' + detayHtml(k.id) + baskaYolHtml(k.id) + '<div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + ((window.URETEC || {})[k.id] ? '<button type="button" class="dugme ikincil" data-git="alistir-' + k.id + '">🎲 Yeni sorularla alıştır (10 soru)</button>' : "") + (window.CESIT ? '<button type="button" class="dugme ikincil" data-git="cesit-' + k.id + '">🧩 Farklı türde sorular (10 soru)</button>' : "") + (k.id === "3mat-11" || k.id === "4mat-05" ? '<a class="dugme ikincil" style="text-decoration:none;display:inline-flex;align-items:center" href="../carpim/">✖️ Çarpım Tablosu Ustası</a>' : "") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + '<button type="button" class="dugme ' + (islendi(k.id) ? "yesil" : "ikincil") + '" data-isaret="' + k.id + '">' + (islendi(k.id) ? "✅ Okulda işledik" : "☐ Okulda işledik diye işaretle") + "</button></div></div>";
+  var h = '<div style="--ders:var(' + m.renk + ');display:contents"><div><p class="soluk kucuk">' + kac(K.unite.ad) + "</p><h1>" + kac(k.simge) + " " + kac(k.ad) + '</h1><p class="soluk">' + metin(k.ozet) + '</p></div>' + ((window.SESLER || {})[k.id] ? '<div class="dinle"><button type="button" class="dugme" id="dinle">🔊 Dinle</button><span class="soluk kucuk" id="dinle-yazi">Konuyu sesli dinleyebilirsin.</span><audio id="ses" controls preload="none" hidden src="ses/' + k.id + '.mp3?v=2"></audio></div>' : "") + ((window.ANLATIM || {})[k.id] ? '<div class="dinle" id="ha-kutu"><button type="button" class="dugme" id="ha-ac">🎬 Hareketli anlatımı izle</button><span class="soluk kucuk">' + kac(window.ANLATIM[k.id].ad) + ' · yaklaşık ' + Math.round(window.ANLATIM[k.id].sahneler.reduce(function (a, x) { return a + x.s; }, 0) / 60 * 2) / 2 + ' dakika</span></div><div id="ha-yer"></div>' : "") + videoHtml(k.id) + '<article class="anlatim">' + k.anlatim.map(blokHtml).join("") + '</article>' + detayHtml(k.id) + baskaYolHtml(k.id) + '<div class="dugmeler">' + testler(k).map(function (t, j) { var e = testEn(k.id, j); return '<button type="button" class="dugme' + (j ? " ikincil" : "") + '" data-git="test-' + k.id + (j ? "-t" + (j + 1) : "") + '">Test ' + (j + 1) + " (" + t.length + " soru)" + (e !== null ? " · %" + Math.round(e * 100) : "") + "</button>"; }).join("") + ((window.URETEC || {})[k.id] ? '<button type="button" class="dugme ikincil" data-git="alistir-' + k.id + '">🎲 Yeni sorularla alıştır (10 soru)</button>' : "") + (window.CESIT ? '<button type="button" class="dugme ikincil" data-git="cesit-' + k.id + '">🧩 Farklı türde sorular (10 soru)</button>' : "") + (k.id === "3mat-11" || k.id === "4mat-05" ? '<a class="dugme ikincil" style="text-decoration:none;display:inline-flex;align-items:center" href="../carpim/">✖️ Çarpım Tablosu Ustası</a>' : "") + (sonraki ? '<button type="button" class="dugme ikincil" data-git="konu-' + sonraki.id + '">Sonraki konu: ' + kac(sonraki.ad) + "</button>" : "") + '<button type="button" class="dugme ' + (islendi(k.id) ? "yesil" : "ikincil") + '" data-isaret="' + k.id + '">' + (islendi(k.id) ? "✅ Okulda işledik" : "☐ Okulda işledik diye işaretle") + "</button></div></div>";
   sayfa.innerHTML = h;
   Array.prototype.forEach.call(sayfa.querySelectorAll("[data-baska]"), function (b) {
     b.addEventListener("click", function () {
