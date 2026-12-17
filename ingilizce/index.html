@@ -215,7 +215,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 <div id="tost" role="status"></div>
 <canvas id="konfeti"></canvas>
 <script src="kelimeler.js?v=8"></script>
-<script src="kurallar.js?v=1"></script>
+<script src="kurallar.js?v=2"></script>
 <script src="harfler.js?v=1"></script>
 <script src="../hesap.js?v=2"></script>
 <script>
@@ -2247,6 +2247,16 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   function kuralUst(oran, renk) {
     return `<div class="ders-ust"><button class="kapat" data-kapat aria-label="Çık">✖</button><div class="cubuk"><i style="width:${oran}%;background:${renk || "var(--turuncu)"}"></i></div></div>`;
   }
+  // Yöntem bölümü (isteğe bağlı): adım adım çözüm, sık hatalar, başka bir yoldan düşün
+  function yontemHtml(y) {
+    const adim = (y.adim || []).map((a) => `<div style="display:flex;gap:8px;margin-top:6px"><b style="color:#1e3a8a;min-width:70px">${esc(a[0])}</b><span>${notHtml(a[1])}</span></div>`).join("");
+    const hata = (y.hata || []).map((h) => `<div style="margin-top:6px"><s style="color:#b91c1c">${esc(h[0])}</s> → <b style="color:#166534">${esc(h[1])}</b> · ${notHtml(h[2])}</div>`).join("");
+    return `<div class="kart" style="width:100%;max-width:360px;padding:14px;margin-top:12px;text-align:left;font-size:16px;line-height:1.45">
+      <b>🧭 Adım adım</b>${adim}
+      <b style="display:block;margin-top:12px">⚠️ Sık yapılan hatalar</b>${hata}
+      ${y.farkli ? `<b style="display:block;margin-top:12px">🔄 Başka bir yoldan düşün</b><div style="margin-top:6px">${notHtml(y.farkli)}</div>` : ""}
+    </div>`;
+  }
   // 1) Kısa açıklama
   function kuralAc(r, sonra) {
     aktif = true;
@@ -2255,6 +2265,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
       <h1 class="baslik" style="font-size:28px">${esc(r.ad)}</h1>
       <div class="kart" style="width:100%;max-width:360px;padding:16px;margin-top:12px;text-align:left;font-size:18px;line-height:1.5">${notHtml(r.aciklama)}</div>
       <div class="not-kutu">💡 ${notHtml(r.ipucu)}</div>
+      ${r.yontem ? yontemHtml(r.yontem) : ""}
       <div style="display:flex;gap:14px;justify-content:center;margin-top:14px"><button class="ses" data-dinle aria-label="Dinle">🔊</button></div>
       <button class="btn genis" style="margin-top:auto;max-width:360px" data-ileri>Örneklere bak ▶</button></div>`);
     ekran.style.background = "#fff7ed";

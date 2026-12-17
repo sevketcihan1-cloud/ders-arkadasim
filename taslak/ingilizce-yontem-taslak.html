@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ders Arkadaşım İngilizce – Yöntemli ders taslağı (a / an)</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;font-weight:700;color:#1e293b;background:#f1f5f9;padding:18px 14px 60px}
+.wrap{max-width:720px;margin:0 auto}
+.ust{background:linear-gradient(135deg,#60a5fa,#a78bfa);color:#fff;border-radius:24px;padding:18px;text-align:center}
+.ust h1{font-size:26px;margin:4px 0}
+.blok{background:#fff;border-radius:22px;padding:18px;margin-top:16px;box-shadow:0 3px 0 #cbd5e1}
+.blok h2{font-size:19px;margin-bottom:8px}
+.etiket{display:inline-block;font-size:12px;border-radius:999px;padding:3px 10px;margin-bottom:6px;background:#e0e7ff;color:#3730a3}
+.not{font-size:16px;line-height:1.5;color:#334155;font-weight:600}
+.adim{display:flex;gap:10px;background:#eff6ff;border-radius:14px;padding:10px;margin-top:8px;font-size:16px;line-height:1.4}
+.adim b{color:#1e3a8a;min-width:70px}
+.hata{background:#fef2f2;border-radius:14px;padding:10px 12px;margin-top:8px;font-size:16px}
+.hata s{color:#b91c1c}
+.dogru{color:#166534;font-weight:900}
+.soru{font-size:18px;font-weight:900;margin:12px 0 6px}
+.sec{display:block;width:100%;text-align:left;margin:6px 0;background:#fff;border:3px solid #cbd5e1;border-radius:14px;padding:10px 12px;font-size:17px;font-weight:800;font-family:inherit;cursor:pointer}
+.sec.ok{border-color:#22c55e;background:#dcfce7}
+.sec.no{border-color:#f87171;background:#fee2e2}
+.geri{min-height:24px;font-size:16px;font-weight:800;margin-top:8px}
+.kucuk{font-size:13px;color:#64748b;text-align:center;margin-top:18px}
+</style></head><body><div class="wrap">
+
+<div class="ust">
+  <small>Ders Arkadaşım İngilizce · 3. Sınıf · Yöntemli örnek</small>
+  <h1>a / an: Kural neden harfe değil sese bağlı?</h1>
+</div>
+
+<div class="blok">
+  <span class="etiket">1 · Kısa anlatım</span>
+  <p class="not">“Bir” anlamına gelen <b>a</b> ve <b>an</b>, kelimenin <b>ilk sesine</b> bakılarak seçilir. Harfe değil sese bak: <b>apple</b> “a” harfiyle başlar ama “e” sesiyle başlar, bu yüzden <b>an apple</b>.</p>
+</div>
+
+<div class="blok">
+  <span class="etiket">2 · Adım adım çözümlü örnek</span>
+  <p class="not">Örnek: <b>___ umbrella</b> (şemsiye)</p>
+  <div class="adim"><b>1. adım</b><span>Kelimeyi yüksek sesle söyle: “umbrella”.</span></div>
+  <div class="adim"><b>2. adım</b><span>İlk ses ne? “ʌ” sesi. Bu bir ünlü sesi (a, e, i, o, u gibi).</span></div>
+  <div class="adim"><b>3. adım</b><span>Ünlü sesle başlıyorsa <b>an</b> kullanılır.</span></div>
+  <div class="adim"><b>Cevap</b><span><b>an umbrella</b> (bir şemsiye)</span></div>
+</div>
+
+<div class="blok">
+  <span class="etiket">3 · Sık yapılan hatalar</span>
+  <div class="hata"><s>a apple</s> → <span class="dogru">an apple</span> · Harfle değil sesle karar ver.</div>
+  <div class="hata"><s>an dog</s> → <span class="dogru">a dog</span> · “d” ünsüz sesidir.</div>
+  <div class="hata"><s>a hour</s> → <span class="dogru">an hour</span> · “h” sessiz, ilk ses “aʊ”.</div>
+  <div class="hata"><s>an university</s> → <span class="dogru">a university</span> · “u” burada “ju” sesiyle başlar, ünsüz gibi okunur.</div>
+</div>
+
+<div class="blok">
+  <span class="etiket">4 · Başka bir yoldan düşün</span>
+  <p class="not">Bir kelimenin ilk harfine değil, ilk sesine bakmak yeterli. Bir kural kartı yap: “Ağzım ünlüyle açılıyor mu? → an. Ünsüzle mi? → a.” Kelimeleri sesli söyleyerek kendin test et.</p>
+</div>
+
+<div class="blok test" id="test">
+  <span class="etiket">5 · Mini test</span>
+  <div id="soruAlan"></div>
+  <div class="geri" id="geri"></div>
+  <button class="sec" id="sonraki" style="display:none;background:#2563eb;color:#fff;border:0;text-align:center">Sonraki soru</button>
+  <div id="skor" style="font-size:20px;font-weight:900;color:#166534;text-align:center;margin-top:10px"></div>
+</div>
+
+<p class="kucuk">TASLAK · Sitede yayında değil. Ses dosyası yok.</p>
+</div>
+
+<script>
+const sorular = [
+  { s: "___ elephant", sec: ["a", "an"], d: "an", n: "elephant e sesiyle başlar → an." },
+  { s: "___ table", sec: ["a", "an"], d: "a", n: "table t sesiyle başlar → a." },
+  { s: "___ hour", sec: ["a", "an"], d: "an", n: "hour sessiz h, ilk ses ünlü → an." },
+  { s: "___ uniform", sec: ["a", "an"], d: "a", n: "uniform “ju” sesiyle başlar, ünsüz gibi → a." },
+  { s: "___ orange", sec: ["a", "an"], d: "an", n: "orange o sesiyle başlar → an." }
+];
+let i = 0, puan = 0;
+const alan = document.getElementById("soruAlan"), geri = document.getElementById("geri"),
+      son = document.getElementById("sonraki"), skor = document.getElementById("skor");
+function goster() {
+  const q = sorular[i];
+  alan.innerHTML = '<div class="soru">' + (i + 1) + ". " + q.s + "</div>" +
+    q.sec.map(c => '<button class="sec" data-c="' + c + '">' + c + "</button>").join("");
+  geri.textContent = ""; son.style.display = "none";
+  alan.querySelectorAll(".sec").forEach(b => b.onclick = () => secildi(b, q));
+}
+function secildi(b, q) {
+  alan.querySelectorAll(".sec").forEach(x => x.onclick = null);
+  if (b.dataset.c === q.d) { b.classList.add("ok"); puan++; geri.textContent = "Great job! " + q.n; }
+  else { b.classList.add("no");
+    alan.querySelectorAll(".sec").forEach(x => { if (x.dataset.c === q.d) x.classList.add("ok"); });
+    geri.textContent = "Doğrusu: " + q.d + ". " + q.n; }
+  son.style.display = "block";
+  son.textContent = i < sorular.length - 1 ? "Sonraki soru" : "Bitir";
+}
+son.onclick = () => {
+  i++;
+  if (i < sorular.length) goster();
+  else { alan.innerHTML = ""; geri.textContent = ""; son.style.display = "none";
+    skor.textContent = "Sonuç: " + puan + " / " + sorular.length; }
+};
+goster();
+</script>
+</body></html>
