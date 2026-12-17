@@ -1,4 +1,4 @@
-// English School kural kartları (3. sınıf · A1). Bonny English 3'teki "Learn" kutularının konularını izler;
+// İngilizce kural kartları (3. sınıf · A1). 3. sınıf yardımcı kitap konularını izler;
 // açıklamalar, örnekler ve sorular programa özgüdür.
 // aciklama: *...* içindeki kısım İngilizce okunur.
 // ornek: [resim, İngilizce cümle (*...* kuralın parçası, renklenir), Türkçesi]
@@ -8,6 +8,11 @@ window.ING_KURAL = [
   { id: "k3-a-an", sinif: 3, ad: "a / an", tr: "Bir", sayfa: "22", ikon: "a\nan",
     aciklama: "Bir şeyden bir tane olduğunu söylerken kelimenin önüne *a* ya da *an* koyarız. Kelime a, e, i, o, u sesiyle başlıyorsa *an*, başka bir sesle başlıyorsa *a* deriz.",
     ipucu: "*an* + a, e, i, o, u: *an apple*, *an office*. Diğerleri *a*: *a gym*, *a cat*.",
+    yontem: {
+      adim: [["1. adım", "Kelimeyi yüksek sesle söyle: *umbrella*."], ["2. adım", "İlk ses ünlü mü (a, e, i, o, u gibi)? Evet → *an*. Hayır → *a*."], ["Cevap", "*an umbrella* (bir şemsiye)"]],
+      hata: [["a apple", "an apple", "harfle değil sesle karar ver"], ["an dog", "a dog", "d ünsüz sesidir"], ["a hour", "an hour", "h sessiz, ilk ses ünlü"], ["an university", "a university", "u burada *ju* sesiyle başlar"]],
+      farkli: "Kelimenin ilk harfine değil, ilk sesine bak. Kendine şunu sor: *Ağzım ünlüyle mi açılıyor?* Evet → *an*. Hayır → *a*. Kelimeleri sesli söyleyerek kendin test et."
+    },
     ozet: "a, e, i, o, u ile başlıyorsa an; diğerlerinde a.",
     ornek: [["🍎", "This is *an* apple.", "Bu bir elma."], ["🏀", "This is *a* gym.", "Bu bir spor salonu."], ["🗂️", "That is *an* office.", "Şu bir ofis."], ["🐱", "I have got *a* cat.", "Bir kedim var."]],
     sec: [["🍎", "This is ___ apple.", ["a", "an"], "an", "apple a harfiyle başlıyor → an"],
@@ -23,6 +28,11 @@ window.ING_KURAL = [
   { id: "k3-this-that", sinif: 3, ad: "This / That", tr: "Bu / Şu", sayfa: "26", ikon: "this\nthat",
     aciklama: "Yakındaki bir şeyi gösterirken *this*, uzaktaki bir şeyi gösterirken *that* deriz. Soru sorarken *What is this?* Bu nedir? ya da *What is that?* Şu nedir? deriz.",
     ipucu: "Elinin yanında mı? → *this*. Uzakta mı? → *that*.",
+    yontem: {
+      adim: [["1. adım", "Şeyin yerine bak: elinin yanında mı, uzakta mı?"], ["2. adım", "Yakındaysa *this*, uzaktaysa *that*."], ["Cevap", "*This is my book.* (kitap elimde)"]],
+      hata: [["This is a school.", "That is a school.", "okul uzaktaysa that"], ["That is my pencil.", "This is my pencil.", "kalem elimdeyse this"], ["What is this? It is a bus.", "What is that? It is a bus.", "otobüs uzaktaysa that"]],
+      farkli: "Konuşmadaki kişiye değil, şeyin yerine bak. *this* ve *that* kişiye göre değil, mesafeye göre seçilir. Bir de *these* ve *those* çoğulu için vardır: *these books*, *those trees*."
+    },
     ozet: "Yakında this (bu), uzakta that (şu).",
     ornek: [["👇📕", "*This* is my book.", "Bu benim kitabım."], ["👉🏫", "*That* is a school.", "Şu bir okul."], ["👇❓", "What is *this*? It is a pencil.", "Bu nedir? Bu bir kalem."], ["👉❓", "What is *that*? It is a gym.", "Şu nedir? Şu bir spor salonu."]],
     sec: [["👇✏️", "___ is my pencil. (yakında)", ["This", "That"], "This", "kalem yakında → this"],
@@ -36,6 +46,11 @@ window.ING_KURAL = [
   { id: "k3-must", sinif: 3, ad: "must / mustn't", tr: "Kurallar", sayfa: "28", ikon: "!",
     aciklama: "Kuralları söylerken yapılması gerekenler için *must*, yapılmaması gerekenler için *mustn't* deriz. *You must be quiet.* Sessiz olmalısın. *You mustn't run in the corridor.* Koridorda koşmamalısın.",
     ipucu: "İyi bir davranış mı? → *must*. Yasak mı? → *mustn't*.",
+    yontem: {
+      adim: [["1. adım", "Bu bir kural mı, yoksa yasak mı? Doğru davranışsa *must*."], ["2. adım", "Yapılmaması gerekiyorsa *mustn't*."], ["Cevap", "*You mustn't run in the corridor.* (koridorda koşma)"]],
+      hata: [["You must run in the corridor.", "You mustn't run in the corridor.", "koşmak yasak olduğu için mustn't"], ["You mustn't listen to the teacher.", "You must listen to the teacher.", "dinlemek iyi davranış → must"]],
+      farkli: "*must* bir kişinin kendi iç zorunluluğunu da anlatabilir: *I must go now.* Şimdi gitmeliyim. Yani sadece kuralı değil, bir gereksinimi de söyler."
+    },
     ozet: "Yapılmalı: must. Yapılmamalı: mustn't.",
     ornek: [["🤫", "You *must* be quiet in the library.", "Kütüphanede sessiz olmalısın."], ["🏃‍♂️🚫", "You *mustn't* run in the corridor.", "Koridorda koşmamalısın."], ["👂", "You *must* listen to the teacher.", "Öğretmeni dinlemelisin."], ["⚽🚫", "You *mustn't* play football in the classroom.", "Sınıfta futbol oynamamalısın."]],
     sec: [["👂", "You ___ listen to the teacher.", ["must", "mustn't"], "must", "öğretmeni dinlemek iyi bir davranış → must"],
@@ -49,6 +64,11 @@ window.ING_KURAL = [
   { id: "k3-how-old", sinif: 3, ad: "How old…? he / she", tr: "Kaç yaşında?", sayfa: "34", ikon: "8?",
     aciklama: "Yaş sormak için *How old are you?* deriz. Cevap: *I am nine years old.* Bir erkek için *he*, bir kız için *she* deriz: *How old is she?* Cevap: *She is eight.*",
     ipucu: "Erkek → *he*, kız → *she*. *I am*, *he is*, *she is*.",
+    yontem: {
+      adim: [["1. adım", "Soru: *How old are you?* ya da *How old is he/she?*"], ["2. adım", "Cevap için kişiye bak: sen → *I am*, erkek → *He is*, kız → *She is*."], ["Cevap", "*How old is she? She is eight.*"]],
+      hata: [["I is nine.", "I am nine.", "I ile her zaman am"], ["How old are she?", "How old is she?", "tek kişi için is"], ["He are seven.", "He is seven.", "he ile is"]],
+      farkli: "Yaşı sayının ardına *years old* ekleyerek de söyleyebilirsin: *I am nine years old.* Yaş sormada *How old* sadece yaşı sorar, sayıyı değil."
+    },
     ozet: "I am · he is · she is. How old are you? I am nine.",
     ornek: [["🎂", "How old *are you*? *I am* nine years old.", "Kaç yaşındasın? Dokuz yaşındayım."], ["👦", "How old *is he*? *He is* seven.", "O kaç yaşında? Yedi yaşında."], ["👧", "How old *is she*? *She is* eight.", "O kaç yaşında? Sekiz yaşında."], ["👵", "*She is* seventy years old.", "O yetmiş yaşında."]],
     sec: [["👦", "How old is he? ___ is seven.", ["He", "She"], "He", "erkek çocuk → he"],
@@ -62,6 +82,11 @@ window.ING_KURAL = [
   { id: "k3-there-is", sinif: 3, ad: "There is / There are", tr: "Var", sayfa: "38", ikon: "is\nare",
     aciklama: "Bir yerde bir şey var demek için kullanırız. Bir tane varsa *There is*, çok varsa *There are* deriz. Soru sorarken yer değiştirir: *Is there a cake?* Cevap: *Yes, there is.*",
     ipucu: "1 tane → *There is*. Çok → *There are*. Çoğul kelimeler genelde s ile biter: balloon*s*.",
+    yontem: {
+      adim: [["1. adım", "Kaç tane var, say."], ["2. adım", "Bir tane → *There is*. Birden çok → *There are*."], ["Cevap", "*There are three balloons.* (üç balon)"]],
+      hata: [["There is two apples.", "There are two apples.", "iki elma çok → are"], ["There are a cake.", "There is a cake.", "tek pasta → is"], ["Are there a cake?", "Is there a cake?", "tek şey → Is"]],
+      farkli: "Soruda *there* ile *is/are* yer değiştirir. Cevap da aynı kelimeyle verilir: *Are there four birds? Yes, there are.*"
+    },
     ozet: "Tek şey: There is. Çok şey: There are.",
     ornek: [["🎂", "*There is* a cake.", "Bir pasta var."], ["🎈🎈🎈", "*There are* three balloons.", "Üç balon var."], ["🎁", "*There is* a gift for Emily.", "Emily için bir hediye var."], ["🕯️🕯️🕯️🕯️", "*There are* four candles.", "Dört mum var."], ["🎂❓", "*Is there* a cake? Yes, there is.", "Pasta var mı? Evet, var."]],
     sec: [["🐶🐶🐶🐶🐶", "There ___ five dogs.", ["is", "are"], "are", "5 köpek = çok → are"],
@@ -77,6 +102,11 @@ window.ING_KURAL = [
   { id: "k3-my-your", sinif: 3, ad: "my / your / his / her", tr: "Benim, senin…", sayfa: "58", ikon: "my",
     aciklama: "Bir şeyin kimin olduğunu söylüyoruz. *my* benim, *your* senin, *his* onun (erkek), *her* onun (kız), *our* bizim, *their* onların demektir.",
     ipucu: "Erkeğin eşyası → *his*. Kızın eşyası → *her*.",
+    yontem: {
+      adim: [["1. adım", "Kimin olduğunu sor: ben, sen, o, biz…"], ["2. adım", "Erkekse *his*, kızsa *her*, bensem *my*."], ["Cevap", "*This is Emma. Her dress is red.*"]],
+      hata: [["This is Tom. Her bag is blue.", "This is Tom. His bag is blue.", "Tom erkek → his"], ["I have a cat. Your cat is white.", "I have a cat. My cat is white.", "kendi kedim → my"]],
+      farkli: "*his* ve *her* eşyanın sahibine göre seçilir, eşyaya göre değil. Yani *her bag* da *his bag* da kızın ya da erkeğin çantası olabilir: sahibi kim, ona bak."
+    },
     ozet: "my benim · your senin · his onun (erkek) · her onun (kız) · our bizim · their onların.",
     ornek: [["🙋📏", "This is *my* ruler.", "Bu benim cetvelim."], ["👦📛", "This is Cem. *His* name is Cem.", "Bu Cem. Onun adı Cem."], ["👧🔐", "This is Sude. *Her* locker is pink.", "Bu Sude. Onun dolabı pembe."], ["👨‍👩‍👧🏠", "This is *our* house.", "Bu bizim evimiz."]],
     sec: [["👦", "This is Tom. ___ bag is blue.", ["His", "Her"], "His", "Tom erkek → his"],
@@ -90,6 +120,11 @@ window.ING_KURAL = [
   { id: "k3-have-got", sinif: 3, ad: "have got / has got", tr: "Sahip olmak", sayfa: "83, 87", ikon: "has\ngot",
     aciklama: "Bir şeyimiz olduğunu söylerken *have got* deriz: *I have got a cat.* Kısası *I've got*. He, she ve it için *has got* deriz: *She has got green eyes.*",
     ipucu: "I, you, we, they → *have got*. He, she, it → *has got*.",
+    yontem: {
+      adim: [["1. adım", "Kişiyi bul: I, you, we, they mı? He, she, it mi?"], ["2. adım", "Birincisinde *have got*, ikincisinde *has got*."], ["Cevap", "*She has got green eyes.*"]],
+      hata: [["She have got long hair.", "She has got long hair.", "she ile has"], ["I has got a cat.", "I have got a cat.", "I ile have"], ["The dog have got a long tail.", "The dog has got a long tail.", "the dog = it → has"]],
+      farkli: "*have got* kısaca *'ve got* yazılır: *I've got a cat*. Konuşurken de bu kısa biçimi kullanırız, ama *has got* kısaltılmaz (*She's got* olur)."
+    },
     ozet: "I/you/we/they have got · he/she/it has got.",
     ornek: [["🙋🐱", "I *have got* a cat.", "Bir kedim var."], ["👧👁️", "She *has got* green eyes.", "Onun yeşil gözleri var."], ["👦💇", "He *has got* short hair.", "Onun kısa saçı var."], ["👫🐶", "They *have got* a big dog.", "Onların büyük bir köpeği var."]],
     sec: [["👧", "She ___ long hair.", ["have got", "has got"], "has got", "she → has got"],
@@ -103,6 +138,11 @@ window.ING_KURAL = [
   { id: "k3-whose", sinif: 3, ad: "Whose…? 's", tr: "Kimin?", sayfa: "35, 91", ikon: "'s",
     aciklama: "Bir şeyin kimin olduğunu sormak için *Whose is this?* deriz. Cevap verirken ismin sonuna *'s* ekleriz: *It is Tom's bag.* Tom'un çantası.",
     ipucu: "İsim + *'s* = -in, -ın: Emma*'s* = Emma'nın.",
+    yontem: {
+      adim: [["1. adım", "Kimin olduğunu sor: *Whose is this?*"], ["2. adım", "Cevabında isme *'s* ekle: *Tom's bag*."], ["Cevap", "*It is Sally's birthday.* (Sally'nin doğum günü)"]],
+      hata: [["Whose is this? It is Tom bag.", "It is Tom's bag.", "isme 's eklenir"], ["Who bag is this?", "Whose bag is this?", "kimin → whose"]],
+      farkli: "*'s* yalnızca insanlar için değil, hayvanlar ve bazı şeyler için de kullanılır: *the dog's bowl* köpeğin kâsesi. Kişi adından sonra *'s* ekleyip kime ait olduğunu söylersin."
+    },
     ozet: "Whose? = Kimin? · Tom's bag = Tom'un çantası.",
     ornek: [["🎒❓", "*Whose* bag is this? It is *Tom's* bag.", "Bu kimin çantası? Tom'un çantası."], ["🎂", "*Whose* birthday is it? It is *Sally's* birthday.", "Kimin doğum günü? Sally'nin."], ["🧥", "This is *Emma's* coat.", "Bu Emma'nın montu."], ["👟👟", "*Whose* are these? They are *Bob's* shoes.", "Bunlar kimin? Bob'un ayakkabıları."]],
     sec: [["🎒", "___ bag is this?", ["Who", "Whose"], "Whose", "kimin → whose"],
@@ -115,6 +155,11 @@ window.ING_KURAL = [
   { id: "k3-like", sinif: 3, ad: "like / love / don't like", tr: "Severim", sayfa: "93", ikon: "❤️",
     aciklama: "Sevdiğimiz şeyler için *I like*, çok sevdiklerimiz için *I love* deriz. Sevmediklerimiz için *I don't like* deriz. Soru: *Do you like pizza?* Cevap: *Yes, I do.* ya da *No, I don't.*",
     ipucu: "❤️ *love* > 👍 *like* > 👎 *don't like*.",
+    yontem: {
+      adim: [["1. adım", "Ne kadar seviyorsun? Çok seviyorsan *love*, seviyorsan *like*, sevmiyorsan *don't like*."], ["2. adım", "Soru soruluyorsa *Do you like…?* ile cevapla: *Yes, I do.* ya da *No, I don't.*"], ["Cevap", "*I love ice cream!*"]],
+      hata: [["I like not broccoli.", "I don't like broccoli.", "olumsuz: don't like"], ["Do you like pizza? Yes, I like.", "Do you like pizza? Yes, I do.", "cevapta do kullanılır"], ["Do you likes pizza?", "Do you like pizza?", "do ile fiil yalın kalır"]],
+      farkli: "*like* ve *love* arasındaki fark, bir şeye duyduğun duygunun büyüklüğüdür. Bunu bir cümleyle ölçmek için *really* ekleyebilirsin: *I really like it.*"
+    },
     ozet: "I love ❤️ · I like 👍 · I don't like 👎 · Do you like…? Yes, I do. / No, I don't.",
     ornek: [["🍦❤️", "I *love* ice cream!", "Dondurmaya bayılırım!"], ["🍎👍", "I *like* apples.", "Elmaları severim."], ["🥦👎", "I *don't like* broccoli.", "Brokoli sevmem."], ["🍕❓", "*Do you like* pizza? *Yes, I do.*", "Pizza sever misin? Evet, severim."]],
     sec: [["🍦❤️", "I ___ ice cream!", ["love", "don't like"], "love", "❤️ çok seviyorum → love"],
@@ -127,6 +172,11 @@ window.ING_KURAL = [
   { id: "k3-always", sinif: 3, ad: "always / often / sometimes / never", tr: "Ne sıklıkla?", sayfa: "119", ikon: "⭐",
     aciklama: "Bir işi ne sıklıkla yaptığımızı söylüyoruz. *always* her zaman, *often* sık sık, *sometimes* bazen, *never* asla demektir. Bu kelime fiilden önce gelir: *I always brush my teeth.*",
     ipucu: "⭐⭐⭐ *always* · ⭐⭐ *often* · ⭐ *sometimes* · ☆ *never*.",
+    yontem: {
+      adim: [["1. adım", "İşi ne sıklıkla yaptığını düşün: her zaman, sık sık, bazen, asla."], ["2. adım", "Kelimeyi fiilden önce yaz."], ["Cevap", "*I always brush my teeth.*"]],
+      hata: [["I brush always my teeth.", "I always brush my teeth.", "kelime fiilden önce gelir"], ["I am always go to school.", "I always go to school.", "am ile fiil birlikte kullanılmaz"]],
+      farkli: "*be* fiilinde (am, is, are) bu kelimeler fiilin arkasına gelir: *I am always happy.* Ama diğer fiillerde önüne gelir. Cümleye bakıp fiilin *be* olup olmadığını kontrol et."
+    },
     ozet: "always ⭐⭐⭐ · often ⭐⭐ · sometimes ⭐ · never ☆ · fiilden önce gelir.",
     ornek: [["🪥⭐⭐⭐", "I *always* brush my teeth.", "Her zaman dişlerimi fırçalarım."], ["🎮⭐⭐", "I *often* play games.", "Sık sık oyun oynarım."], ["🍳⭐", "I *sometimes* cook with Mum.", "Bazen annemle yemek yaparım."], ["🏫☆", "I *never* go to school on Sunday.", "Pazar günü asla okula gitmem."]],
     sec: [["⭐⭐⭐", "I ___ wake up early. (her gün)", ["always", "never"], "always", "her gün → always"],
@@ -138,6 +188,11 @@ window.ING_KURAL = [
   { id: "k3-can", sinif: 3, ad: "can / can't", tr: "Yapabilmek", sayfa: "121", ikon: "can",
     aciklama: "Yapabildiklerimiz için *can*, yapamadıklarımız için *can't* deriz: *I can swim, but I can't play the violin.* Soru: *Can you swim?* Cevap: *Yes, I can.* ya da *No, I can't.*",
     ipucu: "Yapabiliyor mu? ✅ *can* · ❌ *can't*. *can*'dan sonra fiil olduğu gibi gelir: *She can sing.*",
+    yontem: {
+      adim: [["1. adım", "Yapabiliyor musun? Evet → *can*, hayır → *can't*."], ["2. adım", "Fiili olduğu gibi yaz: *can swim*, *can sing*."], ["Cevap", "*I can swim, but I can't play the violin.*"]],
+      hata: [["I can swimming.", "I can swim.", "can'dan sonra fiil yalın kalır"], ["She can sings.", "She can sing.", "s eklenmez"]],
+      farkli: "*can* yalnızca yetenek için değil, izin istemek için de kullanılır: *Can I go out?* Dışarı çıkabilir miyim? Cevap: *Yes, you can.*"
+    },
     ozet: "can = yapabilir · can't = yapamaz · Can you…? Yes, I can. / No, I can't.",
     ornek: [["🏊✅", "I *can* swim.", "Yüzebilirim."], ["🎻❌", "I *can't* play the violin.", "Keman çalamam."], ["🎤✅", "She *can* sing.", "O şarkı söyleyebilir."], ["🚴❓", "*Can* you ride a bike? Yes, I *can*.", "Bisiklet sürebilir misin? Evet."]],
     sec: [["🏊✅", "I ___ swim.", ["can", "can't"], "can", "✅ yapabiliyor → can"],
@@ -150,6 +205,11 @@ window.ING_KURAL = [
   { id: "k3-in-on", sinif: 3, ad: "in / on", tr: "İçinde / Üstünde", sayfa: "14", ikon: "in\non",
     aciklama: "Bir şeyin yerini söylüyoruz. *in* içinde, *on* üstünde demektir. *The fish is in the bowl.* Balık kâsenin içinde. *The cat is on the bed.* Kedi yatağın üstünde. Soru: *Where is the cat?*",
     ipucu: "Kutunun içinde → *in*. Masanın üstünde → *on*.",
+    yontem: {
+      adim: [["1. adım", "Nesne nerede? İçinde mi, üstünde mi?"], ["2. adım", "İçindeyse *in*, üstündeyse *on*."], ["Cevap", "*The cat is on the bed.* (kedi yatağın üstünde)"]],
+      hata: [["The fish is on the bowl.", "The fish is in the bowl.", "kâsenin içinde → in"], ["The cat is in the bed.", "The cat is on the bed.", "yatağın üstünde → on"]],
+      farkli: "Kelime hangi nesnenin üstünde olduğuna bağlı değil, nesnenin *içinde* mi *üstünde* mi olduğuna bağlı. Aynı yer için bile farklı kelimeler kullanılabilir: *on the table* masanın üstünde, *in the box* kutunun içinde."
+    },
     ozet: "in = içinde · on = üstünde · Where is…? = … nerede?",
     ornek: [["🐟🫙", "The fish is *in* the bowl.", "Balık kâsenin içinde."], ["🐱🛏️", "The cat is *on* the bed.", "Kedi yatağın üstünde."], ["🐰🎩", "The rabbit is *in* the hat.", "Tavşan şapkanın içinde."], ["🐢🪨", "The turtle is *on* the rock.", "Kaplumbağa kayanın üstünde."]],
     sec: [["🐟🫙", "The fish is ___ the bowl.", ["in", "on"], "in", "kâsenin içinde → in"],
