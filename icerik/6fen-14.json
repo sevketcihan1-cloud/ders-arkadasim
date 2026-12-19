@@ -1,0 +1,866 @@
+{
+ "id": "6fen-14",
+ "ad": "Işığın Yansıması",
+ "simge": "🔦",
+ "ozet": "Işığın yüzeye çarpıp geri dönmesini, düzgün ve dağınık yansımayı ve gelme açısı ile yansıma açısının eşitliğini öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Güneşli bir günde saatinin camı duvarda oynaşan bir ışık lekesi yapar. Bileğini oynatınca leke de kaçar. Işık kaynağı saat değildir; Güneş'ten gelen ışık camdan geri dönmüştür. Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine **yansıma** denir."
+  },
+  {
+   "t": "p",
+   "m": "5. sınıftan hatırla: Işık doğrusal yayılır ve ışınlarla gösterilir. Kendisi ışık üretmeyen cisimleri de yansıma sayesinde görürüz. Kitaba çarpan ışık yansıyıp gözüne gelir. Ay da ışık kaynağı değildir; Güneş ışığını yansıtır."
+  },
+  {
+   "t": "baslik",
+   "m": "Düzgün ve dağınık yansıma"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Düzgün yansıma",
+    "Dağınık yansıma"
+   ],
+   "sat": [
+    [
+     "Yüzey",
+     "Pürüzsüz ve parlak",
+     "Pürüzlü"
+    ],
+    [
+     "Paralel gelen ışınlar",
+     "Yine paralel yansır",
+     "Farklı yönlere yansır"
+    ],
+    [
+     "Görüntü",
+     "Net görüntü oluşur",
+     "Net görüntü oluşmaz"
+    ],
+    [
+     "Örnek",
+     "Ayna, durgun su, düzgün metal yüzey",
+     "Duvar, kâğıt, buruşuk folyo, dalgalı su"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dağınık yansıma ‘kötü’ değildir. Bir kâğıdı sınıfın her yerinden görebilmen, ışığın kâğıttan her yöne dağılmasındandır."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç çizgi, iki açı"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Gelen ışın:** Yüzeye doğru gelen ışın.",
+    "**Yansıyan ışın:** Yüzeyden geri dönen ışın.",
+    "**Normal:** Işının yüzeye çarptığı noktada yüzeye **dik** (90°) çizilen yardımcı doğru. Gerçek bir ışın değildir; kesikli çizilir.",
+    "**Gelme açısı:** Gelen ışın ile normal arasındaki açı.",
+    "**Yansıma açısı:** Yansıyan ışın ile normal arasındaki açı."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "yansima",
+    "aci": 50,
+    "gel": "50°",
+    "yan": "50°",
+    "yuzey": "40°"
+   },
+   "alt": "Gelen ışın aynaya çarpar, normalin öbür yanında eşit açıyla yansır. Yüzeyle yapılan 40° gelme açısı değildir."
+  },
+  {
+   "t": "p",
+   "m": "Çizimde kesikli çizgi normaldir. Gelen ışın bir yanında, yansıyan ışın öbür yanındadır ve normal tam ortada kalır. Çünkü **gelme açısı her zaman yansıma açısına eşittir**. Ayrıca gelen ışın, yansıyan ışın ve normal aynı düzlemdedir: Üçünü düz bir kâğıda çizebilirsin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ölçülen yansıma açısı (derece)",
+    "veri": [
+     [
+      "Gelme 20",
+      20
+     ],
+     [
+      "Gelme 40",
+      40
+     ],
+     [
+      "Gelme 60",
+      60
+     ]
+    ]
+   },
+   "alt": "Gelme açısı 20, 40 ve 60 derece iken yansıma açısının da 20, 40 ve 60 derece ölçüldüğünü gösteren grafik"
+  },
+  {
+   "t": "p",
+   "m": "Işın aynaya **normal boyunca**, yani dik gelirse gelme açısı 0°'dir. Yansıma açısı da 0° olur ve ışın geldiği yoldan geri döner."
+  },
+  {
+   "t": "ornek",
+   "m": "Işın, ayna yüzeyiyle 30° açı yapıyor. Normal yüzeye diktir, yani aralarında 90° vardır. Gelme açısı 90 − 30 = **60°**, yansıma açısı da **60°**'dir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Soruda açı verilince hemen sor: ‘Bu açı **normalle** mi, **yüzeyle** mi?’ Yüzeyle verilmişse 90'dan çıkar. Deneylerde Güneş'e, fenere ya da lazer ışığına doğrudan bakma; ışığı kimsenin gözüne yansıtma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıdı katla, yansımayı gör",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıdın alt kenarını ‘ayna’ say. Ortasından yukarı dik bir çizgi çiz: normal. Sol tarafa, orta noktaya gelen bir ışın çiz. Kâğıdı normal boyunca katla ve ışının izini öbür tarafa geçir. Aç: Yansıyan ışını buldun!"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "yansima",
+      "aci": 45
+     },
+     "alt": "Aynaya gelen ışın ve normalin öbür yanında eşit eğimle yansıyan ışın"
+    },
+    {
+     "t": "p",
+     "m": "İki yarı üst üste tam çakışır. Bu yüzden normalin iki yanındaki açılar **eşittir**. Farklı eğimde üç ışın daha dene; sonuç değişmez."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi kâğıdı buruşturup aç. Yüzeyin her küçük parçası başka yöne bakıyor, her parçanın normali de farklı. Kural yine geçerli, ama ışınlar dağılır. İşte dağınık yansıma!"
+    }
+   ],
+   "soru": {
+    "s": "Kâğıdı normal boyunca katlayınca gelen ışın ile yansıyan ışının çakışması neyi gösterir?",
+    "sec": [
+     "Gelme ve yansıma açılarının eşit olduğunu",
+     "Işınların aynanın içine girdiğini",
+     "Yansıyan ışının hep yüzeye dik olduğunu"
+    ],
+    "a": "Katlayınca iki açı üst üste gelir. Bu, ikisinin aynı büyüklükte olduğunu gösterir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Banyoda kaybolan yüz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem duştan çıkıyor, aynaya bakıyor: Yüzü yok! Ayna buğulanmış. Üzerindeki minik su damlaları ışığı her yöne dağıtıyor. Havluyla siliyor, yüzü geri geliyor."
+    },
+    {
+     "t": "p",
+     "m": "Öğleden sonra göl kenarına gidiyorlar. Su durgun; karşıdaki ağaçlar baş aşağı, net biçimde suda. Kardeşi taş atıyor, dalgalar çıkıyor ve ağaçlar dağılıyor."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🌲🌲🌲\n〰️〰️〰️\n🌊🌊🌊"
+     },
+     "alt": "Göl kıyısındaki ağaçlar ve dalgalanan su yüzeyi"
+    },
+    {
+     "t": "p",
+     "m": "Akşam masada yeni bir şey fark ediyor. Parlak kapaklı dergide lambanın yansıması gözünü rahatsız ediyor, mat sayfalı kitapta etmiyor. Aynı lamba, aynı masa; farklı olan **yüzey**. Kerem dergiyi biraz eğiyor. Yansıyan ışın başka yöne gidiyor ve yazı okunuyor."
+    }
+   ],
+   "soru": {
+    "s": "Buğulu aynada yüzünün görünmemesinin nedeni hangisidir?",
+    "sec": [
+     "Damlacıklar ışığı dağınık yansıtır",
+     "Ayna ışık üretmeyi bırakmıştır",
+     "Buğu ışığın doğrusal yayılmasını durdurur"
+    ],
+    "a": "Su damlacıkları yüzeyi pürüzlü hâle getirir. Işınlar farklı yönlere yansıyınca net görüntü oluşmaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den: ışık göze nasıl geliyor?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 6. yılda öğrenciler, ışığın düz gitmesini ve yansımasını kullanarak cisimleri nasıl gördüğümüzü açıklar; ayna ve periskop inceler. Biz de her olayı bir **ışık yolu** olarak yazalım."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Lamba: ışık buradan çıkar",
+       "Üst ayna: ışık aşağı yansır",
+       "Alt ayna: ışık göze doğru yansır",
+       "Göz: cismi görürüz"
+      ]
+     },
+     "alt": "Periskopta ışığın üst aynadan alt aynaya, oradan göze ulaşması"
+    },
+    {
+     "t": "p",
+     "m": "**Periskop**, duvarın arkasını görmeye yarayan borudur. İki ayna 45° eğik yerleştirilir. Işın her aynaya 45° gelme açısıyla çarpar, 45° ile yansır. Böylece yönü her aynada 90° değişir."
+    },
+    {
+     "t": "p",
+     "m": "Karanlık odada şunu da deneyebilirsin: El fenerini aynaya eğik tut, duvardaki lekenin yerini gör. Aynanın yerine beyaz kâğıt koy; leke kaybolur, ama duvarın geniş bir bölümü hafifçe aydınlanır. Işık yok olmadı, dağıldı."
+    }
+   ],
+   "soru": {
+    "s": "Periskopta aynalardan biri çıkarılırsa ne olur?",
+    "sec": [
+     "Işık yön değiştiremez, göze ulaşamaz",
+     "Işık borunun içinde kıvrılıp göze gelir",
+     "Görüntü iki kat parlak görünür"
+    ],
+    "a": "Işık doğrusal gider. Dönüşü aynalardaki yansıma sağlar; ayna yoksa ışık göze ulaşmaz."
+   }
+  }
+ ],
+ "derin": [
+  "Neden açıları yüzeyle değil de normalle ölçeriz? Çünkü yüzey her zaman düz değildir. Buruşuk folyoda ya da kaşıkta yüzeyin eğimi noktadan noktaya değişir. Normal ise her nokta için tek ve bellidir: O noktadaki yüzeye dik olan doğru. Böylece aynı kural bütün yüzeylerde kullanılabilir.",
+  "Dağınık yansımada kural bozulur mu? Hayır. Her ışın için gelme açısı yine yansıma açısına eşittir. Yalnız yüzeyin küçük parçaları farklı yönlere baktığı için paralel gelen ışınlar farklı yönlere gider. Kural aynı, normaller farklıdır.",
+  "Aya giden astronotlar oraya özel yansıtıcılar bıraktı. Bilim insanları Dünya'dan lazer ışığı gönderir, dönen ışığın süresini ölçer ve Ay'ın uzaklığını çok duyarlı biçimde hesaplar. Yani yansıma, yaklaşık 384 000 kilometrelik bir cetvelin parçasıdır.",
+  "Fotoğrafçılar yansımayı bilerek kullanır. Işığı beyaz, mat bir yüzeye çarptırınca dağılır ve yüzdeki sert gölgeler yumuşar. Parlak bir yansıtıcı ise ışığı daha çok tek yöne gönderir. Aynı lamba, farklı yüzeylerle bambaşka bir fotoğraf verir.",
+  "Bisikletlerdeki ve trafik levhalarındaki yansıtıcılar kendiliğinden ışık üretmez. İçlerindeki çok sayıda küçük yüzey, farın ışığını geldiği yöne geri gönderecek biçimde dizilmiştir. Bu yüzden far tutulunca parlar, far kapanınca sönük görünürler."
+ ],
+ "ornekler": [
+  {
+   "soru": "Durgun göl ile dalgalı göl, ışığı nasıl yansıtır?",
+   "adimlar": [
+    "Durgun gölün yüzeyi pürüzsüzdür: düzgün yansıma.",
+    "Dalgalı gölün yüzeyi farklı yönlere bakar: dağınık yansıma."
+   ],
+   "sonuc": "Durgun gölde net görüntü oluşur, dalgalı gölde oluşmaz."
+  },
+  {
+   "soru": "Gelen ışın normalle 35° açı yapıyor. Yansıma açısı kaç derecedir?",
+   "adimlar": [
+    "35° normalle verilmiş, yani gelme açısıdır.",
+    "Gelme açısı = yansıma açısı."
+   ],
+   "sonuc": "Yansıma açısı 35°'dir."
+  },
+  {
+   "soru": "Bir ışın düz aynanın yüzeyiyle 25° açı yapıyor. Yansıma açısını bul.",
+   "adimlar": [
+    "Yüzey ile normal arasında 90° vardır.",
+    "Gelme açısı: 90 − 25 = 65°.",
+    "Yansıma açısı gelme açısına eşittir."
+   ],
+   "sonuc": "Yansıma açısı 65°'dir."
+  },
+  {
+   "soru": "Gelen ışın ile yansıyan ışın arasındaki açı 80°. Gelme açısı kaç derecedir? Işın aynanın yüzeyiyle kaç derece yapar?",
+   "adimlar": [
+    "Bu açı gelme ve yansıma açılarının toplamıdır.",
+    "İkisi eşit olduğuna göre her biri 80 ÷ 2 = 40°.",
+    "Yüzeyle yaptığı açı: 90 − 40 = 50°."
+   ],
+   "sonuc": "Gelme açısı 40°, yüzeyle yapılan açı 50°'dir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Gelme açısı, gelen ışın ile ayna yüzeyi arasındaki açıdır.",
+   "dogru": "Gelme açısı, gelen ışın ile **normal** arasındaki açıdır. Yüzeyle verilen açıyı 90'dan çıkarmalısın."
+  },
+  {
+   "yanlis": "Duvar ışığı yansıtmaz, yalnız ayna yansıtır.",
+   "dogru": "Duvar da yansıtır, ama dağınık olarak. Duvarı görebilmemizin nedeni budur."
+  },
+  {
+   "yanlis": "Dağınık yansımada gelme açısı yansıma açısına eşit değildir.",
+   "dogru": "Her ışın için eşitlik geçerlidir. Yüzey pürüzlü olduğu için normaller farklı yönlere bakar, ışınlar dağılır."
+  },
+  {
+   "yanlis": "Normal, aynadan çıkan üçüncü bir ışındır.",
+   "dogru": "Normal, ölçmeyi kolaylaştırmak için çizilen yardımcı doğrudur; yüzeye diktir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine ne denir?",
+   "sec": [
+    "Yansıma",
+    "Genleşme",
+    "Donma",
+    "Titreşim"
+   ],
+   "a": "Işığın yüzeyden geri dönmesi yansımadır."
+  },
+  {
+   "s": "Hangi yüzeyde düzgün yansıma olur?",
+   "sec": [
+    "Ayna",
+    "Halı",
+    "Buruşuk kâğıt",
+    "Sıvalı duvar"
+   ],
+   "a": "Ayna pürüzsüz ve parlaktır; paralel gelen ışınları paralel yansıtır."
+  },
+  {
+   "s": "Yüzeye dik çizilen yardımcı doğruya ne denir?",
+   "sec": [
+    "Normal",
+    "Gelen ışın",
+    "Yansıyan ışın",
+    "Gölge"
+   ],
+   "a": "Işının çarptığı noktada yüzeye dik çizilen doğru normaldir."
+  },
+  {
+   "s": "Gelme açısı 50° ise yansıma açısı kaç derecedir?",
+   "sec": [
+    "50°",
+    "40°",
+    "90°",
+    "100°"
+   ],
+   "a": "Yansıma açısı gelme açısına eşittir.",
+   "h": "50"
+  },
+  {
+   "s": "Pürüzlü bir yüzeye paralel gelen ışınlar nasıl yansır?",
+   "sec": [
+    "Farklı yönlere dağılarak",
+    "Yine birbirine paralel olarak",
+    "Hiç yansımadan durarak",
+    "Yalnız geldiği noktada toplanarak"
+   ],
+   "a": "Pürüzlü yüzeyin küçük parçaları farklı yönlere bakar; ışınlar dağılır."
+  },
+  {
+   "s": "Çizimdeki kesikli çizgi neyi gösterir?",
+   "r": {
+    "tur": "yansima",
+    "aci": 50,
+    "ad": [
+     "1",
+     "2",
+     "?"
+    ]
+   },
+   "sec": [
+    "Normali",
+    "Gelen ışını",
+    "Yansıyan ışını",
+    "Ayna yüzeyini"
+   ],
+   "a": "Çarpma noktasından çizilen, aynaya dik yardımcı doğru normaldir."
+  },
+  {
+   "s": "Gelme açısı hangi ikisinin arasındadır?",
+   "sec": [
+    "Gelen ışın ile normal",
+    "Gelen ışın ile yüzey",
+    "Yansıyan ışın ile yüzey",
+    "Yansıyan ışın ile normal"
+   ],
+   "a": "Gelme açısı normalle ölçülür. Yansıyan ışın ile normal arasındaki açı yansıma açısıdır."
+  },
+  {
+   "s": "Işın düz aynaya tam dik (normal boyunca) gelirse ne olur?",
+   "sec": [
+    "Geldiği yoldan geri döner",
+    "Ayna yüzeyi boyunca kayar",
+    "45° eğimle yansır",
+    "Aynanın arkasına geçer"
+   ],
+   "a": "Gelme açısı 0° olur; yansıma açısı da 0°'dir."
+  },
+  {
+   "s": "Bir ışın ayna yüzeyiyle 35° açı yapıyor. Yansıma açısı kaç derecedir?",
+   "sec": [
+    "55°",
+    "35°",
+    "70°",
+    "145°"
+   ],
+   "a": "Normal yüzeye diktir: 90 − 35 = 55°. Yansıma açısı gelme açısına eşittir.",
+   "h": "90-35",
+   "zor": true
+  },
+  {
+   "s": "Elif üç deneme yaptı ve tabloya yazdı.\n1) Gelme 20°, yansıma 20°\n2) Gelme 45°, yansıma 45°\n3) Gelme 70°, yansıma 20°\nHangi ölçüm hatalıdır ve olası nedeni nedir?",
+   "sec": [
+    "3; yansıma açısını normal yerine yüzeyle ölçmüştür",
+    "1; gelme açısı bu kadar küçük olamaz",
+    "2; iki açı hiçbir zaman eşit çıkmaz",
+    "3; gelme açısı en çok 45° olabilir"
+   ],
+   "a": "Yansıma açısı 70° olmalıydı. 90 − 70 = 20° yansıyan ışının yüzeyle yaptığı açıdır; yani yanlış yerden ölçmüş.",
+   "zor": true
+  },
+  {
+   "s": "Aynı fener önce düzgün, sonra buruşturulup açılmış folyoya tutuluyor. Duvardaki ışık ilkinde küçük ve parlak bir leke, ikincisinde geniş ve sönük. Hangi sonuca varılır?",
+   "sec": [
+    "Buruşuk folyo ışığı farklı yönlere dağıtır",
+    "Buruşuk folyo hiç ışık yansıtmaz",
+    "Düzgün folyo kendi ışığını üretir",
+    "Düzgün folyo ışığı her yöne dağıtır"
+   ],
+   "a": "İki folyo da ışığı yansıtır. Buruşuk olanda ışınlar dağıldığı için ışık geniş bir alana yayılır ve sönükleşir.",
+   "zor": true
+  },
+  {
+   "s": "Gelen ışın ile yansıyan ışın arasındaki açı 100° ölçülüyor. Gelme açısı kaç derecedir?",
+   "r": {
+    "tur": "aci",
+    "derece": 100
+   },
+   "sec": [
+    "50°",
+    "100°",
+    "80°",
+    "40°"
+   ],
+   "a": "Bu açı gelme ve yansıma açılarının toplamıdır; ikisi eşittir: 100 ÷ 2 = 50°.",
+   "h": "100/2",
+   "zor": true
+  },
+  {
+   "s": "Ayna yüzeyine doğru gelen ışına ne ad verilir?",
+   "sec": [
+    "Gelen ışın",
+    "Yansıyan ışın",
+    "Normal",
+    "Yansıma açısı"
+   ],
+   "a": "Yüzeye doğru ilerleyen ışın gelen ışındır."
+  },
+  {
+   "s": "Hangisi dağınık yansımaya örnektir?",
+   "sec": [
+    "Işığın duvardan yansıması",
+    "Işığın düz aynadan yansıması",
+    "Işığın durgun sudan yansıması",
+    "Işığın parlak tepsiden yansıması"
+   ],
+   "a": "Duvar parlak ve pürüzsüz değildir; ışığı her yöne dağıtır."
+  },
+  {
+   "s": "Normal ile ayna yüzeyi arasındaki açı kaç derecedir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "dik"
+   },
+   "sec": [
+    "90°",
+    "45°",
+    "180°",
+    "60°"
+   ],
+   "a": "Normal, yüzeye dik çizilir; aralarında 90° vardır.",
+   "h": "90"
+  },
+  {
+   "s": "Ay'ı gece görebilmemizin nedeni hangisidir?",
+   "sec": [
+    "Güneş ışığını yansıtması",
+    "Kendi ışığını üretmesi",
+    "Yıldızların onu ısıtması",
+    "Dünya'nın ışık üretmesi"
+   ],
+   "a": "Ay ışık kaynağı değildir; üzerine düşen Güneş ışığını yansıtır."
+  },
+  {
+   "s": "Gelme açısı 30°'den 45°'ye çıkarılırsa yansıma açısı nasıl değişir?",
+   "sec": [
+    "45° olur",
+    "30° kalır",
+    "60° olur",
+    "15° olur"
+   ],
+   "a": "Yansıma açısı her zaman gelme açısına eşittir.",
+   "h": "45"
+  },
+  {
+   "s": "Durgun göldeki net ağaç görüntüsü, rüzgâr çıkınca neden bozulur?",
+   "sec": [
+    "Dalgalar yüzeyi pürüzlü yapar, ışınlar dağılır",
+    "Rüzgâr Güneş'in ışık üretmesini durdurur",
+    "Dalgalı su ışığı hiç yansıtmaz",
+    "Ağaçlardan göle artık ışık gelmez"
+   ],
+   "a": "Yüzey farklı yönlere baktığı için düzgün yansıma yerini dağınık yansımaya bırakır."
+  },
+  {
+   "s": "Gelen ışın normalle 25° açı yapıyor. Gelen ışın ile yansıyan ışın arasındaki açı kaç derecedir?",
+   "sec": [
+    "50°",
+    "25°",
+    "65°",
+    "90°"
+   ],
+   "a": "Gelme açısı 25°, yansıma açısı 25°: 25 + 25 = 50°.",
+   "h": "25+25"
+  },
+  {
+   "s": "Karanlık odada kitabını göremiyorsun, lambayı yakınca görüyorsun. Işığın yolu hangi sıradadır?",
+   "sec": [
+    "Lamba, kitap, göz",
+    "Göz, kitap, lamba",
+    "Kitap, lamba, göz",
+    "Lamba, göz, kitap"
+   ],
+   "a": "Işık lambadan çıkar, kitaptan yansır ve göze gelir."
+  },
+  {
+   "s": "Bir sahnede perde mat beyaz kumaştan yapılmış. Ayna gibi parlak bir perde yerine mat perdenin seçilme nedeni hangisidir?",
+   "sec": [
+    "Film salonun her yerinden görülsün diye",
+    "Film yalnız ön sıradan görülsün diye",
+    "Perde ışığı hiç yansıtmasın diye",
+    "Perde kendi ışığını üretsin diye"
+   ],
+   "a": "Mat perde ışığı her yöne dağıtır; her koltuktaki göze ışık ulaşır.",
+   "zor": true
+  },
+  {
+   "s": "Çizimde ışın, ayna yüzeyiyle 40° açı yapıyor. Gelme açısı kaç derecedir?",
+   "r": {
+    "tur": "yansima",
+    "aci": 50,
+    "yuzey": "40°",
+    "gel": "?"
+   },
+   "sec": [
+    "50°",
+    "40°",
+    "80°",
+    "100°"
+   ],
+   "a": "Normal aynaya diktir (90°). Yüzeyle 40° yapan ışın, normalle 90 − 40 = 50° yapar.",
+   "h": "180-90-40",
+   "zor": true
+  },
+  {
+   "s": "I. Dağınık yansımada ışık yok olur.\nII. Dağınık yansımada her ışın için gelme ve yansıma açıları eşittir.\nIII. Beyaz kâğıdı dağınık yansıma sayesinde her yönden görürüz.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız III"
+   ],
+   "a": "Işık yok olmaz, farklı yönlere gider. II ve III doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Nehir fenerini aynaya tutuyor, leke duvarda bir noktada. Feneri öyle çeviriyor ki gelme açısı küçülüyor. Yansıyan ışın nasıl değişir?",
+   "sec": [
+    "Normale yaklaşır",
+    "Normalden uzaklaşır",
+    "Yüzeye yapışır",
+    "Yerinden oynamaz"
+   ],
+   "a": "Gelme açısı küçülünce yansıma açısı da küçülür; yansıyan ışın normale yaklaşır.",
+   "zor": true
+  },
+  {
+   "s": "Yansıyan ışın ile normal arasındaki açıya ne denir?",
+   "sec": [
+    "Yansıma açısı",
+    "Gelme açısı",
+    "Dik açı",
+    "Yüzey açısı"
+   ],
+   "a": "Yansıma açısı, yansıyan ışının normalle yaptığı açıdır."
+  },
+  {
+   "s": "Düzgün yansımada hangisi oluşur?",
+   "sec": [
+    "Net bir görüntü",
+    "Her yana dağılan ışınlar",
+    "Işığın yok olması",
+    "Yeni bir ışık kaynağı"
+   ],
+   "a": "Pürüzsüz yüzeylerde ışınlar düzenli yansır, görüntü net olur."
+  },
+  {
+   "s": "Gelme açısı 0° ise yansıma açısı kaç derecedir?",
+   "sec": [
+    "0°",
+    "90°",
+    "45°",
+    "180°"
+   ],
+   "a": "İki açı eşittir; ışın geldiği yoldan döner.",
+   "h": "0"
+  },
+  {
+   "s": "Hangisi ışığı yansıtır ama ışık kaynağı **değildir**?",
+   "r": {
+    "tur": "emoji",
+    "m": "🌞 💡 🕯️ 🌕"
+   },
+   "sec": [
+    "Ay",
+    "Güneş",
+    "Ampul",
+    "Mum"
+   ],
+   "a": "Ay Güneş'ten gelen ışığı yansıtır; öbürleri ışık üretir."
+  },
+  {
+   "s": "Deneyde yansıma açısını ölçmek için açıölçerin 0° çizgisi nereye konmalıdır?",
+   "sec": [
+    "Normalin üzerine",
+    "Gelen ışının üzerine",
+    "Ayna yüzeyinin üzerine",
+    "Feneri tutan ele"
+   ],
+   "a": "Açılar normalden başlayarak ölçülür. Böyle yerleştirilirse değer doğrudan okunur."
+  },
+  {
+   "s": "Lazer ya da fener ışığıyla çalışırken hangi davranış doğrudur?",
+   "sec": [
+    "Işığı kimsenin gözüne yansıtmamak",
+    "Işığın içine kısa süre bakmak",
+    "Aynayı arkadaşının yüzüne tutmak",
+    "Gözü aynaya iyice yaklaştırmak"
+   ],
+   "a": "Güçlü ışık göze zarar verebilir. Doğrudan bakmak da göze yansıtmak da tehlikelidir."
+  },
+  {
+   "s": "Şemada ‘ortak’ bölüme hangisi yazılmalıdır?",
+   "r": {
+    "tur": "venn",
+    "a": "Düzgün",
+    "b": "Dağınık",
+    "ayriA": [
+     "Net görüntü"
+    ],
+    "ayriB": [
+     "Işınlar dağılır"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "sec": [
+    "Gelme = yansıma",
+    "Yalnız aynada olur",
+    "Yüzey pürüzlüdür",
+    "Işık yok olur"
+   ],
+   "a": "Her iki yansımada da her ışının gelme açısı yansıma açısına eşittir."
+  },
+  {
+   "s": "Çantadaki yansıtıcı şerit gece ne zaman parlak görünür?",
+   "sec": [
+    "Üzerine araba farı ışığı düşünce",
+    "Çevrede hiç ışık kalmayınca",
+    "Şerit iyice soğuyunca",
+    "Çanta kapalı bir dolaba konunca"
+   ],
+   "a": "Yansıtıcı ışık üretmez, üzerine düşen ışığı geri gönderir."
+  },
+  {
+   "s": "Baran bir çizim yaptı: Gelen ışın aynanın solundan, normalle 40° açı yaparak geliyor. Yansıyan ışını yine sol tarafa, gelen ışının üstüne çizdi. Çizim nasıl düzeltilmelidir?",
+   "sec": [
+    "Yansıyan ışın normalin sağına, 40° ile çizilmelidir",
+    "Yansıyan ışın normalin sağına, 50° ile çizilmelidir",
+    "Yansıyan ışın normalin üstüne çizilmelidir",
+    "Yansıyan ışın aynanın arkasına çizilmelidir"
+   ],
+   "a": "Yansıyan ışın normalin öbür yanındadır ve gelme açısına eşit, yani 40°'lik açı yapar.",
+   "zor": true
+  },
+  {
+   "s": "Bir periskopta ışın her aynaya 45° gelme açısıyla çarpıyor. Işının yönü tek bir aynada kaç derece değişir?",
+   "sec": [
+    "90°",
+    "45°",
+    "60°",
+    "180°"
+   ],
+   "a": "Gelen ve yansıyan ışın arasında 45 + 45 = 90° vardır; ışın dik bir dönüş yapar.",
+   "h": "45+45",
+   "zor": true
+  },
+  {
+   "s": "Grafik üç yüzeyin aynı fenerle aydınlatıldığında tek bir yöne gönderdiği ışık miktarını gösteriyor. Hangi yüzey en pürüzsüz olabilir?",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Tek yöne giden ışık (birim)",
+    "veri": [
+     [
+      "P",
+      85
+     ],
+     [
+      "R",
+      30
+     ],
+     [
+      "S",
+      10
+     ]
+    ]
+   },
+   "sec": [
+    "P",
+    "R",
+    "S",
+    "R ve S birlikte"
+   ],
+   "a": "Pürüzsüz yüzey ışığın çoğunu tek yöne yansıtır. En büyük değer P'nindir.",
+   "zor": true
+  },
+  {
+   "s": "Azra parlak dergiyi okurken lamba gözünü alıyor. Lambanın yerini değiştiremiyor. Hangisi soruna **en uygun** çözümdür?",
+   "sec": [
+    "Dergiyi eğip yansıyan ışınların yönünü değiştirmek",
+    "Dergiyi daha parlak bir kapla örtmek",
+    "Lambaya daha güçlü bir ampul takmak",
+    "Sayfayı ıslatıp yüzeyini parlatmak"
+   ],
+   "a": "Dergi eğilince normalin yönü değişir, yansıyan ışınlar gözden uzaklaşır.",
+   "zor": true
+  },
+  {
+   "s": "Paralel gelen ışınların yine paralel yansımasına ne denir?",
+   "sec": [
+    "Düzgün yansıma",
+    "Dağınık yansıma",
+    "Tam gölge",
+    "Işık üretme"
+   ],
+   "a": "Pürüzsüz yüzeylerde paralel ışınlar paralel yansır; bu düzgün yansımadır."
+  },
+  {
+   "s": "Hangisi **yanlıştır**?",
+   "sec": [
+    "Normal, yüzeye paralel çizilir",
+    "Işık yüzeyden geri dönebilir",
+    "Duvar ışığı dağınık yansıtır",
+    "Ayna ışığı düzgün yansıtır"
+   ],
+   "a": "Normal yüzeye paralel değil, diktir."
+  },
+  {
+   "s": "Gelen ışın ile normal arasındaki açı 15°. Yansıyan ışın ile normal arasındaki açı kaç derecedir?",
+   "sec": [
+    "15°",
+    "75°",
+    "30°",
+    "90°"
+   ],
+   "a": "Gelme açısı yansıma açısına eşittir.",
+   "h": "15"
+  },
+  {
+   "s": "Yeni cilalanmış tahta zeminde pencerenin yansıması görülüyor, halıda görülmüyor. Neden?",
+   "sec": [
+    "Cilalı zemin pürüzsüz, halı pürüzlüdür",
+    "Cilalı zemin ışık üretir, halı üretmez",
+    "Halıya pencereden hiç ışık gelmez",
+    "Halı ışığı yalnız geceleri yansıtır"
+   ],
+   "a": "Cila yüzeyi pürüzsüzleştirir; yansıma düzgünleşir ve görüntü seçilir."
+  },
+  {
+   "s": "Yansıma açısı 70° ise gelen ışın ayna yüzeyiyle kaç derece açı yapar?",
+   "sec": [
+    "20°",
+    "70°",
+    "110°",
+    "35°"
+   ],
+   "a": "Gelme açısı da 70°'dir. Yüzeyle yaptığı açı 90 − 70 = 20°.",
+   "h": "90-70"
+  },
+  {
+   "s": "Çizimde gelen ışın ile yansıyan ışın arasındaki açı 90°. Gelme açısı kaç derecedir?",
+   "r": {
+    "tur": "yansima",
+    "aci": 45,
+    "gel": "?"
+   },
+   "sec": [
+    "45°",
+    "90°",
+    "60°",
+    "30°"
+   ],
+   "a": "Gelme ve yansıma açıları eşittir ve toplamları 90°'dir: 90 ÷ 2 = 45°.",
+   "h": "90/2"
+  },
+  {
+   "s": "Aynaya bakan Umut, aynadaki yüzünü net görüyor. Umut'un yüzünden gelen ışınlar için hangisi doğrudur?",
+   "sec": [
+    "Önce yüzden dağınık, sonra aynadan düzgün yansır",
+    "Önce aynadan çıkar, sonra lambaya gider",
+    "Yüzden hiç yansımaz, aynada üretilir",
+    "Yüzden düzgün, aynadan dağınık yansır"
+   ],
+   "a": "Yüzümüz ışığı dağınık yansıtır; ayna bu ışınları düzgün yansıtarak gözümüze gönderir."
+  },
+  {
+   "s": "Hangi bilgi verilirse yansıma açısı **bulunamaz**?",
+   "sec": [
+    "Yalnız aynanın boyu",
+    "Gelme açısı",
+    "Gelen ışının yüzeyle açısı",
+    "Gelen ve yansıyan ışın arasındaki açı"
+   ],
+   "a": "Aynanın boyu açıyı belirlemez. Öbür üç bilgiden gelme açısı, dolayısıyla yansıma açısı bulunur."
+  },
+  {
+   "s": "Yüzeyle gelen ışın arasındaki açı, gelme açısının iki katıdır. Gelme açısı kaç derecedir?",
+   "sec": [
+    "30°",
+    "60°",
+    "45°",
+    "90°"
+   ],
+   "a": "İkisinin toplamı 90°'dir. Toplam 3 eşit parça: 90 ÷ 3 = 30° gelme açısı, 60° yüzeyle yapılan açı.",
+   "h": "90/3",
+   "zor": true
+  },
+  {
+   "s": "Kerem sınıfa üç tepsi getirdi: yeni parlak, hafif çizik, zımparalanmış. Yalnız yüzeyin etkisini sınamak istiyor. Hangisini **aynı tutmalıdır**?",
+   "sec": [
+    "Fenerin uzaklığını ve geliş açısını",
+    "Tepsilerin yüzey pürüzlülüğünü",
+    "Duvarda oluşan lekenin parlaklığını",
+    "Duvarda oluşan lekenin genişliğini"
+   ],
+   "a": "Pürüzlülük değiştirilen, leke gözlenen şeydir. Fenerin uzaklığı ve açısı sabit kalmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir ışın önce X aynasına 30° gelme açısıyla çarpıyor, oradan Y aynasına gidip yüzeyle 50° açı yapacak biçimde çarpıyor. Y'deki yansıma açısı kaç derecedir?",
+   "sec": [
+    "40°",
+    "30°",
+    "50°",
+    "60°"
+   ],
+   "a": "Y için yüzeyle açı 50° ise gelme açısı 90 − 50 = 40°; yansıma açısı da 40°'dir. X'teki açı bu soru için gereksiz bilgidir.",
+   "h": "90-50",
+   "zor": true
+  },
+  {
+   "s": "Elif: Pürüzlü yüzeyde kural çalışmıyor, çünkü ışınlar her yana gidiyor.\nBu düşünceyi en iyi hangi açıklama düzeltir?",
+   "sec": [
+    "Her noktada kural geçerlidir, ama normallerin yönü farklıdır",
+    "Kural yalnız aynalar için bulunmuştur, öbür yüzeylerde aranmaz",
+    "Işınların yarısı kurala uyar, yarısı yüzeyde kaybolur",
+    "Pürüzlü yüzeyde normal hiç çizilemez, açılar ölçülemez"
+   ],
+   "a": "Küçük yüzey parçalarının her birinde gelme açısı yansıma açısına eşittir. Parçalar farklı yöne baktığı için ışınlar dağılır.",
+   "zor": true
+  }
+ ]
+}

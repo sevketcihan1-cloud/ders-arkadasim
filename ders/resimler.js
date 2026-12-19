@@ -120,6 +120,64 @@
       });
       return S(350, 228, ic);
     },
+    // cisme etki eden kuvvetler; sol/sag/yukari/asagi [[yazı, büyüklük]], okların boyu büyüklükle orantılı
+    kuvvet: function (r) {
+      var en = 0, ic = "", yan = Math.max((r.sol || []).length, (r.sag || []).length, 1), dik = (r.yukari || r.asagi) ? 1 : 0, h = Math.max(56, yan * 34), ust = r.yukari ? 92 : 22, H = ust + h + (r.asagi ? 92 : 22), cy = ust + h / 2;
+      ["sol", "sag", "yukari", "asagi"].forEach(function (y) { (r[y] || []).forEach(function (k) { en = Math.max(en, k[1]); }); });
+      ic += R(135, ust, 70, h, A, 2.5, 6) + Y(170, cy + 5, r.cisim || "", r.cisim && r.cisim.length > 7 ? 11 : 13);
+      [["sol", -1, 135], ["sag", 1, 205]].forEach(function (y) { var l = r[y[0]] || []; l.forEach(function (k, i) { var o = cy + (i - (l.length - 1) / 2) * 34, u = Math.max(26, 112 * k[1] / en); ic += N(y[2], o, 3, M, 0) + ok(y[2], o, y[2] + y[1] * u, o) + Y(y[2] + y[1] * (u / 2 + 2), o - 8, k[0], 13); }); });
+      [["yukari", -1, ust], ["asagi", 1, ust + h]].forEach(function (y) { (r[y[0]] || []).forEach(function (k) { var u = Math.max(26, 76 * k[1] / en); ic += N(170, y[2], 3, M, 0) + ok(170, y[2], 170, y[2] + y[1] * u) + Y(180, y[2] + y[1] * u / 2 + 5, k[0], 13, { yer: "start" }); }); });
+      return S(340, H, ic);
+    },
+    // Güneş ya da Ay tutulması (boyutlar ölçekli değil); adsiz: gök cisimlerinin adı yazılmaz
+    tutulma: function (r) {
+      var g = r.ad === "gunes", yz = function (x, t) { return r.adsiz ? "" : Y(x, 128, t, 13); }, ic = N(42, 60, 34, "#f2b01e", 2) + yz(42, "Güneş");
+      if (g) ic += '<polygon points="190,51 290,57 290,63 190,69" fill="' + M + '" opacity=".45"/>' + N(190, 60, 9, "#8b93a7", 2) + N(310, 60, 24, "#4f8fd9", 2) + '<ellipse cx="290" cy="60" rx="4" ry="7" fill="#1b2440"/>' + yz(190, "Ay") + yz(310, "Dünya");
+      else ic += '<polygon points="190,36 340,54 340,66 190,84" fill="' + M + '" opacity=".35"/>' + N(190, 60, 24, "#4f8fd9", 2) + N(300, 60, 9, "#b5573a", 2) + yz(190, "Dünya") + yz(300, "Ay");
+      ic += C(82, 60, 150, 60, 2, "#f2b01e", "5 5");
+      return S(350, r.adsiz ? 104 : 138, ic);
+    },
+    // ışığın düz aynada yansıması: aci = gelme açısı; gel/yan/yuzey açı yazıları; ad: [gelen, yansıyan, normal] yazıları
+    yansima: function (r) {
+      var a = r.aci * Math.PI / 180, L = Math.min(150, 130 / Math.max(Math.sin(a), 0.01)), dx = L * Math.sin(a), dy = L * Math.cos(a), O = 190, ic = "", ad = r.ad || ["gelen ışın", "yansıyan ışın", "normal"], T = "#c2410c";
+      for (var i = 0; i < 17; i++) ic += C(26 + i * 18, O + 12, 36 + i * 18, O + 2, 1.5);
+      ic += C(20, O, 320, O, 4) + Y(298, O + 30, "ayna", 13) + C(170, O, 170, 26, 2, M, "6 6") + Y(170, 18, ad[2], 13);
+      ic += ok(170 - dx, O - dy, 170 - dx * .42, O - dy * .42) + C(170 - dx * .5, O - dy * .5, 170, O, 3) + ok(170, O, 170 + dx, O - dy);
+      ic += Y(Math.max(44, 170 - dx), O - dy - 9, ad[0], 13) + Y(Math.min(292, 170 + dx), O - dy - 9, ad[1], 13);
+      var y = function (o, t, u) { return t ? '<text x="' + (170 + u * Math.sin(o)) + '" y="' + (O - u * Math.cos(o) + 5) + '" text-anchor="middle" font-size="14" font-weight="800" fill="' + T + '">' + e(t) + "</text>" : ""; };
+      ic += y(-a / 2, r.gel, Math.max(52, 17 / Math.sin(a / 2))) + y(a / 2, r.yan, Math.max(52, 17 / Math.sin(a / 2))) + y(-(a + Math.PI / 2) / 2, r.yuzey, Math.max(46, 17 / Math.sin((Math.PI / 2 - a) / 2)));
+      return S(340, 226, ic);
+    },
+    // paralel ışınların aynadan yansıması; ad: duz, cukur, tumsek
+    ayna: function (r) {
+      var ic = "", sek = { duz: "M210 20V160", cukur: "M190 20Q250 90 190 160", tumsek: "M230 20Q170 90 230 160" }[r.ad];
+      [45, 90, 135].forEach(function (y, i) {
+        var s = (i - 1), x = r.ad === "duz" ? 210 : r.ad === "cukur" ? (s ? 211 : 220) : (s ? 209 : 200);
+        ic += ok(20, y, 120, y) + C(110, y, x, y, 3);
+        if (r.ad === "cukur") ic += s ? ok(x, y, 110, 90 - s * 22 * (x - 110) / (x - 110)) : ""; else if (r.ad === "tumsek") ic += s ? ok(x, y, 120, y + s * 36) : "";
+      });
+      if (r.ad === "cukur") { ic = ""; [45, 90, 135].forEach(function (y, i) { var s = i - 1, x = s ? 211 : 220; ic += ok(20, y, 110, y) + C(100, y, x, y, 3); if (s) ic += '<g stroke-dasharray="none">' + ok(x, y, 130, 90 - s * 11).replace(/var\(--murekkep\)/g, "#c2410c") + "</g>"; }); ic += N(147, 90, 5, "#f2b01e", 2); }
+      if (r.ad === "tumsek") ic = ic.replace(/(<line x1="209"[^>]*stroke=")[^"]*/g, "$1#c2410c");
+      if (r.ad === "duz") { ic = ""; [40, 90, 140].forEach(function (y) { ic += ok(20, y, 120, y) + C(110, y, 210, y, 3); }); }
+      ic += '<path d="' + sek + '" fill="none" stroke="' + D + '" stroke-width="6" stroke-linecap="round"/>';
+      return S(270, 178, ic);
+    },
+    // beyaz ışığın prizmada renklere ayrılması
+    prizma: function () {
+      var R7 = ["#e02b2b", "#f2811d", "#f2c81e", "#2f9e44", "#2b7be0", "#4b3fb5", "#8a3fc0"], ic = "";
+      R7.forEach(function (c, i) { ic += '<polygon points="' + [[186, 84 + i * 3], [330, 62 + i * 15], [330, 77 + i * 15], [186, 87 + i * 3]].map(function (p) { return p.join(","); }).join(" ") + '" fill="' + c + '"/>'; });
+      ic += ok(14, 118, 112, 96) + Y(56, 92, "beyaz ışık", 13) + '<polygon points="150,20 220,150 80,150" fill="' + A + '" fill-opacity=".85" stroke="' + M + '" stroke-width="3" stroke-linejoin="round"/>' + Y(150, 170, "prizma", 13) + Y(290, 52, "kırmızı", 12) + Y(296, 186, "mor", 12);
+      return S(340, 194, ic);
+    },
+    // çizgi grafiği: veri [[ad, sayı]]
+    cizgi: function (r) {
+      var v = r.veri, n = v.length, en = Math.max.apply(null, v.map(function (x) { return x[1]; })) || 1, ar = Math.min(62, 270 / n), W = 64 + n * ar, ic = "", P = v.map(function (x, i) { return [58 + ar * (i + .25), 168 - x[1] / en * 118]; });
+      if (r.baslik) ic += Y(W / 2, 16, r.baslik, Math.min(13, W * 1.75 / r.baslik.length));
+      ic += C(38, 26, 38, 168, 2) + C(38, 168, W - 6, 168, 2);
+      P.forEach(function (p, i) { if (i) ic += C(P[i - 1][0], P[i - 1][1], p[0], p[1], 3.5, D); });
+      P.forEach(function (p, i) { ic += C(p[0], 165, p[0], 171, 2) + N(p[0], p[1], 5, D, 2) + Y(p[0], p[1] - 11, String(v[i][1]).replace(".", ","), 13) + Y(p[0], 187, v[i][0], Math.min(12, ar * 1.6 / String(v[i][0]).length)); });
+      return S(W, 196, ic);
+    },
     zaman: function (r) {
       var ic = "", y = 18; r.olay.forEach(function (o, i) {
         var l = bol(o[1], 24); if (i < r.olay.length - 1) ic += C(112, y, 112, y + Math.max(40, l.length * 18 + 14), 4, D);

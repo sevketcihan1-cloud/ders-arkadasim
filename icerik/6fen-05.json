@@ -1,0 +1,934 @@
+{
+ "id": "6fen-05",
+ "ad": "Sürat ve Hız",
+ "simge": "🚲",
+ "ozet": "Alınan yol ile yer değiştirmeyi, sürat ile hızı birbirinden ayırmayı ve km/h ile m/s birimlerini tanımayı öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Günlük konuşmada “hızlı” ve “süratli” sözcüklerini aynı anlamda kullanırız. Fen bilimlerinde ise **sürat** ve **hız** ayrı kavramlardır. Farkı anlamak için önce iki uzunluğu ayırmalıyız: alınan yol ve yer değiştirme."
+  },
+  {
+   "t": "baslik",
+   "m": "Alınan yol ve yer değiştirme"
+  },
+  {
+   "t": "p",
+   "m": "**Alınan yol**, hareket eden birinin ya da cismin geçtiği yolun **toplam uzunluğudur**. Dönemeçler, geri dönüşler, hepsi sayılır. **Yer değiştirme** ise ilk konumdan son konuma çizilen **en kısa doğru çizgidir**. Yer değiştirmenin hem büyüklüğü hem **yönü** vardır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      4,
+      0
+     ],
+     [
+      "C",
+      4,
+      3
+     ]
+    ],
+    "kenar": [
+     "400 m",
+     "300 m",
+     "500 m"
+    ],
+    "aci": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "alt": "A evinden B köşesine 400 metre, B'den C okuluna 300 metre; A ile C arası düz çizgiyle 500 metre"
+  },
+  {
+   "t": "ornek",
+   "m": "Resimde Azra evden (A) çıkıp köşeden (B) dönerek okula (C) gidiyor. **Aldığı yol** 400 + 300 = 700 m. **Yer değiştirmesi** ise A'dan C'ye düz çizgi: 500 m, A'dan C'ye doğru. Köşeden dönmek yolu uzattı ama ilk ve son konumu değiştirmedi."
+  },
+  {
+   "t": "p",
+   "m": "Başladığı yere dönen birinin yer değiştirmesi **sıfırdır**. Parkın çevresinde bir tur atan Baran çok yol almıştır ama ilk konumu ile son konumu aynıdır. Alınan yol hiçbir zaman yer değiştirmenin büyüklüğünden kısa olamaz; yönünü değiştirmeden dümdüz gidildiğinde **eşit** olur."
+  },
+  {
+   "t": "baslik",
+   "m": "Sürat ve hız"
+  },
+  {
+   "t": "p",
+   "m": "Bir hareketi anlatırken zamanı da işe katarız. **Birim zaman**, 1 saniye ya da 1 saat gibi bir birimlik süredir. **Sürat**, birim zamanda **alınan yoldur**. **Hız**, birim zamandaki **yer değiştirmedir**. Bu yüzden hız söylenirken **yön de söylenir**."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Özellik",
+    "Sürat",
+    "Hız"
+   ],
+   "sat": [
+    [
+     "Neye bakar?",
+     "alınan yola",
+     "yer değiştirmeye"
+    ],
+    [
+     "Yönü var mı?",
+     "yok",
+     "var"
+    ],
+    [
+     "Birimi",
+     "km/h, m/s",
+     "km/h, m/s"
+    ],
+    [
+     "Örnek",
+     "60 km/h",
+     "60 km/h, doğuya"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Sürat",
+    "b": "Hız",
+    "ayriA": [
+     "Alınan yol",
+     "Yönü yok"
+    ],
+    "ayriB": [
+     "Yer değiştirme",
+     "Yönü var"
+    ],
+    "ortak": [
+     "Zaman",
+     "km/h ve m/s"
+    ]
+   },
+   "alt": "Sürat ile hızın ayrılan ve ortak yönlerini gösteren şema"
+  },
+  {
+   "t": "p",
+   "m": "İki birim çok kullanılır: **km/h** (kilometre bölü saat) ve **m/s** (metre bölü saniye). 90 km/h, “her saatte 90 kilometre”; 5 m/s, “her saniyede 5 metre” demektir. Otobüs için km/h, koşan bir çocuk için m/s daha kullanışlıdır. Sürati hesaplamayı daha ileriki yıllarda öğreneceksin."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kısa hatırlatma: **Sürat “ne kadar?” diye sorar; hız “ne kadar ve nereye?” diye sorar.**"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İplik ve cetvelle iki uzunluk",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kareli kâğıda mahallenin küçük bir krokisini çiz: ev, fırın, park, okul. Evden okula giden kıvrımlı bir yol seç ve üzerini ince bir **iplikle** döşe."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**İplik**: Yolun bütün dönemeçlerini izledi. Düzleştirip ölç: Bu, **alınan yol**.",
+      "**Cetvel**: Evden okula dümdüz koy ve ölç: Bu, **yer değiştirmenin** büyüklüğü. Ucuna bir ok çiz, yönü de görünsün."
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🏠 ➡️ 🌳 ⬇️ 🥖 ➡️ 🏫"
+     },
+     "alt": "Evden parka, fırına ve okula uzanan dönemeçli yol"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi okula giden başka bir yol seç. İplik uzar ya da kısalır ama cetvelin ölçüsü **hiç değişmez**. Çünkü ev ile okul yerinde duruyor."
+    },
+    {
+     "t": "p",
+     "m": "Evden çıkıp yeniden eve dönen bir yol dene. İplik elinde upuzun, ama cetvele iş düşmez: İki uç aynı yerde, yer değiştirme **sıfır**."
+    }
+   ],
+   "soru": {
+    "s": "Evden okula iki ayrı yol çizdin. İki yolda hangisi kesinlikle aynıdır?",
+    "sec": [
+     "Yer değiştirme",
+     "Alınan yol",
+     "İpliğin boyu"
+    ],
+    "a": "İlk ve son konum değişmediği için yer değiştirme aynıdır. Yolların uzunluğu farklı olabilir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Koşu pistinde tartışma",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut ile Nehir okulun koşu pistinde. Pist kapalı bir halka. İkisi aynı çizgiden birlikte başlıyor, bir tur atıp **aynı çizgide, aynı anda** duruyorlar."
+    },
+    {
+     "t": "p",
+     "m": "Umut övünüyor: “Bir tur boyunca süratim çok iyiydi!” Öğretmenleri gülümsüyor: “Evet, süratin yüksekti. Ama bütün tura bakarsak **hızın sıfır**.” Umut şaşırıyor: “Nasıl olur, ter içindeyim!”"
+    },
+    {
+     "t": "p",
+     "m": "Öğretmen açıklıyor: “Çok yol aldın, sürat buna bakar. Ama koşunun başında neredeysen sonunda da oradasın; **yer değiştirmen yok**. Hız buna bakar.” Nehir ekliyor: “Yani yorgunluk yolu, harita ise yer değiştirmeyi gösteriyor.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir yere **varmak** istiyorsan yer değiştirme önemlidir. Ne kadar **yürüdüğünü** merak ediyorsan alınan yola bak."
+    }
+   ],
+   "soru": {
+    "s": "Öğretmen Umut'un tam tur için hızının sıfır olduğunu neden söyledi?",
+    "sec": [
+     "Yer değiştirmesi sıfır olduğu için",
+     "Aldığı yol sıfır olduğu için",
+     "Çok yavaş koştuğu için"
+    ],
+    "a": "Bir tur sonunda başladığı çizgiye döndü. İlk ve son konum aynı olduğundan yer değiştirme sıfırdır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Mahalle krokisinde iki ok",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 7-9. yılda (11-14 yaş) sürat; yol ve zaman ilişkisiyle işlenir. Biz bu sınıfta hesap yapmadan, bir kroki üzerinde düşünelim. Krokide 1 kare 100 metre olsun."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yolculuk",
+      "İzlenen yol",
+      "Yer değiştirme"
+     ],
+     "sat": [
+      [
+       "Evden markete",
+       "3 kare doğu",
+       "300 m, doğuya"
+      ],
+      [
+       "Marketten eve",
+       "3 kare batı",
+       "300 m, batıya"
+      ],
+      [
+       "Gidiş dönüş",
+       "3 doğu + 3 batı",
+       "0 m"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Elif gidişte de dönüşte de aynı süratle yürüdü. Peki hızı da aynı mıydı? Hayır! Gidişte **doğuya**, dönüşte **batıya** yürüdü. Süratler aynı, hızlar **farklı**."
+    },
+    {
+     "t": "p",
+     "m": "Krokinde her yolculuk için iki renk kullan: alınan yol mavi, yer değiştirme kırmızı ok. Kırmızı okun ucunu çizmeyi unutursan yer değiştirmenin yarısını anlatmış olursun."
+    }
+   ],
+   "soru": {
+    "s": "Elif markete giderken ve dönerken aynı süratle yürüdü. Hızları neden farklıdır?",
+    "sec": [
+     "Yürüdüğü yönler farklı olduğu için",
+     "Aldığı yollar farklı olduğu için",
+     "Yürüdüğü süreler farklı olduğu için"
+    ],
+    "a": "Hızda yön de önemlidir. Gidiş doğuya, dönüş batıyadır."
+   }
+  }
+ ],
+ "derin": [
+  "Neden iki ayrı kavrama ihtiyacımız var? Bir taksi ücreti alınan yola göre hesaplanır; dönemeçler de yakıt harcatır. Ama kayıp bir tekneyi arayan ekip için önemli olan, teknenin son görüldüğü yerden **ne kadar ve hangi yöne** gittiğidir. İlkinde sürat ve alınan yol, ikincisinde hız ve yer değiştirme işe yarar.",
+  "Arabanın göstergesi sürati gösterir. Gösterge 50 km/h yazarken arabanın kuzeye mi güneye mi gittiğini söylemez. Yanına bir pusula koyarsan iki bilgi birleşir: “50 km/h, kuzeye.” İşte bu artık **hızdır**. Uçak ve gemi kaptanları bu yüzden iki bilgiyi birlikte kullanır.",
+  "Dönemeçte göstergesi hep 40 km/h'te kalan bir otobüs düşün. Sürati değişmiyor ama yönü her an değiştiği için **hızı değişiyor**. Geçen derste dönemeçte kuvvetlerin dengelenmemiş olduğunu söylemiştik. İki bilgi birbirini tamamlıyor: Hız değişiyorsa kuvvetler dengelenmemiştir.",
+  "km/h içindeki **h**, saat anlamına gelen yabancı sözcüğün ilk harfidir (Latince “hora”). Trafik levhalarında yalnız sayı yazar, çünkü herkes birimin km/h olduğunu bilir. Fende ise birimi yazmak şarttır: “20” tek başına bir şey anlatmaz; 20 km/h ile 20 m/s çok farklı süratlerdir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Kerem bahçe kapısından 10 m ilerideki ağaca düz yürüyor. Aldığı yol ve yer değiştirmesi nedir?",
+   "adimlar": [
+    "Yürüdüğü yol 10 m.",
+    "Düz gittiği için ilk ve son konum arası da 10 m."
+   ],
+   "sonuc": "Alınan yol 10 m; yer değiştirme 10 m, ağaca doğru."
+  },
+  {
+   "soru": "Bir kedi 6 m doğuya, sonra 2 m batıya yürüyor. Aldığı yol ve yer değiştirmesi nedir?",
+   "adimlar": [
+    "Alınan yol: 6 + 2 = 8 m",
+    "Başladığı yerden uzaklığı: 6 − 2 = 4 m",
+    "Hâlâ doğu tarafında."
+   ],
+   "sonuc": "Alınan yol 8 m; yer değiştirme 4 m, doğuya."
+  },
+  {
+   "soru": "“Otobüs saatte 80 kilometre gidiyor” ve “Uçak 800 km/h ile güneye uçuyor” cümlelerinden hangisi hızı anlatır?",
+   "adimlar": [
+    "İkisinde de büyüklük ve birim var.",
+    "Otobüste yön yok: sürat.",
+    "Uçakta yön var: güneye."
+   ],
+   "sonuc": "Uçak cümlesi hızı anlatır."
+  },
+  {
+   "soru": "İki kardeş evden aynı anda çıkıp dedelerine aynı anda varıyor. Elif düz sokaktan, Baran parkın çevresinden dolaşarak gidiyor. Sürat ve hızlarını karşılaştır.",
+   "adimlar": [
+    "Süreleri eşit.",
+    "Baran'ın yolu daha uzun; aynı sürede daha çok yol aldı: sürati daha büyük.",
+    "İkisinin de ilk ve son konumu aynı; yer değiştirmeleri eşit.",
+    "Süreleri de eşit olduğundan bütün yolculuk için hızları eşit."
+   ],
+   "sonuc": "Baran'ın sürati daha büyük, hızları eşittir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Sürat ile hız aynı şeydir.",
+   "dogru": "Sürat alınan yola bakar ve yönü yoktur. Hız yer değiştirmeye bakar ve yönüyle birlikte söylenir."
+  },
+  {
+   "yanlis": "Çok yol alan kişi mutlaka çok yer değiştirmiştir.",
+   "dogru": "Başladığı yere dönen kişi ne kadar yol alırsa alsın yer değiştirmesi sıfırdır."
+  },
+  {
+   "yanlis": "Süratleri aynı olan iki aracın hızları da aynıdır.",
+   "dogru": "Yönleri farklıysa hızları farklıdır. Biri 60 km/h doğuya, öbürü 60 km/h batıya gidiyor olabilir."
+  },
+  {
+   "yanlis": "Alınan yol, yer değiştirmeden kısa olabilir.",
+   "dogru": "Yer değiştirme iki nokta arasındaki en kısa uzaklıktır. Alınan yol ona eşit ya da ondan uzundur."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Hareket eden bir cismin geçtiği yolun toplam uzunluğuna ne denir?",
+   "sec": [
+    "Alınan yol",
+    "Yer değiştirme",
+    "Doğrultu",
+    "Birim zaman"
+   ],
+   "a": "Dönemeçler ve geri dönüşler de katılarak bulunan toplam uzunluk alınan yoldur."
+  },
+  {
+   "s": "İlk konumdan son konuma çizilen en kısa doğru çizgiye ne ad verilir?",
+   "sec": [
+    "Yer değiştirme",
+    "Alınan yol",
+    "Sürat",
+    "Uygulama noktası"
+   ],
+   "a": "Yer değiştirme yalnız ilk ve son konuma bakar ve yönü vardır."
+  },
+  {
+   "s": "Birim zamanda alınan yola ne denir?",
+   "sec": [
+    "Sürat",
+    "Hız",
+    "Yer değiştirme",
+    "Bileşke"
+   ],
+   "a": "Sürat alınan yolla, hız yer değiştirmeyle ilgilidir."
+  },
+  {
+   "s": "Hangisi sürat birimidir?",
+   "sec": [
+    "km/h",
+    "kg",
+    "N",
+    "cm³"
+   ],
+   "a": "km/h, bir saatte kaç kilometre yol alındığını bildirir. Kg kütle, N kuvvet, cm³ hacim birimidir."
+  },
+  {
+   "s": "Hangi cümlede **hız** anlatılmıştır?",
+   "sec": [
+    "Tren 120 km/h ile batıya gidiyor",
+    "Bisiklet 15 km/h ile gidiyor",
+    "Koşucu saniyede 6 metre koşuyor",
+    "Kamyon saatte 70 kilometre gidiyor"
+   ],
+   "a": "Hızda büyüklük, birim ve yön birlikte verilir. Yalnız tren cümlesinde yön vardır."
+  },
+  {
+   "s": "Parkın çevresinde bir tur atıp başladığı banka dönen Nehir'in yer değiştirmesi nedir?",
+   "sec": [
+    "Sıfırdır",
+    "Parkın çevresi kadardır",
+    "Parkın çevresinin yarısıdır",
+    "Parkın çevresinin iki katıdır"
+   ],
+   "a": "İlk ve son konumu aynı bank olduğu için yer değiştirmesi sıfırdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🪑 ➡️ 🌳 ➡️ ⛲ ➡️ 🪑"
+   }
+  },
+  {
+   "s": "“Sürati 4 m/s” ne anlama gelir?",
+   "sec": [
+    "Her saniyede 4 metre yol alır",
+    "Her 4 saniyede 1 metre yol alır",
+    "Her dakikada 4 metre yol alır",
+    "4 metre sonra durur"
+   ],
+   "a": "m/s, bir saniyede alınan yolun kaç metre olduğunu gösterir."
+  },
+  {
+   "s": "Bir salyangoz dümdüz 30 cm ilerliyor ve duruyor. Aldığı yol ile yer değiştirmesinin büyüklüğü için hangisi doğrudur?",
+   "sec": [
+    "İkisi de 30 cm'dir",
+    "Alınan yol 30 cm, yer değiştirme 0 cm'dir",
+    "Alınan yol 60 cm, yer değiştirme 30 cm'dir",
+    "Alınan yol 0 cm, yer değiştirme 30 cm'dir"
+   ],
+   "a": "Yön değiştirmeden düz gidildiğinde alınan yol ile yer değiştirmenin büyüklüğü eşittir."
+  },
+  {
+   "s": "Krokide Azra A'dan B'ye, oradan C'ye yürüyor. Alınan yol ve yer değiştirmesinin büyüklüğü hangisidir?",
+   "sec": [
+    "140 m ve 100 m",
+    "100 m ve 140 m",
+    "140 m ve 140 m",
+    "240 m ve 0 m"
+   ],
+   "a": "Yürüdüğü yol 80 + 60 = 140 m'dir. A ile C arasındaki düz uzaklık ise 100 m'dir.",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      8,
+      0
+     ],
+     [
+      "C",
+      8,
+      6
+     ]
+    ],
+    "kenar": [
+     "80 m",
+     "60 m",
+     "100 m"
+    ],
+    "aci": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir karınca sayı doğrusunda 2'den 9'a, sonra 9'dan 5'e yürüyor. Aralıklar 1 cm ise karıncanın aldığı yol kaç santimetredir?",
+   "sec": [
+    "11",
+    "3",
+    "7",
+    "16"
+   ],
+   "a": "Önce 9 − 2 = 7 cm, sonra 9 − 5 = 4 cm. Toplam 11 cm. Yer değiştirmesi ise 3 cm'dir.",
+   "r": {
+    "tur": "dogru",
+    "bas": 0,
+    "son": 10,
+    "adim": 1,
+    "isaret": [
+     2,
+     5,
+     9
+    ]
+   },
+   "h": "(9-2)+(9-5)",
+   "zor": true
+  },
+  {
+   "s": "Kerem ile Elif aynı apartmandan aynı anda çıkıp kütüphaneye aynı anda varıyor. Kerem'in yolu daha dolambaçlı. Hangisi doğrudur?",
+   "sec": [
+    "Kerem'in sürati daha büyüktür",
+    "Elif'in sürati daha büyüktür",
+    "İkisinin süratleri eşittir",
+    "Kerem'in yer değiştirmesi daha büyüktür"
+   ],
+   "a": "Aynı sürede daha uzun yol alan Kerem'in sürati büyüktür. Yer değiştirmeleri eşittir.",
+   "zor": true
+  },
+  {
+   "s": "Umut: “Arabamızın göstergesi 70'i gösteriyor, demek ki hızımızı tam olarak biliyoruz.”\nUmut'un cümlesinde eksik olan bilgi hangisidir?",
+   "sec": [
+    "Arabanın gittiği yön",
+    "Arabanın kütlesi",
+    "Yolculuğun saati",
+    "Arabanın motor gücü"
+   ],
+   "a": "Gösterge sürati (km/h) bildirir. Hızı söylemek için yön de gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi yönüyle birlikte söylenmelidir?",
+   "sec": [
+    "Yer değiştirme",
+    "Alınan yol",
+    "Sürat",
+    "Zaman"
+   ],
+   "a": "Yer değiştirme bir konumdan başka bir konuma doğrudur; yönü vardır."
+  },
+  {
+   "s": "Hız hangi iki bilgiyle ilgilidir?",
+   "sec": [
+    "Yer değiştirme ve zaman",
+    "Alınan yol ve kütle",
+    "Yer değiştirme ve kuvvet",
+    "Alınan yol ve sıcaklık"
+   ],
+   "a": "Hız, birim zamandaki yer değiştirmedir."
+  },
+  {
+   "s": "m/s birimi nasıl okunur?",
+   "sec": [
+    "Metre bölü saniye",
+    "Metre çarpı saniye",
+    "Mil bölü saat",
+    "Metre bölü saat"
+   ],
+   "a": "m metreyi, s saniyeyi gösterir. Çizgi “bölü” diye okunur."
+  },
+  {
+   "s": "Hangisi alınan yola örnektir?",
+   "sec": [
+    "Servisin bütün durakları dolaşırken gittiği toplam uzunluk",
+    "Ev ile okul arasındaki düz çizginin uzunluğu",
+    "Uçağın bulunduğu yerin pistten düz uzaklığı",
+    "Haritada iki kentin arasına çekilen düz ok"
+   ],
+   "a": "Alınan yol, dönemeçler ve duraklar dâhil gidilen bütün yoldur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚌 🚏 🚏 🚏 🏫"
+   }
+  },
+  {
+   "s": "Çubuk modelde bir kurbağanın doğuya ve batıya sıçradığı uzunluklar var. Kurbağanın yer değiştirmesi hangisidir?",
+   "sec": [
+    "4 m, doğuya",
+    "4 m, batıya",
+    "10 m, doğuya",
+    "7 m, doğuya"
+   ],
+   "a": "7 m doğuya gidip 3 m geri dönüyor: 7 − 3 = 4 m, doğuya.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Doğuya",
+      "parca": [
+       {
+        "m": "7 m",
+        "oran": 7,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Batıya",
+      "parca": [
+       {
+        "m": "3 m",
+        "oran": 3,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Sürat ile hızın ortak yönü hangisidir?",
+   "sec": [
+    "Aynı birimlerle ifade edilmeleri",
+    "İkisinin de yönünün bulunması",
+    "İkisinin de alınan yola bakması",
+    "İkisinin de yer değiştirmeye bakması"
+   ],
+   "a": "İkisi de km/h ya da m/s ile söylenir. Yön ve yer değiştirme hıza, alınan yol sürate aittir."
+  },
+  {
+   "s": "İki araba aynı yolda karşılıklı yönlerde, ikisi de 60 km/h ile gidiyor. Hangisi doğrudur?",
+   "sec": [
+    "Süratleri aynı, hızları farklıdır",
+    "Süratleri farklı, hızları aynıdır",
+    "Süratleri de hızları da aynıdır",
+    "Süratleri de hızları da farklıdır"
+   ],
+   "a": "Süratte yön yoktur, ikisi de 60 km/h. Yönleri farklı olduğu için hızları farklıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚗 ➡️ ⬅️ 🚙"
+   }
+  },
+  {
+   "s": "Bir yolculukta alınan yol ile yer değiştirmenin büyüklüğü hangi durumda **eşit** olur?",
+   "sec": [
+    "Yön değiştirmeden düz gidilince",
+    "Başlanan yere geri dönülünce",
+    "Dönemeçli bir yol izlenince",
+    "Yarı yoldan geri dönülünce"
+   ],
+   "a": "Düz bir yolda geri dönmeden gidilirse geçilen yol, iki nokta arasındaki en kısa uzaklığa eşittir."
+  },
+  {
+   "s": "Dikdörtgen bahçenin çevresinde tam bir tur atan Baran'ın aldığı yol kaç metredir ve yer değiştirmesi nedir?",
+   "sec": [
+    "60 m, yer değiştirme 0",
+    "30 m, yer değiştirme 0",
+    "60 m, yer değiştirme 60 m",
+    "30 m, yer değiştirme 30 m"
+   ],
+   "a": "Çevre 20 + 10 + 20 + 10 = 60 m'dir. Başladığı köşeye döndüğü için yer değiştirmesi sıfırdır.",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "20 m",
+    "boy": "10 m"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir otobüs dönemeçte göstergesi hep 30 km/h'i göstererek ilerliyor. Hangisi söylenebilir?",
+   "sec": [
+    "Sürati değişmiyor, hızı değişiyor",
+    "Hızı değişmiyor, sürati değişiyor",
+    "Sürati de hızı da değişmiyor",
+    "Sürati de hızı da sıfır oluyor"
+   ],
+   "a": "Gösterge sürati verir ve aynı kalıyor. Yön değiştiği için hız değişiyor.",
+   "zor": true
+  },
+  {
+   "s": "Elif evden çıkıp 200 m kuzeydeki bakkala gitti, oradan 200 m güneye yürüdü. Arkadaşı “Hiç yer değiştirmedin, demek ki hiç yol almadın” dedi. Doğru düzeltme hangisidir?",
+   "sec": [
+    "Yer değiştirme 0 ama alınan yol 400 m'dir",
+    "Yer değiştirme 400 m, alınan yol 0'dır",
+    "Yer değiştirme de alınan yol da 400 m'dir",
+    "Yer değiştirme 200 m, alınan yol 400 m'dir"
+   ],
+   "a": "Eve döndüğü için yer değiştirme sıfırdır. Aldığı yol 200 + 200 = 400 m.",
+   "zor": true
+  },
+  {
+   "s": "Tabloda üç koşucunun aynı sürede yaptıkları var:\nK: 500 m yol aldı, başladığı yere döndü.\nL: 400 m yol aldı, dümdüz gitti.\nM: 300 m yol aldı, dümdüz gitti.\nBu süre için hangisi doğrudur?",
+   "sec": [
+    "Sürati en büyük K, yer değiştirmesi en büyük L",
+    "Sürati en büyük L, yer değiştirmesi en büyük K",
+    "Sürati en büyük K, yer değiştirmesi en büyük M",
+    "Sürati de yer değiştirmesi de en büyük K"
+   ],
+   "a": "Aynı sürede en çok yolu K aldı ama yer değiştirmesi sıfır. L'ninki 400 m, M'ninki 300 m'dir.",
+   "zor": true
+  },
+  {
+   "s": "Arabaların göstergesinde okunan değer hangisini bildirir?",
+   "sec": [
+    "Sürati",
+    "Yer değiştirmeyi",
+    "Yönü",
+    "Kuvveti"
+   ],
+   "a": "Gösterge, o andaki sürati km/h olarak gösterir. Yön bilgisi vermez."
+  },
+  {
+   "s": "Birim zamandaki yer değiştirmeye ne denir?",
+   "sec": [
+    "Hız",
+    "Sürat",
+    "Alınan yol",
+    "Doğrultu"
+   ],
+   "a": "Hız yer değiştirmeyle, sürat alınan yolla ilgilidir."
+  },
+  {
+   "s": "“90 km/h” hangi anlama gelir?",
+   "sec": [
+    "Saatte 90 kilometre yol alınır",
+    "90 saatte 1 kilometre yol alınır",
+    "Dakikada 90 kilometre yol alınır",
+    "Saniyede 90 kilometre yol alınır"
+   ],
+   "a": "h saat demektir. Bu süratle giden araç her saat 90 km yol alır."
+  },
+  {
+   "s": "Aynı süre içinde daha çok yol alan aracın hangi değeri kesinlikle daha büyüktür?",
+   "sec": [
+    "Sürati",
+    "Yer değiştirmesi",
+    "Kütlesi",
+    "Hacmi"
+   ],
+   "a": "Aynı sürede alınan yol fazlaysa sürat büyüktür. Yer değiştirme ise son konuma bağlıdır."
+  },
+  {
+   "s": "Evden okula üç farklı yol var. Hangi yolla gidilirse gidilsin değişmeyen nedir?",
+   "sec": [
+    "Yer değiştirme",
+    "Alınan yol",
+    "Geçen süre",
+    "Yürüme sürati"
+   ],
+   "a": "Ev ve okul sabit olduğu için ilk ve son konum, yani yer değiştirme aynıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 ➰ 🏫"
+   }
+  },
+  {
+   "s": "Bir yüzücü 25 m'lik havuzu karşıya geçip geri dönüyor. Yer değiştirmesi kaç metredir?",
+   "sec": [
+    "0",
+    "25",
+    "50",
+    "75"
+   ],
+   "a": "Başladığı kenara döndüğü için yer değiştirmesi 0 m'dir. Aldığı yol 50 m'dir.",
+   "h": "25-25"
+  },
+  {
+   "s": "Hangi ikili **birbiriyle uyumlu değildir**?",
+   "sec": [
+    "Sürat – yer değiştirme",
+    "Hız – yön",
+    "Sürat – alınan yol",
+    "Hız – birim zaman"
+   ],
+   "a": "Sürat alınan yola bakar. Yer değiştirme hızla ilgilidir."
+  },
+  {
+   "s": "Elif, dedesine bir koşucunun süratini anlatacak. Hangi cümle yeterlidir?",
+   "sec": [
+    "“Saniyede 5 metre koşuyor.”",
+    "“Doğuya doğru koşuyor.”",
+    "“Toplam 5 metre koştu.”",
+    "“5 saniye boyunca koştu.”"
+   ],
+   "a": "Sürat, birim zamanda alınan yolu söyler. Öbür cümlelerde yol ya da zaman eksiktir."
+  },
+  {
+   "s": "Bir kurye aynı mahallede sırayla dört kapıya uğruyor: önce 3 kare doğu, 2 kare kuzey, 3 kare batı, sonra 2 kare güney. Kurye için hangisi doğrudur?",
+   "sec": [
+    "10 kare yol alır, yer değiştirmesi sıfırdır",
+    "10 kare yol alır, yer değiştirmesi 10 karedir",
+    "6 kare yol alır, yer değiştirmesi sıfırdır",
+    "5 kare yol alır, yer değiştirmesi 5 karedir"
+   ],
+   "a": "3 + 2 + 3 + 2 = 10 kare. Doğu ile batı, kuzey ile güney birbirini götürür; başladığı yere döner.",
+   "zor": true
+  },
+  {
+   "s": "Bir gemi ile bir helikopter aynı limandan aynı anda kalkıp aynı adaya aynı anda iniyor. Gemi kayalıkların çevresinden dolaşıyor, helikopter dümdüz uçuyor. Bütün yolculuk için hangisi doğrudur?",
+   "sec": [
+    "Hızları eşit, geminin sürati büyüktür",
+    "Süratleri eşit, geminin hızı büyüktür",
+    "Hızları eşit, helikopterin sürati büyüktür",
+    "Hızları da süratleri de eşittir"
+   ],
+   "a": "Yer değiştirme ve süre aynı olduğundan hızlar eşittir. Gemi aynı sürede daha çok yol almıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚢 🌊 🚁 🏝️"
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Yer değiştirme sıfırsa cisim hiç hareket etmemiştir.\nII. Alınan yol, yer değiştirmenin büyüklüğünden küçük olamaz.\nIII. Hızın değişmesi için süratin değişmesi şart değildir.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Cisim gidip başladığı yere dönmüş olabilir; I yanlıştır. Yön değişince sürat aynı kalsa da hız değişir.",
+   "zor": true
+  },
+  {
+   "s": "Bir arama ekibine “Dağcı kamptan ayrıldı ve 3 km yol aldı” bilgisi veriliyor. Ekip dağcının tam yerini neden bilemez?",
+   "sec": [
+    "Yer değiştirmesi bilinmediği için",
+    "Alınan yol bilinmediği için",
+    "Yolun birimi yazılmadığı için",
+    "Dağcının sürati çok küçük olduğu için"
+   ],
+   "a": "3 km boyunca hangi yöne gittiği, dönüp dönmediği belli değildir. Kampa göre konumu için yer değiştirme gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi bir **sürat** bilgisidir?",
+   "sec": [
+    "Saatte 12 kilometre",
+    "12 kilometre kuzeye",
+    "12 kilometre",
+    "12 saat"
+   ],
+   "a": "Süratte yol ve zaman birlikte bulunur. “12 kilometre kuzeye” ise yer değiştirmedir."
+  },
+  {
+   "s": "Yer değiştirmeyi bulmak için hangisini bilmek yeterlidir?",
+   "sec": [
+    "İlk ve son konumu",
+    "Yolun eğri mi düz mü olduğunu",
+    "Yolculuğun kaç saat sürdüğünü",
+    "Yolda kaç kez durulduğunu"
+   ],
+   "a": "Yer değiştirme, ilk konumdan son konuma çizilen düz çizgidir. Aradaki yol önemli değildir."
+  },
+  {
+   "s": "km/h ve m/s için hangisi doğrudur?",
+   "sec": [
+    "İkisi de hem sürat hem hız birimidir",
+    "km/h yalnız sürat, m/s yalnız hız birimidir",
+    "İkisi de yalnız yer değiştirme birimidir",
+    "km/h yol, m/s zaman birimidir"
+   ],
+   "a": "İki kavram da birim zamandaki uzunluğu anlattığı için aynı birimleri kullanır."
+  },
+  {
+   "s": "Boş bırakılan yere hangisi gelmelidir?\n“Koşu bandında koşan Kerem'in salondaki ........ sıfırdır.”",
+   "sec": [
+    "yer değiştirmesi",
+    "koşma süresi",
+    "harcadığı enerji",
+    "attığı adım sayısı"
+   ],
+   "a": "Kerem bacaklarını hareket ettirir ama salonda hep aynı yerde kalır; konumu değişmez."
+  },
+  {
+   "s": "Şemanın ortak bölümüne hangisi yazılabilir?",
+   "sec": [
+    "Zamanla ilgilidir",
+    "Yönü vardır",
+    "Alınan yola bakar",
+    "Hesaba yön katar"
+   ],
+   "a": "Sürat de hız da birim zamanla ilgilidir. Yön yalnız hıza aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Sürat",
+    "b": "Hız",
+    "ayriA": [
+     "Alınan yol"
+    ],
+    "ayriB": [
+     "Yer değiştirme"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Nehir 50 m doğuya, 20 m batıya, 10 m doğuya yürüyor. Yer değiştirmesi hangisidir?",
+   "sec": [
+    "40 m, doğuya",
+    "80 m, doğuya",
+    "40 m, batıya",
+    "30 m, doğuya"
+   ],
+   "a": "Doğuya toplam 60 m, batıya 20 m: 60 − 20 = 40 m, doğuya. Aldığı yol ise 80 m'dir."
+  },
+  {
+   "s": "Hangi iş için alınan yolu bilmek, yer değiştirmeyi bilmekten **daha kullanışlıdır**?",
+   "sec": [
+    "Bisiklet gezisinde tekerleğin ne kadar döndüğünü bulmak",
+    "Kentin, denizden hangi yönde olduğunu göstermek",
+    "Uçağın kalkış yerinden kuş uçuşu uzaklığını bulmak",
+    "Haritada iki köyü düz bir okla birleştirmek"
+   ],
+   "a": "Tekerlek, gidilen yolun tamamı boyunca döner. Öbür işlerde konum, düz uzaklık ya da yön önemlidir."
+  },
+  {
+   "s": "Bir tren düz rayda hep aynı süratle, hep aynı yöne gidiyor. Hızı için ne söylenir?",
+   "sec": [
+    "Değişmemektedir",
+    "Sürekli artmaktadır",
+    "Sürekli azalmaktadır",
+    "Sıfırdır"
+   ],
+   "a": "Hem büyüklük hem yön aynı kaldığı için hız değişmez."
+  },
+  {
+   "s": "Krokide her kare 100 m'dir. Baran sol alt köşeden başlayıp sağa 6 kare, sonra yukarı 3 kare, en son sola 6 kare yürüyor. Yer değiştirmesi hangisidir?",
+   "sec": [
+    "300 m, yukarı",
+    "1500 m, yukarı",
+    "600 m, sağa",
+    "900 m, sola"
+   ],
+   "a": "6 kare sağ ile 6 kare sol birbirini götürür. Geriye 3 kare yukarı kalır: 300 m.",
+   "r": {
+    "tur": "kareli",
+    "en": 6,
+    "boy": 3,
+    "boyali": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç araç için bilgiler:\nK: 80 km/h, kuzeye\nL: 80 km/h, kuzeye\nM: 80 km/h, doğuya\nHangi yorum doğrudur?",
+   "sec": [
+    "K ile L'nin hızları aynı, M'ninki farklıdır",
+    "Üç aracın da hızları birbirinin aynısıdır",
+    "Üç aracın da süratleri birbirinden farklıdır",
+    "L ile M'nin hızları aynı, K'ninki farklıdır"
+   ],
+   "a": "Hızların aynı olması için hem büyüklük hem yön aynı olmalıdır. Üçünün süratleri ise aynıdır.",
+   "zor": true
+  },
+  {
+   "s": "Azra, bir bilyeyi çember biçimli kanalda iki ayrı kez yuvarlıyor. Birincide bilye yarım tur, ikincide tam tur atıyor. Yer değiştirmeler için hangisi doğrudur?",
+   "sec": [
+    "Yarım turda çember çapı kadar, tam turda sıfırdır",
+    "Yarım turda sıfır, tam turda çember çapı kadardır",
+    "Tam turda, yarım turdakinin iki katıdır",
+    "İkisinde de aldığı yola eşittir"
+   ],
+   "a": "Yarım turun sonunda bilye karşı noktadadır; aradaki düz uzaklık çaptır. Tam turda başladığı yere döner.",
+   "r": {
+    "tur": "cember",
+    "goster": "cap"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir spor sayfasındaki cümle: “Yüzücü, 50 m'lik havuzda gidiş dönüş yaptı ve 100 m yer değiştirdi.”\nCümle nasıl düzeltilmelidir?",
+   "sec": [
+    "“...ve 100 m yol aldı, yer değiştirmesi 0 oldu.”",
+    "“...ve 50 m yol aldı, yer değiştirmesi 100 m oldu.”",
+    "“...ve 0 m yol aldı, yer değiştirmesi 50 m oldu.”",
+    "“...ve 100 m yol aldı, yer değiştirmesi 50 m oldu.”"
+   ],
+   "a": "50 + 50 = 100 m alınan yoldur. Yüzücü başladığı yere döndüğü için yer değiştirmesi sıfırdır.",
+   "zor": true
+  }
+ ]
+}

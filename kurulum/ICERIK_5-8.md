@@ -51,7 +51,12 @@ Yalnız `**kalın**`; HTML yok. Metinde çift tırnak yerine “ ” ya da ‘ �
 - `{"tur":"kesen","derece":60,"ust":["60°","","",""],"alt":["?","","",""]}` paralel d ve k doğruları ile kesen (40-140). Açı yazıları sırası: sağ üst, sol üst, sol alt, sağ alt. Sağ üst açı `derece` kadardır.
 - `{"tur":"aci","derece":65}` (10-170), `{"tur":"dogrular","durum":"paralel"}` / `"dik"` / `"kesisen"` + `"derece":60` (dar açıyı yazar)
 - `{"tur":"cember","goster":"yaricap","m":"5 cm"}` yaricap, cap, kiris, merkez
+- `{"tur":"cizgi","baslik":"Sıcaklık (°C)","veri":[["09.00",8],["12.00",14],["15.00",15]]}` çizgi grafiği (3-8 nokta, zamanla değişim için)
 - `{"tur":"grafik","baslik":"","veri":[["Elma",5]]}` sütun grafiği, `{"tur":"pasta",...}` daire grafiği (2-6 dilim, değerleri yazar)
+- `{"tur":"kuvvet","cisim":"Kutu","sol":[["4 N",4]],"sag":[["6 N",6],["3 N",3]],"yukari":[["10 N",10]],"asagi":[["10 N",10]]}` cisimden çıkan, boyu büyüklüğüyle orantılı kuvvet okları (yönler isteğe bağlı; yanlarda en çok 3, dikeyde 1 ok). Emoji ok yerine bunu kullan.
+- `{"tur":"tutulma","ad":"gunes"}` / `"ay"`; soruda adları gizlemek için `"adsiz":true`
+- `{"tur":"yansima","aci":40,"gel":"40°","yan":"?","yuzey":""}` düz aynada yansıma (aci = gelme açısı, 15-75; yazılar isteğe bağlı; `"ad":["1","2","3"]` gelen, yansıyan, normal yazılarının yerine geçer)
+- `{"tur":"ayna","ad":"cukur"}` / `"tumsek"` / `"duz"` aynaya gelen paralel ışınlar; `{"tur":"prizma"}` beyaz ışığın renklere ayrılması
 - `{"tur":"akis","adim":["",""]}` oklu adımlar (2-6, her biri ≤ 60 harf)
 - `{"tur":"sema","adim":[{"s":"uc","m":"Başla"},{"s":"karar","m":"Yağmur var mı?","hayir":"Şapka al"},{"s":"islem","m":"Şemsiye al"}]}` gerçek şekilleriyle akış şeması (1-7 adım, m ≤ 44 harf). s: `uc` elips, `veri` paralelkenar, `islem` dikdörtgen, `karar` baklava. Kararda Evet aşağı, Hayır sağdaki kutuya (`hayir` ≤ 34 harf) gider.
 - `{"tur":"zaman","olay":[["MÖ 3200","Yazı bulundu"]]}` zaman çizelgesi (2-6)

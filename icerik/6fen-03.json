@@ -1,0 +1,971 @@
+{
+ "id": "6fen-03",
+ "ad": "Bileşke Kuvvet",
+ "simge": "➡️",
+ "ozet": "Kuvvetin dört özelliğini tanıyacak, aynı doğrultudaki kuvvetlerin yerine geçen tek kuvveti, yani bileşkeyi bulacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "5. sınıfta kuvvetin itme ya da çekme olduğunu ve newton (N) ile ölçüldüğünü öğrenmiştin. Peki aynı kutuyu iki kişi birden iterse ne olur? Ya biri sağa, biri sola çekerse? Bu derste kuvvetleri **birleştirmeyi** öğreneceğiz."
+  },
+  {
+   "t": "baslik",
+   "m": "Bir kuvveti anlatan dört bilgi"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Uygulama noktası**: Kuvvetin cisme etki ettiği yer. Örneğin çekmecenin kulpu.",
+    "**Doğrultu**: Kuvvetin üzerinde bulunduğu çizgi. Örneğin doğu-batı doğrultusu.",
+    "**Yön**: O çizgi üzerinde nereye doğru olduğu. Örneğin doğuya doğru.",
+    "**Büyüklük**: Kaç newton olduğu. Örneğin 12 N."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Kuvvet bir **okla** çizilir. Okun başladığı yer uygulama noktasını, üzerinde durduğu çizgi doğrultuyu, ucu yönü, uzunluğu da büyüklüğü gösterir. Ölçek 1 birim = 2 N ise 8 N'luk kuvvet 4 birimlik okla çizilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sag": [
+     [
+      "6 N",
+      6
+     ]
+    ]
+   },
+   "alt": "Okun ucu yönü, boyu büyüklüğü gösterir. Okun başladığı nokta uygulama noktasıdır."
+  },
+  {
+   "t": "p",
+   "m": "**Doğrultu ile yön aynı şey değildir.** Sağa iten ile sola iten iki kişi aynı doğrultuda (sağ-sol çizgisinde) ama **zıt yönlerde** kuvvet uygular. Bir doğrultuda iki yön vardır."
+  },
+  {
+   "t": "baslik",
+   "m": "Bileşke kuvvet"
+  },
+  {
+   "t": "p",
+   "m": "Bir cisme etki eden birden çok kuvvetin yaptığı etkiyi **tek başına** yapan kuvvete **bileşke kuvvet** (net kuvvet) denir. Aynı doğrultudaki kuvvetlerde iki durum vardır:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durum",
+    "Bileşkenin büyüklüğü",
+    "Bileşkenin yönü"
+   ],
+   "sat": [
+    [
+     "Aynı yönlü",
+     "kuvvetler **toplanır**",
+     "kuvvetlerin yönü"
+    ],
+    [
+     "Zıt yönlü",
+     "büyükten küçük **çıkarılır**",
+     "büyük kuvvetin yönü"
+    ],
+    [
+     "Zıt yönlü ve eşit",
+     "0 N",
+     "yönü yoktur"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Sağa",
+      "parca": [
+       {
+        "m": "9 N",
+        "oran": 9,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Sola",
+      "parca": [
+       {
+        "m": "5 N",
+        "oran": 5,
+        "dolu": true
+       },
+       {
+        "m": "4 N sağa",
+        "oran": 4
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Sağa 9 newton ve sola 5 newtonluk iki çubuk; aradaki 4 newtonluk fark bileşkeyi gösterir"
+  },
+  {
+   "t": "ornek",
+   "m": "Elif ve Baran bir sandığı sağa doğru itiyor: 20 N ve 15 N. Aynı yönlüler, toplarız: 20 + 15 = **35 N, sağa**. Baran karşı tarafa geçip sola iterse 20 − 15 = **5 N, sağa** olur."
+  },
+  {
+   "t": "p",
+   "m": "İkiden çok kuvvet varsa önce **aynı yönlüleri kendi içinde topla**, sonra iki toplamın farkını al. Sağa 6 N ve 8 N, sola 10 N etki ediyorsa: sağ toplam 14 N, 14 − 10 = 4 N, sağa."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bileşke sorusunda cevabı iki parça söyle: **kaç newton** ve **hangi yöne**. “4 N” yarım cevaptır, “4 N, sağa” tam cevaptır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıt şeritlerle bileşke bul",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her 1 N için 1 cm olacak biçimde kâğıt şeritler kes ve uçlarını ok gibi sivrilt. Sağa olan kuvvetleri kırmızı, sola olanları mavi yap."
+    },
+    {
+     "t": "p",
+     "m": "**Aynı yönlü** iki ok varsa ikincinin başını birincinin ucuna ekle. Baştan sona ölç: İşte bileşke. 5 cm ve 3 cm'lik oklar 8 cm eder, yani 8 N."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Sağa",
+        "parca": [
+         {
+          "m": "5 N",
+          "oran": 5,
+          "dolu": true
+         },
+         {
+          "m": "3 N",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       }
+      ],
+      "toplam": "8 N"
+     },
+     "alt": "Uç uca eklenmiş 5 ve 3 newtonluk şeritler, toplam 8 newton"
+    },
+    {
+     "t": "p",
+     "m": "**Zıt yönlü** iki oku üst üste koy, küçüğün örttüğü kadar büyük olanı katla. Açıkta kalan parça bileşkedir ve ucu hep **büyük olanın** yönünü gösterir. İki şerit tam örtüşüyorsa geriye bir şey kalmaz: Bileşke sıfırdır."
+    }
+   ],
+   "soru": {
+    "s": "7 cm'lik kırmızı (sağa) ve 4 cm'lik mavi (sola) şeridi üst üste koydun. Açıkta kalan parça ne gösterir?",
+    "sec": [
+     "3 N, sağa",
+     "3 N, sola",
+     "11 N, sağa"
+    ],
+    "a": "7 − 4 = 3 cm açıkta kalır ve bu parça kırmızı şerittedir; yönü sağadır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kara saplanan araba",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Karlı bir sabah, köy yolunda bir araba kara saplandı. Nehir'in annesi ve dayısı arkadan itmeye başladı. Annesi 200 N, dayısı 250 N uyguluyordu. İkisi de **ileriye** ittiği için kuvvetler birleşti: 450 N."
+    },
+    {
+     "t": "p",
+     "m": "Ama dayısının küçük oğlu yardım edeceğim derken arabayı **önden** 50 N ile itiyordu! Onun kuvveti geriye doğruydu. Geriye 450 − 50 = 400 N ileriye kaldı. Nehir gülerek onu yanına çağırdı: “Yardım etmek için yalnız itmek yetmez, **doğru yöne** itmek gerekir.”"
+    },
+    {
+     "t": "p",
+     "m": "Çocuk da arkaya geçince bileşke 200 + 250 + 50 = 500 N oldu. Aynı çocuk, aynı 50 N... Yalnız yönü değişince sonuç 100 N arttı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir kuvvetin yönünü tersine çevirmek, bileşkeyi o kuvvetin **iki katı** kadar değiştirir. Çünkü hem engel ortadan kalkar hem yardım eklenir."
+    }
+   ],
+   "soru": {
+    "s": "Çocuk önden 50 N ile itmeyi bırakıp kenarda dursaydı ileriye bileşke kaç newton olurdu?",
+    "sec": [
+     "450",
+     "400",
+     "500"
+    ],
+    "a": "Geriye doğru kuvvet kalmaz. Annesi ve dayısının kuvvetleri toplanır: 200 + 250 = 450 N."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir fikir: Önce oku çiz, sonra hesapla",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 7-9. yılda (11-14 yaş) aynı doğrultudaki kuvvetler **oklarla gösterilip birleştirilir**. Biz bunu bir halat çekme oyununda deneyelim. Halatın ortasına bir mendil bağlı."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kuvvet",
+      "cisim": "Mendil",
+      "sol": [
+       [
+        "30 N",
+        30
+       ]
+      ],
+      "sag": [
+       [
+        "40 N",
+        40
+       ]
+      ]
+     },
+     "alt": "Mendili sola 30 newton, sağa 40 newton çeken iki takımın okları"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Çiz**: Sola 3 birim, sağa 4 birim ok. Her birim 10 N.",
+      "**Sil**: Her sol birim için bir sağ birimi karşılıklı sil.",
+      "**Oku**: Geriye sağa doğru 1 birim kaldı. Bileşke 10 N, sağa."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sola 20 N'luk yeni bir oyuncu ekle. Sol 5 birim, sağ 4 birim olur. Silince geriye sola 1 birim kalır: Bileşkenin büyüklüğü yine 10 N, ama **yönü değişti**."
+    }
+   ],
+   "soru": {
+    "s": "Her birim 10 N. Sola 2 birim, sağa 6 birim ok çizili. Bileşke nedir?",
+    "sec": [
+     "40 N, sağa",
+     "80 N, sağa",
+     "40 N, sola"
+    ],
+    "a": "Karşılıklı ikişer birim silinir, sağa 4 birim kalır: 4 × 10 = 40 N."
+   }
+  }
+ ],
+ "derin": [
+  "Bileşke kuvvet, cisme ayrıca etki eden yeni bir kuvvet değildir. Kutuyu iki kişi itiyorsa üç değil, iki kuvvet vardır. Bileşke yalnız hesap için düşündüğümüz “yerine geçen” kuvvettir. İkisini kaldırıp yerine tek bir güçlü kişi koysan kutu aynı biçimde etkilenirdi; işte bileşke odur.",
+  "Neden zıt yönlü kuvvetleri çıkarıyoruz? Sayı doğrusunu düşün: Sağa 9 adım gidip sola 5 adım dönersen başladığın yerden 4 adım sağdasın. Kuvvetler de aynı çizgi üzerinde birbirinin etkisini azaltır. Bir yönü artı, öbürünü eksi gibi düşünmek ileride tam sayılarla daha kısa hesap yapmanı sağlayacak.",
+  "Günlük hayatta çoğu zaman gizli bir kuvvet daha vardır: **sürtünme**. Masayı 30 N ile itiyorsan yer de ters yönde bir sürtünme kuvveti uygular. Sürtünme 12 N ise bileşke 30 − 12 = 18 N olur. Yani “Ben 30 N ittim” demek, “Masaya etki eden toplam etki 30 N” demek değildir.",
+  "Uygulama noktası da önemlidir. Bir kapıyı kolundan ittiğinde rahatça açılır, menteşenin dibinden ittiğinde zorlanırsın. Kuvvetin büyüklüğü ve yönü aynı kalsa bile etki ettiği yer değişince sonuç değişebilir. Kapı kollarının menteşeye uzak takılması bu yüzdendir.",
+  "Bu derste hep aynı çizgi üzerindeki kuvvetlerle çalıştık. Peki biri sağa, biri yukarı çekerse ne olur? O zaman bileşke ikisinin arasında bir yöne doğru olur ve toplama-çıkarma yetmez. Böyle **açılı** kuvvetleri ileriki yıllarda öğreneceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir kitaba sağa doğru 3 N ve 5 N'luk iki kuvvet uygulanıyor. Bileşke nedir?",
+   "adimlar": [
+    "Kuvvetler aynı yönlü, toplanır.",
+    "3 + 5 = 8"
+   ],
+   "sonuc": "8 N, sağa"
+  },
+  {
+   "soru": "Bir halatı takımlardan biri 120 N ile batıya, öbürü 150 N ile doğuya çekiyor. Bileşke nedir?",
+   "adimlar": [
+    "Doğrultu aynı (doğu-batı), yönler zıt.",
+    "150 − 120 = 30",
+    "Büyük kuvvet doğuya doğru."
+   ],
+   "sonuc": "30 N, doğuya"
+  },
+  {
+   "soru": "Bir kutuya sağa 14 N ve 6 N, sola 11 N etki ediyor. Bileşkeyi bul.",
+   "adimlar": [
+    "Sağ toplam: 14 + 6 = 20 N",
+    "Sol toplam: 11 N",
+    "Fark: 20 − 11 = 9",
+    "Büyük toplam sağda."
+   ],
+   "sonuc": "9 N, sağa"
+  },
+  {
+   "soru": "İki kuvvet aynı yönlüyken bileşke 17 N, zıt yönlüyken 3 N oluyor. Kuvvetlerin büyüklükleri nedir?",
+   "adimlar": [
+    "Toplamları 17, farkları 3.",
+    "Farkı çıkar: 17 − 3 = 14. Bu, küçük kuvvetin iki katıdır.",
+    "Küçük kuvvet: 14 ÷ 2 = 7 N",
+    "Büyük kuvvet: 7 + 3 = 10 N"
+   ],
+   "sonuc": "10 N ve 7 N (denetle: 10 + 7 = 17, 10 − 7 = 3)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Doğrultu ile yön aynı şeydir.",
+   "dogru": "Doğrultu bir çizgidir, yön o çizgide gidilen taraftır. Doğu-batı doğrultusunda iki yön vardır: doğu ve batı."
+  },
+  {
+   "yanlis": "Bileşke her zaman kuvvetlerin toplamıdır.",
+   "dogru": "Yalnız aynı yönlü kuvvetler toplanır. Zıt yönlülerde büyükten küçük çıkarılır."
+  },
+  {
+   "yanlis": "Zıt yönlü kuvvetlerde bileşke küçük kuvvetin yönündedir.",
+   "dogru": "Bileşke, büyük kuvvetin yönündedir. Küçük kuvvet yalnız büyüğün etkisini azaltır."
+  },
+  {
+   "yanlis": "Bileşke, cisme etki eden fazladan bir kuvvettir.",
+   "dogru": "Bileşke, etki eden kuvvetlerin yerine düşünülen tek kuvvettir. Ayrıca eklenmez."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Kuvvetin cisme etki ettiği yere ne ad verilir?",
+   "sec": [
+    "Uygulama noktası",
+    "Doğrultu",
+    "Büyüklük",
+    "Yön"
+   ],
+   "a": "Örneğin çekmeceyi kulpundan çekersen uygulama noktası kulptur."
+  },
+  {
+   "s": "Birden çok kuvvetin etkisini tek başına yapan kuvvete ne denir?",
+   "sec": [
+    "Bileşke kuvvet",
+    "Sürtünme kuvveti",
+    "Ağırlık kuvveti",
+    "Dinamometre"
+   ],
+   "a": "Bileşke, kuvvetlerin yerine geçen tek kuvvettir. Net kuvvet de denir."
+  },
+  {
+   "s": "Bir kutuya sağa doğru 7 N ve 5 N'luk kuvvetler uygulanıyor. Bileşke kaç newtondur?",
+   "sec": [
+    "12",
+    "2",
+    "35",
+    "7"
+   ],
+   "a": "Aynı yönlü kuvvetler toplanır: 7 + 5 = 12 N.",
+   "h": "7+5",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sag": [
+     [
+      "7 N",
+      7
+     ],
+     [
+      "5 N",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aynı doğrultudaki zıt yönlü iki kuvvetin bileşkesi nasıl bulunur?",
+   "sec": [
+    "Büyükten küçük çıkarılır",
+    "Büyüğe küçük eklenir",
+    "İki kuvvet çarpılır",
+    "Büyük, küçüğe bölünür"
+   ],
+   "a": "Zıt yönlü kuvvetler birbirinin etkisini azaltır, bu yüzden farkları alınır."
+  },
+  {
+   "s": "Kutuya etki eden kuvvetler resimde verilmiştir. Bileşke kuvvet hangisidir?",
+   "sec": [
+    "6 N, sağa",
+    "6 N, sola",
+    "14 N, sağa",
+    "14 N, sola"
+   ],
+   "a": "10 − 4 = 6 N. Büyük kuvvet sağa olduğu için bileşke de sağadır.",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sol": [
+     [
+      "4 N",
+      4
+     ]
+    ],
+    "sag": [
+     [
+      "10 N",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Kuzey-güney” sözü bir kuvvetin hangi özelliğini belirtir?",
+   "sec": [
+    "Doğrultusunu",
+    "Büyüklüğünü",
+    "Uygulama noktasını",
+    "Birimini"
+   ],
+   "a": "Kuzey-güney bir çizgidir, yani doğrultudur. Yalnız “kuzeye” deseydik yönü söylemiş olurduk."
+  },
+  {
+   "s": "Bir kuvvet okla çizilirken okun uzunluğu neyi gösterir?",
+   "sec": [
+    "Büyüklüğü",
+    "Yönü",
+    "Uygulama noktasını",
+    "Süreyi"
+   ],
+   "a": "Ölçeğe göre uzun ok büyük kuvveti, kısa ok küçük kuvveti gösterir."
+  },
+  {
+   "s": "Umut bir masayı doğuya 25 N, Azra batıya 25 N ile itiyor. Bileşke kaç newtondur?",
+   "sec": [
+    "0",
+    "50",
+    "25",
+    "1"
+   ],
+   "a": "Kuvvetler zıt yönlü ve eşit: 25 − 25 = 0 N.",
+   "h": "25-25",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Masa",
+    "sag": [
+     [
+      "25 N",
+      25
+     ]
+    ],
+    "sol": [
+     [
+      "25 N",
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir sandığa sağa 18 N ve 7 N, sola 9 N etki ediyor. Bileşke hangisidir?",
+   "sec": [
+    "16 N, sağa",
+    "34 N, sağa",
+    "2 N, sola",
+    "16 N, sola"
+   ],
+   "a": "Sağ toplam 18 + 7 = 25 N. 25 − 9 = 16 N ve büyük toplam sağdadır.",
+   "zor": true
+  },
+  {
+   "s": "Her bölmesi 5 N'u gösteren çizimde sağa 6 bölmelik, sola 4 bölmelik ok vardır. Bileşke kuvvet nedir?",
+   "sec": [
+    "10 N, sağa",
+    "2 N, sağa",
+    "50 N, sağa",
+    "10 N, sola"
+   ],
+   "a": "Fark 6 − 4 = 2 bölme. 2 × 5 = 10 N, uzun ok sağa olduğu için sağa.",
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Kutuya sağa 8 N, sola 3 N uygulandı. Bileşke 11 N, sağa.”\nKerem'in yanlışı hangisidir?",
+   "sec": [
+    "Zıt yönlü kuvvetleri çıkarmak yerine toplamış",
+    "Aynı yönlü kuvvetleri toplamak yerine çıkarmış",
+    "Bileşkenin yönünü küçük kuvvete göre seçmiş",
+    "Kuvvetin birimini newton yerine yanlış yazmış"
+   ],
+   "a": "Yönler zıt olduğu için 8 − 3 = 5 N olmalı. Yönü ise doğru bulmuş.",
+   "zor": true
+  },
+  {
+   "s": "İki kuvvetin büyüklükleri 9 N ve 4 N'dur. Aynı doğrultuda olduklarına göre bileşke aşağıdakilerden hangisi **olamaz**?",
+   "sec": [
+    "9 N, sağa",
+    "13 N, sağa",
+    "5 N, sola",
+    "13 N, sola"
+   ],
+   "a": "Aynı yönlülerse 13 N, zıt yönlülerse 5 N olur. Bu iki kuvvetle 9 N elde edilemez.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi bir kuvvetin büyüklüğünü belirtir?",
+   "sec": [
+    "15 N",
+    "Yukarı doğru",
+    "Kapının kolu",
+    "Sağ-sol çizgisi"
+   ],
+   "a": "Büyüklük sayı ve birimle söylenir. Yukarı yön, kapı kolu uygulama noktası, sağ-sol ise doğrultudur."
+  },
+  {
+   "s": "Aynı yönlü iki kuvvetin bileşkesinin yönü nasıldır?",
+   "sec": [
+    "Kuvvetlerle aynı yöndedir",
+    "Kuvvetlerin tersi yöndedir",
+    "Yalnız küçük kuvvetin tersidir",
+    "Yönü yoktur"
+   ],
+   "a": "İki kuvvet de aynı tarafa etki eder, bileşke de o tarafa doğrudur."
+  },
+  {
+   "s": "Aynı doğrultuda kaç farklı yön bulunur?",
+   "sec": [
+    "2",
+    "1",
+    "4",
+    "8"
+   ],
+   "a": "Bir çizgi üzerinde iki tarafa gidilebilir: örneğin sağ ve sol."
+  },
+  {
+   "s": "Bir çocuk kızağı 30 N ile öne çekiyor, arkadaşı arkadan 20 N ile öne itiyor. Bileşke kaç newtondur?",
+   "sec": [
+    "50",
+    "10",
+    "30",
+    "600"
+   ],
+   "a": "Biri çekiyor, biri itiyor ama ikisi de öne doğru. 30 + 20 = 50 N.",
+   "h": "30+20"
+  },
+  {
+   "s": "Bir topa kuzeye 6 N, güneye 13 N uygulanıyor. Bileşke hangisidir?",
+   "sec": [
+    "7 N, güneye",
+    "7 N, kuzeye",
+    "19 N, güneye",
+    "19 N, kuzeye"
+   ],
+   "a": "13 − 6 = 7 N. Büyük kuvvet güneye doğrudur.",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Top",
+    "yukari": [
+     [
+      "6 N",
+      6
+     ]
+    ],
+    "asagi": [
+     [
+      "13 N",
+      13
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Çubuk modelde boş bırakılan parça neyi gösterir?",
+   "sec": [
+    "Bileşke kuvveti",
+    "Soldaki kuvveti",
+    "Sürtünme süresini",
+    "Uygulama noktasını"
+   ],
+   "a": "Sağa 12 N, sola 8 N vardır. Aradaki fark olan 4 N, sağa doğru bileşkedir.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Sağa",
+      "parca": [
+       {
+        "m": "12 N",
+        "oran": 12,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Sola",
+      "parca": [
+       {
+        "m": "8 N",
+        "oran": 8,
+        "dolu": true
+       },
+       {
+        "m": "?",
+        "oran": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Kuvvetin hangi özelliği değiştirilirse çekmeceyi açan kuvvet, kapatan kuvvete dönüşür?",
+   "sec": [
+    "Yönü",
+    "Doğrultusu",
+    "Birimi",
+    "Büyüklüğü"
+   ],
+   "a": "Çekmece aynı çizgi üzerinde açılır ve kapanır. Doğrultu aynı kalır, yön tersine döner."
+  },
+  {
+   "s": "Bir cisme etki eden iki kuvvetin bileşkesi sıfırsa kuvvetler için hangisi söylenir?",
+   "sec": [
+    "Büyüklükleri eşit, yönleri zıttır",
+    "Büyüklükleri eşit, yönleri aynıdır",
+    "Büyüklükleri farklı, yönleri zıttır",
+    "Büyüklükleri farklı, yönleri aynıdır"
+   ],
+   "a": "Eşit büyüklükteki zıt yönlü kuvvetlerin farkı sıfırdır."
+  },
+  {
+   "s": "Halat çekme oyununda A takımındaki üç oyuncu 80 N, 90 N ve 70 N; B takımındaki üç oyuncu 100 N, 60 N ve 95 N uyguluyor. Bileşke hangisidir?",
+   "sec": [
+    "15 N, B takımına doğru",
+    "15 N, A takımına doğru",
+    "495 N, B takımına doğru",
+    "10 N, B takımına doğru"
+   ],
+   "a": "A: 80 + 90 + 70 = 240 N. B: 100 + 60 + 95 = 255 N. Fark 15 N, B'den yana.",
+   "zor": true
+  },
+  {
+   "s": "Bir kutuya sağa 20 N uygulanıyor. Bileşkenin sola 5 N olması için kutuya hangi kuvvet eklenmelidir?",
+   "sec": [
+    "25 N, sola",
+    "15 N, sola",
+    "5 N, sola",
+    "25 N, sağa"
+   ],
+   "a": "Önce sağdaki 20 N'un etkisini gidermek, sonra 5 N fazlasını vermek gerekir: 20 + 5 = 25 N, sola.",
+   "zor": true
+  },
+  {
+   "s": "Dinamometre, bir arabayı sağa çeken kuvveti gösteriyor. Aynı anda sola 3 N'luk bir kuvvet etki ettiğine göre bileşke hangisidir?",
+   "sec": [
+    "5 N, sağa",
+    "11 N, sağa",
+    "5 N, sola",
+    "8 N, sağa"
+   ],
+   "a": "Dinamometre 8 N gösteriyor. 8 − 3 = 5 N, sağa.",
+   "r": {
+    "tur": "dinamometre",
+    "deger": 8,
+    "son": 10
+   },
+   "zor": true
+  },
+  {
+   "s": "Tabloda aynı doğrultuda iki kuvvet ve bileşkeleri var.\n1. 6 N sağa, 2 N sağa: 8 N sağa\n2. 6 N sağa, 2 N sola: 4 N sağa\n3. 6 N sola, 2 N sağa: 4 N sağa\nHangi satırda hata vardır?",
+   "sec": [
+    "Yalnız 3",
+    "Yalnız 2",
+    "1 ve 2",
+    "2 ve 3"
+   ],
+   "a": "3. satırda büyük kuvvet sola doğrudur. Bileşke 4 N, sola olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir oyuncağa 5 N ve 8 N'luk kuvvetler etki edebiliyor. Bileşke kuvvet hangi durumda en büyük olur?",
+   "sec": [
+    "İkisi de aynı yöndeyken",
+    "Birbirine zıt yöndeyken",
+    "Yalnız 8 N etki ederken",
+    "Yalnız 5 N etki ederken"
+   ],
+   "a": "Aynı yönde toplanır: 13 N. Öbür durumlarda 3 N, 8 N ve 5 N olur."
+  },
+  {
+   "s": "Bileşke kuvvetin öbür adı hangisidir?",
+   "sec": [
+    "Net kuvvet",
+    "Esnek kuvvet",
+    "Birim kuvvet",
+    "Nokta kuvvet"
+   ],
+   "a": "Bileşke kuvvete net kuvvet de denir. Net, geriye kalan anlamını hatırlatır."
+  },
+  {
+   "s": "Bir kutuya yalnız sola doğru 4 N, 4 N ve 4 N uygulanıyor. Bileşke kaç newtondur?",
+   "sec": [
+    "12",
+    "4",
+    "0",
+    "64"
+   ],
+   "a": "Üçü de aynı yönlüdür: 4 + 4 + 4 = 12 N, sola.",
+   "h": "4+4+4"
+  },
+  {
+   "s": "Ali “Doğuya doğru 10 N ile ittim” diyor. Bu cümlede kuvvetin hangi özelliği **söylenmemiştir**?",
+   "sec": [
+    "Uygulama noktası",
+    "Yönü",
+    "Büyüklüğü",
+    "Birimi"
+   ],
+   "a": "Doğuya yönü, 10 N büyüklüğü ve birimi bildirir. Kuvveti nereye uyguladığını söylememiştir."
+  },
+  {
+   "s": "Elif dolabı 60 N ile sağa itiyor. Yer, dolaba sola doğru 45 N sürtünme kuvveti uyguluyor. Dolaba yatay doğrultuda etki eden bileşke kuvvet nedir?",
+   "sec": [
+    "15 N, sağa",
+    "105 N, sağa",
+    "15 N, sola",
+    "60 N, sağa"
+   ],
+   "a": "Sürtünme ters yönlüdür: 60 − 45 = 15 N, sağa."
+  },
+  {
+   "s": "Ölçeği 1 birim = 3 N olan çizimde 15 N'luk kuvvet kaç birimlik okla gösterilir?",
+   "sec": [
+    "5",
+    "45",
+    "12",
+    "18"
+   ],
+   "a": "15 ÷ 3 = 5 birim.",
+   "h": "15/3",
+   "r": {
+    "tur": "emoji",
+    "m": "➡️ = 3 N"
+   }
+  },
+  {
+   "s": "Doğuya 16 N'luk bir kuvvetle birlikte hangi kuvvet etki ederse bileşke doğuya 10 N olur?",
+   "sec": [
+    "6 N, batıya",
+    "6 N, doğuya",
+    "26 N, batıya",
+    "10 N, batıya"
+   ],
+   "a": "Bileşke küçülmüş, öyleyse ikinci kuvvet zıt yönlüdür: 16 − 10 = 6 N."
+  },
+  {
+   "s": "Bir cisme sağa 11 N, sola 11 N etki ederken sağa 2 N daha ekleniyor. Bileşke ne olur?",
+   "sec": [
+    "2 N, sağa",
+    "24 N, sağa",
+    "13 N, sağa",
+    "2 N, sola"
+   ],
+   "a": "Eşit zıt kuvvetler birbirini götürür, geriye eklenen 2 N kalır."
+  },
+  {
+   "s": "Aynı doğrultudaki iki kuvvetin bileşkesi aynı yönlüyken 20 N, zıt yönlüyken 4 N oluyor. Büyük olan kuvvet kaç newtondur?",
+   "sec": [
+    "12",
+    "8",
+    "16",
+    "24"
+   ],
+   "a": "Toplam 20, fark 4. Büyük kuvvet (20 + 4) ÷ 2 = 12 N, küçük kuvvet 8 N'dur.",
+   "h": "(20+4)/2",
+   "zor": true
+  },
+  {
+   "s": "Baran kapıyı önce kolundan, sonra menteşenin hemen yanından aynı büyüklükte ve aynı yönde itiyor. İkincisinde kapı zor açılıyor. Baran hangisini değiştirmiştir?",
+   "sec": [
+    "Uygulama noktasını",
+    "Kuvvetin büyüklüğünü",
+    "Kuvvetin yönünü",
+    "Kuvvetin birimini"
+   ],
+   "a": "Büyüklük ve yön aynı kalmış, kuvvetin etki ettiği yer değişmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir arabayı iten dört kişinin kuvvetlerini gösteriyor. K ve L öne, M ve N arkaya doğru itiyor. Bileşke hangisidir?",
+   "sec": [
+    "20 N, öne",
+    "20 N, arkaya",
+    "280 N, öne",
+    "40 N, öne"
+   ],
+   "a": "Öne 90 + 60 = 150 N, arkaya 70 + 60 = 130 N. Fark 20 N, öne.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kuvvet (N)",
+    "veri": [
+     [
+      "K",
+      90
+     ],
+     [
+      "L",
+      60
+     ],
+     [
+      "M",
+      70
+     ],
+     [
+      "N",
+      60
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Sağa 12 N'luk kuvvet etki eden bir kutuda, sola etki eden kuvvet 0 N'dan başlayıp yavaş yavaş 20 N'a çıkarılıyor. Bileşke kuvvet nasıl değişir?",
+   "sec": [
+    "Önce sağa doğru azalır, sıfır olur, sonra sola doğru artar",
+    "Önce sağa doğru artar, sonra sola doğru azalıp sıfır olur",
+    "Hep sağa doğrudur ve sürekli azalıp sıfırda kalır",
+    "Hep sola doğrudur ve sürekli artarak 32 N olur"
+   ],
+   "a": "Sol kuvvet 12 N olunca bileşke sıfırdır. Daha da artınca yön sola döner ve 20 N'da 8 N olur.",
+   "zor": true
+  },
+  {
+   "s": "Bir kuvvetin tam olarak anlatılabilmesi için hangisine gerek **yoktur**?",
+   "sec": [
+    "Kuvveti uygulayanın adına",
+    "Kuvvetin büyüklüğüne",
+    "Kuvvetin yönüne",
+    "Uygulama noktasına"
+   ],
+   "a": "Kuvveti kimin uyguladığı, etkisini değiştirmez. Nereye, ne yönde ve ne kadar olduğu önemlidir."
+  },
+  {
+   "s": "Okların gösterdiği iki kuvvet için hangisi doğrudur?",
+   "sec": [
+    "Doğrultuları aynı, yönleri zıttır",
+    "Doğrultuları farklı, yönleri aynıdır",
+    "Doğrultuları da yönleri de aynıdır",
+    "Doğrultuları da yönleri de farklıdır"
+   ],
+   "a": "İkisi de sağ-sol çizgisindedir ama biri sola, öbürü sağa doğrudur.",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sol": [
+     [
+      "F₁",
+      5
+     ]
+    ],
+    "sag": [
+     [
+      "F₂",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir kovayı yukarı 40 N ile çekerken yer çekimi onu aşağı 30 N ile çekiyor. Bileşke hangisidir?",
+   "sec": [
+    "10 N, yukarı",
+    "10 N, aşağı",
+    "70 N, yukarı",
+    "70 N, aşağı"
+   ],
+   "a": "Aşağı-yukarı da bir doğrultudur: 40 − 30 = 10 N, yukarı."
+  },
+  {
+   "s": "Bileşkesi 9 N olan aynı yönlü iki kuvvet hangisi olabilir?",
+   "sec": [
+    "4 N ile 5 N",
+    "10 N ile 1 N",
+    "9 N ile 9 N",
+    "18 N ile 9 N"
+   ],
+   "a": "Aynı yönlü kuvvetler toplanır: 4 + 5 = 9 N. 10 N ile 1 N ancak zıt yönlüyken 9 N verir."
+  },
+  {
+   "s": "Kuvvetler: sağa 5 N, sola 12 N, sağa 10 N. Bileşke hangisidir?",
+   "sec": [
+    "3 N, sağa",
+    "3 N, sola",
+    "27 N, sağa",
+    "7 N, sola"
+   ],
+   "a": "Sağ toplam 15 N, sol 12 N. 15 − 12 = 3 N, sağa."
+  },
+  {
+   "s": "Bir halatta sola 35 N ve 40 N, sağa 50 N uygulanıyor. Bileşkenin sıfır olması için sağa kaç newton daha gerekir?",
+   "sec": [
+    "25",
+    "75",
+    "15",
+    "125"
+   ],
+   "a": "Sol toplam 75 N. Sağda 50 N var, 75 − 50 = 25 N eksik.",
+   "h": "35+40-50"
+  },
+  {
+   "s": "Bir kuvvet, çizimde 3 bölmelik ve sağa bakan bir okla gösteriliyor. Bu kuvvetin tersi yönde, iki katı büyüklükte kuvvet nasıl çizilir?",
+   "sec": [
+    "6 bölme, sola",
+    "6 bölme, sağa",
+    "24 bölme, sola",
+    "5 bölme, sola"
+   ],
+   "a": "Kuvvet iki katına çıkınca ok da iki kat uzar: 3 × 2 = 6 bölme. Yön tersine, sola döner."
+  },
+  {
+   "s": "Hangi durumda kuvvetler aynı yönlüdür?",
+   "sec": [
+    "Biri arkadan iter, biri önden öne doğru çeker",
+    "Biri arkadan iter, biri önden arkaya doğru iter",
+    "İki takım halatı kendi tarafına çeker",
+    "Biri kapıyı açmaya, biri kapatmaya çalışır"
+   ],
+   "a": "İtme ve çekme farklı görünse de ikisi de cismi öne doğru götürmeye çalışıyorsa yönler aynıdır."
+  },
+  {
+   "s": "Nehir bir kutuyu 30 N ile sağa itiyor. Umut önce 10 N ile sola itiyor, sonra yer değiştirip 10 N ile sağa itiyor. Bileşke kaç newton artmıştır?",
+   "sec": [
+    "20",
+    "10",
+    "40",
+    "30"
+   ],
+   "a": "Önce 30 − 10 = 20 N, sonra 30 + 10 = 40 N. Artış 40 − 20 = 20 N.",
+   "h": "(30+10)-(30-10)",
+   "zor": true
+  },
+  {
+   "s": "I. Bileşke kuvvet her zaman kuvvetlerin en büyüğünden büyüktür.\nII. Zıt yönlü iki kuvvetin bileşkesi büyük olanın yönündedir.\nIII. Aynı yönlü kuvvetlerin doğrultusu da aynıdır.\nAynı doğrultudaki iki kuvvet için hangileri doğrudur? (Kuvvetler farklı büyüklüktedir.)",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "I yanlıştır: 9 N ile 4 N zıt yönlüyse bileşke 5 N'dur, 9 N'dan küçüktür.",
+   "zor": true
+  },
+  {
+   "s": "Üç kuvvetin büyüklükleri 2 N, 3 N ve 6 N'dur. Üçü de aynı doğrultudadır ama yönleri seçilebilir. Elde edilebilecek **en küçük** bileşke kaç newtondur?",
+   "sec": [
+    "1",
+    "0",
+    "5",
+    "11"
+   ],
+   "a": "2 N ile 3 N bir yöne, 6 N karşı yöne konur: 6 − (2 + 3) = 1 N. Başka seçimler daha büyük sonuç verir.",
+   "h": "6-(2+3)",
+   "zor": true
+  },
+  {
+   "s": "Bir tekneyi akıntı batıya 70 N, motor doğuya 160 N, rüzgâr batıya 40 N ile etkiliyor. Kaptan bileşkenin doğuya 80 N olmasını istiyor. Motorun kuvveti ne kadar artırılmalıdır?",
+   "sec": [
+    "30 N",
+    "50 N",
+    "80 N",
+    "110 N"
+   ],
+   "a": "Batı toplamı 110 N, bileşke şimdi 160 − 110 = 50 N. 80 N için 80 − 50 = 30 N artırılmalıdır.",
+   "h": "80-(160-70-40)",
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,898 @@
+{
+ "id": "6fen-06",
+ "ad": "Eşeyli ve Eşeysiz Üreme",
+ "simge": "🌱",
+ "ozet": "Canlıların iki üreme yolunu karşılaştıracak, bölünme, tomurcuklanma, rejenerasyon ve vejetatif üremeyi örneklerle tanıyacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir bakteri, bir çilek, bir kedi... Hiçbiri sonsuza kadar yaşamaz ama türleri sürer. Çünkü canlılar **ürer**, yani kendilerine benzeyen yeni canlılar oluşturur. Bunun iki yolu vardır: **eşeyli üreme** ve **eşeysiz üreme**."
+  },
+  {
+   "t": "baslik",
+   "m": "Eşeyli üreme"
+  },
+  {
+   "t": "p",
+   "m": "**Eşeyli üremede** dişi ve erkek **üreme hücreleri** birleşir. Bu birleşmeye **döllenme** denir. Genellikle iki ata canlı vardır. Yavru, özelliklerinin bir bölümünü anneden, bir bölümünü babadan alır; bu yüzden ikisine de benzer ama **hiçbirinin tıpatıp aynısı değildir**. İnsan, kedi, kuş, balık, böcek ve çiçekli bitkiler eşeyli ürer."
+  },
+  {
+   "t": "baslik",
+   "m": "Eşeysiz üreme"
+  },
+  {
+   "t": "p",
+   "m": "**Eşeysiz üremede** üreme hücreleri birleşmez, **tek ata** yeterlidir. Yeni canlı, kalıtsal özellikleri (atadan geçen özellikler) bakımından atasının **aynısıdır**. Dört çeşidini öğreneceğiz:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Çeşit",
+    "Nasıl olur?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Bölünme**",
+     "Tek hücreli canlı ikiye ayrılır",
+     "bakteri, amip"
+    ],
+    [
+     "**Tomurcuklanma**",
+     "Ata canlının üzerinde küçük bir çıkıntı büyür",
+     "bira mayası, hidra"
+    ],
+    [
+     "**Rejenerasyon**",
+     "Kopan parça eksiğini tamamlayıp yeni canlı olur",
+     "planarya, denizyıldızı"
+    ],
+    [
+     "**Vejetatif üreme**",
+     "Bitkinin kök, gövde ya da yaprağından yeni bitki çıkar",
+     "çilek, patates, söğüt"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Bakteri büyür",
+     "Ortasından ikiye ayrılır",
+     "Birbirinin aynı 2 bakteri olur"
+    ]
+   },
+   "alt": "Bakterinin bölünerek üremesinin üç adımı"
+  },
+  {
+   "t": "p",
+   "m": "**Dikkat: Her yenilenme üreme değildir!** Kertenkele kopan kuyruğunu yeniler ama kopan kuyruktan yeni bir kertenkele çıkmaz. Canlı sayısı artmadığı için bu bir üreme değil, yalnız **onarımdır**. Planaryada ise kopan parçadan **yeni bir planarya** oluşur; işte bu üremedir."
+  },
+  {
+   "t": "p",
+   "m": "Bitkiler iki yolu da kullanabilir. Çilek hem çiçek açıp tohum yapar (eşeyli) hem de toprağa uzattığı **sürünücü gövdeyle** yeni fide verir (eşeysiz). Vejetatif üremede gül ve söğüdün dalı toprağa dikilir (**çelikleme**), patatesin **yumrusundaki** gözler filizlenir, soğan ve sarımsak **soğanından** çoğalır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Eşeyli",
+    "b": "Eşeysiz",
+    "ayriA": [
+     "Döllenme var",
+     "Çeşitlilik artar"
+    ],
+    "ayriB": [
+     "Tek ata",
+     "Atanın aynısı"
+    ],
+    "ortak": [
+     "Yeni canlı oluşur",
+     "Tür sürer"
+    ]
+   },
+   "alt": "Eşeyli ve eşeysiz üremenin farkları ile ortak yönleri"
+  },
+  {
+   "t": "ipucu",
+   "m": "İki soru sor: “**Üreme hücreleri birleşti mi?**” Evet: eşeyli. Hayır: eşeysiz. “**Sonunda canlı sayısı arttı mı?**” Artmadıysa olay üreme değildir."
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem'in ninesi bir gül dalını kesip saksıya dikti. Dal köklendi ve aynı renk güller açtı. Üreme hücreleri birleşmedi, bitkinin bir parçasından yeni bitki oldu: Bu **vejetatif üremedir**."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Oyun hamuruyla dört üreme",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Tek renk bir hamurla dört eşeysiz üremeyi yap. Hepsinde aynı rengi kullanman bir rastlantı değil: Yeni canlı atasının aynısıdır."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Bölünme:** Topu ortasından sıkıp iki eş topa ayır.",
+      "**Tomurcuklanma:** Topun kenarına küçük bir çıkıntı yap, büyüt, sonra kopar.",
+      "**Rejenerasyon:** Yassı bir solucan yap, ikiye kes, her parçanın eksiğini hamur ekleyip tamamla.",
+      "**Vejetatif üreme:** Bir bitki yap, dalını kopar, yeni saksıya dik."
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🔵 ➡️ 🔵🔵   🔵 ➕ 🟡 ➡️ 🟢"
+     },
+     "alt": "Mavi toptan iki mavi top; mavi ile sarı birleşince yeşil top"
+    },
+    {
+     "t": "p",
+     "m": "**Eşeyli üreme** için iki renk al: mavi ve sarı. Her birinden küçük bir parça koparıp yoğur. Çıkan yeşil ne mavinin ne sarının aynısı, ama ikisinden de iz taşıyor."
+    },
+    {
+     "t": "p",
+     "m": "Modelin bir sınırı var: Gerçekte yavru, renkler gibi eşit biçimde karışmaz. Kardeşler bu yüzden birbirinden farklı olur."
+    }
+   ],
+   "soru": {
+    "s": "Modelde eşeyli üreme için neden iki renk hamur kullandık?",
+    "sec": [
+     "Yavrunun özellikleri iki atadan geldiği için",
+     "Yavru her zaman atalarından büyük olduğu için",
+     "Eşeyli üreyen canlılar hep renkli olduğu için"
+    ],
+    "a": "İki renk iki atayı, karışım da ikisinden özellik alan yavruyu gösterir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Ninemin çilek tarhı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir geçen yıl ninesinin bahçesine yalnız **üç** çilek fidesi dikmişti. Bu yaz bir baktı, tarh dolmuş! “Kim dikti bunları?” Ninesi ince, uzun bir gövdeyi gösterdi: “Kimse dikmedi. Çilek kolunu uzatmış, değdiği yerde kök salmış.”"
+    },
+    {
+     "t": "p",
+     "m": "Yeni fidelerin çilekleri eskisi gibi iri ve tatlıydı. Ninesi sevindi: “En tatlısından çoğalttım, hepsi **aynı** oldu.”"
+    },
+    {
+     "t": "p",
+     "m": "Sonra hastalık geldi. Bir fide sararınca bütün tarh sarardı, çünkü hepsi aynı hastalığa dayanıksızdı. Komşunun tohumdan yetiştirdiği karışık çileklerin ise bir kısmı dayandı; çünkü onlar **birbirinden farklıydı**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Eşeysiz üreme **hızlı ve kolaydır**, beğendiğin özelliği korur. Eşeyli üreme **çeşitlilik** sağlar, değişen koşullara dayanma şansını artırır."
+    }
+   ],
+   "soru": {
+    "s": "Nehir'in tarhındaki çileklerin hepsinin hastalanması en iyi nasıl açıklanır?",
+    "sec": [
+     "Hepsi aynı kalıtsal özelliklere sahipti",
+     "Hepsi farklı atalardan gelmişti",
+     "Hepsi tohumdan yetişmişti"
+    ],
+    "a": "Tek atadan sürünücü gövdeyle oluşan fideler aynı özellikleri taşır; dayanıksızlıkları da aynıdır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir fikir: Bitkinin parçasını dene",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 5. yılda (9-10 yaş) bitkilerde eşeyli ve eşeysiz üreme işlenir, bitkinin **farklı bölümlerinden** yeni bitki yetiştirmek denenir. Sen de evde küçük bir deneme yapabilirsin."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Parça",
+      "Ne yapacaksın?",
+      "Ne bekliyorsun?"
+     ],
+     "sat": [
+      [
+       "Nane dalı",
+       "Suya koy",
+       "Kök salar"
+      ],
+      [
+       "Gözlü patates parçası",
+       "Toprağa göm",
+       "Gözden filiz çıkar"
+      ],
+      [
+       "Sarımsak dişi",
+       "Nemli toprağa dik",
+       "Yeşil sürgün verir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her parçanın yanına tarih yaz ve üç günde bir çiz. Dalı bir yetişkinle birlikte kes. Bazı parçalar çürüyebilir; bu da bir sonuçtur, yazmayı unutma."
+    },
+    {
+     "t": "p",
+     "m": "Günlüğüne şu soruyu ekle: “Yeni bitki oluştu. Peki çiçek, tohum ya da döllenme gördüm mü?” Cevabın hayırsa izlediğin şey **eşeysiz üremedir**."
+    }
+   ],
+   "soru": {
+    "s": "Suda köklenen nane dalından yeni bir nane bitkisi oldu. Bu bitkinin kalıtsal özellikleri nasıldır?",
+    "sec": [
+     "Dalın alındığı naneyle aynıdır",
+     "İki farklı nanenin karışımıdır",
+     "Suyun türüne göre oluşmuştur"
+    ],
+    "a": "Tek atanın parçasından oluştuğu için atasının kalıtsal özelliklerini taşır."
+   }
+  }
+ ],
+ "derin": [
+  "Doğada neden iki üreme yolu var? Eşeysiz üreme hızlıdır; eş aramaya gerek yoktur. Uygun ortamda bazı bakteriler yaklaşık 20 dakikada bir bölünebilir. Koşullar hep aynı kalırsa bu çok işe yarar. Ama ortam değişirse birbirinin aynısı olan canlıların hepsi aynı anda zor durumda kalabilir.",
+  "Eşeyli üreme daha yavaştır ama her yavru yeni bir özellik karışımıdır. Sürüde kimi daha kalın tüylü, kimi daha hızlı olur. Kış çok sert geçerse kalın tüylülerin yaşama şansı artar. **Kalıtsal çeşitlilik**, türün geleceği için bir tür sigortadır.",
+  "Denizyıldızı kopan kolunu yeniler. Bu, onarımdır. Ama bazı denizyıldızı türlerinde kopan kol, gövdenin orta bölümünden de parça taşıyorsa eksiklerini tamamlayıp yeni bir denizyıldızı olabilir. İşte o zaman üreme gerçekleşmiş olur. Aynı canlıda iki olayı ayıran soru yine aynıdır: **Canlı sayısı arttı mı?**",
+  "Meyve yetiştirenler çeliklemeyi çok sever. Çünkü tatlı bir üzüm veren asmanın tohumunu ekerlerse yeni asmanın üzümü farklı olabilir. Dalını dikerlerse aynı üzümü alırlar. Vejetatif üreme hem **zaman kazandırır** hem de beğenilen özelliği **korur**.",
+  "Bazı canlılar koşula göre yol değiştirir. Hidra bol besinli suda çoğunlukla tomurcuklanır; koşullar bozulunca eşeyli üreyebilir. Yani “Bu canlı yalnız şöyle ürer” demek her zaman doğru değildir. Bu canlıların hücrelerinde bölünme sırasında neler olduğunu ise 7. sınıfta daha ayrıntılı öğreneceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir mayanın üzerinde küçük bir çıkıntı büyüyor ve ayrılıp yeni bir maya oluyor. Bu hangi üremedir?",
+   "adimlar": [
+    "Üreme hücreleri birleşmemiş: eşeysiz.",
+    "Ata canlının üzerinde çıkıntı büyümüş."
+   ],
+   "sonuc": "Tomurcuklanma"
+  },
+  {
+   "soru": "Bir bakteri her 20 dakikada bir bölünüyor. 1 saat sonra kaç bakteri olur?",
+   "adimlar": [
+    "1 saat = 60 dakika, 60 ÷ 20 = 3 bölünme",
+    "1. bölünme: 2",
+    "2. bölünme: 4",
+    "3. bölünme: 8"
+   ],
+   "sonuc": "8 bakteri"
+  },
+  {
+   "soru": "Yengeç, kopan kıskacının yerine yenisini çıkarıyor. Bu üreme midir?",
+   "adimlar": [
+    "Yengeç kopan parçasını yenilemiş.",
+    "Kopan kıskaçtan yeni bir yengeç çıkmamış.",
+    "Canlı sayısı başta 1, sonda 1."
+   ],
+   "sonuc": "Hayır, bu yenilenme ve onarımdır."
+  },
+  {
+   "soru": "Bir bahçıvanın iki isteği var: A) Çok sevdiği sarı gülün aynısından on tane. B) Yeni renkte bir gül. Hangi yolu seçmeli?",
+   "adimlar": [
+    "A için özellik aynen korunmalı: eşeysiz üreme.",
+    "Gül, dalıyla çoğaltılabilir: çelikleme.",
+    "B için yeni özellik karışımı gerekir: iki gülün üreme hücreleri birleşmeli."
+   ],
+   "sonuc": "A için çelikleme (vejetatif üreme), B için tohumla, yani eşeyli üreme"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kopan parçasını yenileyen her canlı rejenerasyonla ürer.",
+   "dogru": "Kopan parçadan yeni bir canlı oluşmalıdır. Kertenkelenin kuyruğunu yenilemesi üreme değil, onarımdır."
+  },
+  {
+   "yanlis": "Bitkiler yalnız tohumla ürer.",
+   "dogru": "Birçok bitki kökünden, gövdesinden ya da yaprağından da çoğalabilir. Buna vejetatif üreme denir."
+  },
+  {
+   "yanlis": "Eşeysiz üremeyle oluşan yavrular atalarından çok farklıdır.",
+   "dogru": "Eşeysiz üremede yeni canlı, kalıtsal özellikleri bakımından atasının aynısıdır."
+  },
+  {
+   "yanlis": "Bir canlı ya eşeyli ya eşeysiz ürer, ikisi birden olmaz.",
+   "dogru": "Çilek, patates, hidra gibi birçok canlı iki yolla da üreyebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Üreme hücrelerinin birleşmesine ne ad verilir?",
+   "sec": [
+    "Döllenme",
+    "Tomurcuklanma",
+    "Bölünme",
+    "Çelikleme"
+   ],
+   "a": "Dişi ve erkek üreme hücresinin birleşmesi döllenmedir ve eşeyli üremede görülür."
+  },
+  {
+   "s": "Eşeysiz üreme için en az kaç ata canlı gerekir?",
+   "sec": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": "Eşeysiz üremede üreme hücreleri birleşmez, tek ata yeterlidir."
+  },
+  {
+   "s": "Bakteriler hangi yolla ürer?",
+   "sec": [
+    "Bölünme",
+    "Tomurcuklanma",
+    "Vejetatif üreme",
+    "Tohumla üreme"
+   ],
+   "a": "Tek hücreli bakteri büyür ve ikiye bölünür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦠 ➡️ 🦠🦠"
+   }
+  },
+  {
+   "s": "Hangisi eşeyli üreyen bir canlıdır?",
+   "sec": [
+    "Kedi",
+    "Bakteri",
+    "Amip",
+    "Bira mayası"
+   ],
+   "a": "Kedi yavrusu, anne ile babanın üreme hücrelerinin birleşmesiyle oluşur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈"
+   }
+  },
+  {
+   "s": "Bitkinin gövde, kök ya da yaprağından yeni bitki oluşmasına ne denir?",
+   "sec": [
+    "Vejetatif üreme",
+    "Tomurcuklanma",
+    "Eşeyli üreme",
+    "Bölünme"
+   ],
+   "a": "Patates yumrusundan ya da gül dalından yeni bitki oluşması vejetatif üremedir."
+  },
+  {
+   "s": "Ata canlının üzerinde küçük bir çıkıntının büyüyüp yeni canlı oluşturması hangi üremedir?",
+   "sec": [
+    "Tomurcuklanma",
+    "Rejenerasyon",
+    "Bölünme",
+    "Çelikleme"
+   ],
+   "a": "Hidra ve bira mayası tomurcuklanarak üreyebilir."
+  },
+  {
+   "s": "Eşeyli üremeyle oluşan yavru için hangisi doğrudur?",
+   "sec": [
+    "İki atasına da benzer ama aynıları değildir",
+    "Yalnız annesinin tıpatıp aynısıdır",
+    "Yalnız babasının tıpatıp aynısıdır",
+    "Atalarının hiçbirine benzemez"
+   ],
+   "a": "Yavru, özelliklerini iki atadan alır; bu yüzden yeni bir karışımdır."
+  },
+  {
+   "s": "Şemada soru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "Yeni canlı oluşur",
+    "Döllenme olur",
+    "Tek ata yeter",
+    "Çeşitlilik artar"
+   ],
+   "a": "Her iki üreme de yeni canlı oluşturur ve türün sürmesini sağlar.",
+   "r": {
+    "tur": "venn",
+    "a": "Eşeyli",
+    "b": "Eşeysiz",
+    "ayriA": [
+     "İki ata"
+    ],
+    "ayriB": [
+     "Atanın aynısı"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Kertenkelenin kopan kuyruğu yeniden çıkıyor. Bu olay neden üreme **sayılmaz**?",
+   "sec": [
+    "Yeni bir kertenkele oluşmadığı için",
+    "Kuyruk çok yavaş çıktığı için",
+    "Kertenkele eşeyli ürediği için",
+    "Kuyruk eskisinden kısa olduğu için"
+   ],
+   "a": "Üremede canlı sayısı artar. Burada yalnız eksik parça yenilenmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦎"
+   },
+   "zor": true
+  },
+  {
+   "s": "Uygun ortamda bir bakteri her 20 dakikada bir ikiye bölünüyor. Başta 1 bakteri varsa 80 dakika sonra kaç bakteri olur?",
+   "sec": [
+    "16",
+    "8",
+    "4",
+    "80"
+   ],
+   "a": "80 ÷ 20 = 4 bölünme. 2, 4, 8, 16.",
+   "h": "2*2*2*2",
+   "zor": true
+  },
+  {
+   "s": "Elif bir planaryanın ikiye kesildiğini ve iki parçadan iki planarya oluştuğunu okuyor. “Bu eşeyli üremedir, çünkü iki canlı var” diyor. Elif'in yanlışı nedir?",
+   "sec": [
+    "Üreme hücreleri birleşmemiştir, canlı tek atadan gelmiştir",
+    "Planaryanın sayısı artmadığı için üreme gerçekleşmemiştir",
+    "İki canlı olması için mutlaka döllenme olması gerekir",
+    "Planarya tek hücreli olduğu için yalnız bölünerek ürer"
+   ],
+   "a": "Sondaki canlı sayısı değil, kaç ata olduğu ve döllenme olup olmadığı önemlidir. Bu, rejenerasyondur.",
+   "zor": true
+  },
+  {
+   "s": "Bir bahçede üç bitki yetiştiriliyor:\n1. Patates yumrusu toprağa gömülüyor.\n2. Söğüt dalı kesilip dikiliyor.\n3. Domates tohumu ekiliyor.\nHangilerinde yeni bitki eşeysiz üremeyle oluşur?",
+   "sec": [
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 3",
+    "Yalnız 2"
+   ],
+   "a": "Yumru ve dal, bitkinin parçalarıdır; döllenme gerekmez. Tohum ise döllenme sonucu oluşur.",
+   "zor": true
+  },
+  {
+   "s": "Hidra ve bira mayasının ortak üreme biçimi hangisidir?",
+   "sec": [
+    "Tomurcuklanma",
+    "Vejetatif üreme",
+    "Rejenerasyon",
+    "Çelikleme"
+   ],
+   "a": "İkisinde de ata canlının üzerinde çıkıntı büyüyerek yeni canlı olur."
+  },
+  {
+   "s": "Planaryanın kopan parçasından yeni bir planarya oluşmasına ne denir?",
+   "sec": [
+    "Rejenerasyon",
+    "Bölünme",
+    "Döllenme",
+    "Tohumlanma"
+   ],
+   "a": "Kopan parçanın eksiğini tamamlayıp yeni canlı olması rejenerasyonla üremedir."
+  },
+  {
+   "s": "Eşeyli üremede hangisi **mutlaka** gerçekleşir?",
+   "sec": [
+    "Üreme hücrelerinin birleşmesi",
+    "Ata canlının ikiye ayrılması",
+    "Bir parçanın koparak büyümesi",
+    "Gövdenin toprağa uzanması"
+   ],
+   "a": "Eşeyli üremenin temeli döllenmedir. Öbürleri eşeysiz üreme biçimleridir."
+  },
+  {
+   "s": "Gül dalının kesilip toprağa dikilmesiyle yeni gül elde edilmesine ne denir?",
+   "sec": [
+    "Çelikleme",
+    "Tozlaşma",
+    "Tomurcuklanma",
+    "Döllenme"
+   ],
+   "a": "Kesilen dala çelik, bu yolla çoğaltmaya çelikleme denir. Vejetatif üremenin bir yoludur."
+  },
+  {
+   "s": "Çilek bitkisinin toprağa uzanan sürünücü gövdesinden yeni fide çıkıyor. Yeni fide için hangisi söylenir?",
+   "sec": [
+    "Kalıtsal özellikleri ata çileğin aynısıdır",
+    "İki ayrı çileğin özelliklerini taşır",
+    "Ata çilekten bütünüyle farklıdır",
+    "Çiçekteki döllenmeyle oluşmuştur"
+   ],
+   "a": "Sürünücü gövdeyle çoğalma eşeysizdir, tek ata vardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍓 ➡️ 🌱"
+   }
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Amip – tomurcuklanma",
+    "Patates – vejetatif üreme",
+    "Hidra – tomurcuklanma",
+    "Planarya – rejenerasyon"
+   ],
+   "a": "Amip tek hücrelidir ve bölünerek ürer."
+  },
+  {
+   "s": "Eşeysiz üremenin bir üstünlüğü hangisidir?",
+   "sec": [
+    "Eş gerekmeden hızlı çoğalma",
+    "Yavruların hep farklı olması",
+    "İki atanın özelliklerini birleştirme",
+    "Değişen koşullara dayanıklılık"
+   ],
+   "a": "Tek ata yettiği için hızlı çoğalma mümkündür. Öbürleri eşeyli üremeyle ilgilidir."
+  },
+  {
+   "s": "Aynı anne babadan doğan kedi yavrularının tüy renkleri neden farklı olabilir?",
+   "sec": [
+    "Her yavru, özelliklerin farklı bir karışımını alır",
+    "Her yavru, farklı bir ata canlıdan bölünür",
+    "Yavrular, yedikleri mamaya göre renk seçer",
+    "Yavrular, annelerinin tıpatıp aynısıdır"
+   ],
+   "a": "Eşeyli üreme çeşitlilik sağlar; kardeşler de birbirinden farklı olabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 🐈 🐈"
+   }
+  },
+  {
+   "s": "Grafik, bölünerek çoğalan bakterilerin sayısını gösteriyor. 4. bölünmeden sonra kaç bakteri olması beklenir?",
+   "sec": [
+    "48",
+    "30",
+    "36",
+    "24"
+   ],
+   "a": "Sayı her bölünmede iki katına çıkıyor: 6, 12, 24, 48.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bakteri sayısı",
+    "veri": [
+     [
+      "Başta",
+      3
+     ],
+     [
+      "1. bölünme",
+      6
+     ],
+     [
+      "2. bölünme",
+      12
+     ],
+     [
+      "3. bölünme",
+      24
+     ]
+    ]
+   },
+   "h": "24*2",
+   "zor": true
+  },
+  {
+   "s": "Bir çiftçi, en dayanıklı ve tatlı asmasının **aynısından** elli fidan istiyor. En uygun öneri hangisidir?",
+   "sec": [
+    "Asmanın dallarından çelik alıp dikmek",
+    "Asmanın üzümlerindeki çekirdekleri ekmek",
+    "Asmayı başka bir asmayla döllemek",
+    "Bahçedeki bütün asmaların tohumlarını karıştırmak"
+   ],
+   "a": "Çelikleme eşeysizdir, fidanlar ata asmanın özelliklerini korur. Çekirdekten çıkan bitkiler farklı olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Azra üç olay yazıyor:\nI. Denizyıldızının kopan kolunu yenilemesi\nII. Kopan kolun orta bölümden parça taşıyıp yeni bir denizyıldızı olması\nIII. Derimizdeki çiziğin iyileşmesi\nHangileri üremedir?",
+   "sec": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "a": "Canlı sayısı yalnız II'de artar. I ve III'te canlı kendini onarır.",
+   "zor": true
+  },
+  {
+   "s": "Bir gölde iki canlı topluluğu var. K'de bütün canlılar kalıtsal olarak aynı, L'de ise farklı. Yeni bir hastalık geliyor. Hangi tahmin **daha uygundur**?",
+   "sec": [
+    "L'de dayanıklı canlı bulunma olasılığı daha yüksektir",
+    "K'de dayanıklı canlı bulunma olasılığı daha yüksektir",
+    "İki topluluk da hastalıktan kesinlikle etkilenmez",
+    "L'deki bütün canlılar aynı biçimde hastalanır"
+   ],
+   "a": "Çeşitlilik varsa bazı canlılar hastalığa dayanabilir. Hepsi aynıysa dayanıksızlıkları da ortaktır.",
+   "zor": true
+  },
+  {
+   "s": "Üreme, canlılar için neyi sağlar?",
+   "sec": [
+    "Türün sürmesini",
+    "Canlının ölümsüz olmasını",
+    "Besin ihtiyacının bitmesini",
+    "Canlının uyumasını"
+   ],
+   "a": "Tek tek canlılar ölür ama yeni canlılar oluştuğu için tür sürer."
+  },
+  {
+   "s": "Amip hangi yolla ürer?",
+   "sec": [
+    "Bölünme",
+    "Rejenerasyon",
+    "Tomurcuklanma",
+    "Vejetatif üreme"
+   ],
+   "a": "Amip tek hücreli bir canlıdır ve ikiye bölünerek çoğalır."
+  },
+  {
+   "s": "Patatesin hangi bölümü toprağa gömülerek yeni bitki elde edilir?",
+   "sec": [
+    "Üzerinde göz bulunan yumrusu",
+    "Kurumuş yaprağı",
+    "Soyulmuş ince kabuğu",
+    "Dökülmüş taç yaprağı"
+   ],
+   "a": "Yumrudaki gözlerden filiz çıkar. Bu, vejetatif üremedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥔 ➡️ 🌱"
+   }
+  },
+  {
+   "s": "Hangi canlı çifti genellikle eşeyli ürer?",
+   "sec": [
+    "At ve serçe",
+    "Amip ve bakteri",
+    "Bira mayası ve amip",
+    "Bakteri ve bira mayası"
+   ],
+   "a": "Memeliler ve kuşlar eşeyli ürer. Öbür canlılar bölünme ya da tomurcuklanmayla çoğalır."
+  },
+  {
+   "s": "Aşağıdaki akış hangi üremeyi anlatır?",
+   "sec": [
+    "Tomurcuklanma",
+    "Bölünme",
+    "Çelikleme",
+    "Döllenme"
+   ],
+   "a": "Ata canlının üzerinde büyüyen ve ayrılan çıkıntı, tomurcuktur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Hidranın yanında çıkıntı oluşur",
+     "Çıkıntı büyür",
+     "Ayrılır, yeni hidra olur"
+    ]
+   }
+  },
+  {
+   "s": "Bölünme ile tomurcuklanma arasındaki fark hangisidir?",
+   "sec": [
+    "Bölünmede ata ikiye ayrılır, tomurcuklanmada yanında çıkıntı büyür",
+    "Bölünmede iki ata gerekir, tomurcuklanmada bir ata yeterlidir",
+    "Bölünmede döllenme olur, tomurcuklanmada döllenme olmaz",
+    "Bölünme bitkilerde olur, tomurcuklanma yalnız hayvanlarda görülür"
+   ],
+   "a": "İkisi de eşeysizdir. Yeni canlının oluşma biçimi farklıdır."
+  },
+  {
+   "s": "Hangi cümle hem eşeyli hem eşeysiz üreme için doğrudur?",
+   "sec": [
+    "Yeni bir canlı oluşur",
+    "Yavru atasının aynısıdır",
+    "Üreme hücreleri birleşir",
+    "İki ata canlı gerekir"
+   ],
+   "a": "Yeni canlı oluşması üremenin tanımıdır. Öbür bilgiler yalnız birine uyar."
+  },
+  {
+   "s": "Bir çocuk sarımsak dişini nemli toprağa dikiyor ve yeni sarımsak bitkisi çıkıyor. Bu üreme için hangisi **söylenemez**?",
+   "sec": [
+    "Yeni bitki döllenme sonucu oluşmuştur",
+    "Yeni bitki tek atadan gelmiştir",
+    "Yeni bitki atasıyla aynı kalıtsal özelliktedir",
+    "Bu bir vejetatif üremedir"
+   ],
+   "a": "Sarımsak dişi, bitkinin bir parçasıdır; tohum değildir. Döllenme gerçekleşmemiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧄 ➡️ 🌱"
+   }
+  },
+  {
+   "s": "Bir canlı türüyle ilgili notlar: “Tek başına kalan bir canlıdan yirmi yeni canlı oldu. Hepsi aynı hastalığa dayanıksız.” Bu notlar neyi düşündürür?",
+   "sec": [
+    "Canlının eşeysiz ürediğini",
+    "Canlının eşeyli ürediğini",
+    "Canlının yalnız kendini onardığını",
+    "Canlının hiç üremediğini"
+   ],
+   "a": "Tek ata ve aynı özellikler eşeysiz üremenin ipuçlarıdır. Sayı arttığı için üreme gerçekleşmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi adım ayırma şemasında soru işaretinin yerine gelmelidir?",
+   "sec": [
+    "Rejenerasyonla üreme",
+    "Yalnız onarım",
+    "Eşeyli üreme",
+    "Bölünerek üreme"
+   ],
+   "a": "Kopan parçadan yeni canlı oluşuyorsa rejenerasyonla üreme vardır. Oluşmuyorsa onarımdır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Canlının bir parçası koptu"
+     },
+     {
+      "s": "karar",
+      "m": "Kopan parçadan yeni canlı çıktı mı?",
+      "hayir": "Yalnız onarım"
+     },
+     {
+      "s": "uc",
+      "m": "?"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem iki saksı karşılaştırıyor. A saksısındaki on menekşe aynı bitkinin yapraklarından, B saksısındaki on menekşe farklı bitkilerin döllenmesiyle oluşan tohumlardan yetişmiş. Hangi sonucu görmesi beklenir?",
+   "sec": [
+    "A'dakilerin çiçekleri aynı, B'dekilerinki çeşitli renklerde",
+    "B'dekilerin çiçekleri aynı, A'dakilerinki çeşitli renklerde",
+    "İki saksıda da bütün çiçekler birbirinin aynısı",
+    "İki saksıda da hiçbir menekşe çiçek açamaz"
+   ],
+   "a": "Yapraktan çoğaltma eşeysizdir ve özellik korunur. Döllenmeyle oluşan tohumlarda çeşitlilik olabilir.",
+   "zor": true
+  },
+  {
+   "s": "I. Çilek yalnız eşeysiz ürer.\nII. Bakteri bölünürken yavru, atasının kalıtsal özelliklerini taşır.\nIII. Söğüt dalından yeni söğüt elde edilebilir.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız III"
+   ],
+   "a": "Çilek çiçek açıp tohum da yapar, yani eşeyli de üreyebilir. I yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi eşeysiz üreme çeşidi **değildir**?",
+   "sec": [
+    "Döllenmeyle üreme",
+    "Bölünerek üreme",
+    "Tomurcuklanarak üreme",
+    "Rejenerasyonla üreme"
+   ],
+   "a": "Döllenme varsa üreme eşeylidir."
+  },
+  {
+   "s": "Kalıtsal çeşitliliği artıran üreme hangisidir?",
+   "sec": [
+    "Eşeyli üreme",
+    "Bölünerek üreme",
+    "Vejetatif üreme",
+    "Tomurcuklanma"
+   ],
+   "a": "İki atanın özellikleri her yavruda farklı biçimde birleşir."
+  },
+  {
+   "s": "Aşağıdaki canlılardan hangisi vejetatif üreyebilir?",
+   "sec": [
+    "Söğüt",
+    "Planarya",
+    "Amip",
+    "Serçe"
+   ],
+   "a": "Vejetatif üreme bitkilere özgüdür. Söğüt dalı köklenip yeni ağaç olabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌿 ➡️ 🌳"
+   }
+  },
+  {
+   "s": "Bakterinin bölünmesi sonunda hangisi oluşur?",
+   "sec": [
+    "Kalıtsal olarak aynı iki bakteri",
+    "Kalıtsal olarak farklı iki bakteri",
+    "Biri büyük, biri cansız iki parça",
+    "Üzerinde tomurcuk olan bir bakteri"
+   ],
+   "a": "Bölünen hücre, kalıtsal özellikleri aynı olan iki yeni canlı oluşturur."
+  },
+  {
+   "s": "Mayalı hamurdaki bira mayaları sıcak ve şekerli ortamda hızla artar. Bu artışın nedeni hangisidir?",
+   "sec": [
+    "Tomurcuklanarak üremeleri",
+    "Tohum oluşturmaları",
+    "Kopan parçalarını onarmaları",
+    "Döllenmeyle yavrulamaları"
+   ],
+   "a": "Bira mayası, uygun ortamda tomurcuklanarak çoğalır."
+  },
+  {
+   "s": "Ata bir hidra kırmızımsı ise ondan tomurcuklanan hidralar için en uygun tahmin hangisidir?",
+   "sec": [
+    "Ataya kalıtsal olarak benzerler, aynı özellikleri taşırlar",
+    "Ataya hiç benzemez, her biri ayrı bir tür olurlar",
+    "Yarısı atadan, yarısı başka hidradan özellik alırlar",
+    "Ataya benzemeleri için önce döllenmeleri gerekir"
+   ],
+   "a": "Tomurcuklanma eşeysizdir. Yeni hidralar tek atanın özelliklerini taşır."
+  },
+  {
+   "s": "Tabloda hangi satır **yanlış** doldurulmuştur?\n1. Eşeyli: döllenme var\n2. Eşeysiz: tek ata yeterli\n3. Eşeyli: yavru atanın aynısı\n4. Eşeysiz: çeşitlilik az",
+   "sec": [
+    "3. satır",
+    "1. satır",
+    "2. satır",
+    "4. satır"
+   ],
+   "a": "Eşeyli üremede yavru iki atadan özellik alır, hiçbirinin aynısı olmaz."
+  },
+  {
+   "s": "Soğan dikildiğinde yeni soğan bitkisi çıkması, soğanın çiçek açıp tohum yapabilmesiyle birlikte düşünülürse hangi sonuca varılır?",
+   "sec": [
+    "Soğan iki yolla da üreyebilir",
+    "Soğan yalnız tohumla üreyebilir",
+    "Soğan yalnız eşeysiz üreyebilir",
+    "Soğan üreyen bir canlı değildir"
+   ],
+   "a": "Soğanından çoğalması eşeysiz, tohum oluşturması eşeyli üremedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧅"
+   }
+  },
+  {
+   "s": "Bir bitki türü binlerce yıl yalnız eşeysiz üremiş ve her yerde aynı özelliktedir. İklim hızla kuraklaşıyor. Bu tür için en büyük sorun hangisidir?",
+   "sec": [
+    "Kuraklığa dayanıklı farklı bitki bulunma olasılığı azdır",
+    "Her bitkinin başka bir özellik taşıması uyumu zorlaştırır",
+    "Eş bulamadığı için bitkilerin sayısı hiç artmamıştır",
+    "Kuraklıkta bütün bitkiler kendiliğinden eşeyli üremeye geçer"
+   ],
+   "a": "Hepsi aynıysa bir koşul birine zararlıysa hepsine zararlıdır. Çeşitlilik bu riski azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Başta 5 bakteri bulunan bir kapta her bakteri 30 dakikada bir bölünüyor. Kaç dakika sonra kapta 40 bakteri olur?",
+   "sec": [
+    "90",
+    "60",
+    "120",
+    "240"
+   ],
+   "a": "5 → 10 → 20 → 40: üç bölünme gerekir. 3 × 30 = 90 dakika.",
+   "h": "3*30",
+   "zor": true
+  },
+  {
+   "s": "Umut iki olayı karşılaştırıyor: (1) Planarya ikiye ayrıldı, iki planarya oldu. (2) Semender kopan bacağını yeniledi. Ortak yön ile fark hangisinde doğru verilmiştir?",
+   "sec": [
+    "İkisinde de yenilenme var, yalnız birincide üreme var",
+    "İkisinde de üreme var, yalnız birincide yenilenme var",
+    "İkisinde de döllenme var, yalnız ikincide üreme var",
+    "İkisinde de üreme var, yalnız ikincide döllenme var"
+   ],
+   "a": "İkisinde eksik parça tamamlanır. Canlı sayısı yalnız planaryada artmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Bir araştırmacı, adada bulduğu bitkinin nasıl ürediğini anlamak istiyor. Hangi gözlem, eşeyli ürediğine **en güçlü** kanıttır?",
+   "sec": [
+    "Yavru bitkilerin iki ayrı bitkinin özelliklerini karışık taşıması",
+    "Toprağa değen dallardan kök çıkması ve yeni bitki oluşması",
+    "Yavru bitkilerin hepsinin tek bitkiyle aynı özellikte olması",
+    "Toprak altındaki yumrudan ilkbaharda filiz çıkması"
+   ],
+   "a": "Özelliklerin iki atadan gelmesi döllenmeyi gösterir. Öbür gözlemler eşeysiz üremeye uyar.",
+   "zor": true
+  }
+ ]
+}

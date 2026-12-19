@@ -1,0 +1,941 @@
+{
+ "id": "6fen-09",
+ "ad": "Hayvanlarda Üreme, Büyüme ve Gelişme",
+ "simge": "🦋",
+ "ozet": "Doğuran ve yumurtlayan hayvanları, başkalaşımı ve yaşam döngülerini karşılaştırarak öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yavru kedi, küçük bir kediye benzer. Ama tırtıla bakıp “Bu bir kelebek olacak” demek zordur! Hayvanlar dünyaya farklı yollarla gelir ve farklı yollarla büyür. Bu derste bu yolları karşılaştıracağız."
+  },
+  {
+   "t": "p",
+   "m": "Geçen derslerden hatırla: Eşeyli üremede dişi ve erkek üreme hücreleri birleşir. Kedi, kuş, balık, kurbağa ve böceklerin çoğu **eşeyli** ürer. Hidra ve planarya gibi bazı basit yapılı hayvanlar ise **eşeysiz** de üreyebilir."
+  },
+  {
+   "t": "baslik",
+   "m": "Dünyaya gelmenin iki yolu"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Çoğalma biçimi",
+    "Nasıl olur?",
+    "Örnekler"
+   ],
+   "sat": [
+    [
+     "**Doğurarak**",
+     "Yavru annenin karnında gelişir, doğar",
+     "kedi, inek, yunus, yarasa"
+    ],
+    [
+     "**Yumurtayla**",
+     "Yavru, yumurtanın içindeki besinle gelişir, yumurtadan çıkar",
+     "tavuk, balık, kurbağa, kelebek, kaplumbağa"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Memeliler**, yavrularını **sütle** besleyen hayvanlardır ve neredeyse hepsi doğurur. Yunus ve balina denizde yaşar ama memelidir. Yarasa uçar ama kuş değil, memelidir. Kuşların hepsi yumurtlar; çoğu, yumurtasını sıcak tutmak için üzerinde oturur. Buna **kuluçka** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Büyüme, gelişme ve başkalaşım"
+  },
+  {
+   "t": "p",
+   "m": "**Büyüme** boyun ve kütlenin artmasıdır. **Gelişme**, canlının yeni yapı ve yetenekler kazanarak olgunlaşmasıdır. Bazı hayvanların yavrusu ergine hiç benzemez; büyürken vücudunun yapısı ve görünüşü **büyük ölçüde değişir**. Buna **başkalaşım** denir. Kelebek, arı, sinek, uğur böceği ve kurbağa başkalaşım geçirir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yumurta",
+     "Tırtıl: yaprak yer, büyür",
+     "Pupa: kılıf içinde değişir",
+     "Ergin kelebek: uçar, yumurtlar"
+    ]
+   },
+   "alt": "Kelebeğin yumurtadan ergine dört evresi"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yumurta: suda, jöle gibi",
+     "İribaş: kuyruklu, solungaçlı",
+     "Genç kurbağa: bacaklı, kuyruğu kısalan",
+     "Ergin kurbağa: akciğerli, kuyruksuz"
+    ]
+   },
+   "alt": "Kurbağanın yumurtadan ergine dört evresi"
+  },
+  {
+   "t": "p",
+   "m": "Kedi, at, tavuk, balık, yılan ve insan **başkalaşım geçirmez**. Yavruları ergine az çok benzer; boyutları ve bazı özellikleri değişir ama vücut planları aynı kalır. Civcivin tüylerinin değişmesi başkalaşım sayılmaz."
+  },
+  {
+   "t": "baslik",
+   "m": "Neler etkiler?"
+  },
+  {
+   "t": "p",
+   "m": "Hayvanların üremesi, büyümesi ve gelişmesi için **besin, su, oksijen, uygun sıcaklık, barınak ve güvenli bir ortam** gerekir. Memeli ve kuş yavrularının çoğu ana baba **bakımına** da ihtiyaç duyar. Yumurtadan ya da doğumdan başlayıp ergin olmaya ve yavru vermeye kadar geçen ve her kuşakta yinelenen evrelere **yaşam döngüsü** denir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Başkalaşımı anlamak için tek soru yeter: “**Yavrusu ergine benziyor mu?**” Tırtıl kelebeğe benzemez: başkalaşım var. Yavru kedi kediye benzer: başkalaşım yok. Yumurtlamak tek başına ipucu değildir; tavuk yumurtlar ama başkalaşım geçirmez."
+  },
+  {
+   "t": "ornek",
+   "m": "Umut derede siyah, kuyruklu, balığa benzeyen minik hayvanlar gördü. Bir hafta sonra bazılarının arka bacakları çıkmıştı. Balıkların bacağı çıkmaz; bunlar **iribaştı**, yani büyüyünce kurbağa olacaklardı."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Döndür, eşle: yaşam döngüsü çarkı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki karton daire kes. Alttakini dört eş bölüme ayır ve kelebeğin evrelerini çiz: yumurta, tırtıl, pupa, ergin. Üsttekinden bir dilim çıkar, ortadan raptiyeyle tuttur. Çevirdikçe evreler sırayla görünür."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🥚 ➡️ 🐛 ➡️ 💤 ➡️ 🦋 ➡️ 🥚"
+     },
+     "alt": "Yumurta, tırtıl, pupa, kelebek ve yeniden yumurta"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi ikinci bir çark yap: tavuk. Yumurta, civciv, piliç, ergin. İki çarkı yan yana çevir. Birinde her dönüşte **bambaşka** bir canlı görüyorsun, öbüründe aynı canlının **büyümüşünü**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Çark",
+      "Evreler arasında fark",
+      "Başkalaşım"
+     ],
+     "sat": [
+      [
+       "Kelebek",
+       "Biçim ve besin bütünüyle değişiyor",
+       "var"
+      ],
+      [
+       "Tavuk",
+       "Boy artıyor, tüyler değişiyor",
+       "yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Çarkın neden düz bir şerit değil de **daire** olduğuna dikkat et: Ergin yeniden yumurta verir, döngü başa döner."
+    }
+   ],
+   "soru": {
+    "s": "Tavuk çarkında başkalaşım yazmamamızın nedeni nedir?",
+    "sec": [
+     "Civcivin vücut planı tavuğa benzer",
+     "Tavuğun yumurtlayarak çoğalması",
+     "Civcivin yumurtadan çıkması"
+    ],
+    "a": "Yumurtlamak başkalaşım demek değildir. Önemli olan yavrunun ergine benzeyip benzemediğidir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Balkondaki saksının misafiri",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif, balkondaki maydanozda yeşil, siyah çizgili bir tırtıl gördü. Annesi “Atalım mı?” diye sordu. Elif, “Biraz bekleyelim” dedi ve bir **gözlem defteri** açtı. Ona hiç dokunmadı."
+    },
+    {
+     "t": "p",
+     "m": "İlk hafta tırtıl durmadan yaprak yedi ve irileşti. Sonra bir dala tutunup kıpırdamaz oldu, çevresini sert bir kılıf kapladı. Kardeşi üzüldü: “Öldü mü?” Elif defterine yazdı: “**Pupa** evresi. Dışarıdan sessiz, içeride büyük bir değişim var.”"
+    },
+    {
+     "t": "p",
+     "m": "Günler sonra kılıf açıldı, buruşuk kanatlı bir kelebek çıktı. Kanatlarını kurutup uçtu ve bir **çiçeğin** balözüne kondu. Tırtılken yaprak yiyordu, şimdi balözü emiyordu!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Yavru ile erginin **farklı besinler** yemesi işe yarar: Aynı yiyecek için birbirleriyle yarışmazlar. Gözlem yaparken canlıyı yerinden oynatma; en iyi gözlemci, iz bırakmayandır."
+    }
+   ],
+   "soru": {
+    "s": "Kıpırdamadan duran pupanın içinde ne oluyordu?",
+    "sec": [
+     "Tırtılın vücudu kelebeğe dönüşüyordu",
+     "Tırtıl yeni yumurtalar bırakıyordu",
+     "Tırtıl ölmüş, yerine başka böcek girmişti"
+    ],
+    "a": "Pupa evresi dinlenme gibi görünür ama vücudun yapısı baştan düzenlenir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir fikir: Dört döngüyü yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 5. yılda (9-10 yaş) bir **memelinin, amfibinin, böceğin ve kuşun** yaşam döngüleri karşılaştırılır. (Amfibi, kurbağa gibi yaşamının bir bölümünü suda, bir bölümünü karada geçiren hayvandır.) Biz de dördünü bir tabloda buluşturalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hayvan",
+      "Nasıl çoğalır?",
+      "Yavru ergine benzer mi?",
+      "Başkalaşım"
+     ],
+     "sat": [
+      [
+       "Kedi (memeli)",
+       "doğurarak",
+       "evet",
+       "yok"
+      ],
+      [
+       "Kurbağa (amfibi)",
+       "yumurtayla",
+       "hayır",
+       "var"
+      ],
+      [
+       "Kelebek (böcek)",
+       "yumurtayla",
+       "hayır",
+       "var"
+      ],
+      [
+       "Serçe (kuş)",
+       "yumurtayla",
+       "evet",
+       "yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tabloya iki soru sor. “Yumurtlayanların hepsi başkalaşım geçirir mi?” Serçe satırı **hayır** diyor. “Dört döngüde ortak olan ne?” Hepsi ergin olunca yeniden yavru veriyor."
+    },
+    {
+     "t": "p",
+     "m": "Kendin bir satır ekle: balık, kaplumbağa ya da uğur böceği. Önce tahmin et, sonra güvenilir bir kaynaktan denetle."
+    }
+   ],
+   "soru": {
+    "s": "Tabloya göre “Yumurtlayan her hayvan başkalaşım geçirir” düşüncesini hangi hayvan çürütür?",
+    "sec": [
+     "Serçe",
+     "Kelebek",
+     "Kedi"
+    ],
+    "a": "Serçe yumurtlar ama başkalaşım geçirmez. Kedi ise yumurtlamadığı için bu düşünceyi sınamaz."
+   }
+  }
+ ],
+ "derin": [
+  "Neden kimi hayvan binlerce yumurta bırakır, kimi tek yavru doğurur? Balıkların çoğu yumurtalarına bakmaz; yumurtaların büyük bölümü başka canlılara yem olur. Çok sayıda yumurta, bir bölümünün hayatta kalmasını sağlar. Fil ise tek yavru doğurur ama ona yıllarca bakar. İki yol da türün sürmesini sağlar.",
+  "Tavuk yumurtası yaklaşık 21 günde açılır. Bu sürede civciv oksijeni kabuktaki çok küçük **gözeneklerden** alır, yumurtanın içindeki besini kullanır. Anne tavuk yumurtaları sıcak tutar ve ara sıra çevirir. Markette satılan yumurtaların çoğu döllenmemiştir; kuluçkaya yatırılsalar da civciv çıkmaz.",
+  "İribaştan kurbağaya geçerken yalnız biçim değil, yaşama biçimi de değişir. İribaş **solungaçla** suda solunum yapar, ergin kurbağa **akciğeriyle** ve nemli derisiyle solunum yapar. Bu yüzden kurbağalar hem temiz suya hem karaya ihtiyaç duyar. Bir dere kirlenirse döngünün ilk evreleri bundan çok etkilenir.",
+  "Doğada kuralların istisnaları da vardır. Avustralya'da yaşayan **ornitorenk** yavrusunu sütle besler, yani memelidir ama yumurtlar. Bazı yılan ve köpek balığı türleri ise yavrularını doğurur. Bilim insanları bu yüzden sınıflandırmada tek özelliğe değil, birçok özelliğe birlikte bakar.",
+  "Ülkemizin Akdeniz kumsallarına **deniz kaplumbağaları** yumurtlar. Yumurtadan çıkan yavrular gece denize doğru ilerler; kıyıdaki parlak ışıklar onları şaşırtabilir. Yuvaların işaretlenmesi, geceleri ışıkların azaltılması ve kumsalın temiz tutulması yavruların şansını artırır. Hayvanları korumak, yaşam döngülerini korumaktır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Yunus denizde yaşar. Yumurtayla mı, doğurarak mı çoğalır?",
+   "adimlar": [
+    "Yunus balık değil, memelidir.",
+    "Yavrusunu doğurur ve sütle besler."
+   ],
+   "sonuc": "Doğurarak çoğalır."
+  },
+  {
+   "soru": "Kelebeğin karışık verilen evrelerini sırala: pupa, yumurta, ergin, tırtıl.",
+   "adimlar": [
+    "Döngü yumurtayla başlar.",
+    "Yumurtadan tırtıl çıkar, beslenir.",
+    "Tırtıl pupaya dönüşür.",
+    "Pupadan ergin çıkar."
+   ],
+   "sonuc": "Yumurta, tırtıl, pupa, ergin"
+  },
+  {
+   "soru": "Bir hayvanın yavrusu suda, kuyruklu ve bacaksız; ergini karada, kuyruksuz ve dört bacaklı. Bu hayvan için ne söylenir?",
+   "adimlar": [
+    "Yavru ergine benzemiyor.",
+    "Vücut yapısı büyük ölçüde değişmiş: başkalaşım.",
+    "Özellikler iribaş ve kurbağaya uyuyor."
+   ],
+   "sonuc": "Başkalaşım geçiren bir hayvandır, kurbağa olabilir."
+  },
+  {
+   "soru": "Bir gölde kurbağa sayısı azalıyor. Araştırmada yumurta çok, iribaş az, genç kurbağa çok az bulunuyor. Sorun döngünün neresinde olabilir?",
+   "adimlar": [
+    "Yumurta çoksa erginler üreyebiliyor.",
+    "İribaş az: kayıp, yumurta ile iribaş evreleri arasında başlıyor.",
+    "Bu evreler suda geçer.",
+    "Suyun kirliliği, sıcaklığı ya da oksijeni araştırılmalıdır."
+   ],
+   "sonuc": "Sorun büyük olasılıkla sudaki ilk evrelerdedir; önce suyun durumu incelenmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Yumurtlayan her hayvan başkalaşım geçirir.",
+   "dogru": "Tavuk, balık ve yılan yumurtlar ama yavruları ergine benzer; başkalaşım geçirmez."
+  },
+  {
+   "yanlis": "Denizde yaşayan her hayvan balıktır ve yumurtlar.",
+   "dogru": "Yunus ve balina memelidir; yavrularını doğurur ve sütle besler."
+  },
+  {
+   "yanlis": "Yarasa uçtuğu için kuştur ve yumurtlar.",
+   "dogru": "Yarasa memelidir. Yavrusunu doğurur ve sütle besler."
+  },
+  {
+   "yanlis": "Pupa evresinde hayvan ölüdür ya da yalnız uyur.",
+   "dogru": "Pupa canlıdır. Dışarıdan hareketsiz görünse de vücut yapısı ergine dönüşmektedir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Hangi hayvan doğurarak çoğalır?",
+   "sec": [
+    "Kedi",
+    "Tavuk",
+    "Kurbağa",
+    "Kelebek"
+   ],
+   "a": "Kedi memelidir, yavrusunu doğurur ve sütle besler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 🐔 🐸 🦋"
+   }
+  },
+  {
+   "s": "Yavrunun büyürken vücut yapısının ve görünüşünün büyük ölçüde değişmesine ne denir?",
+   "sec": [
+    "Başkalaşım",
+    "Kuluçka",
+    "Büyüme",
+    "Döllenme"
+   ],
+   "a": "Tırtılın kelebeğe, iribaşın kurbağaya dönüşmesi başkalaşımdır."
+  },
+  {
+   "s": "Kelebeğin yumurtasından ilk olarak ne çıkar?",
+   "sec": [
+    "Tırtıl",
+    "Pupa",
+    "Ergin kelebek",
+    "İribaş"
+   ],
+   "a": "Yumurtadan çıkan tırtıl beslenip büyür, sonra pupa olur."
+  },
+  {
+   "s": "Kuşların yumurtalarını sıcak tutmak için üzerinde oturmasına ne ad verilir?",
+   "sec": [
+    "Kuluçka",
+    "Başkalaşım",
+    "Göç",
+    "Tomurcuklanma"
+   ],
+   "a": "Yavrunun yumurta içinde gelişmesi için uygun sıcaklık gerekir; kuluçka bunu sağlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐔 🥚🥚"
+   }
+  },
+  {
+   "s": "Hangisi başkalaşım **geçirmez**?",
+   "sec": [
+    "At",
+    "Kurbağa",
+    "Arı",
+    "Kelebek"
+   ],
+   "a": "Tay, ergin ata benzer; yalnız küçüktür. Öbür hayvanların yavruları ergine benzemez."
+  },
+  {
+   "s": "Memelilerin ortak özelliği hangisidir?",
+   "sec": [
+    "Yavrularını sütle beslemeleri",
+    "Yalnız karada yaşamaları",
+    "Dört ayak üzerinde yürümeleri",
+    "Yumurtalarını suya bırakmaları"
+   ],
+   "a": "Yunus suda yaşar, yarasa uçar; ama ikisi de yavrusunu sütle besler."
+  },
+  {
+   "s": "Kurbağanın suda yaşayan, kuyruklu yavrusuna ne ad verilir?",
+   "sec": [
+    "İribaş",
+    "Tırtıl",
+    "Pupa",
+    "Civciv"
+   ],
+   "a": "İribaş solungaçla solunum yapar; büyürken bacakları çıkar, kuyruğu kaybolur."
+  },
+  {
+   "s": "Soru işaretinin yerine hangi evre gelmelidir?",
+   "sec": [
+    "Pupa",
+    "Yumurta",
+    "Civciv",
+    "İribaş"
+   ],
+   "a": "Tırtıl, kılıf içindeki pupa evresinden sonra ergin kelebek olur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yumurta",
+     "Tırtıl",
+     "?",
+     "Kelebek"
+    ]
+   }
+  },
+  {
+   "s": "Baran şöyle düşünüyor: “Yılan yumurtladığına göre başkalaşım da geçirir.” Bu düşüncedeki yanlışı en iyi hangisi gösterir?",
+   "sec": [
+    "Yumurtadan çıkan yılan ergine benzer",
+    "Yılanlar yalnız sıcak yerlerde yaşar",
+    "Yılanların bacakları yoktur",
+    "Yılan yumurtasının kabuğu yumuşaktır"
+   ],
+   "a": "Başkalaşımın ölçütü yumurta değil, yavrunun ergine benzeyip benzemediğidir. Öbür bilgiler bu konuyla ilgili değildir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, dört memelinin yaklaşık gebelik süresini gösteriyor. Grafiğe göre hangisi doğrudur?",
+   "sec": [
+    "İneğin gebeliği kedininkinden uzundur",
+    "Kedinin gebeliği atınkinden uzundur",
+    "Farenin gebeliği kedininkinden uzundur",
+    "En uzun gebelik ineğe aittir"
+   ],
+   "a": "İnek 280, kedi 65 gündür. En uzun süre 340 günle atındır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yaklaşık gebelik süresi (gün)",
+    "veri": [
+     [
+      "Fare",
+      20
+     ],
+     [
+      "Kedi",
+      65
+     ],
+     [
+      "İnek",
+      280
+     ],
+     [
+      "At",
+      340
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir bir hayvan için şu notları almış: “Yumurtadan çıktı. Yaprak yedi. Kılıfa girdi. Kanatlı olarak çıktı.” Bu hayvan hangisi olabilir?",
+   "sec": [
+    "Kelebek",
+    "Serçe",
+    "Kurbağa",
+    "Yarasa"
+   ],
+   "a": "Yaprak yiyen tırtıl, kılıf içindeki pupa ve kanatlı ergin kelebeğin evreleridir. Serçe de kanatlıdır ama kılıfa girmez.",
+   "zor": true
+  },
+  {
+   "s": "I. Her yumurtlayan hayvan kuştur.\nII. Her kuş yumurtlar.\nIII. Uçan her hayvan kuştur.\nHangileri doğrudur?",
+   "sec": [
+    "Yalnız II",
+    "I ve II",
+    "II ve III",
+    "I ve III"
+   ],
+   "a": "Balık ve kurbağa da yumurtlar; I yanlış. Yarasa ve kelebek de uçar; III yanlış.",
+   "zor": true
+  },
+  {
+   "s": "Hangi hayvan yumurtayla çoğalır?",
+   "sec": [
+    "Kaplumbağa",
+    "Yarasa",
+    "Yunus",
+    "İnek"
+   ],
+   "a": "Kaplumbağalar yumurtalarını toprağa ya da kuma gömer. Öbürleri memelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐢 🥚"
+   }
+  },
+  {
+   "s": "Boyun ve kütlenin artmasına ne denir?",
+   "sec": [
+    "Büyüme",
+    "Başkalaşım",
+    "Kuluçka",
+    "Döllenme"
+   ],
+   "a": "Büyüme ölçülebilir bir artıştır. Olgunlaşıp yeni yetenek kazanmak ise gelişmedir."
+  },
+  {
+   "s": "Kurbağanın yumurtadan sonraki evresi hangisidir?",
+   "sec": [
+    "İribaş",
+    "Genç kurbağa",
+    "Ergin kurbağa",
+    "Pupa"
+   ],
+   "a": "Sıra yumurta, iribaş, genç kurbağa, ergin kurbağadır."
+  },
+  {
+   "s": "Yavru kuşların çoğunun büyümek için ana babasına ihtiyaç duyması neyi gösterir?",
+   "sec": [
+    "Yavru bakımının önemini",
+    "Başkalaşım geçirdiklerini",
+    "Doğurarak çoğaldıklarını",
+    "Hiç gelişmediklerini"
+   ],
+   "a": "Ana baba yavruyu besler, sıcak tutar ve korur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 🌾 🐣"
+   }
+  },
+  {
+   "s": "İribaşın kurbağaya dönüşürken geçirdiği değişimlerden biri hangisidir?",
+   "sec": [
+    "Kuyruğunun kaybolması",
+    "Vücudunun tüylenmesi",
+    "Kanatlarının çıkması",
+    "Kabuk oluşturması"
+   ],
+   "a": "Bacakları çıkar, kuyruğu kaybolur ve akciğerle solunuma geçer."
+  },
+  {
+   "s": "Kedi ile serçenin ortak özelliği hangisidir?",
+   "sec": [
+    "İkisinin de yavrusu ergine benzer",
+    "İkisi de yavrusunu doğurur",
+    "İkisi de yumurtlar",
+    "İkisi de başkalaşım geçirir"
+   ],
+   "a": "Kedi doğurur, serçe yumurtlar. İkisi de başkalaşım geçirmez; yavruları ergine benzer."
+  },
+  {
+   "s": "Tırtılın yaprak, kelebeğin balözüyle beslenmesinin yararı hangisidir?",
+   "sec": [
+    "Yavru ile ergin aynı besin için yarışmaz",
+    "Yavru ile ergin hiç beslenmeden yaşar",
+    "Kelebek böylece yumurtlamaz",
+    "Tırtıl böylece pupa olmaktan kurtulur"
+   ],
+   "a": "Farklı besinler yedikleri için birbirlerinin yiyeceğini azaltmazlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐛 🍃   🦋 🌺"
+   }
+  },
+  {
+   "s": "Hayvanların yaşam döngüsü neden daireyle gösterilir?",
+   "sec": [
+    "Ergin yavru verince evreler yeniden başladığı için",
+    "Hayvanlar hep daire çizerek hareket ettiği için",
+    "Bütün hayvanların yumurtası yuvarlak olduğu için",
+    "Ergin yeniden yavru hâline döndüğü için"
+   ],
+   "a": "Her kuşakta aynı evreler yinelenir. Ergin hayvan gençleşmez; yeni yavrular döngüyü sürdürür."
+  },
+  {
+   "s": "Şemadaki bilgilere göre soru işareti yerine hangisi yazılabilir?",
+   "sec": [
+    "Yumurtayla çoğalma",
+    "Doğurarak çoğalma",
+    "Sütle besleme",
+    "Başkalaşım geçirme"
+   ],
+   "a": "Tavuk da kurbağa da yumurtayla çoğalır. Başkalaşım ise yalnız kurbağada vardır.",
+   "r": {
+    "tur": "venn",
+    "a": "Tavuk",
+    "b": "Kurbağa",
+    "ayriA": [
+     "Kuluçkaya yatar"
+    ],
+    "ayriB": [
+     "İribaş evresi"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir balık 5000 yumurta bırakıyor ve onlara bakmıyor. Bir fil tek yavru doğurup yıllarca bakıyor. Bu iki bilgi birlikte neyi düşündürür?",
+   "sec": [
+    "Bakım azsa çok sayıda yumurta türün sürmesine yardım eder",
+    "Çok yumurtlayan hayvanların yavruları her zaman yaşar",
+    "Tek yavru doğuran hayvanların türü kısa sürede yok olur",
+    "Balıklar yumurtalarına fillerden daha iyi bakar"
+   ],
+   "a": "Korunmayan yumurtaların çoğu yem olur. Sayının çokluğu bir bölümünün yaşamasını sağlar.",
+   "zor": true
+  },
+  {
+   "s": "Azra dört kartı hayvana göre gruplayacak: “iribaş”, “civciv”, “tırtıl”, “tay”. Başkalaşım geçiren hayvanlara ait kartlar hangileridir?",
+   "sec": [
+    "İribaş ve tırtıl",
+    "Civciv ve tay",
+    "İribaş ve civciv",
+    "Tırtıl ve tay"
+   ],
+   "a": "İribaş kurbağanın, tırtıl kelebeğin yavrusudur. Civciv ve tay ergine benzer.",
+   "zor": true
+  },
+  {
+   "s": "Bir gölette yazın su çok ısınıyor ve sudaki oksijen azalıyor. İribaşlar bundan neden çok etkilenir?",
+   "sec": [
+    "Sudaki oksijeni solungaçlarıyla aldıkları için",
+    "Karada akciğerleriyle solunum yaptıkları için",
+    "Pupa kılıfının içinden çıkamadıkları için",
+    "Annelerinin sütüyle beslenemedikleri için"
+   ],
+   "a": "İribaş suda yaşar ve solungaç kullanır. Pupa evresi kelebekte, sütle beslenme memelilerde görülür.",
+   "zor": true
+  },
+  {
+   "s": "Uğur böceğinin yavrusu ergine hiç benzemez. Uğur böceği için hangisi söylenir?",
+   "sec": [
+    "Başkalaşım geçirir",
+    "Yavrusunu doğurur",
+    "Yavrusunu sütle besler",
+    "Memeli bir hayvandır"
+   ],
+   "a": "Yavrunun erginden çok farklı olması ve sonra değişmesi başkalaşımdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐞"
+   }
+  },
+  {
+   "s": "Hangi eşleştirme doğrudur?",
+   "sec": [
+    "Balina – doğurarak",
+    "Yarasa – yumurtayla",
+    "Serçe – doğurarak",
+    "İnek – yumurtayla"
+   ],
+   "a": "Balina denizde yaşayan bir memelidir, yavrusunu doğurur ve emzirir."
+  },
+  {
+   "s": "Yumurta içindeki yavru, gelişirken besini nereden alır?",
+   "sec": [
+    "Yumurtanın içinden",
+    "Kabuğun dışındaki topraktan",
+    "Güneş ışığından",
+    "Annesinin sütünden"
+   ],
+   "a": "Yumurtada, yavrunun gelişmesine yetecek besin bulunur."
+  },
+  {
+   "s": "Hayvanların büyümesini **doğrudan desteklemeyen** hangisidir?",
+   "sec": [
+    "Yuvasının bozulması",
+    "Yeterli besin bulması",
+    "Temiz suya ulaşması",
+    "Uygun sıcaklıkta yaşaması"
+   ],
+   "a": "Barınağı bozulan yavru tehlikelere açık kalır, büyümesi ve yaşaması zorlaşır."
+  },
+  {
+   "s": "Kelebeğin hangi evresinde kılıf içinde büyük bir değişim yaşanır?",
+   "sec": [
+    "Pupa",
+    "Yumurta",
+    "Tırtıl",
+    "Ergin"
+   ],
+   "a": "Pupa dışarıdan hareketsiz görünür ama içinde tırtılın vücudu ergin kelebeğe dönüşür."
+  },
+  {
+   "s": "Bir civciv ile bir tırtılın büyümesi arasındaki temel fark hangisidir?",
+   "sec": [
+    "Civciv ergine benzer, tırtıl benzemez",
+    "Civciv yumurtadan çıkar, tırtıl doğar",
+    "Civciv beslenir, tırtıl beslenmez",
+    "Civciv büyür, tırtıl hiç büyümez"
+   ],
+   "a": "İkisi de yumurtadan çıkar, beslenir ve büyür. Yalnız tırtıl başkalaşım geçirir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐥 🐛"
+   }
+  },
+  {
+   "s": "İribaş ile ergin kurbağanın solunumu için hangisi doğrudur?",
+   "sec": [
+    "İribaş solungaç, ergin akciğer kullanır",
+    "İribaş akciğer, ergin solungaç kullanır",
+    "İkisi de yalnız solungaç kullanır",
+    "İkisi de solunum yapmaz"
+   ],
+   "a": "İribaş suda solungaçla solunum yapar. Ergin kurbağada akciğer gelişmiştir, derisi de solunuma yardım eder."
+  },
+  {
+   "s": "Bir hayvanın memeli olduğuna **en güçlü** kanıt hangi gözlemdir?",
+   "sec": [
+    "Yavrusunu emzirmesi",
+    "Suda yüzebilmesi",
+    "Yavrusuna yemek taşıması",
+    "Geceleri uyanık olması"
+   ],
+   "a": "Yavruyu sütle beslemek memelilere özgüdür. Kuşlar da yavrusuna yemek taşır."
+  },
+  {
+   "s": "Kumsalda yumurtadan çıkan deniz kaplumbağaları geceleyin denize yönelir; parlak ışıklar onları şaşırtır. Belediye, yavruların şansını artırmak için hangi kararı almalıdır?",
+   "sec": [
+    "Yumurtadan çıkış döneminde kıyı ışıklarını azaltmak",
+    "Yumurtaları toplayıp sahildeki otellerde sergilemek",
+    "Geceleri kumsala daha parlak lambalar koymak",
+    "Yuvaların üzerine şemsiye ve şezlong yerleştirmek"
+   ],
+   "a": "Işık azalınca yavrular denizi daha kolay bulur. Yuvalara dokunmamak da gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐢 🌊 🌙"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem bir hayvanı şemayla buluyor. Soru işaretinin yerine hangi hayvan gelebilir?",
+   "sec": [
+    "Serçe",
+    "Kelebek",
+    "Yunus",
+    "Kurbağa"
+   ],
+   "a": "Yumurtlayan ama başkalaşım geçirmeyen hayvan aranıyor. Yunus doğurur, kelebek ve kurbağa başkalaşım geçirir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Bir hayvan seç"
+     },
+     {
+      "s": "karar",
+      "m": "Yumurtlar mı?",
+      "hayir": "Kedi"
+     },
+     {
+      "s": "karar",
+      "m": "Başkalaşım geçirir mi?",
+      "hayir": "?"
+     },
+     {
+      "s": "uc",
+      "m": "Arı"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir araştırmacı gölette her evreden saydığı canlıları grafiğe dökmüş. Sayıca en büyük kayıp hangi iki evre arasında olmuştur?",
+   "sec": [
+    "Yumurta ile iribaş",
+    "İribaş ile genç",
+    "Genç ile ergin",
+    "Her geçişte eşit"
+   ],
+   "a": "400'den 120'ye inişte 280 kayıp vardır. Sonraki kayıplar 90 ve 18'dir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kurbağanın evrelerindeki sayı",
+    "veri": [
+     [
+      "Yumurta",
+      400
+     ],
+     [
+      "İribaş",
+      120
+     ],
+     [
+      "Genç",
+      30
+     ],
+     [
+      "Ergin",
+      12
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Marketten alınan yumurtayı kuluçka makinesine koyan Umut, 21 gün sonra civciv çıkmadığını görüyor. Sıcaklık ve nem doğruydu. En uygun açıklama hangisidir?",
+   "sec": [
+    "Yumurta döllenmemiş olabilir",
+    "Yumurtalar yalnız suda gelişir",
+    "Civciv pupa evresinde kalmıştır",
+    "Tavuklar doğurarak çoğalır"
+   ],
+   "a": "Civciv için dişi ve erkek üreme hücrelerinin birleşmiş olması gerekir. Marketteki yumurtaların çoğu döllenmemiştir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi sıralama kurbağanın yaşam döngüsüne uygundur?",
+   "sec": [
+    "Yumurta, iribaş, genç kurbağa, ergin",
+    "Yumurta, tırtıl, pupa, ergin",
+    "Yumurta, pupa, iribaş, ergin",
+    "İribaş, yumurta, ergin, genç kurbağa"
+   ],
+   "a": "Tırtıl ve pupa kelebeğin evreleridir. Kurbağada yumurtadan iribaş çıkar."
+  },
+  {
+   "s": "Doğurarak çoğalan hayvanlarda yavru, doğumdan önce nerede gelişir?",
+   "sec": [
+    "Annesinin karnında",
+    "Toprağın altında",
+    "Kabuklu yumurtada",
+    "İpekten bir kılıfta"
+   ],
+   "a": "Yavru, anne karnında gelişip belli bir olgunluğa gelince doğar."
+  },
+  {
+   "s": "Hayvanları gözlemlerken hangi davranış uygundur?",
+   "sec": [
+    "Uzaktan izleyip not almak",
+    "Yuvadan yavruyu eve götürmek",
+    "Pupayı açıp içine bakmak",
+    "Yumurtaları elde gezdirmek"
+   ],
+   "a": "Canlıya ve yuvasına zarar vermeden gözlem yapmak gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔭 🐦 📓"
+   }
+  },
+  {
+   "s": "Arının yaşam döngüsünde başkalaşım görülür. Bundan arının yavrusu hakkında ne anlaşılır?",
+   "sec": [
+    "Ergin arıya benzemediği",
+    "Annesinin sütüyle beslendiği",
+    "Annesinin karnından doğduğu",
+    "Yumurtada hiç gelişmediği"
+   ],
+   "a": "Başkalaşım geçiren hayvanların yavrusu erginden çok farklı görünür."
+  },
+  {
+   "s": "Yavru bir kedi ilk günlerde göremez, haftalar sonra görür, koşar ve avlanmayı öğrenir. Bu değişimler en iyi hangisine örnektir?",
+   "sec": [
+    "Gelişme",
+    "Başkalaşım",
+    "Kuluçka",
+    "Üreme"
+   ],
+   "a": "Yeni yetenekler kazanarak olgunlaşma gelişmedir. Vücut planı değişmediği için başkalaşım değildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 🧶"
+   }
+  },
+  {
+   "s": "Ornitorenk yavrusunu sütle besler ama yumurtlar. Bu bilgi hangi cümlenin **kesin doğru olmadığını** gösterir?",
+   "sec": [
+    "Bütün memeliler doğurur",
+    "Bütün kuşlar yumurtlar",
+    "Memeliler sütle besler",
+    "Bazı memeliler suda yaşar"
+   ],
+   "a": "Ornitorenk sütle beslediği için memelidir ama doğurmaz. Yani memelilerin hepsi değil, neredeyse hepsi doğurur."
+  },
+  {
+   "s": "Bir hayvan barınağında yavruların sağlıklı büyümesi için hangi önlem **yetersiz kalır**?",
+   "sec": [
+    "Yalnız yatacak yer sağlamak",
+    "Besin, su ve sıcak yuva vermek",
+    "Veteriner bakımı ile besin sağlamak",
+    "Annesiyle birlikte güvende tutmak"
+   ],
+   "a": "Barınak gerekir ama tek başına yetmez; besin, su, sıcaklık ve bakım da gerekir."
+  },
+  {
+   "s": "Aşağıdaki hayvanların hangisinde hem yumurta hem başkalaşım vardır?",
+   "sec": [
+    "Sinek",
+    "Balık",
+    "Tavuk",
+    "Yarasa"
+   ],
+   "a": "Balık ve tavuk yumurtlar ama başkalaşım geçirmez. Yarasa doğurur."
+  },
+  {
+   "s": "Nehir'in tablosu:\nK: yumurtlar, yavrusu ergine benzer\nL: doğurur, yavrusunu emzirir\nM: yumurtlar, yavrusu ergine benzemez\nK, L ve M sırasıyla hangi hayvanlar olabilir?",
+   "sec": [
+    "Kaplumbağa, yunus, kurbağa",
+    "Kurbağa, yunus, kaplumbağa",
+    "Yunus, kaplumbağa, kurbağa",
+    "Kaplumbağa, kurbağa, yunus"
+   ],
+   "a": "Kaplumbağa yavrusu ergine benzer, yunus doğurup emzirir, kurbağa başkalaşım geçirir.",
+   "zor": true
+  },
+  {
+   "s": "Bir bahçede tırtıllar yaprak yediği için hepsi ilaçla yok ediliyor. Yazın bahçede hangi değişikliğin görülmesi beklenir?",
+   "sec": [
+    "Kelebekler ve onların taşıdığı polen azalır",
+    "Kelebekler artar ve çiçekler çoğalır",
+    "Kelebek sayısı hiç değişmeden kalır",
+    "Kelebekler pupa olmadan yumurtadan çıkar"
+   ],
+   "a": "Tırtıl, kelebeğin yavrusudur. Tırtıl yoksa ergin kelebek olmaz, çiçeklerin tozlaşması da azalabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir tavuk yumurtası kuluçkanın 21. gününde açılıyor. 5 Mayıs'ta kuluçkaya konan yumurtanın, 5 Mayıs'a 21 gün eklenince mayısın kaçında açılması beklenir?",
+   "sec": [
+    "26",
+    "21",
+    "16",
+    "25"
+   ],
+   "a": "5 + 21 = 26 Mayıs. Süre yaklaşıktır; bir iki gün oynayabilir.",
+   "h": "5+21",
+   "zor": true
+  },
+  {
+   "s": "Elif dört hayvan için yalnız “yumurtlar” bilgisini topladı ve “Bu hayvanların hepsi başkalaşım geçirir” sonucuna vardı. Sonucun doğru olup olmadığını anlamak için hangi bilgiyi toplamalıdır?",
+   "sec": [
+    "Yavruların ergine benzeyip benzemediğini",
+    "Yumurtaların hangi renkte olduğunu",
+    "Hayvanların kaç yıl yaşadığını",
+    "Hayvanların günde kaç kez beslendiğini"
+   ],
+   "a": "Başkalaşımı anlatan bilgi, yavru ile ergin arasındaki yapı farkıdır. Yumurtlamak tek başına yeterli kanıt değildir.",
+   "zor": true
+  }
+ ]
+}

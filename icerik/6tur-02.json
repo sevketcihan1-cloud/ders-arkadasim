@@ -1,0 +1,878 @@
+{
+ "id": "6tur-02",
+ "ad": "Bağlamdan Anlam Çıkarma ve Doğru Sözcük Kullanımı",
+ "simge": "🔎",
+ "ozet": "Bilmediğin sözcüğün anlamını metindeki ipuçlarından tahmin etmeyi ve yanlış anlamda kullanılan sözcüğü düzeltmeyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Okurken bilmediğin bir sözcüğe rastladın. Hemen sözlüğe mi koşmalısın? Önce çevresine bak. Bir sözcüğün önündeki ve ardındaki cümlelerin oluşturduğu anlam ortamına **bağlam** denir. Bağlam çoğu zaman anlamı ele veren küçük ipuçları taşır. Bu ipuçlarına **bağlam ipucu** diyelim."
+  },
+  {
+   "t": "baslik",
+   "m": "Dört ipucu türü"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İpucu",
+    "Örnek metin",
+    "Çıkan anlam"
+   ],
+   "sat": [
+    [
+     "Açıklama",
+     "Ninem **heybesini**, yani iki gözlü çantasını omzuna attı.",
+     "iki gözlü çanta"
+    ],
+    [
+     "Örnek verme",
+     "Çarşıda **zanaatkârlar** vardı: bakırcı, kalaycı, semerci.",
+     "el işiyle üretim yapan usta"
+    ],
+    [
+     "Karşıtlık",
+     "Ablam çok konuşur, ağabeyim ise **suskundur**.",
+     "az konuşan"
+    ],
+    [
+     "Olay akışı",
+     "Bütün gün **aç biilaç** dolaştı, akşam iki tabak çorbayı bir solukta içti.",
+     "hiçbir şey yemeden"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "İpucu bazen aynı cümlededir, bazen de iki cümle sonradadır. Bu yüzden bilmediğin yerde durma, **paragrafın sonuna kadar** oku, sonra geri dön."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sözcüğün önünü ve ardını oku",
+     "İpucunu bul",
+     "Bir anlam tahmin et",
+     "Tahminini sözcüğün yerine koy",
+     "Sözlükten denetle"
+    ]
+   },
+   "alt": "Bağlamdan anlam tahmin etmenin beş adımı"
+  },
+  {
+   "t": "ornek",
+   "m": "“Köyün **imecesi** sabah başladı. Kimi taş taşıdı, kimi harç kardı, kimi yemek pişirdi. Akşama okulun duvarı bitmişti. Kimse para almadı.” İpuçları: birçok kişi, ortak iş, para yok. Tahmin: köylülerin bir işi birlikte, karşılıksız yapması. Yerine koy: “Köyün karşılıksız ortak işi sabah başladı.” Anlam bozulmadı, tahmin tuttu."
+  },
+  {
+   "t": "baslik",
+   "m": "Deyim ve atasözü de bağlamla çözülür"
+  },
+  {
+   "t": "p",
+   "m": "Deyimleri ve atasözlerini geçen yıl tanıdın. Şimdi metnin içinde yorumlayacağız. “Elif üç gün uğraştı, maketi bitirdi. Son anda kedisi masaya atladı. Elif **sıfırı tüketmişti** ama yeniden başladı.” Sonraki “ama yeniden başladı” sözü, deyimin gücü kalmamak anlamına geldiğini sezdirir. Atasözünde de sor: Yazar bunu hangi olayın ardından söyledi?"
+  },
+  {
+   "t": "baslik",
+   "m": "Yanlış yerde duran sözcük"
+  },
+  {
+   "t": "p",
+   "m": "Kimi zaman sorun, sözcüğü bilmemek değil, **yanlış anlamda kullanmaktır**. “Yüksek sesle konuşmam başarılı olmamı **sağladı**.” cümlesi doğrudur. Ama “Yağmur, maçın ertelenmesini sağladı.” kulağı tırmalar. Sağlamak istenen, olumlu sonuçlara yakışır. Burada “ertelenmesine **neden oldu**” demek daha uygundur."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Karıştırılan sözcükler",
+    "Birincisi",
+    "İkincisi"
+   ],
+   "sat": [
+    [
+     "çekimser – çekingen",
+     "oy vermekten ya da taraf olmaktan kaçınan",
+     "utangaç, girişken olmayan"
+    ],
+    [
+     "azımsamak – küçümsemek",
+     "miktarı az bulmak",
+     "değersiz görmek"
+    ],
+    [
+     "öğretim – öğrenim",
+     "öğretme işi",
+     "öğrenme işi, okuma süreci"
+    ],
+    [
+     "ücret – fiyat",
+     "emeğin, hizmetin karşılığı",
+     "satılan malın değeri"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Azımsamak",
+    "b": "Küçümsemek",
+    "ayriA": [
+     "miktar için",
+     "az bulmak"
+    ],
+    "ayriB": [
+     "değer için",
+     "hor görmek"
+    ],
+    "ortak": [
+     "beğenmeme sezilir"
+    ]
+   },
+   "alt": "Azımsamak ile küçümsemek sözcüklerinin ayrılan ve ortak yanları"
+  },
+  {
+   "t": "ipucu",
+   "m": "Emin olamadığın sözcüğe üç soru sor: Kim ya da ne için kullanılır? Sonucu iyi mi, kötü mü? Yanındaki sözcüklere yakışıyor mu? “Çay **bardağı**, su **testisi**, çorba **kâsesi**” gibi sözcüklerin de alıştığı eşler vardır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İpucu büyüteci: Bilinmeyeni kutuya al",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir metni kâğıda yaz. Bilmediğin sözcüğü kutuya al. Sonra ona yardım eden her sözün altını çiz ve kutuya bir ok çek. Kaç ok gelirse tahminin o kadar sağlam olur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Kutu: çorak",
+       "Ok 1: Toprakta tek bir ot yoktu",
+       "Ok 2: Yıllardır su görmemişti",
+       "Tahmin: verimsiz, bitki yetişmeyen"
+      ]
+     },
+     "alt": "Çorak sözcüğüne giden iki ipucu oku ve tahmin"
+    },
+    {
+     "t": "p",
+     "m": "Metin şöyleydi: “Çorak tarlaya baktık. Toprakta tek bir ot yoktu, yıllardır su görmemişti.” İki ok da aynı yöne gösteriyor. Oklar birbirine ters düşseydi tahminini değiştirmen gerekirdi."
+    },
+    {
+     "t": "ipucu",
+     "m": "Tek oka güvenme. “Toprakta tek bir ot yoktu” ipucu yalnız kalsa, tarla yeni sürülmüş de olabilirdi."
+    }
+   ],
+   "soru": {
+    "s": "“Deden çok cömerttir, elindeki son ekmeği bile bölüşür.” metninde cömert kutusuna ok gönderen söz hangisidir?",
+    "sec": [
+     "son ekmeği bile bölüşür",
+     "Deden",
+     "elindeki"
+    ],
+    "a": "Son ekmeğini bölüşmesi, vermeyi sevdiğini gösterir. Bu, cömert sözcüğünün anlamıdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedenin sandığı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut, dedesinin sandığında eski bir defter buldu. Bir sayfada şöyle yazıyordu: “Bugün **azığım** bitti. Ekmeğin sonunu kuşlarla paylaştım. Yol daha iki gün.” Umut azık sözcüğünü bilmiyordu."
+    },
+    {
+     "t": "p",
+     "m": "Düşündü: Biten bir şey. Ekmek de ondan bir parça. Yolculukta gerekli. “Öyleyse azık, yolda yenmek üzere alınan yiyecek!” dedi. Dedesi gülümsedi: “Sözlüğe bakmadan buldun.”"
+    },
+    {
+     "t": "p",
+     "m": "Ertesi gün Umut annesine “Kardeşim sütü devirmeyi **başardı**.” dedi. Annesi güldü: “Başarmak, istenen güzel bir işe yakışır. Sen ‘sütü devirdi’ de, yeter.”"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Bilmediğin sözcükte dedektif ol: ipuçlarını topla.",
+      "Bildiğin sözcükte kuyumcu ol: tam yerine oturuyor mu, tart."
+     ]
+    }
+   ],
+   "soru": {
+    "s": "“Kardeşim sütü devirmeyi başardı.” cümlesi şaka değilse neden yanlıştır?",
+    "sec": [
+     "Başarmak istenen, olumlu işler için kullanılır.",
+     "Süt devrilebilen bir içecek değildir.",
+     "Kardeş sözcüğü cümlede gereksizdir."
+    ],
+    "a": "Sütün devrilmesi istenmeyen bir sonuçtur. Başarmak buna yakışmaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere’den: Sözcüğü cümlesinde araştır",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere’nin programında 5. ve 6. yıl öğrencileri sözcüğün anlamını listeden değil, içinde geçtiği metinden araştırır. Biz de önce tahmin edip sonra sözlükten denetlediğimiz bir yol deneyelim."
+    },
+    {
+     "t": "ornek",
+     "m": "Metin: “Bekçi **bitap** düşmüştü. Üç gece uyumamış, ayakta beklemişti. Sandalyeye oturur oturmaz gözleri kapandı.”"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Adım",
+      "Yazdığım"
+     ],
+     "sat": [
+      [
+       "Tahminim",
+       "çok yorgun"
+      ],
+      [
+       "Kanıtım",
+       "üç gece uyumamış, hemen gözleri kapandı"
+      ],
+      [
+       "Sözlük",
+       "bitkin, yorgun"
+      ],
+      [
+       "Sonuç",
+       "tahminim tuttu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tahminin tutmazsa üzülme. Yanlış ipucuna neden takıldığını yazarsan bir sonraki metinde daha dikkatli okursun."
+    }
+   ],
+   "soru": {
+    "s": "Bu yolda sözlüğe bakmak neden **sona** bırakılıyor?",
+    "sec": [
+     "Önce metindeki ipuçlarıyla düşünmek için",
+     "Sözlükteki bilgi yanlış olduğu için",
+     "Sözcüğün anlamı önemli olmadığı için"
+    ],
+    "a": "Amaç ipucu bulmayı öğrenmektir. Sözlük, tahminin doğru olup olmadığını gösterir."
+   }
+  }
+ ],
+ "derin": [
+  "Bir sözcüğü sözlükten okumak ile metinde yaşamak arasında fark vardır. Sözlük sana anlamı verir, metin ise o sözcüğün kimlerle arkadaşlık ettiğini gösterir. Örneğin “kuru” sözcüğünün toprak, dere, ekmek ve öksürükle yan yana geldiğini ancak okuyarak öğrenirsin. Çok okuyanların sözcükleri yerinde kullanmasının bir nedeni budur.",
+  "Bağlam her zaman yeterli ipucu vermez. “Çantasında bir keser vardı.” cümlesinden keserin ne olduğunu çıkaramazsın, çünkü çantaya pek çok şey girer. Böyle bir durumda tahmin uydurmak yerine sözlüğe bakmak doğrudur. İyi okur yalnız tahmin edebilen değil, ipucunun yetmediğini de fark edebilen okurdur.",
+  "Yanlış sözcük anlamı bazen tersine çevirir. “Bu ilacı azımsayın.” diyen biri belki “azaltın” demek istiyordur. Okuyan ise ilacın az bulunduğunu düşünebilir. Trafik tabelasında, tarifte, sağlık bilgisinde doğru sözcüğü seçmek yalnız güzel konuşmak değildir, yanlış anlamayı da önler.",
+  "Dil değiştikçe bazı sözcükler günlük konuşmadan çekilir, ama eski mektuplarda, türkülerde ve atasözlerinde yaşamayı sürdürür. Bağlamdan anlam çıkarmayı bilen bir çocuk, dedesinin mektubunu da yüz yıllık bir türküyü de okuyabilir. Yani bu beceri seni geçmişle konuşturur."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Elif **mahcup** oldu, yanakları kızardı, başını önüne eğdi. ‘Camı ben kırdım.’ dedi.” Mahcup ne demektir?",
+   "adimlar": [
+    "İpuçları: yanakları kızardı, başını eğdi.",
+    "Bir yanlışını söylüyor.",
+    "Tahmin: utanmış. Yerine koy: “Elif utandı, yanakları kızardı.”"
+   ],
+   "sonuc": "Mahcup, utanmış demektir."
+  },
+  {
+   "soru": "“Yeni yol sayesinde dere kirlendi.” cümlesini düzelt.",
+   "adimlar": [
+    "“Sayesinde” iyi bir sonuca teşekkür eder gibi kullanılır.",
+    "Derenin kirlenmesi kötü bir sonuçtur.",
+    "Kötü sonuçta “yüzünden” ya da “nedeniyle” kullanılır."
+   ],
+   "sonuc": "“Yeni yol yüzünden dere kirlendi.”"
+  },
+  {
+   "soru": "“Yağmur yarışın ortasında bastırdı. Baran’ın bacakları yorulmuştu, herkes bırakmasını bekledi. O ise **dişini sıktı**, koştu.” Deyimin anlamını bul.",
+   "adimlar": [
+    "Önce ne oldu? Yağmur başladı, Baran yoruldu.",
+    "Sonra ne oldu? “O ise” sözü beklenenin tersini gösterir: bırakmadı.",
+    "Dişini sıkmak, zorluğa dayanmaktır."
+   ],
+   "sonuc": "Dişini sıkmak: güç bir duruma sabırla katlanmak."
+  },
+  {
+   "soru": "Nehir okul gazetesine yazdı: “Kütüphanenin kitap fiyatı boldur. Ödünç alma ücreti yoktur. Okuma sayımız her ay büyüyor.” Yanlış kullanılan sözcükleri bul.",
+   "adimlar": [
+    "“Fiyat” satılan malın değeridir. Kütüphanede kitap satılmaz, bol olan kitabın sayısıdır.",
+    "“Ücret” hizmetin karşılığıdır. Ödünç verme hizmettir, yerinde kullanılmıştır.",
+    "Sayı büyümez, artar. Okuyan kişi ya da kitap sayısından söz ediliyor.",
+    "Cümleleri yeniden kur."
+   ],
+   "sonuc": "“Kütüphanenin kitabı boldur. Ödünç alma ücreti yoktur. Okuduğumuz kitap sayısı her ay artıyor.”"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Bilmediğim sözcüğü atlarım, metni yine de tam anlarım.",
+   "dogru": "Bazen o sözcük cümlenin kilididir. Önce ipucu ara, ipucu yetmezse sözlüğe bak."
+  },
+  {
+   "yanlis": "Cümleye uyan ilk tahmin doğrudur.",
+   "dogru": "Tahmin metnin bütün ipuçlarına uymalıdır. “Çorak tarla” için yalnız geniş diye düşünmek, kuruluk ipucunu görmezden gelmektir."
+  },
+  {
+   "yanlis": "“Sayesinde” ile “yüzünden” aynı işi görür, istediğimi kullanırım.",
+   "dogru": "İkisi de nedeni gösterir ama “sayesinde” iyi, “yüzünden” kötü sonuçta kullanılır."
+  },
+  {
+   "yanlis": "Sesi benzeyen sözcüklerin anlamı da aynıdır.",
+   "dogru": "Çekimser ile çekingen, azımsamak ile küçümsemek benzer ama farklıdır. Bu çiftleri cümle içinde öğren."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Nehir **tez** canlıdır, beklemeyi hiç sevmez, her işi hemen bitirmek ister.” Bu cümlede “tez” ne demektir?",
+   "sec": [
+    "çabuk",
+    "yavaş",
+    "sessiz",
+    "üzgün"
+   ],
+   "a": "Beklemeyi sevmemesi ve hemen bitirmek istemesi ipucudur. Tez canlı, aceleci demektir."
+  },
+  {
+   "s": "“Yağmur kesilince **kuytu** bir köşe bulduk. Orada ne rüzgâr vardı ne de gelip geçen.” “Kuytu” sözcüğünün anlamı hangisine en yakındır?",
+   "sec": [
+    "ıssız ve korunaklı",
+    "geniş ve aydınlık",
+    "kalabalık ve gürültülü",
+    "yüksek ve rüzgârlı"
+   ],
+   "a": "Rüzgârın ve gelip geçenin olmaması, yerin sakin ve korunaklı olduğunu gösterir."
+  },
+  {
+   "s": "Bilmediğin bir sözcüğün anlamını metinden tahmin ederken ilk olarak ne yapmalısın?",
+   "sec": [
+    "Önündeki ve ardındaki cümleleri okumalısın.",
+    "Sözcüğün harflerini ve hecelerini saymalısın.",
+    "Metni okumayı bırakmalısın.",
+    "Sözcüğü defterinden silmelisin."
+   ],
+   "a": "Anlamı gösteren ipuçları sözcüğün çevresindeki cümlelerdedir."
+  },
+  {
+   "s": "Hangi cümlede “sayesinde” sözcüğü **yanlış** kullanılmıştır?",
+   "sec": [
+    "Sis sayesinde kaza oldu.",
+    "Senin sayende yüzmeyi öğrendim.",
+    "Düzenli çalışma sayesinde kazandık.",
+    "Aşı sayesinde hastalık azaldı."
+   ],
+   "a": "Kaza kötü bir sonuçtur. “Sis yüzünden kaza oldu.” denmelidir."
+  },
+  {
+   "s": "“Babam **pinti** değildir, harçlığımı hiç eksik etmez, misafirine en iyisini ikram eder.” Buna göre “pinti” ne demektir?",
+   "sec": [
+    "cimri",
+    "yorgun",
+    "neşeli",
+    "çalışkan"
+   ],
+   "a": "Babasının yaptığı cömertçe işler, pinti olmadığının kanıtıdır. Pinti bunun karşıtı, yani cimridir."
+  },
+  {
+   "s": "“Bu tarlada arpa, yulaf, çavdar gibi **tahıllar** yetişir.” Yazar “tahıl” sözcüğünü hangi ipucuyla açıklamıştır?",
+   "sec": [
+    "Örnek vererek",
+    "Karşıtını söyleyerek",
+    "Nedenini söyleyerek",
+    "Zamanını söyleyerek"
+   ],
+   "a": "Arpa, yulaf ve çavdar tahıl örnekleridir. “Gibi” sözcüğü de örnek verildiğini gösterir."
+  },
+  {
+   "s": "Kerem sınıf başkanlığı oylamasında kimseyi desteklemedi, “Ben ne evet ne hayır diyorum.” dedi. Kerem’in tutumu hangi sözcükle anlatılır?",
+   "sec": [
+    "çekimser",
+    "çekingen",
+    "çekişmeli",
+    "çekici"
+   ],
+   "a": "Oyunu olumlu ya da olumsuz belirtmeyen kişi çekimserdir. Çekingen ise utangaç demektir."
+  },
+  {
+   "s": "Resimdeki duruma bakan Azra, “Fidan **kavrulmuş**, yaprakları elimde ufalandı.” dedi. “Kavrulmuş” burada ne demektir?",
+   "sec": [
+    "sıcaktan kurumuş",
+    "yağda pişmiş",
+    "yeni dikilmiş",
+    "çiçek açmış"
+   ],
+   "a": "Güneş ve ufalanan yapraklar, fidanın sıcaktan kuruduğunu gösterir. Mutfaktaki kavurma anlamı bu metne uymaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ ☀️ 🥀"
+   }
+  },
+  {
+   "s": "“Kervan **konak** yerine gece yarısı ulaştı. Develer çöktü, yolcular yüklerini indirdi. Şafakta yeniden yola çıkacaklardı.” “Konak yeri” için en uygun tahmin hangisidir?",
+   "sec": [
+    "Yolculukta geceyi geçirmek için durulan yer",
+    "Yolculuğun bittiği, herkesin ayrıldığı yer",
+    "Develerin alınıp satıldığı büyük pazar yeri",
+    "Kervana yol gösterenlerin yaşadığı köy evi"
+   ],
+   "a": "Gece durmaları ve şafakta yeniden yola çıkmaları, buranın ara bir dinlenme yeri olduğunu gösterir.",
+   "zor": true
+  },
+  {
+   "s": "“Azra iki hafta boyunca deney defterini tuttu. Arkadaşları ‘Bırak artık!’ dedi. Sonunda fidanı tomurcuk verince Azra, ‘**Damlaya damlaya göl olur.**’ dedi.” Azra bu sözle neyi anlatmak istiyor?",
+   "sec": [
+    "Küçük çabaların birikip sonuç verdiğini",
+    "Fidana çok fazla su vermek gerektiğini",
+    "Arkadaşlarının ona yardım etmediğini",
+    "Bitkilerin göl kıyısında büyüdüğünü"
+   ],
+   "a": "Her gün tutulan notlar küçük birer çabadır, sonuç bunların birikmesiyle gelmiştir. Su ve göl burada gerçek anlamıyla konu değildir.",
+   "zor": true
+  },
+  {
+   "s": "Dört arkadaş “Öğretmen, **müstesna** bir gün olduğu için ödev vermedi. Her gün böyle olmuyor.” metnindeki kalın sözcüğü tahmin etti. Kimin tahmini bütün ipuçlarına uyar?",
+   "sec": [
+    "Nehir: ayrıcalıklı, öbürlerine benzemeyen",
+    "Umut: yağmurlu, dışarı çıkılmayan",
+    "Elif: sıradan, her zamanki gibi",
+    "Baran: yorucu, çok uzun süren"
+   ],
+   "a": "“Her gün böyle olmuyor” ipucu, günün öbürlerinden ayrı olduğunu söyler. Elif’in tahmini bunun tam tersidir.",
+   "zor": true
+  },
+  {
+   "s": "Elif’in yazısı: “Kardeşim çok çekimserdir, yabancıların yanında konuşamaz. Dün okuldaki gösteride şarkı söylemesi beni gururlandırdı. Salondan büyük alkış aldı.” Hangi sözcük değiştirilmelidir?",
+   "sec": [
+    "çekimserdir → çekingendir",
+    "konuşamaz → anlatamaz",
+    "gururlandırdı → küçümsedi",
+    "alkış → fiyat"
+   ],
+   "a": "Yabancıların yanında konuşamayan kişi çekingendir. Çekimser, oy ya da görüş belirtmeyen kişidir.",
+   "zor": true
+  },
+  {
+   "s": "“**Gün ağarırken** yola çıktık. Horozlar ötüyor, yıldızlar bir bir siliniyordu.” “Gün ağarmak” ne anlatır?",
+   "sec": [
+    "sabah olmayı",
+    "akşam olmayı",
+    "havanın soğumasını",
+    "kar yağmasını"
+   ],
+   "a": "Horozların ötmesi ve yıldızların silinmesi, şafak vaktini gösterir."
+  },
+  {
+   "s": "Hangi cümlede “ücret” sözcüğü doğru kullanılmıştır?",
+   "sec": [
+    "Tamirci, çalışmasının ücretini aldı.",
+    "Domatesin ücreti çok yükseldi.",
+    "Bu çantanın ücreti etikette yazıyor.",
+    "Ekmeğin ücretini fırıncıya sordum."
+   ],
+   "a": "Ücret, emeğin ya da hizmetin karşılığıdır. Satılan malın değeri için fiyat denir."
+  },
+  {
+   "s": "“Amcam **ketumdur**. Ona verdiğin sırrı kimseye söylemez.” “Ketum” ne demektir?",
+   "sec": [
+    "sır saklayan",
+    "çok konuşan",
+    "çabuk unutan",
+    "kolay kızan"
+   ],
+   "a": "İkinci cümle sözcüğü açıklar: Sırrı kimseye söylemeyen kişi ketumdur."
+  },
+  {
+   "s": "“Umut’un kumbarası boştu, yine de ‘Param yok.’ demedi. **Elinden geldiğince** yardım etti, sandalyeleri taşıdı.” Kalın söz ne anlama gelir?",
+   "sec": [
+    "gücü yettiği kadar",
+    "istemeye istemeye",
+    "elleri yorulana dek",
+    "para karşılığında"
+   ],
+   "a": "Para veremediği için başka biçimde yardım etmiştir. Elinden geldiğince, yapabildiği kadar demektir."
+  },
+  {
+   "s": "“Bu küçük kasaba yazın **tenhadır**, çünkü herkes yaylaya çıkar.” “Çünkü” ile başlayan bölüm bize ne kazandırır?",
+   "sec": [
+    "Tenhanın az insanlı demek olduğunu",
+    "Kasabanın denize yakın olduğunu",
+    "Yaylanın çok sıcak olduğunu",
+    "Yazın okulların açık olduğunu"
+   ],
+   "a": "Herkes gidince kasabada az kişi kalır. Neden bildiren bölüm, tenha sözcüğünün ipucudur."
+  },
+  {
+   "s": "Hangi cümlede sözcük seçimi **yerindedir**?",
+   "sec": [
+    "Bu hatayı yapması puan kaybetmesine yol açtı.",
+    "Bu hatayı yapması puan kaybetmesini sağladı.",
+    "Bu hatası sayesinde puan kaybetti.",
+    "Bu hatayla puan kaybetmeyi başardı."
+   ],
+   "a": "Puan kaybı istenmeyen bir sonuçtur. “Yol açmak” buna uygundur. Sağlamak, sayesinde ve başarmak olumlu sonuç ister."
+  },
+  {
+   "s": "Baran, “Çorbaya biraz tuz koydum, annem **azımsadı**, bir kaşık daha attı.” dedi. Annesi ne yaptı?",
+   "sec": [
+    "Tuzun miktarını az buldu.",
+    "Baran’ın çorbasını hor gördü.",
+    "Çorbadaki tuzu azalttı.",
+    "Çorbayı içmekten vazgeçti."
+   ],
+   "a": "Bir kaşık daha atması, tuzu az bulduğunu gösterir. Azımsamak az görmektir, azaltmak değildir."
+  },
+  {
+   "s": "Şemadaki oklara göre kutudaki sözcük ne anlama gelir?",
+   "sec": [
+    "eski ve yıkılacak gibi",
+    "yeni ve sağlam",
+    "geniş ve renkli",
+    "yüksek ve çok bakımlı"
+   ],
+   "a": "Çatısı çökmüş, kapısı düşmüş bir ev, eski ve yıkılmak üzeredir. Köhne sözcüğü bunu anlatır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kutu: köhne ev",
+     "Çatısı çökmüştü",
+     "Kapısı yerinden düşmüştü",
+     "Anlamı: ?"
+    ]
+   }
+  },
+  {
+   "s": "“Sultan Nine’nin **dili tatlı, eli boldu**. Kapısına gelen tok döner, üzgün gelen gülerek giderdi.” Metnin ikinci cümlesi ile deyimler nasıl eşleşir?",
+   "sec": [
+    "Tok dönmek eli bol, gülerek gitmek dili tatlı",
+    "Tok dönmek dili tatlı, gülerek gitmek eli bol",
+    "İki durum da yalnız eli bol sözünü açıklar",
+    "İki durum da yalnız dili tatlı sözünü açıklar"
+   ],
+   "a": "Gelenin doyması cömertliğin, üzgünün gülmesi güzel sözün sonucudur.",
+   "zor": true
+  },
+  {
+   "s": "Okul panosundaki yazı: “Geri dönüşüm kutularımız yarıyılda iki kat arttı. Öğrencilerimiz pillerin doğaya zarar vermesini **sağlamak** için kutuları kullanıyor. Emeği geçenlere teşekkürler.” Kalın sözcüğün yerine hangisi gelmelidir?",
+   "sec": [
+    "önlemek",
+    "başarmak",
+    "istemek",
+    "artırmak"
+   ],
+   "a": "Öğrenciler zararı durdurmak istiyor. “Zarar vermesini önlemek için” denmelidir. Yazılı hâli bunun tersini anlatıyor.",
+   "zor": true,
+   "r": {
+    "tur": "emoji",
+    "m": "🔋 ♻️"
+   }
+  },
+  {
+   "s": "“Usta, çırağına **gönül koydu**. Çırak dükkânı kapatmadan gitmişti. Ertesi gün özür diledi, usta da ‘Geçti gitti.’ dedi.” Hangi ipucu, “gönül koymak” deyiminin **sevmek** demek olmadığını gösterir?",
+   "sec": [
+    "Çırağın özür dilemesi",
+    "Dükkânın ustaya ait olması",
+    "Olayın ertesi güne kalması",
+    "Ustanın bir çırağının olması"
+   ],
+   "a": "Özür, kırgınlık olan yerde dilenir. Gönül koymak, darılmak demektir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi metinde “**gürbüz**” sözcüğünün anlamını tahmin etmeye yetecek ipucu **yoktur**?",
+   "sec": [
+    "Sokakta gürbüz bir çocuk gördüm ve yoluma devam ettim.",
+    "Gürbüz çocuk, kocaman kovayı tek eliyle kaldırdı.",
+    "Hasta ve zayıf kardeşinin aksine Ali gürbüzdü.",
+    "Çocuk gürbüzdü: kolları güçlü, yanakları al aldı."
+   ],
+   "a": "Öteki metinlerde güç, karşıtlık ve açıklama ipuçları var. Yalnız çocuğu gördüğünü söyleyen cümle, onun nasıl biri olduğunu sezdirmez.",
+   "zor": true
+  },
+  {
+   "s": "“Ablam **hünerlidir**: Örgü örer, resim yapar, kırılan her şeyi onarır.” “Hünerli” ne demektir?",
+   "sec": [
+    "becerikli",
+    "unutkan",
+    "sessiz",
+    "sabırsız"
+   ],
+   "a": "İki noktadan sonra sayılan işler, elinden çok iş geldiğini gösterir."
+  },
+  {
+   "s": "“Saat geç oldu, çocuklar **huysuzlandı**, biri ağladı, öteki yemeğini itti.” Çocukların durumu nasıldır?",
+   "sec": [
+    "hırçın",
+    "neşeli",
+    "meraklı",
+    "gururlu"
+   ],
+   "a": "Ağlamak ve yemeği itmek, çocukların hırçınlaştığını gösterir."
+  },
+  {
+   "s": "“Annem bu yıl açıköğretimde ... görüyor, iki yıl sonra okulu bitirecek.” Boşluğa hangisi gelmelidir?",
+   "sec": [
+    "öğrenim",
+    "öğretim",
+    "öğretmen",
+    "öğüt"
+   ],
+   "a": "Anne öğreniyor, yani öğrenim görüyor. Öğretim, öğretme işidir."
+  },
+  {
+   "s": "“Dedemin sesi **pürüzlüydü**, sanki boğazında kum vardı.” Yazar “pürüzlü” sözcüğünü nasıl sezdiriyor?",
+   "sec": [
+    "Bir benzetmeyle",
+    "Sayı vererek",
+    "Tarih söyleyerek",
+    "Karşıtıyla"
+   ],
+   "a": "“Sanki boğazında kum vardı” bir benzetmedir. Sesin düzgün olmadığını hissettirir."
+  },
+  {
+   "s": "“Fırıncı hamuru **mayaladı**, üstünü örttü. Bir saat sonra hamur teknenin dışına taşmıştı.” Mayalamanın hamura etkisi nedir?",
+   "sec": [
+    "Kabarmasını sağlar.",
+    "Kurumasına yol açar.",
+    "Rengini koyulaştırır.",
+    "Tadını acılaştırır."
+   ],
+   "a": "Hamur bir saatte büyüyüp tekneden taşmıştır. Bu olay akışı, mayanın kabarttığını gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣 🍞"
+   }
+  },
+  {
+   "s": "“Kulübün kuralları **esnektir**; istersen geç gelebilir, istersen evden katılabilirsin.” Bu metinde “esnek” ne anlama gelir?",
+   "sec": [
+    "duruma göre değişebilen",
+    "lastik gibi çekince uzayan",
+    "çok sert ve kesin",
+    "uzun süren"
+   ],
+   "a": "Geç gelme ve evden katılma izni, kuralların değişen durumlara uyduğunu gösterir. Lastik anlamı kurala uymaz."
+  },
+  {
+   "s": "Hangi cümlede “küçümsemek” sözcüğü doğru kullanılmıştır?",
+   "sec": [
+    "Rakibini küçümsedi, onu önemsiz saydı.",
+    "Çayın şekerini küçümsedi, bir tane daha attı.",
+    "Kazağı küçümsedi, artık kollarına kısa geliyor.",
+    "Fotoğrafı küçümsedi, cüzdanına sığdırdı."
+   ],
+   "a": "Küçümsemek, birini ya da bir şeyi değersiz görmektir. Miktar için azımsamak, boyut için küçültmek gibi sözler kullanılır."
+  },
+  {
+   "s": "Tahmin sınaması yapan Kerem, “Çoban **abasına** sarındı, soğuğu duymaz oldu.” cümlesindeki sözcük için dört tahmin denedi. Hangisi yerine konunca cümle anlamlı olur?",
+   "sec": [
+    "kalın giysisine",
+    "uzun kavalına",
+    "küçük kuzusunun sesine",
+    "tahta kaşığına"
+   ],
+   "a": "İnsan soğukta bir giysiye sarınır. Öteki tahminler sarınmak ve soğuğu duymamak ipuçlarına uymaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐑 ❄️"
+   }
+  },
+  {
+   "s": "“Kaptan ‘**Alarga** durun!’ diye seslendi. Kürekçiler tekneyi kıyıdan uzakta tuttu. Kıyıdakiler onlara ulaşamadı.” Bu metne göre kaptan ne istemiştir?",
+   "sec": [
+    "Açıkta kalmalarını",
+    "Kıyıya yanaşmalarını",
+    "Kürekleri bırakmalarını",
+    "Daha hızlı gitmelerini"
+   ],
+   "a": "Kürekçilerin davranışı emrin anlamını gösterir: Tekne kıyıdan uzakta, açıkta tutulmuştur.",
+   "zor": true,
+   "r": {
+    "tur": "emoji",
+    "m": "🚣 🌊"
+   }
+  },
+  {
+   "s": "Umut bir cümleyi dört biçimde yazdı. Hangisinde hem sözcük seçimi doğru hem anlam açıktır?",
+   "sec": [
+    "Uzun kuraklık, ürünün azalmasına neden oldu.",
+    "Uzun kuraklık, ürünün azalmasını sağladı.",
+    "Uzun kuraklık sayesinde ürün azaldı.",
+    "Uzun kuraklık, ürünü küçümsedi."
+   ],
+   "a": "Ürünün azalması istenmeyen bir durumdur, “neden oldu” uygundur. Kuraklık da bir şeyi küçümseyemez.",
+   "zor": true
+  },
+  {
+   "s": "“Mahallede yeni kurulan orkestranın şefi herkese bir görev verdi. Kimi nota dağıttı, kimi sandalye taşıdı. Zeynep, ‘Ben de kemancı olacaktım.’ diye söylendi. Şef gülümsedi: ‘**Her işin başı emektir.**’” Şefin sözü Zeynep’e ne öğütler?",
+   "sec": [
+    "Küçük görünen işe de özenle sarılmasını",
+    "Keman çalmaktan bütünüyle vazgeçmesini",
+    "Orkestradan hemen ayrılmasını",
+    "İşini başkalarına bırakmasını"
+   ],
+   "a": "Zeynep verilen işi önemsiz bulmuştur. Şef, başarının bu emekle başladığını anlatır. Vazgeçmesini ya da ayrılmasını istemez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki iki metinde “**pişmek**” sözcüğü geçiyor.\n1: “Güveç iki saatte pişti.”\n2: “Çırak bu tezgâhta pişti, artık işini kendi başına yapıyor.”\n2. metindeki ipucu ve anlam hangisidir?",
+   "sec": [
+    "İşini kendi yapması → ustalaşmak",
+    "Tezgâhın olması → sıcaktan bunalmak",
+    "Çırak olması → yemek hazırlamak",
+    "İki saat geçmesi → geç kalmak"
+   ],
+   "a": "Artık kendi başına çalışabilmesi, deneyim kazandığını gösterir. İki saat bilgisi öteki metindedir.",
+   "zor": true
+  },
+  {
+   "s": "“Göl **duruydu**, dibindeki taşları tek tek sayabiliyordum.” “Duru” ne demektir?",
+   "sec": [
+    "berrak",
+    "derin",
+    "bulanık",
+    "soğuk"
+   ],
+   "a": "Dipteki taşların görünmesi suyun berrak olduğunu gösterir. Derinlik ya da soğukluk için ipucu yoktur."
+  },
+  {
+   "s": "“Bayrama iki gün kalmıştı. Evde tatlı bir **telaş** vardı: Biri camları siliyor, biri börek açıyordu.” “Telaş” burada neyi anlatır?",
+   "sec": [
+    "acele ve hareketliliği",
+    "derin bir sessizliği",
+    "büyük bir kavgayı",
+    "uzun bir uykuyu"
+   ],
+   "a": "Aynı anda süren işler, evdeki koşuşturmayı gösterir. “Tatlı” sözü de bunun hoş bir hareketlilik olduğunu sezdirir."
+  },
+  {
+   "s": "Cümle: “Ormanda **kesif** bir duman vardı, bir metre ötemizi göremiyorduk.” Elif “kesif” için “yoğun” dedi. Tahminini nasıl sınamalıdır?",
+   "sec": [
+    "Cümlede yerine yoğun koyup anlamına bakarak",
+    "Sözcükteki harfleri tersten okuyarak",
+    "Ormanda kaç ağaç olduğunu sayarak",
+    "Cümledeki öteki sözcükleri silerek"
+   ],
+   "a": "Yerine koyma sınaması yapılır: “Yoğun bir duman vardı, bir metre ötemizi göremiyorduk.” Anlam tutarlıdır."
+  },
+  {
+   "s": "Grafik, bir öğrencinin bilmediği sözcükleri nasıl çözdüğünü gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "En çok bağlam ipuçlarını kullanmıştır.",
+    "En çok sözlükteki anlamlara bakmıştır.",
+    "Sorma ile sözlük sayısı eşittir.",
+    "Hiçbir sözcüğü sormamıştır."
+   ],
+   "a": "Bağlam 9 ile en yüksek sütundur. Sözlük 5, sorma 2 kezdir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sözcüğü çözme yolu",
+    "veri": [
+     [
+      "Bağlam",
+      9
+     ],
+     [
+      "Sözlük",
+      5
+     ],
+     [
+      "Sorma",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Teyzem ‘Bu işte **çorbada tuzum** olsun.’ dedi ve kermese iki tepsi börek getirdi.” Teyze ne demek istiyor?",
+   "sec": [
+    "Az da olsa katkım bulunsun.",
+    "Kermeste çorba satılsın.",
+    "Börekler tuzlu olsun.",
+    "Bu işi yalnız ben yapayım."
+   ],
+   "a": "Börek getirmesi katkı vermek istediğini gösterir. Deyim, küçük de olsa payı bulunmayı anlatır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisinde yanlış kullanılan sözcük doğru **düzeltilmiştir**?",
+   "sec": [
+    "Bu çantanın ücreti çok → fiyatı çok",
+    "Emeğimin ücretini aldım → fiyatını aldım",
+    "Aşı sayesinde iyileşti → yüzünden iyileşti",
+    "Utangaç, çekingen biri → çekimser biri"
+   ],
+   "a": "Çanta satılan maldır, fiyat denir. Ötekilerde ilk yazılan zaten doğrudur, düzeltme cümleyi bozmuştur."
+  },
+  {
+   "s": "“Kuraklık uzadı. Dere **cılız** bir sızıntıya döndü. Eskiden değirmeni döndüren su, artık bir bardağı zor dolduruyordu.” “Cılız” ile anlatılan hangisidir?",
+   "sec": [
+    "Suyun güçsüz ve az aktığı",
+    "Suyun çok hızlı aktığı",
+    "Suyun içilmez olduğu",
+    "Suyun ısındığı"
+   ],
+   "a": "Sızıntı ve bardağı zor doldurmak ipuçları, suyun azaldığını gösterir."
+  },
+  {
+   "s": "“Arkadaşım sözünü tuttu, beni **yarı yolda bırakmadı**.” Deyim hangi durumda da kullanılabilir?",
+   "sec": [
+    "Ödev grubunda işin sonuna dek çalışan birine",
+    "Otobüsten bir durak önce inen yorgun bir yolcuya",
+    "Yürüyüşte mola veren bir dağcıya",
+    "Yarışta ikinci gelen bir koşucuya"
+   ],
+   "a": "Yarı yolda bırakmamak, bir işin ortasında terk etmemek demektir. Yolculuk gerçek anlamıyla konu değildir."
+  },
+  {
+   "s": "Eski bir mektup: “Evladım, bu yıl **mahsul** yerinde. Ambar doldu, pazara da iki araba buğday gönderdik. Gel, **hasret** giderelim.” İki sözcüğün anlamı sırasıyla hangisidir?",
+   "sec": [
+    "ürün – özlem",
+    "yağmur – borç",
+    "komşu – yorgunluk",
+    "hayvan – öfke"
+   ],
+   "a": "Dolan ambar ve buğday ürün olduğunu, çağrılan evlat ise özlem duyulduğunu gösterir.",
+   "zor": true,
+   "r": {
+    "tur": "emoji",
+    "m": "✉️ 🌾"
+   }
+  },
+  {
+   "s": "Nehir’in kitap yorumu: “(1) Kitabın dili çok akıcı. (2) Yazar, kahramanın yalnızlığını iyi yansıtmış. (3) Sonunu beğenmedim, çünkü olay açıkta kalıyor. (4) Kısa olması kitabı bir günde bitirmeme **engel oldu**.” Nehir kitabı bir günde bitirmiş ve sevinmiş. Hangi değişiklik yapılmalıdır?",
+   "sec": [
+    "4. cümlede “engel oldu” yerine “yardım etti”",
+    "1. cümlede “akıcı” yerine “ağır”",
+    "2. cümlede “iyi” yerine “kötü”",
+    "3. cümlede “açıkta” yerine “ortada”"
+   ],
+   "a": "Kitabı bitirdiğine göre kısalık ona engel olmamış, kolaylık sağlamıştır. Sözcük, anlatılmak istenenin tersini söylüyor.",
+   "zor": true
+  },
+  {
+   "s": "“Komşular tartışırken Kadir Dede söze karıştı: ‘**Üzüm üzüme baka baka kararır** derler. Bakın, sokağı ilk süpüren Ayşe Hanım’dı. Şimdi herkesin kapısı tertemiz.’” Kadir Dede atasözünü hangi anlamda kullanmıştır?",
+   "sec": [
+    "İyi bir davranış çevreye yayılır.",
+    "Kötü arkadaş, iyi insanı da bozar.",
+    "Meyveler güneşte olgunlaşır.",
+    "Komşular birbirini kıskanır."
+   ],
+   "a": "Atasözü birbirinden etkilenmeyi anlatır. Bu metinde yayılan şey temizliktir, yani olumlu bir davranıştır. Anlamı metin belirler.",
+   "zor": true
+  },
+  {
+   "s": "Tahmin ve ipucu eşleşmelerinden hangisi **hatalıdır**?",
+   "sec": [
+    "“Yalın bir odaydı: halılar, tablolar, biblolar doluydu.” → yalın: süssüz",
+    "“Gevezeydi, susmak bilmezdi.” → geveze: çok konuşan",
+    "“Naçar kaldı, yapacak hiçbir şeyi yoktu.” → naçar: çaresiz",
+    "“Sitem etti: ‘Beni hiç aramadın.’” → sitem: kırgınlığı söyleme"
+   ],
+   "a": "Yalın süssüz demektir ama dolu bir oda bu anlamı desteklemez. Yazar sözcüğü yanlış yerde kullanmış, ipucu anlama ters düşmüştür.",
+   "zor": true
+  }
+ ]
+}
