@@ -414,8 +414,12 @@ function anaEkran() {
     h += "</div>" + (isl ? '<div class="dugmeler" style="margin-top:12px"><button type="button" class="dugme yesil" data-git="genel-' + s + '">📝 İşlediğim konulardan genel test (' + isl + " konu)</button></div>" : '<p class="soluk kucuk" style="margin-top:10px">Okulda işlediğin konuları işaretle, sana özel genel test çıksın. Bir derse girip “İşlediklerimi işaretle” düğmesine bas.</p>') + "</section>";
   });
   h += '</div><p class="bilgi-not">Yıldızların bu cihazda saklanır. 3. sınıf konuları 2026-2027 Türkiye Yüzyılı Maarif Modeli temalarına, 4. sınıf konuları yürürlükteki MEB programına göre sıralandı. Beceri soruları özel okullarda da sorulan yeni nesil soru tarzındadır.</p>';
-  sayfa.innerHTML = h;
+  sayfa.innerHTML = h + siraHtml();
+  siraCiz([3, 4].filter(function (s) { return VERI[s]; }));
 }
+/* Başarı tablosu ana ekranda ve ders ekranının altında durur; internet yoksa hiç görünmez. */
+function siraHtml() { return '<section class="unite" id="sira" hidden><h2 style="color:inherit">🏆 Başarı tablosu</h2><div id="sira-kutu"></div></section>'; }
+function siraCiz(siniflar) { if (window.Siralama) Siralama.yerlestir(document.getElementById("sira-kutu"), { siniflar: siniflar, adet: 10, kapsayici: document.getElementById("sira") }); }
 function dersEkrani(sinif, ders) {
   var D = VERI[sinif] && VERI[sinif][ders]; if (!D) return anaEkran();
   var m = DERSLER[ders], il = dersIlerleme(sinif, ders), toplamSoru = 0;
@@ -430,7 +434,8 @@ function dersEkrani(sinif, ders) {
     });
     h += "</div></section>";
   });
-  sayfa.innerHTML = '<div class="' + (isaretMod ? "isaret-mod" : "") + '" style="display:contents">' + h + "</div></div>";
+  sayfa.innerHTML = '<div class="' + (isaretMod ? "isaret-mod" : "") + '" style="display:contents">' + h + "</div></div>" + siraHtml();
+  siraCiz([sinif]);
 }
 function blokHtml(b) {
   switch (b.t) {
@@ -647,9 +652,10 @@ document.addEventListener("click", function (e) {
   if (e.target.closest("#yeniden")) yonlendir();
 });
 window.addEventListener("hashchange", yonlendir);
-yonlendir();
 </script>
-<script src="../hesap.js?v=2"></script>
+<script src="../hesap.js?v=3"></script>
+<script src="../siralama.js?v=1"></script>
+<script>yonlendir();</script>
 <script>Hesap.baslat({ sayfa: "ders", yer: "#ea-yer" });</script>
 </body>
 </html>

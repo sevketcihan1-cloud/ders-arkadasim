@@ -173,7 +173,7 @@
       '<div class="ea-sekme"><button type="button" data-mod="giris" class="' + (k ? "" : "ea-secili") + '">Giriş yap</button><button type="button" data-mod="kayit" class="' + (k ? "ea-secili" : "") + '">Kayıt ol</button></div>' +
       '<label for="ea-ad">Takma adın</label><input id="ea-ad" maxlength="16" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="örnek: maviyildiz">' +
       '<label for="ea-kod">Kodun</label><div class="ea-goz"><input id="ea-kod" type="password" maxlength="32" placeholder="' + (k ? "en az 4 harf ya da rakam" : "kodun") + '"><button type="button" data-goz aria-label="Kodu göster">👁️</button></div>' +
-      (k ? '<div class="ea-uyari">⚠️ Gerçek adını ve soyadını yazma, bir takma ad seç. Kodunu bir kâğıda yaz; unutursan bir büyüğüne söyle.</div>'
+      (k ? '<div class="ea-uyari">⚠️ Gerçek adını ve soyadını yazma, bir takma ad seç. Takma adın başarı tablosunda görünür. Kodunu bir kâğıda yaz; unutursan bir büyüğüne söyle.</div>'
          : '<p class="ea-not">Hesabın yoksa üstteki <b>Kayıt ol</b>\'a dokun. Giriş yapmadan da devam edebilirsin.</p>') +
       '<p class="ea-hata" role="alert"></p>' +
       '<button class="ea-ana" type="submit">' + (k ? "Kayıt ol" : "Giriş yap") + '</button>' +
@@ -214,6 +214,8 @@
     ad: function () { var o = oturum(); return o ? o.ad : null; },
     ac: pencere,
     cikis: cikis,
+    // Başarı tablosu; giriş yapılmışsa çocuğun kendi satırı da gelir
+    siralama: function () { var o = oturum(); return rpc("ea_siralama", { p_jeton: o ? o.jeton : null }); },
     degisince: function (f) { dinleyen.push(f); f(this.ad()); },
     // sayfa: "ders" | "ingilizce" | null (karşılama).  yer: düğmenin konacağı eleman (yoksa köşede yüzer)
     baslat: function (s) {

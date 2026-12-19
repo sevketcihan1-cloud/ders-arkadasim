@@ -299,6 +299,11 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
     </div>
   </section>
 
+  <section id="basari" hidden>
+    <div class="bas"><h2>🏆 Başarı tablosu</h2><p>Bu yarışta herkes kazanır: test çöz, puan topla, sıranı yükselt.</p></div>
+    <div id="basari-kutu"></div>
+  </section>
+
   <section>
     <div class="sayilar">
       <div><b>177</b><span>konu anlatımı</span></div>
@@ -349,7 +354,7 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
       </div>
       <ul class="liste">
         <li><i>🚫</i><div><b>Reklam ve ücret yok</b><span>Hiçbir sayfada reklam, satın alma ya da abonelik çıkmaz.</span></div></li>
-        <li><i>🕵️</i><div><b>Kişisel bilgi istenmez</b><span>Kayıt için yalnız bir takma ad ve kod yeter. E-posta, telefon, gerçek ad sorulmaz.</span></div></li>
+        <li><i>🕵️</i><div><b>Kişisel bilgi istenmez</b><span>Kayıt için yalnız bir takma ad ve kod yeter. E-posta, telefon, gerçek ad sorulmaz. Başarı tablosunda yalnız takma ad görünür.</span></div></li>
         <li><i>💬</i><div><b>Sohbet ve yabancı yok</b><span>Derslerde ve İngilizcede çocuklar birbirine yazamaz, kimse onlara ulaşamaz.</span></div></li>
         <li><i>📱</i><div><b>Telefon, tablet, bilgisayar</b><span>Hepsinde çalışır. Giriş yapınca hangi cihazdan girerse girsin kaldığı yerden devam eder.</span></div></li>
       </ul>
@@ -384,9 +389,11 @@ details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
   </div>
 </footer>
 
-<script src="hesap.js?v=2"></script>
+<script src="hesap.js?v=3"></script>
+<script src="siralama.js?v=1"></script>
 <script>
 Hesap.baslat({ sayfa: null, dugme: false });
+Siralama.yerlestir(document.getElementById("basari-kutu"), { siniflar: [3, 4], adet: 3, kapsayici: document.getElementById("basari") });
 function el(k) { return document.getElementById(k); }
 var y = el("h-yazi"), g = el("h-giris"), k = el("h-kayit"), h = el("h-hesap"), ug = el("u-giris"), uk = el("u-kayit"), uh = el("u-hesap");
 g.onclick = ug.onclick = function () { Hesap.ac("giris"); };
