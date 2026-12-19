@@ -1,0 +1,911 @@
+{
+ "id": "4ing-15",
+ "ad": "What Is the Weather Like? (Hava ve Mevsimler)",
+ "simge": "⛅",
+ "ozet": "Havanın nasıl olduğunu İngilizce soruyor, anlatıyor ve mevsimleri öğreniyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dışarı çıkmadan önce camdan bakarız. Hava nasıl? İngilizce şöyle sorarız: **What is the weather like?** (Hava nasıl?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🌧️ ☁️ 💨 ❄️"
+   },
+   "alt": "Güneş, yağmur, bulut, rüzgâr ve kar"
+  },
+  {
+   "t": "p",
+   "m": "Cevap çoğu zaman **It is** ile başlar: **It is sunny.** (Hava güneşli.) **It is rainy.** (Hava yağmurlu.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "+",
+     "It is windy.",
+     "Hava rüzgârlı."
+    ],
+    [
+     "−",
+     "It is not windy.",
+     "Hava rüzgârlı değil."
+    ],
+    [
+     "?",
+     "Is it windy?",
+     "Hava rüzgârlı mı?"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Dört mevsim"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Mevsim",
+    "Türkçesi",
+    "Hava nasıl olur?"
+   ],
+   "sat": [
+    [
+     "spring",
+     "ilkbahar",
+     "It is warm. (Ilıktır.)"
+    ],
+    [
+     "summer",
+     "yaz",
+     "It is hot. (Sıcaktır.)"
+    ],
+    [
+     "autumn",
+     "sonbahar",
+     "It is cool. (Serindir.)"
+    ],
+    [
+     "winter",
+     "kış",
+     "It is cold. (Soğuktur.)"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷 ➡️ 🏖️ ➡️ 🍂 ➡️ ⛄"
+   },
+   "alt": "İlkbahar, yaz, sonbahar ve kış sırayla"
+  },
+  {
+   "t": "p",
+   "m": "Mevsimin önüne **in** gelir: **in winter** (kışın), **in summer** (yazın)."
+  },
+  {
+   "t": "ornek",
+   "m": "— What is the weather like in Ankara? (Ankara’da hava nasıl?)\n— It is cold and snowy. (Soğuk ve karlı.)\n— Is it windy? (Rüzgârlı mı?)\n— No, it isn't. (Hayır, değil.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Hava adlarının çoğu **-y** ile biter: rain (yağmur) – rain**y** (yağmurlu), cloud (bulut) – cloud**y** (bulutlu), wind (rüzgâr) – wind**y** (rüzgârlı). Sun ve fog yazılırken son harf ikilenir: su**nn**y, fo**gg**y."
+  },
+  {
+   "t": "p",
+   "m": "Bu cümleleri telefonda büyüklerinle konuşurken, piknik planlarken ya da hava durumu sunarken kullanırsın."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🌤️",
+   "en": "weather",
+   "tr": "hava, hava durumu",
+   "c": "The weather is nice today.",
+   "ct": "Bugün hava güzel."
+  },
+  {
+   "s": "☀️",
+   "en": "sunny",
+   "tr": "güneşli",
+   "c": "It is sunny today.",
+   "ct": "Bugün hava güneşli."
+  },
+  {
+   "s": "🌧️",
+   "en": "rainy",
+   "tr": "yağmurlu",
+   "c": "It is rainy in Rize.",
+   "ct": "Rize’de hava yağmurlu."
+  },
+  {
+   "s": "☁️",
+   "en": "cloudy",
+   "tr": "bulutlu",
+   "c": "It is cloudy now.",
+   "ct": "Şimdi hava bulutlu."
+  },
+  {
+   "s": "💨",
+   "en": "windy",
+   "tr": "rüzgârlı",
+   "c": "It is windy at the beach.",
+   "ct": "Sahilde hava rüzgârlı."
+  },
+  {
+   "s": "❄️",
+   "en": "snowy",
+   "tr": "karlı",
+   "c": "It is snowy in Erzurum.",
+   "ct": "Erzurum’da hava karlı."
+  },
+  {
+   "s": "🌫️",
+   "en": "foggy",
+   "tr": "sisli",
+   "c": "It is foggy this morning.",
+   "ct": "Bu sabah hava sisli."
+  },
+  {
+   "s": "⛈️",
+   "en": "stormy",
+   "tr": "fırtınalı",
+   "c": "It is stormy at sea.",
+   "ct": "Denizde hava fırtınalı."
+  },
+  {
+   "s": "🥵",
+   "en": "hot",
+   "tr": "sıcak",
+   "c": "It is hot in summer.",
+   "ct": "Yazın hava sıcaktır."
+  },
+  {
+   "s": "🥶",
+   "en": "cold",
+   "tr": "soğuk",
+   "c": "It is cold in winter.",
+   "ct": "Kışın hava soğuktur."
+  },
+  {
+   "s": "😊",
+   "en": "warm",
+   "tr": "ılık",
+   "c": "It is warm in spring.",
+   "ct": "İlkbaharda hava ılıktır."
+  },
+  {
+   "s": "🍃",
+   "en": "cool",
+   "tr": "serin",
+   "c": "It is cool in autumn.",
+   "ct": "Sonbaharda hava serindir."
+  },
+  {
+   "s": "🌷",
+   "en": "spring",
+   "tr": "ilkbahar",
+   "c": "I see flowers in spring.",
+   "ct": "İlkbaharda çiçekler görürüm."
+  },
+  {
+   "s": "🏖️",
+   "en": "summer",
+   "tr": "yaz",
+   "c": "I swim in summer.",
+   "ct": "Yazın yüzerim."
+  },
+  {
+   "s": "🍂",
+   "en": "autumn",
+   "tr": "sonbahar",
+   "c": "The leaves are yellow in autumn.",
+   "ct": "Sonbaharda yapraklar sarıdır."
+  },
+  {
+   "s": "⛄",
+   "en": "winter",
+   "tr": "kış",
+   "c": "We make a snowman in winter.",
+   "ct": "Kışın kardan adam yaparız."
+  },
+  {
+   "s": "📅",
+   "en": "season",
+   "tr": "mevsim",
+   "c": "My favourite season is spring.",
+   "ct": "En sevdiğim mevsim ilkbahar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Bulutta, güneşte, ikisinde",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki mevsimi yan yana iki halkaya koyalım. Ortadaki yere ikisinde de olabilen havayı yazarız."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "summer",
+      "b": "winter",
+      "ayriA": [
+       "hot",
+       "I swim."
+      ],
+      "ayriB": [
+       "cold",
+       "snowy"
+      ],
+      "ortak": [
+       "sunny",
+       "windy"
+      ]
+     },
+     "alt": "Yalnız yaz: hot. Yalnız kış: cold, snowy. İkisi: sunny, windy"
+    },
+    {
+     "t": "p",
+     "m": "Yurdumuzun pek çok yerinde yaz sıcak (hot), kış soğuktur (cold). Ama güneş ikisinde de açabilir: **It is sunny in winter, too.** (Kışın da hava güneşli olur.)"
+    },
+    {
+     "t": "p",
+     "m": "Cümleleri halkalardan seç: It is **hot** in summer. (Yazın hava sıcaktır.) It is **cold** in winter. (Kışın hava soğuktur.)"
+    }
+   ],
+   "soru": {
+    "s": "Halkalara göre hangisi yalnız kış (winter) tarafındadır?",
+    "sec": [
+     "snowy",
+     "sunny",
+     "windy"
+    ],
+    "a": "Snowy “karlı” demektir, kış halkasında yazıyor."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedeyle telefon",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Duru İzmir’de, dedesi Kars’ta. Dışarısı ikisinde de çok farklı!"
+    },
+    {
+     "t": "ornek",
+     "m": "Dede: Hello, Duru! What is the weather like in İzmir? (Merhaba Duru! İzmir’de hava nasıl?)\nDuru: It is warm and sunny. What is the weather like in Kars? (Ilık ve güneşli. Kars’ta hava nasıl?)\nDede: It is very cold! It is snowy. (Çok soğuk! Karlı.)\nDuru: Great! Make a snowman, please! (Harika! Kardan adam yap lütfen!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "☀️ 📞 ⛄"
+     },
+     "alt": "Güneşli yerden karlı yere telefon"
+    },
+    {
+     "t": "p",
+     "m": "Dedesi akşam bir fotoğraf gönderdi. Kardan adamın başında kendi şapkası vardı!"
+    }
+   ],
+   "soru": {
+    "s": "Kars’ta hava nasıl?",
+    "sec": [
+     "soğuk ve karlı",
+     "ılık ve güneşli",
+     "serin ve sisli"
+    ],
+    "a": "Dede “It is very cold! It is snowy.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: “hava” sözü nereye gitti?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “**Hava** güneşli.” deriz. İngilizcede cevap verirken çoğu zaman hava sözünü söylemeyiz, yerine küçük **It** gelir: **It** is sunny."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Hava bulutlu.",
+       "**It is** cloudy."
+      ],
+      [
+       "Hava soğuk değil.",
+       "**It is** not cold."
+      ],
+      [
+       "Kış**ın** hava soğuktur.",
+       "It is cold **in** winter."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Üçüncü satırda bir şey daha var. Türkçede “kışın” sözündeki **-ın** ekinin işini, İngilizcede **in** görür. Ne kadar da benziyorlar!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Her sabah camdan bak ve bir İngilizce cümle söyle: It is … today. (Bugün hava …) Bir haftada yedi cümle eder."
+    }
+   ],
+   "soru": {
+    "s": "“Hava rüzgârlı.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "It is windy.",
+     "Windy is.",
+     "Weather windy."
+    ],
+    "a": "İngilizce cümle It is ile kurulur."
+   }
+  }
+ ],
+ "derin": [
+  "What is the weather **like**? sorusundaki **like** “sevmek” demek değildir! Burada “nasıl, neye benziyor” anlamını verir. “I like summer.” (Yazı severim.) cümlesinde ise like gerçekten “sevmek”tir. Aynı sözün iki ayrı işi var.",
+  "**Hot** ile **warm** aynı değildir. Warm hoş bir ılıklıktır, hot ise terletir. Soğuk tarafta da iki söz var: **cool** serin, **cold** soğuk. Sıralarsan şöyle olur: hot – warm – cool – cold.",
+  "Hava durumu ile mevsim farklı şeylerdir. Hava bir günde birkaç kez değişebilir: sabah foggy (sisli), öğlen sunny (güneşli). Mevsim ise yaklaşık üç ay sürer. O yüzden **today** (bugün) havayla, **in winter** (kışın) mevsimle iyi gider."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bugün hava yağmurlu.” cümlesini kuralım.",
+   "adimlar": [
+    "Hava cümlesi **It is** ile başlar.",
+    "Yağmurlu: **rainy**.",
+    "Bugün sözü sona gelebilir: **today**."
+   ],
+   "sonuc": "It is rainy today."
+  },
+  {
+   "soru": "“Yazın hava sıcaktır.” diyelim.",
+   "adimlar": [
+    "Cümle **It is** ile başlar.",
+    "Sıcak: **hot**.",
+    "Yazın: **in summer**."
+   ],
+   "sonuc": "It is hot in summer."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “It is snow today.” (Bugün hava karlı.)",
+   "adimlar": [
+    "Snow “kar” demektir.",
+    "“Karlı” demek için sonuna **-y** ekleriz: **snowy**."
+   ],
+   "sonuc": "It is snowy today."
+  },
+  {
+   "soru": "Oku ve bul: “It is cool today. The trees are yellow and red. The leaves are on the street.” Hangi mevsim?",
+   "adimlar": [
+    "Hava serin: cool.",
+    "Yapraklar sarı ve kırmızı, yere düşmüş.",
+    "Yapraklar sonbaharda dökülür."
+   ],
+   "sonuc": "It is autumn. (Mevsim sonbahar.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“The weather is rain.”",
+   "dogru": "Rain “yağmur”, rainy “yağmurlu” demektir: The weather is **rainy**."
+  },
+  {
+   "yanlis": "“Is sunny today.”",
+   "dogru": "İngilizce cümlede **It** düşmez: **It is** sunny today."
+  },
+  {
+   "yanlis": "“What is the weather?” (Hava nasıl?)",
+   "dogru": "Sorunun sonundaki **like** unutulmamalı: What is the weather **like**?"
+  },
+  {
+   "yanlis": "“It is cold on winter.”",
+   "dogru": "Mevsimlerle **in** kullanırız: in winter."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resme göre hava nasıl?",
+   "sec": [
+    "It is rainy.",
+    "It is snowy.",
+    "It is sunny.",
+    "It is foggy."
+   ],
+   "a": "Rainy “yağmurlu” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ ☔"
+   }
+  },
+  {
+   "s": "Resme göre hava nasıl?",
+   "sec": [
+    "It is snowy.",
+    "It is rainy.",
+    "It is hot.",
+    "It is warm."
+   ],
+   "a": "Snowy “karlı” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌨️ ⛄"
+   }
+  },
+  {
+   "s": "“Cloudy” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "bulutlu",
+    "güneşli",
+    "rüzgârlı",
+    "sisli"
+   ],
+   "a": "Cloudy “bulutlu” demektir."
+  },
+  {
+   "s": "Resimdeki mevsim hangisidir?",
+   "sec": [
+    "autumn",
+    "summer",
+    "spring",
+    "winter"
+   ],
+   "a": "Yapraklar dökülüyor: autumn (sonbahar).",
+   "r": {
+    "tur": "emoji",
+    "m": "🍂 🍁 🌰"
+   }
+  },
+  {
+   "s": "“What is the weather ____?” (Hava nasıl?)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "like",
+    "love",
+    "is",
+    "today’s"
+   ],
+   "a": "Hava böyle sorulur: What is the weather like?"
+  },
+  {
+   "s": "— What is the weather like?\n— ____ windy.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "It is",
+    "They are",
+    "I am",
+    "He is"
+   ],
+   "a": "Hava cümlesi It is ile başlar: It is windy.",
+   "r": {
+    "tur": "emoji",
+    "m": "💨 🌳"
+   }
+  },
+  {
+   "s": "“It is hot ____ summer.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "in",
+    "on",
+    "under",
+    "and"
+   ],
+   "a": "Mevsimlerin önüne in gelir: in summer (yazın)."
+  },
+  {
+   "s": "“It is not cold today.” ne demektir?",
+   "sec": [
+    "Bugün hava soğuk değil.",
+    "Bugün hava soğuk.",
+    "Kışın hava soğuktur.",
+    "Bugün hava sisli değil."
+   ],
+   "a": "Not “değil” anlamı verir, cold “soğuk” demektir."
+  },
+  {
+   "s": "Tabloya bak.\nAdana | sunny\nTrabzon | rainy\nBolu | foggy\nVan | snowy\nHangi şehirde kardan adam yapılır?",
+   "sec": [
+    "Van",
+    "Adana",
+    "Trabzon",
+    "Bolu"
+   ],
+   "a": "Snowy “karlı” demektir. Tabloda karlı olan şehir Van.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛄ ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "“It is windy today, but it is not rainy. We have got a kite.”\nBu havada çocuklar ne yapabilir?",
+   "sec": [
+    "Uçurtma uçurabilir",
+    "Kardan adam yapabilir",
+    "Yağmurda yürüyebilir",
+    "Sisi izleyebilir"
+   ],
+   "a": "Hava rüzgârlı (windy) ve uçurtmaları (kite) var. Yağmur yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🪁 💨"
+   },
+   "zor": true
+  },
+  {
+   "s": "Poyraz: ____\nIrmak: It is spring.\nPoyraz: What is the weather like?\nIrmak: It is warm.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "What season is it?",
+    "What time is it?",
+    "Where is the spring?",
+    "Is it cold?"
+   ],
+   "a": "Irmak mevsimi söylüyor: It is spring. Soru “Hangi mevsim?” olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷 🐝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Sayılar havanın kaç derece olduğunu gösteriyor. “It is very cold.” cümlesi hangi şehre uyar?",
+   "sec": [
+    "Kars",
+    "Antalya",
+    "Bursa",
+    "Muğla"
+   ],
+   "a": "Kars 1 derece, en soğuk şehir orası.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Derece",
+    "veri": [
+     [
+      "Antalya",
+      24
+     ],
+     [
+      "Bursa",
+      14
+     ],
+     [
+      "Kars",
+      1
+     ],
+     [
+      "Muğla",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Winter” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "kış",
+    "yaz",
+    "sonbahar",
+    "ilkbahar"
+   ],
+   "a": "Winter “kış” demektir."
+  },
+  {
+   "s": "Resimdeki mevsim hangisidir?",
+   "sec": [
+    "summer",
+    "winter",
+    "autumn",
+    "spring"
+   ],
+   "a": "Denize gireriz, güneşleniriz: summer (yaz).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ 🌞 🍉"
+   }
+  },
+  {
+   "s": "Sis yüzünden yolu göremiyoruz. Hava nasıl?",
+   "sec": [
+    "foggy",
+    "sunny",
+    "hot",
+    "windy"
+   ],
+   "a": "Foggy “sisli” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌫️ 🚗"
+   }
+  },
+  {
+   "s": "“Hot” sözünün tersi hangisidir?",
+   "sec": [
+    "cold",
+    "warm",
+    "sunny",
+    "summer"
+   ],
+   "a": "Hot “sıcak”, cold “soğuk” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥵 ↔️ ❓"
+   }
+  },
+  {
+   "s": "“weather / the / like / What / is / ?”\nSözleri sıraya koyunca hangi soru olur?",
+   "sec": [
+    "What is the weather like?",
+    "What the weather is like?",
+    "What like is the weather?",
+    "Is what the weather like?"
+   ],
+   "a": "Sıra: What + is + the weather + like. “Hava nasıl?”"
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "It is sun today.",
+    "It is cold today.",
+    "It is cloudy today.",
+    "It is windy today."
+   ],
+   "a": "Sun “güneş” demektir. “Güneşli” demek için sunny gerekir."
+  },
+  {
+   "s": "— Is it rainy?\n— No, ____. It is sunny.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "it isn't",
+    "it is",
+    "they aren't",
+    "I am not"
+   ],
+   "a": "Hava yağmurlu değil, güneşli. No, it isn't. deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 😎"
+   }
+  },
+  {
+   "s": "“My favourite season is winter.” diyen çocuk için hangisi doğrudur?",
+   "sec": [
+    "En çok kışı sever.",
+    "Kışı hiç sevmez.",
+    "En çok yazı sever.",
+    "Şimdi kış mevsimindedir."
+   ],
+   "a": "Favourite season “en sevdiğim mevsim” demektir."
+  },
+  {
+   "s": "“In the morning it is foggy. In the afternoon it is sunny. In the evening it is rainy.”\nSelin öğleden sonra dışarı çıkıyor. Hava nasıl?",
+   "sec": [
+    "güneşli",
+    "sisli",
+    "yağmurlu",
+    "karlı"
+   ],
+   "a": "In the afternoon “öğleden sonra” demektir, sunny “güneşli”.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "🌫️ morning",
+     "☀️ afternoon",
+     "🌧️ evening"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Oku: “The weather is warm. I see flowers and baby birds. The trees are green again.”\nHangi mevsim anlatılıyor?",
+   "sec": [
+    "spring",
+    "winter",
+    "autumn",
+    "summer"
+   ],
+   "a": "Hava ılık, çiçekler açmış, ağaçlar yeniden (again) yeşil: ilkbahar.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen: What is the weather like in your picture?\nSarp: It is ____ and ____.\nSarp’ın resmine göre boşluklara hangileri gelir?",
+   "sec": [
+    "cloudy – snowy",
+    "sunny – hot",
+    "rainy – warm",
+    "foggy – hot"
+   ],
+   "a": "Resimde bulut ve kar var: cloudy and snowy.",
+   "r": {
+    "tur": "emoji",
+    "m": "☁️ ❄️ ☁️ ❄️"
+   },
+   "zor": true
+  },
+  {
+   "s": "I. It is hot in summer.\nII. It is snow in winter.\nIII. The weather is nice today.\nHangi cümlede yanlış vardır?",
+   "sec": [
+    "Yalnız II",
+    "Yalnız I",
+    "Yalnız III",
+    "II ve III"
+   ],
+   "a": "II. cümlede snow (kar) yerine snowy (karlı) olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Denizde şimşek çakıyor, dalgalar kocaman. Hava nasıl?",
+   "sec": [
+    "stormy",
+    "warm",
+    "sunny",
+    "cool"
+   ],
+   "a": "Stormy “fırtınalı” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛈️ 🌊"
+   }
+  },
+  {
+   "s": "“Season” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "mevsim",
+    "hava",
+    "hafta",
+    "ay"
+   ],
+   "a": "Season “mevsim” demektir. Bir yılda dört mevsim vardır."
+  },
+  {
+   "s": "Hangisi bir mevsim adı **değildir**?",
+   "sec": [
+    "sunny",
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "a": "Sunny “güneşli” demektir, havayı anlatır."
+  },
+  {
+   "s": "“Serin” demek için hangisini söyleriz?",
+   "sec": [
+    "cool",
+    "hot",
+    "rainy",
+    "foggy"
+   ],
+   "a": "Cool “serin” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍃"
+   }
+  },
+  {
+   "s": "Yaz bitti. Sırada hangi mevsim var?",
+   "sec": [
+    "autumn",
+    "winter",
+    "spring",
+    "summer"
+   ],
+   "a": "Yazdan (summer) sonra sonbahar (autumn) gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ ➡️ ❓"
+   }
+  },
+  {
+   "s": "“It ____ cold in winter.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "does"
+   ],
+   "a": "It ile is kullanırız: It is cold in winter."
+  },
+  {
+   "s": "“Rize’de hava yağmurlu mu?” sorusunun İngilizcesi hangisidir?",
+   "sec": [
+    "Is it rainy in Rize?",
+    "It is rainy in Rize.",
+    "Is rainy it in Rize?",
+    "Does it rainy in Rize?"
+   ],
+   "a": "Soru sorarken is başa gelir: Is it rainy in Rize?"
+  },
+  {
+   "s": "“I swim in summer.” ne demektir?",
+   "sec": [
+    "Yazın yüzerim.",
+    "Yazı severim.",
+    "Yazın koşarım.",
+    "Kışın yüzerim."
+   ],
+   "a": "Swim “yüzmek”, in summer “yazın” demektir."
+  },
+  {
+   "s": "“Ahmet is in Muğla. It is hot and sunny there. Derya is in Ardahan. It is cold and cloudy there.”\nHangisi **yanlıştır**?",
+   "sec": [
+    "Derya’nın yanında hava güneşli.",
+    "Ahmet’in yanında hava sıcak.",
+    "Derya’nın yanında hava bulutlu.",
+    "Ahmet’in yanında hava güneşli."
+   ],
+   "a": "Ardahan’da hava soğuk ve bulutlu (cold and cloudy), güneşli değil.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf en sevdiği mevsimi seçti. Grafiğe göre hangisi doğrudur?",
+   "sec": [
+    "Twelve children like summer.",
+    "Twelve children like winter.",
+    "Five children like spring.",
+    "Seven children like autumn."
+   ],
+   "a": "Yaz sütunu 12. İlkbahar 7, sonbahar 3, kış 5.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "En sevilen mevsim",
+    "veri": [
+     [
+      "spring",
+      7
+     ],
+     [
+      "summer",
+      12
+     ],
+     [
+      "autumn",
+      3
+     ],
+     [
+      "winter",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Büyükanne: What is the weather like today, Batu?\nBatu: ____ It is cold, too.\nBüyükanne: Oh no! Don't go out without your umbrella!\nBoşluğa hangisi gelir?",
+   "sec": [
+    "It is rainy.",
+    "It is sunny.",
+    "It is hot.",
+    "It is my umbrella."
+   ],
+   "a": "Büyükanne şemsiyeni (umbrella) almadan çıkma diyor. Hava yağmurlu.",
+   "r": {
+    "tur": "emoji",
+    "m": "☔ 👵"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir haftanın havası:\nMonday ☀️\nTuesday ☀️\nWednesday 🌧️\nThursday 💨\nFriday ☀️\nHangisi doğrudur?",
+   "sec": [
+    "It is sunny on three days.",
+    "It is rainy on three days.",
+    "It is windy on Monday.",
+    "It is sunny on Wednesday."
+   ],
+   "a": "Pazartesi, salı ve cuma güneşli: üç gün (three days).",
+   "zor": true
+  }
+ ]
+}

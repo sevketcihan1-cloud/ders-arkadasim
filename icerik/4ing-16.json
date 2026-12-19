@@ -1,0 +1,884 @@
+{
+ "id": "4ing-16",
+ "ad": "I Need My Coat (Giysiler ve İhtiyaç)",
+ "simge": "🧥",
+ "ozet": "Havaya göre hangi giysiye ihtiyacın olduğunu İngilizce söylüyor, ödünç istemeyi öğreniyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dışarıda kar var ve sen üşüyorsun. Neye ihtiyacın var? İngilizce söyleyelim: **I need my coat.** (Montuma ihtiyacım var.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "❄️ ➡️ 🧥 🧣 🧤"
+   },
+   "alt": "Karlı havada mont, atkı ve eldiven"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "+",
+     "I need my boots.",
+     "Çizmelerime ihtiyacım var."
+    ],
+    [
+     "−",
+     "I don't need my boots.",
+     "Çizmelerime ihtiyacım yok."
+    ],
+    [
+     "?",
+     "Do you need your boots?",
+     "Çizmelerine ihtiyacın var mı?"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi havada ne giyeriz?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Hava",
+    "Giysi"
+   ],
+   "sat": [
+    [
+     "It is cold. (Hava soğuk.)",
+     "coat, scarf, gloves (mont, atkı, eldiven)"
+    ],
+    [
+     "It is hot. (Hava sıcak.)",
+     "T-shirt, shorts (tişört, şort)"
+    ],
+    [
+     "It is rainy. (Hava yağmurlu.)",
+     "umbrella, boots (şemsiye, çizme)"
+    ],
+    [
+     "It is sunny. (Hava güneşli.)",
+     "hat, sunglasses (şapka, güneş gözlüğü)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Giy ve çıkar"
+  },
+  {
+   "t": "p",
+   "m": "**Put on** your hat. (Şapkanı tak.) **Take off** your shoes. (Ayakkabılarını çıkar.) İkisi birbirinin tersidir."
+  },
+  {
+   "t": "baslik",
+   "m": "Ödünç iste"
+  },
+  {
+   "t": "ornek",
+   "m": "— It is rainy. Can I borrow your umbrella? (Hava yağmurlu. Şemsiyeni ödünç alabilir miyim?)\n— Sure. Here you are. (Elbette. Buyur.)\n— Thank you! (Teşekkür ederim!)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ ➡️ ☂️ 👢"
+   },
+   "alt": "Yağmurda şemsiye ve çizme"
+  },
+  {
+   "t": "ipucu",
+   "m": "Pantolon, şort ve güneş gözlüğü tek parçadır ama İngilizcede çokmuş gibi söylenir: My trouser**s** **are** long. (Pantolonum uzun.)"
+  },
+  {
+   "t": "p",
+   "m": "Bu cümleleri sabah giyinirken, tatil çantası hazırlarken ya da arkadaşından bir şey isterken kullanırsın."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🧥",
+   "en": "coat",
+   "tr": "mont",
+   "c": "I need my coat.",
+   "ct": "Montuma ihtiyacım var."
+  },
+  {
+   "s": "👢",
+   "en": "boots",
+   "tr": "çizme",
+   "c": "Put on your boots.",
+   "ct": "Çizmelerini giy."
+  },
+  {
+   "s": "🧢",
+   "en": "hat",
+   "tr": "şapka",
+   "c": "My hat is yellow.",
+   "ct": "Şapkam sarı."
+  },
+  {
+   "s": "🧣",
+   "en": "scarf",
+   "tr": "atkı",
+   "c": "The scarf is warm.",
+   "ct": "Atkı sıcak tutuyor."
+  },
+  {
+   "s": "🧤",
+   "en": "gloves",
+   "tr": "eldiven",
+   "c": "My gloves are red.",
+   "ct": "Eldivenlerim kırmızı."
+  },
+  {
+   "s": "☂️",
+   "en": "umbrella",
+   "tr": "şemsiye",
+   "c": "Take your umbrella.",
+   "ct": "Şemsiyeni al."
+  },
+  {
+   "s": "👕",
+   "en": "T-shirt",
+   "tr": "tişört",
+   "c": "I wear a T-shirt in summer.",
+   "ct": "Yazın tişört giyerim."
+  },
+  {
+   "s": "🩳",
+   "en": "shorts",
+   "tr": "şort",
+   "c": "My shorts are blue.",
+   "ct": "Şortum mavi."
+  },
+  {
+   "s": "👗",
+   "en": "dress",
+   "tr": "elbise",
+   "c": "Her dress is beautiful.",
+   "ct": "Elbisesi çok güzel."
+  },
+  {
+   "s": "👖",
+   "en": "trousers",
+   "tr": "pantolon",
+   "c": "These trousers are long.",
+   "ct": "Bu pantolon uzun."
+  },
+  {
+   "s": "👟",
+   "en": "shoes",
+   "tr": "ayakkabı",
+   "c": "I need new shoes.",
+   "ct": "Yeni ayakkabıya ihtiyacım var."
+  },
+  {
+   "s": "😎",
+   "en": "sunglasses",
+   "tr": "güneş gözlüğü",
+   "c": "I need my sunglasses.",
+   "ct": "Güneş gözlüğüme ihtiyacım var."
+  },
+  {
+   "s": "🧦",
+   "en": "socks",
+   "tr": "çorap",
+   "c": "These socks are small.",
+   "ct": "Bu çoraplar küçük."
+  },
+  {
+   "s": "🧥🍂",
+   "en": "jacket",
+   "tr": "ceket",
+   "c": "It is cool. Put on your jacket.",
+   "ct": "Hava serin. Ceketini giy."
+  },
+  {
+   "s": "❗",
+   "en": "need",
+   "tr": "ihtiyacı olmak",
+   "c": "We need our gloves.",
+   "ct": "Eldivenlerimize ihtiyacımız var."
+  },
+  {
+   "s": "👚",
+   "en": "wear",
+   "tr": "giymek",
+   "c": "I wear boots in winter.",
+   "ct": "Kışın çizme giyerim."
+  },
+  {
+   "s": "🤲",
+   "en": "borrow",
+   "tr": "ödünç almak",
+   "c": "Can I borrow your umbrella?",
+   "ct": "Şemsiyeni ödünç alabilir miyim?"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Havadan giysiye giden yol",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Üç adımlı bir yol düşün: önce **havaya bak**, sonra **neye ihtiyacın olduğunu söyle**, sonra **giy**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "It is cold.",
+       "I need my coat.",
+       "I put on my coat."
+      ]
+     },
+     "alt": "Hava soğuk. Montuma ihtiyacım var. Montumu giyerim."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hava",
+      "İhtiyaç"
+     ],
+     "sat": [
+      [
+       "It is sunny. (Güneşli.)",
+       "I need my sunglasses. (Güneş gözlüğüme ihtiyacım var.)"
+      ],
+      [
+       "It is rainy. (Yağmurlu.)",
+       "I need my umbrella. (Şemsiyeme ihtiyacım var.)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kendi yolunu çiz: Bir kâğıda üç kutu yap, bugünün havasını yaz ve adımları doldur."
+    }
+   ],
+   "soru": {
+    "s": "“It is snowy.” kutusundan sonra hangisi gelir?",
+    "sec": [
+     "I need my gloves.",
+     "I need my shorts.",
+     "I need my sunhat."
+    ],
+    "a": "Karlı havada ellerimiz üşür: Eldivenlerime ihtiyacım var."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul çıkışı yağmur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul bitti. Dışarıda yağmur yağıyor. İpek’in şemsiyesi evde kalmış."
+    },
+    {
+     "t": "ornek",
+     "m": "İpek: Oh no! It is rainy. I need an umbrella. (Olamaz! Hava yağmurlu. Şemsiyeye ihtiyacım var.)\nTan: I have got two umbrellas. (Benim iki şemsiyem var.)\nİpek: Can I borrow the red umbrella? (Kırmızı şemsiyeyi ödünç alabilir miyim?)\nTan: Sure. Here you are. (Elbette. Buyur.)\nİpek: Thank you, Tan! (Teşekkürler Tan!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🌧️ 👧 ☂️ ☂️ 👦"
+     },
+     "alt": "Yağmurda iki çocuk ve iki şemsiye"
+    },
+    {
+     "t": "p",
+     "m": "Ertesi gün İpek şemsiyeyi kuruttu ve geri verdi. Ödünç alınan şey geri verilir!"
+    }
+   ],
+   "soru": {
+    "s": "İpek ne istiyor?",
+    "sec": [
+     "kırmızı şemsiyeyi ödünç almak",
+     "kırmızı şemsiyeyi satın almak",
+     "iki şemsiyeyi eve götürmek"
+    ],
+    "a": "“Can I borrow the red umbrella?” diyor. Borrow “ödünç almak” demektir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: “ihtiyacım var”",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Montuma **ihtiyacım var**.” deriz: iki söz kullanırız. İngilizcede tek söz yeter: **need**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Montum**a** ihtiyacım var.",
+       "I need **my** coat."
+      ],
+      [
+       "Atkı**na** ihtiyacın var.",
+       "You need **your** scarf."
+      ],
+      [
+       "Pantolonum uzun.",
+       "My trousers **are** long."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satırda bir sürpriz var. Türkçede tek pantolon için “pantolonum” deriz. İngilizce iki bacağı düşünür ve çokmuş gibi söyler."
+    },
+    {
+     "t": "ipucu",
+     "m": "Dolabını aç, her giysiye dokunup İngilizce adını söyle. Çift olanlarda sondaki **-s** harfini yakala: socks, shoes, gloves, boots."
+    }
+   ],
+   "soru": {
+    "s": "“Şapkama ihtiyacım var.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "I need my hat.",
+     "My hat need I.",
+     "I my hat need."
+    ],
+    "a": "İngilizce sıra: I + need + my hat."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “trousers” hep -s ile biter? Çünkü pantolonun iki bacağı vardır. **Shorts** (şort) ve **sunglasses** (güneş gözlüğü) de iki eş parçadan oluşur. Üçü de çokmuş gibi söylenir: These trousers are new. (Bu pantolon yeni.)",
+  "**Wear** ile **put on** biraz farklıdır. Put on, giysiyi üstüne geçirme işidir ve birkaç saniye sürer. Wear ise giysinin üstünde olmasıdır, bütün gün sürebilir. Türkçede ikisine de çoğu zaman “giymek” deriz.",
+  "Türkçede şapkayı takarız, ayakkabıyı giyeriz, atkıyı sararız. İngilizcede bunların hepsi için tek bir söz yeter: I **wear** a hat, shoes and a scarf. (Şapka takar, ayakkabı giyer, atkı sararım.) Bu kez İngilizce daha kolay!"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Eldivenlerime ihtiyacım var.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: **I**.",
+    "İhtiyacı olmak: **need**.",
+    "Eldivenlerim: **my gloves**."
+   ],
+   "sonuc": "I need my gloves."
+  },
+  {
+   "soru": "Arkadaşından atkısını ödünç isteyelim.",
+   "adimlar": [
+    "İzin isterken başa **Can I** gelir.",
+    "Ödünç almak: **borrow**.",
+    "Senin atkın: **your scarf**."
+   ],
+   "sonuc": "Can I borrow your scarf?"
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “My trousers is blue.” (Pantolonum mavi.)",
+   "adimlar": [
+    "Trousers İngilizcede çokmuş gibi söylenir.",
+    "Çok olanlarla is yerine **are** gelir."
+   ],
+   "sonuc": "My trousers are blue."
+  },
+  {
+   "soru": "Oku ve çantayı hazırla: “We are at the beach. It is hot and sunny. It is not rainy.” Elimizde çizme, şort, şemsiye ve güneş gözlüğü var. Hangilerini alırız?",
+   "adimlar": [
+    "Hava sıcak: **shorts** gerekir.",
+    "Hava güneşli: **sunglasses** gerekir.",
+    "Yağmur yok: umbrella ve boots gerekmez."
+   ],
+   "sonuc": "We need our shorts and sunglasses. (Şortumuza ve güneş gözlüğümüze ihtiyacımız var.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I need to my coat.” (Montuma ihtiyacım var.)",
+   "dogru": "Türkçedeki “montum**a**” eki insanı şaşırtır. İngilizcede need sözünden sonra doğrudan giysi gelir: I need **my coat**."
+  },
+  {
+   "yanlis": "“My trouser is black.”",
+   "dogru": "Pantolon hep -s ile ve **are** ile söylenir: My **trousers are** black."
+  },
+  {
+   "yanlis": "“I am need a hat.”",
+   "dogru": "Araya am girmez: I **need** a hat."
+  },
+  {
+   "yanlis": "“Open your shoes.”",
+   "dogru": "Ayakkabıyı çıkarmak **take off** demektir: **Take off** your shoes."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki giysi hangisidir?",
+   "sec": [
+    "gloves",
+    "socks",
+    "boots",
+    "scarf"
+   ],
+   "a": "Gloves “eldiven” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧤"
+   }
+  },
+  {
+   "s": "Resimdeki giysi hangisidir?",
+   "sec": [
+    "trousers",
+    "dress",
+    "coat",
+    "hat"
+   ],
+   "a": "Trousers “pantolon” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👖"
+   }
+  },
+  {
+   "s": "“Scarf” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "atkı",
+    "etek",
+    "çorap",
+    "mont"
+   ],
+   "a": "Scarf “atkı” demektir."
+  },
+  {
+   "s": "Yağmurda ıslanmamak için elimizde ne taşırız?",
+   "sec": [
+    "umbrella",
+    "sunglasses",
+    "shorts",
+    "dress"
+   ],
+   "a": "Umbrella “şemsiye” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ ❓"
+   }
+  },
+  {
+   "s": "“Hava çok soğuk. I ____ my coat.” (Montuma ihtiyacım var.)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "need",
+    "needs",
+    "am need",
+    "needing"
+   ],
+   "a": "I ile need kullanırız: I need my coat."
+  },
+  {
+   "s": "— Can I ____ your gloves?\n— Sure. Here you are.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "borrow",
+    "borrows",
+    "borrowing",
+    "am borrow"
+   ],
+   "a": "Can I sözünden sonra iş yalın gelir: borrow (ödünç almak)."
+  },
+  {
+   "s": "“My shorts ____ red.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "are",
+    "is",
+    "am",
+    "does"
+   ],
+   "a": "Shorts çokmuş gibi söylenir: My shorts are red. (Şortum kırmızı.)"
+  },
+  {
+   "s": "“Put on your hat.” ne demektir?",
+   "sec": [
+    "Şapkanı tak.",
+    "Şapkanı çıkar.",
+    "Şapkanı bana ver.",
+    "Şapkan çok güzel."
+   ],
+   "a": "Put on “giymek, takmak” demektir. Tersi take off."
+  },
+  {
+   "s": "Hava durumu: “It is cold and snowy today.”\nÖmer’in çantası hangisi olmalı?",
+   "sec": [
+    "🧣 🧤 👢",
+    "👕 🩳 😎",
+    "👗 😎 👕",
+    "🩳 👟 ☂️"
+   ],
+   "a": "Hava soğuk ve karlı. Atkı, eldiven ve çizme gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Anne: It is hot today. Don't wear your coat.\nKız: OK, Mum. I can wear my ____.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "T-shirt",
+    "scarf",
+    "gloves",
+    "boots"
+   ],
+   "a": "Hava sıcak. Uygun giysi tişörttür (T-shirt).",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🥵"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Mina is at the door. Her boots are wet and dirty. Grandma says, ‘Take off your boots, please!’”\nMina ne yapmalı?",
+   "sec": [
+    "Çizmelerini çıkarmalı",
+    "Çizmelerini giymeli",
+    "Çizmelerini ödünç vermeli",
+    "Yeni çizme almalı"
+   ],
+   "a": "Take off “çıkarmak” demektir. Çizmeler ıslak (wet) ve kirli (dirty).",
+   "r": {
+    "tur": "emoji",
+    "m": "👢 💦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Tabloya bak.\nAli | hat, scarf\nBuse | umbrella, boots\nCenk | shorts, sunglasses\n“It is rainy today.” Bugün kimin giysileri havaya uygundur?",
+   "sec": [
+    "Buse’nin",
+    "Ali’nin",
+    "Cenk’in",
+    "Ali ile Cenk’in"
+   ],
+   "a": "Hava yağmurlu. Şemsiye ve çizme Buse’de var.",
+   "zor": true
+  },
+  {
+   "s": "“Socks” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "çorap",
+    "ayakkabı",
+    "şort",
+    "eldiven"
+   ],
+   "a": "Socks “çorap” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧦"
+   }
+  },
+  {
+   "s": "Güneş gözümüze geliyor. Neye ihtiyacımız var?",
+   "sec": [
+    "sunglasses",
+    "gloves",
+    "socks",
+    "umbrella and boots"
+   ],
+   "a": "Sunglasses “güneş gözlüğü” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 👀"
+   }
+  },
+  {
+   "s": "Resimdeki giysi hangisidir?",
+   "sec": [
+    "dress",
+    "jacket",
+    "T-shirt",
+    "shorts"
+   ],
+   "a": "Dress “elbise” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👗"
+   }
+  },
+  {
+   "s": "“Mont” demek için hangisini söyleriz?",
+   "sec": [
+    "coat",
+    "hat",
+    "shoes",
+    "scarf"
+   ],
+   "a": "Coat “mont, palto” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧥"
+   }
+  },
+  {
+   "s": "“need / I / shoes / new”\nSözleri sıraya koyunca hangi cümle olur?",
+   "sec": [
+    "I need new shoes.",
+    "I new shoes need.",
+    "New shoes I need to.",
+    "Need I shoes new."
+   ],
+   "a": "Sıra: I + need + new shoes. “Yeni ayakkabıya ihtiyacım var.”"
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "My trousers is long.",
+    "My hat is green.",
+    "My socks are white.",
+    "My dress is new."
+   ],
+   "a": "Trousers ile are gelir: My trousers are long."
+  },
+  {
+   "s": "Çizme ödünç istiyorsun. Hangisini söylersin?",
+   "sec": [
+    "Can I borrow your boots, please?",
+    "Do I borrow your boots, please?",
+    "Put on your boots, please.",
+    "I don't need your boots."
+   ],
+   "a": "Ödünç isterken Can I borrow …? deriz."
+  },
+  {
+   "s": "“We don't need our umbrellas.” ne demektir?",
+   "sec": [
+    "Şemsiyelerimize ihtiyacımız yok.",
+    "Şemsiyelerimize ihtiyacımız var.",
+    "Şemsiyelerimizi unuttuk.",
+    "Şemsiyelerimizi sevmiyoruz."
+   ],
+   "a": "Don't need “ihtiyacı yok” demektir."
+  },
+  {
+   "s": "Dört arkadaş konuşuyor:\nEge: It is cold. I need my scarf.\nLale: It is hot. I need my gloves.\nNur: It is sunny. I need my hat.\nAnıl: It is rainy. I need my umbrella.\nKimin söylediği havaya **uymaz**?",
+   "sec": [
+    "Lale’nin",
+    "Ege’nin",
+    "Nur’un",
+    "Anıl’ın"
+   ],
+   "a": "Hava sıcakken eldivene (gloves) ihtiyaç olmaz.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir dükkânda bu hafta satılan giysileri gösteriyor. Bu hafta hava nasıldı, en iyi tahmin hangisidir?",
+   "sec": [
+    "It was cold.",
+    "It was hot.",
+    "It was warm.",
+    "It was sunny and hot."
+   ],
+   "a": "En çok eldiven ve atkı satılmış, şort çok az. Hava soğuktu (was “idi” demektir).",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Satılan giysiler",
+    "veri": [
+     [
+      "gloves",
+      14
+     ],
+     [
+      "scarf",
+      11
+     ],
+     [
+      "shorts",
+      1
+     ],
+     [
+      "T-shirt",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Alper: Can I borrow your jacket?\nGizem: ____\nAlper: OK, no problem.\nGizem ceketini veremiyor. Hangisini demiştir?",
+   "sec": [
+    "Sorry, I need it today.",
+    "Sure. Here you are.",
+    "Yes, you can.",
+    "Thank you, Alper."
+   ],
+   "a": "Vermeyeceği için özür diler: Üzgünüm, bugün ona ihtiyacım var.",
+   "zor": true
+  },
+  {
+   "s": "“Today I am wearing my blue trousers, a white T-shirt and my new shoes. My hat is in my bag.”\nYazıyı yazan çocuğun başında ne var?",
+   "sec": [
+    "Hiçbir şey yok",
+    "Yeni bir şapka var",
+    "Mavi bir şapka var",
+    "Beyaz bir atkı var"
+   ],
+   "a": "Şapkası çantasında (in my bag). Başında şapka yok.",
+   "zor": true
+  },
+  {
+   "s": "Hangisini ayağımıza giyeriz?",
+   "sec": [
+    "boots",
+    "gloves",
+    "hat",
+    "scarf"
+   ],
+   "a": "Boots “çizme” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦶 ❓"
+   }
+  },
+  {
+   "s": "“Hat” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "şapka",
+    "ceket",
+    "elbise",
+    "şort"
+   ],
+   "a": "Hat “şapka” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧢"
+   }
+  },
+  {
+   "s": "Hangisini kışın karda giyeriz?",
+   "sec": [
+    "coat",
+    "shorts",
+    "sunhat",
+    "T-shirt"
+   ],
+   "a": "Coat “mont” demektir, bizi sıcak tutar.",
+   "r": {
+    "tur": "emoji",
+    "m": "☃️ ❄️"
+   }
+  },
+  {
+   "s": "“Wear” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "giymek",
+    "yıkamak",
+    "almak",
+    "vermek"
+   ],
+   "a": "Wear “giymek” demektir: I wear boots in winter. (Kışın çizme giyerim.)"
+  },
+  {
+   "s": "— Do you need your jacket?\n— No, I ____. It is warm.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "don't",
+    "am not",
+    "doesn't",
+    "need"
+   ],
+   "a": "Do you ile sorulan soruya No, I don't. deriz."
+  },
+  {
+   "s": "“Take off your coat.” cümlesinin tersi hangisidir?",
+   "sec": [
+    "Put on your coat.",
+    "Borrow your coat.",
+    "Need your coat.",
+    "Wash your coat."
+   ],
+   "a": "Take off “çıkar”, put on “giy” demektir."
+  },
+  {
+   "s": "“I wear ____ in winter. My hands are cold.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "gloves",
+    "socks",
+    "shorts",
+    "shoes"
+   ],
+   "a": "Hands “eller” demektir. Elimize eldiven (gloves) takarız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖐️ 🥶"
+   }
+  },
+  {
+   "s": "“Borrow” hangi durumda kullanılır?",
+   "sec": [
+    "Alıp sonra geri vereceksek",
+    "Alıp hep bizde kalacaksa",
+    "Giysimizi yıkıyorsak",
+    "Giysimizi çıkarıyorsak"
+   ],
+   "a": "Borrow “ödünç almak” demektir. Ödünç alınan şey geri verilir."
+  },
+  {
+   "s": "“In the morning it is cool. I need my jacket. At noon it is hot. I take off my jacket.”\nBu çocuk öğlen ne yapıyor?",
+   "sec": [
+    "Ceketini çıkarıyor",
+    "Ceketini giyiyor",
+    "Ceketini arıyor",
+    "Ceketini ödünç veriyor"
+   ],
+   "a": "At noon “öğlen” demektir. Take off “çıkarmak” demektir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "🌤️ cool",
+     "🥵 hot",
+     "jacket?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmanın doğru sırası hangisidir?\nI. Sure. Here you are.\nII. Thank you.\nIII. It is cold. Can I borrow your scarf?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "II – III – I",
+    "III – II – I"
+   ],
+   "a": "Önce istek gelir, sonra “Buyur.” denir, en sonda teşekkür edilir.",
+   "zor": true
+  },
+  {
+   "s": "Rüya’nın yazısı: “It is rainy. I need my umbrella. My boots is yellow. My coat is blue.”\nDüzeltilmesi gereken yer hangisidir?",
+   "sec": [
+    "My boots is yellow.",
+    "It is rainy.",
+    "I need my umbrella.",
+    "My coat is blue."
+   ],
+   "a": "Boots çoktur, are gerekir: My boots are yellow.",
+   "zor": true
+  },
+  {
+   "s": "“Kaya Ailesi geziye gidiyor. Rize: rainy. Antalya: hot and sunny. They go to Antalya.”\nAile için en uygun cümle hangisidir?",
+   "sec": [
+    "We need our sunglasses and hats.",
+    "We need our coats and scarves.",
+    "We need our umbrellas and boots.",
+    "We don't need our T-shirts."
+   ],
+   "a": "Antalya’ya gidiyorlar. Orada hava sıcak ve güneşli.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧳 ☀️ 🏖️"
+   },
+   "zor": true
+  }
+ ]
+}

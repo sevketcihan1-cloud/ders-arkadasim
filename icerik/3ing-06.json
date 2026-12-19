@@ -1,0 +1,877 @@
+{
+ "id": "3ing-06",
+ "ad": "Lessons and Time (Dersler ve Saat)",
+ "simge": "🕘",
+ "ozet": "Derslerin İngilizce adlarını, tam saatleri ve hangi gün hangi dersin olduğunu söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Zil çaldı! Şimdi hangi ders var? Saat kaç? Bu konuda **dersleri** ve **saati** İngilizce söylemeyi öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "➕ 📖 🔤 🎵 🏃 🌍"
+   },
+   "alt": "Dersleri gösteren simgeler: matematik, Türkçe, İngilizce, müzik, beden eğitimi, hayat bilgisi"
+  },
+  {
+   "t": "baslik",
+   "m": "Saat kaç?"
+  },
+  {
+   "t": "p",
+   "m": "Saati şöyle sorarız: **What time is it?** (Saat kaç?) Tam saatlerde cevap: sayı + **o'clock**. **It's nine o'clock.** (Saat dokuz.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "saat",
+    "saat": 9,
+    "dakika": 0
+   },
+   "alt": "Saat tam dokuzu gösteriyor: It's nine o'clock"
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi ders?"
+  },
+  {
+   "t": "p",
+   "m": "Dersi şöyle sorarız: **What lesson is it now?** (Şimdi hangi ders?) – **It's Maths.** (Matematik.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "Maths",
+     "Matematik"
+    ],
+    [
+     "Turkish",
+     "Türkçe"
+    ],
+    [
+     "English",
+     "İngilizce"
+    ],
+    [
+     "Life Study",
+     "Hayat Bilgisi"
+    ],
+    [
+     "Music",
+     "Müzik"
+    ],
+    [
+     "PE",
+     "Beden Eğitimi"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi gün?"
+  },
+  {
+   "t": "p",
+   "m": "Günlerin önüne **on**, saatlerin önüne **at** gelir: **on** Monday (pazartesi günü), **at** ten o'clock (saat onda)."
+  },
+  {
+   "t": "ornek",
+   "m": "Umut: Is there a Maths lesson on Monday? (Pazartesi matematik dersi var mı?)\nEce: Yes, there is. (Evet, var.)\nUmut: Is there a Music lesson on Monday? (Pazartesi müzik dersi var mı?)\nEce: No, there isn't. It's on Friday. (Hayır, yok. Cuma günü.)"
+  },
+  {
+   "t": "p",
+   "m": "Okul günleri: **Monday** (pazartesi), **Tuesday** (salı), **Wednesday** (çarşamba), **Thursday** (perşembe), **Friday** (cuma)."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kısa kol saati, uzun kol dakikayı gösterir. Uzun kol 12'deyse **o'clock** de!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "➕",
+   "en": "Maths",
+   "tr": "matematik",
+   "c": "It's Maths now.",
+   "ct": "Şimdi matematik."
+  },
+  {
+   "s": "📖",
+   "en": "Turkish",
+   "tr": "Türkçe",
+   "c": "Turkish is at nine o'clock.",
+   "ct": "Türkçe dersi saat dokuzda."
+  },
+  {
+   "s": "🔤",
+   "en": "English",
+   "tr": "İngilizce",
+   "c": "Our English lesson is fun.",
+   "ct": "İngilizce dersimiz eğlenceli."
+  },
+  {
+   "s": "🎵",
+   "en": "Music",
+   "tr": "müzik",
+   "c": "There is a Music lesson on Friday.",
+   "ct": "Cuma günü müzik dersi var."
+  },
+  {
+   "s": "🏃",
+   "en": "PE",
+   "tr": "beden eğitimi",
+   "c": "We are in the gym for PE.",
+   "ct": "Beden eğitimi için spor salonundayız."
+  },
+  {
+   "s": "🌍",
+   "en": "Life Study",
+   "tr": "hayat bilgisi",
+   "c": "It's a Life Study lesson.",
+   "ct": "Bu bir hayat bilgisi dersi."
+  },
+  {
+   "s": "✏️",
+   "en": "lesson",
+   "tr": "ders",
+   "c": "What lesson is it?",
+   "ct": "Hangi ders?"
+  },
+  {
+   "s": "🕘",
+   "en": "o'clock",
+   "tr": "saat (tam)",
+   "c": "It's nine o'clock.",
+   "ct": "Saat dokuz."
+  },
+  {
+   "s": "⏰",
+   "en": "clock",
+   "tr": "duvar saati",
+   "c": "The clock is on the wall.",
+   "ct": "Saat duvarda."
+  },
+  {
+   "s": "👇",
+   "en": "now",
+   "tr": "şimdi",
+   "c": "What time is it now?",
+   "ct": "Şimdi saat kaç?"
+  },
+  {
+   "s": "📅",
+   "en": "today",
+   "tr": "bugün",
+   "c": "There is an English lesson today.",
+   "ct": "Bugün İngilizce dersi var."
+  },
+  {
+   "s": "1️⃣",
+   "en": "Monday",
+   "tr": "pazartesi",
+   "c": "Maths is on Monday.",
+   "ct": "Matematik pazartesi günü."
+  },
+  {
+   "s": "2️⃣",
+   "en": "Tuesday",
+   "tr": "salı",
+   "c": "It's Tuesday today.",
+   "ct": "Bugün salı."
+  },
+  {
+   "s": "3️⃣",
+   "en": "Wednesday",
+   "tr": "çarşamba",
+   "c": "Is there a PE lesson on Wednesday?",
+   "ct": "Çarşamba günü beden eğitimi var mı?"
+  },
+  {
+   "s": "4️⃣",
+   "en": "Thursday",
+   "tr": "perşembe",
+   "c": "English is on Thursday.",
+   "ct": "İngilizce perşembe günü."
+  },
+  {
+   "s": "5️⃣",
+   "en": "Friday",
+   "tr": "cuma",
+   "c": "It's Friday!",
+   "ct": "Bugün cuma!"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Ders şeridi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul gününü bir şerit gibi düşün. Her durakta bir saat, bir de ders var."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "zaman",
+      "olay": [
+       [
+        "9:00",
+        "Maths"
+       ],
+       [
+        "10:00",
+        "English"
+       ],
+       [
+        "11:00",
+        "Music"
+       ],
+       [
+        "12:00",
+        "PE"
+       ]
+      ]
+     },
+     "alt": "Saat dokuzda matematik, onda İngilizce, on birde müzik, on ikide beden eğitimi"
+    },
+    {
+     "t": "p",
+     "m": "Parmağını şeritte gezdir ve söyle: **Maths is at nine o'clock.** (Matematik saat dokuzda.) **English is at ten o'clock.** (İngilizce saat onda.)"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sen söyle: Saat on birde ne var? **Music is at eleven o'clock.** (Müzik saat on birde.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendi gününün şeridini çiz. Her ders için küçük bir resim yap."
+    }
+   ],
+   "soru": {
+    "s": "Şeride göre saat onda hangi ders var?",
+    "sec": [
+     "English",
+     "Maths",
+     "PE"
+    ],
+    "a": "10:00 durağında English yazıyor."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Baran saate bakıyor",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran koridorda hızlı hızlı yürüyor. Saate bakmayı unutmuş!"
+    },
+    {
+     "t": "ornek",
+     "m": "Baran: Ada! What time is it? (Ada! Saat kaç?)\nAda: It's ten o'clock. (Saat on.)\nBaran: What lesson is it now? (Şimdi hangi ders?)\nAda: It's PE! (Beden eğitimi!)\nBaran: Great! (Harika!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "saat",
+      "saat": 10,
+      "dakika": 0
+     },
+     "alt": "Saat tam onu gösteriyor"
+    },
+    {
+     "t": "p",
+     "m": "Baran spor ayakkabılarına bakıyor, gülümsüyor. Birlikte spor salonuna gidiyorlar. Öğretmen kapıda bekliyor: “Good morning! You are on time.” (Günaydın! Tam vaktinde geldiniz.)"
+    }
+   ],
+   "soru": {
+    "s": "Saat onda hangi ders var?",
+    "sec": [
+     "PE",
+     "Maths",
+     "Music"
+    ],
+    "a": "Ada “It's PE!” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede yalnız “Saat dokuz.” deriz. İngilizcede cümle **It's** ile başlar ve sonuna **o'clock** gelir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Saat dokuz.",
+       "**It's** nine **o'clock**."
+      ],
+      [
+       "Saat dokuz**da**",
+       "**at** nine o'clock"
+      ],
+      [
+       "Pazartesi günü",
+       "**on** Monday"
+      ],
+      [
+       "Bugün",
+       "today (önünde on yok!)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Gün adları İngilizcede her zaman büyük harfle başlar: **M**onday, **F**riday. English ve Turkish de öyle."
+    },
+    {
+     "t": "ipucu",
+     "m": "Günlerin hepsi **-day** ile biter. Day “gün” demektir: Mon-day, Tues-day, Fri-day!"
+    }
+   ],
+   "soru": {
+    "s": "“Saat üç.” nasıl denir?",
+    "sec": [
+     "It's three o'clock.",
+     "It's o'clock three.",
+     "It's on three."
+    ],
+    "a": "Önce It's, sonra sayı, sonra o'clock gelir."
+   }
+  }
+ ],
+ "derin": [
+  "**O'clock** ilginç bir sözcük. Eskiden “of the clock”, yani “saate göre” denirdi. Zamanla kısaldı, o'clock oldu. Ortadaki kesme işareti, düşen harflerin yerini tutar.",
+  "**O'clock** yalnız tam saatlerde kullanılır. Uzun kol 12'nin üstündeyse o'clock deriz. Buçuklu ve çeyrekli saatlerin başka söylenişi vardır. Onları ileride öğreneceksin.",
+  "Türkçede “saat” sözcüğü pek çok işe yarar: duvardaki saat, saat kaç, saat dokuz… İngilizcede ise ayrı sözcükler var. Duvardaki eşya **clock**, “Saat kaç?” sorusundaki **time**, tam saat de **o'clock**.",
+  "**PE** iki sözcüğün baş harfleridir: Physical Education, yani beden eğitimi. Türkçede de uzun adları bazen baş harflerle kısaltırız. PE yazarken iki harfi de büyük yazarız."
+ ],
+ "ornekler": [
+  {
+   "soru": "Saate bakalım: kısa kol 4'te, uzun kol 12'de. Saati İngilizce söyleyelim.",
+   "adimlar": [
+    "Uzun kol 12'de: tam saat, yani o'clock.",
+    "Kısa kol 4'te: four."
+   ],
+   "sonuc": "It's four o'clock."
+  },
+  {
+   "soru": "“Perşembe günü İngilizce dersi var.” cümlesini kuralım.",
+   "adimlar": [
+    "Var = There is",
+    "Bir İngilizce dersi = an English lesson",
+    "Perşembe günü = on Thursday"
+   ],
+   "sonuc": "There is an English lesson on Thursday."
+  },
+  {
+   "soru": "Boşlukları dolduralım: “Music is ____ Friday ____ eleven o'clock.”",
+   "adimlar": [
+    "Friday bir gün: önüne on gelir.",
+    "Eleven o'clock bir saat: önüne at gelir."
+   ],
+   "sonuc": "Music is on Friday at eleven o'clock."
+  },
+  {
+   "soru": "Oku: “Today is Tuesday. It's nine o'clock. It's Turkish now. Maths is at ten o'clock.” Bir saat sonra hangi ders var?",
+   "adimlar": [
+    "Şimdi saat dokuz ve ders Türkçe.",
+    "Bir saat sonra saat on olur.",
+    "Maths is at ten o'clock: Matematik saat onda."
+   ],
+   "sonuc": "Matematik (Maths) var."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“It's o'clock five.”",
+   "dogru": "Önce sayı gelir: It's **five o'clock**."
+  },
+  {
+   "yanlis": "“in Monday” ya da “at Monday”",
+   "dogru": "Günlerin önüne **on** gelir: **on** Monday."
+  },
+  {
+   "yanlis": "“What clock is it?”",
+   "dogru": "Saati sorarken **time** deriz: What **time** is it?"
+  },
+  {
+   "yanlis": "Tuesday ile Thursday sözcüklerini karıştırmak.",
+   "dogru": "**Tuesday** salı, **Thursday** perşembedir. Thursday'in başında Th vardır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "It's three o'clock.",
+    "It's twelve o'clock.",
+    "It's five o'clock.",
+    "It's two o'clock."
+   ],
+   "a": "Kısa kol 3'te, uzun kol 12'de: three o'clock.",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "“Maths” hangi derstir?",
+   "sec": [
+    "matematik",
+    "müzik",
+    "Türkçe",
+    "hayat bilgisi"
+   ],
+   "a": "Maths, matematik demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "➕ ➖ ✖️"
+   }
+  },
+  {
+   "s": "Şarkı söylediğimiz ders hangisidir?",
+   "sec": [
+    "Music",
+    "PE",
+    "Maths",
+    "Turkish"
+   ],
+   "a": "Müzik = Music.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎵 🎹 🎤"
+   }
+  },
+  {
+   "s": "“Today” ne demektir?",
+   "sec": [
+    "bugün",
+    "şimdi",
+    "pazartesi",
+    "ders"
+   ],
+   "a": "Today, bugün demektir."
+  },
+  {
+   "s": "“What time is it?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "It's eight o'clock.",
+    "It's English.",
+    "I'm eight years old.",
+    "It's a clock."
+   ],
+   "a": "Soru “Saat kaç?” diyor."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There is a Maths lesson ____ Monday.”",
+   "sec": [
+    "on",
+    "in",
+    "at",
+    "is"
+   ],
+   "a": "Günlerin önüne on gelir."
+  },
+  {
+   "s": "Saat resmine bak. Boşluğa hangisi gelir?\n“It's ____ o'clock.”",
+   "sec": [
+    "seven",
+    "eleven",
+    "twelve",
+    "six"
+   ],
+   "a": "Kısa kol 7'yi gösteriyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "“What lesson is it now?” ne demektir?",
+   "sec": [
+    "Şimdi hangi ders?",
+    "Şimdi saat kaç?",
+    "Bugün hangi gün?",
+    "Ders nerede?"
+   ],
+   "a": "Lesson ders, now şimdi demektir."
+  },
+  {
+   "s": "Programa bak:\n9 – Maths\n10 – English\n11 – PE\nŞimdi “It's ten o'clock.” Hangi ders var?",
+   "sec": [
+    "English",
+    "Maths",
+    "PE",
+    "Music"
+   ],
+   "a": "Saat onda programda English yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Today is Wednesday. There is an English lesson at nine o'clock. There is a PE lesson at eleven o'clock.”\nBeden eğitimi saat kaçta?",
+   "sec": [
+    "on birde",
+    "dokuzda",
+    "onda",
+    "on ikide"
+   ],
+   "a": "PE at eleven o'clock: on birde.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nCan: Is there a Music lesson on Friday?\nElif: ____ It's on Monday.",
+   "sec": [
+    "No, there isn't.",
+    "Yes, there is.",
+    "It's nine o'clock.",
+    "Yes, it's Friday."
+   ],
+   "a": "Elif “Pazartesi günü” diyor. Demek ki cuma yok.",
+   "zor": true
+  },
+  {
+   "s": "Grafik haftalık ders sayısını gösteriyor. En çok hangi ders var?",
+   "sec": [
+    "Turkish",
+    "Maths",
+    "Music",
+    "English"
+   ],
+   "a": "En uzun sütun Turkish: 8.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Haftada kaç ders?",
+    "veri": [
+     [
+      "Turkish",
+      8
+     ],
+     [
+      "Maths",
+      5
+     ],
+     [
+      "English",
+      2
+     ],
+     [
+      "Music",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Friday” hangi gündür?",
+   "sec": [
+    "cuma",
+    "salı",
+    "pazartesi",
+    "perşembe"
+   ],
+   "a": "Friday okul haftasının son günüdür: cuma."
+  },
+  {
+   "s": "Top oynadığımız, koştuğumuz ders hangisidir?",
+   "sec": [
+    "PE",
+    "English",
+    "Life Study",
+    "Maths"
+   ],
+   "a": "PE, beden eğitimidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃 🤸 🏀"
+   }
+  },
+  {
+   "s": "Duvardaki saate İngilizcede ne denir?",
+   "sec": [
+    "clock",
+    "lesson",
+    "time",
+    "today"
+   ],
+   "a": "Duvar saati = clock.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕰️"
+   }
+  },
+  {
+   "s": "“Life Study” hangi derstir?",
+   "sec": [
+    "hayat bilgisi",
+    "beden eğitimi",
+    "matematik",
+    "müzik"
+   ],
+   "a": "Life Study, hayat bilgisi dersidir."
+  },
+  {
+   "s": "Saate bak ve söyle: Saat kaç?",
+   "sec": [
+    "It's one o'clock.",
+    "It's twelve o'clock.",
+    "It's eleven o'clock.",
+    "It's ten o'clock."
+   ],
+   "a": "Kısa kol 1'de, uzun kol 12'de.",
+   "r": {
+    "tur": "saat",
+    "saat": 1,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Pazartesiden hemen sonra hangi gün gelir?",
+   "sec": [
+    "Tuesday",
+    "Thursday",
+    "Friday",
+    "Wednesday"
+   ],
+   "a": "Monday, Tuesday: pazartesi, salı."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: time / is / What / it / ?",
+   "sec": [
+    "What time is it?",
+    "What is time it?",
+    "Time what is it?",
+    "Is it what time?"
+   ],
+   "a": "“Saat kaç?” = What time is it?"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“English is ____ nine o'clock.”",
+   "sec": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "a": "Saatlerin önüne at gelir: at nine o'clock.",
+   "r": {
+    "tur": "saat",
+    "saat": 9,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Ece “It's o'clock six.” yazmış. Doğrusu hangisidir?",
+   "sec": [
+    "It's six o'clock.",
+    "It's clock six.",
+    "It six o'clock.",
+    "It's six clock o'."
+   ],
+   "a": "Önce sayı, sonra o'clock gelir.",
+   "r": {
+    "tur": "saat",
+    "saat": 6,
+    "dakika": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "Tabloyu oku:\nMonday – Maths, Music\nTuesday – Turkish, PE\nWednesday – English, Maths\nHangi günlerde matematik var?",
+   "sec": [
+    "Monday, Wednesday",
+    "Monday, Tuesday",
+    "Tuesday, Wednesday",
+    "Wednesday, Friday"
+   ],
+   "a": "Maths, Monday ve Wednesday satırlarında yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. It's Maths.\nII. Thank you, Ali!\nIII. What lesson is it now?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "II – I – III",
+    "I – III – II"
+   ],
+   "a": "Önce soru, sonra cevap, en son teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "Saat şimdi dokuz. Müzik dersi iki saat sonra. Hangisi doğrudur?",
+   "sec": [
+    "Music is at eleven o'clock.",
+    "Music is at ten o'clock.",
+    "Music is at nine o'clock.",
+    "Music is at seven o'clock."
+   ],
+   "a": "9 + 2 = 11: eleven o'clock.",
+   "r": {
+    "tur": "saat",
+    "saat": 9,
+    "dakika": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "“Şimdi” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "now",
+    "today",
+    "lesson",
+    "clock"
+   ],
+   "a": "Now, şimdi demektir."
+  },
+  {
+   "s": "“Pazartesi” hangisidir?",
+   "sec": [
+    "Monday",
+    "Friday",
+    "Wednesday",
+    "Tuesday"
+   ],
+   "a": "Monday, pazartesidir."
+  },
+  {
+   "s": "Hangi derste “Hello! How are you?” demeyi öğreniriz?",
+   "sec": [
+    "English",
+    "Maths",
+    "PE",
+    "Music"
+   ],
+   "a": "Bu sözler İngilizcedir: English.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔤 👋 💬"
+   }
+  },
+  {
+   "s": "“Lesson” ne demektir?",
+   "sec": [
+    "ders",
+    "saat",
+    "gün",
+    "sınıf"
+   ],
+   "a": "Lesson, ders demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ there a PE lesson today? – Yes, there is.”",
+   "sec": [
+    "Is",
+    "Are",
+    "What",
+    "Am"
+   ],
+   "a": "“Var mı?” diye sorarken Is there … deriz."
+  },
+  {
+   "s": "Sabah dersleri bitti. Saate bak, hangi cümle uyar?",
+   "sec": [
+    "It's twelve o'clock.",
+    "It's two o'clock.",
+    "It's ten o'clock.",
+    "It's one o'clock."
+   ],
+   "a": "İki kol da 12'nin üstünde: twelve o'clock.",
+   "r": {
+    "tur": "saat",
+    "saat": 12,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "“Çarşamba günü İngilizce dersi var.” nasıl denir?",
+   "sec": [
+    "There is an English lesson on Wednesday.",
+    "There is an English lesson on Thursday.",
+    "There are an English lesson on Wednesday.",
+    "There is an English lesson in Wednesday."
+   ],
+   "a": "Çarşamba Wednesday, günün önünde on var."
+  },
+  {
+   "s": "Sana “Bugün günlerden ne?” diye soruldu. Hangi cevap uyar?",
+   "sec": [
+    "It's Thursday.",
+    "It's four o'clock.",
+    "It's Maths.",
+    "It's a lesson."
+   ],
+   "a": "Cevap bir gün olmalı: Thursday, perşembe."
+  },
+  {
+   "s": "Oku: “Hi! I'm Azra. Today is Friday. It's eleven o'clock. I'm in the music room with my class. It's our lesson now.”\nAzra'nın şimdi hangi dersi var?",
+   "sec": [
+    "Music",
+    "PE",
+    "Maths",
+    "Turkish"
+   ],
+   "a": "Azra sınıfıyla müzik odasında. Demek ki ders Music.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🎻 🎹"
+   },
+   "zor": true
+  },
+  {
+   "s": "Program:\n9 – Life Study\n10 – Turkish\n11 – Maths\n12 – English\nMert “It's Maths now.” diyor. Saat kaç?",
+   "sec": [
+    "It's eleven o'clock.",
+    "It's ten o'clock.",
+    "It's nine o'clock.",
+    "It's twelve o'clock."
+   ],
+   "a": "Maths satırında 11 yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Yusuf bir cümlede yanlış yapmış: “PE is at Tuesday at ten o'clock.” Doğrusu hangisidir?",
+   "sec": [
+    "PE is on Tuesday at ten o'clock.",
+    "PE is in Tuesday at ten o'clock.",
+    "PE is at Tuesday on ten o'clock.",
+    "PE is on Tuesday in ten o'clock."
+   ],
+   "a": "Gün için on, saat için at kullanırız.",
+   "zor": true
+  },
+  {
+   "s": "İpuçlarını oku: “It is after Wednesday. It is before Friday.”\nBu hangi gün? (after = sonra, before = önce)",
+   "sec": [
+    "Thursday",
+    "Tuesday",
+    "Monday",
+    "Friday"
+   ],
+   "a": "Çarşamba ile cuma arasında perşembe vardır: Thursday.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 ❓"
+   },
+   "zor": true
+  }
+ ]
+}

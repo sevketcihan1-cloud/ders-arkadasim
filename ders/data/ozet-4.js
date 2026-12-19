@@ -1,0 +1,2 @@
+/* Ana ekran için kısa liste: konu id'si ve soru sayısı. kurulum/konu_birlestir.js üretir. */
+OZET_EKLE(4, {"ingilizce":[["4ing-01",36],["4ing-02",36],["4ing-03",36],["4ing-04",36],["4ing-05",36],["4ing-06",36],["4ing-07",36],["4ing-08",36],["4ing-09",36],["4ing-10",36],["4ing-11",36],["4ing-12",36],["4ing-13",36],["4ing-14",36],["4ing-15",36],["4ing-16",36],["4ing-17",36],["4ing-18",36],["4ing-19",36],["4ing-20",36]]});

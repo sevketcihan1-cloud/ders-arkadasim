@@ -1,0 +1,894 @@
+{
+ "id": "4ing-06",
+ "ad": "Whose Is This? (Bu Kimin?)",
+ "simge": "🧸",
+ "ozet": "Bir eşyanın kime ait olduğunu sorar, benim, senin, onun diye cevap verirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Çizgi film kahramanları oyun oynadı, bütün eşyalar yere saçıldı! Şimdi her eşyanın sahibini bulacağız. Sorumuz: “**Whose is this?**” (Bu kimin?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🧸 ⚽ 🪁 👑 🎒 ❓"
+   },
+   "alt": "Yere dağılmış eşyalar: oyuncak ayı, top, uçurtma, taç"
+  },
+  {
+   "t": "baslik",
+   "m": "Kimin? – Whose"
+  },
+  {
+   "t": "p",
+   "m": "**Whose** “kimin” demektir. Eşyanın adını da söyleyebilirsin: **Whose ball is this?** (Bu kimin topu?)"
+  },
+  {
+   "t": "baslik",
+   "m": "Benim, senin, onun"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "Sahip",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "I (ben)",
+     "my (benim)",
+     "This is my ball. (Bu benim topum.)"
+    ],
+    [
+     "you (sen)",
+     "your (senin)",
+     "This is your bag. (Bu senin çantan.)"
+    ],
+    [
+     "he (erkek)",
+     "his (onun)",
+     "This is his kite. (Bu onun uçurtması.)"
+    ],
+    [
+     "she (kız)",
+     "her (onun)",
+     "This is her crown. (Bu onun tacı.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat! Türkçede erkek için de kız için de “onun” deriz. İngilizcede iki ayrı sözcük var: **his** (erkek), **her** (kız)."
+  },
+  {
+   "t": "baslik",
+   "m": "Adını söyleyelim: Elif's"
+  },
+  {
+   "t": "p",
+   "m": "Sahibin adını da söyleyebiliriz. Adın sonuna **'s** koyarız: This is **Elif's** doll. (Bu, Elif’in bebeği.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Bir tane mi, çok mu?"
+  },
+  {
+   "t": "p",
+   "m": "Yakındaki **bir** şey için **this is**, **birden çok** şey için **these are** deriz. **This is** my ball. (Bu benim topum.) **These are** my marbles. (Bunlar benim bilyelerim.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ this      ⚽⚽⚽ these"
+   },
+   "alt": "Bir top için this, üç top için these"
+  },
+  {
+   "t": "ornek",
+   "m": "Robo: Whose mask is this? (Bu kimin maskesi?)\nMiki: Is it Ada's mask? (Ada’nın maskesi mi?)\nAda: Yes, it's my mask. Thank you! (Evet, benim maskem. Teşekkürler!)\nRobo: And whose balls are these? (Peki bunlar kimin topları?)\nMiki: They are my balls! (Onlar benim toplarım!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "İkilileri birlikte ezberle: **he – his** erkek için, **she – her** kız için. Bir erkek gösterirken “he, his”, bir kız gösterirken “she, her” de."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "❓",
+   "en": "whose",
+   "tr": "kimin",
+   "c": "Whose hat is this?",
+   "ct": "Bu kimin şapkası?"
+  },
+  {
+   "s": "🙋",
+   "en": "my",
+   "tr": "benim",
+   "c": "This is my room.",
+   "ct": "Bu benim odam."
+  },
+  {
+   "s": "👉",
+   "en": "your",
+   "tr": "senin",
+   "c": "Is this your toy?",
+   "ct": "Bu senin oyuncağın mı?"
+  },
+  {
+   "s": "👦",
+   "en": "his",
+   "tr": "onun (erkek)",
+   "c": "His name is Ali.",
+   "ct": "Onun adı Ali."
+  },
+  {
+   "s": "👧",
+   "en": "her",
+   "tr": "onun (kız)",
+   "c": "Her name is Ada.",
+   "ct": "Onun adı Ada."
+  },
+  {
+   "s": "☝️",
+   "en": "this",
+   "tr": "bu",
+   "c": "This is a cat.",
+   "ct": "Bu bir kedi."
+  },
+  {
+   "s": "🖐️",
+   "en": "these",
+   "tr": "bunlar",
+   "c": "These are my shoes.",
+   "ct": "Bunlar benim ayakkabılarım."
+  },
+  {
+   "s": "🧸",
+   "en": "teddy bear",
+   "tr": "oyuncak ayı",
+   "c": "My teddy bear is brown.",
+   "ct": "Oyuncak ayım kahverengi."
+  },
+  {
+   "s": "🎎",
+   "en": "doll",
+   "tr": "oyuncak bebek",
+   "c": "The doll is on the bed.",
+   "ct": "Oyuncak bebek yatağın üstünde."
+  },
+  {
+   "s": "⚽",
+   "en": "ball",
+   "tr": "top",
+   "c": "Is this your ball?",
+   "ct": "Bu senin topun mu?"
+  },
+  {
+   "s": "🪁",
+   "en": "kite",
+   "tr": "uçurtma",
+   "c": "His kite is red.",
+   "ct": "Onun uçurtması kırmızı."
+  },
+  {
+   "s": "🎭",
+   "en": "mask",
+   "tr": "maske",
+   "c": "I have a green mask.",
+   "ct": "Yeşil bir maskem var."
+  },
+  {
+   "s": "👑",
+   "en": "crown",
+   "tr": "taç",
+   "c": "The king has a crown.",
+   "ct": "Kralın bir tacı var."
+  },
+  {
+   "s": "🎒",
+   "en": "bag",
+   "tr": "çanta",
+   "c": "Her bag is new.",
+   "ct": "Onun çantası yeni."
+  },
+  {
+   "s": "🔮",
+   "en": "marbles",
+   "tr": "bilyeler",
+   "c": "These marbles are blue.",
+   "ct": "Bu bilyeler mavi."
+  },
+  {
+   "s": "☂️",
+   "en": "umbrella",
+   "tr": "şemsiye",
+   "c": "Take your umbrella.",
+   "ct": "Şemsiyeni al."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sahip okları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her kişiden bir ok çıkar ve sahip sözcüğüne gider: I → **my**, you → **your**, he → **his**, she → **her**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "This is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "my",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "ball",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "O (erkek)",
+        "parca": [
+         {
+          "m": "This is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "his",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "kite",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "O (kız)",
+        "parca": [
+         {
+          "m": "These are",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "her",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "marbles",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Cümle parçaları: This is my ball, This is his kite, These are her marbles"
+    },
+    {
+     "t": "p",
+     "m": "Ortadaki boyalı parça sahibi söyler. Eşya onun hemen arkasından gelir. “ball my” olmaz, **my ball** olur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Odandaki beş eşyaya küçük kâğıt yapıştır: my bag, my bed … Kardeşinin eşyasına his ya da her yaz."
+    }
+   ],
+   "soru": {
+    "s": "“Bu onun (Ali’nin) topu.” cümlesinde boyalı parçaya ne yazarız?",
+    "sec": [
+     "his",
+     "her",
+     "my"
+    ],
+    "a": "Ali erkek: This is his ball."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp eşya kutusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okulda bir kayıp eşya kutusu var. Azra kutuyu açıyor, Umut yardım ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Azra: Whose umbrella is this? (Bu kimin şemsiyesi?)\nUmut: It's Elif's umbrella. Her umbrella is yellow. (Elif’in şemsiyesi. Onun şemsiyesi sarı.)\nAzra: And these marbles? Are they your marbles? (Ya bu bilyeler? Senin bilyelerin mi?)\nUmut: No. They are Kerem's. Look, this is his bag! (Hayır. Kerem’in. Bak, bu da onun çantası!)"
+    },
+    {
+     "t": "p",
+     "m": "Elif için **her**, Kerem için **his** dediler. Eşyalar sahiplerine kavuştu!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde kayıp eşya oyunu oyna: Bir eşyayı kaldır, “Whose … is this?” diye sor."
+    }
+   ],
+   "soru": {
+    "s": "Sarı şemsiye kimin?",
+    "sec": [
+     "Elif",
+     "Kerem",
+     "Azra"
+    ],
+    "a": "“It's Elif's umbrella.” dediler."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçede iki ek, İngilizcede bir sözcük",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede sahipliği iki yerde gösteririz: **benim** top**um**. İngilizcede yalnız bir yerde: **my** ball. Top sözcüğü hiç değişmez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "ben**im** top**um**",
+       "**my** ball"
+      ],
+      [
+       "sen**in** top**un**",
+       "**your** ball"
+      ],
+      [
+       "Ada’**nın** top**u**",
+       "Ada**'s** ball"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Ada’**nın** topu derken Türkçede de İngilizcede de önce sahip, sonra eşya gelir. Sıra aynı! Türkçedeki “-nın” ekinin yerinde İngilizcede **'s** var."
+    },
+    {
+     "t": "ipucu",
+     "m": "“-nın, -nin” gördün mü? Adın sonuna **'s** tak."
+    }
+   ],
+   "soru": {
+    "s": "“Baran’ın çantası” nasıl denir?",
+    "sec": [
+     "Baran's bag",
+     "Bag Baran's",
+     "Baran bag's"
+    ],
+    "a": "Sıra Türkçedeki gibidir: Baran + 's + bag."
+   }
+  }
+ ],
+ "derin": [
+  "İngilizcede **his** ve **her** eşyaya değil, **sahibine** bakar. Bir erkeğin bebeği varsa “his doll”, bir kızın arabası varsa “her car” deriz. Oyuncağın kız ya da erkek oyuncağı olması önemli değildir. Zaten her oyuncak herkes içindir!",
+  "**It's** ve **its** birbirine benzer ama ayrıdır. “It's a kite.” cümlesinde it's, “it is” sözünün kısasıdır: O bir uçurtma. Araya giren küçük işarete kesme işareti denir. Burada eksik bir harfin yerini tutar.",
+  "**Elif's** sözündeki kesme işareti ise başka bir iş yapar. Harf eksiltmez, “-in” demektir. Küçücük bir işaret bazen kısaltma yapar, bazen sahibini gösterir. Cümleye bakınca hangisi olduğunu anlarsın.",
+  "**this** tek, **these** çok içindir. Sözcüklerin uzunluğuna bak: these bir harf daha uzundur, çünkü daha çok şeyi anlatır! These gelince yanındaki eşya da çoğu zaman -s alır: these ball**s**, these bag**s**."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bu benim uçurtmam.” cümlesini kuralım.",
+   "adimlar": [
+    "Bir tane ve yakında: **This is**",
+    "Benim → **my**",
+    "Uçurtma → **kite**"
+   ],
+   "sonuc": "This is my kite."
+  },
+  {
+   "soru": "Resimde iki taç var ve Ada’ya ait. “___ are ___ crowns.” boşluklarını dolduralım.",
+   "adimlar": [
+    "İki taç var: **These** are",
+    "Ada kız: **her**"
+   ],
+   "sonuc": "These are her crowns. (Bunlar onun taçları.)"
+  },
+  {
+   "soru": "“This is Kerem. Her ball is red.” Yanlışı bulalım.",
+   "adimlar": [
+    "Kerem erkek.",
+    "Erkek için **his** gerekir.",
+    "Her → **His**"
+   ],
+   "sonuc": "This is Kerem. His ball is red. (Bu Kerem. Onun topu kırmızı.)"
+  },
+  {
+   "soru": "Oku: “This bag isn't my bag. My bag is blue. This bag is red. Nehir's bag is red.” Çanta kimin?",
+   "adimlar": [
+    "Benim çantam mavi. Bu çanta kırmızı.",
+    "Nehir’in çantası kırmızı.",
+    "Öyleyse bu çanta Nehir’in."
+   ],
+   "sonuc": "It's Nehir's bag. (Nehir’in çantası.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "This is Ali. Her bag is blue.",
+   "dogru": "Ali erkek olduğu için **his** gerekir: **His bag is blue.**"
+  },
+  {
+   "yanlis": "This is I ball.",
+   "dogru": "“Benim” derken I değil **my** kullanırız: **This is my ball.**"
+  },
+  {
+   "yanlis": "This are my marbles.",
+   "dogru": "Birden çok şey için **These are** deriz: **These are my marbles.**"
+  },
+  {
+   "yanlis": "Who bag is this?",
+   "dogru": "**Who** “kim”, **whose** “kimin” demektir: **Whose bag is this?**"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Whose” ne demektir?",
+   "sec": [
+    "kimin",
+    "kim",
+    "nerede",
+    "ne"
+   ],
+   "a": "Whose “kimin” diye sorar."
+  },
+  {
+   "s": "Resimdeki nesnenin adı hangisi?",
+   "sec": [
+    "kite",
+    "ball",
+    "doll",
+    "mask"
+   ],
+   "a": "Uçurtma: kite.",
+   "r": {
+    "tur": "emoji",
+    "m": "🪁"
+   }
+  },
+  {
+   "s": "“my teddy bear” ne demektir?",
+   "sec": [
+    "benim oyuncak ayım",
+    "senin oyuncak ayın",
+    "onun oyuncak ayısı",
+    "bizim oyuncak ayımız"
+   ],
+   "a": "My “benim” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 🧸"
+   }
+  },
+  {
+   "s": "“taç” hangisidir?",
+   "sec": [
+    "crown",
+    "mask",
+    "umbrella",
+    "bag"
+   ],
+   "a": "Crown taçtır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👑"
+   }
+  },
+  {
+   "s": "Bu Ali. Onun topu yeşil. Boşluğa hangisi gelir?\n\nThis is Ali. ___ ball is green.",
+   "sec": [
+    "His",
+    "Her",
+    "He",
+    "She"
+   ],
+   "a": "Ali erkek: His ball."
+  },
+  {
+   "s": "Bu Ada. Onun maskesi kırmızı. Boşluğa hangisi gelir?\n\nThis is Ada. ___ mask is red.",
+   "sec": [
+    "Her",
+    "His",
+    "She",
+    "He"
+   ],
+   "a": "Ada kız: Her mask.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🎭"
+   }
+  },
+  {
+   "s": "Resimde üç top var. Hangi cümle uyar?",
+   "sec": [
+    "These are balls.",
+    "This is a ball.",
+    "These is balls.",
+    "This are balls."
+   ],
+   "a": "Birden çok şey için These are kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ ⚽ ⚽"
+   }
+  },
+  {
+   "s": "“Bu senin çantan mı?” nasıl denir?",
+   "sec": [
+    "Is this your bag?",
+    "Is this my bag?",
+    "Is this his bag?",
+    "Is this her bag?"
+   ],
+   "a": "Your “senin” demektir."
+  },
+  {
+   "s": "Metni oku.\n\n“I'm Baran. My kite is blue. My sister is Ece. Her kite is red.” (sister = kız kardeş)\n\nKırmızı uçurtma kimin?",
+   "sec": [
+    "Ece’nin",
+    "Baran’ın",
+    "Annesinin",
+    "Arkadaşının"
+   ],
+   "a": "“Her kite is red.” Ece’den söz ediyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nRobo: ___\nAda: It's Miki's ball.",
+   "sec": [
+    "Whose ball is this?",
+    "Where is the ball?",
+    "Who is this?",
+    "What colour is the ball?"
+   ],
+   "a": "Cevap sahibini söylüyor. Soru da “kimin” diye sormalı.",
+   "zor": true
+  },
+  {
+   "s": "Listeye bak.\n\nElif → umbrella\nKerem → crown\nAzra → doll\n\nHangi cümle doğrudur?",
+   "sec": [
+    "This is Kerem's crown.",
+    "This is Azra's crown.",
+    "This is Elif's doll.",
+    "This is Kerem's umbrella."
+   ],
+   "a": "Listede Kerem’in yanında crown yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci dört cümle yazdı. Hangisi doğru İngilizcedir?",
+   "sec": [
+    "These are my marbles.",
+    "This are my marbles.",
+    "These is my marbles.",
+    "These are I marbles."
+   ],
+   "a": "Birden çok bilye: These are. Benim: my.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔵 🔵 🔵 🙋"
+   },
+   "zor": true
+  },
+  {
+   "s": "“umbrella” hangi resimdedir?",
+   "sec": [
+    "☂️",
+    "🎒",
+    "👑",
+    "🧸"
+   ],
+   "a": "Umbrella şemsiyedir."
+  },
+  {
+   "s": "“senin” hangisidir?",
+   "sec": [
+    "your",
+    "my",
+    "his",
+    "her"
+   ],
+   "a": "Your “senin” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👉 🧒"
+   }
+  },
+  {
+   "s": "“These” ne zaman kullanılır?",
+   "sec": [
+    "Yakında birden çok şey varken",
+    "Yakında tek bir şey varken",
+    "Kimin diye sorarken",
+    "Nerede diye sorarken"
+   ],
+   "a": "These “bunlar” demektir."
+  },
+  {
+   "s": "“Her name is Ada.” ne demektir?",
+   "sec": [
+    "Onun adı Ada.",
+    "Benim adım Ada.",
+    "Senin adın Ada.",
+    "Ada nerede?"
+   ],
+   "a": "Her, kız için “onun” demektir."
+  },
+  {
+   "s": "“Nehir’in bebeği” nasıl denir?",
+   "sec": [
+    "Nehir's doll",
+    "Doll Nehir's",
+    "Nehir doll",
+    "Nehir doll's"
+   ],
+   "a": "Adın sonuna 's gelir, sonra eşya söylenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👉 🎎"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: is / whose / this / bag / ?",
+   "sec": [
+    "Whose bag is this?",
+    "Whose is bag this?",
+    "This whose bag is?",
+    "Bag whose is this?"
+   ],
+   "a": "Sıra: Whose + eşya + is this."
+  },
+  {
+   "s": "Hangi cümlede **hata** var?",
+   "sec": [
+    "This is he ball.",
+    "This is his ball.",
+    "This is her ball.",
+    "This is my ball."
+   ],
+   "a": "“Onun topu” derken he değil his gerekir."
+  },
+  {
+   "s": "Soru: “Is this your mask?” Maske senin. Ne dersin?",
+   "sec": [
+    "Yes, it's my mask.",
+    "Yes, it's your mask.",
+    "No, it's my mask.",
+    "Yes, it's her mask."
+   ],
+   "a": "Maske senin olduğu için “my mask” dersin.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎭 ❓ 🙋"
+   }
+  },
+  {
+   "s": "İpuçlarını oku.\n\n• Umut's bag is green.\n• Elif's bag is yellow.\n• This bag isn't green. It isn't blue. It is yellow.\n\nÇanta kimin?",
+   "sec": [
+    "Elif’in",
+    "Umut’un",
+    "İkisinin",
+    "Öğretmenin"
+   ],
+   "a": "Sarı çanta Elif’in.",
+   "zor": true
+  },
+  {
+   "s": "Grafiğe bak. Bir kutuda 10 bilye var ve bu kutu çocuklardan birinin. Kutuyu gösterip ne dersin?",
+   "sec": [
+    "These are his marbles.",
+    "These are her marbles.",
+    "This is his marbles.",
+    "This is her marbles."
+   ],
+   "a": "10 bilyesi olan Ali’dir. Ali erkek: his. Birden çok bilye: These are.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bilyeler",
+    "veri": [
+     [
+      "Ali",
+      10
+     ],
+     [
+      "Ada",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku.\n\nKerem: Is this your kite, Nehir?\nNehir: No, it isn't. My kite is orange. Ask Umut. (ask = sor)\nUmut: It's my kite!\n\nBulunan uçurtma kimin?",
+   "sec": [
+    "Umut’un",
+    "Nehir’in",
+    "Kerem’in",
+    "Kimse bilmiyor"
+   ],
+   "a": "Umut “It's my kite!” dedi.",
+   "zor": true
+  },
+  {
+   "s": "Cümleler karışmış. Doğru sıra hangisidir?\n\n1. It's Azra's crown.\n2. Azra! This is your crown.\n3. Whose crown is this?",
+   "sec": [
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "3 – 2 – 1"
+   ],
+   "a": "Önce soru, sonra cevap, en son taç sahibine verilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👑 ❓ 👧"
+   },
+   "zor": true
+  },
+  {
+   "s": "“doll” ne demektir?",
+   "sec": [
+    "oyuncak bebek",
+    "oyuncak ayı",
+    "uçurtma",
+    "maske"
+   ],
+   "a": "Doll oyuncak bebektir."
+  },
+  {
+   "s": "“This is my bag.” diyen kişi ne anlatıyor?",
+   "sec": [
+    "Çantanın kendisinin olduğunu",
+    "Çantanın nerede olduğunu",
+    "Çantanın rengini",
+    "Çantasını kaybettiğini"
+   ],
+   "a": "My bag “benim çantam” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 🎒"
+   }
+  },
+  {
+   "s": "“Onun” derken erkek için hangisi kullanılır?",
+   "sec": [
+    "his",
+    "her",
+    "my",
+    "your"
+   ],
+   "a": "His erkek, her kız içindir."
+  },
+  {
+   "s": "Resimdeki oyuncağın adı hangisi?",
+   "sec": [
+    "teddy bear",
+    "doll",
+    "kite",
+    "crown"
+   ],
+   "a": "Oyuncak ayı: teddy bear.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧸"
+   }
+  },
+  {
+   "s": "Boşluklara sırasıyla hangileri gelir?\n\nThis ___ my ball. These ___ my marbles.",
+   "sec": [
+    "is – are",
+    "are – is",
+    "is – is",
+    "are – are"
+   ],
+   "a": "This is, these are."
+  },
+  {
+   "s": "“Bu kimin şemsiyesi?” nasıl denir?",
+   "sec": [
+    "Whose umbrella is this?",
+    "Who umbrella is this?",
+    "Where umbrella is this?",
+    "What umbrella is this?"
+   ],
+   "a": "Kimin: whose.",
+   "r": {
+    "tur": "emoji",
+    "m": "☂️ ❓"
+   }
+  },
+  {
+   "s": "Cevaba bak, soruyu bul.\n\nA: ___\nB: No, it isn't. My ball is white.",
+   "sec": [
+    "Is this your ball?",
+    "Whose ball is this?",
+    "Are these your balls?",
+    "Is this his doll?"
+   ],
+   "a": "Cevap “No, it isn't.” Tek bir top hakkında evet-hayır sorusu sorulmuş."
+  },
+  {
+   "s": "“This is Can. This is his kite.” cümlelerinde uçurtma kimin?",
+   "sec": [
+    "Can’ın",
+    "Benim",
+    "Senin",
+    "Ada’nın"
+   ],
+   "a": "His burada Can’ı anlatıyor."
+  },
+  {
+   "s": "Metni oku.\n\n“This is Zeynep. She is a superhero. Her mask is black and her crown is gold. Her cat is Pamuk. Pamuk's mask is white!” (gold = altın rengi)\n\nBeyaz maske kimin?",
+   "sec": [
+    "Pamuk’un",
+    "Zeynep’in",
+    "Arkadaşının",
+    "Öğretmeninin"
+   ],
+   "a": "“Pamuk's mask is white”: Pamuk’un maskesi beyaz. Zeynep’inki siyah.",
+   "zor": true
+  },
+  {
+   "s": "Dört çocuk “Bunlar onun (Elif’in) topları.” demek istedi. Kim doğru söyledi?\n\nAzra: These are her balls.\nBaran: These are his balls.\nKerem: This is her balls.\nUmut: These are my balls.",
+   "sec": [
+    "Azra",
+    "Baran",
+    "Kerem",
+    "Umut"
+   ],
+   "a": "Birden çok top: These are. Elif kız: her.",
+   "zor": true
+  },
+  {
+   "s": "Odada üç eşya var. Robo şöyle diyor:\n\n“The ball is my ball. The mask isn't my mask. The bag is Miki's bag.”\n\nMaske Ada’nın ise Ada ne der?",
+   "sec": [
+    "It's my mask.",
+    "It's his mask.",
+    "It's Miki's mask.",
+    "It's your bag."
+   ],
+   "a": "Maske Ada’nın. Kendi eşyası için my der.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ 🎭 🎒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kapıda iki not var.\n\nNot 1: “These are your books, Elif.”\nNot 2: “This is your umbrella, Kerem.”\n\nElif kapıdan ne alır?",
+   "sec": [
+    "birden çok kitap",
+    "tek bir kitap",
+    "bir şemsiye",
+    "iki şemsiye"
+   ],
+   "a": "“These are your books” birden çok kitap olduğunu söyler.",
+   "zor": true
+  }
+ ]
+}

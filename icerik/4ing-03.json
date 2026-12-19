@@ -1,0 +1,953 @@
+{
+ "id": "4ing-03",
+ "ad": "Where Are You From? (Ülkeler)",
+ "simge": "🌍",
+ "ozet": "Ülke adlarını İngilizce söyler, kimin nereli olduğunu sorar ve cevaplarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Tatilde yeni bir arkadaşla tanıştın. Adını öğrendin. Şimdi nereden geldiğini merak ediyorsun. İşte sihirli soru: “**Where are you from?**” (Nerelisin?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌍 🗺️ 👧 💬 👦"
+   },
+   "alt": "Dünya, harita ve konuşan iki çocuk"
+  },
+  {
+   "t": "baslik",
+   "m": "Soralım ve cevaplayalım"
+  },
+  {
+   "t": "p",
+   "m": "Cevapta **from** sözcüğü çok önemlidir. “-den, -dan” demektir: I am **from Türkiye**. (Ben Türkiye’denim, Türkiyeliyim.) I am sözünü kısaltıp **I'm** de diyebilirsin."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "Soru",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "sen",
+     "Where are you from? (Nerelisin?)",
+     "I am from Türkiye. (Türkiye’denim.)"
+    ],
+    [
+     "o (erkek)",
+     "Where is he from? (O nereli?)",
+     "He is from Italy. (O, İtalya’dan.)"
+    ],
+    [
+     "o (kız)",
+     "Where is she from? (O nereli?)",
+     "She is from Japan. (O, Japonya’dan.)"
+    ],
+    [
+     "onlar",
+     "Where are they from? (Onlar nereli?)",
+     "They are from Spain. (Onlar İspanya’dan.)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Ülkeleri tanıyalım"
+  },
+  {
+   "t": "p",
+   "m": "Ülke adları hep **büyük harfle** başlar. Her ülkenin yanına aklında kalsın diye bir resim koyduk:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Resim",
+    "Ülke",
+    "Resim",
+    "Ülke"
+   ],
+   "sat": [
+    [
+     "🌷",
+     "Türkiye (Türkiye)",
+     "🍣",
+     "Japan (Japonya)"
+    ],
+    [
+     "💂",
+     "England (İngiltere)",
+     "🐼",
+     "China (Çin)"
+    ],
+    [
+     "🥐",
+     "France (Fransa)",
+     "🐫",
+     "Egypt (Mısır)"
+    ],
+    [
+     "🥨",
+     "Germany (Almanya)",
+     "🦜",
+     "Brazil (Brezilya)"
+    ],
+    [
+     "🍕",
+     "Italy (İtalya)",
+     "⛄",
+     "Russia (Rusya)"
+    ],
+    [
+     "💃",
+     "Spain (İspanya)",
+     "🗽",
+     "the USA (Amerika Birleşik Devletleri)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Amerika Birleşik Devletleri’nin adının önüne **the** gelir: I'm from **the** USA. Tablodaki öteki ülkelerin önüne the koymayız."
+  },
+  {
+   "t": "baslik",
+   "m": "Evet mi, hayır mı?"
+  },
+  {
+   "t": "p",
+   "m": "Emin değilsen şöyle sor: **Are you from** France? (Fransa’dan mısın?) Cevap: **Yes, I am.** (Evet.) ya da **No, I'm not.** (Hayır.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir: Hello! Where are you from? (Merhaba! Nerelisin?)\nMarco: I'm from Italy. And you? (İtalya’danım. Ya sen?)\nNehir: I'm from Türkiye. (Türkiye’denim.)\nMarco: Nice to meet you! (Tanıştığımıza memnun oldum!)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Where are you from?",
+     "I'm from Italy. And you?",
+     "I'm from Türkiye."
+    ]
+   },
+   "alt": "Önce soru, sonra cevap, sonra soruyu geri sorma"
+  },
+  {
+   "t": "ipucu",
+   "m": "Evdeki bir haritaya ya da küreye bak. Parmağını bir ülkeye koy ve söyle: “I'm from Egypt!” Her seferinde başka bir ülkeden ol."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🌍",
+   "en": "country",
+   "tr": "ülke",
+   "c": "Japan is a country.",
+   "ct": "Japonya bir ülkedir."
+  },
+  {
+   "s": "🏙️",
+   "en": "city",
+   "tr": "şehir",
+   "c": "Ankara is a big city.",
+   "ct": "Ankara büyük bir şehir."
+  },
+  {
+   "s": "🗺️",
+   "en": "map",
+   "tr": "harita",
+   "c": "Look at the map.",
+   "ct": "Haritaya bak."
+  },
+  {
+   "s": "❓",
+   "en": "where",
+   "tr": "nerede, nereye",
+   "c": "Where is my book?",
+   "ct": "Kitabım nerede?"
+  },
+  {
+   "s": "🌷",
+   "en": "Türkiye",
+   "tr": "Türkiye",
+   "c": "We are from Türkiye.",
+   "ct": "Biz Türkiye’deniz."
+  },
+  {
+   "s": "💂",
+   "en": "England",
+   "tr": "İngiltere",
+   "c": "London is in England.",
+   "ct": "Londra İngiltere’dedir."
+  },
+  {
+   "s": "🥐",
+   "en": "France",
+   "tr": "Fransa",
+   "c": "Paris is in France.",
+   "ct": "Paris Fransa’dadır."
+  },
+  {
+   "s": "🥨",
+   "en": "Germany",
+   "tr": "Almanya",
+   "c": "My aunt is in Germany.",
+   "ct": "Teyzem Almanya’da."
+  },
+  {
+   "s": "🍕",
+   "en": "Italy",
+   "tr": "İtalya",
+   "c": "Marco is from Italy.",
+   "ct": "Marco İtalya’dan."
+  },
+  {
+   "s": "💃",
+   "en": "Spain",
+   "tr": "İspanya",
+   "c": "They are from Spain.",
+   "ct": "Onlar İspanya’dan."
+  },
+  {
+   "s": "🍣",
+   "en": "Japan",
+   "tr": "Japonya",
+   "c": "She is from Japan.",
+   "ct": "O, Japonya’dan."
+  },
+  {
+   "s": "🐼",
+   "en": "China",
+   "tr": "Çin",
+   "c": "This panda is from China.",
+   "ct": "Bu panda Çin’den."
+  },
+  {
+   "s": "🐫",
+   "en": "Egypt",
+   "tr": "Mısır",
+   "c": "He is from Egypt.",
+   "ct": "O, Mısır’dan."
+  },
+  {
+   "s": "🦜",
+   "en": "Brazil",
+   "tr": "Brezilya",
+   "c": "The bird is from Brazil.",
+   "ct": "Kuş Brezilya’dan."
+  },
+  {
+   "s": "⛄",
+   "en": "Russia",
+   "tr": "Rusya",
+   "c": "Russia is very big.",
+   "ct": "Rusya çok büyük."
+  },
+  {
+   "s": "🗽",
+   "en": "USA",
+   "tr": "Amerika Birleşik Devletleri",
+   "c": "Tom is from the USA.",
+   "ct": "Tom, Amerika Birleşik Devletleri’nden."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Dört duraklı cümle yolu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cevap cümlesini bir yol gibi düşün. Dört durak var: **kişi**, **am / is / are**, **from**, **ülke**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "am",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "from",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Türkiye",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "O",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "from",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Japan",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Onlar",
+        "parca": [
+         {
+          "m": "They",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "are",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "from",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Spain",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle: I am from Türkiye, She is from Japan, They are from Spain"
+    },
+    {
+     "t": "p",
+     "m": "**from** durağı hiç değişmez. İkinci durak kişiye bakar: I **am**, he / she **is**, you / we / they **are**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Dört kâğıt parçasını yan yana koy. Yalnız son kâğıdı değiştir, yeni bir ülkeye uç!"
+    }
+   ],
+   "soru": {
+    "s": "“O (kız) Çin’den.” cümlesinde boşluğa hangisi gelir? She ___ from China.",
+    "sec": [
+     "is",
+     "am",
+     "are"
+    ],
+    "a": "She ile is kullanılır: She is from China."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Oyun parkında dört arkadaş",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra parkta üç çocukla tanışıyor. Hepsi başka bir ülkeden gelmiş."
+    },
+    {
+     "t": "ornek",
+     "m": "Azra: Where are you from? (Nerelisin?)\nAnna: I'm from Germany. (Almanya’danım.)\nAzra: Is he from Germany, too? (O da mı Almanya’dan?)\nAnna: No, he isn't. Pablo is from Spain. (Hayır. Pablo İspanya’dan.)\nAzra: And Yuki? (Ya Yuki?)\nAnna: She is from Japan. (O, Japonya’dan.)"
+    },
+    {
+     "t": "p",
+     "m": "Dört çocuk birlikte ip atladı. Ülkeleri farklıydı ama oyunları aynıydı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sevdiğin bir hikâye kahramanını düşün. O nereli? He is from … ya da She is from … diye söyle."
+    }
+   ],
+   "soru": {
+    "s": "Pablo hangi ülkeden?",
+    "sec": [
+     "Spain",
+     "Germany",
+     "Japan"
+    ],
+    "a": "Anna “Pablo is from Spain.” dedi. Spain İspanya’dır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ek mi, sözcük mü?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “-den, -dan” bir **ektir** ve ülkenin **sonuna** yapışır: Japonya’**dan**. İngilizcede **from** ayrı bir sözcüktür ve ülkenin **önüne** gelir: **from** Japan."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Mısır’**dan**",
+       "**from** Egypt"
+      ],
+      [
+       "Fransa’**dan**",
+       "**from** France"
+      ],
+      [
+       "Ben İtalya’**danım**.",
+       "I am **from** Italy."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Soru da farklı durur. Biz tek sözcükle “Nerelisin?” deriz. İngilizcede dört sözcük gerekir: **Where are you from?** Sondaki from’u unutma!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Aklında tut: Türkçede arkada, İngilizcede önde."
+    }
+   ],
+   "soru": {
+    "s": "“Brezilya’dan” nasıl denir?",
+    "sec": [
+     "from Brazil",
+     "Brazil from",
+     "Brazil"
+    ],
+    "a": "From, ülkenin önüne gelir: from Brazil."
+   }
+  }
+ ],
+ "derin": [
+  "“Where” tek başına “nerede” ya da “nereye” anlamına gelir. Yanına **from** gelince iş değişir: Where … from? “Nereden, nereli?” olur. Küçücük bir sözcük bütün sorunun anlamını değiştiriyor!",
+  "Bazı ülke adları Türkçedekine çok benzer: Japan, Italy, China. Bazıları ise bambaşkadır: Egypt (Mısır), Germany (Almanya), Spain (İspanya). Önce benzemeyenleri öğren, ötekiler kendiliğinden gelir.",
+  "Ülkemizin İngilizce adı artık **Türkiye** diye yazılıyor. Eski kitaplarda ve haritalarda “Turkey” yazısını da görebilirsin. İkisi de bizim ülkemizi anlatır. Biz bu derste Türkiye diyeceğiz.",
+  "Ülke ile şehir aynı şey değildir. Paris bir şehirdir, France bir ülkedir. “I'm from Paris, France.” (Fransa’nın Paris şehrindenim.) diyen biri önce şehrini, sonra ülkesini söyler. Sen de deneyebilirsin: I'm from Sivas, Türkiye."
+ ],
+ "ornekler": [
+  {
+   "soru": "“O (erkek) Almanya’dan.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: o (erkek) → **He**",
+    "He ile **is** kullanırız.",
+    "-dan → **from**",
+    "Almanya → **Germany**"
+   ],
+   "sonuc": "He is from Germany."
+  },
+  {
+   "soru": "Sözcükleri sıraya koyalım: from / are / where / you / ?",
+   "adimlar": [
+    "Soru sözcüğü başa: **Where**",
+    "Sonra **are you**",
+    "En sona **from**"
+   ],
+   "sonuc": "Where are you from? (Nerelisin?)"
+  },
+  {
+   "soru": "“Hi! I'm Tom. I'm from England. My friend Ali is from Egypt.” Tom’un arkadaşı nereli?",
+   "adimlar": [
+    "Tom’un arkadaşı kim? My friend Ali → **Ali**",
+    "Ali is from Egypt.",
+    "Egypt → **Mısır**"
+   ],
+   "sonuc": "Ali, Mısır’dan. Tom ise İngiltere’den."
+  },
+  {
+   "soru": "Baran yazmış: “She are from japan.” İki hatayı bulalım.",
+   "adimlar": [
+    "She ile **are** olmaz, **is** olur.",
+    "Ülke adı büyük harfle başlar: **Japan**"
+   ],
+   "sonuc": "She is from Japan."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "I from Türkiye.",
+   "dogru": "**am** unutulmuş. Türkçede ayrı bir sözcük yok ama İngilizcede gerekir: **I am from Türkiye.**"
+  },
+  {
+   "yanlis": "Where are you?",
+   "dogru": "Bu soru “Neredesin?” demektir. Nereli olduğunu sormak için sona **from** gelir: **Where are you from?**"
+  },
+  {
+   "yanlis": "He is from france.",
+   "dogru": "Ülke adları büyük harfle başlar: **France**."
+  },
+  {
+   "yanlis": "She is from the Italy.",
+   "dogru": "Italy’nin önüne the gelmez: **She is from Italy.** The yalnız bazı adlarda olur: the USA."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Where are you from?” ne demektir?",
+   "sec": [
+    "Nerelisin?",
+    "Nasılsın?",
+    "Kaç yaşındasın?",
+    "Adın ne?"
+   ],
+   "a": "Where … from? nereden, nereli olduğunu sorar."
+  },
+  {
+   "s": "“Japan” hangi ülkedir?",
+   "sec": [
+    "Japonya",
+    "Çin",
+    "İspanya",
+    "Mısır"
+   ],
+   "a": "Japan Japonya’dır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍣 ❓"
+   }
+  },
+  {
+   "s": "“Ben Türkiye’denim.” nasıl denir?",
+   "sec": [
+    "I am from Türkiye.",
+    "You are from Türkiye.",
+    "He is from Türkiye.",
+    "They are from Türkiye."
+   ],
+   "a": "Ben: I. I ile am kullanılır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nI am ___ Spain.",
+   "sec": [
+    "from",
+    "is",
+    "where",
+    "you"
+   ],
+   "a": "Ülkeden önce from gelir: I am from Spain."
+  },
+  {
+   "s": "Resim tablosunda 🐫 hangi ülkeyi anlatıyordu? (Piramitlerin ülkesi)",
+   "sec": [
+    "Egypt",
+    "England",
+    "Brazil",
+    "Germany"
+   ],
+   "a": "Piramitler Mısır’dadır: Egypt.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐫 🏜️ ☀️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nShe ___ from France.",
+   "sec": [
+    "is",
+    "am",
+    "are",
+    "from"
+   ],
+   "a": "She ile is kullanılır."
+  },
+  {
+   "s": "“Nerelisin?” sorusunu sıraya koy: you / from / where / are / ?",
+   "sec": [
+    "Where are you from?",
+    "Where you are from?",
+    "From you are where?",
+    "Are where you from?"
+   ],
+   "a": "Sıra: Where + are + you + from."
+  },
+  {
+   "s": "“Almanya” hangisidir?",
+   "sec": [
+    "Germany",
+    "Japan",
+    "Italy",
+    "Russia"
+   ],
+   "a": "Germany Almanya’dır."
+  },
+  {
+   "s": "Metni oku.\n\n“Hello! My name is Lucas. I'm from Brazil. My friend Emma is from England.”\n\nLucas nereli?",
+   "sec": [
+    "Brezilya",
+    "İngiltere",
+    "İspanya",
+    "İtalya"
+   ],
+   "a": "“I'm from Brazil.” diyen kişi Lucas’tır. İngiltere’den olan Emma’dır.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nElif: Are you from Italy?\nPablo: No, I'm not. ___",
+   "sec": [
+    "I'm from Spain.",
+    "I'm from Italy.",
+    "Where is Spain?",
+    "You are from Italy."
+   ],
+   "a": "Pablo “Hayır” dedi. Sonra doğru ülkesini söyler: I'm from Spain.",
+   "zor": true
+  },
+  {
+   "s": "Listeye bak.\n\nYuki → Japan\nOmar → Egypt\nAnna → Germany\nTom → the USA\n\nHangi cümle doğrudur?",
+   "sec": [
+    "Omar is from Egypt.",
+    "Yuki is from Germany.",
+    "Anna is from Japan.",
+    "Tom is from Egypt."
+   ],
+   "a": "Listede Omar’ın yanında Egypt yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir yaz okulundaki çocukların sayısı grafikte. En kalabalık grup nereli?",
+   "sec": [
+    "İtalya",
+    "Fransa",
+    "Çin",
+    "Rusya"
+   ],
+   "a": "En uzun sütun Italy, yani İtalya.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yaz okulu",
+    "veri": [
+     [
+      "France",
+      4
+     ],
+     [
+      "Italy",
+      7
+     ],
+     [
+      "China",
+      5
+     ],
+     [
+      "Russia",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Resimdeki nesnenin İngilizcesi hangisidir?",
+   "sec": [
+    "map",
+    "city",
+    "country",
+    "book"
+   ],
+   "a": "Map harita demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️"
+   }
+  },
+  {
+   "s": "“country” ne demektir?",
+   "sec": [
+    "ülke",
+    "şehir",
+    "harita",
+    "okul"
+   ],
+   "a": "Country ülke, city şehirdir."
+  },
+  {
+   "s": "“England” hangi ülkedir?",
+   "sec": [
+    "İngiltere",
+    "Almanya",
+    "Fransa",
+    "İspanya"
+   ],
+   "a": "England İngiltere’dir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💂 ❓"
+   }
+  },
+  {
+   "s": "“I'm from China.” diyen çocuk nereli?",
+   "sec": [
+    "Çin",
+    "Japonya",
+    "İtalya",
+    "Rusya"
+   ],
+   "a": "China Çin’dir."
+  },
+  {
+   "s": "“O (erkek) nereli?” sorusu hangisidir?",
+   "sec": [
+    "Where is he from?",
+    "Where is she from?",
+    "Where are you from?",
+    "Where are they from?"
+   ],
+   "a": "Erkek için he: Where is he from?",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 🌍 ❓"
+   }
+  },
+  {
+   "s": "“Are you from Russia?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "Yes, I am.",
+    "Yes, he is.",
+    "Yes, you are.",
+    "Yes, they are."
+   ],
+   "a": "Soru sana soruldu. “Ben” diye cevap verirsin: I am."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nTom and Emma ___ from England.",
+   "sec": [
+    "are",
+    "is",
+    "am",
+    "from"
+   ],
+   "a": "Tom and Emma iki kişidir, yani “onlar”. Onlar ile are kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 👧 💂"
+   }
+  },
+  {
+   "s": "Hangi cümle **yanlış** yazılmıştır?",
+   "sec": [
+    "I from Italy.",
+    "I am from Italy.",
+    "He is from Italy.",
+    "We are from Italy."
+   ],
+   "a": "Am unutulmuş. Doğrusu: I am from Italy."
+  },
+  {
+   "s": "Kim doğru söylüyor?\n\nElif: Paris is a country.\nBaran: France is a country.\nAzra: London is a country.\nKerem: Ankara is a country.",
+   "sec": [
+    "Baran",
+    "Elif",
+    "Azra",
+    "Kerem"
+   ],
+   "a": "France bir ülkedir. Paris, London ve Ankara şehirdir (city).",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku.\n\nNehir: Where is Marco from?\nUmut: He is from Italy.\nNehir: Is Anna from Italy, too? (too = de, da)\nUmut: No, she isn't. She is from Germany.\n\nHangisi doğrudur?",
+   "sec": [
+    "Anna Almanya’dan.",
+    "Anna İtalya’dan.",
+    "Marco Almanya’dan.",
+    "Umut İtalya’dan."
+   ],
+   "a": "Umut “She is from Germany.” dedi. O kız Anna’dır.",
+   "zor": true
+  },
+  {
+   "s": "Cümleler karışmış. Doğru sıra hangisidir?\n\n1. I'm from Türkiye. And you?\n2. I'm from Japan.\n3. Where are you from?",
+   "sec": [
+    "3 – 1 – 2",
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "3 – 2 – 1"
+   ],
+   "a": "Önce soru gelir. “And you?” (Ya sen?) sorusundan sonra öteki cevap verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 💬 💬 👦"
+   },
+   "zor": true
+  },
+  {
+   "s": "İpuçlarını oku.\n\n“I am a country. My name has five letters. Pizza is from here.” (letter = harf, here = burası)\n\nBen hangi ülkeyim?",
+   "sec": [
+    "Italy",
+    "Japan",
+    "Spain",
+    "France"
+   ],
+   "a": "Italy beş harflidir ve pizza İtalya’dan gelir. Japan ve Spain de beş harfli ama pizza oradan değildir.",
+   "zor": true
+  },
+  {
+   "s": "“Spain” hangi ülkedir?",
+   "sec": [
+    "İspanya",
+    "İtalya",
+    "Japonya",
+    "Almanya"
+   ],
+   "a": "Spain İspanya’dır."
+  },
+  {
+   "s": "“Fransa” hangisidir?",
+   "sec": [
+    "France",
+    "Russia",
+    "Brazil",
+    "Egypt"
+   ],
+   "a": "France Fransa’dır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥐 ❓"
+   }
+  },
+  {
+   "s": "“They are from Egypt.” ne demektir?",
+   "sec": [
+    "Onlar Mısır’dan.",
+    "O, Mısır’dan.",
+    "Ben Mısır’danım.",
+    "Sen Mısır’dansın."
+   ],
+   "a": "They “onlar” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nAnkara is a ___ in Türkiye.",
+   "sec": [
+    "city",
+    "country",
+    "map",
+    "where"
+   ],
+   "a": "Ankara Türkiye’de bir şehirdir: city.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏙️"
+   }
+  },
+  {
+   "s": "Amerika Birleşik Devletleri’nden gelen Tom ne der?",
+   "sec": [
+    "I'm from the USA.",
+    "I'm the USA from.",
+    "I the USA from.",
+    "I'm USA the from."
+   ],
+   "a": "Sıra: I'm + from + the USA.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗽 👦 💬"
+   }
+  },
+  {
+   "s": "Soruyu cevaba göre seç.\n\nA: ___\nB: She is from Russia.",
+   "sec": [
+    "Where is she from?",
+    "Where is he from?",
+    "Where are you from?",
+    "Where are they from?"
+   ],
+   "a": "Cevap she ile başlıyor. Soru da she ile sorulur."
+  },
+  {
+   "s": "Hangi cümlede ülke adı doğru yazılmıştır?",
+   "sec": [
+    "She is from Brazil.",
+    "She is from brasil.",
+    "She is from Brezil.",
+    "She is from Brazilya."
+   ],
+   "a": "Brezilya’nın İngilizcesi Brazil’dir."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Germany – Mısır",
+    "China – Çin",
+    "Russia – Rusya",
+    "England – İngiltere"
+   ],
+   "a": "Germany Almanya’dır. Mısır: Egypt."
+  },
+  {
+   "s": "Metni oku.\n\n“I'm Azra. I'm from Türkiye. My friend Emma isn't from Türkiye. She is from the USA, but she is in Türkiye now.” (now = şimdi)\n\nEmma şimdi nerede?",
+   "sec": [
+    "Türkiye’de",
+    "Amerika’da",
+    "İngiltere’de",
+    "Almanya’da"
+   ],
+   "a": "Emma Amerikalı ama “she is in Türkiye now” diyor. Şimdi Türkiye’de.",
+   "zor": true
+  },
+  {
+   "s": "Kim nereli?\n\n• Omar is not from Japan.\n• Omar is not from Spain.\n• Omar is from Egypt or Japan. (or = ya da)\n\nOmar nereli?",
+   "sec": [
+    "Mısır",
+    "Japonya",
+    "İspanya",
+    "Çin"
+   ],
+   "a": "Mısır ya da Japonya’dan. Japonya’dan değil, öyleyse Mısır’dan.",
+   "zor": true
+  },
+  {
+   "s": "Kerem’in ödevinde öğretmen bir satırın altını çizdi. Hangi satırda **hata** var?\n\n1. I am from Türkiye.\n2. Yuki is from Japan.\n3. Anna and Max is from Germany.\n4. They are from China.",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Anna and Max iki kişidir: Anna and Max are from Germany.",
+   "zor": true
+  },
+  {
+   "s": "Haritada dört çocuk var. Yalnız biri “Evet” diyebilir. Soru: “Are you from France?”",
+   "sec": [
+    "Marie – France",
+    "Pablo – Spain",
+    "Yuki – Japan",
+    "Anna – Germany"
+   ],
+   "a": "Marie Fransa’dan olduğu için “Yes, I am.” der.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️ 📍 👧 👦"
+   },
+   "zor": true
+  }
+ ]
+}

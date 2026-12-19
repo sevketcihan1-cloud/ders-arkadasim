@@ -1,0 +1,854 @@
+{
+ "id": "4ing-17",
+ "ad": "What Does He Look Like? (Dış Görünüş)",
+ "simge": "🧍",
+ "ozet": "Bir arkadaşımızın nasıl göründüğünü İngilizce soruyor; uzun, kısa, genç, yaşlı gibi sözlerle anlatıyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kalabalıkta bir arkadaşını arıyorsun. Yanındaki kişi sana “Nasıl biri?” diye sorar. İngilizcesi şöyle: **What does he look like?** (O nasıl görünüyor?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "👴 👩 👦 👶"
+   },
+   "alt": "Yaşlı bir adam, bir kadın, bir erkek çocuk ve bir bebek"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "Soru",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "o (erkek)",
+     "What does **he** look like? (O nasıl görünüyor?)",
+     "He is tall. (Uzun boylu.)"
+    ],
+    [
+     "o (kız, kadın)",
+     "What does **she** look like? (O nasıl görünüyor?)",
+     "She is slim. (İnce.)"
+    ],
+    [
+     "onlar",
+     "What do **they** look like? (Onlar nasıl görünüyor?)",
+     "They are young. (Gençler.)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Boyu nasıl?"
+  },
+  {
+   "t": "p",
+   "m": "**tall** uzun boylu, **short** kısa boylu, **medium height** ise ikisinin ortası, yani orta boylu demektir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🦒 ↔️ 🐧"
+   },
+   "alt": "Zürafa uzun, penguen kısa"
+  },
+  {
+   "t": "baslik",
+   "m": "Yaşı nasıl?"
+  },
+  {
+   "t": "p",
+   "m": "My grandmother is **old**. (Büyükannem yaşlı.) My aunt is **young**. (Teyzem genç.)"
+  },
+  {
+   "t": "p",
+   "m": "İki özelliği **and** (ve) ile bağla: He is tall **and** strong. (Uzun boylu ve güçlü.) Ters özellikleri **but** (ama) ile bağla: She is old **but** strong. (Yaşlı ama güçlü.)"
+  },
+  {
+   "t": "ornek",
+   "m": "— Who is your best friend? (En iyi arkadaşın kim?)\n— Umut. (Umut.)\n— What does he look like? (Nasıl görünüyor?)\n— He is short and slim. (Kısa boylu ve ince.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Soruda **look like** vardır ama cevapta yoktur! Cevap kısacık: He **is** tall. (Uzun boylu.)"
+  },
+  {
+   "t": "p",
+   "m": "Herkes farklı görünür ve bu çok güzeldir. İnsanları anlatırken kırmayan, nazik sözler seçeriz."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🦒",
+   "en": "tall",
+   "tr": "uzun boylu",
+   "c": "My brother is tall.",
+   "ct": "Abim uzun boylu."
+  },
+  {
+   "s": "🐧",
+   "en": "short",
+   "tr": "kısa boylu",
+   "c": "I am short.",
+   "ct": "Ben kısa boyluyum."
+  },
+  {
+   "s": "📏",
+   "en": "medium height",
+   "tr": "orta boylu",
+   "c": "She is medium height.",
+   "ct": "O orta boylu."
+  },
+  {
+   "s": "🥢",
+   "en": "slim",
+   "tr": "ince, zayıf",
+   "c": "The dancer is slim.",
+   "ct": "Dansçı ince."
+  },
+  {
+   "s": "💪",
+   "en": "strong",
+   "tr": "güçlü",
+   "c": "My dad is strong.",
+   "ct": "Babam güçlü."
+  },
+  {
+   "s": "🧒",
+   "en": "young",
+   "tr": "genç",
+   "c": "My teacher is young.",
+   "ct": "Öğretmenim genç."
+  },
+  {
+   "s": "👴",
+   "en": "old",
+   "tr": "yaşlı",
+   "c": "My grandfather is old.",
+   "ct": "Dedem yaşlı."
+  },
+  {
+   "s": "🌸",
+   "en": "beautiful",
+   "tr": "güzel",
+   "c": "The woman is beautiful.",
+   "ct": "Kadın güzel."
+  },
+  {
+   "s": "🤵",
+   "en": "handsome",
+   "tr": "yakışıklı",
+   "c": "The man is handsome.",
+   "ct": "Adam yakışıklı."
+  },
+  {
+   "s": "🐣",
+   "en": "cute",
+   "tr": "sevimli",
+   "c": "The baby is cute.",
+   "ct": "Bebek sevimli."
+  },
+  {
+   "s": "👨",
+   "en": "man",
+   "tr": "adam",
+   "c": "The man is tall.",
+   "ct": "Adam uzun boylu."
+  },
+  {
+   "s": "👩",
+   "en": "woman",
+   "tr": "kadın",
+   "c": "The woman is young.",
+   "ct": "Kadın genç."
+  },
+  {
+   "s": "👦",
+   "en": "boy",
+   "tr": "erkek çocuk",
+   "c": "The boy is short.",
+   "ct": "Erkek çocuk kısa boylu."
+  },
+  {
+   "s": "👧",
+   "en": "girl",
+   "tr": "kız çocuk",
+   "c": "The girl is tall.",
+   "ct": "Kız çocuk uzun boylu."
+  },
+  {
+   "s": "👶",
+   "en": "baby",
+   "tr": "bebek",
+   "c": "The baby is very small.",
+   "ct": "Bebek çok küçük."
+  },
+  {
+   "s": "👯",
+   "en": "best friend",
+   "tr": "en iyi arkadaş",
+   "c": "Umut is my best friend.",
+   "ct": "Umut benim en iyi arkadaşım."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Özellik cetveli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boyu bir cetvel gibi düşün. Bir uçta **short**, ortada **medium height**, öteki uçta **tall** var."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Boy (cm)",
+      "veri": [
+       [
+        "Ada",
+        125
+       ],
+       [
+        "Berk",
+        138
+       ],
+       [
+        "Can",
+        152
+       ]
+      ]
+     },
+     "alt": "Ada 125, Berk 138, Can 152 santimetre"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Cümle"
+     ],
+     "sat": [
+      [
+       "Ada",
+       "She is short. (Kısa boylu.)"
+      ],
+      [
+       "Berk",
+       "He is medium height. (Orta boylu.)"
+      ],
+      [
+       "Can",
+       "He is tall. (Uzun boylu.)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Yaş için de bir cetvel çizebilirsin: bir uçta **young** (genç), öteki uçta **old** (yaşlı)."
+    }
+   ],
+   "soru": {
+    "s": "Bu üç çocuktan hangisi için “tall” deriz?",
+    "sec": [
+     "Can",
+     "Ada",
+     "Berk"
+    ],
+    "a": "En uzun sütun Can’ın. Tall “uzun boylu” demektir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Parkta kayıp kardeş",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Beren parkta küçük kardeşini arıyor. Simit satan bir kadın ona yardım ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Kadın: Is your brother a baby? (Kardeşin bebek mi?)\nBeren: No. He is a little boy. He is five. (Hayır. Küçük bir çocuk. Beş yaşında.)\nKadın: What does he look like? (Nasıl görünüyor?)\nBeren: He is short and slim. (Kısa boylu ve ince.)\nKadın: Look! Is he under the tree? (Bak! Ağacın altındaki mi?)\nBeren: Yes! Thank you! (Evet! Teşekkür ederim!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🌳 👦 🐈"
+     },
+     "alt": "Ağacın altında bir çocuk ve bir kedi"
+    },
+    {
+     "t": "p",
+     "m": "Kardeşi ağacın altında bir kediyle oynuyordu. Beren onu iyi anlattığı için hemen buldular."
+    }
+   ],
+   "soru": {
+    "s": "Beren’in kardeşi nasıl görünüyor?",
+    "sec": [
+     "kısa boylu ve ince",
+     "uzun boylu ve ince",
+     "kısa boylu ve yaşlı"
+    ],
+    "a": "“He is short and slim.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: gizli “is”",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Babam güçlü.” deriz ve cümle biter. İngilizcede araya **is** girer: My dad **is** strong. Türkçede bu söz görünmez, İngilizcede görünür."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Abim uzun boylu.",
+       "My brother **is** tall."
+      ],
+      [
+       "Ben kısa boyluyum.",
+       "I **am** short."
+      ],
+      [
+       "Onlar genç.",
+       "They **are** young."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Özelliğin yeri ise iki dilde aynıdır. Türkçede “uzun boylu **adam**”, İngilizcede “a tall **man**” deriz. Özellik önce, kişi sonra!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendine bir kart yap: Önüne bir hayvan çiz, arkasına özelliğini yaz. Zürafa – tall, penguen – short, civciv – cute."
+    }
+   ],
+   "soru": {
+    "s": "“Dedem yaşlı.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "My grandfather is old.",
+     "My grandfather old.",
+     "Old my grandfather is."
+    ],
+    "a": "İngilizcede is sözü görünür: My grandfather is old."
+   }
+  }
+ ],
+ "derin": [
+  "**Look** tek başına “bakmak” demektir: Look at the board. (Tahtaya bak.) **Look like** ise birinin dışarıdan nasıl göründüğünü anlatır. What does she look like? dediğimizde onun huyunu değil, boyunu, yaşını, görünüşünü soruyoruz.",
+  "**Short** sözü iki işe yarar. Kişi için “kısa boylu”, eşya için “kısa” demektir: a short pencil (kısa bir kalem). **Old** da öyle: yaşlı bir adam da old, eski bir ev de old olur. Türkçede bu ikisi için ayrı sözler kullanırız.",
+  "**Beautiful** çoğunlukla kadınlar ve kızlar için, **handsome** erkekler için söylenir. **Cute** ise bebeklere, çocuklara ve yavru hayvanlara çok yakışır. Güzel bir manzaraya ya da çiçeğe de beautiful diyebilirsin."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Teyzem uzun boylu ve genç.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: **My aunt**.",
+    "Özellikten önce **is** gelir.",
+    "İki özelliği **and** bağlar: **tall and young**."
+   ],
+   "sonuc": "My aunt is tall and young."
+  },
+  {
+   "soru": "Cevap “She is short.” ise soruyu kuralım.",
+   "adimlar": [
+    "Dış görünüşü soruyoruz: **What … look like?**",
+    "She için **does** gelir.",
+    "Sıraya koyalım: What + does + she + look like."
+   ],
+   "sonuc": "What does she look like?"
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “He is look like strong.” (O güçlü.)",
+   "adimlar": [
+    "Look like soruda kalır, cevapta yoktur.",
+    "Cevapta yalnız **is** ve özellik vardır."
+   ],
+   "sonuc": "He is strong."
+  },
+  {
+   "soru": "Oku ve bul: “There are three people at the bus stop. Mr Oral is tall and old. Sena is tall and young. Arif is a short boy.” Otobüs durağında genç ve uzun boylu kişi kim?",
+   "adimlar": [
+    "Uzun boylu olanlar: Oral Bey ve Sena.",
+    "Oral Bey yaşlı (old).",
+    "Sena genç (young)."
+   ],
+   "sonuc": "Sena is tall and young."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“He tall.”",
+   "dogru": "Özellikten önce **is** gelir: He **is** tall."
+  },
+  {
+   "yanlis": "“What does he looks like?”",
+   "dogru": "Does varken -s gelmez: What does he **look** like?"
+  },
+  {
+   "yanlis": "“She is a girl tall.”",
+   "dogru": "Özellik kişiden önce gelir: She is a **tall girl**."
+  },
+  {
+   "yanlis": "“He is look like old.”",
+   "dogru": "Cevapta look like kullanmayız: He **is old**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki kişi kim?",
+   "sec": [
+    "baby",
+    "man",
+    "woman",
+    "boy"
+   ],
+   "a": "Baby “bebek” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 🍼"
+   }
+  },
+  {
+   "s": "Zürafa nasıldır?",
+   "sec": [
+    "It is tall.",
+    "It is short.",
+    "It is a baby.",
+    "It is a man."
+   ],
+   "a": "Zürafa uzundur: tall.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦒"
+   }
+  },
+  {
+   "s": "“Old” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "yaşlı",
+    "genç",
+    "güçlü",
+    "sevimli"
+   ],
+   "a": "Old “yaşlı” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 👴"
+   }
+  },
+  {
+   "s": "“Strong” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "güçlü",
+    "kısa boylu",
+    "yakışıklı",
+    "ince"
+   ],
+   "a": "Strong “güçlü” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💪"
+   }
+  },
+  {
+   "s": "“What does he ____ like?” (O nasıl görünüyor?)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "look",
+    "looks",
+    "looking",
+    "is look"
+   ],
+   "a": "Does varken iş yalın kalır: look."
+  },
+  {
+   "s": "“My father ____ tall.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "does"
+   ],
+   "a": "Tek kişi için is kullanırız: My father is tall. (Babam uzun boylu.)"
+  },
+  {
+   "s": "— What does she look like?\n— ____\nBoşluğa hangisi gelir?",
+   "sec": [
+    "She is short and slim.",
+    "She is in the garden.",
+    "She is a doctor.",
+    "She likes music."
+   ],
+   "a": "Soru dış görünüşü soruyor. Boyunu ve ince olduğunu söyleyen cevap uygundur."
+  },
+  {
+   "s": "“The baby is cute.” ne demektir?",
+   "sec": [
+    "Bebek sevimli.",
+    "Bebek güçlü.",
+    "Bebek uyuyor.",
+    "Çocuk sevimli."
+   ],
+   "a": "Baby “bebek”, cute “sevimli” demektir."
+  },
+  {
+   "s": "“Kerem is tall. Doğa is short. Yiğit is medium height.”\nÜç arkadaş kısadan uzuna sıraya giriyor. Sıra nasıl olur?",
+   "sec": [
+    "Doğa – Yiğit – Kerem",
+    "Kerem – Yiğit – Doğa",
+    "Doğa – Kerem – Yiğit",
+    "Yiğit – Doğa – Kerem"
+   ],
+   "a": "Short kısa boylu, medium height orta boylu, tall uzun boylu demektir.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya bak.\nMr Er | old, tall\nMrs Su | young, short\nMr Can | young, tall\n“He is a young man. He is tall.” Kim anlatılıyor?",
+   "sec": [
+    "Mr Can",
+    "Mr Er",
+    "Mrs Su",
+    "Mr Er and Mr Can"
+   ],
+   "a": "Genç (young) ve uzun boylu (tall) erkek Mr Can.",
+   "zor": true
+  },
+  {
+   "s": "Zehra: This is a photo of my grandfather.\nMurat: ____\nZehra: Yes, he is ninety. But he is strong!\nMurat ne demiştir?",
+   "sec": [
+    "Is he old?",
+    "Is he a baby?",
+    "Is she tall?",
+    "Is he short?"
+   ],
+   "a": "Zehra yaşını söylüyor: doksan. Murat “Yaşlı mı?” diye sormuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "📷 👴"
+   },
+   "zor": true
+  },
+  {
+   "s": "“My best friend is not tall and he is not short. He is slim. He is a boy.”\nBu arkadaş için hangisi doğrudur?",
+   "sec": [
+    "He is medium height.",
+    "She is medium height.",
+    "He is tall and slim.",
+    "He is short and slim."
+   ],
+   "a": "Ne uzun ne kısa, demek ki orta boylu. Erkek çocuk olduğu için he deriz.",
+   "zor": true
+  },
+  {
+   "s": "“Uzun boylu” sözünün İngilizcesi hangisidir?",
+   "sec": [
+    "tall",
+    "short",
+    "young",
+    "cute"
+   ],
+   "a": "Tall “uzun boylu” demektir."
+  },
+  {
+   "s": "“Young” sözünün tersi hangisidir?",
+   "sec": [
+    "old",
+    "tall",
+    "slim",
+    "strong"
+   ],
+   "a": "Young “genç”, old “yaşlı” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧒 ↔️ ❓"
+   }
+  },
+  {
+   "s": "Resimdeki kişi kim?",
+   "sec": [
+    "a woman",
+    "a man",
+    "a boy",
+    "a baby"
+   ],
+   "a": "Woman “kadın” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩"
+   }
+  },
+  {
+   "s": "“Best friend” ne demektir?",
+   "sec": [
+    "en iyi arkadaş",
+    "küçük kardeş",
+    "yeni komşu",
+    "okul müdürü"
+   ],
+   "a": "Best “en iyi”, friend “arkadaş” demektir."
+  },
+  {
+   "s": "“like / does / What / she / look / ?”\nSözleri sıraya koyunca hangi soru olur?",
+   "sec": [
+    "What does she look like?",
+    "What she does look like?",
+    "What does like she look?",
+    "Does she what look like?"
+   ],
+   "a": "Sıra: What + does + she + look like."
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "They is young.",
+    "She is beautiful.",
+    "I am tall.",
+    "He is handsome."
+   ],
+   "a": "They ile are kullanırız: They are young. (Onlar genç.)"
+  },
+  {
+   "s": "“O uzun boylu bir kız.” cümlesinin İngilizcesi hangisidir?",
+   "sec": [
+    "She is a tall girl.",
+    "She is a girl tall.",
+    "She is a tall boy.",
+    "He is tall a girl."
+   ],
+   "a": "Özellik kişiden önce gelir: a tall girl."
+  },
+  {
+   "s": "“My grandmother is old ____ she is strong.”\nCümle “Büyükannem yaşlı ama güçlü.” demek. Boşluğa hangisi gelir?",
+   "sec": [
+    "but",
+    "and",
+    "or",
+    "is"
+   ],
+   "a": "“Ama” demek için but kullanırız."
+  },
+  {
+   "s": "Grafik dört arkadaşın boyunu gösteriyor. “She is very tall.” cümlesi hangi kızı anlatır?",
+   "sec": [
+    "Ceren",
+    "Ayça",
+    "Tuğba",
+    "Melek"
+   ],
+   "a": "En uzun sütun Ceren’in: 155 cm.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Boy (cm)",
+    "veri": [
+     [
+      "Ayça",
+      128
+     ],
+     [
+      "Ceren",
+      155
+     ],
+     [
+      "Tuğba",
+      134
+     ],
+     [
+      "Melek",
+      130
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Polis: What does the boy look like?\nAnne: ____ He is seven.\nPolis: OK. Is that your son, near the bookshop?\nAnne: Yes!\nBoşluğa en uygun cevap hangisidir?",
+   "sec": [
+    "He is short and slim.",
+    "He is tall and old.",
+    "He is at school.",
+    "He likes books."
+   ],
+   "a": "Polis görünüşü soruyor. Yedi yaşındaki bir çocuk yaşlı (old) olamaz.",
+   "zor": true
+  },
+  {
+   "s": "“Look at the photo. The tall man is my uncle. The short woman is my aunt. The baby is my cousin.”\nHangisi **yanlıştır**?",
+   "sec": [
+    "Teyzesi uzun boylu.",
+    "Amcası uzun boylu.",
+    "Kuzeni bir bebek.",
+    "Teyzesi kısa boylu."
+   ],
+   "a": "The short woman is my aunt: Kısa boylu kadın teyzesi (ya da halası).",
+   "zor": true
+  },
+  {
+   "s": "Sinan resim çiziyor. Arkadaşı anlatıyor: “It is an old man. He is tall and slim.”\nSinan ne çizmeli?",
+   "sec": [
+    "Uzun boylu, ince, yaşlı bir adam",
+    "Kısa boylu, ince, yaşlı bir adam",
+    "Uzun boylu, ince, genç bir adam",
+    "Uzun boylu, ince, yaşlı bir kadın"
+   ],
+   "a": "Old man “yaşlı adam”, tall “uzun boylu”, slim “ince” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✏️ 📄"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Girl” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "kız çocuk",
+    "erkek çocuk",
+    "bebek",
+    "kadın"
+   ],
+   "a": "Girl “kız çocuk” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧"
+   }
+  },
+  {
+   "s": "Bir yavru civciv için en uygun söz hangisidir?",
+   "sec": [
+    "cute",
+    "tall",
+    "old",
+    "handsome"
+   ],
+   "a": "Cute “sevimli” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐣"
+   }
+  },
+  {
+   "s": "“Handsome” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "yakışıklı",
+    "yaşlı",
+    "orta boylu",
+    "güçlü"
+   ],
+   "a": "Handsome “yakışıklı” demektir."
+  },
+  {
+   "s": "Ağır kutuları kolayca kaldıran bir adam nasıldır?",
+   "sec": [
+    "He is strong.",
+    "He is short.",
+    "He is old.",
+    "He is cute."
+   ],
+   "a": "Strong “güçlü” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏋️ 📦 📦"
+   }
+  },
+  {
+   "s": "“What do they look like?” sorusu kimin görünüşünü sorar?",
+   "sec": [
+    "Onların",
+    "Onun (bir kız)",
+    "Senin",
+    "Onun (bir erkek)"
+   ],
+   "a": "They “onlar” demektir."
+  },
+  {
+   "s": "“I ____ tall, but my sister is short.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "a": "I ile am kullanırız: I am tall. (Ben uzun boyluyum.)"
+  },
+  {
+   "s": "Arkadaşın Ela’nın nasıl göründüğünü sormak istiyorsun. Hangisini söylersin?",
+   "sec": [
+    "What does Ela look like?",
+    "What does Ela like?",
+    "Where is Ela?",
+    "How old is Ela?"
+   ],
+   "a": "Görünüş için look like gerekir. “What does Ela like?” ise “Ela neyi sever?” demektir."
+  },
+  {
+   "s": "“She isn't tall.” cümlesine göre hangisi **kesinlikle** doğrudur?",
+   "sec": [
+    "O uzun boylu değil.",
+    "O çok uzun boylu.",
+    "O bir bebek.",
+    "O yaşlı."
+   ],
+   "a": "Isn't “değil” anlamı verir."
+  },
+  {
+   "s": "Üç ipucu: “This person is a woman. She is not young. She is not tall.”\nBu kişi hangisi olabilir?",
+   "sec": [
+    "Şerife Nine: old and short",
+    "Pelin Abla: young and short",
+    "Hikmet Dede: old and short",
+    "Nalan Hanım: old and tall"
+   ],
+   "a": "Kadın, genç değil ve uzun boylu değil. Üç ipucuna da Şerife Nine uyar.",
+   "zor": true
+  },
+  {
+   "s": "İki soru, iki cevap:\n1. What does he look like?\n2. What does he like?\na. He likes football.\nb. He is tall and slim.\nDoğru eşleştirme hangisidir?",
+   "sec": [
+    "1-b, 2-a",
+    "1-a, 2-b",
+    "1-a, 2-a",
+    "1-b, 2-b"
+   ],
+   "a": "Look like görünüşü sorar, cevabı b. Yalnız like “sevmek” demektir, cevabı a.",
+   "zor": true
+  },
+  {
+   "s": "Kaan’ın yazısı: “My best friend is Bora. She is ten. He is short and strong. He is very funny.”\nBora erkek. Düzeltilmesi gereken cümle hangisidir?",
+   "sec": [
+    "She is ten.",
+    "He is short and strong.",
+    "My best friend is Bora.",
+    "He is very funny."
+   ],
+   "a": "Bora erkek olduğu için He is ten. yazılmalı.",
+   "zor": true
+  },
+  {
+   "s": "“Tuna and Ata are brothers. Tuna is fifteen. He is tall and strong. Ata is five. He is short and cute.”\nHangisi doğrudur?",
+   "sec": [
+    "Tuna is tall, but Ata is short.",
+    "Ata is tall, but Tuna is short.",
+    "Tuna and Ata are tall.",
+    "Ata is strong and old."
+   ],
+   "a": "Tuna uzun boylu ve güçlü, Ata kısa boylu ve sevimli.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 👶"
+   },
+   "zor": true
+  }
+ ]
+}

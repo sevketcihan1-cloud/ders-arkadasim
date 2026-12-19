@@ -1,0 +1,896 @@
+{
+ "id": "3ing-01",
+ "ad": "Hello! (Selamlaşma ve Tanışma)",
+ "simge": "👋",
+ "ozet": "İngilizce selam verir, adını söyler, hatır sorar ve arkadaşını tanıtırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yeni bir arkadaşla karşılaştın. İlk ne dersin? Tabii ki **Hello!** (Merhaba!) Bu konuda İngilizce selam vermeyi, adını söylemeyi ve hatır sormayı öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👋 😊 👋 👦"
+   },
+   "alt": "El sallayarak selamlaşan iki çocuk"
+  },
+  {
+   "t": "baslik",
+   "m": "Günün saatine göre selam"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ne zaman?",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "Sabah",
+     "Good morning!",
+     "Günaydın!"
+    ],
+    [
+     "Öğleden sonra",
+     "Good afternoon!",
+     "Tünaydın!"
+    ],
+    [
+     "Akşam",
+     "Good evening!",
+     "İyi akşamlar!"
+    ],
+    [
+     "Yatarken",
+     "Good night!",
+     "İyi geceler!"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Adın ne?"
+  },
+  {
+   "t": "ornek",
+   "m": "Ada: Hello! What's your name? (Merhaba! Adın ne?)\nMert: My name is Mert. (Benim adım Mert.)\nAda: I'm Ada. Nice to meet you! (Ben Ada. Tanıştığımıza memnun oldum!)\nMert: Nice to meet you, too! (Ben de memnun oldum!)"
+  },
+  {
+   "t": "p",
+   "m": "Adını iki yolla söyleyebilirsin: **My name is** Elif. ya da **I'm** Elif. İkisi de doğrudur."
+  },
+  {
+   "t": "baslik",
+   "m": "Nasılsın?"
+  },
+  {
+   "t": "p",
+   "m": "Arkadaşına **How are you?** (Nasılsın?) diye sorarsın. O da **I'm fine, thanks.** (İyiyim, teşekkürler.) der."
+  },
+  {
+   "t": "baslik",
+   "m": "Arkadaşını tanıt"
+  },
+  {
+   "t": "p",
+   "m": "Birini tanıtırken **This is** ile başla: This is my friend, Can. (Bu benim arkadaşım Can.) Erkek için **his name**, kız için **her name** deriz: His name is Can. (Onun adı Can.) Her name is Ece. (Onun adı Ece.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Hello!",
+     "What's your name?",
+     "Nice to meet you!",
+     "Goodbye!"
+    ]
+   },
+   "alt": "Tanışma sırası: selam ver, adını sor, memnun oldum de, vedalaş"
+  },
+  {
+   "t": "ipucu",
+   "m": "Ayrılırken **Goodbye!** (Hoşça kal!), **See you later!** (Sonra görüşürüz!) ya da **Take care!** (Kendine iyi bak!) de. El salla, gülümse!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "👋",
+   "en": "hello",
+   "tr": "merhaba",
+   "c": "Hello, I'm Ada!",
+   "ct": "Merhaba, ben Ada!"
+  },
+  {
+   "s": "🌅",
+   "en": "good morning",
+   "tr": "günaydın",
+   "c": "Good morning, children!",
+   "ct": "Günaydın çocuklar!"
+  },
+  {
+   "s": "🌤️",
+   "en": "good afternoon",
+   "tr": "tünaydın",
+   "c": "Good afternoon, Mr Demir!",
+   "ct": "Tünaydın Demir Bey!"
+  },
+  {
+   "s": "🌆",
+   "en": "good evening",
+   "tr": "iyi akşamlar",
+   "c": "Good evening, Mum!",
+   "ct": "İyi akşamlar anne!"
+  },
+  {
+   "s": "🌙",
+   "en": "good night",
+   "tr": "iyi geceler",
+   "c": "Good night, Dad!",
+   "ct": "İyi geceler baba!"
+  },
+  {
+   "s": "🚌",
+   "en": "goodbye",
+   "tr": "hoşça kal",
+   "c": "Goodbye, Mert!",
+   "ct": "Hoşça kal Mert!"
+  },
+  {
+   "s": "🏷️",
+   "en": "name",
+   "tr": "ad, isim",
+   "c": "My name is Elif.",
+   "ct": "Benim adım Elif."
+  },
+  {
+   "s": "👫",
+   "en": "friend",
+   "tr": "arkadaş",
+   "c": "This is my friend.",
+   "ct": "Bu benim arkadaşım."
+  },
+  {
+   "s": "🙂",
+   "en": "fine",
+   "tr": "iyi",
+   "c": "I'm fine, thanks.",
+   "ct": "İyiyim, teşekkürler."
+  },
+  {
+   "s": "💐",
+   "en": "thanks",
+   "tr": "teşekkürler",
+   "c": "Thanks, Baran!",
+   "ct": "Teşekkürler Baran!"
+  },
+  {
+   "s": "🙏",
+   "en": "please",
+   "tr": "lütfen",
+   "c": "Your name, please?",
+   "ct": "Adınız lütfen?"
+  },
+  {
+   "s": "🤝",
+   "en": "nice to meet you",
+   "tr": "tanıştığımıza memnun oldum",
+   "c": "Hi, Can! Nice to meet you.",
+   "ct": "Selam Can! Tanıştığımıza memnun oldum."
+  },
+  {
+   "s": "🕒",
+   "en": "see you later",
+   "tr": "sonra görüşürüz",
+   "c": "See you later, Ece!",
+   "ct": "Sonra görüşürüz Ece!"
+  },
+  {
+   "s": "💛",
+   "en": "take care",
+   "tr": "kendine iyi bak",
+   "c": "Take care, Umut!",
+   "ct": "Kendine iyi bak Umut!"
+  },
+  {
+   "s": "🎉",
+   "en": "welcome",
+   "tr": "hoş geldin",
+   "c": "Welcome to our class!",
+   "ct": "Sınıfımıza hoş geldin!"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cümle kutuları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cümleyi kutu kutu düşün. Son kutuyu değiştir, yeni bir cümle kur!"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "I'm",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Elif",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Benim adım",
+        "parca": [
+         {
+          "m": "My name",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Elif",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Bu",
+        "parca": [
+         {
+          "m": "This",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Can",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle: I'm Elif, My name is Elif, This is Can"
+    },
+    {
+     "t": "p",
+     "m": "Koyu kutuya kendi adını yaz: I'm … / My name is … Sonra arkadaşının adını yaz: This is …"
+    },
+    {
+     "t": "ipucu",
+     "m": "Üç küçük kâğıda I'm, My name is, This is yaz. Dördüncü kâğıda adını yaz ve hepsinin yanına koy."
+    }
+   ],
+   "soru": {
+    "s": "Kutuları doldur: “My name ____ Baran.”",
+    "sec": [
+     "is",
+     "am",
+     "are"
+    ],
+    "a": "My name ile is gelir: My name is Baran."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Parkta yeni bir arkadaş",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Defne parkta salıncakta. Yanına yeni bir çocuk geliyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Yusuf: Hello! (Merhaba!)\nDefne: Hi! What's your name? (Selam! Adın ne?)\nYusuf: I'm Yusuf. (Ben Yusuf.)\nDefne: I'm Defne. This is my friend, Ali. (Ben Defne. Bu arkadaşım Ali.)\nYusuf: Nice to meet you! (Tanıştığımıza memnun oldum!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🌳 👧 👦 👦 ⚽"
+     },
+     "alt": "Parkta oynayan üç çocuk"
+    },
+    {
+     "t": "p",
+     "m": "Akşam oluyor. Yusuf el sallıyor: “Goodbye! See you later!” (Hoşça kalın! Sonra görüşürüz!)"
+    }
+   ],
+   "soru": {
+    "s": "Defne'nin arkadaşının adı ne?",
+    "sec": [
+     "Ali",
+     "Yusuf",
+     "Mert"
+    ],
+    "a": "Defne “This is my friend, Ali.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “ben” demeden de adını söyleyebilirsin: “Adım Elif.” İngilizcede araya küçük bir **is** ya da **'m** girer."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Ben Elif.",
+       "I**'m** Elif."
+      ],
+      [
+       "Benim adım Elif.",
+       "My name **is** Elif."
+      ],
+      [
+       "Bu Can.",
+       "This **is** Can."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir güzel numara daha: **Good** sözcüğü “iyi” demektir. Yanına günün zamanını koy: good + morning, good + evening, good + night."
+    },
+    {
+     "t": "ipucu",
+     "m": "Dört parmağını göster: morning, afternoon, evening, night. Her parmakta “Good …” de."
+    }
+   ],
+   "soru": {
+    "s": "“Bu Ece.” nasıl denir?",
+    "sec": [
+     "This is Ece.",
+     "This Ece.",
+     "I'm Ece."
+    ],
+    "a": "Türkçede yok ama İngilizcede is gerekir: This is Ece."
+   }
+  }
+ ],
+ "derin": [
+  "Neden hem **Good evening** hem **Good night** var? Good evening, akşam biriyle karşılaşınca söylenir; yani bir “merhaba”dır. Good night ise yatarken ya da gece ayrılırken söylenir; yani bir “hoşça kal”dır.",
+  "**I'm** aslında iki sözcüktür: I ve am. Konuşurken acele ederiz, ikisi birleşir. Aradaki kesme işareti, düşen harfin yerini gösterir. **What's** da böyledir: What ve is birleşmiştir.",
+  "İngilizcede **I** (ben) sözcüğü cümlenin neresinde olursa olsun hep büyük yazılır. İnsan adları da Türkçedeki gibi büyük harfle başlar: I'm Nehir. My friend is Kerem.",
+  "“How are you?” sorusuna kısaca cevap vermek, sonra da teşekkür etmek kibar bir davranıştır. Bu yüzden **I'm fine** dedikten sonra **thanks** deriz. İstersen sen de sor: “How are you?”"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Benim adım Nehir.” cümlesini İngilizce kuralım.",
+   "adimlar": [
+    "“Benim adım” = My name.",
+    "Araya is koyuyoruz: My name is …",
+    "Sona adı yazıyoruz: Nehir."
+   ],
+   "sonuc": "My name is Nehir."
+  },
+  {
+   "soru": "Karışık sözcükleri sıralayalım: are / you / How / ?",
+   "adimlar": [
+    "Soru sözcüğü başa gelir: How",
+    "Sonra are gelir: How are",
+    "En sona you ve soru işareti gelir."
+   ],
+   "sonuc": "How are you? (Nasılsın?)"
+  },
+  {
+   "soru": "Konuşmayı tamamlayalım:\nUmut: Hi! I'm Umut.\nAzra: ____ I'm Azra.\nUmut: Nice to meet you, too!",
+   "adimlar": [
+    "Umut sonda “Ben de memnun oldum.” diyor.",
+    "Demek ki Azra önce “Memnun oldum.” demiş."
+   ],
+   "sonuc": "Azra: Nice to meet you! I'm Azra."
+  },
+  {
+   "soru": "Oku ve bul: “Good morning! I'm Baran. This is my friend. Her name is Zeynep.” Baran'ın arkadaşının adı ne? Kız mı, erkek mi?",
+   "adimlar": [
+    "I'm Baran: Konuşan çocuk Baran.",
+    "This is my friend: Arkadaşını tanıtıyor.",
+    "Her name is Zeynep: Onun adı Zeynep.",
+    "Her sözcüğü bir kız için kullanılır."
+   ],
+   "sonuc": "Arkadaşının adı Zeynep ve o bir kız."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“My name Elif.”",
+   "dogru": "Türkçede “Adım Elif.” yeter. İngilizcede **is** gerekir: My name **is** Elif."
+  },
+  {
+   "yanlis": "Akşam misafire kapıyı açınca “Good night!” demek.",
+   "dogru": "Good night yatarken söylenir. Akşam karşılaşınca **Good evening!** denir."
+  },
+  {
+   "yanlis": "“How are you?” sorusuna “I'm Can.” demek.",
+   "dogru": "How are you? adını sormaz, hatırını sorar. Cevap: **I'm fine, thanks.**"
+  },
+  {
+   "yanlis": "Kız arkadaşı için “His name is Ece.” demek.",
+   "dogru": "Kız için **her**, erkek için **his** deriz: **Her** name is Ece."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Sabah okula geldin. Öğretmenine hangisini söylersin?",
+   "sec": [
+    "Good morning!",
+    "Good night!",
+    "Goodbye!",
+    "Good evening!"
+   ],
+   "a": "Sabah Good morning! (Günaydın!) deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🏫 👩‍🏫"
+   }
+  },
+  {
+   "s": "“Thanks” ne demektir?",
+   "sec": [
+    "teşekkürler",
+    "lütfen",
+    "merhaba",
+    "hoşça kal"
+   ],
+   "a": "Thanks, teşekkürler demektir."
+  },
+  {
+   "s": "Yatağına gidiyorsun. Annene ne dersin?",
+   "sec": [
+    "Good night!",
+    "Good afternoon!",
+    "Good morning!",
+    "Welcome!"
+   ],
+   "a": "Yatarken Good night! (İyi geceler!) deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ 🌙 😴"
+   }
+  },
+  {
+   "s": "“Friend” sözcüğünün Türkçesi hangisidir?",
+   "sec": [
+    "arkadaş",
+    "isim",
+    "öğretmen",
+    "okul"
+   ],
+   "a": "Friend, arkadaş demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🤝 👦"
+   }
+  },
+  {
+   "s": "“What's your name?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "My name is Elif.",
+    "I'm fine, thanks.",
+    "Good evening!",
+    "See you later!"
+   ],
+   "a": "Soru “Adın ne?” diyor. Cevap adını söylemektir."
+  },
+  {
+   "s": "Kerem kendini tanıtıyor. Boşluğa hangisi gelir?\n“____ name is Kerem.”",
+   "sec": [
+    "My",
+    "I",
+    "I'm",
+    "You"
+   ],
+   "a": "“Benim adım” = My name."
+  },
+  {
+   "s": "“How are you?” diye soran arkadaşına ne dersin?",
+   "sec": [
+    "I'm fine, thanks.",
+    "I'm Baran.",
+    "My name is Baran.",
+    "This is Baran."
+   ],
+   "a": "How are you? “Nasılsın?” demektir. “İyiyim, teşekkürler.” deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙂 ❓"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: name / your / What's / ?",
+   "sec": [
+    "What's your name?",
+    "What's name your?",
+    "Your name what's?",
+    "Name what's your?"
+   ],
+   "a": "“Adın ne?” = What's your name?"
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAda: Hello! I'm Ada.\n?: Hi, Ada! ____\nAda: Nice to meet you, Mert.",
+   "sec": [
+    "I'm Mert.",
+    "I'm fine.",
+    "Good night.",
+    "You're Ada."
+   ],
+   "a": "Ada sonra “Mert” diyor. Demek ki çocuk adını söylemiş.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Good morning! I'm Zeynep. This is my friend, Umut. This is my teacher, Mr Kaya.”\nUmut kim?",
+   "sec": [
+    "Zeynep'in arkadaşı",
+    "Zeynep'in öğretmeni",
+    "Zeynep'in kardeşi",
+    "Kaya Bey'in oğlu"
+   ],
+   "a": "“This is my friend, Umut.” Bu arkadaşım Umut demektir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. I'm fine, thanks.\nII. Hello, Can!\nIII. Hi! How are you?",
+   "sec": [
+    "II – III – I",
+    "I – II – III",
+    "II – I – III",
+    "I – III – II"
+   ],
+   "a": "Önce selam verilir, sonra hatır sorulur, en son cevap gelir.",
+   "zor": true
+  },
+  {
+   "s": "Çizgide soru işaretinin yerine hangisi gelir?",
+   "sec": [
+    "Good afternoon!",
+    "Good morning!",
+    "Goodbye!",
+    "Welcome!"
+   ],
+   "a": "Öğleden sonra Good afternoon! (Tünaydın!) deriz.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "Sabah",
+      "Good morning!"
+     ],
+     [
+      "Öğleden sonra",
+      "?"
+     ],
+     [
+      "Akşam",
+      "Good evening!"
+     ],
+     [
+      "Yatarken",
+      "Good night!"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Please” ne demektir?",
+   "sec": [
+    "lütfen",
+    "teşekkürler",
+    "günaydın",
+    "görüşürüz"
+   ],
+   "a": "Bir şey isterken please (lütfen) deriz."
+  },
+  {
+   "s": "Okul bitti, servise biniyorsun. Arkadaşına ne dersin?",
+   "sec": [
+    "Goodbye!",
+    "Hello!",
+    "Good morning!",
+    "Welcome!"
+   ],
+   "a": "Ayrılırken Goodbye! (Hoşça kal!) deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 👋 🚌"
+   }
+  },
+  {
+   "s": "“Ad, isim” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "name",
+    "friend",
+    "please",
+    "fine"
+   ],
+   "a": "Name, ad demektir: My name is Ali.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏷️"
+   }
+  },
+  {
+   "s": "Saat öğleden sonra üç. Öğretmenine “Good ____!” diye selam veriyorsun. Boşluğa hangisi gelir?",
+   "sec": [
+    "afternoon",
+    "morning",
+    "night",
+    "name"
+   ],
+   "a": "Öğleden sonra selam verirken Good afternoon! deriz.",
+   "r": {
+    "tur": "saat",
+    "saat": 15,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Arkadaşını tanıtıyorsun. Boşluğa hangisi gelir?\n“____ is my friend, Baran.”",
+   "sec": [
+    "This",
+    "I",
+    "You",
+    "My"
+   ],
+   "a": "Birini tanıtırken This is … diye başlarız."
+  },
+  {
+   "s": "“Nice to meet you!” ne demektir?",
+   "sec": [
+    "Tanıştığımıza memnun oldum!",
+    "Sonra görüşürüz!",
+    "Adın ne?",
+    "Nasılsın?"
+   ],
+   "a": "Yeni tanıştığın birine Nice to meet you! dersin.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤝 😊"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "I'm Nehir.",
+    "I Nehir.",
+    "My is Nehir.",
+    "I'm name Nehir."
+   ],
+   "a": "“Ben Nehir.” = I'm Nehir."
+  },
+  {
+   "s": "“I am” sözcüklerinin kısa hâli hangisidir?",
+   "sec": [
+    "I'm",
+    "I's",
+    "I're",
+    "Im's"
+   ],
+   "a": "I ve am birleşince I'm olur."
+  },
+  {
+   "s": "Ali akşam komşusuna rastlıyor:\n“____, Mrs Ak! This is my friend. His name is Yusuf.”\nAli konuşmaya nasıl başlar?",
+   "sec": [
+    "Good evening",
+    "Good night",
+    "Goodbye",
+    "Good morning"
+   ],
+   "a": "Akşam karşılaşınca Good evening! denir. Good night yatarken söylenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌆 👦 👦 👩"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangileri ayrılırken söylenir?\nI. Goodbye!\nII. How are you?\nIII. See you later!",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Goodbye ve See you later ayrılırken söylenir. How are you? hatır sorar.",
+   "zor": true
+  },
+  {
+   "s": "Hangi soru ve cevap birbirine uyar?",
+   "sec": [
+    "How are you? – I'm fine, thanks.",
+    "How are you? – My name is Can.",
+    "What's your name? – I'm fine.",
+    "What's your name? – Goodbye!"
+   ],
+   "a": "“Nasılsın?” sorusuna “İyiyim, teşekkürler.” denir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem konuşuyor: “This is my teacher, Mrs Kara. ____ name is Selin.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "Her",
+    "His",
+    "My",
+    "You"
+   ],
+   "a": "Mrs bir hanım için kullanılır. Kadın için her name deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 💬 👩‍🏫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Sınıfa yeni bir öğrenci geldi. Tahtada “Welcome!” yazıyor. Ne demektir?",
+   "sec": [
+    "Hoş geldin!",
+    "İyi geceler!",
+    "Görüşürüz!",
+    "Teşekkürler!"
+   ],
+   "a": "Welcome! gelen kişiye söylenir: Hoş geldin!"
+  },
+  {
+   "s": "Hangi resim “Good night!” sözüne uyar?",
+   "sec": [
+    "🛏️🌙",
+    "🌅🐓",
+    "🏫☀️",
+    "🍽️🌞"
+   ],
+   "a": "Good night! yatma zamanı söylenir."
+  },
+  {
+   "s": "“I'm fine.” diyen çocuk nasıldır?",
+   "sec": [
+    "iyi",
+    "üzgün",
+    "hasta",
+    "kızgın"
+   ],
+   "a": "Fine, iyi demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙂 👍"
+   }
+  },
+  {
+   "s": "“Take care!” ne zaman söylenir?",
+   "sec": [
+    "ayrılırken",
+    "adını sorarken",
+    "uyanınca",
+    "bir şey isterken"
+   ],
+   "a": "Take care! “Kendine iyi bak!” demektir."
+  },
+  {
+   "s": "Cevabı oku, soruyu bul:\nA: ____\nB: I'm Umut.",
+   "sec": [
+    "What's your name?",
+    "How are you?",
+    "Who is she?",
+    "What's this?"
+   ],
+   "a": "B adını söylüyor. Demek ki A adını sormuş."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How ____ you?”",
+   "sec": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "a": "“Nasılsın?” = How are you?"
+  },
+  {
+   "s": "Yeni tanıştığın Ece “Nice to meet you!” dedi. Ne dersin?",
+   "sec": [
+    "Nice to meet you, too!",
+    "Good night, Ece!",
+    "I'm Ece, too!",
+    "What's this, please?"
+   ],
+   "a": "“Ben de memnun oldum!” = Nice to meet you, too!",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🤝 🧒"
+   }
+  },
+  {
+   "s": "“I'm is Defne.” cümlesi yanlış yazılmış. Doğrusu hangisidir?",
+   "sec": [
+    "I'm Defne.",
+    "I'm is name Defne.",
+    "I Defne is.",
+    "My Defne is."
+   ],
+   "a": "I'm içinde am zaten var. Yanına is gelmez."
+  },
+  {
+   "s": "Mert bir not yazmış:\n“Hi, Ece! Thanks for the book. See you later! Mert”\nMert bu notu niçin yazmış?",
+   "sec": [
+    "Kitap için teşekkür etmek",
+    "Kitap istemek",
+    "Ece'nin adını sormak",
+    "Kendini tanıtmak"
+   ],
+   "a": "Thanks for the book: Kitap için teşekkürler.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 💌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nMr Demir: Good morning, Azra!\nAzra: Good morning, Mr Demir!\nMr Demir: How are you today?\nAzra: ____",
+   "sec": [
+    "I'm fine, thank you.",
+    "I'm Azra.",
+    "Good night, Mr Demir.",
+    "This is Mr Demir."
+   ],
+   "a": "How are you today? “Bugün nasılsın?” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Çocuklar bu saatlerde birine rastlıyor:\nAda – sabah 8\nBaran – öğleden sonra 2\nDefne – akşam 7\nKim “Good evening!” der?",
+   "sec": [
+    "Defne",
+    "Ada",
+    "Baran",
+    "Baran ve Ada"
+   ],
+   "a": "Evening akşam demektir. Akşam 7'de Defne biriyle karşılaşıyor.",
+   "zor": true
+  },
+  {
+   "s": "Umut, arkadaşı Elif'i öğretmenine tanıtıyor. Hangisi doğrudur?",
+   "sec": [
+    "This is Elif. She is my friend.",
+    "This is Elif. He is my friend.",
+    "I'm Elif. She is my friend.",
+    "This Elif. She my friend."
+   ],
+   "a": "Tanıtırken This is deriz. Elif bir kız, bu yüzden she kullanırız.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 👉 👧"
+   },
+   "zor": true
+  }
+ ]
+}

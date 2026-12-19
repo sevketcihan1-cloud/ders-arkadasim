@@ -1,0 +1,936 @@
+{
+ "id": "3ing-05",
+ "ad": "Colours and Numbers (Renkler ve 20-50 Sayılar)",
+ "simge": "🌈",
+ "ozet": "Renkleri açık ve koyu diye söyler, 20'den 50'ye kadar sayar ve kaç tane eşyan olduğunu anlatırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kalem kutunu aç. Kaç kalemin var? Hangi renkler? Bu konuda **renkleri** ve **20'den 50'ye kadar sayıları** öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "❤️ 💙 💛 💚 💜 🖤"
+   },
+   "alt": "Kırmızı, mavi, sarı, yeşil, mor ve siyah kalpler"
+  },
+  {
+   "t": "baslik",
+   "m": "Bu ne renk?"
+  },
+  {
+   "t": "p",
+   "m": "Rengi şöyle sorarız: **What colour is it?** (Ne renk?) – It's **red**. (Kırmızı.) Bir eşyanın rengini söylerken renk öne gelir: a **blue** pencil (mavi bir kalem)."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "red",
+     "kırmızı",
+     "pink",
+     "pembe"
+    ],
+    [
+     "blue",
+     "mavi",
+     "brown",
+     "kahverengi"
+    ],
+    [
+     "yellow",
+     "sarı",
+     "grey",
+     "gri"
+    ],
+    [
+     "green",
+     "yeşil",
+     "black",
+     "siyah"
+    ],
+    [
+     "purple",
+     "mor",
+     "white",
+     "beyaz"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Açık mı, koyu mu?"
+  },
+  {
+   "t": "p",
+   "m": "Açık renge **light**, koyu renge **dark** deriz: **light blue** (açık mavi), **dark blue** (koyu mavi)."
+  },
+  {
+   "t": "baslik",
+   "m": "20'den 50'ye"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Onluklar",
+    "Arası"
+   ],
+   "sat": [
+    [
+     "20 = twenty",
+     "21 = twenty-one"
+    ],
+    [
+     "30 = thirty",
+     "32 = thirty-two"
+    ],
+    [
+     "40 = forty",
+     "45 = forty-five"
+    ],
+    [
+     "50 = fifty",
+     "49 = forty-nine"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Önce onluğu, sonra birliği söyle, araya küçük bir çizgi koy: 36 = **thirty-six**."
+  },
+  {
+   "t": "ornek",
+   "m": "Ada: How many pencils have you got? (Kaç kalemin var?)\nCan: I've got twenty pencils. (Yirmi kalemim var.)\nAda: What colour is this pencil? (Bu kalem ne renk?)\nCan: It's light green. (Açık yeşil.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "yuzluk",
+    "n": 30
+   },
+   "alt": "Yüz karelik tabloda boyalı otuz kare: thirty"
+  },
+  {
+   "t": "ipucu",
+   "m": "Merdivenleri İngilizce say. Evde kaç basamak var? Twenty? Twenty-one?"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🍎",
+   "en": "red",
+   "tr": "kırmızı",
+   "c": "The apple is red.",
+   "ct": "Elma kırmızı."
+  },
+  {
+   "s": "🐳",
+   "en": "blue",
+   "tr": "mavi",
+   "c": "I've got a blue pencil.",
+   "ct": "Mavi bir kalemim var."
+  },
+  {
+   "s": "🌻",
+   "en": "yellow",
+   "tr": "sarı",
+   "c": "It's a yellow flower.",
+   "ct": "Bu sarı bir çiçek."
+  },
+  {
+   "s": "🐸",
+   "en": "green",
+   "tr": "yeşil",
+   "c": "The frog is green.",
+   "ct": "Kurbağa yeşil."
+  },
+  {
+   "s": "🍇",
+   "en": "purple",
+   "tr": "mor",
+   "c": "My bag is purple.",
+   "ct": "Benim çantam mor."
+  },
+  {
+   "s": "🐷",
+   "en": "pink",
+   "tr": "pembe",
+   "c": "It's a pink balloon.",
+   "ct": "Bu pembe bir balon."
+  },
+  {
+   "s": "🐻",
+   "en": "brown",
+   "tr": "kahverengi",
+   "c": "The desk is brown.",
+   "ct": "Sıra kahverengi."
+  },
+  {
+   "s": "🐘",
+   "en": "grey",
+   "tr": "gri",
+   "c": "The elephant is grey.",
+   "ct": "Fil gri."
+  },
+  {
+   "s": "🐈",
+   "en": "black",
+   "tr": "siyah",
+   "c": "The cat is black.",
+   "ct": "Kedi siyah."
+  },
+  {
+   "s": "🐑",
+   "en": "white",
+   "tr": "beyaz",
+   "c": "The paper is white.",
+   "ct": "Kâğıt beyaz."
+  },
+  {
+   "s": "🌑",
+   "en": "dark",
+   "tr": "koyu",
+   "c": "It's dark green.",
+   "ct": "O koyu yeşil."
+  },
+  {
+   "s": "💡",
+   "en": "light",
+   "tr": "açık (renk)",
+   "c": "It's light blue.",
+   "ct": "O açık mavi."
+  },
+  {
+   "s": "🎨",
+   "en": "colour",
+   "tr": "renk",
+   "c": "What colour is it?",
+   "ct": "O ne renk?"
+  },
+  {
+   "s": "🖍️",
+   "en": "twenty",
+   "tr": "yirmi",
+   "c": "I've got twenty pencils.",
+   "ct": "Yirmi kalemim var."
+  },
+  {
+   "s": "📅",
+   "en": "thirty",
+   "tr": "otuz",
+   "c": "There are thirty desks.",
+   "ct": "Otuz sıra var."
+  },
+  {
+   "s": "📚",
+   "en": "forty",
+   "tr": "kırk",
+   "c": "There are forty books.",
+   "ct": "Kırk kitap var."
+  },
+  {
+   "s": "🎈",
+   "en": "fifty",
+   "tr": "elli",
+   "c": "There are fifty balloons.",
+   "ct": "Elli balon var."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sayı treni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "20'den büyük sayılar iki vagonlu bir tren gibidir. Birinci vagon onluk, ikinci vagon birlik."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "24",
+        "parca": [
+         {
+          "m": "twenty",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "four",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "37",
+        "parca": [
+         {
+          "m": "thirty",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "seven",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "48",
+        "parca": [
+         {
+          "m": "forty",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "eight",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "24, 37 ve 48 sayılarının onluk ve birlik parçaları"
+    },
+    {
+     "t": "p",
+     "m": "24 → twenty + four → **twenty-four**. 37 → thirty + seven → **thirty-seven**."
+    },
+    {
+     "t": "p",
+     "m": "Sonu sıfır olan sayılarda tek vagon yeter: 20 twenty, 30 thirty, 40 forty, 50 fifty."
+    },
+    {
+     "t": "ipucu",
+     "m": "Dört büyük kâğıda onlukları, dokuz küçük kâğıda one'dan nine'a kadar sayıları yaz. Birleştir ve oku!"
+    }
+   ],
+   "soru": {
+    "s": "26 sayısının vagonları hangisi?",
+    "sec": [
+     "twenty + six",
+     "sixty + two",
+     "twenty + sixteen"
+    ],
+    "a": "2 onluk twenty, 6 birlik six: twenty-six."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Boncuk kutusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Defne ile Mert bileklik yapıyor. Önlerinde bir boncuk kutusu var. (bead = boncuk)"
+    },
+    {
+     "t": "ornek",
+     "m": "Mert: How many red beads have you got? (Kaç kırmızı boncuğun var?)\nDefne: I've got twenty red beads. (Yirmi kırmızı boncuğum var.)\nMert: I've got ten blue beads. (Benim on mavi boncuğum var.)\nDefne: Thirty beads! Great! (Otuz boncuk! Harika!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Boncuklar",
+      "veri": [
+       [
+        "red",
+        20
+       ],
+       [
+        "blue",
+        10
+       ]
+      ]
+     },
+     "alt": "Yirmi kırmızı, on mavi boncuğu gösteren grafik"
+    },
+    {
+     "t": "p",
+     "m": "Bilekliğe bakıyorlar: iki kırmızı, bir mavi, iki kırmızı… Mert'in annesi “What nice colours!” diyor. (Ne güzel renkler!)"
+    }
+   ],
+   "soru": {
+    "s": "İkisinin toplam kaç boncuğu var?",
+    "sec": [
+     "thirty",
+     "twenty",
+     "forty"
+    ],
+    "a": "20 + 10 = 30, yani thirty."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Güzel haber: Sayılar Türkçeyle aynı sırada söylenir. Yirmi bir → twenty-one. Önce onluk, sonra birlik!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "kırk üç",
+       "forty-three"
+      ],
+      [
+       "açık mavi",
+       "light blue"
+      ],
+      [
+       "yeşil kalem",
+       "green pencil"
+      ],
+      [
+       "yirmi kalem",
+       "twenty pencil**s**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satıra dikkat et. Türkçede “yirmi kalem” deriz, ek gelmez. İngilizcede sonda **-s** vardır."
+    },
+    {
+     "t": "p",
+     "m": "“Var” demek de değişir. Türkçede “Bir kalemim var.”, İngilizcede **I've got** a pencil. deriz."
+    },
+    {
+     "t": "ipucu",
+     "m": "**-ty** ile biten sayılar onluktur: twen**ty**, thir**ty**, for**ty**, fif**ty**. Sonunda -ty görünce sıfırı düşün!"
+    }
+   ],
+   "soru": {
+    "s": "“Koyu yeşil” nasıl denir?",
+    "sec": [
+     "dark green",
+     "green dark",
+     "light green"
+    ],
+    "a": "Türkçedeki gibi koyu öne gelir: dark green."
+   }
+  }
+ ],
+ "derin": [
+  "Dört sayısı **four** diye yazılır, ama kırk **forty** olur: içindeki u harfi kaybolur! Bu yazılış çok karıştırılır. Sen baştan doğru öğren: f-o-r-t-y.",
+  "**Light** sözcüğünün iki anlamı vardır. Renklerin yanında “açık” demektir: light pink. Başka yerde “ışık” demektir: sınıfın ışıkları, the lights. Açık renkte ışık çoktur diye düşünürsen aklında kalır.",
+  "**I've got** kısalmış bir sözdür: I have got. “Bende var” demektir. Arkadaşına sorarken have sözcüğü you'dan önce gelir: How many pencils **have** you got? Cevapta ise I've got deriz.",
+  "İngiltere'de renk sözcüğü **colour** diye, gri de **grey** diye yazılır. Bazı kitaplarda color ve gray görebilirsin. Onlar Amerika'daki yazılışlardır. Biz burada hep colour ve grey yazacağız."
+ ],
+ "ornekler": [
+  {
+   "soru": "43 sayısını İngilizce yazalım.",
+   "adimlar": [
+    "Onluk: 40 = forty",
+    "Birlik: 3 = three",
+    "Araya kısa çizgi koy."
+   ],
+   "sonuc": "forty-three"
+  },
+  {
+   "soru": "“Açık mavi bir balonum var.” cümlesini kuralım.",
+   "adimlar": [
+    "Bende var = I've got",
+    "Açık mavi = light blue",
+    "Balon en sona gelir: a light blue balloon"
+   ],
+   "sonuc": "I've got a light blue balloon."
+  },
+  {
+   "soru": "“I've got thirty pencil.” cümlesini düzeltelim.",
+   "adimlar": [
+    "Thirty otuz demek, yani çok kalem var.",
+    "Birden çoksa -s gelir."
+   ],
+   "sonuc": "I've got thirty pencils."
+  },
+  {
+   "soru": "Oku: “I'm Baran. I've got twenty red pencils and fifteen green pencils.”\n“I'm Ece. I've got forty pencils.” Kimin kalemi daha çok?",
+   "adimlar": [
+    "Baran: twenty ve fifteen, 20 + 15 = 35.",
+    "Ece: forty = 40.",
+    "40, 35'ten büyüktür."
+   ],
+   "sonuc": "Ece'nin kalemi daha çok."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "40 sayısını “fourty” yazmak.",
+   "dogru": "Doğrusu **forty**. Four'daki u harfi burada yoktur."
+  },
+  {
+   "yanlis": "“a pencil blue”",
+   "dogru": "Renk öne gelir: a **blue** pencil. Türkçedeki “mavi kalem” gibi!"
+  },
+  {
+   "yanlis": "“twenty balloon”",
+   "dogru": "Birden çoksa **-s** gelir: twenty balloon**s**."
+  },
+  {
+   "yanlis": "“light” sözcüğünü hep “ışık” sanmak.",
+   "dogru": "Rengin önündeyse “açık” demektir: light green, açık yeşil."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Kalp ne renk?",
+   "sec": [
+    "green",
+    "red",
+    "blue",
+    "yellow"
+   ],
+   "a": "Yeşil = green.",
+   "r": {
+    "tur": "emoji",
+    "m": "💚"
+   }
+  },
+  {
+   "s": "“Yellow” ne demektir?",
+   "sec": [
+    "sarı",
+    "mor",
+    "gri",
+    "beyaz"
+   ],
+   "a": "Yellow, sarı demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌻 🍋"
+   }
+  },
+  {
+   "s": "“Forty” hangi sayıdır?",
+   "sec": [
+    "40",
+    "14",
+    "4",
+    "50"
+   ],
+   "a": "Forty kırk demektir. Sonundaki -ty onluk gösterir."
+  },
+  {
+   "s": "“Mor” renginin İngilizcesi hangisidir?",
+   "sec": [
+    "purple",
+    "pink",
+    "brown",
+    "grey"
+   ],
+   "a": "Mor = purple.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍇 💜"
+   }
+  },
+  {
+   "s": "Yüzlük tabloda kaç kare boyalı?",
+   "sec": [
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty"
+   ],
+   "a": "20 kare boyalı: twenty.",
+   "r": {
+    "tur": "yuzluk",
+    "n": 20
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“What ____ is it? – It's black.”",
+   "sec": [
+    "colour",
+    "name",
+    "month",
+    "number"
+   ],
+   "a": "Cevap bir renk. What colour is it? deriz."
+  },
+  {
+   "s": "“Açık mavi” nasıl denir?",
+   "sec": [
+    "light blue",
+    "dark blue",
+    "blue light",
+    "white blue"
+   ],
+   "a": "Açık = light. Light öne gelir."
+  },
+  {
+   "s": "35 nasıl yazılır?",
+   "sec": [
+    "thirty-five",
+    "fifty-three",
+    "thirteen-five",
+    "five-thirty"
+   ],
+   "a": "30 thirty, 5 five: thirty-five."
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAda: How many balloons have you got?\nMert: ____",
+   "sec": [
+    "I've got twenty balloons.",
+    "It's a red balloon.",
+    "I'm twenty years old.",
+    "They are blue balloons."
+   ],
+   "a": "How many sayıyı sorar. Cevap kaç tane olduğunu söyler.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “I've got two bags. My school bag is dark blue. My sports bag is red.”\nOkul çantası ne renk?",
+   "sec": [
+    "koyu mavi",
+    "açık mavi",
+    "kırmızı",
+    "siyah"
+   ],
+   "a": "School bag okul çantasıdır. Dark blue koyu mavi demektir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik kalemleri gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "There are thirty blue pencils.",
+    "There are thirty red pencils.",
+    "There are forty blue pencils.",
+    "There are twenty green pencils."
+   ],
+   "a": "Blue sütunu 30'u gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kalemler",
+    "veri": [
+     [
+      "red",
+      20
+     ],
+     [
+      "blue",
+      30
+     ],
+     [
+      "green",
+      40
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Sıradaki sayı hangisi?\ntwenty, thirty, forty, ____",
+   "sec": [
+    "fifty",
+    "forty-one",
+    "fifteen",
+    "twenty-five"
+   ],
+   "a": "Onar onar sayıyoruz: 20, 30, 40, 50.",
+   "zor": true
+  },
+  {
+   "s": "Fil ne renk?",
+   "sec": [
+    "grey",
+    "pink",
+    "green",
+    "yellow"
+   ],
+   "a": "Gri = grey.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐘"
+   }
+  },
+  {
+   "s": "“Thirty” hangi sayıdır?",
+   "sec": [
+    "30",
+    "13",
+    "3",
+    "33"
+   ],
+   "a": "Thirty otuz, thirteen on üç demektir."
+  },
+  {
+   "s": "“Brown” rengi hangisine uyar?",
+   "sec": [
+    "🐻",
+    "🐸",
+    "🍋",
+    "🐳"
+   ],
+   "a": "Brown kahverengidir. Resimdeki ayı kahverengi."
+  },
+  {
+   "s": "“Beyaz” hangisidir?",
+   "sec": [
+    "white",
+    "black",
+    "red",
+    "pink"
+   ],
+   "a": "Beyaz = white.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐑 🥚 ☁️"
+   }
+  },
+  {
+   "s": "29'dan sonra hangi sayı gelir?",
+   "sec": [
+    "thirty",
+    "twenty",
+    "forty",
+    "twenty-ten"
+   ],
+   "a": "29 + 1 = 30: thirty."
+  },
+  {
+   "s": "“Yeşil bir kalem” nasıl denir?",
+   "sec": [
+    "a green pencil",
+    "a pencil green",
+    "green a pencil",
+    "pencil a green"
+   ],
+   "a": "Renk, eşyanın önüne gelir."
+  },
+  {
+   "s": "“Dark red” ne demektir?",
+   "sec": [
+    "koyu kırmızı",
+    "açık kırmızı",
+    "koyu mavi",
+    "açık pembe"
+   ],
+   "a": "Dark koyu, red kırmızı demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I've got thirty ____.”",
+   "sec": [
+    "pencils",
+    "pencil",
+    "a pencil",
+    "a pencils"
+   ],
+   "a": "Otuz kalem var. Sonda -s gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✏️ ✏️ ✏️ ✏️ ✏️"
+   }
+  },
+  {
+   "s": "Tabloyu oku:\nAli – 24 kart\nEce – 42 kart\nUmut – 34 kart\nEce ne der? (card = kart)",
+   "sec": [
+    "I've got forty-two cards.",
+    "I've got twenty-four cards.",
+    "I've got thirty-four cards.",
+    "I've got fourteen cards."
+   ],
+   "a": "Ece'nin 42 kartı var: forty-two.",
+   "zor": true
+  },
+  {
+   "s": "Zeynep bir sayıyı yanlış yazmış. Yanlış yazılan hangisidir?",
+   "sec": [
+    "fourty",
+    "twenty",
+    "thirty",
+    "fifty"
+   ],
+   "a": "40 sayısı forty diye yazılır, içinde u yoktur.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. It's light green.\nII. What colour is your bag?\nIII. Light green? Nice!",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "III – II – I",
+    "II – III – I"
+   ],
+   "a": "Önce renk sorulur, sonra cevap verilir, en son beğeni söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıfta yirmi öğrenci, öteki sınıfta yirmi beş öğrenci var. Toplam kaç öğrenci eder?",
+   "sec": [
+    "forty-five",
+    "thirty-five",
+    "forty",
+    "fifty-five"
+   ],
+   "a": "20 + 25 = 45: forty-five.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👦 ➕ 👧 👦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Resimde ne var?",
+   "sec": [
+    "a red balloon",
+    "a blue balloon",
+    "a black balloon",
+    "a green balloon"
+   ],
+   "a": "Resimdeki balon kırmızı: red.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎈"
+   }
+  },
+  {
+   "s": "“Elli” sayısının İngilizcesi hangisidir?",
+   "sec": [
+    "fifty",
+    "fifteen",
+    "five",
+    "forty"
+   ],
+   "a": "Elli = fifty. Fifteen on beştir."
+  },
+  {
+   "s": "“Pink” ne demektir?",
+   "sec": [
+    "pembe",
+    "mor",
+    "kırmızı",
+    "kahverengi"
+   ],
+   "a": "Pink, pembe demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐷 🌸"
+   }
+  },
+  {
+   "s": "“Siyah” hangisidir?",
+   "sec": [
+    "black",
+    "blue",
+    "brown",
+    "white"
+   ],
+   "a": "Siyah = black. Blue mavi demektir."
+  },
+  {
+   "s": "Yüzlük tabloda boyalı kareleri say. Kaç tane?",
+   "sec": [
+    "forty-one",
+    "fourteen",
+    "thirty-one",
+    "fifty-one"
+   ],
+   "a": "40 kare, bir kare daha: 41.",
+   "r": {
+    "tur": "yuzluk",
+    "n": 41
+   }
+  },
+  {
+   "s": "“How many pencils have you got?” ne demektir?",
+   "sec": [
+    "Kaç kalemin var?",
+    "Kalemin ne renk?",
+    "Kalemin nerede?",
+    "Bu kimin kalemi?"
+   ],
+   "a": "How many “kaç tane” diye sorar."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: got / I've / bag / a / purple",
+   "sec": [
+    "I've got a purple bag.",
+    "I've a got purple bag.",
+    "I've got a bag purple.",
+    "Got I've a purple bag."
+   ],
+   "a": "I've got + a + renk + eşya."
+  },
+  {
+   "s": "Hangisi en büyük sayıdır?",
+   "sec": [
+    "forty-nine",
+    "thirty-nine",
+    "forty-two",
+    "twenty-nine"
+   ],
+   "a": "49, 39, 42 ve 29 sayılarından en büyüğü 49'dur."
+  },
+  {
+   "s": "Oku: “It's a big animal. It isn't black. It isn't white. It's grey.”\nBu hayvan hangisi?",
+   "sec": [
+    "🐘",
+    "🐈",
+    "🐑",
+    "🐸"
+   ],
+   "a": "Büyük ve gri olan hayvan fil.",
+   "zor": true
+  },
+  {
+   "s": "Mert'in 50 kartı vardı. 20 tanesini Ada'ya verdi. Şimdi ne der?",
+   "sec": [
+    "I've got thirty cards.",
+    "I've got twenty cards.",
+    "I've got fifty cards.",
+    "I've got forty cards."
+   ],
+   "a": "50 − 20 = 30: thirty.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 ➡️ 🃏 ➡️ 👧"
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir anlatıyor: “My desk is white. My bag is dark green. My books are yellow and blue.”\nNehir'in hangi eşyası **yoktur**?",
+   "sec": [
+    "a white bag",
+    "a white desk",
+    "a yellow book",
+    "a dark green bag"
+   ],
+   "a": "Nehir'in çantası koyu yeşildir. Beyaz olan sırasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen bilmece soruyor: “It is after thirty-eight. It is before forty.” Bu hangi sayı? (after = sonra, before = önce)",
+   "sec": [
+    "thirty-nine",
+    "thirty-seven",
+    "forty-one",
+    "twenty-nine"
+   ],
+   "a": "38'den sonra, 40'tan önce 39 gelir: thirty-nine.",
+   "zor": true
+  }
+ ]
+}

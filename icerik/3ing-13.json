@@ -1,0 +1,933 @@
+{
+ "id": "3ing-13",
+ "ad": "On the Farm (Çiftlikte)",
+ "simge": "🐄",
+ "ozet": "Çiftlik hayvanlarını tanır, bir yerde neyin ve kaç tane olduğunu İngilizce söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bugün bir çiftliğe (**farm**) gidiyoruz. Etrafta hayvanlar var! Kaç tane olduğunu İngilizce sayalım."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🐄🐄 🐑🐑🐑 🐎 🐔🐔 🦆"
+   },
+   "alt": "Çiftlikte iki inek, üç koyun, bir at, iki tavuk ve bir ördek"
+  },
+  {
+   "t": "baslik",
+   "m": "There is … / There are …"
+  },
+  {
+   "t": "p",
+   "m": "“Bir yerde bir şey **var**” demek için iki kalıp kullanırız. **Bir** tane ise There **is**, **birden çok** ise There **are** deriz."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kaç tane?",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "bir",
+     "There **is** a horse on the farm.",
+     "Çiftlikte bir at var."
+    ],
+    [
+     "çok",
+     "There **are** two cows on the farm.",
+     "Çiftlikte iki inek var."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Birden çok olunca hayvanın adına **-s** gelir: cow → cows, duck → ducks. İki yaramaz sözcük bu kurala uymaz: one sheep → two **sheep**, one mouse → two **mice**."
+  },
+  {
+   "t": "baslik",
+   "m": "Kaç tane var?"
+  },
+  {
+   "t": "p",
+   "m": "Sayıyı sormak için **How many** deriz. Arkasından gelen hayvan hep çoğul olur."
+  },
+  {
+   "t": "ornek",
+   "m": "A: How many goats are there? (Kaç keçi var?)\nB: There are four goats. (Dört keçi var.)\nA: How many dogs are there? (Kaç köpek var?)\nB: There is one dog. (Bir köpek var.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "On the farm",
+    "veri": [
+     [
+      "hens",
+      6
+     ],
+     [
+      "rabbits",
+      4
+     ],
+     [
+      "turkeys",
+      2
+     ],
+     [
+      "cats",
+      1
+     ]
+    ]
+   },
+   "alt": "Grafik: 6 tavuk, 4 tavşan, 2 hindi, 1 kedi"
+  },
+  {
+   "t": "p",
+   "m": "Grafiği okuyalım: There are six hens. (Altı tavuk var.) There are four rabbits. (Dört tavşan var.) There is one cat. (Bir kedi var.)"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "The hen is with the chicks. (Tavuk civcivlerin yanında.)",
+    "The bees are on the flowers. (Arılar çiçeklerin üstünde.)"
+   ]
+  },
+  {
+   "t": "ipucu",
+   "m": "“Çiftlikte” derken **on** the farm deriz, in değil. Bunu tek parça olarak aklında tut."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🚜",
+   "en": "farm",
+   "tr": "çiftlik",
+   "c": "We are on the farm.",
+   "ct": "Çiftlikteyiz."
+  },
+  {
+   "s": "🐾",
+   "en": "animal",
+   "tr": "hayvan",
+   "c": "A goat is a farm animal.",
+   "ct": "Keçi bir çiftlik hayvanıdır."
+  },
+  {
+   "s": "🐄",
+   "en": "cow",
+   "tr": "inek",
+   "c": "There is a cow on the farm.",
+   "ct": "Çiftlikte bir inek var."
+  },
+  {
+   "s": "🐑",
+   "en": "sheep",
+   "tr": "koyun",
+   "c": "There are three sheep.",
+   "ct": "Üç koyun var."
+  },
+  {
+   "s": "🐐",
+   "en": "goat",
+   "tr": "keçi",
+   "c": "The goat is white.",
+   "ct": "Keçi beyaz."
+  },
+  {
+   "s": "🐎",
+   "en": "horse",
+   "tr": "at",
+   "c": "The horse is very fast.",
+   "ct": "At çok hızlı."
+  },
+  {
+   "s": "🐔",
+   "en": "hen",
+   "tr": "tavuk",
+   "c": "The hen is brown.",
+   "ct": "Tavuk kahverengi."
+  },
+  {
+   "s": "🐤",
+   "en": "chick",
+   "tr": "civciv",
+   "c": "The chick is yellow.",
+   "ct": "Civciv sarı."
+  },
+  {
+   "s": "🦆",
+   "en": "duck",
+   "tr": "ördek",
+   "c": "There is a duck on the water.",
+   "ct": "Suyun üstünde bir ördek var."
+  },
+  {
+   "s": "🦃",
+   "en": "turkey",
+   "tr": "hindi",
+   "c": "The turkey is big.",
+   "ct": "Hindi büyük."
+  },
+  {
+   "s": "🐇",
+   "en": "rabbit",
+   "tr": "tavşan",
+   "c": "The rabbit has got long ears.",
+   "ct": "Tavşanın uzun kulakları var."
+  },
+  {
+   "s": "🐝",
+   "en": "bee",
+   "tr": "arı",
+   "c": "There is a bee on the flower.",
+   "ct": "Çiçeğin üstünde bir arı var."
+  },
+  {
+   "s": "🐕",
+   "en": "dog",
+   "tr": "köpek",
+   "c": "The dog is next to the sheep.",
+   "ct": "Köpek koyunların yanında."
+  },
+  {
+   "s": "🐈",
+   "en": "cat",
+   "tr": "kedi",
+   "c": "There is one cat on the farm.",
+   "ct": "Çiftlikte bir kedi var."
+  },
+  {
+   "s": "🐁",
+   "en": "mouse",
+   "tr": "fare",
+   "c": "The mouse is very small.",
+   "ct": "Fare çok küçük."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki kapılı çiftlik",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Çiftliğin iki kapısı var. **is** kapısından yalnız bir hayvan geçer. **are** kapısından iki ya da daha çok hayvan geçer."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Bir",
+        "parca": [
+         {
+          "m": "There",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "a goat",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Çok",
+        "parca": [
+         {
+          "m": "There",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "are",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "three goats",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Soru",
+        "parca": [
+         {
+          "m": "How many",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "goats",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "are there?",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle: There is a goat, There are three goats, How many goats are there?"
+    },
+    {
+     "t": "p",
+     "m": "Türkçesi: Bir keçi var. Üç keçi var. Kaç keçi var?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "is kapısı",
+      "are kapısı"
+     ],
+     "sat": [
+      [
+       "a duck",
+       "two ducks"
+      ],
+      [
+       "one sheep",
+       "five sheep"
+      ],
+      [
+       "a mouse",
+       "six mice"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Oyuncak hayvanlarını ya da düğmeleri say. Bir tane ise There is, çoksa There are de."
+    }
+   ],
+   "soru": {
+    "s": "“five sheep” hangi kapıdan geçer?",
+    "sec": [
+     "are",
+     "is",
+     "am"
+    ],
+    "a": "Beş koyun birden çoktur: There are five sheep."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Büyükbabanın çiftliğinde",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif ve Kerem büyükbabalarının çiftliğinde. Büyükbaba onlara bir oyun yapıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Grandfather: How many animals are there? (Kaç hayvan var?)\nElif: There are three goats and two cows. (Üç keçi ve iki inek var.)\nKerem: And there is a horse! (Bir de at var!)\nElif: Six animals! (Altı hayvan!)"
+    },
+    {
+     "t": "p",
+     "m": "Tam o anda çalının arkasından küçük bir ses geliyor. Kerem bakıyor: “There is a rabbit!” (Bir tavşan var!) Büyükbaba gülüyor: “Now there are seven animals.” (Şimdi yedi hayvan var.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Pencereden bak. Gördüğün bir şeyi There is ya da There are ile söyle."
+    }
+   ],
+   "soru": {
+    "s": "Tavşan gelmeden önce kaç hayvan vardı?",
+    "sec": [
+     "six",
+     "seven",
+     "three"
+    ],
+    "a": "Üç keçi, iki inek, bir at: altı hayvan."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede **var** sözcüğü sona gelir. İngilizcede **There is / There are** başa gelir. Cümle sanki ters döner!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Çiftlikte bir inek **var**.",
+       "**There is** a cow on the farm."
+      ],
+      [
+       "Çiftlikte dört ördek **var**.",
+       "**There are** four ducks on the farm."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha: Türkçede “dört ördek” deriz, “dört ördekler” demeyiz. İngilizcede ise sayıdan sonra da **-s** gelir: four duck**s**."
+    },
+    {
+     "t": "p",
+     "m": "Aklında tutmak için küçük bir tekerleme yap: One duck, two ducks, three ducks in a row! (Bir ördek, iki ördek, sırada üç ördek!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Çevirirken önce sondaki “var”ı bul, sonra İngilizceyi onunla başlat."
+    }
+   ],
+   "soru": {
+    "s": "“Çiftlikte üç at var.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "There are three horses on the farm.",
+     "There are three horse on the farm.",
+     "There is three horses on the farm."
+    ],
+    "a": "Üç at birden çoktur: There are ve horses."
+   }
+  }
+ ],
+ "derin": [
+  "Neden **sheep** hiç değişmiyor? Dillerde kurala uymayan eski sözcükler vardır. Sheep de onlardan biridir: one sheep, ten sheep. Kaç koyun olduğunu sayıdan ya da is / are sözcüğünden anlarsın.",
+  "**Mouse** sözcüğü çoğul olunca bambaşka olur: mice. Bilgisayarın yanında duran fareye de mouse denir, Türkçede de ona “fare” deriz. Küçük gövdesi ve kuyruk gibi kablosuyla gerçekten fareye benzer!",
+  "**There** sözcüğü tek başına “orada” demektir. Ama There is … kalıbında “orada” diye çevrilmez, yalnız “var” anlamını taşır. Bu yüzden kalıbı bir bütün olarak öğreniriz.",
+  "Hayvanların yavrularının ayrı adları olur. Tavuğun yavrusu **chick**, yani civcivdir. Türkçede de böyledir: tavuk ile civciv, koyun ile kuzu birbirine hiç benzemez."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Çiftlikte bir keçi var.” cümlesini kuralım.",
+   "adimlar": [
+    "Bir tane var: There is …",
+    "Bir keçi = a goat.",
+    "Çiftlikte = on the farm. Sona gelir."
+   ],
+   "sonuc": "There is a goat on the farm."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “There is five hens.”",
+   "adimlar": [
+    "Kaç tavuk var? Beş.",
+    "Beş, birden çoktur. is yerine are gerekir."
+   ],
+   "sonuc": "There are five hens. (Beş tavuk var.)"
+  },
+  {
+   "soru": "Hayvanları sayalım: 🐇🐇🐇 🐕\nİki cümle kuralım.",
+   "adimlar": [
+    "Üç tavşan var, birden çok: There are three rabbits.",
+    "Bir köpek var: There is one dog."
+   ],
+   "sonuc": "There are three rabbits. There is one dog."
+  },
+  {
+   "soru": "Metni oku: “There are four cows on the farm. There are two horses. There is a dog next to the cows.” Çiftlikte kaç hayvan var?",
+   "adimlar": [
+    "Dört inek: 4.",
+    "İki at: 2.",
+    "Bir köpek: 1.",
+    "Toplayalım: 4 + 2 + 1 = 7."
+   ],
+   "sonuc": "There are seven animals. (Yedi hayvan var.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“There is three goats.”",
+   "dogru": "Birden çok hayvan için **are** gerekir: There **are** three goats."
+  },
+  {
+   "yanlis": "“There are two sheeps.”",
+   "dogru": "Sheep çoğulda değişmez: There are two **sheep**."
+  },
+  {
+   "yanlis": "“There are four duck.”",
+   "dogru": "Türkçede “dört ördek” deriz ama İngilizcede -s gerekir: four **ducks**."
+  },
+  {
+   "yanlis": "“How many cow are there?”",
+   "dogru": "How many sözcüğünden sonra çoğul gelir: How many **cows** are there?"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki hayvanın İngilizcesi hangisi?",
+   "sec": [
+    "cow",
+    "horse",
+    "goat",
+    "sheep"
+   ],
+   "a": "İnek = cow.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐄"
+   }
+  },
+  {
+   "s": "“Rabbit” hangi hayvandır?",
+   "sec": [
+    "tavşan",
+    "fare",
+    "ördek",
+    "keçi"
+   ],
+   "a": "Rabbit tavşandır."
+  },
+  {
+   "s": "Hangi hayvan uçar ve çiçekten çiçeğe konar?",
+   "sec": [
+    "bee",
+    "cow",
+    "dog",
+    "horse"
+   ],
+   "a": "Arı = bee.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌼 ❓ 🌼"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There ____ a horse on the farm.”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "have"
+   ],
+   "a": "A horse bir attır: There is."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There ____ three goats.”",
+   "sec": [
+    "are",
+    "is",
+    "am",
+    "has"
+   ],
+   "a": "Üç keçi birden çoktur: There are.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐐🐐🐐"
+   }
+  },
+  {
+   "s": "Resimde ne var?",
+   "sec": [
+    "two ducks",
+    "two duck",
+    "a duck",
+    "two hens"
+   ],
+   "a": "İki ördek: two ducks. Birden çok olunca -s gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦆🦆"
+   }
+  },
+  {
+   "s": "“Çiftlik” İngilizcede nasıl söylenir?",
+   "sec": [
+    "farm",
+    "horse",
+    "animal",
+    "school"
+   ],
+   "a": "Farm çiftlik demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ cows are there?\nB: Five.",
+   "sec": [
+    "How many",
+    "How old",
+    "Where",
+    "Who"
+   ],
+   "a": "Cevap bir sayı. Kaç tane olduğunu How many ile sorarız."
+  },
+  {
+   "s": "Resme bak. Hangi cümle doğru?",
+   "sec": [
+    "There are three hens.",
+    "There is one hen.",
+    "There are two hens.",
+    "There are three cats."
+   ],
+   "a": "Resimde üç tavuk ve iki kedi var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐔🐔🐔 🐈🐈"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafiğe bak. Çiftlikte en çok hangi hayvan var?",
+   "sec": [
+    "sheep",
+    "goats",
+    "horses",
+    "dogs"
+   ],
+   "a": "En uzun sütun sheep: 8 koyun.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Animals",
+    "veri": [
+     [
+      "goats",
+      5
+     ],
+     [
+      "sheep",
+      8
+     ],
+     [
+      "horses",
+      3
+     ],
+     [
+      "dogs",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “This is my uncle's farm. There are six cows and two dogs. There is a cat, too. The cat is black.”\nÇiftlikte kaç kedi var?",
+   "sec": [
+    "one",
+    "two",
+    "six",
+    "three"
+   ],
+   "a": "There is a cat: bir kedi var.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "There are four sheep.",
+    "There are four sheeps.",
+    "There is four sheep.",
+    "There four sheep are."
+   ],
+   "a": "Sheep çoğulda değişmez, dört koyun için are gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki hayvanın İngilizcesi hangisi?",
+   "sec": [
+    "turkey",
+    "hen",
+    "duck",
+    "chick"
+   ],
+   "a": "Hindi = turkey.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦃"
+   }
+  },
+  {
+   "s": "“Chick” ne demektir?",
+   "sec": [
+    "civciv",
+    "tavuk",
+    "hindi",
+    "kuzu"
+   ],
+   "a": "Chick, tavuğun yavrusu olan civcivdir."
+  },
+  {
+   "s": "Çok küçük, uzun kuyruklu bir hayvan. Masallarda peyniri çok sever. Hangisi?",
+   "sec": [
+    "mouse",
+    "horse",
+    "duck",
+    "sheep"
+   ],
+   "a": "Fare = mouse."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There is ____ dog on the farm.”",
+   "sec": [
+    "a",
+    "two",
+    "three",
+    "are"
+   ],
+   "a": "There is bir tane için söylenir: a dog.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐕"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How many ____ are there?”",
+   "sec": [
+    "goats",
+    "goat",
+    "a goat",
+    "one goat"
+   ],
+   "a": "How many sözcüğünden sonra çoğul gelir: goats."
+  },
+  {
+   "s": "“Üç tavşan var.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "There are three rabbits.",
+    "There is three rabbits.",
+    "There are three rabbit.",
+    "Three rabbits there."
+   ],
+   "a": "Üç tane: There are ve rabbits."
+  },
+  {
+   "s": "“Mouse” sözcüğünün çoğulu hangisidir?",
+   "sec": [
+    "mice",
+    "mouses",
+    "mouse",
+    "mices"
+   ],
+   "a": "Bir fare one mouse, iki fare two mice olur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We are ____ the farm.”",
+   "sec": [
+    "on",
+    "of",
+    "to",
+    "and"
+   ],
+   "a": "Çiftlikte = on the farm."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: a / there / cow / is",
+   "sec": [
+    "There is a cow.",
+    "There a cow is.",
+    "A there is cow.",
+    "Cow a there is."
+   ],
+   "a": "There is başa gelir, sonra hayvan söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Ördekleri ve atları say. Hangi cümle resme uyar?",
+   "sec": [
+    "There are four ducks and one horse.",
+    "There are three ducks and one horse.",
+    "There is one duck and four horses.",
+    "There are four ducks and two horses."
+   ],
+   "a": "Dört ördek, bir at var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦆🦆🐎🦆🦆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “There is two turkeys on the farm.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "is → are",
+    "two → too",
+    "turkeys → turkey",
+    "on → in"
+   ],
+   "a": "İki hindi birden çoktur: There are two turkeys.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “There are five animals. Two animals are cows. Two animals are goats. One animal has got long ears. It can jump.”\nBeşinci hayvan hangisi olabilir?",
+   "sec": [
+    "a rabbit",
+    "a cow",
+    "a hen",
+    "a duck"
+   ],
+   "a": "Uzun kulaklı ve zıplayan hayvan tavşandır.",
+   "zor": true
+  },
+  {
+   "s": "Hangi hayvan hem yüzebilir hem uçabilir?",
+   "sec": [
+    "duck",
+    "cow",
+    "goat",
+    "cat"
+   ],
+   "a": "Ördek = duck.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌊 ☁️ ❓"
+   }
+  },
+  {
+   "s": "Resimde hangi hayvan **yok**?",
+   "sec": [
+    "goat",
+    "horse",
+    "cat",
+    "dog"
+   ],
+   "a": "At, kedi ve köpek var. Keçi (goat) yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐎 🐈 🐕"
+   }
+  },
+  {
+   "s": "“Animal” ne demektir?",
+   "sec": [
+    "hayvan",
+    "çiftlik",
+    "çiçek",
+    "ağaç"
+   ],
+   "a": "Animal hayvan demektir. Cow, goat, hen: hepsi birer hayvan."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There are ten ____.”",
+   "sec": [
+    "chicks",
+    "chick",
+    "a chick",
+    "one chick"
+   ],
+   "a": "On civciv birden çoktur: chicks.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐤🐤🐤🐤🐤🐤🐤🐤🐤🐤"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: How many dogs are there?\nB: There ____ one dog.",
+   "sec": [
+    "is",
+    "are",
+    "have",
+    "am"
+   ],
+   "a": "Bir köpek var: There is one dog."
+  },
+  {
+   "s": "“Çiftlikte yedi koyun var.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "There are seven sheep on the farm.",
+    "There is seven sheep on the farm.",
+    "There are seven goats on the farm.",
+    "There are six sheep on the farm."
+   ],
+   "a": "Yedi koyun: There are seven sheep."
+  },
+  {
+   "s": "Elif: “How many horses are there?”\nHangi cevap uygundur?",
+   "sec": [
+    "There are two horses.",
+    "They are brown horses.",
+    "It is on the farm.",
+    "There are two hens."
+   ],
+   "a": "How many sayı sorar. Cevapta at sayısı olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐎🐎"
+   }
+  },
+  {
+   "s": "Hangi ikisi doğru eşleşir?",
+   "sec": [
+    "hen – tavuk",
+    "cow – at",
+    "goat – koyun",
+    "duck – hindi"
+   ],
+   "a": "Hen tavuktur. Cow inek, goat keçi, duck ördektir."
+  },
+  {
+   "s": "Grafiğe bak. Hangi cümle **yanlıştır**?",
+   "sec": [
+    "There are six cats.",
+    "There are three cows.",
+    "There are six hens.",
+    "There is one cat."
+   ],
+   "a": "Cats sütunu 1’i gösteriyor. Altı olan hayvan tavuk.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "On the farm",
+    "veri": [
+     [
+      "cows",
+      3
+     ],
+     [
+      "hens",
+      6
+     ],
+     [
+      "cats",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nA: How many animals are there on your farm?\nB: There are three cows and four sheep.\nA: Wow! ____ animals!",
+   "sec": [
+    "Seven",
+    "Four",
+    "Three",
+    "Eight"
+   ],
+   "a": "Üç inek ve dört koyun: yedi hayvan.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “There are two farms. On Ece's farm there are six goats and a dog. On Mert's farm there are four goats and ten hens.”\nHangisi doğrudur?",
+   "sec": [
+    "There are ten hens on Mert's farm.",
+    "There are ten hens on Ece's farm.",
+    "There is a dog on Mert's farm.",
+    "There are four goats on Ece's farm."
+   ],
+   "a": "Mert’in çiftliğinde dört keçi ve on tavuk var. Köpek Ece’nin çiftliğinde.",
+   "zor": true
+  },
+  {
+   "s": "Bil bakalım! “It is a farm animal. It is big and fast. People ride it.” (İnsanlar ona biner.)\nBu hayvan hangisi?",
+   "sec": [
+    "a horse",
+    "a hen",
+    "a bee",
+    "a rabbit"
+   ],
+   "a": "Büyük, hızlı ve üstüne binilen hayvan at: a horse.",
+   "zor": true
+  }
+ ]
+}

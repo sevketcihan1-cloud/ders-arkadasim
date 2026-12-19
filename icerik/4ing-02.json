@@ -1,0 +1,951 @@
+{
+ "id": "4ing-02",
+ "ad": "Can I Go Out? (İzin İsteme ve Sayılar)",
+ "simge": "🙋",
+ "ozet": "“Can I …?” ile izin ister, cevap verir ve 50’ye kadar İngilizce sayarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Ders sırasında susadın. Öğretmenine ne dersin? Önce elini kaldır, sonra sor: “**Can I drink water, please?**” (Su içebilir miyim, lütfen?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 💬 💧 ❓"
+   },
+   "alt": "El kaldıran çocuk, su ve soru işareti"
+  },
+  {
+   "t": "baslik",
+   "m": "İzin isteyelim: Can I …?"
+  },
+  {
+   "t": "p",
+   "m": "Soru **Can I** ile başlar. Sonra yapmak istediğin iş gelir. Can I **go out**? (Dışarı çıkabilir miyim?) Can I **come in**? (İçeri girebilir miyim?)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Soru",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "Can I use your pencil?",
+     "Kalemini kullanabilir miyim?"
+    ],
+    [
+     "Can I turn on the light?",
+     "Işığı açabilir miyim?"
+    ],
+    [
+     "Can I open the window?",
+     "Pencereyi açabilir miyim?"
+    ],
+    [
+     "May I go out, please?",
+     "Dışarı çıkabilir miyim, lütfen?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**May I** de izin ister. Biraz daha resmî ve çok kibardır. Öğretmenine ikisini de söyleyebilirsin."
+  },
+  {
+   "t": "baslik",
+   "m": "Cevap verelim"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Yes, you can.** (Evet, olur.)",
+    "**Of course.** (Tabii ki.)",
+    "**Sorry, you can't.** (Üzgünüm, olmaz.)",
+    "**Not now.** (Şimdi değil.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "50’ye kadar sayalım"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sayı",
+    "İngilizce",
+    "Sayı",
+    "İngilizce"
+   ],
+   "sat": [
+    [
+     "10",
+     "ten",
+     "30",
+     "thirty"
+    ],
+    [
+     "11",
+     "eleven",
+     "40",
+     "forty"
+    ],
+    [
+     "12",
+     "twelve",
+     "50",
+     "fifty"
+    ],
+    [
+     "20",
+     "twenty",
+     "24",
+     "twenty-four"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Arada kalan sayılar kolay: önce onluk, sonra birlik. 20 + 4 = **twenty-four**. 30 + 7 = **thirty-seven**. Araya küçük bir çizgi koyarız. 13’ten 19’a kadar sayılar ise **-teen** ile biter: thirteen (13), fifteen (15)."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "20 twenty",
+     "4 four",
+     "24 twenty-four"
+    ]
+   },
+   "alt": "Yirmi ile dört birleşir, yirmi dört olur"
+  },
+  {
+   "t": "ornek",
+   "m": "Elif: Can I use your scissors? (Makasını kullanabilir miyim?)\nBaran: Yes, of course. Here you are. (Evet, tabii ki. Buyur.)\nElif: Thank you. (Teşekkür ederim.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Can I** kalıbını bir anahtar gibi düşün. Anahtar hep aynı, yalnız arkasındaki iş değişir: Can I … go out? … come in? … drink water?"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🚶",
+   "en": "go out",
+   "tr": "dışarı çıkmak",
+   "c": "Can I go out, please?",
+   "ct": "Dışarı çıkabilir miyim, lütfen?"
+  },
+  {
+   "s": "🚪",
+   "en": "come in",
+   "tr": "içeri girmek",
+   "c": "May I come in, teacher?",
+   "ct": "İçeri girebilir miyim, öğretmenim?"
+  },
+  {
+   "s": "🥤",
+   "en": "drink",
+   "tr": "içmek",
+   "c": "Can I drink some milk?",
+   "ct": "Biraz süt içebilir miyim?"
+  },
+  {
+   "s": "💧",
+   "en": "water",
+   "tr": "su",
+   "c": "The water is cold.",
+   "ct": "Su soğuk."
+  },
+  {
+   "s": "🔛",
+   "en": "turn on",
+   "tr": "çalıştırmak (ışık, cihaz)",
+   "c": "Can I turn on the computer?",
+   "ct": "Bilgisayarı açabilir miyim?"
+  },
+  {
+   "s": "💡",
+   "en": "light",
+   "tr": "ışık",
+   "c": "The light is yellow.",
+   "ct": "Işık sarı."
+  },
+  {
+   "s": "🤝",
+   "en": "use",
+   "tr": "kullanmak",
+   "c": "You can use my pen.",
+   "ct": "Kalemimi kullanabilirsin."
+  },
+  {
+   "s": "✏️",
+   "en": "pencil",
+   "tr": "kurşun kalem",
+   "c": "My pencil is red.",
+   "ct": "Kurşun kalemim kırmızı."
+  },
+  {
+   "s": "✂️",
+   "en": "scissors",
+   "tr": "makas",
+   "c": "The scissors are on the table.",
+   "ct": "Makas masanın üstünde."
+  },
+  {
+   "s": "👍",
+   "en": "of course",
+   "tr": "tabii ki",
+   "c": "Yes, of course.",
+   "ct": "Evet, tabii ki."
+  },
+  {
+   "s": "😔",
+   "en": "sorry",
+   "tr": "üzgünüm",
+   "c": "Sorry, you can't.",
+   "ct": "Üzgünüm, olmaz."
+  },
+  {
+   "s": "🕚",
+   "en": "eleven",
+   "tr": "on bir",
+   "c": "I have eleven books.",
+   "ct": "On bir kitabım var."
+  },
+  {
+   "s": "🎲",
+   "en": "twenty",
+   "tr": "yirmi",
+   "c": "Twenty children are here.",
+   "ct": "Yirmi çocuk burada."
+  },
+  {
+   "s": "🌟",
+   "en": "thirty",
+   "tr": "otuz",
+   "c": "I can see thirty stars.",
+   "ct": "Otuz yıldız görebiliyorum."
+  },
+  {
+   "s": "🍬",
+   "en": "forty",
+   "tr": "kırk",
+   "c": "There are forty sweets.",
+   "ct": "Kırk şeker var."
+  },
+  {
+   "s": "🎈",
+   "en": "fifty",
+   "tr": "elli",
+   "c": "Fifty balloons! Wow!",
+   "ct": "Elli balon! Vay!"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Soru yapbozu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İzin sorusu üç parçadır. İlk iki parça hiç değişmez: **Can** ve **I**. Üçüncü parça yapmak istediğin iştir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Çıkmak",
+        "parca": [
+         {
+          "m": "Can",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "go out?",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Girmek",
+        "parca": [
+         {
+          "m": "Can",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "come in?",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Su",
+        "parca": [
+         {
+          "m": "Can",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "drink water?",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç soru: Can I go out, Can I come in, Can I drink water"
+    },
+    {
+     "t": "p",
+     "m": "Sayılar da yapboz gibidir. **twenty** parçasına 1’den 9’a kadar bir sayı tak: twenty-one (21), twenty-two (22), twenty-nine (29)."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "yuzluk",
+      "n": 35
+     },
+     "alt": "Yüzlük tabloda 35 kare boyalı"
+    },
+    {
+     "t": "ipucu",
+     "m": "Tabloda boyalı kareleri onar onar say: ten, twenty, thirty. Beş kare daha var: thirty-five!"
+    }
+   ],
+   "soru": {
+    "s": "Forty ve two parçalarını birleştir. Hangi sayı olur?",
+    "sec": [
+     "42",
+     "24",
+     "12"
+    ],
+    "a": "Forty 40, two 2’dir: forty-two 42 eder."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Resim dersinde",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra resim yapıyor ama kalemi yok. Yanında Umut oturuyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Azra: Can I use your pencil, please? (Kalemini kullanabilir miyim, lütfen?)\nUmut: Yes, you can. (Evet, olur.)\nAzra: Can I use your scissors? (Makasını kullanabilir miyim?)\nUmut: Sorry, not now. (Üzgünüm, şimdi değil.)\nAzra: OK, no problem. (Tamam, sorun değil.)"
+    },
+    {
+     "t": "p",
+     "m": "Makası Umut kullanıyordu, bu yüzden “şimdi değil” dedi. Azra kızmadı, bekledi. Kibar soru kadar kibar cevap da güzeldir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bugün evde bir kez İngilizce izin iste: Can I drink water? Cevabı da İngilizce öğret: Of course!"
+    }
+   ],
+   "soru": {
+    "s": "Umut, Azra’ya neyi **vermedi**?",
+    "sec": [
+     "makasını",
+     "kalemini",
+     "defterini"
+    ],
+    "a": "Makas için “Sorry, not now.” dedi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçede sonda, İngilizcede başta",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede izin isterken cümlenin **sonuna** “-ebilir miyim” ekleriz: Dışarı çık**abilir miyim**? İngilizcede bu iş için sözcükler **başa** gelir: **Can I** go out?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Su iç**ebilir miyim**?",
+       "**Can I** drink water?"
+      ],
+      [
+       "İçeri gir**ebilir miyim**?",
+       "**Can I** come in?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sayılarda ise iki dil çok benzer: yirmi **üç** → twenty-**three**. Önce onluk, sonra birlik. Her dilde böyle değildir. Almanca 23 derken “üç ve yirmi” der gibi söylenir!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Cümlenin sonunda “-ebilir miyim” gördün mü? İngilizceye hemen **Can I** ile başla."
+    }
+   ],
+   "soru": {
+    "s": "“İçeri girebilir miyim?” sorusu İngilizcede nasıl başlar?",
+    "sec": [
+     "Can I",
+     "I can",
+     "You can"
+    ],
+    "a": "İzin sorusu Can I ile başlar: Can I come in?"
+   }
+  }
+ ],
+ "derin": [
+  "**I can** ve **Can I** aynı sözcüklerdir ama yerleri farklıdır. “I can go out.” (Dışarı çıkabilirim.) bir bilgi verir. “Can I go out?” (Dışarı çıkabilir miyim?) soru sorar. Soru yapmak için iki sözcük yer değiştirir, o kadar!",
+  "Türkçede ışığı da kapıyı da “açarız”. İngilizcede ise iki ayrı sözcük var. Kapı, pencere, kitap için **open** deriz. Işık, bilgisayar, televizyon için **turn on** deriz. Düğmesi olan şeylere “turn on” yakışır. Onları kapatırken de **turn off** deriz.",
+  "13 ile 30 çok benzer: **thirteen** ve **thirty**. Sonu **-teen** olanlar 13 ile 19 arasındadır. Sonu **-ty** olanlar ise onluktur: twenty, thirty, forty, fifty. Sözcüğün sonuna bakarsan karıştırmazsın.",
+  "Dört, **four** diye yazılır. Ama kırk, **forty** diye yazılır; içinde u harfi yoktur. Bu küçük tuzağa pek çok kişi düşer. Sen şimdiden öğrendin!"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Pencereyi açabilir miyim?” sorusunu kuralım.",
+   "adimlar": [
+    "İzin anahtarı: **Can I**",
+    "İş: aç → **open**",
+    "Neyi? Pencereyi → **the window**"
+   ],
+   "sonuc": "Can I open the window?"
+  },
+  {
+   "soru": "36 sayısını İngilizce yazalım.",
+   "adimlar": [
+    "Onluk: 30 → **thirty**",
+    "Birlik: 6 → **six**",
+    "Araya çizgi koy."
+   ],
+   "sonuc": "thirty-six"
+  },
+  {
+   "soru": "Sözcükleri sıraya koyalım: use / I / your / can / scissors / ?",
+   "adimlar": [
+    "Soru **Can I** ile başlar.",
+    "İş: **use** (kullanmak)",
+    "Neyi? **your scissors**"
+   ],
+   "sonuc": "Can I use your scissors? (Makasını kullanabilir miyim?)"
+  },
+  {
+   "soru": "Oku: “There are twenty-three children in the class. Two children go out.” (Sınıfta yirmi üç çocuk var. İki çocuk dışarı çıkar.) İçeride kaç çocuk kalır?",
+   "adimlar": [
+    "Twenty-three = 23",
+    "Two children go out: 2 çocuk çıkıyor.",
+    "23 − 2 = 21"
+   ],
+   "sonuc": "Twenty-one (21) çocuk kalır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "I can go out? diye izin istemek",
+   "dogru": "İzin isterken **Can** başa gelir: **Can I go out?**"
+  },
+  {
+   "yanlis": "Can I open the light?",
+   "dogru": "Işık için **turn on** deriz: **Can I turn on the light?** Open; kapı, pencere, kitap içindir."
+  },
+  {
+   "yanlis": "Can I to go out?",
+   "dogru": "Araya **to** girmez. Can I’dan sonra iş hemen gelir: **Can I go out?**"
+  },
+  {
+   "yanlis": "Thirteen 30’dur.",
+   "dogru": "**Thirteen** 13, **thirty** 30’dur. Onluklar **-ty** ile biter."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Sınıfın kapısındasın ve içeri girmek istiyorsun. Ne dersin?",
+   "sec": [
+    "Can I come in?",
+    "Can I go out?",
+    "Can I drink water?",
+    "Can I use your pencil?"
+   ],
+   "a": "Come in “içeri girmek” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪 🧒 ➡️ 🏫"
+   }
+  },
+  {
+   "s": "Çok susadın. Öğretmenine ne dersin?",
+   "sec": [
+    "Can I drink water?",
+    "Can I come in?",
+    "Can I use your pencil?",
+    "Can I open the door?"
+   ],
+   "a": "Drink water “su içmek” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥵 💧 ❓"
+   }
+  },
+  {
+   "s": "“twenty” hangi sayıdır?",
+   "sec": [
+    "20",
+    "12",
+    "2",
+    "30"
+   ],
+   "a": "Twenty yirmidir."
+  },
+  {
+   "s": "“Yes, of course.” ne demektir?",
+   "sec": [
+    "Evet, tabii ki.",
+    "Hayır, olmaz.",
+    "Şimdi değil.",
+    "Üzgünüm."
+   ],
+   "a": "Of course “tabii ki” demektir. İzin verilmiş."
+  },
+  {
+   "s": "“Makasını kullanabilir miyim?” sorusunu tamamla.\n\nCan I ___ your scissors?",
+   "sec": [
+    "use",
+    "drink",
+    "go",
+    "come"
+   ],
+   "a": "Use “kullanmak” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✂️ ❓"
+   }
+  },
+  {
+   "s": "Boyalı kareleri say. Hangi sayı?",
+   "sec": [
+    "thirty",
+    "thirteen",
+    "twenty",
+    "forty"
+   ],
+   "a": "Üç onluk boyalı: 30, yani thirty.",
+   "r": {
+    "tur": "yuzluk",
+    "n": 30
+   }
+  },
+  {
+   "s": "Dışarı çıkmak için izin istiyorsun. Hangisi doğrudur?",
+   "sec": [
+    "Can I go out?",
+    "I can out go?",
+    "Go out I can?",
+    "Can go I out?"
+   ],
+   "a": "İzin sorusu Can I ile başlar, iş sonra gelir."
+  },
+  {
+   "s": "“Can I go out?” sorusuna hangisi **izin vermeyen** cevaptır?",
+   "sec": [
+    "Sorry, you can't.",
+    "Yes, you can.",
+    "Of course.",
+    "OK, go out."
+   ],
+   "a": "Sorry, you can't “Üzgünüm, olmaz” demektir."
+  },
+  {
+   "s": "Oda karanlık. Elif kitap okumak istiyor. Annesine ne sorar?",
+   "sec": [
+    "Can I turn on the light?",
+    "Can I open the light?",
+    "Can I drink the light?",
+    "Can I come in the light?"
+   ],
+   "a": "Işık için turn on deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌑 📖 💡"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nKerem: Can I use your pencil?\nNehir: ___ Here you are.\nKerem: Thank you.",
+   "sec": [
+    "Of course.",
+    "Sorry, no.",
+    "Not now.",
+    "No, you can't."
+   ],
+   "a": "Nehir kalemi veriyor (Here you are = Buyur). Demek ki cevabı olumlu.",
+   "zor": true
+  },
+  {
+   "s": "Azra sayıyor: ten, twenty, thirty, ___, fifty.\n\nBoşluğa hangisi gelir?",
+   "sec": [
+    "forty",
+    "fourteen",
+    "four",
+    "twelve"
+   ],
+   "a": "Onar onar sayıyor: 10, 20, 30, 40, 50. Kırk: forty.",
+   "r": {
+    "tur": "dogru",
+    "bas": 0,
+    "son": 50,
+    "adim": 10,
+    "isaret": [
+     40
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“My name is Baran. I have eleven pencils and two books. Can I use your scissors?”\n\nBaran arkadaşından ne istiyor?",
+   "sec": [
+    "makas",
+    "kalem",
+    "kitap",
+    "su"
+   ],
+   "a": "Baran’ın kalemleri ve kitapları var. “Can I use your scissors?” diyerek makas istiyor.",
+   "zor": true
+  },
+  {
+   "s": "“scissors” hangi resimdedir?",
+   "sec": [
+    "✂️",
+    "✏️",
+    "💡",
+    "💧"
+   ],
+   "a": "Scissors makas demektir."
+  },
+  {
+   "s": "“Can I come in?” ne demektir?",
+   "sec": [
+    "İçeri girebilir miyim?",
+    "Dışarı çıkabilir miyim?",
+    "Su içebilir miyim?",
+    "Işığı açabilir miyim?"
+   ],
+   "a": "Come in “içeri girmek” demektir."
+  },
+  {
+   "s": "Boyalı kare sayısının İngilizcesi hangisidir?",
+   "sec": [
+    "fifty",
+    "fifteen",
+    "five",
+    "forty"
+   ],
+   "a": "Elli kare boyalı. Elli fifty, on beş fifteen’dir.",
+   "r": {
+    "tur": "yuzluk",
+    "n": 50
+   }
+  },
+  {
+   "s": "Resimdeki nesne hangisi?",
+   "sec": [
+    "pencil",
+    "light",
+    "scissors",
+    "water"
+   ],
+   "a": "Pencil kurşun kalem demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✏️"
+   }
+  },
+  {
+   "s": "24 sayısı İngilizce nasıl yazılır?",
+   "sec": [
+    "twenty-four",
+    "four-twenty",
+    "forty-two",
+    "twelve-four"
+   ],
+   "a": "Önce onluk, sonra birlik: twenty-four."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: I / drink / can / water / ?",
+   "sec": [
+    "Can I drink water?",
+    "Can drink I water?",
+    "I water can drink?",
+    "Drink can I water?"
+   ],
+   "a": "Sıra: Can + I + iş + ne."
+  },
+  {
+   "s": "Hangi sayıların ikisi de onluktur?",
+   "sec": [
+    "thirty – fifty",
+    "thirteen – fifty",
+    "thirty – fifteen",
+    "eleven – forty"
+   ],
+   "a": "Onluklar -ty ile biter: 30 ve 50."
+  },
+  {
+   "s": "Bilgisayarı açmak için izin istiyorsun. Boşluğa hangisi gelir?\n\nCan I ___ the computer?",
+   "sec": [
+    "turn on",
+    "come in",
+    "go out",
+    "drink"
+   ],
+   "a": "Düğmesi olan cihazlar için turn on deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "💻 🔛 ❓"
+   }
+  },
+  {
+   "s": "Hesapla: twenty + eleven = ?",
+   "sec": [
+    "thirty-one",
+    "thirty",
+    "twenty-one",
+    "forty-one"
+   ],
+   "a": "20 + 11 = 31, yani thirty-one.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku.\n\nUmut: May I go out, please?\nTeacher: Not now. Sit down, please.\n\nUmut şimdi ne yapar?",
+   "sec": [
+    "Yerine oturur.",
+    "Dışarı çıkar.",
+    "Su içer.",
+    "İçeri girer."
+   ],
+   "a": "Öğretmen “Şimdi değil. Otur, lütfen.” dedi.",
+   "zor": true
+  },
+  {
+   "s": "Hangi konuşmada cevap soruya **uymuyor**?",
+   "sec": [
+    "A: Can I go out?  B: I am nine.",
+    "A: Can I come in?  B: Yes, you can.",
+    "A: Can I drink water?  B: Of course.",
+    "A: Can I use your pencil?  B: Not now."
+   ],
+   "a": "“I am nine.” (Dokuz yaşındayım.) yaş söyler. İzin sorusuna cevap olmaz.",
+   "zor": true
+  },
+  {
+   "s": "Grafiğe bak. Hangi cümle doğrudur? (There are = … var)",
+   "sec": [
+    "There are forty pencils.",
+    "There are twenty pencils.",
+    "There are forty books.",
+    "There are ten bags."
+   ],
+   "a": "Kalem 40 (forty), kitap 30 (thirty), çanta 20 (twenty) tanedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sınıftaki eşyalar",
+    "veri": [
+     [
+      "pencil",
+      40
+     ],
+     [
+      "book",
+      30
+     ],
+     [
+      "bag",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“eleven” hangi sayıdır?",
+   "sec": [
+    "11",
+    "12",
+    "7",
+    "1"
+   ],
+   "a": "Eleven on birdir."
+  },
+  {
+   "s": "“light” sözcüğünün resmi hangisidir?",
+   "sec": [
+    "💡",
+    "✂️",
+    "🚪",
+    "💧"
+   ],
+   "a": "Light ışık demektir."
+  },
+  {
+   "s": "Arkadaşın makasını istiyor ama sen kullanıyorsun. Kibarca ne dersin?",
+   "sec": [
+    "Sorry, not now.",
+    "Yes, you can.",
+    "Of course.",
+    "Thank you."
+   ],
+   "a": "“Üzgünüm, şimdi değil” kibar bir cevaptır.",
+   "r": {
+    "tur": "emoji",
+    "m": "✂️ 🙅"
+   }
+  },
+  {
+   "s": "“May I go out?” diyen çocuk ne istiyor?",
+   "sec": [
+    "dışarı çıkmak",
+    "içeri girmek",
+    "su içmek",
+    "yerine oturmak"
+   ],
+   "a": "Go out dışarı çıkmak demektir."
+  },
+  {
+   "s": "40 sayısının doğru yazılışı hangisidir?",
+   "sec": [
+    "forty",
+    "fourty",
+    "fourteen",
+    "foorty"
+   ],
+   "a": "Kırk yazılırken u harfi kullanılmaz: forty."
+  },
+  {
+   "s": "Hangi cümlede **hata** var?",
+   "sec": [
+    "Can I to use your pencil?",
+    "Can I open the door?",
+    "Can I drink water?",
+    "Can I come in?"
+   ],
+   "a": "Can I’dan sonra to gelmez: Can I use your pencil?"
+  },
+  {
+   "s": "Cevaba bak, soruyu bul.\n\nA: ___\nB: Yes, you can. The water is here. (Su burada.)",
+   "sec": [
+    "Can I drink water?",
+    "Can I use your scissors?",
+    "Can I turn on the light?",
+    "Can I come in?"
+   ],
+   "a": "Cevapta su geçiyor. Soru da suyla ilgili olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "💧 👉"
+   }
+  },
+  {
+   "s": "Hangi sıralama küçükten büyüğe doğrudur?",
+   "sec": [
+    "eleven, twenty, forty",
+    "twenty, eleven, forty",
+    "forty, twenty, eleven",
+    "eleven, forty, twenty"
+   ],
+   "a": "11 < 20 < 40."
+  },
+  {
+   "s": "Öğretmenin listesine bak.\n\nGo out → No\nDrink water → Yes\nUse the computer → No\nOpen the window → Yes\n\nÖğretmen hangi soruya “Of course.” der?",
+   "sec": [
+    "Can I open the window?",
+    "Can I go out?",
+    "Can I use the computer?",
+    "Can I turn on the computer?"
+   ],
+   "a": "Listede pencereyi açmanın yanında Yes yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Elif’in 25, kardeşinin 15 şekeri var. Toplam kaç şekerleri var?",
+   "sec": [
+    "forty",
+    "fourteen",
+    "thirty",
+    "fifty"
+   ],
+   "a": "25 + 15 = 40, yani forty.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Şeker",
+      "parca": [
+       {
+        "m": "Elif 25",
+        "oran": 5,
+        "dolu": true
+       },
+       {
+        "m": "Kardeşi 15",
+        "oran": 3
+       }
+      ]
+     }
+    ],
+    "toplam": "?"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“Nehir is at the door. She says: Can I come in, teacher? The teacher says: Yes, you can. Sit down, please.” (says = der)\n\nSonra ne olur?",
+   "sec": [
+    "Nehir içeri girer ve oturur.",
+    "Nehir dışarı çıkar ve bekler.",
+    "Nehir kapıda ayakta durur.",
+    "Nehir su içer ve çıkar."
+   ],
+   "a": "Öğretmen izin verdi ve “Otur, lütfen” dedi.",
+   "zor": true
+  },
+  {
+   "s": "Cümleler karışmış. Doğru sıra hangisidir?\n\n1. Thank you.\n2. Can I use your pencil?\n3. Yes, of course. Here you are.",
+   "sec": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 1 – 3"
+   ],
+   "a": "Önce soru, sonra izin, en son teşekkür gelir.",
+   "zor": true
+  }
+ ]
+}

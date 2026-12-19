@@ -1,0 +1,917 @@
+{
+ "id": "3ing-14",
+ "ad": "Village Houses (Köy Evleri)",
+ "simge": "🏠",
+ "ozet": "Köydeki evleri ve yerleri tanır, bir yerde ne olup olmadığını İngilizce sorup söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir köy (**village**) düşün: Küçük evler, bir ırmak, yeşil bir tepe… Bu konuda köydeki evleri ve yerleri İngilizce anlatacaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "⛰️ 🌳🏠🌳 🚜 🌽🌽"
+   },
+   "alt": "Tepe, ağaçlar arasında bir köy evi, traktör ve tarla"
+  },
+  {
+   "t": "baslik",
+   "m": "Köydeki yapılar"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe",
+    "Ne işe yarar?"
+   ],
+   "sat": [
+    [
+     "cottage",
+     "küçük köy evi",
+     "İnsanlar yaşar."
+    ],
+    [
+     "farmhouse",
+     "çiftlik evi",
+     "Çiftçi ve ailesi yaşar."
+    ],
+    [
+     "barn",
+     "ambar",
+     "Saman ve ekin durur."
+    ],
+    [
+     "stable",
+     "at ahırı",
+     "Atlar uyur."
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Var mı, yok mu?"
+  },
+  {
+   "t": "p",
+   "m": "Geçen konuda There is / There are ile “var” demeyi öğrendin. Sormak için is ya da are **başa** gelir. “Yok” demek için **not** eklenir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Bir tane",
+    "Birden çok"
+   ],
+   "sat": [
+    [
+     "+",
+     "There is a barn.",
+     "There are trees."
+    ],
+    [
+     "−",
+     "There isn't a barn.",
+     "There aren't any trees."
+    ],
+    [
+     "?",
+     "Is there a barn?",
+     "Are there any trees?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Türkçesi: Bir ambar var / yok / var mı? Ağaçlar var / hiç ağaç yok / hiç ağaç var mı? Kısa cevap: Yes, there is. / No, there isn't."
+  },
+  {
+   "t": "ornek",
+   "m": "A: Is there a river in your village? (Köyünüzde ırmak var mı?)\nB: Yes, there is. It is behind the hill. (Evet, var. Tepenin arkasında.)\nA: Where do you live? (Nerede yaşıyorsun?)\nB: I live in a wooden cottage. (Ahşap, küçük bir köy evinde yaşıyorum.)"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**in front of** = önünde: The tractor is in front of the barn. (Traktör ambarın önünde.)",
+    "**behind** = arkasında: The river is behind the hill. (Irmak tepenin arkasında.)",
+    "**next to** = yanında: The stable is next to the barn. (Ahır ambarın yanında.)"
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Ben",
+      "parca": [
+       {
+        "m": "I",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "live",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "in a cottage",
+        "oran": 3,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "O",
+      "parca": [
+       {
+        "m": "She",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "lives",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "in a farmhouse",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "İki cümle: I live in a cottage, She lives in a farmhouse"
+  },
+  {
+   "t": "p",
+   "m": "**Yaşamak, oturmak** = live. I **live** in a cottage. (Küçük bir köy evinde yaşıyorum.) She **lives** in a farmhouse. (O bir çiftlik evinde yaşıyor.) She ve he için -s gelir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Evin neyden yapıldığını evden önce söyle: a **stone** house (taş ev), a **wooden** house (ahşap ev)."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏘️",
+   "en": "village",
+   "tr": "köy",
+   "c": "There are ten houses in the village.",
+   "ct": "Köyde on ev var."
+  },
+  {
+   "s": "🏠",
+   "en": "cottage",
+   "tr": "küçük köy evi",
+   "c": "They live in a cottage.",
+   "ct": "Onlar küçük bir köy evinde yaşıyor."
+  },
+  {
+   "s": "👨‍🌾",
+   "en": "farmhouse",
+   "tr": "çiftlik evi",
+   "c": "The farmhouse is very old.",
+   "ct": "Çiftlik evi çok eski."
+  },
+  {
+   "s": "🌾",
+   "en": "barn",
+   "tr": "ambar",
+   "c": "Is there a barn?",
+   "ct": "Ambar var mı?"
+  },
+  {
+   "s": "🐴",
+   "en": "stable",
+   "tr": "at ahırı",
+   "c": "The horses are in the stable.",
+   "ct": "Atlar ahırda."
+  },
+  {
+   "s": "🌽",
+   "en": "field",
+   "tr": "tarla",
+   "c": "The field is next to the river.",
+   "ct": "Tarla ırmağın yanında."
+  },
+  {
+   "s": "🌷",
+   "en": "garden",
+   "tr": "bahçe",
+   "c": "There are flowers in the garden.",
+   "ct": "Bahçede çiçekler var."
+  },
+  {
+   "s": "🚪",
+   "en": "gate",
+   "tr": "bahçe kapısı",
+   "c": "The dog is at the gate.",
+   "ct": "Köpek bahçe kapısında."
+  },
+  {
+   "s": "🏞️",
+   "en": "river",
+   "tr": "ırmak, nehir",
+   "c": "There is a small river.",
+   "ct": "Küçük bir ırmak var."
+  },
+  {
+   "s": "⛰️",
+   "en": "hill",
+   "tr": "tepe",
+   "c": "The cottage is on a hill.",
+   "ct": "Küçük ev bir tepenin üstünde."
+  },
+  {
+   "s": "🌳",
+   "en": "tree",
+   "tr": "ağaç",
+   "c": "There is a tree behind the house.",
+   "ct": "Evin arkasında bir ağaç var."
+  },
+  {
+   "s": "🚜",
+   "en": "tractor",
+   "tr": "traktör",
+   "c": "The tractor is red.",
+   "ct": "Traktör kırmızı."
+  },
+  {
+   "s": "🔺",
+   "en": "roof",
+   "tr": "çatı",
+   "c": "The roof is red.",
+   "ct": "Çatı kırmızı."
+  },
+  {
+   "s": "🧱",
+   "en": "stone",
+   "tr": "taş",
+   "c": "It is a stone house.",
+   "ct": "O taş bir ev."
+  },
+  {
+   "s": "🌲",
+   "en": "wooden",
+   "tr": "ahşap",
+   "c": "I like wooden houses.",
+   "ct": "Ahşap evleri severim."
+  },
+  {
+   "s": "🔑",
+   "en": "live",
+   "tr": "yaşamak, oturmak",
+   "c": "We live in a village.",
+   "ct": "Biz köyde yaşıyoruz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Köy haritası çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıdın ortasına bir ev çiz. Arkasına tepe, önüne traktör, yanlarına ambar ve ağaç koy. Şimdi haritanı İngilizce anlat."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "⛰️ behind the house",
+       "🏠 the house",
+       "🚜 in front of the house"
+      ]
+     },
+     "alt": "Tepe evin arkasında, traktör evin önünde"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "There is a hill behind the house. (Evin arkasında bir tepe var.)",
+      "There is a tree next to the house. (Evin yanında bir ağaç var.)",
+      "There is a tractor in front of the house. (Evin önünde bir traktör var.)"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Haritanda ırmak yoksa söyle: There **isn't** a river. (Irmak yok.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Haritanı gizle. Arkadaşın Is there a …? diye sorsun, sen Yes, there is ya da No, there isn't de."
+    }
+   ],
+   "soru": {
+    "s": "Haritada traktör evin önünde. Hangisi doğru?",
+    "sec": [
+     "The tractor is in front of the house.",
+     "The tractor is behind the house.",
+     "The tractor is on the house."
+    ],
+    "a": "Önünde = in front of."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Köyden gelen mektup",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ela şehirde, kuzeni Umut köyde yaşıyor. Umut ona evini anlatan kısa bir mektup yazıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Dear Ela, (Sevgili Ela,)\nI live in a stone farmhouse. (Taş bir çiftlik evinde yaşıyorum.)\nThe roof is red. (Çatısı kırmızı.)\nThere is a garden with a big gate. (Büyük kapılı bir bahçe var.)\nThere are two horses in the stable. (Ahırda iki at var.)\nUmut"
+    },
+    {
+     "t": "p",
+     "m": "Ela telefonda soruyor: “Is there a river?” (Irmak var mı?) Umut: “No, there isn't. But there is a big field!” (Yok. Ama kocaman bir tarla var!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Sen de oturduğun yeri üç cümleyle anlat: I live in … There is … There isn't …"
+    }
+   ],
+   "soru": {
+    "s": "Umut’un köyünde ne **yok**?",
+    "sec": [
+     "a river",
+     "a field",
+     "a garden"
+    ],
+    "a": "Ela ırmağı soruyor, Umut “No, there isn't.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede **var, yok, var mı** sözcükleri sonda durur. İngilizcede bu iş cümlenin başında olur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Köyde bir ırmak **var**.",
+       "**There is** a river in the village."
+      ],
+      [
+       "Köyde ırmak **yok**.",
+       "**There isn't** a river in the village."
+      ],
+      [
+       "Köyde ırmak **var mı**?",
+       "**Is there** a river in the village?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede yok için yepyeni bir sözcük kullanırız. İngilizcede ise is sözcüğüne **n't** eklemek yeter: is → isn't, are → aren't."
+    },
+    {
+     "t": "ipucu",
+     "m": "Elinle göster: There is derken avucunu aç, There isn't derken kapat, Is there? derken iki elini yana aç."
+    }
+   ],
+   "soru": {
+    "s": "“Köyde ambar yok.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "There isn't a barn in the village.",
+     "There is a barn in the village.",
+     "Is there a barn in the village?"
+    ],
+    "a": "Yok = There isn't."
+   }
+  }
+ ],
+ "derin": [
+  "**Cottage** ile **house** aynı şey midir? House her türlü evdir. Cottage ise çoğunlukla köyde bulunan küçük evdir. Yani her cottage bir house’tur ama her house bir cottage değildir.",
+  "**Farmhouse** iki sözcükten yapılmıştır: farm (çiftlik) + house (ev). Türkçede de “çiftlik evi” deriz. Birleşen sözcükleri parçalarına ayırırsan anlamını kendin bulabilirsin.",
+  "Köylerde eski evler çoğu zaman yakındaki malzemeyle yapılırdı. Taşı bol yerde **stone** houses, ormanı bol yerde **wooden** houses görürüz. Bir eve bakınca o yerin doğası hakkında ipucu bulursun.",
+  "Birden çok şeyi sorarken araya **any** gelir: Are there any trees? “Hiç ağaç var mı?” gibi düşünebilirsin. Olumsuzda da gelir: There aren't any trees, yani hiç ağaç yok."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Köyde ağaçlar var mı?” sorusunu kuralım.",
+   "adimlar": [
+    "Ağaçlar birden çok: are.",
+    "Soru olduğu için are başa gelir: Are there …",
+    "Soruda any ekleriz: any trees.",
+    "Köyde = in the village."
+   ],
+   "sonuc": "Are there any trees in the village?"
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “He live in a cottage.”",
+   "adimlar": [
+    "He ile işin sonuna -s gelir.",
+    "live → lives olur."
+   ],
+   "sonuc": "He lives in a cottage. (O küçük bir köy evinde yaşıyor.)"
+  },
+  {
+   "soru": "Konuşmayı tamamlayalım:\nA: Is there a stable?\nB: ____ The horses are in the stable.",
+   "adimlar": [
+    "Atlar ahırda, demek ki ahır var.",
+    "Soru Is there ile başlıyor, cevapta da there is olur."
+   ],
+   "sonuc": "Yes, there is. (Evet, var.)"
+  },
+  {
+   "soru": "Metni oku: “There is a wooden cottage on the hill. There isn't a garden. There is a tractor behind the cottage.” Evin arkasında ne var? Evin neyi yok?",
+   "adimlar": [
+    "wooden cottage on the hill: tepede ahşap ev.",
+    "There isn't a garden: bahçe yok.",
+    "a tractor behind the cottage: evin arkasında traktör var."
+   ],
+   "sonuc": "Arkasında traktör var. Evin bahçesi yok."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“There isn't trees.”",
+   "dogru": "Birden çok için aren't any gerekir: There **aren't any** trees."
+  },
+  {
+   "yanlis": "“There is a river?”",
+   "dogru": "Soruda is başa gelir: **Is there** a river?"
+  },
+  {
+   "yanlis": "“She live in a village.”",
+   "dogru": "She ile -s gelir: She live**s** in a village."
+  },
+  {
+   "yanlis": "“a house stone”",
+   "dogru": "Evin neyden yapıldığı evden önce söylenir: a **stone house**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki yere İngilizcede ne denir?",
+   "sec": [
+    "river",
+    "hill",
+    "roof",
+    "barn"
+   ],
+   "a": "Irmak = river.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏞️ 💧 🐟"
+   }
+  },
+  {
+   "s": "“Village” ne demektir?",
+   "sec": [
+    "köy",
+    "tarla",
+    "tepe",
+    "bahçe"
+   ],
+   "a": "Village köydür."
+  },
+  {
+   "s": "Atlar nerede uyur?",
+   "sec": [
+    "in the stable",
+    "on the roof",
+    "in the river",
+    "on the tractor"
+   ],
+   "a": "Stable at ahırıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐴 💤"
+   }
+  },
+  {
+   "s": "“Çatı” İngilizcede nasıl söylenir?",
+   "sec": [
+    "roof",
+    "gate",
+    "field",
+    "tree"
+   ],
+   "a": "Roof evin çatısıdır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ there a barn?”\n“Yes, there is.”",
+   "sec": [
+    "Is",
+    "Are",
+    "Does",
+    "Can"
+   ],
+   "a": "Bir ambar soruluyor, cevapta is var: Is there …?"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ in a village.”",
+   "sec": [
+    "live",
+    "lives",
+    "living",
+    "am live"
+   ],
+   "a": "I ile ek gelmez: I live."
+  },
+  {
+   "s": "Resimdeki araca İngilizcede ne denir?",
+   "sec": [
+    "tractor",
+    "field",
+    "stable",
+    "cottage"
+   ],
+   "a": "Traktör = tractor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚜"
+   }
+  },
+  {
+   "s": "“Küçük köy evi” hangisidir?",
+   "sec": [
+    "cottage",
+    "barn",
+    "hill",
+    "gate"
+   ],
+   "a": "Cottage küçük köy evidir."
+  },
+  {
+   "s": "Resme bak. Hangi cümle doğru?",
+   "sec": [
+    "There are three trees.",
+    "There are two trees.",
+    "There isn't a house.",
+    "There aren't any trees."
+   ],
+   "a": "Bir ev ve üç ağaç var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳🌳🏠🌳"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “We live in a stone house. There is a garden in front of the house. There is a hill behind the house.”\nEvin arkasında ne var?",
+   "sec": [
+    "a hill",
+    "a garden",
+    "a river",
+    "a barn"
+   ],
+   "a": "There is a hill behind the house: Arkasında bir tepe var.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "There isn't a gate.",
+    "There not is a gate.",
+    "There aren't a gate.",
+    "There no a gate."
+   ],
+   "a": "Bir kapının olmadığını There isn't a gate ile söyleriz.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Yes, there is. It is next to the field.\nII. Is there a river in your village?\nIII. Great! I like rivers.",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "II – III – I",
+    "III – I – II"
+   ],
+   "a": "Önce soru sorulur, sonra cevap gelir, en son “Harika!” denir.",
+   "zor": true
+  },
+  {
+   "s": "“Field” ne demektir?",
+   "sec": [
+    "tarla",
+    "ambar",
+    "ırmak",
+    "çatı"
+   ],
+   "a": "Field tarladır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌽🌽🌽"
+   }
+  },
+  {
+   "s": "Ahşap ev İngilizcede nasıl söylenir?",
+   "sec": [
+    "a wooden house",
+    "a stone house",
+    "a red house",
+    "a small house"
+   ],
+   "a": "Wooden ahşap demektir."
+  },
+  {
+   "s": "Çiçekleri nerede görürsün?",
+   "sec": [
+    "in the garden",
+    "in the stable",
+    "in the barn",
+    "in the river"
+   ],
+   "a": "Bahçe = garden.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷🌻🌷"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ in a farmhouse.”",
+   "sec": [
+    "lives",
+    "live",
+    "living",
+    "is live"
+   ],
+   "a": "She ile -s gelir: She lives."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Is there a stable?\nB: No, there ____.",
+   "sec": [
+    "isn't",
+    "is",
+    "aren't",
+    "doesn't"
+   ],
+   "a": "Cevap No ile başlıyor ve bir ahır soruluyor: No, there isn't."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Are there any ____ in the garden?”",
+   "sec": [
+    "trees",
+    "tree",
+    "a tree",
+    "one tree"
+   ],
+   "a": "Are there any sözcüklerinden sonra çoğul gelir: trees."
+  },
+  {
+   "s": "Traktör evin önünde. Hangisi doğru?",
+   "sec": [
+    "The tractor is in front of the house.",
+    "The tractor is behind the house.",
+    "The tractor is in the house.",
+    "The tractor is on the house."
+   ],
+   "a": "Önünde = in front of, arkasında = behind."
+  },
+  {
+   "s": "“Köyde tepe yok.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "There isn't a hill in the village.",
+    "There is a hill in the village.",
+    "Is there a hill in the village?",
+    "There aren't a hill in the village."
+   ],
+   "a": "Bir tepe yok: There isn't a hill."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: there / barn / is / a / ?",
+   "sec": [
+    "Is there a barn?",
+    "There a barn is?",
+    "Is a barn there is?",
+    "A barn there is?"
+   ],
+   "a": "Soruda is başa gelir: Is there a barn?",
+   "zor": true
+  },
+  {
+   "s": "Grafik köyde neyden kaç tane olduğunu gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "There are nine cottages.",
+    "There are nine barns.",
+    "There aren't any barns.",
+    "There are four cottages."
+   ],
+   "a": "Cottages 9, barns 4, farmhouses 2.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "In the village",
+    "veri": [
+     [
+      "cottages",
+      9
+     ],
+     [
+      "barns",
+      4
+     ],
+     [
+      "farmhouses",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My uncle live in a small village.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "live → lives",
+    "My → I",
+    "in → on",
+    "small → smalls"
+   ],
+   "a": "My uncle tek kişidir, he gibi: lives.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Baran's house is wooden. The roof is green. Azra's house is stone. The roof is red.”\nHangisi doğrudur?",
+   "sec": [
+    "Baran's house has got a green roof.",
+    "Azra's house is wooden.",
+    "Baran's house is stone.",
+    "Azra's house has got a green roof."
+   ],
+   "a": "Baran’ın evi ahşap ve çatısı yeşil.",
+   "zor": true
+  },
+  {
+   "s": "Bahçeye buradan girilir. Hangisi?",
+   "sec": [
+    "gate",
+    "roof",
+    "hill",
+    "field"
+   ],
+   "a": "Bahçe kapısı = gate.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶 ➡️ 🚪 ➡️ 🌷"
+   }
+  },
+  {
+   "s": "“Barn” ne için kullanılır?",
+   "sec": [
+    "saman ve ekin koymak",
+    "balık tutmak",
+    "ders çalışmak",
+    "araba yıkamak"
+   ],
+   "a": "Barn ambardır. Saman ve ekin burada durur."
+  },
+  {
+   "s": "“Tepe” İngilizcede nasıl söylenir?",
+   "sec": [
+    "hill",
+    "field",
+    "river",
+    "village"
+   ],
+   "a": "Hill tepedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛰️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There ____ any horses in the stable.”",
+   "sec": [
+    "aren't",
+    "isn't",
+    "is",
+    "doesn't"
+   ],
+   "a": "Horses birden çok: There aren't any horses, yani hiç at yok."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Are there any flowers?\nB: Yes, there ____.",
+   "sec": [
+    "are",
+    "is",
+    "aren't",
+    "do"
+   ],
+   "a": "Are there ile sorulan soruya Yes, there are denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷🌷🌷"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ do you live?\nB: I live in a cottage.",
+   "sec": [
+    "Where",
+    "Who",
+    "When",
+    "How many"
+   ],
+   "a": "Cevap bir yer. Yeri Where ile sorarız."
+  },
+  {
+   "s": "“It is an old farmhouse.” ne demektir?",
+   "sec": [
+    "O eski bir çiftlik evi.",
+    "O yeni bir çiftlik evi.",
+    "O eski bir ambar.",
+    "O büyük bir çiftlik."
+   ],
+   "a": "Old eski, farmhouse çiftlik evi demektir."
+  },
+  {
+   "s": "Resimde hangisi **yok**?",
+   "sec": [
+    "a tractor",
+    "a house",
+    "a tree",
+    "a horse"
+   ],
+   "a": "Resimde ev, ağaç ve at var. Traktör yok: There isn't a tractor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🌳 🐎"
+   }
+  },
+  {
+   "s": "Metni oku: “There are three houses. The stone house is next to the river. The wooden house is on the hill. The small cottage is behind the barn.”\nTepedeki ev hangisi?",
+   "sec": [
+    "the wooden house",
+    "the stone house",
+    "the small cottage",
+    "the barn"
+   ],
+   "a": "The wooden house is on the hill: Ahşap ev tepede.",
+   "zor": true
+  },
+  {
+   "s": "Elif evini anlatıyor: “There are flowers in the garden. There are two trees. There isn't a tractor.”\nHangi resim Elif’in evi olabilir?",
+   "sec": [
+    "🏠 🌷 🌳🌳",
+    "🏠 🌷 🌳🌳🌳",
+    "🏠 🌷 🚜 🌳🌳",
+    "🏠 🚜 🌳"
+   ],
+   "a": "Çiçek ve iki ağaç olmalı, traktör olmamalı.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nA: Is there a river in your village?\nB: ____ We swim in it every summer.",
+   "sec": [
+    "Yes, there is.",
+    "No, there isn't.",
+    "Yes, there are.",
+    "Yes, I do."
+   ],
+   "a": "Her yaz içinde yüzüyorlar, demek ki ırmak var.",
+   "zor": true
+  },
+  {
+   "s": "Grafiğe bak. Hangi soruya “No, there aren't.” diye cevap verilir?",
+   "sec": [
+    "Are there any goats?",
+    "Are there any horses?",
+    "Are there any cows?",
+    "Are there any hens?"
+   ],
+   "a": "Goats sütunu 0: hiç keçi yok.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "In the barn",
+    "veri": [
+     [
+      "horses",
+      2
+     ],
+     [
+      "cows",
+      5
+     ],
+     [
+      "goats",
+      0
+     ],
+     [
+      "hens",
+      7
+     ]
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

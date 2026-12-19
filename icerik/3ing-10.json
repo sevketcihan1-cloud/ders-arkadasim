@@ -1,0 +1,862 @@
+{
+ "id": "3ing-10",
+ "ad": "My Family (Ailem)",
+ "simge": "👪",
+ "ozet": "Aile üyelerini İngilizce tanıtır, yaşlarını ve doğum günlerini sorup söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Aile fotoğrafını arkadaşına gösteriyorsun. O da merak ediyor: “Who is she?” (O kim?) Bu konuda ailendeki kişileri **İngilizce tanıtmayı** öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "👵👴 👩👨 👧👦 👶"
+   },
+   "alt": "Büyükanne, büyükbaba, anne, baba, çocuklar ve bebek"
+  },
+  {
+   "t": "baslik",
+   "m": "Bu benim ailem"
+  },
+  {
+   "t": "p",
+   "m": "Birini tanıtırken **This is my …** deriz. This is my mother. (Bu benim annem.) This is my father. (Bu benim babam.) Sonra adını ekleriz."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "Tanıtma",
+    "Adı"
+   ],
+   "sat": [
+    [
+     "kız ya da kadın",
+     "**She** is my aunt.",
+     "**Her** name is Ayla."
+    ],
+    [
+     "erkek",
+     "**He** is my uncle.",
+     "**His** name is Murat."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Türkçesi: O benim teyzem, adı Ayla. O benim amcam, adı Murat. İngilizcede **aunt** hem teyze hem hala, **uncle** hem amca hem dayı demektir. Bir de şunu ekle: My grandfather is old. (Büyükbabam yaşlı.) My aunt is **young**. (Teyzem genç.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Kaç yaşında? Doğum günü ne zaman?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "How old is your sister? – She is ten years old. (Kız kardeşin kaç yaşında? – On yaşında.)",
+    "How old are you? – I am nine. (Sen kaç yaşındasın? – Dokuz.)",
+    "When is her birthday? – It is in May. (Onun doğum günü ne zaman? – Mayısta.)"
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "A: Who is he? (O kim?)\nB: He is my cousin, Baran. (O benim kuzenim Baran.)\nA: How old is he? (Kaç yaşında?)\nB: He is eight. (Sekiz yaşında.)\nA: When is his birthday? (Doğum günü ne zaman?)\nB: It is in June. (Haziranda.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Who is she?",
+     "She is my cousin.",
+     "How old is she?",
+     "She is seven."
+    ]
+   },
+   "alt": "Önce kim olduğu, sonra yaşı sorulan konuşma"
+  },
+  {
+   "t": "p",
+   "m": "Sahibini söylerken adın sonuna **'s** gelir: Elif's brother (Elif’in erkek kardeşi), my father's sister (babamın kız kardeşi)."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kız için **she** ve **her**, erkek için **he** ve **his**. İkisini çift çift ezberle: she–her, he–his."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "👵",
+   "en": "grandmother",
+   "tr": "büyükanne",
+   "c": "My grandmother is in the garden.",
+   "ct": "Büyükannem bahçede."
+  },
+  {
+   "s": "👴",
+   "en": "grandfather",
+   "tr": "büyükbaba",
+   "c": "His grandfather is old.",
+   "ct": "Onun büyükbabası yaşlı."
+  },
+  {
+   "s": "👩",
+   "en": "mother",
+   "tr": "anne",
+   "c": "My mother is a teacher.",
+   "ct": "Annem öğretmen."
+  },
+  {
+   "s": "👨",
+   "en": "father",
+   "tr": "baba",
+   "c": "Her father is tall.",
+   "ct": "Onun babası uzun boylu."
+  },
+  {
+   "s": "👫",
+   "en": "parents",
+   "tr": "anne ve baba",
+   "c": "My parents are at home.",
+   "ct": "Annem ve babam evde."
+  },
+  {
+   "s": "👦",
+   "en": "brother",
+   "tr": "erkek kardeş",
+   "c": "My brother is six.",
+   "ct": "Erkek kardeşim altı yaşında."
+  },
+  {
+   "s": "👧",
+   "en": "sister",
+   "tr": "kız kardeş",
+   "c": "This is my sister.",
+   "ct": "Bu benim kız kardeşim."
+  },
+  {
+   "s": "👩‍🦰",
+   "en": "aunt",
+   "tr": "teyze, hala",
+   "c": "My aunt is thirty years old.",
+   "ct": "Teyzem otuz yaşında."
+  },
+  {
+   "s": "🧔",
+   "en": "uncle",
+   "tr": "amca, dayı",
+   "c": "He is my uncle.",
+   "ct": "O benim amcam."
+  },
+  {
+   "s": "🧒",
+   "en": "cousin",
+   "tr": "kuzen",
+   "c": "My cousin is nine.",
+   "ct": "Kuzenim dokuz yaşında."
+  },
+  {
+   "s": "👨‍👦",
+   "en": "son",
+   "tr": "oğul",
+   "c": "Their son is ten.",
+   "ct": "Onların oğlu on yaşında."
+  },
+  {
+   "s": "👩‍👧",
+   "en": "daughter",
+   "tr": "kız evlat",
+   "c": "Their daughter is seven.",
+   "ct": "Onların kızı yedi yaşında."
+  },
+  {
+   "s": "👶",
+   "en": "baby",
+   "tr": "bebek",
+   "c": "The baby is very small.",
+   "ct": "Bebek çok küçük."
+  },
+  {
+   "s": "👯",
+   "en": "twins",
+   "tr": "ikizler",
+   "c": "Ali and Can are twins.",
+   "ct": "Ali ve Can ikizler."
+  },
+  {
+   "s": "🌳",
+   "en": "family tree",
+   "tr": "aile ağacı",
+   "c": "This is my family tree.",
+   "ct": "Bu benim aile ağacım."
+  },
+  {
+   "s": "🌱",
+   "en": "young",
+   "tr": "genç",
+   "c": "My aunt is young.",
+   "ct": "Halam genç."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Aile ağacını çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda ağaç çiz. Buna **family tree** (aile ağacı) denir. En üste büyükleri, ortaya anne babaları, en alta çocukları yaz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "👵 👴\n⬇️\n👩 👨 👩‍🦰\n⬇️\n👧 👦 👶"
+     },
+     "alt": "Üç katlı aile ağacı: üstte büyükanne ve büyükbaba, ortada anne, baba ve teyze, altta çocuklar"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kat",
+      "İngilizce",
+      "Türkçe"
+     ],
+     "sat": [
+      [
+       "üst",
+       "grandmother, grandfather",
+       "büyükanne, büyükbaba"
+      ],
+      [
+       "orta",
+       "mother, father, aunt, uncle",
+       "anne, baba, teyze / hala, amca / dayı"
+      ],
+      [
+       "alt",
+       "brother, sister, cousin",
+       "erkek kardeş, kız kardeş, kuzen"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Orta kat, alt kata bakıp konuşur: “He is my **son**.” (O benim oğlum.) “She is my **daughter**.” (O benim kızım.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Her kişinin yanına bir cümle yaz: This is my … Ağacın hem resim hem İngilizce olur."
+    }
+   ],
+   "soru": {
+    "s": "Aile ağacında annenin kız kardeşine İngilizce ne dersin?",
+    "sec": [
+     "aunt",
+     "uncle",
+     "daughter"
+    ],
+    "a": "Annenin kız kardeşi teyzedir: aunt."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir’in doğum günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir’in evi bugün kalabalık. Sınıf arkadaşı Umut herkesi merak ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: Who is she? (O kim?)\nNehir: She is my grandmother. (O benim büyükannem.)\nUmut: Who is the baby? (Bebek kim?)\nNehir: He is my cousin, Efe. (O benim kuzenim Efe.)\nUmut: How old is he? (Kaç yaşında?)\nNehir: He is one year old. (Bir yaşında.)"
+    },
+    {
+     "t": "p",
+     "m": "Kapı çalıyor, aynı yüzlü iki kız giriyor. Nehir gülüyor: “They are my sisters. They are twins!” (Onlar benim kız kardeşlerim. İkizler!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evdeki bir fotoğrafı eline al, üç kişiyi İngilizce tanıt."
+    }
+   ],
+   "soru": {
+    "s": "Nehir’in kuzeni Efe kaç yaşında?",
+    "sec": [
+     "one",
+     "seven",
+     "ten"
+    ],
+    "a": "Nehir “He is one year old.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “o” tek sözcüktür. İngilizcede kız ve erkek için ayrı söylenir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "Kız / kadın",
+      "Erkek"
+     ],
+     "sat": [
+      [
+       "O yedi yaşında.",
+       "**She** is seven.",
+       "**He** is seven."
+      ],
+      [
+       "Onun adı Deniz.",
+       "**Her** name is Deniz.",
+       "**His** name is Deniz."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha var: Türkçede “kuzen**im**” deriz, “benim” sona eklenir. İngilizcede **my** başa gelir: **my** cousin."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "my mother = annem",
+      "my parents = annem ve babam",
+      "my brother = erkek kardeşim"
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Deniz adı kız da olabilir erkek de. Ama İngilizce cümledeki her ya da his sana hemen söyler!"
+    }
+   ],
+   "soru": {
+    "s": "“Her name is Deniz.” cümlesindeki Deniz kimdir?",
+    "sec": [
+     "kız",
+     "erkek",
+     "bilinmez"
+    ],
+    "a": "Her, kız ya da kadın için kullanılır."
+   }
+  }
+ ],
+ "derin": [
+  "Türkçede amca, dayı, teyze, hala diye ayrı ayrı sözcüklerimiz var. İngilizcede ise amca da dayı da **uncle**, teyze de hala da **aunt** olur. Hangisi olduğunu anlatmak istersen eklersin: my mother's sister, yani annemin kız kardeşi.",
+  "İngilizcede yaş söylerken **am, is, are** kullanılır: I am nine. Türkçede de “dokuz yaşında**yım**” deriz. İki dil de yaşı, insanın nasıl olduğunu anlatır gibi söyler. “years old” demesen de olur, sayı yeter.",
+  "**Parents** sözcüğü anneyi ve babayı birlikte anlatır. Tek sözcükle iki kişi! Bu yüzden arkasından are gelir: My parents are at home. Tek kişiden söz ederken mother ya da father dersin.",
+  "**Cousin** sözcüğü hem kız hem erkek kuzen için aynıdır. Kız mı erkek mi olduğunu sonraki cümledeki she ya da he gösterir. Cümleleri birlikte okumak bu yüzden önemlidir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bu benim büyükbabam.” cümlesini kuralım.",
+   "adimlar": [
+    "Birini tanıtıyoruz: This is …",
+    "“Benim” = my. Başa gelir: my …",
+    "Büyükbaba = grandfather."
+   ],
+   "sonuc": "This is my grandfather."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “This is my sister. His name is Azra.”",
+   "adimlar": [
+    "sister, kız kardeş demek.",
+    "His erkek için kullanılır. Kız için Her gerekir."
+   ],
+   "sonuc": "This is my sister. Her name is Azra. (Bu benim kız kardeşim. Adı Azra.)"
+  },
+  {
+   "soru": "Cevaba bakıp soruyu bulalım:\nA: ____\nB: He is eleven years old.",
+   "adimlar": [
+    "Cevapta bir yaş var: on bir.",
+    "Yaşı How old ile sorarız.",
+    "Cevap he ile başlıyor, soruda da he olur."
+   ],
+   "sonuc": "How old is he? (O kaç yaşında?)"
+  },
+  {
+   "soru": "Metni oku: “I am Kerem. My father's brother is Ali. Ali's daughter is Ela. Ela is eight.” Ela, Kerem’in nesi olur?",
+   "adimlar": [
+    "Babanın erkek kardeşi: Ali, Kerem’in amcası, yani uncle.",
+    "Ela, Ali’nin kızı, yani daughter.",
+    "Amcanın kızı kuzendir."
+   ],
+   "sonuc": "Ela is Kerem's cousin. (Ela, Kerem’in kuzeni.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“She is my brother.”",
+   "dogru": "Brother erkek kardeştir. Erkek için **he** deriz: **He** is my brother."
+  },
+  {
+   "yanlis": "“I have nine years old.”",
+   "dogru": "Yaş söylerken have kullanılmaz: I **am** nine years old."
+  },
+  {
+   "yanlis": "“He is seven year old.”",
+   "dogru": "Birden büyük yaşta **years** denir: He is seven **years** old."
+  },
+  {
+   "yanlis": "“This is Elif brother.”",
+   "dogru": "“Elif’in” derken 's gerekir: This is Elif**'s** brother."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki kişiye İngilizcede ne denir?",
+   "sec": [
+    "grandmother",
+    "grandfather",
+    "brother",
+    "uncle"
+   ],
+   "a": "Büyükanne = grandmother.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵"
+   }
+  },
+  {
+   "s": "“Brother” ne demektir?",
+   "sec": [
+    "erkek kardeş",
+    "kız kardeş",
+    "büyükbaba",
+    "kuzen"
+   ],
+   "a": "Brother erkek kardeştir. Kız kardeş sister olur."
+  },
+  {
+   "s": "Babanın erkek kardeşine İngilizcede ne denir?",
+   "sec": [
+    "uncle",
+    "aunt",
+    "son",
+    "daughter"
+   ],
+   "a": "Amca da dayı da uncle olur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This is my sister. ____ name is Elif.”",
+   "sec": [
+    "Her",
+    "His",
+    "She",
+    "He"
+   ],
+   "a": "Sister kızdır, adı için her name deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How old ____ your brother?”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "have"
+   ],
+   "a": "Tek kişiyi sorarken is kullanılır: How old is …?"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ is he?\nB: He is my uncle.",
+   "sec": [
+    "Who",
+    "When",
+    "How old",
+    "Where"
+   ],
+   "a": "Cevap kim olduğunu söylüyor. Kişiyi who ile sorarız."
+  },
+  {
+   "s": "Resimdeki çocuklar aynı gün doğdu. Onlara İngilizcede ne denir?",
+   "sec": [
+    "twins",
+    "parents",
+    "uncles",
+    "aunts"
+   ],
+   "a": "Twins ikizler demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶👶 🎂"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I am nine ____ old.”",
+   "sec": [
+    "years",
+    "year",
+    "birthday",
+    "young"
+   ],
+   "a": "Yaş söylerken years old deriz: nine years old."
+  },
+  {
+   "s": "Metni oku: “I am Deniz. My brother is Can. He is five. My sister is Ece. She is eleven.”\nBeş yaşında olan kim?",
+   "sec": [
+    "Can",
+    "Ece",
+    "Deniz",
+    "Deniz's mother"
+   ],
+   "a": "My brother is Can. He is five. Yani beş yaşında olan Can.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. She is eight.\nII. Who is she?\nIII. She is my cousin.\nIV. How old is she?",
+   "sec": [
+    "II – III – IV – I",
+    "II – I – IV – III",
+    "IV – III – II – I",
+    "III – II – I – IV"
+   ],
+   "a": "Önce kim olduğu sorulur ve söylenir. Sonra yaşı sorulur ve söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik üç çocuğun yaşını gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "Baran is nine.",
+    "Azra is nine.",
+    "Umut is six.",
+    "Baran is twelve."
+   ],
+   "a": "Baran’ın sütunu 9’da. Azra 6, Umut 12 yaşında.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "How old?",
+    "veri": [
+     [
+      "Azra",
+      6
+     ],
+     [
+      "Baran",
+      9
+     ],
+     [
+      "Umut",
+      12
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He is my father.",
+    "She is my father.",
+    "He is my mother.",
+    "She is my uncle."
+   ],
+   "a": "Father erkektir, he kullanılır. Mother için she, uncle için he gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki kişiye İngilizcede ne denir?",
+   "sec": [
+    "baby",
+    "father",
+    "aunt",
+    "grandfather"
+   ],
+   "a": "Baby bebek demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 🍼"
+   }
+  },
+  {
+   "s": "“Parents” kimlerdir?",
+   "sec": [
+    "anne ve baba",
+    "iki kardeş",
+    "teyze ve hala",
+    "iki kuzen"
+   ],
+   "a": "Parents anneyi ve babayı birlikte anlatır."
+  },
+  {
+   "s": "“Büyükbabam” İngilizcede nasıl söylenir?",
+   "sec": [
+    "my grandfather",
+    "my grandmother",
+    "his grandfather",
+    "my uncle"
+   ],
+   "a": "Benim = my, büyükbaba = grandfather."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My uncle is Ali. ____ is thirty years old.”",
+   "sec": [
+    "He",
+    "She",
+    "They",
+    "It"
+   ],
+   "a": "Uncle erkektir, yerine he gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧔"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Elif and Ela ____ twins.”",
+   "sec": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "a": "Elif ve Ela iki kişi. İki kişi için are kullanılır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ is your birthday?\nB: It is in July.",
+   "sec": [
+    "When",
+    "Who",
+    "How old",
+    "Where"
+   ],
+   "a": "Cevap bir ay söylüyor. Zamanı when ile sorarız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 📅 ❓"
+   }
+  },
+  {
+   "s": "“Kızım yedi yaşında.” diyen bir anne İngilizce ne söyler?",
+   "sec": [
+    "My daughter is seven.",
+    "My son is seven.",
+    "My sister is seven.",
+    "My daughter is ten."
+   ],
+   "a": "Kız evlat = daughter, yedi = seven."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: my / is / aunt / this",
+   "sec": [
+    "This is my aunt.",
+    "This my is aunt.",
+    "My this is aunt.",
+    "Is aunt this my."
+   ],
+   "a": "Tanıtırken This is my … deriz."
+  },
+  {
+   "s": "Aile ağacına bak: Ayşe is Nehir's mother. Murat is Ayşe's brother.\nMurat, Nehir’in nesi olur?",
+   "sec": [
+    "uncle",
+    "father",
+    "cousin",
+    "son"
+   ],
+   "a": "Annenin erkek kardeşi dayıdır: uncle.",
+   "zor": true
+  },
+  {
+   "s": "Hangi soru ile cevap birbirine **uymaz**?",
+   "sec": [
+    "Who is she? – She is nine.",
+    "How old is he? – He is ten.",
+    "Who is he? – He is my son.",
+    "When is her birthday? – In May."
+   ],
+   "a": "Who kişiyi sorar. She is nine ise yaş söyler, bu yüzden uymaz.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “This is my family tree. My grandmother is Sevgi. She is in the garden. My grandfather is Hasan. He is at home.”\nBahçede kim var?",
+   "sec": [
+    "the grandmother",
+    "the grandfather",
+    "the mother",
+    "the aunt"
+   ],
+   "a": "My grandmother is Sevgi. She is in the garden. Bahçedeki kişi büyükanne.",
+   "zor": true
+  },
+  {
+   "s": "Azra, erkek kardeşini tanıtıyor. Hangi ikisi birlikte doğru olur?",
+   "sec": [
+    "This is my brother. His name is Efe.",
+    "This is my brother. Her name is Efe.",
+    "This is my sister. His name is Efe.",
+    "This is my brother. She is Efe."
+   ],
+   "a": "Erkek kardeş = brother, onun adı = his name.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👉 👦"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Cousin” ne demektir?",
+   "sec": [
+    "kuzen",
+    "komşu",
+    "bebek",
+    "oğul"
+   ],
+   "a": "Teyze, hala, amca ya da dayının çocuğu cousin olur."
+  },
+  {
+   "s": "Hangisi kız ya da kadın için söylenir?",
+   "sec": [
+    "aunt",
+    "uncle",
+    "son",
+    "father"
+   ],
+   "a": "Aunt teyze ya da haladır. Ötekiler erkek için söylenir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This is my brother. ____ name is Kerem.”",
+   "sec": [
+    "His",
+    "Her",
+    "He",
+    "She"
+   ],
+   "a": "Brother erkektir: his name.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: How old are you?\nB: I ____ ten.",
+   "sec": [
+    "am",
+    "is",
+    "are",
+    "have"
+   ],
+   "a": "I ile am kullanılır. Yaş söylerken have denmez."
+  },
+  {
+   "s": "“Old” sözcüğünün tersi hangisidir?",
+   "sec": [
+    "young",
+    "tall",
+    "small",
+    "big"
+   ],
+   "a": "Old yaşlı, young genç demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👴 ↔️ 👶"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Umut is ____ brother.”",
+   "sec": [
+    "Elif's",
+    "Elif",
+    "Elif is",
+    "she"
+   ],
+   "a": "Elif’in erkek kardeşi = Elif's brother."
+  },
+  {
+   "s": "“Onlar benim annem ve babam.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "They are my parents.",
+    "They are my twins.",
+    "She is my parents.",
+    "They are my cousins."
+   ],
+   "a": "Onlar = they, annem ve babam = my parents."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Who is she?\nB: ____",
+   "sec": [
+    "She is my sister.",
+    "She is twelve.",
+    "It is in March.",
+    "He is my brother."
+   ],
+   "a": "Who is she? sorusuna kim olduğunu söyleyerek cevap veririz.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 ❓"
+   }
+  },
+  {
+   "s": "Metni oku: “Ali and Sevda have got two children. Their son is Mert. Their daughter is Defne. Mert is twelve. Defne is nine.”\nHangisi doğrudur?",
+   "sec": [
+    "Defne is Mert's sister.",
+    "Mert is Ali's brother.",
+    "Sevda is Mert's aunt.",
+    "Defne is twelve."
+   ],
+   "a": "Mert ve Defne aynı anne babanın çocukları. Defne, Mert’in kız kardeşi.",
+   "zor": true
+  },
+  {
+   "s": "Grafiğe bak. “My sister is eight. My brother is ten. My cousin is four.” diyen çocuğun kuzeni hangisi?",
+   "sec": [
+    "Ece",
+    "Can",
+    "Ela",
+    "Can and Ela"
+   ],
+   "a": "Kuzen dört yaşında. Grafikte dört yaşında olan Ece.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "How old?",
+    "veri": [
+     [
+      "Ela",
+      8
+     ],
+     [
+      "Can",
+      10
+     ],
+     [
+      "Ece",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My grandmother is in the kitchen. He is making a cake.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "He → She",
+    "My → I",
+    "in → on",
+    "is → are"
+   ],
+   "a": "Grandmother kadındır, yerine she gelir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nA: Is he your father?\nB: ____ He is my uncle.",
+   "sec": [
+    "No, he isn't.",
+    "Yes, he is.",
+    "No, she isn't.",
+    "Yes, I am."
+   ],
+   "a": "Ardından “O benim amcam” diyor. Demek ki babası değil: No, he isn't.",
+   "zor": true
+  }
+ ]
+}

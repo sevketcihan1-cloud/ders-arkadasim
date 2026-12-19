@@ -1,0 +1,934 @@
+{
+ "id": "3ing-17",
+ "ad": "I Like Apples (Sevdiğim Yiyecekler)",
+ "simge": "🍎",
+ "ozet": "Sevdiğin ve sevmediğin meyve sebzeleri İngilizce söyler, arkadaşına da sorarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "En sevdiğin meyve hangisi? Elma mı, çilek mi? Bu konuda **sevdiğini** ve **sevmediğini** İngilizce söyleyeceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎 🍌 🍊 🍓 🍇 🍉 🍒 🍋"
+   },
+   "alt": "Meyveler: elma, muz, portakal, çilek, üzüm, karpuz, kiraz, limon"
+  },
+  {
+   "t": "baslik",
+   "m": "Severim, sevmem"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "I (ben)",
+    "She / He (o)"
+   ],
+   "sat": [
+    [
+     "🙂",
+     "I **like** apples.",
+     "She **likes** apples."
+    ],
+    [
+     "🙁",
+     "I **don't like** lemons.",
+     "He **doesn't like** lemons."
+    ],
+    [
+     "?",
+     "**Do** you like apples?",
+     "**Does** she like apples?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Türkçesi: Elma severim / sever. Limon sevmem / sevmez. Elma sever misin / sever mi?"
+  },
+  {
+   "t": "p",
+   "m": "Çok seviyorsan **love**, hiç sevmiyorsan **hate** dersin: I love cherries! (Kirazı çok severim!) I hate onions! (Soğandan nefret ederim!)"
+  },
+  {
+   "t": "baslik",
+   "m": "Birini değil hepsini"
+  },
+  {
+   "t": "p",
+   "m": "“Elma severim” derken bütün elmaları düşünürüz. Bu yüzden sona **-s** gelir: I like apple**s**. Bazı sözcüklerin sonu değişir: tomato → tomato**es**, potato → potato**es**, cherry → cherr**ies**, strawberry → strawberr**ies**. Fruit ve watermelon ise genelde eksiz kalır: I like fruit."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🥕 🍅 🥔 🥒"
+   },
+   "alt": "Sebzeler: havuç, domates, patates, salatalık"
+  },
+  {
+   "t": "ornek",
+   "m": "A: Do you like carrots? (Havuç sever misin?)\nB: Yes, I do. (Evet.)\nA: Do you like cucumbers? (Salatalık sever misin?)\nB: No, I don't. My favourite vegetable is the potato. (Hayır. En sevdiğim sebze patates.)"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**fruit** = meyve: My favourite fruit is the banana. (En sevdiğim meyve muz.)",
+    "**vegetable** = sebze: Carrots are vegetables. (Havuç bir sebzedir.)"
+   ]
+  },
+  {
+   "t": "ipucu",
+   "m": "Kısa cevapta like demeye gerek yok: Yes, I **do**. / No, I **don't**. She için: Yes, she **does**. / No, she **doesn't**."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🍎",
+   "en": "apple",
+   "tr": "elma",
+   "c": "I like apples.",
+   "ct": "Elma severim."
+  },
+  {
+   "s": "🍌",
+   "en": "banana",
+   "tr": "muz",
+   "c": "The banana is yellow.",
+   "ct": "Muz sarı."
+  },
+  {
+   "s": "🍊",
+   "en": "orange",
+   "tr": "portakal",
+   "c": "Do you like oranges?",
+   "ct": "Portakal sever misin?"
+  },
+  {
+   "s": "🍓",
+   "en": "strawberry",
+   "tr": "çilek",
+   "c": "There is a strawberry on my plate.",
+   "ct": "Tabağımda bir çilek var."
+  },
+  {
+   "s": "🍇",
+   "en": "grapes",
+   "tr": "üzüm",
+   "c": "She likes grapes.",
+   "ct": "O üzüm sever."
+  },
+  {
+   "s": "🍉",
+   "en": "watermelon",
+   "tr": "karpuz",
+   "c": "The watermelon is very big.",
+   "ct": "Karpuz çok büyük."
+  },
+  {
+   "s": "🍒",
+   "en": "cherry",
+   "tr": "kiraz",
+   "c": "This cherry is red.",
+   "ct": "Bu kiraz kırmızı."
+  },
+  {
+   "s": "🍋",
+   "en": "lemon",
+   "tr": "limon",
+   "c": "I don't like lemons.",
+   "ct": "Limon sevmem."
+  },
+  {
+   "s": "🥕",
+   "en": "carrot",
+   "tr": "havuç",
+   "c": "Rabbits like carrots.",
+   "ct": "Tavşanlar havuç sever."
+  },
+  {
+   "s": "🍅",
+   "en": "tomato",
+   "tr": "domates",
+   "c": "The tomato is red.",
+   "ct": "Domates kırmızı."
+  },
+  {
+   "s": "🥔",
+   "en": "potato",
+   "tr": "patates",
+   "c": "He likes potatoes.",
+   "ct": "O patates sever."
+  },
+  {
+   "s": "🥒",
+   "en": "cucumber",
+   "tr": "salatalık",
+   "c": "The cucumber is green.",
+   "ct": "Salatalık yeşil."
+  },
+  {
+   "s": "🧅",
+   "en": "onion",
+   "tr": "soğan",
+   "c": "My sister doesn't like onions.",
+   "ct": "Kız kardeşim soğan sevmez."
+  },
+  {
+   "s": "🧺",
+   "en": "fruit",
+   "tr": "meyve",
+   "c": "I eat fruit every day.",
+   "ct": "Her gün meyve yerim."
+  },
+  {
+   "s": "🥦",
+   "en": "vegetable",
+   "tr": "sebze",
+   "c": "A carrot is a vegetable.",
+   "ct": "Havuç bir sebzedir."
+  },
+  {
+   "s": "⭐",
+   "en": "favourite",
+   "tr": "en sevilen",
+   "c": "My favourite fruit is the apple.",
+   "ct": "En sevdiğim meyve elma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Gülen ve üzgün yüz tablosu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki sütun çiz. Birinin üstüne gülen yüz, öbürüne üzgün yüz koy. Yiyecekleri yerleştir, sonra oku."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "Azra",
+      "b": "Kerem",
+      "ayriA": [
+       "bananas",
+       "grapes"
+      ],
+      "ayriB": [
+       "tomatoes"
+      ],
+      "ortak": [
+       "apples"
+      ]
+     },
+     "alt": "Azra muz ve üzüm, Kerem domates sever; ikisi de elma sever"
+    },
+    {
+     "t": "p",
+     "m": "Çizimi okuyalım: Azra likes bananas. (Azra muz sever.) Kerem likes tomatoes. (Kerem domates sever.) They like apples. (İkisi de elma sever.)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "like",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "apples",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "O",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "likes",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "apples",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Onlar",
+        "parca": [
+         {
+          "m": "They",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "like",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "apples",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle: I like apples, She likes apples, They like apples"
+    },
+    {
+     "t": "ipucu",
+     "m": "Aynı çizimi sen ve en yakın arkadaşın için yap. Ortada ne çıktı?"
+    }
+   ],
+   "soru": {
+    "s": "Çizimde Azra ile Kerem’in ikisi de neyi sever?",
+    "sec": [
+     "apples",
+     "grapes",
+     "tomatoes"
+    ],
+    "a": "Ortadaki bölümde apples yazıyor."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Pazarda",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir büyükannesiyle pazarda. Tezgâhlar renk renk."
+    },
+    {
+     "t": "ornek",
+     "m": "Grandmother: Do you like cherries, Nehir? (Kiraz sever misin Nehir?)\nNehir: Yes, I do! I love cherries! (Evet! Kirazı çok severim!)\nGrandmother: Does your brother like cherries? (Kardeşin kiraz sever mi?)\nNehir: No, he doesn't. He likes watermelon. (Hayır. O karpuz sever.)"
+    },
+    {
+     "t": "p",
+     "m": "Büyükannesi hem kiraz hem karpuz alıyor. Nehir karpuzu görünce gülüyor: “It is very big!” (Çok büyük!) Eve dönerken torbaları birlikte taşıyorlar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Pazarda ya da mutfakta gördüğün her meyve için like ya da don't like de."
+    }
+   ],
+   "soru": {
+    "s": "Nehir’in kardeşi ne sever?",
+    "sec": [
+     "watermelon",
+     "cherries",
+     "apples"
+    ],
+    "a": "Nehir “He likes watermelon.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Elma severim” deriz: önce elma, sonra sevmek. İngilizcede sıra değişir: önce **like**, sonra elma."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Elma **severim**.",
+       "I **like** apples."
+      ],
+      [
+       "Limon **sevmem**.",
+       "I **don't like** lemons."
+      ],
+      [
+       "Muz **sever misin**?",
+       "**Do you like** bananas?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha: Türkçede “elma” tek gibi durur. İngilizcede genel olarak söz ederken çoğu yiyecekte **-s** gerekir: apples, lemons, bananas."
+    },
+    {
+     "t": "p",
+     "m": "Öğrenme oyunu: Yiyecekleri renge göre grupla. Red: apple, strawberry, cherry, tomato. Yellow: banana, lemon. Green: cucumber. Renk, sözcüğü aklına getirir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Cümleyi kurarken önce yüzünü düşün: 🙂 like, 🙁 don't like."
+    }
+   ],
+   "soru": {
+    "s": "“Limon sevmem.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "I don't like lemons.",
+     "I like lemons.",
+     "Do I like lemons?"
+    ],
+    "a": "Sevmem = I don't like."
+   }
+  }
+ ],
+ "derin": [
+  "**Orange** hem portakal hem turuncu demektir. Türkçede de benzer bir durum var: “turuncu” sözcüğü “turunç” denen meyveden gelir. Meyveler renklere ad vermiş!",
+  "Domates sebze mi, meyve mi? Mutfakta onu sebze sayarız, salataya koyarız. Bitkileri inceleyen bilim insanları ise içinde tohum olduğu için meyve der. Biz derste mutfaktaki gibi düşünüyoruz.",
+  "**Like, love, hate** birer duygu merdiveni gibidir. En altta hate (nefret etmek), sonra don't like (sevmemek), sonra like (sevmek), en üstte love (çok sevmek) durur.",
+  "Arkadaşının sevmediği bir yiyeceği sen sevebilirsin. “I like onions” diyene gülmek yerine “Really? I don't!” (Gerçekten mi? Ben sevmem!) diyebilirsin. Zevklerimiz farklıdır ve bu çok güzeldir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Çilek severim.” cümlesini kuralım.",
+   "adimlar": [
+    "Severim = I like.",
+    "Çilek = strawberry. Hepsinden söz ediyoruz, çoğul olur.",
+    "strawberry → strawberries."
+   ],
+   "sonuc": "I like strawberries."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “She don't like carrots.”",
+   "adimlar": [
+    "She ile don't olmaz.",
+    "don't → doesn't olur. like aynı kalır."
+   ],
+   "sonuc": "She doesn't like carrots. (O havuç sevmez.)"
+  },
+  {
+   "soru": "Konuşmayı tamamlayalım:\nA: Does Umut like grapes?\nB: Yes, ____.",
+   "adimlar": [
+    "Umut erkektir: he.",
+    "Soru Does ile başlıyor, cevap da does ile biter."
+   ],
+   "sonuc": "Yes, he does. (Evet, sever.)"
+  },
+  {
+   "soru": "Metni oku: “Ece likes fruit. She likes oranges and grapes. She doesn't like bananas. Her favourite fruit is the watermelon.” Ece’ye hangi meyve verilmemeli, en çok hangisine sevinir?",
+   "adimlar": [
+    "likes oranges and grapes: portakal ve üzüm sever.",
+    "doesn't like bananas: muz sevmez.",
+    "favourite fruit: en sevdiği meyve karpuz."
+   ],
+   "sonuc": "Muz verilmemeli. En çok karpuza sevinir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I like apple.”",
+   "dogru": "Genel olarak elmadan söz ederken çoğul olur: I like **apples**."
+  },
+  {
+   "yanlis": "“She like bananas.”",
+   "dogru": "She ve he ile -s gelir: She like**s** bananas."
+  },
+  {
+   "yanlis": "“Does he likes grapes?”",
+   "dogru": "Soruda -s yalnız does’ta olur: Does he **like** grapes?"
+  },
+  {
+   "yanlis": "“I no like lemons.”",
+   "dogru": "Sevmem derken don't gelir: I **don't** like lemons."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki meyveye İngilizcede ne denir?",
+   "sec": [
+    "strawberry",
+    "cherry",
+    "apple",
+    "banana"
+   ],
+   "a": "Çilek = strawberry.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍓"
+   }
+  },
+  {
+   "s": "“Carrot” ne demektir?",
+   "sec": [
+    "havuç",
+    "patates",
+    "soğan",
+    "salatalık"
+   ],
+   "a": "Carrot havuçtur."
+  },
+  {
+   "s": "“Üzüm” İngilizcede nasıl söylenir?",
+   "sec": [
+    "grapes",
+    "lemons",
+    "oranges",
+    "potatoes"
+   ],
+   "a": "Grapes üzümdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍇"
+   }
+  },
+  {
+   "s": "Hangisi bir **sebzedir**?",
+   "sec": [
+    "potato",
+    "banana",
+    "orange",
+    "cherry"
+   ],
+   "a": "Patates sebzedir. Ötekiler meyve."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ apples. They are my favourite!”",
+   "sec": [
+    "like",
+    "likes",
+    "don't like",
+    "hate"
+   ],
+   "a": "Favourite en sevilen demektir. Demek ki seviyor, I ile like gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙂 🍎"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ bananas.”",
+   "sec": [
+    "likes",
+    "like",
+    "liking",
+    "is like"
+   ],
+   "a": "She ile -s gelir: likes."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Do you like oranges?\nB: Yes, I ____.",
+   "sec": [
+    "do",
+    "does",
+    "am",
+    "like"
+   ],
+   "a": "Do ile sorulan soruya Yes, I do denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍊 ❓"
+   }
+  },
+  {
+   "s": "“I don't like onions.” ne demektir?",
+   "sec": [
+    "Soğan sevmem.",
+    "Soğan severim.",
+    "Soğan sever misin?",
+    "Soğanım yok."
+   ],
+   "a": "Don't like sevmemek demektir."
+  },
+  {
+   "s": "Resme bak. Baran ne der?",
+   "sec": [
+    "I like cherries, but I don't like lemons.",
+    "I like lemons, but I don't like cherries.",
+    "I like cherries and lemons.",
+    "I don't like cherries or lemons."
+   ],
+   "a": "Kirazın yanında gülen yüz, limonun yanında üzgün yüz var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍒 🙂   🍋 🙁"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, sınıfta en sevilen meyveleri gösteriyor. En çok sevilen hangisi?",
+   "sec": [
+    "bananas",
+    "apples",
+    "grapes",
+    "cherries"
+   ],
+   "a": "En uzun sütun bananas: 9.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Favourite fruit",
+    "veri": [
+     [
+      "apples",
+      6
+     ],
+     [
+      "bananas",
+      9
+     ],
+     [
+      "grapes",
+      4
+     ],
+     [
+      "cherries",
+      7
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Kerem likes vegetables. He likes carrots and tomatoes. But he doesn't like cucumbers.”\nKerem hangisini sevmez?",
+   "sec": [
+    "salatalık",
+    "havuç",
+    "domates",
+    "patates"
+   ],
+   "a": "He doesn't like cucumbers: Salatalık sevmez.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He doesn't like potatoes.",
+    "He don't like potatoes.",
+    "He doesn't likes potatoes.",
+    "He not like potatoes."
+   ],
+   "a": "He ile doesn't gelir, like aynı kalır.",
+   "zor": true
+  },
+  {
+   "s": "Dışı yeşil, içi kırmızı, çok büyük bir yaz meyvesi. Hangisi?",
+   "sec": [
+    "watermelon",
+    "lemon",
+    "grapes",
+    "orange"
+   ],
+   "a": "Karpuz = watermelon."
+  },
+  {
+   "s": "“Vegetable” ne demektir?",
+   "sec": [
+    "sebze",
+    "meyve",
+    "içecek",
+    "öğün"
+   ],
+   "a": "Vegetable sebze, fruit meyvedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥕 🥔 🥒"
+   }
+  },
+  {
+   "s": "“Tomato” sözcüğünün çoğulu hangisidir?",
+   "sec": [
+    "tomatoes",
+    "tomatos",
+    "tomatoies",
+    "tomato"
+   ],
+   "a": "Tomato sözcüğüne -es eklenir: tomatoes."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ you like strawberries?”",
+   "sec": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "a": "You ile Do gelir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ your brother like carrots?”",
+   "sec": [
+    "Does",
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "a": "Your brother, he gibidir: Does.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 🥕 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Does Azra like grapes?\nB: No, she ____.",
+   "sec": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "does"
+   ],
+   "a": "Does ile sorulan, No ile başlayan cevap: No, she doesn't."
+  },
+  {
+   "s": "“En sevdiğim meyve elma.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "My favourite fruit is the apple.",
+    "My favourite vegetable is the apple.",
+    "My fruit is favourite the apple.",
+    "I favourite the fruit apple."
+   ],
+   "a": "En sevdiğim = my favourite, meyve = fruit."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: like / lemons / don't / I",
+   "sec": [
+    "I don't like lemons.",
+    "I like don't lemons.",
+    "Don't I lemons like.",
+    "Lemons I don't like I."
+   ],
+   "a": "Kim, don't, like, sonra yiyecek.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 🙁"
+   }
+  },
+  {
+   "s": "Çizime bak. Hangi cümle doğru?",
+   "sec": [
+    "Elif and Can like oranges.",
+    "Elif likes potatoes.",
+    "Can likes cherries.",
+    "Elif doesn't like oranges."
+   ],
+   "a": "Oranges ortak bölümde: ikisi de sever. Kirazı Elif, patatesi Can sever.",
+   "r": {
+    "tur": "venn",
+    "a": "Elif",
+    "b": "Can",
+    "ayriA": [
+     "cherries"
+    ],
+    "ayriB": [
+     "potatoes"
+    ],
+    "ortak": [
+     "oranges"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My mother like onions.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "like → likes",
+    "My → She",
+    "mother → mothers",
+    "onions → onion"
+   ],
+   "a": "My mother, she gibidir: likes.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. No, I don't. I like bananas.\nII. Do you like grapes?\nIII. OK! Here is a banana.",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "II – III – I",
+    "III – II – I"
+   ],
+   "a": "Önce soru, sonra cevap gelir. Muz sevdiğini öğrenince muz verir.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Umut loves fruit. He has got a red apple and a yellow banana. He gives the banana to his sister. She hates apples.”\nUmut’un elinde ne kaldı?",
+   "sec": [
+    "an apple",
+    "a banana",
+    "an orange",
+    "a lemon"
+   ],
+   "a": "Muzu kardeşine verdi, elma kaldı.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki sebzeye İngilizcede ne denir?",
+   "sec": [
+    "cucumber",
+    "carrot",
+    "potato",
+    "onion"
+   ],
+   "a": "Salatalık = cucumber.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥒"
+   }
+  },
+  {
+   "s": "“Limon” İngilizcede nasıl söylenir?",
+   "sec": [
+    "lemon",
+    "orange",
+    "banana",
+    "cherry"
+   ],
+   "a": "Lemon limondur."
+  },
+  {
+   "s": "Hangisi “çok sevmek” anlamına gelir?",
+   "sec": [
+    "love",
+    "hate",
+    "don't like",
+    "want"
+   ],
+   "a": "Love çok sevmek, hate nefret etmektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "😍"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ potatoes.”",
+   "sec": [
+    "like",
+    "likes",
+    "liking",
+    "does like"
+   ],
+   "a": "We ile ek gelmez: We like."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I like ____.”",
+   "sec": [
+    "cherries",
+    "cherrys",
+    "a cherries",
+    "cherryes"
+   ],
+   "a": "Cherry çoğul olunca cherries yazılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍒🍒🍒"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Does he ____ onions?”",
+   "sec": [
+    "like",
+    "likes",
+    "liking",
+    "to like"
+   ],
+   "a": "Soruda does varsa like ek almaz."
+  },
+  {
+   "s": "“O çilek sever mi?” (kız) İngilizcede nasıl sorulur?",
+   "sec": [
+    "Does she like strawberries?",
+    "Do she like strawberries?",
+    "She does like strawberries?",
+    "Is she like strawberries?"
+   ],
+   "a": "She için Does başa gelir, like aynı kalır."
+  },
+  {
+   "s": "Hangi ikisi doğru eşleşir?",
+   "sec": [
+    "onion – soğan",
+    "lemon – kiraz",
+    "potato – domates",
+    "cherry – çilek"
+   ],
+   "a": "Onion soğandır. Lemon limon, potato patates, cherry kirazdır."
+  },
+  {
+   "s": "Grafiğe bak: Kaç öğrenci hangi sebzeyi sever? Hangi cümle doğru?",
+   "sec": [
+    "Eight students like carrots.",
+    "Eight students like onions.",
+    "Two students like tomatoes.",
+    "Five students like onions."
+   ],
+   "a": "Carrots 8, tomatoes 5, onions 2.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "I like ...",
+    "veri": [
+     [
+      "carrots",
+      8
+     ],
+     [
+      "tomatoes",
+      5
+     ],
+     [
+      "onions",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Meyve salatası yapıyoruz. Nehir: “I don't like bananas.” Baran: “I don't like oranges.”\nİkisinin de yiyebileceği tabak hangisi?",
+   "sec": [
+    "🍎 🍓 🍇",
+    "🍎 🍌 🍇",
+    "🍊 🍓 🍇",
+    "🍌 🍊 🍎"
+   ],
+   "a": "Tabakta muz da portakal da olmamalı.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nA: Do you like tomatoes?\nB: ____ I eat tomatoes every day!",
+   "sec": [
+    "Yes, I do.",
+    "No, I don't.",
+    "Yes, she does.",
+    "No, she doesn't."
+   ],
+   "a": "Her gün domates yiyor, demek ki seviyor: Yes, I do.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Ela and Mert are cousins. Ela's favourite fruit is the cherry. Mert doesn't like cherries. He likes watermelon. Ela likes watermelon, too.”\nİkisi birlikte hangisini yer?",
+   "sec": [
+    "watermelon",
+    "cherries",
+    "lemons",
+    "apples"
+   ],
+   "a": "Mert de Ela da karpuz seviyor. Too, “de, da” demektir.",
+   "zor": true
+  }
+ ]
+}

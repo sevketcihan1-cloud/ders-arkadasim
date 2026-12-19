@@ -1,0 +1,924 @@
+{
+ "id": "3ing-16",
+ "ad": "Breakfast, Lunch, Dinner (Öğünler)",
+ "simge": "🍳",
+ "ozet": "Öğünlerde ne yediğini İngilizce anlatır, ne istediğini söyler, evde ne olduğunu sorarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sabah, öğle, akşam… Günde üç kez sofraya otururuz. Her birine öğün, İngilizcede **meal** denir. Bakalım sofrada neler var?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "🌅 breakfast",
+     "☀️ lunch",
+     "🌙 dinner"
+    ]
+   },
+   "alt": "Üç öğün: sabah kahvaltı, öğle yemeği, akşam yemeği"
+  },
+  {
+   "t": "baslik",
+   "m": "Kahvaltıda ne yersin?"
+  },
+  {
+   "t": "p",
+   "m": "Öğünlerde yediğimizi **have** ile söyleriz. “Kahvaltıda” demek için **for breakfast** deriz."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "I",
+     "I **have** eggs for breakfast.",
+     "Kahvaltıda yumurta yerim."
+    ],
+    [
+     "she / he",
+     "She **has** soup for lunch.",
+     "O, öğle yemeğinde çorba içer."
+    ],
+    [
+     "?",
+     "What do you have for dinner?",
+     "Akşam yemeğinde ne yersin?"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İstiyorum: I want some …"
+  },
+  {
+   "t": "p",
+   "m": "Canın bir şey isteyince **I want some …** dersin. **some** “biraz, birkaç” demektir: I want some bread. (Biraz ekmek istiyorum.) I want some olives. (Biraz zeytin istiyorum.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Evde var mı?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "+",
+     "We have got **some** cheese.",
+     "Biraz peynirimiz var."
+    ],
+    [
+     "−",
+     "We haven't got **any** honey.",
+     "Hiç balımız yok."
+    ],
+    [
+     "?",
+     "Have we got **any** butter?",
+     "Hiç tereyağımız var mı?"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "A: Mum, have we got any eggs? (Anne, yumurtamız var mı?)\nB: Yes, we have. (Evet, var.)\nA: Great! I want some eggs and some tea. (Harika! Biraz yumurta ve biraz çay istiyorum.)\nB: OK! Breakfast is at eight. (Tamam! Kahvaltı saat sekizde.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍚 🐟 🥗 🥣"
+   },
+   "alt": "Akşam sofrası: pilav, balık, salata ve çorba"
+  },
+  {
+   "t": "p",
+   "m": "Sofraya bak: We have rice, fish, salad and soup for dinner. (Akşam yemeğinde pilav, balık, salata ve çorba yeriz.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "“Yok” ya da “var mı” derken **any**, “var” derken **some** kullan."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🌅",
+   "en": "breakfast",
+   "tr": "kahvaltı",
+   "c": "Breakfast is at eight.",
+   "ct": "Kahvaltı saat sekizde."
+  },
+  {
+   "s": "☀️",
+   "en": "lunch",
+   "tr": "öğle yemeği",
+   "c": "We have lunch at school.",
+   "ct": "Öğle yemeğini okulda yeriz."
+  },
+  {
+   "s": "🌙",
+   "en": "dinner",
+   "tr": "akşam yemeği",
+   "c": "Dinner is at seven.",
+   "ct": "Akşam yemeği saat yedide."
+  },
+  {
+   "s": "🍽️",
+   "en": "meal",
+   "tr": "öğün",
+   "c": "Breakfast is my favourite meal.",
+   "ct": "En sevdiğim öğün kahvaltıdır."
+  },
+  {
+   "s": "🍞",
+   "en": "bread",
+   "tr": "ekmek",
+   "c": "I want some bread.",
+   "ct": "Biraz ekmek istiyorum."
+  },
+  {
+   "s": "🧈",
+   "en": "butter",
+   "tr": "tereyağı",
+   "c": "The butter is on the table.",
+   "ct": "Tereyağı masanın üstünde."
+  },
+  {
+   "s": "🧀",
+   "en": "cheese",
+   "tr": "peynir",
+   "c": "We have got some cheese.",
+   "ct": "Biraz peynirimiz var."
+  },
+  {
+   "s": "🥚",
+   "en": "egg",
+   "tr": "yumurta",
+   "c": "I have an egg for breakfast.",
+   "ct": "Kahvaltıda bir yumurta yerim."
+  },
+  {
+   "s": "🍯",
+   "en": "honey",
+   "tr": "bal",
+   "c": "I want some honey.",
+   "ct": "Biraz bal istiyorum."
+  },
+  {
+   "s": "🟢",
+   "en": "olives",
+   "tr": "zeytin",
+   "c": "Have we got any olives?",
+   "ct": "Zeytinimiz var mı?"
+  },
+  {
+   "s": "🍵",
+   "en": "tea",
+   "tr": "çay",
+   "c": "My father has tea for breakfast.",
+   "ct": "Babam kahvaltıda çay içer."
+  },
+  {
+   "s": "🥣",
+   "en": "soup",
+   "tr": "çorba",
+   "c": "The soup is hot.",
+   "ct": "Çorba sıcak."
+  },
+  {
+   "s": "🍚",
+   "en": "rice",
+   "tr": "pilav, pirinç",
+   "c": "She has rice for lunch.",
+   "ct": "O, öğle yemeğinde pilav yer."
+  },
+  {
+   "s": "🐟",
+   "en": "fish",
+   "tr": "balık",
+   "c": "We have fish for dinner.",
+   "ct": "Akşam yemeğinde balık yeriz."
+  },
+  {
+   "s": "🥗",
+   "en": "salad",
+   "tr": "salata",
+   "c": "I want some salad.",
+   "ct": "Biraz salata istiyorum."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç tabaklı gün",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Üç tabak çiz: sabah, öğle, akşam. Her tabağın içine o öğünde yediklerini çiz. Sonra tabakları cümle yap."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tabak",
+      "Yemek",
+      "Cümle"
+     ],
+     "sat": [
+      [
+       "breakfast",
+       "🥚 🧀",
+       "I have eggs and cheese for breakfast."
+      ],
+      [
+       "lunch",
+       "🥣 🍞",
+       "I have soup and bread for lunch."
+      ],
+      [
+       "dinner",
+       "🐟 🥗",
+       "I have fish and salad for dinner."
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Sabah",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "have",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "eggs",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "for breakfast",
+          "oran": 3,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Akşam",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "has",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "fish",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "for dinner",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "İki cümle: I have eggs for breakfast, She has fish for dinner"
+    },
+    {
+     "t": "p",
+     "m": "Türkçesi: Kahvaltıda yumurta yerim. O akşam yemeğinde balık yer. Yemeğin adını değiştir, kalıp aynı kalsın!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Yarınki üç tabağını İngilizce planla."
+    }
+   ],
+   "soru": {
+    "s": "Akşam tabağında balık var. Hangisi doğru?",
+    "sec": [
+     "I have fish for dinner.",
+     "I have fish for breakfast.",
+     "I has fish for dinner."
+    ],
+    "a": "Akşam yemeği = dinner, I ile have gelir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kahvaltı hazırlığı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Pazar sabahı Kerem ile babası kahvaltı hazırlıyor. Buzdolabını açıp bakıyorlar."
+    },
+    {
+     "t": "ornek",
+     "m": "Dad: Have we got any cheese? (Peynirimiz var mı?)\nKerem: Yes, we have. (Evet, var.)\nDad: Have we got any honey? (Balımız var mı?)\nKerem: No, we haven't. But we have got some butter. (Yok. Ama biraz tereyağımız var.)"
+    },
+    {
+     "t": "p",
+     "m": "Kerem’in kardeşi Azra uykulu uykulu geliyor: “Good morning! I want some bread and butter, please.” (Günaydın! Biraz tereyağlı ekmek istiyorum, lütfen.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Buzdolabını aç. Gördüğün iki şeyi söyle: We have got some …"
+    }
+   ],
+   "soru": {
+    "s": "Buzdolabında ne **yok**?",
+    "sec": [
+     "honey",
+     "cheese",
+     "butter"
+    ],
+    "a": "Kerem bal için “No, we haven't.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede kahvaltı **ederiz**, çay **içeriz**, yemek **yeriz**. Üç ayrı sözcük! İngilizcede üçü için de **have** diyebilirsin."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Sekizde kahvaltı **ederim**.",
+       "I **have** breakfast at eight."
+      ],
+      [
+       "Kahvaltıda çay **içerim**.",
+       "I **have** tea for breakfast."
+      ],
+      [
+       "Öğlen balık **yerim**.",
+       "I **have** fish for lunch."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede “kahvaltı**da**” deriz, ek sona gelir. İngilizcede önüne **for** gelir: **for** breakfast."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bugünkü öğle yemeğini düşün: I have … for lunch. Boşluğu doldur!"
+    }
+   ],
+   "soru": {
+    "s": "“Kahvaltıda çay içerim.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "I have tea for breakfast.",
+     "I have breakfast for tea.",
+     "I tea for breakfast."
+    ],
+    "a": "Önce have, sonra ne içtiğin, sonra for breakfast."
+   }
+  }
+ ],
+ "derin": [
+  "**Breakfast** sözcüğünün içinde iki sözcük saklıdır: break (bozmak) ve fast (oruç, aç kalmak). Gece boyunca bir şey yemeyiz, sabah bu açlığı bozarız. Türkçedeki “kahvaltı” da “kahve altı” sözünden gelir.",
+  "**Have got** ile **have** karışmasın. I have got an egg: Bir yumurtam var. I have an egg for breakfast: Kahvaltıda bir yumurta yerim. Cümlede öğün adı varsa yemekten söz ediyoruz demektir.",
+  "Ekmek, peynir, bal tek tek sayılmaz. “Two honeys” demeyiz, **some honey** deriz. Yumurta ve zeytin ise sayılır: one egg, two eggs, some olives.",
+  "İyi bir kahvaltı, derste dikkatini toplamana yardım eder. Sofrada farklı yiyeceklerin olması da önemlidir: biraz peynir, bir yumurta, ekmek ve sebze güzel bir başlangıçtır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Öğle yemeğinde çorba içerim.” cümlesini kuralım.",
+   "adimlar": [
+    "Ben = I, içerim = have.",
+    "Çorba = soup.",
+    "Öğle yemeğinde = for lunch. Sona gelir."
+   ],
+   "sonuc": "I have soup for lunch."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “He have rice for dinner.”",
+   "adimlar": [
+    "He ile have değişir.",
+    "have → has olur."
+   ],
+   "sonuc": "He has rice for dinner. (O, akşam yemeğinde pilav yer.)"
+  },
+  {
+   "soru": "Konuşmayı tamamlayalım:\nA: Have we got any bread?\nB: No, ____.",
+   "adimlar": [
+    "Soru Have we ile başlıyor.",
+    "Cevap No, yani yok: haven't."
+   ],
+   "sonuc": "No, we haven't. (Hayır, yok.)"
+  },
+  {
+   "soru": "Metni oku: “Ela has an egg and some cheese for breakfast. She has fish for lunch. She has soup for dinner.” Ela yumurtayı ne zaman, çorbayı ne zaman yer?",
+   "adimlar": [
+    "an egg … for breakfast: kahvaltıda.",
+    "soup for dinner: akşam yemeğinde.",
+    "Balık ise öğle yemeğinde."
+   ],
+   "sonuc": "Yumurtayı kahvaltıda yer, çorbayı akşam yemeğinde içer."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“She have tea for breakfast.”",
+   "dogru": "She ve he ile have, **has** olur: She **has** tea for breakfast."
+  },
+  {
+   "yanlis": "“We haven't got some bread.”",
+   "dogru": "“Yok” derken **any** gelir: We haven't got **any** bread."
+  },
+  {
+   "yanlis": "“I want two honeys.”",
+   "dogru": "Bal tek tek sayılmaz: I want **some honey**."
+  },
+  {
+   "yanlis": "“I have eggs in breakfast.”",
+   "dogru": "“Kahvaltıda” derken for gelir: I have eggs **for** breakfast."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Sabah yediğimiz öğün hangisi?",
+   "sec": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "salad"
+   ],
+   "a": "Kahvaltı = breakfast.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🍳"
+   }
+  },
+  {
+   "s": "“Bread” ne demektir?",
+   "sec": [
+    "ekmek",
+    "peynir",
+    "bal",
+    "çorba"
+   ],
+   "a": "Bread ekmektir."
+  },
+  {
+   "s": "Resimdeki yiyeceğe İngilizcede ne denir?",
+   "sec": [
+    "cheese",
+    "butter",
+    "honey",
+    "rice"
+   ],
+   "a": "Peynir = cheese.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀"
+   }
+  },
+  {
+   "s": "“Çorba” İngilizcede nasıl söylenir?",
+   "sec": [
+    "soup",
+    "salad",
+    "tea",
+    "rice"
+   ],
+   "a": "Soup çorbadır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ eggs for breakfast.”",
+   "sec": [
+    "have",
+    "has",
+    "am",
+    "having"
+   ],
+   "a": "I ile have gelir: I have eggs."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I want ____ bread.”",
+   "sec": [
+    "some",
+    "two",
+    "a",
+    "an"
+   ],
+   "a": "Ekmek tek tek sayılmaz: some bread (biraz ekmek).",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞 😋"
+   }
+  },
+  {
+   "s": "“Dinner” hangi öğündür?",
+   "sec": [
+    "akşam yemeği",
+    "öğle yemeği",
+    "kahvaltı",
+    "ikindi çayı"
+   ],
+   "a": "Dinner burada akşam yemeğidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 🍽️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We have soup ____ lunch.”",
+   "sec": [
+    "for",
+    "on",
+    "of",
+    "and"
+   ],
+   "a": "“Öğle yemeğinde” = for lunch."
+  },
+  {
+   "s": "Metni oku: “I am Umut. I have bread, cheese and tea for breakfast. I have fish for dinner.”\nUmut kahvaltıda ne içer?",
+   "sec": [
+    "tea",
+    "soup",
+    "fish",
+    "cheese"
+   ],
+   "a": "Kahvaltıda ekmek ve peynir yer, çay içer.",
+   "zor": true
+  },
+  {
+   "s": "Resme bak. Kahvaltı masasında hangisi **yok**?",
+   "sec": [
+    "honey",
+    "bread",
+    "egg",
+    "cheese"
+   ],
+   "a": "Ekmek, yumurta, peynir ve çay var. Bal (honey) yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞 🥚 🧀 🍵"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "She has rice for lunch.",
+    "She have rice for lunch.",
+    "She rice has for lunch.",
+    "She has for lunch rice a."
+   ],
+   "a": "She ile has gelir. Sonra yemek, en sonda for lunch.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Yes, we have.\nII. Great! I want some cheese.\nIII. Have we got any cheese?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "II – I – III",
+    "III – II – I"
+   ],
+   "a": "Önce sorulur, sonra “evet var” denir, en son istenir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yiyeceğe İngilizcede ne denir?",
+   "sec": [
+    "salad",
+    "soup",
+    "bread",
+    "egg"
+   ],
+   "a": "Salata = salad.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥗"
+   }
+  },
+  {
+   "s": "“Honey” ne demektir?",
+   "sec": [
+    "bal",
+    "tereyağı",
+    "zeytin",
+    "yumurta"
+   ],
+   "a": "Honey baldır. Arılar yapar."
+  },
+  {
+   "s": "Öğle saatinde yediğimiz öğün hangisi?",
+   "sec": [
+    "lunch",
+    "breakfast",
+    "dinner",
+    "butter"
+   ],
+   "a": "Öğle yemeği = lunch. Saat yarımı gösteriyor, yani öğle vakti.",
+   "r": {
+    "tur": "saat",
+    "saat": 12,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My brother ____ an egg for breakfast.”",
+   "sec": [
+    "has",
+    "have",
+    "having",
+    "are"
+   ],
+   "a": "My brother, he gibidir: has."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We haven't got ____ butter.”",
+   "sec": [
+    "any",
+    "some",
+    "a",
+    "two"
+   ],
+   "a": "Haven't got varsa any gelir: hiç tereyağımız yok."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Have we got any olives?\nB: Yes, we ____.",
+   "sec": [
+    "have",
+    "has",
+    "are",
+    "haven't"
+   ],
+   "a": "Cevap Yes ile başlıyor: Yes, we have."
+  },
+  {
+   "s": "“Biraz pilav istiyorum.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "I want some rice.",
+    "I want some fish.",
+    "I have got rice.",
+    "I want any rice."
+   ],
+   "a": "İstiyorum = I want, biraz = some, pilav = rice.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍚"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ do you have for dinner?\nB: Fish and salad.",
+   "sec": [
+    "What",
+    "Who",
+    "Where",
+    "When"
+   ],
+   "a": "Cevap yemek söylüyor. Ne yediğini What ile sorarız."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: for breakfast / have / tea / I",
+   "sec": [
+    "I have tea for breakfast.",
+    "I tea have for breakfast.",
+    "Have I for breakfast tea.",
+    "Tea have I for breakfast."
+   ],
+   "a": "Kim, have, ne, sonra for breakfast.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, öğrencilerin kahvaltıda en çok ne yediğini gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "Nine students have eggs.",
+    "Nine students have honey.",
+    "Three students have cheese.",
+    "Six students have eggs."
+   ],
+   "a": "Eggs sütunu 9, cheese 6, honey 3.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "For breakfast",
+    "veri": [
+     [
+      "eggs",
+      9
+     ],
+     [
+      "cheese",
+      6
+     ],
+     [
+      "honey",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “We haven't got some eggs.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "some → any",
+    "We → She",
+    "got → get",
+    "eggs → egg"
+   ],
+   "a": "“Yok” derken any kullanırız: We haven't got any eggs.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “It is seven o'clock in the evening. Nehir is at home with her family. There is fish and salad on the table.”\nNehir hangi öğünde?",
+   "sec": [
+    "dinner",
+    "breakfast",
+    "lunch",
+    "school"
+   ],
+   "a": "Evening akşam demektir. Akşam yemeği dinner olur.",
+   "r": {
+    "tur": "saat",
+    "saat": 19,
+    "dakika": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "“Butter” ne demektir?",
+   "sec": [
+    "tereyağı",
+    "peynir",
+    "pilav",
+    "balık"
+   ],
+   "a": "Butter tereyağıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧈"
+   }
+  },
+  {
+   "s": "Hangisi bir **içecektir**?",
+   "sec": [
+    "tea",
+    "bread",
+    "cheese",
+    "olives"
+   ],
+   "a": "Çay içilir, ötekiler yenir."
+  },
+  {
+   "s": "“Balık” İngilizcede nasıl söylenir?",
+   "sec": [
+    "fish",
+    "egg",
+    "rice",
+    "meal"
+   ],
+   "a": "Fish balıktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟 🍽️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“What ____ you have for lunch?”",
+   "sec": [
+    "do",
+    "does",
+    "is",
+    "are"
+   ],
+   "a": "You ile do gelir: What do you have …?"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I want ____ egg, please.”",
+   "sec": [
+    "an",
+    "a",
+    "any",
+    "two"
+   ],
+   "a": "Egg ünlü sesle başlar ve bir tanedir: an egg.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚"
+   }
+  },
+  {
+   "s": "“Hiç balımız yok.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "We haven't got any honey.",
+    "We have got some honey.",
+    "Have we got any honey?",
+    "We haven't any got honey."
+   ],
+   "a": "Yok = haven't got, hiç = any."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Have you got any bread?\nB: No, I ____.",
+   "sec": [
+    "haven't",
+    "have",
+    "hasn't",
+    "am not"
+   ],
+   "a": "Cevap No ve I ile: No, I haven't."
+  },
+  {
+   "s": "“Breakfast is at eight.” ne demektir?",
+   "sec": [
+    "Kahvaltı saat sekizde.",
+    "Kahvaltıda sekiz yumurta var.",
+    "Akşam yemeği saat sekizde.",
+    "Kahvaltı saat yedide."
+   ],
+   "a": "At eight saat sekizde demektir.",
+   "r": {
+    "tur": "saat",
+    "saat": 8,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Listeyi oku:\nMonday – soup, bread\nTuesday – fish, salad\nWednesday – rice, egg\nOkulda salı günü öğle yemeğinde ne var?",
+   "sec": [
+    "fish and salad",
+    "soup and bread",
+    "rice and egg",
+    "soup and salad"
+   ],
+   "a": "Tuesday salı demektir. O satırda balık ve salata yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Baran çorba yapmak istiyor. Annesine soruyor: “Have we got any rice?”\nEvde pirinç yok. Annesi ne der?",
+   "sec": [
+    "No, we haven't.",
+    "Yes, we have.",
+    "No, he isn't.",
+    "Yes, I want some rice."
+   ],
+   "a": "Have we …? sorusunun olumsuz cevabı: No, we haven't.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Can and Ece are at the table. Can wants some soup. Ece doesn't want soup. She wants some rice and some salad.”\nMasada kime ne verilmeli?",
+   "sec": [
+    "Can: soup – Ece: rice and salad",
+    "Can: rice – Ece: soup and salad",
+    "Can: salad – Ece: soup and rice",
+    "Can: soup and rice – Ece: salad"
+   ],
+   "a": "Can çorba, Ece pilav ve salata istiyor.",
+   "zor": true
+  },
+  {
+   "s": "Resme bak. Buzdolabında bunlar var. Hangi cümle doğru?",
+   "sec": [
+    "We haven't got any cheese.",
+    "We haven't got any eggs.",
+    "We have got some cheese.",
+    "We haven't got any butter."
+   ],
+   "a": "Yumurta, tereyağı ve balık var, peynir yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚🥚 🧈 🐟"
+   },
+   "zor": true
+  }
+ ]
+}

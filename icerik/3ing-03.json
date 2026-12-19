@@ -1,0 +1,863 @@
+{
+ "id": "3ing-03",
+ "ad": "My Birthday (Aylar, Yaş ve Doğum Günü)",
+ "simge": "🎂",
+ "ozet": "On iki ayı İngilizce öğrenir, yaşını ve doğum gününün hangi ayda olduğunu söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Doğum günün ne zaman? Pastanda kaç mum var? Bu konuda **ayları**, **yaşını** ve **doğum gününü** İngilizce söylemeyi öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🕯️ 🎈 🎁 🎉"
+   },
+   "alt": "Doğum günü pastası, mum, balon, hediye ve konfeti"
+  },
+  {
+   "t": "baslik",
+   "m": "On iki ay"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "1, 2, 3, 4",
+    "5, 6, 7, 8",
+    "9, 10, 11, 12"
+   ],
+   "sat": [
+    [
+     "January (Ocak)",
+     "May (Mayıs)",
+     "September (Eylül)"
+    ],
+    [
+     "February (Şubat)",
+     "June (Haziran)",
+     "October (Ekim)"
+    ],
+    [
+     "March (Mart)",
+     "July (Temmuz)",
+     "November (Kasım)"
+    ],
+    [
+     "April (Nisan)",
+     "August (Ağustos)",
+     "December (Aralık)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Tabloyu yukarıdan aşağıya oku. **What month is it now?** (Şimdi hangi aydayız?) – It's May. (Mayıs.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Kaç yaşındasın?"
+  },
+  {
+   "t": "p",
+   "m": "Yaşı şöyle sorarız: **How old are you?** (Kaç yaşındasın?) Cevap: **I'm eight years old.** (Sekiz yaşındayım.) Kısaca **I'm eight.** de diyebilirsin."
+  },
+  {
+   "t": "baslik",
+   "m": "Doğum günün ne zaman?"
+  },
+  {
+   "t": "p",
+   "m": "**When is your birthday?** (Doğum günün ne zaman?) – **It's in July.** (Temmuzda.) Ayın önüne **in** gelir: in May, in October."
+  },
+  {
+   "t": "ornek",
+   "m": "Can: Happy birthday, Ada! (Doğum günün kutlu olsun Ada!)\nAda: Thank you! (Teşekkür ederim!)\nCan: How old are you? (Kaç yaşındasın?)\nAda: I'm nine. (Dokuz yaşındayım.)\nCan: This is your gift. (Bu senin hediyen.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "April",
+      "Children's Day, 23 April"
+     ],
+     [
+      "May",
+      "Youth and Sports Day, 19 May"
+     ],
+     [
+      "October",
+      "Republic Day, 29 October"
+     ]
+    ]
+   },
+   "alt": "Millî bayramlarımızın ayları: Nisan, Mayıs, Ekim"
+  },
+  {
+   "t": "p",
+   "m": "Bayramlarımızı da söyleyelim: **Children's Day is in April.** (Çocuk Bayramı nisanda.) **Republic Day is in October.** (Cumhuriyet Bayramı ekimde.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Ay adları İngilizcede **hep büyük harfle** başlar: May, June, July."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "⛄",
+   "en": "January",
+   "tr": "ocak",
+   "c": "January is the first month.",
+   "ct": "Ocak ilk aydır."
+  },
+  {
+   "s": "❄️",
+   "en": "February",
+   "tr": "şubat",
+   "c": "My birthday is in February.",
+   "ct": "Doğum günüm şubatta."
+  },
+  {
+   "s": "🌱",
+   "en": "March",
+   "tr": "mart",
+   "c": "It's March now.",
+   "ct": "Şimdi mart ayı."
+  },
+  {
+   "s": "🌷",
+   "en": "April",
+   "tr": "nisan",
+   "c": "Children's Day is in April.",
+   "ct": "Çocuk Bayramı nisandadır."
+  },
+  {
+   "s": "🌸",
+   "en": "May",
+   "tr": "mayıs",
+   "c": "Her birthday is in May.",
+   "ct": "Onun doğum günü mayısta."
+  },
+  {
+   "s": "🍒",
+   "en": "June",
+   "tr": "haziran",
+   "c": "It's in June.",
+   "ct": "O, haziranda."
+  },
+  {
+   "s": "🏖️",
+   "en": "July",
+   "tr": "temmuz",
+   "c": "His birthday is in July.",
+   "ct": "Onun doğum günü temmuzda."
+  },
+  {
+   "s": "🍉",
+   "en": "August",
+   "tr": "ağustos",
+   "c": "Is it in August?",
+   "ct": "O, ağustosta mı?"
+  },
+  {
+   "s": "🎒",
+   "en": "September",
+   "tr": "eylül",
+   "c": "School starts in September.",
+   "ct": "Okul eylülde başlar."
+  },
+  {
+   "s": "🍂",
+   "en": "October",
+   "tr": "ekim",
+   "c": "Republic Day is in October.",
+   "ct": "Cumhuriyet Bayramı ekimdedir."
+  },
+  {
+   "s": "🌧️",
+   "en": "November",
+   "tr": "kasım",
+   "c": "It's November now.",
+   "ct": "Şimdi kasım ayı."
+  },
+  {
+   "s": "🎄",
+   "en": "December",
+   "tr": "aralık",
+   "c": "December is the last month.",
+   "ct": "Aralık son aydır."
+  },
+  {
+   "s": "🎉",
+   "en": "birthday",
+   "tr": "doğum günü",
+   "c": "Happy birthday, Can!",
+   "ct": "Doğum günün kutlu olsun Can!"
+  },
+  {
+   "s": "🎂",
+   "en": "cake",
+   "tr": "pasta",
+   "c": "The cake is big.",
+   "ct": "Pasta büyük."
+  },
+  {
+   "s": "🕯️",
+   "en": "candle",
+   "tr": "mum",
+   "c": "There are eight candles.",
+   "ct": "Sekiz mum var."
+  },
+  {
+   "s": "🎈",
+   "en": "balloon",
+   "tr": "balon",
+   "c": "This is a red balloon.",
+   "ct": "Bu kırmızı bir balon."
+  },
+  {
+   "s": "🎁",
+   "en": "gift",
+   "tr": "hediye",
+   "c": "This is your gift.",
+   "ct": "Bu senin hediyen."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Yılın çemberi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "On iki ayı bir saat gibi düşün. Saatte 12 sayı, yılda 12 ay vardır. 1 January, 2 February… 12 December."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "saat",
+      "saat": 5,
+      "dakika": 0
+     },
+     "alt": "Saat beşi gösteriyor; beşinci ay May"
+    },
+    {
+     "t": "p",
+     "m": "Saat 5'i gösteriyor. Beşinci ay hangisi? Haydi sayalım: January, February, March, April, **May**! (Mayıs)"
+    },
+    {
+     "t": "p",
+     "m": "December bitince ne olur? Çember yeniden başlar: January!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir kâğıt tabağa 12 ayı yaz. Ortasına bir ok tak, çevir ve durduğu ayı söyle."
+    }
+   ],
+   "soru": {
+    "s": "Ok 1'i gösteriyor. Hangi ay?",
+    "sec": [
+     "January",
+     "December",
+     "June"
+    ],
+    "a": "Birinci ay January, yani ocaktır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sürpriz parti",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bugün Nehir'in doğum günü. Arkadaşları sınıfta bekliyor. Işıklar kapalı…"
+    },
+    {
+     "t": "ornek",
+     "m": "Herkes: Happy birthday, Nehir! (Doğum günün kutlu olsun Nehir!)\nNehir: Oh! Thank you! (Aa! Teşekkür ederim!)\nBaran: There are eight candles on the cake. (Pastada sekiz mum var.)\nNehir: Yes, I'm eight today! (Evet, bugün sekiz yaşındayım!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🎂 🕯️ 🕯️ 🕯️ 🕯️ 🕯️ 🕯️ 🕯️ 🕯️"
+     },
+     "alt": "Pasta ve sekiz mum"
+    },
+    {
+     "t": "p",
+     "m": "Azra bir kutu uzatıyor: “This is your gift.” (Bu senin hediyen.) Kutuda ne var? Kocaman mavi bir balon! (a big blue balloon)"
+    }
+   ],
+   "soru": {
+    "s": "Nehir kaç yaşında?",
+    "sec": [
+     "eight",
+     "seven",
+     "nine"
+    ],
+    "a": "Pastada sekiz mum var ve Nehir “I'm eight today!” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “sekiz yaşında**yım**” deriz. İngilizcede **I'm eight** yeter: “Ben sekizim” gibi!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Sekiz yaşındayım.",
+       "**I'm** eight years old."
+      ],
+      [
+       "Doğum günüm mayıs**ta**.",
+       "My birthday is **in** May."
+      ],
+      [
+       "Doğum günün ne zaman?",
+       "**When** is your birthday?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bazı ay adları Türkçeye çok benzer: March – mart, May – mayıs, August – ağustos. Bunları hemen öğrenirsin. Ötekilere biraz daha zaman ayır."
+    },
+    {
+     "t": "ipucu",
+     "m": "**June** ile **July** karışırsa sonlarına bak: Ju**ne** haziran, Ju**ly** temmuz. Yılda önce June, sonra July gelir."
+    }
+   ],
+   "soru": {
+    "s": "“Doğum günüm haziranda.” nasıl denir?",
+    "sec": [
+     "My birthday is in June.",
+     "My birthday is June in.",
+     "My birthday in July."
+    ],
+    "a": "-da eki yerine ayın önüne in gelir. Haziran June demektir."
+   }
+  }
+ ],
+ "derin": [
+  "Yaşı söylerken neden “have” değil de **am** kullanırız? İngilizcede yaş, insanın bir hâli gibi düşünülür. “I'm happy” (mutluyum) nasılsa “I'm eight” de öyledir. Bu yüzden arada hep am, is ya da are vardır.",
+  "**Years old** sözcüklerindeki -s harfine bak. Bir yıldan çok olduğu için years deriz: eight years old. Bebek bir yaşındaysa tek yıl vardır, o zaman -s düşer: one year old.",
+  "Türkçede ay adı cümle içinde küçük yazılabilir: “Doğum günüm mayısta.” İngilizcede ise ay adı nerede olursa olsun büyük harfle başlar: My birthday is in **M**ay.",
+  "Yıl hep aynı sırayla döner. Bir ayın adını unutursan öncekilerden say. Şarkı söyler gibi üçer üçer ezberlemek de işe yarar: January, February, March – April, May, June…"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Doğum günün ne zaman?” sorusuna cevap verelim. (Doğum günü: ekim)",
+   "adimlar": [
+    "“O” yerine It's deriz.",
+    "Ayın önüne in gelir: It's in",
+    "Ekim = October."
+   ],
+   "sonuc": "It's in October."
+  },
+  {
+   "soru": "Pastada dokuz mum var. Çocuk yaşını nasıl söyler?",
+   "adimlar": [
+    "Dokuz = nine.",
+    "Ben = I'm",
+    "Sona years old ekleyebiliriz."
+   ],
+   "sonuc": "I'm nine years old. (Dokuz yaşındayım.)"
+  },
+  {
+   "soru": "Boşluktaki ayı bulalım: March, April, ____, June",
+   "adimlar": [
+    "March = mart, April = nisan.",
+    "Nisandan sonra mayıs gelir.",
+    "Mayıs = May."
+   ],
+   "sonuc": "March, April, May, June"
+  },
+  {
+   "soru": "Oku: “Hi! I'm Kerem. I'm eight. My birthday is in November. My sister is four. Her birthday is in June.” Hazirandaki doğum günü kimin?",
+   "adimlar": [
+    "My birthday is in November: Kerem'inki kasımda.",
+    "My sister: kız kardeşim.",
+    "Her birthday is in June: Onun doğum günü haziranda."
+   ],
+   "sonuc": "Kerem'in kız kardeşinin."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I have eight years old.”",
+   "dogru": "Yaş söylerken have kullanılmaz: **I'm** eight years old."
+  },
+  {
+   "yanlis": "“My birthday is May.” (mayısta demek isterken)",
+   "dogru": "Ayın önüne **in** gelir: My birthday is **in** May."
+  },
+  {
+   "yanlis": "June ile July'ı karıştırmak.",
+   "dogru": "**June** haziran, **July** temmuzdur. Önce June gelir."
+  },
+  {
+   "yanlis": "Ay adını küçük yazmak: “in april”",
+   "dogru": "İngilizcede ay adları büyük harfle başlar: in **A**pril."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimde ne var?",
+   "sec": [
+    "a cake",
+    "a balloon",
+    "a gift",
+    "a school"
+   ],
+   "a": "Cake, pasta demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂"
+   }
+  },
+  {
+   "s": "“January” hangi aydır?",
+   "sec": [
+    "ocak",
+    "şubat",
+    "haziran",
+    "aralık"
+   ],
+   "a": "January yılın ilk ayı, ocaktır."
+  },
+  {
+   "s": "“Balloon” ne demektir?",
+   "sec": [
+    "balon",
+    "mum",
+    "hediye",
+    "pasta"
+   ],
+   "a": "Balloon, balon demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎈 🎈"
+   }
+  },
+  {
+   "s": "Arkadaşının doğum günü. Ona ne dersin?",
+   "sec": [
+    "Happy birthday!",
+    "Good night!",
+    "Goodbye!",
+    "How old am I?"
+   ],
+   "a": "Doğum gününü Happy birthday! diye kutlarız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🎉 👧"
+   }
+  },
+  {
+   "s": "“How old are you?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "I'm eight years old.",
+    "It's in May.",
+    "I'm fine, thanks.",
+    "My name is Ali."
+   ],
+   "a": "Soru yaşını soruyor."
+  },
+  {
+   "s": "March, April, ____, June\nBoşluğa hangi ay gelir?",
+   "sec": [
+    "May",
+    "July",
+    "August",
+    "January"
+   ],
+   "a": "Nisan ile haziran arasında mayıs vardır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My birthday is ____ October.”",
+   "sec": [
+    "in",
+    "on",
+    "at",
+    "is"
+   ],
+   "a": "Ayların önüne in gelir: in October."
+  },
+  {
+   "s": "Pastaya bak. Çocuk kaç yaşında?",
+   "sec": [
+    "seven",
+    "six",
+    "eight",
+    "five"
+   ],
+   "a": "Yedi mum var: seven.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🕯️ 🕯️ 🕯️ 🕯️ 🕯️ 🕯️ 🕯️"
+   }
+  },
+  {
+   "s": "Oku: “I'm Defne. I'm nine. My birthday is in August.”\nHangisi doğrudur?",
+   "sec": [
+    "Doğum günü ağustosta.",
+    "Doğum günü nisanda.",
+    "Sekiz yaşında.",
+    "On yaşında."
+   ],
+   "a": "August ağustos, nine dokuz demektir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nUmut: ____\nEce: It's in December.",
+   "sec": [
+    "When is your birthday?",
+    "How old are you?",
+    "What's your name?",
+    "How are you?"
+   ],
+   "a": "Ece bir ay söylüyor. Doğum günü soruluyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafik sınıftaki doğum günlerini gösteriyor. En çok doğum günü hangi ayda?",
+   "sec": [
+    "July",
+    "May",
+    "March",
+    "October"
+   ],
+   "a": "En uzun sütun July'da: 6.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Doğum günleri",
+    "veri": [
+     [
+      "March",
+      2
+     ],
+     [
+      "May",
+      4
+     ],
+     [
+      "July",
+      6
+     ],
+     [
+      "October",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. I'm eight.\nII. Happy birthday, Can!\nIII. Thank you, Ada!\nIV. How old are you?",
+   "sec": [
+    "II – III – IV – I",
+    "I – II – III – IV",
+    "IV – III – II – I",
+    "III – I – II – IV"
+   ],
+   "a": "Önce kutlama, sonra teşekkür, sonra yaş sorusu, en son cevap gelir.",
+   "zor": true
+  },
+  {
+   "s": "“Gift” ne demektir?",
+   "sec": [
+    "hediye",
+    "mum",
+    "balon",
+    "ay"
+   ],
+   "a": "Gift, hediye demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁"
+   }
+  },
+  {
+   "s": "“Şubat” ayının İngilizcesi hangisidir?",
+   "sec": [
+    "February",
+    "January",
+    "December",
+    "August"
+   ],
+   "a": "Şubat = February."
+  },
+  {
+   "s": "Yılın son ayı hangisidir?",
+   "sec": [
+    "December",
+    "November",
+    "January",
+    "June"
+   ],
+   "a": "Aralık yılın son ayıdır: December.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎄 ⛄ 1️⃣2️⃣"
+   }
+  },
+  {
+   "s": "“Candle” hangisidir?",
+   "sec": [
+    "🕯️",
+    "🎈",
+    "🎁",
+    "🎂"
+   ],
+   "a": "Candle, mum demektir."
+  },
+  {
+   "s": "Okul eylülde açılır. Boşluğa hangisi gelir?\n“School starts in ____.”",
+   "sec": [
+    "September",
+    "November",
+    "February",
+    "July"
+   ],
+   "a": "Eylül = September.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 🏫"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How ____ are you? – I'm eight.”",
+   "sec": [
+    "old",
+    "many",
+    "name",
+    "month"
+   ],
+   "a": "Yaş sorarken How old deriz."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: birthday / is / When / your / ?",
+   "sec": [
+    "When is your birthday?",
+    "When your is birthday?",
+    "Your birthday when is?",
+    "Is when birthday your?"
+   ],
+   "a": "Soru sözcüğü When başa gelir, sonra is gelir."
+  },
+  {
+   "s": "“What month is it now?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "It's April.",
+    "It's a cake.",
+    "I'm April.",
+    "It's eight years old."
+   ],
+   "a": "Month, ay demektir. Cevap bir ay olmalı."
+  },
+  {
+   "s": "Tabloyu oku:\nAli – May – 8 yaş\nAda – June – 9 yaş\nMert – July – 8 yaş\n“I'm nine. My birthday is in June.” diyen kim?",
+   "sec": [
+    "Ada",
+    "Ali",
+    "Mert",
+    "Ali ve Mert"
+   ],
+   "a": "Nine dokuz, June haziran. Tabloda bu Ada.",
+   "zor": true
+  },
+  {
+   "s": "Yusuf “I have eight years old.” yazmış. Doğrusu hangisidir?",
+   "sec": [
+    "I'm eight years old.",
+    "I eight years old.",
+    "My eight years old.",
+    "I'm have eight years old."
+   ],
+   "a": "Yaş söylerken I'm kullanırız.",
+   "zor": true
+  },
+  {
+   "s": "Cumhuriyet Bayramı 29 Ekim'dir. Hangisi doğrudur?",
+   "sec": [
+    "Republic Day is in October.",
+    "Republic Day is in April.",
+    "Republic Day is in May.",
+    "Republic Day is in August."
+   ],
+   "a": "Ekim = October.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın kardeşi bugün bir yaşında. Pastasında kaç mum var?\n“There is ____ candle on the cake.”",
+   "sec": [
+    "one",
+    "two",
+    "ten",
+    "eight"
+   ],
+   "a": "Bir yaş için bir mum: one candle.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 🎂 🕯️"
+   },
+   "zor": true
+  },
+  {
+   "s": "“April” hangi aydır?",
+   "sec": [
+    "nisan",
+    "ağustos",
+    "mart",
+    "mayıs"
+   ],
+   "a": "April, nisan demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷 🧒 🎏"
+   }
+  },
+  {
+   "s": "“Doğum günü” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "birthday",
+    "balloon",
+    "month",
+    "candle"
+   ],
+   "a": "Birthday, doğum günü demektir."
+  },
+  {
+   "s": "“March” ayından hemen sonra hangi ay gelir?",
+   "sec": [
+    "April",
+    "May",
+    "February",
+    "June"
+   ],
+   "a": "Marttan sonra nisan gelir."
+  },
+  {
+   "s": "Hangisinin doğum günü yaz ayındadır?",
+   "sec": [
+    "Can – July",
+    "Ece – January",
+    "Umut – November",
+    "Nehir – February"
+   ],
+   "a": "July temmuzdur. Temmuz bir yaz ayıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ ☀️ 🎂"
+   }
+  },
+  {
+   "s": "Nehir yaşını söylüyor: “I'm ten.” Pastasında kaç mum olmalı?",
+   "sec": [
+    "10",
+    "2",
+    "8",
+    "12"
+   ],
+   "a": "Ten, on demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🎂 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Baran is my friend. He ____ nine years old.”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "in"
+   ],
+   "a": "He ile is kullanırız: He is nine years old."
+  },
+  {
+   "s": "“Her birthday is in November.” ne demektir?",
+   "sec": [
+    "Onun doğum günü kasımda.",
+    "Benim doğum günüm kasımda.",
+    "Onun doğum günü eylülde.",
+    "Senin doğum günün ekimde."
+   ],
+   "a": "Her onun, November kasım demektir."
+  },
+  {
+   "s": "“When is Children's Day?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "It's in April.",
+    "It's in October.",
+    "I'm eight.",
+    "It's a balloon."
+   ],
+   "a": "Çocuk Bayramı 23 Nisan'dadır: April."
+  },
+  {
+   "s": "Oku: “This is my party. There is a big cake. There are ten balloons and five gifts.”\nPartide kaç hediye var?",
+   "sec": [
+    "beş",
+    "on",
+    "bir",
+    "altı"
+   ],
+   "a": "Five gifts: beş hediye. On olan balonlardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🎈 🎁"
+   },
+   "zor": true
+  },
+  {
+   "s": "İpuçlarını oku: “It is after June. It is before August.”\nBu hangi ay?",
+   "sec": [
+    "July",
+    "May",
+    "September",
+    "June"
+   ],
+   "a": "Haziran ile ağustos arasında temmuz vardır: July. After sonra, before önce demektir.",
+   "zor": true
+  },
+  {
+   "s": "Defne'nin doğum günü kartında şöyle yazıyor:\n“Happy birthday, Defne! You are eight today. Have a nice day! Kerem”\nKartı kim yazmış?",
+   "sec": [
+    "Kerem",
+    "Defne",
+    "öğretmen",
+    "Defne'nin annesi"
+   ],
+   "a": "Yazanın adı kartın sonundadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💌 🎂"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ali 8, ablası 12 yaşında. Ablasının doğum günü martta. Hangi cümle doğrudur?",
+   "sec": [
+    "Ali's sister is twelve. Her birthday is in March.",
+    "Ali's sister is eight. Her birthday is in March.",
+    "Ali's sister is twelve. Her birthday is in May.",
+    "Ali is twelve. His birthday is in March."
+   ],
+   "a": "Twelve on iki, March mart demektir.",
+   "zor": true
+  }
+ ]
+}

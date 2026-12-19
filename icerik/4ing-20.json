@@ -1,0 +1,895 @@
+{
+ "id": "4ing-20",
+ "ad": "Would You Like Some Cake? (Teklif Etme)",
+ "simge": "🍰",
+ "ozet": "Misafirine İngilizce yiyecek ve içecek ikram etmeyi, nazikçe kabul etmeyi ya da geri çevirmeyi öğreniyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kapı çaldı, arkadaşın geldi! Ona bir şey ikram etmek istiyorsun. İngilizcede en nazik soru şudur: **Would you like some cake?** (Biraz pasta ister misin?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪 👋 🍰 🍋"
+   },
+   "alt": "Kapı, selam, pasta ve limonata"
+  },
+  {
+   "t": "p",
+   "m": "Bir tane için **a** ya da **an**, biraz ya da birkaç tane için **some** deriz: Would you like **a** biscuit? (Bir bisküvi ister misin?) Would you like **some** grapes? (Biraz üzüm ister misin?)"
+  },
+  {
+   "t": "baslik",
+   "m": "Nasıl cevap veririm?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "? (teklif)",
+     "Would you like some pizza?",
+     "Biraz pizza ister misin?"
+    ],
+    [
+     "+ (kabul)",
+     "Yes, please.",
+     "Evet, lütfen."
+    ],
+    [
+     "− (istemiyorum)",
+     "No, thank you. I am full.",
+     "Hayır, teşekkür ederim. Doydum."
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Başka bir şey öner"
+  },
+  {
+   "t": "p",
+   "m": "Arkadaşın istemezse başka bir şey sorabilirsin: **How about** a sandwich? (Peki ya bir sandviç olur mu?) **What about** de aynı işi yapar: What about some popcorn? (Peki ya biraz patlamış mısır?)"
+  },
+  {
+   "t": "baslik",
+   "m": "Ne kadar?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "a slice of cake",
+     "bir dilim pasta"
+    ],
+    [
+     "a glass of lemonade",
+     "bir bardak limonata"
+    ],
+    [
+     "a cup of tea",
+     "bir fincan çay"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕 🥛 ☕"
+   },
+   "alt": "Bir dilim pizza, bir bardak ve bir fincan"
+  },
+  {
+   "t": "ornek",
+   "m": "— Would you like some ice cream? (Biraz dondurma ister misin?)\n— No, thank you. (Hayır, teşekkür ederim.)\n— How about a slice of cake? (Peki ya bir dilim pasta?)\n— Yes, please. Mmm, it is delicious! (Evet, lütfen. Mmm, çok lezzetli!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Please** kabul ederken, **thank you** geri çevirirken söylenir: Yes, **please**. / No, **thank you**. İkisi de nazik olmanın anahtarıdır."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🍰",
+   "en": "cake",
+   "tr": "pasta",
+   "c": "Would you like some cake?",
+   "ct": "Biraz pasta ister misin?"
+  },
+  {
+   "s": "🥪",
+   "en": "sandwich",
+   "tr": "sandviç",
+   "c": "I want a sandwich.",
+   "ct": "Bir sandviç istiyorum."
+  },
+  {
+   "s": "🍕",
+   "en": "pizza",
+   "tr": "pizza",
+   "c": "The pizza is hot.",
+   "ct": "Pizza sıcak."
+  },
+  {
+   "s": "🍦",
+   "en": "ice cream",
+   "tr": "dondurma",
+   "c": "I love ice cream.",
+   "ct": "Dondurmaya bayılırım."
+  },
+  {
+   "s": "🍪",
+   "en": "biscuit",
+   "tr": "bisküvi",
+   "c": "Would you like a biscuit?",
+   "ct": "Bir bisküvi ister misin?"
+  },
+  {
+   "s": "🍋",
+   "en": "lemonade",
+   "tr": "limonata",
+   "c": "The lemonade is cold.",
+   "ct": "Limonata soğuk."
+  },
+  {
+   "s": "🍫",
+   "en": "chocolate",
+   "tr": "çikolata",
+   "c": "This is chocolate ice cream.",
+   "ct": "Bu, çikolatalı dondurma."
+  },
+  {
+   "s": "🍿",
+   "en": "popcorn",
+   "tr": "patlamış mısır",
+   "c": "We eat popcorn at the cinema.",
+   "ct": "Sinemada patlamış mısır yeriz."
+  },
+  {
+   "s": "🍇",
+   "en": "grapes",
+   "tr": "üzüm",
+   "c": "The grapes are green.",
+   "ct": "Üzümler yeşil."
+  },
+  {
+   "s": "🙋",
+   "en": "would you like",
+   "tr": "ister misin (nazik)",
+   "c": "Would you like some grapes?",
+   "ct": "Biraz üzüm ister misin?"
+  },
+  {
+   "s": "💡",
+   "en": "how about",
+   "tr": "peki ya … olur mu",
+   "c": "How about a sandwich?",
+   "ct": "Peki ya bir sandviç olur mu?"
+  },
+  {
+   "s": "👍",
+   "en": "yes, please",
+   "tr": "evet, lütfen",
+   "c": "Yes, please. I am hungry.",
+   "ct": "Evet, lütfen. Acıktım."
+  },
+  {
+   "s": "✋",
+   "en": "no, thank you",
+   "tr": "hayır, teşekkür ederim",
+   "c": "No, thank you. I am full.",
+   "ct": "Hayır, teşekkür ederim. Doydum."
+  },
+  {
+   "s": "🔪",
+   "en": "a slice of",
+   "tr": "bir dilim",
+   "c": "I want a slice of pizza.",
+   "ct": "Bir dilim pizza istiyorum."
+  },
+  {
+   "s": "🥛",
+   "en": "a glass of",
+   "tr": "bir bardak",
+   "c": "She wants a glass of lemonade.",
+   "ct": "O bir bardak limonata istiyor."
+  },
+  {
+   "s": "☕",
+   "en": "a cup of",
+   "tr": "bir fincan",
+   "c": "Dad wants a cup of coffee.",
+   "ct": "Babam bir fincan kahve istiyor."
+  },
+  {
+   "s": "😋",
+   "en": "delicious",
+   "tr": "çok lezzetli",
+   "c": "The cake is delicious.",
+   "ct": "Pasta çok lezzetli."
+  },
+  {
+   "s": "😌",
+   "en": "full",
+   "tr": "tok, doymuş",
+   "c": "I am full.",
+   "ct": "Doydum."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Teklifin iki yolu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Teklif bir yol ayrımı gibidir. Cevap “evet” ise bir yöne, “hayır” ise öteki yöne gidersin."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Would you like some cake?",
+       "Yes, please.",
+       "Here you are."
+      ]
+     },
+     "alt": "Evet yolu: Biraz pasta ister misin? Evet, lütfen. Buyur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Would you like some cake?",
+       "No, thank you.",
+       "How about some grapes?"
+      ]
+     },
+     "alt": "Hayır yolu: Pasta ister misin? Hayır, teşekkür ederim. Peki ya biraz üzüm?"
+    },
+    {
+     "t": "p",
+     "m": "Üst yolda tabağı uzatırız: **Here you are.** (Buyur.) Alt yolda başka bir şey öneririz."
+    }
+   ],
+   "soru": {
+    "s": "“No, thank you.” cevabından sonra hangi yola gideriz?",
+    "sec": [
+     "Başka bir şey öneririz",
+     "Tabağı uzatıp “Buyur.” deriz",
+     "Aynı soruyu hep tekrar ederiz"
+    ],
+    "a": "İstemeyen birine başka bir şey önerebiliriz: How about some grapes?"
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Bahçede limonata masası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nisan ile Eren bahçede arkadaşlarına ikram masası kurdu. İlk gelen Tuna oldu."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🍋 🍪 🍇 🪑"
+     },
+     "alt": "Limonata, bisküvi, üzüm ve sandalye"
+    },
+    {
+     "t": "ornek",
+     "m": "Nisan: Hello, Tuna! Would you like a glass of lemonade? (Merhaba Tuna! Bir bardak limonata ister misin?)\nTuna: Yes, please. I am very thirsty. (Evet, lütfen. Çok susadım.)\nEren: Would you like a biscuit? (Bir bisküvi ister misin?)\nTuna: No, thank you. (Hayır, teşekkür ederim.)\nEren: How about some grapes? (Peki ya biraz üzüm?)\nTuna: Great! Thank you. (Harika! Teşekkürler.)"
+    },
+    {
+     "t": "p",
+     "m": "Tuna limonatayı içti ve güldü: “It is delicious!” (Çok lezzetli!) Sonra masaya o da yardım etti."
+    }
+   ],
+   "soru": {
+    "s": "Tuna neyi istemedi?",
+    "sec": [
+     "bisküviyi",
+     "limonatayı",
+     "üzümü"
+    ],
+    "a": "“Would you like a biscuit?” sorusuna “No, thank you.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: “ister misin?”",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede soru “**ister misin**” ile biter. İngilizcede aynı iş cümlenin başında yapılır: **Would you like** …?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Biraz pizza **ister misin**?",
+       "**Would you like** some pizza?"
+      ],
+      [
+       "Bir sandviç **ister misin**?",
+       "**Would you like** a sandwich?"
+      ],
+      [
+       "**Peki ya** biraz üzüm?",
+       "**How about** some grapes?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir dilim pasta derken de küçük bir fark var. İngilizcede araya **of** girer: a slice **of** cake. Türkçede ise araya bir şey koymayız."
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde bir gün “İngilizce garson” ol. Sofradakilere Would you like …? diye sor. Cevapları da İngilizce isteyebilirsin!"
+    }
+   ],
+   "soru": {
+    "s": "“Bir bardak limonata” sözünün İngilizcesi hangisidir?",
+    "sec": [
+     "a glass of lemonade",
+     "a glass lemonade",
+     "a lemonade of glass"
+    ],
+    "a": "Bardak ile limonatanın arasına of girer."
+   }
+  }
+ ],
+ "derin": [
+  "**Do you like cake?** ile **Would you like some cake?** aynı şey değildir. İlki “Pastayı sever misin?” diye sorar, yani zevkini öğrenmek ister. İkincisi ise “Şimdi pasta ister misin?” der ve sana tabağı uzatır.",
+  "**Want** ile **would you like** aynı isteği anlatır ama biri daha yumuşaktır. Kardeşine Do you want some popcorn? diyebilirsin. Bir misafire ya da büyüğüne Would you like some popcorn? demek daha naziktir.",
+  "Ölçü sözleri, sayamadığımız şeyleri saymamızı sağlar. Limonatayı sayamayız ama bardağı sayarız: two glasses **of** lemonade (iki bardak limonata). Pizzada da dilimi sayarız: three slices **of** pizza (üç dilim pizza)."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Biraz dondurma ister misin?” sorusunu kuralım.",
+   "adimlar": [
+    "Nazik teklif **Would you like** ile başlar.",
+    "Dondurma için “biraz” deriz: **some**.",
+    "Dondurma: **ice cream**."
+   ],
+   "sonuc": "Would you like some ice cream?"
+  },
+  {
+   "soru": "Teklifi nazikçe geri çevirelim. Karnımız tok.",
+   "adimlar": [
+    "Önce **No, thank you.** deriz.",
+    "Sonra nedenini söyleriz.",
+    "Doydum: **I am full**."
+   ],
+   "sonuc": "No, thank you. I am full."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “Do you would like some cake?”",
+   "adimlar": [
+    "Would zaten soruyu kurar.",
+    "Başa Do koymaya gerek yoktur."
+   ],
+   "sonuc": "Would you like some cake?"
+  },
+  {
+   "soru": "Konuşmayı sıralayalım: “Here you are.” / “Yes, please.” / “Would you like a slice of pizza?” / “Thank you. It is delicious!”",
+   "adimlar": [
+    "Önce teklif gelir: Would you like a slice of pizza?",
+    "Sonra kabul: Yes, please.",
+    "Tabak uzatılır: Here you are.",
+    "En son teşekkür ve beğeni söylenir."
+   ],
+   "sonuc": "Would you like a slice of pizza? – Yes, please. – Here you are. – Thank you. It is delicious!"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Do you would like some tea?”",
+   "dogru": "Teklif doğrudan Would ile başlar: **Would you like** some tea?"
+  },
+  {
+   "yanlis": "— Would you like some cake? — “Yes, I like.”",
+   "dogru": "Kabul ederken **Yes, please.** deriz."
+  },
+  {
+   "yanlis": "“a slice cake”",
+   "dogru": "Araya **of** girer: a slice **of** cake."
+  },
+  {
+   "yanlis": "“Would you like a grapes?”",
+   "dogru": "Birkaç üzüm tanesi için **some** deriz: Would you like **some** grapes?"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "ice cream",
+    "popcorn",
+    "pizza",
+    "biscuit"
+   ],
+   "a": "Ice cream “dondurma” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍦"
+   }
+  },
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "grapes",
+    "cake",
+    "sandwich",
+    "chocolate"
+   ],
+   "a": "Grapes “üzüm” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍇"
+   }
+  },
+  {
+   "s": "“Lemonade” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "limonata",
+    "dondurma",
+    "patlamış mısır",
+    "bisküvi"
+   ],
+   "a": "Lemonade “limonata” demektir."
+  },
+  {
+   "s": "“Delicious” sözünü ne zaman söyleriz?",
+   "sec": [
+    "Yemeği çok beğenince",
+    "Çok susayınca",
+    "Yemek bitince",
+    "Eve gidince"
+   ],
+   "a": "Delicious “çok lezzetli” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "😋 🍰"
+   }
+  },
+  {
+   "s": "“____ you like some cake?” (Biraz pasta ister misin?)\nMisafirine pasta uzatıyorsun. Boşluğa hangisi gelir?",
+   "sec": [
+    "Would",
+    "Are",
+    "Is",
+    "Have"
+   ],
+   "a": "Nazik teklif Would you like ile başlar."
+  },
+  {
+   "s": "— Would you like some popcorn?\n— ____ I love popcorn!\nBoşluğa hangisi gelir?",
+   "sec": [
+    "Yes, please.",
+    "No, thank you.",
+    "Yes, I am.",
+    "No, I don't."
+   ],
+   "a": "Patlamış mısıra bayıldığını söylüyor, öyleyse kabul ediyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍿"
+   }
+  },
+  {
+   "s": "“I want a slice ____ pizza.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "of",
+    "on",
+    "in",
+    "and"
+   ],
+   "a": "“Bir dilim pizza” a slice of pizza demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕"
+   }
+  },
+  {
+   "s": "“No, thank you. I am full.” ne demektir?",
+   "sec": [
+    "Hayır, teşekkür ederim. Doydum.",
+    "Evet, lütfen. Acıktım.",
+    "Hayır, teşekkür ederim. Susadım.",
+    "Evet, teşekkür ederim. Doydum."
+   ],
+   "a": "No, thank you geri çevirir, full “tok, doymuş” demektir."
+  },
+  {
+   "s": "Baran: Would you like a glass of lemonade?\nEzgi: ____ How about a cup of tea?\nBaran: OK. Here you are.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "No, thank you.",
+    "Yes, please.",
+    "I love lemonade.",
+    "Yes, it is cold."
+   ],
+   "a": "Ezgi limonata yerine çay istiyor. Önce nazikçe hayır der.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 ➡️ ☕"
+   },
+   "zor": true
+  },
+  {
+   "s": "“There are four people at the table. Dad wants two slices of pizza. Mum, Ayşe and Ozan want one slice each.”\nKaç dilim pizza gerekir? (each: her biri)",
+   "sec": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "a": "Baba 2, öteki üç kişi birer dilim: 2 + 3 = 5 dilim.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Misafir masasında kalanlar:\ncake ❌\nbiscuits ✔️\ngrapes ✔️\nice cream ❌\n✔️ var, ❌ yok demek. Misafirine hangisini sorabilirsin?",
+   "sec": [
+    "Would you like some grapes?",
+    "Would you like some cake?",
+    "Would you like some ice cream?",
+    "Would you like a slice of cake?"
+   ],
+   "a": "Masada yalnız bisküvi ve üzüm kalmış.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmanın doğru sırası hangisidir?\nI. Yes, please.\nII. Here you are.\nIII. Would you like a sandwich?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "III – II – I",
+    "II – III – I"
+   ],
+   "a": "Önce teklif, sonra kabul, sonra “Buyur.” gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥪 🙂"
+   },
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "sandwich",
+    "biscuit",
+    "pizza",
+    "cake"
+   ],
+   "a": "Sandwich “sandviç” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥪"
+   }
+  },
+  {
+   "s": "“Chocolate” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "çikolata",
+    "bisküvi",
+    "üzüm",
+    "limonata"
+   ],
+   "a": "Chocolate “çikolata” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍫"
+   }
+  },
+  {
+   "s": "“Doydum.” demek için hangisini söyleriz?",
+   "sec": [
+    "I am full.",
+    "I am hungry.",
+    "I am thirsty.",
+    "I am delicious."
+   ],
+   "a": "Full “tok, doymuş” demektir."
+  },
+  {
+   "s": "Sinemada yediğimiz, patlatılan mısır hangisidir?",
+   "sec": [
+    "popcorn",
+    "grapes",
+    "lemonade",
+    "sandwich"
+   ],
+   "a": "Popcorn “patlamış mısır” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🌽"
+   }
+  },
+  {
+   "s": "“like / you / Would / biscuit / a / ?”\nSözleri sıraya koyunca hangi soru olur?",
+   "sec": [
+    "Would you like a biscuit?",
+    "You would a like biscuit?",
+    "Would like you a biscuit?",
+    "Like you would a biscuit?"
+   ],
+   "a": "Sıra: Would + you + like + a biscuit."
+  },
+  {
+   "s": "Çay için hangisi doğrudur?",
+   "sec": [
+    "a cup of tea",
+    "a slice of tea",
+    "a tea of cup",
+    "a cup tea"
+   ],
+   "a": "“Bir fincan çay” a cup of tea demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕"
+   }
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "Would you like a grapes?",
+    "Would you like a sandwich?",
+    "Would you like some cake?",
+    "Would you like some pizza?"
+   ],
+   "a": "Grapes birkaç tanedir, some gelir: Would you like some grapes?"
+  },
+  {
+   "s": "“How about some ice cream?” diyen kişi ne yapıyor?",
+   "sec": [
+    "Dondurma öneriyor",
+    "Dondurmayı geri çeviriyor",
+    "Dondurmanın yerini soruyor",
+    "Dondurma için teşekkür ediyor"
+   ],
+   "a": "How about “peki ya … olur mu” demektir, öneri yapar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍦"
+   }
+  },
+  {
+   "s": "Grafik, partide kaç çocuğun hangi yiyeceği istediğini gösteriyor. 12 dilim pastamız var, her çocuğa bir dilim vereceğiz. Hangisi doğrudur?",
+   "sec": [
+    "İki dilim pasta artar.",
+    "Pasta tam yeter.",
+    "İki dilim pasta eksik kalır.",
+    "On dilim pasta artar."
+   ],
+   "a": "Pasta (cake) isteyen 10 çocuk var: 12 − 10 = 2 dilim artar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Partide",
+    "veri": [
+     [
+      "cake",
+      10
+     ],
+     [
+      "pizza",
+      8
+     ],
+     [
+      "popcorn",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Teyze: Would you like some chocolate cake, Ilgaz?\nIlgaz: No, thank you. I don't like chocolate.\nTeyze: ____\nIlgaz: Yes, please! I love fruit.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "How about some grapes?",
+    "How about some chocolate?",
+    "How about a sandwich?",
+    "How about a slice of pizza?"
+   ],
+   "a": "Ilgaz meyve (fruit) sevdiği için kabul ediyor. Grapes “üzüm”dür, meyvedir.",
+   "zor": true
+  },
+  {
+   "s": "1. Do you like pizza?\n2. Would you like some pizza?\nHangi açıklama doğrudur?",
+   "sec": [
+    "1 sevip sevmediğini sorar, 2 ikram eder.",
+    "1 ikram eder, 2 sevip sevmediğini sorar.",
+    "İkisi de yalnız ikram eder.",
+    "İkisi de yalnız fiyat sorar."
+   ],
+   "a": "Do you like “sever misin”, would you like “ister misin” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕 🍕"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kumsal’ın notu: “Today is my party. My friends are thirsty. I have cake, biscuits and lemonade.”\nKumsal arkadaşlarına önce hangisini sormalı?",
+   "sec": [
+    "Would you like some lemonade?",
+    "Would you like some biscuits?",
+    "Would you like a slice of cake?",
+    "Are you full?"
+   ],
+   "a": "Arkadaşları susamış (thirsty). Listedeki tek içecek limonata.",
+   "zor": true
+  },
+  {
+   "s": "“Biscuit” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "bisküvi",
+    "sandviç",
+    "pasta",
+    "dondurma"
+   ],
+   "a": "Biscuit “bisküvi” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍪"
+   }
+  },
+  {
+   "s": "Doğum gününde üstüne mum dikilen yiyecek hangisidir?",
+   "sec": [
+    "cake",
+    "grapes",
+    "popcorn",
+    "lemonade"
+   ],
+   "a": "Cake “pasta” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂"
+   }
+  },
+  {
+   "s": "Teklifi kabul ederken hangisini söyleriz?",
+   "sec": [
+    "Yes, please.",
+    "No, thank you.",
+    "I am full.",
+    "Goodbye."
+   ],
+   "a": "Yes, please. “Evet, lütfen.” demektir."
+  },
+  {
+   "s": "Bardakta ikram edilen soğuk içecek hangisidir?",
+   "sec": [
+    "lemonade",
+    "pizza",
+    "biscuit",
+    "popcorn"
+   ],
+   "a": "Lemonade “limonata” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 🧊"
+   }
+  },
+  {
+   "s": "“Bir bardak limonata ister misin?” sorusunun İngilizcesi hangisidir?",
+   "sec": [
+    "Would you like a glass of lemonade?",
+    "Would you like a slice of lemonade?",
+    "Do you have a glass of lemonade?",
+    "How is your glass of lemonade?"
+   ],
+   "a": "Bir bardak: a glass of. İster misin: Would you like."
+  },
+  {
+   "s": "— Would you like some biscuits?\n— No, thank you. I am ____.\nBoşluğa en uygun söz hangisidir?",
+   "sec": [
+    "full",
+    "hungry",
+    "delicious",
+    "please"
+   ],
+   "a": "Bisküviyi istemiyor, çünkü tok: I am full. (Doydum.)"
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "a slice of lemonade",
+    "a cup of tea",
+    "a glass of milk",
+    "a slice of cake"
+   ],
+   "a": "Limonata dilimle (slice) değil, bardakla verilir: a glass of lemonade."
+  },
+  {
+   "s": "“— Would you like some pizza? — Yes, please.”\nBundan sonra pizzayı uzatan kişi ne der?",
+   "sec": [
+    "Here you are.",
+    "No, thank you.",
+    "I am thirsty.",
+    "Yes, I do."
+   ],
+   "a": "Here you are. “Buyur.” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕 🤲"
+   }
+  },
+  {
+   "s": "Menü:\npizza | 4 TL\nsandwich | 3 TL\nlemonade | 2 TL\nOyun parasıyla 5 TL’n var. “A sandwich and a glass of lemonade, please.” dedin. Sonuç ne olur?",
+   "sec": [
+    "Param tam yeter.",
+    "1 TL artar.",
+    "1 TL eksik kalır.",
+    "2 TL artar."
+   ],
+   "a": "Sandviç 3 TL, limonata 2 TL: 3 + 2 = 5 TL. Para tam yeter.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥪 ➕ 🍋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Gül: Would you like a slice of cake, Mr Uz?\nMr Uz: Yes, please.\nGül: Here you are.\nMr Uz: ____\nBoşluğa hangisi gelir?",
+   "sec": [
+    "Thank you. It is delicious!",
+    "No, thank you. I am full.",
+    "Would you like some cake?",
+    "Here you are, Gül."
+   ],
+   "a": "Pastayı aldı. Teşekkür eder ve beğendiğini söyler.",
+   "zor": true
+  },
+  {
+   "s": "Üç çocuk cevap veriyor:\nEce: Yes, please.\nOğuz: No, thank you.\nSelma: Yes, please. Two slices!\nSoru “Would you like a slice of pizza?” idi. Toplam kaç dilim veririz?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "a": "Ece 1 dilim, Selma 2 dilim istiyor. Oğuz istemiyor: 1 + 2 = 3 dilim.",
+   "zor": true
+  },
+  {
+   "s": "Alp’in yazısı: “My friend is at my house. I say, ‘Would you like some ice cream?’ She says, ‘Yes, please.’ I say, ‘No, thank you.’”\nAlp’in son sözü yanlış. Ne demeliydi?",
+   "sec": [
+    "Here you are.",
+    "Yes, please.",
+    "I am full.",
+    "Would you like it?"
+   ],
+   "a": "Arkadaşı kabul etti. Alp dondurmayı uzatıp “Buyur.” demeli: Here you are.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍨 🤔"
+   },
+   "zor": true
+  }
+ ]
+}

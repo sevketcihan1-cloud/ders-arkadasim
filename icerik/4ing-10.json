@@ -1,0 +1,864 @@
+{
+ "id": "4ing-10",
+ "ad": "Days and Time (Günler ve Saat)",
+ "simge": "🗓️",
+ "ozet": "Haftanın günlerini söyler, saati sorar, tam ve buçuklu saatleri İngilizce okursun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "“Bugün günlerden ne? Saat kaç?” Bu iki soruyu her gün sorarız. Bu derste ikisini de İngilizce soracak ve cevaplayacaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🗓️ ⏰ 😊"
+   },
+   "alt": "Takvim, saat ve gülümseyen yüz"
+  },
+  {
+   "t": "baslik",
+   "m": "Haftanın günleri"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Gün",
+    "Türkçesi",
+    "Gün",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "Monday",
+     "pazartesi",
+     "Friday",
+     "cuma"
+    ],
+    [
+     "Tuesday",
+     "salı",
+     "Saturday",
+     "cumartesi"
+    ],
+    [
+     "Wednesday",
+     "çarşamba",
+     "Sunday",
+     "pazar"
+    ],
+    [
+     "Thursday",
+     "perşembe",
+     "weekend",
+     "hafta sonu"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Gün adları hep **büyük harfle** başlar ve hepsi **-day** ile biter. Day “gün” demektir. Soralım: **What day is it today?** – It's Monday. (Bugün günlerden ne? – Pazartesi.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Saat kaç?"
+  },
+  {
+   "t": "p",
+   "m": "**What time is it?** (Saat kaç?) Tam saatlerde sona **o'clock** gelir: It's **seven o'clock**. (Saat yedi.) Buçuklu saatlerde başa **half past** gelir: It's **half past seven**. (Saat yedi buçuk.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 0
+   },
+   "alt": "Saat yedi"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 30
+   },
+   "alt": "Saat yedi buçuk"
+  },
+  {
+   "t": "baslik",
+   "m": "on mu, at mi?"
+  },
+  {
+   "t": "p",
+   "m": "Günden önce **on**, saatten önce **at** kullanırız: **on** Monday (pazartesi günü), **at** eight o'clock (saat sekizde). I play football **on** Friday **at** four o'clock. (Cuma günü saat dörtte futbol oynarım.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Umut: What time is it? (Saat kaç?)\nElif: It's half past eight. (Sekiz buçuk.)\nUmut: Oh no! The film starts at nine o'clock! (Eyvah! Film saat dokuzda başlıyor!)\nElif: Today is Friday. The film is on Saturday. (Bugün cuma. Film cumartesi günü.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Günleri aklında tutmak için her güne bir iş ver: Monday – music, Friday – football, Saturday – swimming. Harfleri aynı olanlar daha kolay hatırlanır!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "1️⃣",
+   "en": "Monday",
+   "tr": "pazartesi",
+   "c": "Monday is the first school day.",
+   "ct": "Pazartesi ilk okul günüdür."
+  },
+  {
+   "s": "2️⃣",
+   "en": "Tuesday",
+   "tr": "salı",
+   "c": "We have art on Tuesday.",
+   "ct": "Salı günü resim dersimiz var."
+  },
+  {
+   "s": "3️⃣",
+   "en": "Wednesday",
+   "tr": "çarşamba",
+   "c": "I swim on Wednesday.",
+   "ct": "Çarşamba günü yüzerim."
+  },
+  {
+   "s": "4️⃣",
+   "en": "Thursday",
+   "tr": "perşembe",
+   "c": "Today is Thursday.",
+   "ct": "Bugün perşembe."
+  },
+  {
+   "s": "5️⃣",
+   "en": "Friday",
+   "tr": "cuma",
+   "c": "See you on Friday!",
+   "ct": "Cuma günü görüşürüz!"
+  },
+  {
+   "s": "6️⃣",
+   "en": "Saturday",
+   "tr": "cumartesi",
+   "c": "I help my mum on Saturday.",
+   "ct": "Cumartesi günü anneme yardım ederim."
+  },
+  {
+   "s": "7️⃣",
+   "en": "Sunday",
+   "tr": "pazar",
+   "c": "We have a big breakfast on Sunday.",
+   "ct": "Pazar günü büyük bir kahvaltı yaparız."
+  },
+  {
+   "s": "🕖",
+   "en": "o'clock",
+   "tr": "(tam) saat",
+   "c": "It's seven o'clock.",
+   "ct": "Saat yedi."
+  },
+  {
+   "s": "🕢",
+   "en": "half past",
+   "tr": "buçuk",
+   "c": "It's half past seven.",
+   "ct": "Saat yedi buçuk."
+  },
+  {
+   "s": "📍",
+   "en": "today",
+   "tr": "bugün",
+   "c": "Today is my birthday.",
+   "ct": "Bugün benim doğum günüm."
+  },
+  {
+   "s": "⏭️",
+   "en": "tomorrow",
+   "tr": "yarın",
+   "c": "Tomorrow is Sunday.",
+   "ct": "Yarın pazar."
+  },
+  {
+   "s": "📅",
+   "en": "week",
+   "tr": "hafta",
+   "c": "A week has seven days.",
+   "ct": "Bir haftada yedi gün vardır."
+  },
+  {
+   "s": "🎉",
+   "en": "weekend",
+   "tr": "hafta sonu",
+   "c": "I love the weekend!",
+   "ct": "Hafta sonunu çok severim!"
+  },
+  {
+   "s": "▶️",
+   "en": "start",
+   "tr": "başlamak",
+   "c": "The lessons start at nine.",
+   "ct": "Dersler dokuzda başlar."
+  },
+  {
+   "s": "🏁",
+   "en": "finish",
+   "tr": "bitmek",
+   "c": "The lessons finish at three.",
+   "ct": "Dersler üçte biter."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Saatin iki kolu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Saate bakınca önce **uzun** kola bak. Uzun kol 12’deyse saat tamdır: **o'clock**. Uzun kol 6’daysa yarım tur dönmüştür: **half past**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "saat",
+      "saat": 3,
+      "dakika": 0
+     },
+     "alt": "Saat üç"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "saat",
+      "saat": 3,
+      "dakika": 30
+     },
+     "alt": "Saat üç buçuk"
+    },
+    {
+     "t": "p",
+     "m": "Sonra **kısa** kola bak. 3’teyse three o'clock. 3 ile 4’ün arasındaysa 3’ü geçmiş, 4’e varmamış: half past **three**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kâğıt tabaktan bir saat yap. Uzun kolu yalnız 12’ye ve 6’ya götür, saati yüksek sesle söyle."
+    }
+   ],
+   "soru": {
+    "s": "Uzun kol 6’da, kısa kol 9 ile 10’un arasında. Saat kaç?",
+    "sec": [
+     "half past nine",
+     "half past ten",
+     "nine o'clock"
+    ],
+    "a": "Kısa kol 9’u geçmiş, 10’a varmamış: dokuz buçuk."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Doğum günü daveti",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra’nın posta kutusunda bir davet kartı var!"
+    },
+    {
+     "t": "ornek",
+     "m": "Hi Azra! (Merhaba Azra!)\nMy party is on Sunday. (Partim pazar günü.)\nIt starts at two o'clock. (Saat ikide başlıyor.)\nIt finishes at half past four. (Dört buçukta bitiyor.)\nSee you! (Görüşürüz!) Can"
+    },
+    {
+     "t": "p",
+     "m": "Azra babasına sordu: “What day is it **today**?” Babası: “It's Saturday.” Azra zıpladı: “The party is **tomorrow**!” (Parti yarın!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendi doğum günü davetini yaz. İçinde bir gün ve iki saat olsun: on …, at …, at …"
+    }
+   ],
+   "soru": {
+    "s": "Parti ne zaman bitiyor?",
+    "sec": [
+     "at half past four",
+     "at two o'clock",
+     "at four o'clock"
+    ],
+    "a": "“It finishes at half past four.”: dört buçukta."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Buçuk başta mı, sonda mı?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “buçuk” **sona** gelir: yedi **buçuk**. İngilizcede **half past** başa gelir: **half past** seven. Half yarım, past “geçe” demektir: Yediyi yarım geçiyor!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "yedi **buçuk**",
+       "**half past** seven"
+      ],
+      [
+       "cuma gün**ü**",
+       "**on** Friday"
+      ],
+      [
+       "saat dokuz**da**",
+       "**at** nine o'clock"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Gün adlarında da bir fark var. Türkçede “pazartesi” sözcüğü cümle içinde küçük harfle yazılır. İngilizcede **Monday** her zaman büyük harf ister."
+    },
+    {
+     "t": "ipucu",
+     "m": "Saat sorusu da başkadır: Biz “Saat **kaç**?” deriz. İngilizcede sorunun başına **What time** gelir: What time is it?"
+    }
+   ],
+   "soru": {
+    "s": "“Altı buçuk” nasıl denir?",
+    "sec": [
+     "half past six",
+     "six half past",
+     "half past seven"
+    ],
+    "a": "Half past başa gelir, sonra saat söylenir."
+   }
+  }
+ ],
+ "derin": [
+  "**o'clock** yalnız tam saatlerde kullanılır. “half past seven o'clock” olmaz. Buçuk söylediysen o'clock’a gerek kalmaz. İkisi aynı oyunda oynamayan iki oyuncu gibidir: biri girince öteki çıkar.",
+  "Almanca gibi bazı dillerde yedi buçuk, “yarım sekiz” diye söylenir; çünkü sekize yarım saat kalmıştır. İngilizcede ise geçilen saate bakılır: half past **seven**. Türkçede de yedi buçuk deriz. Yani İngilizce burada bizim gibi düşünür!",
+  "Günlerin sonundaki **day** sözcüğü “gün” demektir. **Sunday** “güneş günü”, **Monday** ise “ay günü” anlamına gelen eski sözcüklerden doğmuştur. Sun güneş, moon aydır. Gökyüzü takvimin içinde saklanmış!",
+  "Çarşamba en zor yazılan gündür: We**d**n**e**sday. Kalın harfler söylenirken duyulmaz. Üçe bölerek yaz: Wed – nes – day. Yazarken bu üç parçayı aklından geçirirsen hiç yanılmazsın."
+ ],
+ "ornekler": [
+  {
+   "soru": "Saat 10.30. İngilizce söyleyelim.",
+   "adimlar": [
+    "10.30 on buçuktur.",
+    "Buçuk → **half past**, başa gelir.",
+    "On → **ten**"
+   ],
+   "sonuc": "It's half past ten."
+  },
+  {
+   "soru": "“Salı günü saat beşte” sözünü kuralım.",
+   "adimlar": [
+    "Günden önce **on**: on Tuesday",
+    "Saatten önce **at**: at five o'clock"
+   ],
+   "sonuc": "on Tuesday at five o'clock"
+  },
+  {
+   "soru": "“Today is Wednesday.” Yarın günlerden ne?",
+   "adimlar": [
+    "Wednesday çarşamba.",
+    "Çarşambadan sonra perşembe gelir.",
+    "Perşembe → **Thursday**"
+   ],
+   "sonuc": "Tomorrow is Thursday."
+  },
+  {
+   "soru": "Oku: “The film starts at six o'clock. It finishes at half past seven.” Film ne kadar sürer?",
+   "adimlar": [
+    "Başlama: altı.",
+    "Bitiş: yedi buçuk.",
+    "6’dan 7’ye bir saat, 7’den 7 buçuğa yarım saat."
+   ],
+   "sonuc": "Bir buçuk saat sürer."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "It's seven half past.",
+   "dogru": "Half past başa gelir: **It's half past seven.**"
+  },
+  {
+   "yanlis": "I play football in Monday.",
+   "dogru": "Günlerden önce **on** gelir: **I play football on Monday.**"
+  },
+  {
+   "yanlis": "It's half past eight o'clock.",
+   "dogru": "Buçuklu saatte o'clock kullanılmaz: **It's half past eight.**"
+  },
+  {
+   "yanlis": "Tuesday perşembedir.",
+   "dogru": "**Tuesday** salı, **Thursday** perşembedir. İkisi de T ile başladığı için karışır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Monday” hangi gündür?",
+   "sec": [
+    "pazartesi",
+    "salı",
+    "cuma",
+    "pazar"
+   ],
+   "a": "Monday pazartesidir."
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "It's four o'clock.",
+    "It's half past four.",
+    "It's twelve o'clock.",
+    "It's five o'clock."
+   ],
+   "a": "Kısa kol 4’te, uzun kol 12’de: dört.",
+   "r": {
+    "tur": "saat",
+    "saat": 4,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "“What time is it?” ne demektir?",
+   "sec": [
+    "Saat kaç?",
+    "Bugün günlerden ne?",
+    "Kaç yaşındasın?",
+    "Nerelisin?"
+   ],
+   "a": "Time zaman, saat demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ ❓"
+   }
+  },
+  {
+   "s": "“Cumartesi” hangisidir?",
+   "sec": [
+    "Saturday",
+    "Sunday",
+    "Friday",
+    "Thursday"
+   ],
+   "a": "Saturday cumartesi, Sunday pazardır."
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "It's half past eight.",
+    "It's half past nine.",
+    "It's eight o'clock.",
+    "It's half past six."
+   ],
+   "a": "Uzun kol 6’da: buçuk. Kısa kol 8’i geçmiş: sekiz buçuk.",
+   "r": {
+    "tur": "saat",
+    "saat": 8,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nI play football ___ Friday.",
+   "sec": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "a": "Günlerden önce on gelir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nI wake up ___ seven o'clock.",
+   "sec": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "a": "Saatlerden önce at gelir.",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Salıdan sonra hangi gün gelir?\n\nMonday, Tuesday, ___",
+   "sec": [
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": "Pazartesi, salı, çarşamba: Wednesday."
+  },
+  {
+   "s": "Today is Friday. Yarın günlerden ne?",
+   "sec": [
+    "Saturday",
+    "Thursday",
+    "Sunday",
+    "Monday"
+   ],
+   "a": "Cumadan sonra cumartesi gelir: Tomorrow is Saturday.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍 Friday ➡️ ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Elif’in ders programı:\n\nMonday – Maths\nTuesday – Art\nWednesday – Music\nThursday – English\n\nElif hangi gün fırçasını ve boyasını götürür?",
+   "sec": [
+    "Tuesday",
+    "Monday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "a": "Art resim dersidir, salı günüdür.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nNehir: What time is it?\nCan: ___",
+   "sec": [
+    "It's half past three.",
+    "It's Wednesday.",
+    "It's on Monday.",
+    "It's my clock."
+   ],
+   "a": "Soru saati soruyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 30
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“The lessons start at nine o'clock. We have lunch at twelve o'clock. The lessons finish at half past two.”\n\nDersler saat kaçta biter?",
+   "sec": [
+    "2.30",
+    "9.00",
+    "12.00",
+    "3.30"
+   ],
+   "a": "Finish bitmek demektir. Half past two iki buçuktur.",
+   "zor": true
+  },
+  {
+   "s": "“Thursday” hangi gündür?",
+   "sec": [
+    "perşembe",
+    "salı",
+    "çarşamba",
+    "cuma"
+   ],
+   "a": "Thursday perşembe, Tuesday salıdır."
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "It's ten o'clock.",
+    "It's half past ten.",
+    "It's eleven o'clock.",
+    "It's two o'clock."
+   ],
+   "a": "Kısa kol 10’da, uzun kol 12’de.",
+   "r": {
+    "tur": "saat",
+    "saat": 10,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "“tomorrow” ne demektir?",
+   "sec": [
+    "yarın",
+    "bugün",
+    "hafta",
+    "hafta sonu"
+   ],
+   "a": "Tomorrow yarın demektir."
+  },
+  {
+   "s": "Bir haftada kaç gün vardır? (A week has … days.)",
+   "sec": [
+    "seven",
+    "five",
+    "six",
+    "ten"
+   ],
+   "a": "Haftada yedi gün vardır: seven.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 ❓"
+   }
+  },
+  {
+   "s": "“Altı buçuk” hangisidir?",
+   "sec": [
+    "half past six",
+    "six half past",
+    "half past seven",
+    "six o'clock"
+   ],
+   "a": "Half past başa gelir, sonra six."
+  },
+  {
+   "s": "Hangisi hafta sonu (weekend) günleridir?",
+   "sec": [
+    "Saturday – Sunday",
+    "Monday – Tuesday",
+    "Thursday – Friday",
+    "Wednesday – Sunday"
+   ],
+   "a": "Hafta sonu cumartesi ve pazardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎉 🗓️"
+   }
+  },
+  {
+   "s": "Hangi cümlede **hata** var?",
+   "sec": [
+    "It's half past five o'clock.",
+    "It's half past five.",
+    "It's five o'clock.",
+    "What time is it?"
+   ],
+   "a": "Buçuklu saatte o'clock kullanılmaz."
+  },
+  {
+   "s": "“What day is it today?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "It's Thursday.",
+    "It's nine o'clock.",
+    "It's half past one.",
+    "It's a clock."
+   ],
+   "a": "Day gün demektir. Cevap bir gün adı olmalı."
+  },
+  {
+   "s": "Resimdeki saatten yarım saat sonra saat kaç olur?",
+   "sec": [
+    "half past five",
+    "five o'clock",
+    "six o'clock",
+    "half past six"
+   ],
+   "a": "Saat beş. Yarım saat sonra beş buçuk olur.",
+   "r": {
+    "tur": "saat",
+    "saat": 5,
+    "dakika": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un haftası:\n\n“I swim on Monday and Wednesday. I play chess on Tuesday. On Thursday I have free time.” (free time = boş zaman)\n\nUmut kaç gün yüzer?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Monday ve Wednesday: iki gün.",
+   "zor": true
+  },
+  {
+   "s": "Cümleler karışmış. Doğru sıra hangisidir?\n\n1. It's four o'clock.\n2. Excuse me, what time is it?\n3. Thank you. (Excuse me = Affedersiniz)",
+   "sec": [
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 3 – 1"
+   ],
+   "a": "Önce soru, sonra cevap, en son teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem şimdi saatine baktı. Maç “half past four”ta başlıyor. Kerem’in kaç dakikası var?",
+   "sec": [
+    "30",
+    "10",
+    "60",
+    "90"
+   ],
+   "a": "Saat dört. Dört buçuğa 30 dakika var.",
+   "r": {
+    "tur": "saat",
+    "saat": 4,
+    "dakika": 0
+   },
+   "zor": true
+  },
+  {
+   "s": "“Sunday” hangi gündür?",
+   "sec": [
+    "pazar",
+    "cumartesi",
+    "pazartesi",
+    "cuma"
+   ],
+   "a": "Sunday pazardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🗓️"
+   }
+  },
+  {
+   "s": "“start” ne demektir?",
+   "sec": [
+    "başlamak",
+    "bitmek",
+    "uyanmak",
+    "gitmek"
+   ],
+   "a": "Start başlamak, finish bitmektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "▶️ 🏃"
+   }
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "It's half past eleven.",
+    "It's half past twelve.",
+    "It's eleven o'clock.",
+    "It's half past six."
+   ],
+   "a": "Kısa kol 11’i geçmiş, uzun kol 6’da: on bir buçuk.",
+   "r": {
+    "tur": "saat",
+    "saat": 11,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "“today” hangisidir?",
+   "sec": [
+    "bugün",
+    "yarın",
+    "hafta",
+    "gece"
+   ],
+   "a": "Today bugün demektir."
+  },
+  {
+   "s": "Boşluklara sırasıyla hangileri gelir?\n\nThe party is ___ Sunday ___ two o'clock.",
+   "sec": [
+    "on – at",
+    "at – on",
+    "in – at",
+    "on – in"
+   ],
+   "a": "Günden önce on, saatten önce at."
+  },
+  {
+   "s": "Hangi gün adı doğru yazılmıştır?",
+   "sec": [
+    "Wednesday",
+    "Wensday",
+    "Wedesday",
+    "Wednsday"
+   ],
+   "a": "Üçe böl: Wed – nes – day."
+  },
+  {
+   "s": "Cevaba bak, soruyu bul.\n\nA: ___\nB: At eight o'clock.",
+   "sec": [
+    "What time do you go to bed?",
+    "What day is it today?",
+    "Where are you from?",
+    "What do you like doing?"
+   ],
+   "a": "Cevap bir saat. Soru da saati sormalı: What time …?",
+   "r": {
+    "tur": "saat",
+    "saat": 8,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Hangi sıralama doğrudur?",
+   "sec": [
+    "Wednesday, Thursday, Friday",
+    "Wednesday, Friday, Thursday",
+    "Tuesday, Thursday, Wednesday",
+    "Friday, Sunday, Saturday"
+   ],
+   "a": "Çarşamba, perşembe, cuma arka arkaya gelir."
+  },
+  {
+   "s": "Müzenin kapısında yazıyor:\n\nMonday: closed (kapalı)\nTuesday – Friday: 9.00 – 5.00\nSaturday, Sunday: 10.00 – 4.00\n\nHangi gün müzeye **gidemezsin**?",
+   "sec": [
+    "Monday",
+    "Tuesday",
+    "Saturday",
+    "Sunday"
+   ],
+   "a": "Monday’in yanında closed, yani kapalı yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Azra’nın okuduğu sayfalar grafikte. Hangi gün **en çok** okumuş?",
+   "sec": [
+    "çarşamba",
+    "salı",
+    "perşembe",
+    "pazartesi"
+   ],
+   "a": "En uzun sütun Wednesday, yani çarşamba.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sayfa sayısı",
+    "veri": [
+     [
+      "Monday",
+      6
+     ],
+     [
+      "Tuesday",
+      8
+     ],
+     [
+      "Wednesday",
+      12
+     ],
+     [
+      "Thursday",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“Today is Saturday. I wake up at half past nine at the weekend. From Monday to Friday I wake up at seven o'clock.” (from … to = -den -e kadar)\n\nBu çocuk salı günü kaçta uyanır?",
+   "sec": [
+    "7.00",
+    "9.30",
+    "9.00",
+    "7.30"
+   ],
+   "a": "Salı, pazartesi ile cuma arasındadır: seven o'clock.",
+   "zor": true
+  },
+  {
+   "s": "Baran: “Today is Sunday. My exam is on Tuesday.” (exam = sınav)\n\nSınava kaç gün var?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "5"
+   ],
+   "a": "Pazardan sonra pazartesi, sonra salı gelir: 2 gün.",
+   "zor": true
+  }
+ ]
+}

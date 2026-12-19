@@ -1,0 +1,930 @@
+{
+ "id": "3ing-11",
+ "ad": "Every Day (Günlük İşler)",
+ "simge": "⏰",
+ "ozet": "Her gün yaptığın işleri ve ne sıklıkta yaptığını İngilizce anlatır, kibarca yardım istersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sabah kalkıyorsun, dişlerini fırçalıyorsun, okula gidiyorsun… Bunların çoğunu **her gün** yaparsın. Bu konuda gününü İngilizce anlatacaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "get up",
+     "brush my teeth",
+     "go to school",
+     "do my homework",
+     "go to bed"
+    ]
+   },
+   "alt": "Bir günün sırası: kalkmak, diş fırçalamak, okula gitmek, ödev yapmak, yatmak"
+  },
+  {
+   "t": "baslik",
+   "m": "Ben ve o"
+  },
+  {
+   "t": "p",
+   "m": "Kendini anlatırken sözcük olduğu gibi kalır: I **get** up. Bir kızı ya da erkeği (she / he) anlatırken sonuna **-s** takılır: She **gets** up."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "I (ben)",
+    "She / He (o)"
+   ],
+   "sat": [
+    [
+     "+",
+     "I get up at seven.",
+     "She gets up at seven."
+    ],
+    [
+     "−",
+     "I don't get up at six.",
+     "She doesn't get up at six."
+    ],
+    [
+     "?",
+     "Do you get up at seven?",
+     "Does she get up at seven?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Türkçesi: Saat yedide kalkarım / kalkar. Altıda kalkmam / kalkmaz. Yedide kalkar mısın / kalkar mı? Üç sözcüğe dikkat: do → **does**, go → **goes**, wash → **washes**."
+  },
+  {
+   "t": "baslik",
+   "m": "Ne sıklıkta?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sözcük",
+    "Anlamı",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "always",
+     "her zaman",
+     "I always make the bed. (Yatağımı her zaman toplarım.)"
+    ],
+    [
+     "often",
+     "sık sık",
+     "I often set the table. (Sofrayı sık sık kurarım.)"
+    ],
+    [
+     "sometimes",
+     "bazen",
+     "I sometimes wash the dishes. (Bazen bulaşık yıkarım.)"
+    ],
+    [
+     "never",
+     "hiçbir zaman",
+     "I never get up at five. (Hiçbir zaman beşte kalkmam.)"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "A: What does she do every morning? (O her sabah ne yapar?)\nB: She gets dressed and goes to school. (Giyinir ve okula gider.)\nA: How often do you tidy your room? (Odanı ne sıklıkta toplarsın?)\nB: Every day. (Her gün.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Kibarca yardım iste"
+  },
+  {
+   "t": "p",
+   "m": "**Could you … , please?** kibar bir ricadır. Could you take out the rubbish, please? (Çöpü çıkarır mısın, lütfen?) Cevap: Of course! (Tabii ki!) ya da Sorry, I can't. (Üzgünüm, yapamam.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ ➡️ 🦷 ➡️ 👕 ➡️ 🎒"
+   },
+   "alt": "Sabah işleri: yatak, diş fırçalama, giyinme, okul çantası"
+  },
+  {
+   "t": "ipucu",
+   "m": "**always, often, sometimes, never** işin hemen önünde durur: I **never** wash the dishes. Önce ne sıklıkta, sonra ne yaptığın!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "⏰",
+   "en": "get up",
+   "tr": "yataktan kalkmak",
+   "c": "I get up at seven.",
+   "ct": "Saat yedide kalkarım."
+  },
+  {
+   "s": "🦷",
+   "en": "brush my teeth",
+   "tr": "diş fırçalamak",
+   "c": "I brush my teeth every day.",
+   "ct": "Her gün dişlerimi fırçalarım."
+  },
+  {
+   "s": "👕",
+   "en": "get dressed",
+   "tr": "giyinmek",
+   "c": "I get dressed in my room.",
+   "ct": "Odamda giyinirim."
+  },
+  {
+   "s": "🏫",
+   "en": "go to school",
+   "tr": "okula gitmek",
+   "c": "We go to school at eight.",
+   "ct": "Saat sekizde okula gideriz."
+  },
+  {
+   "s": "📝",
+   "en": "do my homework",
+   "tr": "ödev yapmak",
+   "c": "I do my homework at five.",
+   "ct": "Ödevimi saat beşte yaparım."
+  },
+  {
+   "s": "🌙",
+   "en": "go to bed",
+   "tr": "yatmaya gitmek",
+   "c": "I go to bed at nine.",
+   "ct": "Saat dokuzda yatarım."
+  },
+  {
+   "s": "🛏️",
+   "en": "make the bed",
+   "tr": "yatağı toplamak",
+   "c": "I always make the bed.",
+   "ct": "Yatağı her zaman toplarım."
+  },
+  {
+   "s": "🧸",
+   "en": "tidy my room",
+   "tr": "odamı toplamak",
+   "c": "I tidy my room every day.",
+   "ct": "Odamı her gün toplarım."
+  },
+  {
+   "s": "🍽️",
+   "en": "set the table",
+   "tr": "sofrayı kurmak",
+   "c": "Could you set the table, please?",
+   "ct": "Sofrayı kurar mısın, lütfen?"
+  },
+  {
+   "s": "🧽",
+   "en": "wash the dishes",
+   "tr": "bulaşık yıkamak",
+   "c": "I sometimes wash the dishes.",
+   "ct": "Bazen bulaşık yıkarım."
+  },
+  {
+   "s": "🗑️",
+   "en": "take out the rubbish",
+   "tr": "çöpü çıkarmak",
+   "c": "Could you take out the rubbish, please?",
+   "ct": "Çöpü çıkarır mısın, lütfen?"
+  },
+  {
+   "s": "💯",
+   "en": "always",
+   "tr": "her zaman",
+   "c": "She always gets up at six.",
+   "ct": "O her zaman altıda kalkar."
+  },
+  {
+   "s": "🔁",
+   "en": "often",
+   "tr": "sık sık",
+   "c": "I often help my father.",
+   "ct": "Babama sık sık yardım ederim."
+  },
+  {
+   "s": "🌗",
+   "en": "sometimes",
+   "tr": "bazen",
+   "c": "He sometimes sets the table.",
+   "ct": "O bazen sofrayı kurar."
+  },
+  {
+   "s": "🚫",
+   "en": "never",
+   "tr": "hiçbir zaman",
+   "c": "I never go to bed at ten.",
+   "ct": "Hiçbir zaman onda yatmam."
+  },
+  {
+   "s": "🌅",
+   "en": "every morning",
+   "tr": "her sabah",
+   "c": "She goes to school every morning.",
+   "ct": "O her sabah okula gider."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cümle treni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her cümle bir tren. Önce **kim**, sonra **ne sıklıkta**, en son **ne yapar** vagonu gelir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "always",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "get up at 7",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "O (kız)",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "never",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "gets up at 5",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "O (erkek)",
+        "parca": [
+         {
+          "m": "He",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "sometimes",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "sets the table",
+          "oran": 4,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle treni: kim, ne sıklıkta, ne yapar"
+    },
+    {
+     "t": "p",
+     "m": "Türkçesi: Her zaman yedide kalkarım. O hiçbir zaman beşte kalkmaz. O bazen sofrayı kurar."
+    },
+    {
+     "t": "p",
+     "m": "She ve he trenlerinde son vagona bir **-s** yolcusu biner: gets, sets. I treninde bu yolcu yoktur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Üç küçük kâğıda vagonları yaz. Ortadaki kâğıdı değiştir: always, often, sometimes, never. Dört yeni cümlen oldu!"
+    }
+   ],
+   "soru": {
+    "s": "Treni tamamla: “He | never | ____ the bed.”",
+    "sec": [
+     "makes",
+     "make",
+     "making"
+    ],
+    "a": "He ile -s yolcusu biner: makes."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Baran ve annesinin sabahı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Pazartesi sabahı. Baran kalkıyor, annesi mutfakta."
+    },
+    {
+     "t": "ornek",
+     "m": "Anne: Good morning, Baran! Could you set the table, please? (Günaydın Baran! Sofrayı kurar mısın, lütfen?)\nBaran: Of course, Mum! (Tabii ki anne!)\nAnne: Is your room tidy? (Odan toplu mu?)\nBaran: Yes! I tidy my room every morning. (Evet! Odamı her sabah toplarım.)"
+    },
+    {
+     "t": "p",
+     "m": "Kardeşi Ece geliyor. Ece bulaşık yıkamayı sever: “I often wash the dishes.” (Sık sık bulaşık yıkarım.) Baran gülüyor: “I always take out the rubbish!” (Ben de çöpü her zaman çıkarırım!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde yaptığın bir işi always, often ya da sometimes ile söyle."
+    }
+   ],
+   "soru": {
+    "s": "Çöpü her zaman kim çıkarıyor?",
+    "sec": [
+     "Baran",
+     "Ece",
+     "Baran's mother"
+    ],
+    "a": "Baran “I always take out the rubbish!” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede iş cümlenin **sonunda** durur. İngilizcede ise kişinin yanında durur, saat sona gider."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Ben saat yedide **kalkarım**.",
+       "I **get up** at seven."
+      ],
+      [
+       "O her sabah okula **gider**.",
+       "She **goes** to school every morning."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede “hiçbir zaman kalk**mam**” deriz, yani iki kez olumsuz söyleriz. İngilizcede **never** tek başına yeter: I never get up at five. Yanına don't gelmez."
+    },
+    {
+     "t": "p",
+     "m": "Öğrenme oyunu: Bir işi yaparken İngilizcesini fısılda. Dişini fırçalarken “I brush my teeth.” de. Beden ve sözcük birlikte öğrenir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Akşam yatmadan gününü üç İngilizce cümleyle anlat."
+    }
+   ],
+   "soru": {
+    "s": "“Hiçbir zaman dokuzda yatmam.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "I never go to bed at nine.",
+     "I don't never go to bed at nine.",
+     "I always go to bed at nine."
+    ],
+    "a": "Never tek başına “hiçbir zaman … -mem” demektir, don't eklenmez."
+   }
+  }
+ ],
+ "derin": [
+  "Neden she ve he ile **-s** geliyor? Türkçede de kişiye göre sözcüğün sonu değişir: kalkar**ım**, kalkar**sın**, kalkar**ız**. İngilizcede yalnız he, she ve it için bir -s takılır. Yani İngilizcenin işi bu konuda daha kolay!",
+  "Soru sorarken **does** gelince -s sözcükten ayrılıp does’a geçer: She get**s** up. Do**es** she get up? İki yerde birden -s olmaz. “Yolcu bir kez biner” diye aklında tut.",
+  "**Make the bed** sözcük sözcük “yatağı yapmak” gibi görünür, ama yatağı toplamak demektir. Böyle parçaları tek tek çevirmek yerine bütün olarak öğrenmek daha iyidir.",
+  "**Could you … ?** ile rica edince karşındaki kişi kendini iyi hisseder. Sonuna **please** eklersen daha da kibar olur. Aynı cümleyi evde, okulda, parkta kullanabilirsin."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Ben her sabah yatağı toplarım.” cümlesini kuralım.",
+   "adimlar": [
+    "Ben = I. Başa gelir.",
+    "Yatağı toplamak = make the bed.",
+    "Her sabah = every morning. Sona gelir."
+   ],
+   "sonuc": "I make the bed every morning."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “She go to school at eight.”",
+   "adimlar": [
+    "Cümle bir kızı anlatıyor: She.",
+    "She ile işin sonuna ek gelir.",
+    "go → goes olur."
+   ],
+   "sonuc": "She goes to school at eight. (O saat sekizde okula gider.)"
+  },
+  {
+   "soru": "Cevaba bakıp soruyu bulalım:\nA: ____\nB: Every day.",
+   "adimlar": [
+    "Cevap “her gün” diyor.",
+    "Ne sıklıkta yapıldığını How often ile sorarız.",
+    "Örneğin ödev: do your homework."
+   ],
+   "sonuc": "How often do you do your homework? (Ödevini ne sıklıkta yaparsın?)"
+  },
+  {
+   "soru": "Metni oku: “Azra gets up at seven. She brushes her teeth and gets dressed. She goes to school at eight.” Azra okula gitmeden önce neler yapar?",
+   "adimlar": [
+    "gets up at seven: yedide kalkar.",
+    "brushes her teeth: dişlerini fırçalar.",
+    "gets dressed: giyinir.",
+    "goes to school at eight: sekizde okula gider, bu en son."
+   ],
+   "sonuc": "Kalkar, dişlerini fırçalar ve giyinir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“She get up at seven.”",
+   "dogru": "She ve he ile -s gerekir: She get**s** up at seven."
+  },
+  {
+   "yanlis": "“I don't never wash the dishes.”",
+   "dogru": "Never yeter, don't eklenmez: I **never** wash the dishes."
+  },
+  {
+   "yanlis": "“Does she goes to school?”",
+   "dogru": "Soruda -s yalnız does’ta olur: Does she **go** to school?"
+  },
+  {
+   "yanlis": "“I do the bed.”",
+   "dogru": "Yatağı toplamak **make** the bed olur. Ödev için do deriz: do my homework."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki işe İngilizcede ne denir?",
+   "sec": [
+    "brush my teeth",
+    "go to bed",
+    "set the table",
+    "get dressed"
+   ],
+   "a": "Diş fırçalamak = brush my teeth.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦷 😁"
+   }
+  },
+  {
+   "s": "“Get up” ne demektir?",
+   "sec": [
+    "yataktan kalkmak",
+    "yatmaya gitmek",
+    "giyinmek",
+    "okula gitmek"
+   ],
+   "a": "Get up sabah yataktan kalkmaktır."
+  },
+  {
+   "s": "“Always” ne demektir?",
+   "sec": [
+    "her zaman",
+    "bazen",
+    "hiçbir zaman",
+    "her sabah"
+   ],
+   "a": "Always her zaman demektir."
+  },
+  {
+   "s": "Resimdeki çocuk ne yapar?",
+   "sec": [
+    "He goes to school.",
+    "He goes to bed.",
+    "He sets the table.",
+    "He washes the dishes."
+   ],
+   "a": "Çanta ve okul var: okula gider.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦🎒 ➡️ 🏫"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ my homework at five.”",
+   "sec": [
+    "do",
+    "make",
+    "get",
+    "go"
+   ],
+   "a": "Ödev yapmak do my homework olur. Make denmez."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ up at seven.”",
+   "sec": [
+    "gets",
+    "get",
+    "getting",
+    "to get"
+   ],
+   "a": "She ile sona -s gelir: gets."
+  },
+  {
+   "s": "Saat, Ela’nın yatma vaktini gösteriyor. Ela ne der?",
+   "sec": [
+    "I go to bed at nine.",
+    "I go to bed at eight.",
+    "I get up at nine.",
+    "I go to bed at six."
+   ],
+   "a": "Saat dokuzu gösteriyor ve yatmak go to bed demektir.",
+   "r": {
+    "tur": "saat",
+    "saat": 21,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Kibarca rica ediyorsun. Boşluğa hangisi gelir?\n“____ you set the table, please?”",
+   "sec": [
+    "Could",
+    "Are",
+    "Is",
+    "Does"
+   ],
+   "a": "Could you …, please? kibar bir ricadır."
+  },
+  {
+   "s": "Metni oku: “I am Umut. I get up at seven. I brush my teeth. I go to school at eight.”\nUmut sekizde ne yapar?",
+   "sec": [
+    "okula gider",
+    "yataktan kalkar",
+    "diş fırçalar",
+    "ödev yapar"
+   ],
+   "a": "I go to school at eight: Sekizde okula giderim.",
+   "zor": true
+  },
+  {
+   "s": "Sabah işlerini sıraya koy:\nI. go to school\nII. get up\nIII. get dressed",
+   "sec": [
+    "II – III – I",
+    "I – II – III",
+    "III – I – II",
+    "II – I – III"
+   ],
+   "a": "Önce kalkarız, sonra giyiniriz, en son okula gideriz.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, çocukların haftada kaç gün sofra kurduğunu gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "Ece always sets the table.",
+    "Can always sets the table.",
+    "Ela always sets the table.",
+    "Ece never sets the table."
+   ],
+   "a": "Ece haftanın yedi günü de kuruyor. Bu always demektir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Set the table (days)",
+    "veri": [
+     [
+      "Can",
+      2
+     ],
+     [
+      "Ela",
+      0
+     ],
+     [
+      "Ece",
+      7
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He washes the dishes.",
+    "He wash the dishes.",
+    "He washing the dishes.",
+    "He is wash the dishes."
+   ],
+   "a": "He ile wash sözcüğü washes olur.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki eşyayla hangi ev işini yaparsın?",
+   "sec": [
+    "take out the rubbish",
+    "make the bed",
+    "wash the dishes",
+    "set the table"
+   ],
+   "a": "Çöpü çıkarmak = take out the rubbish.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗑️"
+   }
+  },
+  {
+   "s": "“Sofrayı kurmak” İngilizcede nasıl söylenir?",
+   "sec": [
+    "set the table",
+    "make the bed",
+    "tidy my room",
+    "wash the dishes"
+   ],
+   "a": "Set the table sofrayı kurmaktır."
+  },
+  {
+   "s": "“Sometimes” ne demektir?",
+   "sec": [
+    "bazen",
+    "sık sık",
+    "her zaman",
+    "her sabah"
+   ],
+   "a": "Sometimes bazen demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ the bed every morning.”",
+   "sec": [
+    "make",
+    "do",
+    "set",
+    "go"
+   ],
+   "a": "Yatağı toplamak make the bed olur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ ✨"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: What ____ she do every morning?\nB: She brushes her teeth.",
+   "sec": [
+    "does",
+    "do",
+    "is",
+    "are"
+   ],
+   "a": "She için soru does ile kurulur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ do you tidy your room?\nB: Every day.",
+   "sec": [
+    "How often",
+    "How old",
+    "Who",
+    "How many"
+   ],
+   "a": "Every day ne sıklıkta olduğunu söyler: How often?"
+  },
+  {
+   "s": "“O okula gitmez.” (erkek) İngilizcede nasıl söylenir?",
+   "sec": [
+    "He doesn't go to school.",
+    "He don't go to school.",
+    "He isn't go to school.",
+    "He doesn't goes to school."
+   ],
+   "a": "He ile doesn't gelir ve go sözcüğü -s almaz."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: never / I / at ten / get up",
+   "sec": [
+    "I never get up at ten.",
+    "I get never up at ten.",
+    "Never I get up at ten.",
+    "I get up never at ten."
+   ],
+   "a": "Never, işin hemen önüne gelir: never get up."
+  },
+  {
+   "s": "Ece’nin sabahı böyle. Hangisi bu sıraya uyar?",
+   "sec": [
+    "She gets up and makes the bed.",
+    "She gets up and washes the dishes.",
+    "She gets dressed and goes to bed.",
+    "She tidies the table and gets up."
+   ],
+   "a": "Önce saat çalıyor, kalkıyor; sonra yatağını topluyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰👧 ➡️ 🛏️✨"
+   },
+   "zor": true
+  },
+  {
+   "s": "Anne: “Could you wash the dishes, please?”\nYardım etmek isteyen Kerem ne der?",
+   "sec": [
+    "Of course, Mum!",
+    "Sorry, I can't.",
+    "I am nine.",
+    "No, thank you."
+   ],
+   "a": "Of course tabii ki demektir. Kerem yardım etmek istiyor.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Nehir often helps at home. She sets the table every day. She sometimes washes the dishes. She never takes out the rubbish.”\nNehir her gün hangi işi yapar?",
+   "sec": [
+    "sofrayı kurar",
+    "bulaşık yıkar",
+    "çöpü çıkarır",
+    "yatağı toplar"
+   ],
+   "a": "She sets the table every day: her gün sofrayı kurar.",
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “Baran go to bed at nine.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "go → goes",
+    "at → on",
+    "bed → school",
+    "nine → nines"
+   ],
+   "a": "Baran tek kişi ve erkek, yani he. Go sözcüğü goes olur.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi akşam en son yapılan iştir?",
+   "sec": [
+    "go to bed",
+    "get up",
+    "go to school",
+    "get dressed"
+   ],
+   "a": "Gün, yatmaya gitmekle biter: go to bed.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 😴"
+   }
+  },
+  {
+   "s": "“Tidy my room” ne demektir?",
+   "sec": [
+    "odamı toplamak",
+    "yatağımda uyumak",
+    "çöpü çıkarmak",
+    "sofrayı kurmak"
+   ],
+   "a": "Tidy my room odayı toplamaktır."
+  },
+  {
+   "s": "“Her sabah” İngilizcede nasıl söylenir?",
+   "sec": [
+    "every morning",
+    "every evening",
+    "every day",
+    "good morning"
+   ],
+   "a": "Every = her, morning = sabah.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🌅 🌅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“He ____ dressed in his room.”",
+   "sec": [
+    "gets",
+    "get",
+    "go",
+    "does"
+   ],
+   "a": "Giyinmek get dressed olur, he ile gets dressed."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ to school every day.”",
+   "sec": [
+    "go",
+    "goes",
+    "going",
+    "does"
+   ],
+   "a": "We ile ek gelmez: We go to school."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Do you make the bed every day?\nB: Yes, I ____.",
+   "sec": [
+    "do",
+    "does",
+    "am",
+    "make"
+   ],
+   "a": "Soru Do you ile başlıyor, kısa cevap Yes, I do olur."
+  },
+  {
+   "s": "“Hiçbir zaman” anlamına gelen sözcük hangisi?",
+   "sec": [
+    "never",
+    "always",
+    "often",
+    "every"
+   ],
+   "a": "Never hiçbir zaman demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "❌ 🚫 ❌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Does she ____ to bed at nine?”",
+   "sec": [
+    "go",
+    "goes",
+    "going",
+    "gets"
+   ],
+   "a": "Soruda does varsa arkadaki sözcük -s almaz: go."
+  },
+  {
+   "s": "Grafik Azra’nın haftada kaç gün ne yaptığını gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "Azra never washes the dishes.",
+    "Azra never makes the bed.",
+    "Azra always washes the dishes.",
+    "Azra never tidies her room."
+   ],
+   "a": "Dishes sütunu 0: hiç bulaşık yıkamıyor. Yatağını ise her gün topluyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Azra (days)",
+    "veri": [
+     [
+      "bed",
+      7
+     ],
+     [
+      "room",
+      2
+     ],
+     [
+      "dishes",
+      0
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Can gets up at six. Ela gets up at seven. Can goes to bed at nine. Ela goes to bed at eight.”\nHangisi doğrudur?",
+   "sec": [
+    "Can gets up at six.",
+    "Ela gets up at six.",
+    "Can goes to bed at eight.",
+    "Ela goes to bed at nine."
+   ],
+   "a": "Metnin ilk cümlesi: Can gets up at six.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Thank you!\nII. Of course, Dad!\nIII. Could you take out the rubbish, please?",
+   "sec": [
+    "III – II – I",
+    "I – II – III",
+    "II – III – I",
+    "III – I – II"
+   ],
+   "a": "Önce rica edilir, sonra kabul edilir, en son teşekkür edilir.",
+   "zor": true
+  },
+  {
+   "s": "Umut: “How often do you brush your teeth?”\nDişlerini hep fırçalayan Elif ne der?",
+   "sec": [
+    "Every morning and every evening.",
+    "At school, with my friends.",
+    "No, never.",
+    "My teeth are white."
+   ],
+   "a": "How often ne sıklıkta diye sorar. Cevap: her sabah ve her akşam.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦷 ❓"
+   },
+   "zor": true
+  }
+ ]
+}

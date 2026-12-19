@@ -1,0 +1,902 @@
+{
+ "id": "4ing-12",
+ "ad": "Where Is the Magnet? (Yer Bildirme)",
+ "simge": "🧲",
+ "ozet": "Bir eşyanın nerede olduğunu İngilizce soruyor ve in, on, under, behind, in front of, near ile cevap veriyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Deney yapacağız ama mıknatıs ortada yok! Bir eşyanın yerini İngilizce sormak için **Where is …?** (… nerede?) deriz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🧲 ❓ 📦"
+   },
+   "alt": "Mıknatıs nerede, kutuda mı?"
+  },
+  {
+   "t": "ornek",
+   "m": "— Where is the magnet? (Mıknatıs nerede?)\n— It is in the box. (O, kutunun içinde.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Yer sözleri"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "in",
+     "içinde",
+     "in the box"
+    ],
+    [
+     "on",
+     "üstünde",
+     "on the table"
+    ],
+    [
+     "under",
+     "altında",
+     "under the chair"
+    ],
+    [
+     "behind",
+     "arkasında",
+     "behind the door"
+    ],
+    [
+     "in front of",
+     "önünde",
+     "in front of the door"
+    ],
+    [
+     "near",
+     "yakınında",
+     "near the window"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**The torch is under the chair.** (El feneri sandalyenin altında.) **The lab coat is behind the door.** (Laboratuvar önlüğü kapının arkasında.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Bir tane mi, çok mu?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Soru",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "Bir tane",
+     "Where **is** the battery? (Pil nerede?)",
+     "**It is** in the torch. (O, fenerin içinde.)"
+    ],
+    [
+     "Çok",
+     "Where **are** the seeds? (Tohumlar nerede?)",
+     "**They are** in the glass. (Onlar bardakta.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Orada değilse **not** ekleriz: The magnet is **not** in the box. (Mıknatıs kutuda değil.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🔬 🧪 🥽 🥼"
+   },
+   "alt": "Mikroskop, deney tüpü, koruyucu gözlük, önlük"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Goggles** (koruyucu gözlük) tek bir eşya olsa da çokmuş gibi söylenir: Where **are** the goggles? They **are** on the shelf. (Gözlük nerede? Rafın üstünde.)"
+  },
+  {
+   "t": "p",
+   "m": "Bu cümleleri evde kaybolan oyuncağı ararken, sınıfta eşya isterken, saklambaç oynarken kullanabilirsin."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🧲",
+   "en": "magnet",
+   "tr": "mıknatıs",
+   "c": "The magnet is in the box.",
+   "ct": "Mıknatıs kutuda."
+  },
+  {
+   "s": "🔬",
+   "en": "microscope",
+   "tr": "mikroskop",
+   "c": "The microscope is on the table.",
+   "ct": "Mikroskop masanın üstünde."
+  },
+  {
+   "s": "🔦",
+   "en": "torch",
+   "tr": "el feneri",
+   "c": "The torch is under the chair.",
+   "ct": "El feneri sandalyenin altında."
+  },
+  {
+   "s": "🔋",
+   "en": "battery",
+   "tr": "pil",
+   "c": "The battery is in the torch.",
+   "ct": "Pil el fenerinin içinde."
+  },
+  {
+   "s": "🌱",
+   "en": "seeds",
+   "tr": "tohumlar",
+   "c": "The seeds are in the glass.",
+   "ct": "Tohumlar bardakta."
+  },
+  {
+   "s": "📚",
+   "en": "shelf",
+   "tr": "raf",
+   "c": "The books are on the shelf.",
+   "ct": "Kitaplar rafın üstünde."
+  },
+  {
+   "s": "🏫",
+   "en": "lab",
+   "tr": "laboratuvar",
+   "c": "We are in the lab.",
+   "ct": "Laboratuvardayız."
+  },
+  {
+   "s": "🥽",
+   "en": "goggles",
+   "tr": "koruyucu gözlük",
+   "c": "The goggles are near the sink.",
+   "ct": "Koruyucu gözlük lavabonun yakınında."
+  },
+  {
+   "s": "🥼",
+   "en": "lab coat",
+   "tr": "laboratuvar önlüğü",
+   "c": "The lab coat is behind the door.",
+   "ct": "Laboratuvar önlüğü kapının arkasında."
+  },
+  {
+   "s": "🧪",
+   "en": "test tube",
+   "tr": "deney tüpü",
+   "c": "The test tube is in the box.",
+   "ct": "Deney tüpü kutuda."
+  },
+  {
+   "s": "🌡️",
+   "en": "thermometer",
+   "tr": "termometre",
+   "c": "The thermometer is near the window.",
+   "ct": "Termometre pencerenin yakınında."
+  },
+  {
+   "s": "🚰",
+   "en": "sink",
+   "tr": "lavabo",
+   "c": "The jug is in the sink.",
+   "ct": "Sürahi lavabonun içinde."
+  },
+  {
+   "s": "📥",
+   "en": "in",
+   "tr": "içinde",
+   "c": "The magnet is in the bag.",
+   "ct": "Mıknatıs çantanın içinde."
+  },
+  {
+   "s": "🔝",
+   "en": "on",
+   "tr": "üstünde",
+   "c": "The torch is on the shelf.",
+   "ct": "El feneri rafın üstünde."
+  },
+  {
+   "s": "⬇️",
+   "en": "under",
+   "tr": "altında",
+   "c": "The battery is under the table.",
+   "ct": "Pil masanın altında."
+  },
+  {
+   "s": "🙈",
+   "en": "behind",
+   "tr": "arkasında",
+   "c": "The box is behind the door.",
+   "ct": "Kutu kapının arkasında."
+  },
+  {
+   "s": "👀",
+   "en": "in front of",
+   "tr": "önünde",
+   "c": "The chair is in front of the table.",
+   "ct": "Sandalye masanın önünde."
+  },
+  {
+   "s": "📍",
+   "en": "near",
+   "tr": "yakınında",
+   "c": "The plant is near the window.",
+   "ct": "Bitki pencerenin yakınında."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cümleyi dört kutuya yerleştirelim",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yer bildiren cümlenin dört kutusu vardır: **eşya**, **is / are**, **yer sözü**, **yer**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Bir tane",
+        "parca": [
+         {
+          "m": "The magnet",
+          "oran": 3
+         },
+         {
+          "m": "is",
+          "oran": 1
+         },
+         {
+          "m": "behind",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "the box",
+          "oran": 2
+         }
+        ]
+       },
+       {
+        "ad": "Çok",
+        "parca": [
+         {
+          "m": "The seeds",
+          "oran": 3
+         },
+         {
+          "m": "are",
+          "oran": 1
+         },
+         {
+          "m": "near",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "the box",
+          "oran": 2
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "The magnet is behind the box. The seeds are near the box."
+    },
+    {
+     "t": "p",
+     "m": "Üstteki cümle “Mıknatıs kutunun arkasında.”, alttaki “Tohumlar kutunun yakınında.” demektir. Renkli kutuyu değiştir, eşya hemen yer değiştirsin!"
+    },
+    {
+     "t": "p",
+     "m": "Elle dene: Bir silgi ve bir kalem kutusu al. Silgiyi kutunun içine, üstüne, arkasına koy. Her seferinde yeni cümleyi söyle."
+    }
+   ],
+   "soru": {
+    "s": "“The magnet is ____ the box.” Mıknatısı kutunun altına koyduk. Boşluğa hangisi gelir?",
+    "sec": [
+     "under",
+     "on",
+     "in"
+    ],
+    "a": "Under “altında” demektir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp pil",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ozan el fenerini yakmak istiyor ama fener yanmıyor. İçinde pil yok! Ablası Melis yardım ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Ozan: Where is the battery? (Pil nerede?)\nMelis: Is it on the shelf? (Rafın üstünde mi?)\nOzan: No, it isn't. (Hayır, değil.)\nMelis: Is it under the table? (Masanın altında mı?)\nOzan: No. Look! It is behind the books! (Hayır. Bak! Kitapların arkasında!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🔦 ➕ 🔋 ➡️ 💡"
+     },
+     "alt": "El feneri ve pil birleşince ışık yanar"
+    },
+    {
+     "t": "p",
+     "m": "Ozan pili fenere takıyor: **The battery is in the torch.** (Pil fenerin içinde.) Fener yanıyor!"
+    }
+   ],
+   "soru": {
+    "s": "Ozan pili nerede buldu?",
+    "sec": [
+     "Kitapların arkasında",
+     "Masanın altında",
+     "Rafın üstünde"
+    ],
+    "a": "“It is behind the books!” diyor. Behind “arkasında” demektir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: önce yer sözü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede yer sözü eşyadan **sonra** gelir: kapının **arkasında**. İngilizcede ise **önce** gelir: **behind** the door."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "masanın **altında**",
+       "**under** the table"
+      ],
+      [
+       "kutunun **içinde**",
+       "**in** the box"
+      ],
+      [
+       "pencerenin **yakınında**",
+       "**near** the window"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede kısaca “Pil kutuda.” deriz, küçük **-da** eki yeter. İngilizcede o ekin işini ayrı bir söz yapar: The battery is **in** the box."
+    },
+    {
+     "t": "ipucu",
+     "m": "Aklında kalsın: İngilizcede önce “neresinde” sorusuna, sonra “neyin” sorusuna cevap verirsin. Under (altında) – the table (masanın)."
+    }
+   ],
+   "soru": {
+    "s": "“Sandalyenin önünde” hangisidir?",
+    "sec": [
+     "in front of the chair",
+     "the chair in front of",
+     "in the chair front of"
+    ],
+    "a": "İngilizcede yer sözü başa gelir: in front of the chair."
+   }
+  }
+ ],
+ "derin": [
+  "**In front of** üç küçük sözden oluşur ama hepsi birlikte tek bir iş yapar: “önünde”. Bu yüzden onu bir bütün olarak öğren ve sonundaki **of** sözünü unutma: in front of the door. (Kapının önünde.)",
+  "Bir eşya birkaç biçimde anlatılabilir. Lambanın önündeki bir kutu, aynı zamanda lambanın yakınındadır. En açık cevabı vermek karşındakine yardım eder. “Yakınında” dersen biraz arar, “önünde” dersen hemen bulur.",
+  "Eşyadan ikinci kez söz ederken adını yinelemeyiz. Where is the magnet? sorusuna It is in the box. deriz. Bir taneyse **it**, çoksa **they** kullanırız. Türkçede bunu söylemeden de geçebiliriz: “Kutuda.” İngilizce cümlede ise bu söz durur."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Termometre pencerenin yakınında.” cümlesini kuralım.",
+   "adimlar": [
+    "Eşya: **the thermometer**. Bir tane, öyleyse **is**.",
+    "“Yakınında”: **near**.",
+    "Yer: **the window**."
+   ],
+   "sonuc": "The thermometer is near the window."
+  },
+  {
+   "soru": "Soruyu kuralım. Cevap şu: “They are in the glass.” (Onlar bardakta.) Tohumları soruyoruz.",
+   "adimlar": [
+    "Yer sorusu **Where** ile başlar.",
+    "Tohumlar çok, öyleyse **are** gelir.",
+    "Sona eşya gelir: **the seeds**."
+   ],
+   "sonuc": "Where are the seeds?"
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “The box is the door behind.” (Kutu kapının arkasında.)",
+   "adimlar": [
+    "Türkçe sırayla yazılmış.",
+    "İngilizcede yer sözü önce gelir: **behind**.",
+    "Sonra yer gelir: **the door**."
+   ],
+   "sonuc": "The box is behind the door."
+  },
+  {
+   "soru": "Oku ve bul: “The magnet is in the bag. The bag is under the table. The torch is on the table.” Masanın altında hangi eşyalar var?",
+   "adimlar": [
+    "Çanta masanın altında: The bag is under the table.",
+    "Mıknatıs çantanın içinde, o da çantayla birlikte altta.",
+    "Fener masanın üstünde, o altta değil."
+   ],
+   "sonuc": "Çanta ve içindeki mıknatıs masanın altında."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Where the magnet?”",
+   "dogru": "Soruda **is** unutulmamalı: Where **is** the magnet?"
+  },
+  {
+   "yanlis": "“The seeds is in the box.”",
+   "dogru": "Tohumlar çok, bu yüzden **are** gelir: The seeds **are** in the box."
+  },
+  {
+   "yanlis": "“The torch is the table under.”",
+   "dogru": "Yer sözü önce gelir: The torch is **under the table**."
+  },
+  {
+   "yanlis": "“The chair is in front the door.”",
+   "dogru": "Sözün sonundaki **of** düşmez: in front **of** the door."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki eşya hangisidir?",
+   "sec": [
+    "magnet",
+    "battery",
+    "torch",
+    "shelf"
+   ],
+   "a": "Magnet “mıknatıs” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧲"
+   }
+  },
+  {
+   "s": "Resimdeki eşya hangisidir?",
+   "sec": [
+    "microscope",
+    "thermometer",
+    "test tube",
+    "sink"
+   ],
+   "a": "Microscope “mikroskop” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔬"
+   }
+  },
+  {
+   "s": "“Under” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "altında",
+    "üstünde",
+    "içinde",
+    "arkasında"
+   ],
+   "a": "Under “altında” demektir: under the table (masanın altında)."
+  },
+  {
+   "s": "Bir eşyanın yerini sorarken cümleye hangi sözle başlarız?",
+   "sec": [
+    "Where",
+    "Who",
+    "What",
+    "How"
+   ],
+   "a": "Where “nerede” demektir: Where is the magnet? (Mıknatıs nerede?)"
+  },
+  {
+   "s": "“Kedi kutunun içinde.”\n“The cat is ____ the box.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "in",
+    "under",
+    "behind",
+    "on"
+   ],
+   "a": "İçinde demek için in kullanırız: The cat is in the box.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 📦"
+   }
+  },
+  {
+   "s": "“Where ____ the battery?” (Pil nerede?)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "do"
+   ],
+   "a": "Battery bir tanedir, is kullanırız."
+  },
+  {
+   "s": "— Where are the seeds?\n— ____ in the glass.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "They are",
+    "It is",
+    "He is",
+    "I am"
+   ],
+   "a": "Seeds (tohumlar) çoktur. Cevap They are ile başlar."
+  },
+  {
+   "s": "“Kitaplar rafın üstünde.” cümlesinin İngilizcesi hangisidir?",
+   "sec": [
+    "The books are on the shelf.",
+    "The books are in front of the shelf.",
+    "The books are under the shelf.",
+    "The shelf is on the books."
+   ],
+   "a": "On “üstünde”, shelf “raf” demektir."
+  },
+  {
+   "s": "“The lab coat is behind the door. The goggles are on the shelf. The magnet is in the box.”\nKapıyı çekince arkasında ne görürüz?",
+   "sec": [
+    "Önlük",
+    "Koruyucu gözlük",
+    "Mıknatıs",
+    "Kutu"
+   ],
+   "a": "The lab coat is behind the door: Önlük kapının arkasında.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya bak.\ntorch | under the chair\nbattery | on the table\nmagnet | in the bag\nYere eğilince hangisini buluruz?",
+   "sec": [
+    "El fenerini",
+    "Pili",
+    "Mıknatısı",
+    "Çantayı"
+   ],
+   "a": "Fener (torch) sandalyenin altında (under the chair).",
+   "zor": true
+  },
+  {
+   "s": "Ada: Where is the thermometer?\nEge: Is it in the box?\nAda: No, it isn't.\nEge: Look! ____\nAda: Oh, yes! Near the window!\nBoşluğa hangisi gelir?",
+   "sec": [
+    "It is near the window.",
+    "It is in the box.",
+    "They are near the window.",
+    "Where is the window?"
+   ],
+   "a": "Ada sonunda “Near the window!” (pencerenin yakınında) diyor. Bir eşya olduğu için It is kullanılır.",
+   "zor": true
+  },
+  {
+   "s": "“The cat is in front of the box. The ball is behind the box.”\nKutuya önden bakıyoruz ve kutu çok büyük. Hangisini göremeyiz?",
+   "sec": [
+    "Topu",
+    "Kediyi",
+    "Kutuyu",
+    "Kediyi ve kutuyu"
+   ],
+   "a": "Top kutunun arkasında (behind), büyük kutu onu gizler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 📦 ⚽"
+   },
+   "zor": true
+  },
+  {
+   "s": "Deneyde gözümüzü hangisi korur?",
+   "sec": [
+    "goggles",
+    "shelf",
+    "battery",
+    "seeds"
+   ],
+   "a": "Goggles “koruyucu gözlük” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧪 👁️ ❓"
+   }
+  },
+  {
+   "s": "“Battery” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "pil",
+    "fener",
+    "raf",
+    "lavabo"
+   ],
+   "a": "Battery “pil” demektir."
+  },
+  {
+   "s": "“Behind” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "arkasında",
+    "önünde",
+    "yakınında",
+    "üstünde"
+   ],
+   "a": "Behind “arkasında” demektir: behind the door (kapının arkasında)."
+  },
+  {
+   "s": "Karanlıkta önümüzü aydınlatan bu eşya hangisidir?",
+   "sec": [
+    "torch",
+    "jug",
+    "sink",
+    "test tube"
+   ],
+   "a": "Torch “el feneri” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔦"
+   }
+  },
+  {
+   "s": "“is / the / Where / microscope / ?”\nSözleri sıraya koyunca hangi soru olur?",
+   "sec": [
+    "Where is the microscope?",
+    "Where the microscope is?",
+    "Is where the microscope?",
+    "The microscope where is?"
+   ],
+   "a": "Sıra: Where + is + eşya. Mikroskop nerede?"
+  },
+  {
+   "s": "“The chair is in front ____ the table.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "of",
+    "on",
+    "in",
+    "is"
+   ],
+   "a": "“Önünde” sözü bir bütündür: in front of."
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "The seeds is near the sink.",
+    "The magnet is on the table.",
+    "The torch is in the bag.",
+    "The books are on the shelf."
+   ],
+   "a": "Seeds çoktur, is yerine are gelmeli: The seeds are near the sink."
+  },
+  {
+   "s": "“The battery is not in the torch.” ne demektir?",
+   "sec": [
+    "Pil fenerin içinde değil.",
+    "Pil fenerin içinde.",
+    "Fener pilin yakınında.",
+    "Pil fenerin altında değil."
+   ],
+   "a": "Not “değil” anlamı verir. In the torch “fenerin içinde” demektir."
+  },
+  {
+   "s": "Can laboratuvardaki eşyaları sayıp grafik yaptı. Grafiğe göre “The batteries are in the box.” cümlesindeki kutuda kaç eşya var?",
+   "sec": [
+    "6",
+    "4",
+    "2",
+    "3"
+   ],
+   "a": "Batteries “piller” demektir. Grafikte 6 pil var.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Laboratuvar",
+    "veri": [
+     [
+      "magnets",
+      4
+     ],
+     [
+      "torches",
+      2
+     ],
+     [
+      "batteries",
+      6
+     ],
+     [
+      "test tubes",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“The plant is near the window. The seeds are in the box. The box is under the table.”\nTohumlar için hangisi doğrudur?",
+   "sec": [
+    "Masanın altındaki kutudalar.",
+    "Pencerenin yakınındalar.",
+    "Masanın üstündeki kutudalar.",
+    "Bitkinin yanındalar."
+   ],
+   "a": "Tohumlar kutuda (in the box), kutu masanın altında (under the table).",
+   "zor": true
+  },
+  {
+   "s": "Nil: Where are my goggles?\nBora: ____\nNil: Thank you! They are near the sink!\nBora ne demiş olabilir?",
+   "sec": [
+    "Look near the sink.",
+    "Look in the bag.",
+    "They are not near the sink.",
+    "Look at my sink."
+   ],
+   "a": "Nil gözlüğü lavabonun yakınında (near the sink) bulmuş. Bora da oraya bak demiş.",
+   "zor": true
+  },
+  {
+   "s": "Yönerge: “Put the magnet on the box. Put the battery behind the box.”\nBu yönergeye uyan çocuk ne yapmıştır?",
+   "sec": [
+    "Mıknatısı kutunun üstüne, pili arkasına koymuştur",
+    "Mıknatısı kutunun içine, pili arkasına koymuştur",
+    "Mıknatısı kutunun arkasına, pili üstüne koymuştur",
+    "Mıknatısı kutunun üstüne, pili önüne koymuştur"
+   ],
+   "a": "On “üstünde”, behind “arkasında” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Havanın kaç derece olduğunu hangisiyle ölçeriz?",
+   "sec": [
+    "thermometer",
+    "microscope",
+    "magnet",
+    "torch"
+   ],
+   "a": "Thermometer “termometre” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 25° ❓"
+   }
+  },
+  {
+   "s": "Ellerimizi ve bardakları nerede yıkarız?",
+   "sec": [
+    "sink",
+    "shelf",
+    "box",
+    "lab coat"
+   ],
+   "a": "Sink “lavabo” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖐️ 💦"
+   }
+  },
+  {
+   "s": "“In front of” sözünün tersi hangisidir?",
+   "sec": [
+    "behind",
+    "near",
+    "on",
+    "in"
+   ],
+   "a": "In front of “önünde”, behind “arkasında” demektir."
+  },
+  {
+   "s": "Deneyleri nerede yaparız?",
+   "sec": [
+    "in the lab",
+    "in the bus",
+    "on the shelf",
+    "in the sink"
+   ],
+   "a": "Lab “laboratuvar” demektir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi doğru söylenmiştir?",
+   "sec": [
+    "under the chair",
+    "the chair under",
+    "the under chair",
+    "chair the under"
+   ],
+   "a": "Yer sözü önce gelir: under the chair (sandalyenin altında)."
+  },
+  {
+   "s": "— Is the torch on the table?\n— No, ____. It is under the table.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "it isn't",
+    "it is",
+    "they aren't",
+    "it does"
+   ],
+   "a": "Fener masanın üstünde değil. Hayır derken No, it isn't. deriz."
+  },
+  {
+   "s": "“Önlük nerede?” diye sormak istiyorsun. Hangisini söylersin?",
+   "sec": [
+    "Where is the lab coat?",
+    "Who is the lab coat?",
+    "Where are the lab coat?",
+    "Where the lab coat?"
+   ],
+   "a": "Yer için Where, bir tane olduğu için is gerekir."
+  },
+  {
+   "s": "Cevap “They are on the table.” ise soru hangisi olabilir?",
+   "sec": [
+    "Where are the test tubes?",
+    "Where is the test tube?",
+    "What is this?",
+    "Where is the table?"
+   ],
+   "a": "They are çok olan şeyler içindir. On the table yer bildirir, soru Where are ile başlar."
+  },
+  {
+   "s": "“The bird is on the house. The dog is in the house. The cat is under the tree.”\nHangisi **yanlıştır**?",
+   "sec": [
+    "Köpek evin üstünde.",
+    "Kuş evin üstünde.",
+    "Kedi ağacın altında.",
+    "Köpek evin içinde."
+   ],
+   "a": "The dog is in the house: Köpek evin içinde.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 🏠 🐕 🌳 🐈"
+   },
+   "zor": true
+  },
+  {
+   "s": "“I am in the lab. The lamp is on my table. It is on a big book. The magnet is under the lamp.”\nMıknatıs neyin altında?",
+   "sec": [
+    "Lambanın",
+    "Kitabın",
+    "Masanın",
+    "Laboratuvarın"
+   ],
+   "a": "The magnet is under the lamp: Mıknatıs lambanın altında.",
+   "zor": true
+  },
+  {
+   "s": "Üç ipucu: “It is not in the box. It is not on the table. It is near the box.”\nMıknatıs nerede olabilir?",
+   "sec": [
+    "Kutunun yakınında, yerde",
+    "Kutunun içinde, en altta",
+    "Masanın üstünde, kutunun yakınında",
+    "Kutunun içinde, masanın üstünde"
+   ],
+   "a": "Kutunun içinde ve masanın üstünde değil. Kutunun yakınında (near).",
+   "zor": true
+  },
+  {
+   "s": "Defne’nin notu: “The torch is in the bag. The battery is not in the torch. It is on the shelf.”\nDefne feneri yakmak için pili nereden almalı?",
+   "sec": [
+    "Raftan",
+    "Çantadan",
+    "Fenerin içinden",
+    "Masadan"
+   ],
+   "a": "It is on the shelf: Pil rafın üstünde.",
+   "zor": true
+  }
+ ]
+}

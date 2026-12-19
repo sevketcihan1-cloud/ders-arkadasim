@@ -1,0 +1,910 @@
+{
+ "id": "3ing-12",
+ "ad": "I Can Swim! (Hobiler ve Yetenekler)",
+ "simge": "🏊",
+ "ozet": "Neleri yapabildiğini ve yapamadığını İngilizce söyler, arkadaşına sorarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yüzebilir misin? Gitar çalabilir misin? Bir işi **yapabildiğini** söylemek için İngilizcede küçük bir sözcük yeter: **can**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 🚴 🎸 ♟️ 💃 🎨"
+   },
+   "alt": "Yüzme, bisiklet, gitar, satranç, dans ve resim"
+  },
+  {
+   "t": "baslik",
+   "m": "can ve can't"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "+ yapabilir",
+     "I **can** swim.",
+     "Yüzebilirim."
+    ],
+    [
+     "− yapamaz",
+     "I **can't** swim.",
+     "Yüzemem."
+    ],
+    [
+     "? soru",
+     "**Can** you swim?",
+     "Yüzebilir misin?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Güzel haber: **can** hiç değişmez! I can, you can, she can, he can, they can. Arkasından gelen sözcük de ek almaz: She can dance. (O dans edebilir.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Kısa cevap"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Can you ride a bike? – Yes, I can. (Bisiklet sürebilir misin? – Evet.)",
+    "Can he play chess? – No, he can't. (Satranç oynayabilir mi? – Hayır.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "well ve but"
+  },
+  {
+   "t": "p",
+   "m": "Bir işi iyi yapıyorsan sona **well** ekle: I can sing well. (İyi şarkı söyleyebilirim.) İki farklı şeyi **but** (ama) ile bağla: I can swim, but I can't skate. (Yüzebilirim ama paten kayamam.)"
+  },
+  {
+   "t": "ornek",
+   "m": "A: What is your hobby? (Hobin ne?)\nB: I play the guitar. (Gitar çalarım.)\nA: Can you sing, too? (Şarkı da söyleyebilir misin?)\nB: No, I can't. But I can dance well! (Hayır. Ama iyi dans edebilirim!)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Elif",
+    "b": "Umut",
+    "ayriA": [
+     "swim",
+     "draw"
+    ],
+    "ayriB": [
+     "play chess"
+    ],
+    "ortak": [
+     "ride a bike"
+    ]
+   },
+   "alt": "Elif yüzebilir ve resim çizebilir, Umut satranç oynayabilir, ikisi de bisiklet sürebilir"
+  },
+  {
+   "t": "p",
+   "m": "Çizime bak: Elif can swim. (Elif yüzebilir.) Umut can play chess. (Umut satranç oynayabilir.) They can ride a bike. (İkisi de bisiklet sürebilir.)"
+  },
+  {
+   "t": "p",
+   "m": "Şunları da dene: I can climb a tree. (Ağaca tırmanabilirim.) I can run fast. (Hızlı koşabilirim.) I can take photos. (Fotoğraf çekebilirim.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Çalgılarda araya **the** gelir: play **the** guitar. Oyunlarda gelmez: play chess."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏊",
+   "en": "swim",
+   "tr": "yüzmek",
+   "c": "I can swim.",
+   "ct": "Yüzebilirim."
+  },
+  {
+   "s": "🚴",
+   "en": "ride a bike",
+   "tr": "bisiklet sürmek",
+   "c": "She can ride a bike.",
+   "ct": "O bisiklet sürebilir."
+  },
+  {
+   "s": "♟️",
+   "en": "play chess",
+   "tr": "satranç oynamak",
+   "c": "Can you play chess?",
+   "ct": "Satranç oynayabilir misin?"
+  },
+  {
+   "s": "🎸",
+   "en": "play the guitar",
+   "tr": "gitar çalmak",
+   "c": "My aunt can play the guitar.",
+   "ct": "Teyzem gitar çalabilir."
+  },
+  {
+   "s": "🎤",
+   "en": "sing",
+   "tr": "şarkı söylemek",
+   "c": "He can sing well.",
+   "ct": "O iyi şarkı söyleyebilir."
+  },
+  {
+   "s": "💃",
+   "en": "dance",
+   "tr": "dans etmek",
+   "c": "We can dance.",
+   "ct": "Dans edebiliriz."
+  },
+  {
+   "s": "🎨",
+   "en": "draw",
+   "tr": "resim çizmek",
+   "c": "I can draw a cat.",
+   "ct": "Bir kedi çizebilirim."
+  },
+  {
+   "s": "⛸️",
+   "en": "skate",
+   "tr": "paten kaymak",
+   "c": "I can't skate.",
+   "ct": "Paten kayamam."
+  },
+  {
+   "s": "🪁",
+   "en": "fly a kite",
+   "tr": "uçurtma uçurmak",
+   "c": "Can he fly a kite?",
+   "ct": "O uçurtma uçurabilir mi?"
+  },
+  {
+   "s": "📷",
+   "en": "take photos",
+   "tr": "fotoğraf çekmek",
+   "c": "My father can take photos.",
+   "ct": "Babam fotoğraf çekebilir."
+  },
+  {
+   "s": "🧗",
+   "en": "climb",
+   "tr": "tırmanmak",
+   "c": "The cat can climb a tree.",
+   "ct": "Kedi ağaca tırmanabilir."
+  },
+  {
+   "s": "🏃",
+   "en": "run fast",
+   "tr": "hızlı koşmak",
+   "c": "My brother can run fast.",
+   "ct": "Erkek kardeşim hızlı koşabilir."
+  },
+  {
+   "s": "🧩",
+   "en": "hobby",
+   "tr": "hobi",
+   "c": "My hobby is chess.",
+   "ct": "Hobim satranç."
+  },
+  {
+   "s": "👍",
+   "en": "well",
+   "tr": "iyi bir şekilde",
+   "c": "She can swim well.",
+   "ct": "O iyi yüzebilir."
+  },
+  {
+   "s": "↔️",
+   "en": "but",
+   "tr": "ama",
+   "c": "I can sing, but I can't dance.",
+   "ct": "Şarkı söyleyebilirim ama dans edemem."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Can düğmesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cümleyi üç parçalı bir oyuncak gibi düşün. Ortada bir düğme var: **can** (açık) ya da **can't** (kapalı)."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Ben",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "can",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "swim",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "O (kız)",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "can't",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "skate",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Onlar",
+        "parca": [
+         {
+          "m": "They",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "can",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "dance",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç cümle: I can swim, She can't skate, They can dance"
+    },
+    {
+     "t": "p",
+     "m": "Türkçesi: Yüzebilirim. O paten kayamaz. Onlar dans edebilir. Düğme değişince anlam tersine döner, başka hiçbir şey değişmez."
+    },
+    {
+     "t": "p",
+     "m": "Soru için düğmeyi **başa** al: She can skate. → Can she skate? (Paten kayabilir mi?)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kâğıttan yeşil bir can, kırmızı bir can't kartı yap. Arkadaşın bir hareket söylesin, sen doğru kartı kaldır."
+    }
+   ],
+   "soru": {
+    "s": "“He can sing.” cümlesini soruya çevir.",
+    "sec": [
+     "Can he sing?",
+     "He sing can?",
+     "Does he can sing?"
+    ],
+    "a": "Can başa gelir: Can he sing?"
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Yetenek gösterisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okulda yetenek gösterisi var. Öğretmen, Azra ile Kerem’e soruyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Teacher: Can you dance, Azra? (Dans edebilir misin Azra?)\nAzra: No, I can't. But I can sing. (Hayır. Ama şarkı söyleyebilirim.)\nTeacher: Great! And you, Kerem? (Harika! Ya sen Kerem?)\nKerem: I can play the guitar well. (İyi gitar çalabilirim.)"
+    },
+    {
+     "t": "p",
+     "m": "Öğretmen gülümsüyor: “Kerem can play and Azra can sing!” (Kerem çalabilir, Azra da söyleyebilir!) Birinin yapamadığını öbürü tamamlıyor. Takım böyle kurulur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sen gösteride ne yapardın? I can … diye başla."
+    }
+   ],
+   "soru": {
+    "s": "Azra gösteride ne yapabilir?",
+    "sec": [
+     "sing",
+     "dance",
+     "play the guitar"
+    ],
+    "a": "Azra “I can sing.” diyor. Gitarı Kerem çalıyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede yapabilmeyi sözcüğün **içine** saklarız: yüz-**ebil**-irim. İngilizcede ise ayrı bir sözcüktür: I **can** swim."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Koş**abil**irim.",
+       "I **can** run."
+      ],
+      [
+       "Koş**ama**m.",
+       "I **can't** run."
+      ],
+      [
+       "Koş**abil**ir **mi**sin?",
+       "**Can** you run?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede soru için sona “mı, mi” gelir. İngilizcede can **başa** geçer."
+    },
+    {
+     "t": "p",
+     "m": "Bir öğrenme oyunu: Her gün iki cümle söyle. Biri yapabildiğin, biri henüz yapamadığın: I can draw, but I can't skate. (Resim çizebilirim ama paten kayamam.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "“-ebil, -abil” gördüğün yere **can** yaz."
+    }
+   ],
+   "soru": {
+    "s": "“Uçurtma uçurabilirim.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "I can fly a kite.",
+     "I fly can a kite.",
+     "I can't fly a kite."
+    ],
+    "a": "-abil = can ve can, işin önüne gelir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “She can**s** swim” demiyoruz? Can yardımcı bir sözcüktür ve kim için söylersen söyle aynı kalır. Günlük işleri anlatırken “She swims” deriz, ama can gelince -s gider: She can swim.",
+  "**Can't** iki sözcüğün birleşmesidir: can + not. Yazarken aradaki küçük işaret unutulmamalı: can't. Uzun biçimi **cannot** bitişik yazılır.",
+  "**Good** ile **well** ikisi de “iyi” demektir. Bir şeyi anlatırken good deriz: a good song (iyi bir şarkı). Bir işin nasıl yapıldığını anlatırken well deriz: She can sing well.",
+  "Yapamadığın bir şeyi söylemek utanılacak bir şey değildir. “I can't skate” bugün için doğrudur. Çalışırsan bir gün “I can skate!” dersin. Can't sözcüğünden ’t düşer, yerine sevinç gelir!"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Satranç oynayabilirim.” cümlesini kuralım.",
+   "adimlar": [
+    "Ben = I.",
+    "-abil = can. Hemen I sözcüğünden sonra gelir.",
+    "Satranç oynamak = play chess."
+   ],
+   "sonuc": "I can play chess."
+  },
+  {
+   "soru": "Cümleyi düzeltelim: “She can dances.”",
+   "adimlar": [
+    "Can var mı? Evet.",
+    "Can varsa arkadaki sözcük ek almaz.",
+    "dances → dance olur."
+   ],
+   "sonuc": "She can dance. (O dans edebilir.)"
+  },
+  {
+   "soru": "Konuşmayı tamamlayalım:\nA: Can your brother swim?\nB: No, ____.",
+   "adimlar": [
+    "Brother erkektir: he.",
+    "Cevap No ile başlıyor, yani yapamıyor: can't."
+   ],
+   "sonuc": "No, he can't. (Hayır, yüzemez.)"
+  },
+  {
+   "soru": "Metni oku: “Ece can ride a bike. She can't skate. Her friend Umut can skate, but he can't ride a bike.” İkisi de bisiklet sürebilir mi?",
+   "adimlar": [
+    "Ece can ride a bike: Ece sürebilir.",
+    "he can't ride a bike: Umut süremez.",
+    "Demek ki yalnız biri sürebiliyor."
+   ],
+   "sonuc": "Hayır, yalnız Ece bisiklet sürebilir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“He cans swim.”",
+   "dogru": "Can hiç ek almaz: He **can** swim."
+  },
+  {
+   "yanlis": "“I can to swim.”",
+   "dogru": "Can ile iş arasına to girmez: I **can swim**."
+  },
+  {
+   "yanlis": "“Do you can swim?”",
+   "dogru": "Soruda can başa gelir, do kullanılmaz: **Can you** swim?"
+  },
+  {
+   "yanlis": "“She can sing good.”",
+   "dogru": "Bir işin iyi yapıldığını **well** ile söyleriz: She can sing **well**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki çocuk ne yapabilir?",
+   "sec": [
+    "He can swim.",
+    "He can skate.",
+    "He can sing.",
+    "He can climb."
+   ],
+   "a": "Swim yüzmek demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊‍♂️ 🌊"
+   }
+  },
+  {
+   "s": "“Dance” ne demektir?",
+   "sec": [
+    "dans etmek",
+    "şarkı söylemek",
+    "resim çizmek",
+    "paten kaymak"
+   ],
+   "a": "Dance dans etmektir."
+  },
+  {
+   "s": "“Uçurtma uçurmak” İngilizcede nasıl söylenir?",
+   "sec": [
+    "fly a kite",
+    "ride a bike",
+    "play chess",
+    "run fast"
+   ],
+   "a": "Kite uçurtma, fly uçurmak demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🪁"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I can ____ a bike.”",
+   "sec": [
+    "ride",
+    "play",
+    "fly",
+    "sing"
+   ],
+   "a": "Bisiklet sürmek ride a bike olur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚲"
+   }
+  },
+  {
+   "s": "“Yüzebilirim.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "I can swim.",
+    "I can't swim.",
+    "Can I swim?",
+    "You can swim."
+   ],
+   "a": "-ebil = can: I can swim."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ play chess. She is a chess champion!”",
+   "sec": [
+    "can",
+    "can't",
+    "cans",
+    "is"
+   ],
+   "a": "Şampiyon olduğuna göre oynayabilir: can."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Can you draw a cat?\nB: Yes, I ____.",
+   "sec": [
+    "can",
+    "can't",
+    "do",
+    "am"
+   ],
+   "a": "Can ile sorulan soruya Yes, I can diye cevap veririz."
+  },
+  {
+   "s": "Hangisi “ama” demektir?",
+   "sec": [
+    "but",
+    "and",
+    "well",
+    "or"
+   ],
+   "a": "But iki farklı şeyi bağlar: ama."
+  },
+  {
+   "s": "Metni oku: “I am Baran. I can play the guitar. I can sing, too. But I can't dance.”\nBaran neyi yapamaz?",
+   "sec": [
+    "dans edemez",
+    "gitar çalamaz",
+    "şarkı söyleyemez",
+    "yüzemez"
+   ],
+   "a": "But I can't dance: Ama dans edemem. Yüzme metinde hiç geçmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Resme bak. Elif ne der?",
+   "sec": [
+    "I can draw, but I can't skate.",
+    "I can skate, but I can't draw.",
+    "I can draw and I can skate.",
+    "I can't draw and I can't skate."
+   ],
+   "a": "Resim çizmenin yanında onay, patenin yanında çarpı var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 ✅   ⛸️ ❌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He can climb.",
+    "He can climbs.",
+    "He cans climb.",
+    "He can to climb."
+   ],
+   "a": "Can değişmez, arkasındaki sözcük de ek ya da to almaz.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. No, I can't. Can you?\nII. Can you skate?\nIII. Yes, I can!",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "III – II – I",
+    "II – III – I"
+   ],
+   "a": "Önce soru gelir. Arkadaşı yapamam deyip aynı soruyu geri sorar, son kişi cevap verir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki kişi ne yapabilir?",
+   "sec": [
+    "She can sing.",
+    "She can swim.",
+    "She can draw.",
+    "She can run fast."
+   ],
+   "a": "Mikrofonla şarkı söylüyor: sing.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🎤 🎤 🎶"
+   }
+  },
+  {
+   "s": "“Climb” ne demektir?",
+   "sec": [
+    "tırmanmak",
+    "koşmak",
+    "uçmak",
+    "yüzmek"
+   ],
+   "a": "Climb tırmanmak demektir."
+  },
+  {
+   "s": "“Fotoğraf çekmek” İngilizcede nasıl söylenir?",
+   "sec": [
+    "take photos",
+    "draw photos",
+    "play photos",
+    "ride photos"
+   ],
+   "a": "Fotoğraf için take kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📷"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My mother can play ____ guitar.”",
+   "sec": [
+    "the",
+    "on",
+    "at",
+    "in"
+   ],
+   "a": "Çalgı çalarken the gelir: play the guitar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎸"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ she run fast?”\n“Yes, she can.”",
+   "sec": [
+    "Can",
+    "Is",
+    "Are",
+    "Has"
+   ],
+   "a": "Cevapta can var, soru da Can ile başlar."
+  },
+  {
+   "s": "“Paten kayamam.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "I can't skate.",
+    "I can skate.",
+    "I can't sing.",
+    "I don't can skate."
+   ],
+   "a": "-emem / -amam = can't."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: well / can / dance / she",
+   "sec": [
+    "She can dance well.",
+    "She can well dance.",
+    "She dance can well.",
+    "Dance she can well."
+   ],
+   "a": "Kim, can, iş, en sonda well."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I can swim, ____ I can't climb.”",
+   "sec": [
+    "but",
+    "well",
+    "can",
+    "the"
+   ],
+   "a": "Biri yapılıyor, öbürü yapılamıyor: but (ama)."
+  },
+  {
+   "s": "Çizime bak. Hangi cümle doğru?",
+   "sec": [
+    "Ela and Umut can swim.",
+    "Ela can play chess.",
+    "Umut can sing.",
+    "Ela can't sing."
+   ],
+   "a": "Swim ortak bölümde: ikisi de yüzebilir. Satrancı Umut, şarkıyı Ela biliyor.",
+   "r": {
+    "tur": "venn",
+    "a": "Ela",
+    "b": "Umut",
+    "ayriA": [
+     "sing"
+    ],
+    "ayriB": [
+     "play chess"
+    ],
+    "ortak": [
+     "swim"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My father can sings very well.”\nHangi sözcük yanlış, doğrusu ne?",
+   "sec": [
+    "sings → sing",
+    "father → mother",
+    "can → cans",
+    "well → good"
+   ],
+   "a": "Can varsa arkadaki sözcük ek almaz: can sing.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “My cousin is four. She can run and she can dance. She can't ride a bike. She is very young.”\nKuzen neyi yapabilir?",
+   "sec": [
+    "run and dance",
+    "ride a bike and run",
+    "ride a bike and dance",
+    "swim and run"
+   ],
+   "a": "She can run and she can dance deniyor.",
+   "zor": true
+  },
+  {
+   "s": "Azra: “Can your brother fly a kite?”\nHangi cevap uygundur?",
+   "sec": [
+    "Yes, he can.",
+    "Yes, she can.",
+    "Yes, I am.",
+    "No, he isn't."
+   ],
+   "a": "Brother erkektir: he. Can ile sorulan soruya can ile cevap verilir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki hobiye İngilizcede ne denir?",
+   "sec": [
+    "play chess",
+    "play the guitar",
+    "take photos",
+    "fly a kite"
+   ],
+   "a": "Resimde satranç taşı var: play chess.",
+   "r": {
+    "tur": "emoji",
+    "m": "♟️"
+   }
+  },
+  {
+   "s": "“Draw” ne demektir?",
+   "sec": [
+    "resim çizmek",
+    "şarkı söylemek",
+    "oyun oynamak",
+    "hızlı koşmak"
+   ],
+   "a": "Draw resim çizmek demektir."
+  },
+  {
+   "s": "“Hobby” ne demektir?",
+   "sec": [
+    "severek yaptığın uğraş",
+    "her gün gittiğin yer",
+    "evdeki eşya",
+    "okuldaki ders"
+   ],
+   "a": "Hobby hobidir: boş zamanda severek yapılan uğraş."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“It is a fish. It can ____.”",
+   "sec": [
+    "swim",
+    "sing",
+    "climb",
+    "skate"
+   ],
+   "a": "Balık yüzebilir: swim.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟 🌊"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This baby is one year old. He ____ ride a bike.”",
+   "sec": [
+    "can't",
+    "can",
+    "isn't",
+    "aren't"
+   ],
+   "a": "Bir yaşındaki bebek bisiklet süremez: can't.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 🚲 ❌"
+   }
+  },
+  {
+   "s": "“O hızlı koşabilir mi?” (kız) İngilizcede nasıl sorulur?",
+   "sec": [
+    "Can she run fast?",
+    "She can run fast?",
+    "Does she can run fast?",
+    "Is she run fast?"
+   ],
+   "a": "Soruda can başa gelir: Can she …?"
+  },
+  {
+   "s": "“He can sing well.” ne demektir?",
+   "sec": [
+    "İyi şarkı söyleyebilir.",
+    "Şarkı söyleyemez.",
+    "İyi dans edebilir.",
+    "Şarkı söyleyebilir mi?"
+   ],
+   "a": "Can sing = söyleyebilir, well = iyi."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They ____ skate. They are in the park now with their skates.”",
+   "sec": [
+    "can",
+    "cans",
+    "is",
+    "does"
+   ],
+   "a": "They ile de can aynı kalır."
+  },
+  {
+   "s": "Grafik, kaç öğrencinin neyi yapabildiğini gösteriyor. Hangi cümle doğru?",
+   "sec": [
+    "Ten students can swim.",
+    "Ten students can skate.",
+    "Four students can draw.",
+    "Seven students can swim."
+   ],
+   "a": "Swim sütunu 10’da, draw 7’de, skate 4’te.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "I can ...",
+    "veri": [
+     [
+      "swim",
+      10
+     ],
+     [
+      "draw",
+      7
+     ],
+     [
+      "skate",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut takıma yüzebilen ama koşmayı da iyi yapan birini arıyor. Kimi seçer?\nAzra: “I can swim, but I can't run fast.”\nNehir: “I can swim and I can run fast.”\nKerem: “I can run fast, but I can't swim.”\nEla: “I can't swim and I can't run fast.”",
+   "sec": [
+    "Nehir",
+    "Azra",
+    "Kerem",
+    "Ela"
+   ],
+   "a": "Yalnız Nehir ikisini de yapabiliyor.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Our cat is Mavi. It can climb and it can run fast. But it can't swim. It is in the tree now!”\nMavi ağaca nasıl çıkmış olabilir?",
+   "sec": [
+    "It can climb.",
+    "It can swim.",
+    "It can fly.",
+    "It can skate."
+   ],
+   "a": "Metinde It can climb deniyor: Tırmanabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 🌳"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nA: Can you play the guitar?\nB: ____ But I can sing.",
+   "sec": [
+    "No, I can't.",
+    "Yes, I can.",
+    "No, I'm not.",
+    "Yes, you can."
+   ],
+   "a": "Arkasından “Ama şarkı söyleyebilirim” diyor. Demek ki gitar çalamıyor.",
+   "zor": true
+  }
+ ]
+}

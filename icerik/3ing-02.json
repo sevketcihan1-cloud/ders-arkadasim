@@ -1,0 +1,939 @@
+{
+ "id": "3ing-02",
+ "ad": "People and Places at School (Okulda Kişiler ve Yerler)",
+ "simge": "🏫",
+ "ozet": "Okuldaki kişileri ve yerleri İngilizce söyler, kimin nerede olduğunu anlatır, okul kurallarını öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Okulunda kimler var? Öğretmenler, arkadaşların, hemşire… Bu konuda onların İngilizce adlarını öğrenecek, “Kim?” ve “Nerede?” diye soracaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 🎨 🎵 🏀 ⚽"
+   },
+   "alt": "Okulun bölümleri: kütüphane, resim odası, müzik odası, spor salonu, spor sahası"
+  },
+  {
+   "t": "baslik",
+   "m": "Who? Kim?"
+  },
+  {
+   "t": "p",
+   "m": "Kişiyi **Who** ile sorarız: **Who is she?** (O kim?) – She is the librarian. (O, kütüphane görevlisi.) Kız ve kadın için **she**, erkek için **he** deriz."
+  },
+  {
+   "t": "baslik",
+   "m": "Where? Nerede?"
+  },
+  {
+   "t": "p",
+   "m": "Yeri **Where** ile sorarız: **Where is Ali?** (Ali nerede?) – He is **in** the gym. (Spor salonunda.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Küçük sözcük",
+    "Örnek",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "in (içinde)",
+     "She is in the art room.",
+     "O, resim odasında."
+    ],
+    [
+     "on (üstünde)",
+     "They are on the sports field.",
+     "Onlar spor sahasında."
+    ],
+    [
+     "at (-da, -de)",
+     "We are at school.",
+     "Biz okuldayız."
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "There is, There are: Var"
+  },
+  {
+   "t": "p",
+   "m": "Bir tane varsa **There is**: There is a nurse at school. (Okulda bir hemşire var.) Daha çok varsa **There are**: There are two caretakers. (İki okul görevlisi var.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Bir tane",
+      "parca": [
+       {
+        "m": "There is",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "a gym",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "at school",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Çok",
+      "parca": [
+       {
+        "m": "There are",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "two offices",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "at school",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "There is a gym at school ve There are two offices at school cümlelerinin parçaları"
+  },
+  {
+   "t": "baslik",
+   "m": "Okul kuralları"
+  },
+  {
+   "t": "p",
+   "m": "Yapmamız gerekeni **must**, yasak olanı **mustn't** ile söyleriz: You **must** be quiet in the library. (Kütüphanede sessiz olmalısın.) You **mustn't** run in the corridor. (Koridorda koşmamalısın.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Ece: Who is he? (O kim?)\nCan: He is Mr Kaya. He is the caretaker. (O, Kaya Bey. Okul görevlisi.)\nEce: Where is he? (Nerede?)\nCan: He is in the corridor. (Koridorda.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Who** kişi sorar, **Where** yer sorar. “Where” duyunca gözünle etrafı ara: Nerede, nerede?"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "👫",
+   "en": "classmate",
+   "tr": "sınıf arkadaşı",
+   "c": "Mert is my classmate.",
+   "ct": "Mert benim sınıf arkadaşım."
+  },
+  {
+   "s": "👓",
+   "en": "librarian",
+   "tr": "kütüphane görevlisi",
+   "c": "She is the librarian.",
+   "ct": "O, kütüphane görevlisi."
+  },
+  {
+   "s": "🩹",
+   "en": "school nurse",
+   "tr": "okul hemşiresi",
+   "c": "The school nurse is kind.",
+   "ct": "Okul hemşiresi naziktir."
+  },
+  {
+   "s": "👩‍💼",
+   "en": "head teacher",
+   "tr": "okul müdürü",
+   "c": "Our head teacher is Mrs Ak.",
+   "ct": "Okul müdürümüz Ak Hanım."
+  },
+  {
+   "s": "🧹",
+   "en": "caretaker",
+   "tr": "okul görevlisi",
+   "c": "He is the caretaker.",
+   "ct": "O, okul görevlisi."
+  },
+  {
+   "s": "📚",
+   "en": "library",
+   "tr": "kütüphane",
+   "c": "Ada is in the library.",
+   "ct": "Ada kütüphanede."
+  },
+  {
+   "s": "🎨",
+   "en": "art room",
+   "tr": "resim odası",
+   "c": "The art room is big.",
+   "ct": "Resim odası büyük."
+  },
+  {
+   "s": "🎵",
+   "en": "music room",
+   "tr": "müzik odası",
+   "c": "We are in the music room.",
+   "ct": "Biz müzik odasındayız."
+  },
+  {
+   "s": "🗣️",
+   "en": "meeting room",
+   "tr": "toplantı odası",
+   "c": "The teachers are in the meeting room.",
+   "ct": "Öğretmenler toplantı odasında."
+  },
+  {
+   "s": "🗄️",
+   "en": "office",
+   "tr": "ofis, çalışma odası",
+   "c": "The head teacher is in the office.",
+   "ct": "Müdür ofiste."
+  },
+  {
+   "s": "⚽",
+   "en": "sports field",
+   "tr": "spor sahası",
+   "c": "They are on the sports field.",
+   "ct": "Onlar spor sahasında."
+  },
+  {
+   "s": "🚪",
+   "en": "corridor",
+   "tr": "koridor",
+   "c": "Kerem is in the corridor.",
+   "ct": "Kerem koridorda."
+  },
+  {
+   "s": "🏀",
+   "en": "gym",
+   "tr": "spor salonu",
+   "c": "There is a gym at school.",
+   "ct": "Okulda bir spor salonu var."
+  },
+  {
+   "s": "🏃",
+   "en": "run",
+   "tr": "koşmak",
+   "c": "You mustn't run here.",
+   "ct": "Burada koşmamalısın."
+  },
+  {
+   "s": "🤫",
+   "en": "quiet",
+   "tr": "sessiz",
+   "c": "You must be quiet.",
+   "ct": "Sessiz olmalısın."
+  },
+  {
+   "s": "📜",
+   "en": "rule",
+   "tr": "kural",
+   "c": "This is a school rule.",
+   "ct": "Bu bir okul kuralı."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kişi kutusu, yer kutusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki kutu hayal et. Birine **kişileri**, ötekine **yerleri** koy."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Who? (kişiler)",
+      "Where? (yerler)"
+     ],
+     "sat": [
+      [
+       "librarian",
+       "in the library"
+      ],
+      [
+       "head teacher",
+       "in the office"
+      ],
+      [
+       "classmate",
+       "in the gym"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her kutudan bir parça al, arasına **is** koy: The librarian **is** in the library. (Kütüphane görevlisi kütüphanede.)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Kim nerede?",
+        "parca": [
+         {
+          "m": "The librarian",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "in the library",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Kim nerede?",
+        "parca": [
+         {
+          "m": "Mert",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "is",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "in the gym",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Kişi, is ve yer parçalarından oluşan iki cümle"
+    },
+    {
+     "t": "ipucu",
+     "m": "Parçaları karıştır, komik cümleler kur: The head teacher is in the music room!"
+    }
+   ],
+   "soru": {
+    "s": "“Where is Mert?” sorusuna hangi kutudan cevap gelir?",
+    "sec": [
+     "yerler",
+     "kişiler",
+     "kurallar"
+    ],
+    "a": "Where yer sorar: He is in the gym."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp okul çantası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra çantasını kaybetti. Sınıf arkadaşı Baran ona yardım ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Baran: Is it in the gym? (Spor salonunda mı?)\nAzra: No. (Hayır.)\nBaran: Is it in the music room? (Müzik odasında mı?)\nAzra: No! Where is it? (Hayır! Nerede bu?)"
+    },
+    {
+     "t": "p",
+     "m": "Koridorda okul görevlisi geliyor. Elinde bir çanta var! “Is this your bag?” (Bu senin çantan mı?) Azra çok mutlu: “Yes! Thank you, Mr Kaya!” (Evet! Teşekkürler Kaya Bey!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🧹 👨 🎒 😊 👧"
+     },
+     "alt": "Okul görevlisi çantayı kıza veriyor"
+    },
+    {
+     "t": "p",
+     "m": "Azra sevinçten koşmaya başlıyor. Baran gülüyor: “Azra, you mustn't run in the corridor!” (Azra, koridorda koşmamalısın!)"
+    }
+   ],
+   "soru": {
+    "s": "Çantayı kim buldu?",
+    "sec": [
+     "the caretaker",
+     "the librarian",
+     "the school nurse"
+    ],
+    "a": "Mr Kaya okul görevlisi, yani the caretaker."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede yer bilgisi sözcüğün **sonuna** eklenir: kütüphane**de**. İngilizcede ise küçük bir sözcük **başa** gelir: **in** the library."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Ali koridor**da**.",
+       "Ali is **in** the corridor."
+      ],
+      [
+       "Biz okul**da**yız.",
+       "We are **at** school."
+      ],
+      [
+       "Onlar spor sahasın**da**.",
+       "They are **on** the sports field."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Var” sözcüğü de yer değiştirir. Türkçede sonda, İngilizcede baştadır: Okulda bir hemşire **var**. → **There is** a nurse at school."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sözcüklerin içine bak: library ve librarian aynı başlar. Biri yer, biri orada çalışan kişi."
+    }
+   ],
+   "soru": {
+    "s": "“Ece resim odasında.” nasıl denir?",
+    "sec": [
+     "Ece is in the art room.",
+     "Ece the art room in.",
+     "Ece art room is."
+    ],
+    "a": "Önce kişi, sonra is, sonra in the art room."
+   }
+  }
+ ],
+ "derin": [
+  "İngilizcede neden hem **he** hem **she** var? Türkçede kız için de erkek için de “o” deriz. İngilizcede ise ayrı sözcük kullanılır. Bu yüzden bir İngiliz, he sözcüğünü duyunca hemen bir erkekten söz edildiğini anlar.",
+  "**Mustn't** aslında must ile not sözcüklerinin birleşmiş hâlidir. Must “yapmalısın”, mustn't “yapmamalısın, yasak” demektir. Küçük bir not cümlenin anlamını tam tersine çevirir!",
+  "Okul kuralları herkesi korumak içindir. Koridorda koşarsan birine çarpabilirsin. Kütüphanede bağırırsan kitap okuyanlar okuyamaz. Kuralı İngilizce söylerken neden konduğunu da düşün.",
+  "Sahada **on**, odada **in** deriz. Çünkü odanın içine gireriz, dört duvarın arasındayız. Sahanın ise üstünde dururuz, duvarı yoktur. Bu resmi aklında tutarsan ikisini karıştırmazsın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Hemşire koridorda.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişiyle başla: The school nurse",
+    "Araya is koy: The school nurse is",
+    "Yeri ekle: in the corridor."
+   ],
+   "sonuc": "The school nurse is in the corridor."
+  },
+  {
+   "soru": "Soruyu bulalım:\nA: ____\nB: She is the librarian.",
+   "adimlar": [
+    "Cevap bir yer mi, kişi mi? Kişi.",
+    "Kişiyi Who ile sorarız.",
+    "She bir kadın için kullanılır."
+   ],
+   "sonuc": "Who is she? (O kim?)"
+  },
+  {
+   "soru": "Boşluğu dolduralım: “There ____ three classmates in the gym.”",
+   "adimlar": [
+    "Kaç kişi var? Üç.",
+    "Birden çoksa are kullanırız."
+   ],
+   "sonuc": "There are three classmates in the gym. (Spor salonunda üç sınıf arkadaşı var.)"
+  },
+  {
+   "soru": "Oku: “Umut is in the library. You must be quiet in the library. Ada and Can are on the sports field.” Kim sessiz olmalı?",
+   "adimlar": [
+    "Umut is in the library: Umut kütüphanede.",
+    "You must be quiet: Orada sessiz olmak gerekir.",
+    "Ada ve Can spor sahasında, yani dışarıda."
+   ],
+   "sonuc": "Umut sessiz olmalı."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“She the librarian.”",
+   "dogru": "Araya **is** gerekir: She **is** the librarian."
+  },
+  {
+   "yanlis": "“There is two offices.”",
+   "dogru": "Birden çok şey varsa **are** deriz: There **are** two offices."
+  },
+  {
+   "yanlis": "Yeri sorarken “Who is the gym?” demek.",
+   "dogru": "Who kişi sorar. Yer için **Where** deriz: **Where** is the gym?"
+  },
+  {
+   "yanlis": "“You must run in the corridor.” (Koşmak yasakken)",
+   "dogru": "Yasaksa **mustn't** kullanırız: You **mustn't** run in the corridor."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resme uyan sözcük hangisidir?",
+   "sec": [
+    "library",
+    "gym",
+    "corridor",
+    "music room"
+   ],
+   "a": "Kitaplar kütüphanededir: library.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 📖 🤫"
+   }
+  },
+  {
+   "s": "“Caretaker” kimdir?",
+   "sec": [
+    "okul görevlisi",
+    "okul müdürü",
+    "sınıf arkadaşı",
+    "okul hemşiresi"
+   ],
+   "a": "Caretaker, okulun temizliğine ve bakımına yardım eden görevlidir."
+  },
+  {
+   "s": "Resim yaptığımız oda hangisidir?",
+   "sec": [
+    "art room",
+    "meeting room",
+    "gym",
+    "office"
+   ],
+   "a": "Resim odası = art room.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 🖌️"
+   }
+  },
+  {
+   "s": "“Classmate” ne demektir?",
+   "sec": [
+    "sınıf arkadaşı",
+    "öğretmen",
+    "kütüphane görevlisi",
+    "okul müdürü"
+   ],
+   "a": "Class sınıf, classmate sınıf arkadaşı demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ is he? – He is the head teacher.”",
+   "sec": [
+    "Who",
+    "Where",
+    "When",
+    "How many"
+   ],
+   "a": "Cevap bir kişi. Kişiyi Who ile sorarız."
+  },
+  {
+   "s": "Ada nerede?\n“Ada is in the music room.”",
+   "sec": [
+    "müzik odasında",
+    "resim odasında",
+    "koridorda",
+    "ofiste"
+   ],
+   "a": "Music room, müzik odası demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🎵 🎹"
+   }
+  },
+  {
+   "s": "“O, okul hemşiresi.” cümlesinin İngilizcesi hangisidir? (Bir hanım)",
+   "sec": [
+    "She is the school nurse.",
+    "She the school nurse.",
+    "He is the school nurse.",
+    "She are the school nurse."
+   ],
+   "a": "Kadın için she, araya da is gelir."
+  },
+  {
+   "s": "Bu resim hangi kurala uyar?",
+   "sec": [
+    "You must be quiet.",
+    "You must run.",
+    "You mustn't read.",
+    "You must sing."
+   ],
+   "a": "Parmağını dudağına götüren yüz “sessiz ol” der.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤫 📚"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nEce: Where is Mr Demir?\nAli: ____",
+   "sec": [
+    "He is in the office.",
+    "He is a teacher.",
+    "She is in the office.",
+    "Yes, he is."
+   ],
+   "a": "Where yer sorar. Mr erkek için kullanılır, bu yüzden he deriz.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “This is our school. There is a gym. There are two music rooms. There is an art room.”\nOkulda kaç müzik odası var?",
+   "sec": [
+    "iki",
+    "bir",
+    "üç",
+    "dört"
+   ],
+   "a": "There are two music rooms: İki müzik odası var.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu oku:\nKerem – gym\nNehir – library\nUmut – corridor\nHangi cümle doğrudur?",
+   "sec": [
+    "Nehir is in the library.",
+    "Kerem is in the corridor.",
+    "Umut is in the gym.",
+    "Nehir is in the gym."
+   ],
+   "a": "Tabloda Nehir'in yanında library yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle bir yasağı söyler?",
+   "sec": [
+    "You mustn't run in the corridor.",
+    "You must be quiet.",
+    "There is a gym at school.",
+    "She is in the corridor."
+   ],
+   "a": "Mustn't “yapmamalısın” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚫 🏃"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Corridor” ne demektir?",
+   "sec": [
+    "koridor",
+    "kütüphane",
+    "ofis",
+    "spor sahası"
+   ],
+   "a": "Corridor, odalara giden koridordur."
+  },
+  {
+   "s": "Futbol oynanan açık yer hangisidir?",
+   "sec": [
+    "sports field",
+    "meeting room",
+    "art room",
+    "library"
+   ],
+   "a": "Spor sahası = sports field.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ 🥅 🌳"
+   }
+  },
+  {
+   "s": "Kütüphanede çalışan kişi kimdir?",
+   "sec": [
+    "librarian",
+    "caretaker",
+    "school nurse",
+    "classmate"
+   ],
+   "a": "Library kütüphane, librarian orada çalışan kişidir."
+  },
+  {
+   "s": "Dizin acıdı. Okulda kime gidersin?",
+   "sec": [
+    "the school nurse",
+    "the librarian",
+    "the caretaker",
+    "the head teacher"
+   ],
+   "a": "School nurse, okul hemşiresidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤕 🩹"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There ____ a nurse at school.”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "a": "Bir hemşire var. Bir tane için There is deriz."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ is the gym? – It is next to the library.”",
+   "sec": [
+    "Where",
+    "Who",
+    "What",
+    "How old"
+   ],
+   "a": "Cevap yeri söylüyor: kütüphanenin yanında."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: the / is / office / in / She",
+   "sec": [
+    "She is in the office.",
+    "She in is the office.",
+    "Is the office in she.",
+    "She is the in office."
+   ],
+   "a": "Önce kişi, sonra is, sonra in the office."
+  },
+  {
+   "s": "“We are at school.” ne demektir?",
+   "sec": [
+    "Biz okuldayız.",
+    "Biz evdeyiz.",
+    "Onlar okulda.",
+    "Ben okuldayım."
+   ],
+   "a": "We biz, at school okulda demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 🧒 👧 👦"
+   }
+  },
+  {
+   "s": "Oku: “He is not in the gym. He is not in the library. He is on the sports field.”\nBu çocuk nerede?",
+   "sec": [
+    "spor sahasında",
+    "spor salonunda",
+    "kütüphanede",
+    "koridorda"
+   ],
+   "a": "Not “değil” demektir. Son cümle yerini söylüyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafik okuldaki çocukların nerede olduğunu gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "There are eight children in the gym.",
+    "There are five children in the gym.",
+    "There is one child in the library.",
+    "There are eight children in the art room."
+   ],
+   "a": "Gym sütunu 8'i gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Çocuk sayısı",
+    "veri": [
+     [
+      "gym",
+      8
+     ],
+     [
+      "library",
+      5
+     ],
+     [
+      "art room",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra yanlış yazmış: “There are a music room.” Doğrusu hangisidir?",
+   "sec": [
+    "There is a music room.",
+    "There am a music room.",
+    "There a music room.",
+    "Is there are a music room."
+   ],
+   "a": "Bir oda var. Bir tane için There is deriz.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. He is in the meeting room.\nII. Where is the head teacher?\nIII. Thank you!",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "III – I – II",
+    "II – III – I"
+   ],
+   "a": "Önce soru, sonra cevap, sonra teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "“Office” sözcüğüne uyan resim hangisidir?",
+   "sec": [
+    "🗄️💼",
+    "🎵🎹",
+    "⚽🥅",
+    "🎨🖌️"
+   ],
+   "a": "Office, masaların ve dosyaların olduğu çalışma odasıdır."
+  },
+  {
+   "s": "“Run” ne demektir?",
+   "sec": [
+    "koşmak",
+    "okumak",
+    "yazmak",
+    "oturmak"
+   ],
+   "a": "Run, koşmak demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃‍♀️ 💨"
+   }
+  },
+  {
+   "s": "“Sessiz” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "quiet",
+    "big",
+    "rule",
+    "kind"
+   ],
+   "a": "Quiet, sessiz demektir."
+  },
+  {
+   "s": "Okulu yöneten kişi kimdir?",
+   "sec": [
+    "head teacher",
+    "classmate",
+    "librarian",
+    "school nurse"
+   ],
+   "a": "Head teacher, okul müdürüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍💼 🏫"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nOkul kuralı: “You ____ run in the corridor. It is not safe.”",
+   "sec": [
+    "mustn't",
+    "must",
+    "are",
+    "is"
+   ],
+   "a": "It is not safe: Güvenli değil. Demek ki koşmak yasak: mustn't."
+  },
+  {
+   "s": "“Who is she?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "She is my classmate, Ece.",
+    "She is in the gym.",
+    "It is the music room.",
+    "There are two."
+   ],
+   "a": "Who kişiyi sorar. Cevap kim olduğunu söyler."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There are three ____ at school.”",
+   "sec": [
+    "caretakers",
+    "caretaker",
+    "a caretaker",
+    "the caretaker"
+   ],
+   "a": "Üç kişi var. Sözcüğün sonuna -s gelir: caretakers.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧹 👨 👩 👨"
+   }
+  },
+  {
+   "s": "Hangisi bir **yer** değildir?",
+   "sec": [
+    "classmate",
+    "gym",
+    "corridor",
+    "office"
+   ],
+   "a": "Classmate bir kişidir: sınıf arkadaşı."
+  },
+  {
+   "s": "Oku: “Hi! I'm Yusuf. I'm in the art room. My friend Defne is in the music room. Our teacher is in the corridor.”\nKoridorda kim var?",
+   "sec": [
+    "öğretmen",
+    "Defne",
+    "Yusuf",
+    "hemşire"
+   ],
+   "a": "Our teacher is in the corridor: Öğretmenimiz koridorda.",
+   "zor": true
+  },
+  {
+   "s": "Tabeladaki kural hangi yer içindir?\n“This is a rule: You must be quiet. People read books here.”",
+   "sec": [
+    "library",
+    "gym",
+    "sports field",
+    "music room"
+   ],
+   "a": "People read books here: İnsanlar burada kitap okur.",
+   "r": {
+    "tur": "emoji",
+    "m": "📜 🤫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Okulun planı:\nKat 1: gym, office\nKat 2: library, art room, music room\nHangi cümle plana uyar?",
+   "sec": [
+    "There are three rooms on floor 2.",
+    "There are three rooms on floor 1.",
+    "There is a gym on floor 2.",
+    "The office is on floor 2."
+   ],
+   "a": "Kat 2'de library, art room, music room var: üç yer.",
+   "zor": true
+  },
+  {
+   "s": "Can şöyle dedi: “She works with books. She says: Please be quiet!” Can kimi anlatıyor?",
+   "sec": [
+    "the librarian",
+    "the caretaker",
+    "the school nurse",
+    "a classmate"
+   ],
+   "a": "Kitaplarla çalışan ve sessizlik isteyen kişi kütüphane görevlisidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 💬 👩 📚"
+   },
+   "zor": true
+  }
+ ]
+}

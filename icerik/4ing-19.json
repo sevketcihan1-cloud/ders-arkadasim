@@ -1,0 +1,916 @@
+{
+ "id": "4ing-19",
+ "ad": "I Want Some Milk (Yiyecek ve İçecekler)",
+ "simge": "🥛",
+ "ozet": "Acıktığını ya da susadığını İngilizce söylüyor, istediğin yiyecek ve içeceği istiyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Oyun oynadın, karnın zil çalıyor! Bunu İngilizce söyleyelim: **I am hungry.** (Acıktım.) Su istiyorsan: **I am thirsty.** (Susadım.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "😋 🍞 🥛 💧"
+   },
+   "alt": "Aç bir yüz, ekmek, süt ve su"
+  },
+  {
+   "t": "baslik",
+   "m": "İstediğini söyle"
+  },
+  {
+   "t": "p",
+   "m": "**want** “istemek” demektir: **I want some milk.** (Biraz süt istiyorum.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "+",
+     "I want some soup.",
+     "Biraz çorba istiyorum."
+    ],
+    [
+     "−",
+     "I don't want soup.",
+     "Çorba istemiyorum."
+    ],
+    [
+     "?",
+     "Do you want some soup?",
+     "Biraz çorba ister misin?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Tek bir kişiyi anlatırken **wants** deriz: She **wants** some tea. (O biraz çay istiyor.)"
+  },
+  {
+   "t": "baslik",
+   "m": "a, an mı, some mı?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ne istiyoruz?",
+    "Söz",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Bir tane",
+     "a / an",
+     "a banana (bir muz), an apple (bir elma)"
+    ],
+    [
+     "Birkaç tane",
+     "some",
+     "some apples (birkaç elma)"
+    ],
+    [
+     "Saymadığımız şey",
+     "some",
+     "some water (biraz su), some bread (biraz ekmek)"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎 ↔️ 🍎🍎🍎"
+   },
+   "alt": "Solda bir elma, sağda üç elma"
+  },
+  {
+   "t": "ornek",
+   "m": "— Mum, I am hungry. (Anne, acıktım.)\n— Do you want some chicken? (Biraz tavuk ister misin?)\n— Yes, please. And I want some rice. (Evet, lütfen. Biraz da pilav istiyorum.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Please** (lütfen) sözünü unutma! I want some water, **please**. (Biraz su istiyorum, lütfen.) Böyle söyleyince isteğin daha nazik olur."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🥛",
+   "en": "milk",
+   "tr": "süt",
+   "c": "I want some milk.",
+   "ct": "Biraz süt istiyorum."
+  },
+  {
+   "s": "💧",
+   "en": "water",
+   "tr": "su",
+   "c": "I drink water every day.",
+   "ct": "Her gün su içerim."
+  },
+  {
+   "s": "🍊",
+   "en": "orange juice",
+   "tr": "portakal suyu",
+   "c": "The orange juice is cold.",
+   "ct": "Portakal suyu soğuk."
+  },
+  {
+   "s": "🍵",
+   "en": "tea",
+   "tr": "çay",
+   "c": "My mum wants some tea.",
+   "ct": "Annem biraz çay istiyor."
+  },
+  {
+   "s": "🍞",
+   "en": "bread",
+   "tr": "ekmek",
+   "c": "We need some bread.",
+   "ct": "Biraz ekmeğe ihtiyacımız var."
+  },
+  {
+   "s": "🧀",
+   "en": "cheese",
+   "tr": "peynir",
+   "c": "The mouse wants some cheese.",
+   "ct": "Fare biraz peynir istiyor."
+  },
+  {
+   "s": "🥚",
+   "en": "eggs",
+   "tr": "yumurta",
+   "c": "I want two eggs.",
+   "ct": "İki yumurta istiyorum."
+  },
+  {
+   "s": "🥣",
+   "en": "soup",
+   "tr": "çorba",
+   "c": "The soup is hot.",
+   "ct": "Çorba sıcak."
+  },
+  {
+   "s": "🍎",
+   "en": "apple",
+   "tr": "elma",
+   "c": "I want an apple.",
+   "ct": "Bir elma istiyorum."
+  },
+  {
+   "s": "🍌",
+   "en": "banana",
+   "tr": "muz",
+   "c": "The monkey wants a banana.",
+   "ct": "Maymun bir muz istiyor."
+  },
+  {
+   "s": "🍯",
+   "en": "honey",
+   "tr": "bal",
+   "c": "The bear wants some honey.",
+   "ct": "Ayı biraz bal istiyor."
+  },
+  {
+   "s": "🍚",
+   "en": "rice",
+   "tr": "pilav",
+   "c": "I want some rice.",
+   "ct": "Biraz pilav istiyorum."
+  },
+  {
+   "s": "🍗",
+   "en": "chicken",
+   "tr": "tavuk",
+   "c": "We have chicken for dinner.",
+   "ct": "Akşam yemeğinde tavuk yeriz."
+  },
+  {
+   "s": "🥗",
+   "en": "salad",
+   "tr": "salata",
+   "c": "The salad is green.",
+   "ct": "Salata yeşil."
+  },
+  {
+   "s": "😋",
+   "en": "hungry",
+   "tr": "acıkmış, aç",
+   "c": "I am hungry.",
+   "ct": "Acıktım."
+  },
+  {
+   "s": "🥵",
+   "en": "thirsty",
+   "tr": "susamış",
+   "c": "He is thirsty.",
+   "ct": "O susadı."
+  },
+  {
+   "s": "🙋",
+   "en": "want",
+   "tr": "istemek",
+   "c": "They want some soup.",
+   "ct": "Onlar biraz çorba istiyor."
+  },
+  {
+   "s": "🤏",
+   "en": "some",
+   "tr": "biraz, birkaç",
+   "c": "I want some bread.",
+   "ct": "Biraz ekmek istiyorum."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç sepet: a, an, some",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yiyecekleri üç sepete ayıralım. Her sepetin üstünde küçük bir söz yazıyor."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🍌 ➡️ a   🍎 ➡️ an   🥛 ➡️ some"
+     },
+     "alt": "Muz a sepetine, elma an sepetine, süt some sepetine gider"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sepet",
+      "İçindekiler",
+      "Cümle"
+     ],
+     "sat": [
+      [
+       "a",
+       "🍌",
+       "I want **a** banana. (Bir muz istiyorum.)"
+      ],
+      [
+       "an",
+       "🍎 🥚",
+       "I want **an** egg. (Bir yumurta istiyorum.)"
+      ],
+      [
+       "some",
+       "🥛 🍞 🍯",
+       "I want **some** honey. (Biraz bal istiyorum.)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "**An** sepetindeki sözler a, e gibi bir harfle başlar: **a**pple, **e**gg. Süt, ekmek, bal gibi şeyleri tek tek saymayız. Onlar **some** sepetine gider."
+    },
+    {
+     "t": "p",
+     "m": "Muzlar ya da elmalar birkaç taneyse onlar da some sepetine geçer: **some** bananas (birkaç muz)."
+    }
+   ],
+   "soru": {
+    "s": "“Biraz peynir istiyorum.” derken peynir hangi sepettedir?",
+    "sec": [
+     "some",
+     "a",
+     "an"
+    ],
+    "a": "Peyniri tek tek saymayız: I want some cheese."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Piknikte kim ne istiyor?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bulut ailesi piknikte. Baba sepeti açıyor."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🧺 🍞 🧀 🍎 🍊"
+     },
+     "alt": "Piknik sepeti, ekmek, peynir, elma ve portakal"
+    },
+    {
+     "t": "ornek",
+     "m": "Baba: What do you want, Maya? (Ne istiyorsun Maya?)\nMaya: I am hungry. I want some bread and cheese. (Acıktım. Biraz ekmek ve peynir istiyorum.)\nBaba: And you, Rüzgâr? (Ya sen Rüzgâr?)\nRüzgâr: I am not hungry. I am thirsty. (Aç değilim. Susadım.)\nBaba: Do you want some orange juice? (Biraz portakal suyu ister misin?)\nRüzgâr: Yes, please! (Evet, lütfen!)"
+    },
+    {
+     "t": "p",
+     "m": "O sırada bir karınca ekmeğe doğru yürüdü. Maya güldü: “The ant is hungry, too!” (Karınca da acıkmış!)"
+    }
+   ],
+   "soru": {
+    "s": "Rüzgâr neden portakal suyu istedi?",
+    "sec": [
+     "Susadığı için",
+     "Acıktığı için",
+     "Üşüdüğü için"
+    ],
+    "a": "“I am thirsty.” diyor: Susadım."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle karşılaştıralım: istiyorum nerede?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Biraz süt **istiyorum**.” deriz, istek en sondadır. İngilizcede istek öne gelir: I **want** some milk."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Biraz su **istiyorum**.",
+       "I **want** some water."
+      ],
+      [
+       "Bir elma **istiyorum**.",
+       "I **want** an apple."
+      ],
+      [
+       "Çay **istemiyorum**.",
+       "I **don't want** tea."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha: Türkçede “Acık**tım**.” tek sözdür. İngilizcede üç söz kullanırız: **I am hungry.** Yani “Ben açım.” der gibi konuşuruz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Mutfakta oyna: Buzdolabını açınca gördüğün yiyecekler için bir cümle söyle: I want some cheese. I want an egg."
+    }
+   ],
+   "soru": {
+    "s": "“Biraz salata istiyorum.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "I want some salad.",
+     "I some salad want.",
+     "Some salad I want to."
+    ],
+    "a": "İngilizce sıra: I + want + some salad."
+   }
+  }
+ ],
+ "derin": [
+  "Su, süt, pilav ve bal neden sayılmaz? Çünkü onların “bir tanesi” yoktur, bölsen de yine sudur, baldır. Elmanın ise tanesi vardır: bir elma, iki elma. İngilizce bu farka çok önem verir ve sayılmayanlarda **some** kullanır.",
+  "**Want** gücü yüksek bir sözdür. Evde ailene I want some milk, please. demek uygundur. Tanımadığın birinden isterken daha yumuşak bir yol seçilir: Can I have some milk, please? (Biraz süt alabilir miyim lütfen?)",
+  "**Chicken** iki anlama gelir: çiftlikteki tavuk ve tabaktaki tavuk eti. Türkçede de öyle! Hangisi olduğunu cümleden anlarız: The chicken is in the garden. (Tavuk bahçede.) I want some chicken. (Biraz tavuk istiyorum.)"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Biraz bal istiyorum.” cümlesini kuralım.",
+   "adimlar": [
+    "İstiyorum: **I want**.",
+    "Balı tek tek saymayız, **some** gelir.",
+    "Bal: **honey**."
+   ],
+   "sonuc": "I want some honey."
+  },
+  {
+   "soru": "“Kardeşim bir elma istiyor.” (erkek kardeş) diyelim.",
+   "adimlar": [
+    "Kişi: **My brother**, tek kişi.",
+    "Tek kişi için **wants** deriz.",
+    "Bir tane elma: **an apple**."
+   ],
+   "sonuc": "My brother wants an apple."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “I am want some water.”",
+   "adimlar": [
+    "Want tek başına “istiyorum” demeye yeter.",
+    "Araya giren **am** fazladır."
+   ],
+   "sonuc": "I want some water."
+  },
+  {
+   "soru": "Oku ve bul: “Kuzey is thirsty. He doesn't want milk. There is milk, orange juice and bread on the table.” Kuzey masadan ne alır?",
+   "adimlar": [
+    "Susamış, yani bir içecek istiyor.",
+    "Masadaki içecekler: süt ve portakal suyu.",
+    "Süt istemiyor."
+   ],
+   "sonuc": "He wants some orange juice. (Biraz portakal suyu istiyor.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I want a bread.” (Biraz ekmek istiyorum.)",
+   "dogru": "Ekmeği saymayız, **some** gelir: I want **some** bread."
+  },
+  {
+   "yanlis": "“I have hungry.”",
+   "dogru": "Acıkınca **am** kullanırız: I **am** hungry."
+  },
+  {
+   "yanlis": "“She want some tea.”",
+   "dogru": "Tek kişi için **wants** deriz: She **wants** some tea."
+  },
+  {
+   "yanlis": "“I want a apple.”",
+   "dogru": "Apple a harfiyle başlar, önüne **an** gelir: I want **an** apple."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "cheese",
+    "bread",
+    "honey",
+    "rice"
+   ],
+   "a": "Cheese “peynir” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀"
+   }
+  },
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "bread",
+    "salad",
+    "chicken",
+    "soup"
+   ],
+   "a": "Bread “ekmek” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞"
+   }
+  },
+  {
+   "s": "“Milk” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "süt",
+    "su",
+    "çay",
+    "bal"
+   ],
+   "a": "Milk “süt” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛"
+   }
+  },
+  {
+   "s": "“Bal” demek için hangisini söyleriz?",
+   "sec": [
+    "honey",
+    "tea",
+    "rice",
+    "egg"
+   ],
+   "a": "Honey “bal” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐝 ❓"
+   }
+  },
+  {
+   "s": "Çok susadın. Hangisini söylersin?",
+   "sec": [
+    "I am thirsty.",
+    "I am hungry.",
+    "I am tired.",
+    "I am happy."
+   ],
+   "a": "Thirsty “susamış” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥵 💧"
+   }
+  },
+  {
+   "s": "“I ____ some soup, please.” (Biraz çorba istiyorum, lütfen.)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "want",
+    "wants",
+    "am want",
+    "wanting"
+   ],
+   "a": "I ile want kullanırız."
+  },
+  {
+   "s": "“I want ____ apple.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "an",
+    "a",
+    "two",
+    "am"
+   ],
+   "a": "Apple a harfiyle başlar, an gelir. Two olsaydı apples derdik.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎"
+   }
+  },
+  {
+   "s": "“I don't want tea.” ne demektir?",
+   "sec": [
+    "Çay istemiyorum.",
+    "Çay istiyorum.",
+    "Çay sıcak değil.",
+    "Çay ister misin?"
+   ],
+   "a": "Don't want “istemiyorum” demektir."
+  },
+  {
+   "s": "“Lale wants some rice and chicken. Fatih wants some salad. Oya wants some soup.”\nTavuklu pilav kimin için?",
+   "sec": [
+    "Lale",
+    "Fatih",
+    "Oya",
+    "Fatih ve Oya"
+   ],
+   "a": "Rice “pilav”, chicken “tavuk” demektir. İkisini de Lale istiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍚 🍗 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Alışveriş listesi:\nmilk ✔️\nbread ✔️\neggs ❌\nhoney ❌\n✔️ alındı, ❌ alınmadı demek. Daha ne almalıyız?",
+   "sec": [
+    "yumurta ve bal",
+    "süt ve ekmek",
+    "yumurta ve ekmek",
+    "süt ve bal"
+   ],
+   "a": "Eggs “yumurta” ve honey “bal” henüz alınmamış.",
+   "zor": true
+  },
+  {
+   "s": "Anneanne: Do you want some milk?\nToprak: No. ____\nAnneanne: OK. Here is some water.\nToprak ne demiştir?",
+   "sec": [
+    "I want some water, please.",
+    "I want some milk, please.",
+    "I am not thirsty.",
+    "I want an egg, please."
+   ],
+   "a": "Anneannesi ona su getiriyor. Demek ki biraz su istemiş.",
+   "zor": true
+  },
+  {
+   "s": "“I am not thirsty. I am hungry. I don't want fruit. I want something hot.”\nBu çocuk için en uygun olan hangisidir?",
+   "sec": [
+    "soup",
+    "banana",
+    "orange juice",
+    "water"
+   ],
+   "a": "Aç ve sıcak bir şey istiyor, meyve (fruit) istemiyor: çorba.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yiyecek hangisidir?",
+   "sec": [
+    "salad",
+    "rice",
+    "egg",
+    "cheese"
+   ],
+   "a": "Salad “salata” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥗"
+   }
+  },
+  {
+   "s": "Hangisi bir içecektir?",
+   "sec": [
+    "orange juice",
+    "bread",
+    "chicken",
+    "honey"
+   ],
+   "a": "Orange juice “portakal suyu” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥤 ❓"
+   }
+  },
+  {
+   "s": "“Hungry” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "acıkmış",
+    "susamış",
+    "üzgün",
+    "uykulu"
+   ],
+   "a": "Hungry “acıkmış, aç” demektir."
+  },
+  {
+   "s": "“Pilav” demek için hangisini söyleriz?",
+   "sec": [
+    "rice",
+    "soup",
+    "bread",
+    "banana"
+   ],
+   "a": "Rice “pilav, pirinç” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍚"
+   }
+  },
+  {
+   "s": "“want / some / I / cheese”\nSözleri sıraya koyunca hangi cümle olur?",
+   "sec": [
+    "I want some cheese.",
+    "I some want cheese.",
+    "Some I cheese want.",
+    "Cheese want some I."
+   ],
+   "a": "Sıra: I + want + some cheese. “Biraz peynir istiyorum.”"
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "He want some tea.",
+    "I want a banana.",
+    "We want some soup.",
+    "They want some eggs."
+   ],
+   "a": "He tek kişidir: He wants some tea."
+  },
+  {
+   "s": "“____ you want some bread?” (Biraz ekmek ister misin?)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "a": "You ile soru Do sözüyle başlar."
+  },
+  {
+   "s": "“I want a ____, please.”\nBoşluğa hangisi gelir?",
+   "sec": [
+    "banana",
+    "bananas",
+    "apple",
+    "eggs"
+   ],
+   "a": "A bir tane demektir: a banana. Apple için an, bananas ve eggs için some gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 ❓"
+   }
+  },
+  {
+   "s": "Grafik bir sınıfta kaç çocuğun hangi içeceği istediğini gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "Nine children want some water.",
+    "Nine children want some milk.",
+    "Two children want some water.",
+    "Six children want some tea."
+   ],
+   "a": "Su sütunu 9. Süt 6, çay 2, portakal suyu 8.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kim ne istiyor?",
+    "veri": [
+     [
+      "water",
+      9
+     ],
+     [
+      "milk",
+      6
+     ],
+     [
+      "tea",
+      2
+     ],
+     [
+      "orange juice",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baba: What do you want for breakfast, Azra?\nAzra: ____\nBaba: Sorry, we don't have eggs. We have cheese.\nAzra ne istemiştir?",
+   "sec": [
+    "I want two eggs.",
+    "I want some cheese.",
+    "I want some tea.",
+    "I don't want eggs."
+   ],
+   "a": "Baba “Yumurtamız yok.” diyor. Demek ki Azra yumurta istemiş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍳 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "“The monkey is hungry. It doesn't want bread and it doesn't want apples. It wants something long and yellow.”\nMaymun ne istiyor?",
+   "sec": [
+    "a banana",
+    "an apple",
+    "some honey",
+    "some bread"
+   ],
+   "a": "Uzun (long) ve sarı (yellow) meyve muzdur: a banana.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐒 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "I. I want some water.\nII. I want a egg.\nIII. I want some bananas.\nHangi cümlede yanlış vardır?",
+   "sec": [
+    "Yalnız II",
+    "Yalnız I",
+    "Yalnız III",
+    "I ve III"
+   ],
+   "a": "Egg e harfiyle başlar, önüne an gelir: I want an egg.",
+   "zor": true
+  },
+  {
+   "s": "“Egg” sözünün Türkçesi hangisidir?",
+   "sec": [
+    "yumurta",
+    "elma",
+    "tavuk",
+    "ekmek"
+   ],
+   "a": "Egg “yumurta” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚"
+   }
+  },
+  {
+   "s": "Kaşıkla içtiğimiz sıcak yemek hangisidir?",
+   "sec": [
+    "soup",
+    "apple",
+    "bread",
+    "cheese"
+   ],
+   "a": "Soup “çorba” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥄 🥣"
+   }
+  },
+  {
+   "s": "“Some water” ne demektir?",
+   "sec": [
+    "biraz su",
+    "bir şişe",
+    "çok sıcak su",
+    "soğuk süt"
+   ],
+   "a": "Some burada “biraz” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💧"
+   }
+  },
+  {
+   "s": "Hangisi bir meyvedir?",
+   "sec": [
+    "apple",
+    "chicken",
+    "rice",
+    "cheese"
+   ],
+   "a": "Apple “elma” demektir. Ötekiler tavuk, pilav ve peynir."
+  },
+  {
+   "s": "“My sister ____ some honey.” (Kız kardeşim biraz bal istiyor.)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "wants",
+    "want",
+    "is want",
+    "wanting"
+   ],
+   "a": "My sister tek kişidir, wants deriz."
+  },
+  {
+   "s": "— Do you want some orange juice?\n— ____ I am very thirsty.\nBoşluğa hangisi gelir?",
+   "sec": [
+    "Yes, please.",
+    "No, I don't.",
+    "Yes, I am.",
+    "No, she doesn't."
+   ],
+   "a": "Çok susadığını söylüyor. Demek ki “Evet, lütfen.” diyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍊 🥤"
+   }
+  },
+  {
+   "s": "“I ____ hungry.” (Acıktım.)\nBoşluğa hangisi gelir?",
+   "sec": [
+    "am",
+    "have",
+    "want",
+    "do"
+   ],
+   "a": "Acıkınca I am hungry. deriz."
+  },
+  {
+   "s": "Hangi ikili birlikte doğru kullanılmıştır?",
+   "sec": [
+    "some milk",
+    "an milk",
+    "a eggs",
+    "a apples"
+   ],
+   "a": "Süt sayılmaz, some gelir: some milk (biraz süt)."
+  },
+  {
+   "s": "Tabloya bak.\nEmel | hungry | chicken ❌\nSuat | thirsty | milk ❌\n❌ istemiyor demek. Masada su, süt, tavuk ve pilav var. Hangisi doğrudur?",
+   "sec": [
+    "Emel wants some rice.",
+    "Emel wants some chicken.",
+    "Suat wants some milk.",
+    "Suat wants some rice."
+   ],
+   "a": "Emel aç ama tavuk istemiyor: pilav. Suat susamış ama süt istemiyor: su.",
+   "zor": true
+  },
+  {
+   "s": "“We are at a farm. We have eggs, milk and honey here. We don't have rice.”\nBu çiftlikten hangisini **alamayız**?",
+   "sec": [
+    "pilavlık pirinç",
+    "yumurta",
+    "süt",
+    "bal"
+   ],
+   "a": "We don't have rice: Pirincimiz yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐔 🐄 🐝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört cümleyi sıraya koy:\nI. Here you are.\nII. Yes, please.\nIII. Thank you.\nIV. Do you want some soup?",
+   "sec": [
+    "IV – II – I – III",
+    "II – IV – I – III",
+    "IV – I – III – II",
+    "I – II – III – IV"
+   ],
+   "a": "Önce soru, sonra “Evet, lütfen.”, sonra “Buyur.”, en sonda teşekkür gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲 🙂"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mina’nın mektubu: “Dear Grandma, I am hungry at four o'clock every day. I want some cheese and a apple. I don't want tea.”\nDüzeltilmesi gereken yer hangisidir?",
+   "sec": [
+    "a apple yerine an apple",
+    "some cheese yerine a cheese",
+    "I am hungry yerine I have hungry",
+    "I don't want yerine I doesn't want"
+   ],
+   "a": "Apple a harfiyle başlar, önüne an gelir: an apple.",
+   "r": {
+    "tur": "saat",
+    "saat": 16,
+    "dakika": 0
+   },
+   "zor": true
+  }
+ ]
+}

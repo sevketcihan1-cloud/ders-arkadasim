@@ -1,0 +1,909 @@
+{
+ "id": "4ing-08",
+ "ad": "Do You Like Dancing? (Sorular ve Cevaplar)",
+ "simge": "💃",
+ "ozet": "Arkadaşına neyi sevdiğini sorar, kısa cevap verir, anlamadığında tekrar etmesini istersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yeni bir oyun arkadaşı arıyorsun. Onun neyi sevdiğini nasıl öğrenirsin? Sorarsın! “**Do you like dancing?**” (Dans etmeyi sever misin?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🧒 ❓ 💃 🎤 🏊 ⛸️"
+   },
+   "alt": "Soru soran çocuk, dans, şarkı, yüzme ve paten"
+  },
+  {
+   "t": "baslik",
+   "m": "Soru: Do you like …?"
+  },
+  {
+   "t": "p",
+   "m": "Sorunun başına **Do** gelir. Do’nun Türkçe karşılığı yoktur, yalnız “Bu bir soru!” diye haber verir. **Do you like** cooking? (Yemek yapmayı sever misin?)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Cevap",
+    "İngilizce",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "🙂",
+     "Yes, I do.",
+     "Evet, severim."
+    ],
+    [
+     "🙁",
+     "No, I don't.",
+     "Hayır, sevmem."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: Soru **Do** ile başladıysa cevapta da **do** vardır. “Yes, I like.” ya da “Yes, I am.” demeyiz."
+  },
+  {
+   "t": "baslik",
+   "m": "Ne yapmayı seversin?"
+  },
+  {
+   "t": "p",
+   "m": "Hiç bilmiyorsan şöyle sor: “**What do you like doing?**” (Ne yapmayı seversin?) Buna evet-hayır denmez. Bir etkinlik söylenir: “I like hiking.” (Doğa yürüyüşü yapmayı severim.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Do you like skating?",
+     "Yes, I do. It's fun!",
+     "Me too!"
+    ]
+   },
+   "alt": "Soru, kısa cevap ve devamı"
+  },
+  {
+   "t": "baslik",
+   "m": "Anlamadım, tekrar eder misin?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Pardon?** (Efendim?)",
+    "**Can you say that again, please?** (Bunu tekrar söyler misin, lütfen?)",
+    "**Slowly, please.** (Yavaşça, lütfen.)"
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Azra: Do you like riding horses? (Ata binmeyi sever misin?)\nTom: Pardon? Can you say that again, please? (Efendim? Tekrar söyler misin, lütfen?)\nAzra: Do you like riding horses? (Ata binmeyi sever misin?)\nTom: Yes, I do. It's fun! (Evet. Çok eğlenceli!)\nAzra: Me too! (Ben de!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**fun** eğlenceli, **boring** sıkıcı demektir. Cevabına birini ekle: “No, I don't. It's boring.” (Hayır. Sıkıcı.) Konuşman hemen uzar!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "💃",
+   "en": "dancing",
+   "tr": "dans etmek",
+   "c": "Do you like dancing?",
+   "ct": "Dans etmeyi sever misin?"
+  },
+  {
+   "s": "🎤",
+   "en": "singing",
+   "tr": "şarkı söylemek",
+   "c": "I like singing at home.",
+   "ct": "Evde şarkı söylemeyi severim."
+  },
+  {
+   "s": "🏊",
+   "en": "swimming",
+   "tr": "yüzmek",
+   "c": "Swimming is fun.",
+   "ct": "Yüzmek eğlencelidir."
+  },
+  {
+   "s": "⛸️",
+   "en": "skating",
+   "tr": "paten kaymak",
+   "c": "Do you like skating?",
+   "ct": "Paten kaymayı sever misin?"
+  },
+  {
+   "s": "👩‍🍳",
+   "en": "cooking",
+   "tr": "yemek yapmak",
+   "c": "Mum and I like cooking.",
+   "ct": "Annem ve ben yemek yapmayı severiz."
+  },
+  {
+   "s": "🥾",
+   "en": "hiking",
+   "tr": "doğa yürüyüşü yapmak",
+   "c": "We like hiking in spring.",
+   "ct": "İlkbaharda doğa yürüyüşünü severiz."
+  },
+  {
+   "s": "🙈",
+   "en": "playing hide and seek",
+   "tr": "saklambaç oynamak",
+   "c": "I like playing hide and seek.",
+   "ct": "Saklambaç oynamayı severim."
+  },
+  {
+   "s": "🎮",
+   "en": "playing computer games",
+   "tr": "bilgisayar oyunu oynamak",
+   "c": "Do you like playing computer games?",
+   "ct": "Bilgisayar oyunu oynamayı sever misin?"
+  },
+  {
+   "s": "🏓",
+   "en": "playing table tennis",
+   "tr": "masa tenisi oynamak",
+   "c": "They like playing table tennis.",
+   "ct": "Masa tenisi oynamayı severler."
+  },
+  {
+   "s": "🐎",
+   "en": "riding horses",
+   "tr": "ata binmek",
+   "c": "Do you like riding horses?",
+   "ct": "Ata binmeyi sever misin?"
+  },
+  {
+   "s": "🥳",
+   "en": "fun",
+   "tr": "eğlenceli",
+   "c": "This game is fun!",
+   "ct": "Bu oyun eğlenceli!"
+  },
+  {
+   "s": "🥱",
+   "en": "boring",
+   "tr": "sıkıcı",
+   "c": "The film is boring.",
+   "ct": "Film sıkıcı."
+  },
+  {
+   "s": "🙌",
+   "en": "me too",
+   "tr": "ben de",
+   "c": "I like pizza. – Me too!",
+   "ct": "Pizzayı severim. – Ben de!"
+  },
+  {
+   "s": "🔁",
+   "en": "again",
+   "tr": "tekrar",
+   "c": "Can you say that again?",
+   "ct": "Bunu tekrar söyler misin?"
+  },
+  {
+   "s": "🐢",
+   "en": "slowly",
+   "tr": "yavaşça",
+   "c": "Speak slowly, please.",
+   "ct": "Yavaşça konuş, lütfen."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Soru makinesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir makine düşün. Düz cümleyi atıyorsun, başına **Do** takıp soru yapıyor: You like singing. → **Do** you like singing? (Şarkı söylemeyi seversin. → Sever misin?)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Cümle",
+        "parca": [
+         {
+          "m": "you",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "like",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "singing",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Soru",
+        "parca": [
+         {
+          "m": "Do",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "you",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "like",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "singing?",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Düz cümle ve soru: You like singing, Do you like singing"
+    },
+    {
+     "t": "p",
+     "m": "Cevap yolu ikiye ayrılır. 🙂 yolunda **Yes, I do.**, 🙁 yolunda **No, I don't.** yazar. Başka kısa yol yoktur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Do you like hiking?",
+       "🙂 ya da 🙁 ?",
+       "Yes, I do. / No, I don't."
+      ]
+     },
+     "alt": "Soru sorulur, düşünülür, kısa cevap verilir"
+    },
+    {
+     "t": "ipucu",
+     "m": "Makineyi elinle çalıştır: düz cümleyi söyle, parmağını şıklat, başına Do koyup tekrar söyle!"
+    }
+   ],
+   "soru": {
+    "s": "“You like cooking.” cümlesi makineye girdi. Çıkan soru hangisi?",
+    "sec": [
+     "Do you like cooking?",
+     "You do like cooking?",
+     "Are you like cooking?"
+    ],
+    "a": "Makine başa Do koyar."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sınıf anketi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir bir anket yapıyor. Arkadaşlarına tek tek soruyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Nehir: Baran, do you like dancing? (Dans etmeyi sever misin?)\nBaran: No, I don't. It's boring. (Hayır. Sıkıcı.)\nNehir: What do you like doing? (Ne yapmayı seversin?)\nBaran: I like playing table tennis. It's fun! (Masa tenisi oynamayı severim. Eğlenceli!)\nNehir: Me too! (Ben de!)"
+    },
+    {
+     "t": "p",
+     "m": "Anket bitince Nehir yalnız bilgi toplamamıştı. Bir masa tenisi arkadaşı da bulmuştu!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde üç kişiye “Do you like …?” diye sor. Cevapları Yes ve No diye iki sütuna yaz."
+    }
+   ],
+   "soru": {
+    "s": "Nehir ve Baran birlikte ne oynayabilir?",
+    "sec": [
+     "table tennis",
+     "computer games",
+     "hide and seek"
+    ],
+    "a": "Baran masa tenisini sever. Nehir “Me too!” dedi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "-mısın nerede saklı?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede soruyu **-mı, -mi, -mu, -mü** yapar ve cümlenin **sonunda** durur: sever **misin**? İngilizcede bu işi **Do** yapar ve cümlenin **başında** durur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Yüzmeyi sever **misin**?",
+       "**Do** you like swimming?"
+      ],
+      [
+       "Evet, **severim**.",
+       "Yes, I **do**."
+      ],
+      [
+       "Hayır, **sevmem**.",
+       "No, I **don't**."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede cevap verirken işi tekrar ederiz: severim. İngilizcede tekrar etmeyiz, yerine kısacık **do** gelir. Do burada “severim” yerine geçen bir oyuncu gibidir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Soruda Do, cevapta do. Top nasıl geldiyse öyle geri gider!"
+    }
+   ],
+   "soru": {
+    "s": "“Do you like singing?” sorusuna “Evet” demek istiyorsun. Hangisi?",
+    "sec": [
+     "Yes, I do.",
+     "Yes, I am.",
+     "Yes, I like."
+    ],
+    "a": "Do ile sorulan soruya do ile cevap verilir."
+   }
+  }
+ ],
+ "derin": [
+  "İki çeşit soru gördün. “**Do you like** swimming?” sorusunun cevabı evet ya da hayırdır. “**What do you like** doing?” sorusunda ise cevap bir etkinliktir. Başında What gibi bir soru sözcüğü varsa Yes ile başlama!",
+  "“Are you …?” ve “Do you …?” karışabilir. Arkadan **iş** ya da **sevmek** geliyorsa Do gerekir: Do you like dancing? Arkadan **nasıl, kim, nereli** geliyorsa Are gerekir: Are you happy? (Mutlu musun?) Are you from Spain? (İspanya’dan mısın?)",
+  "Konuşurken bir şeyi anlamamak çok doğaldır. Yetişkinler bile “Pardon?” (Efendim?) diye sorar. Susup beklemek yerine tekrar istemek, konuşmayı sürdürmenin en akıllı yoludur. Karşındaki kişi de seni dinlediğini anlar.",
+  "**Me too** yalnız olumlu cümleden sonra gelir: “I like skating.” – “Me too!” (Ben de!) Arkadaşın “I don't like skating.” derse “Me too” olmaz. O zaman tam cümle kur: “I don't like skating.” (Paten kaymayı sevmem.)"
+ ],
+ "ornekler": [
+  {
+   "soru": "“Paten kaymayı sever misin?” sorusunu kuralım.",
+   "adimlar": [
+    "Soru başı: **Do you**",
+    "Sevmek: **like**",
+    "Paten kaymayı: **skating**"
+   ],
+   "sonuc": "Do you like skating?"
+  },
+  {
+   "soru": "Sözcükleri sıraya koyalım: doing / what / you / like / do / ?",
+   "adimlar": [
+    "Soru sözcüğü başa: **What**",
+    "Sonra **do you like**",
+    "En sona **doing**"
+   ],
+   "sonuc": "What do you like doing? (Ne yapmayı seversin?)"
+  },
+  {
+   "soru": "Umut: “Do you like riding horses?” Elif: “Yes, I am.” Elif’in cevabını düzeltelim.",
+   "adimlar": [
+    "Soru hangi sözcükle başladı? **Do**",
+    "Cevapta da **do** olmalı.",
+    "Am → do"
+   ],
+   "sonuc": "Yes, I do. (Evet, severim.)"
+  },
+  {
+   "soru": "Konuşmayı sıraya koyalım: (1) Yes, I do. (2) Do you like hiking? (3) Can you say that again, please? (4) Do you like hiking? Elif iki kez aynı soruyu sordu.",
+   "adimlar": [
+    "Elif sorar: Do you like hiking?",
+    "Tom anlamaz: Can you say that again, please?",
+    "Elif tekrar sorar, Tom cevap verir: Yes, I do."
+   ],
+   "sonuc": "2 – 3 – 4 – 1 (soru, tekrar isteme, soru, cevap)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Are you like dancing?",
+   "dogru": "Like ile soru yaparken **Do** kullanırız: **Do you like dancing?**"
+  },
+  {
+   "yanlis": "Do you like swimming? – Yes, I like.",
+   "dogru": "Kısa cevapta do kullanılır: **Yes, I do.**"
+  },
+  {
+   "yanlis": "Do you like swim?",
+   "dogru": "Like’tan sonra işe **-ing** takılır: **Do you like swimming?**"
+  },
+  {
+   "yanlis": "What you like doing?",
+   "dogru": "**do** unutulmuş: **What do you like doing?**"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Do you like swimming?” ne demektir?",
+   "sec": [
+    "Yüzmeyi sever misin?",
+    "Yüzebilir misin?",
+    "Yüzmeyi severim.",
+    "Nerede yüzersin?"
+   ],
+   "a": "Do you like …? “… sever misin?” diye sorar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 ❓"
+   }
+  },
+  {
+   "s": "Dans etmeyi seviyorsun. “Do you like dancing?” sorusuna ne dersin?",
+   "sec": [
+    "Yes, I do.",
+    "No, I don't.",
+    "Yes, I am.",
+    "Yes, I can."
+   ],
+   "a": "Seviyorsun ve soru Do ile başlıyor: Yes, I do.",
+   "r": {
+    "tur": "emoji",
+    "m": "💃 🙂"
+   }
+  },
+  {
+   "s": "“fun” ne demektir?",
+   "sec": [
+    "eğlenceli",
+    "sıkıcı",
+    "yavaşça",
+    "tekrar"
+   ],
+   "a": "Fun eğlenceli demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥳 🎈"
+   }
+  },
+  {
+   "s": "Resimdeki etkinlik hangisidir?",
+   "sec": [
+    "riding horses",
+    "skating",
+    "cooking",
+    "hiking"
+   ],
+   "a": "Ata binmek: riding horses.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏇"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\n___ you like cooking?",
+   "sec": [
+    "Do",
+    "Are",
+    "Is",
+    "Am"
+   ],
+   "a": "Like ile soru Do ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍳 ❓"
+   }
+  },
+  {
+   "s": "“Saklambaç oynamak” hangisidir?",
+   "sec": [
+    "playing hide and seek",
+    "playing table tennis",
+    "playing computer games",
+    "riding horses"
+   ],
+   "a": "Hide and seek saklambaçtır."
+  },
+  {
+   "s": "Arkadaşının ne dediğini anlamadın. Ne dersin?",
+   "sec": [
+    "Pardon?",
+    "Me too!",
+    "Goodbye!",
+    "It's fun!"
+   ],
+   "a": "Pardon? “Efendim?” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👂 🤔"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: like / you / singing / do / ?",
+   "sec": [
+    "Do you like singing?",
+    "You do singing like?",
+    "Like you do singing?",
+    "Do like you singing?"
+   ],
+   "a": "Sıra: Do + you + like + singing."
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nElif: Do you like skating?\nKerem: ___ It's boring.",
+   "sec": [
+    "No, I don't.",
+    "Yes, I do.",
+    "Me too.",
+    "Yes, it is."
+   ],
+   "a": "Kerem “Sıkıcı” diyor. Demek ki sevmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Anket tablosunu oku.\n\nBaran: dancing No – swimming Yes\nAzra: dancing Yes – swimming Yes\n\nBaran’a “Do you like dancing?” diye sordun. Ne der?",
+   "sec": [
+    "No, I don't.",
+    "Yes, I do.",
+    "No, I'm not.",
+    "Yes, I am."
+   ],
+   "a": "Tabloda Baran’ın dancing yanında No var.",
+   "zor": true
+  },
+  {
+   "s": "Tom hızlı konuşuyor, sen anlayamıyorsun. Daha yavaş konuşmasını kibarca nasıl istersin?",
+   "sec": [
+    "Slowly, please.",
+    "Me too, please.",
+    "Be quiet, please.",
+    "Fun, please."
+   ],
+   "a": "Slowly yavaşça demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💬 💨 🐢"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafikte “Do you like cooking?” sorusuna verilen cevaplar var. Hangisi doğrudur?",
+   "sec": [
+    "14 çocuk “Yes, I do.” demiş.",
+    "14 çocuk “No, I don't.” demiş.",
+    "6 çocuk “Yes, I do.” demiş.",
+    "Herkes “Yes, I do.” demiş."
+   ],
+   "a": "Yes sütunu 14, No sütunu 6’dır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Do you like cooking?",
+    "veri": [
+     [
+      "Yes",
+      14
+     ],
+     [
+      "No",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“boring” ne demektir?",
+   "sec": [
+    "sıkıcı",
+    "eğlenceli",
+    "yavaş",
+    "güzel"
+   ],
+   "a": "Boring sıkıcı demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥱"
+   }
+  },
+  {
+   "s": "“Bilgisayar oyunu oynamak” hangisidir?",
+   "sec": [
+    "playing computer games",
+    "playing table tennis",
+    "playing hide and seek",
+    "skating"
+   ],
+   "a": "Computer games bilgisayar oyunlarıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎮 💻"
+   }
+  },
+  {
+   "s": "“What do you like doing?” ne demektir?",
+   "sec": [
+    "Ne yapmayı seversin?",
+    "Ne yapabilirsin?",
+    "Nerelisin?",
+    "Dans etmeyi sever misin?"
+   ],
+   "a": "What “ne” demektir."
+  },
+  {
+   "s": "Elif: “I like hiking.” Sen de seviyorsun. Kısaca ne dersin?",
+   "sec": [
+    "Me too!",
+    "No, I don't.",
+    "Pardon?",
+    "Slowly, please."
+   ],
+   "a": "Me too “ben de” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥾 🙂 🙂"
+   }
+  },
+  {
+   "s": "“What do you like doing?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "I like singing.",
+    "Yes, I do.",
+    "No, I don't.",
+    "I am nine."
+   ],
+   "a": "What sorusuna etkinlik söyleyerek cevap veririz."
+  },
+  {
+   "s": "Hangi soru doğrudur?",
+   "sec": [
+    "Do you like skating?",
+    "Are you like skating?",
+    "Do you like sing?",
+    "You like do skating?"
+   ],
+   "a": "Do başa gelir, like’tan sonra gelen iş -ing alır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nCan you say that ___, please? (Bunu tekrar söyler misin, lütfen?)",
+   "sec": [
+    "again",
+    "boring",
+    "too",
+    "fun"
+   ],
+   "a": "Again tekrar demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔁 💬"
+   }
+  },
+  {
+   "s": "Cevaba bak, soruyu bul.\n\nA: ___\nB: Yes, I do. I like the water!",
+   "sec": [
+    "Do you like swimming?",
+    "Do you like cooking?",
+    "Where are you from?",
+    "Can you drive?"
+   ],
+   "a": "Suyu seven biri yüzmeyi sever. Cevapta do var, soru da Do ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌊 🙂"
+   }
+  },
+  {
+   "s": "Metni oku.\n\n“I'm Nehir. I like playing table tennis with my dad. It's fun. I don't like playing computer games. It's boring.”\n\nNehir’e sordun: “Do you like playing computer games?” Ne der?",
+   "sec": [
+    "No, I don't.",
+    "Yes, I do.",
+    "Me too.",
+    "Yes, it's fun."
+   ],
+   "a": "Metinde “I don't like playing computer games.” diyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşma karışmış. Doğru sıra hangisidir?\n\n1. Me too! Let's dance!\n2. Do you like dancing?\n3. Yes, I do.",
+   "sec": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 1 – 3"
+   ],
+   "a": "Soru, cevap, sonra “Ben de! Haydi dans edelim!”",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 💬 👦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi konuşmada cevap soruya **uymuyor**?",
+   "sec": [
+    "A: Do you like hiking?  B: Yes, I am.",
+    "A: Do you like singing?  B: No, I don't.",
+    "A: Do you like cooking?  B: Yes, I do.",
+    "A: What do you like doing?  B: I like skating."
+   ],
+   "a": "Do sorusuna am ile cevap verilmez: Yes, I do.",
+   "zor": true
+  },
+  {
+   "s": "Umut bir oyun arkadaşı arıyor. “Do you like playing hide and seek?” diye sordu.\n\nAda: No, I don't.\nCan: Yes, I do. It's fun!\nEce: It's boring.\nAli: I like cooking.\n\nUmut kiminle saklambaç oynar?",
+   "sec": [
+    "Can",
+    "Ada",
+    "Ece",
+    "Ali"
+   ],
+   "a": "“Yes, I do. It's fun!” diyen Can’dır.",
+   "zor": true
+  },
+  {
+   "s": "“cooking” ne demektir?",
+   "sec": [
+    "yemek yapmak",
+    "paten kaymak",
+    "şarkı söylemek",
+    "ata binmek"
+   ],
+   "a": "Cooking yemek yapmaktır."
+  },
+  {
+   "s": "Resimdeki oyun hangisidir?",
+   "sec": [
+    "table tennis",
+    "hide and seek",
+    "computer games",
+    "football"
+   ],
+   "a": "Masa tenisi: table tennis.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏓"
+   }
+  },
+  {
+   "s": "“No, I don't.” hangi soruya cevap olabilir?",
+   "sec": [
+    "Do you like singing?",
+    "What is your name?",
+    "Where are you from?",
+    "What do you like doing?"
+   ],
+   "a": "Evet-hayır cevabı, Do you like …? sorusuna verilir."
+  },
+  {
+   "s": "“Doğa yürüyüşü yapmak” hangisidir?",
+   "sec": [
+    "hiking",
+    "skating",
+    "dancing",
+    "swimming"
+   ],
+   "a": "Hiking doğa yürüyüşüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥾 ⛰️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nWhat ___ you like doing?",
+   "sec": [
+    "do",
+    "are",
+    "is",
+    "can"
+   ],
+   "a": "Like ile soruda do gerekir."
+  },
+  {
+   "s": "Hangi cümlede **hata** var?",
+   "sec": [
+    "Do you like swim?",
+    "Do you like dancing?",
+    "What do you like doing?",
+    "Yes, I do."
+   ],
+   "a": "Like’tan sonra swimming olmalı."
+  },
+  {
+   "s": "Yüzlere bak ve sırayla cevap ver.\n\nDo you like skating? ___  Do you like singing? ___",
+   "sec": [
+    "Yes, I do. – No, I don't.",
+    "No, I don't. – Yes, I do.",
+    "Yes, I do. – Yes, I do.",
+    "No, I don't. – No, I don't."
+   ],
+   "a": "Patenin yanında gülen, şarkının yanında üzgün yüz var.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛸️ 🙂   🎤 🙁"
+   }
+  },
+  {
+   "s": "“Can you say that again, please?” diyen kişi ne istiyor?",
+   "sec": [
+    "Sözün tekrar edilmesini",
+    "Şarkı söylenmesini",
+    "Yavaş yürünmesini",
+    "Oyunun bitmesini"
+   ],
+   "a": "Say that again “bunu tekrar söyle” demektir."
+  },
+  {
+   "s": "Metni oku.\n\n“Tom and Yuki are friends. Tom likes singing. Yuki doesn't like singing, but she likes dancing.” (likes = sever, doesn't like = sevmez)\n\nOkul gösterisinde ikisi ne yapabilir?",
+   "sec": [
+    "Tom şarkı söyler, Yuki dans eder.",
+    "Yuki şarkı söyler, Tom dans eder.",
+    "İkisi de şarkı söyler.",
+    "İkisi de yemek yapar."
+   ],
+   "a": "Tom singing, Yuki dancing seviyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku.\n\nAzra: Do you like riding horses?\nBaran: Pardon?\nAzra: ___\nBaran: Oh! Yes, I do.\n\nAzra boşlukta ne demiştir?",
+   "sec": [
+    "Do you like riding horses?",
+    "Me too!",
+    "No, I don't.",
+    "I like cooking."
+   ],
+   "a": "Baran “Efendim?” dedi. Azra sorusunu tekrar eder.",
+   "zor": true
+  },
+  {
+   "s": "Kerem üç soru yazdı.\n\nI. Do you like cooking?\nII. Do you like hiking?\nIII. What do you like doing?\n\nHangilerine “Yes, I do.” diye cevap verilebilir?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "III. soru “Ne?” diye soruyor. Ona etkinlik söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Elif anketini grafiğe döktü. Soru: “What do you like doing?” İki cümleden hangisi doğru?\n\nI. Dancing cevabı singing’den çoktur.\nII. En az cevap skating’dir.",
+   "sec": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "İkisi de yanlış"
+   ],
+   "a": "Dancing 8, singing 5: I doğru. En az olan cooking (2): II yanlış.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Cevaplar",
+    "veri": [
+     [
+      "dancing",
+      8
+     ],
+     [
+      "singing",
+      5
+     ],
+     [
+      "skating",
+      4
+     ],
+     [
+      "cooking",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

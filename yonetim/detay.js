@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü", inkilap: "🇹🇷 İnkılap Tarihi", ingilizce: "🔤 İngilizce", bilisim: "💻 Bilişim", teknoloji: "🛠️ Teknoloji ve Tasarım", gorsel: "🎨 Görsel Sanatlar", muzik: "🎵 Müzik", beden: "🤸 Beden Eğitimi", rehberlik: "🧭 Rehberlik" };
-  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din", "5-matematik", "5-turkce", "5-fen", "5-sosyal", "5-din", "5-ingilizce",
+  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "3-ingilizce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din", "4-ingilizce", "5-matematik", "5-turkce", "5-fen", "5-sosyal", "5-din", "5-ingilizce",
     "ek-3-matematik", "ek-3-fen", "ek-3-hayat", "ek-3-turkce", "ek-4-matematik", "ek-4-fen", "ek-4-sosyal", "ek-4-turkce", "ek-4-insanhaklari", "ek-4-trafik"];
   var KONU = null, yukleme = null;
 

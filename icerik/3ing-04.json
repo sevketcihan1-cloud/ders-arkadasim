@@ -1,0 +1,882 @@
+{
+ "id": "3ing-04",
+ "ad": "My Classroom (Sınıfım ve Eşyalar)",
+ "simge": "🎒",
+ "ozet": "Sınıfındaki eşyaların İngilizce adlarını öğrenir, nerede ve kimin olduklarını söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sınıfına bir bak: tahta, harita, kitaplık, çantalar… Hepsinin bir de İngilizce adı var! Bu konuda eşyaları tanıtacak ve nerede olduklarını söyleyeceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 📏 📘 🗺️ 🖌️ 🗑️"
+   },
+   "alt": "Sınıf eşyaları: çanta, cetvel, kitap, harita, boya fırçası, çöp kutusu"
+  },
+  {
+   "t": "baslik",
+   "m": "Bu ne?"
+  },
+  {
+   "t": "p",
+   "m": "Yakındaki şeye **this**, uzaktaki şeye **that** deriz. **What's this?** (Bu ne?) – It's a ruler. (Bu bir cetvel.) **What's that?** (Şu ne?) – It's a map. (O bir harita.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Bir tane mi, çok mu?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Bir tane",
+    "Çok"
+   ],
+   "sat": [
+    [
+     "It's a ruler. (O bir cetvel.)",
+     "They are ruler**s**. (Onlar cetvel.)"
+    ],
+    [
+     "It's a map. (O bir harita.)",
+     "They are map**s**. (Onlar harita.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Birden çok eşya varsa adın sonuna **-s** takılır. **What are they?** (Onlar ne?) – They are lockers. (Onlar dolap.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Nerede?"
+  },
+  {
+   "t": "p",
+   "m": "**in** içinde, **on** üstünde demektir. There is a coursebook **in** the bag. (Çantada bir ders kitabı var.) There are two rulers **on** the desk. (Sıranın üstünde iki cetvel var.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "What's this?",
+     "It's a ruler.",
+     "Where is it?",
+     "It's on the desk."
+    ]
+   },
+   "alt": "Önce eşyanın adı, sonra yeri sorulan konuşma"
+  },
+  {
+   "t": "baslik",
+   "m": "Kimin?"
+  },
+  {
+   "t": "p",
+   "m": "**my** benim, **your** senin, **his** onun (erkek), **her** onun (kız) demektir: This is **my** school bag. (Bu benim okul çantam.) That is **her** locker. (Şu onun dolabı.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Öğretmen: Open your coursebook, please! (Ders kitabını aç lütfen!)\nElif: It's in my locker. (Dolabımda.)\nÖğretmen: Is this your coursebook? (Bu senin ders kitabın mı?)\nElif: Yes, it is. Thank you! (Evet. Teşekkürler!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Eşyaların üstüne küçük İngilizce etiketler yapıştır: a ruler, a school bag, a bin. Her gördüğünde oku!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🪑",
+   "en": "desk",
+   "tr": "sıra, masa",
+   "c": "My desk is new.",
+   "ct": "Benim sıram yeni."
+  },
+  {
+   "s": "📚",
+   "en": "bookshelf",
+   "tr": "kitaplık rafı",
+   "c": "The books are on the bookshelf.",
+   "ct": "Kitaplar kitaplık rafında."
+  },
+  {
+   "s": "🔐",
+   "en": "locker",
+   "tr": "dolap",
+   "c": "This is my locker.",
+   "ct": "Bu benim dolabım."
+  },
+  {
+   "s": "🧺",
+   "en": "basket",
+   "tr": "sepet",
+   "c": "The balls are in the basket.",
+   "ct": "Toplar sepette."
+  },
+  {
+   "s": "📏",
+   "en": "ruler",
+   "tr": "cetvel",
+   "c": "It's a long ruler.",
+   "ct": "Bu uzun bir cetvel."
+  },
+  {
+   "s": "📘",
+   "en": "coursebook",
+   "tr": "ders kitabı",
+   "c": "Open your coursebook, please!",
+   "ct": "Ders kitabını aç lütfen!"
+  },
+  {
+   "s": "📓",
+   "en": "exercise book",
+   "tr": "defter",
+   "c": "This is her exercise book.",
+   "ct": "Bu onun defteri."
+  },
+  {
+   "s": "🗺️",
+   "en": "map",
+   "tr": "harita",
+   "c": "There is a map on the wall.",
+   "ct": "Duvarda bir harita var."
+  },
+  {
+   "s": "🎒",
+   "en": "school bag",
+   "tr": "okul çantası",
+   "c": "My school bag is heavy.",
+   "ct": "Okul çantam ağır."
+  },
+  {
+   "s": "🖌️",
+   "en": "paintbrush",
+   "tr": "boya fırçası",
+   "c": "It's a small paintbrush.",
+   "ct": "Bu küçük bir boya fırçası."
+  },
+  {
+   "s": "🗑️",
+   "en": "bin",
+   "tr": "çöp kutusu",
+   "c": "The paper is in the bin.",
+   "ct": "Kâğıt çöp kutusunda."
+  },
+  {
+   "s": "🧽",
+   "en": "duster",
+   "tr": "tahta silgisi",
+   "c": "Where is the duster?",
+   "ct": "Tahta silgisi nerede?"
+  },
+  {
+   "s": "⌨️",
+   "en": "keyboard",
+   "tr": "klavye",
+   "c": "This is a keyboard.",
+   "ct": "Bu bir klavye."
+  },
+  {
+   "s": "🖱️",
+   "en": "mouse",
+   "tr": "fare (bilgisayar)",
+   "c": "The mouse is on the desk.",
+   "ct": "Fare masanın üstünde."
+  },
+  {
+   "s": "🎤",
+   "en": "microphone",
+   "tr": "mikrofon",
+   "c": "It's a microphone.",
+   "ct": "Bu bir mikrofon."
+  },
+  {
+   "s": "📋",
+   "en": "whiteboard",
+   "tr": "beyaz tahta",
+   "c": "Look at the whiteboard!",
+   "ct": "Beyaz tahtaya bak!"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Eşya – yer – cümle",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cümleyi üç parçayla kur: **There is** + eşya + yer."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Bir tane",
+        "parca": [
+         {
+          "m": "There is",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "a ruler",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "on the desk",
+          "oran": 4,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Çok",
+        "parca": [
+         {
+          "m": "There are",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "two maps",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "on the wall",
+          "oran": 4,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "There is a ruler on the desk ve There are two maps on the wall cümleleri"
+    },
+    {
+     "t": "p",
+     "m": "Ortadaki koyu parçayı değiştir: There is **a mouse** on the desk. (Masada bir fare var.) There is **a keyboard** on the desk. (Masada bir klavye var.)"
+    },
+    {
+     "t": "p",
+     "m": "Son parçayı da değiştirebilirsin: There is a ruler **in the school bag**. (Okul çantasında bir cetvel var.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kalemini önce çantanın üstüne, sonra içine koy. Her seferinde söyle: on the bag, in the bag!"
+    }
+   ],
+   "soru": {
+    "s": "“There are two ____ on the wall.” Boşluğa ne gelir?",
+    "sec": [
+     "maps",
+     "map",
+     "a map"
+    ],
+    "a": "İki tane var, bu yüzden -s gelir: maps."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sınıfı toplama yarışı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ders bitti, sınıf çok dağınık! Baran ve Ece eşyaları yerine koyuyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Ece: What's this? (Bu ne?)\nBaran: It's a paintbrush. (Bir boya fırçası.)\nEce: Is it your paintbrush? (Senin fırçan mı?)\nBaran: No, it isn't. Ada is in the art room. It's her paintbrush. (Hayır, değil. Ada resim odasında. Bu onun fırçası.)"
+    },
+    {
+     "t": "p",
+     "m": "Ece yerde bir kâğıt görüyor. “Put it in the bin, please!” (Onu çöpe at lütfen!) Baran kâğıdı atıyor. Sonra topları sepete koyuyor: in the basket."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🧽 🗑️ 🧺 ✨ 😊"
+     },
+     "alt": "Silgi, çöp kutusu, sepet ve tertemiz sınıf"
+    },
+    {
+     "t": "p",
+     "m": "Öğretmen geliyor: “Great job! Your classroom is clean.” (Harika iş! Sınıfınız tertemiz.)"
+    }
+   ],
+   "soru": {
+    "s": "Boya fırçası kimin?",
+    "sec": [
+     "Ada'nın",
+     "Ece'nin",
+     "Baran'ın"
+    ],
+    "a": "Baran, Ada için “It's her paintbrush.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede sahiplik için sözcüğün sonuna ek gelir: çanta**m**, çanta**n**. İngilizcede ise **başa** bir sözcük konur: **my** bag, **your** bag."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "okul çanta**m**",
+       "**my** school bag"
+      ],
+      [
+       "okul çanta**n**",
+       "**your** school bag"
+      ],
+      [
+       "(Ali) onun okul çantası",
+       "**his** school bag"
+      ],
+      [
+       "(Ece) onun okul çantası",
+       "**her** school bag"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede “iki cetvel” deriz, “iki cetveller” demeyiz. İngilizcede ise -s unutulmaz: two ruler**s**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Birleşik sözcükleri parçala: book + shelf, key + board, paint + brush. Bir parçayı bilirsen ötekini tahmin edersin!"
+    }
+   ],
+   "soru": {
+    "s": "“Üç cetvel” nasıl denir?",
+    "sec": [
+     "three rulers",
+     "three ruler",
+     "rulers three"
+    ],
+    "a": "Birden çoksa -s gelir: three rulers."
+   }
+  }
+ ],
+ "derin": [
+  "**Mouse** aslında hayvan olan “fare” demektir. İlk bilgisayar fareleri küçük ve uzun kabloluydu, kuyruklu bir fareye benziyordu. Adı da böyle kaldı. Türkçede de ona fare deriz!",
+  "Neden bazen **it**, bazen **they** deriz? Tek bir eşya için it, birden çok eşya için they kullanırız. It's a locker. They are lockers. Eşyalar için he ya da she demeyiz; onlar kişiler içindir.",
+  "**A** küçük ama önemli bir sözcüktür. Tek bir eşyayı anlatırken önüne gelir: a ruler, a map. Çok eşya olunca a gider, sona -s gelir: rulers, maps. İkisi aynı anda kullanılmaz.",
+  "Öğretmenin sınıfta hep aynı sözleri söyler: Open your book! (Kitabını aç!) Close your book! (Kitabını kapat!) Look at the whiteboard! (Beyaz tahtaya bak!) Bunlar işini kolaylaştıran hazır cümlelerdir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bu benim defterim.” cümlesini kuralım.",
+   "adimlar": [
+    "Bu … = This is",
+    "Benim = my",
+    "Defter = exercise book"
+   ],
+   "sonuc": "This is my exercise book."
+  },
+  {
+   "soru": "“There are three locker.” cümlesini düzeltelim.",
+   "adimlar": [
+    "Kaç dolap var? Üç.",
+    "Birden çoksa adın sonuna -s gelir.",
+    "locker → lockers"
+   ],
+   "sonuc": "There are three lockers. (Üç dolap var.)"
+  },
+  {
+   "soru": "Soruyu bulalım:\nA: ____\nB: They are paintbrushes.",
+   "adimlar": [
+    "Cevap They are diye başlıyor.",
+    "Demek ki birden çok şey soruluyor.",
+    "Bir tane olsaydı What's this? derdik."
+   ],
+   "sonuc": "What are they? (Onlar ne?)"
+  },
+  {
+   "soru": "Oku: “This is my classroom. There is a basket on my desk. The rulers are in the basket.” Cetveller nerede?",
+   "adimlar": [
+    "There is a basket on my desk: Sıramın üstünde bir sepet var.",
+    "The rulers are in the basket: Cetveller sepetin içinde."
+   ],
+   "sonuc": "Cetveller sepette, sepet de sıranın üstünde."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“two ruler”",
+   "dogru": "İkiden sonra **-s** unutulmaz: two ruler**s**."
+  },
+  {
+   "yanlis": "“They are a maps.”",
+   "dogru": "Çok eşya varken **a** kullanılmaz: They are maps."
+  },
+  {
+   "yanlis": "Ece'nin çantası için “his bag” demek.",
+   "dogru": "Kız için **her**, erkek için **his** deriz: **her** bag."
+  },
+  {
+   "yanlis": "Çantanın içindeki kitap için “on the bag” demek.",
+   "dogru": "İçindeyse **in**, üstündeyse **on**: The book is **in** the bag."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki eşya hangisidir?",
+   "sec": [
+    "a ruler",
+    "a map",
+    "a bin",
+    "a mouse"
+   ],
+   "a": "Cetvel = a ruler.",
+   "r": {
+    "tur": "emoji",
+    "m": "📏"
+   }
+  },
+  {
+   "s": "“School bag” ne demektir?",
+   "sec": [
+    "okul çantası",
+    "okul dolabı",
+    "ders kitabı",
+    "sepet"
+   ],
+   "a": "School okul, bag çanta demektir."
+  },
+  {
+   "s": "Çöpleri nereye atarız?",
+   "sec": [
+    "bin",
+    "locker",
+    "desk",
+    "bookshelf"
+   ],
+   "a": "Bin, çöp kutusudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍌 📄 ➡️ ❓"
+   }
+  },
+  {
+   "s": "“Map” hangisidir?",
+   "sec": [
+    "🗺️",
+    "📏",
+    "🎤",
+    "🖱️"
+   ],
+   "a": "Map, harita demektir."
+  },
+  {
+   "s": "Yakınındaki bir eşyayı gösterip adını soruyorsun. Ne dersin?",
+   "sec": [
+    "What's this?",
+    "Who is this?",
+    "How old are you?",
+    "Where are you?"
+   ],
+   "a": "“Bu ne?” = What's this?",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 👉 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There are four ____ in the classroom.”",
+   "sec": [
+    "lockers",
+    "locker",
+    "a locker",
+    "a lockers"
+   ],
+   "a": "Dört dolap var. Birden çoksa -s gelir."
+  },
+  {
+   "s": "Kitap nerede?\n“The book is in the school bag.”",
+   "sec": [
+    "çantanın içinde",
+    "çantanın üstünde",
+    "sıranın üstünde",
+    "dolabın içinde"
+   ],
+   "a": "In içinde demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📘 🎒"
+   }
+  },
+  {
+   "s": "Ece bir kız. Boşluğa hangisi gelir?\n“This is Ece. This is ____ desk.”",
+   "sec": [
+    "her",
+    "his",
+    "he",
+    "she"
+   ],
+   "a": "Kız için “onun” = her."
+  },
+  {
+   "s": "Oku: “This is my desk. There is a coursebook on my desk. There are two rulers, too.”\nSırada neler var?",
+   "sec": [
+    "bir ders kitabı, iki cetvel",
+    "iki ders kitabı, bir cetvel",
+    "bir defter, iki cetvel",
+    "bir ders kitabı, bir cetvel"
+   ],
+   "a": "A coursebook bir ders kitabı, two rulers iki cetvel demektir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAli: What are they?\nAda: ____",
+   "sec": [
+    "They are paintbrushes.",
+    "It's a paintbrush.",
+    "She is Ada.",
+    "There is a brush."
+   ],
+   "a": "What are they? birden çok şeyi sorar. Cevap They are ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖌️ 🖌️ 🖌️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik sınıftaki eşyaları gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "There are six lockers.",
+    "There are six maps.",
+    "There are two lockers.",
+    "There is one bin."
+   ],
+   "a": "Locker sütunu 6'yı gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sınıfımızda",
+    "veri": [
+     [
+      "map",
+      2
+     ],
+     [
+      "locker",
+      6
+     ],
+     [
+      "bin",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğretmen şöyle dedi: “Open your coursebook, please!”\nNe yapmalısın?",
+   "sec": [
+    "Ders kitabını açmalısın.",
+    "Defterini kapatmalısın.",
+    "Dolabını açmalısın.",
+    "Tahtaya bakmalısın."
+   ],
+   "a": "Open aç, coursebook ders kitabı demektir.",
+   "zor": true
+  },
+  {
+   "s": "Bilgisayarda yazı yazdığımız eşya hangisidir?",
+   "sec": [
+    "keyboard",
+    "duster",
+    "basket",
+    "locker"
+   ],
+   "a": "Keyboard, klavyedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💻 ⌨️"
+   }
+  },
+  {
+   "s": "“Exercise book” ne demektir?",
+   "sec": [
+    "defter",
+    "harita",
+    "kitaplık rafı",
+    "cetvel"
+   ],
+   "a": "Exercise book, yazı yazdığımız defterdir."
+  },
+  {
+   "s": "Tahtayı neyle sileriz?",
+   "sec": [
+    "duster",
+    "ruler",
+    "mouse",
+    "map"
+   ],
+   "a": "Duster, tahta silgisidir."
+  },
+  {
+   "s": "Şarkı söylerken elimize ne alırız?",
+   "sec": [
+    "microphone",
+    "paintbrush",
+    "bin",
+    "ruler"
+   ],
+   "a": "Microphone, mikrofon demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 🎶"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There ____ a whiteboard in the classroom.”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "a": "Bir tane var: There is."
+  },
+  {
+   "s": "“Bu benim dolabım.” nasıl denir?",
+   "sec": [
+    "This is my locker.",
+    "This is your locker.",
+    "This my locker.",
+    "My is this locker."
+   ],
+   "a": "Benim = my. Araya is gelir."
+  },
+  {
+   "s": "Fare nerede?\n“The mouse is on the desk.”",
+   "sec": [
+    "masanın üstünde",
+    "masanın altında",
+    "çantanın içinde",
+    "rafın üstünde"
+   ],
+   "a": "On üstünde, desk masa demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖱️ 💻"
+   }
+  },
+  {
+   "s": "Hangi cümle doğru yazılmıştır?",
+   "sec": [
+    "They are baskets.",
+    "They are basket.",
+    "They is baskets.",
+    "It is baskets."
+   ],
+   "a": "Çok sepet var: They are baskets."
+  },
+  {
+   "s": "Nehir'in çantasında resimdeki eşyalar var. Hangisi doğrudur?",
+   "sec": [
+    "There is a ruler in the bag.",
+    "There is a map in the bag.",
+    "There are two rulers in the bag.",
+    "There is a mouse in the bag."
+   ],
+   "a": "Çantada bir cetvel, iki kitap ve bir fırça var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 ➡️ 📏 📘 📘 🖌️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Can yazmış: “This is Elif. This is his school bag.” Elif'in çantasını anlatıyor.\n“his” yerine ne yazmalı?",
+   "sec": [
+    "her",
+    "my",
+    "your",
+    "he"
+   ],
+   "a": "Elif bir kız. Bu yüzden his değil, her gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. It's a duster.\nII. Thank you!\nIII. What's that?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "II – III – I",
+    "I – III – II"
+   ],
+   "a": "Önce soru, sonra cevap, sonra teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “My coursebook is on the bookshelf. My exercise book is in my locker. My ruler is on my desk.”\nDolapta ne var?",
+   "sec": [
+    "defter",
+    "ders kitabı",
+    "cetvel",
+    "çanta"
+   ],
+   "a": "My exercise book is in my locker: Defterim dolabımda.",
+   "zor": true
+  },
+  {
+   "s": "“Basket” sözcüğüne uyan resim hangisidir?",
+   "sec": [
+    "🧺",
+    "🗑️",
+    "🎒",
+    "📚"
+   ],
+   "a": "Basket, sepet demektir."
+  },
+  {
+   "s": "“Bookshelf” ne demektir?",
+   "sec": [
+    "kitaplık rafı",
+    "ders kitabı",
+    "klavye",
+    "sıra"
+   ],
+   "a": "Book kitap, shelf raf demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 📚"
+   }
+  },
+  {
+   "s": "Resim yaparken hangisini kullanırız?",
+   "sec": [
+    "paintbrush",
+    "microphone",
+    "duster",
+    "keyboard"
+   ],
+   "a": "Paintbrush, boya fırçasıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 🖼️"
+   }
+  },
+  {
+   "s": "“Beyaz tahta” hangisidir?",
+   "sec": [
+    "whiteboard",
+    "keyboard",
+    "bookshelf",
+    "coursebook"
+   ],
+   "a": "White beyaz, board tahta demektir."
+  },
+  {
+   "s": "“Şu ne?” diye uzaktaki bir şeyi soruyorsun. Boşluğa hangisi gelir?\n“What's ____?”",
+   "sec": [
+    "that",
+    "they",
+    "there",
+    "his"
+   ],
+   "a": "Uzaktaki tek şey için that deriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👉 · · · · 🗺️"
+   }
+  },
+  {
+   "s": "Parçaları sıraya koy: on the wall / a map / There is",
+   "sec": [
+    "There is a map on the wall.",
+    "There is on the wall a map.",
+    "A map there is on the wall.",
+    "On the wall a map there is."
+   ],
+   "a": "There is + eşya + yer: There is a map on the wall."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Is this your ruler? – Yes, ____.”",
+   "sec": [
+    "it is",
+    "he is",
+    "they are",
+    "I am"
+   ],
+   "a": "Eşya için it kullanırız: Yes, it is."
+  },
+  {
+   "s": "Mert'e dolabını soruyorsun. Boşluğa hangisi gelir?\n“Mert, is this ____ locker?” (senin)",
+   "sec": [
+    "your",
+    "my",
+    "her",
+    "you"
+   ],
+   "a": "Senin = your."
+  },
+  {
+   "s": "Oku: “It is in my school bag. It is long. There are numbers on it. I measure with it.”\n(measure = ölçmek) Bu eşya hangisi?",
+   "sec": [
+    "a ruler",
+    "a bin",
+    "a mouse",
+    "a map"
+   ],
+   "a": "Uzun, üstünde sayılar var ve ölçmeye yarar: cetvel.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu oku:\nOn the desk: keyboard, mouse\nIn the locker: coursebook, ruler\nOn the wall: map\nHangi cümle tabloya uyar?",
+   "sec": [
+    "The mouse is on the desk.",
+    "The ruler is on the desk.",
+    "The map is in the locker.",
+    "The keyboard is on the wall."
+   ],
+   "a": "Mouse, On the desk satırındadır.",
+   "zor": true
+  },
+  {
+   "s": "Yusuf cümleyi yanlış kurmuş: “There is three bins.” Doğrusu hangisidir?",
+   "sec": [
+    "There are three bins.",
+    "There are three bin.",
+    "There is three bin.",
+    "There three bins are."
+   ],
+   "a": "Üç tane var: There are ve sonda -s gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗑️ 🗑️ 🗑️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğretmen Azra'ya soruyor: “Is this your exercise book?” Defter Umut'un. Azra ne der?",
+   "sec": [
+    "No, it isn't. It's his exercise book.",
+    "Yes, it is. It's my exercise book.",
+    "No, it isn't. It's her exercise book.",
+    "Yes, it is. It's his exercise book."
+   ],
+   "a": "Defter Azra'nın değil. Umut erkek, bu yüzden his deriz.",
+   "zor": true
+  }
+ ]
+}

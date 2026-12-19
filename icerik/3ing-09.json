@@ -1,0 +1,874 @@
+{
+ "id": "3ing-09",
+ "ad": "My Clothes (Giysilerim)",
+ "simge": "👕",
+ "ozet": "Giysilerin İngilizce adlarını öğrenir, ne giydiğini, neyi sevdiğini ve giysinin kime ait olduğunu söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bugün ne giydin? Dolabında neler var? Bu konuda **giysilerin** adlarını ve üzerindekileri İngilizce anlatmayı öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "👕 👖 👗 🧥 👢 🧦"
+   },
+   "alt": "Tişört, kot pantolon, elbise, palto, çizme ve çoraplar"
+  },
+  {
+   "t": "baslik",
+   "m": "Ne giyiyorsun?"
+  },
+  {
+   "t": "p",
+   "m": "Şöyle sorarız: **What are you wearing today?** (Bugün ne giyiyorsun?) Cevap: **I'm wearing a T-shirt.** (Tişört giyiyorum.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "Ben",
+     "I'm wearing a skirt.",
+     "Etek giyiyorum."
+    ],
+    [
+     "O (kız)",
+     "She's wearing a dress.",
+     "Elbise giyiyor."
+    ],
+    [
+     "O (erkek)",
+     "He's wearing jeans.",
+     "Kot pantolon giyiyor."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Çift olan giysilerin sonunda **-s** vardır: shoe**s**, boot**s**, sock**s**. Önlerine **a** koymayız. **Jeans** ve **sunglasses** da böyledir."
+  },
+  {
+   "t": "baslik",
+   "m": "Seviyor musun?"
+  },
+  {
+   "t": "p",
+   "m": "Çok seviyorsan **I love**, seviyorsan **I like**, sevmiyorsan **I dislike**, hiç sevmiyorsan **I hate** de: **I love** my red hat. (Kırmızı şapkama bayılırım.) **I like** this jumper. (Bu kazağı severim.)"
+  },
+  {
+   "t": "baslik",
+   "m": "Bu kimin?"
+  },
+  {
+   "t": "ornek",
+   "m": "Öğretmen: Whose coat is this? (Bu kimin paltosu?)\nBaran: It's Ada's coat. (Ada'nın paltosu.)\nÖğretmen: Whose boots are these? (Bunlar kimin çizmeleri?)\nBaran: They are Can's boots. (Can'ın çizmeleri.)"
+  },
+  {
+   "t": "p",
+   "m": "**Whose** “kimin” demektir. Cevapta adın sonuna **'s** takılır: Ada**'s** coat, Can**'s** boots."
+  },
+  {
+   "t": "p",
+   "m": "Dolabında var mı diye de sorabiliriz: **Have you got any hats?** (Hiç şapkan var mı?) – Yes, I've got **some** hats. (Evet, birkaç şapkam var.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "It's cold.",
+     "I'm wearing a coat.",
+     "I'm wearing boots."
+    ]
+   },
+   "alt": "Hava soğuk, palto giyiyorum, çizme giyiyorum"
+  },
+  {
+   "t": "ipucu",
+   "m": "Her sabah giyinirken aynaya söyle: I'm wearing … today!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "👕",
+   "en": "T-shirt",
+   "tr": "tişört",
+   "c": "I'm wearing a T-shirt.",
+   "ct": "Tişört giyiyorum."
+  },
+  {
+   "s": "🏃",
+   "en": "sweatshirt",
+   "tr": "svitşört",
+   "c": "My sweatshirt is grey.",
+   "ct": "Svitşörtüm gri."
+  },
+  {
+   "s": "🧶",
+   "en": "jumper",
+   "tr": "kazak",
+   "c": "This jumper is warm.",
+   "ct": "Bu kazak sıcak tutuyor."
+  },
+  {
+   "s": "👖",
+   "en": "jeans",
+   "tr": "kot pantolon",
+   "c": "He's wearing blue jeans.",
+   "ct": "Mavi kot pantolon giyiyor."
+  },
+  {
+   "s": "💃",
+   "en": "skirt",
+   "tr": "etek",
+   "c": "Her skirt is yellow.",
+   "ct": "Onun eteği sarı."
+  },
+  {
+   "s": "👗",
+   "en": "dress",
+   "tr": "elbise",
+   "c": "I love this dress.",
+   "ct": "Bu elbiseye bayılıyorum."
+  },
+  {
+   "s": "🍂",
+   "en": "jacket",
+   "tr": "ceket",
+   "c": "Where is my jacket?",
+   "ct": "Ceketim nerede?"
+  },
+  {
+   "s": "🧥",
+   "en": "coat",
+   "tr": "palto",
+   "c": "It's cold. Take your coat!",
+   "ct": "Hava soğuk. Paltonu al!"
+  },
+  {
+   "s": "🏫",
+   "en": "uniform",
+   "tr": "okul forması",
+   "c": "We've got a blue uniform.",
+   "ct": "Mavi bir formamız var."
+  },
+  {
+   "s": "👢",
+   "en": "boots",
+   "tr": "çizme",
+   "c": "I've got new boots.",
+   "ct": "Yeni çizmelerim var."
+  },
+  {
+   "s": "👟",
+   "en": "shoes",
+   "tr": "ayakkabı",
+   "c": "My shoes are black.",
+   "ct": "Ayakkabılarım siyah."
+  },
+  {
+   "s": "🧦",
+   "en": "socks",
+   "tr": "çorap",
+   "c": "These socks are white.",
+   "ct": "Bu çoraplar beyaz."
+  },
+  {
+   "s": "🎩",
+   "en": "hat",
+   "tr": "şapka",
+   "c": "It's a big hat.",
+   "ct": "Bu büyük bir şapka."
+  },
+  {
+   "s": "📿",
+   "en": "necklace",
+   "tr": "kolye",
+   "c": "Her necklace is nice.",
+   "ct": "Onun kolyesi güzel."
+  },
+  {
+   "s": "✨",
+   "en": "earring",
+   "tr": "küpe",
+   "c": "This earring is small.",
+   "ct": "Bu küpe küçük."
+  },
+  {
+   "s": "🕶️",
+   "en": "sunglasses",
+   "tr": "güneş gözlüğü",
+   "c": "She's wearing sunglasses.",
+   "ct": "Güneş gözlüğü takıyor."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Giysi kutuları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Giysileri havaya göre iki kutuya ayıralım. Bazıları iki kutuya da girer!"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "Summer",
+      "b": "Winter",
+      "ayriA": [
+       "T-shirt",
+       "sunglasses"
+      ],
+      "ayriB": [
+       "coat",
+       "boots"
+      ],
+      "ortak": [
+       "jeans",
+       "socks"
+      ]
+     },
+     "alt": "Yazlıklar: T-shirt, sunglasses; kışlıklar: coat, boots; ikisi de: jeans, socks"
+    },
+    {
+     "t": "p",
+     "m": "Kutudan bir giysi seç ve cümle kur: It's summer. I'm wearing **a T-shirt**. (Mevsim yaz. Tişört giyiyorum.)"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi kışa geç: It's winter. I'm wearing **a coat** and **boots**. (Mevsim kış. Palto ve çizme giyiyorum.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kâğıttan bir bebek ve giysiler kes. Giydirirken söyle: She's wearing a skirt. He's wearing a hat."
+    }
+   ],
+   "soru": {
+    "s": "Hangi giysi yalnız Winter kutusunda?",
+    "sec": [
+     "coat",
+     "T-shirt",
+     "jeans"
+    ],
+    "a": "Coat (palto) kış kutusundadır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp eşya dolabı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okulda bir kayıp eşya dolabı var. Azra ve Umut dolabı topluyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: Whose hat is this? (Bu kimin şapkası?)\nAzra: It's Elif's hat. (Elif'in şapkası.)\nUmut: Whose shoes are these? (Bunlar kimin ayakkabıları?)\nAzra: They are Kerem's shoes. (Kerem'in ayakkabıları.)"
+    },
+    {
+     "t": "p",
+     "m": "Dolabın dibinden parlak bir şey çıkıyor: yıldızlı bir kolye! “Wow, I love this necklace!” (Vay, bu kolyeye bayıldım!) diyor Azra. Ama kimin?"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🎩 👟 📿 ❓ 👧 👦"
+     },
+     "alt": "Şapka, ayakkabı, kolye ve sahibini arayan iki çocuk"
+    },
+    {
+     "t": "p",
+     "m": "Kapıdan Ece giriyor: “Oh! That's my necklace! Thank you!” (Aa! O benim kolyem! Teşekkür ederim!)"
+    }
+   ],
+   "soru": {
+    "s": "Şapka kimin?",
+    "sec": [
+     "Elif'in",
+     "Kerem'in",
+     "Ece'nin"
+    ],
+    "a": "Azra “It's Elif's hat.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Elif**'in** şapkası” deriz. İngilizcede de kesme işareti var: Elif**'s** hat. İki dil burada çok benziyor!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Ada**'nın** paltosu",
+       "Ada**'s** coat"
+      ],
+      [
+       "Can**'ın** çizmeleri",
+       "Can**'s** boots"
+      ],
+      [
+       "Bu kimin ceketi?",
+       "**Whose** jacket is this?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede şapka **takarız**, ayakkabı **giyeriz**, gözlük **takarız**. İngilizcede hepsi için tek söz yeter: I'm **wearing** a hat. I'm **wearing** shoes. I'm **wearing** sunglasses."
+    },
+    {
+     "t": "ipucu",
+     "m": "**shirt** ve **skirt** bir harfle ayrılır. Skirt'te **k** var: ete**k**! Etek sözcüğündeki k harfini düşün."
+    }
+   ],
+   "soru": {
+    "s": "“Mert'in ceketi” nasıl denir?",
+    "sec": [
+     "Mert's jacket",
+     "jacket Mert's",
+     "Mert jacket's"
+    ],
+    "a": "Önce kişi ve 's, sonra giysi: Mert's jacket."
+   }
+  }
+ ],
+ "derin": [
+  "Neden **jeans** ve **sunglasses** tek bir şey olduğu hâlde -s alır? Çünkü iki parçalıdırlar: pantolonun iki bacağı, gözlüğün iki camı vardır. İngilizcede böyle eşyalar hep çoğul söylenir: My jeans **are** blue.",
+  "**'s** iki iş yapabilir. Ada's coat derken “Ada'nın” demektir. Ada's eight derken ise “Ada is” sözünün kısasıdır. Arkasından bir eşya geliyorsa sahibini anlatır, bunu kolayca ayırırsın.",
+  "**This** tek eşya için, **these** birden çok eşya için kullanılır. This hat: bu şapka. These shoes: bu ayakkabılar. Çift olan giysileri gösterirken these demeyi unutma.",
+  "Giysi seçerken önce havaya bakarız. It's raining: çizme iyi fikir. It's hot: tişört yeter. İngilizce cümlelerini de böyle eşleştirebilirsin: önce hava cümlesi, sonra giysi cümlesi."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Kırmızı bir etek giyiyorum.” cümlesini kuralım.",
+   "adimlar": [
+    "Giyiyorum = I'm wearing",
+    "Bir tane etek var: a",
+    "Renk öne gelir: red skirt"
+   ],
+   "sonuc": "I'm wearing a red skirt."
+  },
+  {
+   "soru": "“She's wearing a shoes.” cümlesini düzeltelim.",
+   "adimlar": [
+    "Shoes iki tane, sonunda -s var.",
+    "Önüne a gelmez.",
+    "a sözcüğünü siliyoruz."
+   ],
+   "sonuc": "She's wearing shoes. (Ayakkabı giyiyor.)"
+  },
+  {
+   "soru": "Soruyu bulalım:\nA: ____\nB: It's Nehir's jumper.",
+   "adimlar": [
+    "Cevap kazağın sahibini söylüyor.",
+    "“Kimin” = Whose",
+    "Giysi jumper: Whose jumper"
+   ],
+   "sonuc": "Whose jumper is this? (Bu kimin kazağı?)"
+  },
+  {
+   "soru": "Oku: “It's raining and it's cold. Yusuf is wearing a jacket and boots. He hasn't got a hat.” Yusuf'un başı ıslanır mı?",
+   "adimlar": [
+    "It's raining: Yağmur yağıyor.",
+    "A jacket and boots: ceket ve çizme giyiyor.",
+    "He hasn't got a hat: Şapkası yok."
+   ],
+   "sonuc": "Evet, başı ıslanabilir. Çünkü şapkası yok."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I'm wear a coat.”",
+   "dogru": "**-ing** unutulmaz: I'm wear**ing** a coat."
+  },
+  {
+   "yanlis": "“a jeans, a boots”",
+   "dogru": "Çift ya da iki parçalı giysilerin önüne a gelmez: jeans, boots."
+  },
+  {
+   "yanlis": "“coat Ada” ya da “Ada coat”",
+   "dogru": "Önce kişi, sonra 's, sonra giysi: Ada**'s** coat."
+  },
+  {
+   "yanlis": "“Who hat is this?”",
+   "dogru": "“Kimin” diye sorarken **Whose** deriz: **Whose** hat is this?"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki giysi hangisidir?",
+   "sec": [
+    "a dress",
+    "a hat",
+    "boots",
+    "jeans"
+   ],
+   "a": "Elbise = a dress.",
+   "r": {
+    "tur": "emoji",
+    "m": "👗"
+   }
+  },
+  {
+   "s": "“Socks” ne demektir?",
+   "sec": [
+    "çorap",
+    "ayakkabı",
+    "çizme",
+    "etek"
+   ],
+   "a": "Socks, çorap demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧦"
+   }
+  },
+  {
+   "s": "“T-shirt” hangisidir?",
+   "sec": [
+    "👕",
+    "👖",
+    "👢",
+    "🎩"
+   ],
+   "a": "T-shirt, tişörttür."
+  },
+  {
+   "s": "“Palto” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "coat",
+    "skirt",
+    "socks",
+    "shoes"
+   ],
+   "a": "Palto = coat.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧥 ❄️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm ____ a jumper.”",
+   "sec": [
+    "wearing",
+    "wear",
+    "wears",
+    "weared"
+   ],
+   "a": "“Giyiyorum” = I'm wearing."
+  },
+  {
+   "s": "Güneş çok parlak. Gözlerini korumak için ne takarsın?",
+   "sec": [
+    "sunglasses",
+    "socks",
+    "boots",
+    "a skirt"
+   ],
+   "a": "Sunglasses, güneş gözlüğüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 👀"
+   }
+  },
+  {
+   "s": "“What are you wearing today?” ne demektir?",
+   "sec": [
+    "Bugün ne giyiyorsun?",
+    "Bugün hava nasıl?",
+    "Bugün nasılsın?",
+    "Bu kimin giysisi?"
+   ],
+   "a": "Wearing giymek, today bugün ile ilgilidir."
+  },
+  {
+   "s": "“Ece'nin eteği” nasıl denir?",
+   "sec": [
+    "Ece's skirt",
+    "Ece skirt",
+    "skirt Ece's",
+    "Ece skirt's"
+   ],
+   "a": "Sahibinin adına 's takılır."
+  },
+  {
+   "s": "Oku: “I'm Mert. I'm wearing blue jeans, a white T-shirt and black shoes.”\nMert'in ayakkabıları ne renk?",
+   "sec": [
+    "siyah",
+    "beyaz",
+    "mavi",
+    "kırmızı"
+   ],
+   "a": "Black shoes: siyah ayakkabılar.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAda: Whose hat is this?\nAli: ____",
+   "sec": [
+    "It's Can's hat.",
+    "It's a hat.",
+    "I'm wearing a hat.",
+    "It's cold today."
+   ],
+   "a": "Whose “kimin” demektir. Cevap sahibini söyler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎩 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kar yağıyor ve hava soğuk. Hangi ikili uygundur?",
+   "sec": [
+    "a coat and boots",
+    "a T-shirt and sunglasses",
+    "a T-shirt and a skirt",
+    "a dress and sunglasses"
+   ],
+   "a": "Soğukta palto ve çizme giyeriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "❄️ 🥶"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik Defne'nin dolabını gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "She's got four T-shirts.",
+    "She's got four skirts.",
+    "She's got two T-shirts.",
+    "She's got three dresses."
+   ],
+   "a": "T-shirt sütunu 4'ü gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Defne'nin dolabı",
+    "veri": [
+     [
+      "T-shirt",
+      4
+     ],
+     [
+      "skirt",
+      3
+     ],
+     [
+      "dress",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Hat” ne demektir?",
+   "sec": [
+    "şapka",
+    "kolye",
+    "ceket",
+    "kazak"
+   ],
+   "a": "Hat, şapka demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎩"
+   }
+  },
+  {
+   "s": "“Kot pantolon” hangisidir?",
+   "sec": [
+    "jeans",
+    "jumper",
+    "jacket",
+    "necklace"
+   ],
+   "a": "Kot pantolon = jeans.",
+   "r": {
+    "tur": "emoji",
+    "m": "👖"
+   }
+  },
+  {
+   "s": "Boynumuza taktığımız takı hangisidir?",
+   "sec": [
+    "necklace",
+    "earring",
+    "hat",
+    "sock"
+   ],
+   "a": "Necklace, kolyedir. Neck boyun demektir."
+  },
+  {
+   "s": "Yağmurda ayağımız ıslanmasın diye ne giyeriz?",
+   "sec": [
+    "boots",
+    "earrings",
+    "sunglasses",
+    "a necklace"
+   ],
+   "a": "Boots, çizme demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ 💧 🦶"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Look at Elif! ____ wearing a nice dress.”",
+   "sec": [
+    "She's",
+    "He's",
+    "I'm",
+    "They're"
+   ],
+   "a": "Elif bir kız: She's wearing."
+  },
+  {
+   "s": "“I love this jumper!” diyen çocuk ne hissediyor?",
+   "sec": [
+    "Kazağı çok seviyor.",
+    "Kazağı hiç sevmiyor.",
+    "Kazağı arıyor.",
+    "Kazağı kaybetmiş."
+   ],
+   "a": "Love, çok sevmek demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧶 😍"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ jacket is this? – It's Baran's jacket.”",
+   "sec": [
+    "Whose",
+    "Who",
+    "Where",
+    "When"
+   ],
+   "a": "Cevap sahibini söylüyor. Kimin? = Whose"
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He's wearing jeans.",
+    "He's wearing a jeans.",
+    "He wearing jeans.",
+    "He's wear jeans."
+   ],
+   "a": "Jeans önüne a almaz ve He's wearing deriz."
+  },
+  {
+   "s": "Tabloyu oku:\nUmut – hat, jacket\nNehir – dress, sunglasses\nKerem – T-shirt, hat\nKim ceket giyiyor?",
+   "sec": [
+    "Umut",
+    "Nehir",
+    "Kerem",
+    "Kerem ve Nehir"
+   ],
+   "a": "Jacket, ceket demektir. Umut'un satırındadır.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. They are Azra's shoes.\nII. Whose shoes are these?\nIII. Oh, yes! Thank you!",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "III – I – II",
+    "II – III – I"
+   ],
+   "a": "Önce soru, sonra cevap, en son teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "Zeynep yazmış: “I'm wear a red skirt.” Doğrusu hangisidir?",
+   "sec": [
+    "I'm wearing a red skirt.",
+    "I wearing a red skirt.",
+    "I'm wearing red a skirt.",
+    "I'm wear red skirt."
+   ],
+   "a": "I'm yanında wearing gelir. Renk eşyadan önce söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “It's a hot summer day. Can is wearing a coat, boots and a hat.”\nBu cümledeki gariplik nedir?",
+   "sec": [
+    "Sıcak günde palto ve çizme giymiş.",
+    "Soğuk günde tişört giymiş.",
+    "Ayakkabısı yok.",
+    "İki şapka takmış."
+   ],
+   "a": "Hot summer day sıcak bir yaz günüdür. Palto ve çizme o güne uymaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🧥 👢"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Skirt” ne demektir?",
+   "sec": [
+    "etek",
+    "elbise",
+    "tişört",
+    "çorap"
+   ],
+   "a": "Skirt, etek demektir."
+  },
+  {
+   "s": "“Uniform” nedir?",
+   "sec": [
+    "okul forması",
+    "güneş gözlüğü",
+    "küpe",
+    "kışlık çizme"
+   ],
+   "a": "Uniform, öğrencilerin giydiği formadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 👧 👦"
+   }
+  },
+  {
+   "s": "“Earring” nereye takılır?",
+   "sec": [
+    "kulağa",
+    "ayağa",
+    "boyna",
+    "başa"
+   ],
+   "a": "Ear kulak demektir. Earring küpedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👂 ✨"
+   }
+  },
+  {
+   "s": "“Ceket” hangisidir?",
+   "sec": [
+    "jacket",
+    "jeans",
+    "jumper",
+    "dress"
+   ],
+   "a": "Ceket = jacket."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“These are my ____.”",
+   "sec": [
+    "shoes",
+    "shoe",
+    "a shoe",
+    "a shoes"
+   ],
+   "a": "These birden çok şey içindir: shoes.",
+   "r": {
+    "tur": "emoji",
+    "m": "👟 👟"
+   }
+  },
+  {
+   "s": "“My sweatshirt is green.” ne demektir?",
+   "sec": [
+    "Svitşörtüm yeşil.",
+    "Güneş gözlüğüm yeşil.",
+    "Eteğim yeşil.",
+    "Çoraplarım yeşil."
+   ],
+   "a": "Sweatshirt, kalın, uzun kollu üst (svitşört) demektir."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: wearing / a / He's / blue / hat",
+   "sec": [
+    "He's wearing a blue hat.",
+    "He's a wearing blue hat.",
+    "He's wearing a hat blue.",
+    "Wearing he's a blue hat."
+   ],
+   "a": "He's wearing + a + renk + giysi."
+  },
+  {
+   "s": "Arkadaşın yeni elbisesini gösteriyor. Ona ne dersin?",
+   "sec": [
+    "Nice dress! You look great!",
+    "Good night! See you!",
+    "Whose dress are you?",
+    "I hate Monday!"
+   ],
+   "a": "You look great! “Harika görünüyorsun!” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👗 😊"
+   }
+  },
+  {
+   "s": "Oku: “Ece and Ada are sisters. Ece is wearing a yellow skirt. Ada is wearing a yellow dress. Ada's shoes are red.”\nKırmızı olan nedir?",
+   "sec": [
+    "Ada'nın ayakkabıları",
+    "Ece'nin ayakkabıları",
+    "Ada'nın elbisesi",
+    "Ece'nin eteği"
+   ],
+   "a": "Ada's shoes are red: Ada'nın ayakkabıları kırmızı.",
+   "zor": true
+  },
+  {
+   "s": "Nehir bavul hazırlıyor: “It's summer. I've got two T-shirts, a hat and sunglasses.”\nBavulda hangisi **yoktur**?",
+   "sec": [
+    "boots",
+    "a hat",
+    "sunglasses",
+    "T-shirts"
+   ],
+   "a": "Nehir çizme (boots) söylemiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧳 🏖️"
+   },
+   "zor": true
+  },
+  {
+   "s": "İpuçlarını oku: “I'm warm. You wear me in winter. You wear me on your feet. I'm not shoes or socks.”\nBen neyim?",
+   "sec": [
+    "boots",
+    "a coat",
+    "a hat",
+    "jeans"
+   ],
+   "a": "Kışın ayağa giyilir, ayakkabı ya da çorap değildir: çizme.",
+   "zor": true
+  },
+  {
+   "s": "Baran “I like blue. I hate hats.” diyor. Ona hangi hediye uygundur?",
+   "sec": [
+    "a blue jumper",
+    "a blue hat",
+    "a red hat",
+    "a black hat"
+   ],
+   "a": "Maviyi seviyor, şapkaları sevmiyor. Mavi kazak uygundur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁 👦 💙"
+   },
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,915 @@
+{
+ "id": "4ing-09",
+ "ad": "My Day (Günlük İşler)",
+ "simge": "🌞",
+ "ozet": "Sabahtan geceye kadar her gün yaptığın işleri İngilizce sırayla anlatırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Gözünü açtın, gerindin, kalktın… Her gün aynı işleri yaparız. Bunlara **günlük işler** deriz. Şimdi bir gününü İngilizce anlatacaksın: “**I wake up in the morning.**” (Sabah uyanırım.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ 🍳 🏫 ✏️ 🍽️ 😴"
+   },
+   "alt": "Günün işleri: uyanma, kahvaltı, okul, ödev, uyku"
+  },
+  {
+   "t": "baslik",
+   "m": "Her gün yaptığım iş: I + iş"
+  },
+  {
+   "t": "p",
+   "m": "Her gün yaptığın işi söylemek çok kolay: **I** de, işi ekle. I **have breakfast**. (Kahvaltı yaparım.) I **go to school**. (Okula giderim.) Araya **am** girmez!"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Günün bölümü",
+    "İşler",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "🌅 in the morning",
+     "I wake up. I get dressed.",
+     "Uyanırım. Giyinirim."
+    ],
+    [
+     "☀️ in the afternoon",
+     "I go home. I do my homework.",
+     "Eve giderim. Ödevimi yaparım."
+    ],
+    [
+     "🌆 in the evening",
+     "I have dinner with my family.",
+     "Ailemle akşam yemeği yerim."
+    ],
+    [
+     "🌙 at night",
+     "I go to bed. I sleep.",
+     "Yatarım. Uyurum."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: **in the** morning, **in the** afternoon, **in the** evening deriz. Ama gece başkadır: **at** night."
+  },
+  {
+   "t": "baslik",
+   "m": "Sırayla anlat: then"
+  },
+  {
+   "t": "p",
+   "m": "**Then** “sonra” demektir. İşleri birbirine bağlar: I wake up. **Then** I wash my face. (Uyanırım. Sonra yüzümü yıkarım.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "I wake up.",
+     "I wash my face.",
+     "I have breakfast.",
+     "I brush my teeth.",
+     "I go to school."
+    ]
+   },
+   "alt": "Uyan, yüzünü yıka, kahvaltı yap, dişlerini fırçala, okula git"
+  },
+  {
+   "t": "baslik",
+   "m": "have sözcüğünün sihri"
+  },
+  {
+   "t": "p",
+   "m": "Yemek işlerinde **have** kullanırız: **have** breakfast (kahvaltı yapmak), **have** lunch (öğle yemeği yemek), **have** dinner (akşam yemeği yemek). Duş için de aynı: **have** a shower (duş almak)."
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem: What do you do in the evening? (Akşamları ne yaparsın?)\nAzra: I have dinner. Then I have a shower. (Akşam yemeği yerim. Sonra duş alırım.)\nKerem: I do my homework in the evening. (Ben akşam ödevimi yaparım.)\nAzra: Good night, Kerem! (İyi geceler, Kerem!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sabah her işi yaparken İngilizcesini fısılda. Yüzünü yıkarken “I wash my face”, giyinirken “I get dressed” de. Bir haftada hepsi ezberinde!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "⏰",
+   "en": "wake up",
+   "tr": "uyanmak",
+   "c": "I wake up early.",
+   "ct": "Erken uyanırım."
+  },
+  {
+   "s": "💦",
+   "en": "wash my face",
+   "tr": "yüzümü yıkamak",
+   "c": "I wash my face every day.",
+   "ct": "Her gün yüzümü yıkarım."
+  },
+  {
+   "s": "👕",
+   "en": "get dressed",
+   "tr": "giyinmek",
+   "c": "I get dressed in my room.",
+   "ct": "Odamda giyinirim."
+  },
+  {
+   "s": "🍳",
+   "en": "have breakfast",
+   "tr": "kahvaltı yapmak",
+   "c": "We have breakfast at home.",
+   "ct": "Evde kahvaltı yaparız."
+  },
+  {
+   "s": "😁",
+   "en": "brush my teeth",
+   "tr": "dişlerimi fırçalamak",
+   "c": "I brush my teeth after dinner.",
+   "ct": "Akşam yemeğinden sonra dişlerimi fırçalarım."
+  },
+  {
+   "s": "🏫",
+   "en": "go to school",
+   "tr": "okula gitmek",
+   "c": "I go to school by bus.",
+   "ct": "Okula otobüsle giderim."
+  },
+  {
+   "s": "🥪",
+   "en": "have lunch",
+   "tr": "öğle yemeği yemek",
+   "c": "We have lunch at school.",
+   "ct": "Öğle yemeğini okulda yeriz."
+  },
+  {
+   "s": "🏠",
+   "en": "go home",
+   "tr": "eve gitmek",
+   "c": "I go home with my friend.",
+   "ct": "Arkadaşımla eve giderim."
+  },
+  {
+   "s": "✏️",
+   "en": "do my homework",
+   "tr": "ödevimi yapmak",
+   "c": "I do my homework at my desk.",
+   "ct": "Ödevimi masamda yaparım."
+  },
+  {
+   "s": "🍲",
+   "en": "have dinner",
+   "tr": "akşam yemeği yemek",
+   "c": "We have dinner together.",
+   "ct": "Akşam yemeğini birlikte yeriz."
+  },
+  {
+   "s": "🚿",
+   "en": "have a shower",
+   "tr": "duş almak",
+   "c": "I have a shower every evening.",
+   "ct": "Her akşam duş alırım."
+  },
+  {
+   "s": "🛏️",
+   "en": "go to bed",
+   "tr": "yatağa gitmek, yatmak",
+   "c": "I go to bed early.",
+   "ct": "Erken yatarım."
+  },
+  {
+   "s": "🌅",
+   "en": "morning",
+   "tr": "sabah",
+   "c": "Good morning, Mum!",
+   "ct": "Günaydın, anne!"
+  },
+  {
+   "s": "☀️",
+   "en": "afternoon",
+   "tr": "öğleden sonra",
+   "c": "I play in the afternoon.",
+   "ct": "Öğleden sonra oynarım."
+  },
+  {
+   "s": "🌆",
+   "en": "evening",
+   "tr": "akşam",
+   "c": "I read in the evening.",
+   "ct": "Akşam kitap okurum."
+  },
+  {
+   "s": "🌙",
+   "en": "night",
+   "tr": "gece",
+   "c": "The moon is bright at night.",
+   "ct": "Ay gece parlaktır."
+  },
+  {
+   "s": "➡️",
+   "en": "then",
+   "tr": "sonra",
+   "c": "I eat, then I play.",
+   "ct": "Yemek yerim, sonra oynarım."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Gün şeridi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Gününü dört kutulu bir film şeridi gibi düşün: morning, afternoon, evening, night. Her kutuya işlerini yerleştir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "🌅 I wake up.",
+       "☀️ I do my homework.",
+       "🌆 I have dinner.",
+       "🌙 I go to bed."
+      ]
+     },
+     "alt": "Film şeridi: sabah kalkma, öğleden sonra ödev, akşam yemek, gece yatma"
+    },
+    {
+     "t": "p",
+     "m": "Cümlenin kendisi de iki parçadır: önce **I + iş**, sonra **ne zaman**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Sabah",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "wake up",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "in the morning",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Gece",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "go to bed",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "at night",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Cümle parçaları: I wake up in the morning, I go to bed at night"
+    },
+    {
+     "t": "ipucu",
+     "m": "Dört kâğıda günün dört bölümünü çiz. Altına o bölümde yaptığın bir işi İngilizce yaz."
+    }
+   ],
+   "soru": {
+    "s": "“I have dinner” cümlesini hangi kutuya koyarsın?",
+    "sec": [
+     "🌆 evening",
+     "🌅 morning",
+     "☀️ afternoon"
+    ],
+    "a": "Dinner akşam yemeğidir: in the evening."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Uykucu Pamuk’un günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Pamuk bir kedi. Umut, Pamuk’un ağzından komik bir günlük yazmış."
+    },
+    {
+     "t": "ornek",
+     "m": "I wake up in the afternoon. (Öğleden sonra uyanırım.)\nI have lunch. Then I sleep. (Öğle yemeği yerim. Sonra uyurum.)\nI have dinner. Then I sleep. (Akşam yemeği yerim. Sonra uyurum.)\nI don't do my homework. I'm a cat! (Ödev yapmam. Ben bir kediyim!)\nI play at night. Good night, Umut! (Gece oynarım. İyi geceler, Umut!)"
+    },
+    {
+     "t": "p",
+     "m": "Yapmadığın işi söylerken **don't** kullanırsın: I **don't** go to school. (Okula gitmem.) Like ile nasıl yaptıysan, burada da öyle!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde bir hayvan ya da oyuncak seç. Onun ağzından üç cümle yaz."
+    }
+   ],
+   "soru": {
+    "s": "Pamuk geceleri ne yapar?",
+    "sec": [
+     "Oynar.",
+     "Ödev yapar.",
+     "Okula gider."
+    ],
+    "a": "“I play at night.”: Gece oynarım."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Yapmak, yemek, almak: hepsi have",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede kahvaltı **yaparız**, öğle yemeği **yeriz**, duş **alırız**. Üç ayrı sözcük! İngilizcede üçü için de **have** yeter."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "kahvaltı **yaparım**",
+       "I **have** breakfast"
+      ],
+      [
+       "öğle yemeği **yerim**",
+       "I **have** lunch"
+      ],
+      [
+       "duş **alırım**",
+       "I **have** a shower"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede kişiyi ekle söyleriz: uyan**ırım**. İngilizcede ek yok, başa **I** gelir: **I** wake up. I yazmayı unutursan cümle “Uyan!” gibi bir yönergeye döner."
+    },
+    {
+     "t": "ipucu",
+     "m": "Yemek adı duydun mu? Önüne **have** koy: breakfast, lunch, dinner."
+    }
+   ],
+   "soru": {
+    "s": "“Öğle yemeği yerim.” nasıl denir?",
+    "sec": [
+     "I have lunch.",
+     "I do lunch.",
+     "I am lunch."
+    ],
+    "a": "Yemek adlarının önüne have gelir."
+   }
+  }
+ ],
+ "derin": [
+  "“I wake up.” cümlesinde “her gün” yazmasa da bu işi hep yaptığın anlaşılır. İngilizcede alışkanlıklar böyle sade söylenir. İstersen sonuna **every day** (her gün) ekleyebilirsin: I brush my teeth every day. (Her gün dişlerimi fırçalarım.)",
+  "**go home** derken araya **to** girmez ama **go to school**, **go to bed** derken girer. Bunun kısa bir sırrı var: home sözcüğü “ev” olduğu kadar “eve” de demektir. Yönü zaten içinde taşır!",
+  "**homework** bir tane de olsa çok da olsa aynı yazılır, sonuna -s almaz. “I do my homework.” (Ödevimi yaparım.) Yanında **do** kullanırız, make demeyiz. “do my homework” sözünü tek bir sözcük gibi ezberle.",
+  "Günün bölümleri selamlaşırken de işine yarar: Good **morning** (Günaydın), Good **afternoon** (Tünaydın), Good **evening** (İyi akşamlar). **Good night** ise yatarken ya da gece ayrılırken söylenir, karşılaşınca söylenmez."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Sabah dişlerimi fırçalarım.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: **I**",
+    "İş: dişlerimi fırçalamak → **brush my teeth**",
+    "Ne zaman? sabah → **in the morning**"
+   ],
+   "sonuc": "I brush my teeth in the morning."
+  },
+  {
+   "soru": "Sözcükleri sıraya koyalım: night / go / at / I / to bed",
+   "adimlar": [
+    "Kişi + iş: **I go to bed**",
+    "Gece için **at** gerekir: **at night**"
+   ],
+   "sonuc": "I go to bed at night. (Gece yatarım.)"
+  },
+  {
+   "soru": "Nehir’in cümleleri karışmış: “I go to school. I wake up. I get dressed.” Sıraya koyalım.",
+   "adimlar": [
+    "Her şey uyanmakla başlar: I wake up.",
+    "Sonra giyiniriz: I get dressed.",
+    "En son okula gideriz: I go to school."
+   ],
+   "sonuc": "I wake up. Then I get dressed. Then I go to school."
+  },
+  {
+   "soru": "Oku: “I'm Baran. In the afternoon I go home and do my homework. Then I play with my dog. In the evening I have dinner.” Baran köpeğiyle ödevden önce mi, sonra mı oynar?",
+   "adimlar": [
+    "I do my homework: ödevini yapar.",
+    "**Then** I play with my dog: **sonra** köpeğiyle oynar."
+   ],
+   "sonuc": "Ödevden sonra oynar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "I am wake up in the morning.",
+   "dogru": "Her gün yaptığımız işte **am** olmaz: **I wake up in the morning.**"
+  },
+  {
+   "yanlis": "I go to bed in the night.",
+   "dogru": "“Geceleyin” derken **at night** deriz: **I go to bed at night.**"
+  },
+  {
+   "yanlis": "I do breakfast.",
+   "dogru": "Yemek adlarıyla **have** kullanırız: **I have breakfast.**"
+  },
+  {
+   "yanlis": "I go to home.",
+   "dogru": "Home sözcüğünün önüne to gelmez: **I go home.**"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“I wake up.” ne demektir?",
+   "sec": [
+    "Uyanırım.",
+    "Uyurum.",
+    "Giyinirim.",
+    "Yatarım."
+   ],
+   "a": "Wake up uyanmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ 😃"
+   }
+  },
+  {
+   "s": "Resimdeki iş hangisidir?",
+   "sec": [
+    "brush my teeth",
+    "wash my face",
+    "have lunch",
+    "get dressed"
+   ],
+   "a": "Diş fırçalamak: brush my teeth.",
+   "r": {
+    "tur": "emoji",
+    "m": "😁 🚰 🦷"
+   }
+  },
+  {
+   "s": "“morning” günün hangi bölümüdür?",
+   "sec": [
+    "sabah",
+    "akşam",
+    "gece",
+    "öğleden sonra"
+   ],
+   "a": "Morning sabahtır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅"
+   }
+  },
+  {
+   "s": "“Kahvaltı yaparım.” hangisidir?",
+   "sec": [
+    "I have breakfast.",
+    "I have lunch.",
+    "I have dinner.",
+    "I have a shower."
+   ],
+   "a": "Breakfast kahvaltıdır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nI ___ to school. (Okula giderim.)",
+   "sec": [
+    "go",
+    "am",
+    "have",
+    "do"
+   ],
+   "a": "Gitmek: go.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 🏫"
+   }
+  },
+  {
+   "s": "“Gece yatarım.” derken boşluğa hangisi gelir?\n\nI go to bed ___ night.",
+   "sec": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "a": "Gece için at kullanılır: at night.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 🛏️"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "I have dinner in the evening.",
+    "I am have dinner in the evening.",
+    "I have dinner in evening.",
+    "In the I have dinner evening."
+   ],
+   "a": "Araya am girmez, in the evening tam söylenir."
+  },
+  {
+   "s": "“Sonra ödevimi yaparım.” cümlesini tamamla.\n\n___ I do my homework.",
+   "sec": [
+    "Then",
+    "At",
+    "But",
+    "Too"
+   ],
+   "a": "Then “sonra” demektir."
+  },
+  {
+   "s": "Resimdeki sırayı anlatan cümleler hangisi?",
+   "sec": [
+    "I wake up. Then I wash my face.",
+    "I wash my face. Then I wake up.",
+    "I wake up. Then I have dinner.",
+    "I go to bed. Then I wash my face."
+   ],
+   "a": "Önce uyanma, sonra yüz yıkama var.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "⏰ 😃",
+     "💦 🙂"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“I'm Elif. I have breakfast with my mum. I have lunch at school. I have dinner with my grandma.” (grandma = büyükanne)\n\nElif öğle yemeğini nerede yer?",
+   "sec": [
+    "okulda",
+    "evde",
+    "parkta",
+    "büyükannesinde"
+   ],
+   "a": "Lunch öğle yemeğidir: “I have lunch at school.”",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla.\n\nUmut: What do you do in the morning?\nNehir: ___",
+   "sec": [
+    "I get dressed and go to school.",
+    "I have dinner and go to bed.",
+    "I'm from Türkiye.",
+    "Yes, I do."
+   ],
+   "a": "Soru sabah ne yaptığını soruyor. Giyinip okula gitmek sabah işidir.",
+   "zor": true
+  },
+  {
+   "s": "Baran’ın listesi:\n\nMorning: have breakfast\nAfternoon: do my homework\nEvening: have a shower\nNight: go to bed\n\nBaran akşam ne yapar?",
+   "sec": [
+    "Duş alır.",
+    "Ödevini yapar.",
+    "Kahvaltı yapar.",
+    "Okula gider."
+   ],
+   "a": "Evening akşamdır, yanında have a shower yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "“get dressed” ne demektir?",
+   "sec": [
+    "giyinmek",
+    "uyanmak",
+    "duş almak",
+    "yatmak"
+   ],
+   "a": "Get dressed giyinmektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👕 👖"
+   }
+  },
+  {
+   "s": "“Akşam yemeği” hangisidir?",
+   "sec": [
+    "dinner",
+    "breakfast",
+    "lunch",
+    "homework"
+   ],
+   "a": "Dinner akşam yemeğidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌆 🍲"
+   }
+  },
+  {
+   "s": "“Eve giderim.” hangisidir?",
+   "sec": [
+    "I go home.",
+    "I go to school.",
+    "I go to bed.",
+    "I go out."
+   ],
+   "a": "Home ev demektir."
+  },
+  {
+   "s": "Gece yatmadan önce annene ne dersin?",
+   "sec": [
+    "Good night!",
+    "Good morning!",
+    "Good afternoon!",
+    "Hello!"
+   ],
+   "a": "Good night “iyi geceler” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 😴"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: face / I / my / wash",
+   "sec": [
+    "I wash my face.",
+    "I my face wash.",
+    "Wash I my face.",
+    "My face I wash my."
+   ],
+   "a": "Sıra: I + wash + my face."
+  },
+  {
+   "s": "Boşluklara aynı sözcük geliyor. Hangisi?\n\nI ___ lunch. I ___ a shower.",
+   "sec": [
+    "have",
+    "do",
+    "go",
+    "am"
+   ],
+   "a": "Have lunch, have a shower.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥪   🚿"
+   }
+  },
+  {
+   "s": "Hangi cümlede **hata** var?",
+   "sec": [
+    "I go to home.",
+    "I go to school.",
+    "I go to bed.",
+    "I go home."
+   ],
+   "a": "Home sözcüğünün önüne to gelmez: I go home."
+  },
+  {
+   "s": "Okula gitmediğin günü anlatıyorsun: “Pazar günü okula gitmem.” Boşluğa hangisi gelir?\n\nI ___ go to school on Sunday.",
+   "sec": [
+    "don't",
+    "not",
+    "am not",
+    "no"
+   ],
+   "a": "Yapmadığımız iş için don't kullanılır."
+  },
+  {
+   "s": "Karışmış bir sabah! Doğru sıra hangisidir?\n\n1. I go to school.\n2. I wake up.\n3. I have breakfast.",
+   "sec": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "1 – 3 – 2"
+   ],
+   "a": "Önce uyanırız, sonra kahvaltı yaparız, en son okula gideriz.",
+   "zor": true
+  },
+  {
+   "s": "Grafik Azra’nın her işe kaç dakika ayırdığını gösteriyor. En uzun süren iş hangisi?",
+   "sec": [
+    "do my homework",
+    "have breakfast",
+    "brush my teeth",
+    "have a shower"
+   ],
+   "a": "En uzun sütun homework: 40 dakika.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dakika",
+    "veri": [
+     [
+      "homework",
+      40
+     ],
+     [
+      "breakfast",
+      20
+     ],
+     [
+      "teeth",
+      3
+     ],
+     [
+      "shower",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku.\n\n“I'm Ali. In the afternoon I go home. I don't do my homework in the afternoon. I do my homework in the evening. Then I go to bed.”\n\nAli ödevini ne zaman yapar?",
+   "sec": [
+    "akşam",
+    "sabah",
+    "öğleden sonra",
+    "yataktan sonra"
+   ],
+   "a": "“I do my homework in the evening.” diyor. Öğleden sonra yapmıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir robot günlük iş listesini yanlış yazdı. Hangi satır **saçmadır**?\n\n1. I wake up in the morning.\n2. I have breakfast at night.\n3. I go home in the afternoon.\n4. I have dinner in the evening.",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Kahvaltı gece değil, sabah yapılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖 📋 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "“afternoon” ne demektir?",
+   "sec": [
+    "öğleden sonra",
+    "sabah",
+    "gece",
+    "akşam"
+   ],
+   "a": "Afternoon öğleden sonradır."
+  },
+  {
+   "s": "Resimdeki iş hangisidir?",
+   "sec": [
+    "have a shower",
+    "go to school",
+    "have lunch",
+    "wake up"
+   ],
+   "a": "Duş almak: have a shower.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚿 🧼"
+   }
+  },
+  {
+   "s": "“Ödevimi yaparım.” hangisidir?",
+   "sec": [
+    "I do my homework.",
+    "I have my homework.",
+    "I go my homework.",
+    "I wash my homework."
+   ],
+   "a": "Ödev için do kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📓 ✏️"
+   }
+  },
+  {
+   "s": "“We have lunch at school.” cümlesinde hangi öğünden söz ediliyor?",
+   "sec": [
+    "öğle yemeği",
+    "kahvaltı",
+    "akşam yemeği",
+    "gece atıştırması"
+   ],
+   "a": "Lunch öğle yemeğidir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n\nI wake up ___ the morning.",
+   "sec": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "a": "In the morning: sabahleyin.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 ⏰"
+   }
+  },
+  {
+   "s": "Soruyu cevaba göre seç.\n\nA: ___\nB: I have dinner and read a book.",
+   "sec": [
+    "What do you do in the evening?",
+    "Where are you from?",
+    "Do you like reading?",
+    "Whose book is this?"
+   ],
+   "a": "Cevap akşam yapılan işleri anlatıyor."
+  },
+  {
+   "s": "“Dişlerimi fırçalarım, sonra yatarım.” hangisidir?",
+   "sec": [
+    "I brush my teeth, then I go to bed.",
+    "I go to bed, then I brush my teeth.",
+    "I brush my teeth, then I wake up.",
+    "I wash my face, then I go to bed."
+   ],
+   "a": "Önce brush my teeth, then (sonra) go to bed."
+  },
+  {
+   "s": "Hangi ikisi **sabah** yaptığımız işlerdir?",
+   "sec": [
+    "wake up – have breakfast",
+    "have dinner – go to bed",
+    "go home – have dinner",
+    "go to bed – have lunch"
+   ],
+   "a": "Uyanmak ve kahvaltı yapmak sabah işidir."
+  },
+  {
+   "s": "Metni oku.\n\n“I'm a baker. I wake up at night and make bread. I go home in the morning. Then I go to bed!” (baker = fırıncı, make bread = ekmek yapmak)\n\nFırıncı ne zaman yatar?",
+   "sec": [
+    "sabah",
+    "gece",
+    "akşam",
+    "öğleden sonra"
+   ],
+   "a": "Sabah eve gider, sonra yatar.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku.\n\nKerem: Do you have breakfast at home?\nEce: No, I don't. I have breakfast at school.\nKerem: And lunch?\nEce: I have lunch at home.\n\nHangisi doğrudur?",
+   "sec": [
+    "Ece kahvaltıyı okulda yapar.",
+    "Ece öğle yemeğini okulda yer.",
+    "Ece kahvaltıyı evde yapar.",
+    "Ece kahvaltı yapmaz."
+   ],
+   "a": "“I have breakfast at school.” diyor. Öğle yemeği evde.",
+   "zor": true
+  },
+  {
+   "s": "Elif’in gün şeridinde bir kutu boş. Boş kutuya hangisi uyar?",
+   "sec": [
+    "I have lunch.",
+    "I wake up.",
+    "I go to bed.",
+    "I get dressed."
+   ],
+   "a": "Okula gittikten sonra, eve gitmeden önce öğle yemeği yenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "I have breakfast.",
+     "I go to school.",
+     "?",
+     "I go home."
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört çocuk gecelerini anlatıyor. Kimin cümlesi hem doğru İngilizce hem de gece işidir?\n\nBaran: I go to bed at night.\nAzra: I go to bed in night.\nUmut: I go to school in the morning.\nNehir: I am go to bed at night.",
+   "sec": [
+    "Baran",
+    "Azra",
+    "Umut",
+    "Nehir"
+   ],
+   "a": "Azra at yerine in yazmış, Umut sabahı anlatmış, Nehir araya am koymuş.",
+   "zor": true
+  }
+ ]
+}

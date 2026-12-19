@@ -1,0 +1,928 @@
+{
+ "id": "3ing-07",
+ "ad": "My Body and Face (Vücudum ve Yüzüm)",
+ "simge": "👀",
+ "ozet": "Vücudunun ve yüzünün bölümlerini öğrenir, saçını, gözünü ve arkadaşını İngilizce anlatırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Aynaya bak! Gözlerin ne renk? Saçın düz mü, kıvırcık mı? Bu konuda kendini ve arkadaşını İngilizce anlatmayı öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "👀 👂 👃 🦷 🦶 💪"
+   },
+   "alt": "Gözler, kulak, burun, diş, ayak ve güçlü bir kol"
+  },
+  {
+   "t": "baslik",
+   "m": "Yüzümde neler var?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İngilizce",
+    "Türkçe",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "eye",
+     "göz",
+     "chin",
+     "çene"
+    ],
+    [
+     "ear",
+     "kulak",
+     "eyebrow",
+     "kaş"
+    ],
+    [
+     "nose",
+     "burun",
+     "eyelash",
+     "kirpik"
+    ],
+    [
+     "hair",
+     "saç",
+     "tooth",
+     "diş"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Bende var, onda var"
+  },
+  {
+   "t": "p",
+   "m": "Kendin için **I've got** deriz: **I've got brown eyes.** (Gözlerim kahverengi.) Bir erkek için **He's got**, bir kız için **She's got** deriz: **She's got curly hair.** (Saçı kıvırcık.)"
+  },
+  {
+   "t": "p",
+   "m": "Soru sorarken: **Have you got blue eyes?** (Mavi gözlerin var mı?) – Yes, I **have**. / No, I **haven't**. Bir kız için: **Has she got long hair?** (Saçı uzun mu?) – Yes, she **has**."
+  },
+  {
+   "t": "baslik",
+   "m": "Sürpriz sözcükler"
+  },
+  {
+   "t": "p",
+   "m": "Bazı sözcükler çok olunca **-s** almaz, içi değişir: one **tooth**, two **teeth** (diş, dişler); one **foot**, two **feet** (ayak, ayaklar)."
+  },
+  {
+   "t": "ornek",
+   "m": "Ada: What does he look like? (Nasıl görünüyor?)\nMert: He's tall and strong. (Uzun boylu ve güçlü.)\nAda: What's his hair like? (Saçı nasıl?)\nMert: He's got straight, black hair. (Saçı düz ve siyah.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Ben",
+      "parca": [
+       {
+        "m": "I've got",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "brown eyes",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "O (kız)",
+      "parca": [
+       {
+        "m": "She's got",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "curly hair",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "O (erkek)",
+      "parca": [
+       {
+        "m": "He's got",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "big feet",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "I've got brown eyes, She's got curly hair, He's got big feet cümleleri"
+  },
+  {
+   "t": "p",
+   "m": "İnsanın huyunu da anlatırız: Ece is **hardworking** and **happy**. (Ece çalışkan ve mutlu.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Herkesin saçı, gözü, boyu farklıdır ve hepsi güzeldir. Arkadaşını anlatırken hep nazik sözcükler seç: nice, strong, happy!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "💇",
+   "en": "hair",
+   "tr": "saç",
+   "c": "She's got long hair.",
+   "ct": "Onun saçı uzun."
+  },
+  {
+   "s": "👁️",
+   "en": "eye",
+   "tr": "göz",
+   "c": "I've got brown eyes.",
+   "ct": "Gözlerim kahverengi."
+  },
+  {
+   "s": "👂",
+   "en": "ear",
+   "tr": "kulak",
+   "c": "The rabbit has got long ears.",
+   "ct": "Tavşanın kulakları uzun."
+  },
+  {
+   "s": "👃",
+   "en": "nose",
+   "tr": "burun",
+   "c": "He's got a small nose.",
+   "ct": "Onun burnu küçük."
+  },
+  {
+   "s": "🧔",
+   "en": "chin",
+   "tr": "çene",
+   "c": "My chin is small.",
+   "ct": "Benim çenem küçük."
+  },
+  {
+   "s": "🤨",
+   "en": "eyebrow",
+   "tr": "kaş",
+   "c": "He's got black eyebrows.",
+   "ct": "Onun kaşları siyah."
+  },
+  {
+   "s": "👀",
+   "en": "eyelash",
+   "tr": "kirpik",
+   "c": "This is an eyelash.",
+   "ct": "Bu bir kirpik."
+  },
+  {
+   "s": "🦷",
+   "en": "tooth",
+   "tr": "diş",
+   "c": "A tooth is white.",
+   "ct": "Diş beyazdır."
+  },
+  {
+   "s": "🦶",
+   "en": "foot",
+   "tr": "ayak",
+   "c": "This is my foot.",
+   "ct": "Bu benim ayağım."
+  },
+  {
+   "s": "🐢",
+   "en": "back",
+   "tr": "sırt",
+   "c": "My bag is on my back.",
+   "ct": "Çantam sırtımda."
+  },
+  {
+   "s": "➰",
+   "en": "curly",
+   "tr": "kıvırcık",
+   "c": "Her hair is curly.",
+   "ct": "Onun saçı kıvırcık."
+  },
+  {
+   "s": "➖",
+   "en": "straight",
+   "tr": "düz",
+   "c": "I've got straight hair.",
+   "ct": "Saçım düz."
+  },
+  {
+   "s": "👱",
+   "en": "blonde",
+   "tr": "sarı (saç)",
+   "c": "She's got blonde hair.",
+   "ct": "Onun saçı sarı."
+  },
+  {
+   "s": "🦒",
+   "en": "tall",
+   "tr": "uzun boylu",
+   "c": "My friend is tall.",
+   "ct": "Arkadaşım uzun boylu."
+  },
+  {
+   "s": "💪",
+   "en": "strong",
+   "tr": "güçlü",
+   "c": "My dad is strong.",
+   "ct": "Babam güçlü."
+  },
+  {
+   "s": "📚",
+   "en": "hardworking",
+   "tr": "çalışkan",
+   "c": "Ece is hardworking.",
+   "ct": "Ece çalışkan."
+  },
+  {
+   "s": "😊",
+   "en": "happy",
+   "tr": "mutlu",
+   "c": "I'm happy today.",
+   "ct": "Bugün mutluyum."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Canavar çizelim",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Komik bir canavar çizeceğiz. Cümleyi oku, gördüğünü çiz!"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "It's got **three eyes**. (Üç gözü var.)",
+      "It's got **a big nose**. (Kocaman bir burnu var.)",
+      "It's got **one tooth**. (Tek dişi var.)",
+      "It's got **four feet**. (Dört ayağı var.)"
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Canavarımız",
+      "veri": [
+       [
+        "eyes",
+        3
+       ],
+       [
+        "nose",
+        1
+       ],
+       [
+        "teeth",
+        1
+       ],
+       [
+        "feet",
+        4
+       ]
+      ]
+     },
+     "alt": "Canavarın göz, burun, diş ve ayak sayısını gösteren grafik"
+    },
+    {
+     "t": "p",
+     "m": "Canavar bir kişi değil. Bu yüzden he ya da she yerine **it** deriz: It's got curly green hair! (Kıvırcık yeşil saçı var!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Çizdiğin canavarı bir arkadaşına anlat. Bakmadan aynısını çizebilecek mi?"
+    }
+   ],
+   "soru": {
+    "s": "“It's got four feet.” Canavarın kaç ayağı var?",
+    "sec": [
+     "dört",
+     "üç",
+     "bir"
+    ],
+    "a": "Four dört, feet ayaklar demektir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kim bu?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Zeynep ile Yusuf “Kim bu?” oyunu oynuyor. Yusuf sınıftan bir arkadaşını aklında tuttu."
+    },
+    {
+     "t": "ornek",
+     "m": "Zeynep: Is it a girl? (Bir kız mı?)\nYusuf: Yes. (Evet.)\nZeynep: Has she got curly hair? (Saçı kıvırcık mı?)\nYusuf: No, she hasn't. She's got straight hair. (Hayır. Saçı düz.)\nZeynep: Has she got green eyes? (Gözleri yeşil mi?)\nYusuf: Yes, she has! (Evet!)"
+    },
+    {
+     "t": "p",
+     "m": "Zeynep bir daha soruyor: “Is she tall?” (Uzun boylu mu?) Yusuf: “Yes, she is.” (Evet.) Zeynep buldu: “It's Nehir!” (Bu Nehir!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "👧 💚 👀 ❓"
+     },
+     "alt": "Yeşil gözlü bir kızı bulma oyunu"
+    },
+    {
+     "t": "ipucu",
+     "m": "Bu oyunu evde oyna. Sorularına Has he got…? ya da Has she got…? diye başla."
+    }
+   ],
+   "soru": {
+    "s": "Nehir'in saçı nasıl?",
+    "sec": [
+     "straight",
+     "curly",
+     "blonde"
+    ],
+    "a": "Yusuf “She's got straight hair.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçeyle yan yana",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Gözlerim kahverengi.” deriz. İngilizcede çoğu zaman “Bende kahverengi gözler var.” gibi söylenir: **I've got** brown eyes."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Gözlerim mavi.",
+       "**I've got** blue eyes."
+      ],
+      [
+       "Saçı uzun. (kız)",
+       "**She's got** long hair."
+      ],
+      [
+       "Saçı kısa. (erkek)",
+       "**He's got** short hair."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "**Hair** sözcüğü sayılmaz, tek parça gibidir. “Hairs” demeyiz, önüne a da koymayız: She's got long hair."
+    },
+    {
+     "t": "ipucu",
+     "m": "Diş ve ayak için kısa bir tekerleme söyle: one tooth, two teeth, one foot, two feet! İki o gider, yerine iki e gelir."
+    }
+   ],
+   "soru": {
+    "s": "“Kıvırcık saçım var.” nasıl denir?",
+    "sec": [
+     "I've got curly hair.",
+     "I've got a curly hairs.",
+     "I'm curly hair."
+    ],
+    "a": "Bende var = I've got. Hair için a ve -s kullanılmaz."
+   }
+  }
+ ],
+ "derin": [
+  "**She's** sözcüğüne dikkat et, iki ayrı anlamı olabilir. She's tall derken “She is” demektir. She's got long hair derken “She has” demektir. Arkasında **got** görürsen has olduğunu anlarsın.",
+  "Neden teeth ve feet? Çok eski İngilizcede bazı sözcükler çoğul olurken içindeki ses değişirdi. Sözcüklerin çoğu zamanla -s almaya başladı, ama birkaç tanesi eski hâliyle kaldı. Foot ve tooth onlardandır.",
+  "**Eyebrow** ve **eyelash** sözcüklerinin ikisi de **eye** (göz) ile başlar. Çünkü ikisi de gözün komşusudur: kaş gözün üstünde, kirpik gözün kenarındadır. Bir sözcük sana üç sözcük öğretti!",
+  "**Tall** insanlar ve ağaçlar gibi yukarı doğru uzun şeyler için kullanılır: a tall girl. Saç için ise **long** deriz: long hair. Türkçede ikisine de “uzun” dediğimiz için karıştırmak kolaydır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Kerem'in gözleri yeşil.” cümlesini kuralım.",
+   "adimlar": [
+    "Kerem bir erkek: He",
+    "Onda var = He's got",
+    "Yeşil gözler = green eyes"
+   ],
+   "sonuc": "He's got green eyes."
+  },
+  {
+   "soru": "“I've got two foots.” cümlesini düzeltelim.",
+   "adimlar": [
+    "Two iki demek, yani çok.",
+    "Foot sözcüğü -s almaz, içi değişir.",
+    "foot → feet"
+   ],
+   "sonuc": "I've got two feet. (İki ayağım var.)"
+  },
+  {
+   "soru": "Boşluğu dolduralım: “____ she got blonde hair? – Yes, she has.”",
+   "adimlar": [
+    "Cevapta has var.",
+    "She ile has kullanılır.",
+    "Soruda has başa gelir."
+   ],
+   "sonuc": "Has she got blonde hair? (Saçı sarı mı?)"
+  },
+  {
+   "soru": "Oku: “This is my friend, Umut. He's tall. He's got curly black hair and brown eyes. He's hardworking.” Umut nasıl biri?",
+   "adimlar": [
+    "He's tall: Uzun boylu.",
+    "Curly black hair: kıvırcık siyah saç.",
+    "Brown eyes: kahverengi gözler.",
+    "Hardworking: çalışkan."
+   ],
+   "sonuc": "Uzun boylu, kıvırcık siyah saçlı, kahverengi gözlü ve çalışkan."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I'm got blue eyes.”",
+   "dogru": "“Bende var” demek için **I've** got gerekir: **I've got** blue eyes."
+  },
+  {
+   "yanlis": "“She have got long hair.”",
+   "dogru": "She ve he ile **has** kullanılır: She **has got** long hair."
+  },
+  {
+   "yanlis": "“two tooths, two foots”",
+   "dogru": "Bu iki sözcüğün içi değişir: two **teeth**, two **feet**."
+  },
+  {
+   "yanlis": "“He's got long.” (uzun boylu demek isterken)",
+   "dogru": "Boy için **tall** deriz: He's **tall**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimde ne var?",
+   "sec": [
+    "an ear",
+    "an eye",
+    "a nose",
+    "a foot"
+   ],
+   "a": "Kulak = an ear.",
+   "r": {
+    "tur": "emoji",
+    "m": "👂"
+   }
+  },
+  {
+   "s": "“Nose” ne demektir?",
+   "sec": [
+    "burun",
+    "çene",
+    "göz",
+    "kaş"
+   ],
+   "a": "Nose, burun demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👃"
+   }
+  },
+  {
+   "s": "“Tooth” hangisidir?",
+   "sec": [
+    "🦷",
+    "🦶",
+    "👁️",
+    "👂"
+   ],
+   "a": "Tooth, diş demektir."
+  },
+  {
+   "s": "“Güçlü” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "strong",
+    "curly",
+    "happy",
+    "blonde"
+   ],
+   "a": "Güçlü = strong.",
+   "r": {
+    "tur": "emoji",
+    "m": "💪"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I've ____ brown eyes.”",
+   "sec": [
+    "got",
+    "get",
+    "am",
+    "is"
+   ],
+   "a": "“Bende var” = I've got."
+  },
+  {
+   "s": "“She's got curly hair.” ne demektir?",
+   "sec": [
+    "Saçı kıvırcık.",
+    "Saçı düz.",
+    "Saçı sarı.",
+    "Saçı kısa."
+   ],
+   "a": "Curly, kıvırcık demektir."
+  },
+  {
+   "s": "Ayakkabıyı nereye giyeriz?\n“on my ____”",
+   "sec": [
+    "feet",
+    "teeth",
+    "ears",
+    "eyes"
+   ],
+   "a": "Feet, ayaklar demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👟 👟"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Can is a boy. ____ got short hair.”",
+   "sec": [
+    "He's",
+    "She's",
+    "I've",
+    "They've"
+   ],
+   "a": "Erkek için He's got deriz."
+  },
+  {
+   "s": "Oku: “This is Defne. She's got blonde hair and blue eyes. She's tall.”\nHangisi Defne için doğrudur?",
+   "sec": [
+    "Saçı sarı, gözleri mavi.",
+    "Saçı mavi, gözleri sarı.",
+    "Saçı siyah, gözleri mavi.",
+    "Saçı sarı, gözleri yeşil."
+   ],
+   "a": "Blonde hair sarı saç, blue eyes mavi gözler demektir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAli: Have you got green eyes?\nEce: ____ I've got brown eyes.",
+   "sec": [
+    "No, I haven't.",
+    "Yes, I have.",
+    "No, she hasn't.",
+    "Yes, he has."
+   ],
+   "a": "Ece'nin gözleri kahverengi. Demek ki cevap “Hayır”.",
+   "zor": true
+  },
+  {
+   "s": "Canavarı anlatan grafiğe bak. Hangi cümle doğrudur?",
+   "sec": [
+    "It's got five teeth.",
+    "It's got five eyes.",
+    "It's got two feet.",
+    "It's got three ears."
+   ],
+   "a": "Teeth sütunu 5'i gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Canavar",
+    "veri": [
+     [
+      "eyes",
+      3
+     ],
+     [
+      "teeth",
+      5
+     ],
+     [
+      "feet",
+      4
+     ],
+     [
+      "ears",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran yazmış: “She have got straight hair.” Doğrusu hangisidir?",
+   "sec": [
+    "She has got straight hair.",
+    "She is got straight hair.",
+    "She got have straight hair.",
+    "She's have got straight hair."
+   ],
+   "a": "She ile has kullanılır: She has got.",
+   "zor": true
+  },
+  {
+   "s": "“Kaş” sözcüğünün İngilizcesi hangisidir?",
+   "sec": [
+    "eyebrow",
+    "eyelash",
+    "chin",
+    "back"
+   ],
+   "a": "Kaş = eyebrow. Eyelash kirpiktir."
+  },
+  {
+   "s": "Çanta nerede?\n“My school bag is on my back.”",
+   "sec": [
+    "sırtımda",
+    "ayağımda",
+    "başımda",
+    "elimde"
+   ],
+   "a": "Back, sırt demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 🧒"
+   }
+  },
+  {
+   "s": "“Happy” olan yüz hangisidir?",
+   "sec": [
+    "😊",
+    "😢",
+    "😠",
+    "😴"
+   ],
+   "a": "Happy, mutlu demektir."
+  },
+  {
+   "s": "Yüzümüzün en altında hangisi vardır?",
+   "sec": [
+    "chin",
+    "nose",
+    "eyebrow",
+    "eye"
+   ],
+   "a": "Chin, çenedir. Ağzın altındadır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“one foot, two ____”",
+   "sec": [
+    "feet",
+    "foots",
+    "foot",
+    "feets"
+   ],
+   "a": "Foot sözcüğünün içi değişir: feet.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦶 🦶"
+   }
+  },
+  {
+   "s": "“What's her hair like?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "It's long and straight.",
+    "It's on the desk.",
+    "She's eight.",
+    "It's Monday."
+   ],
+   "a": "Soru “Saçı nasıl?” diyor."
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "I've got black hair.",
+    "I've got a black hairs.",
+    "I'm got black hair.",
+    "I've black got hair."
+   ],
+   "a": "Hair için a ve -s kullanmayız."
+  },
+  {
+   "s": "Zürafa için hangi sözcük en uygundur?",
+   "sec": [
+    "tall",
+    "curly",
+    "blonde",
+    "straight"
+   ],
+   "a": "Zürafa uzun boyludur: tall.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦒"
+   }
+  },
+  {
+   "s": "Tabloyu oku:\nAda – curly hair, brown eyes\nEce – straight hair, green eyes\nNehir – curly hair, green eyes\n“I've got curly hair and green eyes.” diyen kim?",
+   "sec": [
+    "Nehir",
+    "Ada",
+    "Ece",
+    "Ada ve Ece"
+   ],
+   "a": "Hem curly hair hem green eyes yalnız Nehir'in satırındadır.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. He's got short, brown hair.\nII. What's his hair like?\nIII. Oh, it's Kerem!",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "III – I – II",
+    "II – III – I"
+   ],
+   "a": "Önce soru, sonra ipucu, en son tahmin gelir.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “My friend Yusuf helps his mum. He reads books and does his homework every day.”\nYusuf için hangi sözcük en uygundur?",
+   "sec": [
+    "hardworking",
+    "curly",
+    "blonde",
+    "straight"
+   ],
+   "a": "Ödevini yapan ve yardım eden çocuk çalışkandır: hardworking.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 📚 🧹"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dişçi soruyor: “How many teeth have you got?” Umut'un yirmi dört dişi var. Ne der?",
+   "sec": [
+    "I've got twenty-four teeth.",
+    "I've got twenty-four tooth.",
+    "I'm twenty-four teeth.",
+    "I've got forty-two teeth."
+   ],
+   "a": "Tooth çoğul olunca teeth olur. 24 = twenty-four.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍⚕️ 🦷 👦"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Hair” ne demektir?",
+   "sec": [
+    "saç",
+    "kulak",
+    "sırt",
+    "diş"
+   ],
+   "a": "Hair, saç demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💇‍♀️"
+   }
+  },
+  {
+   "s": "“Düz saç” nasıl denir?",
+   "sec": [
+    "straight hair",
+    "curly hair",
+    "long hair",
+    "blonde hair"
+   ],
+   "a": "Düz = straight."
+  },
+  {
+   "s": "Görmek için neyimizi kullanırız?",
+   "sec": [
+    "eyes",
+    "ears",
+    "teeth",
+    "feet"
+   ],
+   "a": "Gözlerimizle görürüz: eyes.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌈 ❓"
+   }
+  },
+  {
+   "s": "“Eyelash” nerededir?",
+   "sec": [
+    "gözün kenarında",
+    "ayağın altında",
+    "çenenin altında",
+    "sırtta"
+   ],
+   "a": "Eyelash, kirpiktir. Gözün kenarında bulunur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ he got brown hair? – Yes, he has.”",
+   "sec": [
+    "Has",
+    "Have",
+    "Is",
+    "Are"
+   ],
+   "a": "He ile has kullanılır. Cevapta da has var."
+  },
+  {
+   "s": "“He's tall and strong.” ne demektir?",
+   "sec": [
+    "Uzun boylu ve güçlü.",
+    "Uzun boylu ve mutlu.",
+    "Çalışkan ve güçlü.",
+    "Kısa boylu ve güçlü."
+   ],
+   "a": "Tall uzun boylu, strong güçlü demektir."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: got / big / She's / eyes",
+   "sec": [
+    "She's got big eyes.",
+    "She's big got eyes.",
+    "She's got eyes big.",
+    "Big she's got eyes."
+   ],
+   "a": "She's got + nasıl + ne: She's got big eyes.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👀"
+   }
+  },
+  {
+   "s": "“Have you got a small nose?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "Yes, I have.",
+    "Yes, I am.",
+    "Yes, she has.",
+    "Yes, it is."
+   ],
+   "a": "Soru have ile başlıyor, sana soruluyor: Yes, I have."
+  },
+  {
+   "s": "Oku: “I'm an animal. I've got long ears. I've got four feet. I've got strong back legs. I jump!” (back legs = arka bacaklar, jump = zıplamak)\nBu hangi hayvan?",
+   "sec": [
+    "🐇",
+    "🐟",
+    "🐍",
+    "🐦"
+   ],
+   "a": "Uzun kulaklı, dört ayaklı ve zıplayan hayvan tavşandır.",
+   "zor": true
+  },
+  {
+   "s": "Mert kardeşini anlatıyor: “My sister is little. She's got curly hair. She's got two teeth. She's happy.”\nHangisi **yanlıştır**?",
+   "sec": [
+    "Kardeşinin saçı düz.",
+    "Kardeşinin iki dişi var.",
+    "Kardeşi mutlu.",
+    "Kardeşi küçük."
+   ],
+   "a": "Curly kıvırcık demektir. Saçı düz değil.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 😊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Aynı kişi için iki ipucu: “She isn't tall. She hasn't got long hair.”\nBu kız hangisi olabilir?",
+   "sec": [
+    "Boyu kısa, saçı kısa",
+    "Boyu uzun, saçı kısa",
+    "Boyu kısa, saçı uzun",
+    "Boyu uzun, saçı uzun"
+   ],
+   "a": "Isn't tall uzun boylu değil, hasn't got long hair saçı uzun değil demektir.",
+   "zor": true
+  },
+  {
+   "s": "Azra iki cümle yazdı:\nI. He's got strong.\nII. He's got straight hair.\nHangisi doğrudur?",
+   "sec": [
+    "Yalnız II",
+    "Yalnız I",
+    "I ve II",
+    "İkisi de yanlış"
+   ],
+   "a": "“Güçlü” için He's strong deriz. II. cümle doğrudur.",
+   "zor": true
+  }
+ ]
+}
