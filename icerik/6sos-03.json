@@ -1,0 +1,892 @@
+{
+ "id": "6sos-03",
+ "ad": "Toplumsal Sorunlara Çözüm",
+ "simge": "🧩",
+ "ozet": "Bir toplumsal sorunu nasıl fark eder, nedenlerini araştırır ve çözüm için nasıl müzakere ederiz?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Okul çıkışında kaldırıma park eden arabalar yüzünden bebek arabalı bir anne yola inmek zorunda kalıyor. Yarın başka biri, öbür gün sen de aynı durumu yaşayabilirsin. Bu, yalnız o annenin sorunu mu?"
+  },
+  {
+   "t": "baslik",
+   "m": "Toplumsal sorun nedir?"
+  },
+  {
+   "t": "p",
+   "m": "**Toplumsal sorun**, birçok insanı etkileyen ve çözümü için ortak çaba gereken sorundur. Kalemini evde unutman **kişisel** bir sorundur. Mahalledeki çocukların güvenli oyun alanının olmaması ise toplumsaldır. Trafik güvenliği, su israfı, çevre kirliliği, akran zorbalığı, engellilerin ulaşım güçlükleri bunlara örnektir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sor",
+    "Evet ise",
+    "Hayır ise"
+   ],
+   "sat": [
+    [
+     "Birçok kişiyi etkiliyor mu?",
+     "Toplumsal olabilir",
+     "Kişisel olabilir"
+    ],
+    [
+     "Çözüm için birlikte çalışmak gerekiyor mu?",
+     "Toplumsal soruna işaret eder",
+     "Tek kişi çözebilir"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Nedenini bulmadan çözme"
+  },
+  {
+   "t": "p",
+   "m": "Görünen şey çoğu zaman **sonuçtur**. Parktaki çöpler sonuçtur. **Neden** ise kutu azlığı, kutuların geç boşaltılması ya da alışkanlıklar olabilir. Bir sorunun çoğunlukla birden çok nedeni vardır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorunu fark et",
+     "Nedenleri araştır",
+     "Farklı görüşleri dinle",
+     "Çözüm önerileri geliştir",
+     "Eleştirilerle düzelt",
+     "Savun ve uygula"
+    ]
+   },
+   "alt": "Toplumsal soruna çözüm bulmanın altı adımı"
+  },
+  {
+   "t": "p",
+   "m": "Aynı soruna insanlar farklı yerden bakar; buna **bakış açısı** denir. Kaldırım sorununda yaya “Yürüyemiyorum”, sürücü “Park yeri yok”, esnaf “Müşterim nereye yanaşacak?” der. Hepsini dinlemek, kimseyi unutmayan bir çözüme götürür. Dinlemek, söylenen her şeyi doğru kabul etmek demek değildir."
+  },
+  {
+   "t": "baslik",
+   "m": "Müzakere"
+  },
+  {
+   "t": "p",
+   "m": "**Müzakere**, farklı görüşteki kişilerin konuşarak ortak bir çözüm aramasıdır. Amaç karşıdakini yenmek değil, **uzlaşmaktır**. Uzlaşma, tarafların kabul edebileceği ortak bir noktada buluşmasıdır. Müzakerede herkes sırayla konuşur, kişiyi değil **düşünceyi** eleştirir, önerisini **gerekçeyle** savunur."
+  },
+  {
+   "t": "p",
+   "m": "İyi bir öneri dört soruyu geçer: **Uygulanabilir mi?** Gücümüz ve kaynağımız yeter mi? **Sürdürülebilir mi?** Yarın da sürer mi? **Topluma yararlı mı?** **Özgün mü?** Yani bu soruna göre düşünülmüş mü?"
+  },
+  {
+   "t": "ornek",
+   "m": "Baran’ın sınıfı su israfını konuştu. İlk öneri: “Musluklara nöbetçi koyalım.” Eleştiri: “Kim her teneffüs bekleyecek?” Düzeltilmiş öneri: “Damlatan musluklar listelenip okul yönetimine bildirilsin, lavabolara hatırlatma afişi asılsın.” Öneri eleştiriyle güçlendi."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🗣️ ➕ 👂 ➕ 💡 ➡️ 🤝"
+   },
+   "alt": "Konuşma, dinleme ve fikir birleşince uzlaşma oluşur"
+  },
+  {
+   "t": "ipucu",
+   "m": "Önerini savunurken şu kalıbı kullan: “Önerim ... **Çünkü** ... **Kanıtım** ... **Zayıf yanı** ..., bunu da ... ile gidereceğiz.”"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Balık kılçığı çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boş bir kâğıda balığın başını çiz ve içine sorunu yaz: “Parkta çöp birikiyor.” Baştan geriye uzun bir omurga çek. Omurgaya bağlanan her kılçığa bir **neden grubu** yaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kılçık",
+      "Olası neden"
+     ],
+     "sat": [
+      [
+       "İnsan",
+       "Çöpü yere atma alışkanlığı"
+      ],
+      [
+       "Araç-gereç",
+       "Çöp kutusunun az olması"
+      ],
+      [
+       "Düzen",
+       "Kutuların seyrek boşaltılması"
+      ],
+      [
+       "Bilgi",
+       "Uyarı levhasının bulunmaması"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi her kılçığın karşısına o nedene uyan bir çözüm yaz. Kutu azsa afiş tek başına yetmez; kutu gerekir. Alışkanlık sorunsa yalnız kutu koymak da yetmeyebilir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Neden: kutu az",
+       "Çözüm: kutu isteği için başvuru",
+       "Kontrol: bir ay sonra say"
+      ]
+     },
+     "alt": "Bir nedenden çözüme ve kontrole giden yol"
+    },
+    {
+     "t": "p",
+     "m": "Kılçıklar sana şunu gösterir: Balığın başına, yani görünen soruna doğrudan vurmak yerine kılçıkları tek tek ele alırsın."
+    }
+   ],
+   "soru": {
+    "s": "Balık kılçığında “kutular seyrek boşaltılıyor” hangi kılçığa yazılır?",
+    "sec": [
+     "Düzen",
+     "İnsan",
+     "Bilgi"
+    ],
+    "a": "Boşaltma sıklığı, işin nasıl planlandığıyla yani düzenle ilgilidir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sahadaki anlaşmazlık",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Mahallede tek bir açık alan vardı. Futbolcular akşamüstü oynamak istiyor, küçükler top gelecek diye korkuyor, yaşlılar da banklarda sessizlik arıyordu. İlk gün herkes aynı anda konuştu ve hiçbir şey değişmedi."
+    },
+    {
+     "t": "p",
+     "m": "Azra bir kural önerdi: “Elinde kalem olan konuşsun.” Kalem dolaştı. Futbolcular “Okuldan sonra başka yerimiz yok.” dedi. Küçükler “Saat beşte eve dönüyoruz.” dedi. Yaşlılar “Asıl gürültü akşam yemeği saatinde.” dedi."
+    },
+    {
+     "t": "p",
+     "m": "O anda çözüm kendini gösterdi. 16.00-17.00 küçüklerin, 17.00-18.30 futbolcuların olacaktı. Yemek saatinde saha sessiz kalacaktı. Futbolcular biraz süreden, küçükler geç saatten vazgeçti."
+    },
+    {
+     "t": "p",
+     "m": "İki hafta sonra yeniden toplandılar. Yağmurlu günlerde düzen bozulmuştu, çizelgeye bir madde eklediler. Çözüm bir kez bulunup bırakılan bir şey değildi; izlenip düzeltiliyordu."
+    }
+   ],
+   "soru": {
+    "s": "Anlaşmayı en çok ne kolaylaştırdı?",
+    "sec": [
+     "Herkesin ihtiyacının dinlenmesi",
+     "En kalabalık grubun karar vermesi",
+     "Sahanın futbolculara bırakılması"
+    ],
+    "a": "İhtiyaç saatleri öğrenilince alanı zaman dilimlerine bölmek mümkün oldu."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kanada’dan bir yol: eylem planı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada’nın Ontario eyaletinin 2018 tarihli programında 5. sınıfta öğrenciler bir sorun seçer, bu konudaki **farklı görüşleri araştırır** ve çözüm için bir **eylem planı** yazar. Aynı yolu biz de izleyelim."
+    },
+    {
+     "t": "p",
+     "m": "Sorunumuz: Okulun önünde yaya geçidi çizgisi silinmiş. Önce üç kişiye sorarız: bir öğrenci, bir servis sürücüsü, bir esnaf. Sonra plan yaparız."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ne yapılacak?",
+      "Kim?",
+      "Ne zaman?"
+     ],
+     "sat": [
+      [
+       "Geçidin fotoğrafını çekmek",
+       "Elif ve velisi",
+       "Pazartesi"
+      ],
+      [
+       "Belediyeye dilekçe yazmak",
+       "Sınıf, öğretmenle",
+       "Çarşamba"
+      ],
+      [
+       "Yanıtı izlemek",
+       "Kerem",
+       "Bir ay boyunca"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Eylem planı bir dilekten farklıdır. “Geçit boyansa keşke” bir dilektir. Plan ise **kimin, neyi, ne zaman** yapacağını söyler. Bu yüzden planın yürüyüp yürümediği kontrol edilebilir."
+    }
+   ],
+   "soru": {
+    "s": "Aşağıdakilerden hangisi eylem planına yazılmaya uygundur?",
+    "sec": [
+     "Çarşamba günü sınıfça dilekçe yazılacak.",
+     "Keşke yollar daha güvenli olsa.",
+     "Trafik çok önemli bir konudur."
+    ],
+    "a": "Plan maddesi yapılacak işi, yapanı ve zamanı belirtir."
+   }
+  }
+ ],
+ "derin": [
+  "Bir sorun hakkında herkes aynı şeyi düşünseydi müzakereye gerek kalmazdı. Farklı görüş çoğu zaman kötü niyetten değil, farklı deneyimden doğar. Tekerlekli sandalye kullanan biri, senin hiç fark etmediğin üç santimlik kaldırım çıkıntısını her gün fark eder. Onu dinlemek, sorunun görünmeyen yanını görmektir.",
+  "Neden ile bahane karıştırılabilir. “Kutu yoktu” bir neden olabilir ama çöpü yere atmayı haklı yapmaz. Araştırmanın amacı suçlu bulmak değil, sorunun tekrarlanmasını önlemektir. Bu yüzden “Kim yaptı?” sorusundan önce “Neden sürekli oluyor?” diye sormak daha çok işe yarar.",
+  "Her çözümün bir bedeli vardır: zaman, para, emek ya da alışkanlıktan vazgeçmek. Yeni bir park güzel bir fikirdir ama yer ve bütçe ister. Onun yanında daha küçük bir adım, örneğin okul bahçesinin hafta sonu açılması, hemen uygulanabilir. İyi müzakereci, büyük hedefle küçük adımı birlikte düşünür.",
+  "Uzlaşma her zaman ortadan ikiye bölmek değildir. İki kişi tek portakal için tartışıyorsa yarısını almak akla ilk gelen yoldur. Oysa biri suyunu, öbürü kabuğunu keki için istiyorsa ikisi de istediğinin tamamını alabilir. “Ne istiyorsun?” yanında “Neden istiyorsun?” diye sormak bu yolu açar."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Defterimi evde unuttum” ile “Okul yolunda kaldırım yok” durumlarından hangisi toplumsal sorundur?",
+   "adimlar": [
+    "Kimleri etkiliyor? Defter: bir kişi. Kaldırım: yolu kullanan herkes.",
+    "Çözüm için kim gerekir? Defter: kendim. Kaldırım: mahalleli ve belediye."
+   ],
+   "sonuc": "Kaldırımın olmaması toplumsal sorundur."
+  },
+  {
+   "soru": "Kantinde uzun kuyruk oluyor. “Öğrenciler sabırlı olsun.” önerisini değerlendir ve geliştir.",
+   "adimlar": [
+    "Nedeni araştır: Herkes ilk teneffüste gidiyor, tek kasa var.",
+    "Öneriyi ölç: Sabır istemek nedeni ortadan kaldırmıyor.",
+    "Geliştir: Sınıflar için teneffüs sırası, bir de ikinci sıra çizgisi.",
+    "Zayıf yanı düşün: Sırası geç olan acıkabilir; sıra her hafta değişsin."
+   ],
+   "sonuc": "Daha iyi öneri: haftalık değişen teneffüs sırası ve düzenli kuyruk çizgisi."
+  },
+  {
+   "soru": "Parkın ışıkları gece geç saate kadar yanıyor. Yürüyüş yapanlar ışık istiyor, yakındaki evler uyuyamıyor. Müzakereyle bir çözüm bul.",
+   "adimlar": [
+    "İhtiyaçları yaz: yürüyenler güvenlik, komşular uyku istiyor.",
+    "Ortak noktayı ara: Işığın yalnız yola vurması iki ihtiyaca da uyar.",
+    "Öneri: Lambalar yere dönük olsun, 23.00’ten sonra yarısı sönsün.",
+    "Gerekçe ve kontrol: Bir ay denensin, iki tarafa yeniden sorulsun."
+   ],
+   "sonuc": "Yere dönük ve gece azalan ışık, iki tarafın temel ihtiyacını da karşılar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Canımı sıkan her şey toplumsal sorundur.",
+   "dogru": "Toplumsal sorun birçok kişiyi etkiler ve ortak çaba ister. Yalnız seni ilgilendiren sorun kişiseldir."
+  },
+  {
+   "yanlis": "Müzakere, tartışmayı kazanmaktır.",
+   "dogru": "Müzakerenin amacı uzlaşmaktır. Taraflar dinler, gerekçe sunar ve ortak çözüm arar."
+  },
+  {
+   "yanlis": "Bir sorunun tek nedeni vardır, onu bulunca iş biter.",
+   "dogru": "Sorunların çoğunlukla birden çok nedeni vardır. Çözüm de birkaç adım içerebilir."
+  },
+  {
+   "yanlis": "Önerim eleştirildiyse reddedilmiştir.",
+   "dogru": "Eleştiri önerinin zayıf yanını gösterir. Düzeltilen öneri çoğu zaman ilkinden güçlü olur."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Birçok insanı etkileyen ve ortak çabayla çözülen soruna ne denir?",
+   "sec": [
+    "Toplumsal sorun",
+    "Kişisel sorun",
+    "Aile sırrı",
+    "Doğa olayı"
+   ],
+   "a": "Tanımda iki özellik vardır: çok kişiyi etkilemesi ve ortak çaba gerektirmesi."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **kişisel** bir sorundur?",
+   "sec": [
+    "Deniz’in spor ayakkabısını evde unutması",
+    "Mahallede temiz su kesintilerinin sürmesi",
+    "Okul yolunda yaya geçidi olmaması",
+    "Derenin atıklarla kirlenmesi"
+   ],
+   "a": "Ayakkabıyı unutmak yalnız Deniz’i etkiler ve kendisi çözebilir."
+  },
+  {
+   "s": "Farklı görüşteki kişilerin konuşarak ortak çözüm aramasına ne denir?",
+   "sec": [
+    "Müzakere",
+    "Rekabet",
+    "Reklam",
+    "Sıralama"
+   ],
+   "a": "Müzakerede taraflar konuşur, dinler ve uzlaşma arar."
+  },
+  {
+   "s": "Bir sorunu çözmeye başlarken ilk adım hangisidir?",
+   "sec": [
+    "Sorunu fark edip tanımlamak",
+    "Çözümü herkesin önünde savunmak",
+    "Uygulamanın sonucunu kontrol etmek",
+    "Seçilen öneriyi uygulamak"
+   ],
+   "a": "Ne olduğunu bilmediğimiz sorunun nedenini de çözümünü de bulamayız."
+  },
+  {
+   "s": "Parkta biriken çöpler için hangisi bir **neden** olabilir?",
+   "sec": [
+    "Çöp kutularının yetersiz olması",
+    "Parkın kötü kokmaya başlaması",
+    "Sineklerin parkta çoğalması",
+    "Ailelerin artık parka gelmemesi"
+   ],
+   "a": "Kutu azlığı çöp birikmesine yol açar. Diğerleri çöp birikince ortaya çıkan sonuçlardır."
+  },
+  {
+   "s": "Akıştaki soru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "Farklı görüşleri dinle",
+    "Öneriyi hemen uygula",
+    "Suçluyu ilan et",
+    "Konuyu kapat"
+   ],
+   "a": "Öneri geliştirmeden önce sorundan etkilenenlerin görüşleri alınır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorunu fark et",
+     "Nedenleri araştır",
+     "?",
+     "Öneri geliştir"
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi müzakereye uygundur?",
+   "sec": [
+    "“Önerini anladım, ancak maliyeti yüksek olabilir.”",
+    "“Sen bu işlerden zaten hiç anlamazsın ki.”",
+    "“Ben böyle istiyorum, bu konu burada kapandı.”",
+    "“Sözünü bitirmeni bekleyemem, acelem var.”"
+   ],
+   "a": "Bu cümle kişiyi değil öneriyi ve gerekçeyle eleştiriyor."
+  },
+  {
+   "s": "“Yaşlıların da kullanabilmesi için yazıları büyük yapalım.” diyen öğrenci neyi dikkate almıştır?",
+   "sec": [
+    "Başkalarının bakış açısını",
+    "Yalnız kendi beğenisini",
+    "Yarışmayı kazanmayı",
+    "Afişin kısa sürede bitmesini"
+   ],
+   "a": "Öğrenci afişi okuyacak yaşlıların ihtiyacını düşünmüştür."
+  },
+  {
+   "s": "Çöpler için dört öneri var. “Nedene yönelik, uygulanabilir ve sürdürülebilir” ölçütünü en iyi hangisi karşılar?\nSayım notu: Kutular her akşam taşıyor.",
+   "sec": [
+    "Kutuların daha sık boşaltılması için başvurmak",
+    "Parkı bir yıl boyunca herkese kapalı tutmak",
+    "Parktaki her kutunun başına bir görevli koymak",
+    "Parktan geçmeyip çöpleri görmemek"
+   ],
+   "a": "Not, sorunun kutuların taşması olduğunu gösteriyor. Sık boşaltma bu nedene uygun ve sürdürülebilirdir.",
+   "zor": true
+  },
+  {
+   "s": "Servis durağındaki kavga için üç görüş:\nEce: “Sıra çizgisi yok.”\nKaan: “Servis hep geç kalıyor, herkes acele ediyor.”\nNil: “Dün Mert’in çantası düştü.”\nHangileri kavganın sürekli olmasının **nedenini** açıklamaya çalışıyor?",
+   "sec": [
+    "Ece ve Kaan",
+    "Yalnız Nil",
+    "Ece ve Nil",
+    "Kaan ve Nil"
+   ],
+   "a": "Ece ile Kaan tekrar eden nedenlerden söz ediyor. Nil ise bir günlük olayı anlatıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf “Okulda en çok hangi sorunu çözelim?” anketi yaptı. 40 öğrenciden her biri bir yanıt seçti. Grafiğe göre hangisi **söylenemez**?",
+   "sec": [
+    "Gürültü sorununu çözmek en kolayıdır.",
+    "En çok seçilen sorun su israfıdır.",
+    "Gürültüyü 12 öğrenci seçmiştir.",
+    "Zorbalık, çöpten daha çok seçilmiştir."
+   ],
+   "a": "Grafik kaç kişinin seçtiğini gösterir; çözümün kolaylığı hakkında bilgi vermez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Seçilen sorun",
+    "veri": [
+     [
+      "Su israfı",
+      14
+     ],
+     [
+      "Gürültü",
+      12
+     ],
+     [
+      "Zorbalık",
+      9
+     ],
+     [
+      "Çöp",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un önerisi: “Bisiklet yolu yapılsın.”\nZeynep: “Yol çok dar, araçlar nasıl geçecek?”\nAşağıdaki yanıtlardan hangisi Umut’un önerisini **güçlendirir**?",
+   "sec": [
+    "“Haklısın, paralel sokak daha geniş; yolu oraya önerelim.”",
+    "“Araçlar umurumda değil, ben bisiklete biniyorum.”",
+    "“Öyleyse bu fikri bir daha hiç konuşmayalım.”",
+    "“Sen bisiklete binmediğin için karşı çıkıyorsun.”"
+   ],
+   "a": "Umut eleştiriyi dikkate alıp önerisini düzeltirse daha uygulanabilir olur.",
+   "zor": true
+  },
+  {
+   "s": "Müzakerenin temel amacı hangisidir?",
+   "sec": [
+    "Ortak bir çözüme ulaşmak",
+    "Karşı tarafı susturmak",
+    "En yüksek sesle konuşmak",
+    "Sorunu başkasına bırakmak"
+   ],
+   "a": "Müzakere uzlaşma arayışıdır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi toplumsal bir soruna örnektir?",
+   "sec": [
+    "Yollarda engelli rampası bulunmaması",
+    "Elif’in saçını kestirmek istememesi",
+    "Baran’ın satrançta yenilmesi",
+    "Nehir’in silgisini kaybetmesi"
+   ],
+   "a": "Rampa eksikliği birçok kişinin ulaşımını zorlaştırır."
+  },
+  {
+   "s": "“Önerimiz yarın da, gelecek yıl da sürebilmeli.” diyen öğrenci hangi özelliği vurgular?",
+   "sec": [
+    "Sürdürülebilirlik",
+    "Özgünlük",
+    "Gizlilik",
+    "Hız"
+   ],
+   "a": "Sürdürülebilir çözüm bir günlük değil, devam edebilen çözümdür."
+  },
+  {
+   "s": "Aşağıdaki davranışlardan hangisi müzakereyi **zorlaştırır**?",
+   "sec": [
+    "Konuşanın sözünü kesmek",
+    "Konuşulanları not etmek",
+    "Anlamadığını sormak",
+    "Gerekçe göstermek"
+   ],
+   "a": "Sözü kesilen kişi düşüncesini anlatamaz, uzlaşma güçleşir."
+  },
+  {
+   "s": "“Kaldırımlara park edilmesi” sorununa bir **görme engelli yayanın** bakışı hangisi olabilir?",
+   "sec": [
+    "Yolumu bulduğum sarı çizgi kapanıyor.",
+    "Dükkânıma mal indirecek yer gerekiyor.",
+    "Apartmanda araç için yer kalmadı.",
+    "Trafik akışını düzenlemek güçleşiyor."
+   ],
+   "a": "Kaldırımdaki sarı hissedilebilir yüzey görme engellilere yol gösterir. Diğerleri esnafın, sürücünün ve görevlinin bakışıdır."
+  },
+  {
+   "s": "Hangi çiftte önce **neden**, sonra **sonuç** verilmiştir?",
+   "sec": [
+    "Musluğun bozuk olması – suyun boşa akması",
+    "Suyun boşa akması – musluğun bozuk olması",
+    "Kaza olması – yolun ışıksız olması",
+    "Yolun kalabalıklaşması – okulun dağılması"
+   ],
+   "a": "Musluk bozuk olduğu için su akar. Öbür çiftlerde sonuç önce yazılmıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚰 ➡️ 💧"
+   }
+  },
+  {
+   "s": "Akran zorbalığına karşı sınıfça alınacak en uygun karar hangisidir?",
+   "sec": [
+    "Görenlerin bir öğretmene haber vermesi",
+    "Zorbalık yapana aynı biçimde davranılması",
+    "Olanların sınıf dışında gizli tutulması",
+    "Zorbalığa uğrayanın sınıf değiştirmesi"
+   ],
+   "a": "Yetişkine haber vermek zorbalığı durdurmaya yardım eder. Gizlemek ya da aynı davranışla karşılık vermek sorunu büyütür."
+  },
+  {
+   "s": "Resimde anlatılan sıra hangi davranışı öğütler?",
+   "sec": [
+    "Önce dinle, sonra düşün, ardından konuş",
+    "Önce konuş, sonra dinle, en son düşün",
+    "Önce düşün, sonra konuş, dinleme",
+    "Yalnız konuş ve sonucu bekle"
+   ],
+   "a": "Kulak dinlemeyi, düşünce balonu düşünmeyi, konuşan kafa söylemeyi gösteriyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "👂 ➡️ 💭 ➡️ 🗣️"
+   }
+  },
+  {
+   "s": "İki grup aynı sorunu, “kütüphanenin boş kalmasını” inceledi.\n1. grubun nedenleri: kısa açılış saati, eski kitaplar\n2. grubun nedenleri: eski kitaplar, duyuru yapılmaması\nKarşılaştırma tablosunda **benzerlik** sütununa ne yazılır?",
+   "sec": [
+    "Eski kitaplar",
+    "Kısa açılış saati",
+    "Duyuru yapılmaması",
+    "Kütüphanenin uzaklığı"
+   ],
+   "a": "İki listede de bulunan tek neden kitapların eski olmasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir mahallede gece davul sesinden rahatsız olan komşu ile düğün sahibi konuşuyor. Düğün sahibi: “Saat 22.00’de bitirelim.” Komşu: “Olur, hoparlörü de sokağa değil bahçeye çevirin.”\nBu konuşmanın sonucu nedir?",
+   "sec": [
+    "Uzlaşma",
+    "Çatışmanın büyümesi",
+    "Görüşmenin reddi",
+    "Sorunun gizlenmesi"
+   ],
+   "a": "İki taraf da istediğinin bir bölümünden vazgeçip ortak noktada buluşmuştur.",
+   "zor": true
+  },
+  {
+   "s": "Savunma cümlesi: “Okula kitap takas rafı kuralım, çünkü anketimizde 60 öğrenciden 45’i okuduğu kitabı vermeye hazır.”\nBu cümlede “60 öğrenciden 45’i” bölümünün görevi nedir?",
+   "sec": [
+    "Öneriye kanıt sunmak",
+    "Öneriyi eleştirmek",
+    "Sorunu tanımlamak",
+    "Başka bir öneri yapmak"
+   ],
+   "a": "Anket sonucu, gerekçeyi destekleyen bir kanıttır.",
+   "zor": true
+  },
+  {
+   "s": "Okul bahçesindeki gölge sorununa iki öneri geldi:\nA: Fidan dikmek (ucuz, gölgesi yıllar sonra)\nB: Gölgelik kurmak (pahalı, hemen gölge)\nBütçesi az olan okul bu yaz da gölge istiyor. En dengeli öneri hangisidir?",
+   "sec": [
+    "Küçük bir gölgelik kurup yanına fidan dikmek",
+    "Yalnız fidan dikip yıllarca beklemek",
+    "Bahçenin tümüne pahalı gölgelik yaptırmak",
+    "Gölge isteyenleri bahçeye çıkarmamak"
+   ],
+   "a": "Küçük gölgelik bu yaz için, fidanlar gelecek için çözümdür; bütçe de zorlanmaz.",
+   "zor": true
+  },
+  {
+   "s": "Uzlaşma ne demektir?",
+   "sec": [
+    "Tarafların ortak bir noktada buluşması",
+    "Taraflardan birinin hiç konuşmaması",
+    "Kararın başka güne ertelenmesi",
+    "Herkesin kendi kararını uygulaması"
+   ],
+   "a": "Uzlaşmada taraflar kabul edebilecekleri ortak bir çözüm bulur."
+  },
+  {
+   "s": "Bir eylem planında hangi bilgi **bulunmalıdır**?",
+   "sec": [
+    "Kimin ne yapacağı",
+    "En sevilen renk",
+    "Hava tahmini",
+    "Grubun kura numarası"
+   ],
+   "a": "Plan; yapılacak işi, sorumluyu ve zamanı gösterir."
+  },
+  {
+   "s": "Toplantıda herkes aynı anda konuşuyor. Hangi kural bu sorunu en çok azaltır?",
+   "sec": [
+    "Söz sırasını belirlemek",
+    "Toplantı süresini uzatmak",
+    "Kapıyı açık bırakmak",
+    "Salona sandalye eklemek"
+   ],
+   "a": "Söz sırası, herkesin dinlenmesini sağlar."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi kanıta dayanan bir sözdür?",
+   "sec": [
+    "Son ayda bu kavşakta üç kaza olmuş.",
+    "Bu kavşağı hiç sevmiyorum.",
+    "Bence burası çok kötü.",
+    "Keşke yollar boş olsa."
+   ],
+   "a": "Kaza sayısı araştırılıp doğrulanabilir. Diğerleri duygu ya da dilektir."
+  },
+  {
+   "s": "Tabloda bir öneri için güçlü ve zayıf yönler var.\nÖneri: Kâğıt toplama yarışması\nGüçlü: İlgi çekici\nZayıf: ?\nZayıf yön hangisi olabilir?",
+   "sec": [
+    "Yarış bitince ilginin azalabilmesi",
+    "Öğrencilerin katılmak istemesi",
+    "Kâğıdın geri dönüştürülebilmesi",
+    "Sınıfların birlikte çalışması"
+   ],
+   "a": "Yarışma bitince alışkanlığın sürmemesi zayıf bir yöndür. Diğerleri olumlu özelliklerdir."
+  },
+  {
+   "s": "Soruna “Bu yalnız temizlik görevlisinin işi.” diye bakmanın zayıf yanı nedir?",
+   "sec": [
+    "Ortak sorumluluğu görmezden gelmesi",
+    "Görevlinin işini küçük göstermemesi",
+    "Sorunu çok ayrıntılı açıklaması",
+    "Çok sayıda çözüm önermesi"
+   ],
+   "a": "Ortak alanı herkes kullanır; temizliği için herkesin payı vardır."
+  },
+  {
+   "s": "Kılçık şemasında “Şoförler okul levhasını göremiyor, önünde ağaç dalı var.” nedeni yazılı. Bu nedene en uygun çözüm hangisidir?",
+   "sec": [
+    "Dalların budanmasını istemek",
+    "Öğrencilere yarışma düzenlemek",
+    "Okulun giriş saatini değiştirmek",
+    "Yola yeni bir bakkal açmak"
+   ],
+   "a": "Çözüm doğrudan nedene yönelmelidir: Levhayı kapatan dal ortadan kalkmalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dal levhayı kapatıyor",
+     "Şoför levhayı görmüyor",
+     "Araçlar okul önünde yavaşlamıyor"
+    ]
+   }
+  },
+  {
+   "s": "Bir çözümün uygulandıktan sonra izlenmesi neden gerekir?",
+   "sec": [
+    "İşe yarayıp yaramadığını görmek için",
+    "Sorunun çabuk unutulması için",
+    "Yeni önerilerin gelmemesi için",
+    "Suçlu olanları bulup açıklamak için"
+   ],
+   "a": "İzleme sayesinde aksayan yönler bulunup düzeltilir."
+  },
+  {
+   "s": "Mahalle meclisinde 5 öneriden biri seçilecek. Muhtar: “En çok alkış alan öneri seçilsin.” Nehir: “Önce ölçüt koyalım: maliyeti, süresi, kaç kişiye yaradığı.”\nNehir’in önerisi neden daha sağlıklıdır?",
+   "sec": [
+    "Önerileri aynı ölçütlerle karşılaştırır.",
+    "Toplantının kısa sürede bitmesini sağlar.",
+    "Muhtarın toplantıyı yönetmesini engeller.",
+    "Alkışı en az olan öneriyi seçtirir."
+   ],
+   "a": "Alkış o anki beğeniyi gösterir. Ölçütler ise önerileri adil biçimde karşılaştırır.",
+   "zor": true
+  },
+  {
+   "s": "Sınıfın grafiği, musluk uyarısı asıldıktan sonraki günlük su kullanımını gösteriyor. Hangi yorum uygundur?",
+   "sec": [
+    "Su kullanımı her hafta azalmıştır.",
+    "Su kullanımı artık sıfırlanmıştır.",
+    "Uyarı su kullanımını artırmıştır.",
+    "2. haftada kullanım en yüksektir."
+   ],
+   "a": "Değerler 90, 75, 60 diye azalıyor. Sıfıra inmemiştir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Günlük su (litre)",
+    "veri": [
+     [
+      "1. hafta",
+      90
+     ],
+     [
+      "2. hafta",
+      75
+     ],
+     [
+      "3. hafta",
+      60
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ada sokak hayvanlarına mama bırakılmasını, komşusu ise merdivenlerin kirlenmemesini istiyor. Aşağıdakilerden hangisi **iki ihtiyacı da** karşılar?",
+   "sec": [
+    "Apartmandan uzakta, düzenli temizlenen mama noktası",
+    "Merdivene daha sık ve daha çok mama bırakılması",
+    "Hayvanların apartman çevresinde beslenmemesi",
+    "Merdiven temizliğinin tümüyle komşuya verilmesi"
+   ],
+   "a": "Bu çözümde hayvanlar beslenir, merdiven de temiz kalır.",
+   "zor": true
+  },
+  {
+   "s": "I. Öneriyi eleştirilere göre düzenlemek\nII. Nedenleri listelemek\nIII. Öneriyi sınıfta savunmak\nIV. Sorunu belirlemek\nDoğru sıra hangisidir?",
+   "sec": [
+    "IV - II - I - III",
+    "II - IV - III - I",
+    "IV - III - II - I",
+    "I - II - IV - III"
+   ],
+   "a": "Sorun belirlenir, nedenleri bulunur, öneri eleştirilerle düzeltilir ve son hâli savunulur.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir çözüm önerisidir?",
+   "sec": [
+    "Geçide ışıklı levha konabilir.",
+    "Bu yoldan çok araç geçiyor.",
+    "Geçen hafta burada biri düştü.",
+    "Bu yol iki şeritli bir yoldur."
+   ],
+   "a": "Öneri, ne yapılabileceğini söyler. Diğerleri durum bilgisidir."
+  },
+  {
+   "s": "“Sorunun nedenini yalnız bir kişiye sormak” hangi sakıncayı doğurur?",
+   "sec": [
+    "Olaya tek yönlü bakılmasını",
+    "Çok fazla bilgi toplanmasını",
+    "Çözümün erken uygulanmasını",
+    "Görüşlerin karşılaştırılmasını"
+   ],
+   "a": "Tek kişinin deneyimi sorunun yalnız bir yüzünü gösterir."
+  },
+  {
+   "s": "Müzakerede “eleştiri” hangisine yönelmelidir?",
+   "sec": [
+    "Düşünceye",
+    "Kişinin ailesine",
+    "Kişinin sesine",
+    "Kişinin giysisine"
+   ],
+   "a": "Saygılı müzakerede kişi değil, düşünce tartışılır."
+  },
+  {
+   "s": "Derenin kirlenmesi sorununda aşağıdakilerden hangisi **en az** ilgili taraftır?",
+   "sec": [
+    "Başka ülkede tatil yapan bir turist",
+    "Dere kıyısında ekim yapan çiftçi",
+    "Derede balık tutan köylü",
+    "Dereye suyunu bırakan atölye"
+   ],
+   "a": "Çiftçi, köylü ve atölye dereyi doğrudan kullanır ya da etkiler."
+  },
+  {
+   "s": "Şemada “Hayır” yanıtı alan öneriye ne yapılmalıdır?",
+   "sec": [
+    "Düzeltip yeniden değerlendirmek",
+    "Hiç değiştirmeden uygulamak",
+    "Uygulamanın sonucunu ölçmek",
+    "Uygulanmış gibi duyurmak"
+   ],
+   "a": "Uygulanamayan öneri değiştirilir; düzeltildikten sonra yeniden sorulur.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Öneri hazır"
+     },
+     {
+      "s": "karar",
+      "m": "Uygulanabilir mi?",
+      "hayir": "?"
+     },
+     {
+      "s": "islem",
+      "m": "Öneriyi uygula"
+     },
+     {
+      "s": "uc",
+      "m": "Sonucu izle"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Kerem: “Servisler geç geliyor, çünkü şoförler tembel.”\nKerem’in sözündeki sorun nedir?",
+   "sec": [
+    "Kanıt göstermeden genelleme yapması",
+    "Sorunu gereğinden uzun anlatması",
+    "Servislerin geç geldiğini söylemesi",
+    "Çok sayıda kişinin görüşünü alması"
+   ],
+   "a": "Tembellik iddiası için kanıt yok. Trafik ya da güzergâh gibi nedenler araştırılmalıdır."
+  },
+  {
+   "s": "Aşağıdaki sorulardan hangisi uzlaşma için en yararlı bilgiyi sağlar?",
+   "sec": [
+    "“Bu senin için neden önemli?”",
+    "“Neden hep sen konuşuyorsun?”",
+    "“Kim haklı, söyleyin bakalım?”",
+    "“Bu konu ne zaman bitecek?”"
+   ],
+   "a": "Nedeni öğrenince iki tarafın ihtiyacını karşılayan yollar bulunabilir."
+  },
+  {
+   "s": "Bir öneri “çok özgün” ama “uygulanamaz” bulunmuştur. Bu öneri için hangisi söylenebilir?",
+   "sec": [
+    "Yeni bir fikirdir ama yapılması mümkün görünmüyor.",
+    "Daha önce denenmiş ve başarılı olmuştur.",
+    "Kolay yapılır ama kimseye yararı yoktur.",
+    "Yıllarca sürebilir ama fikir yeni değildir."
+   ],
+   "a": "Özgünlük yenilikle, uygulanabilirlik yapılabilir olmakla ilgilidir."
+  },
+  {
+   "s": "Okulda pillerin çöpe atıldığı görüldü. Araştırma: Öğrencilerin çoğu pilin zararlı olduğunu biliyor, ama pil kutusunun yerini bilmiyor.\nHangi çözüm bu bulguya en uygundur?",
+   "sec": [
+    "Pil kutusunu girişe koyup yerini duyurmak",
+    "Pilin zararlarını anlatan uzun bir konferans",
+    "Okulda pilli araç kullanımını yasaklamak",
+    "Çöp kutularının sayısını artırmak"
+   ],
+   "a": "Eksik olan bilgi zararlar değil, kutunun yeridir. Çözüm buna yönelmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Üç mahalleli toplantıda konuşuyor.\nAyla: “Pazar yeri kapansın, gürültü oluyor.”\nHasan: “Pazar olmazsa geçimimi kaybederim.”\nSelim: “Pazar kalsın ama kurulum saat 07.00’den önce başlamasın.”\nSelim’in sözü için hangisi doğrudur?",
+   "sec": [
+    "İki tarafın ihtiyacını birlikte gözetir.",
+    "Ayla’nın isteğini tümüyle kabul eder.",
+    "Hasan’ın geçimini yok sayar.",
+    "Sorunun olmadığını savunur."
+   ],
+   "a": "Pazar sürer, erken saat gürültüsü azalır. Böylece iki ihtiyaç da dikkate alınır.",
+   "zor": true
+  },
+  {
+   "s": "Bir grup, öneri metnini paylaştı. Gelen notlar:\n“Güçlü: Ucuz ve kolay.”\n“Zayıf: Kimin sorumlu olduğu yazılmamış.”\nGrup metni nasıl düzenlemelidir?",
+   "sec": [
+    "Her işin yanına görevlinin adını ekleyerek",
+    "Önerinin daha ucuz olduğunu vurgulayarak",
+    "Notu yazan gruba karşı çıkarak",
+    "Öneriden vazgeçip yeni konu seçerek"
+   ],
+   "a": "Eksik olan görev dağılımıdır; ad eklemek zayıf yönü giderir.",
+   "zor": true
+  },
+  {
+   "s": "Ela’nın raporu:\n“Sorun: Parkta kaza oluyor. Görüştüğüm kişiler: 3 çocuk. Neden: Salıncak bozuk. Çözüm: Salıncak onarılsın. Sonuç: Onarıldı, iki ay sonra yeniden bakıldı, yeni kaza yok.”\nRaporu daha güçlü yapacak ekleme hangisidir?",
+   "sec": [
+    "Velilerin ve park görevlisinin görüşünü almak",
+    "Salıncağın hangi renge boyandığını yazmak",
+    "Çözüm bölümünü rapordan tümüyle çıkarmak",
+    "İki ay sonraki kontrolden söz etmemek"
+   ],
+   "a": "Rapor yalnız çocukların görüşüne dayanıyor. Farklı bakış açıları onu güçlendirir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorun: kaza",
+     "Neden: bozuk salıncak",
+     "Çözüm: onarım",
+     "İzleme: iki ay sonra"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

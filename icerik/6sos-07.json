@@ -1,0 +1,905 @@
+{
+ "id": "6sos-07",
+ "ad": "Nüfus, Göç ve Yerleşme",
+ "simge": "🏘️",
+ "ozet": "İnsanlar ülkemizin neden bazı yerlerinde kalabalık, bazı yerlerinde seyrek yaşar; neden göç eder?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Gece uçaktan bakınca bazı yerler ışıl ışıl, bazı yerler karanlıktır. Işıklar insanların nerede toplandığını gösterir. Bu derste o ışık haritasının nedenlerini bulacağız."
+  },
+  {
+   "t": "baslik",
+   "m": "Nüfus ve nüfus yoğunluğu"
+  },
+  {
+   "t": "p",
+   "m": "**Nüfus**, sınırları belli bir yerde yaşayan insanların sayısıdır. **Nüfus yoğunluğu**, bir kilometrekareye düşen ortalama insan sayısıdır. Kalabalık yerlere **yoğun nüfuslu**, az insan yaşayan yerlere **seyrek nüfuslu** deriz. Türkiye İstatistik Kurumu’nun (TÜİK) 2025 sonuçlarına göre ülkemizde kilometrekareye ortalama 112 kişi düşer. Bu ortalama yurdun her yerine eşit dağılmaz."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Etken",
+    "Nüfusu artırır",
+    "Nüfusu azaltır"
+   ],
+   "sat": [
+    [
+     "İklim",
+     "Ilıman, yeterli yağışlı",
+     "Çok soğuk ya da çok kurak"
+    ],
+    [
+     "Yer şekilleri",
+     "Düzlük, verimli ova",
+     "Dağlık, engebeli, yüksek"
+    ],
+    [
+     "Ekonomi",
+     "Sanayi, ticaret, turizm",
+     "İş olanağının az olması"
+    ],
+    [
+     "Ulaşım ve hizmet",
+     "Yol, liman, hastane, üniversite",
+     "Ulaşımın güç olması"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "İstanbul ve Kocaeli çevresi sanayi, ticaret ve ulaşım nedeniyle yoğundur. Çukurova hem verimli toprak hem sanayi sunar. Tunceli, Ardahan gibi yüksek ve dağlık illerle Tuz Gölü çevresi gibi kurak yerler ise seyrektir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kilometrekareye düşen kişi (2025, TÜİK)",
+    "veri": [
+     [
+      "Kocaeli",
+      633
+     ],
+     [
+      "Yalova",
+      395
+     ],
+     [
+      "Ülke ort.",
+      112
+     ],
+     [
+      "Konya",
+      59
+     ],
+     [
+      "Tunceli",
+      11
+     ]
+    ]
+   },
+   "alt": "Kocaeli, Yalova, ülke ortalaması, Konya ve Tunceli’nin nüfus yoğunluğu"
+  },
+  {
+   "t": "p",
+   "m": "Dikkat et: **Çok nüfuslu** olmak ile **yoğun** olmak aynı değildir. Konya’da milyonlarca insan yaşar ama ilin alanı çok geniştir; bu yüzden yoğunluğu düşüktür."
+  },
+  {
+   "t": "baslik",
+   "m": "Göç"
+  },
+  {
+   "t": "p",
+   "m": "**Göç**, insanların yaşadıkları yerden başka bir yere yerleşmek üzere gitmesidir. Bir haftalık tatil göç değildir. Göç; iş, eğitim, sağlık, evlilik, afet ya da güvenlik nedeniyle olabilir. Ülke içindekine **iç göç**, başka ülkeye yapılana **dış göç** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Köyde iş azalır (iten neden)",
+     "Kentte iş ve okul vardır (çeken neden)",
+     "Aile göç eder",
+     "İki yer de değişir"
+    ]
+   },
+   "alt": "İten ve çeken nedenlerle göçün oluşması"
+  },
+  {
+   "t": "p",
+   "m": "Göçün iki ucu vardır. **Göç veren** yerde tarlalar boş kalabilir, okul öğrencisiz kalabilir. **Göç alan** yerde iş gücü ve kültür zenginliği artar; plansız büyüme olursa konut, trafik ve altyapı sorunları çıkabilir. Göç eden insan bu sorunların suçlusu değildir; çözüm iyi planlama ve dayanışmadır."
+  },
+  {
+   "t": "p",
+   "m": "**Yerleşme**, insanların bir yeri yurt edinip orada yaşamasıdır. Köy, kasaba, ilçe merkezi ve kent birer yerleşmedir. Düz ve suyu bol yerlerde evler bir arada, engebeli yerlerde dağınık olabilir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir yerin nüfusunu açıklarken iki soru sor: **Doğa ne sunuyor? İnsan oraya ne eklemiş?**"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Nohutla nüfus haritası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda on iki kareli bir dikdörtgen çiz. Bazı karelere “dağ”, bazılarına “ova”, birine “liman”, birine “fabrika”, birine “çöl gibi kurak” yaz. Eline 40 nohut al; her nohut bin kişi olsun."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kareli",
+      "en": 4,
+      "boy": 3,
+      "boyali": 5
+     },
+     "alt": "On iki karelik harita; beş kare yoğun nüfuslu yerleri göstermek için boyanmış"
+    },
+    {
+     "t": "p",
+     "m": "Nohutları dağıt. Çoğunu nereye koydun? Liman, fabrika ve ova kareleri dolarken dağ ve kurak kareler boş kalır. Bir karedeki nohut sayısı o karenin **yoğunluğudur**."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi bir “yol kartı” hazırla ve dağ karelerinden birine koy; yanına “turizm” yaz. Birkaç nohudu oraya kaydır. Bu hareket **göçtür**. Toplam 40 nohut değişmedi, yalnız dağılış değişti."
+    }
+   ],
+   "soru": {
+    "s": "Nohutları bir kareden başka kareye kaydırmak neyi gösterir?",
+    "sec": [
+     "İç göçü",
+     "Toplam nüfusun artmasını",
+     "Haritanın büyümesini"
+    ],
+    "a": "Toplam aynı kalır, insanların ülke içindeki yeri değişir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sınıfa gelen yeni arkadaş",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut, kasım ayında yeni bir sınıfa girdi. Ailesi dağ köyündeki evlerini bırakıp limanı olan bir kente gelmişti. Öğretmen “Neden taşındınız?” diye sorunca Umut düşündü."
+    },
+    {
+     "t": "p",
+     "m": "“Köyümüzde lise yoktu, ablam her gün iki saat yol gidiyordu. Kışın yol kapanıyordu. Babama da burada tersanede iş çıktı.” İlk iki cümle aileyi köyden **iten**, son cümle kente **çeken** nedendi."
+    },
+    {
+     "t": "p",
+     "m": "Yanındaki Nehir, “Köyün nasıl şimdi?” dedi. “Okulda dokuz kişi kaldılar. Ama dedem arılarına bakıyor, yazın gideceğiz.” Bir hafta sonra Umut sınıfa dedesinin balını getirdi."
+    },
+    {
+     "t": "p",
+     "m": "Nehir ona limanı gezdirdi. Bir ay geçmeden Umut mahalleyi, sınıf da kovanların nasıl çalıştığını öğrenmişti. Göç iki tarafa da yeni bir şey eklemişti."
+    }
+   ],
+   "soru": {
+    "s": "Aşağıdakilerden hangisi Umut’un ailesini kente **çeken** nedendir?",
+    "sec": [
+     "Tersanede iş bulunması",
+     "Kışın köy yolunun kapanması",
+     "Köyde lise olmaması"
+    ],
+    "a": "Çeken neden gidilen yerin sunduğu olanaktır. Diğer ikisi köyden iten nedenlerdir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kanada’dan bir yol: yoğunluk haritası okumak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada’nın Ontario eyaletinde bu konu, 2018 tarihli programa göre bizden büyük olan 8. sınıfta işlenir. Öğrenciler iklim, toprak ve yer şekillerinin yerleşmeyi nasıl etkilediğini ve köyden kente göçü inceler; **yoğunluk haritası** okur. Biz bunu sadeleştirelim."
+    },
+    {
+     "t": "p",
+     "m": "Yoğunluk haritasında koyu renk çok, açık renk az insan demektir. Haritayı okurken üç adım at: **Gör, eşleştir, açıkla.**"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Haritada gördüğüm",
+      "Yer bilgisiyle eşleştirme",
+      "Açıklamam"
+     ],
+     "sat": [
+      [
+       "Marmara çok koyu",
+       "Sanayi, liman, düzlükler",
+       "İş ve ulaşım insanı çekmiş"
+      ],
+      [
+       "Tuz Gölü çevresi açık",
+       "Az yağış, tuzlu toprak",
+       "Tarım ve yaşam güç"
+      ],
+      [
+       "Doğu’nun yüksekleri açık",
+       "Dağlar, uzun kışlar",
+       "Ulaşım ve tarım zor"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Açıklarken tek nedene yapışma. Örneğin bir dağ ilçesi madeni ya da kayak merkezi sayesinde beklenenden kalabalık olabilir. Harita soruyu sorar, nedenleri sen araştırırsın."
+    }
+   ],
+   "soru": {
+    "s": "Yoğunluk haritasında çok koyu gösterilen bir yer için hangisi söylenir?",
+    "sec": [
+     "Kilometrekareye çok insan düşer.",
+     "Orada hiç dağ yoktur.",
+     "Oranın toprağı siyahtır."
+    ],
+    "a": "Koyu renk yoğun nüfusu gösterir. Yer şeklini ya da toprağın rengini göstermez."
+   }
+  }
+ ],
+ "derin": [
+  "İlk kentler neden çoğunlukla su kıyılarında ve ovalarda büyüdü? Çünkü içme suyu, sulama ve taşıma orada kolaydı. Fazla ürün elde edilince herkesin çiftçi olması gerekmedi; zanaatkâr ve tüccarlar ortaya çıktı. Pazar kuruldu, yollar o pazara bağlandı. Yol geldikçe yeni insanlar, insan geldikçe yeni yollar geldi.",
+  "Doğa belirleyici mi, yoksa yalnız etkileyici mi? Eskiden soğuk ve dağlık yerlerde yaşamak çok daha zordu. Bugün tünel, ısıtma ve uçak bu zorluğu azaltıyor. Yine de su, düzlük ve iklim hâlâ önemli. Doğa seçenekler sunar, insan bilgi ve teknolojiyle bu seçenekleri genişletir.",
+  "Göç çoğu zaman tek nedenle açıklanmaz. Bir aile hem kurak geçen yıllar, hem çocuğun okulu, hem de kentteki akrabalar yüzünden taşınabilir. Daha önce göçen bir tanıdık, yeni gelenlerin ilk evi ve ilk işi bulmasını kolaylaştırır. Bu yüzden aynı köyden çıkanlar sık sık aynı kente yerleşir.",
+  "Köyden kente olduğu kadar kentten köye doğru da hareket vardır. Emekli olan, uzaktan çalışabilen ya da tarım yapmak isteyen kişiler daha küçük yerlere taşınabiliyor. Köylere iyi yol, okul, sağlık hizmeti ve internet ulaştıkça insanlar göç etmek zorunda kalmadan yaşadıkları yeri seçebilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Elif’in ailesi bir hafta Bodrum’da tatil yaptı.” ile “Kerem’in ailesi Bodrum’a yerleşip dükkân açtı.” Hangisi göçtür?",
+   "adimlar": [
+    "Göçün ölçüsünü hatırla: yerleşmek amacı.",
+    "Elif’in ailesi geri döndü: gezi.",
+    "Kerem’in ailesi yaşamını oraya taşıdı: göç."
+   ],
+   "sonuc": "Kerem’in ailesi göç etmiştir."
+  },
+  {
+   "soru": "A ili: 200 000 kişi, 2 000 km². B ili: 300 000 kişi, 10 000 km². Hangisi daha yoğundur?",
+   "adimlar": [
+    "Yoğunluk = nüfus ÷ alan.",
+    "A: 200 000 ÷ 2 000 = 100 kişi.",
+    "B: 300 000 ÷ 10 000 = 30 kişi."
+   ],
+   "sonuc": "B’nin nüfusu daha çoktur ama A daha yoğundur."
+  },
+  {
+   "soru": "Bir vadide köy kurulacak. I: Dere kenarındaki çok alçak düzlük. II: Dereye yakın, biraz yüksek düzlük. III: Dik yamaç. Hangisi uygundur?",
+   "adimlar": [
+    "İhtiyaçları yaz: su, tarla, güvenlik, yol.",
+    "I suya yakın ama sel tehlikesi var.",
+    "III dik; ev, yol ve tarla güç.",
+    "II hem suya yakın hem selden daha güvenli."
+   ],
+   "sonuc": "En uygunu, dereye yakın ama biraz yüksek olan II numaralı yerdir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Nüfusu çok olan her il yoğun nüfusludur.",
+   "dogru": "Yoğunluk için alana da bakılır. Geniş bir ilde çok insan yaşasa bile kilometrekareye az kişi düşebilir."
+  },
+  {
+   "yanlis": "Her yolculuk göçtür.",
+   "dogru": "Göçte yerleşme amacı vardır. Gezi, ziyaret ve tatil göç sayılmaz."
+  },
+  {
+   "yanlis": "İnsanlar yalnız para için göç eder.",
+   "dogru": "Eğitim, sağlık, aile, afet ve güvenlik de göç nedenidir."
+  },
+  {
+   "yanlis": "Kentlerdeki sorunların suçlusu göç edenlerdir.",
+   "dogru": "Sorunlar çoğunlukla hızlı ve plansız büyümeden doğar. Göç edenler emekleri ve kültürleriyle kente katkı verir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Sınırları belli bir yerde yaşayan insanların sayısına ne denir?",
+   "sec": [
+    "Nüfus",
+    "Göç",
+    "Yerleşme",
+    "İklim"
+   ],
+   "a": "Nüfus, bir yerdeki insan sayısını anlatır."
+  },
+  {
+   "s": "İnsanların başka bir yere **yerleşmek** amacıyla gitmesine ne denir?",
+   "sec": [
+    "Göç",
+    "Gezi",
+    "Tatil",
+    "Ziyaret"
+   ],
+   "a": "Göçte kalıcı ya da uzun süreli yerleşme amacı vardır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir yere nüfus çeken nedendir?",
+   "sec": [
+    "Fabrikaların bulunması",
+    "Kışların çok uzun sürmesi",
+    "Ulaşımın güç olması",
+    "Suyun yetersiz olması"
+   ],
+   "a": "Fabrika iş olanağı sağlar. Diğerleri yerleşmeyi zorlaştırır."
+  },
+  {
+   "s": "Ülke sınırları içinde bir ilden öbürüne yapılan göçe ne denir?",
+   "sec": [
+    "İç göç",
+    "Dış göç",
+    "Hava göçü",
+    "Kısa gezi"
+   ],
+   "a": "Göç ülke sınırını aşmadığı için iç göçtür."
+  },
+  {
+   "s": "Seyrek nüfuslu bir yerde hangisi beklenir?",
+   "sec": [
+    "Kilometrekareye az insan düşmesi",
+    "Caddelerin çok kalabalık olması",
+    "Çok sayıda fabrikanın bulunması",
+    "Yüksek binaların yan yana dizilmesi"
+   ],
+   "a": "Seyrek nüfus, alana göre az insan demektir."
+  },
+  {
+   "s": "Verimli ovaların yoğun nüfuslu olmasında en çok hangisi etkilidir?",
+   "sec": [
+    "Tarıma elverişli olmaları",
+    "Yükseltilerinin çok olması",
+    "Yaban hayvanlarının çok olması",
+    "Madenlerinin hiç olmaması"
+   ],
+   "a": "Düz ve verimli topraklar tarımı, o da yerleşmeyi kolaylaştırır."
+  },
+  {
+   "s": "Grafiğe göre kilometrekareye en az kişi düşen yer hangisidir?",
+   "sec": [
+    "Tunceli",
+    "Yalova",
+    "Konya",
+    "Kocaeli"
+   ],
+   "a": "Tunceli’de bu sayı 11’dir ve grafikteki en küçük değerdir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "km²’ye düşen kişi (2025)",
+    "veri": [
+     [
+      "Kocaeli",
+      633
+     ],
+     [
+      "Yalova",
+      395
+     ],
+     [
+      "Konya",
+      59
+     ],
+     [
+      "Tunceli",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Göç alan bir kentte hızlı ve plansız büyüme hangi soruna yol açabilir?",
+   "sec": [
+    "Altyapının yetersiz kalmasına",
+    "Tarlaların boş bırakılmasına",
+    "Okulların öğrencisiz kalmasına",
+    "İş gücünün tümüyle bitmesine"
+   ],
+   "a": "Yol, su ve okul yetişmeyebilir. Diğerleri daha çok göç veren yerlerde görülür."
+  },
+  {
+   "s": "K ilinde 400 000 kişi 4 000 km² alanda, L ilinde 600 000 kişi 20 000 km² alanda yaşıyor. Hangisi doğrudur?",
+   "sec": [
+    "K’nin nüfusu az, yoğunluğu fazladır.",
+    "L hem daha kalabalık hem daha yoğundur.",
+    "İki ilin yoğunluğu birbirine eşittir.",
+    "K hem daha kalabalık hem daha seyrektir."
+   ],
+   "a": "K: 400 000 ÷ 4 000 = 100; L: 600 000 ÷ 20 000 = 30.",
+   "zor": true
+  },
+  {
+   "s": "Azra’nın babaannesi: “Köyde değirmen kapandı, gençler işsiz kaldı. Şehirde dokuma fabrikası açılmıştı. Amcan oraya gitti.”\nMetindeki **iten** neden hangisidir?",
+   "sec": [
+    "Değirmenin kapanması",
+    "Fabrikanın açılması",
+    "Amcanın gitmesi",
+    "Şehrin uzak olması"
+   ],
+   "a": "İten neden ayrılınan yerdeki olumsuz durumdur. Fabrikanın açılması çeken nedendir.",
+   "zor": true
+  },
+  {
+   "s": "Dört yerin özellikleri:\nI. Kurak, toprağı tuzlu\nII. Limanlı, sanayisi gelişmiş\nIII. Yüksek, kışları uzun\nIV. Düz, sulanan ova\nHangilerinin yoğun nüfuslu olması beklenir?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "I ve II",
+    "III ve IV"
+   ],
+   "a": "İş olanağı ve verimli toprak insanı çeker. Kuraklık ve sert kış ise yerleşmeyi zorlaştırır.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye başkanı: “Kente her yıl yeni aileler geliyor.”\nAşağıdaki hazırlıklardan hangisi **en öncelikli** ihtiyaçlara yöneliktir?",
+   "sec": [
+    "Okul, su hattı ve konut planlamak",
+    "Kent girişine büyük bir tabela dikmek",
+    "Yeni gelenlerin kaydını geciktirmek",
+    "Parkları otoparka çevirmek"
+   ],
+   "a": "Yeni gelen aileler için barınma, su ve eğitim ilk ihtiyaçlardır.",
+   "zor": true
+  },
+  {
+   "s": "Bir kilometrekareye düşen ortalama insan sayısına ne denir?",
+   "sec": [
+    "Nüfus yoğunluğu",
+    "Nüfus sayımı",
+    "Göç yolu",
+    "Yerleşme planı"
+   ],
+   "a": "Yoğunluk, nüfus alana bölünerek bulunur."
+  },
+  {
+   "s": "Ülkemizin yoğun nüfuslu yerlerinden biri hangisidir?",
+   "sec": [
+    "İstanbul çevresi",
+    "Tuz Gölü çevresi",
+    "Hakkâri’nin yüksek dağları",
+    "Torosların yüksek kesimleri"
+   ],
+   "a": "İstanbul sanayi, ticaret ve ulaşım nedeniyle çok yoğundur."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **doğal** bir göç nedenidir?",
+   "sec": [
+    "Uzun süren kuraklık",
+    "Üniversite kazanmak",
+    "Yeni iş bulmak",
+    "Evlenip taşınmak"
+   ],
+   "a": "Kuraklık doğadan kaynaklanır. Diğerleri eğitim, iş ve aileyle ilgilidir."
+  },
+  {
+   "s": "Türkiye’den Almanya’ya yerleşen bir ailenin göçü hangi türdendir?",
+   "sec": [
+    "Dış göç",
+    "İç göç",
+    "Yayla göçü",
+    "Köyden kente göç"
+   ],
+   "a": "Başka bir ülkeye yapılan göç dış göçtür."
+  },
+  {
+   "s": "Resimdeki değişim en çok hangisini anlatır?",
+   "sec": [
+    "Köyden kente göçü",
+    "Kentten köye göçü",
+    "Bir günlük geziyi",
+    "Yazlık tatilini"
+   ],
+   "a": "Köydeki evden kentteki binalara kalıcı bir gidiş gösteriliyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏡🌾 ➡️ 🚚 ➡️ 🏙️"
+   }
+  },
+  {
+   "s": "Göç **veren** bir köyde hangisi görülebilir?",
+   "sec": [
+    "Öğrenci sayısının azalması",
+    "Konut sıkıntısının başlaması",
+    "Trafiğin yoğunlaşması",
+    "Yeni okulların açılması"
+   ],
+   "a": "Aileler ayrıldıkça çocuk sayısı azalır. Diğerleri göç alan yerlerde beklenir."
+  },
+  {
+   "s": "Karadeniz’in engebeli kırsal kesiminde evlerin birbirinden uzak olması neyle en çok ilgilidir?",
+   "sec": [
+    "Düz arazinin az ve parçalı olması",
+    "Suyun çok az bulunması",
+    "İnsanların komşu istememesi",
+    "Bölgede ormanın olmaması"
+   ],
+   "a": "Evler, dağınık küçük düzlüklere ve tarlalara yakın kurulur; su da her yerde vardır."
+  },
+  {
+   "s": "Aynı ilde sahildeki ilçe kalabalık, dağdaki ilçe seyrek. Bunu en iyi hangisi açıklar?",
+   "sec": [
+    "Yer şekli ve iş olanağı farkı",
+    "İki ilçenin adlarının farklı olması",
+    "Dağdaki ilçenin tarihinin eski olması",
+    "Sahilde kuş türünün çok olması"
+   ],
+   "a": "Sahilde ulaşım, turizm ve düzlük vardır; dağda bunlar sınırlıdır."
+  },
+  {
+   "s": "Grafik bir ilçenin nüfusunu gösteriyor. 2015’te ilçede üniversite açıldı. Hangi yorum **en dikkatli** yorumdur?",
+   "sec": [
+    "Üniversite artışta etkili olmuş olabilir.",
+    "Artışın tek nedeni kesinlikle üniversitedir.",
+    "Üniversite nüfusu azaltmıştır.",
+    "2020’den sonra nüfus hiç değişmeyecektir."
+   ],
+   "a": "Nüfus 2015’ten sonra hızla artmış. Başka nedenler de olabileceği için “olabilir” demek doğrudur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "İlçe nüfusu (bin kişi)",
+    "veri": [
+     [
+      "2005",
+      30
+     ],
+     [
+      "2010",
+      31
+     ],
+     [
+      "2015",
+      32
+     ],
+     [
+      "2020",
+      46
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir: “Konya’nın yüz ölçümü çok büyük, nüfusu da iki milyondan fazla; öyleyse en yoğun ilimizdir.”\nNehir hangi hatayı yapıyor?",
+   "sec": [
+    "Geniş alanın yoğunluğu düşürdüğünü unutuyor.",
+    "Konya’nın alanını olduğundan küçük sanıyor.",
+    "Nüfus ile göçü aynı şey sayıyor.",
+    "Yoğunluk için yalnız iklime bakıyor."
+   ],
+   "a": "Yoğunluk nüfusun alana bölünmesidir. Alan büyüyünce kişi sayısı geniş yere dağılır.",
+   "zor": true
+  },
+  {
+   "s": "Bir köyde “gençler gitmesin” toplantısı yapılıyor. Hangi öneri göçün **nedenine** yöneliktir?",
+   "sec": [
+    "Köyde süt işleme kooperatifi kurmak",
+    "Gidenlerin adını panoya yazmak",
+    "Köyün giriş levhasını yenilemek",
+    "Otobüs seferlerini kaldırmak"
+   ],
+   "a": "Gençler iş bulamadığı için gidiyorsa kooperatif iş sağlar. Seferi kaldırmak yaşamı daha da zorlaştırır.",
+   "zor": true
+  },
+  {
+   "s": "Ege’nin yazdığı metin: “Dedem 1970’te Sivas’tan İstanbul’a geldi. Önce bir hemşehrisinin yanında kaldı. Bugün bizim sokakta Sivaslı on aile var.”\nMetinden hangi sonuç çıkarılır?",
+   "sec": [
+    "Tanıdıkların varlığı göç edilen yeri etkileyebilir.",
+    "Sivas’ta 1970’ten sonra kimse kalmamıştır.",
+    "İstanbul’a yalnız Sivas’tan göç edilmiştir.",
+    "Göç edenler geldikleri yeri hep unutur."
+   ],
+   "a": "Önceden gelen hemşehri, yeni gelenlere destek olmuş; aileler yakın yerleşmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir yerleşme türüdür?",
+   "sec": [
+    "Köy",
+    "Ova",
+    "Nüfus",
+    "Yağış"
+   ],
+   "a": "Köy, kasaba ve kent insanların yaşadığı yerleşmelerdir."
+  },
+  {
+   "s": "Nüfus yoğunluğunu bulmak için nüfusun yanında hangi bilgi gerekir?",
+   "sec": [
+    "Yerin alanı",
+    "Yerin adı",
+    "Yerin rengi",
+    "Yerin yaşı"
+   ],
+   "a": "Yoğunluk, nüfusun alana bölünmesiyle bulunur."
+  },
+  {
+   "s": "Yüksek ve dağlık yerlerin seyrek nüfuslu olmasının nedeni hangisidir?",
+   "sec": [
+    "Ulaşım ve tarımın güç olması",
+    "Havanın temiz olması",
+    "Manzaranın güzel olması",
+    "Akarsuların bulunması"
+   ],
+   "a": "Eğim ve uzun kışlar yol yapmayı ve ekip biçmeyi zorlaştırır."
+  },
+  {
+   "s": "Deprem sonrası başka ile yerleşen bir ailenin göç nedeni hangisidir?",
+   "sec": [
+    "Afet",
+    "Eğitim",
+    "Turizm",
+    "Evlilik"
+   ],
+   "a": "Deprem doğal afettir; evler zarar görünce aile güvenli yere taşınabilir."
+  },
+  {
+   "s": "Tabloda eksik yer hangisidir?\nİten neden: İş azlığı → Çeken neden: Fabrika\nİten neden: Hastane uzaklığı → Çeken neden: ?",
+   "sec": [
+    "Gelişmiş sağlık hizmeti",
+    "Kalabalık trafik",
+    "Yüksek kira",
+    "Gürültülü cadde"
+   ],
+   "a": "İten nedene karşılık gidilen yerde o ihtiyacı karşılayan olanak bulunur."
+  },
+  {
+   "s": "Kentte farklı illerden gelenlerin düzenlediği yöresel yemek günü göçün hangi sonucunu gösterir?",
+   "sec": [
+    "Kültürel zenginliğin artmasını",
+    "Tarım alanlarının boşalmasını",
+    "Nüfusun azalmasını",
+    "İklimin değişmesini"
+   ],
+   "a": "Farklı yörelerden gelenler kendi kültürlerini paylaşır."
+  },
+  {
+   "s": "Aşağıdaki yerlerden hangisinde kıyıda olmasına rağmen nüfusun **seyrek** olması beklenir?",
+   "sec": [
+    "Dağların dik indiği, yolu güç koy",
+    "Limanı büyük, sanayili şehir",
+    "Geniş ve verimli delta ovası",
+    "Üniversitesi olan turizm kenti"
+   ],
+   "a": "Kıyıda olmak tek başına yetmez. Dik yamaç yerleşmeyi ve ulaşımı sınırlar."
+  },
+  {
+   "s": "Yoğunluk haritasında ili kimin doğru okuduğunu seç.\nHarita açıklaması: Açık renk: az, koyu renk: çok",
+   "sec": [
+    "Su: “Açık renkli ilde kilometrekareye az kişi düşer.”",
+    "Can: “Açık renkli il küçük alanlıdır.”",
+    "Ada: “Koyu renkli il dağlıktır.”",
+    "Ege: “Koyu renkli ilde yağış çoktur.”"
+   ],
+   "a": "Renkler yalnız yoğunluğu gösterir; alan, yer şekli ve yağış hakkında bilgi vermez."
+  },
+  {
+   "s": "Zeynep üç karenin haritasını çizdi:\nK: ova + akarsu + demir yolu\nL: ova + akarsu\nM: dağ + geçit yok\nYoğunluğun çoktan aza sıralanışı büyük olasılıkla hangisidir?",
+   "sec": [
+    "K - L - M",
+    "M - L - K",
+    "L - K - M",
+    "K - M - L"
+   ],
+   "a": "K’de hem doğal hem ulaşım üstünlüğü var. L’de yalnız doğal üstünlük, M’de ise güçlükler var.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği, bir ilçeden göç eden 100 kişinin nedenini gösteriyor. İlçe yönetimi göçü en çok azaltacak **iki** adımı seçecek. Hangileri?",
+   "sec": [
+    "İş alanı açmak ve lise kurmak",
+    "Lise kurmak ve stadyum boyamak",
+    "Hastane açmak ve park levhası asmak",
+    "Yol adlarını değiştirmek ve iş alanı açmak"
+   ],
+   "a": "En büyük iki dilim iş ve eğitimdir: 50 + 30 = 80 kişi.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Göç nedeni",
+    "veri": [
+     [
+      "İş",
+      50
+     ],
+     [
+      "Eğitim",
+      30
+     ],
+     [
+      "Sağlık",
+      12
+     ],
+     [
+      "Diğer",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki mahalle karşılaştırılıyor.\nA: Plan yapılmış, okul ve park var, yeni gelenler kaydedilmiş.\nB: Evler izinsiz yapılmış, yol dar, su yetersiz.\nİki mahalle de göç almış. Bu bilgi hangi düşünceyi destekler?",
+   "sec": [
+    "Sorunu göçün kendisi değil, plansızlık büyütür.",
+    "Göç alan her yer kaçınılmaz olarak sorun yaşar.",
+    "Göç alan yerlerde okul yapmak gereksizdir.",
+    "Planlı mahallelerde nüfus hiç artmaz."
+   ],
+   "a": "İkisi de göç aldığı hâlde yalnız plansız olanda sorun var.",
+   "zor": true
+  },
+  {
+   "s": "I. Yaz boyunca yaylaya çıkıp sonbaharda köye dönmek\nII. Emekli olup kasabaya yerleşmek\nIII. İki günlüğüne düğüne gitmek\nHangisi **kalıcı** göçe örnektir?",
+   "sec": [
+    "Yalnız II",
+    "Yalnız I",
+    "I ve II",
+    "II ve III"
+   ],
+   "a": "II’de yerleşme var. Yaylacılık mevsimliktir, düğün yolculuğu ise ziyarettir.",
+   "zor": true
+  },
+  {
+   "s": "Kentlerin köylerden daha yoğun nüfuslu olmasında en çok hangisi etkilidir?",
+   "sec": [
+    "İş ve hizmetlerin çok olması",
+    "Tarlaların geniş olması",
+    "Gürültünün az olması",
+    "Hayvancılığın yaygın olması"
+   ],
+   "a": "Fabrika, okul, hastane gibi olanaklar insanları kentte toplar."
+  },
+  {
+   "s": "Nüfusla ilgili güncel sayıları hangi kurumdan öğreniriz?",
+   "sec": [
+    "Türkiye İstatistik Kurumu",
+    "Türk Dil Kurumu",
+    "Meteoroloji Genel Müdürlüğü",
+    "Devlet Su İşleri"
+   ],
+   "a": "TÜİK nüfus sonuçlarını her yıl yayımlar."
+  },
+  {
+   "s": "Çeken nedene örnek hangisidir?",
+   "sec": [
+    "Gidilen yerde üniversite olması",
+    "Köyde suyun azalması",
+    "Kışın yolların kapanması",
+    "Evin depremde yıkılması"
+   ],
+   "a": "Çeken neden, gidilen yerdeki olumlu olanaktır."
+  },
+  {
+   "s": "Yeni gelen komşuya karşı en uygun davranış hangisidir?",
+   "sec": [
+    "Hoş geldin deyip çevreyi tanıtmak",
+    "Geldiği yerle ilgili alay etmek",
+    "Çocuğunu oyuna almamak",
+    "Taşınana dek konuşmamak"
+   ],
+   "a": "Saygı ve dayanışma, yeni gelenlerin uyumunu kolaylaştırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚚 📦 🏡 👋"
+   }
+  },
+  {
+   "s": "Akışta boş yere hangisi gelirse olaylar mantıklı sıralanır?",
+   "sec": [
+    "Yeni aileler yerleşir",
+    "Maden kapanır",
+    "Evler boşalır",
+    "Okul öğrencisiz kalır"
+   ],
+   "a": "Maden iş sağlar, iş nüfusu çeker, artan nüfus da okul ve yol ister.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dağ kasabasında maden açılır",
+     "?",
+     "Okul ve yol yapılır",
+     "Kasaba büyür"
+    ]
+   }
+  },
+  {
+   "s": "Baraj yapılınca suyun altında kalan köyün halkı yeni bir köye yerleştirildi. Bu durumda göçün nedeni hangisidir?",
+   "sec": [
+    "İnsanın doğal çevreyi değiştirmesi",
+    "Kuraklığın uzun sürmesi",
+    "Köylülerin eğitim isteği",
+    "Turizmin gelişmesi"
+   ],
+   "a": "Barajı insan yapmıştır; su altında kalan yer yerleşmeye uygun olmaktan çıkmıştır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi yerleşmenin doğal çevreye **olumsuz** etkisidir?",
+   "sec": [
+    "Verimli tarlalara bina yapılması",
+    "Parklara fidan dikilmesi",
+    "Atık suyun arıtılması",
+    "Çöplerin ayrı toplanması"
+   ],
+   "a": "Verimli toprak binayla kaplanınca bir daha ekilemez."
+  },
+  {
+   "s": "Venn şemasında “ortak” bölüme hangisi yazılır?",
+   "sec": [
+    "İnsanlar yerleşmek için gider",
+    "Ülke sınırı aşılır",
+    "Aynı ülke içinde kalınır",
+    "Pasaport gerekir"
+   ],
+   "a": "Yerleşme amacı iki göç türünde de vardır. Sınırı aşmak ve pasaport dış göçle, ülke içinde kalmak iç göçle ilgilidir.",
+   "r": {
+    "tur": "venn",
+    "a": "İç göç",
+    "b": "Dış göç",
+    "ayriA": [
+     "ilden ile"
+    ],
+    "ayriB": [
+     "ülkeden ülkeye"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Kerem, göç alan bir ilçeyi araştırıyor. Elindeki kaynaklar: TÜİK tablosu, bir komşunun “Çok kalabalık olduk.” sözü, belediyenin yeni okul planı.\nNüfusun **ne kadar** arttığını hangisi gösterir?",
+   "sec": [
+    "TÜİK tablosu",
+    "Komşunun sözü",
+    "Okul planı",
+    "Üçü de aynı kesinlikte"
+   ],
+   "a": "“Ne kadar” sorusunu ölçülmüş sayılar yanıtlar. Söz bir izlenim, plan ise bir hazırlıktır.",
+   "zor": true
+  },
+  {
+   "s": "Bir dağ ilçesi: yükselti çok, kışlar sert. Buna rağmen nüfusu komşu ilçelerden fazla. Araştırmacı haritaya bir bilgi ekleyince durum anlaşılıyor.\nBu bilgi hangisi olabilir?",
+   "sec": [
+    "İlçede büyük bir kayak merkezi olması",
+    "İlçede tarım alanının çok az olması",
+    "İlçeye giden yolun kışın kapanması",
+    "İlçenin denize uzak bulunması"
+   ],
+   "a": "Turizm iş sağlar ve doğal güçlüğe rağmen insanı çeker. Diğerleri nüfusu azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Toprak’ın köyünde 2010’da 400, 2025’te 250 kişi var. Aynı sürede 20 bebek doğdu, 40 kişi yaşamını yitirdi.\nBuna göre hangisi söylenebilir?",
+   "sec": [
+    "Köyden ayrılanlar gelenlerden fazladır.",
+    "Köyün nüfusu yalnız ölümlerle azalmıştır.",
+    "Köye çok sayıda yeni aile yerleşmiştir.",
+    "Köyün nüfusu değişmemiştir."
+   ],
+   "a": "Doğum ve ölüm farkı yalnız 20 azalma yapar. Oysa nüfus 150 azalmış; kalan 130 kişilik azalma göçle açıklanır.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "2010",
+      "Nüfus 400"
+     ],
+     [
+      "2025",
+      "Nüfus 250"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört başlık, dört gazete haberi. Hangisi **göçün göç veren yere etkisini** anlatır?",
+   "sec": [
+    "“Köyde hasat için işçi bulunamıyor”",
+    "“Kente 5 yeni okul yapılacak”",
+    "“Toplu taşımaya yeni hat eklendi”",
+    "“Kiralık ev talebi arttı”"
+   ],
+   "a": "Ayrılanlar yüzünden iş gücü azalan yer köydür. Diğerleri göç alan kentin ihtiyaçlarıdır.",
+   "zor": true
+  }
+ ]
+}

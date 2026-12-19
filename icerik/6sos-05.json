@@ -1,0 +1,882 @@
+{
+ "id": "6sos-05",
+ "ad": "Paralel, Meridyen ve Mutlak Konum",
+ "simge": "🧭",
+ "ozet": "Paralel ve meridyenlerle dünyadaki bir yerin adresini nasıl veririz, ülkemizin adresi nedir?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sinemada yerini nasıl bulursun? “F sırası, 7 numara.” Bir harf ve bir sayı yeter, kimseye “mavi montlu ablanın yanı” diye sormazsın. Dünya için de böyle bir adres sistemi kurulmuştur. Harf ile sayı yerine iki grup çizgi kullanılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Doğu-batı uzanan çizgiler: paraleller"
+  },
+  {
+   "t": "p",
+   "m": "**Ekvator**, Dünya’yı kuzey ve güney diye iki eşit yarım küreye ayıran en büyük çemberdir; değeri **0 derece (0°)** kabul edilir. Ekvator’a paralel çizildiği varsayılan çemberlere **paralel** denir. Kuzeyde 90, güneyde 90 olmak üzere toplam **180 paralel** vardır. Kutuplara doğru çemberler **küçülür**; kutuplar birer noktadır."
+  },
+  {
+   "t": "baslik",
+   "m": "Kutuptan kutba uzanan çizgiler: meridyenler"
+  },
+  {
+   "t": "p",
+   "m": "Bir kutuptan öbürüne uzandığı varsayılan yarım çemberlere **meridyen** denir. İngiltere’deki Greenwich’ten (okunuşu: griniç) geçen meridyen **başlangıç meridyeni**dir, değeri **0°**’dir. Doğusunda 180, batısında 180 olmak üzere toplam **360 meridyen** vardır. Meridyenlerin boyu birbirine eşittir ve hepsi kutuplarda birleşir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Özellik",
+    "Paralel",
+    "Meridyen"
+   ],
+   "sat": [
+    [
+     "Uzanış",
+     "Doğu-batı",
+     "Kuzey-güney"
+    ],
+    [
+     "Biçim",
+     "Tam çember",
+     "Yarım çember"
+    ],
+    [
+     "Başlangıç (0°)",
+     "Ekvator",
+     "Greenwich"
+    ],
+    [
+     "Sayısı",
+     "180",
+     "360"
+    ],
+    [
+     "Boyu",
+     "Kutuplara doğru kısalır",
+     "Birbirine eşittir"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Paralel",
+    "b": "Meridyen",
+    "ayriA": [
+     "doğu-batı uzanır",
+     "kutuba doğru kısalır"
+    ],
+    "ayriB": [
+     "kutuplarda birleşir",
+     "hepsi eşit boyda"
+    ],
+    "ortak": [
+     "hayalî çizgidir",
+     "derece ile yazılır"
+    ]
+   },
+   "alt": "Paralel ile meridyenin farklı ve ortak özellikleri"
+  },
+  {
+   "t": "baslik",
+   "m": "Mutlak konum"
+  },
+  {
+   "t": "p",
+   "m": "**Mutlak konum**, bir yerin paralel ve meridyenlerle verilen adresidir. Göreceli konum seçtiğin yere göre değişir; mutlak konum ise değişmez. Adres iki parçadır: önce paralel değeri ve **kuzey/güney**, sonra meridyen değeri ve **doğu/batı**. Ankara’nın yaklaşık adresi: 40° kuzey, 33° doğu."
+  },
+  {
+   "t": "p",
+   "m": "**Türkiye’nin mutlak konumu:** **36°-42° kuzey paralelleri** ile **26°-45° doğu meridyenleri** arasındadır. Bu adrese göre ülkemiz Ekvator’un kuzeyinde, yani **Kuzey Yarım Küre**’de; başlangıç meridyeninin doğusunda, yani **Doğu Yarım Küre**’dedir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "dogru",
+    "bas": 30,
+    "son": 48,
+    "adim": 2,
+    "isaret": [
+     36,
+     42
+    ]
+   },
+   "alt": "30 ile 48 derece arasındaki sayı doğrusunda Türkiye’nin güney ve kuzey ucunu gösteren 36 ve 42 işaretli"
+  },
+  {
+   "t": "ornek",
+   "m": "Bir yerin adresi 38° kuzey, 43° doğu. Ülkemizde olabilir mi? 38, 36 ile 42 arasında. 43, 26 ile 45 arasında. İkisi de uyuyor; bu nokta Van yakınlarındadır."
+  },
+  {
+   "t": "ipucu",
+   "m": "Karıştırmamak için: **P**araleller **p**encere panjuru gibi yatay dizilir. **M**eridyenler **m**andalina dilimlerinin kenarları gibi uçlarda birleşir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Mandalina Dünya",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir mandalinayı soyma, önce dışına bak. Sap yerine **Kuzey Kutbu**, tam karşısına **Güney Kutbu** de. Keçeli kalemle ortasından bir kuşak çiz: **Ekvator**."
+    },
+    {
+     "t": "p",
+     "m": "Ekvator’un üstüne ve altına onunla yan yana giden halkalar çiz. Uçlara yaklaştıkça halkaların küçüldüğünü göreceksin. Bunlar **paralel**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "dogrular",
+      "durum": "paralel"
+     },
+     "alt": "Birbirini hiç kesmeyen iki paralel doğru; paralel daireler de birbirini kesmez"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi saptan alta inen çizgiler çiz ya da kabuğu soyup dilimlere bak. Dilimlerin sınırları iki uçta buluşur. Bunlar **meridyen**. Birini kırmızıya boya: başlangıç meridyeni."
+    },
+    {
+     "t": "p",
+     "m": "Kırmızı çizginin sağına “doğu”, soluna “batı” yaz. Kuşağın üstü “kuzey”, altı “güney”. Dört bölge oldu. Türkiye **kuzey ve doğu** yazan bölgededir."
+    }
+   ],
+   "soru": {
+    "s": "Mandalinada iki uçta birleşen çizgiler neyi gösterir?",
+    "sec": [
+     "Meridyenleri",
+     "Paralelleri",
+     "Ekvator’u"
+    ],
+    "a": "Meridyenler kutuplarda birleşir. Paraleller birbirini kesmez."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dağcının telefonu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran’ın ablası dağ yürüyüşünde yolu kaybetti. Arama ekibini aradı. Görevli “Neredesiniz?” diye sordu. “Büyük bir çamın yanındayım.” dedi. Ormanda binlerce büyük çam vardı."
+    },
+    {
+     "t": "p",
+     "m": "Görevli “Telefonunuzun konum ekranını açın, iki sayı okuyun.” dedi. Ablası okudu: “40 derece kuzey, 32 derece doğu...” ve ardından gelen küçük basamakları da tek tek söyledi."
+    },
+    {
+     "t": "p",
+     "m": "Ekip bu adrese baktı. Yarım saat sonra ellerinde termosla oradaydılar. “Çam tarifi bizi ormana, sayılar yanınıza getirdi.” dedi biri gülerek."
+    },
+    {
+     "t": "p",
+     "m": "Bir derece çok geniş bir alanı kapsar. Bu yüzden telefonlar dereceyi daha küçük parçalara böler. Sen şimdilik derecelerle çalışacaksın; ilke aynıdır: Bir paralel, bir meridyen, **tek bir kesişme noktası**."
+    }
+   ],
+   "soru": {
+    "s": "Çam tarifinin işe yaramamasının nedeni neydi?",
+    "sec": [
+     "Aynı tarife uyan pek çok yer olması",
+     "Çamın çok uzun olması",
+     "Telefonun sesinin az çıkması"
+    ],
+    "a": "Göreceli tarif belirsiz kaldı. Mutlak konum ise tek bir noktayı gösterdi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kanada’dan bir alıştırma: şehir avı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada’nın Ontario eyaletinde, 2018 tarihli programa göre 6. sınıfta şehirler enlem ve boylamla haritada bulunur. **Enlem** bir yerin Ekvator’a, **boylam** ise başlangıç meridyenine göre derece cinsinden yeridir. İngiltere’de de enlem ve boylam 7-11 yaş arasında öğrenilir."
+    },
+    {
+     "t": "p",
+     "m": "Biz avı kareli bir kâğıtla başlatalım. Alt kenara meridyenleri (26, 30, 34, 38, 42, 46), yan kenara paralelleri (36, 38, 40, 42) yaz. Çizgileri uzat; kareler oluşsun."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Şehir",
+      "Paralel (yaklaşık)",
+      "Meridyen (yaklaşık)"
+     ],
+     "sat": [
+      [
+       "İzmir",
+       "38° kuzey",
+       "27° doğu"
+      ],
+      [
+       "Ankara",
+       "40° kuzey",
+       "33° doğu"
+      ],
+      [
+       "Adana",
+       "37° kuzey",
+       "35° doğu"
+      ],
+      [
+       "Van",
+       "38° kuzey",
+       "43° doğu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her şehri iki çizginin kesiştiği yere koy. İzmir ile Van’ın hemen hemen aynı yükseklikte, ama biri solda biri sağda durduğunu göreceksin: Paralelleri yakın, meridyenleri farklı."
+    }
+   ],
+   "soru": {
+    "s": "Tabloya göre en batıdaki şehir hangisidir?",
+    "sec": [
+     "İzmir",
+     "Ankara",
+     "Van"
+    ],
+    "a": "Doğu meridyeni değeri en küçük olan şehir en batıdadır: 27°."
+   }
+  }
+ ],
+ "derin": [
+  "Bu çizgiler yerde gerçekten var mı? Hayır. Ekvator’a gittiğinde toprakta boyanmış doğal bir çizgi görmezsin. Paralel ve meridyenler, insanların ortak bir adres dili kurmak için düşündüğü hayalî çizgilerdir. Herkes aynı kuralı kullandığı için Japon bir kaptanla Türk bir pilot aynı sayıdan aynı yeri anlar.",
+  "Ekvator’un yeri kendiliğinden bellidir: İki kutbun tam ortası. Başlangıç meridyeni ise bir seçimdir. Eskiden ülkeler kendi gözlemevlerinden geçen meridyenleri kullanıyordu; haritalar birbirini tutmuyordu. 1884’te birçok ülkenin katıldığı bir toplantıda Greenwich ortak başlangıç olarak önerildi ve zamanla yaygınlaştı.",
+  "Bir noktayı bulmak için neden iki sayı gerekir? “40° kuzey” dersen Dünya’yı çepeçevre saran koca bir çemberi göstermiş olursun. Ankara da Pekin de o çemberin yakınındadır. İkinci sayı, yani meridyen, çemberin üzerindeki tek yeri seçer. Matematikte koordinat sistemini öğrendiğinde bu fikirle yeniden karşılaşacaksın.",
+  "Mutlak konum yalnız adres değildir. Ekvator’a yakın yerler Güneş ışınlarını yıl boyunca daha dik alır ve genellikle sıcaktır; kutuplara doğru hava soğur. Ülkemiz ikisinin arasında, orta kuşakta yer alır. Dört mevsimi belirgin yaşamamızda bu adresin payı vardır. İlerideki sınıflarda saat farkını da bu çizgilerle açıklayacaksın."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir yer Ekvator’un güneyinde ve başlangıç meridyeninin batısında. Hangi yarım kürelerdedir?",
+   "adimlar": [
+    "Ekvator’un güneyi: Güney Yarım Küre.",
+    "Başlangıç meridyeninin batısı: Batı Yarım Küre."
+   ],
+   "sonuc": "Güney ve Batı yarım kürelerdedir."
+  },
+  {
+   "soru": "41° kuzey, 74° batı adresi Türkiye’de olabilir mi?",
+   "adimlar": [
+    "Paralele bak: 41, 36 ile 42 arasında; uygun.",
+    "Meridyene bak: 74, 26-45 arasında değil; üstelik batı yazıyor.",
+    "İki değer de uymalıydı."
+   ],
+   "sonuc": "Olamaz. Paralel uysa da meridyen uymuyor; bu adres Amerika’dadır."
+  },
+  {
+   "soru": "K: 38° kuzey, 27° doğu. L: 38° kuzey, 43° doğu. M: 41° kuzey, 36° doğu. Hangisi en kuzeyde, hangisi en doğudadır?",
+   "adimlar": [
+    "Kuzeyi bulmak için kuzey paralellerine bak: 38, 38, 41. En büyüğü 41.",
+    "Doğuyu bulmak için doğu meridyenlerine bak: 27, 43, 36. En büyüğü 43.",
+    "K ile L aynı paralel üzerindedir."
+   ],
+   "sonuc": "En kuzeyde M, en doğuda L vardır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Paraleller kutuplarda birleşir.",
+   "dogru": "Kutuplarda birleşen çizgiler meridyenlerdir. Paraleller birbirini kesmez, kutuplara doğru küçülür."
+  },
+  {
+   "yanlis": "Bütün paraleller aynı uzunluktadır.",
+   "dogru": "En uzunu Ekvator’dur. Kutuplara gidildikçe paralel çemberleri kısalır."
+  },
+  {
+   "yanlis": "“40. paralel” demek bir yerin adresi için yeterlidir.",
+   "dogru": "Kuzey mi güney mi olduğu ve meridyeni de yazılmalıdır. İki bilgi birlikte tek noktayı gösterir."
+  },
+  {
+   "yanlis": "Mutlak konum, baktığımız yere göre değişir.",
+   "dogru": "Değişen göreceli konumdur. Mutlak konum, kimin nereden baktığına bağlı değildir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Dünya’yı kuzey ve güney yarım kürelere ayıran çember hangisidir?",
+   "sec": [
+    "Ekvator",
+    "Greenwich",
+    "Kuzey Kutbu",
+    "Başlangıç meridyeni"
+   ],
+   "a": "Ekvator 0° paralelidir ve iki kutbun tam ortasından geçer."
+  },
+  {
+   "s": "Başlangıç meridyeninin değeri kaç derecedir?",
+   "sec": [
+    "0°",
+    "90°",
+    "180°",
+    "360°"
+   ],
+   "a": "Greenwich’ten geçen meridyen 0° kabul edilir; doğu ve batı buradan sayılır."
+  },
+  {
+   "s": "Bir yerin paralel ve meridyenlerle verilen adresine ne denir?",
+   "sec": [
+    "Mutlak konum",
+    "Göreceli konum",
+    "Siyasi sınır",
+    "Yarım küre"
+   ],
+   "a": "Mutlak konum, dereceyle yazılan değişmez adrestir."
+  },
+  {
+   "s": "Ülkemiz hangi yarım kürelerde yer alır?",
+   "sec": [
+    "Kuzey ve Doğu",
+    "Kuzey ve Batı",
+    "Güney ve Doğu",
+    "Güney ve Batı"
+   ],
+   "a": "Türkiye Ekvator’un kuzeyinde, başlangıç meridyeninin doğusundadır."
+  },
+  {
+   "s": "Kutuptan kutba uzanan, boyları eşit olan hayalî yarım çemberlere ne denir?",
+   "sec": [
+    "Meridyen",
+    "Paralel",
+    "Ekvator",
+    "Kutup dairesi"
+   ],
+   "a": "Meridyenler iki kutupta birleşir ve hepsi aynı uzunluktadır."
+  },
+  {
+   "s": "Ekvator’dan kuzeye doğru gidildikçe paralel çemberlerinin boyu nasıl değişir?",
+   "sec": [
+    "Kısalır",
+    "Uzar",
+    "Aynı kalır",
+    "Önce uzar, sonra kısalır"
+   ],
+   "a": "En uzun paralel Ekvator’dur, kutba doğru çemberler küçülür."
+  },
+  {
+   "s": "Sayı doğrusundaki iki işaret Türkiye’nin hangi değerlerini gösterir?",
+   "sec": [
+    "Kuzey paralelleri",
+    "Güney paralelleri",
+    "Batı meridyenleri",
+    "Doğu meridyenleri"
+   ],
+   "a": "Ülkemiz 36° ile 42° kuzey paralelleri arasındadır.",
+   "r": {
+    "tur": "dogru",
+    "bas": 32,
+    "son": 46,
+    "adim": 2,
+    "isaret": [
+     36,
+     42
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi mutlak konum bilgisidir?",
+   "sec": [
+    "40° kuzey, 33° doğu",
+    "Karadeniz’in güneyi",
+    "Avrupa’nın güneydoğusu",
+    "Ege Denizi’nin doğusu"
+   ],
+   "a": "Yalnız bu bilgi derecelerle verilmiştir. Diğerleri göreceli konumdur."
+  },
+  {
+   "s": "Kerem defterine şunu yazdı: “Gemimiz 20. paralelde.” Gemiyi bulmak isteyen biri için hangi bilgiler **eksiktir**?",
+   "sec": [
+    "Kuzey-güney bilgisi ve meridyen",
+    "Geminin rengi ve hızı",
+    "Ekvator’un ve kutupların yeri",
+    "Yalnız kaptanın adı"
+   ],
+   "a": "20. paralel hem kuzeyde hem güneyde vardır. Ayrıca meridyen olmadan çember üzerindeki nokta bilinmez.",
+   "zor": true
+  },
+  {
+   "s": "Tabloda dört noktanın yaklaşık adresi var:\nP: 39° kuzey, 35° doğu\nR: 39° güney, 35° doğu\nS: 39° kuzey, 35° batı\nT: 50° kuzey, 35° doğu\nHangisi Türkiye’de olabilir?",
+   "sec": [
+    "P",
+    "R",
+    "S",
+    "T"
+   ],
+   "a": "36-42 kuzey ve 26-45 doğu koşuluna yalnız P uyar. R güneyde, S batıda, T ise fazla kuzeydedir.",
+   "zor": true
+  },
+  {
+   "s": "I. Paraleller birbirini kesmez.\nII. Meridyenler Ekvator’da birleşir.\nIII. Başlangıç meridyeni Greenwich’ten geçer.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "a": "Meridyenler Ekvator’da değil, kutuplarda birleşir.",
+   "zor": true
+  },
+  {
+   "s": "Elif: “Ankara, İstanbul’un güneydoğusundadır.”\nUmut: “Ankara yaklaşık 40° kuzey, 33° doğudadır.”\nBu iki tarif için hangisi söylenir?",
+   "sec": [
+    "Elif göreceli, Umut mutlak konumu vermiştir.",
+    "Elif mutlak, Umut göreceli konumu vermiştir.",
+    "İkisi de yalnız mutlak konumu vermiştir.",
+    "İkisi de yalnız göreceli konumu vermiştir."
+   ],
+   "a": "Elif başka bir şehre göre, Umut paralel ve meridyene göre tarif etmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Toplam kaç meridyen vardır?",
+   "sec": [
+    "360",
+    "180",
+    "90",
+    "24"
+   ],
+   "a": "180 doğu ve 180 batı meridyeni birlikte 360 eder."
+  },
+  {
+   "s": "En uzun paralel hangisidir?",
+   "sec": [
+    "Ekvator",
+    "36° kuzey",
+    "60° güney",
+    "42° kuzey"
+   ],
+   "a": "Ekvator en büyük çemberdir; diğerleri kutuplara doğru küçülür."
+  },
+  {
+   "s": "Güney Yarım Küre’de kaç paralel vardır?",
+   "sec": [
+    "90",
+    "180",
+    "360",
+    "45"
+   ],
+   "a": "180 paralelin yarısı kuzeyde, yarısı güneydedir."
+  },
+  {
+   "s": "Paralel ve meridyenler için hangisi doğrudur?",
+   "sec": [
+    "Yerde görülmeyen, hayalî çizgilerdir.",
+    "Denizlere boyanmış sınırlardır.",
+    "Ülkelerin ortak yollarıdır.",
+    "Yalnız Türkiye’den geçerler."
+   ],
+   "a": "Adres vermek için çizildiği varsayılır; doğada böyle çizgiler yoktur."
+  },
+  {
+   "s": "Türkiye’nin en batısı ile en doğusu arasını veren değerler hangisidir?",
+   "sec": [
+    "26° - 45° doğu meridyenleri",
+    "36° - 42° kuzey paralelleri",
+    "26° - 45° kuzey paralelleri",
+    "36° - 42° doğu meridyenleri"
+   ],
+   "a": "Doğu-batı yeri meridyenlerle belirlenir. 36-42 ise güney-kuzey sınırlarıdır."
+  },
+  {
+   "s": "Akıştaki boşluğa hangisi gelmelidir?",
+   "sec": [
+    "Meridyeni ve doğu-batı yönünü yaz",
+    "Şehrin nüfusunu yaz",
+    "Şehrin komşusunu yaz",
+    "Paraleli bir kez daha yaz"
+   ],
+   "a": "Mutlak konum paralel ve meridyenden oluşur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yeri haritada bul",
+     "Paraleli ve kuzey-güney yönünü yaz",
+     "?",
+     "Adres tamam"
+    ]
+   }
+  },
+  {
+   "s": "Aynı meridyen üzerindeki iki şehir için hangisi **kesin** doğrudur?",
+   "sec": [
+    "Biri diğerinin kuzeyinde ya da güneyindedir.",
+    "İkisi aynı kıtada ve aynı ülkededir.",
+    "İkisinin kuzey paraleli aynıdır.",
+    "Biri diğerinin doğusundadır."
+   ],
+   "a": "Meridyen kuzey-güney uzanır. Aynı meridyendeki farklı yerler kuzey-güney doğrultusunda sıralanır."
+  },
+  {
+   "s": "Ekvator ile başlangıç meridyeninin kesiştiği noktanın adresi hangisidir?",
+   "sec": [
+    "0° paralel, 0° meridyen",
+    "0° paralel, 180° meridyen",
+    "90° paralel, 0° meridyen",
+    "36° paralel, 26° meridyen"
+   ],
+   "a": "Ekvator 0° paraleli, Greenwich 0° meridyenidir."
+  },
+  {
+   "s": "Grafikte dört şehrin yaklaşık doğu meridyeni değerleri var. Ankara’dan Erzurum’a giden biri hangi yöne gider ve hangi değer artar?",
+   "sec": [
+    "Doğuya – meridyen değeri artar",
+    "Batıya – meridyen değeri artar",
+    "Kuzeye – paralel değeri artar",
+    "Güneye – paralel değeri artar"
+   ],
+   "a": "33’ten 41’e gidince doğu meridyeni büyür; yolcu doğuya gitmektedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Doğu meridyeni (derece)",
+    "veri": [
+     [
+      "İzmir",
+      27
+     ],
+     [
+      "Ankara",
+      33
+     ],
+     [
+      "Sivas",
+      37
+     ],
+     [
+      "Erzurum",
+      41
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir haritada bir noktayı parmağıyla gösterdi: “Ekvator’un 30 derece güneyinde, Greenwich’in 25 derece doğusunda.”\nBu adresin doğru yazılışı hangisidir?",
+   "sec": [
+    "30° güney, 25° doğu",
+    "30° kuzey, 25° doğu",
+    "25° güney, 30° doğu",
+    "30° doğu, 25° güney"
+   ],
+   "a": "Ekvator’a göre değer paraleldir (30° güney), Greenwich’e göre değer meridyendir (25° doğu).",
+   "zor": true
+  },
+  {
+   "s": "Can’ın çiziminde 60° kuzey çemberi Ekvator’la aynı büyüklükte, meridyenler ise kutuplarda birleşiyor. Çizimi nasıl düzeltmeli?",
+   "sec": [
+    "60° kuzey çemberini küçültmeli",
+    "60° kuzey çemberini büyütmeli",
+    "Meridyenleri kutuplarda ayırmalı",
+    "Ekvator’u kutba taşımalı"
+   ],
+   "a": "Meridyenler doğru çizilmiş. 60° paraleli ise Ekvator’dan küçük olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir uçak 42° kuzeyden 36° kuzeye, aynı meridyen boyunca uçtu. Uçak için hangisi **söylenemez**?",
+   "sec": [
+    "Batı Yarım Küre’ye geçmiştir.",
+    "Güneye doğru uçmuştur.",
+    "Ekvator’a yaklaşmıştır.",
+    "Kuzey Yarım Küre’de kalmıştır."
+   ],
+   "a": "Meridyen değişmediği için doğu-batı yeri de değişmez. Kuzey değeri azaldığından uçak güneye, Ekvator’a doğru gitmiştir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kalkış: 42° kuzey",
+     "Meridyen değişmiyor",
+     "Varış: 36° kuzey"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ekvator’un kuzeyinde kalan yarım küreye ne denir?",
+   "sec": [
+    "Kuzey Yarım Küre",
+    "Doğu Yarım Küre",
+    "Batı Yarım Küre",
+    "Güney Yarım Küre"
+   ],
+   "a": "Ekvator kuzey ile güneyi ayırır."
+  },
+  {
+   "s": "Hangi meridyen Dünya’yı doğu ve batı olarak saymaya başladığımız yerdir?",
+   "sec": [
+    "Greenwich’ten geçen",
+    "Ankara’dan geçen",
+    "Kutup dairesinden geçen",
+    "Ekvator’dan geçen"
+   ],
+   "a": "Başlangıç meridyeni olarak Greenwich’ten geçen meridyen kullanılır."
+  },
+  {
+   "s": "Paraleller hangi doğrultuda uzanır?",
+   "sec": [
+    "Doğu-batı",
+    "Kuzey-güney",
+    "Yukarıdan aşağı",
+    "Kutuptan kutba"
+   ],
+   "a": "Paraleller Ekvator gibi doğu-batı doğrultusunda Dünya’yı sarar."
+  },
+  {
+   "s": "Resimde birbirini kesmeyen çizgiler var. Bu özellik hangisini hatırlatır?",
+   "sec": [
+    "Paralelleri",
+    "Meridyenleri",
+    "Kutupları",
+    "Boğazları"
+   ],
+   "a": "Paraleller birbirini kesmez. Meridyenler ise kutuplarda birleşir.",
+   "r": {
+    "tur": "dogrular",
+    "durum": "paralel"
+   }
+  },
+  {
+   "s": "Aşağıdaki değerlerden hangisi bir paralele **ait olamaz**?",
+   "sec": [
+    "120° kuzey",
+    "90° kuzey",
+    "15° güney",
+    "60° güney"
+   ],
+   "a": "Kuzeyde ve güneyde en çok 90 paralel vardır. 120 ancak meridyen değeri olabilir."
+  },
+  {
+   "s": "Sayı doğrusu Ekvator’dan (0) Kuzey Kutbu’na (90) paralelleri gösteriyor. İşaretli 10° ve 70° kuzey çemberleri için hangisi doğrudur?",
+   "sec": [
+    "10° çemberi 70° çemberinden uzundur.",
+    "70° çemberi 10° çemberinden uzundur.",
+    "İki çemberin uzunluğu eşittir.",
+    "İki çember kutupta birbirini keser."
+   ],
+   "a": "Ekvator’a yakın olan paralel çemberi daha büyüktür; kutba doğru küçülür.",
+   "r": {
+    "tur": "dogru",
+    "bas": 0,
+    "son": 90,
+    "adim": 10,
+    "isaret": [
+     10,
+     70
+    ]
+   }
+  },
+  {
+   "s": "“Mutlak konum değişmez” sözünü hangi örnek açıklar?",
+   "sec": [
+    "Van’a İzmir’den de Mısır’dan da bakılsa adresi aynıdır.",
+    "Van, İzmir’e göre doğudadır.",
+    "Van, İran’a göre batıdadır.",
+    "Van’a gitmek için farklı yollar kullanılabilir."
+   ],
+   "a": "Derecelerle verilen adres bakılan yere bağlı değildir. “Göre” geçen tarifler görecelidir."
+  },
+  {
+   "s": "36° kuzey paraleli ülkemizin hangi yönündeki ucuna yakındır?",
+   "sec": [
+    "Güney",
+    "Kuzey",
+    "Doğu",
+    "Batı"
+   ],
+   "a": "36, kuzey paralelleri içinde Ekvator’a daha yakın olandır; ülkemizin güney ucunu gösterir."
+  },
+  {
+   "s": "Öğretmen üç adres yazdı:\nA: 34° güney, 18° doğu\nB: 51° kuzey, 0°\nC: 41° kuzey, 74° batı\nBu adresler için hangisi doğrudur?",
+   "sec": [
+    "B, başlangıç meridyeni üzerindedir.",
+    "A, Kuzey Yarım Küre’dedir.",
+    "C, Doğu Yarım Küre’dedir.",
+    "A, Ekvator’un üzerindedir."
+   ],
+   "a": "B’nin meridyen değeri 0’dır. A güneyde, C batıdadır.",
+   "zor": true
+  },
+  {
+   "s": "Kareli haritada gemi 30° kuzey, 20° batı noktasından önce 10 derece doğuya, sonra 10 derece güneye gidiyor. Yeni adresi hangisidir?",
+   "sec": [
+    "20° kuzey, 10° batı",
+    "40° kuzey, 10° batı",
+    "20° kuzey, 30° batı",
+    "40° kuzey, 30° batı"
+   ],
+   "a": "Batıdan Greenwich’e doğru gidince 20, 10’a iner. Kuzeyden güneye gidince 30, 20’ye iner.",
+   "zor": true
+  },
+  {
+   "s": "Deniz: “Bir şehrin 40° kuzeyde olduğunu biliyorum. Şehir kesinlikle Türkiye’dedir.”\nHangi yanıt Deniz’in hatasını gösterir?",
+   "sec": [
+    "40° kuzey çemberi başka ülkelerden de geçer.",
+    "40° kuzey Ekvator’un güneyinde kalır.",
+    "Türkiye’den hiçbir paralel geçmez.",
+    "40° kuzey yalnız denizlerden geçer."
+   ],
+   "a": "Paralel bütün Dünya’yı sarar. Ülkeyi bulmak için meridyen de gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Arama ekibine gelen dört bildirimden hangisi ekibi **tek noktaya** götürür?",
+   "sec": [
+    "38° kuzey ile 31° doğunun kesiştiği yer",
+    "38° kuzey paraleli üzerinde bir yer",
+    "Beyşehir yakınında büyük bir ağaç",
+    "31° doğu meridyeninin doğusu"
+   ],
+   "a": "Bir paralel ile bir meridyen (aynı yarım kürelerdeki değerleriyle) tek noktada kesişir.",
+   "zor": true
+  },
+  {
+   "s": "Paralellerin toplam sayısı kaçtır?",
+   "sec": [
+    "180",
+    "360",
+    "90",
+    "60"
+   ],
+   "a": "90 kuzey ve 90 güney paraleli vardır."
+  },
+  {
+   "s": "Greenwich’in batısındaki bir yer için hangisi yazılır?",
+   "sec": [
+    "Batı meridyeni",
+    "Doğu meridyeni",
+    "Kuzey paraleli",
+    "Güney paraleli"
+   ],
+   "a": "Başlangıç meridyeninin batısındaki değerler “batı” diye yazılır."
+  },
+  {
+   "s": "Kuzey Kutbu’nun paralel değeri hangisidir?",
+   "sec": [
+    "90° kuzey",
+    "0°",
+    "180° doğu",
+    "45° kuzey"
+   ],
+   "a": "Kuzeydeki en büyük paralel değeri kutuptadır: 90°."
+  },
+  {
+   "s": "Resimde anlatılan benzetmede dilimlerin sınırları hangisine benzetilir?",
+   "sec": [
+    "Meridyenlere",
+    "Ekvator’a",
+    "Okyanuslara",
+    "Paralellere"
+   ],
+   "a": "Mandalina dilimleri iki uçta birleşir; meridyenler de kutuplarda birleşir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍊 ➡️ 🌍"
+   }
+  },
+  {
+   "s": "Ülkemiz Ekvator’a mı, Kuzey Kutbu’na mı **derece olarak** daha yakındır?",
+   "sec": [
+    "Ekvator’a; çünkü 36-42, 0’a 90’dan yakındır.",
+    "Kuzey Kutbu’na; çünkü 42, 45’ten küçüktür.",
+    "İkisine de eşit; çünkü tam ortadadır.",
+    "Kuzey Kutbu’na; çünkü kuzey yarım küredeyiz."
+   ],
+   "a": "Tam orta 45°’dir. Ülkemizin en kuzeyi 42° olduğundan Ekvator tarafındadır."
+  },
+  {
+   "s": "İki şehir aynı paralel üzerinde ama farklı meridyenlerdedir. Haritada nasıl görünürler?",
+   "sec": [
+    "Yan yana bir doğrultuda",
+    "Alt alta bir doğrultuda",
+    "Aynı noktada üst üste",
+    "İki ayrı kutup noktasında"
+   ],
+   "a": "Aynı paraleldeki yerler doğu-batı doğrultusunda dizilir."
+  },
+  {
+   "s": "Hangi soruya yalnız **göreceli** konumla yanıt verilebilir?",
+   "sec": [
+    "Okulun kütüphanenin hangi yanında?",
+    "Okulun paraleli kaç derece?",
+    "Okulun meridyeni kaç derece?",
+    "Okul Ekvator’dan kaç derece uzakta?"
+   ],
+   "a": "Bir yerin başka bir yere göre yanı sorulduğunda göreceli konum kullanılır."
+  },
+  {
+   "s": "Şemada “Evet” yanıtıyla ilerleyen nokta için ne söylenebilir?",
+   "sec": [
+    "Türkiye’nin paralel aralığındadır, meridyeni de sorulmalıdır.",
+    "Kesinlikle Türkiye sınırları içindedir, başka bilgi gerekmez.",
+    "Güney Yarım Küre’dedir, batı değeri sorulmalıdır.",
+    "Ekvator üzerindedir, derecesi sıfırdır."
+   ],
+   "a": "Paralelin uyması yetmez. İkinci koşul meridyenin 26-45 doğu arasında olmasıdır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "veri",
+      "m": "Noktanın adresi"
+     },
+     {
+      "s": "karar",
+      "m": "36-42 kuzey arasında mı?",
+      "hayir": "Türkiye’de değil"
+     },
+     {
+      "s": "islem",
+      "m": "Sonraki soruya geç"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Bir pilotun notu: “Şimdi 5° kuzeydeyiz. Güneye doğru uçup Ekvator’u geçeceğiz ve 10° güneye ineceğiz.”\nUçak toplam kaç derece güneye gidecektir?",
+   "sec": [
+    "15",
+    "5",
+    "10",
+    "50"
+   ],
+   "a": "5° kuzeyden 0’a 5 derece, 0’dan 10° güneye 10 derece vardır: 5 + 10 = 15.",
+   "zor": true
+  },
+  {
+   "s": "Dört nokta: K (37° kuzey, 35° doğu), L (41° kuzey, 29° doğu), M (40° kuzey, 41° doğu), N (38° kuzey, 27° doğu).\nBatıdan doğuya doğru sıralama hangisidir?",
+   "sec": [
+    "N - L - K - M",
+    "M - K - L - N",
+    "K - N - M - L",
+    "L - M - N - K"
+   ],
+   "a": "Doğu meridyenleri küçükten büyüğe sıralanır: 27, 29, 35, 41.",
+   "zor": true
+  },
+  {
+   "s": "Üç öğrenci mutlak konumun yararını anlattı:\nSu: “Kaza yerini kurtarma ekibine tam bildirmeye yarar.”\nAlp: “Gemiler okyanusta yerini bulur.”\nEge: “Bir şehrin nüfusunu hesaplamaya yarar.”\nHangileri haklıdır?",
+   "sec": [
+    "Su ve Alp",
+    "Yalnız Ege",
+    "Su ve Ege",
+    "Alp ve Ege"
+   ],
+   "a": "Mutlak konum yer bildirir; nüfusu göstermez.",
+   "zor": true
+  },
+  {
+   "s": "Azra’nın bilgi kartında bir **hata** var. Hangisi?\n1. Türkiye 36°-42° kuzey paralelleri arasındadır.\n2. Türkiye 26°-45° doğu meridyenleri arasındadır.\n3. Türkiye Batı Yarım Küre’dedir.\n4. Türkiye Ekvator’un kuzeyindedir.",
+   "sec": [
+    "3. bilgi",
+    "1. bilgi",
+    "2. bilgi",
+    "4. bilgi"
+   ],
+   "a": "Doğu meridyenleri arasındaki bir ülke Doğu Yarım Küre’dedir.",
+   "zor": true
+  }
+ ]
+}

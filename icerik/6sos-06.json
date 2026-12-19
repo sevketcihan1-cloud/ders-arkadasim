@@ -1,0 +1,923 @@
+{
+ "id": "6sos-06",
+ "ad": "Ülkemizin Doğal Çevresi",
+ "simge": "⛰️",
+ "ozet": "Ülkemizin yer şekilleri ve iklimi nasıldır, insanla doğal çevre birbirini nasıl etkiler?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Aynı ocak günü Antalya’da biri ince montla sahilde yürürken Erzurum’da bir çocuk kızakla kayabilir. İki şehir de bizim ülkemizde. Bu fark nereden geliyor? Beşinci sınıfta kendi ilinin çevresini incelemiştin; şimdi bütün ülkeye bakacağız."
+  },
+  {
+   "t": "p",
+   "m": "**Doğal çevre**, insan yapımı olmayan ögelerin oluşturduğu çevredir: dağlar, ovalar, akarsular, iklim, bitkiler. Köprüler, evler, tarlalar ise **beşerî** yani insan eliyle oluşan çevredir."
+  },
+  {
+   "t": "baslik",
+   "m": "Yer şekilleri"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Yer şekli",
+    "Kısa tanımı",
+    "Ülkemizden örnek"
+   ],
+   "sat": [
+    [
+     "Dağ",
+     "Çevresine göre çok yüksek yer",
+     "Ağrı Dağı (en yükseği), Toroslar"
+    ],
+    [
+     "Ova",
+     "Çevresine göre alçak, geniş düzlük",
+     "Çukurova, Konya Ovası"
+    ],
+    [
+     "Plato",
+     "Akarsularla yarılmış yüksek düzlük",
+     "Erzurum-Kars Platosu"
+    ],
+    [
+     "Delta",
+     "Akarsuyun denize döküldüğü yerde biriken düzlük",
+     "Bafra Ovası"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Ülkemizin kuzeyinde Kuzey Anadolu Dağları, güneyinde Toroslar kıyıya **paralel** uzanır. Ege’de ise dağlar kıyıya **dik** uzanır. Batıdan doğuya gidildikçe ortalama yükselti genel olarak artar."
+  },
+  {
+   "t": "baslik",
+   "m": "Hava durumu ile iklim aynı şey değil"
+  },
+  {
+   "t": "p",
+   "m": "Yağmur, kar, rüzgâr, sis birer **hava olayıdır**. Bir yerde kısa süre içinde görülen hava koşullarına **hava durumu** denir: “Bugün yağmurlu.” Geniş bir bölgede uzun yıllar boyunca gözlenen hava koşullarının ortalamasına ise **iklim** denir: “Yazları sıcak ve kurak.”"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İklim",
+    "Yazlar",
+    "Kışlar",
+    "Doğal bitki örtüsü"
+   ],
+   "sat": [
+    [
+     "Akdeniz",
+     "Sıcak, kurak",
+     "Ilık, yağışlı",
+     "Maki"
+    ],
+    [
+     "Karadeniz",
+     "Serin, yağışlı",
+     "Ilık, yağışlı",
+     "Orman"
+    ],
+    [
+     "Karasal",
+     "Sıcak, kurak",
+     "Soğuk, kar yağışlı",
+     "Bozkır"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌊 ➡️ 🏔️ ➡️ 🌾"
+   },
+   "alt": "Denizin nemli havasının dağlarda kalması ve iç kesimdeki bozkır"
+  },
+  {
+   "t": "p",
+   "m": "**Karasal iklim** iç kesimlerde, Doğu Anadolu’da ve denizden uzak yerlerde görülür. Kıyıya paralel dağlar denizin nemli, ılıman havasının içeri girmesini zorlaştırır. Doğu’nun yüksek yerlerinde kışlar daha uzun ve sert, yazlar daha serindir. **Marmara**’da ise geçiş özellikleri görülür."
+  },
+  {
+   "t": "baslik",
+   "m": "İki yönlü ilişki"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Doğa insanı",
+    "b": "İnsan doğayı",
+    "ayriA": [
+     "Karda yol kapanır",
+     "Yağmur çayı besler"
+    ],
+    "ayriB": [
+     "Baraj yapar",
+     "Orman dikip keser"
+    ],
+    "ortak": [
+     "Karşılıklı etki"
+    ]
+   },
+   "alt": "Doğanın insana, insanın doğaya etkilerini gösteren şema"
+  },
+  {
+   "t": "p",
+   "m": "Doğa insanı etkiler: Karadeniz’de bol yağış çay tarımını mümkün kılar. İnsan da doğayı etkiler: Tünel açar, baraj kurar, ağaç diker; bazen ormanı yok eder, dereyi kirletir. Doğayı **sürdürülebilir** kullanmak, bugünün ihtiyacını karşılarken yarına da kaynak bırakmaktır."
+  },
+  {
+   "t": "ipucu",
+   "m": "“Bugün” ya da “yarın” diyorsan **hava durumu**, “genellikle yazları” diyorsan **iklim** anlatıyorsun."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kumdan Türkiye kesiti",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir tepsiye nemli kum koy. Sol kenar Karadeniz, sağ kenar Akdeniz olsun. İki kenara da yakın, yüksek birer sıra yap: Kuzey Anadolu Dağları ve Toroslar. Ortada yüksekçe bir düzlük bırak: İç Anadolu."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Karadeniz",
+       "Kuzey Anadolu Dağları",
+       "İç Anadolu düzlükleri",
+       "Toroslar",
+       "Akdeniz"
+      ]
+     },
+     "alt": "Kuzeyden güneye kesit: deniz, dağ, iç düzlük, dağ, deniz"
+    },
+    {
+     "t": "p",
+     "m": "Sprey şişesiyle sol kenardan su püskürt. Damlaların çoğu dağın denize bakan yüzünde kalır. Orta bölüm daha az ıslanır. İşte iç kesimlerin kıyıdan daha kuru olmasının bir nedeni."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi Ege için ikinci bir tepsi düşün: Sıralar kenara dik uzansın. Bu kez su, dağların arasındaki koridorlardan içeri kolayca ilerler. Ege’de deniz etkisinin içerilere girmesini böyle açıklarız."
+    }
+   ],
+   "soru": {
+    "s": "Modelde dağların denize bakan yüzü neden daha çok ıslanır?",
+    "sec": [
+     "Nemli havayı önce orası karşılar",
+     "Orası denizden daha alçaktır",
+     "Orada kum bulunmaz"
+    ],
+    "a": "Nemli hava denizden gelir ve dağa çarpar; yağışın çoğunu bu yüz alır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Bavul hazırlayan üç kuzen",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şubat tatilinde üç kuzen görüntülü konuşuyor. Ela Antalya’dan, Kaan Sivas’tan, Deniz Rize’den. Bir hafta sonra dedelerinin Sivas’taki evinde buluşacaklar."
+    },
+    {
+     "t": "p",
+     "m": "Ela bavuluna ince mont koyuyor. Kaan gülüyor: “Burada kışın don olur, kalın mont al.” Ela: “Bizde bugün güneşli ama genelde kışlar yağmurlu ve ılık.” İlk cümlesi hava durumu, ikincisi iklimdi."
+    },
+    {
+     "t": "p",
+     "m": "Deniz çizmesini gösteriyor: “Bizde her mevsim yağmur yağar, yazın bile.” Kaan’ın dedesi ekrana giriyor: “Burada yazın bozkır sararır, yağmura hasret kalırız.”"
+    },
+    {
+     "t": "p",
+     "m": "Üç çocuk, üç iklim. Bavuldaki kıyafet, evin çatısı, tarladaki ürün hep iklimle konuşuyor. Ela bavulunu yeniden açıyor: kalın mont, bere, eldiven."
+    }
+   ],
+   "soru": {
+    "s": "Ela’nın hangi sözü iklim bilgisidir?",
+    "sec": [
+     "“Genelde kışlar yağmurlu ve ılık.”",
+     "“Bugün burada hava güneşli.”",
+     "“Bavuluma mont koyuyorum.”"
+    ],
+    "a": "“Genelde” sözü uzun süreli gözlemi anlatır. “Bugün” ise hava durumudur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kanada’dan bir yol: iklimi grafikten oku",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada’nın Ontario eyaletinde, 2018 tarihli programa göre 7. sınıfta bir yerin iklimi **sıcaklık ve yağış grafiğinden** okunur. Estonya’da da 4-6. sınıfta ülkenin farklı yerlerinin havası haritadan karşılaştırılır. Biz yağış sütunlarıyla başlayalım."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Bir yerin mevsim yağışı (örnek, mm)",
+      "veri": [
+       [
+        "Kış",
+        400
+       ],
+       [
+        "İlkbahar",
+        180
+       ],
+       [
+        "Yaz",
+        30
+       ],
+       [
+        "Sonbahar",
+        190
+       ]
+      ]
+     },
+     "alt": "Yağışın en çok kışın, en az yazın düştüğü örnek grafik"
+    },
+    {
+     "t": "p",
+     "m": "Önce en uzun sütunu bul: kış. Sonra en kısayı: yaz. Yazı kurak, kışı yağışlı bir yer **Akdeniz iklimini** düşündürür. Kış sıcaklığının ılık olduğunu da öğrenirsek kararımız güçlenir."
+    },
+    {
+     "t": "p",
+     "m": "Yağışı bütün mevsimlere yayılmış bir grafik görseydin Karadeniz iklimini düşünürdün. Tek bir yağmurlu güne değil, **yılın bütününe** bakarsın; çünkü iklim uzun süreli ortalamadır."
+    }
+   ],
+   "soru": {
+    "s": "Her mevsimde sütunları uzun olan bir yağış grafiği hangi iklimi düşündürür?",
+    "sec": [
+     "Karadeniz iklimini",
+     "Akdeniz iklimini",
+     "Karasal iklimi"
+    ],
+    "a": "Karadeniz ikliminde her mevsim yağış görülür."
+   }
+  }
+ ],
+ "derin": [
+  "Neden iç kesimlerde yaz ile kış, gece ile gündüz arasındaki sıcaklık farkı büyüktür? Su yavaş ısınır ve yavaş soğur; kara ise çabuk ısınır, çabuk soğur. Deniz kıyısındaki bir yerde su, havayı yazın serinletir, kışın ılıtır. Denizden uzaktaki yer bu dengeleyiciden yoksun kalır.",
+  "İklim evlerin biçimine de işler. Bol yağışlı ve ormanlık Karadeniz’de ahşap kullanılmış, çatılar eğimli yapılmıştır. Yağışın az olduğu yerlerde kerpiç evlere rastlanır. Yazı çok sıcak olan Güneydoğu’da kalın taş duvarlar içeriyi serin tutar. Eski ustalar doğayı dikkatle gözleyerek çözüm üretmiştir.",
+  "Yükselti de sıcaklığı değiştirir. Yukarı çıkıldıkça hava soğur. Bu yüzden Akdeniz kıyısında denize girilirken Torosların yüksek yerlerinde kar kalabilir. Aynı ilde bile kıyı köyü ile yayla köyünün havası başka olabilir. İklim haritasındaki geniş bölgelerin içinde böyle küçük farklılıklar saklıdır.",
+  "Doğayı değiştirmek her zaman kötü müdür? Baraj; su, elektrik ve sulama sağlar ama bir vadiyi su altında da bırakabilir. Yol, köyü hastaneye yaklaştırır ama bir ormanı bölebilir. Önemli olan yararı ve zararı birlikte düşünmek, zararı azaltan yolu seçmek ve bozulanı onarmaktır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Yarın Samsun’da sağanak bekleniyor.” ile “Samsun’da her mevsim yağış görülür.” cümlelerini ayır.",
+   "adimlar": [
+    "Birincisinde süre kısa: yarın.",
+    "İkincisinde uzun süreli genel durum var: her mevsim."
+   ],
+   "sonuc": "Birincisi hava durumu, ikincisi iklim bilgisidir."
+  },
+  {
+   "soru": "Bir yerde yazlar sıcak ve kurak, kışlar soğuk ve karlı; çevrede bozkır var. Burası ülkemizin nerelerinde olabilir?",
+   "adimlar": [
+    "Kış soğuk ve karlı: Akdeniz kıyısı olamaz.",
+    "Yaz kurak: Karadeniz kıyısı olamaz.",
+    "Bitki örtüsü bozkır: karasal iklim."
+   ],
+   "sonuc": "İç Anadolu gibi denizden uzak bir yer olabilir."
+  },
+  {
+   "soru": "Aynı paralele yakın iki şehirden İzmir’de kışlar ılık, Van’da soğuktur. Bu farkın nedenlerini bul.",
+   "adimlar": [
+    "Ortak yanı yaz: Ekvator’a uzaklıkları benzer.",
+    "Denize bak: İzmir kıyıda, Van denizden uzakta.",
+    "Yükseltiye bak: Van çok daha yüksekte.",
+    "Sonuç çıkar: Deniz ılıtır, yükselti soğutur."
+   ],
+   "sonuc": "Fark, Van’ın denizden uzak ve yüksek olmasından doğar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Bugün hava çok soğuk, demek ki iklim soğuk.",
+   "dogru": "Bir günün havası hava durumudur. İklim, uzun yılların ortalamasına bakılarak söylenir."
+  },
+  {
+   "yanlis": "Akdeniz ikliminde yazın bol yağmur yağar.",
+   "dogru": "Akdeniz ikliminde yazlar kuraktır; yağış en çok kışın görülür."
+  },
+  {
+   "yanlis": "Ova ile plato aynıdır, ikisi de düzdür.",
+   "dogru": "Ova çevresine göre alçakta kalan düzlüktür. Plato ise akarsuların derin vadilerle yardığı yüksek düzlüktür."
+  },
+  {
+   "yanlis": "İnsan doğayı yalnız kirleterek etkiler.",
+   "dogru": "Ağaç dikmek, teraslama ve baraj yapmak da etkidir. Etkiler olumlu ya da olumsuz olabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Çevresine göre alçakta kalan geniş düzlüğe ne denir?",
+   "sec": [
+    "Ova",
+    "Dağ",
+    "Tepe",
+    "Vadi"
+   ],
+   "a": "Çukurova ve Konya Ovası buna örnektir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi doğal çevreye aittir?",
+   "sec": [
+    "Akarsu",
+    "Köprü",
+    "Tünel",
+    "Baraj"
+   ],
+   "a": "Akarsu kendiliğinden oluşmuştur. Diğerlerini insanlar yapar."
+  },
+  {
+   "s": "Ülkemizin en yüksek dağı hangisidir?",
+   "sec": [
+    "Ağrı Dağı",
+    "Uludağ",
+    "Erciyes Dağı",
+    "Hasan Dağı"
+   ],
+   "a": "Ağrı Dağı 5 bin metreyi aşan yüksekliğiyle en yüksek dağımızdır."
+  },
+  {
+   "s": "Geniş bir bölgede uzun yıllar gözlenen hava koşullarının ortalamasına ne denir?",
+   "sec": [
+    "İklim",
+    "Hava durumu",
+    "Hava olayı",
+    "Mevsim"
+   ],
+   "a": "İklim uzun süreli, hava durumu kısa sürelidir."
+  },
+  {
+   "s": "Yazları sıcak ve kurak, kışları ılık ve yağışlı iklim hangisidir?",
+   "sec": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Kutup iklimi"
+   ],
+   "a": "Bu özellikler Akdeniz ikliminin tanımıdır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **hava olayıdır**?",
+   "sec": [
+    "Sis",
+    "Plato",
+    "Bozkır",
+    "Delta"
+   ],
+   "a": "Sis hava olayıdır. Plato ve delta yer şekli, bozkır bitki örtüsüdür."
+  },
+  {
+   "s": "Doğu Karadeniz’de çay yetiştirilebilmesini en çok hangisi sağlar?",
+   "sec": [
+    "Bol yağış alması",
+    "Yazlarının kurak olması",
+    "Kışlarının çok sert olması",
+    "Geniş ovalarının olması"
+   ],
+   "a": "Çay bol nem ve yağış ister."
+  },
+  {
+   "s": "Grafikteki yağış dağılışı hangi iklimi düşündürür?",
+   "sec": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Çöl iklimi",
+    "Kutup iklimi"
+   ],
+   "a": "Yağış en çok kışın, en az yazın düşüyor. Bu, Akdeniz iklimine uyar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yağış (mm)",
+    "veri": [
+     [
+      "Kış",
+      420
+     ],
+     [
+      "İlkbahar",
+      170
+     ],
+     [
+      "Yaz",
+      25
+     ],
+     [
+      "Sonbahar",
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Elif’in günlüğünden dört cümle:\nI. Bu sabah kar yağdı.\nII. Köyümüzde kışlar genellikle karlı geçer.\nIII. Öğleden sonra sis çöktü.\nIV. Yazlar çoğunlukla kuraktır.\nHangileri **iklim** bilgisidir?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "I ve II",
+    "III ve IV"
+   ],
+   "a": "“Genellikle” ve “çoğunlukla” uzun süreli durumu anlatır. I ve III günlük hava olaylarıdır.",
+   "zor": true
+  },
+  {
+   "s": "Ege kıyısında dağlar denize dik, Akdeniz kıyısında paralel uzanır. Bunun sonucu hangisidir?",
+   "sec": [
+    "Deniz etkisi Ege’de daha içerilere girebilir.",
+    "Ege’de hiç dağ bulunmaz.",
+    "Akdeniz kıyısına hiç yağmur düşmez.",
+    "Akdeniz’in içleri kıyısından ılıktır."
+   ],
+   "a": "Dik uzanan dağların arasındaki açıklıklar nemli havanın içeri girmesini kolaylaştırır.",
+   "zor": true
+  },
+  {
+   "s": "Tablo: \nK yeri: kış 10 °C, yaz 28 °C, deniz kıyısı\nL yeri: kış −5 °C, yaz 23 °C, denizden uzak\nTabloya göre hangi yorum doğrudur?",
+   "sec": [
+    "L’de yaz-kış farkı daha büyüktür.",
+    "K’de kışlar daha soğuktur.",
+    "İki yerde fark eşittir.",
+    "L’de yazlar daha sıcaktır."
+   ],
+   "a": "K’de fark 18, L’de 28 derecedir. Deniz kıyısı sıcaklık farkını azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Bir köylü: “Yamaçtaki ağaçları kestik, şimdi yağmurda toprak akıyor, dere bulanıyor.”\nBu söz hangi ilişkiyi anlatır?",
+   "sec": [
+    "İnsan doğayı, bozulan doğa da insanı etkiler.",
+    "Doğa insanın yaptıklarından hiç etkilenmez.",
+    "Yağmur yalnız ağaçlar kesilince oluşur.",
+    "Derenin bulanması mevsimin değişmesindendir."
+   ],
+   "a": "Ağaç kesmek toprağı açık bırakmış, sonucu yine köylü yaşamıştır. Etki iki yönlüdür.",
+   "zor": true
+  },
+  {
+   "s": "Akarsuların derin vadilerle yardığı yüksek düzlüğe ne denir?",
+   "sec": [
+    "Plato",
+    "Delta",
+    "Ova",
+    "Kıyı"
+   ],
+   "a": "Plato yüksekte kalan düzlüktür; akarsular onu yarar."
+  },
+  {
+   "s": "Karadeniz ikliminin doğal bitki örtüsü hangisidir?",
+   "sec": [
+    "Orman",
+    "Maki",
+    "Bozkır",
+    "Çöl bitkisi"
+   ],
+   "a": "Her mevsim yağış alan yerlerde ormanlar gelişir."
+  },
+  {
+   "s": "Kuzey Anadolu Dağları kıyıya göre nasıl uzanır?",
+   "sec": [
+    "Paralel",
+    "Dik",
+    "Çember biçiminde",
+    "Dağınık"
+   ],
+   "a": "Bu dağlar Karadeniz kıyısı boyunca, kıyıya paralel uzanır."
+  },
+  {
+   "s": "Akarsuyun taşıdığı toprakların denize döküldüğü yerde birikmesiyle oluşan düzlük hangisidir?",
+   "sec": [
+    "Delta",
+    "Dağ",
+    "Plato",
+    "Boğaz"
+   ],
+   "a": "Bafra Ovası, Kızılırmak’ın oluşturduğu bir deltadır."
+  },
+  {
+   "s": "Resimdeki giysiler hangi yerdeki kış gününe en uygundur?",
+   "sec": [
+    "Erzurum",
+    "Antalya",
+    "Mersin",
+    "Muğla kıyısı"
+   ],
+   "a": "Erzurum yüksekte ve denizden uzaktadır; kışları çok soğuk ve karlı geçer.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧥 🧣 🧤 ❄️"
+   }
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Maki → Karadeniz iklimi",
+    "Bozkır → karasal iklim",
+    "Orman → Karadeniz iklimi",
+    "Maki → Akdeniz iklimi"
+   ],
+   "a": "Maki, yaz kuraklığına dayanan bodur çalılardır ve Akdeniz ikliminin bitki örtüsüdür."
+  },
+  {
+   "s": "Denizin kıyıdaki yerlere etkisi hangisidir?",
+   "sec": [
+    "Yazı serinletir, kışı ılıtır.",
+    "Yazı da kışı da soğutur.",
+    "Yağışı tümüyle keser.",
+    "Yükseltiyi artırır."
+   ],
+   "a": "Su yavaş ısınıp yavaş soğuduğu için kıyıda sıcaklık farkı azalır."
+  },
+  {
+   "s": "Şemadaki soru işaretine hangisi yazılabilir?",
+   "sec": [
+    "Tünel açar",
+    "Yağmur çay yetiştirir",
+    "Kar yolu kapatır",
+    "Sıcak, ekini kurutur"
+   ],
+   "a": "Tünel açmak insanın doğaya etkisidir. Diğerleri doğanın insana etkisidir.",
+   "r": {
+    "tur": "venn",
+    "a": "Doğa insanı",
+    "b": "İnsan doğayı",
+    "ayriA": [
+     "Sel yolu bozar"
+    ],
+    "ayriB": [
+     "?"
+    ],
+    "ortak": [
+     "etkiler"
+    ]
+   }
+  },
+  {
+   "s": "Grafikte batıdan doğuya giden bir yoldaki dört durağın yükseltisi var.\nBu bilgiye dayanarak hangisi beklenir?",
+   "sec": [
+    "Doğuya gidildikçe kışların sertleşmesi",
+    "Doğuya gidildikçe denizin yaklaşması",
+    "Batıda kar örtüsünün daha uzun kalması",
+    "Yol boyunca sıcaklığın hiç değişmemesi"
+   ],
+   "a": "Yükselti arttıkça hava soğur; ayrıca iç kesimlere girildikçe deniz etkisi azalır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yükselti (metre)",
+    "veri": [
+     [
+      "1. durak",
+      50
+     ],
+     [
+      "2. durak",
+      850
+     ],
+     [
+      "3. durak",
+      1200
+     ],
+     [
+      "4. durak",
+      1800
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kaan: “Ölçüme gerek yok. Dün terledim, demek ki iklim değişmiş.”\nKaan’a ne söylenmelidir?",
+   "sec": [
+    "İklim hakkında tek günle değil, uzun yıllık kayıtla konuşulur.",
+    "Terlemek iklimin bir göstergesidir, haklısın.",
+    "İklim yalnız yaz günlerinde ölçülür.",
+    "Bir günlük sıcaklık, iklimin kendisidir."
+   ],
+   "a": "Tek gün hava durumudur. İklimi anlamak için yıllarca tutulan kayıtlar karşılaştırılır.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye iki planı tartışıyor:\nA: Dere yatağına konut yapmak\nB: Dere yatağını boş bırakıp kıyısını ağaçlandırmak\nSürdürülebilirlik açısından B planı neden daha uygundur?",
+   "sec": [
+    "Sel zararını azaltır, doğal alanı korur.",
+    "Daha çok konut sağlar, kenti büyütür.",
+    "Derenin suyunu tümüyle kurutur.",
+    "Yağışların başlamasını engeller."
+   ],
+   "a": "Dere yatağı suyun doğal yoludur. Boş kalması hem insanı hem doğayı korur.",
+   "zor": true
+  },
+  {
+   "s": "Üç çiftçi konuşuyor.\nAyşe: “Yazın hiç yağmaz, zeytinim dayanıklıdır.”\nHasan: “Her mevsim yağar, fındığım iyidir.”\nMurat: “Kışın kar, yazın kuraklık; buğday ekerim.”\nÇiftçilerin yaşadığı iklimler sırasıyla hangileridir?",
+   "sec": [
+    "Akdeniz, Karadeniz, karasal",
+    "Karadeniz, Akdeniz, karasal",
+    "Karasal, Karadeniz, Akdeniz",
+    "Akdeniz, karasal, Karadeniz"
+   ],
+   "a": "Yaz kuraklığı ve zeytin Akdeniz’i, her mevsim yağış Karadeniz’i, kar ve kuraklık karasal iklimi gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Karasal iklimin bitki örtüsü hangisidir?",
+   "sec": [
+    "Bozkır",
+    "Maki",
+    "Orman",
+    "Yosun"
+   ],
+   "a": "İlkbaharda yeşerip yazın sararan ot topluluğuna bozkır denir."
+  },
+  {
+   "s": "“Bugün Konya’da hava rüzgârlı.” cümlesi neyi anlatır?",
+   "sec": [
+    "Hava durumunu",
+    "İklimi",
+    "Yer şeklini",
+    "Bitki örtüsünü"
+   ],
+   "a": "Kısa süreli bir durumdan söz edildiği için hava durumudur."
+  },
+  {
+   "s": "Ülkemizin güneyinde kıyıya paralel uzanan dağlar hangileridir?",
+   "sec": [
+    "Toroslar",
+    "Kuzey Anadolu Dağları",
+    "Yıldız Dağları",
+    "Uludağ"
+   ],
+   "a": "Toroslar Akdeniz kıyısı boyunca uzanır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **beşerî** çevre ögesidir?",
+   "sec": [
+    "Sulama kanalı",
+    "Göl",
+    "Yayla",
+    "Orman"
+   ],
+   "a": "Sulama kanalını insanlar yapar; diğerleri doğal çevreye aittir."
+  },
+  {
+   "s": "Dağlık bir yerde tarım yapmak için yamaca basamak biçiminde düzlükler hazırlamak neye örnektir?",
+   "sec": [
+    "İnsanın doğal çevreyi değiştirmesine",
+    "Hava durumunun tarımı belirlemesine",
+    "Bitki örtüsünün kendiliğinden gelişmesine",
+    "Yükseltinin sıcaklığı artırmasına"
+   ],
+   "a": "Bu işleme teraslama denir; insan yamacı tarıma uygun duruma getirir."
+  },
+  {
+   "s": "İç Anadolu’nun kıyılardan daha az yağış almasında en çok hangisi etkilidir?",
+   "sec": [
+    "Kıyıya paralel uzanan dağlar",
+    "Göllerin tuzlu olması",
+    "Nüfusun az olması",
+    "Ovaların geniş olması"
+   ],
+   "a": "Dağlar denizden gelen nemli havanın içerilere ulaşmasını zorlaştırır."
+  },
+  {
+   "s": "Akdeniz iklimi görülen bir yerde çiftçinin yaz aylarında en çok hangi işe gerek duyması beklenir?",
+   "sec": [
+    "Sulamaya",
+    "Kar temizlemeye",
+    "Dondan korumaya",
+    "Seli önlemeye"
+   ],
+   "a": "Yazlar sıcak ve kurak olduğundan ürünlerin çoğu sulama ister."
+  },
+  {
+   "s": "Güneydoğu’da kalın taş duvarlı evlerin yapılmasının nedeni hangisidir?",
+   "sec": [
+    "Yaz sıcağında içeriyi serin tutmak",
+    "Deniz nemini içeri almak",
+    "Yağan karın erimesini sağlamak",
+    "Ormanlardan odun elde etmek"
+   ],
+   "a": "Kalın taş duvar sıcağın içeri geçmesini yavaşlatır."
+  },
+  {
+   "s": "Grafiklerle çalışan Nehir, bir şehrin aylık sıcaklıklarını buldu. En soğuk ay −3 °C, en sıcak ay 21 °C. Yağışın bir bölümü kar.\nBu şehir hangisi olabilir?",
+   "sec": [
+    "Sivas",
+    "Antalya",
+    "Rize",
+    "İzmir"
+   ],
+   "a": "Kışın sıfırın altına inen ortalama ve kar, iç kesimlerdeki karasal iklimi gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği bir köyün arazisini gösteriyor (100 birim). Köylüler “Ormanımız azalmasın, gelirimiz de artsın.” diyor. Bu isteğe en uygun plan hangisidir?",
+   "sec": [
+    "Ormana dokunmadan arıcılığı geliştirmek",
+    "Ormanın yarısını tarlaya çevirmek",
+    "Mera alanını tümüyle betonlamak",
+    "Ormandaki ağaçları tek seferde satmak"
+   ],
+   "a": "Arıcılık ormanı korurken gelir sağlar.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Köy arazisi",
+    "veri": [
+     [
+      "Orman",
+      45
+     ],
+     [
+      "Tarla",
+      35
+     ],
+     [
+      "Mera",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un deneyi: Bir kap su ile bir kap kumu Güneş’e koydu. Grafik iki saat sonraki sıcaklıkları gösteriyor.\nBu deney ülkemizdeki hangi durumu açıklamaya yardım eder?",
+   "sec": [
+    "İç kesimlerin yazın çabuk ısınmasını",
+    "Dağların kıyıya paralel uzanmasını",
+    "Deltaların akarsu ağzında oluşmasını",
+    "Ormanların Karadeniz’de yaygınlığını"
+   ],
+   "a": "Kara sudan çabuk ısınır. Denizden uzak yerlerde bu yüzden sıcaklık farkları büyüktür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "2 saat sonra (°C)",
+    "veri": [
+     [
+      "Kum",
+      38
+     ],
+     [
+      "Su",
+      27
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Kar nedeniyle köy yolunun kapanması\nII. Bataklığın kurutulup tarla yapılması\nIII. Kuraklıkta ürünün azalması\nIV. Kıyının doldurulup yol yapılması\nHangilerinde **insan doğal çevreyi** değiştirmiştir?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "I ve II",
+    "III ve IV"
+   ],
+   "a": "Kurutma ve doldurma insan işidir. Kar ve kuraklıkta ise doğa insanı etkilemiştir.",
+   "zor": true
+  },
+  {
+   "s": "Her mevsim yağış alan iklim hangisidir?",
+   "sec": [
+    "Karadeniz iklimi",
+    "Akdeniz iklimi",
+    "Karasal iklim",
+    "Çöl iklimi"
+   ],
+   "a": "Karadeniz kıyılarında yaz da dâhil her mevsim yağış görülür."
+  },
+  {
+   "s": "Ülkemizde batıdan doğuya gidildikçe ortalama yükselti genel olarak nasıl değişir?",
+   "sec": [
+    "Artar",
+    "Azalır",
+    "Hiç değişmez",
+    "Sıfıra iner"
+   ],
+   "a": "Doğu Anadolu ülkemizin en yüksek bölümüdür."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **ova** örneğidir?",
+   "sec": [
+    "Çukurova",
+    "Toroslar",
+    "Ağrı",
+    "Marmara"
+   ],
+   "a": "Çukurova, Akdeniz kıyısında verimli, geniş bir düzlüktür."
+  },
+  {
+   "s": "Hava durumunu öğrenmek en çok hangi karar için gerekir?",
+   "sec": [
+    "Yarınki pikniğe şemsiye alıp almamak",
+    "Bir bölgede hangi ağacın yetişeceği",
+    "Evlerin çatısının eğimini belirlemek",
+    "Yeni barajın yerini seçmek"
+   ],
+   "a": "Yarınki karar kısa süreli bilgi ister. Diğerlerinde uzun süreli iklim bilgisi gerekir."
+  },
+  {
+   "s": "Akıştaki boşluğa hangisi gelmelidir?",
+   "sec": [
+    "Nemli hava dağın denize bakan yüzünde yağış bırakır",
+    "Nemli hava denizin dibine çöker ve orada kalır",
+    "Kuru hava bütün dağları aşındırıp yok eder",
+    "Dağlar denizin suyunu tümüyle kurutur"
+   ],
+   "a": "Kıyıda kalan yağış iç kesimlerin daha kuru olmasına yol açar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Denizden nemli hava gelir",
+     "Dağa çarpıp yükselir",
+     "?",
+     "İç kesim az yağış alır"
+    ]
+   }
+  },
+  {
+   "s": "Aynı ilde kıyıdaki köyde nar, yayladaki köyde elma yetişiyor. Bu fark en çok neden doğar?",
+   "sec": [
+    "Yükselti farkından",
+    "Nüfus farkından",
+    "Meridyen farkından",
+    "Yol farkından"
+   ],
+   "a": "Yukarı çıkıldıkça hava soğur, yetişen ürün de değişir."
+  },
+  {
+   "s": "Hangi davranış doğal çevreyi **sürdürülebilir** kullanmaya örnektir?",
+   "sec": [
+    "Balığın üreme zamanında avlanmamak",
+    "Gölün suyunu tümüyle tarlaya çekmek",
+    "Yamacın bütün ağaçlarını kesmek",
+    "Çöpleri derenin kıyısına yığmak"
+   ],
+   "a": "Üreme döneminde avlanmamak gelecek yıllarda da balık kalmasını sağlar."
+  },
+  {
+   "s": "“Karasal iklim” başlıklı notta hangi cümle **bulunmamalıdır**?",
+   "sec": [
+    "Yaz aylarında bol yağış alır.",
+    "Bitki örtüsü bozkırdır.",
+    "Kışları soğuk geçer.",
+    "Denizden uzak yerlerde görülür."
+   ],
+   "a": "Karasal iklimde yazlar genellikle kuraktır; bol yaz yağışı Karadeniz iklimine uyar."
+  },
+  {
+   "s": "Bir gezginin üç durağı:\n1. gün: Maki kaplı tepeler, zeytinlikler\n2. gün: Dağ geçidi, serin hava\n3. gün: Geniş bozkır, buğday tarlaları\nGezginin rotası hangisi olabilir?",
+   "sec": [
+    "Antalya → Toroslar → Konya",
+    "Rize → Kaçkarlar → Erzurum",
+    "Samsun → Bafra → Sinop",
+    "Konya → Ankara → Kırıkkale"
+   ],
+   "a": "Maki Akdeniz kıyısını, geçit Torosları, bozkır İç Anadolu’yu gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Zeynep iki şehrin yağışını karşılaştırdı. Toplam yağışları yakın çıktı, ama A’da neredeyse tümü kışın, B’de ise bütün yıla yayılmıştı.\nZeynep’in çıkaracağı en doğru sonuç hangisidir?",
+   "sec": [
+    "İklimi anlamak için yağışın mevsimlere dağılışı da önemlidir.",
+    "Toplam yağışı aynı olan yerlerin iklimi de her zaman aynıdır.",
+    "Yalnız yaz yağışı ölçülürse şehrin iklimi anlaşılır.",
+    "Yağış iklimi belirleyen bir öge değildir, sıcaklık yeterlidir."
+   ],
+   "a": "A yaz kuraklığı yaşar, B yaşamaz. Toplam aynı olsa da iklimleri farklı olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir mühendis: “Doğu Karadeniz’de kıyıya paralel yol yapmak kolay, iç kesime yol yapmak zor.”\nBu sözün nedeni hangisidir?",
+   "sec": [
+    "Kıyının hemen ardında yüksek dağların uzanması",
+    "İç kesimlerde hiç yerleşim bulunmaması",
+    "Kıyıda yağışın çok az olması",
+    "Dağların kıyıya dik uzanması"
+   ],
+   "a": "Kuzey Anadolu Dağları kıyıya paralel bir duvar gibidir; geçmek için geçit ya da tünel gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Ders panosunda üç kart var. Hangisi “doğa insanı etkiler, insan da çözüm üretir” düşüncesini **tam** anlatır?",
+   "sec": [
+    "Yazın kuraklık olur; çiftçi damla sulama kurar.",
+    "Yazın kuraklık olur; tarladaki ürün azalır.",
+    "Çiftçi dükkândan damla sulama borusu satın alır.",
+    "Damla sulama borusu plastikten yapılır."
+   ],
+   "a": "İlk kartta hem doğanın etkisi (kuraklık) hem insanın çözümü (sulama) vardır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Doğanın etkisi",
+     "İnsanın çözümü"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}
