@@ -16,8 +16,23 @@
     ".sr b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
     ".sr small{color:var(--soluk,#55657f);font-size:13.5px;font-weight:600}" +
     ".sr .sr-p{text-align:right;font-weight:800;white-space:nowrap}" +
+    ".sr button{width:100%;margin-top:8px;border:2px solid var(--cizgi,#dce6f5);border-radius:12px;background:none;color:inherit;font:inherit;font-size:15px;font-weight:800;padding:9px;cursor:pointer}" +
     ".sr-not{color:var(--soluk,#55657f);font-size:14px;font-weight:600;margin-top:10px}";
   document.head.appendChild(stil);
+
+  /* Sanal yarışmacılar: site yeniyken tablo boş durmasın diye. Her zaman 🤖 ile gösterilir, gerçek çocuk gibi sunulmaz;
+     puanları hep en düşük puanlı gerçek çocuğun altındadır. Sınıfta 10 gerçek çocuk olunca kendiliğinden kalkar. */
+  var ROBOT = ["Fıstık", "Pırpır", "Zıpzıp", "Bilyeci", "Vidacan", "Tıkırtı", "Çarkçı", "Limonata", "Boncuk", "Gezgin", "Pofuduk", "Şimşek", "Meraklı", "Düdük", "Karamel", "Yaylı", "Minik", "Kuzey", "Cıvata", "Tonton", "Uykucu", "Fırfır"], YETER = 10, TABAN = 1500;
+  function robotlar(sinif, l) {
+    if (l.length >= YETER) return [];
+    var ust = l.length ? l[l.length - 1].puan : TABAN, n = ROBOT.length, son = [];
+    for (var i = 0; i < n; i++) {
+      var puan = Math.floor(ust * (0.96 - i * 0.04) - (i * 7 + sinif) % 5 * ust / 200); if (puan < 1) break;
+      var basari = 94 - (i * 5 + sinif * 3) % 23;
+      son.push({ sira: l.length + i + 1, ad: "Robot " + ROBOT[(i * 5 + sinif * 3) % n], konu: Math.ceil(puan / (basari * 1.7)), basari: basari, puan: puan, robot: true });
+    }
+    return son;
+  }
 
   function ekle(ust, etiket, yazi, sinif) { var e = document.createElement(etiket); if (yazi != null) e.textContent = yazi; if (sinif) e.className = sinif; ust.appendChild(e); return e; }
   function al() {
@@ -32,15 +47,21 @@
     var li = ekle(ol, "li", null, k.ben ? "sr-ben" : "");
     ekle(li, "span", MADALYA[k.sira] || k.sira + ".", "sr-no" + (MADALYA[k.sira] ? " m" : "")).setAttribute("aria-label", k.sira + ". sırada");
     var o = ekle(li, "span"); o.style.minWidth = 0;
-    ekle(o, "b", k.ad + (k.ben ? " (sen)" : "")); ekle(o, "small", k.konu + " konu · %" + k.basari + " başarı");
+    ekle(o, "b", (k.robot ? "🤖 " : "") + k.ad + (k.ben ? " (sen)" : "")); ekle(o, "small", k.konu + " konu · %" + k.basari + " başarı");
     ekle(li, "span", Number(k.puan).toLocaleString("tr-TR") + " puan", "sr-p");
   }
-  function kart(izgara, sinif, l, adet) {
-    var d = ekle(izgara, "div", null, "sr"); ekle(d, "h3", "🏆 " + sinif + ". sınıf" + (l.length ? " · İlk " + adet : ""));
-    if (!l.length) { ekle(d, "p", "Henüz kimse yok. İlk testi çöz, birinci sen ol!", "sr-not").style.marginTop = 0; return; }
-    var ol = ekle(d, "ol"), bas = l.slice(0, adet), ben = l.slice(adet).filter(function (k) { return k.ben; })[0];
-    bas.forEach(function (k) { satir(ol, k); });
+  function kart(izgara, sinif, gercek, adet, hepsi) {
+    var l = gercek.concat(robotlar(sinif, gercek));
+    var d = ekle(izgara, "div", null, "sr"); ekle(d, "h3", "🏆 " + sinif + ". sınıf · İlk " + adet);
+    if (!gercek.length) { var b = ekle(d, "p", "Henüz test çözen yok. İlk testi çöz, birinci sen ol!", "sr-not"); b.style.margin = "0 0 10px"; }
+    var ol = ekle(d, "ol"), ben = l.slice(adet).filter(function (k) { return k.ben; })[0];
+    l.slice(0, adet).forEach(function (k) { satir(ol, k); });
     if (ben) { ekle(ol, "li", "⋯", "sr-ara"); satir(ol, ben); }
+    if (hepsi && !ben && l.length > adet) {
+      var dg = ekle(d, "button", "Bütün listeyi göster (" + l.length + ")"); dg.type = "button";
+      dg.onclick = function () { l.slice(adet).forEach(function (k) { satir(ol, k); }); dg.remove(); };
+    }
+    return l.length > gercek.length;
   }
   window.Siralama = {
     yerlestir: function (kutu, s) {
@@ -49,8 +70,9 @@
         if (!kutu.isConnected) return;
         kutu.innerHTML = "";
         var iz = ekle(kutu, "div", null, "sr-izgara");
-        s.siniflar.forEach(function (n) { kart(iz, n, v[n] || [], s.adet); });
-        ekle(kutu, "p", "Çözdüğün her test en çok 100 puan getirir; en iyi sonucun sayılır. " + (Hesap.ad() ? "" : "Tabloya girmek için takma adınla giriş yap."), "sr-not");
+        var robotVar = false;
+        s.siniflar.forEach(function (n) { if (kart(iz, n, v[n] || [], s.adet, s.adet >= 10)) robotVar = true; });
+        ekle(kutu, "p", "Çözdüğün her test en çok 100 puan getirir; en iyi sonucun sayılır. " + (robotVar ? "🤖 olanlar gerçek öğrenci değil, seninle yarışan robotlar. " : "") + (Hesap.ad() ? "" : "Tabloya girmek için takma adınla giriş yap."), "sr-not");
         if (s.kapsayici) s.kapsayici.hidden = false;
       }).catch(function () { if (s.kapsayici) s.kapsayici.hidden = true; });
     }
