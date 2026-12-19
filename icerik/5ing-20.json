@@ -1,0 +1,1063 @@
+{
+ "id": "5ing-20",
+ "ad": "At the Restaurant (Restoranda)",
+ "simge": "🍽️",
+ "ozet": "Restoranda kibarca sipariş veriyor, menü okuyor, izin istiyor ve hesabı istiyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Garson masana geldi, gülümsüyor: “Are you ready to order?” (Sipariş vermeye hazır mısınız?) Bu derste menüyü okumayı, kibarca istemeyi ve hesabı almayı öğreniyoruz."
+  },
+  {
+   "t": "baslik",
+   "m": "Yemeğin sırası"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "starter",
+     "main course",
+     "dessert",
+     "bill"
+    ]
+   },
+   "alt": "Önce başlangıç, sonra ana yemek, tatlı ve hesap"
+  },
+  {
+   "t": "p",
+   "m": "**Starter** (başlangıç) çorba ya da salata olabilir. **Main course** ana yemektir. **Dessert** (tatlı) en son gelir. Yemek bitince **bill** (hesap) istenir."
+  },
+  {
+   "t": "baslik",
+   "m": "Kibarca istemek"
+  },
+  {
+   "t": "p",
+   "m": "“I want” kaba duyulabilir. Restoranda **I'd like** (isterim, rica edeceğim) kullanılır. I'd, “I would” ifadesinin kısasıdır. Garson da **Would you like…?** (… ister misiniz?) diye sorar."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kim?",
+    "İngilizce",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "Garson",
+     "What would you like?",
+     "Ne istersiniz?"
+    ],
+    [
+     "Müşteri",
+     "I'd like some soup, please.",
+     "Biraz çorba rica ediyorum."
+    ],
+    [
+     "Garson",
+     "Would you like a dessert?",
+     "Tatlı ister misiniz?"
+    ],
+    [
+     "Müşteri",
+     "Yes, please. / No, thank you.",
+     "Evet, lütfen. / Hayır, teşekkürler."
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İzin istemek: Can I …?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "?",
+     "Can I sit here?",
+     "Buraya oturabilir miyim?"
+    ],
+    [
+     "+",
+     "You can sit here.",
+     "Buraya oturabilirsiniz."
+    ],
+    [
+     "−",
+     "You can't sit here.",
+     "Buraya oturamazsınız."
+    ],
+    [
+     "Kısa cevap",
+     "Yes, you can. / No, you can't.",
+     "Evet. / Hayır."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Can**'dan sonra fiil yalın gelir: “Can I **have** the menu, please?” (Menüyü alabilir miyim lütfen?) Bir şey isterken de bu kalıbı kullanırsın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍅🥣 ➡️ 🍗🍚 ➡️ 🍨"
+   },
+   "alt": "Çorba, tavuklu pilav ve dondurma: üç aşamalı bir yemek"
+  },
+  {
+   "t": "ornek",
+   "m": "**Waiter:** What would you like? (Ne istersiniz?)\n**Ece:** I'd like the chicken and a salad, please. (Tavuk ve salata rica ediyorum.)\n**Waiter:** Anything to drink? (İçecek bir şey?)\n**Ece:** A lemonade, please. (Bir limonata, lütfen.)\n**Waiter:** Here you are. Enjoy your meal! (Buyurun. Afiyet olsun!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Cümlenin sonuna **please** koy, bir şey alınca **thank you** de. Bu iki söz en sade siparişi bile kibar yapar."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🤵",
+   "en": "waiter",
+   "tr": "garson",
+   "c": "The waiter brings our food.",
+   "ct": "Garson yemeğimizi getirir."
+  },
+  {
+   "s": "🧑",
+   "en": "customer",
+   "tr": "müşteri",
+   "c": "The customer is at table five.",
+   "ct": "Müşteri beş numaralı masada."
+  },
+  {
+   "s": "📖",
+   "en": "menu",
+   "tr": "menü",
+   "c": "Can I see the menu?",
+   "ct": "Menüyü görebilir miyim?"
+  },
+  {
+   "s": "🥗",
+   "en": "starter",
+   "tr": "başlangıç yemeği",
+   "c": "I'd like a salad as a starter.",
+   "ct": "Başlangıç olarak salata rica ediyorum."
+  },
+  {
+   "s": "🍗",
+   "en": "main course",
+   "tr": "ana yemek",
+   "c": "My main course is chicken with rice.",
+   "ct": "Ana yemeğim pilavlı tavuk."
+  },
+  {
+   "s": "🍨",
+   "en": "dessert",
+   "tr": "tatlı",
+   "c": "We have ice cream for dessert.",
+   "ct": "Tatlı olarak dondurma yeriz."
+  },
+  {
+   "s": "🧾",
+   "en": "bill",
+   "tr": "hesap",
+   "c": "Can we have the bill, please?",
+   "ct": "Hesabı alabilir miyiz lütfen?"
+  },
+  {
+   "s": "📝",
+   "en": "order",
+   "tr": "sipariş vermek",
+   "c": "Are you ready to order?",
+   "ct": "Sipariş vermeye hazır mısınız?"
+  },
+  {
+   "s": "🍲",
+   "en": "soup",
+   "tr": "çorba",
+   "c": "The soup is very hot.",
+   "ct": "Çorba çok sıcak."
+  },
+  {
+   "s": "🥒",
+   "en": "salad",
+   "tr": "salata",
+   "c": "There are tomatoes in the salad.",
+   "ct": "Salatada domates var."
+  },
+  {
+   "s": "🍟",
+   "en": "chips",
+   "tr": "patates kızartması",
+   "c": "I'd like some chips with my fish.",
+   "ct": "Balığımın yanına patates kızartması isterim."
+  },
+  {
+   "s": "🍋",
+   "en": "lemonade",
+   "tr": "limonata",
+   "c": "This lemonade is cold and fresh.",
+   "ct": "Bu limonata soğuk ve taze."
+  },
+  {
+   "s": "😋",
+   "en": "delicious",
+   "tr": "lezzetli",
+   "c": "This pizza is delicious!",
+   "ct": "Bu pizza çok lezzetli!"
+  },
+  {
+   "s": "🌶️",
+   "en": "spicy",
+   "tr": "acı, baharatlı",
+   "c": "The sauce is very spicy.",
+   "ct": "Sos çok acı."
+  },
+  {
+   "s": "🍴",
+   "en": "hungry",
+   "tr": "aç",
+   "c": "The children are hungry after the match.",
+   "ct": "Çocuklar maçtan sonra aç."
+  },
+  {
+   "s": "🥤",
+   "en": "thirsty",
+   "tr": "susamış",
+   "c": "She is thirsty after the race.",
+   "ct": "Yarıştan sonra susamış."
+  },
+  {
+   "s": "🎪",
+   "en": "food festival",
+   "tr": "yemek festivali",
+   "c": "There is a food festival in the square.",
+   "ct": "Meydanda bir yemek festivali var."
+  },
+  {
+   "s": "⛺",
+   "en": "stall",
+   "tr": "tezgâh",
+   "c": "You can buy corn at this stall.",
+   "ct": "Bu tezgâhtan mısır alabilirsin."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sipariş merdiveni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir restoran konuşması merdivene benzer; her basamakta tek bir iş yapılır. Basamakları sırayla çıkarsan konuşma kendiliğinden kurulur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Can I see the menu?",
+       "I'd like the soup.",
+       "Here you are.",
+       "It's delicious!",
+       "Can I have the bill?"
+      ]
+     },
+     "alt": "Menü iste, sipariş ver, yemeği al, beğendiğini söyle, hesabı iste"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Sipariş",
+        "parca": [
+         {
+          "m": "I'd like",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "some soup",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "please",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Rica",
+        "parca": [
+         {
+          "m": "Can I have",
+          "oran": 4,
+          "dolu": true
+         },
+         {
+          "m": "the bill",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "please",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "İki kalıp: I'd like + yiyecek, Can I have + istenen şey"
+    },
+    {
+     "t": "p",
+     "m": "Ortadaki kutuyu değiştir: some soup yerine a salad, some chips, a lemonade. Kalıp aynı kalır, siparişin değişir."
+    }
+   ],
+   "soru": {
+    "s": "Merdivenin en son basamağında hangi cümle olmalı?",
+    "sec": [
+     "Can I have the bill, please?",
+     "Can I see the menu, please?",
+     "I'd like a starter, please."
+    ],
+    "a": "Hesap yemek bitince istenir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Yemek festivalinde",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cumartesi günü şehir meydanında yemek festivali var. Selin acıktı, kuzeni Can susadı. Yanlarında 10 pound var."
+    },
+    {
+     "t": "ornek",
+     "m": "**Selin:** Hello. Can I have a cheese sandwich, please? (Merhaba. Peynirli sandviç alabilir miyim?)\n**Seller:** Of course. That's £4. Would you like some sauce? (Tabii. 4 pound. Sos ister misin?)\n**Selin:** Is it spicy? (Acı mı?)\n**Seller:** Yes, very! (Evet, çok!)\n**Selin:** Then no, thank you. (O zaman hayır, teşekkürler.)"
+    },
+    {
+     "t": "ornek",
+     "m": "**Can:** Can I have two lemonades, please? (İki limonata alabilir miyim?)\n**Seller:** Here you are. They're £2 each. (Buyur. Tanesi 2 pound.)"
+    },
+    {
+     "t": "p",
+     "m": "Hesap: 4 + 2 + 2 = 8 pound. Ellerinde 2 pound kaldı. Selin sosu kibarca geri çevirdi: yalnız “No” değil, **“No, thank you”** dedi."
+    }
+   ],
+   "soru": {
+    "s": "Selin neden sos istemedi?",
+    "sec": [
+     "It is very spicy.",
+     "It is very expensive.",
+     "It is very cold."
+    ],
+    "a": "Satıcı sosun çok acı olduğunu söylüyor: spicy."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Alabilir miyim?” nereye gitti?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede rica ve izin fiilin sonundadır: “Hesabı al**abilir miyim**?” İngilizcede en başa geçer: “**Can I** have the bill?”"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Menüyü görebilir miyim?",
+       "Can I see the menu?"
+      ],
+      [
+       "Buraya oturabilir miyiz?",
+       "Can we sit here?"
+      ],
+      [
+       "Çorba rica ediyorum.",
+       "I'd like some soup, please."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Afiyet olsun” sözünü Türkçede yemekten önce de sonra da söyleriz. İngilizcede **“Enjoy your meal!”** yemek başlarken söylenir; yemekten sonra söylenmez."
+    },
+    {
+     "t": "ipucu",
+     "m": "**Baş – orta – son:** başta Can I ya da I'd like, ortada istediğin şey, sonda please."
+    }
+   ],
+   "soru": {
+    "s": "“Biraz su alabilir miyim, lütfen?” cümlesi nasıl başlar?",
+    "sec": [
+     "Can I have",
+     "I can have",
+     "Have I can"
+    ],
+    "a": "Rica sorusunda Can başa geçer: “Can I have some water, please?”"
+   }
+  }
+ ],
+ "derin": [
+  "“I'd like” ile “I like” yalnız küçük bir **'d** ile ayrılır ama anlamları çok farklıdır. “I like pizza.” her zamanki zevkini anlatır: Pizzayı severim. “I'd like a pizza.” ise şu anki isteğindir: Bir pizza rica ediyorum. Garsona “I like pizza” dersen gülümser ama siparişini yazmaz.",
+  "Soru cümlesinde çoğu zaman any kullanırız, ama **teklif ve rica** ederken some seçilir: “Would you like **some** soup?”, “Can I have **some** water?” Çünkü burada bir şeyin olup olmadığını merak etmiyoruz; cevabın evet olmasını bekliyoruz.",
+  "Can iki ayrı iş yapar. “Can I sit here?” **izin** sorar, “I can cook.” ise **yetenek** bildirir. Hangisi olduğunu durumdan anlarsın. Restoranda “Can I…?” neredeyse her zaman izin ya da ricadır. Hayvanların neler yapabildiğini konuşurken yetenek anlamıyla yeniden karşılaşacaksın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“I want soup.” cümlesini kibarlaştır.",
+   "adimlar": [
+    "I want yerine I'd like koy.",
+    "Çorba sayılamaz: some soup.",
+    "Sona please ekle."
+   ],
+   "sonuc": "I'd like some soup, please. (Biraz çorba rica ediyorum.)"
+  },
+  {
+   "soru": "Hatayı düzelt: “Can I to have the menu, please?”",
+   "adimlar": [
+    "Can'dan sonra fiil yalın gelir.",
+    "Aradaki to kelimesini çıkar.",
+    "Cümleyi oku."
+   ],
+   "sonuc": "Can I have the menu, please? (Menüyü alabilir miyim lütfen?)"
+  },
+  {
+   "soru": "Konuşmayı sıraya koy:\n– I'd like the fish, please.\n– Enjoy your meal!\n– What would you like?\n– Thank you.",
+   "adimlar": [
+    "Garson sorar: “What would you like?”",
+    "Müşteri cevap verir: “I'd like the fish, please.”",
+    "Yemek gelince garson: “Enjoy your meal!”",
+    "Müşteri teşekkür eder: “Thank you.”"
+   ],
+   "sonuc": "Soru → sipariş → Enjoy your meal! → Thank you."
+  },
+  {
+   "soru": "Menü: Soup £3, Chicken £8, Fish £10, Ice cream £4. Nehir'in 15 poundu var; çorba, ana yemek ve dondurma istiyor. Hangi ana yemeği alabilir?",
+   "adimlar": [
+    "Çorba ve dondurma: 3 + 4 = 7 pound.",
+    "Geriye 15 − 7 = 8 pound kalır.",
+    "Chicken £8 tam yeter, Fish £10 fazla gelir.",
+    "Siparişi yaz."
+   ],
+   "sonuc": "Tavuğu alabilir: “I'd like the soup, the chicken and an ice cream, please.”"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I like a lemonade, please.” diye sipariş vermek.",
+   "dogru": "I like “severim” demektir. Sipariş için “I'd like a lemonade, please.” de."
+  },
+  {
+   "yanlis": "“Can I to sit here?” ya da “Can I sitting here?” demek.",
+   "dogru": "Can'dan sonra fiil yalın kalır: “Can I sit here?”"
+  },
+  {
+   "yanlis": "“Would you like drink?” demek.",
+   "dogru": "İçecek teklif ederken a gerekir: “Would you like a drink?” (Bir içecek ister misiniz?)"
+  },
+  {
+   "yanlis": "Hesabı “Can I have the menu?” diye istemek.",
+   "dogru": "Menu yemek listesidir, hesap bill'dir: “Can I have the bill, please?”"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki kişi restoranda yemekleri getirir. Ona ne denir?",
+   "sec": [
+    "waiter",
+    "customer",
+    "doctor",
+    "student"
+   ],
+   "a": "Yemeği getiren garsondur: waiter.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤵🍽️"
+   }
+  },
+  {
+   "s": "“bill” kelimesinin Türkçesi hangisidir?",
+   "sec": [
+    "hesap",
+    "menü",
+    "tatlı",
+    "garson"
+   ],
+   "a": "bill, yemekten sonra ödenen hesaptır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧾💷"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n___ I have the menu, please?",
+   "sec": [
+    "Can",
+    "Am",
+    "Do",
+    "Is"
+   ],
+   "a": "Rica “Can I have…?” kalıbıyla yapılır."
+  },
+  {
+   "s": "Yemeğin en sonunda hangisi yenir?",
+   "sec": [
+    "dessert",
+    "starter",
+    "soup",
+    "main course"
+   ],
+   "a": "Tatlı en son gelir: dessert.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍨"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nI'm ___. I want to eat something.",
+   "sec": [
+    "hungry",
+    "thirsty",
+    "delicious",
+    "spicy"
+   ],
+   "a": "Yemek isteyen kişi açtır: hungry."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nI'd ___ a salad, please.",
+   "sec": [
+    "like",
+    "likes",
+    "liking",
+    "to like"
+   ],
+   "a": "Kalıp “I'd like” biçimindedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥗"
+   }
+  },
+  {
+   "s": "Yemek masaya gelince garson ne der?",
+   "sec": [
+    "Enjoy your meal!",
+    "Good night!",
+    "Excuse me!",
+    "Happy birthday!"
+   ],
+   "a": "“Enjoy your meal!” afiyet olsun demektir."
+  },
+  {
+   "s": "“Can I sit here?” ne demektir?",
+   "sec": [
+    "Buraya oturabilir miyim?",
+    "Burada oturuyor musun?",
+    "Buraya oturmalısın.",
+    "Burada kim oturuyor?"
+   ],
+   "a": "Can I…? ile izin istenir."
+  },
+  {
+   "s": "**Waiter:** What would you like to drink?\nDoğru cevap hangisidir?",
+   "sec": [
+    "A lemonade, please.",
+    "The chicken, please.",
+    "I'm ten years old.",
+    "Yes, I do."
+   ],
+   "a": "İçecek soruluyor; içecek söylenmelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋🥤"
+   },
+   "zor": true
+  },
+  {
+   "s": "Menü: Soup £3 – Salad £4 – Pizza £7 – Ice cream £3\nUmut bir çorba ve bir pizza yedi. Hesap ne kadardır?",
+   "sec": [
+    "£10",
+    "£7",
+    "£11",
+    "£13"
+   ],
+   "a": "3 + 7 = 10 pound.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede hata **vardır**?",
+   "sec": [
+    "Can I having the bill?",
+    "Can I have the bill?",
+    "Can we have the bill?",
+    "Can I see the bill?"
+   ],
+   "a": "Can'dan sonra fiil yalın gelir: have.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Azra is at a restaurant with her dad. She doesn't like spicy food. The tomato soup is spicy, but the chicken soup isn't.” Azra ne sipariş eder?",
+   "sec": [
+    "I'd like the chicken soup, please.",
+    "I'd like the tomato soup, please.",
+    "I'd like both soups, please.",
+    "I'd like the spicy soup, please."
+   ],
+   "a": "Azra acı sevmiyor; acı olmayan tavuk çorbası ona uygun.",
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nMy ___ is fish with rice. After that, I have ice cream.",
+   "sec": [
+    "main course",
+    "dessert",
+    "waiter",
+    "bill"
+   ],
+   "a": "Tatlıdan önce yenen balık ve pilav ana yemektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟🍚"
+   }
+  },
+  {
+   "s": "Koşudan sonra su isteyen biri ne der?",
+   "sec": [
+    "I'm thirsty.",
+    "I'm hungry.",
+    "I'm spicy.",
+    "I'm delicious."
+   ],
+   "a": "thirsty “susamış” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃💦🥤"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n___ you like some soup?",
+   "sec": [
+    "Would",
+    "Are",
+    "Have",
+    "Is"
+   ],
+   "a": "Teklif “Would you like…?” kalıbıyla yapılır."
+  },
+  {
+   "s": "**Waiter:** Would you like a dessert?\nKibar bir ret hangisidir?",
+   "sec": [
+    "No, thank you.",
+    "No, I can't.",
+    "No, it isn't.",
+    "No, please."
+   ],
+   "a": "Teklifi kibarca “No, thank you.” diye geri çeviririz."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThis pizza is ___! Can I have another slice?",
+   "sec": [
+    "delicious",
+    "hungry",
+    "thirsty",
+    "a starter"
+   ],
+   "a": "Bir dilim daha istiyor; pizza lezzetli: delicious.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕😋"
+   }
+  },
+  {
+   "s": "“Menüyü görebilir miyim lütfen?” hangisidir?",
+   "sec": [
+    "Can I see the menu, please?",
+    "I can see the menu, please?",
+    "Can see I the menu, please?",
+    "Do I see the menu, please?"
+   ],
+   "a": "Can başa geçer, ardından I ve yalın fiil gelir."
+  },
+  {
+   "s": "Kelimeleri sıraya koy:\nsome / please / I'd / chips / like",
+   "sec": [
+    "I'd like some chips, please.",
+    "I'd some like chips, please.",
+    "Some chips I'd please like.",
+    "I'd chips like some, please."
+   ],
+   "a": "Kalıp: I'd like + ne + please.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍟"
+   }
+  },
+  {
+   "s": "**Customer:** Can we sit at this table?\n**Waiter:** ___ It's for another family.",
+   "sec": [
+    "No, sorry, you can't.",
+    "Yes, of course.",
+    "Yes, you can.",
+    "No, I don't."
+   ],
+   "a": "Masa başka bir aile için ayrılmış; izin verilmiyor."
+  },
+  {
+   "s": "Boşlukları sırayla hangisi doldurur?\n**Waiter:** What ___ you like?\n**Can:** I'd like ___ water, please.",
+   "sec": [
+    "would / some",
+    "do / many",
+    "are / some",
+    "would / many"
+   ],
+   "a": "Garson “What would you like?” der. Su sayılamaz: some water.",
+   "zor": true
+  },
+  {
+   "s": "“I like fish.” ile “I'd like fish.” arasındaki fark nedir?",
+   "sec": [
+    "Birincisi zevki, ikincisi isteği anlatır.",
+    "Birincisi isteği, ikincisi zevki anlatır.",
+    "Birincisi izin, ikincisi yasak bildirir.",
+    "İkisi de yalnız soru cümlesidir."
+   ],
+   "a": "I like “severim”, I'd like “rica ediyorum, isterim” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Tabela: “You can't bring pets into the restaurant.” Buna göre hangisi yasaktır?",
+   "sec": [
+    "Bringing a cat",
+    "Bringing a book",
+    "Bringing a friend",
+    "Bringing a bag"
+   ],
+   "a": "pets evcil hayvanlar demektir; kedi içeri alınmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚫🐾"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sırala:\nI. I'd like the fish, please.\nII. Are you ready to order?\nIII. And would you like a starter?\nIV. Yes, I am.",
+   "sec": [
+    "II – IV – I – III",
+    "II – I – III – IV",
+    "IV – II – I – III",
+    "III – I – II – IV"
+   ],
+   "a": "Garson hazır mı diye sorar, müşteri “Yes, I am” der, balığı ister, garson başlangıç da teklif eder.",
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThe ___ at table three wants a salad.",
+   "sec": [
+    "customer",
+    "menu",
+    "dessert",
+    "stall"
+   ],
+   "a": "Masada oturup salata isteyen kişi müşteridir: customer."
+  },
+  {
+   "s": "“spicy” hangi yiyeceği anlatmak için uygundur?",
+   "sec": [
+    "acı biber",
+    "su",
+    "buz",
+    "süt"
+   ],
+   "a": "spicy “acı, baharatlı” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌶️🔥"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere is a food ___ in the square this weekend.",
+   "sec": [
+    "festival",
+    "bill",
+    "waiter",
+    "starter"
+   ],
+   "a": "Meydanda hafta sonu yemek festivali olur: food festival.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎪🌮🍿"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nYou can buy hot corn at that ___.",
+   "sec": [
+    "stall",
+    "bill",
+    "menu",
+    "salad"
+   ],
+   "a": "Festivalde satış tezgâhta yapılır: stall."
+  },
+  {
+   "s": "**Elif:** Can I have some more soup, Mum?\nAnnesi izin veriyor. Ne der?",
+   "sec": [
+    "Yes, of course.",
+    "No, sorry.",
+    "Yes, I would.",
+    "No, you can't."
+   ],
+   "a": "İzin verirken “Yes, of course.” (Evet, tabii.) denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲"
+   }
+  },
+  {
+   "s": "Hangi cümle **kibar bir sipariştir**?",
+   "sec": [
+    "I'd like a sandwich, please.",
+    "Give me a sandwich.",
+    "I like sandwiches.",
+    "Where is my sandwich?"
+   ],
+   "a": "I'd like … please kalıbı kibar sipariştir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nCan I ___ the window table, please?",
+   "sec": [
+    "have",
+    "has",
+    "having",
+    "to have"
+   ],
+   "a": "Can'dan sonra fiil yalın gelir."
+  },
+  {
+   "s": "Hata nerede?\n“I like the bill, please. We are ready to go.”",
+   "sec": [
+    "like → 'd like",
+    "the → a",
+    "are → is",
+    "go → going"
+   ],
+   "a": "Hesap isteniyor; “I'd like the bill, please.” olmalı."
+  },
+  {
+   "s": "Menü: “Today's menu: tomato soup or salad, chicken or fish, ice cream or fruit. One starter, one main course and one dessert: £12.” Hangi seçim bu menüye uyar?",
+   "sec": [
+    "salad – fish – fruit",
+    "soup – salad – fish",
+    "chicken – fish – fruit",
+    "soup – ice cream – fruit"
+   ],
+   "a": "Birer başlangıç, ana yemek ve tatlı seçilir: salata, balık, meyve.",
+   "zor": true
+  },
+  {
+   "s": "**Mum:** Can you wait, Kerem? The soup is very hot.\n**Kerem:** But I'm so hungry!\n**Mum:** You can eat your salad first.\nKerem şimdi ne yapabilir?",
+   "sec": [
+    "Salatasını yiyebilir",
+    "Çorbasını içebilir",
+    "Tatlısını yiyebilir",
+    "Sofradan kalkabilir"
+   ],
+   "a": "“You can eat your salad first.” önce salatanı yiyebilirsin demektir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir günlük siparişler var. Hangisi doğrudur?",
+   "sec": [
+    "There are more orders for pizza than for fish.",
+    "There are more orders for fish than for chicken.",
+    "There are ten orders for salad.",
+    "There are more orders for salad than for pizza."
+   ],
+   "a": "Pizza 20, balık 8 sipariş. Balık tavuktan az, salata 6.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Orders today",
+    "veri": [
+     [
+      "pizza",
+      20
+     ],
+     [
+      "chicken",
+      14
+     ],
+     [
+      "fish",
+      8
+     ],
+     [
+      "salad",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Would you like some tea?\nII. Can I seeing the menu?\nIII. We'd like a table for four, please.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "II yanlış: Can'dan sonra yalın fiil gelir, “Can I see the menu?”",
+   "zor": true
+  },
+  {
+   "s": "Hangisi genellikle başlangıç olarak yenir?",
+   "sec": [
+    "soup",
+    "ice cream",
+    "cake",
+    "bill"
+   ],
+   "a": "Çorba başlangıçtır: starter.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣1️⃣"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nWe are ready to ___. I'd like the chicken.",
+   "sec": [
+    "order",
+    "bill",
+    "menu",
+    "thirsty"
+   ],
+   "a": "Sipariş vermeye hazırız: ready to order."
+  },
+  {
+   "s": "“Hesabı alabilir miyiz lütfen?” hangisidir?",
+   "sec": [
+    "Can we have the bill, please?",
+    "Can we have the menu, please?",
+    "We have the bill, please?",
+    "Can have we the bill, please?"
+   ],
+   "a": "bill hesap, menu yemek listesidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧾"
+   }
+  },
+  {
+   "s": "Doğru cevabı seç:\n**Can I open the window?**",
+   "sec": [
+    "Yes, you can.",
+    "Yes, I do.",
+    "Yes, it is.",
+    "Yes, you are."
+   ],
+   "a": "Can ile sorulan soru can ile cevaplanır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n**Waiter:** Would you like ___ milk in your tea?",
+   "sec": [
+    "some",
+    "many",
+    "a lot",
+    "a"
+   ],
+   "a": "İçecek teklifinde some kullanılır. milk sayılamaz; many ve a almaz. a lot ise of olmadan milk'ten önce gelmez."
+  },
+  {
+   "s": "**Waiter:** Here you are.\nMüşteri ne der?",
+   "sec": [
+    "Thank you.",
+    "You're welcome.",
+    "Enjoy your meal.",
+    "Here I am."
+   ],
+   "a": "Bir şey verilince teşekkür edilir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n___ would you like, tea or lemonade?",
+   "sec": [
+    "Which",
+    "Who",
+    "Where",
+    "When"
+   ],
+   "a": "İki seçenekten biri soruluyor: Which (hangisi)."
+  },
+  {
+   "s": "Hangisi restoranda garsonun söyleyeceği cümledir?",
+   "sec": [
+    "Are you ready to order?",
+    "Can I have the bill, please?",
+    "I'd like the menu, please.",
+    "We'd like a table for two."
+   ],
+   "a": "Sipariş almaya gelen garson “Sipariş vermeye hazır mısınız?” der. Ötekiler müşteri cümlesidir."
+  },
+  {
+   "s": "Menü: Cheese sandwich £4 – Chicken sandwich £5 – Juice £2 – Water £1\nEce et yemiyor ve yalnız 5 poundu var. Bir sandviç ile bir içecek istiyor. Ne sipariş edebilir?",
+   "sec": [
+    "A cheese sandwich and water",
+    "A chicken sandwich and water",
+    "A cheese sandwich and juice",
+    "A chicken sandwich and juice"
+   ],
+   "a": "Et yemediği için peynirli: 4 pound. Geriye 1 pound kalır; yalnız su alabilir.",
+   "zor": true
+  },
+  {
+   "s": "Yorum: “The food at Blue Fish is delicious and the waiters are friendly. But it is very noisy.” Yazar neyi **beğenmemiş**?",
+   "sec": [
+    "The noise",
+    "The food",
+    "The waiters",
+    "The salad"
+   ],
+   "a": "“But it is very noisy” diyor: gürültüyü beğenmemiş.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “At the food festival, there are twenty stalls. You can taste soup for free, but you pay for desserts. Children can't go behind the stalls.” Hangisine izin **yoktur**?",
+   "sec": [
+    "Çocukların tezgâhın arkasına geçmesine",
+    "Çorbanın parasız tadılmasına",
+    "Parasıyla tatlı alınmasına",
+    "Çocukların festivale gelmesine"
+   ],
+   "a": "“Children can't go behind the stalls.” çocuklar tezgâhların arkasına geçemez.",
+   "zor": true
+  },
+  {
+   "s": "**Waiter:** What would you like?\n**Baran:** I'd like the soup, but is there any meat in it? I don't eat meat.\n**Waiter:** Yes, there is. But the tomato salad is only vegetables.\nBaran büyük olasılıkla ne der?",
+   "sec": [
+    "Then I'd like the salad, please.",
+    "Then I'd like the soup, please.",
+    "Then I'd like the meat, please.",
+    "Then I'd like the bill, please."
+   ],
+   "a": "Çorbada et var, Baran et yemiyor; salata yalnız sebzeden yapılmış.",
+   "zor": true
+  }
+ ]
+}

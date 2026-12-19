@@ -1,0 +1,1125 @@
+{
+ "id": "5ing-08",
+ "ad": "Can You Help Me? (Nesne Zamirleri)",
+ "simge": "🤝",
+ "ozet": "Me, you, him, her, it, us, them sözcükleriyle “bana, onu, bizi” demeyi ve sınıfta kibarca yardım istemeyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sınıftasın, soruyu anlamadın. Arkadaşına “Bana yardım eder misin?” demek istiyorsun. İngilizcesi: **Can you help me?** Buradaki **me** sözcüğü “bana” demek. Bu konuda me ve onun altı kardeşini tanıyacaksın."
+  },
+  {
+   "t": "p",
+   "m": "İşi **yapan** kişinin yerine I, you, he, she, it, we, they kullanırız. İşten **etkilenen** kişinin ya da eşyanın yerine ise **nesne zamiri** kullanırız. Nesne zamiri, eylemden sonra gelen “beni, bana, onu, ona, bizi, onlara” gibi sözcüktür."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İşi yapan",
+    "Etkilenen",
+    "Türkçesi",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "I",
+     "**me**",
+     "beni, bana",
+     "Help me."
+    ],
+    [
+     "you",
+     "**you**",
+     "seni, sana, sizi, size",
+     "I can help you."
+    ],
+    [
+     "he",
+     "**him**",
+     "onu, ona (erkek)",
+     "Ask him."
+    ],
+    [
+     "she",
+     "**her**",
+     "onu, ona (kız)",
+     "Ask her."
+    ],
+    [
+     "it",
+     "**it**",
+     "onu, ona (eşya)",
+     "Open it."
+    ],
+    [
+     "we",
+     "**us**",
+     "bizi, bize",
+     "Show us."
+    ],
+    [
+     "they",
+     "**them**",
+     "onları, onlara",
+     "Call them."
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Kim?",
+      "parca": [
+       {
+        "m": "She",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "helps",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "him.",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Kim?",
+      "parca": [
+       {
+        "m": "He",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "helps",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "her.",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "İşi yapan başta, etkilenen kişi eylemden sonra"
+  },
+  {
+   "t": "baslik",
+   "m": "Cümleyi kuralım"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "+",
+     "I understand **you**.",
+     "Seni anlıyorum."
+    ],
+    [
+     "−",
+     "I don’t understand **you**.",
+     "Seni anlamıyorum."
+    ],
+    [
+     "?",
+     "Do you understand **me**?",
+     "Beni anlıyor musun?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Olumlu, olumsuz, soru: Nesne zamirinin yeri değişmez, **eylemden sonra** gelir. Bazı eylemlerin arkasında küçük bir sözcük vardır, zamir ondan da sonra gelir: listen **to** her (onu dinle), look **at** him (ona bak), wait **for** us (bizi bekle)."
+  },
+  {
+   "t": "baslik",
+   "m": "Sınıfta yardım isteme"
+  },
+  {
+   "t": "ornek",
+   "m": "Azra: I can’t find my ruler. Can you **lend me** a ruler? (Cetvelimi bulamıyorum. Bana bir cetvel ödünç verir misin?)\nKerem: Sure. Here you are. (Tabii. Buyur.)\nAzra: Thank you, Kerem. (Teşekkürler, Kerem.)\nKerem: You’re welcome. (Rica ederim.)"
+  },
+  {
+   "t": "p",
+   "m": "**Lend** ödünç vermek, **borrow** ödünç almaktır. Verecek olana “Can you lend me your pen?” (Kalemini bana ödünç verir misin?), kendin için “Can I borrow your pen?” (Kalemini ödünç alabilir miyim?) dersin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kerem has a ruler.",
+     "Kerem lends Azra the ruler.",
+     "Azra borrows the ruler from Kerem."
+    ]
+   },
+   "alt": "Cetvel Kerem’den Azra’ya gidiyor: Kerem lend, Azra borrow eylemini yapıyor"
+  },
+  {
+   "t": "p",
+   "m": "Nesne zamirini, kimden söz ettiğimiz belli olduğunda kullanırız: “This is Nehir. I sit next to **her**.” (Bu Nehir. Onun yanında oturuyorum.) Böylece aynı adı tekrar tekrar söylemeyiz."
+  },
+  {
+   "t": "ipucu",
+   "m": "Boşluk eylemden **önceyse** I, he, she, we, they; eylemden ya da to, at, for, with sözcüklerinden **sonraysa** me, him, her, us, them düşün."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🤝",
+   "en": "help",
+   "tr": "yardım etmek",
+   "c": "Can you help me, please?",
+   "ct": "Bana yardım eder misin, lütfen?"
+  },
+  {
+   "s": "✏️",
+   "en": "lend",
+   "tr": "ödünç vermek",
+   "c": "Can you lend me a pencil?",
+   "ct": "Bana bir kurşun kalem ödünç verir misin?"
+  },
+  {
+   "s": "📕",
+   "en": "borrow",
+   "tr": "ödünç almak",
+   "c": "Can I borrow your book?",
+   "ct": "Kitabını ödünç alabilir miyim?"
+  },
+  {
+   "s": "🍪",
+   "en": "share",
+   "tr": "paylaşmak",
+   "c": "We share our crayons with them.",
+   "ct": "Pastel boyalarımızı onlarla paylaşırız."
+  },
+  {
+   "s": "👉",
+   "en": "show",
+   "tr": "göstermek",
+   "c": "Can you show me your picture?",
+   "ct": "Bana resmini gösterir misin?"
+  },
+  {
+   "s": "🎁",
+   "en": "give",
+   "tr": "vermek",
+   "c": "Please give us two minutes.",
+   "ct": "Lütfen bize iki dakika ver."
+  },
+  {
+   "s": "💬",
+   "en": "tell",
+   "tr": "anlatmak, söylemek",
+   "c": "Please tell her your name.",
+   "ct": "Lütfen ona adını söyle."
+  },
+  {
+   "s": "❓",
+   "en": "ask",
+   "tr": "sormak",
+   "c": "You can ask him the question.",
+   "ct": "Soruyu ona sorabilirsin."
+  },
+  {
+   "s": "👩‍🏫",
+   "en": "explain",
+   "tr": "açıklamak",
+   "c": "Can you explain it to us?",
+   "ct": "Onu bize açıklar mısın?"
+  },
+  {
+   "s": "💡",
+   "en": "understand",
+   "tr": "anlamak",
+   "c": "I don’t understand this word.",
+   "ct": "Bu sözcüğü anlamıyorum."
+  },
+  {
+   "s": "🔁",
+   "en": "repeat",
+   "tr": "tekrarlamak",
+   "c": "Can you repeat it, please?",
+   "ct": "Onu tekrarlar mısın, lütfen?"
+  },
+  {
+   "s": "⏳",
+   "en": "wait for",
+   "tr": "beklemek",
+   "c": "Please wait for me at the door.",
+   "ct": "Lütfen beni kapıda bekle."
+  },
+  {
+   "s": "👂",
+   "en": "listen to",
+   "tr": "dinlemek",
+   "c": "We listen to our teacher.",
+   "ct": "Öğretmenimizi dinleriz."
+  },
+  {
+   "s": "👀",
+   "en": "look at",
+   "tr": "bakmak",
+   "c": "Please look at the board.",
+   "ct": "Lütfen tahtaya bak."
+  },
+  {
+   "s": "🧹",
+   "en": "tidy up",
+   "tr": "toplamak, düzenlemek",
+   "c": "We tidy up the classroom on Fridays.",
+   "ct": "Cuma günleri sınıfı toplarız."
+  },
+  {
+   "s": "🙏",
+   "en": "thank",
+   "tr": "teşekkür etmek",
+   "c": "They always thank their friends.",
+   "ct": "Onlar arkadaşlarına her zaman teşekkür eder."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cümle treni: ilk vagon, son vagon",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngilizce cümleyi üç vagonlu bir tren gibi düşün: **kim yapıyor**, **ne yapıyor**, **kimi/kime**. İlk vagonun sözcükleri ayrı, son vagonun sözcükleri ayrıdır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "1",
+        "parca": [
+         {
+          "m": "I",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "thank",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "them.",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "2",
+        "parca": [
+         {
+          "m": "They",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "thank",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "me.",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Kişiler yer değiştirince sözcükler de biçim değiştirir"
+    },
+    {
+     "t": "p",
+     "m": "Kişiler yer değiştirince vagona uygun biçime girer: **I** sona gidince **me**, **they** sona gidince **them** olur. I thank them. (Onlara teşekkür ederim.) They thank me. (Onlar bana teşekkür eder.)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "İlk vagon",
+      "b": "Son vagon",
+      "ayriA": [
+       "I, he, she",
+       "we, they"
+      ],
+      "ayriB": [
+       "me, him, her",
+       "us, them"
+      ],
+      "ortak": [
+       "you",
+       "it"
+      ]
+     },
+     "alt": "You ve it iki vagonda da aynı kalır"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kartlara yedi çifti yaz, karıştır ve eşleştir. You ve it kartlarının iki yüzü aynıdır."
+    }
+   ],
+   "soru": {
+    "s": "“She helps we.” cümlesinde hangi vagonu düzeltmelisin?",
+    "sec": [
+     "Son vagonu: we yerine us",
+     "İlk vagonu: she yerine her",
+     "Orta vagonu: helps yerine help"
+    ],
+    "a": "Son vagonda etkilenen kişi var. We bu yerde us olur: She helps us."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp defter",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut’un defteri kayıp. Teneffüste iki arkadaşına soruyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: I can’t find my notebook. Can you help **me**? (Defterimi bulamıyorum. Bana yardım eder misiniz?)\nElif: Sure! What colour is **it**? (Tabii! Ne renk?)\nUmut: It’s green. (Yeşil.)\nBaran: Ask Mr Kaya. He has a green notebook. (Kaya Öğretmen’e sor. Onda yeşil bir defter var.)"
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: Excuse me, Mr Kaya. Is this my notebook? Can you show **it** to **me**? (Affedersiniz öğretmenim. Bu benim defterim mi? Onu bana gösterir misiniz?)\nMr Kaya: Here you are. Thank Elif and Baran, not **me**! (Buyur. Bana değil, Elif ile Baran’a teşekkür et!)\nUmut: Yes, I can thank **them** now. (Evet, şimdi onlara teşekkür edebilirim.)"
+    },
+    {
+     "t": "p",
+     "m": "Konuşmada **it** defterin, **me** konuşan kişinin, **them** ise Elif ile Baran’ın yerini tuttu. Zamiri anlamak için geriye dönüp “Az önce kimden söz ettik?” diye sor."
+    }
+   ],
+   "soru": {
+    "s": "Son cümledeki **them** kimdir?",
+    "sec": [
+     "Elif ile Baran",
+     "Mr Kaya",
+     "Umut’un defterleri"
+    ],
+    "a": "Mr Kaya, Umut’a Elif ile Baran’a teşekkür etmesini söyledi. Them onların yerini tutar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçe ek ekler, İngilizce sözcük değiştirir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “ben” sözcüğüne ek getiririz: ben**i**, ban**a**. İngilizcede ek yoktur, bütün sözcük değişir: **I → me**. Sonra yer de değişir: Türkçede eylem sondadır, İngilizcede eylemden sonra zamir gelir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "**Onu** beklerim. (kız)",
+       "I wait for **her**."
+      ],
+      [
+       "**Bize** göster.",
+       "Show **us**."
+      ],
+      [
+       "**Onları** dinleriz.",
+       "We listen to **them**."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha var: Türkçedeki “ona” kız için de erkek için de aynıdır. İngilizcede seçmek zorundasın: erkekse **him**, kızsa **her**, eşyaysa **it**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Hatırlama yolu: hi**m** ve the**m** sözcükleri m ile biter, **me** de m ile başlar. Üçü de son vagonun sözcüğüdür."
+    }
+   ],
+   "soru": {
+    "s": "“Ona sor.” diyeceksin. Sözünü ettiğin kişi Nehir adlı bir kız. Hangisi doğru?",
+    "sec": [
+     "Ask her.",
+     "Ask him.",
+     "Ask she."
+    ],
+    "a": "Nehir kız olduğu için ve ask eyleminden sonra geldiği için her kullanırız."
+   }
+  }
+ ],
+ "derin": [
+  "Zamirler neden var? “Kerem is my friend. I sit with Kerem. I help Kerem.” cümlelerinde aynı ad üç kez geçiyor. “Kerem is my friend. I sit with him. I help him.” dediğimizde konuşma hafifler. Ama dinleyen kişi Kerem’i tanımıyorsa önce adını söylemeliyiz, yoksa him kimdir diye sorar.",
+  "İngilizcede sözcüğün sırası çok önemlidir. Türkçede “Elif Baran’ı bekler.” ile “Baran’ı Elif bekler.” aynı olayı anlatır, çünkü -ı eki kimin beklendiğini gösterir. İngilizcede böyle bir ek yoktur. “Elif waits for Baran.” cümlesinde adların yerini değiştirirsen bekleyen kişi de değişir.",
+  "Bazı eylemler iki şey ister: Kime ve ne? “Give me the book.” cümlesinde kime sorusunun cevabı me, ne sorusunun cevabı the book olur. Aynı şeyi “Give the book to me.” diye de söyleyebiliriz. Eşya öne geçince kişiden önce to sözcüğü gelir. Lend, show ve tell de böyle çalışır.",
+  "Explain eylemi biraz farklıdır. “Explain me” denmez, “Explain it to me.” denir. Türkçede ikisi de “bana” olduğu için bu hata sık yapılır. Böyle eylemleri tek başına değil, küçük arkadaşıyla birlikte öğren: explain to, listen to, look at, wait for."
+ ],
+ "ornekler": [
+  {
+   "soru": "Let’s build it! “Bize yardım eder misin?” cümlesini kuralım.",
+   "adimlar": [
+    "Bu bir rica, o hâlde Can you ile başlarız.",
+    "Eylem: yardım etmek → help. Can you help ...?",
+    "Bize → us. Eylemden sonra gelir."
+   ],
+   "sonuc": "Can you help us?"
+  },
+  {
+   "soru": "Yanlışı düzelt: “Listen I, please!”",
+   "adimlar": [
+    "Listen eyleminin arkasında küçük bir sözcük gerekir: listen to.",
+    "I işi yapan kişidir. Burada dinlenen kişi ben olduğum için me gerekir."
+   ],
+   "sonuc": "Listen to me, please! (Beni dinle, lütfen!)"
+  },
+  {
+   "soru": "“My friends are in the garden. I can see my friends.” cümlelerinde tekrarı kaldır.",
+   "adimlar": [
+    "Tekrarlanan söz: my friends.",
+    "Birden çok kişi: onlar.",
+    "See eyleminden sonra geldiği için they değil them kullanırız."
+   ],
+   "sonuc": "My friends are in the garden. I can see them. (Arkadaşlarım bahçede. Onları görebiliyorum.)"
+  },
+  {
+   "soru": "Konuşmayı sırala:\n(1) Sure. Here you are.\n(2) Can you lend me an eraser?\n(3) You’re welcome.\n(4) Thank you.",
+   "adimlar": [
+    "Konuşma istekle başlar: Can you lend me an eraser? (Bana bir silgi ödünç verir misin?)",
+    "İsteğe olumlu cevap: Sure. Here you are. (Tabii. Buyur.)",
+    "Silgiyi alan teşekkür eder, öteki “You’re welcome.” (Rica ederim.) der."
+   ],
+   "sonuc": "Sıra: 2 - 1 - 4 - 3"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Can you help to me?” (Türkçedeki “bana” sözündeki -a ekini to sanmak)",
+   "dogru": "Can you help me? Help eyleminden sonra kişi doğrudan gelir."
+  },
+  {
+   "yanlis": "“I like she.” / “Can you help I?”",
+   "dogru": "I like her. / Can you help me? Eylemden sonra she değil her, I değil me gelir."
+  },
+  {
+   "yanlis": "Kız için de erkek için de aynı sözcüğü kullanmak: “This is Elif. I know him.”",
+   "dogru": "This is Elif. I know her. Türkçede ikisi de “onu” olur, İngilizcede kız için her, erkek için him seçilir."
+  },
+  {
+   "yanlis": "“Can you borrow me a pen?”",
+   "dogru": "Can you lend me a pen? Veren kişi lend, alan kişi borrow eylemini yapar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Altı boş bırakılan yere hangisi gelir?\nElif is my friend. I like ___.",
+   "sec": [
+    "her",
+    "she",
+    "him",
+    "it"
+   ],
+   "a": "Elif kız ve like eyleminden sonra geliyor: I like her."
+  },
+  {
+   "s": "“Can you help me?” cümlesinde **me** ne demektir?",
+   "sec": [
+    "bana",
+    "benim",
+    "ona",
+    "ben"
+   ],
+   "a": "Me, işten etkilenen kişi olan “bana / beni” demektir."
+  },
+  {
+   "s": "This is my new pencil case. Look at ___!",
+   "sec": [
+    "it",
+    "him",
+    "them",
+    "us"
+   ],
+   "a": "Kalem kutusu tek bir eşyadır, yerine it gelir."
+  },
+  {
+   "s": "“Ödünç vermek” anlamına gelen sözcük hangisi?",
+   "sec": [
+    "lend",
+    "borrow",
+    "repeat",
+    "tidy up"
+   ],
+   "a": "Lend ödünç vermek, borrow ödünç almaktır."
+  },
+  {
+   "s": "Umut and Nehir are in the garden. Can you see ___?",
+   "sec": [
+    "them",
+    "they",
+    "him",
+    "us"
+   ],
+   "a": "Umut ile Nehir iki kişi ve see eyleminden sonra geliyorlar: them.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦👧🌳"
+   }
+  },
+  {
+   "s": "Mr Demir is our teacher. We listen to ___.",
+   "sec": [
+    "him",
+    "he",
+    "her",
+    "them"
+   ],
+   "a": "Mr erkekler için kullanılır. To sözcüğünden sonra he değil him gelir."
+  },
+  {
+   "s": "“Lütfen bizi bekle.” cümlesinin İngilizcesi hangisi?",
+   "sec": [
+    "Please wait for us.",
+    "Please wait for we.",
+    "Please wait for them.",
+    "Please wait for me."
+   ],
+   "a": "Bizi = us. Wait for sözünden sonra gelir."
+  },
+  {
+   "s": "Sözcükleri sırala: help / you / us / can / ?",
+   "sec": [
+    "Can you help us?",
+    "Can us help you?",
+    "Can help you us?",
+    "Us can you help?"
+   ],
+   "a": "Rica Can you ile başlar, sonra eylem, en sonda etkilenen kişi gelir."
+  },
+  {
+   "s": "Oku:\n“My name is Azra. Kerem sits next to me in class. He is good at maths. I ask him questions and he explains them to me.”\n**them** sözcüğü neyin yerine kullanılmıştır?",
+   "sec": [
+    "questions",
+    "maths",
+    "Kerem",
+    "Azra"
+   ],
+   "a": "Kerem’in açıkladığı şey Azra’nın sorularıdır: questions.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nBaran: ___\nElif: Sure. Here you are.\nBaran: Thank you!",
+   "sec": [
+    "Can you lend me a ruler?",
+    "Can you borrow me a ruler?",
+    "Can I lend your ruler?",
+    "Can you lend I a ruler?"
+   ],
+   "a": "Cetveli verecek olan Elif, bu yüzden lend; eylemden sonra da me gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📏🤝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yanlış vardır?",
+   "sec": [
+    "She helps they.",
+    "They help her.",
+    "We ask him.",
+    "He asks us."
+   ],
+   "a": "Helps eyleminden sonra they değil them gelir: She helps them.",
+   "zor": true
+  },
+  {
+   "s": "Oku:\n“Our classroom is untidy. Miss Yılmaz says, ‘Umut, Nehir, please help me!’ They pick up the books and put them on the shelf.”\nUmut ile Nehir kime yardım ediyor?",
+   "sec": [
+    "Miss Yılmaz’a",
+    "Umut’un kardeşine",
+    "Kütüphaneciye",
+    "Sınıfa yeni gelen öğrenciye"
+   ],
+   "a": "“Help me” diyen kişi Miss Yılmaz. Me onun yerini tutar.",
+   "zor": true
+  },
+  {
+   "s": "“Tidy up” ne demektir?",
+   "sec": [
+    "toplamak, düzenlemek",
+    "ödünç almak",
+    "açıklamak",
+    "beklemek"
+   ],
+   "a": "We tidy up the classroom: Sınıfı toplarız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧹📚🗑️"
+   }
+  },
+  {
+   "s": "I can’t do this exercise. Can you help ___?",
+   "sec": [
+    "me",
+    "I",
+    "my",
+    "he"
+   ],
+   "a": "Konuşan kişi kendisi için yardım istiyor. Help eyleminden sonra me gelir."
+  },
+  {
+   "s": "Where are my glasses? I can’t find ___.",
+   "sec": [
+    "them",
+    "it",
+    "they",
+    "her"
+   ],
+   "a": "Glasses (gözlük) İngilizcede çoğuldur, yerine them gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👓❓"
+   }
+  },
+  {
+   "s": "“He” sözcüğünün nesne biçimi hangisidir?",
+   "sec": [
+    "him",
+    "his",
+    "her",
+    "them"
+   ],
+   "a": "He cümlenin başında, him eylemden sonra kullanılır."
+  },
+  {
+   "s": "“I don’t understand this word.” diyen öğrenci ne istiyor olabilir?",
+   "sec": [
+    "Sözcüğün açıklanmasını",
+    "Bir kalem ödünç almayı",
+    "Sınıfın toplanmasını",
+    "Arkadaşının beklenmesini"
+   ],
+   "a": "Understand anlamak demek. Sözcüğü anlamadığını söylüyor, açıklama ister."
+  },
+  {
+   "s": "Kız kardeşinden söz ediyorsun ve “Onu her gün beklerim.” diyeceksin. Boşluğa ne gelir?\nI wait for ___ every day.",
+   "sec": [
+    "her",
+    "him",
+    "she",
+    "it"
+   ],
+   "a": "Kız kardeş için, for sözcüğünden sonra her kullanırız."
+  },
+  {
+   "s": "Hangi ikisi hem cümlenin başında hem eylemden sonra **aynı** kalır?",
+   "sec": [
+    "you ve it",
+    "he ve she",
+    "I ve we",
+    "they ve it"
+   ],
+   "a": "You → you, it → it. Ötekiler biçim değiştirir."
+  },
+  {
+   "s": "Sözcükleri sırala: us / the / show / picture / .",
+   "sec": [
+    "Show us the picture.",
+    "Show the us picture.",
+    "Us show the picture.",
+    "The picture us show."
+   ],
+   "a": "Önce eylem (show), sonra kime (us), sonra ne (the picture)."
+  },
+  {
+   "s": "Oku:\n“Kerem has two cousins, Ali and Ece. They live in İzmir. Kerem calls them on Sundays. Ece tells him funny stories.”\nKim gülünç hikâyeler anlatıyor, kime?",
+   "sec": [
+    "Ece, Kerem’e",
+    "Kerem, Ece’ye",
+    "Ali, Kerem’e",
+    "Ece, Ali’ye"
+   ],
+   "a": "Cümlede yapan Ece, him ise Kerem’dir. Pazar günleri arayan kişi Kerem.",
+   "zor": true
+  },
+  {
+   "s": "Üç cümleden hangileri doğrudur?\nI. Look at him.\nII. Listen me.\nIII. Wait for us.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "Listen eylemi to ister: Listen to me. Öteki iki cümle doğru.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nTeacher: Nehir, where is your homework?\nNehir: It’s in my bag.\nTeacher: ___\nNehir: Here you are.",
+   "sec": [
+    "Can you show it to me?",
+    "Can you show me to it?",
+    "Can you show them to me?",
+    "Can you show it to I?"
+   ],
+   "a": "Homework tekil, yerine it gelir. Ödevi gören kişi öğretmen: to me.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya bak.\nElif → ruler → Umut\nUmut → glue → Elif\nNehir → scissors → Umut\n(Ok, eşyayı **veren** kişiden alan kişiye gidiyor.)\nUmut’un söylediği hangi cümle doğrudur?",
+   "sec": [
+    "Elif lends me a ruler.",
+    "I lend Nehir scissors.",
+    "Elif lends me glue.",
+    "I borrow glue from Elif."
+   ],
+   "a": "Cetveli Elif veriyor, Umut alıyor. Yapıştırıcıyı ise Umut veriyor.",
+   "zor": true
+  },
+  {
+   "s": "“Share” sözcüğünün anlamı hangisi?",
+   "sec": [
+    "paylaşmak",
+    "tekrarlamak",
+    "sormak",
+    "göstermek"
+   ],
+   "a": "We share our crayons: Pastel boyalarımızı paylaşırız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖍️👧👦"
+   }
+  },
+  {
+   "s": "We can’t open the door. Please help ___.",
+   "sec": [
+    "us",
+    "we",
+    "our",
+    "they"
+   ],
+   "a": "Yardımı isteyen “biz”iz. Help eyleminden sonra us gelir."
+  },
+  {
+   "s": "Öğretmenin ne dediğini duyamadın. Ne dersin?",
+   "sec": [
+    "Can you repeat it, please?",
+    "Can you lend it, please?",
+    "Can I tidy it up, please?",
+    "Can you share it, please?"
+   ],
+   "a": "Repeat tekrarlamak demek. Söylenen şeyin yerine it kullandık."
+  },
+  {
+   "s": "“We thank them.” cümlesinin Türkçesi hangisi?",
+   "sec": [
+    "Onlara teşekkür ederiz.",
+    "Onlar bize teşekkür eder.",
+    "Ona teşekkür ederiz.",
+    "Size teşekkür ederiz."
+   ],
+   "a": "We işi yapan, them teşekkür edilen kişilerdir."
+  },
+  {
+   "s": "Kişiler yer değiştiriyor. Boşluğa ne gelir?\n“I help them.” ↔ “They help ___.”",
+   "sec": [
+    "me",
+    "I",
+    "us",
+    "them"
+   ],
+   "a": "I sona gidince me olur: They help me.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "1",
+      "parca": [
+       {
+        "m": "I",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "help",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "them.",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "2",
+      "parca": [
+       {
+        "m": "They",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "help",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "?",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Miss Aksoy is in the library. You can ask ___ about the book.",
+   "sec": [
+    "her",
+    "him",
+    "she",
+    "it"
+   ],
+   "a": "Miss kadınlar için kullanılır; ask eyleminden sonra her gelir."
+  },
+  {
+   "s": "Hangi cümlede borrow doğru kullanılmıştır?",
+   "sec": [
+    "Can I borrow your eraser?",
+    "Can you borrow me an eraser?",
+    "I borrow you my eraser.",
+    "Borrow me your eraser!"
+   ],
+   "a": "Borrow ödünç almaktır; alan kişi konuşanın kendisi olmalı."
+  },
+  {
+   "s": "“Can you explain it to ___?” Arkadaşların ve sen konuyu anlamadınız. Boşluğa ne gelir?",
+   "sec": [
+    "us",
+    "we",
+    "them",
+    "her"
+   ],
+   "a": "Siz kendiniz için istiyorsunuz: bize = us."
+  },
+  {
+   "s": "Oku:\n“Dear Baran, I have a problem. My science project is difficult and I don’t understand it. Can you and Azra help me after school? I can wait for you in the library. Umut”\n“I can wait for **you**” cümlesindeki **you** kimdir?",
+   "sec": [
+    "Baran ve Azra",
+    "Yalnız Azra",
+    "Umut",
+    "Umut ve Azra"
+   ],
+   "a": "Umut “you and Azra” diyerek ikisinden yardım istiyor. You burada “sizi” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Umut’un mesajını oku:\n“My science project is difficult and I don’t understand it. Can you help me after school?”\nUmut neden yardım istiyor?",
+   "sec": [
+    "Fen projesini anlamadığı için",
+    "Projesini kaybettiği için",
+    "Kütüphaneyi bulamadığı için",
+    "Okula geç kaldığı için"
+   ],
+   "a": "Difficult zor demek, I don’t understand it “onu anlamıyorum” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sırala:\n(1) It’s “library”.\n(2) I don’t understand this word. Can you help me?\n(3) Thank you.\n(4) Sure. Show it to me.",
+   "sec": [
+    "2 - 4 - 1 - 3",
+    "2 - 1 - 4 - 3",
+    "4 - 2 - 3 - 1",
+    "1 - 2 - 4 - 3"
+   ],
+   "a": "Önce yardım istenir, öteki sözcüğü görmek ister, sonra söyler, en sonda teşekkür edilir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi boşluğa **him** gelir?",
+   "sec": [
+    "Kerem is here. Say hello to ___.",
+    "Nehir is here. ___ is happy.",
+    "Kerem is here. ___ is happy.",
+    "Nehir is here. Say hello to ___."
+   ],
+   "a": "Kerem erkek ve boşluk to sözcüğünden sonra. Cümle başında ise He olurdu.",
+   "zor": true
+  },
+  {
+   "s": "“Understand” hangi resim ve anlamla eşleşir?",
+   "sec": [
+    "💡 anlamak",
+    "⏳ beklemek",
+    "🎁 vermek",
+    "❓ sormak"
+   ],
+   "a": "I understand you: Seni anlıyorum."
+  },
+  {
+   "s": "My books are on your desk. Can you give ___ to me?",
+   "sec": [
+    "them",
+    "it",
+    "they",
+    "him"
+   ],
+   "a": "Books çoğuldur, give eyleminden sonra them gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚➡️🙋"
+   }
+  },
+  {
+   "s": "“Seni dinliyoruz.” anlamına en yakın: We always listen to ___, Elif.",
+   "sec": [
+    "you",
+    "us",
+    "her",
+    "me"
+   ],
+   "a": "Elif’le konuşuyoruz, “seni” = you."
+  },
+  {
+   "s": "“Her” sözcüğü hangi cümlede “ona / onu” demektir?",
+   "sec": [
+    "I help her.",
+    "Her bag is red.",
+    "This is her desk.",
+    "Her name is Ece."
+   ],
+   "a": "Eylemden sonra tek başınaysa “ona”dır. Arkasından ad geliyorsa “onun” demektir."
+  },
+  {
+   "s": "Resme bak. Elif iki arkadaşına kalem veriyor. Hangisi doğru?",
+   "sec": [
+    "Elif gives them pencils.",
+    "They give Elif pencils.",
+    "Elif gives him pencils.",
+    "Elif gives they pencils."
+   ],
+   "a": "Veren Elif, alanlar iki kişi: them.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 ✏️✏️ ➡️ 👦👦"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Thank you for your help.\nB: ___",
+   "sec": [
+    "You’re welcome.",
+    "Yes, please.",
+    "Here I am.",
+    "I’m fine, thanks."
+   ],
+   "a": "Teşekküre “You’re welcome.” (Rica ederim.) diye karşılık veririz."
+  },
+  {
+   "s": "Hangisi doğru düzeltmedir?\n✗ “Can you help to we?”",
+   "sec": [
+    "Can you help us?",
+    "Can you help to us?",
+    "Can you to help us?",
+    "Can us you help?"
+   ],
+   "a": "Help eyleminden sonra to gelmez, we de us olur."
+  },
+  {
+   "s": "“Baran bana bir soru sorar.” cümlesinin İngilizcesi hangisi?",
+   "sec": [
+    "Baran asks me a question.",
+    "I ask Baran a question.",
+    "Baran asks I a question.",
+    "Baran me asks a question."
+   ],
+   "a": "Soran Baran, sorulan kişi ben: asks me."
+  },
+  {
+   "s": "Oku:\n“Our class helps the library on Tuesdays. Azra gives the books to Kerem. Kerem puts them on the shelves. Mr Uslu, the librarian, thanks us.”\nHangisi bu metne göre **yanlıştır**?",
+   "sec": [
+    "Azra puts the books on the shelves.",
+    "Kerem puts the books on the shelves.",
+    "Mr Uslu thanks the class.",
+    "Azra gives Kerem the books."
+   ],
+   "a": "Kitapları rafa koyan Kerem. Azra yalnız ona veriyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir haftada kimin kaç kez “Can you help me?” dediği görülüyor. Hangi cümle doğrudur?",
+   "sec": [
+    "Umut asks for help four times.",
+    "Ece asks for help five times.",
+    "Umut and Ece ask the same number of times.",
+    "Baran asks for help four times."
+   ],
+   "a": "Umut’un sütunu 4, Ece’ninki 2, Baran’ınki 5.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Can you help me?",
+    "veri": [
+     [
+      "Umut",
+      4
+     ],
+     [
+      "Ece",
+      2
+     ],
+     [
+      "Baran",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki boşluğa sırayla hangileri gelir?\nNehir: Where are Kerem and Elif? I can’t see ___.\nUmut: ___ are in the gym.",
+   "sec": [
+    "them / They",
+    "they / Them",
+    "them / Them",
+    "him / They"
+   ],
+   "a": "See eyleminden sonra them, cümlenin başında işi yapan olarak They gelir.",
+   "zor": true
+  },
+  {
+   "s": "Oku:\n“Hi, I’m Ece. My desk partner is Ali. I lend him my coloured pencils. He shares his snacks with me. On Fridays we tidy up our desk and our teacher thanks us.”\nMetne göre hangileri doğrudur?\nI. Ali borrows pencils from Ece.\nII. Ece shares her snacks with Ali.\nIII. The teacher thanks Ece and Ali.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız I"
+   ],
+   "a": "Ece kalem verir, Ali alır (I). Atıştırmalığını paylaşan Ali’dir, II yanlış. Us = Ece ile Ali (III).",
+   "zor": true
+  }
+ ]
+}

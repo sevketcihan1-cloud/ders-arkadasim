@@ -1,0 +1,1057 @@
+{
+ "id": "5ing-19",
+ "ad": "Food: How Much, How Many? (Yiyecekler ve Miktar)",
+ "simge": "🥕",
+ "ozet": "Yiyecekleri gruplandırıyor, sayılabilenle sayılamayanı ayırıp miktar soruyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Alışverişe çıkıyorsun: üç havuç, biraz peynir, biraz da pirinç. Havucu tek tek sayabilirsin, ama peyniri “bir peynir, iki peynir” diye saymak zor. İngilizcede bu fark çok önemlidir, çünkü miktar soran kelimeyi değiştirir."
+  },
+  {
+   "t": "baslik",
+   "m": "Yiyecek grupları"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**vegetables** (sebzeler): carrots, tomatoes (havuç, domates)",
+    "**fruit** (meyve): grapes, apples (üzüm, elma)",
+    "**dairy products** (süt ürünleri): milk, cheese, yoghurt (süt, peynir, yoğurt)",
+    "**meat and fish** (et ve balık): chicken, beef, fish (tavuk, dana eti, balık)",
+    "**grains** (tahıllar): bread, rice, pasta (ekmek, pirinç, makarna)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Sayılabilen mi, sayılamayan mı?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Sayılabilen",
+    "b": "Sayılamayan",
+    "ayriA": [
+     "carrot → carrots",
+     "grape → grapes",
+     "banana → bananas"
+    ],
+    "ayriB": [
+     "rice",
+     "cheese",
+     "honey"
+    ],
+    "ortak": [
+     "some"
+    ]
+   },
+   "alt": "some iki kümede de kullanılır"
+  },
+  {
+   "t": "p",
+   "m": "**Sayılabilen** adların çoğulu vardır: a carrot, two carrots. **Sayılamayan** adlar çoğul olmaz ve başlarına a/an gelmez: rice, cheese, honey, water. “Two rices” denmez."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Sayılabilen",
+    "Sayılamayan"
+   ],
+   "sat": [
+    [
+     "+",
+     "There are some carrots. (Birkaç havuç var.)",
+     "There is some rice. (Biraz pirinç var.)"
+    ],
+    [
+     "−",
+     "There aren't any carrots. (Hiç havuç yok.)",
+     "There isn't any rice. (Hiç pirinç yok.)"
+    ],
+    [
+     "? (miktar)",
+     "How many carrots are there? (Kaç havuç var?)",
+     "How much rice is there? (Ne kadar pirinç var?)"
+    ],
+    [
+     "çok",
+     "a lot of carrots (çok havuç)",
+     "a lot of rice (çok pirinç)"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🥕🥕🥕 how many?    🍚 how much?"
+   },
+   "alt": "Üç havuç için how many, pirinç için how much"
+  },
+  {
+   "t": "ornek",
+   "m": "**Dad:** How many eggs do you want? (Kaç yumurta istiyorsun?)\n**Kerem:** Two, please. And how much milk is there? (İki tane lütfen. Peki ne kadar süt var?)\n**Dad:** There isn't much milk. Only one glass. (Çok süt yok. Yalnız bir bardak.)"
+  },
+  {
+   "t": "p",
+   "m": "Sayılamayanı saymak istersen bir **ölçü** kullan: **a glass of** milk (bir bardak süt), **a slice of** bread (bir dilim ekmek), **a bowl of** rice (bir kâse pilav). Artık sayabilirsin: two glass**es** of milk."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kelimenin sonuna **-s** koyup sayabiliyorsan **how many**, sayamıyorsan **how much**. How many'den sonra hep çoğul isim gelir."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🥦",
+   "en": "vegetables",
+   "tr": "sebzeler",
+   "c": "I eat vegetables every day.",
+   "ct": "Her gün sebze yerim."
+  },
+  {
+   "s": "🍎",
+   "en": "fruit",
+   "tr": "meyve",
+   "c": "Fresh fruit is good for you.",
+   "ct": "Taze meyve sana iyi gelir."
+  },
+  {
+   "s": "🐄",
+   "en": "dairy products",
+   "tr": "süt ürünleri",
+   "c": "Yoghurt and cheese are dairy products.",
+   "ct": "Yoğurt ve peynir süt ürünleridir."
+  },
+  {
+   "s": "🍖",
+   "en": "meat",
+   "tr": "et",
+   "c": "My uncle doesn't eat meat.",
+   "ct": "Amcam et yemez."
+  },
+  {
+   "s": "🐟",
+   "en": "fish",
+   "tr": "balık",
+   "c": "We eat fish on Fridays.",
+   "ct": "Cuma günleri balık yeriz."
+  },
+  {
+   "s": "🌾",
+   "en": "grains",
+   "tr": "tahıllar",
+   "c": "Rice and wheat are grains.",
+   "ct": "Pirinç ve buğday tahıldır."
+  },
+  {
+   "s": "🥕",
+   "en": "carrot",
+   "tr": "havuç",
+   "c": "The rabbit eats a carrot.",
+   "ct": "Tavşan havuç yer."
+  },
+  {
+   "s": "🍇",
+   "en": "grape",
+   "tr": "üzüm tanesi",
+   "c": "This grape is very sweet.",
+   "ct": "Bu üzüm tanesi çok tatlı."
+  },
+  {
+   "s": "🍚",
+   "en": "rice",
+   "tr": "pirinç, pilav",
+   "c": "We eat rice with chicken.",
+   "ct": "Tavukla pilav yeriz."
+  },
+  {
+   "s": "🧀",
+   "en": "cheese",
+   "tr": "peynir",
+   "c": "There is some cheese on the plate.",
+   "ct": "Tabakta biraz peynir var."
+  },
+  {
+   "s": "🍯",
+   "en": "honey",
+   "tr": "bal",
+   "c": "I put honey in my milk.",
+   "ct": "Sütüme bal koyarım."
+  },
+  {
+   "s": "🍬",
+   "en": "sugar",
+   "tr": "şeker",
+   "c": "There is a lot of sugar in cola.",
+   "ct": "Kolada çok şeker vardır."
+  },
+  {
+   "s": "🍞",
+   "en": "a slice of",
+   "tr": "bir dilim",
+   "c": "I want a slice of bread.",
+   "ct": "Bir dilim ekmek istiyorum."
+  },
+  {
+   "s": "🥛",
+   "en": "a glass of",
+   "tr": "bir bardak",
+   "c": "She drinks a glass of water.",
+   "ct": "Bir bardak su içer."
+  },
+  {
+   "s": "🥣",
+   "en": "a bowl of",
+   "tr": "bir kâse",
+   "c": "He eats a bowl of soup.",
+   "ct": "Bir kâse çorba içer."
+  },
+  {
+   "s": "💪",
+   "en": "healthy",
+   "tr": "sağlıklı",
+   "c": "Carrots are healthy.",
+   "ct": "Havuç sağlıklıdır."
+  },
+  {
+   "s": "🛒",
+   "en": "a lot of",
+   "tr": "çok, bir sürü",
+   "c": "There are a lot of apples.",
+   "ct": "Bir sürü elma var."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki sepet kuralı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Önüne iki sepet çiz. Birine sayabildiklerini, ötekine sayamadıklarını koy. Her sepetin üstünde kendi sorusu yazsın."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "How many",
+        "parca": [
+         {
+          "m": "carrots",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "apples",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "eggs",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "How much",
+        "parca": [
+         {
+          "m": "milk",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "rice",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "honey",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üst sepette sayılabilenler, alt sepette sayılamayanlar"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "İsmi söyle.",
+       "Sayabiliyor musun?",
+       "Evet: many, hayır: much",
+       "Soruyu kur."
+      ]
+     },
+     "alt": "Karar akışı"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Bir yiyecek kartı çek: **cheese**.",
+      "Dene: one cheese, two cheeses? Parçasını sayıyorsun, peynirin kendisini değil.",
+      "Sepeti bul: **How much** cheese? (Ne kadar peynir?)"
+     ]
+    }
+   ],
+   "soru": {
+    "s": "water (su) kelimesi hangi sepete girer?",
+    "sec": [
+     "How much sepetine",
+     "How many sepetine",
+     "İki sepete de"
+    ],
+    "a": "Su sayılamaz; “How much water?” diye sorulur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sınıf pikniği listesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "5/B sınıfı piknik yapacak. Elif ile Umut dolaptakileri sayıyor, eksikleri yazıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "**Elif:** How many tomatoes are there? (Kaç domates var?)\n**Umut:** There are ten. That's good. (On tane. Güzel.)\n**Elif:** How much cheese is there? (Ne kadar peynir var?)\n**Umut:** Only two slices! (Yalnız iki dilim!)"
+    },
+    {
+     "t": "ornek",
+     "m": "**Elif:** Is there any bread? (Hiç ekmek var mı?)\n**Umut:** No, there isn't any. (Hayır, hiç yok.)\n**Elif:** OK. We need some bread and some cheese. (Tamam. Biraz ekmek ve biraz peynir gerek.)"
+    },
+    {
+     "t": "p",
+     "m": "Domates sayıldı (**many**), peynir ve ekmek ölçüldü (**much, any, some**). Alışveriş listesi iki soruyla hazır oldu."
+    }
+   ],
+   "soru": {
+    "s": "Sınıfın hangi yiyecekten alması gerekmiyor?",
+    "sec": [
+     "tomatoes",
+     "bread",
+     "cheese"
+    ],
+    "a": "On domates var, yeterli. Ekmek hiç yok, peynir de az."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Kaç” ile “ne kadar” aynı işi yapar",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede de iki ayrı soru vardır: “**Kaç** elma?” ve “**Ne kadar** süt?” İngilizcede de aynısı olur: kaç → **how many**, ne kadar → **how much**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Kaç havuç var?",
+       "How many carrots are there?"
+      ],
+      [
+       "Ne kadar bal var?",
+       "How much honey is there?"
+      ],
+      [
+       "üç havuç",
+       "three carrots"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Dikkat edeceğin fark son satırda: Türkçede sayıdan sonra isim **tekil** kalır (üç havuç). İngilizcede **çoğul** olur (three carrot**s**)."
+    },
+    {
+     "t": "ipucu",
+     "m": "Türkçede “bir ekmek, iki ekmek” diye sayabiliriz. İngilizcede **bread** sayılamaz; “two slices of bread” (iki dilim ekmek) denir."
+    }
+   ],
+   "soru": {
+    "s": "“Dört havuç” İngilizcede nasıl söylenir?",
+    "sec": [
+     "four carrots",
+     "four carrot",
+     "four of carrot"
+    ],
+    "a": "Sayı birden büyükse isim çoğul olur: carrots."
+   }
+  }
+ ],
+ "derin": [
+  "Bir kelimenin sayılıp sayılmaması yiyeceğin büyüklüğüne değil, **dile** bağlıdır. Pirinç taneleri sayılabilir ama çok küçük oldukları için İngilizce onlara tek bir yığın gibi bakar: rice. Üzüm tanesi ise elle tek tek alınır: a grape, two grapes. Emin olamadığında sözlükteki C (countable: sayılabilen) ve U (uncountable: sayılamayan) işaretlerine bak.",
+  "**Much** en çok soruda ve olumsuz cümlede kullanılır: “How much sugar?”, “There isn't much sugar.” Olumlu cümlede **a lot of** daha doğaldır: “There is a lot of sugar in this juice.” (Bu meyve suyunda çok şeker var.) A lot of, hem sayılabilen hem sayılamayan adlarla kullanılabildiği için güvenli bir seçimdir.",
+  "“How much is it?” sorusu miktar değil **fiyat** sorar: “Bu ne kadar?” Çünkü para da İngilizcede sayılamayan bir addır: money. Liraları ve poundları sayarsın, ama paranın kendisini sayamazsın. Restoranda ve markette bu soruyu çok kullanacaksın."
+ ],
+ "ornekler": [
+  {
+   "soru": "Boşluğu doldur: “How ___ sugar is there in this juice?”",
+   "adimlar": [
+    "sugar kelimesini saymayı dene: one sugar, two sugars? Olmaz.",
+    "Sayılamayan adla much gider.",
+    "Cümleyi oku: How much sugar is there…?"
+   ],
+   "sonuc": "How much sugar is there in this juice? (Bu meyve suyunda ne kadar şeker var?)"
+  },
+  {
+   "soru": "Hatayı düzelt: “There are a rice in the bowl.”",
+   "adimlar": [
+    "rice sayılamaz, a almaz: some rice.",
+    "Sayılamayan ad tekil fiil ister: is.",
+    "Cümleyi yeniden kur."
+   ],
+   "sonuc": "There is some rice in the bowl. (Kâsede biraz pilav var.)"
+  },
+  {
+   "soru": "“İki bardak süt ve üç dilim peynir” ifadesini İngilizce söyle.",
+   "adimlar": [
+    "Süt sayılamaz, ölçüsü bardak: a glass of milk.",
+    "İki bardak: ölçü çoğul olur, two glasses of milk.",
+    "Üç dilim: three slices of cheese.",
+    "Süt ve peynir kelimeleri değişmez."
+   ],
+   "sonuc": "two glasses of milk and three slices of cheese"
+  },
+  {
+   "soru": "Oku: “Azra eats a bowl of yoghurt and two bananas in the morning. She drinks a glass of water.” Azra sabah hangi gruplardan yiyor?",
+   "adimlar": [
+    "yoghurt → dairy products (süt ürünleri)",
+    "bananas → fruit (meyve)",
+    "water bir yiyecek grubu değil, içecek."
+   ],
+   "sonuc": "Süt ürünleri ve meyve: dairy products and fruit."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“How much apples?” demek.",
+   "dogru": "Elma sayılabilir: “How many apples?”"
+  },
+  {
+   "yanlis": "“three carrot” demek.",
+   "dogru": "Türkçede isim tekil kalır, İngilizcede çoğul olur: “three carrots”."
+  },
+  {
+   "yanlis": "“two breads, two milks” diye saymak.",
+   "dogru": "Önce ölçü gelir: “two slices of bread”, “two glasses of milk”."
+  },
+  {
+   "yanlis": "“There are some cheese.” demek.",
+   "dogru": "Sayılamayan ad is ister: “There is some cheese.”"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki yiyecekler hangi gruptandır?",
+   "sec": [
+    "vegetables",
+    "dairy products",
+    "grains",
+    "meat"
+   ],
+   "a": "Havuç, brokoli ve salatalık sebzedir: vegetables.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥕🥦🥒"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nCheese and yoghurt are ___.",
+   "sec": [
+    "dairy products",
+    "vegetables",
+    "grains",
+    "fruit"
+   ],
+   "a": "Peynir ve yoğurt süt ürünleridir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀🥛"
+   }
+  },
+  {
+   "s": "Hangi yiyecek sayılabilir?",
+   "sec": [
+    "carrot",
+    "rice",
+    "honey",
+    "sugar"
+   ],
+   "a": "One carrot, two carrots diye sayılır. Pirinç, bal ve şeker sayılamaz."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nHow ___ carrots are there?",
+   "sec": [
+    "many",
+    "much",
+    "any",
+    "some"
+   ],
+   "a": "carrots çoğul ve sayılabilir: how many.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥕🥕🥕🥕"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nHow ___ milk is there?",
+   "sec": [
+    "much",
+    "many",
+    "any",
+    "lot"
+   ],
+   "a": "milk sayılamaz: how much.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛❓"
+   }
+  },
+  {
+   "s": "“bal” kelimesinin İngilizcesi hangisidir?",
+   "sec": [
+    "honey",
+    "sugar",
+    "cheese",
+    "meat"
+   ],
+   "a": "honey “bal” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐝🍯"
+   }
+  },
+  {
+   "s": "Doğru çoğul hangisidir?",
+   "sec": [
+    "three bananas",
+    "three banana",
+    "three a banana",
+    "three bananaes"
+   ],
+   "a": "Sayı birden büyükse isme -s eklenir: bananas.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍌🍌🍌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere ___ some rice in the bowl.",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "do"
+   ],
+   "a": "rice sayılamaz, tekil fiil alır: There is."
+  },
+  {
+   "s": "Dolapta 2 elma, 1 şişe süt, biraz peynir var. Dolapla ilgili hangi soru doğru kurulmuştur?",
+   "sec": [
+    "How much cheese is there?",
+    "How many cheese is there?",
+    "How much apples are there?",
+    "How many milk is there?"
+   ],
+   "a": "Peynir sayılamaz: how much. Elma için how many, süt için how much gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Baran has breakfast at seven. He eats two eggs and some cheese. He drinks a glass of milk.” Baran kaç bardak süt içiyor?",
+   "sec": [
+    "One",
+    "Two",
+    "Seven",
+    "None"
+   ],
+   "a": "“a glass of milk” bir bardak süt demektir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede hata **vardır**?",
+   "sec": [
+    "There are some honey on the table.",
+    "There is some honey on the table.",
+    "There isn't any honey on the table.",
+    "Is there any honey on the table?"
+   ],
+   "a": "honey sayılamaz; “There is some honey” denir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte mutfaktaki meyveler var. “How many oranges are there?” sorusunun cevabı hangisidir?",
+   "sec": [
+    "There are five.",
+    "There are eight.",
+    "There is five.",
+    "There are three."
+   ],
+   "a": "Grafikte portakal (oranges) 5 tane; çoğul olduğu için There are.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Fruit",
+    "veri": [
+     [
+      "apples",
+      8
+     ],
+     [
+      "oranges",
+      5
+     ],
+     [
+      "bananas",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nBread, rice and pasta are all ___.",
+   "sec": [
+    "grains",
+    "dairy products",
+    "fruit",
+    "meat"
+   ],
+   "a": "Ekmek, pirinç ve makarna tahıl grubundandır: grains.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞🍚🍝"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nI want ___ bread, please. (bir dilim)",
+   "sec": [
+    "a slice of",
+    "a glass of",
+    "a bowl of",
+    "a bread of"
+   ],
+   "a": "Dilim: slice."
+  },
+  {
+   "s": "Hangi içecek siparişi doğrudur?",
+   "sec": [
+    "two glasses of water",
+    "two waters glass",
+    "two glass of waters",
+    "two glasses of waters"
+   ],
+   "a": "Ölçü çoğul olur (glasses), water değişmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛🥛"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere aren't ___ grapes on the plate.",
+   "sec": [
+    "any",
+    "some",
+    "a",
+    "much"
+   ],
+   "a": "Olumsuz cümlede any kullanılır. grapes çoğul olduğu için much olmaz."
+  },
+  {
+   "s": "“How much rice do you want?” sorusunun Türkçesi hangisidir?",
+   "sec": [
+    "Ne kadar pilav istiyorsun?",
+    "Kaç tabak istiyorsun?",
+    "Pilav kaç lira?",
+    "Pilav ister misin?"
+   ],
+   "a": "how much “ne kadar”, rice “pirinç, pilav” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nMy uncle doesn't eat ___, but he eats vegetables and fruit.",
+   "sec": [
+    "meat",
+    "fruit",
+    "vegetables",
+    "a carrot"
+   ],
+   "a": "Cümle sebze ve meyve yediğini söylüyor; yemediği şey et olabilir."
+  },
+  {
+   "s": "Kelimeleri sıraya koy:\nmany / are / How / there / eggs / ?",
+   "sec": [
+    "How many eggs are there?",
+    "How many are eggs there?",
+    "How eggs many are there?",
+    "How are there many eggs?"
+   ],
+   "a": "How many'den hemen sonra isim gelir: How many eggs…?"
+  },
+  {
+   "s": "Doğru cevabı seç:\n**How many apples do you want?**",
+   "sec": [
+    "Three, please.",
+    "Yes, please.",
+    "It's red.",
+    "At three o'clock."
+   ],
+   "a": "“Kaç elma?” sorusuna sayı söylenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎❓"
+   }
+  },
+  {
+   "s": "Boşlukları sırayla hangisi doldurur?\nThere is ___ orange and ___ rice on the table.",
+   "sec": [
+    "an / some",
+    "some / a",
+    "a / some",
+    "an / a"
+   ],
+   "a": "orange sayılabilir ve ünlü sesle başlar: an. rice sayılamaz: some.",
+   "zor": true
+  },
+  {
+   "s": "**Mum:** How much sugar do you put in your tea?\n**Dad:** I don't put ___ sugar in my tea.",
+   "sec": [
+    "any",
+    "many",
+    "some",
+    "a"
+   ],
+   "a": "Olumsuz cümlede any kullanılır. many, sayılamayan sugar ile olmaz.",
+   "zor": true
+  },
+  {
+   "s": "Tarif kartı: “You need: 4 carrots, 2 tomatoes, some olive oil, some salt.” Karta göre hangi soru “4” cevabını alır?",
+   "sec": [
+    "How many carrots do you need?",
+    "How much olive oil do you need?",
+    "How many tomatoes do you need?",
+    "How much salt do you need?"
+   ],
+   "a": "Kartta 4 olan havuçlar; sayılabildiği için how many.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Nehir's lunch: a bowl of rice, some fish, a tomato and an apple.” Nehir'in öğle yemeğinde hangi grup **yoktur**?",
+   "sec": [
+    "dairy products",
+    "grains",
+    "vegetables",
+    "fruit"
+   ],
+   "a": "Pilav tahıl, domates sebze, elma meyvedir. Süt ürünü yok.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yiyeceğin tek tanesine ne denir?",
+   "sec": [
+    "a grape",
+    "a carrot",
+    "a cheese",
+    "a rice"
+   ],
+   "a": "Resimde üzüm var; bir tanesi “a grape”.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍇"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nWe eat ___ on Fridays. It lives in the sea.",
+   "sec": [
+    "fish",
+    "meat",
+    "cheese",
+    "honey"
+   ],
+   "a": "Denizde yaşayan yiyecek balıktır: fish.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟🍽️"
+   }
+  },
+  {
+   "s": "Hangi yiyecek sayılamaz?",
+   "sec": [
+    "sugar",
+    "banana",
+    "egg",
+    "potato"
+   ],
+   "a": "sugar sayılamayan bir addır."
+  },
+  {
+   "s": "“a lot of vegetables” ne demektir?",
+   "sec": [
+    "çok sebze",
+    "biraz sebze",
+    "hiç sebze",
+    "bir sebze"
+   ],
+   "a": "a lot of “çok, bir sürü” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nCarrots are ___. They are good for your body.",
+   "sec": [
+    "healthy",
+    "sugar",
+    "noisy",
+    "expensive"
+   ],
+   "a": "Vücuda iyi gelen yiyecek sağlıklıdır: healthy."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nIs there ___ cheese in the fridge?",
+   "sec": [
+    "any",
+    "many",
+    "a",
+    "an"
+   ],
+   "a": "cheese sayılamaz ve cümle soru: any. many yalnız çoğul adlarla olur."
+  },
+  {
+   "s": "Hata nerede?\n“There isn't many milk in the glass.”",
+   "sec": [
+    "many → much",
+    "isn't → aren't",
+    "milk → milks",
+    "in → on"
+   ],
+   "a": "milk sayılamaz: “There isn't much milk.” (Çok süt yok.)"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n**A:** ___ is this cheese?\n**B:** It's £4.",
+   "sec": [
+    "How much",
+    "How many",
+    "How old",
+    "How often"
+   ],
+   "a": "Cevap fiyat söylüyor; fiyat “How much is…?” ile sorulur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀💷"
+   }
+  },
+  {
+   "s": "Oku: “There are twelve children at the party. There are ten slices of cake and fifteen glasses of juice.” Her çocuk bir dilim ve bir bardak istiyor. Ne eksik?",
+   "sec": [
+    "cake",
+    "juice",
+    "children",
+    "glasses"
+   ],
+   "a": "12 çocuk için 10 dilim kek yetmez, 15 bardak meyve suyu yeter.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍰🧃"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ece'nin haftalık listesi:\nMonday: fish\nTuesday: chicken\nWednesday: vegetables\nThursday: fish\nListeye göre “How often does Ece eat fish?” sorusunun cevabı hangisidir?",
+   "sec": [
+    "Twice a week",
+    "Once a week",
+    "Every day",
+    "Never"
+   ],
+   "a": "Balık pazartesi ve perşembe var: haftada iki kez.",
+   "zor": true
+  },
+  {
+   "s": "**Can:** Is there any bread?\n**Selin:** Yes, but only a slice.\n**Can:** And are there any eggs?\n**Selin:** No, there aren't any.\nBuna göre hangisi doğrudur?",
+   "sec": [
+    "There isn't much bread.",
+    "There are some eggs.",
+    "There is a lot of bread.",
+    "There isn't any bread."
+   ],
+   "a": "Yalnız bir dilim var: çok ekmek yok. Hiç ekmek yok demek yanlış olur.",
+   "zor": true
+  },
+  {
+   "s": "I. How many tomatoes are there?\nII. How much tomatoes are there?\nIII. How much olive oil is there?\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "II ve III",
+    "I ve II",
+    "Yalnız I"
+   ],
+   "a": "tomatoes sayılabilir (many), olive oil sayılamaz (much). II yanlış.",
+   "zor": true
+  },
+  {
+   "s": "“tahıllar” kelimesinin İngilizcesi hangisidir?",
+   "sec": [
+    "grains",
+    "vegetables",
+    "meat",
+    "dairy products"
+   ],
+   "a": "grains “tahıllar” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌾"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nHe eats ___ soup before his meal.",
+   "sec": [
+    "a bowl of",
+    "a slice of",
+    "a soup of",
+    "a bowl"
+   ],
+   "a": "Çorba kâseyle ölçülür; “bowl” ile “soup” arasına of gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣"
+   }
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "honey → How many?",
+    "grapes → How many?",
+    "water → How much?",
+    "bread → How much?"
+   ],
+   "a": "honey sayılamaz, “How much honey?” denir."
+  },
+  {
+   "s": "“Tabakta hiç üzüm yok.” cümlesinin İngilizcesi hangisidir?",
+   "sec": [
+    "There aren't any grapes on the plate.",
+    "There isn't any grapes on the plate.",
+    "There are some grapes on the plate.",
+    "There aren't a grapes on the plate."
+   ],
+   "a": "Çoğul ve olumsuz: There aren't any grapes."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere is ___ sugar in this cake. It's very sweet!",
+   "sec": [
+    "a lot of",
+    "a",
+    "many",
+    "any"
+   ],
+   "a": "Kek çok tatlı: çok şeker var. many, sayılamayan sugar ile kullanılmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍰🍬"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nHow many ___ are there on the table?",
+   "sec": [
+    "carrots",
+    "carrot",
+    "rice",
+    "cheese"
+   ],
+   "a": "How many'den sonra çoğul isim gelir."
+  },
+  {
+   "s": "**Waiter:** How much water do you want?\nDoğru cevap hangisidir?",
+   "sec": [
+    "Two glasses, please.",
+    "Two waters glass, please.",
+    "At two o'clock, please.",
+    "Many, please."
+   ],
+   "a": "Su bardakla ölçülür: “İki bardak lütfen.”"
+  },
+  {
+   "s": "“There are some apples but there isn't any honey.” Buna göre evde ne var?",
+   "sec": [
+    "Elma",
+    "Bal",
+    "Elma ve bal",
+    "Yalnız ekmek"
+   ],
+   "a": "some apples: biraz elma var. isn't any honey: hiç bal yok."
+  },
+  {
+   "s": "Grafikte Mert'in bir günde içtikleri var (bardak). Hangisi doğrudur?",
+   "sec": [
+    "He drinks more water than milk.",
+    "He drinks more milk than water.",
+    "He drinks three glasses of milk.",
+    "He doesn't drink any juice."
+   ],
+   "a": "Su 6, süt 2, meyve suyu 1 bardak. Su sütten fazla.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Mert's drinks (glasses)",
+    "veri": [
+     [
+      "water",
+      6
+     ],
+     [
+      "milk",
+      2
+     ],
+     [
+      "juice",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Deniz'in mesajı: “Mum, there are five eggs and a lot of milk, but there isn't any cheese. Can you buy some? We need three tomatoes, too. There is only one.” Annesi marketten en az ne almalı?",
+   "sec": [
+    "cheese and two tomatoes",
+    "cheese and three tomatoes",
+    "milk and cheese",
+    "eggs and one tomato"
+   ],
+   "a": "Hiç peynir yok. Üç domates gerek, bir tane var; iki tane eksik.",
+   "zor": true
+  },
+  {
+   "s": "Üç çocuğun ara öğünü:\n– Elif: a banana and some nuts\n– Kerem: a bowl of yoghurt\n– Umut: two slices of bread and some cheese\n“dairy products” yiyenler kimlerdir?",
+   "sec": [
+    "Kerem and Umut",
+    "Elif and Kerem",
+    "Elif and Umut",
+    "Only Kerem"
+   ],
+   "a": "Yoğurt ve peynir süt ürünüdür: Kerem ile Umut.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sırala:\nI. Six, please.\nII. Can I help you?\nIII. How many do you want?\nIV. Yes, please. I want some oranges.",
+   "sec": [
+    "II – IV – III – I",
+    "II – III – IV – I",
+    "IV – II – I – III",
+    "III – I – II – IV"
+   ],
+   "a": "Satıcı yardım önerir, müşteri portakal ister, satıcı kaç tane olduğunu sorar, müşteri sayı söyler.",
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,1242 @@
+{
+ "id": "5ing-16",
+ "ad": "Places in the City (Şehirdeki Yerler)",
+ "simge": "🏙️",
+ "ozet": "Şehirde hangi yerlerin olduğunu, nerede durduklarını ve nasıl yerler olduklarını anlatıyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir arkadaşın ilk kez senin şehrine geliyor ve soruyor: “Is there a museum near here?” (Buralarda bir müze var mı?) Ona yardım etmek için üç şey gerekir: yerin **adı**, yerin **konumu** ve yerin **nasıl** olduğu."
+  },
+  {
+   "t": "baslik",
+   "m": "Şehirde ne var? There is / There are"
+  },
+  {
+   "t": "p",
+   "m": "Tek bir yer için **there is**, birden çok yer için **there are** kullanırsın. İkisi de “var” demektir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Cümle",
+    "Bir tane",
+    "Birden çok"
+   ],
+   "sat": [
+    [
+     "+",
+     "There is a bridge. (Bir köprü var.)",
+     "There are two bridges. (İki köprü var.)"
+    ],
+    [
+     "−",
+     "There isn't a bakery. (Fırın yok.)",
+     "There aren't any bakeries. (Hiç fırın yok.)"
+    ],
+    [
+     "?",
+     "Is there a hospital? (Hastane var mı?)",
+     "Are there any hospitals? (Hiç hastane var mı?)"
+    ],
+    [
+     "Kısa cevap",
+     "Yes, there is. / No, there isn't.",
+     "Yes, there are. / No, there aren't."
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Nerede? Yer bildiren kelimeler"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "This side",
+      "parca": [
+       {
+        "m": "bakery",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "museum",
+        "oran": 3,
+        "dolu": true
+       },
+       {
+        "m": "pharmacy",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Other side",
+      "parca": [
+       {
+        "m": "school",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "bank",
+        "oran": 3,
+        "dolu": true
+       },
+       {
+        "m": "park",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Bir caddenin iki yanı: müze fırın ile eczanenin arasında, bankanın karşısında"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**next to** (yanında): The bakery is next to the museum. (Fırın müzenin yanında.)",
+    "**between … and …** (arasında): The museum is between the bakery and the pharmacy. (Müze, fırın ile eczanenin arasında.)",
+    "**opposite** (karşısında): The museum is opposite the bank. (Müze bankanın karşısında.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Nasıl bir yer?"
+  },
+  {
+   "t": "p",
+   "m": "Yeri anlatan sıfat ya **is/are**'dan sonra ya da **isimden önce** gelir: “The square is crowded.” (Meydan kalabalık.) “It is a crowded square.” (Orası kalabalık bir meydan.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🛍️👥👥👥 crowded    🌳🐦🌳 peaceful"
+   },
+   "alt": "Kalabalık alışveriş merkezi ve huzurlu park"
+  },
+  {
+   "t": "ornek",
+   "m": "**Tourist:** Excuse me. Is there a post office near here? (Affedersiniz. Buralarda bir postane var mı?)\n**Azra:** Yes, there is. It's opposite the bus station. (Evet, var. Otogarın karşısında.)\n**Tourist:** Thank you! (Teşekkür ederim!)\n**Azra:** You're welcome. (Rica ederim.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sormadan önce **Excuse me** de; “Affedersiniz” anlamına gelir. Türkçede tek kelime olan “var”, İngilizcede iki kelimedir: there + is/are."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏛️",
+   "en": "museum",
+   "tr": "müze",
+   "c": "We see old coins in the museum.",
+   "ct": "Müzede eski paralar görürüz."
+  },
+  {
+   "s": "🏥",
+   "en": "hospital",
+   "tr": "hastane",
+   "c": "Doctors work in a hospital.",
+   "ct": "Doktorlar hastanede çalışır."
+  },
+  {
+   "s": "🚌",
+   "en": "bus station",
+   "tr": "otogar",
+   "c": "Our bus leaves from the bus station.",
+   "ct": "Otobüsümüz otogardan kalkar."
+  },
+  {
+   "s": "🛍️",
+   "en": "shopping centre",
+   "tr": "alışveriş merkezi",
+   "c": "There are fifty shops in the shopping centre.",
+   "ct": "Alışveriş merkezinde elli dükkân var."
+  },
+  {
+   "s": "🥖",
+   "en": "bakery",
+   "tr": "fırın",
+   "c": "I buy warm bread from the bakery.",
+   "ct": "Fırından sıcak ekmek alırım."
+  },
+  {
+   "s": "💊",
+   "en": "pharmacy",
+   "tr": "eczane",
+   "c": "The pharmacy is open at night.",
+   "ct": "Eczane gece açık."
+  },
+  {
+   "s": "⛲",
+   "en": "square",
+   "tr": "meydan",
+   "c": "There is a fountain in the square.",
+   "ct": "Meydanda bir çeşme var."
+  },
+  {
+   "s": "🌉",
+   "en": "bridge",
+   "tr": "köprü",
+   "c": "The old bridge is over the river.",
+   "ct": "Eski köprü nehrin üzerinde."
+  },
+  {
+   "s": "📮",
+   "en": "post office",
+   "tr": "postane",
+   "c": "We send letters from the post office.",
+   "ct": "Postaneden mektup göndeririz."
+  },
+  {
+   "s": "🖼️",
+   "en": "art gallery",
+   "tr": "sanat galerisi",
+   "c": "You can see paintings in an art gallery.",
+   "ct": "Sanat galerisinde tablolar görebilirsin."
+  },
+  {
+   "s": "🎠",
+   "en": "playground",
+   "tr": "oyun alanı",
+   "c": "Children play in the playground.",
+   "ct": "Çocuklar oyun alanında oynar."
+  },
+  {
+   "s": "👥",
+   "en": "crowded",
+   "tr": "kalabalık",
+   "c": "The market is crowded on Saturdays.",
+   "ct": "Pazar yeri cumartesileri kalabalıktır."
+  },
+  {
+   "s": "🕊️",
+   "en": "peaceful",
+   "tr": "huzurlu",
+   "c": "It is peaceful near the lake.",
+   "ct": "Gölün yanı huzurludur."
+  },
+  {
+   "s": "🏰",
+   "en": "historic",
+   "tr": "tarihî",
+   "c": "There is a historic castle on the hill.",
+   "ct": "Tepede tarihî bir kale var."
+  },
+  {
+   "s": "👉",
+   "en": "next to",
+   "tr": "yanında",
+   "c": "The bank is next to the school.",
+   "ct": "Banka okulun yanında."
+  },
+  {
+   "s": "↔️",
+   "en": "between",
+   "tr": "arasında",
+   "c": "The park is between the bank and the school.",
+   "ct": "Park, banka ile okulun arasında."
+  },
+  {
+   "s": "🔁",
+   "en": "opposite",
+   "tr": "karşısında",
+   "c": "The cinema is opposite the library.",
+   "ct": "Sinema kütüphanenin karşısında."
+  },
+  {
+   "s": "🧳",
+   "en": "visit",
+   "tr": "ziyaret etmek",
+   "c": "Many people visit our city in summer.",
+   "ct": "Yazın birçok insan şehrimizi ziyaret eder."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kutulardan cadde kur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir caddeyi iki sıra kutu olarak çiz. Aynı sıradaki komşu kutular **next to**, iki kutunun ortasındaki **between**, tam karşıdaki kutu **opposite** olur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "This side",
+        "parca": [
+         {
+          "m": "cinema",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "library",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "café",
+          "oran": 3,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Other side",
+        "parca": [
+         {
+          "m": "hotel",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "bakery",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "bank",
+          "oran": 3,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üst sırada sinema, kütüphane, kafe; alt sırada otel, fırın, banka"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "The library is **next to** the cinema. (Kütüphane sinemanın yanında.)",
+      "The library is **between** the cinema and the café. (Kütüphane, sinema ile kafenin arasında.)",
+      "The library is **opposite** the bakery. (Kütüphane fırının karşısında.)"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sen de sokağını kutularla çiz, sonra her yer için bir cümle yaz."
+    }
+   ],
+   "soru": {
+    "s": "Çizimdeki kutulara göre hangisi doğrudur?",
+    "sec": [
+     "The hotel is opposite the cinema.",
+     "The hotel is next to the bank.",
+     "The bakery is opposite the café."
+    ],
+    "a": "Otel kutusu sinema kutusunun tam altında, yani karşısında."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Minibüste bir soru",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut teyzesini görmek için yeni bir şehre geldi. Elinde yalnız bir not var: “Kütüphanenin yanındaki mavi bina.”"
+    },
+    {
+     "t": "ornek",
+     "m": "**Umut:** Excuse me. Where is the library? (Affedersiniz. Kütüphane nerede?)\n**Driver:** It's in the square. It's between the museum and the post office. (Meydanda. Müze ile postanenin arasında.)"
+    },
+    {
+     "t": "ornek",
+     "m": "**Umut:** Is there a blue building next to it? (Yanında mavi bir bina var mı?)\n**Driver:** Yes, there is. The post office is blue. (Evet, var. Postane mavi.)"
+    },
+    {
+     "t": "p",
+     "m": "Umut müzenin de kütüphanenin yanında olduğunu fark etti, ama mavi olan postaneydi. Teyzesi postanede çalışıyormuş! İki küçük soru onu doğru kapıya götürdü."
+    }
+   ],
+   "soru": {
+    "s": "Umut'un teyzesi nerede çalışıyor?",
+    "sec": [
+     "In the post office",
+     "In the library",
+     "In the museum"
+    ],
+    "a": "Kütüphanenin yanındaki mavi bina postane; teyzesi orada çalışıyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçe cümleyi ters çevir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede yer başta, “var” sondadır. İngilizcede “var” (**There is**) başa, yer sona gider."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sıra",
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "1",
+       "Meydanda (yer)",
+       "There is (var)"
+      ],
+      [
+       "2",
+       "bir çeşme (ne)",
+       "a fountain (ne)"
+      ],
+      [
+       "3",
+       "var",
+       "in the square (yer)"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "There is",
+       "a fountain",
+       "in the square."
+      ]
+     },
+     "alt": "Cümle sırası: var, ne, nerede"
+    },
+    {
+     "t": "p",
+     "m": "Yer kelimelerinde de aynı ters çevirme olur. Türkçede “bankanın **yanında**” derken banka öndedir; İngilizcede kelime öne geçer: “**next to** the bank”."
+    },
+    {
+     "t": "ipucu",
+     "m": "Üç adımlık söz: **Var – ne – nerede.** Cümle kurarken bunu içinden say."
+    }
+   ],
+   "soru": {
+    "s": "“Parkta bir oyun alanı var.” cümlesi İngilizcede hangi kelimelerle başlar?",
+    "sec": [
+     "There is",
+     "In is",
+     "A park"
+    ],
+    "a": "Cümle “var” ile başlar: “There is a playground in the park.”"
+   }
+  }
+ ],
+ "derin": [
+  "“There” kelimesi tek başına “orada” anlamına da gelir: “The bank is over there.” (Banka orada.) “There is a bank.” cümlesinde ise bir yeri göstermez; yalnızca bir şeyin **var olduğunu** haber verir. Bu yüzden “There is a bank there.” bile denebilir: “Orada bir banka var.”",
+  "Bir yerden ilk kez söz ederken **a**, artık hangi yer olduğu bilinince **the** kullanılır: “There is **a** museum in our city. **The** museum is opposite the park.” (Şehrimizde bir müze var. Müze, parkın karşısında.) Dinleyen kişi ikinci cümlede hangi müzeden söz ettiğini artık bilir.",
+  "Aynı yer, saate göre bambaşka olabilir. Bir pazar yeri cumartesi sabahı **crowded**, pazar akşamı **peaceful** olabilir. Bu yüzden iyi bir anlatım sıfatın yanına zamanı da ekler: “The square is crowded at weekends.” (Meydan hafta sonları kalabalıktır.) Bir sonraki derste iki yeri birbiriyle karşılaştıracaksın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“köprü – iki – şehrimizde – var” kelimelerinden İngilizce cümle kur.",
+   "adimlar": [
+    "İki köprü: birden çok, öyleyse There are.",
+    "Ne var? two bridges",
+    "Nerede? in our city",
+    "Sırala: var – ne – nerede."
+   ],
+   "sonuc": "There are two bridges in our city. (Şehrimizde iki köprü var.)"
+  },
+  {
+   "soru": "Hatayı düzelt: “There is three bakeries next to the park.”",
+   "adimlar": [
+    "Kaç fırın var? Üç: three bakeries.",
+    "Birden çok olduğu için is yerine are gerekir.",
+    "next to doğru kullanılmış, kalabilir."
+   ],
+   "sonuc": "There are three bakeries next to the park. (Parkın yanında üç fırın var.)"
+  },
+  {
+   "soru": "Konuşmayı sıraya koy:\n– Yes, there is. It's next to the bank.\n– You're welcome.\n– Excuse me. Is there a pharmacy near here?\n– Thank you.",
+   "adimlar": [
+    "Yol soran kişi “Excuse me” ile başlar.",
+    "Sonra cevap gelir: “Yes, there is.”",
+    "Cevabı alan teşekkür eder: “Thank you.”",
+    "Son söz: “You're welcome.” (Rica ederim.)"
+   ],
+   "sonuc": "Soru → cevap → Thank you → You're welcome"
+  },
+  {
+   "soru": "Oku ve kütüphaneyi bul: “There are three buildings on our street. The art gallery is between the library and the hotel. The hotel is next to the bus station.” Soldan başlarsak sıra nasıl olur, otogar en sağdaysa?",
+   "adimlar": [
+    "Otogar en sağda: … bus station.",
+    "Otel otogarın yanında: hotel – bus station.",
+    "Galeri, kütüphane ile otelin arasında: library – art gallery – hotel.",
+    "Hepsini birleştir."
+   ],
+   "sonuc": "library – art gallery – hotel – bus station: Kütüphane en solda."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“In our city has a museum.” demek.",
+   "dogru": "Bir yerde bir şeyin varlığı there is/are ile anlatılır: “There is a museum in our city.”"
+  },
+  {
+   "yanlis": "“There is two parks.” demek.",
+   "dogru": "Birden çok şey varsa are: “There are two parks.”"
+  },
+  {
+   "yanlis": "“The park is the bank next to.” diye Türkçe sırayla yazmak.",
+   "dogru": "Yer kelimesi öne geçer: “The park is next to the bank.”"
+  },
+  {
+   "yanlis": "“opposite of the school” ya da “next the school” demek.",
+   "dogru": "Doğruları “opposite the school” ve “next to the school”. Biri to almaz, öteki alır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki yer hangisidir?",
+   "sec": [
+    "hospital",
+    "bakery",
+    "museum",
+    "bridge"
+   ],
+   "a": "Resimde hastane binası var: hospital.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nI buy bread from the ___.",
+   "sec": [
+    "bakery",
+    "pharmacy",
+    "museum",
+    "post office"
+   ],
+   "a": "Ekmek fırından alınır: bakery.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖🥐"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere ___ a museum in our city.",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "has"
+   ],
+   "a": "Bir tane müze var: There is a museum."
+  },
+  {
+   "s": "“opposite” kelimesinin Türkçesi hangisidir?",
+   "sec": [
+    "karşısında",
+    "yanında",
+    "arasında",
+    "üstünde"
+   ],
+   "a": "opposite “karşısında” demektir."
+  },
+  {
+   "s": "Kutulara göre hangisi doğrudur?",
+   "sec": [
+    "The bank is between the park and the cinema.",
+    "The park is between the bank and the cinema.",
+    "The cinema is between the park and the bank.",
+    "The cinema is next to the park."
+   ],
+   "a": "Ortadaki kutu banka; iki yanında park ve sinema var.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Street",
+      "parca": [
+       {
+        "m": "park",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "bank",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "cinema",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere ___ two bridges over the river.",
+   "sec": [
+    "are",
+    "is",
+    "have",
+    "has"
+   ],
+   "a": "İki köprü var, birden çok: There are.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌉🌉"
+   }
+  },
+  {
+   "s": "“Is there a post office near here?” sorusuna verilebilecek doğru kısa cevap hangisidir?",
+   "sec": [
+    "Yes, there is.",
+    "Yes, it has.",
+    "Yes, there are.",
+    "Yes, I am."
+   ],
+   "a": "Is there…? sorusunun kısa cevabı “Yes, there is.” ya da “No, there isn't.” olur."
+  },
+  {
+   "s": "Hangi kelime bir yerin adı **değildir**?",
+   "sec": [
+    "crowded",
+    "square",
+    "playground",
+    "hospital"
+   ],
+   "a": "crowded “kalabalık” demektir; yerin nasıl olduğunu anlatır."
+  },
+  {
+   "s": "Nehir'in başı ağrıyor, babası ilaç alacak. Nereye gitmeli?",
+   "sec": [
+    "To the pharmacy",
+    "To the bakery",
+    "To the post office",
+    "To the art gallery"
+   ],
+   "a": "İlaç eczaneden alınır: pharmacy.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Our street is long. The cinema is next to the hotel. The hotel is opposite the park.” Parkın karşısında ne var?",
+   "sec": [
+    "The hotel",
+    "The cinema",
+    "The street",
+    "The bank"
+   ],
+   "a": "“The hotel is opposite the park.” Otel parkın karşısındaysa park da otelin karşısındadır.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede hata **vardır**?",
+   "sec": [
+    "There are a museum in the square.",
+    "There is a museum in the square.",
+    "There are two museums in the square.",
+    "There isn't a museum in the square."
+   ],
+   "a": "Bir müze olduğu için “There is a museum” denmeli.",
+   "zor": true
+  },
+  {
+   "s": "Çizime göre hangisi doğrudur?",
+   "sec": [
+    "The library is opposite the hotel.",
+    "The library is opposite the bank.",
+    "The school is next to the bank.",
+    "The hotel is between the school and the library."
+   ],
+   "a": "İki sırada alt alta duran yerler birbirinin karşısındadır: library ile hotel.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "This side",
+      "parca": [
+       {
+        "m": "school",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "library",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Other side",
+      "parca": [
+       {
+        "m": "bank",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "hotel",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yer hangisidir?",
+   "sec": [
+    "bridge",
+    "square",
+    "bus station",
+    "playground"
+   ],
+   "a": "Resimde köprü var: bridge.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌉"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nWe send letters from the ___.",
+   "sec": [
+    "post office",
+    "playground",
+    "hospital",
+    "bakery"
+   ],
+   "a": "Mektup postaneden gönderilir: post office.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️📮"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nAre there ___ playgrounds near your house?",
+   "sec": [
+    "any",
+    "a",
+    "is",
+    "an"
+   ],
+   "a": "Çoğul isimli soruda any kullanılır. a ve an tek bir şey içindir."
+  },
+  {
+   "s": "“huzurlu bir park” hangisidir?",
+   "sec": [
+    "a peaceful park",
+    "a crowded park",
+    "a park peaceful",
+    "a historic park"
+   ],
+   "a": "peaceful “huzurlu” demektir ve isimden önce gelir."
+  },
+  {
+   "s": "Kelimeleri sıraya koy:\nthe / next to / is / The café / museum",
+   "sec": [
+    "The café is next to the museum.",
+    "The café next to is the museum.",
+    "The café the museum is next to.",
+    "Next to the café museum is the."
+   ],
+   "a": "Önce yer, sonra is, sonra next to + the museum: “Kafe müzenin yanında.”"
+  },
+  {
+   "s": "Doğru soruyu seç:\n**?**\n– It's opposite the bus station.",
+   "sec": [
+    "Where is the art gallery?",
+    "What is the art gallery?",
+    "Who is in the art gallery?",
+    "Is there an art gallery?"
+   ],
+   "a": "Cevap bir konum söylüyor (otogarın karşısında), öyleyse soru Where (nerede) ile başlar."
+  },
+  {
+   "s": "Boşlukları sırayla hangisi doldurur?\nThe bank is ___ the school ___ the park.",
+   "sec": [
+    "between / and",
+    "next to / and",
+    "opposite / and",
+    "between / to"
+   ],
+   "a": "“… ile …nın arasında” kalıbı between … and … biçimindedir."
+  },
+  {
+   "s": "“There aren't any hospitals on this street.” cümlesinin Türkçesi hangisidir?",
+   "sec": [
+    "Bu sokakta hiç hastane yok.",
+    "Bu sokakta bir hastane var.",
+    "Bu sokakta hastaneler var mı?",
+    "Bu hastane sokakta değil."
+   ],
+   "a": "aren't any “hiç yok” anlamı verir."
+  },
+  {
+   "s": "Grafikte bir şehirdeki yerlerin sayısı var. Hangi cümle doğrudur?",
+   "sec": [
+    "There are four museums.",
+    "There are four bridges.",
+    "There is one park.",
+    "There are six museums."
+   ],
+   "a": "Grafikte müze sayısı 4, köprü 2, park 6, hastane 3.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Our City",
+    "veri": [
+     [
+      "museums",
+      4
+     ],
+     [
+      "bridges",
+      2
+     ],
+     [
+      "parks",
+      6
+     ],
+     [
+      "hospitals",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Oku: “Baran loves old places. This weekend he wants to see a castle, an old bridge and a museum.” Baran'a hangi şehir uygundur?",
+   "sec": [
+    "A historic city",
+    "A city with new shops",
+    "A city with beaches only",
+    "A city with no museums"
+   ],
+   "a": "Baran eski yerleri seviyor; tarihî (historic) bir şehir ona uygun.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sırala:\nI. It's in the square, next to the bank.\nII. Excuse me. Where is the museum?\nIII. Thank you very much.",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "II – III – I",
+    "III – II – I"
+   ],
+   "a": "Önce nazik soru (II), sonra cevap (I), en son teşekkür (III).",
+   "zor": true
+  },
+  {
+   "s": "Üç cümle:\n– The bakery is next to the bank.\n– The pharmacy is next to the bank, too.\n– The cinema is opposite the bank.\nBankanın iki yanında ne var?",
+   "sec": [
+    "The bakery and the pharmacy",
+    "The bakery and the cinema",
+    "The cinema and the pharmacy",
+    "The cinema and the square"
+   ],
+   "a": "İkisi de “next to the bank”: fırın ve eczane. Sinema ise karşıda.",
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nChildren play in the ___ after school.",
+   "sec": [
+    "playground",
+    "pharmacy",
+    "post office",
+    "hospital"
+   ],
+   "a": "Çocuklar oyun alanında oynar: playground."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nYou can see beautiful paintings in an ___.",
+   "sec": [
+    "art gallery",
+    "hospital",
+    "bus station",
+    "bakery"
+   ],
+   "a": "Tablolar sanat galerisinde görülür. an, ünlü sesle başlayan art'tan önce gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️🖼️🖼️"
+   }
+  },
+  {
+   "s": "Otobüse binmek isteyen biri nereye gider?",
+   "sec": [
+    "To the bus station",
+    "To the pharmacy",
+    "To the art gallery",
+    "To the bakery"
+   ],
+   "a": "Otobüsler otogardan kalkar: bus station.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚌🧳"
+   }
+  },
+  {
+   "s": "“There is a fountain in the square.” cümlesinde çeşme nerededir?",
+   "sec": [
+    "Meydanda",
+    "Parkta",
+    "Köprüde",
+    "Müzede"
+   ],
+   "a": "square “meydan” demektir."
+  },
+  {
+   "s": "“Bu sokakta bir eczane var mı?” sorusunun İngilizcesi hangisidir?",
+   "sec": [
+    "Is there a pharmacy on this street?",
+    "There is a pharmacy on this street?",
+    "Has a pharmacy on this street?",
+    "Are there a pharmacy on this street?"
+   ],
+   "a": "Soruda is öne geçer: Is there…?"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n**A:** Are there any bridges in your town?\n**B:** No, ___.",
+   "sec": [
+    "there aren't",
+    "there isn't",
+    "they are",
+    "it isn't"
+   ],
+   "a": "Are there…? sorusuna olumsuz cevap “No, there aren't.” olur."
+  },
+  {
+   "s": "Aşağıdaki cümlede hangi düzeltme gerekir?\n“The cinema is next the library.”",
+   "sec": [
+    "next → next to",
+    "is → are",
+    "cinema → cinemas",
+    "the → a"
+   ],
+   "a": "“Yanında” iki kelimedir: next to. “The cinema is next to the library.”"
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere is a park near my house. ___ park is very peaceful.",
+   "sec": [
+    "The",
+    "A",
+    "An",
+    "Any"
+   ],
+   "a": "Park artık biliniyor, ikinci cümlede the gelir."
+  },
+  {
+   "s": "Oku: “It is Saturday morning. The shopping centre is open today. There are a lot of people in the shops. The library is closed.” Şu an alışveriş merkezi için hangisi uygundur?",
+   "sec": [
+    "It is crowded.",
+    "It is closed.",
+    "It is peaceful.",
+    "It is empty."
+   ],
+   "a": "Dükkânlarda çok insan var: kalabalık, crowded.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛍️👨👩👧👦👵"
+   },
+   "zor": true
+  },
+  {
+   "s": "Çizime göre hangi cümle **yanlıştır**?",
+   "sec": [
+    "The park is opposite the hotel.",
+    "The park is opposite the museum.",
+    "The museum is next to the hotel.",
+    "The bakery is opposite the hotel."
+   ],
+   "a": "Parkın karşısında otel değil müze var. Otel fırının karşısında.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "This side",
+      "parca": [
+       {
+        "m": "bakery",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "park",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Other side",
+      "parca": [
+       {
+        "m": "hotel",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "museum",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Tablo:\nMuseum: 10.00 – 17.00\nArt gallery: 12.00 – 20.00\nLibrary: 09.00 – 18.00\nAzra is free at 18.30. Azra hangi yeri ziyaret edebilir?",
+   "sec": [
+    "The art gallery",
+    "The museum",
+    "The library",
+    "The museum and the library"
+   ],
+   "a": "18.30'da yalnız sanat galerisi açık; müze 17.00'de, kütüphane 18.00'de kapanıyor.",
+   "zor": true
+  },
+  {
+   "s": "I. There is a lake in our city.\nII. Are there a lake in your city?\nIII. There aren't any lakes in this city.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "Yalnız III",
+    "II ve III"
+   ],
+   "a": "II yanlış: a lake tekildir, “Is there a lake…?” olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki iki yer hangileridir?",
+   "sec": [
+    "museum and hospital",
+    "bakery and hospital",
+    "museum and playground",
+    "bridge and bus station"
+   ],
+   "a": "İlk bina müze (museum), ikincisi hastane (hospital).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️🏥"
+   }
+  },
+  {
+   "s": "“tarihî” kelimesinin İngilizcesi hangisidir?",
+   "sec": [
+    "historic",
+    "peaceful",
+    "crowded",
+    "between"
+   ],
+   "a": "historic “tarihî” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nMany people ___ this museum every year.",
+   "sec": [
+    "visit",
+    "visits",
+    "is visit",
+    "opposite"
+   ],
+   "a": "people çoğuldur; geniş zamanda fiil -s almaz: visit."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n___, where is the hospital?",
+   "sec": [
+    "Excuse me",
+    "You're welcome",
+    "Goodbye",
+    "Thank you"
+   ],
+   "a": "Yol sorarken “Excuse me” (Affedersiniz) ile başlanır."
+  },
+  {
+   "s": "Kutulara göre boşluğa hangisi gelir?\nThe library is ___ the café.",
+   "sec": [
+    "next to",
+    "between",
+    "opposite",
+    "in"
+   ],
+   "a": "İki kutu yan yana: next to. between için iki ayrı yer gerekirdi.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Street",
+      "parca": [
+       {
+        "m": "library",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "café",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Hangi cümle “Şehrimde üç park var.” demektir?",
+   "sec": [
+    "There are three parks in my city.",
+    "My city there are three parks.",
+    "There is three parks in my city.",
+    "Three parks has in my city."
+   ],
+   "a": "Sıra: var (There are) – ne (three parks) – nerede (in my city)."
+  },
+  {
+   "s": "**Tourist:** Is there a bakery near here?\n**Kerem:** Yes, there is. ___\nBoşluğa hangisi uygundur?",
+   "sec": [
+    "It's next to the post office.",
+    "It's very delicious.",
+    "There are two hospitals.",
+    "It's eight o'clock."
+   ],
+   "a": "Kerem fırının yerini söylemeli: “Postanenin yanında.”"
+  },
+  {
+   "s": "Hangi ikili birbirinin karşıtıdır?",
+   "sec": [
+    "crowded – empty",
+    "peaceful – quiet",
+    "historic – old",
+    "museum – gallery"
+   ],
+   "a": "crowded “kalabalık”, empty “boş” demektir. Öteki ikililer birbirine yakın ya da benzer."
+  },
+  {
+   "s": "Elif'in şehrini oku: “In my city there is a big square. The museum and the library are in the square. They are not next to each other. The post office is between them.” Üç yapının sırası hangisi olabilir?",
+   "sec": [
+    "library – post office – museum",
+    "museum – library – post office",
+    "post office – museum – library",
+    "post office – library – museum"
+   ],
+   "a": "Postane, müze ile kütüphanenin arasında; ortada olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Mesaj: “I'm in front of the cinema. The café is opposite the cinema. The bookshop is next to the café. Let's meet in the bookshop!” Buluşma yeri nerede?",
+   "sec": [
+    "On the other side of the street",
+    "In the cinema",
+    "Next to the cinema",
+    "Between two cinemas"
+   ],
+   "a": "Kafe sinemanın karşısında, kitapçı da kafenin yanında; ikisi de caddenin öbür yanında.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "This side",
+      "parca": [
+       {
+        "m": "cinema",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "?",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "?",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Other side",
+      "parca": [
+       {
+        "m": "café",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "bookshop",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "?",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Anket sorusu: “What is your favourite place?” Sonuçlar grafikte. Hangisi **söylenemez**?",
+   "sec": [
+    "Sixteen children like the museum.",
+    "Eight children like the museum.",
+    "The park has twelve votes.",
+    "Six children like the library."
+   ],
+   "a": "Müzeyi 8 çocuk seçmiş, 16 değil (sixteen = 16).",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Favourite Places",
+    "veri": [
+     [
+      "park",
+      12
+     ],
+     [
+      "museum",
+      8
+     ],
+     [
+      "library",
+      6
+     ],
+     [
+      "cinema",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Can'ın planı: “First, I want to buy bread. Then I want to send a letter. After that, I want to play with my friends.” Can hangi sırayla nerelere gider?",
+   "sec": [
+    "bakery – post office – playground",
+    "post office – bakery – playground",
+    "bakery – pharmacy – playground",
+    "playground – post office – bakery"
+   ],
+   "a": "Ekmek: bakery; mektup: post office; oyun: playground. First, then, after that sırayı gösterir.",
+   "zor": true
+  }
+ ]
+}

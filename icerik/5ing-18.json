@@ -1,0 +1,1149 @@
+{
+ "id": "5ing-18",
+ "ad": "My Home (Evim ve Eşyalar)",
+ "simge": "🏠",
+ "ozet": "Evin bölümlerini ve eşyaları tanıyor, neyin nerede ve kimin odasında olduğunu 's ekiyle anlatıyoruz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kimi insan on katlı bir binada, kimi bahçeli küçük bir evde yaşar. Bu derste evini gezdirir gibi anlatmayı öğreniyoruz: Hangi oda var, içinde ne var, o oda **kimin**?"
+  },
+  {
+   "t": "baslik",
+   "m": "Ev türleri ve bölümleri"
+  },
+  {
+   "t": "p",
+   "m": "Apartman dairesine **flat**, kırdaki küçük eve **cottage** denir. “We live in a flat.” (Bir dairede yaşıyoruz.) Evin bölümlerinden bazıları: **kitchen** (mutfak), **living room** (oturma odası), **bathroom** (banyo), **hall** (koridor), **attic** (tavan arası), **balcony** (balkon)."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Top",
+      "parca": [
+       {
+        "m": "attic",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Upstairs",
+      "parca": [
+       {
+        "m": "bedroom",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "bathroom",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Downstairs",
+      "parca": [
+       {
+        "m": "hall",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "kitchen",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "living room",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "En üstte tavan arası, üst katta yatak odası ve banyo; alt katta koridor, mutfak, oturma odası"
+  },
+  {
+   "t": "baslik",
+   "m": "Kimin odası? 's eki"
+  },
+  {
+   "t": "p",
+   "m": "Bir şeyin kime ait olduğunu söylerken sahibin adına **'s** eklenir, eşya arkadan gelir: “Elif**'s** room” (Elif'in odası)."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sahip",
+    "Ek",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Bir kişi",
+     "'s",
+     "my brother's desk (erkek kardeşimin masası)"
+    ],
+    [
+     "-s ile biten çoğul",
+     "yalnız '",
+     "my parents' room (annemle babamın odası)"
+    ],
+    [
+     "-s ile bitmeyen çoğul",
+     "'s",
+     "the children's room (çocukların odası)"
+    ],
+    [
+     "İki kişi, ortak eşya",
+     "sondakine 's",
+     "Ece and Ali's room (Ece ile Ali'nin odası)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Eşya nerede?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**in** (içinde): The milk is in the fridge. (Süt buzdolabında.)",
+    "**on** (üzerinde): The books are on the shelf. (Kitaplar rafta.)",
+    "**under** (altında): The cat is under the armchair. (Kedi koltuğun altında.)",
+    "**behind** (arkasında): The ball is behind the wardrobe. (Top gardırobun arkasında.)",
+    "**in front of** (önünde): The carpet is in front of the sofa. (Halı kanepenin önünde.)"
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🛋️🐈 in front of the sofa"
+   },
+   "alt": "Kanepenin önünde duran kedi"
+  },
+  {
+   "t": "ornek",
+   "m": "**Azra:** Is there a mirror in your sister's room? (Ablanın odasında ayna var mı?)\n**Mert:** Yes, there is. It's next to the wardrobe. (Evet, var. Gardırobun yanında.)\n**Azra:** And are there any shelves? (Peki raf var mı?)\n**Mert:** Yes, there are three. (Evet, üç tane var.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Elif's** iki anlama gelebilir. Arkasında eşya varsa “Elif'in”: Elif's room. Arkasında durum ya da yer varsa “Elif is”: Elif's in the kitchen. (Elif mutfakta.)"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏢",
+   "en": "flat",
+   "tr": "daire",
+   "c": "Our flat is on the third floor.",
+   "ct": "Dairemiz üçüncü katta."
+  },
+  {
+   "s": "🏡",
+   "en": "cottage",
+   "tr": "kır evi",
+   "c": "They stay in a cottage near the forest.",
+   "ct": "Ormanın yakınında bir kır evinde kalırlar."
+  },
+  {
+   "s": "🌳",
+   "en": "garden",
+   "tr": "bahçe",
+   "c": "There are roses in the garden.",
+   "ct": "Bahçede güller var."
+  },
+  {
+   "s": "🌇",
+   "en": "balcony",
+   "tr": "balkon",
+   "c": "We have breakfast on the balcony.",
+   "ct": "Balkonda kahvaltı yaparız."
+  },
+  {
+   "s": "📦",
+   "en": "attic",
+   "tr": "tavan arası",
+   "c": "The old toys are in the attic.",
+   "ct": "Eski oyuncaklar tavan arasında."
+  },
+  {
+   "s": "🍳",
+   "en": "kitchen",
+   "tr": "mutfak",
+   "c": "Dad is cooking in the kitchen.",
+   "ct": "Babam mutfakta yemek pişiriyor."
+  },
+  {
+   "s": "📺",
+   "en": "living room",
+   "tr": "oturma odası",
+   "c": "The TV is in the living room.",
+   "ct": "Televizyon oturma odasında."
+  },
+  {
+   "s": "🛁",
+   "en": "bathroom",
+   "tr": "banyo",
+   "c": "I wash my hands in the bathroom.",
+   "ct": "Ellerimi banyoda yıkarım."
+  },
+  {
+   "s": "🚪",
+   "en": "hall",
+   "tr": "koridor, antre",
+   "c": "Our coats are in the hall.",
+   "ct": "Montlarımız antrede."
+  },
+  {
+   "s": "👗",
+   "en": "wardrobe",
+   "tr": "gardırop",
+   "c": "My shirts are in the wardrobe.",
+   "ct": "Gömleklerim gardıropta."
+  },
+  {
+   "s": "🥛",
+   "en": "fridge",
+   "tr": "buzdolabı",
+   "c": "There is some milk in the fridge.",
+   "ct": "Buzdolabında biraz süt var."
+  },
+  {
+   "s": "🔥",
+   "en": "cooker",
+   "tr": "ocak",
+   "c": "The soup is on the cooker.",
+   "ct": "Çorba ocağın üzerinde."
+  },
+  {
+   "s": "🚰",
+   "en": "sink",
+   "tr": "lavabo",
+   "c": "The dirty cups are in the sink.",
+   "ct": "Kirli fincanlar lavaboda."
+  },
+  {
+   "s": "🧺",
+   "en": "washing machine",
+   "tr": "çamaşır makinesi",
+   "c": "Your T-shirt is in the washing machine.",
+   "ct": "Tişörtün çamaşır makinesinde."
+  },
+  {
+   "s": "📚",
+   "en": "shelf",
+   "tr": "raf",
+   "c": "The dictionary is on the top shelf.",
+   "ct": "Sözlük en üst rafta."
+  },
+  {
+   "s": "🧶",
+   "en": "carpet",
+   "tr": "halı",
+   "c": "The carpet is soft.",
+   "ct": "Halı yumuşak."
+  },
+  {
+   "s": "🔍",
+   "en": "mirror",
+   "tr": "ayna",
+   "c": "She looks in the mirror.",
+   "ct": "Aynaya bakar."
+  },
+  {
+   "s": "💺",
+   "en": "armchair",
+   "tr": "tekli koltuk",
+   "c": "Grandma sits in her armchair.",
+   "ct": "Büyükannem koltuğunda oturur."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Evin planını çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boş bir kâğıda evini yukarıdan görünüyormuş gibi çiz. Her kutuya bir oda adı yaz, sonra sahibini ekle."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "First floor",
+        "parca": [
+         {
+          "m": "Can's room",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "Selin's room",
+          "oran": 3,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Ground floor",
+        "parca": [
+         {
+          "m": "kitchen",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "living room",
+          "oran": 3,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "İki katlı evin planı: üstte Can ile Selin'in odaları, altta mutfak ve oturma odası"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Kimin",
+        "parca": [
+         {
+          "m": "Selin",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "'s",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "room",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Kimin",
+        "parca": [
+         {
+          "m": "my parents",
+          "oran": 4,
+          "dolu": true
+         },
+         {
+          "m": "'",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "room",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Tek sahipte 's, -s ile biten çoğulda yalnız kesme işareti"
+    },
+    {
+     "t": "p",
+     "m": "Planı cümleye çevir: “There are two rooms on the first floor. Selin's room is next to Can's room.” (Birinci katta iki oda var. Selin'in odası Can'ın odasının yanında.)"
+    }
+   ],
+   "soru": {
+    "s": "Plandaki Can's room ifadesinin anlamı nedir?",
+    "sec": [
+     "Can'ın odası",
+     "Can odada",
+     "Can ve odası"
+    ],
+    "a": "Arkasında eşya ya da oda varsa 's sahibi gösterir: Can'ın odası."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp gözlük",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Dede gözlüğünü bulamıyor. Kardeşler Nehir ile Baran evi oda oda arıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "**Nehir:** Are they on Grandad's armchair? (Dedemin koltuğunun üstünde mi?)\n**Baran:** No. Are they in the bathroom? (Hayır. Banyoda mı?)\n**Nehir:** No, they aren't. (Hayır, değil.)"
+    },
+    {
+     "t": "ornek",
+     "m": "**Baran:** Look in the kitchen! Is there anything on the table? (Mutfağa bak! Masanın üstünde bir şey var mı?)\n**Nehir:** Only Grandma's cup. (Yalnız büyükannemin fincanı.)"
+    },
+    {
+     "t": "p",
+     "m": "Tam o sırada Baran buzdolabını açtı: “They're **in the fridge**, next to the cheese!” (Buzdolabında, peynirin yanında!) Dede kahvaltıyı toplarken gözlüğünü de kaldırmıştı."
+    }
+   ],
+   "soru": {
+    "s": "Dedenin gözlüğü nerede?",
+    "sec": [
+     "In the fridge",
+     "On the armchair",
+     "On the kitchen table"
+    ],
+    "a": "Baran buzdolabını açınca gözlüğü peynirin yanında buluyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçede iki ek, İngilizcede bir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Elif'**in** oda**sı**” derken hem sahip hem eşya ek alır. İngilizcede yalnız **sahip** ek alır, eşya hiç değişmez: “Elif**'s** room”."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "babamın koltuğu",
+       "my dad's armchair"
+      ],
+      [
+       "kedinin yatağı",
+       "the cat's bed"
+      ],
+      [
+       "öğretmenlerin odası",
+       "the teachers' room"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sıra iki dilde de aynıdır: önce sahip, sonra eşya. Bu, Türkçe bilenler için bir kolaylıktır."
+    },
+    {
+     "t": "ipucu",
+     "m": "**Kesme işaretinin yerine bak:** İşaretten önceki kelime sahibi verir. the boy's room → the boy (bir oğlan). the boys' room → the boys (birden çok oğlan)."
+    }
+   ],
+   "soru": {
+    "s": "“my sisters' room” ifadesinde kaç kız kardeş vardır?",
+    "sec": [
+     "Birden çok",
+     "Yalnız bir",
+     "Hiç yok"
+    ],
+    "a": "Kesme işaretinden önce sisters yazıyor, yani kız kardeşler: birden çok."
+   }
+  }
+ ],
+ "derin": [
+  "'s ekini genellikle insanlar ve hayvanlar için kullanırız: Dad's chair, the dog's bed. Evin parçaları için İngilizcede çoğu zaman iki isim yan yana gelir: **the kitchen door** (mutfak kapısı), **the bathroom mirror** (banyo aynası). Türkçedeki “mutfak kapısı” da böyledir; “mutfağın kapısı” demek zorunda kalmayız.",
+  "“Shelf” kelimesinin çoğulu **shelves** olur: f gider, -ves gelir. “Leaf” (yaprak) ve “knife” (bıçak) kelimeleri de böyledir: leaves, knives. Böyle kelimeleri tek başına değil, çoğuluyla birlikte deftere yazarsan sonra aramak zorunda kalmazsın.",
+  "Evini anlatırken dinleyen kişi bir resim çizer. Ona yardım etmek için **bütünden parçaya** git: önce ev türü, sonra oda, en son eşya. “We live in a flat. There are three rooms. In my room there is a red carpet.” Tersinden başlarsan dinleyen kişi halıyı nereye koyacağını bilemez."
+ ],
+ "ornekler": [
+  {
+   "soru": "“kardeşim (kız) – oda” kelimelerinden “kız kardeşimin odası” ifadesini kur.",
+   "adimlar": [
+    "Sahip: my sister",
+    "Sahip bir kişi: 's ekle → my sister's",
+    "Eşyayı arkasına koy: room"
+   ],
+   "sonuc": "my sister's room"
+  },
+  {
+   "soru": "Hatayı düzelt: “The room of Kerem is bigger than mine, and there is two shelfs.”",
+   "adimlar": [
+    "Kişinin odası için doğal söyleyiş 's'dir: Kerem's room.",
+    "İki raf var: there are.",
+    "shelf çoğul olunca shelves yazılır."
+   ],
+   "sonuc": "Kerem's room is bigger than mine, and there are two shelves."
+  },
+  {
+   "soru": "Oku ve bul: “In the living room there is a sofa and an armchair. The carpet is in front of the sofa. The dog's bed is behind the armchair.” Köpeğin yatağı nerede?",
+   "adimlar": [
+    "“The dog's bed” köpeğin yatağı demektir.",
+    "Cümlenin devamı yeri söylüyor: behind the armchair.",
+    "behind = arkasında"
+   ],
+   "sonuc": "Koltuğun arkasında: behind the armchair."
+  },
+  {
+   "soru": "Üç ipucundan odayı bul: “There is a sink in this room. There is a cooker, too. There isn't a mirror.”",
+   "adimlar": [
+    "sink (lavabo) hem mutfakta hem banyoda olabilir.",
+    "cooker (ocak) yalnız mutfakta olur.",
+    "Ayna olmaması da banyo olmadığını destekler."
+   ],
+   "sonuc": "It is the kitchen. (Orası mutfak.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Elif room” ya da “room Elif's” demek.",
+   "dogru": "Sahip önce gelir ve 's alır: “Elif's room”."
+  },
+  {
+   "yanlis": "“my parent's room” yazıp anne ile babayı anlatmak.",
+   "dogru": "İki kişi için parents' yazılır: “my parents' room”. parent's tek bir ebeveyn demektir."
+  },
+  {
+   "yanlis": "“The books are in the shelf.” demek.",
+   "dogru": "Rafın yüzeyinde duran şey için on kullanılır: “The books are on the shelf.”"
+  },
+  {
+   "yanlis": "“There is in my room a carpet.” diye karışık sıra kurmak.",
+   "dogru": "Sıra: var – ne – nerede: “There is a carpet in my room.”"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yemek hangi odada pişirilir?",
+   "sec": [
+    "kitchen",
+    "bathroom",
+    "hall",
+    "bedroom"
+   ],
+   "a": "Yemek mutfakta pişer: kitchen.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍳🥘"
+   }
+  },
+  {
+   "s": "Süt genellikle nerede durur?",
+   "sec": [
+    "in the fridge",
+    "in the wardrobe",
+    "in the washing machine",
+    "in the attic"
+   ],
+   "a": "Süt soğuk kalsın diye buzdolabına konur: fridge.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛❄️"
+   }
+  },
+  {
+   "s": "“Elif'in odası” hangisidir?",
+   "sec": [
+    "Elif's room",
+    "Elif room",
+    "Room Elif",
+    "Elifs' room"
+   ],
+   "a": "Sahibin adına 's eklenir ve eşya arkadan gelir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nMy shirts and trousers are in the ___.",
+   "sec": [
+    "wardrobe",
+    "sink",
+    "cooker",
+    "mirror"
+   ],
+   "a": "Giysiler gardıropta durur: wardrobe.",
+   "r": {
+    "tur": "emoji",
+    "m": "👕👖"
+   }
+  },
+  {
+   "s": "“The cat is under the armchair.” Kedi nerededir?",
+   "sec": [
+    "Koltuğun altında",
+    "Koltuğun üstünde",
+    "Koltuğun arkasında",
+    "Koltuğun yanında"
+   ],
+   "a": "under “altında” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere ___ two bathrooms in our flat.",
+   "sec": [
+    "are",
+    "is",
+    "has",
+    "have"
+   ],
+   "a": "İki banyo var, birden çok: There are."
+  },
+  {
+   "s": "“my brother's desk” ne demektir?",
+   "sec": [
+    "erkek kardeşimin masası",
+    "erkek kardeşim masada",
+    "erkek kardeşlerimin masası",
+    "masadaki erkek kardeşim"
+   ],
+   "a": "brother tekil, arkasından eşya geliyor: kardeşimin masası."
+  },
+  {
+   "s": "“shelf” kelimesinin çoğulu hangisidir?",
+   "sec": [
+    "shelves",
+    "shelfs",
+    "shelfes",
+    "shelvs"
+   ],
+   "a": "f gider, -ves gelir: shelves.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚📚📚"
+   }
+  },
+  {
+   "s": "Plana göre hangisi doğrudur?",
+   "sec": [
+    "Umut's room is between the hall and the bathroom.",
+    "The bathroom is between the hall and Umut's room.",
+    "The hall is between Umut's room and the bathroom.",
+    "The bathroom is next to the hall."
+   ],
+   "a": "Ortadaki kutu Umut'un odası; bir yanında koridor, öteki yanında banyo var.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "First floor",
+      "parca": [
+       {
+        "m": "hall",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "Umut's room",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "bathroom",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Oku: “Azra lives in a flat. There isn't a garden, but there is a big balcony. Her grandma's cottage has got a garden.” Bahçe nerede var?",
+   "sec": [
+    "At her grandma's cottage",
+    "In Azra's flat",
+    "On Azra's balcony",
+    "In the living room"
+   ],
+   "a": "Azra'nın dairesinde bahçe yok; büyükannesinin kır evinde var.",
+   "zor": true
+  },
+  {
+   "s": "Anne ile babanın ortak odası nasıl yazılır?",
+   "sec": [
+    "my parents' room",
+    "my parent's room",
+    "my parents room",
+    "my parents's room"
+   ],
+   "a": "parents çoğul ve -s ile bitiyor; yalnız kesme işareti eklenir.",
+   "zor": true
+  },
+  {
+   "s": "Üç ipucu: “It is in the bathroom. You look in it. You can see your face.” Bu eşya nedir?",
+   "sec": [
+    "a mirror",
+    "a carpet",
+    "a cooker",
+    "a shelf"
+   ],
+   "a": "Yüzünü gördüğün eşya aynadır: mirror.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki eşya en çok hangi odada bulunur?",
+   "sec": [
+    "bathroom",
+    "kitchen",
+    "hall",
+    "attic"
+   ],
+   "a": "Küvet banyoda bulunur: bathroom.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛁"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nWe live in a ___ on the fifth floor.",
+   "sec": [
+    "flat",
+    "garden",
+    "carpet",
+    "cottage"
+   ],
+   "a": "Beşinci katta bir daire olur: flat. Kır evi (cottage) çok katlı değildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThe books are ___ the shelf.",
+   "sec": [
+    "on",
+    "in",
+    "under to",
+    "between"
+   ],
+   "a": "Rafın yüzeyinde duran kitaplar için on kullanılır."
+  },
+  {
+   "s": "Kirli tişörtler nerede yıkanır?",
+   "sec": [
+    "in the washing machine",
+    "in the fridge",
+    "on the shelf",
+    "on the cooker"
+   ],
+   "a": "Giysiler çamaşır makinesinde yıkanır: washing machine.",
+   "r": {
+    "tur": "emoji",
+    "m": "👕💦"
+   }
+  },
+  {
+   "s": "“Çocukların odası” hangisidir?",
+   "sec": [
+    "the children's room",
+    "the childrens' room",
+    "the childrens room",
+    "the children room's"
+   ],
+   "a": "children zaten çoğuldur ve -s ile bitmez; 's alır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThere is a carpet ___ the sofa. (önünde)",
+   "sec": [
+    "in front of",
+    "behind",
+    "under",
+    "between"
+   ],
+   "a": "in front of “önünde”, behind “arkasında” demektir."
+  },
+  {
+   "s": "Kelimeleri sıraya koy:\nroom / is / My sister's / big",
+   "sec": [
+    "My sister's room is big.",
+    "My sister's big is room.",
+    "Room my sister's is big.",
+    "My sister's is room big."
+   ],
+   "a": "Önce sahip + eşya, sonra is, sonra sıfat."
+  },
+  {
+   "s": "“Selin's in the kitchen.” cümlesinde 's ne demektir?",
+   "sec": [
+    "is",
+    "has",
+    "sahiplik eki",
+    "çoğul eki"
+   ],
+   "a": "Arkasından yer geliyor: “Selin is in the kitchen.” (Selin mutfakta.)"
+  },
+  {
+   "s": "Doğru cevabı seç:\n**Is there a balcony in your flat?**",
+   "sec": [
+    "Yes, there is.",
+    "Yes, it is.",
+    "Yes, there are.",
+    "Yes, I am."
+   ],
+   "a": "Is there…? sorusunun olumlu kısa cevabı “Yes, there is.” olur.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte Kerem'in evindeki eşyaların sayısı var. Hangisi doğrudur?",
+   "sec": [
+    "There are six shelves.",
+    "There is one carpet.",
+    "There are four armchairs.",
+    "There are three mirrors."
+   ],
+   "a": "Grafikte raf 6, halı 4, koltuk 2, ayna 1.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kerem's Home",
+    "veri": [
+     [
+      "shelves",
+      6
+     ],
+     [
+      "carpets",
+      4
+     ],
+     [
+      "armchairs",
+      2
+     ],
+     [
+      "mirrors",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "**Mum:** Where are your shoes?\n**Can:** They're in the hall, behind the door.\n**Mum:** No, those are your brother's. Yours are under your bed!\nCan'ın ayakkabıları nerede?",
+   "sec": [
+    "Under his bed",
+    "Behind the door",
+    "In the kitchen",
+    "In his brother's room"
+   ],
+   "a": "Kapının arkasındakiler kardeşinin. Anne “Yours are under your bed” diyor.",
+   "zor": true
+  },
+  {
+   "s": "Oku: “Our house has two floors. The kitchen and the living room are downstairs. The bedrooms are upstairs. There is an attic above the bedrooms.” Aşağıdan yukarıya sıra hangisidir?",
+   "sec": [
+    "kitchen – bedrooms – attic",
+    "attic – bedrooms – kitchen",
+    "bedrooms – kitchen – attic",
+    "kitchen – attic – bedrooms"
+   ],
+   "a": "downstairs alt kat, upstairs üst kat; tavan arası yatak odalarının da üstünde.",
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nGrandad sits in his ___ and reads the newspaper.",
+   "sec": [
+    "armchair",
+    "wardrobe",
+    "sink",
+    "fridge"
+   ],
+   "a": "Oturulan eşya koltuktur: armchair."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThe soup is hot. It is on the ___.",
+   "sec": [
+    "cooker",
+    "carpet",
+    "mirror",
+    "washing machine"
+   ],
+   "a": "Çorba ocakta ısınır: cooker.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲🔥"
+   }
+  },
+  {
+   "s": "“attic” nerededir?",
+   "sec": [
+    "Çatının hemen altında",
+    "Bahçenin ortasında",
+    "Mutfağın içinde",
+    "Binanın önünde"
+   ],
+   "a": "attic “tavan arası” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThis is my ___ bike. (babamın)",
+   "sec": [
+    "dad's",
+    "dad",
+    "dads",
+    "of dad"
+   ],
+   "a": "Sahip bir kişi: dad's bike.",
+   "r": {
+    "tur": "emoji",
+    "m": "👨🚲"
+   }
+  },
+  {
+   "s": "Hangi cümle “Bahçede bir ağaç var.” demektir?",
+   "sec": [
+    "There is a tree in the garden.",
+    "There is a garden in the tree.",
+    "The garden is a tree.",
+    "There are trees in the garden."
+   ],
+   "a": "Var (There is) – ne (a tree) – nerede (in the garden).",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳🏡"
+   }
+  },
+  {
+   "s": "“the boys' room” ifadesinde oda kimindir?",
+   "sec": [
+    "Birden çok oğlanın",
+    "Bir oğlanın",
+    "Bir kızın",
+    "Hiç kimsenin"
+   ],
+   "a": "Kesme işaretinden önce boys yazıyor: oğlanların odası."
+  },
+  {
+   "s": "“Ece ile Ali'nin ortak odası” hangisidir?",
+   "sec": [
+    "Ece and Ali's room",
+    "Ece's and Ali room",
+    "Ece and Ali room",
+    "Ece and Alis' room"
+   ],
+   "a": "Ortak eşyada 's yalnız son ada eklenir."
+  },
+  {
+   "s": "Hata nerede?\n“There is three armchairs in the living room.”",
+   "sec": [
+    "is → are",
+    "three → third",
+    "in → on",
+    "armchairs → armchair's"
+   ],
+   "a": "Üç koltuk var, birden çok: There are."
+  },
+  {
+   "s": "Çizime göre hangi cümle doğrudur?",
+   "sec": [
+    "The sink is between the fridge and the cooker.",
+    "The fridge is between the sink and the cooker.",
+    "The cooker is next to the fridge.",
+    "The cooker is between the sink and the fridge."
+   ],
+   "a": "Kutularda lavabo ortada duruyor.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Kitchen",
+      "parca": [
+       {
+        "m": "fridge",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "sink",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "cooker",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Oku: “My room and my brother's room are on the first floor. His room is bigger, but mine is quieter. There is a blue carpet in his room. My carpet is green.” Hangisi doğrudur?",
+   "sec": [
+    "The brother's room is bigger.",
+    "The brother's room is quieter.",
+    "The brother's carpet is green.",
+    "There isn't a carpet in the quiet room."
+   ],
+   "a": "“His room is bigger” diyor. Sessiz oda yazarın, oradaki halı yeşil.",
+   "zor": true
+  },
+  {
+   "s": "Tablo:\nElif → blue armchair\nMum → red armchair\nDad → no armchair\nDad is in the blue armchair now. Babası kimin koltuğunda oturuyor?",
+   "sec": [
+    "In Elif's armchair",
+    "In Mum's armchair",
+    "In his armchair",
+    "In Grandma's armchair"
+   ],
+   "a": "Mavi koltuk Elif'in.",
+   "zor": true
+  },
+  {
+   "s": "I. My cat's bed is in the hall.\nII. My grandparents's flat is small.\nIII. The men's coats are in the wardrobe.\nHangileri doğru yazılmıştır?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız I"
+   ],
+   "a": "grandparents -s ile biten çoğuldur: grandparents' flat. men ise -s ile bitmez: men's.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi bir oda **değildir**?",
+   "sec": [
+    "carpet",
+    "kitchen",
+    "bathroom",
+    "living room"
+   ],
+   "a": "carpet “halı” demektir, bir eşyadır."
+  },
+  {
+   "s": "“My aunt lives in a small cottage.” Teyze nasıl bir yerde yaşıyor?",
+   "sec": [
+    "kır evi",
+    "daire",
+    "tavan arası",
+    "alışveriş merkezi"
+   ],
+   "a": "cottage, kırdaki küçük ev demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌲🏡🌲"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nThe dirty plates are in the ___.",
+   "sec": [
+    "sink",
+    "wardrobe",
+    "mirror",
+    "attic"
+   ],
+   "a": "Kirli tabaklar lavaboda durur: sink.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍽️💧"
+   }
+  },
+  {
+   "s": "“the cat's bed” ifadesinin Türkçesi hangisidir?",
+   "sec": [
+    "kedinin yatağı",
+    "kedilerin yatağı",
+    "kedi yatakta",
+    "yataktaki kedi"
+   ],
+   "a": "cat tekil; arkasından eşya geliyor: kedinin yatağı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈🛏️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nAre there ___ mirrors in your flat?",
+   "sec": [
+    "any",
+    "a",
+    "an",
+    "is"
+   ],
+   "a": "Çoğul isimli soruda any kullanılır."
+  },
+  {
+   "s": "**A:** Whose room is this?\n**B:** ___",
+   "sec": [
+    "It's my sister's.",
+    "It's my sister.",
+    "It's upstairs.",
+    "It's my sisters."
+   ],
+   "a": "“Kimin?” sorusuna sahip söylenir: “Kız kardeşimin.”"
+  },
+  {
+   "s": "Hangi yer kelimesi “arkasında” demektir?",
+   "sec": [
+    "behind",
+    "under",
+    "between",
+    "in front of"
+   ],
+   "a": "behind “arkasında” demektir."
+  },
+  {
+   "s": "Boşlukları sırayla hangisi doldurur?\n___ a garden behind the cottage and ___ five trees in it.",
+   "sec": [
+    "There is / there are",
+    "There are / there is",
+    "It is / they are",
+    "There is / there is"
+   ],
+   "a": "Bir bahçe: There is. Beş ağaç: there are."
+  },
+  {
+   "s": "Elif evini anlatıyor: “I'm in my favourite room. There are lots of old boxes here and Grandma's old mirror. I'm above all the other rooms.” Elif nerede?",
+   "sec": [
+    "In the attic",
+    "In the hall",
+    "In the garden",
+    "In the kitchen"
+   ],
+   "a": "Bütün odaların üstünde, eski eşyaların durduğu yer tavan arasıdır: attic.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦📦📦"
+   },
+   "zor": true
+  },
+  {
+   "s": "İki ilan:\nFlat A: three rooms, balcony, busy street\nCottage B: two rooms, garden, quiet village\nKaya ailesi bahçe ve sessizlik istiyor. Hangisi uygundur?",
+   "sec": [
+    "Cottage B, because there is a garden.",
+    "Flat A, because there is a balcony.",
+    "Flat A, because there are three rooms.",
+    "Cottage B, because the street is busy."
+   ],
+   "a": "Bahçesi olan ve sessiz yerde duran Cottage B. Kalabalık sokak Flat A'da.",
+   "zor": true
+  },
+  {
+   "s": "Deniz'in notu: “Mum, my homework is on the living room table. My T-shirt is in the washing machine. Can you put my lunch in the fridge, please?” Deniz annesinden ne istiyor?",
+   "sec": [
+    "Öğle yemeğini buzdolabına koymasını",
+    "Tişörtünü yıkamasını",
+    "Ödevini masaya koymasını",
+    "Öğle yemeğini pişirmesini"
+   ],
+   "a": "“Can you put my lunch in the fridge, please?” bir ricadır. Ötekiler eşyaların yerini söyler.",
+   "zor": true
+  },
+  {
+   "s": "Cümleleri genelden ayrıntıya sırala:\nI. There is a desk in my room, and my books are on it.\nII. We live in a flat near the park.\nIII. There are four rooms in the flat.",
+   "sec": [
+    "II – III – I",
+    "I – II – III",
+    "III – II – I",
+    "II – I – III"
+   ],
+   "a": "Önce ev (II), sonra odalar (III), en son bir odadaki eşyalar (I).",
+   "zor": true
+  }
+ ]
+}

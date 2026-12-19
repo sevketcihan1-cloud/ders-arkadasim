@@ -1,0 +1,1034 @@
+{
+ "id": "5ing-07",
+ "ad": "What Time Is It? (Saat Kaç?)",
+ "simge": "🕒",
+ "ozet": "Saati o'clock, half past, quarter ve dakikalarla söyler, bir işin saat kaçta olduğunu sorarsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Film kaçta başlıyor? Servis kaçta geliyor? Bir saati yanlış anlarsan filmi de servisi de kaçırırsın! Bu konuda saati İngilizce **okuyacak, soracak ve söyleyeceksin**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 30
+   },
+   "alt": "Yedi buçuğu gösteren saat: half past seven"
+  },
+  {
+   "t": "baslik",
+   "m": "Saati söylemek"
+  },
+  {
+   "t": "p",
+   "m": "Soru: **What time is it?** (Saat kaç?) Cevap **It is / It's** ile başlar: It's three o'clock. (Saat üç.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Saat",
+    "İngilizce",
+    "Türkçe"
+   ],
+   "sat": [
+    [
+     "3.00",
+     "three **o'clock**",
+     "saat üç"
+    ],
+    [
+     "3.15",
+     "**quarter past** three",
+     "üçü çeyrek geçiyor"
+    ],
+    [
+     "3.30",
+     "**half past** three",
+     "üç buçuk"
+    ],
+    [
+     "3.45",
+     "**quarter to** four",
+     "dörde çeyrek var"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Past** geçiyor, **to** var demektir. Beşer dakikalar da aynı yolu izler: ten past three (üçü on geçiyor), twenty to four (dörde yirmi var). İlk yarıda past, ikinci yarıda to kullanılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Saat kaçta?"
+  },
+  {
+   "t": "p",
+   "m": "Bir işin saatini sorarken **What time** ile başlarız: What time does the lesson start? (Ders saat kaçta başlar?) Cevapta saatin önüne **at** gelir: It starts **at** nine o'clock. (Dokuzda başlar.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Söz",
+    "Önüne gelen",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "saat",
+     "**at**",
+     "at half past ten (on buçukta)"
+    ],
+    [
+     "günün bölümü",
+     "**in the**",
+     "in the morning (sabahleyin)"
+    ],
+    [
+     "gece, öğle",
+     "**at**",
+     "at night, at noon (geceleyin, öğlen)"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir: Excuse me, what time is it? (Affedersiniz, saat kaç?)\nMan: It's quarter to five. (Beşe çeyrek var.)\nNehir: What time does the library close? (Kütüphane kaçta kapanır?)\nMan: It closes at five o'clock. Hurry up! (Beşte kapanır. Acele et!)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yelkovan nerede?",
+     "12 ile 6 arası: past",
+     "6 ile 12 arası: to"
+    ]
+   },
+   "alt": "Yelkovan ilk yarıdaysa past, ikinci yarıdaysa to kullanılır"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Half past seven** yedi buçuktur. Yarım saat geçti diye düşün: 7’yi yarım saat **geçiyor**. Sayı ileri gitmez!"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🕰️",
+   "en": "clock",
+   "tr": "duvar saati",
+   "c": "There is a clock on the wall.",
+   "ct": "Duvarda bir saat var."
+  },
+  {
+   "s": "⌚",
+   "en": "watch",
+   "tr": "kol saati",
+   "c": "My watch is blue.",
+   "ct": "Kol saatim mavi."
+  },
+  {
+   "s": "🕐",
+   "en": "o'clock",
+   "tr": "tam (saat)",
+   "c": "It's one o'clock.",
+   "ct": "Saat tam bir."
+  },
+  {
+   "s": "🕧",
+   "en": "half past",
+   "tr": "buçuk",
+   "c": "It's half past twelve.",
+   "ct": "Saat on iki buçuk."
+  },
+  {
+   "s": "🍕",
+   "en": "quarter",
+   "tr": "çeyrek",
+   "c": "It's quarter past six.",
+   "ct": "Altıyı çeyrek geçiyor."
+  },
+  {
+   "s": "⏱️",
+   "en": "minute",
+   "tr": "dakika",
+   "c": "Wait a minute, please.",
+   "ct": "Bir dakika bekle, lütfen."
+  },
+  {
+   "s": "⏳",
+   "en": "hour",
+   "tr": "saat (60 dakika)",
+   "c": "The film is one hour long.",
+   "ct": "Film bir saat sürüyor."
+  },
+  {
+   "s": "🐓",
+   "en": "early",
+   "tr": "erken",
+   "c": "I get up early on school days.",
+   "ct": "Okul günlerinde erken kalkarım."
+  },
+  {
+   "s": "🐢",
+   "en": "late",
+   "tr": "geç",
+   "c": "Hurry up! We are late.",
+   "ct": "Acele et! Geç kaldık."
+  },
+  {
+   "s": "▶️",
+   "en": "start",
+   "tr": "başlamak",
+   "c": "What time does the film start?",
+   "ct": "Film kaçta başlar?"
+  },
+  {
+   "s": "⏹️",
+   "en": "finish",
+   "tr": "bitmek",
+   "c": "The lessons finish at three o'clock.",
+   "ct": "Dersler saat üçte biter."
+  },
+  {
+   "s": "🔓",
+   "en": "open",
+   "tr": "açılmak",
+   "c": "The shops open at nine o'clock.",
+   "ct": "Dükkânlar dokuzda açılır."
+  },
+  {
+   "s": "🔒",
+   "en": "close",
+   "tr": "kapanmak",
+   "c": "The banks close at five o'clock.",
+   "ct": "Bankalar beşte kapanır."
+  },
+  {
+   "s": "🌅",
+   "en": "morning",
+   "tr": "sabah",
+   "c": "We have maths in the morning.",
+   "ct": "Sabah matematiğimiz var."
+  },
+  {
+   "s": "☀️",
+   "en": "afternoon",
+   "tr": "öğleden sonra",
+   "c": "I play chess in the afternoon.",
+   "ct": "Öğleden sonra satranç oynarım."
+  },
+  {
+   "s": "🌆",
+   "en": "evening",
+   "tr": "akşam",
+   "c": "They read in the evening.",
+   "ct": "Akşamları kitap okurlar."
+  },
+  {
+   "s": "🌙",
+   "en": "night",
+   "tr": "gece",
+   "c": "It is dark at night.",
+   "ct": "Geceleri hava karanlıktır."
+  },
+  {
+   "s": "🔔",
+   "en": "bell",
+   "tr": "zil",
+   "c": "The bell rings at ten past ten.",
+   "ct": "Zil onu on geçe çalar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Pizza gibi bölünen saat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Saatin yüzünü bir pizza gibi dörde böl. Her dilim bir **quarter**, yani 15 dakikadır. İki dilim bir **half**, yani 30 dakika eder."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kesir",
+      "pay": 1,
+      "payda": 4,
+      "sekil": "daire"
+     },
+     "alt": "Dörde bölünmüş dairenin bir dilimi boyalı: quarter, çeyrek"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi pizzayı ortadan dikey çizgiyle ayır. Sağ yarı **past**, sol yarı **to** tarafıdır. Sağda geçen saati, solda **gelecek** saati söylersin."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "saat",
+      "saat": 8,
+      "dakika": 45
+     },
+     "alt": "Dokuza çeyrek var: quarter to nine"
+    },
+    {
+     "t": "p",
+     "m": "Yelkovan sol yarıda, 9 rakamının üstünde. Dokuza 15 dakika kaldı: It's quarter **to nine**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kâğıt tabaktan bir saat yap. Sağ yarıya past, sol yarıya to yaz. Yelkovanı çevirip söyle."
+    }
+   ],
+   "soru": {
+    "s": "Yelkovan 4 rakamının üstünde, akrep 2’yi biraz geçmiş. Saat kaç?",
+    "sec": [
+     "twenty past two",
+     "twenty to two",
+     "quarter past two"
+    ],
+    "a": "4 rakamı 20 dakikadır ve sağ yarıdadır: twenty past two."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Umut sinemaya yetişecek mi?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cumartesi. Umut ile annesi sinemaya gidecek. Umut hâlâ oyun oynuyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Mum: Umut! What time is it? (Umut! Saat kaç?)\nUmut: It's half past two. (İki buçuk.)\nMum: What time does the film start? (Film kaçta başlıyor?)\nUmut: At half past three. (Üç buçukta.)\nMum: Come on! The bus is at twenty to three. (Hadi! Otobüs üçe yirmi kala.)"
+    },
+    {
+     "t": "p",
+     "m": "Umut hesaplıyor: otobüse on dakika, filme bir saat var. “We are not late!” (Geç kalmadık!) diye bağırıp montunu kapıyor."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bugün üç kez saate bak ve saati İngilizce söyle. Birinde o'clock, birinde past, birinde to olsun."
+    }
+   ],
+   "soru": {
+    "s": "Umut’un filmi saat kaçta başlıyor?",
+    "sec": [
+     "at half past three",
+     "at half past two",
+     "at twenty to three"
+    ],
+    "a": "Umut “At half past three.” diyor. 2.30 şimdiki saat, 2.40 ise otobüsün saatidir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce dakika mı, önce saat mi?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede önce saati, sonra dakikayı söyleriz: “Üç**ü** on geçiyor.” İngilizcede sıra tam tersidir: önce **dakika**, sonra **saat**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "**üçü** on geçiyor",
+       "ten past **three**"
+      ],
+      [
+       "**üçe** on var",
+       "ten to **three**"
+      ],
+      [
+       "**üç** buçuk",
+       "half past **three**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“-ü geçiyor” görürsen **past**, “-e var” görürsen **to** yaz. Sayıların yerini değiştirince çeviri biter."
+    },
+    {
+     "t": "p",
+     "m": "“Saat kaç**ta**?” sorusundaki -ta ekinin işini ise **at** yapar: üçte → at three o'clock."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendini dene: “üçe beş var” cümlesini “five to three” diye çevir. Sonra aynı çeviriyi yedi ve on için yaz."
+    }
+   ],
+   "soru": {
+    "s": "“Sekize on var.” İngilizcede nasıl söylenir?",
+    "sec": [
+     "ten to eight",
+     "eight to ten",
+     "ten past eight"
+    ],
+    "a": "Önce dakika: ten. Var = to. Sonra saat: eight."
+   }
+  }
+ ],
+ "derin": [
+  "**O'clock** nereden geliyor? Eski “of the clock” (saatin) sözünün kısalmış biçimidir. Kesme işareti düşen harflerin yerini tutar. Yalnız tam saatlerde kullanılır: four o'clock. Dakika söylediğinde o'clock gelmez, yani “half past four o'clock” denmez.",
+  "Saati daha kısa yoldan, rakamları sırayla okuyarak da söyleyebilirsin: 7.30 seven thirty, 8.45 eight forty-five. Tren ve uçak saatlerinde bu yol sık kullanılır. Yine de günlük konuşmada half past ve quarter çok geçer, bu yüzden ikisini de tanıman iyi olur.",
+  "İngilizcede bizim tek “saat” sözcüğümüzün birkaç karşılığı var. Duvardaki eşya **clock**, kolundaki **watch**, 60 dakikalık süre ise **hour**. “Saat kaç?” diye sorarken bunların hiçbiri kullanılmaz, **time** gelir: What time is it? Hangisini seçeceğini cümlenin anlamı söyler.",
+  "Neden “in the morning” ama “at night”? Morning, afternoon ve evening günün içinde geniş birer bölüm gibi düşünülür, o yüzden in the alır. Night ve noon ise at ile kalıplaşmıştır. Bu daha çok dilin alışkanlığıdır. Böyle sözleri parça parça değil, bütün hâlde öğren."
+ ],
+ "ornekler": [
+  {
+   "soru": "Saat 9.15. İngilizce söyleyelim.",
+   "adimlar": [
+    "15 dakika = quarter.",
+    "Yelkovan ilk yarıda: past.",
+    "Geçen saat dokuz: nine."
+   ],
+   "sonuc": "It's quarter past nine. (Dokuzu çeyrek geçiyor.)"
+  },
+  {
+   "soru": "Saat 6.40. İngilizce söyleyelim.",
+   "adimlar": [
+    "Yelkovan ikinci yarıda: to kullanacağız.",
+    "Yediye kaç dakika kaldı? 60 − 40 = 20: twenty.",
+    "Gelecek saat yedi: seven."
+   ],
+   "sonuc": "It's twenty to seven. (Yediye yirmi var.)"
+  },
+  {
+   "soru": "Şu soruyu düzeltelim: “What time the lesson starts?”",
+   "adimlar": [
+    "Soru kurmak için does gerekir: What time does …",
+    "Does -s’yi alır, start yalın kalır.",
+    "Sıra: What time + does + the lesson + start."
+   ],
+   "sonuc": "What time does the lesson start? (Ders kaçta başlar?)"
+  },
+  {
+   "soru": "Metni oku: “The museum opens at ten o'clock and closes at half past five. Elif’s bus arrives at quarter to ten.” Elif müzenin kapısında kaç dakika bekler?",
+   "adimlar": [
+    "quarter to ten = 9.45, otobüsün geliş saati.",
+    "opens at ten o'clock = 10.00, açılış saati.",
+    "9.45’ten 10.00’a 15 dakika var."
+   ],
+   "sonuc": "fifteen minutes (15 dakika)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Half past seven” saatini 6.30 ya da 8.30 sanmak",
+   "dogru": "Half past seven, yediyi yarım saat **geçiyor** demektir: **7.30**."
+  },
+  {
+   "yanlis": "Üçe on var için “three to ten” demek",
+   "dogru": "İngilizcede önce **dakika** söylenir: **ten to three**."
+  },
+  {
+   "yanlis": "“It's half past four o'clock.”",
+   "dogru": "O'clock yalnız **tam** saatlerde kullanılır: It's half past four."
+  },
+  {
+   "yanlis": "“The film starts in five o'clock.”",
+   "dogru": "Saatin önüne **at** gelir: The film starts **at** five o'clock."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "three o'clock",
+    "quarter past three",
+    "half past three",
+    "twelve o'clock"
+   ],
+   "a": "Yelkovan 12’de, akrep 3’te: tam üç.",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 0
+   }
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "half past seven",
+    "seven o'clock",
+    "half past six",
+    "quarter past seven"
+   ],
+   "a": "Yelkovan 6’da, yani yediyi yarım saat geçiyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "“Saat kaç?” sorusu İngilizcede hangisidir?",
+   "sec": [
+    "What time is it?",
+    "What day is it?",
+    "How old is it?",
+    "Where is the clock?"
+   ],
+   "a": "Saat time ile sorulur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The lesson starts ____ nine o'clock.”",
+   "sec": [
+    "at",
+    "on",
+    "in",
+    "of"
+   ],
+   "a": "Saatin önüne at gelir."
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "quarter past five",
+    "quarter to five",
+    "half past five",
+    "five o'clock"
+   ],
+   "a": "Yelkovan 3’te: beşi çeyrek geçiyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 5,
+    "dakika": 15
+   }
+  },
+  {
+   "s": "Koluna taktığın saate ne denir?",
+   "sec": [
+    "watch",
+    "clock",
+    "hour",
+    "bell"
+   ],
+   "a": "Kol saati watch, duvar saati clock’tur.",
+   "r": {
+    "tur": "emoji",
+    "m": "⌚"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We have breakfast in the ____ before school.”",
+   "sec": [
+    "morning",
+    "afternoon",
+    "evening",
+    "clock"
+   ],
+   "a": "Okuldan önce yapılan kahvaltı sabah öğünüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🍳"
+   }
+  },
+  {
+   "s": "“The shops close at six o'clock.” cümlesinde “close” ne demektir?",
+   "sec": [
+    "kapanmak",
+    "açılmak",
+    "başlamak",
+    "beklemek"
+   ],
+   "a": "Close kapanmak, open açılmaktır."
+  },
+  {
+   "s": "Metni oku: “Our school day starts at nine o'clock. We have lunch at half past twelve. The last lesson finishes at three o'clock.”\nÖğle yemeği saat kaçta?",
+   "sec": [
+    "at 12.30",
+    "at 12.00",
+    "at 3.00",
+    "at 9.00"
+   ],
+   "a": "Half past twelve on iki buçuktur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi soru doğru yazılmıştır?",
+   "sec": [
+    "What time does the film start?",
+    "What time the film starts?",
+    "What time does the film starts?",
+    "What time do the film start?"
+   ],
+   "a": "The film tek şeydir: does gelir, start yalın kalır.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu oku:\nlibrary: 9.00 – 17.00\npool: 10.00 – 19.00\nmuseum: 10.00 – 16.00\nSabah saat 9.30. Hangisi açık?",
+   "sec": [
+    "the library",
+    "the pool",
+    "the museum",
+    "the pool and the museum"
+   ],
+   "a": "Library 9.00’da açılıyor. Ötekiler 10.00’da açılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. It's quarter past eight.\nII. Oh no! I'm late.\nIII. Excuse me, what time is it?",
+   "sec": [
+    "III – I – II",
+    "I – II – III",
+    "III – II – I",
+    "II – I – III"
+   ],
+   "a": "Önce saat sorulur, sonra söylenir, en son tepki gelir.",
+   "zor": true
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "quarter to ten",
+    "quarter past ten",
+    "quarter to nine",
+    "quarter past nine"
+   ],
+   "a": "Yelkovan 9’da, ona 15 dakika var.",
+   "r": {
+    "tur": "saat",
+    "saat": 9,
+    "dakika": 45
+   }
+  },
+  {
+   "s": "Bir “hour” kaç dakikadır?",
+   "sec": [
+    "sixty",
+    "thirty",
+    "fifteen",
+    "fifty"
+   ],
+   "a": "Hour bir saatlik süredir: altmış dakika."
+  },
+  {
+   "s": "“The bell rings at ten o'clock.” cümlesinde “bell” nedir?",
+   "sec": [
+    "zil",
+    "saat",
+    "kapı",
+    "ders"
+   ],
+   "a": "Bell okulda çalan zildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔔"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“You can see the stars ____ night.”",
+   "sec": [
+    "at",
+    "on",
+    "of",
+    "from"
+   ],
+   "a": "Night at ile kullanılır: at night.",
+   "r": {
+    "tur": "emoji",
+    "m": "⭐ 🌙"
+   }
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "ten past four",
+    "four past ten",
+    "ten to four",
+    "twenty past four"
+   ],
+   "a": "Yelkovan 2’de: dördü on geçiyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 4,
+    "dakika": 10
+   }
+  },
+  {
+   "s": "“Quarter past eight” hangi saattir?",
+   "sec": [
+    "8.15",
+    "8.45",
+    "7.45",
+    "8.30"
+   ],
+   "a": "Past geçiyor demektir: sekizi çeyrek geçiyor."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: What time does the bank open?\nB: It ____ at nine o'clock.",
+   "sec": [
+    "opens",
+    "open",
+    "opening",
+    "is opens"
+   ],
+   "a": "The bank yerine it gelmiş, eylem -s alır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: What time is it?\nB: ____ half past two.",
+   "sec": [
+    "It's",
+    "At",
+    "On",
+    "There are"
+   ],
+   "a": "Saat söylerken cümle It's ile başlar. At, “saat kaçta” sorusunun cevabındadır."
+  },
+  {
+   "s": "Saat 3.50. Kerem saati “ten to three” diye okudu. Hatası nedir?",
+   "sec": [
+    "Gelecek saati söylemeliydi: four.",
+    "Dakikayı yanlış saydı: twenty.",
+    "To yerine past demeliydi.",
+    "Sonuna o'clock eklemeliydi."
+   ],
+   "a": "3.50’de dörde on var: ten to four.",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 50
+   },
+   "zor": true
+  },
+  {
+   "s": "Ders 9.00’da başlıyor ve kırk dakika sürüyor. Ders ne zaman biter?",
+   "sec": [
+    "at twenty to ten",
+    "at twenty past ten",
+    "at ten to ten",
+    "at twenty to nine"
+   ],
+   "a": "9.00 + 40 dakika = 9.40, ona yirmi var.",
+   "zor": true
+  },
+  {
+   "s": "Nehir’in mesajı: “The concert starts at seven o'clock. Let's meet at the door fifteen minutes before the concert.”\nBuluşma saati kaçtır?",
+   "sec": [
+    "quarter to seven",
+    "quarter past seven",
+    "seven o'clock",
+    "quarter to six"
+   ],
+   "a": "7.00’den 15 dakika önce 6.45: quarter to seven.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎵 🚪"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluğa hangisi gelir?\nBaran: The bus is at twenty past five. It's quarter past five now.\nAzra: ____",
+   "sec": [
+    "We have five minutes.",
+    "We are ten minutes late.",
+    "The bus is at five o'clock.",
+    "We have twenty minutes."
+   ],
+   "a": "5.15’ten 5.20’ye beş dakika var.",
+   "zor": true
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "five to eight",
+    "five past eight",
+    "eight to five",
+    "five to seven"
+   ],
+   "a": "Yelkovan 11’de: sekize beş var.",
+   "r": {
+    "tur": "saat",
+    "saat": 7,
+    "dakika": 55
+   }
+  },
+  {
+   "s": "“Early” sözcüğünün zıddı hangisidir?",
+   "sec": [
+    "late",
+    "morning",
+    "fast",
+    "start"
+   ],
+   "a": "Early erken, late geçtir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐓 ↔️ ❓"
+   }
+  },
+  {
+   "s": "“Evening” günün hangi bölümüdür?",
+   "sec": [
+    "akşam",
+    "sabah",
+    "öğle",
+    "öğleden sonra"
+   ],
+   "a": "Morning sabah, afternoon öğleden sonra, evening akşamdır."
+  },
+  {
+   "s": "Hangi saat “o'clock” ile söylenir?",
+   "sec": [
+    "6.00",
+    "6.30",
+    "6.15",
+    "6.45"
+   ],
+   "a": "O'clock yalnız tam saatlerde kullanılır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“School ____ at three o'clock. Then we go home.”",
+   "sec": [
+    "finishes",
+    "starts",
+    "opens",
+    "finish"
+   ],
+   "a": "Ardından eve gidiliyor, yani okul biter. School tekil olduğu için eylem -es alır."
+  },
+  {
+   "s": "“On bire beş var.” İngilizcede nasıl söylenir?",
+   "sec": [
+    "five to eleven",
+    "eleven to five",
+    "five past eleven",
+    "five to ten"
+   ],
+   "a": "Önce dakika, sonra to, sonra gelecek saat."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I do my homework ____ the afternoon.”",
+   "sec": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "a": "Afternoon in the ile kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 📝"
+   }
+  },
+  {
+   "s": "“Twenty-five past one” hangi saattir?",
+   "sec": [
+    "1.25",
+    "12.35",
+    "1.35",
+    "2.25"
+   ],
+   "a": "Biri yirmi beş geçiyor: 1.25."
+  },
+  {
+   "s": "Cumartesi programı:\n10.00 swimming\n12.30 lunch\n14.15 film\nHangi cümle programa uyar?",
+   "sec": [
+    "The film is at quarter past two.",
+    "Lunch is at quarter past twelve.",
+    "Swimming is at half past ten.",
+    "The film is at quarter to two."
+   ],
+   "a": "14.15, öğleden sonra ikiyi çeyrek geçe demektir.",
+   "zor": true
+  },
+  {
+   "s": "Elif’in kol saati on dakika **ileri** ve resimdeki saati gösteriyor. Gerçek saat kaç?",
+   "sec": [
+    "twenty past eight",
+    "twenty to nine",
+    "half past eight",
+    "ten past eight"
+   ],
+   "a": "Saat on dakika ileri gösteriyor: 8.30’dan 10 dakika geri gidince 8.20.",
+   "r": {
+    "tur": "saat",
+    "saat": 8,
+    "dakika": 30
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci 5.30’u yazdı. Kim doğru yazdı?",
+   "sec": [
+    "Umut: half past five",
+    "Azra: half past five o'clock",
+    "Baran: five past half",
+    "Kerem: half to five"
+   ],
+   "a": "Half past + saat denir ve o'clock eklenmez.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “The sports centre opens at eight o'clock. The swimming lesson starts at quarter past nine and finishes at ten o'clock.”\nYüzme dersi kaç dakika sürer?",
+   "sec": [
+    "forty-five",
+    "fifteen",
+    "thirty",
+    "sixty"
+   ],
+   "a": "9.15’ten 10.00’a 45 dakika var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 ⏱️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Saat kaç?",
+   "sec": [
+    "twenty past eleven",
+    "twenty to eleven",
+    "eleven past four",
+    "quarter past eleven"
+   ],
+   "a": "Yelkovan 4’te: on biri yirmi geçiyor.",
+   "r": {
+    "tur": "saat",
+    "saat": 11,
+    "dakika": 20
+   }
+  },
+  {
+   "s": "“Wait a minute.” cümlesinde “minute” ne demektir?",
+   "sec": [
+    "dakika",
+    "saat",
+    "gün",
+    "hafta"
+   ],
+   "a": "Bir saatte altmış dakika vardır: sixty minutes."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There is a big ____ on the classroom wall. It says ten o'clock.”",
+   "sec": [
+    "clock",
+    "watch",
+    "hour",
+    "minute"
+   ],
+   "a": "Duvardaki saat clock’tur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 🕙"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ does your drama club start?\nB: At four o'clock.",
+   "sec": [
+    "What time",
+    "What colour",
+    "Who",
+    "How many"
+   ],
+   "a": "Cevap bir saat, soru what time ile başlar."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: does / close / what / library / the / time / ?",
+   "sec": [
+    "What time does the library close?",
+    "What time the library does close?",
+    "What does time the library close?",
+    "Does what time the library close?"
+   ],
+   "a": "What time + does + yer + eylem sırası kurulur."
+  },
+  {
+   "s": "Resimde bir saatin yarısı boyalı. Boyalı bölüm kaç dakikadır?",
+   "sec": [
+    "thirty minutes",
+    "fifteen minutes",
+    "sixty minutes",
+    "forty minutes"
+   ],
+   "a": "Bir saatin yarısı otuz dakikadır. Half past sözündeki half de yarım demektir.",
+   "r": {
+    "tur": "kesir",
+    "pay": 1,
+    "payda": 2,
+    "sekil": "daire"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We are ____! The film starts in one hour.”",
+   "sec": [
+    "early",
+    "late",
+    "finish",
+    "night"
+   ],
+   "a": "Filme daha bir saat var, demek ki erken geldiler."
+  },
+  {
+   "s": "“The train arrives at quarter to six in the evening.” cümlesine göre tren ne zaman gelir?",
+   "sec": [
+    "akşam 5.45’te",
+    "akşam 6.15’te",
+    "sabah 5.45’te",
+    "sabah 6.15’te"
+   ],
+   "a": "Quarter to six altıya çeyrek vardır, in the evening akşamdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚆 🌆"
+   }
+  },
+  {
+   "s": "Okul zilleri:\n9.00 lesson 1\n9.40 break\n9.50 lesson 2\nIt is quarter to ten. Öğrenciler şimdi nerede olabilir?",
+   "sec": [
+    "teneffüste, bahçede",
+    "birinci derste, sınıfta",
+    "ikinci derste, sınıfta",
+    "evde, kahvaltıda"
+   ],
+   "a": "9.45, 9.40 ile 9.50 arasındadır: teneffüs (break).",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "The shop opens in ten o'clock.",
+    "We have lunch at noon.",
+    "It's twenty to one.",
+    "He reads in the evening."
+   ],
+   "a": "Saatin önüne at gelir: at ten o'clock.",
+   "zor": true
+  },
+  {
+   "s": "Üç arkadaşın geliş saatleri:\nAzra – ten to four\nKerem – quarter past four\nNehir – five to four\nBuluşma saati four o'clock. Kim geç kaldı?",
+   "sec": [
+    "Kerem",
+    "Azra",
+    "Nehir",
+    "Azra and Nehir"
+   ],
+   "a": "Azra 3.50, Nehir 3.55, Kerem 4.15’te geldi.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “It's Sunday morning. The bakery opens at half past seven. Baran is at the door at twenty past seven. It's dark in the bakery.”\nFırın neden karanlık?",
+   "sec": [
+    "It isn't open now.",
+    "It is night.",
+    "Baran is late.",
+    "It isn't open on Sundays."
+   ],
+   "a": "Baran 7.20’de gelmiş, fırın 7.30’da açılıyor. On dakika erken.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖 🚪"
+   },
+   "zor": true
+  }
+ ]
+}

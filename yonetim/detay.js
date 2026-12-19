@@ -1,8 +1,8 @@
 /* Yönetim: bir çocuğun konu konu başarısı. Konu adları ve sorular ders programının kendi dosyalarından okunur. */
 (function () {
   "use strict";
-  var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü", inkilap: "🇹🇷 İnkılap Tarihi" };
-  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din", "5-matematik", "5-turkce", "5-fen", "5-sosyal", "5-din",
+  var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü", inkilap: "🇹🇷 İnkılap Tarihi", ingilizce: "🔤 İngilizce", bilisim: "💻 Bilişim", teknoloji: "🛠️ Teknoloji ve Tasarım", gorsel: "🎨 Görsel Sanatlar", muzik: "🎵 Müzik", beden: "🤸 Beden Eğitimi", rehberlik: "🧭 Rehberlik" };
+  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din", "5-matematik", "5-turkce", "5-fen", "5-sosyal", "5-din", "5-ingilizce",
     "ek-3-matematik", "ek-3-fen", "ek-3-hayat", "ek-3-turkce", "ek-4-matematik", "ek-4-fen", "ek-4-sosyal", "ek-4-turkce", "ek-4-insanhaklari", "ek-4-trafik"];
   var KONU = null, yukleme = null;
 
@@ -18,7 +18,7 @@
     var dersler = [], ek = {};
     window.DERS_EKLE = function (d) { dersler.push(d); };
     window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { ek[id] = (ek[id] || []).concat(d[id]); }); };
-    yukleme = Promise.all(["../ders/soru-anahtar.js?v=1", "../ingilizce/kelimeler.js?v=9"].concat(DOSYA.map(function (f) { return "../ders/data/" + f + ".js"; })).map(betik)).then(function () {
+    yukleme = Promise.all(["../ders/soru-anahtar.js?v=2", "../ingilizce/kelimeler.js?v=9"].concat(DOSYA.map(function (f) { return "../ders/data/" + f + ".js"; })).map(betik)).then(function () {
       KONU = {};
       dersler.forEach(function (d) {
         d.uniteler.forEach(function (u) { u.konular.forEach(function (k) {

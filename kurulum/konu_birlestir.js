@@ -30,8 +30,10 @@ if (is === "kor") {
     const k = konular[id];
     const blok = (b) => b.t === "resim" ? "[resim: " + JSON.stringify(b.r) + " | " + b.alt + "]" : b.t === "tablo" ? "[tablo] " + b.bas.join(" | ") + " // " + b.sat.map((s) => s.join(" | ")).join(" // ") : Array.isArray(b.m) ? "- " + b.m.join("\n- ") : b.m;
     const t = ["# " + id + " " + k.ad, "", "## ANLATIM", ...k.anlatim.map(blok)];
-    k.yollar.forEach((y) => t.push("", "## YOL " + y.tur + ": " + y.ad, ...y.bloklar.map(blok), "Soru: " + y.soru.s + " Doğru: " + y.soru.sec[0] + " Yanlış: " + y.soru.sec.slice(1).join(" / ") + " Açıklama: " + y.soru.a));
-    t.push("", "## DERİN", ...k.derin, "", "## ÖRNEKLER", ...k.ornekler.map((o) => o.soru + " => " + o.adimlar.join(" > ") + " = " + o.sonuc), "", "## HATALAR", ...k.hatalar.map((x) => "Yanlış: " + x.yanlis + " Doğru: " + x.dogru), "", "## SORULAR (cevap anahtarı yok)");
+    (k.yollar || []).forEach((y) => t.push("", "## YOL " + y.tur + ": " + y.ad, ...y.bloklar.map(blok), "Soru: " + y.soru.s + " Doğru: " + y.soru.sec[0] + " Yanlış: " + y.soru.sec.slice(1).join(" / ") + " Açıklama: " + y.soru.a));
+    if (k.etkinlik) t.push("", "## ETKİNLİK " + k.etkinlik.ad + " (" + k.etkinlik.sure + ")", "Malzeme: " + k.etkinlik.malzeme.join(", "), ...k.etkinlik.adimlar.map((x, i) => (i + 1) + ") " + x), "Kendine sor: " + k.etkinlik.bak.join(" / "), "Dikkat: " + (k.etkinlik.dikkat || "-"));
+    if (k.kelimeler) t.push("", "## KELİMELER (resim, İngilizce, Türkçe, cümle, çevirisi)", ...k.kelimeler.map((x) => [x.s, x.en, x.tr, x.c, x.ct].join(" | ")));
+    t.push("", "## DERİN", ...(k.derin || []), "", "## ÖRNEKLER", ...(k.ornekler || []).map((o) => o.soru + " => " + o.adimlar.join(" > ") + " = " + o.sonuc), "", "## HATALAR", ...(k.hatalar || []).map((x) => "Yanlış: " + x.yanlis + " Doğru: " + x.dogru), "", "## SORULAR (cevap anahtarı yok)");
     k.sorular.forEach((q, i) => t.push((i + 1) + ". " + q.s + (q.r ? " [resim: " + JSON.stringify(q.r) + "]" : ""), q.sec.map((s, j) => "ABCD"[j] + ") " + s).join("  ")));
     fs.writeFileSync(path.join(klasor, id + ".txt"), t.join("\n"));
   }
@@ -53,8 +55,8 @@ for (const d in plan) {
   const uniteler = [], detay = {}; ozet[d] = [];
   for (const [ad, l] of plan[d]) {
     const ks = l.map((x) => konular[x.split(" ")[0]]).filter(Boolean); if (!ks.length) continue;
-    uniteler.push({ ad, konular: ks.map((k) => ({ id: k.id, ad: k.ad, simge: k.simge, ozet: k.ozet, anlatim: k.anlatim, sorular: k.sorular })) });
-    ks.forEach((k) => { detay[k.id] = { derin: k.derin, ornekler: k.ornekler, hatalar: k.hatalar, yollar: k.yollar }; ozet[d].push([k.id, k.sorular.length]); toplam += k.sorular.length; konuN++; ornekN += k.ornekler.length; });
+    uniteler.push({ ad, konular: ks.map((k) => ({ id: k.id, ad: k.ad, simge: k.simge, ozet: k.ozet, anlatim: k.anlatim, kelimeler: k.kelimeler, etkinlik: k.etkinlik, sorular: k.sorular })) });
+    ks.forEach((k) => { detay[k.id] = { derin: k.derin, ornekler: k.ornekler, hatalar: k.hatalar, yollar: k.yollar }; ozet[d].push([k.id, k.sorular.length]); toplam += k.sorular.length; konuN++; ornekN += (k.ornekler || []).length; });
   }
   if (!uniteler.length) { delete ozet[d]; continue; }
   const satir = (o) => JSON.stringify(o).replace(/\},\{"id"/g, '},\n{"id"').replace(/\},\{"s":/g, '},\n{"s":');

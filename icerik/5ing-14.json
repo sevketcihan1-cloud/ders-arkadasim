@@ -1,0 +1,1030 @@
+{
+ "id": "5ing-14",
+ "ad": "Now or Usually? (Şimdi mi, Her Zaman mı?)",
+ "simge": "⛺",
+ "ozet": "Her zaman yaptığın işle şu anda ya da bugünlerde yaptığın işi ayırmayı, geniş zamanla şimdiki zamanı doğru yerde kullanmayı öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Baban her gün işe otobüsle gider. Ama bugün otobüs yok, yürüyor. “Dad goes to work by bus.” mu diyeceğiz, “Dad is walking to work.” mü? İkisi de doğru, ama farklı şeyler söylüyorlar. Birincisi **alışkanlığı**, ikincisi **şu anı** anlatıyor."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Her zaman (geniş zaman)",
+    "Şimdi (şimdiki zaman)"
+   ],
+   "sat": [
+    [
+     "+",
+     "She **hikes** on Sundays.",
+     "She **is hiking** now."
+    ],
+    [
+     "−",
+     "She **doesn’t hike** in winter.",
+     "She **isn’t hiking** now."
+    ],
+    [
+     "?",
+     "**Does** she **hike** every week?",
+     "**Is** she **hiking** now?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Hike, doğa yürüyüşü yapmaktır. İlk satırın Türkçesi: “Pazarları doğa yürüyüşü **yapar**.”, “Şimdi doğa yürüyüşü **yapıyor**.” Türkçedeki **-r** eki ile **-yor** eki arasındaki fark, İngilizcedeki bu iki zamanın farkına çok benzer."
+  },
+  {
+   "t": "baslik",
+   "m": "Haberci sözler"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Geniş zaman",
+    "b": "Şimdiki zaman",
+    "ayriA": [
+     "every weekend",
+     "on Saturdays",
+     "usually"
+    ],
+    "ayriB": [
+     "now",
+     "right now",
+     "Look!"
+    ],
+    "ortak": [
+     "olumsuzu kurulur",
+     "sorusu sorulur"
+    ]
+   },
+   "alt": "Haberci sözler hangi zamanı seçeceğimizi söyler"
+  },
+  {
+   "t": "p",
+   "m": "Şimdiki zaman, yalnız bu anı değil **geçici** bir durumu da anlatır: We usually live in Bursa, but this week we **are staying** in a tent. (Genellikle Bursa’da yaşarız ama bu hafta çadırda kalıyoruz.) Kararlaştırılmış yakın bir plan için de kullanılır: We **are camping** this weekend. (Bu hafta sonu kamp yapıyoruz.)"
+  },
+  {
+   "t": "baslik",
+   "m": "-ing sevmeyen eylemler"
+  },
+  {
+   "t": "p",
+   "m": "**Like, love, want, know, understand, need** gibi eylemler bir iş değil, duygu ya da düşünce anlatır. Bunları şimdi için de geniş zamanla söyleriz: I **want** some water now. (Şimdi biraz su istiyorum.) “I am wanting” denmez."
+  },
+  {
+   "t": "ornek",
+   "m": "Ece: What do you usually do on Saturdays? (Cumartesileri genellikle ne yaparsın?)\nUmut: I usually stay at home. But today we’re having a picnic! (Genellikle evde kalırım. Ama bugün piknik yapıyoruz!)\nEce: You’re sitting by the lake, aren’t you? I can see it in the photo. (Gölün kıyısında oturuyorsunuz, değil mi? Fotoğrafta görebiliyorum.)\nUmut: Yes, we are! (Evet!)"
+  },
+  {
+   "t": "p",
+   "m": "Son konuşmadaki soru ekine bak: Cümlede **are** var, ek de onunla yapıldı: You **are** sitting by the lake, **aren’t you?** Geniş zamanda ise do ya da does gelirdi: You sit here every week, **don’t you?** (Her hafta burada oturursunuz, değil mi?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Haberci sözü bul.",
+     "Her zaman mı, şimdi mi?",
+     "Her zaman: hike / hikes",
+     "Şimdi: am / is / are + hiking"
+    ]
+   },
+   "alt": "Doğru zamanı seçme yolu"
+  },
+  {
+   "t": "ipucu",
+   "m": "Cümlenin sonuna “her zaman” ve “şu anda” sözlerini sırayla ekle. Hangisi anlamı bozmuyorsa zamanı o belirler."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "⛺",
+   "en": "tent",
+   "tr": "çadır",
+   "c": "We sleep in a tent in summer.",
+   "ct": "Yazın çadırda uyuruz."
+  },
+  {
+   "s": "🏕️",
+   "en": "camping",
+   "tr": "kamp yapma",
+   "c": "My family likes camping.",
+   "ct": "Ailem kamp yapmayı sever."
+  },
+  {
+   "s": "🔥",
+   "en": "campfire",
+   "tr": "kamp ateşi",
+   "c": "They are singing by the campfire.",
+   "ct": "Kamp ateşinin başında şarkı söylüyorlar."
+  },
+  {
+   "s": "🛌",
+   "en": "sleeping bag",
+   "tr": "uyku tulumu",
+   "c": "My sleeping bag is very warm.",
+   "ct": "Uyku tulumum çok sıcak tutar."
+  },
+  {
+   "s": "🔦",
+   "en": "torch",
+   "tr": "el feneri",
+   "c": "Ali is looking for his torch.",
+   "ct": "Ali el fenerini arıyor."
+  },
+  {
+   "s": "🥾",
+   "en": "hike",
+   "tr": "doğa yürüyüşü yapmak",
+   "c": "We hike in the hills every spring.",
+   "ct": "Her ilkbahar tepelerde doğa yürüyüşü yaparız."
+  },
+  {
+   "s": "🧺",
+   "en": "have a picnic",
+   "tr": "piknik yapmak",
+   "c": "We often have a picnic on Sundays.",
+   "ct": "Pazarları sık sık piknik yaparız."
+  },
+  {
+   "s": "🎣",
+   "en": "go fishing",
+   "tr": "balığa gitmek",
+   "c": "They go fishing with Grandpa.",
+   "ct": "Dedemle balığa giderler."
+  },
+  {
+   "s": "🗺️",
+   "en": "map",
+   "tr": "harita",
+   "c": "Elif is reading the map.",
+   "ct": "Elif haritayı okuyor."
+  },
+  {
+   "s": "🏞️",
+   "en": "lake",
+   "tr": "göl",
+   "c": "The lake is quiet this morning.",
+   "ct": "Göl bu sabah sessiz."
+  },
+  {
+   "s": "🌲",
+   "en": "forest",
+   "tr": "orman",
+   "c": "We are walking in the forest.",
+   "ct": "Ormanda yürüyoruz."
+  },
+  {
+   "s": "🏠",
+   "en": "stay at home",
+   "tr": "evde kalmak",
+   "c": "I usually stay at home on rainy days.",
+   "ct": "Yağmurlu günlerde genellikle evde kalırım."
+  },
+  {
+   "s": "📆",
+   "en": "every weekend",
+   "tr": "her hafta sonu",
+   "c": "Nehir rides her bike every weekend.",
+   "ct": "Nehir her hafta sonu bisiklete biner."
+  },
+  {
+   "s": "⚡",
+   "en": "right now",
+   "tr": "tam şu anda",
+   "c": "It is raining right now.",
+   "ct": "Tam şu anda yağmur yağıyor."
+  },
+  {
+   "s": "☀️",
+   "en": "today",
+   "tr": "bugün",
+   "c": "We are having lunch outside today.",
+   "ct": "Bugün öğle yemeğini dışarıda yiyoruz."
+  },
+  {
+   "s": "🗓️",
+   "en": "this week",
+   "tr": "bu hafta",
+   "c": "I am staying with my aunt this week.",
+   "ct": "Bu hafta teyzemde kalıyorum."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Fotoğraf ve takvim",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elinde iki kart olsun. Birine **fotoğraf makinesi**, ötekine **takvim** çiz. Fotoğraf tek bir anı yakalar: şimdiki zaman. Takvim yinelenen günleri gösterir: geniş zaman."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Takvim",
+        "parca": [
+         {
+          "m": "Elif",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "reads",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "every day.",
+          "oran": 4,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Fotoğraf",
+        "parca": [
+         {
+          "m": "Elif",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "is reading",
+          "oran": 4,
+          "dolu": true
+         },
+         {
+          "m": "right now.",
+          "oran": 4,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Aynı kişi, aynı iş, iki ayrı zaman"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Cümle",
+      "Kart"
+     ],
+     "sat": [
+      [
+       "We hike every spring. (Her ilkbahar doğa yürüyüşü yaparız.)",
+       "📆 takvim"
+      ],
+      [
+       "Look! He is climbing. (Bak! Tırmanıyor.)",
+       "📷 fotoğraf"
+      ],
+      [
+       "She usually walks to school. (Okula genellikle yürür.)",
+       "📆 takvim"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir cümle duyunca ya da okuyunca kartlardan birini kaldır. Haberci söz yoksa cümlenin geçtiği duruma bak: Konuşan kişi bir şeyi **gösteriyorsa** fotoğraf, bir düzenden **söz ediyorsa** takvim."
+    },
+    {
+     "t": "ipucu",
+     "m": "Fotoğraf kartının arkasına am / is / are + -ing, takvim kartının arkasına -s ve do / does yaz."
+    }
+   ],
+   "soru": {
+    "s": "“They go fishing on Sundays.” cümlesi için hangi kartı kaldırırsın?",
+    "sec": [
+     "Takvim",
+     "Fotoğraf",
+     "İkisini birden"
+    ],
+    "a": "On Sundays pazar günleri demektir. Yinelenen iş, takvim kartıdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kamptan görüntülü arama",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Derya ailesiyle kampta. Kuzeni Kerem evden arıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Kerem: Hi, Derya! It’s nine o’clock. You usually go to bed at nine! (Merhaba Derya! Saat dokuz. Sen genellikle dokuzda yatarsın!)\nDerya: Yes, but I’m not sleeping now. We’re sitting by the campfire. (Evet ama şimdi uyumuyorum. Kamp ateşinin başında oturuyoruz.)\nKerem: What is your dad doing? (Baban ne yapıyor?)\nDerya: He’s cooking fish. He never cooks at home! (Balık pişiriyor. Evde hiç yemek yapmaz!)"
+    },
+    {
+     "t": "ornek",
+     "m": "Kerem: Where is your brother? (Erkek kardeşin nerede?)\nDerya: He’s in the tent. He’s looking for the torch. He always loses it! (Çadırda. El fenerini arıyor. Onu her zaman kaybeder!)"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Her zaman",
+      "Şu anda"
+     ],
+     "sat": [
+      [
+       "Derya",
+       "goes to bed at nine",
+       "is sitting by the campfire"
+      ],
+      [
+       "Dad",
+       "never cooks at home",
+       "is cooking fish"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kamp, alışkanlıkları bozan bir yerdir. İki zamanı yan yana görmek için çok iyi bir örnek."
+    }
+   ],
+   "soru": {
+    "s": "Babanın evdeki durumu ile kamptaki durumu arasındaki fark nedir?",
+    "sec": [
+     "Evde yemek yapmaz ama şu anda yapıyor.",
+     "Evde her gün balık pişirir.",
+     "Şu anda el fenerini arıyor."
+    ],
+    "a": "“He’s cooking fish” şu anı, “He never cooks at home” alışkanlığı anlatır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "-r mi, -yor mu?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçe bize burada çok yardım eder. **-r** (gider, okur) çoğunlukla geniş zamana, **-yor** (gidiyor, okuyor) çoğunlukla şimdiki zamana karşılık gelir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Her gün kitap oku**r**.",
+       "He **reads** every day."
+      ],
+      [
+       "Şu anda kitap oku**yor**.",
+       "He **is reading** now."
+      ],
+      [
+       "Seni anlı**yor**um.",
+       "I **understand** you."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satır bir tuzak. Günlük Türkçede “Her gün okula yürü**yor**um.” da deriz, “Seni anlı**yor**um.” da. İngilizcede ise alışkanlık “I **walk** to school every day.”, düşünce eylemi de “I **understand** you.” olur."
+    },
+    {
+     "t": "ipucu",
+     "m": "-yor görünce hemen -ing koyma. Önce sor: Bu iş şu anda mı sürüyor, yoksa her gün mü oluyor?"
+    }
+   ],
+   "soru": {
+    "s": "“Her sabah süt içiyorum.” cümlesinin İngilizcesi hangisi?",
+    "sec": [
+     "I drink milk every morning.",
+     "I am drinking milk every morning.",
+     "I drinking milk every morning."
+    ],
+    "a": "Türkçede -yor var ama her sabah bir alışkanlık gösterir: I drink."
+   }
+  }
+ ],
+ "derin": [
+  "İngilizce neden iki ayrı zaman kullanıyor? Çünkü “Ne yaparsın?” ile “Ne yapıyorsun?” ayrı sorulardır. “What do you do on Sundays?” bir düzeni sorar, “What are you doing?” bu anı sorar. Cevaplar karışırsa arkadaşın seni kampta sanabilir, oysa sen evde pijamayla oturuyorsundur.",
+  "Like, know, want gibi eylemler neden -ing sevmez? Çünkü bunlar başlayıp biten işler gibi görünmez. Koşmaya başlar ve durursun, ama birini tanımak böyle değildir. Dil bu yüzden onları sürüp giden bir durum sayar. Şarkılarda farklı kullanımlar görebilirsin, derste genel kuralı izliyoruz.",
+  "Bugün ve bu hafta gibi sözler tek başına yetmeyebilir. “I have five lessons today.” (Bugün beş dersim var.) cümlesi ders programını söyler ve geniş zamandır. Ama “I’m wearing my old shoes today.” (Bugün eski ayakkabılarımı giyiyorum.) geçici bir durumu anlatır. Haberci söze bakarken cümlenin anlamını da düşün.",
+  "İki zamanı yan yana kullanmak anlatımını zenginleştirir. “My grandad usually tells stories, but now he is listening to us.” (Dedem genellikle hikâye anlatır ama şimdi bizi dinliyor.) cümlesinde but, alışkanlıkla şu an arasındaki karşıtlığı gösterir. Hikâye yazarken de önce düzeni anlatıp sonra onu bozan olayı verirsen okur merak eder."
+ ],
+ "ornekler": [
+  {
+   "soru": "Let’s build it! “Ali genellikle otobüse biner ama bugün yürüyor.” (take the bus, walk)",
+   "adimlar": [
+    "Genellikle → geniş zaman, Ali = he: usually takes the bus.",
+    "Ama bugün → geçici durum, şimdiki zaman: is walking.",
+    "İki parçayı but ile bağla."
+   ],
+   "sonuc": "Ali usually takes the bus, but today he is walking."
+  },
+  {
+   "soru": "Yanlışı düzelt: “I am knowing the answer now.”",
+   "adimlar": [
+    "Now var ama know bir düşünce eylemi.",
+    "Know -ing almaz, geniş zamanla söylenir."
+   ],
+   "sonuc": "I know the answer now. (Şimdi cevabı biliyorum.)"
+  },
+  {
+   "soru": "Doğru zamanı seç: “Look! Nehir (climb / climbs / is climbing) a tree.”",
+   "adimlar": [
+    "Look! “Bak!” demek, iş şu anda oluyor.",
+    "Şimdiki zaman: is + -ing.",
+    "Nehir tek kişi: is climbing."
+   ],
+   "sonuc": "Look! Nehir is climbing a tree. (Bak! Nehir bir ağaca tırmanıyor.)"
+  },
+  {
+   "soru": "Oku: “It is Saturday. Every Saturday Baran helps his uncle in the shop. Today the shop is closed. Baran and his uncle are fishing at the lake. Baran doesn’t like fish, but he likes the quiet lake.” Baran şu anda nerede, normalde nerede olurdu?",
+   "adimlar": [
+    "Every Saturday → alışkanlık: dükkânda yardım eder.",
+    "Today the shop is closed → düzen bozuldu.",
+    "Are fishing → şu anda süren iş: gölde balık tutuyorlar."
+   ],
+   "sonuc": "Şu anda gölde. Normalde cumartesileri dükkânda olurdu."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I am going to school every day.” (Türkçedeki “her gün gidiyorum”dan çeviri)",
+   "dogru": "I go to school every day. Her gün yinelenen iş geniş zamanla söylenir."
+  },
+  {
+   "yanlis": "“Look! The dog runs.”",
+   "dogru": "Look! The dog is running. Gösterdiğimiz iş şu anda sürüyor."
+  },
+  {
+   "yanlis": "“I am wanting water.” / “I am liking this.”",
+   "dogru": "I want water. / I like this. Duygu ve düşünce eylemleri -ing almaz."
+  },
+  {
+   "yanlis": "“Are you play chess every day?”",
+   "dogru": "Do you play chess every day? İki zamanı karıştırma: are ile -ing, do ile yalın eylem."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki eşyanın adı hangisi?",
+   "sec": [
+    "tent",
+    "lake",
+    "map",
+    "torch"
+   ],
+   "a": "Tent çadır demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛺"
+   }
+  },
+  {
+   "s": "“Right now” ne demektir?",
+   "sec": [
+    "tam şu anda",
+    "her hafta sonu",
+    "sağ tarafta",
+    "hiçbir zaman"
+   ],
+   "a": "Right now konuştuğumuz anı vurgular."
+  },
+  {
+   "s": "She ___ her bike every weekend.",
+   "sec": [
+    "rides",
+    "is riding",
+    "ride",
+    "riding"
+   ],
+   "a": "Every weekend alışkanlık gösterir: geniş zaman, she ile rides."
+  },
+  {
+   "s": "Look! It ___.",
+   "sec": [
+    "is raining",
+    "rains",
+    "rain",
+    "raining"
+   ],
+   "a": "Look! şu anı gösterir: is raining.",
+   "r": {
+    "tur": "emoji",
+    "m": "👉🌧️"
+   }
+  },
+  {
+   "s": "“Torch” hangi işe yarar?",
+   "sec": [
+    "Karanlıkta ışık verir",
+    "Yemek pişirir",
+    "Yolu haritada gösterir",
+    "Uyurken sıcak tutar"
+   ],
+   "a": "Torch el feneridir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔦🌑"
+   }
+  },
+  {
+   "s": "I usually ___ at home on rainy days.",
+   "sec": [
+    "stay",
+    "am staying",
+    "stays",
+    "staying"
+   ],
+   "a": "Usually alışkanlık bildirir; I ile yalın eylem."
+  },
+  {
+   "s": "Hangi söz **alışkanlık** gösterir?",
+   "sec": [
+    "every weekend",
+    "right now",
+    "at the moment",
+    "Look!"
+   ],
+   "a": "Every weekend her hafta sonu demektir."
+  },
+  {
+   "s": "Dad ___ fish at the moment.",
+   "sec": [
+    "is cooking",
+    "cooks",
+    "cook",
+    "are cooking"
+   ],
+   "a": "At the moment şu anda demektir: is cooking."
+  },
+  {
+   "s": "Oku:\n“Elif usually reads in her room in the evening. This evening she is at a camp. She is sitting by the campfire and telling a story.”\nElif şu anda ne yapıyor?",
+   "sec": [
+    "Hikâye anlatıyor",
+    "Odasında kitap okuyor",
+    "Çadırda uyuyor",
+    "Ateş için odun topluyor"
+   ],
+   "a": "Kitap okumak alışkanlığı. Şu anda “telling a story”.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: ___\nB: I usually go fishing with my grandpa.",
+   "sec": [
+    "What do you do on Sundays?",
+    "What are you doing now?",
+    "Where is your grandpa?",
+    "What is your grandpa doing?"
+   ],
+   "a": "Cevap usually ile bir alışkanlık anlatıyor, soru da geniş zaman olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yanlış vardır?",
+   "sec": [
+    "Kerem is play chess every day.",
+    "Kerem plays chess every day.",
+    "Kerem is playing chess now.",
+    "Kerem doesn’t play chess every day."
+   ],
+   "a": "“is play” olmaz. Every day için geniş zaman gerekir: Kerem plays chess every day.",
+   "zor": true
+  },
+  {
+   "s": "Sözcükleri sırala: is / now / Umut / the / map / reading / .",
+   "sec": [
+    "Umut is reading the map now.",
+    "Umut reading is the map now.",
+    "Now is Umut the map reading.",
+    "Umut is the map reading now."
+   ],
+   "a": "Kişi + is + reading + neyi + now.",
+   "zor": true
+  },
+  {
+   "s": "“Sleeping bag” ne demektir?",
+   "sec": [
+    "uyku tulumu",
+    "yatak odası",
+    "okul çantası",
+    "yastık kılıfı"
+   ],
+   "a": "Kampta içinde uyunan tulumdur."
+  },
+  {
+   "s": "I ___ some water, please. I’m thirsty.",
+   "sec": [
+    "want",
+    "am wanting",
+    "wants",
+    "wanting"
+   ],
+   "a": "Want istek eylemidir, -ing almaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥵💧"
+   }
+  },
+  {
+   "s": "What ___ you usually ___ on Saturdays?",
+   "sec": [
+    "do / do",
+    "are / doing",
+    "do / doing",
+    "does / do"
+   ],
+   "a": "Usually alışkanlığı sorar: What do you usually do?"
+  },
+  {
+   "s": "Nehir isn’t at home this week. She ___ with her grandparents.",
+   "sec": [
+    "is staying",
+    "stay",
+    "staying",
+    "are staying"
+   ],
+   "a": "Bu haftaya özel geçici durum: is staying."
+  },
+  {
+   "s": "“Her ilkbahar doğa yürüyüşü yaparız.” cümlesinin İngilizcesi hangisi?",
+   "sec": [
+    "We hike every spring.",
+    "We are hiking every spring.",
+    "We hikes every spring.",
+    "We hiking every spring."
+   ],
+   "a": "Her ilkbahar yinelenir, we ile yalın eylem."
+  },
+  {
+   "s": "“Are they fishing?” sorusuna hangi kısa cevap uyar?",
+   "sec": [
+    "No, they aren’t.",
+    "No, they don’t.",
+    "No, they isn’t.",
+    "No, they fishing."
+   ],
+   "a": "Are ile soruldu, aren’t ile cevaplanır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎣🏞️❓"
+   }
+  },
+  {
+   "s": "“Do they go fishing every week?” sorusuna hangi kısa cevap uyar?",
+   "sec": [
+    "Yes, they do.",
+    "Yes, they are.",
+    "Yes, they go.",
+    "Yes, they does."
+   ],
+   "a": "Do ile soruldu, do ile cevaplanır."
+  },
+  {
+   "s": "Ali usually wears a uniform, but today he ___ a T-shirt.",
+   "sec": [
+    "is wearing",
+    "wearing",
+    "wear",
+    "are wearing"
+   ],
+   "a": "But today alışkanlığın bozulduğunu gösterir: is wearing.",
+   "r": {
+    "tur": "emoji",
+    "m": "👕😀"
+   }
+  },
+  {
+   "s": "Tabloya bak.\nAzra: usually → takes the bus; today → is walking\nBaran: usually → walks; today → is walking\nEce: usually → walks; today → is taking the bus\nBugün **her zamanki gibi** davranan kim?",
+   "sec": [
+    "Baran",
+    "Azra",
+    "Ece",
+    "Azra ile Ece"
+   ],
+   "a": "Baran hem genellikle yürür hem de bugün yürüyor.",
+   "zor": true
+  },
+  {
+   "s": "Oku:\n“My name is Derya. I usually live in Ankara, but this month we are living in a small house near a forest because my mum is working there. I miss my friends, but I love the birds.”\nDerya hakkında hangisi söylenebilir?",
+   "sec": [
+    "Orman yakınında geçici olarak yaşıyor.",
+    "Ankara’ya hiç gitmemiş.",
+    "Her yıl ormanda yaşar.",
+    "Annesi şu sıralar Ankara’da çalışıyor."
+   ],
+   "a": "This month ve are living geçici durumu gösterir. Annesi de ormanın yakınında çalışıyor.",
+   "zor": true
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Mum ___ tea every morning, but now she ___ coffee.”",
+   "sec": [
+    "drinks / is drinking",
+    "is drinking / drinks",
+    "drink / is drinking",
+    "drinks / drinking"
+   ],
+   "a": "Every morning alışkanlık, now ise şu an.",
+   "zor": true
+  },
+  {
+   "s": "Hangi iki cümle **doğrudur**?\nI. I understand this word now.\nII. I am knowing your brother.\nIII. He is climbing a tree right now.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "Know -ing almaz: I know your brother.",
+   "zor": true
+  },
+  {
+   "s": "“Forest” hangi resimle eşleşir?",
+   "sec": [
+    "🌲🌳🌲",
+    "🏜️🌵",
+    "🏙️🚗",
+    "🌊🐟"
+   ],
+   "a": "Forest orman demektir."
+  },
+  {
+   "s": "“Have a picnic” ne demektir?",
+   "sec": [
+    "piknik yapmak",
+    "sepet almak",
+    "parka gitmek",
+    "ateş yakmak"
+   ],
+   "a": "We often have a picnic: Sık sık piknik yaparız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺🥪🌳"
+   }
+  },
+  {
+   "s": "My brother ___ spiders. He’s afraid of them.",
+   "sec": [
+    "doesn’t like",
+    "isn’t liking",
+    "don’t like",
+    "not likes"
+   ],
+   "a": "Like -ing almaz; he ile doesn’t like.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕷️😨"
+   }
+  },
+  {
+   "s": "Grandpa is sleeping now, ___?",
+   "sec": [
+    "isn’t he",
+    "doesn’t he",
+    "aren’t he",
+    "isn’t she"
+   ],
+   "a": "Cümlede is var ve olumlu: isn’t he?"
+  },
+  {
+   "s": "You go camping every summer, ___?",
+   "sec": [
+    "don’t you",
+    "aren’t you",
+    "doesn’t you",
+    "isn’t it"
+   ],
+   "a": "Go geniş zaman, yardımcısı do: don’t you?"
+  },
+  {
+   "s": "Genellikle cumartesileri dışarı çıkarsınız ama bugün yağmur var. “Bugün evde kalıyoruz.” nasıl dersin?",
+   "sec": [
+    "Today we are staying at home.",
+    "We stay at home every day.",
+    "Today we staying at home.",
+    "We never stay at home."
+   ],
+   "a": "Bugüne özel, geçici durum: are staying."
+  },
+  {
+   "s": "Arkadaşın telefonda “What are you doing?” diye sordu. Hangi cevap uygundur?",
+   "sec": [
+    "I’m looking for my tent.",
+    "I go camping every summer.",
+    "I usually play chess.",
+    "I like tents."
+   ],
+   "a": "Soru şu anı soruyor, cevap da şu anı anlatmalı."
+  },
+  {
+   "s": "Hangi boşluğa **usually** gelir?",
+   "sec": [
+    "She ___ walks to school.",
+    "Look! She is walking ___.",
+    "She is walking right now, ___?",
+    "She is walking ___ the moment."
+   ],
+   "a": "Usually alışkanlıkla ve asıl eylemden önce kullanılır."
+  },
+  {
+   "s": "Oku:\n“Hi Grandma! Today is Monday and we are at the camp. It is raining, so we are playing games in the tent. The camp cook makes pancakes every Tuesday. I can’t wait! Ali”\nAli ile arkadaşları neden çadırda oynuyor?",
+   "sec": [
+    "Yağmur yağdığı için",
+    "Krep yedikleri için",
+    "Uyku saati geldiği için",
+    "Haritayı kaybettikleri için"
+   ],
+   "a": "“It is raining, so ...” So “bu yüzden” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte Ece’nin genellikle bir hafta sonunda işlere ayırdığı saatler var. Bu hafta sonu Ece kampta ve hiç televizyon izlemiyor. Hangisi doğrudur?",
+   "sec": [
+    "She usually watches TV, but she isn’t watching it this weekend.",
+    "She never watches TV at weekends, but she usually reads books.",
+    "She usually reads for four hours at weekends.",
+    "She is watching TV at the camp this weekend."
+   ],
+   "a": "Grafikte televizyon 4, okuma 2 saat. Bu hafta sonu ise izlemiyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ece’s usual weekend (hours)",
+    "veri": [
+     [
+      "TV",
+      4
+     ],
+     [
+      "reading",
+      2
+     ],
+     [
+      "sport",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sırala:\n(1) No, I’m not. I’m having breakfast.\n(2) Do you always have breakfast at ten?\n(3) Hi, Ali! Are you sleeping?\n(4) Only on Sundays!",
+   "sec": [
+    "3 - 1 - 2 - 4",
+    "3 - 2 - 1 - 4",
+    "2 - 4 - 1 - 3",
+    "1 - 3 - 4 - 2"
+   ],
+   "a": "Are you? sorusuna I’m not, Do you always? sorusuna Only on Sundays cevap olur.",
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci “Look! The birds flies over the lake.” yazdı. Doğrusu hangisi?",
+   "sec": [
+    "Look! The birds are flying over the lake.",
+    "Look! The birds is flying over the lake.",
+    "Look! The birds flying over the lake.",
+    "Look! The bird fly over the lake."
+   ],
+   "a": "Look! şu an, birds çoğul: are flying.",
+   "zor": true
+  },
+  {
+   "s": "“Lake” hangisidir?",
+   "sec": [
+    "göl",
+    "orman",
+    "dağ",
+    "ateş"
+   ],
+   "a": "By the lake gölün kıyısında demektir."
+  },
+  {
+   "s": "Ormanda yolunuzu bulmak istiyorsunuz. Boşluğa ne gelir?\nWe are looking at the ___.",
+   "sec": [
+    "map",
+    "tent",
+    "sleeping bag",
+    "campfire"
+   ],
+   "a": "Map haritadır, yol bulmaya yarar."
+  },
+  {
+   "s": "“Her hafta sonu” hangisi?",
+   "sec": [
+    "every weekend",
+    "this weekend",
+    "every week",
+    "at the moment"
+   ],
+   "a": "This weekend yalnız bu hafta sonudur."
+  },
+  {
+   "s": "Hangi eylem şimdiki zamanda -ing **almaz**?",
+   "sec": [
+    "know",
+    "run",
+    "cook",
+    "read"
+   ],
+   "a": "Know (bilmek) bir düşünce eylemidir."
+  },
+  {
+   "s": "“Ne yaparsın?” ve “Ne yapıyorsun?” sorularının İngilizcesi sırayla hangisi?",
+   "sec": [
+    "What do you do? – What are you doing?",
+    "What are you doing? – What do you do?",
+    "What you do? – What you doing?",
+    "What do you doing? – What are you do?"
+   ],
+   "a": "Birincisi alışkanlığı, ikincisi şu anı sorar."
+  },
+  {
+   "s": "They ___ TV in the evening. They don’t have a TV.",
+   "sec": [
+    "don’t watch",
+    "aren’t watch",
+    "doesn’t watch",
+    "not watching"
+   ],
+   "a": "They ile geniş zaman olumsuzu: don’t watch."
+  },
+  {
+   "s": "Saat 23.00. Resme göre hangisi uygundur?",
+   "sec": [
+    "The children are sleeping.",
+    "The children are having lunch.",
+    "The children are at school.",
+    "The children are hiking."
+   ],
+   "a": "Gece on birde çadırdaki çocuklar uyuyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙⛺💤"
+   }
+  },
+  {
+   "s": "“He is camping this weekend.” cümlesi ne anlatır?",
+   "sec": [
+    "Bu hafta sonuna özel bir işi",
+    "Her hafta sonu yaptığı bir işi",
+    "Kamp yapmayı sevmediğini",
+    "Hiç kamp yapmadığını"
+   ],
+   "a": "This weekend tek bir hafta sonudur. Cümle alışkanlık anlatmaz."
+  },
+  {
+   "s": "Oku:\n“Every summer my family goes to the same lake. My dad always puts up the tent and my mum always makes the fire. This summer is different: my sister and I are putting up the tent and my parents are watching us!”\nBu yaz değişen nedir?",
+   "sec": [
+    "Çadırı çocukların kurması",
+    "Başka bir göle gitmeleri",
+    "Hiç çadır kurulmaması",
+    "Babanın çadırı tek başına kurması"
+   ],
+   "a": "Çadırı her zaman baba kurar; bu yaz iki kardeş kuruyor. Put up the tent çadır kurmaktır.",
+   "zor": true
+  },
+  {
+   "s": "Dört çocuktan biri şu anda yaptığı işi söylüyor, ötekiler alışkanlığını. Şu anı anlatan hangisi?",
+   "sec": [
+    "“I’m looking for my torch.”",
+    "“I hike on Sundays.”",
+    "“I go fishing with Dad.”",
+    "“I sleep in a tent every summer.”"
+   ],
+   "a": "Am looking for şimdiki zamandır. Ötekiler geniş zaman.",
+   "zor": true
+  },
+  {
+   "s": "İpuçları:\nAli always has tea at five.\nIt’s five o’clock now.\nAli is hiking in the forest and his tea is at home.\nHangi sonuç doğrudur?",
+   "sec": [
+    "Ali isn’t having his tea at home now.",
+    "Ali never has tea at five o’clock.",
+    "Ali is having his tea at home now.",
+    "Ali hikes at five o’clock every day."
+   ],
+   "a": "Her zaman beşte çay içer ama şu anda ormanda yürüyor.",
+   "zor": true
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Umut ___ football every Friday. Today is Friday, but he ___ because his foot hurts.”",
+   "sec": [
+    "plays / isn’t playing",
+    "is playing / doesn’t playing",
+    "plays / isn’t play",
+    "play / isn’t playing"
+   ],
+   "a": "Every Friday geniş zaman; bugünkü özel durum isn’t playing.",
+   "zor": true
+  }
+ ]
+}

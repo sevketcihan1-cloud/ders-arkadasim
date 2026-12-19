@@ -8,6 +8,7 @@
     return h1.toString(36) + (h2 % 46656).toString(36);
   };
   window.TESTLERE_BOL = function (sorular) {
+    if (!sorular.length) return []; // testi olmayan konu (Rehberlik)
     var n = Math.max(1, Math.round(sorular.length / 12)), boy = Math.ceil(sorular.length / n), l = [];
     for (var i = 0; i < n; i++) l.push(sorular.slice(i * boy, (i + 1) * boy));
     return l;

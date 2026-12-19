@@ -1,0 +1,10 @@
+.kel-kart{background:var(--kagit);border:2px solid var(--cizgi);border-radius:22px;padding:26px 18px;text-align:center;display:grid;gap:8px;min-height:310px;align-content:center;width:100%;font:inherit;color:inherit;cursor:pointer}
+.kel-kart .kel-resim{font-size:64px;line-height:1.15}
+.kel-kart .kel-en{font:800 clamp(28px,8vw,40px)/1.15 var(--baslik);color:var(--ders);overflow-wrap:anywhere}
+.kel-kart .kel-tr{font-size:1.25rem;font-weight:800}
+.kel-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin:10px 0}
+.kel-satir{display:flex;gap:10px;align-items:center;background:var(--kagit);border:1px solid var(--cizgi);border-radius:14px;padding:8px 12px;min-width:0}
+.kel-satir .r{font-size:26px}.kel-satir b{display:block;overflow-wrap:anywhere}.kel-satir .d{margin-left:auto}
+.kel-yaz{font:800 1.4rem/1.2 var(--govde);width:100%;max-width:340px;padding:12px 14px;border-radius:14px;border:2px solid var(--cizgi);background:var(--kagit);color:var(--murekkep)}
+.kel-yaz:focus{outline:3px solid var(--ders);outline-offset:1px}
+.kel-ses{font:inherit;font-size:20px;min-width:44px;min-height:44px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kagit2);cursor:pointer}

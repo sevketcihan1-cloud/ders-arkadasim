@@ -1,0 +1,1068 @@
+{
+ "id": "5ing-06",
+ "ad": "Subjects and Timetable (Dersler ve Ders Programı)",
+ "simge": "📅",
+ "ozet": "Ders adlarını öğrenir, ders programını okur ve hangi gün hangi dersin olduğunu sorup söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yarın çantana hangi kitapları koyacaksın? Bunu bilmek için **ders programına** bakarsın. Bu konuda programını İngilizce okuyacak ve arkadaşınınkini soracaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "➗ 🔬 🌍 🎨 🎵 ⚽ 💻"
+   },
+   "alt": "Ders simgeleri: matematik, fen, sosyal bilgiler, resim, müzik, beden eğitimi, bilgisayar"
+  },
+  {
+   "t": "baslik",
+   "m": "have ile ders söylemek"
+  },
+  {
+   "t": "p",
+   "m": "Ders programını anlatırken **have** kullanırız: We **have** science on Monday. (Pazartesi fen dersimiz var.) He ve she ile have, **has** olur: She **has** art on Friday. (Onun cuma günü resmi var.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "I / you / we / they",
+    "he / she"
+   ],
+   "sat": [
+    [
+     "+",
+     "We have maths today. (Bugün matematiğimiz var.)",
+     "He has maths today. (Onun bugün matematiği var.)"
+    ],
+    [
+     "−",
+     "We don't have maths today. (Bugün matematiğimiz yok.)",
+     "He doesn't have maths today. (Onun bugün matematiği yok.)"
+    ],
+    [
+     "?",
+     "Do you have maths today? (Bugün matematiğin var mı?)",
+     "Does he have maths today? (Onun bugün matematiği var mı?)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Gün ve sıra söylemek"
+  },
+  {
+   "t": "p",
+   "m": "Günlerin önüne **on** gelir ve gün adı büyük harfle başlar: on Wednesday. Dersin önünde the olmaz: We have music. (Müziğimiz var.) Sırayı **before** (önce) ve **after** (sonra) ile söyleriz: Maths is before art. (Matematik resimden önce.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Monday",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "sat": [
+    [
+     "1",
+     "maths",
+     "science",
+     "Turkish"
+    ],
+    [
+     "2",
+     "English",
+     "maths",
+     "art"
+    ],
+    [
+     "3",
+     "PE",
+     "music",
+     "science"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Tabloyu okuyalım: On Monday we have PE after English. (Pazartesi İngilizceden sonra beden eğitimimiz var.) We don't have music on Wednesday. (Çarşamba müziğimiz yok.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Umut: When do you have science? (Fen dersin ne zaman?)\nElif: On Tuesday and Wednesday. (Salı ve çarşamba.)\nUmut: What's your favourite subject? (En sevdiğin ders ne?)\nElif: Science! And I like PE, too. (Fen! Beden eğitimini de severim.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "When do you have art?",
+     "Programda günü bul",
+     "On Wednesday."
+    ]
+   },
+   "alt": "Program sorusunu cevaplamanın üç adımı"
+  },
+  {
+   "t": "ipucu",
+   "m": "Her hafta tekrarlanan dersler için güne -s ekleyebilirsin: on Monday**s** = pazartesileri."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "📖",
+   "en": "subject",
+   "tr": "ders (konu alanı)",
+   "c": "My favourite subject is art.",
+   "ct": "En sevdiğim ders resim."
+  },
+  {
+   "s": "📅",
+   "en": "timetable",
+   "tr": "ders programı",
+   "c": "The timetable is on the wall.",
+   "ct": "Ders programı duvarda."
+  },
+  {
+   "s": "➗",
+   "en": "maths",
+   "tr": "matematik",
+   "c": "We have maths on Monday.",
+   "ct": "Pazartesi matematiğimiz var."
+  },
+  {
+   "s": "🔬",
+   "en": "science",
+   "tr": "fen bilimleri",
+   "c": "Science is after the break.",
+   "ct": "Fen dersi teneffüsten sonra."
+  },
+  {
+   "s": "🌍",
+   "en": "social studies",
+   "tr": "sosyal bilgiler",
+   "c": "We learn about old cities in social studies.",
+   "ct": "Sosyal bilgilerde eski şehirleri öğreniriz."
+  },
+  {
+   "s": "⚽",
+   "en": "PE",
+   "tr": "beden eğitimi",
+   "c": "We wear trainers for PE.",
+   "ct": "Beden eğitimi için spor ayakkabı giyeriz."
+  },
+  {
+   "s": "💻",
+   "en": "computer science",
+   "tr": "bilgisayar bilimi",
+   "c": "Do you have computer science on Friday?",
+   "ct": "Cuma günü bilgisayar dersin var mı?"
+  },
+  {
+   "s": "🎨",
+   "en": "art",
+   "tr": "resim dersi",
+   "c": "Bring your paints for the art lesson.",
+   "ct": "Resim dersi için boyalarını getir."
+  },
+  {
+   "s": "🥪",
+   "en": "break",
+   "tr": "teneffüs",
+   "c": "I eat an apple at break.",
+   "ct": "Teneffüste elma yerim."
+  },
+  {
+   "s": "📝",
+   "en": "homework",
+   "tr": "ev ödevi",
+   "c": "Our homework is easy today.",
+   "ct": "Bugün ev ödevimiz kolay."
+  },
+  {
+   "s": "💯",
+   "en": "exam",
+   "tr": "sınav",
+   "c": "We have a maths exam on Friday.",
+   "ct": "Cuma günü matematik sınavımız var."
+  },
+  {
+   "s": "⭐",
+   "en": "favourite",
+   "tr": "en sevilen",
+   "c": "What is your favourite day?",
+   "ct": "En sevdiğin gün hangisi?"
+  },
+  {
+   "s": "🧠",
+   "en": "difficult",
+   "tr": "zor",
+   "c": "Is science difficult for you?",
+   "ct": "Fen dersi sana zor geliyor mu?"
+  },
+  {
+   "s": "⏮️",
+   "en": "before",
+   "tr": "önce",
+   "c": "We have music before PE.",
+   "ct": "Beden eğitiminden önce müziğimiz var."
+  },
+  {
+   "s": "⏭️",
+   "en": "after",
+   "tr": "sonra",
+   "c": "Art is after English.",
+   "ct": "Resim, İngilizceden sonra."
+  },
+  {
+   "s": "3️⃣",
+   "en": "Wednesday",
+   "tr": "çarşamba",
+   "c": "Our club meets on Wednesday.",
+   "ct": "Kulübümüz çarşamba günü toplanır."
+  },
+  {
+   "s": "4️⃣",
+   "en": "Thursday",
+   "tr": "perşembe",
+   "c": "She has art on Thursday.",
+   "ct": "Onun perşembe günü resmi var."
+  },
+  {
+   "s": "🏖️",
+   "en": "weekend",
+   "tr": "hafta sonu",
+   "c": "We don't have lessons at the weekend.",
+   "ct": "Hafta sonu dersimiz yok."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Program tablosunda iki parmak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir parmağını **güne**, öbürünü **derse** koy. Parmakların buluştuğu kutu, cümlenin sana ne söyleyeceğini gösterir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Thursday",
+      "Friday"
+     ],
+     "sat": [
+      [
+       "1",
+       "social studies",
+       "maths"
+      ],
+      [
+       "2",
+       "art",
+       "computer science"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Cümlenin parçaları hep aynı sırada gelir: kişi, have / has, ders, gün."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "biz",
+        "parca": [
+         {
+          "m": "We",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "have",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "art",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "on Thursday",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "o",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "has",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "maths",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "on Friday",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "We have art on Thursday ve She has maths on Friday cümlelerinin dört parçası"
+    },
+    {
+     "t": "p",
+     "m": "Soruda do ya da does en başa gelir ve **has yeniden have olur**: Does she **have** maths on Friday? (Onun cuma günü matematiği var mı?)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Aradığın ders o günün altında yoksa olumsuz cümle kur: We don't have music on Thursday. (Perşembe müziğimiz yok.)"
+    }
+   ],
+   "soru": {
+    "s": "Programda cuma, ikinci kutuda computer science yazıyor. Hangi cümle doğrudur?",
+    "sec": [
+     "Computer science is after maths.",
+     "Computer science is before maths.",
+     "Computer science is on Thursday."
+    ],
+    "a": "Cuma günü birinci ders maths, ikinci ders computer science."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Baran çantasını hazırlıyor",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Salı akşamı. Baran’ın ablası Azra ona çantasını hazırlarken yardım ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Azra: What do you have tomorrow? (Yarın hangi derslerin var?)\nBaran: It's Wednesday. I have science, art and PE. (Çarşamba. Fen, resim ve beden eğitimim var.)\nAzra: Do you have any homework? (Hiç ödevin var mı?)\nBaran: Yes, for science. It isn't difficult. (Evet, fenden. Zor değil.)"
+    },
+    {
+     "t": "p",
+     "m": "Azra listeyi sayıyor: “Your science book, your paints and your trainers.” (Fen kitabın, boyaların ve spor ayakkabın.) Baran: “PE is my favourite. I can't forget my trainers!” (En sevdiğim beden eğitimi. Spor ayakkabımı unutamam!)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Bu akşam çantanı hazırlarken her kitap için bir cümle söyle: I have … tomorrow."
+    }
+   ],
+   "soru": {
+    "s": "Baran boyalarını hangi ders için götürüyor?",
+    "sec": [
+     "art",
+     "science",
+     "PE"
+    ],
+    "a": "Boyalar (paints) resim dersinde kullanılır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Dersim var” cümlesini çevirmek",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Bugün matematiğ**im** **var**.” deriz: ek kişiyi, “var” da varlığı gösterir. İngilizcede bu iki işi **I have** birlikte yapar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Cuma günü resm**im var**.",
+       "**I have** art **on** Friday."
+      ],
+      [
+       "Cuma günü resm**imiz yok**.",
+       "**We don't have** art **on** Friday."
+      ],
+      [
+       "Elif’in resm**i var**.",
+       "Elif **has** art."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede gün çoğu zaman başta durur. İngilizcede hem başta hem sonda olabilir: On Friday I have art. / I have art on Friday. Ama araya girmez: “I have on Friday art.” denmez."
+    },
+    {
+     "t": "ipucu",
+     "m": "Salı ile perşembeyi karıştırma: **T**uesday ve **Th**ursday ikisi de T ile başlar. **Th** ile başlayan haftada daha sonra gelir: perşembe."
+    }
+   ],
+   "soru": {
+    "s": "“Salı günü fenimiz var.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "We have science on Tuesday.",
+     "We have on Tuesday science.",
+     "We have science on Thursday."
+    ],
+    "a": "Salı Tuesday’dir ve have ile dersin arasına gün girmez."
+   }
+  }
+ ],
+ "derin": [
+  "“Maths is my favourite subject.” cümlesinde neden **are** değil **is** var? Maths sonunda -s taşır ama çoğul değildir, tek bir dersin adıdır. Aynı durum social studies için de geçerlidir: Social studies **is** interesting. Yani sonunda -s gördüğün her sözcüğü çoğul sanma.",
+  "Ders adlarının yazımında küçük bir sır var. Maths, science, art küçük harfle yazılır. **English** ve **Turkish** ise dil adı oldukları için hep büyük harfle başlar. **PE** de büyüktür, çünkü iki sözcüğün baş harfleridir: physical education.",
+  "“Have” sözcüğü pek çok yerde karşına çıkar. Have lunch (öğle yemeği yemek), have a break (mola vermek), have an exam (sınavı olmak) gibi kalıplarda anlamı yanındaki sözcüğe göre değişir. Bu yüzden have’i tek başına değil, yanındaki sözle birlikte öğrenmek daha kolaydır.",
+  "Before ve after aynı bilgiyi iki yönden anlatabilir. “Maths is before art.” ile “Art is after maths.” aynı sırayı gösterir. Bir programı okurken cümleyi ters çevirip denemek iyi bir kontroldür. Anlam değişmiyorsa sırayı doğru anlamışsın demektir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Nehir’in perşembe günü müziği var.” cümlesini İngilizce kuralım.",
+   "adimlar": [
+    "Nehir tek kişi (she): has kullanılır.",
+    "Dersin önüne the gelmez: music.",
+    "Perşembe günü: on Thursday."
+   ],
+   "sonuc": "Nehir has music on Thursday."
+  },
+  {
+   "soru": "Şu soruyu düzeltelim: “Does Kerem has PE in Friday?”",
+   "adimlar": [
+    "Does varsa has, have olur: Does Kerem have PE …",
+    "Günün önüne in değil on gelir: on Friday.",
+    "Parçaları birleştirelim."
+   ],
+   "sonuc": "Does Kerem have PE on Friday? (Kerem’in cuma günü beden eğitimi var mı?)"
+  },
+  {
+   "soru": "Cevabı verilen soruyu bulalım:\nA: ____\nB: On Wednesday and Friday.",
+   "adimlar": [
+    "Cevap gün söylüyor, soru when ile başlar.",
+    "“Sen” için do kullanılır: When do you have …",
+    "Bir ders adı ekleriz."
+   ],
+   "sonuc": "When do you have science? gibi bir soru uyar. (Fen dersin ne zaman?)"
+  },
+  {
+   "soru": "Metni oku: “On Monday we have four lessons. English is the first lesson. Maths is after English. PE is the last lesson. Science is before PE.” Pazartesi programını sıralayalım.",
+   "adimlar": [
+    "first = ilk: 1. English.",
+    "Maths is after English: 2. maths.",
+    "last = son: 4. PE.",
+    "Science is before PE: 3. science."
+   ],
+   "sonuc": "English – maths – science – PE"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“She have art on Friday.”",
+   "dogru": "He ve she ile have, **has** olur: She **has** art on Friday."
+  },
+  {
+   "yanlis": "“Does he has maths?”",
+   "dogru": "Does geldiğinde has yeniden **have** olur: Does he **have** maths?"
+  },
+  {
+   "yanlis": "“We have maths in Monday.”",
+   "dogru": "Günlerden önce **on** gelir: We have maths **on** Monday."
+  },
+  {
+   "yanlis": "“Tuesday” ile “Thursday” günlerini karıştırmak",
+   "dogru": "Tuesday **salı**, Thursday **perşembe**dir. Th ile başlayan perşembedir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki işaretler hangi dersi anlatır?",
+   "sec": [
+    "maths",
+    "art",
+    "music",
+    "PE"
+   ],
+   "a": "Toplama, çıkarma ve bölme işaretleri matematiği gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "➕ ➖ ➗"
+   }
+  },
+  {
+   "s": "“Timetable” sözcüğünün Türkçesi hangisidir?",
+   "sec": [
+    "ders programı",
+    "ev ödevi",
+    "teneffüs",
+    "sınav"
+   ],
+   "a": "Timetable derslerin gününü ve sırasını gösterir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ science today.”",
+   "sec": [
+    "have",
+    "has",
+    "having",
+    "is"
+   ],
+   "a": "We ile have kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔬"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We have English ____ Monday.”",
+   "sec": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "a": "Günlerden önce on gelir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Kerem ____ music on Friday.”",
+   "sec": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "a": "Kerem tek kişidir (he): has.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎵"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ you have art today?”",
+   "sec": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "a": "You ile have sorusu Do ile başlar."
+  },
+  {
+   "s": "“Thursday” hangi gündür?",
+   "sec": [
+    "perşembe",
+    "salı",
+    "çarşamba",
+    "cuma"
+   ],
+   "a": "Thursday perşembe, Tuesday salıdır."
+  },
+  {
+   "s": "Koşulan ve top oynanan ders hangisidir?",
+   "sec": [
+    "PE",
+    "maths",
+    "art",
+    "music"
+   ],
+   "a": "PE beden eğitimi dersidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👟 ⚽"
+   }
+  },
+  {
+   "s": "Metni oku: “My name is Nehir. My favourite day is Wednesday. I have art and music on Wednesday. I don't have maths.”\nNehir’in çarşamba günü hangi dersi yok?",
+   "sec": [
+    "maths",
+    "art",
+    "music",
+    "art and music"
+   ],
+   "a": "I don't have maths: matematiğim yok.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğru yazılmıştır?",
+   "sec": [
+    "She doesn't have PE today.",
+    "She don't have PE today.",
+    "She doesn't has PE today.",
+    "She isn't have PE today."
+   ],
+   "a": "She ile doesn't gelir, ardından have yalın kalır.",
+   "zor": true
+  },
+  {
+   "s": "Programı oku:\nTuesday: 1 Turkish, 2 maths, 3 science, 4 art\nHangi cümle programa uyar?",
+   "sec": [
+    "Maths is before science.",
+    "Art is before maths.",
+    "Turkish is after science.",
+    "Science is after art."
+   ],
+   "a": "Maths ikinci, science üçüncü ders.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. On Friday.\nII. When do you have PE?\nIII. Great! We have PE on Friday, too.",
+   "sec": [
+    "II – I – III",
+    "I – II – III",
+    "II – III – I",
+    "III – I – II"
+   ],
+   "a": "Soru, gün cevabı, ardından “bizim de” yorumu gelir.",
+   "zor": true
+  },
+  {
+   "s": "“Homework” ne demektir?",
+   "sec": [
+    "ev ödevi",
+    "ev işi",
+    "okul binası",
+    "ders kitabı"
+   ],
+   "a": "Homework, öğretmenin evde yapılmak üzere verdiği ödevdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 📝"
+   }
+  },
+  {
+   "s": "Hangisi bir ders adı **değildir**?",
+   "sec": [
+    "break",
+    "science",
+    "social studies",
+    "maths"
+   ],
+   "a": "Break teneffüstür, ders arasıdır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Today is Tuesday. Tomorrow is ____.”",
+   "sec": [
+    "Wednesday",
+    "Thursday",
+    "Monday",
+    "Friday"
+   ],
+   "a": "Salıdan sonraki gün çarşambadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Does Elif have art today?\nB: Yes, she ____.",
+   "sec": [
+    "does",
+    "has",
+    "do",
+    "is"
+   ],
+   "a": "Does ile sorulan soruya does ile kısa cevap verilir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ do you have computer science?\nB: On Thursday.",
+   "sec": [
+    "When",
+    "Who",
+    "Where",
+    "How many"
+   ],
+   "a": "Cevap gün söylüyor, soru when ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "💻"
+   }
+  },
+  {
+   "s": "“We don't have school at the weekend.” cümlesine göre hangi gün okul yoktur?",
+   "sec": [
+    "Sunday",
+    "Monday",
+    "Wednesday",
+    "Friday"
+   ],
+   "a": "Weekend hafta sonudur: Saturday ve Sunday."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: What is your ____ subject?\nB: Science! I love it.",
+   "sec": [
+    "favourite",
+    "difficult",
+    "boring",
+    "late"
+   ],
+   "a": "Çok sevilen ders söyleniyor: favourite."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: maths / have / we / Friday / don't / on",
+   "sec": [
+    "We don't have maths on Friday.",
+    "We have don't maths on Friday.",
+    "We don't have on Friday maths.",
+    "On Friday don't maths we have."
+   ],
+   "a": "Kişi + don't have + ders + gün sırası kurulur."
+  },
+  {
+   "s": "Öğrenci “My sister have a maths exam on Tuesday.” yazdı.\nHangi düzeltme gerekir?",
+   "sec": [
+    "have → has",
+    "on → in",
+    "a → an",
+    "My → Me"
+   ],
+   "a": "My sister tek kişidir (she): has.",
+   "zor": true
+  },
+  {
+   "s": "Programı oku:\nMonday: maths, English, PE\nThursday: art, science, maths\nHangi ders iki günde de var?",
+   "sec": [
+    "maths",
+    "art",
+    "English",
+    "science"
+   ],
+   "a": "Maths hem Monday hem Thursday satırında yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, öğrencilerin en sevdiği dersleri gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "PE is the favourite of ten students.",
+    "Art is the favourite of ten students.",
+    "Maths is the favourite of six students.",
+    "PE is the favourite of six students."
+   ],
+   "a": "PE sütunu 10’dur. Art 6, maths 8 öğrenciyi gösterir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Favourite subjects",
+    "veri": [
+     [
+      "maths",
+      8
+     ],
+     [
+      "PE",
+      10
+     ],
+     [
+      "art",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran: “I have a ball, a pencil and a paintbrush at home. I don't need the ball today, but I need the paintbrush.”\nBaran’ın bugün hangi dersi var?",
+   "sec": [
+    "art",
+    "PE",
+    "music",
+    "computer science"
+   ],
+   "a": "Paintbrush resim fırçasıdır ve resim dersinde gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖌️ ✏️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Deney (experiment) en çok hangi derste yapılır?",
+   "sec": [
+    "science",
+    "music",
+    "PE",
+    "English"
+   ],
+   "a": "Fen dersinde deney yapılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔬 🌡️"
+   }
+  },
+  {
+   "s": "“Subject” sözcüğüne örnek hangisidir?",
+   "sec": [
+    "social studies",
+    "timetable",
+    "weekend",
+    "homework"
+   ],
+   "a": "Subject ders alanıdır: social studies, sosyal bilgiler."
+  },
+  {
+   "s": "“Before” ne demektir?",
+   "sec": [
+    "önce",
+    "sonra",
+    "arasında",
+    "yanında"
+   ],
+   "a": "Before önce, after sonra demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Maths is my favourite subject. It ____ easy for me.”",
+   "sec": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "a": "Maths tek bir derstir, yerine it gelir ve is kullanılır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They ____ have homework at the weekend. They play all day.”",
+   "sec": [
+    "don't",
+    "doesn't",
+    "aren't",
+    "isn't"
+   ],
+   "a": "They ile have’in olumsuzu don't have olur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This exercise is ____. I can't do it.”",
+   "sec": [
+    "difficult",
+    "easy",
+    "favourite",
+    "fun"
+   ],
+   "a": "Yapamadığına göre alıştırma zordur: difficult.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤔 📝"
+   }
+  },
+  {
+   "s": "“What do you have on Friday?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "Art, music and English.",
+    "On Thursday.",
+    "Yes, I do.",
+    "She is my teacher."
+   ],
+   "a": "What soruyu “hangi dersler” diye sorar, cevapta ders adları söylenir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We have ____ on Wednesday.”",
+   "sec": [
+    "social studies",
+    "the weekend",
+    "timetable",
+    "subject"
+   ],
+   "a": "Have’den sonra bir ders adı uyar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌍 📜"
+   }
+  },
+  {
+   "s": "Elif’in ipuçları:\n• Art is after music.\n• Music is after Turkish.\nBu üç ders arasında ilk ders hangisi?",
+   "sec": [
+    "Turkish",
+    "music",
+    "art",
+    "English"
+   ],
+   "a": "Sıra: Turkish – music – art.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmada boşluklara sırayla ne gelir?\nA: ____ your brother have science today?\nB: No, he ____ science on Monday.",
+   "sec": [
+    "Does / has",
+    "Do / has",
+    "Does / have",
+    "Is / have"
+   ],
+   "a": "Soruda does, olumlu cevap cümlesinde has kullanılır.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “On Thursday we have a science exam. On Wednesday I study science after school. I don't play games on Wednesday.”\nBu öğrenci çarşamba neden oyun oynamıyor?",
+   "sec": [
+    "Ertesi gün sınavı var.",
+    "Oyun oynamayı sevmiyor.",
+    "Çarşamba günü sınavı var.",
+    "O gün okula gitmiyor."
+   ],
+   "a": "Sınav perşembe, çarşamba günü ona çalışıyor.",
+   "zor": true
+  },
+  {
+   "s": "Programı oku:\nFriday: 1 English, 2 science, 3 break, 4 maths\nUmut “We have maths before the break.” diyor. Umut’un cümlesi nasıl düzelir?",
+   "sec": [
+    "before → after",
+    "maths → music",
+    "have → has",
+    "break → exam"
+   ],
+   "a": "Maths 4. sırada, teneffüsten sonra: after the break.",
+   "zor": true
+  },
+  {
+   "s": "“PE” kısaltması hangi derstir?",
+   "sec": [
+    "beden eğitimi",
+    "fen bilimleri",
+    "müzik",
+    "resim"
+   ],
+   "a": "PE, physical education sözünün kısaltmasıdır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I eat my sandwich at ____. Then we go back to the lesson.”",
+   "sec": [
+    "break",
+    "maths",
+    "exam",
+    "timetable"
+   ],
+   "a": "Yemek teneffüste yenir: at break.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥪"
+   }
+  },
+  {
+   "s": "“Elif has maths.” cümlesinin sorusu hangisidir?",
+   "sec": [
+    "Does Elif have maths?",
+    "Does Elif has maths?",
+    "Do Elif have maths?",
+    "Is Elif have maths?"
+   ],
+   "a": "Does başa gelir, has yeniden have olur."
+  },
+  {
+   "s": "Çarşamba ile cuma arasındaki gün hangisidir?",
+   "sec": [
+    "Thursday",
+    "Tuesday",
+    "Saturday",
+    "Monday"
+   ],
+   "a": "Sıra: Wednesday, Thursday, Friday."
+  },
+  {
+   "s": "“Programımız panoda.” cümlesinin İngilizcesi hangisidir?",
+   "sec": [
+    "Our timetable is on the noticeboard.",
+    "Our timetable on the noticeboard.",
+    "Our homework is on the noticeboard.",
+    "Our timetable are on the noticeboard."
+   ],
+   "a": "Timetable tektir ve is atılmaz."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Do you have maths today?\nB: ____ We have maths on Monday and Friday.",
+   "sec": [
+    "No, we don't.",
+    "No, we aren't.",
+    "No, I'm not.",
+    "No, she doesn't."
+   ],
+   "a": "Do ile sorulan soruya don't ile cevap verilir ve cümlenin devamında we var."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: does / have / when / Kerem / art / ?",
+   "sec": [
+    "When does Kerem have art?",
+    "When Kerem does have art?",
+    "When does have Kerem art?",
+    "Does when Kerem have art?"
+   ],
+   "a": "When + does + kişi + have + ders sırası kurulur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 📅"
+   }
+  },
+  {
+   "s": "Azra’nın programı:\nWednesday: English, maths\nThursday: PE, art\nAzra “Tomorrow is Thursday.” diyor. Yarın için ne hazırlamalı?",
+   "sec": [
+    "trainers and paints",
+    "an English book and trainers",
+    "a maths book and paints",
+    "an English and a maths book"
+   ],
+   "a": "Perşembe PE ve art var: spor ayakkabı ve boya gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 ❓"
+   }
+  },
+  {
+   "s": "İki arkadaş okuldan sonra birlikte çalışmak istiyor.\nNehir: I have drama club on Monday and Thursday.\nBaran: I have volleyball on Tuesday and Thursday.\nİkisi de hangi gün boştur?",
+   "sec": [
+    "on Wednesday",
+    "on Monday",
+    "on Tuesday",
+    "on Thursday"
+   ],
+   "a": "Monday Nehir’in, Tuesday Baran’ın, Thursday ikisinin de işi var.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “I like all my lessons. Maths is difficult, but my teacher is great. Art is easy. My favourite subject isn't art or maths. I love stories about old cities, so it is social studies!”\nHangisi metne göre doğrudur?",
+   "sec": [
+    "The favourite subject is social studies.",
+    "The student doesn't like maths lessons.",
+    "Art is difficult for this student.",
+    "The favourite subject is art."
+   ],
+   "a": "Eski şehir hikâyelerini sevdiği için en sevdiği ders social studies.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yanlış **vardır**?",
+   "sec": [
+    "We have science in Wednesday.",
+    "On Friday we have art.",
+    "Kerem doesn't have music.",
+    "Do they have an exam?"
+   ],
+   "a": "Wednesday bir gündür, önüne on gelir.",
+   "zor": true
+  },
+  {
+   "s": "Üç ipucuyla günü bul:\nI. We have lessons on this day.\nII. It is after Wednesday in the week.\nIII. The next day isn't Saturday.\nOkul pazartesiden cumaya açık. Bu gün hangisi?",
+   "sec": [
+    "Thursday",
+    "Friday",
+    "Tuesday",
+    "Saturday"
+   ],
+   "a": "Çarşambadan sonraki ders günleri perşembe ve cumadır. Cumanın ertesi Saturday olduğu için Thursday kalır.",
+   "zor": true
+  }
+ ]
+}
