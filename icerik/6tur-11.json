@@ -1,0 +1,992 @@
+{
+ "id": "6tur-11",
+ "ad": "Şiirde Biçim ve Hece Ölçüsü",
+ "simge": "🎼",
+ "ozet": "Şiirin dizelerini ve birimlerini tanır, hece ölçüsünü dizelerdeki hece sayısının eşitliğinden bulur, ana duyguyu kanıtıyla söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir şiiri yüksek sesle okurken ayağınla tempo tuttuğun oldu mu? Geçen yıl dizeyi, dörtlüğü ve hece saymayı görmüştün. Bu yıl şiirin **biçimine** bir usta gibi bakacağız: Kaç dize var, dizeler nasıl kümelenmiş, hece sayıları **eşit mi**, bozuksa nasıl onarılır?"
+  },
+  {
+   "t": "ornek",
+   "m": "**Uçurtma**\nRüzgâr çağırdı kapıdan,\nKoştuk tepeye nefessiz.\nİpi salınca birazdan\nGöğe karıştı sesimiz.\n\nBir kuyruk, iki ince dal,\nBulutun koluna girdi.\nYere bakıp bize güldü,\nElimde kaldı bir ucu."
+  },
+  {
+   "t": "baslik",
+   "m": "Dizeler ve birimler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ad",
+    "Ne demek?",
+    "“Uçurtma”da"
+   ],
+   "sat": [
+    [
+     "**Dize**",
+     "Şiirin bir satırı",
+     "8 dize var."
+    ],
+    [
+     "**Beyit**",
+     "Anlamca bağlı iki dizelik birim",
+     "Bu şiir beyitlerle yazılmamış."
+    ],
+    [
+     "**Dörtlük**",
+     "Dört dizelik birim",
+     "2 dörtlük var."
+    ],
+    [
+     "**Bent**",
+     "Dize kümesi; dize sayısı şiire göre değişir",
+     "Kümeler dörder dizelik."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Şiirin **birimi**, dizelerin hangi kümelerle sıralandığını söyler. Birimi bulmak için boşluklara bak. İki dizede bir boşluk varsa beyit, dört dizede bir boşluk varsa dörtlük düşünürsün."
+  },
+  {
+   "t": "baslik",
+   "m": "Hece ölçüsü: eşitlik"
+  },
+  {
+   "t": "p",
+   "m": "Türkçede her hecede **bir ünlü** vardır. Bu yüzden hece sayısı, ünlü sayısına eşittir. Bir şiirin **bütün dizelerinde hece sayısı eşitse** o şiir **hece ölçüsüyle** yazılmıştır. Her dizede 8 hece varsa “8'li hece ölçüsü” deriz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Rüz-gâr ça-ğır-dı ka-pı-dan = 8",
+     "Koş-tuk te-pe-ye ne-fes-siz = 8",
+     "İ-pi sa-lın-ca bi-raz-dan = 8",
+     "Gö-ğe ka-rış-tı se-si-miz = 8"
+    ]
+   },
+   "alt": "Uçurtma şiirinin ilk dörtlüğünün hecelere ayrılmış hâli"
+  },
+  {
+   "t": "p",
+   "m": "Sayılar eşit çıktı: 8, 8, 8, 8. Bu eşitlik şiire bir **ritim** verir. Üçüncü dize “İpi yavaşça salınca birazdan” olsaydı 11 hece ederdi ve okurken ayağın takılırdı. Ölçüsü olmayan, dizeleri serbest uzunlukta şiirler de vardır. Onlara **serbest şiir** deriz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Üçüncü dize uzarsa hece sayıları",
+    "veri": [
+     [
+      "1. dize",
+      8
+     ],
+     [
+      "2. dize",
+      8
+     ],
+     [
+      "3. dize",
+      11
+     ],
+     [
+      "4. dize",
+      8
+     ]
+    ]
+   },
+   "alt": "Üçüncü dizesi uzayan dörtlükte hece sayılarının bozulması"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sayarken ünlüleri işaretle: a, e, ı, i, o, ö, u, ü. “Saat” sözcüğünde iki ünlü yan yana durur, yine iki hecedir: sa-at. Harf sayısı ya da sözcük sayısı seni yanıltmasın, ölçüde yalnız **hece** sayılır."
+  },
+  {
+   "t": "p",
+   "m": "**Ana duygu**, şiirin okurda en çok uyandırdığı duygudur. “Uçurtma”da konu uçurtma uçurmaktır, ana duygu **coşkudur**. Kanıtımız: nefessiz koşmak, sese karışan sevinç, gülmek. Ana duyguyu söylerken yanına mutlaka bir dize koy."
+  },
+  {
+   "t": "p",
+   "m": "Dize sonlarındaki ses benzerliklerini de duymuş olabilirsin. Onları 7. sınıfta ayrıntısıyla öğreneceksin. Bu yıl işimiz dize, birim, hece eşitliği ve duygu."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Hece kutularıyla şiir döşe",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kareli kâğıtta her dize için bir satır ayır. Her heceye **bir kutu** boya. Satırlar aynı yerde bitiyorsa ölçü tutmuştur. Biri taşıyor ya da kısa kalıyorsa hemen görürsün."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "1. dize",
+        "parca": [
+         {
+          "m": "Ay",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "doğ",
+          "oran": 1
+         },
+         {
+          "m": "du",
+          "oran": 1
+         },
+         {
+          "m": "te",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "pe",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "den",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "2. dize",
+        "parca": [
+         {
+          "m": "Ses",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "siz",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "ce",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "bak",
+          "oran": 1
+         },
+         {
+          "m": "tı",
+          "oran": 1
+         },
+         {
+          "m": "köy",
+          "oran": 1
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "İki dizenin altışar hece kutusuyla gösterilişi"
+    },
+    {
+     "t": "p",
+     "m": "“Ay doğdu tepeden” 6 kutu, “Sessizce baktı köy” 6 kutu. Duvar düzgün. Sonuna “uzaktan” eklersen ikinci satır 9 kutu olur, duvar taşar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Taşan satırı düzeltmenin iki yolu var: Bir sözcüğü çıkar ya da daha kısa bir eş anlamlısını koy."
+    }
+   ],
+   "soru": {
+    "s": "“Kuş kondu dalıma” dizesi bu duvara üçüncü satır olabilir mi?",
+    "sec": [
+     "Olabilir, çünkü 6 kutudur",
+     "Olamaz, çünkü 5 kutudur",
+     "Olamaz, çünkü 7 kutudur"
+    ],
+    "a": "Kuş-kon-du-da-lı-ma: 6 hece. Öteki iki satır da 6 kutudur, duvar düzgün kalır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Tribündeki tezahürat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul maçında Nehir'in sınıfı tezahürat hazırlıyor. İlk söz: “Haydi bizim takıma” (7 hece). Baran ikinci sözü yazıyor: “Alkış tutalım hep birlikte durmadan”. Davulcu Umut şaşırıyor: “Ritme sığmıyor!”"
+    },
+    {
+     "t": "p",
+     "m": "Birlikte sayıyorlar: Al-kış-tu-ta-lım-hep-bir-lik-te-dur-ma-dan, tam 12 hece. Baran kısaltıyor: “Alkış tutun durmadan” (7 hece). Davul iki sözde de aynı sayıda vuruyor."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Birinci söz: Hay-di-bi-zim-ta-kı-ma → 7 vuruş",
+      "İkinci söz: Al-kış-tu-tun-dur-ma-dan → 7 vuruş",
+      "Sonuç: Tribün aynı anda başlayıp aynı anda bitiriyor."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Hece ölçüsü de budur. Eşit hece sayısı, sözleri birlikte ve ritimli söylemeyi kolaylaştırır."
+    }
+   ],
+   "soru": {
+    "s": "Tezahürata üçüncü söz olarak hangisi ritme uyar?",
+    "sec": [
+     "“Coşku dolsun salona”",
+     "“Salon coşkuyla dolup taşsın”",
+     "“Coşku dolsun”"
+    ],
+    "a": "Coş-ku-dol-sun-sa-lo-na 7 hecedir. Öteki sözler 9 ve 4 hecelidir, davulun vuruşuna uymaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "El vur, sayıyı yaz, ritmi duy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yaygın ve eğlenceli bir yol: Dizeyi yavaşça söyle, her hecede **bir kez el vur**. Vuruş sayısını dizenin yanına yaz. Bütün sayılar aynıysa şiiri bu kez ritmiyle oku."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dize",
+      "Vuruş"
+     ],
+     "sat": [
+      [
+       "Kar yağmış çatılara,",
+       "7"
+      ],
+      [
+       "Kuşlar saçağa sığmış.",
+       "7"
+      ],
+      [
+       "Bir avuç buğday attım,",
+       "7"
+      ],
+      [
+       "Sevinçleri çoğalmış.",
+       "7"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sayılar eşit, demek ki 7'li hece ölçüsü var. Şimdi sayıları düşünmeden, sesini hafifçe yükseltip alçaltarak oku. Robot gibi heceleme, yalnız ritmi içinde duy."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir arkadaşınla dene: Biri okusun, öteki vuruş saysın. Sonra yer değiştirin. Sayılar farklı çıkarsa dizeyi birlikte yavaşça yineleyin."
+    }
+   ],
+   "soru": {
+    "s": "El vurarak sayınca “Bir avuç buğday attım” dizesinde kaç vuruş olur?",
+    "sec": [
+     "7",
+     "6",
+     "8"
+    ],
+    "a": "Bir-a-vuç-buğ-day-at-tım. Her hecede bir vuruş, toplam 7 vuruş olur."
+   }
+  }
+ ],
+ "derin": [
+  "Hece ölçüsü Türk şiirinin eski ve yaygın ölçüsüdür. Manilerin, türkülerin, ninnilerin çoğu hece ölçüsüyle söylenmiştir. Yazıya geçmeden ağızdan ağza dolaşan sözlerde eşit uzunluktaki dizeler akılda tutmayı kolaylaştırır. Manilerde dizeler çoğunlukla 7 hecelidir.",
+  "Ölçü şairi sınırlar gibi görünür, ama aynı zamanda ona yardım eder. 8 heceye sığmayan düşünce için şair daha kısa, daha güçlü sözcük arar. “Çok büyük bir sevinçle” yerine “coşkuyla” der. Böylece dize hem ölçüye uyar hem gereksiz sözlerden kurtulur.",
+  "Peki her dizesi eşit heceli olan her söz şiir midir? Hayır. “Pazardan elma aldım, / Eve gelip yıkadım.” dizeleri de yedişer hecelidir. Şiiri şiir yapan yalnız sayı değildir. Duygu, seçilmiş sözcükler ve yeni bir bakış da gerekir. Ölçü yalnızca biçimin bir parçasıdır.",
+  "Serbest şiir kuralsız yazılmış, özensiz bir metin değildir. Şair dizenin nerede biteceğini bilerek seçer. Tek sözcüklük bir dize okuru durdurur, uzun bir dize soluksuz bırakır. Yani serbest şiirin de ritmi vardır. Yalnız bu ritim eşit hece sayısından doğmaz."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Saat çaldı, uyandım.” dizesinde kaç hece var?",
+   "adimlar": [
+    "Ünlüleri işaretle: a, a, a, ı, u, a, ı.",
+    "Hecele: Sa-at çal-dı u-yan-dım.",
+    "Yan yana gelen iki a ayrı hecelerdedir."
+   ],
+   "sonuc": "7 hece vardır."
+  },
+  {
+   "soru": "“Yol uzun, çantam ağır, / Güneş tepemde yakıyor, / Bir çeşme görsem şimdi” dizelerinde ölçüyü bozan dizeyi bul ve düzelt.",
+   "adimlar": [
+    "1. dize: Yol-u-zun-çan-tam-a-ğır = 7.",
+    "2. dize: Gü-neş-te-pem-de-ya-kı-yor = 8.",
+    "3. dize: Bir-çeş-me-gör-sem-şim-di = 7.",
+    "2. dizeden bir hece eksiltmek gerekir."
+   ],
+   "sonuc": "Bozan 2. dizedir. “Güneş tepemde yakar” (7 hece) diye düzeltilebilir."
+  },
+  {
+   "soru": "“Dedemin bahçesinde ceviz vardı, / Gölgesi bütün sokağa yeterdi. / Şimdi dalında yabancı bir kuş var, / Ben her geçişte dururum, bakarım.” Ana duygu nedir?",
+   "adimlar": [
+    "Konu: Dedenin bahçesindeki ceviz ağacı.",
+    "Zaman sözlerine bak: “vardı, yeterdi” eskiyi, “şimdi” bugünü anlatıyor.",
+    "Konuşan kişi her geçişte duruyor, geçmişi arıyor."
+   ],
+   "sonuc": "Ana duygu özlemdir. Kanıtı “Ben her geçişte dururum, bakarım.” dizesidir."
+  },
+  {
+   "soru": "Elif 8'li hece ölçüsüyle iki dize yazacak. İlk dizesi: “Denizin sesi odamda”. İkinci dize için taslağı: “Köpükler uykuma girdi bu gece”. Ne yapmalı?",
+   "adimlar": [
+    "İlk dize: De-ni-zin-se-si-o-dam-da = 8, uygun.",
+    "Taslak: Kö-pük-ler-uy-ku-ma-gir-di-bu-ge-ce = 11.",
+    "11 − 8 = 3 hece fazla.",
+    "“bu gece” (3 hece) çıkarılırsa anlam korunur."
+   ],
+   "sonuc": "İkinci dize “Köpükler uykuma girdi” olur: 8 hece. Ölçü tutar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Dizelerin sözcük sayısı eşitse hece ölçüsü vardır.",
+   "dogru": "Sözcük değil hece sayılır. “Ay doğdu” iki sözcük, 3 hecedir. “Yıldızlar parıldıyor” da iki sözcüktür, ama 7 hecedir."
+  },
+  {
+   "yanlis": "Ölçüsüz yazılan metin şiir değildir.",
+   "dogru": "Serbest şiirde dizelerin hece sayısı farklıdır, yine de şiirdir."
+  },
+  {
+   "yanlis": "Konu ile ana duygu aynı şeydir.",
+   "dogru": "Konu neyin anlatıldığıdır: deniz, anne, kış. Ana duygu uyandırdığı histir: özlem, sevgi, coşku. Aynı konuda iki şiirin duygusu farklı olabilir."
+  },
+  {
+   "yanlis": "Uzun görünen dizenin hecesi de çoktur.",
+   "dogru": "Dizenin kapladığı yer aldatabilir. “Dört kardeş” 3 hece, “Ada ve oda” 5 hecedir. Ünlüleri say."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Şiirde tek bir satıra ne ad verilir?",
+   "sec": [
+    "Dize",
+    "Beyit",
+    "Dörtlük",
+    "Paragraf"
+   ],
+   "a": "Şiirin her satırı bir dizedir. Beyit iki, dörtlük dört dizeden oluşur. Paragraf düzyazıda bulunur."
+  },
+  {
+   "s": "“Bahçede uyur kedimiz” dizesi kaç hecelidir?",
+   "sec": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": "Bah-çe-de-u-yur-ke-di-miz. Ünlüleri sayınca da 8 çıkar."
+  },
+  {
+   "s": "Bir şiirin hece ölçüsüyle yazıldığını ne gösterir?",
+   "sec": [
+    "Dizelerdeki hece sayısının eşit olması",
+    "Dizelerdeki sözcük sayısının eşit olması",
+    "Her dizenin virgülle bitmesi",
+    "Şiirin dört dizeden kısa olması"
+   ],
+   "a": "Hece ölçüsünde dizeler hece sayısı bakımından eşittir. Sözcük sayısı ölçü vermez."
+  },
+  {
+   "s": "İki dizelik birimlerden oluşan bir şiirde 8 dize varsa kaç beyit bulunur?",
+   "sec": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "a": "Beyit iki dizedir. 8 dize ikişer ikişer ayrılınca 4 beyit olur."
+  },
+  {
+   "s": "Hangi dize **7 hecelidir**?",
+   "sec": [
+    "Kuşlar uçtu damlardan",
+    "Uçtu gitti kuşlar",
+    "Kuşlar havalandı bir bir",
+    "Damlardan uçtu bütün kuşlar"
+   ],
+   "a": "Kuş-lar-uç-tu-dam-lar-dan 7 hecedir. Ötekiler 6, 8 ve 9 hecelidir."
+  },
+  {
+   "s": "Grafikte bir dörtlüğün hece sayıları var. 8'li ölçüyü bozan dize hangisidir?",
+   "sec": [
+    "3. dize",
+    "1. dize",
+    "2. dize",
+    "4. dize"
+   ],
+   "a": "Üç dize 8 heceli, üçüncüsü 7 hecelidir. Ölçü bu dizede eksik kalmıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dizelerin hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      8
+     ],
+     [
+      "2. dize",
+      8
+     ],
+     [
+      "3. dize",
+      7
+     ],
+     [
+      "4. dize",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Mektubun geldi dün akşam,\nZarfında deniz kokusu.\nBir sandalye boş masada,\nSeni bekliyor doğrusu.”\nBu dörtlüğün ana duygusu nedir?",
+   "sec": [
+    "Özlem",
+    "Öfke",
+    "Korku",
+    "Gurur"
+   ],
+   "a": "Boş sandalyenin uzaktaki kişiyi beklemesi özlemi duyurur. Öfke ya da korku bildiren söz yoktur."
+  },
+  {
+   "s": "“Kelebek kondu elime” dizesini her hecede bir kez el vurarak okuyorsun. Kaç kez el vurursun?",
+   "sec": [
+    "8",
+    "3",
+    "7",
+    "9"
+   ],
+   "a": "Ke-le-bek-kon-du-e-li-me, 8 hece ve 8 vuruş. 3 yalnız sözcük sayısıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👏 👏 👏 ❓"
+   }
+  },
+  {
+   "s": "“Çayı demledi ninem,\nCamlar buğulandı bak.\nDışarıda kar tipi,\n....”\nDörtlüğün ölçüsünü **bozmadan** tamamlayan dize hangisidir?",
+   "sec": [
+    "Evde sıcacık ocak.",
+    "Ocak yanıyor.",
+    "Evin içi ne de sıcak.",
+    "Evimizde yanıyor ocak."
+   ],
+   "a": "İlk üç dize yedişer hecelidir. Ev-de-sı-ca-cık-o-cak da 7 hecedir. Ötekiler 5, 8 ve 9 hecelidir.",
+   "zor": true
+  },
+  {
+   "s": "“Yağmur indi ovaya,\nToprak içti kana kana,\nFiliz verdi tohumlar.”\nİkinci dize ölçüyü bozuyor. Yerine hangisi yazılırsa ölçü düzelir?",
+   "sec": [
+    "Kandı susuz topraklar,",
+    "İçti toprak,",
+    "Toprak kana kana içti,",
+    "Susuz toprak doydu suya,"
+   ],
+   "a": "Birinci ve üçüncü dize 7 hecelidir. Kan-dı-su-suz-top-rak-lar 7 hecedir. Ötekiler 4, 8 ve 8 hecelidir.",
+   "zor": true
+  },
+  {
+   "s": "“Liman uykuya daldı,\nFenerler bir bir söndü.\nBir tekne gün doğmadan\nBalığa doğru döndü.”\nI. Tek bir dörtlükten oluşmuştur.\nII. 7'li hece ölçüsüyle yazılmıştır.\nIII. Dizelerin birinde 8 hece vardır.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I ve III"
+   ],
+   "a": "Dört dize vardır ve her biri 7 hecedir. Bu yüzden III yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "“Valizim kapıda hazır,\nAnnem ekmek koydu çantama.\nGüldüm, ama içim sızlar,\nDönüp baktım bir kez daha ona.”\nBu şiirin ana duygusu ve en güçlü kanıtı hangisidir?",
+   "sec": [
+    "Ayrılık hüznü – “Güldüm, ama içim sızlar”",
+    "Yolculuk sevinci – “Valizim kapıda hazır”",
+    "Açlık kaygısı – “Annem ekmek koydu çantama”",
+    "Merak – “Dönüp baktım bir kez daha ona”"
+   ],
+   "a": "Kişi gülse de içinin sızladığını söylüyor. Dönüp bakması da ayrılığın zorluğunu destekler.",
+   "zor": true
+  },
+  {
+   "s": "Anlamca birbirine bağlı iki dizelik birime ne denir?",
+   "sec": [
+    "Beyit",
+    "Dörtlük",
+    "Hece",
+    "Dize"
+   ],
+   "a": "İki dizelik birim beyittir. Dörtlükte dört dize bulunur."
+  },
+  {
+   "s": "Türkçede bir dizenin hece sayısını bulmanın en kısa yolu nedir?",
+   "sec": [
+    "Ünlüleri saymak",
+    "Sözcükleri saymak",
+    "Ünsüzleri saymak",
+    "Bütün harfleri saymak"
+   ],
+   "a": "Her hecede bir ünlü vardır. Ünlü sayısı hece sayısına eşittir."
+  },
+  {
+   "s": "“Papatyalar açtı” dizesinin hece sayısı hangi dizeyle **aynıdır**?",
+   "sec": [
+    "Arılar uyandı",
+    "Arı geldi",
+    "Arılar çiçeğe kondu",
+    "Kırlarda arılar uçtu"
+   ],
+   "a": "Pa-pat-ya-lar-aç-tı 6, A-rı-lar-u-yan-dı 6 hecedir. Ötekiler 4, 8 ve 8 hecedir."
+  },
+  {
+   "s": "“Zinciri paslı, selesi yırtık,\nAma dedemin ilk göz ağrısı.\nDuvara yaslı durur bisiklet,\nÜstünde yılların tozu.”\nBu şiirin **konusu** nedir?",
+   "sec": [
+    "Dedenin eski bisikleti",
+    "Bisiklet onarmanın yolu",
+    "Dedenin yeni evi",
+    "Tozlu bir bodrum temizliği"
+   ],
+   "a": "Bütün dizeler dedenin yıllarca sakladığı bisikleti anlatıyor."
+  },
+  {
+   "s": "Şemada bir şiirin ölçüsünü bulma yolu var. “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Sayıları karşılaştır",
+    "Şiirin adını değiştir",
+    "En uzun dizeyi sil",
+    "Dizelerin yerini değiştir"
+   ],
+   "a": "Her dizenin hecesi sayılınca eşit olup olmadığına bakılır. Karar ancak karşılaştırmadan sonra verilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dizeleri hecele",
+     "Sayıyı dizenin yanına yaz",
+     "?",
+     "Eşitse: hece ölçüsü var"
+    ]
+   }
+  },
+  {
+   "s": "Hangi iki dizenin hece sayıları **eşittir**?",
+   "sec": [
+    "Gemi geçti uzaktan / Martılar sustu birden",
+    "Gemi geçti / Martılar çığlık attı",
+    "Uzaktan gemi geçti / Martı sustu",
+    "Gemiler geçti / Martılar sustu hep birden"
+   ],
+   "a": "Ge-mi-geç-ti-u-zak-tan ve Mar-tı-lar-sus-tu-bir-den 7'şer hecedir. Ötekilerde sayılar 4 ile 7, 7 ile 4, 5 ile 8'dir."
+  },
+  {
+   "s": "Yalnız dörtlüklerden oluşan bir şiirde 3 boşlukla ayrılmış 4 bölüm var. Şiir kaç dizedir?",
+   "sec": [
+    "16",
+    "12",
+    "8",
+    "7"
+   ],
+   "a": "Dört bölümün her biri dört dizelidir: 4 × 4 = 16. Boşluklar dize sayılmaz."
+  },
+  {
+   "s": "Hece ölçüsüyle ilgili hangi bilgi **yanlıştır**?",
+   "sec": [
+    "Her dizede sözcük sayısı eşit olmalıdır.",
+    "Dizelerin hece sayısı eşit olmalıdır.",
+    "Her dizesi 11 heceli şiir ölçülüdür.",
+    "Ünlüleri saymak heceyi bulmaya yarar."
+   ],
+   "a": "Ölçü sözcüğe değil heceye bakar. Eşit sözcüklü dizelerin hecesi farklı olabilir."
+  },
+  {
+   "s": "Umut şu iki dizeyi yazdı:\n“Ay doğdu dün gece,\nKaranlık ovalar aydınlandı birdenbire.”\n“Her dizede dörder sözcük var, hece ölçüsüyle yazdım.” dedi. Umut'a ne söylenmelidir?",
+   "sec": [
+    "Hece sayıları 6 ve 14, ölçü tutmamış.",
+    "Sözcükler eşit olduğu için ölçü tutmuş.",
+    "Hece sayıları 4 ve 4, ölçü tutmuş.",
+    "İki dize az olduğu için hece sayılamaz."
+   ],
+   "a": "Ay-doğ-du-dün-ge-ce 6 hecedir. İkinci dize 14 hecedir. Eşit olan yalnız sözcük sayısıdır.",
+   "zor": true
+  },
+  {
+   "s": "Defne 8'li hece ölçüsüyle yazıyor. İlk dizesi: “Bu sabah erkenden kalktım,” İkinci dizesi eksik: “____ bahçeye baktım.” Boşluğa hangisi gelmelidir?",
+   "sec": [
+    "Camımdan",
+    "Hemen",
+    "Kar",
+    "Pencereden"
+   ],
+   "a": "“bahçeye baktım” 5 hecedir, 3 hece gerekir. Ca-mım-dan 3 hecedir. Ötekiler 2, 1 ve 4 hecelidir.",
+   "zor": true
+  },
+  {
+   "s": "“Kırıldı en sevdiğim dal,\nBoş kaldı kuşun yuvası.\nAynı yerden filiz çıktı,\nKuş da geri geldi sabah.”\nBu şiirde duygu nasıl değişiyor?",
+   "sec": [
+    "Üzüntüden umuda geçiyor.",
+    "Sevinçten öfkeye geçiyor.",
+    "Umuttan korkuya geçiyor.",
+    "Baştan sona aynı kalıyor."
+   ],
+   "a": "İlk iki dizede kırılan dal ve boş yuva üzer. Filizin çıkması ve kuşun dönmesi umut verir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir 8'li hece ölçüsüyle bir dörtlük yazmak istiyor. Taslağının hece sayıları grafikte. Ne yapmalıdır?",
+   "sec": [
+    "2. dizeyi 2 hece kısaltmalı, 4. dizeye 2 hece eklemeli",
+    "2. dizeye 2 hece eklemeli, 4. dizeyi 2 hece kısaltmalı",
+    "1. ve 3. dizelerin her birine 2'şer hece eklemeli",
+    "Yalnız 2. dizeyi 2 hece kısaltıp bırakmalı"
+   ],
+   "a": "Hedef 8'dir. 10 hecelik 2. dize 2 fazla, 6 hecelik 4. dize 2 eksiktir. Yalnız birini düzeltmek yetmez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Nehir'in taslağı: hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      8
+     ],
+     [
+      "2. dize",
+      10
+     ],
+     [
+      "3. dize",
+      8
+     ],
+     [
+      "4. dize",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir şiirin **ana duygusu** olabilir?",
+   "sec": [
+    "Özlem",
+    "Sonbahar",
+    "Deniz feneri",
+    "Okul bahçesi"
+   ],
+   "a": "Özlem bir duygudur. Ötekiler şiirin konusu olabilir."
+  },
+  {
+   "s": "Beş dizelik kümelerle yazılmış bir şiirde bu kümelere ne denir?",
+   "sec": [
+    "Bent",
+    "Beyit",
+    "Dörtlük",
+    "Hece"
+   ],
+   "a": "Beyit iki, dörtlük dört dizedir. Beş dizelik küme benttir."
+  },
+  {
+   "s": "“Yıldızlar uyur bu gece” dizesi hangisinde doğru hecelenmiştir?",
+   "sec": [
+    "Yıl-dız-lar u-yur bu ge-ce",
+    "Yıld-ız-lar u-yur bu ge-ce",
+    "Yıl-dız-lar uy-ur bu ge-ce",
+    "Yı-ldız-lar u-yur bu gec-e"
+   ],
+   "a": "İki ünlü arasındaki tek ünsüz sonraki heceye geçer: u-yur, ge-ce. İki ünsüz varsa ayrılır: yıl-dız-lar."
+  },
+  {
+   "s": "Resimdeki dizelerden hangisinin hece sayısı ötekilerden farklıdır?",
+   "sec": [
+    "Dere aldı, götürdü",
+    "Sarı yaprak düştü suya",
+    "Ben kıyıda kaldım yalnız",
+    "Ardından el salladım ben"
+   ],
+   "a": "De-re-al-dı-gö-tür-dü 7 hecedir. Öbür üç dize 8'er hecedir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sarı yaprak düştü suya",
+     "Dere aldı, götürdü",
+     "Ben kıyıda kaldım yalnız",
+     "Ardından el salladım ben"
+    ]
+   }
+  },
+  {
+   "s": "“Kapımız açık her zaman dostlara,\nSoframızda yer var yoldan gelene.”\nBu beyitte öne çıkan duygu ve değer hangisidir?",
+   "sec": [
+    "Konukseverlik",
+    "Yalnızlık korkusu",
+    "Yolculuk isteği",
+    "Kazanma hırsı"
+   ],
+   "a": "Açık kapı ve sofradaki yer, konuğu sevgiyle karşılamayı anlatır."
+  },
+  {
+   "s": "“Gökte parlayan yıldızlar” dizesinde “parlayan” yerine hangisi gelirse hece sayısı **değişmez**?",
+   "sec": [
+    "gülüşen",
+    "gülen",
+    "ışıldayan",
+    "pırıl pırıl"
+   ],
+   "a": "Par-la-yan 3 hecedir, gü-lü-şen de 3 hecedir. Ötekiler 2, 4 ve 4 hecedir."
+  },
+  {
+   "s": "“Çınar gölge verir bize.\nAltında serinleriz.” Bu iki satırı bir **beyit** saymak için öncelikle neye bakılır?",
+   "sec": [
+    "Anlamca bağlı iki dize olmasına",
+    "Dört dizeden oluşmasına",
+    "Bir ağaçtan söz etmesine",
+    "Noktalarla bitmesine"
+   ],
+   "a": "Beyit, anlamca bağlı iki dizedir. Konusu ağaç da olabilir, başka bir şey de."
+  },
+  {
+   "s": "“Kırlangıç”\n“Çatımızın altında\nÇamurdan bir ev kurdu.\nSabah erken uyanıp\nBizi sesiyle buldu.”\nBu metnin **biçimi** için hangisi söylenir?",
+   "sec": [
+    "Dört dizedir, dizeler yedişer hecedir.",
+    "İki beyittir, dizeler sekizer hecedir.",
+    "Dört dizedir, hece sayıları farklıdır.",
+    "Bir paragraftır, dizelere ayrılmamıştır."
+   ],
+   "a": "Dört satır vardır ve her satır 7 hecedir: Ça-tı-mı-zın-al-tın-da, Ça-mur-dan-bir-ev-kur-du..."
+  },
+  {
+   "s": "“Güneş battı denizde,\n____ çöktü kıyıya.”\nBoşluğa hem **anlamca** hem **ölçüce** uyan sözcük hangisidir?",
+   "sec": [
+    "Akşam",
+    "Sabah",
+    "Karanlık",
+    "Sis bulutu"
+   ],
+   "a": "İlk dize 7 hecedir, boşluk 2 hece ister. “Sabah” da 2 hecedir, ama batan güneşle çelişir. Karanlık 3, sis bulutu 4 hecedir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı konuda iki şiir:\nA: “Kar yağdı, okul bize kaldı,\nKızaklar hazır, tepe hazır!”\nB: “Kar yağdı, yol kapandı yine,\nBabam dönmedi, saat geç oldu.”\nBu iki şiir için hangisi söylenir?",
+   "sec": [
+    "Konu aynı, duygular farklıdır: A coşku, B kaygı.",
+    "Konu farklı, duygular aynıdır: ikisi de coşku.",
+    "Konu da duygu da aynıdır: ikisi de kaygı.",
+    "Konu aynı, duygular farklıdır: A kaygı, B coşku."
+   ],
+   "a": "İkisi de yağan karı anlatır. A'da kızak sevinci, B'de dönmeyen babanın kaygısı vardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "❄️ 🛷 😄 | ❄️ 🚗 😟"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Kar yağınca çocuklar tepeden kaydı.” cümlesi **7'li hece ölçüsüyle** iki dizeye dönüştürülecek. Hangisi uygundur?",
+   "sec": [
+    "Kar yağınca sabahtan / Kaydık bizim tepeden",
+    "Kar yağınca sabahleyin / Kaydık",
+    "Karlı tepeye çıktık / Akşama kadar kaydık durduk",
+    "Çocuklar tepeye koştu / Kar yağdı"
+   ],
+   "a": "Kar-ya-ğın-ca-sa-bah-tan 7, Kay-dık-bi-zim-te-pe-den 7. Ötekilerde iki dizenin hecesi eşit değildir.",
+   "zor": true
+  },
+  {
+   "s": "Bütünüyle dörtlüklerden oluşan bir şiiri ezberleyen Kerem, baştan başlayıp 10 dize okudu ve durdu. En son hangi dizeyi okumuştur?",
+   "sec": [
+    "Üçüncü dörtlüğün ikinci dizesini",
+    "İkinci dörtlüğün dördüncü dizesini",
+    "Üçüncü dörtlüğün dördüncü dizesini",
+    "İkinci dörtlüğün ikinci dizesini"
+   ],
+   "a": "İki dörtlük 8 dizedir. 10 − 8 = 2 dize daha okunmuştur, yani üçüncü dörtlüğün ikinci dizesine gelinmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+   "sec": [
+    "Beyit – dört dize",
+    "Dörtlük – dört dize",
+    "Dize – şiirin bir satırı",
+    "Hece ölçüsü – hece eşitliği"
+   ],
+   "a": "Beyit iki dizedir. Dört dizelik birimin adı dörtlüktür."
+  },
+  {
+   "s": "“Ağustos böceği sustu” dizesiyle **aynı sayıda** hecesi olan dize hangisidir?",
+   "sec": [
+    "Gece uzun, yollar ıssız",
+    "Gece uzun",
+    "Yollar ıssız ve sessiz",
+    "Geceleri yollar ıssız olur"
+   ],
+   "a": "A-ğus-tos-bö-ce-ği-sus-tu 8, Ge-ce-u-zun-yol-lar-ıs-sız 8 hecedir. Ötekiler 4, 7 ve 10 hecelidir."
+  },
+  {
+   "s": "“Annemin avcunda nasır,\nO nasırda evimizin ekmeği.\nBaşımı kaldırıp söylerim adını.”\nSon dize hangi duyguyu güçlendirir?",
+   "sec": [
+    "Gurur",
+    "Utanç",
+    "Kıskançlık",
+    "Korku"
+   ],
+   "a": "Başını kaldırarak adını söylemek, annesinin emeğiyle övündüğünü gösterir."
+  },
+  {
+   "s": "Grafiğe göre bu dörtlük için hangisi söylenebilir?",
+   "sec": [
+    "11'li hece ölçüsüyle yazılmıştır.",
+    "Serbest şiir biçiminde yazılmıştır.",
+    "Toplam 11 dizeden oluşmuştur.",
+    "Her dizesinde 11 sözcük vardır."
+   ],
+   "a": "Dört dizenin dördü de 11 hecelidir. Eşitlik, 11'li hece ölçüsünü gösterir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dizelerin hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      11
+     ],
+     [
+      "2. dize",
+      11
+     ],
+     [
+      "3. dize",
+      11
+     ],
+     [
+      "4. dize",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Durakta bir kedi\nYağmuru izliyor\nAcelesi yok\nKimseyi de beklemiyor aslında”\nBu şiirin serbest şiir olduğu nereden anlaşılır?",
+   "sec": [
+    "Dizelerin hece sayıları farklı olduğu için",
+    "Konusu bir kedi olduğu için",
+    "Dört dizeden oluştuğu için",
+    "İçinde yağmur sözü geçtiği için"
+   ],
+   "a": "Hece sayıları 6, 6, 5 ve 11'dir. Eşitlik olmadığı için hece ölçüsü yoktur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kedi şiirinde hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      6
+     ],
+     [
+      "2. dize",
+      6
+     ],
+     [
+      "3. dize",
+      5
+     ],
+     [
+      "4. dize",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hangi eşleştirmede birincisi bir şiirin **konusu**, ikincisi **ana duygusudur**?",
+   "sec": [
+    "İlk okul günü – heyecan",
+    "Sevinç – bayram sabahı",
+    "Hüzün – özlem",
+    "Göl kıyısı – sonbahar"
+   ],
+   "a": "İlk okul günü anlatılan şeydir, heyecan uyandırılan duygudur. Ötekilerde sıra ters ya da iki yanda da aynı tür söz var."
+  },
+  {
+   "s": "Ozan 7'li ölçüyle yazdığı dörtlüğün üç dizesini tamamladı. Dörtlüğün bitmesi için ne gerekir?",
+   "sec": [
+    "7 heceli 1 dize",
+    "7 heceli 3 dize",
+    "4 heceli 1 dize",
+    "8 heceli 1 dize"
+   ],
+   "a": "Dörtlük dört dizedir, bir dize eksiktir. Ölçünün bozulmaması için o da 7 heceli olmalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "1. dize: 7 hece",
+     "2. dize: 7 hece",
+     "3. dize: 7 hece",
+     "4. dize: ?"
+    ]
+   }
+  },
+  {
+   "s": "Bir sözcüğe ek gelince harf artar, ama hece **artmayabilir**. Hangisinde hece sayısı aynı kalmıştır?",
+   "sec": [
+    "masa → masam",
+    "kuş → kuşlar",
+    "yol → yolu",
+    "göl → gölde"
+   ],
+   "a": "Ma-sa 2, ma-sam 2 hecedir. Eklenen m ünlü değildir. Ötekilerde yeni bir ünlü gelmiş, hece artmıştır."
+  },
+  {
+   "s": "“Sınıfın camı açıldı,\nİçeri bahar doluştu.\nTahtadaki bütün sayılar\nKuş olup dallara uçtu.”\nÖğrenciler konuşuyor:\nAda: “Bir dörtlük var.”\nEren: “Üçüncü dize 9 hece, ötekiler 8.”\nMira: “Ana duygusu bezginliktir.”\nHangi öğrenciler haklıdır?",
+   "sec": [
+    "Ada ve Eren",
+    "Yalnız Ada",
+    "Eren ve Mira",
+    "Ada ve Mira"
+   ],
+   "a": "Dört dize vardır. Tah-ta-da-ki-bü-tün-sa-yı-lar 9, ötekiler 8 hecedir. Şiir bahar sevincini duyurur, bezginliği değil.",
+   "zor": true
+  },
+  {
+   "s": "Asya'nın 8'li şiirinde bir dize: “Mavi bir deniz önümde”. “Mavi”yi “masmavi” yapmak istiyor, ama ölçü de korunmalı. Hangisini yazmalıdır?",
+   "sec": [
+    "Masmavi deniz önümde",
+    "Masmavi bir deniz önümde",
+    "Mavi deniz önümde",
+    "Masmavi bir deniz var önümde"
+   ],
+   "a": "“Masmavi” bir hece ekler, “bir” çıkınca bir hece azalır: Mas-ma-vi-de-niz-ö-nüm-de 8. Ötekiler 9, 7 ve 10 hecedir.",
+   "zor": true
+  },
+  {
+   "s": "“Eski Ev”\n“Kapısı gıcırdar hâlâ,\nBeni tanır gibi sanki.\nDuvarda boyum çizili,\nBen büyüdüm, o hep aynı.”\nCan “Ana duygu geçmişe özlemdir.” diyor. Yorumunu **en iyi** destekleyen iki ipucu hangisidir?",
+   "sec": [
+    "Evin onu tanır gibi olması ve duvardaki boy çizgisi",
+    "Kapının gıcırdaması ve şiirin dört dizeden oluşması",
+    "Dizelerin sekizer heceli olması ve başlığın kısalığı",
+    "Duvarın boyalı olması ve evde kimsenin yaşamaması"
+   ],
+   "a": "Boy çizgisi ve tanıyan kapı, kişinin çocukluğuyla bağını gösterir. Hece sayısı biçimle ilgilidir, duygunun kanıtı değildir.",
+   "zor": true
+  },
+  {
+   "s": "Okul dergisi iki dizelik şiir istiyor. Koşullar: Her dize **7 hece** olacak, konu **sonbahar**, duygu **hüzün** olacak. Hangisi üç koşula da uyar?",
+   "sec": [
+    "Boş kaldı kuş yuvası, / Soldu dalın yaprağı.",
+    "Sapsarı yapraklara / Güle oynaya atladık.",
+    "Kardan adam eridi, / Gözlerim doldu birden.",
+    "Boş kaldı kuşun yuvası, / Yapraklar döküldü gitti."
+   ],
+   "a": "Doğru dizeler yedişer hecedir, solan yaprak sonbaharı ve hüznü verir. Ötekilerde duygu, konu ya da hece sayısı tutmaz.",
+   "zor": true
+  }
+ ]
+}

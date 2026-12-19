@@ -1,0 +1,111 @@
+{
+"id":"6tur-18","ad":"Sesler ve Büyük Ünlü Uyumu","simge":"🎵","ozet":"Ünlü ve ünsüzlerin özelliklerini, kalın ve ince ünlülerin sözcükte nasıl uyum kurduğunu öğrenirsin.",
+"anlatim":[
+{"t":"p","m":"“Kapılar” demek kolaydır, “kapıler” demeye çalışınca dilin takılır. Türkçe, birbirine benzeyen sesleri yan yana getirmeyi sever. Bu düzeni görmek için önce sesleri tanıyalım."},
+{"t":"p","m":"Alfabemizde 29 harf vardır. Söylerken ağızdan hiçbir engele takılmadan çıkan seslere **ünlü** denir; sekiz tanedir: a, e, ı, i, o, ö, u, ü. Dudak, diş ya da dilin bir engeline takılarak çıkan seslere **ünsüz** denir; yirmi bir tanedir."},
+
+{"t":"tablo","bas":["Neye bakılır?","Bir grup","Öteki grup"],"sat":[["Dilin yeri","**Kalın**: a, ı, o, u","**İnce**: e, i, ö, ü"],["Dudakların biçimi","**Düz**: a, e, ı, i","**Yuvarlak**: o, ö, u, ü"],["Ağzın açıklığı","**Geniş**: a, e, o, ö","**Dar**: ı, i, u, ü"]]},
+{"t":"p","m":"Her ünlünün üç özelliği birden vardır. Örneğin **a** kalın, düz ve geniştir. **ü** ise ince, yuvarlak ve dardır."},
+{"t":"baslik","m":"Ünsüzlerin özellikleri"},
+{"t":"p","m":"Parmaklarını boğazına koy, uzun uzun “zzz” de. Titreşimi duyarsın; **z** yumuşak bir ünsüzdür. “sss” derken titreşim olmaz; **s** sert bir ünsüzdür. **Sert ünsüzler** sekiz tanedir: f, s, t, k, ç, ş, h, p. Hepsi “**f**ı**st**ı**kç**ı **ş**a**h**a**p**” sözünde saklıdır. Kalan on üç ünsüz **yumuşaktır**."},
+{"t":"baslik","m":"Büyük ünlü uyumu"},
+{"t":"p","m":"Türkçe bir sözcüğün ilk hecesinde kalın ünlü varsa sonraki hecelerde de kalın, ince ünlü varsa sonrakilerde de ince ünlü bulunur. Buna **büyük ünlü uyumu** denir: b**a**l**ı**kç**ı** (hep kalın), ç**i**ç**e**kç**i** (hep ince)."},
+{"t":"resim","r":{"tur":"venn","a":"Kalın ünlü","b":"İnce ünlü","ayriA":["a, ı, o, u","yaprak"],"ayriB":["e, i, ö, ü","gözlük"],"ortak":["kalem, kitap"]},"alt":"Yaprak yalnız kalın, gözlük yalnız ince ünlü taşır; kalem ve kitapta ikisi de vardır"},
+{"t":"p","m":"**Ekler de uyar.** Ek, son hecenin ünlüsüne bakar: kapı-**lar**, pencere-**ler**; kalem-**den**, kitap-**tan**. “Saat” ve “harf” gibi bazı alıntı sözcükler ince ek alır: saat**ler**, harf**ler**."},
+{"t":"resim","r":{"tur":"sema","adim":[{"s":"uc","m":"Sözcüğe bak"},{"s":"karar","m":"Tek heceli ya da bitişik mi?","hayir":"Ünlülere bak"},{"s":"uc","m":"Uyum aranmaz"}]},"alt":"Büyük ünlü uyumu aranmadan önceki kontrol: tek heceli ve bitişik sözcüklerde uyum aranmaz"},
+{"t":"liste","m":["**Aranmaz**: tek heceli sözcükler (göz, taş) ve bitişik yazılan birleşik sözcükler (Karadeniz).","**Uymayan Türkçe sözcükler de vardır**: anne, kardeş, elma, hangi, inanmak.","**Alıntı sözcüklerin çoğu uymaz**: limon, televizyon, kitap. Uyanları da vardır: masa, para.","**Bazı ekler hiç değişmez** ve uyumu bozabilir: gel-i-**yor**, koşar-**ken**, sabah-**leyin**, yarın-**ki**."]},
+{"t":"ornek","m":"“Kelebekler” sözcüğünün ünlüleri e, e, e, e’dir; hepsi ince, uyar. “Kardeş” sözcüğünde a kalın, e incedir; uymaz ama Türkçedir."},
+{"t":"ipucu","m":"Uyumu ararken yalnız **kalın mı, ince mi** diye sor. Düzlük, yuvarlaklık, darlık bu kuralda işe karışmaz."}
+],
+"yollar":[
+{"tur":"model","ad":"Aynayla ünlü laboratuvarı","bloklar":[
+{"t":"p","m":"Bir aynanın karşısına geç. Sekiz ünlüyü tek tek, yavaşça söyle ve her birinde üç şeyi gözle: dudak, çene, dil."},
+{"t":"liste","m":["**Dudak**: “i” derken yanlara açılır, “ü” derken büzülür.","**Çene**: “a” derken iner, “ı” derken neredeyse kapanır.","**Dil**: “e” derken önde durur, “a” derken geriye çekilir. Önde çıkanlar ince, arkada çıkanlar kalındır."]},
+{"t":"tablo","bas":["Kalın","Yalnız dil öne gelir","İnce"],"sat":[["a","→","e"],["ı","→","i"],["o","→","ö"],["u","→","ü"]]},
+{"t":"resim","r":{"tur":"emoji","m":"👄 a → e   👄 ı → i   👄 o → ö   👄 u → ü"},"alt":"Dört kalın ünlü ve onların ince eşleri"},
+{"t":"p","m":"Gördün mü? Ünlüler dört çifttir. Çiftlerde dudak ve çene aynı kalır, yalnız dil yer değiştirir."}
+],"soru":{"s":"“u” derken dudağını ve çeneni hiç bozmadan dilini öne getirirsen hangi sese yaklaşırsın?","sec":["ü","ı","o"],"a":"u ile ü aynı çifttir; ikisi de yuvarlak ve dardır, biri kalın biri incedir."}},
+{"tur":"gunluk","ad":"Mektup arkadaşının küçük hatası","bloklar":[
+{"t":"p","m":"Nehir’in yurt dışında yaşayan kuzeni Türkçe yazmayı yeni öğreniyor. Bir gün şu mesajı göndermiş: “Parkta kuşler ve ördeklar gördüm. Ağaçlerin altında oturduk.”"},
+{"t":"p","m":"Nehir gülümsedi ama kuralı nasıl anlatacaktı? Şöyle yazdı: “Eki takmadan önce sözcüğün **son ünlüsüne** bak. Kuşun ünlüsü u, kalın; o da kalın ek ister: kuşlar. Ördek e ile bitiyor, ince; o da ince ek ister: ördekler.”"},
+{"t":"p","m":"Kuzeni hemen denedi: “Ağaç**lar**, göl**ler**, bulut**lar**, çiçek**ler**. Oldu mu?” Olmuştu. Sonra sordu: “Peki neden saat**ler** diyorsunuz?” Nehir itiraf etti: “O sözcük başka dilden gelmiş, kendi huyunu korumuş.”"},
+{"t":"ipucu","m":"Sen bu eki düşünmeden doğru söylüyorsun. Kural, zaten bildiğin şeyin adını koyar ve takıldığın yerde sana yol gösterir."}
+],"soru":{"s":"Nehir’in kuzeni “bulutler” yazsaydı, düzeltirken hangi ünlüye bakmasını söylerdin?","sec":["Son hecedeki u’ya","İlk hecedeki sessiz harfe","Ekin içindeki e’ye"],"a":"Ek, son hecenin ünlüsüne uyar. u kalın olduğu için ek de kalın olur: bulutlar."}},
+{"tur":"ulke","ad":"İki renkli sözcükler","bloklar":[
+{"t":"p","m":"Eline iki boya kalemi al. Kalın ünlüleri **kırmızı**, ince ünlüleri **mavi** boyayacaksın. Önce bir kuralı hiç düşünme, yalnız boya."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"yağmurluk","parca":[{"m":"a 🔴","oran":1,"dolu":true},{"m":"u 🔴","oran":1,"dolu":true},{"m":"u 🔴","oran":1,"dolu":true}]},{"ad":"gökyüzü","parca":[{"m":"ö 🔵","oran":1},{"m":"ü 🔵","oran":1},{"m":"ü 🔵","oran":1}]},{"ad":"kardeşlik","parca":[{"m":"a 🔴","oran":1,"dolu":true},{"m":"e 🔵","oran":1},{"m":"i 🔵","oran":1}]}]},"alt":"Yağmurluk tek renk kırmızı, gökyüzü tek renk mavi, kardeşlik iki renkli"},
+{"t":"p","m":"Şimdi boyadıklarına uzaktan bak. Tek renkli olanlar büyük ünlü uyumuna uyar, iki renkli olanlar uymaz. “Gökyüzü” bitişik yazılan birleşik bir sözcük olduğu için onda kuralı aramayız; tek renk çıkması rastlantıdır."},
+{"t":"ipucu","m":"Bir gazete sayfasında yirmi sözcüğü boya. Tek renkli olanlar mı, iki renkliler mi çoğunlukta? Saymadan önce tahminini yaz."}
+],"soru":{"s":"Bu yolla boyanınca hangi sözcük iki renkli olur?","sec":["limonata","yumurta","pencere"],"a":"Limonata: i mavi, o, a, a kırmızı. Yumurtada hepsi kalın, pencerede hepsi ince ünlüdür."}}
+],
+"derin":[
+"Uyumun altında bir kolaylık yatar. Kalın ünlülerde dil geride, ince ünlülerde öndedir. Aynı sözcükte dili bir ileri bir geri götürmek yorucudur. Sözcüğün baştan sona aynı bölgede söylenmesi konuşmayı akıcı yapar. Yani kuralı bilginler icat etmemiş, konuşanların ağzı kurmuş, bilginler fark etmiştir.",
+"“Anne, kardeş, elma, hangi” neden uymaz? Bunların daha eski biçimleri uyumluydu: ana, karındaş, alma, kangı. Zamanla söyleyiş değişti ve uyum bozuldu. Bu yüzden bir sözcüğe yalnız uyuma uymadığı için “Türkçe değil” demek yanlıştır.",
+"Tersi de doğrudur. “Masa” ve “para” başka dillerden gelmiştir ama ünlülerinin hepsi kalındır. Uyum bir ipucudur, kesin kanıt değildir. Bir sözcüğün kökenini gerçekten öğrenmek için sözlüğe bakılır; Türkçe Sözlük, alıntı sözcüklerin hangi dilden geldiğini belirtir.",
+"Ünsüzlerin sert ya da yumuşak olması da ileride işine yarayacak. “Kitap-**ta**” derken ek sertleşir, “ev-**de**” derken yumuşak kalır. Bunun sebebi, yan yana gelen ünsüzlerin de birbirine benzemek istemesidir. Ses olayları konusunda bu düzeni adım adım göreceksin."
+],
+"ornekler":[
+{"soru":"“Kaplumbağa” sözcüğü büyük ünlü uyumuna uyar mı?","adimlar":["Ünlüleri sırayla yaz: a, u, a, a.","Türlerine bak: Hepsi kalın."],"sonuc":"Uyar; bütün ünlüleri kalındır."},
+{"soru":"“ö” ünlüsünü üç özelliğiyle tanıtalım.","adimlar":["Dil önde: ince.","Dudaklar büzülür: yuvarlak.","Ağız, “ü”ye göre daha açık: geniş."],"sonuc":"ö ince, yuvarlak ve geniş bir ünlüdür."},
+{"soru":"“Gelirken” ve “bakarken” sözcüklerini karşılaştıralım.","adimlar":["Gelirken: e, i, e. Hepsi ince.","Bakarken: a, a kalın; e ince.","Ortak parça -ken ekidir; ünlüsü hiç değişmez."],"sonuc":"-ken ince ünlülü sözcükte sorun çıkarmaz, kalın ünlülü sözcükte uyumu bozar."},
+{"soru":"Kerem “Uyuma uyan her sözcük Türkçedir.” diyor. Azra “anne”yi, Umut “masa”yı örnek veriyor. Hangisi Kerem’in yanıldığını gösterir?","adimlar":["Kerem’in sözünü çürütmek için uyuma **uyan** ama Türkçe **olmayan** sözcük gerekir.","“Anne” uyuma uymaz; Kerem’in sözüyle ilgisi yoktur.","“Masa” uyar (a, a) ve alıntıdır."],"sonuc":"Umut’un örneği Kerem’in yanıldığını gösterir."}
+],
+"hatalar":[
+{"yanlis":"Uyuma uymayan sözcük Türkçe değildir.","dogru":"Anne, kardeş, elma, hangi Türkçedir ama uymaz. Uyum ipucudur, kanıt değildir."},
+{"yanlis":"“Çocuk” uymaz, çünkü “o” ile “u” farklı ünlülerdir.","dogru":"Ünlülerin aynı olması gerekmez. İkisi de kalındır, sözcük uyar."},
+{"yanlis":"Tek heceli “göz” sözcüğü uyuma uyar.","dogru":"Uyum, heceler arasındaki ilişkidir. Tek hecede karşılaştıracak ikinci ünlü yoktur, uyum aranmaz."},
+{"yanlis":"“ı” ince, “i” kalındır.","dogru":"Tersi doğrudur: ı kalın, i incedir. Kalınlar: a, ı, o, u."}
+],
+"sorular":[
+{"s":"Hangi harf bir **ünlüyü** gösterir?","sec":["ö","ğ","y","r"],"a":"Ünlüler a, e, ı, i, o, ö, u, ü’dür. ğ, y ve r ünsüzdür."},
+{"s":"Hangisi **kalın** ünlüdür?","sec":["ı","i","e","ü"],"a":"Kalın ünlüler a, ı, o, u’dur."},
+{"s":"Hangi sözcük büyük ünlü uyumuna uyar?","sec":["balık","kalem","limon","kitap"],"a":"Balık: a, ı; ikisi de kalın. Ötekilerde kalın ve ince ünlü karışıktır."},
+{"s":"Hangisi **sert** ünsüzdür?","sec":["k","b","m","z"],"a":"Sert ünsüzler f, s, t, k, ç, ş, h, p’dir."},
+{"s":"Resimdeki varlığın adı olan “kelebek” sözcüğünün ünlüleri için hangisi doğrudur?","r":{"tur":"emoji","m":"🦋"},"sec":["Üçü de incedir.","Üçü de kalındır.","Yalnız ilki kalındır.","Yalnız sonuncusu kalındır."],"a":"Ünlüler e, e, e’dir; e ince ünlüdür."},
+{"s":"Hangi hayvan adı çoğul olurken “-ler” ekini alır?","r":{"tur":"emoji","m":"🦊 🐑 🐅 🐓"},"sec":["tilki","kuzu","kaplan","horoz"],"a":"Tilki ince ünlüyle biter: tilkiler. Ötekiler kalın ünlülüdür, -lar alır."},
+{"s":"Hangi sözcüğün bütün ünlüleri **yuvarlaktır**?","sec":["kömür","ördek","çiçek","balina"],"a":"Kömür: ö, ü. İkisi de yuvarlaktır. Ördekteki e düzdür."},
+{"s":"Hangi sözcükte büyük ünlü uyumu **aranmaz**?","sec":["göz","araba","çilek","deniz"],"a":"Göz tek hecelidir; karşılaştırılacak ikinci ünlü yoktur."},
+{"s":"Umut şöyle yazmış: “Anne sözcüğünde a kalın, e ince. Demek ki anne Türkçe değildir.”\nUmut nerede yanılmıştır?","sec":["Uymayan her sözcüğü yabancı saymakta","a’yı kalın bir ünlü saymakta","e’yi ince bir ünlü saymakta","Anne sözcüğünü uyumsuz bulmakta"],"a":"Ünlüleri doğru incelemiştir. Ama uyuma uymayan Türkçe sözcükler de vardır; anne bunlardandır.","zor":true},
+{"s":"“Kardeşim elma ağacının gölgesinde uyudu.” cümlesinde kaç sözcük büyük ünlü uyumuna uyar?","sec":["3","2","4","5"],"a":"Ağacının, gölgesinde ve uyudu uyar. Kardeşim ve elmada kalın ile ince ünlü karışıktır.","zor":true},
+{"s":"“Geliyor” sözcüğünde uyumu bozan parça hangisidir?","r":{"tur":"cubukmodel","satir":[{"ad":"geliyor","parca":[{"m":"gel","oran":2},{"m":"i","oran":1},{"m":"yor","oran":2}]}]},"sec":["yor","gel","i","hiçbir parça bozmaz"],"a":"gel ve i ince ünlülüdür. -yor ekinin o’su kalındır ve hiç değişmez.","zor":true},
+{"s":"Bir bilmece: “İnceyim, düzüm, darım. Kalın eşim ı’dır.” Bu ünlü hangisidir?","sec":["i","e","ü","u"],"a":"i ince, düz ve dardır; dil geriye çekilince ı olur. e geniş, ü yuvarlaktır.","zor":true},
+
+{"s":"Alfabemizde kaç ünsüz harf vardır?","sec":["21","8","29","13"],"a":"29 harfin 8’i ünlü, 21’i ünsüzdür. 13, yumuşak ünsüzlerin sayısıdır."},
+{"s":"Büyük ünlü uyumunda ünlülerin hangi özelliğine bakılır?","sec":["Kalın ya da ince oluşuna","Düz ya da yuvarlak oluşuna","Geniş ya da dar oluşuna","Büyük ya da küçük yazılışına"],"a":"Bu uyum yalnız kalınlık ve incelikle ilgilidir."},
+{"s":"“Dudaklarımı büzerek söylerim.” diyen biri hangi ünlüyü söylüyor olabilir?","r":{"tur":"emoji","m":"😗 ❓"},"sec":["o","a","e","ı"],"a":"Dudaklar yuvarlak ünlülerde (o, ö, u, ü) büzülür."},
+{"s":"“Bulut...” sözcüğüne bulunma hâli eki getirilecek. Ünlüsü doğru olan hangisidir?","sec":["bulutta","bulutte","bulüttü","bulutti"],"a":"Son ünlü u kalındır, ek de kalın olur: bulutta."},
+{"s":"Çantadaki eşyalardan hangisinin adı büyük ünlü uyumuna **uymaz**?","sec":["kalem","silgi","çanta","defter"],"a":"Kalemde a kalın, e incedir. Silgi ve defter ince, çanta kalın ünlülüdür."},
+{"s":"Hangi sırada ünlü “ince – kalın – ince” düzenindedir?","sec":["ü – a – i","a – e – u","i – ö – e","o – ı – a"],"a":"ü ince, a kalın, i incedir."},
+{"s":"“Sabahleyin” sözcüğü için hangisi doğrudur?","sec":["-leyin eki uyumu bozmuştur.","-leyin eki uyuma uymuştur.","“Sabah” tek başına da uymaz.","Sözcükte hiç ince ünlü yoktur."],"a":"Sabah a, a ile uyar. -leyin ekinin ünlüleri (e, i) ince olduğu için uyum bozulur."},
+{"s":"“Çocuk” sözcüğünü inceleyen Elif “o ve u aynı değil, öyleyse uymaz.” dedi. Ona ne söylersin?","sec":["İkisi de kalın olduğu için uyar.","İkisi de dar olduğu için uyar.","İkisi farklı olduğu için haklısın.","Biri ince olduğu için haklısın."],"a":"Ünlülerin aynı olması değil, aynı kalınlıkta olması gerekir. Ayrıca o geniş, u dardır."},
+{"s":"Pasta grafiği, bir paragrafta geçen sözcükleri gösteriyor. Hangisi bu grafikten **çıkarılamaz**?","r":{"tur":"pasta","baslik":"Paragraftaki sözcükler","veri":[["uyan",30],["uymayan",12],["tek heceli",8]]},"sec":["Uymayanların tümü alıntıdır.","Uyanlar uymayanlardan çoktur.","Uyum aranmayan sözcükler vardır.","Paragrafta 50 sözcük incelenmiştir."],"a":"Grafik sözcüklerin kökenini söylemez. Uymayanlar arasında anne gibi Türkçe sözcükler olabilir.","zor":true},
+{"s":"I. Uyuma uymayan Türkçe sözcük: elma\nII. Uyuma uyan alıntı sözcük: masa\nIII. Uyumu bozan ek örneği: yarınki\nHangilerinde örnek, söylenene uygundur?","sec":["I, II ve III","I ve II","I ve III","II ve III"],"a":"Elma e-a ile uymaz ve Türkçedir. Masa a-a ile uyar, alıntıdır. Yarınki sözcüğünde -ki uyumu bozar.","zor":true},
+{"s":"Bir oyuncu, verilen sözcüğe öyle bir ek takmalı ki uyum **bozulsun**. “Koşar” için hangisini seçmelidir?","sec":["-ken","-lar","-sın","-dı"],"a":"Koşarken: o, a kalın; e ince. Ötekiler kalın ünlülüdür: koşarlar, koşarsın, koşardı.","zor":true},
+{"s":"“Çiçek, yaprak, anne, ördek, kardeş, bulut” sözcükleri üç kutuya ayrılacak: yalnız kalın, yalnız ince, karışık. “Karışık” kutusuna hangileri girer?","sec":["anne, kardeş","ördek, bulut","çiçek, anne","yaprak, kardeş"],"a":"Anne a-e, kardeş a-e. Çiçek ve ördek ince; yaprak ve bulut kalındır.","zor":true},
+
+{"s":"Hangisi **geniş** ünlüdür?","sec":["e","ı","u","ü"],"a":"Geniş ünlüler a, e, o, ö’dür."},
+{"s":"Parmağını boğazına koyup “zzz” diyen Baran titreşim duydu. “z” nasıl bir ünsüzdür?","sec":["yumuşak","sert","kalın","yuvarlak"],"a":"Titreşimle çıkan ünsüzler yumuşaktır. Kalın ve yuvarlak, ünlüler için kullanılır."},
+{"s":"“Büyük ünlü uyumu” adındaki “ünlü” sözcüğü neyi anlatır?","sec":["a, e, ı gibi sesleri","Herkesin tanıdığı kişileri","Sözcük başındaki harfleri","Cümle sonundaki işaretleri"],"a":"Dil bilgisinde ünlü, engelsiz çıkan sestir."},
+{"s":"Hangi ek “pencere” sözcüğüne uygundur?","sec":["-den","-dan","-tan","-dın"],"a":"Son ünlü e incedir: pencereden."},
+{"s":"Hangi ikili aynı çiftin kalın ve ince üyeleridir?","sec":["o – ö","a – ı","e – i","u – o"],"a":"o ile ö yalnız kalınlık ve incelikte ayrılır. Ötekilerde ikisi de aynı kalınlıktadır."},
+{"s":"Tahtadaki sözcük “oyuncak”. Ünlüleri sırasıyla nasıldır?","sec":["kalın, kalın, kalın","kalın, ince, kalın","ince, kalın, kalın","kalın, kalın, ince"],"a":"o, u, a; üçü de kalındır. Sözcük uyuma uyar."},
+{"s":"Hangisinde bütün ünsüzler **serttir**?","sec":["tepki","kedi","sabah","çilek"],"a":"t, p, k serttir. Kedide d, sabahta b, çilekte l yumuşaktır."},
+{"s":"“Karadeniz” sözcüğünde uyum neden aranmaz?","sec":["Bitişik yazılan birleşik bir sözcüktür.","Tek heceli bir sözcüktür.","İçinde hiç ince ünlü yoktur.","Her özel ad uyumun dışındadır."],"a":"Kara ve deniz birleşmiştir. Her parçanın kendi düzeni vardır, birlikte aranmaz."},
+{"s":"Bir şiirde hep “ince, yuvarlak” ünlülü sözcükler kullanılmak isteniyor. Hangisi uygundur?","sec":["üzgün bülbül","yorgun kumru","sevimli kedi","ürkek tilki"],"a":"ü, ü – ü, ü: hepsi ince ve yuvarlak. Yorgun kumruda ünlüler yuvarlak ama kalındır; ürkekte e düzdür.","zor":true},
+{"s":"Uydurma bir hayvan adı: “morduk”. Türkçenin ses düzenine uyarak “birden çok morduğun yanından” demek istersek hangisi uygun olur?","sec":["morduklardan","morduklerden","morduklarden","morduklerdan"],"a":"Kalın ünlülü sözcüğe kalın ünlülü ekler gelir: -lar, -dan. Uydurma sözcükte bile bunu seçeriz.","zor":true},
+{"s":"Nehir: “Uyuma uymayan sözcüğe ek getirirken neye bakacağım?”\nAnnesi: “Son heceye bak.”\nBuna göre “kardeş” sözcüğünün çoğulu hangi gerekçeyle “kardeşler” olur?","sec":["Son ünlüsü e ince olduğu için","İlk ünlüsü a kalın olduğu için","Tek heceli bir sözcük olduğu için","Alıntı bir sözcük olduğu için"],"a":"Ek, son hecedeki ünlüye uyar. İlk hecedeki a’ya baksaydık “kardeşlar” olurdu.","zor":true},
+{"s":"Şemada “?” yerine hangi sözcük yazılabilir?","r":{"tur":"venn","a":"Uyuma uymaz","b":"Türkçe","ayriA":["televizyon"],"ayriB":["çiçek"],"ortak":["?"]},"sec":["hangi","yaprak","limon","gözlük"],"a":"Ortak bölüme hem Türkçe hem uyuma uymayan sözcük gerekir: hangi (a, i). Limon uymaz ama Türkçe değildir.","zor":true},
+
+{"s":"“a” ünlüsünün üç özelliği hangisidir?","sec":["kalın, düz, geniş","kalın, düz, dar","ince, düz, geniş","kalın, yuvarlak, geniş"],"a":"a söylenirken dil geride, dudaklar düz, ağız açıktır."},
+{"s":"Hangi meyvenin adı uyuma uyar?","r":{"tur":"emoji","m":"🍒 🍋 🍎 ❓"},"sec":["erik","kiraz","limon","elma"],"a":"Erik e-i ile uyar. Kiraz, limon ve elmada ince ve kalın ünlü birliktedir."},
+{"s":"“Saatler” yazımı neden ilgi çekicidir?","sec":["Kalın ünlülü sözcük ince ek almıştır.","İnce ünlülü sözcük kalın ek almıştır.","Sözcük hiç ek almadan çoğul olmuştur.","Ek, sözcükten ayrı yazılmıştır."],"a":"Saat a, a ile kalındır ama alıntı olduğu için -ler alır."},
+{"s":"Sert ünsüzleri ezberlemek için kurulan “fıstıkçı şahap” sözünde hangi harfler işe yarar?","sec":["ünsüzler","ünlüler","yalnız ilk harfler","yalnız son harfler"],"a":"Sözdeki ünsüzler f, s, t, k, ç, ş, h, p’dir; hepsi serttir."},
+{"s":"“İnanmak” sözcüğü için hangisi söylenir?","sec":["Uyuma uymaz ama Türkçedir.","Uyuma uyar ve Türkçedir.","Uyuma uymaz, çünkü tek hecelidir.","Uyuma uyar, çünkü ünlüleri kalındır."],"a":"i ince, a kalındır. Uyuma uymayan Türkçe sözcüklerdendir."},
+{"s":"Hangi cümlede **bütün** sözcükler uyuma uyar?","sec":["Yağmurlu havada kuşlar saklandı.","Annem yeni bir hırka ördü.","Kardeşim bahçede oynuyor.","Kitap masanın üstünde duruyor."],"a":"Yağmurlu, havada, kuşlar, saklandı: hep kalın. Annem, kardeşim ve kitapta ünlüler karışıktır."},
+{"s":"“Dar ünlü” ile biten sözcük hangisidir?","sec":["kuyu","araba","dere","palto"],"a":"u dar ünlüdür. a, e ve o geniştir."},
+{"s":"Uyum ilk heceye bakılarak tahmin edilir. İlk hecesi “gü-” olan Türkçe ve uyuma uyan bir sözcüğün devamı hangisi olabilir?","sec":["-neşlik","-naşluk","-nışlak","-nuşlar"],"a":"ü incedir; devamında ince ünlüler gelir: güneşlik."},
+{"s":"Azra, bir metinde uyuma uymayan 10 sözcük buldu. 6’sı alıntı, 4’ü Türkçe çıktı. Bu sonuç hangi düşünceyi destekler?","sec":["Uyumsuzluk tek başına kökeni göstermez.","Her Türkçe sözcük uyuma uyar.","Her alıntı sözcük uyuma uyar.","Uyum yalnız alıntı sözcüklerde aranır."],"a":"Uymayanlar arasında Türkçe sözcükler de vardır. Kökeni öğrenmek için sözlüğe bakmak gerekir.","zor":true},
+{"s":"Üç ipucu: I. Üç hecelidir. II. İlk ünlüsü kalın ve yuvarlaktır. III. Büyük ünlü uyumuna uyar.\nBu sözcük hangisidir?","sec":["yumurta","pencere","otobüs","anahtar"],"a":"Yu-mur-ta: u, u, a. Otobüste ü incedir, uymaz. Anahtarın ilk ünlüsü düzdür, pencere ince ünlülüdür.","zor":true},
+{"s":"Kural makinesi önce sözcüğün hece sayısına bakıyor. “Taş, taşlar, taşken” sırayla verilirse makinenin cevapları ne olur?","r":{"tur":"sema","adim":[{"s":"veri","m":"Sözcüğü ver"},{"s":"karar","m":"Birden çok hecesi var mı?","hayir":"Aranmaz"},{"s":"karar","m":"Hepsi kalın ya da hepsi ince mi?","hayir":"Uymaz"},{"s":"uc","m":"Uyar"}]},"sec":["aranmaz, uyar, uymaz","uyar, uyar, uymaz","aranmaz, uymaz, uyar","uymaz, uyar, aranmaz"],"a":"Taş tek hecelidir. Taşlar a-a ile uyar. Taşken a-e ile uymaz; -ken ekinin ünlüsü değişmez.","zor":true},
+{"s":"Baran bir sözcüğün yalnız ünlülerini yazdı: “i – e – e”. Bu sözcükle ilgili hangisi **kesin** söylenir?","sec":["Büyük ünlü uyumuna uyar.","Türkçe bir sözcüktür.","Sonunda ek vardır.","Bir hayvan adıdır."],"a":"Üç ünlü de incedir, uyar. Kökenini, ekini ya da anlamını ünlülerden kesin bilemeyiz.","zor":true}
+]}

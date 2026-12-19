@@ -1,0 +1,108 @@
+{
+"id":"6tur-19","ad":"Ses Olayları (1): Yumuşama, Benzeşme, Düşme, Ulama","simge":"🔄","ozet":"Sözcük ek alınca seslerin nasıl yumuşadığını, sertleştiğini, düştüğünü ve birbirine bağlandığını görürsün.",
+"anlatim":[
+{"t":"p","m":"Kitap + ı neden “kitapı” değil de “kita**b**ı” olur? Sözcük ile ek birleşirken sesler bazen değişir, bazen düşer, bazen araya yardımcı bir ses girer. Bunlara **ses olayı** denir."},
+{"t":"p","m":"**Ünsüz yumuşaması:** Sonu **p, ç, t, k** ile biten sözcük ünlüyle başlayan ek alınca bu ünsüz çoğu zaman **b, c, d, ğ** (bazen g) olur: dolap – dola**b**ı, ağaç – ağa**c**ı, kanat – kana**d**ı, çocuk – çocu**ğ**u, renk – ren**g**i."},
+{"t":"p","m":"Her sözcük yumuşamaz: sepet – sepe**t**i, top – to**p**u, saç – sa**ç**ı, hukuk – huku**k**u. Özel adlarda ise yumuşama söylenir ama **yazılmaz**: “Zonguldak’a” yazar, “Zonguldağa” diye okuruz."},
+{"t":"p","m":"**Ünsüz benzeşmesi (sertleşme):** Sert ünsüzle (f, s, t, k, ç, ş, h, p) biten sözcüğe **c, d, g** ile başlayan bir ek gelirse ekin ünsüzü de sertleşir; **ç, t, k** olur: süt-**ç**ü, sokak-**t**a, seç-**k**in. Yumuşak ünsüzden ya da ünlüden sonra ek değişmez: göz-**c**ü, ev-**d**e, kapı-**d**a."},
+{"t":"resim","r":{"tur":"sema","adim":[{"s":"veri","m":"Sözcük + ek"},{"s":"karar","m":"Ek c, d, g ile mi başlıyor?","hayir":"Benzeşme aranmaz"},{"s":"karar","m":"Sözcük sert ünsüzle mi bitiyor?","hayir":"Ek aynı kalır"},{"s":"uc","m":"Ek ç, t, k ile yazılır"}]},"alt":"Ünsüz benzeşmesine karar verme şeması"},
+{"t":"p","m":"**Ünlü düşmesi:** İkinci hecesinde dar ünlü (ı, i, u, ü) bulunan bazı iki heceli sözcükler, ünlüyle başlayan ek alınca bu ünlüyü düşürür: bur**u**n – burnu, ağ**ı**z – ağzı, şeh**i**r – şehri. Ek ünsüzle başlarsa düşme olmaz: burunlar, şehirde."},
+{"t":"p","m":"**Ünsüz düşmesi:** Sonu **k** ile biten bazı sözcükler -cık / -cik, -l gibi ekler alınca k’yi düşürür: küçü**k** + cük → küçücük, sıca**k** + cık → sıcacık, yükse**k** + l → yüksel(mek)."},
+{"t":"tablo","bas":["Yardımcı ünsüz","Nerede?","Örnek"],"sat":[["y","Ünlüyle biten sözcük ünlüyle başlayan ek alınca","kapı-**y**-ı, masa-**y**-a"],["ş","Sayılara gelen paylaştırma ekinde","iki-**ş**-er, altı-**ş**-ar"],["s","“Onun” anlamı veren iyelik ekinde","oda-**s**-ı, kapı-**s**-ı"],["n","İlgi ekinde; iyelikten sonra gelen hâl ekinde","kapı-**n**-ın, odası-**n**-da"]]},
+{"t":"p","m":"**Ulama:** Ünsüzle biten sözcükten sonra ünlüyle başlayan bir sözcük gelirse ikisini birbirine bağlayarak söyleriz. “Bahar akşamı” → “baha-**r**ak-şamı”. Bu yalnız **söyleyiştedir**, yazı değişmez. Arada nokta, virgül gibi bir işaret varsa ulama yapılmaz."},
+{"t":"resim","r":{"tur":"akis","adim":["Yumuşama: ağaç → ağacı","Benzeşme: ağaç → ağaçta","Ünlü düşmesi: alın → alnı","Ünsüz düşmesi: minik → minicik"]},"alt":"Dört ses olayı için birer örnek"},
+{"t":"ornek","m":"“Çocu**ğ**un bu**rn**u soğukta kızarmış.” Çocuk → çocuğun: yumuşama. Burun → burnu: ünlü düşmesi. Soğuk → soğuk**t**a: benzeşme. Aynı cümlede üç olay var."},
+{"t":"ipucu","m":"Eki çıkar, sözcüğün ilk hâlini yaz. Sözcüğün **son ünsüzü** değişmişse yumuşama, **ekin ilk ünsüzü** sertleşmişse benzeşme, **bir harf eksilmişse** düşme vardır."}
+],
+"yollar":[
+{"tur":"model","ad":"Harf kartlarıyla birleşme masası","bloklar":[
+{"t":"p","m":"Küçük kâğıtlara şu harfleri yaz: A Ğ A Ç, I, D A. Masada birleştirmeyi dene. Kurala takılan kartı **değiştir**, fazla kalan kartı **kaldır**, boşluk kalan yere **yardımcı kart** koy."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"ağaç + ı","parca":[{"m":"ağa","oran":3},{"m":"ç → c","oran":2,"dolu":true},{"m":"ı","oran":1}]},{"ad":"ağaç + da","parca":[{"m":"ağaç","oran":3},{"m":"d → t","oran":2,"dolu":true},{"m":"a","oran":1}]},{"ad":"oda + ı","parca":[{"m":"oda","oran":3},{"m":"s gelir","oran":2,"dolu":true},{"m":"ı","oran":1}]}]},"alt":"Ağacı, ağaçta ve odası sözcüklerinde değişen ya da eklenen kartlar boyalı"},
+{"t":"liste","m":["Değişen kart **sözcüğün sonundaysa**: yumuşama.","Değişen kart **ekin başındaysa**: benzeşme.","Kaldırılan kart varsa: düşme.","Araya konan kart varsa: yardımcı ünsüz."]},
+{"t":"ipucu","m":"Boyalı kart hep birleşme yerinde ya da onun hemen yanındadır. Sözcüğün başında ses olayı arama."}
+],"soru":{"s":"“Kanat + ı” kartlarını birleştirirken ne yaparsın?","sec":["T kartını D ile değiştiririm.","I kartını masadan kaldırırım.","Araya Y kartı koyarım."],"a":"Kanat – kanadı: Sözcüğün son ünsüzü yumuşar."}},
+{"tur":"gunluk","ad":"Fırının tabelası","bloklar":[
+{"t":"p","m":"Baran, dayısının dükkânı için bir levha hazırlıyordu: “Ekmek**c**i Rıza – Her sabah saat 7’**d**e sıca**kc**ık simit.” Levhaya bakan Elif duraksadı: “Bunları sesli okur musun?”"},
+{"t":"p","m":"Baran okudu ama ağzından “ekmek**ç**i” çıktı. “K sert, c de ona benzemek istiyor.” dedi Elif. “Yedi ünlüyle bitiyor, 7’**d**e doğru. Ama 4’te deseydin dört sert olduğu için **t** gelirdi.” Sıra son söze geldi: Kimse “sıcakcık” demiyordu; k düşmüştü: **sıcacık**."},
+{"t":"p","m":"Levha şöyle bitti: “Ekmekçi Rıza – Her sabah saat 7’de sıcacık simit.” Harfleri düzelten, aslında Baran’ın kendi kulağı olmuştu."},
+{"t":"ipucu","m":"Yazımından emin olamadığın sözcüğü doğal hızda sesli söyle. Kulağın çoğu zaman sertleşmeyi ve düşmeyi yakalar."}
+],"soru":{"s":"Dayısı saati 5’e alırsa levhada hangisi yazmalıdır?","sec":["saat 5’te","saat 5’de","saat 5’ta"],"a":"Beş sert ünsüz ş ile biter ve ünlüsü incedir: 5’te."}},
+{"tur":"ulke","ad":"Alt alta yaz, değişeni boya","bloklar":[
+{"t":"p","m":"Kuralı ben söylemeyeyim, sen bul. Sözcüğün eksiz hâlini üste, ekli hâlini alta yaz. Aynı kalan harflere dokunma, değişeni boya."},
+{"t":"tablo","bas":["Eksiz","Ekli","Ne oldu?"],"sat":[["kita**p**","kita**b**ı","p → b"],["ren**k**","ren**g**i","k → g"],["om**u**z","omzu","u düştü"],["ufa**k**","ufacık","k düştü"],["kita**p**","kitap**t**a","boyanacak yer ekte"]]},
+{"t":"p","m":"İlk iki satırda **son ünsüz** yumuşadı. Üçüncüde ve dördüncüde bir harf **eksildi**. Son satırda sözcük hiç değişmedi, yalnız “-da” eki “-ta” oldu. Şimdi bu üç gözlemi kendi cümlenle kural yap."},
+{"t":"ipucu","m":"Aynı sözcüğü iki ekle dene: “kitabı” ve “kitapta”. Birinde sözcük, ötekinde ek değişir. Olayı belirleyen, ekin ilk sesidir."}
+],"soru":{"s":"“Şehir” ile “şehri” alt alta yazılınca ne görülür?","sec":["İkinci i düşmüştür.","r yumuşamıştır.","Araya ünsüz girmiştir."],"a":"Şeh(i)r + i: dar ünlü düşer."}}
+],
+"derin":[
+"Ses olaylarının çoğunun ortak sebebi **söyleyiş kolaylığıdır**. İki ünlü arasında kalan sert ses yorar, yumuşatırız: dolabı. Sert sesten hemen sonra yumuşak ses çıkarmak zordur, sertleştiririz: dolapta. Yani birbirine ters görünen iki kural aynı amaca hizmet eder.",
+"Neden “sepet” yumuşamaz ama “kanat” yumuşar? Bunu tek bir kuralla açıklamak kolay değildir. Tek heceli sözcüklerin çoğu ve birçok alıntı sözcük sertliğini korur: süt – sütü, millet – milleti. Ama ağaç gibi uyanlar, cep – cebi gibi tek heceli olup yumuşayanlar da vardır. Kuşkulanınca sözlüğe bakmak en güvenli yoldur; sözlük, “-bı, -cı, -dı, -ğı” diye gösterir.",
+"Yardımcı ünsüzler, iki ünlünün yan yana gelmesini önler. Türkçe sözcüklerde iki ünlü art arda pek gelmez; “kapıı” ya da “masaa” demek zordur. Araya giren y, ş, s, n bir köprü kurar. Köprünün hangisi olacağı ekin görevine bağlıdır: kapıyı (neyi), kapısı (onun), kapının (neyin).",
+"Ulama en çok şiirde ve şarkıda işe yarar. Sözcükleri birbirine bağlamak okuyuşu yumuşatır ve ahengi artırır. Sesli okurken “ılık__akşam” diye bağlar, virgülde dururuz. Bu yüzden iyi okuyan biri noktalama işaretlerine de dikkat eder.",
+"Seslerin değişimi burada bitmiyor. “Bekliyor, azıcık, hissetmek, masmavi” sözcüklerinde başka olaylar var. Onları bir sonraki konuda inceleyeceksin."
+],
+"ornekler":[
+{"soru":"“Rengi” sözcüğündeki ses olayını bulalım.","adimlar":["Eki çıkar: renk + i.","Değişeni bul: k → g.","Değişen, sözcüğün son ünsüzüdür."],"sonuc":"Ünsüz yumuşaması vardır."},
+{"soru":"“Balıkçı” ve “balığı” sözcüklerini karşılaştıralım.","adimlar":["Balık + cı: k sert, ekteki c sertleşip ç olur. Sözcük değişmez.","Balık + ı: Ek ünlüyle başlar, k yumuşayıp ğ olur."],"sonuc":"Balıkçıda benzeşme, balığıda yumuşama vardır."},
+{"soru":"“Oğlu” ve “oğullar” yan yana dursun. Birinde neden düşme var, ötekinde yok?","adimlar":["Oğul + u: Ek ünlüyle başlıyor.","Dar ünlü u düşer: oğlu.","Oğul + lar: Ek ünsüzle başlıyor, düşme olmaz."],"sonuc":"Ünlü düşmesi, ünlüyle başlayan ek gelince olur."},
+{"soru":"“Kardeşinin kitabını otobüste açtı, ikişer sayfa okudular.” cümlesinde yardımcı ünsüzleri bulalım.","adimlar":["Kardeşi-**n**-in: ilgi ekinden önce n.","Kitabı-**n**-ı: iyelikten sonra belirtme ekinden önce n.","İki-**ş**-er: paylaştırma ekinde ş.","Otobüste sözcüğünün sonundaki t yardımcı ses değildir, benzeşmiş -de ekinin parçasıdır."],"sonuc":"Yardımcı ünsüzler: kardeşinin ve kitabını sözcüklerinde n, ikişer sözcüğünde ş."}
+],
+"hatalar":[
+{"yanlis":"“Sokakda, kitapcı, 1923’de” yazılır.","dogru":"Sert ünsüzden sonra ek sertleşir: soka**kta**, kita**pçı**, 1923’**te**."},
+{"yanlis":"p, ç, t, k ile biten her sözcük yumuşar: hukuğu, sepedi.","dogru":"Yumuşamayanlar vardır: hukuku, sepeti, saçı, topu."},
+{"yanlis":"“Zonguldağ’a gittik.” yazılır, çünkü öyle okunur.","dogru":"Özel adın yazımı değişmez: Zonguldak’a. Yumuşama yalnız okurken yapılır."},
+{"yanlis":"Ulama yapılan sözcükler bitişik yazılır.","dogru":"Ulama söyleyiştedir. “Bahar akşamı” yine iki sözcük olarak yazılır."}
+],
+"sorular":[
+{"s":"“Çocuk” sözcüğü “-u” ekini alınca hangisi olur?","sec":["çocuğu","çocuku","çocugu","çocukyu"],"a":"k, iki ünlü arasında yumuşayıp ğ olur."},
+{"s":"Hangisi doğru yazılmıştır?","sec":["sokakta","sokakda","sokağda","sokagta"],"a":"k sert ünsüzdür; -da eki sertleşip -ta olur."},
+{"s":"“Burnu” sözcüğünün eksiz hâli hangisidir?","r":{"tur":"emoji","m":"👃"},"sec":["burun","burn","burnuk","buru"],"a":"Burun + u: ikinci hecedeki u düşmüştür."},
+{"s":"“Masa” sözcüğü yönelme hâline girerken araya hangi yardımcı ünsüz gelir?","sec":["y","ş","s","n"],"a":"masa-y-a: y iki ünlünün yan yana gelmesini önler."},
+{"s":"Hangi sözcükte ünsüz yumuşaması vardır?","sec":["dolabı","dolapta","dolaplar","dolapçı"],"a":"Dolap + ı: p yumuşayıp b olmuştur. Dolapta ve dolapçıda benzeşme vardır."},
+{"s":"“Küçücük” sözcüğü oluşurken ne olmuştur?","sec":["k düşmüştür.","ü düşmüştür.","c sertleşmiştir.","araya y girmiştir."],"a":"Küçük + cük: sözcüğün sonundaki k düşer."},
+{"s":"Hangi söz okunurken ulama **yapılabilir**?","sec":["güzel akşam","mavi akşam","yeni kitap","uzun yol"],"a":"Güzel ünsüzle biter, akşam ünlüyle başlar: güze-lakşam."},
+{"s":"Yay ayraçtaki ekler getirilirse hangisi **yanlış** yazılmış olur?","sec":["sepet (-i) → sepedi","kanat (-ı) → kanadı","ağaç (-ı) → ağacı","renk (-i) → rengi"],"a":"Sepet yumuşamayan sözcüklerdendir: sepeti."},
+{"s":"“Ağacın dalında iki kuş vardı. Kuşlar ağaçtan havalandı.”\n“Ağaç” sözcüğünde sırasıyla hangi olaylar görülür?","sec":["Yumuşama, benzeşme","Benzeşme, yumuşama","Yumuşama, ünlü düşmesi","Ünlü düşmesi, benzeşme"],"a":"Ağacın: ç → c, yumuşama. Ağaçtan: -dan → -tan, benzeşme.","zor":true},
+{"s":"Nehir bir kural yazdı: “İkinci hecesinde dar ünlü bulunan her sözcük, ünlüyle başlayan ek alınca bu ünlüyü düşürür.” Hangi örnek kuralın her zaman işlemediğini gösterir?","sec":["koyun – koyunu","boyun – boynu","omuz – omzu","karın – karnı"],"a":"Koyun (hayvan) ek alınca ünlüsünü korur. Kural bütün sözcükler için değil, bazıları için geçerlidir.","zor":true},
+{"s":"Grafikte bir paragraftaki ses olayları sayılmış. “Sütçü, kitapta, yavaşça” sözcükleri hangi sütunda sayılmıştır?","r":{"tur":"grafik","baslik":"Ses olayları","veri":[["yumuşama",5],["benzeşme",3],["ünlü düşmesi",2],["ünsüz düşmesi",1]]},"sec":["benzeşme","yumuşama","ünlü düşmesi","ünsüz düşmesi"],"a":"Üçünde de ek, önündeki sert ünsüze benzeyerek ç ya da t ile başlamıştır.","zor":true},
+{"s":"I. Zonguldak’a vardık.\nII. Zonguldağ’a vardık.\nIII. Tabağa pilav koyduk.\nHangilerinin yazımı doğrudur?","sec":["I ve III","II ve III","Yalnız III","Yalnız I"],"a":"Özel addaki yumuşama yazıya geçmez. Tabak ise cins isimdir, yumuşama yazılır.","zor":true},
+
+{"s":"“Ekmek + ci” birleşince hangisi doğru olur?","r":{"tur":"emoji","m":"🍞 👨‍🍳"},"sec":["ekmekçi","ekmekci","ekmeğci","ekmeci"],"a":"k sert olduğu için ek -çi olur."},
+{"s":"Hangisinde ünlü düşmesi vardır?","sec":["aklı","evi","eli","yolu"],"a":"Akıl + ı → aklı. Ötekilerde yalnız ek gelmiştir."},
+{"s":"“Altışar” sözcüğünde yardımcı ünsüz hangisidir?","sec":["ş","l","t","r"],"a":"Altı-ş-ar: paylaştırma ekinden önce ş gelir."},
+{"s":"Sert ünsüzle biten bir sözcükten sonra “-da” eki nasıl yazılır?","sec":["-ta","-da","-ya","-na"],"a":"d sertleşip t olur: kitap-ta."},
+{"s":"Bir etikette “1453’de” yazıyor. Doğrusu hangisidir?","sec":["1453’te","1453’ta","1453te","1453’tte"],"a":"Üç sert ünsüz ç ile biter ve ünlüsü incedir: 1453’te."},
+{"s":"Hangi sözcükte sözcüğün kendisi **değişmemiş**, yalnız ek değişmiştir?","sec":["uçakta","uçağı","uçağa","uçağın"],"a":"Uçak-ta: sözcük aynı kalır, -da eki -ta olur. Ötekilerde k yumuşamıştır."},
+{"s":"“Kapının kolu” sözünde “-n-” sesi hangi ekten önce gelmiştir?","r":{"tur":"emoji","m":"🚪"},"sec":["ilgi eki","yönelme eki","çoğul eki","soru eki"],"a":"Kapı-n-ın: ilgi (tamlayan) ekinden önce n girer."},
+{"s":"Hangi ikilide aynı ses olayı vardır?","sec":["şehri – ağzı","şehri – kitabı","ağzı – sütçü","kitabı – sütçü"],"a":"Şehir → şehri, ağız → ağzı: ikisinde de ünlü düşmüştür."},
+{"s":"Azra: “Bu sözcükte ekin başındaki ses, önündeki sese benzemiş.”\nAzra hangi sözcüğü inceliyor olabilir?","sec":["sınıfta","sınıfı","sınıflar","sınıfım"],"a":"Sınıf-ta: f sert olduğu için -da eki -ta olmuştur.","zor":true},
+{"s":"Hangi dize okunurken **en çok** ulama yapılır?","sec":["Serin akşam esintisi","Sarı yapraklar düştü","Uzun yollar bizim","Kuşlar, ağaçlar, evler"],"a":"Seri-nakşa-mesintisi: iki ulama vardır. İkinci ve üçüncüde ünlüyle başlayan sözcük yoktur; sonuncuda virgüller ulamayı önler.","zor":true},
+{"s":"Üç kart var: “alçak + l”, “ağız + ı”, “dip + i”. Birleşince sırasıyla ne olur?","r":{"tur":"akis","adim":["alçak + l → ?","ağız + ı → ?","dip + i → ?"]},"sec":["k düşer, ı düşer, p yumuşar","ı düşer, k düşer, p yumuşar","k düşer, ı düşer, p düşer","k yumuşar, ı düşer, p yumuşar"],"a":"Alçal(mak): ünsüz düşmesi. Ağzı: ünlü düşmesi. Dibi: ünsüz yumuşaması.","zor":true},
+{"s":"Kerem’in günlüğünden: “Bugün yurtdan çıktım, çiçekciden gül aldım, ağacın altında oturdum.”\nKaç sözcükte ses olayı yanlış yazılmıştır?","sec":["2","1","3","4"],"a":"Yurttan ve çiçekçiden yazılmalıydı. Ağacın doğrudur.","zor":true},
+
+{"s":"“Boyun” sözcüğüne “-u” gelince hangisi olur?","r":{"tur":"emoji","m":"🦒"},"sec":["boynu","boyunu","boyu","boynuu"],"a":"Dar ünlü u düşer: zürafanın boynu."},
+{"s":"Hangi sözcükte yumuşama **yoktur**?","sec":["saçım","ağacım","kitabım","kanadım"],"a":"Saç sözcüğünün ç’si korunur: saçım."},
+{"s":"“Onun oda...” Boşluğa iyelik eki nasıl gelmelidir?","sec":["-sı","-yı","-nı","-şı"],"a":"Oda-s-ı: “onun” anlamı veren ekten önce s girer."},
+{"s":"Ünsüz benzeşmesine uğrayan ek hangi seslerden biriyle başlıyordur?","sec":["c, d, g","l, m, n","b, v, z","r, s, y"],"a":"c, d, g sertleşerek ç, t, k olur."},
+{"s":"Hangi ekle “gönül” sözcüğünde ünlü düşmesi olur?","sec":["-üm","-ler","-den","-de"],"a":"Ünlüyle başlayan ek düşmeye yol açar: gönlüm. Ötekiler ünsüzle başlar."},
+{"s":"Hangisi **cümledeki** doğru biçimdir? “Kazağın ... çok hoş.”","sec":["rengi","renki","renği","renk’i"],"a":"nk ile biten sözcükte k, g olur: rengi."},
+{"s":"“Dörtte, beşte, altıda” sözcüklerinden “altıda” neden -da almıştır?","sec":["Altı ünlüyle bittiği için","Altı sert ünsüzle bittiği için","Altı tek heceli olduğu için","Altı ince ünlü taşıdığı için"],"a":"Benzeşme için sözcüğün sert ünsüzle bitmesi gerekir. Altı ünlüyle biter."},
+{"s":"“Minik” sözcüğüne “-cik” eklenince ne elde edilir?","sec":["minicik","minikcik","minikçik","miniğcik"],"a":"k düşer: minicik. Bu, ünsüz düşmesidir."},
+{"s":"I. “İp atladık.” II. “İp, atla dedi.” III. “İpler aldık.”\nUlama hangilerinde yapılabilir?","sec":["I ve III","I ve II","II ve III","Yalnız II"],"a":"I: i-patladık, III: iple-raldık. II’de virgül olduğu için durulur, ulama yapılmaz.","zor":true},
+{"s":"“Kapıyı kapattım.” ve “Sınıfın kapısını kapattım.” cümlelerinde belirtme ekinden önceki yardımcı ses neden farklıdır?","sec":["İkincide araya iyelik eki girdiği için","İkincide cümle daha uzun olduğu için","Birincide sözcük ünsüzle bittiği için","Birincide ek yönelme bildirdiği için"],"a":"Kapı-y-ı: ek doğrudan gelmiştir. Kapı-s-ı-n-ı: iyelik ekinden sonra gelen belirtme ekinden önce n girer.","zor":true},
+{"s":"Elif’in şeması: “Son ünsüz değişti mi?” Evet → yumuşama. “Harf eksildi mi?” Evet → düşme. “Ekin başı sertleşti mi?” Evet → benzeşme. “Araya ses girdi mi?” Evet → yardımcı ünsüz.\n“Dişçi” sözcüğü hangi soruda “evet” alır?","sec":["Ekin başı sertleşti mi?","Son ünsüz değişti mi?","Harf eksildi mi?","Araya ses girdi mi?"],"a":"Diş + ci → dişçi. ş sert olduğu için c, ç olur.","zor":true},
+{"s":"“Resmi duvara astık.” cümlesindeki “resmi” ile “resimler” karşılaştırılınca hangisi söylenebilir?","sec":["Ek ünlüyle başlayınca i düşmüştür.","Ek ünsüzle başlayınca i düşmüştür.","İki sözcükte de i düşmüştür.","İki sözcükte de m yumuşamıştır."],"a":"Resim + i → resmi. “-ler” ünsüzle başladığı için resimler sözcüğünde düşme olmaz.","zor":true},
+
+{"s":"Hangisinde ünsüz düşmesi vardır?","sec":["ufacık","kitapçık","evcik","gölcük"],"a":"Ufak + cık → ufacık, k düşer. Kitapçıkta ise benzeşme vardır."},
+{"s":"Hangi sözcük yanlış yazılmıştır?","sec":["bisikledi","bisikletçi","bisikletten","bisikletler"],"a":"Bisiklet yumuşamaz: bisikleti."},
+{"s":"“Sahilde üç kişi ikişer simit yedi.” cümlesinde yardımcı ünsüz hangi sözcüktedir?","sec":["ikişer","sahilde","simit","kişi"],"a":"İki-ş-er. Kişi sözcüğündeki ş kökün kendi sesidir."},
+{"s":"Şemanın ortak bölümünde ne yazmalıdır?","r":{"tur":"venn","a":"kitabı","b":"kitapta","ayriA":["kök değişti"],"ayriB":["ek değişti"],"ortak":["?"]},"sec":["ses olayı var","yardımcı ses var","ünlü düştü","ünsüz düştü"],"a":"Birinde yumuşama, birinde benzeşme vardır; ikisi de ses olayıdır. Ses düşmesi ya da yardımcı ses yoktur."},
+{"s":"“Yüksek” sözcüğünden türeyen hangi fiilde ünsüz düşmüştür?","sec":["yükselmek","yüksekteydi","yüksekler","yükseğe"],"a":"Yüksek + l → yüksel-. Yükseğe sözcüğünde k düşmez, yumuşar."},
+{"s":"Hangi cümlede hem yumuşama hem benzeşme vardır?","sec":["Kitabı rafta duruyor.","Kitaplar evde duruyor.","Kitabı evde duruyor.","Kitaplar rafta duruyor."],"a":"Kitabı: yumuşama. Rafta: f sert, benzeşme."},
+{"s":"Özel adların sonundaki p, ç, t, k için yazıda hangisi yapılır?","sec":["Harf olduğu gibi korunur.","Harf yumuşatılarak yazılır.","Harf yazıdan çıkarılır.","Harf büyük yazılır."],"a":"Zonguldak’ı yazılır; yumuşama yalnız okurken duyulur."},
+{"s":"“Alnı açık, sütçü, rengi” sözlerinde sırasıyla hangi ses olayları vardır?","sec":["ünlü düşmesi, benzeşme, yumuşama","yumuşama, benzeşme, ünlü düşmesi","ünlü düşmesi, yumuşama, benzeşme","benzeşme, ünlü düşmesi, yumuşama"],"a":"Alın → alnı, süt → sütçü, renk → rengi."},
+{"s":"Baran sesli okurken “akşam oldu” sözünü “akşa-moldu” diye bağladı. Yazarken de bitişik yazdı. Arkadaşı ona ne demelidir?","sec":["Okuyuşun doğru, yazımın yanlış.","Okuyuşun yanlış, yazımın doğru.","Okuyuşun da yazımın da doğru.","Okuyuşun da yazımın da yanlış."],"a":"Ulama yalnız söyleyiştedir. Yazıda sözcükler ayrı kalır: akşam oldu.","zor":true},
+{"s":"Bir bilmece:\n“Eksizken iki ünlüm var. Ünlüyle başlayan ek gelince birini yitiririm. Ünsüzle başlayan ek gelince eski hâlimi korurum.”\nHangi sözcük olabilir?","sec":["nehir","kedi","defter","sepet"],"a":"Nehir → nehri, ama nehirler. Ötekiler ek alınca ünlüsünü yitirmez.","zor":true},
+{"s":"Tabloda boş kalan yere hangisi gelmelidir?\nuçak: uçağı / uçakta\ntaraf: tarafı / tarafta\ngöl: gölü / ...","sec":["gölde, çünkü l yumuşaktır","gölte, çünkü l serttir","gölde, çünkü l serttir","gölte, çünkü l yumuşaktır"],"a":"Benzeşme yalnız sert ünsüzden sonra olur. l yumuşak olduğu için ek -de kalır.","zor":true},
+{"s":"“Yaprağı rüzgârda savruldu, ağacın gövdesi nehre eğildi.”\nBu cümlede hangi ses olayı **yoktur**?","r":{"tur":"emoji","m":"🍂 🌳 🌊"},"sec":["Ünsüz benzeşmesi","Ünsüz yumuşaması","Ünlü düşmesi","Yardımcı ünsüz kullanımı"],"a":"Yaprağı ve ağacın: yumuşama. Nehre (nehir): ünlü düşmesi. Gövde-s-i: yardımcı ünsüz. Rüzgârda sözcüğünde -da değişmemiştir.","zor":true}
+]}

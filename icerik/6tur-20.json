@@ -1,0 +1,108 @@
+{
+"id":"6tur-20","ad":"Ses Olayları (2): Daralma, Türeme ve Pekiştirme","simge":"🎈","ozet":"Bekle – bekliyor, az – azıcık, his – hissi, mavi – masmavi: daralan, türeyen ve pekiştiren sesleri tanırsın.",
+"anlatim":[
+{"t":"p","m":"Önceki konuda seslerin yumuşadığını, sertleştiğini ve düştüğünü gördün. Bu kez bir ünlü **daralacak**, hiç olmayan bir ses **türeyecek**, bir sözcüğün anlamı **güçlenecek**."},
+{"t":"p","m":"**Ünlü daralması:** Geniş ünlü (a, e) ile biten bir fiile **-yor** eki gelince bu ünlü daralır; ı, i, u, ü olur: başl**a** – başl**ı**yor, bekl**e** – bekl**i**yor, oyn**a** – oyn**u**yor, söyl**e** – söyl**ü**yor. Geniş sesler ağız açık, dar sesler ağız daha kapalı söylenir."},
+{"t":"p","m":"Olumsuzluk eki -ma / -me de aynı biçimde daralır: gel**me** – gel**mi**yor, sor**ma** – sor**mu**yor."},
+{"t":"p","m":"**Her “-yor” daralma değildir.** Fiil zaten dar ünlüyle bitiyorsa değişen bir şey yoktur: oku – okuyor. Ünsüzle bitiyorsa ek -ıyor, -iyor biçimini alır: gel – gel**iyor**. Bu iki örnekte daralma olmaz."},
+{"t":"p","m":"**De-** ve **ye-** fiilleri özeldir: diyor, yiyor; diyen, yiyecek. Yalnız “deyince, deyip” biçimlerinde e kalır. Öteki fiillerde -yor dışındaki ekler yazıda daralma yapmaz: **başlayacak** (başlıyacak değil), **bekleyen** (bekliyen değil)."},
+{"t":"resim","r":{"tur":"sema","adim":[{"s":"veri","m":"Fiil + yor"},{"s":"karar","m":"Fiil a ya da e ile mi bitiyor?","hayir":"Daralma yok: oku, gel"},{"s":"uc","m":"Daralma var: bekliyor"}]},"alt":"Ünlü daralmasına karar verme şeması"},
+{"t":"p","m":"**Ünlü türemesi:** Sözcük ek alırken ya da pekiştirilirken kökte de ekte de olmayan bir ünlü ortaya çıkar: az + cık → az**ı**cık, bir + cik → bir**i**cik, dar + cık → dar**a**cık, yalnız → yap**a**yalnız."},
+{"t":"p","m":"**Ünsüz türemesi:** Bazı tek heceli sözcükler ünlüyle başlayan ek ya da **etmek, olmak** fiili alınca sondaki ünsüz ikizlenir: hak – ha**kk**ı, sır – sı**rr**ı, his – hi**ss**etmek, af – a**ff**etmek. Bu sözcükler etmek, olmak ile birleşip ses türettiğinde **bitişik** yazılır."},
+{"t":"p","m":"**Pekiştirme:** Bir niteliği “çok, tam” anlamıyla güçlendirmektir. Sözcüğün baş tarafı ilk ünlüsüne kadar alınır, sonuna **m, p, r, s** ünsüzlerinden biri konur ve sözcüğün başına **bitişik** eklenir."},
+{"t":"tablo","bas":["Ses","Örnek","Nasıl oluştu?"],"sat":[["m","be**m**beyaz, si**m**siyah","be + m + beyaz"],["p","sa**p**sarı, u**p**uzun","u + p + uzun"],["r","te**r**temiz, ça**r**çabuk","te + r + temiz"],["s","ma**s**mavi, ko**s**koca","ma + s + mavi"]]},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"masmavi","parca":[{"m":"ma","oran":1},{"m":"s","oran":1,"dolu":true},{"m":"mavi","oran":2}]},{"ad":"sapasağlam","parca":[{"m":"sa","oran":1},{"m":"p","oran":1,"dolu":true},{"m":"a","oran":1,"dolu":true},{"m":"sağlam","oran":2}]}]},"alt":"Masmavi ve sapasağlam sözcüklerinin parçaları; pekiştirme sesi ve türeyen ünlü boyalı"},
+{"t":"ornek","m":"“Yapayalnız kedi, daracık sokakta miyavlıyordu; yardım istediğini hissettim.” Yap**a**yalnız ve dar**a**cık: ünlü türemesi. Miyavla → miyavl**ı**yordu: daralma. His → hi**ss**ettim: ünsüz türemesi."},
+{"t":"ipucu","m":"Sözcüğün ilk hâlini yaz ve harfleri say. Harf sayısı aynı ama ünlü değişmişse **daralma**, fazladan bir harf çıkmışsa **türeme** ara."}
+],
+"yollar":[
+{"tur":"model","ad":"Balon şeması","bloklar":[
+{"t":"p","m":"Her sözcüğü bir balon gibi çiz. Geniş ünlü için büyük, dar ünlü için küçük balon kullan. “Bekle” sözcüğünün sonundaki balon büyüktür. -yor gelince balon **söner**."},
+{"t":"resim","r":{"tur":"akis","adim":["bekle 🎈 (büyük e)","-yor eki geldi","bekliyor (balon küçüldü: i)"]},"alt":"Bekle fiilinin -yor ekiyle daralması"},
+{"t":"liste","m":["**Balon küçüldü**: daralma (özle – özlüyor).","**Yeni bir balon çıktı**: ünlü türemesi (dar – dar**a**cık).","**Son harf ikizini çağırdı**: ünsüz türemesi (zıt – zı**dd**ı; t, ikizlenirken yumuşamıştır).","**Öne küçük bir vagon takıldı**: pekiştirme (sarı – **sap**sarı)."]},
+{"t":"ipucu","m":"“Oku” fiilinin sonunda zaten küçük balon var. -yor gelince sönecek bir şey bulamaz: okuyor."}
+],"soru":{"s":"“Temizle” fiili -yor alınca balonlara ne olur?","sec":["Sondaki büyük balon küçülür.","Sona yeni bir balon eklenir.","Balonlarda hiçbir şey değişmez."],"a":"Temizle – temizliyor: geniş e daralıp i olur."}},
+{"tur":"gunluk","ad":"Hava durumu sunucusu","bloklar":[
+{"t":"p","m":"Umut okul radyosunda hava durumunu sunacaktı. İlk metni şöyleydi: “Kar yağıyor. Yollar beyaz. Hava soğuk. Fırtına başlayacak.” Doğruydu ama renksizdi."},
+{"t":"p","m":"Nehir kalemi aldı: “Kar atıştırmaya **başlıyor**. Yollar **bembeyaz**, dağlar **bomboş**. **Daracık** sokaklarda rüzgârı **hissedeceksiniz**.” Sonra ekledi: “Radyoda kimse karı göremez. Pekiştirme, dinleyenin gözü olur.”"},
+{"t":"liste","m":["**başlıyor**: başla → daralma","**bembeyaz, bomboş**: m sesiyle pekiştirme","**daracık**: dar → ünlü türemesi","**hissedeceksiniz**: his → ünsüz türemesi"]},
+{"t":"ipucu","m":"Pekiştirmeyi tuz gibi kullan. Her sözcüğü pekiştirirsen hiçbiri öne çıkmaz."}
+],"soru":{"s":"Umut “Fırtına başlayacak.” cümlesini neden “başlıyacak” diye değiştirmemelidir?","sec":["Daralma burada yazıya geçmez.","Başla fiili dar ünlüyle biter.","-acak eki yalnız isimlere gelir."],"a":"-yor dışındaki eklerde yalnız de- ve ye- fiillerindeki daralma yazılır. Doğrusu başlayacak."}},
+{"tur":"ulke","ad":"Eşleştir: Ne eklendi, ne değişti?","bloklar":[
+{"t":"p","m":"İki sütunlu bir eşleştirme oyunu kuralım. Solda sözcüğün ilk hâli, sağda son hâli var. Her çiftte iki soru sor: **Ne eklendi? Ne değişti?**"},
+{"t":"tablo","bas":["İlk hâl","Son hâl","Eklenen / değişen"],"sat":[["bekle","bekliyor","e → i değişti"],["az","azıcık","ı eklendi"],["his","hissi","ikinci s eklendi"],["mavi","masmavi","başa mas- eklendi"],["oku","okuyor","kökte değişen yok"]]},
+{"t":"p","m":"Cevapların adını şimdi koyalım. Ünlü **değişmişse** daralma, ünlü ya da ünsüz **eklenmişse** türeme, **başa** parça gelmişse pekiştirme. Son satırda ise -yor olduğu hâlde ses olayı yoktur."},
+{"t":"ipucu","m":"Kartları ters çevirip hafıza oyunu gibi oyna. Çifti bulan, olayın adını da söylerse iki puan alsın."}
+],"soru":{"s":"“Ret – reddetmek” çiftinde ne olmuştur?","sec":["Son ünsüz yumuşayıp ikizlenmiştir.","Ünlü e daralıp i olmuştur.","Başa pekiştirme parçası gelmiştir."],"a":"Ret + etmek → reddetmek: t, d’ye dönmüş ve bir d daha türemiştir."}}
+],
+"derin":[
+"Daralmanın suçlusu “y” sesidir. Bu ses söylenirken dil damağa iyice yaklaşır, ağız kapanır. Önündeki geniş ünlü de bu dar geçide hazırlanır ve daralır. Konuşurken “başlıyacak” dememizin sebebi de budur. Ama yazıda kural -yor ile sınırlıdır; “başlayacak” yazarız.",
+"Ünsüz türemesinin bir geçmişi vardır. Hak, his, af, sır gibi sözcükler Arapçadan gelmiştir ve o dilde sonları çift ünsüzlüdür. Türkçede sözcük sonunda bu çiftlerden biri söylenmez olmuştur. Ünlüyle başlayan ek gelince saklanan ünsüz yeniden ortaya çıkar: hakkı, hissi.",
+"Pekiştirmede m, p, r, s’den hangisinin geleceğini söyleyen kolay bir kural yoktur. “Mapmavi” ya da “tettemiz” demediğimizi, duya duya öğrenmişizdir. Bilinen bir eğilim, pekiştirme sesinin sözcüğün kendi ünsüzleriyle aynı olmamaya çalışmasıdır. Emin olamazsan sözlüğe bak.",
+"Pekiştirmenin tek yolu bu değildir. Bir sözcüğü tekrarlayarak da (sıcak sıcak simit), araya soru eki koyarak da (güzel mi güzel) anlamı güçlendiririz. Bu konudaki pekiştirme ise ses ekleyerek yapılan, bitişik yazılan türdür."
+],
+"ornekler":[
+{"soru":"“Dinliyor” sözcüğünde daralma var mı?","adimlar":["-yor ekini çıkar, fiilin ilk hâlini bul: dinle.","Fiil geniş ünlü e ile bitiyor.","e, i’ye dönmüş."],"sonuc":"Ünlü daralması vardır."},
+{"soru":"“Yürüyor” ve “yürümüyor” sözcüklerini karşılaştıralım.","adimlar":["Yürü + yor: Fiil dar ünlü ü ile bitiyor, değişen yok.","Yürüme + yor: Olumsuzluk eki -me geniş ünlüyle bitiyor.","-me → -mü olmuş."],"sonuc":"Yürüyor sözcüğünde daralma yok, yürümüyor sözcüğünde var."},
+{"soru":"“Gencecik” sözcüğünde ne türemiştir?","adimlar":["Parçala: genç + cik.","Yeni sözcükte fazladan bir ünlü var: genc-**e**-cik.","Ayrıca ç yumuşayıp c olmuş."],"sonuc":"Ünlü türemesi vardır, yanında yumuşama da görülür."},
+{"soru":"Azra bir etikette şunu görüyor: “Yem yeşil vadide, güpegündüz yıldız gösterisi!” Yazımı ve ses olaylarını inceleyelim.","adimlar":["Pekiştirme parçası ayrı yazılmış; bitişik olmalı: yemyeşil.","Yemyeşil: ye + m + yeşil, pekiştirme sesi m.","Güpegündüz: gü + p + e + gündüz. p pekiştirme sesi, e türeyen ünlü."],"sonuc":"Doğrusu “yemyeşil”dir. Güpegündüz doğru yazılmış ve ünlü türemesi taşımaktadır."}
+],
+"hatalar":[
+{"yanlis":"“-yor” gören her sözcükte daralma vardır.","dogru":"Fiil a ya da e ile bitmelidir: bekle – bekliyor. “Okuyor, geliyor, yürüyor” sözcüklerinde daralma yoktur."},
+{"yanlis":"“Başlıyacak, anlıyan” yazılır, çünkü öyle söyleriz.","dogru":"Başlayacak, anlayan yazılır. Yalnız de- ve ye- fiilleri değişir: diyecek, yiyen."},
+{"yanlis":"Pekiştirilmiş sözcükler ayrı yazılır: mas mavi.","dogru":"Bu tür pekiştirmeler bitişik yazılır: masmavi, tertemiz, sapasağlam."},
+{"yanlis":"“His etmek, af etmek” ayrı yazılır.","dogru":"Ses türediği için bitişik yazılır: hissetmek, affetmek. Ses değişmeyenler ayrı kalır: yardım etmek."}
+],
+"sorular":[
+{"s":"“Bekle” fiili -yor ekini alınca hangisi olur?","sec":["bekliyor","bekleyor","beklüyor","beklıyor"],"a":"Geniş ünlü e daralıp i olur."},
+{"s":"Resimdeki gökyüzü için hangi pekiştirme doğrudur?","r":{"tur":"emoji","m":"☀️ 🟦🟦🟦"},"sec":["masmavi","mapmavi","marmavi","mammavi"],"a":"Mavi sözcüğü s ile pekiştirilir: masmavi."},
+{"s":"“Az” sözcüğünden hangisi oluşur?","sec":["azıcık","azcıcık","azzıcık","azacık"],"a":"Az + cık → azıcık; araya ı türer."},
+{"s":"“Hak” sözcüğüne “-ı” gelince doğru yazım hangisidir?","sec":["hakkı","hakı","hağı","haggı"],"a":"Sondaki k ikizlenir: hakkı. Bu, ünsüz türemesidir."},
+{"s":"Hangisinde ünlü daralması vardır?","sec":["oynuyor","okuyor","geliyor","uyuyor"],"a":"Oyna → oynuyor. Oku ve uyu dar ünlüyle, gel ünsüzle biter."},
+{"s":"“Tertemiz” sözcüğünde pekiştirme sesi hangisidir?","r":{"tur":"cubukmodel","satir":[{"ad":"tertemiz","parca":[{"m":"te","oran":1},{"m":"?","oran":1,"dolu":true},{"m":"temiz","oran":3}]}]},"sec":["r","t","m","z"],"a":"te + r + temiz: r eklenmiştir."},
+{"s":"Hangi sözcükte ünsüz türemesi vardır?","sec":["affetmek","yardım etmek","fark etmek","dans etmek"],"a":"Af + etmek → affetmek; f ikizlenmiştir. Ötekilerde ses değişmez, ayrı yazılır."},
+{"s":"Yazımı doğru olan hangisidir?","sec":["upuzun bir yol","up uzun bir yol","up-uzun bir yol","uppuzun bir yol"],"a":"Pekiştirme parçası sözcüğe bitişik yazılır ve tek p alır."},
+{"s":"Baran: “Yürüyor sözcüğünde daralma var, çünkü -yor almış.”\nElif: “Yok, çünkü fiil zaten dar ünlüyle bitiyor.”\nHangisi doğrudur?","sec":["Elif haklıdır, fiil “yürü”dür.","Baran haklıdır, fiil “yürü”dür.","Elif haklıdır, fiil “yür”dür.","Baran haklıdır, fiil “yüre”dir."],"a":"Yürü fiili ü ile biter; ü dardır, daralacak ünlü yoktur.","zor":true},
+{"s":"“Minik kuş yapayalnızdı. Kanadını temizliyor, hiç ses çıkarmıyordu. Üşüdüğünü hissettim.”\nBu parçada hangisinin örneği **yoktur**?","sec":["Ünsüz düşmesi","Ünlü türemesi","Ünlü daralması","Ünsüz türemesi"],"a":"Yapayalnız: ünlü türemesi. Temizliyor, çıkarmıyor: daralma. Hissettim: ünsüz türemesi. Düşen bir ünsüz yoktur.","zor":true},
+{"s":"Bir makine fiillere -yor ekliyor. “Ağla, uyu, söyle, koş” verilirse kaçında daralma olur?","r":{"tur":"sema","adim":[{"s":"veri","m":"Fiili ver"},{"s":"karar","m":"a ya da e ile mi bitiyor?","hayir":"Ünlüye dokunma"},{"s":"uc","m":"Daralt, -yor ekle"}]},"sec":["2","1","3","4"],"a":"Ağla → ağlıyor, söyle → söylüyor daralır. Uyu dar ünlüyle, koş ünsüzle biter.","zor":true},
+{"s":"Bir afişteki dört sözden hangisinin yazımı düzeltilmelidir?","sec":["Yarış saat 10.00’da başlıyacak!","Kaybolan herkes yardım isteyecek!","Kazananlar ödülünü bekleyecek!","Acıkanlar simit yiyecek!"],"a":"Doğrusu “başlayacak”tır. Yiyecek ise ye- fiilinden geldiği için doğrudur.","zor":true},
+
+{"s":"Hangi sözcük pekiştirilmiştir?","sec":["simsiyah","siyahlık","siyahça","siyahımsı"],"a":"si + m + siyah: “çok siyah” anlamındadır."},
+{"s":"“Söylüyor” sözcüğünün eksiz hâli hangisidir?","sec":["söyle","söylü","söyl","söyli"],"a":"-yor çıkınca fiil söyle’dir; e daralıp ü olmuştur."},
+{"s":"“His + etmek” birleşince hangisi yazılır?","sec":["hissetmek","his etmek","hisetmek","hiss etmek"],"a":"s türediği için bitişik yazılır."},
+{"s":"“Dar” sözcüğüne -cık gelince araya hangi ünlü girer?","sec":["a","ı","u","e"],"a":"Daracık: a türemiştir."},
+{"s":"Pekiştirme sesi “p” olan grup hangisidir?","sec":["kapkara, sapsarı, upuzun","kapkara, masmavi, upuzun","bembeyaz, sapsarı, tertemiz","simsiyah, mosmor, kıpkırmızı"],"a":"ka-p-kara, sa-p-sarı, u-p-uzun. Masmavi ve mosmor s, bembeyaz ve simsiyah m, tertemiz r alır."},
+{"s":"“Gülmüyor” sözcüğünde daralan ünlü hangi parçadadır?","r":{"tur":"cubukmodel","satir":[{"ad":"gülmüyor","parca":[{"m":"gül","oran":2},{"m":"mü","oran":1},{"m":"yor","oran":2}]}]},"sec":["olumsuzluk eki","fiilin kökü","-yor eki","hiçbir parça değil"],"a":"gül-me-yor → gülmüyor: -me eki daralıp -mü olmuştur."},
+{"s":"Hangi cümlede yazım yanlışı vardır?","sec":["Bahçeyi sulıyacak mısın?","Bahçeyi suluyor musun?","Bahçeyi sulayan kim?","Bahçeyi sulayacak biri var."],"a":"Doğrusu “sulayacak”tır. Daralma yazıda -yor ekiyle görülür."},
+{"s":"“Biricik” ile “bembeyaz” arasındaki fark nedir?","sec":["İlkinde ünlü türemiş, ikincisinde m ile pekiştirme yapılmıştır.","İlkinde m ile pekiştirme yapılmış, ikincisinde ünlü türemiştir.","İlkinde ünlü daralmış, ikincisinde ünsüz ikizlenmiştir.","İlkinde ünsüz ikizlenmiş, ikincisinde ünlü daralmıştır."],"a":"Bir-i-cik: i türemiştir. Be-m-beyaz: pekiştirme sesi m’dir."},
+{"s":"Kerem defterine “Daralma = ünlü değişir; türeme = yeni ses gelir” yazdı. Hangi çift “yeni ses gelir” bölümüne girer?","sec":["sır – sırrı","özle – özlüyor","kal – kaldı","bak – bakım"],"a":"Sır + ı → sırrı: ikinci r yeni gelmiştir. Özlüyor daralmadır. Kaldı ve bakım sözcüklerinde yalnız ek gelmiştir, ses olayı yoktur.","zor":true},
+{"s":"Grafik, bir öykünün iki sayfasındaki pekiştirmeleri gösteriyor. İkinci sayfada karlı bir gece anlatılıyor. Hangisi grafikten **kesin** söylenir?","r":{"tur":"grafik","baslik":"Pekiştirme sayısı","veri":[["1. sayfa",2],["2. sayfa",7]]},"sec":["2. sayfada daha çok pekiştirme vardır.","2. sayfa 1. sayfadan daha uzundur.","2. sayfadaki sözcüklerin tümü m alır.","1. sayfada hiç pekiştirme yoktur."],"a":"Grafik yalnız sayıyı verir: 7, 2’den çoktur. Uzunluk ya da kullanılan ses bilinemez.","zor":true},
+{"s":"“Sapasağlam” sözcüğünü oluşturan parçalar hangi sırayla gelir?","sec":["sa + p + a + sağlam","sa + pa + s + ağlam","sap + as + sağlam","s + apa + sağlam"],"a":"Baş hece sa, pekiştirme sesi p, türeyen ünlü a, sonra sözcüğün kendisi.","zor":true},
+{"s":"Nehir: “Cümlemde ünlü daralması **olmasın** ama iş şu anda yapılıyor olsun.” Hangi cümle uygundur?","sec":["Dedem gazete okuyor.","Dedem çay demliyor.","Dedem bizi bekliyor.","Dedem radyo dinliyor."],"a":"Oku – okuyor: daralma yok. Demle, bekle, dinle fiilleri daralır.","zor":true},
+
+{"s":"“Yeşil” sözcüğünün pekiştirilmiş biçimi hangisidir?","r":{"tur":"emoji","m":"🌿 🌲 🍀"},"sec":["yemyeşil","yepyeşil","yesyeşil","yeryeşil"],"a":"Yeşil m ile pekiştirilir. Yeni sözcüğü ise p alır: yepyeni."},
+{"s":"“Sır” sözcüğünün doğru ekli biçimi hangisidir?","sec":["sırrını sakladı","sırını sakladı","sırrnı sakladı","sırrrını sakladı"],"a":"r ikizlenir: sırrı, sırrını."},
+{"s":"Hangisi de- fiilinin doğru yazımıdır?","sec":["diyor","deyor","düyor","deiyor"],"a":"De- fiilinde e daralır: diyor."},
+{"s":"“Güpegündüz” sözcüğündeki türeyen ünlü hangisidir?","sec":["e","ü","i","ö"],"a":"gü + p + e + gündüz: e türemiştir."},
+{"s":"Ses olayıyla örneği hangisinde **yanlış** eşleştirilmiştir?","sec":["daralma: yağıyor","ünlü türemesi: daracık","ünsüz türemesi: zannetmek","pekiştirme: bomboş"],"a":"Yağ ünsüzle biter; yağıyor sözcüğünde daralma yoktur."},
+{"s":"“Çarçabuk topla!” cümlesinde “çarçabuk” ne anlam katar?","sec":["Çok çabuk","Biraz çabuk","Çabuk değil","Çabuk mu"],"a":"Pekiştirme niteliği güçlendirir."},
+{"s":"“Anla” fiiline hangi ek gelirse yazıda daralma olur?","sec":["-yor","-yan","-yacak","-yınca"],"a":"Anla → anlıyor. Anlayan, anlayacak, anlayınca yazılırken a korunur."},
+{"s":"Hangi sözcükte aynı ünsüzün ikisi yan yana olsa da **türeme yoktur**?","sec":["elli","hakkı","hissi","sırrı"],"a":"Elli sözcüğü kendi kökünde çift l taşır. Ötekilerde ek gelince ikinci ünsüz ortaya çıkmıştır."},
+{"s":"I. Su kaynıyor.\nII. Çocuk büyüyor.\nIII. Kuş ötmüyor.\nHangilerinde ünlü daralması vardır?","sec":["I ve III","I ve II","II ve III","Yalnız I"],"a":"Kayna → kaynıyor; ötme → ötmüyor. Büyü zaten dar ünlüyle biter.","zor":true},
+{"s":"Azra, öyküsündeki “Oda çok boştu, duvarlar çok beyazdı.” cümlesini pekiştirmeyle yazacak. Uygun olan hangisidir?","sec":["Oda bomboştu, duvarlar bembeyazdı.","Oda bom boştu, duvarlar bem beyazdı.","Oda bopboştu, duvarlar besbeyazdı.","Oda boşça, duvarlar beyazımsıydı."],"a":"Bomboş ve bembeyaz bitişik yazılır. “-ça” ve “-ımsı” anlamı güçlendirmez, hafifletir.","zor":true},
+{"s":"Neden “hissetmek” bitişik, “fark etmek” ayrı yazılır?","r":{"tur":"akis","adim":["his + etmek → hissetmek","fark + etmek → fark etmek"]},"sec":["İlkinde ses türemiş, ikincisinde türememiştir.","İlki kısa, ikincisi uzun bir sözcüktür.","İlki isim, ikincisi fiil görevindedir.","İlkinde ünlü daralmış, ikincisinde daralmamıştır."],"a":"Etmek ile birleşirken ses türerse ya da düşerse bitişik yazılır. Fark sözcüğünde ses değişmez.","zor":true},
+{"s":"Baran’ın mesajı: “Kardeşim ağlıyor. Oyuncağını bekliyen yok. Yemeğini yiyecek, sonra uyuyor.”\nYazımı düzeltilmesi gereken sözcük hangisidir?","sec":["bekliyen","ağlıyor","yiyecek","uyuyor"],"a":"Bekle + en → bekleyen. Daralma yazıya yalnız -yor ile ve de-, ye- fiillerinde geçer.","zor":true},
+
+{"s":"Hangisi “çok yalnız” demektir?","sec":["yapayalnız","yalnızca","yalnızlık","yalnızken"],"a":"ya-p-a-yalnız: hem pekiştirme hem ünlü türemesi vardır."},
+{"s":"Çizelgede “?” yerine hangisi gelir?","r":{"tur":"akis","adim":["başla → başlıyor","topla → topluyor","özle → ?"]},"sec":["özlüyor","özliyor","özleyor","özluyor"],"a":"İlk ünlü ö yuvarlak ve ince olduğu için e daralırken ü olur."},
+{"s":"“Ret” sözcüğü “etmek” ile birleşince hangisi yazılır?","sec":["reddetmek","ret etmek","redetmek","rettetmek"],"a":"t yumuşayıp d olur ve bir d daha türer: reddetmek."},
+{"s":"Hangi sözcükte türeyen bir ünlü **yoktur**?","sec":["evcik","azıcık","biricik","daracık"],"a":"Ev + cik → evcik; araya ses girmemiştir."},
+{"s":"Pekiştirme yapılırken sözcüğün baş tarafından ne kadar alınır?","sec":["İlk ünlüsüne kadar, ünlü dâhil","İlk iki hecesi bütünüyle","Yalnız ilk ünsüzü","Sondan bir hecesi"],"a":"Mavi → ma, uzun → u, temiz → te. Sonra m, p, r ya da s eklenir."},
+{"s":"Hangi ikilide iki sözcükte de aynı ses olayı vardır?","sec":["söylüyor – kaynıyor","söylüyor – koşuyor","kaynıyor – hissi","hissi – yapayalnız"],"a":"Söyle ve kayna geniş ünlüyle biter; ikisi de daralır. Koş ünsüzle biter."},
+{"s":"“Hakkını ararken affetmeyi de bil.” cümlesinde ünsüz türemesi olan kaç sözcük vardır?","sec":["2","1","3","4"],"a":"Hakkını (hak) ve affetmeyi (af)."},
+{"s":"“Kapının önü bomboş, sokak sessiz.” cümlesindeki “sessiz” için hangisi doğrudur?","sec":["Çift s, kök ile ekin yan yana gelmesindendir.","Çift s, ünsüz türemesinden doğmuştur.","Çift s, pekiştirme yapıldığını gösterir.","Çift s, yazım yanlışından kaynaklanmıştır."],"a":"Ses + siz: ilk s kökün, ikincisi ekindir. Yeni bir ses türememiştir."},
+{"s":"Dört sözcüğün her biri farklı bir olayın örneği olacak: daralma, ünlü türemesi, ünsüz türemesi, pekiştirme. Hangi dörtlü bu sıraya uyar?","sec":["istiyor, daracık, hissi, kıpkırmızı","geliyor, daracık, hissi, kıpkırmızı","istiyor, evcik, hissi, kıpkırmızı","istiyor, daracık, sessiz, kıpkırmızı"],"a":"İste → istiyor daralır. Geliyor, evcik ve sessiz sözcüklerinde bu olaylar yoktur.","zor":true},
+{"s":"Umut’un kuralı: “İkizlenen ünsüz gördüm mü ünsüz türemesi derim.” Hangi sözcük grubu kuralı **çürütür**?","sec":["sessiz, elli","hakkı, sırrı","hissi, zıddı","affetti, reddetti"],"a":"Sessiz (ses-siz) ve elli sözcüklerinde çift ünsüz var ama türeme yok.","zor":true},
+{"s":"“Karlı tepe bembeyaz görünüyor, kirpi yuvasında uyuyor, rüzgâr hiç dinmiyordu.” cümlesinde daralma hangi sözcüktedir?","r":{"tur":"emoji","m":"🏔️ 🦔 💨"},"sec":["dinmiyordu","görünüyor","uyuyor","bembeyaz"],"a":"Dinme + yor → dinmiyor. Görün ünsüzle, uyu dar ünlüyle biter.","zor":true},
+{"s":"Elif oyunda şu ipucunu verdi: “Sözcüğüm pekiştirilmiş, pekiştirme sesi s, içinde türeyen ünlü yok.” Hangi sözcük olabilir?","sec":["mosmor","yapayalnız","dümdüz","kupkuru"],"a":"mo-s-mor. Yapayalnızda p ve türeyen a, dümdüzde m, kupkuruda p vardır.","zor":true}
+]}

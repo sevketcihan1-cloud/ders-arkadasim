@@ -1,0 +1,1036 @@
+{
+ "id": "6tur-15",
+ "ad": "Görsel, Tablo ve Grafik Okuma",
+ "simge": "🗺️",
+ "ozet": "Karikatür, harita ve krokiyi okur, sütun, daire ve çizgi grafiği yorumlar, görselin söylediğini metnin söylediğiyle karşılaştırırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Geçen yıl resim, tablo ve grafiklerden bilgi bulmuştun. Bu yıl iki yeni işimiz var: **karikatür, harita ve kroki** okumak, bir de görselin söylediğini **metinle karşılaştırmak**. Bazen ikisi aynı şeyi söyler, bazen biri ötekini tamamlar, bazen de çelişirler."
+  },
+  {
+   "t": "baslik",
+   "m": "Karikatür: güldürürken düşündüren çizgi"
+  },
+  {
+   "t": "p",
+   "m": "**Karikatür**, bir durumu abartarak ya da beklenmedik biçimde gösteren, güldürürken düşündüren çizimdir. Okurken sırayla sor: Ne **çizilmiş**? Burada **tuhaf** olan ne? Çizer bununla ne **anlatmak** istiyor? Anlatmak istediği düşünceye **ileti** denir."
+  },
+  {
+   "t": "ornek",
+   "m": "Karikatür: Bir balık, denizin dibinde oltaya takılmış eski bir lastiği eve koltuk yapmış. Yanındaki balığa “Mobilyalar yine yukarıdan geldi.” diyor.\n**Tuhaf olan:** Denizde koltuk olan lastik. **İleti:** İnsanlar çöplerini denize atıyor, denizler kirleniyor. Çizer bunu öfkeyle değil, gülümseterek söylüyor."
+  },
+  {
+   "t": "baslik",
+   "m": "Harita ve kroki"
+  },
+  {
+   "t": "p",
+   "m": "**Harita**, bir yerin kuş bakışı görünüşünün belli bir oranda küçültülerek çizilmiş hâlidir. **Kroki** de kuş bakışıdır, ama ölçü kullanılmadan, elle ve yaklaşık çizilir. Haritadaki işaretlerin ne anlama geldiğini **lejant** denen kutu açıklar. Yön için kuzey okuna bakılır. Üst kenar kuzeyse **sağ doğu, sol batı, alt güneydir**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 ⬜ ⬜ 🌳\n⬜ ⬜ ⬜ ⬜\n🏠 ⬜ 🏥 ⬜"
+   },
+   "alt": "Üst kenarı kuzey olan kroki: Okul evin kuzeyinde, hastane evin doğusundadır."
+  },
+  {
+   "t": "p",
+   "m": "Bu krokide evden okula gitmek için **2 kare kuzeye** yürürsün. Hastane için **2 kare doğuya** gidersin. Yol tarif ederken hep başladığın yeri ve yönü söyle."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç grafik, üç ayrı iş"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Grafik",
+    "En iyi gösterdiği şey",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Sütun grafiği**",
+     "Miktarları karşılaştırma",
+     "Kulüplerdeki öğrenci sayısı"
+    ],
+    [
+     "**Daire grafiği**",
+     "Bir bütünün paylaşılması",
+     "Bir günün saatlere bölünmesi"
+    ],
+    [
+     "**Çizgi grafiği**",
+     "Zamanla değişim",
+     "Gün boyu hava sıcaklığı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Çizgi grafiğinde çizgi **yükseliyorsa** değer artıyor, **alçalıyorsa** azalıyor, **yatay** gidiyorsa değişmiyor demektir. Her grafikte önce **başlığı**, sonra **birimi** oku. “3” yazan sütunun birimi “yüz kişi” ise 300 kişi anlatılıyor demektir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Hava sıcaklığı (derece)",
+    "veri": [
+     [
+      "06.00",
+      4
+     ],
+     [
+      "09.00",
+      8
+     ],
+     [
+      "12.00",
+      14
+     ],
+     [
+      "15.00",
+      14
+     ],
+     [
+      "18.00",
+      9
+     ]
+    ]
+   },
+   "alt": "Çizgi önce yükseliyor, 12.00 ile 15.00 arasında yatay gidiyor, sonra alçalıyor"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Müze ziyaretçisi (yüz kişi)",
+    "veri": [
+     [
+      "Mart",
+      2
+     ],
+     [
+      "Nisan",
+      3
+     ],
+     [
+      "Mayıs",
+      5
+     ]
+    ]
+   },
+   "alt": "Birimi yüz kişi olan ziyaretçi grafiği: martta 200, nisanda 300, mayısta 500 kişi"
+  },
+  {
+   "t": "ipucu",
+   "m": "Görsel ile metin yan yanaysa üç sütunlu düşün: **İkisinde de var**, **yalnız görselde var**, **yalnız metinde var**. Çelişki görürsen ikisinin de başlığına, tarihine ve birimine yeniden bak."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sınıfının krokisini çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Tavandan aşağı bakan bir kuş olduğunu düşün. Kareli kâğıda önce kapıyı, sonra tahtayı, sıraları ve pencereyi yerleştir. Öğretmeninden kuzeyi öğrenip kâğıda bir ok çiz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "⬜ 📗 ⬜\n🖥️ ⬜ ⬜\n⬜ ⬜ 🚪"
+     },
+     "alt": "Üst kenarı kuzey olan sınıf krokisi: kitaplık kuzeyde, bilgisayar batıda, kapı güneydoğu köşesinde"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sınama: Krokiyi sınıfa hiç girmemiş birine ver. Kapıdan girince kitaplığı bulabiliyor mu? Bulamıyorsa işaretlerin anlamını yazmayı unutmuş olabilirsin. Küçük bir lejant ekle."
+    },
+    {
+     "t": "ipucu",
+     "m": "Krokide sıranın üstündeki çiziği göstermen gerekmez. Yalnız yol bulmaya yarayanları çiz."
+    }
+   ],
+   "soru": {
+    "s": "Üst kenarı kuzey olan bir sınıf krokisinde kapı sağ alt köşedeyse nerededir?",
+    "sec": [
+     "Güneydoğuda",
+     "Kuzeydoğuda",
+     "Güneybatıda"
+    ],
+    "a": "Alt kenar güney, sağ kenar doğudur. İkisinin buluştuğu köşe güneydoğudur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in broşürle imtihanı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir gezi broşürünü okuyor. Metinde “Mağaramız yıl boyu 15 derecedir, ince giysi yeter.” yazıyor. Yanındaki fotoğrafta ise gezenler kalın mont giymiş. Nehir durup düşünüyor: Hangisi doğru?"
+    },
+    {
+     "t": "p",
+     "m": "Çelişkiyi çözmek için üçüncü bir görsele bakıyor: broşürün altındaki tablo. Orada “Mağara içi: 15 derece. Fotoğraf: ocak ayı, giriş kapısı” notu var. Fotoğraf mağaranın **içinde değil, dışında** çekilmiş."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Metin: içerideki sıcaklığı söylüyor.",
+      "Fotoğraf: kışın dışarıyı gösteriyor.",
+      "Tablo: ikisinin farklı yerleri anlattığını ortaya çıkarıyor."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Nehir'in kararı: İnce hırkasını giyip montunu çantasına koyuyor. Görseli ve metni birlikte okuyan üşümez."
+    }
+   ],
+   "soru": {
+    "s": "Nehir çelişkiyi neye bakarak çözdü?",
+    "sec": [
+     "Fotoğrafın nerede ve ne zaman çekildiğine",
+     "Broşürün kâğıdının kalınlığına",
+     "Fotoğraftaki kişilerin sayısına"
+    ],
+    "a": "Not, fotoğrafın ocak ayında dışarıda çekildiğini gösterdi. Yani metin ile fotoğraf ayrı yerleri anlatıyordu."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce başlık ve birim, sonra cevap",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de de 5. yılda tablolardan ve çizgi grafiklerinden bilgi bulma konusu işlenir. Gel, şöyle bir yol deneyelim: Grafiğin değerlerini bir kâğıtla ört, önce yalnız başlığı ve birimi oku."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Saat",
+      "Göl suyunun sıcaklığı (derece)"
+     ],
+     "sat": [
+      [
+       "08.00",
+       "16"
+      ],
+      [
+       "11.00",
+       "19"
+      ],
+      [
+       "14.00",
+       "23"
+      ],
+      [
+       "17.00",
+       "23"
+      ],
+      [
+       "20.00",
+       "20"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bu tablodan bir çizgi grafiği çizilse çizgi 14.00'e kadar yükselir, 17.00'ye kadar **yatay** gider, sonra alçalır. Değerleri okumadan önce başlık sana “su sıcaklığı”, birim “derece” dedi. Artık 23 sayısını metre ya da kişi sanmazsın."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kâğıdı kaldırmadan bir tahmin yap: “En yüksek değer öğleden sonra olabilir.” Sonra bak. Tahminle okuyan daha dikkatli okur."
+    }
+   ],
+   "soru": {
+    "s": "Bu göl tablosuna göre çizginin yatay gittiği saatler hangileridir?",
+    "sec": [
+     "14.00 – 17.00",
+     "08.00 – 11.00",
+     "17.00 – 20.00"
+    ],
+    "a": "14.00'te de 17.00'de de sıcaklık 23 derecedir. Değer değişmediği için çizgi yatay olur."
+   }
+  }
+ ],
+ "derin": [
+  "Neden herkes aynı karikatüre gülmez? Çünkü karikatür bildiğimiz bir şeye dayanır. Anahtarını arayan adamın anahtarı alnına yapışmışsa gülmek için anahtarın ne işe yaradığını bilmen yeter. Ama bazı karikatürler belli bir olayı anlatır. O olayı bilmeyen yalnız çizgiyi görür.",
+  "Haritayı çizen kişi de seçim yapar. Yol haritasında dağların yüksekliği, dağcı haritasında lokantalar gösterilmeyebilir. Hiçbir harita her şeyi göstermez. Bu yüzden haritaya bakarken “Bu harita ne için yapılmış?” diye sormak gerekir. Adı ve lejantı bu soruya cevap verir.",
+  "Grafikler doğru sayılarla bile yanlış izlenim verebilir. Sütunlar 0'dan değil 90'dan başlatılırsa 95 ile 100 arasındaki küçük fark iki kat gibi görünür. İyi okur yalnız boylara değil, sayıların **nereden başladığına** da bakar.",
+  "Görsel mi daha iyi anlatır, yazı mı? İkisinin gücü ayrıdır. Yolun biçimini kroki bir bakışta gösterir, ama yol kapalıyken ne yapacağını yazı anlatır. Grafik artışı gösterir, nedenini çoğu kez metin açıklar. Bu yüzden iyi yazılarda ikisi yan yana durur."
+ ],
+ "ornekler": [
+  {
+   "soru": "Karikatürde bir çocuk yemek masasında tabağa bakarken değil, tabağın fotoğrafını çekerken çizilmiş. Yemek buz tutmuş. İleti nedir?",
+   "adimlar": [
+    "Ne çizilmiş? Yemeğini yemeyip fotoğrafını çeken çocuk.",
+    "Tuhaf olan ne? Beklemekten buz tutmuş yemek, yani abartma.",
+    "Çizer neyi eleştiriyor? Anı yaşamak yerine görüntüsüne takılmayı."
+   ],
+   "sonuc": "İleti: Fotoğraf çekmeye dalıp asıl anı kaçırmayalım."
+  },
+  {
+   "soru": "Üst kenarı kuzey olan krokide park, postanenin 1 kare güneyinde; fırın, parkın 2 kare doğusunda. Fırından postaneye nasıl gidilir?",
+   "adimlar": [
+    "Fırından parka dön: 2 kare batı.",
+    "Parktan postaneye çık: 1 kare kuzey.",
+    "Dönüşte yönler tersine döner."
+   ],
+   "sonuc": "2 kare batıya, 1 kare kuzeye gidilir."
+  },
+  {
+   "soru": "Metin: “Kulübümüzde en çok dağ bisikleti var.” Grafik: Dağ bisikleti 12, yol bisikleti 18, çocuk bisikleti 6. Metin ile grafik uyumlu mu?",
+   "adimlar": [
+    "Metnin savı: En çok dağ bisikleti.",
+    "Grafikte en yüksek değer 18, yol bisikletine ait.",
+    "12 < 18 olduğu için sav grafikle uyuşmuyor."
+   ],
+   "sonuc": "Uyumlu değil. Cümle “En çok yol bisikleti var.” olmalıdır."
+  },
+  {
+   "soru": "Çizgi grafiğinde bir fidanın boyu: mart 20 cm, nisan 26 cm, mayıs 26 cm, haziran 35 cm. Metinde “Fidan mayısta susuz kaldı.” yazıyor. Görsel ile metni birleştirerek ne söyleyebilirsin?",
+   "adimlar": [
+    "Nisan ile mayıs arasında boy değişmemiş, çizgi yatay.",
+    "Grafik duraklamayı gösteriyor, nedenini söylemiyor.",
+    "Metin mayısta susuzluktan söz ediyor.",
+    "İkisi birlikte okunursa duraklama susuzlukla ilgili olabilir."
+   ],
+   "sonuc": "Fidanın mayısta uzamaması susuz kalmasıyla ilgili olabilir. Nedenini grafikten değil, metinden öğrendik."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Karikatür yalnız güldürmek içindir.",
+   "dogru": "Karikatür güldürürken bir düşünceyi de iletir. Tuhaf olan ayrıntı seni iletiye götürür."
+  },
+  {
+   "yanlis": "Kroki ile harita aynı şeydir.",
+   "dogru": "İkisi de kuş bakışıdır. Harita belli bir oranda küçültülür, kroki ölçüsüz ve yaklaşıktır."
+  },
+  {
+   "yanlis": "Grafikteki sayı neyse gerçek miktar odur.",
+   "dogru": "Önce birime bakılır. Birim “yüz kişi” ise 5 sayısı 500 kişi demektir."
+  },
+  {
+   "yanlis": "Grafik bir şeyin arttığını gösteriyorsa nedenini de gösterir.",
+   "dogru": "Grafik değişimi gösterir. Neden için metin ya da başka bilgi gerekir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Güldürürken düşündüren, çoğu kez abartılı çizime ne denir?",
+   "sec": [
+    "Karikatür",
+    "Kroki",
+    "Lejant",
+    "Tablo"
+   ],
+   "a": "Karikatür bir düşünceyi gülümseterek iletir. Kroki ise yer gösterir."
+  },
+  {
+   "s": "Yeni taşınan arkadaşına evinin yolunu göstermek için elle, yaklaşık bir çizim yaptın. Bu nedir?",
+   "sec": [
+    "Kroki",
+    "Daire grafiği",
+    "Karikatür",
+    "Zaman çizelgesi"
+   ],
+   "a": "Kuş bakışı, ölçüsüz ve yaklaşık yer çizimi krokidir."
+  },
+  {
+   "s": "Haritadaki işaretlerin anlamını nereden öğreniriz?",
+   "sec": [
+    "Lejanttan",
+    "Kâğıdın arkasından",
+    "Haritanın kenar süsünden",
+    "Çizerin adından"
+   ],
+   "a": "Lejant, işaretlerin karşılıklarını gösteren kutudur."
+  },
+  {
+   "s": "Krokinin üst kenarı kuzeydir.\n🏫 ⬜ 📚\n⬜ ⬜ ⬜\n🏠 ⬜ 🌳\nOkul, evin hangi yönündedir?",
+   "sec": [
+    "Kuzeyinde",
+    "Güneyinde",
+    "Doğusunda",
+    "Batısında"
+   ],
+   "a": "Okul evin tam üstündedir. Üst kenar kuzey olduğu için okul kuzeydedir."
+  },
+  {
+   "s": "Pasta grafiğine göre toplanan 40 kasa meyvenin yarısı hangisidir?",
+   "sec": [
+    "Elma",
+    "Armut",
+    "Üzüm",
+    "Armut ile üzümden biri"
+   ],
+   "a": "Elma 20 kasadır, 40'ın yarısıdır. Grafikte yarım daireyi kaplar.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Toplanan meyve (kasa)",
+    "veri": [
+     [
+      "Elma",
+      20
+     ],
+     [
+      "Armut",
+      10
+     ],
+     [
+      "Üzüm",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir bitkinin boyunun **haftalar içinde nasıl değiştiğini** göstermek için en uygun grafik hangisidir?",
+   "sec": [
+    "Çizgi grafiği",
+    "Daire grafiği",
+    "Kroki",
+    "Harita"
+   ],
+   "a": "Çizgi grafiği zamanla değişimi gösterir. Daire grafiği bir bütünün paylarını verir."
+  },
+  {
+   "s": "Karikatür: Kurumuş, çatlamış dere yatağında oturan bir adam oltasını sallıyor. Yanındaki kova da boş. Çizer en çok neye dikkat çekiyor?",
+   "sec": [
+    "Suların azalmasına",
+    "Oltanın güzelliğine",
+    "Balık pişirmenin zorluğuna",
+    "Kovanın küçüklüğüne"
+   ],
+   "a": "Tuhaf olan, su olmayan yerde balık tutulmasıdır. Bu, kuraklığı düşündürür."
+  },
+  {
+   "s": "Bir grafiği okurken ilk olarak neye bakmak doğru olur?",
+   "sec": [
+    "Başlığına",
+    "Rengine",
+    "En kısa sütununa",
+    "Çizen kişiye"
+   ],
+   "a": "Başlık grafiğin ne hakkında olduğunu söyler. Değerler bundan sonra anlam kazanır."
+  },
+  {
+   "s": "Metin: “Kasımda satılan bilet sayısı ekimdekinin iki katına çıktı.” Metin grafikle karşılaştırılınca hangisi söylenir?",
+   "sec": [
+    "Metin yanlış, iki katı 40 olurdu.",
+    "Metin doğru, 30 sayısı 20'nin iki katıdır.",
+    "Metin yanlış, bilet satışı azalmıştır.",
+    "Metin doğru, iki ayın toplamı 50'dir."
+   ],
+   "a": "Ekimde 20 bilet satılmış. İki katı 40'tır, grafikte kasım 30'dur. Satış arttı, ama iki katına çıkmadı.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Satılan bilet sayısı",
+    "veri": [
+     [
+      "Ekim",
+      20
+     ],
+     [
+      "Kasım",
+      30
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Krokinin üst kenarı kuzeydir.\n🏠 ⬜ ⬜ 🏥\n⬜ ⬜ ⬜ ⬜\n🏪 ⬜ 🌳 🏫\nEvden çıkıp 3 kare doğuya, sonra 2 kare güneye giden kişi nereye varır?",
+   "sec": [
+    "Okula",
+    "Hastaneye",
+    "Markete",
+    "Ağacın altına"
+   ],
+   "a": "3 kare sağa gidince hastanenin yeri, oradan 2 kare aşağı inince okul gelir.",
+   "zor": true
+  },
+  {
+   "s": "Bir yazı, ailelerin yan yana otururken herkesin kendi telefonuna baktığını anlatıyor. Bu yazıyla **aynı iletiyi** taşıyan karikatür hangisidir?",
+   "sec": [
+    "Koltukta yan yana oturan dört kişi birbirine “Nasılsın?” mesajı atıyor.",
+    "Dört kişi büyük bir telefonun önünde yeni telefon almak için bekliyor.",
+    "Bir dede torununa telefonun nasıl şarj edildiğini öğretiyor.",
+    "Bir kedi, yerde çalan telefonun sesinden korkup kaçıyor."
+   ],
+   "a": "Yan yana oldukları hâlde mesajlaşmaları, yazıdaki iletişimsizliği gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir günün sıcaklıkları var. Grafiğe göre hangisi **söylenemez**?",
+   "sec": [
+    "Gece yarısı sıcaklık 0 derecedir.",
+    "En yüksek sıcaklık 15.00'te ölçülmüştür.",
+    "06.00'dan 12.00'ye kadar sıcaklık artmıştır.",
+    "15.00 ile 18.00 arasında 6 derece düşüş olmuştur."
+   ],
+   "a": "Gece yarısı grafikte yok. En yüksek değer 15'tir ve 18.00'de 9'a iner: 15 − 9 = 6.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Hava sıcaklığı (derece)",
+    "veri": [
+     [
+      "06.00",
+      4
+     ],
+     [
+      "09.00",
+      8
+     ],
+     [
+      "12.00",
+      14
+     ],
+     [
+      "15.00",
+      15
+     ],
+     [
+      "18.00",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Karikatürcü, çantası boyunu aşan bir öğrenci çizmiş. Çantayı bu kadar büyütmesinin amacı nedir?",
+   "sec": [
+    "Çantanın ağırlığını göze çarptırmak",
+    "Öğrencinin gerçek boyunu bildirmek",
+    "Çantanın kaç lira olduğunu göstermek",
+    "Okulun uzaklığını ölçmek"
+   ],
+   "a": "Karikatürde abartma, iletiyi belirginleştirir. Çizer ağır çantalara dikkat çekiyor."
+  },
+  {
+   "s": "Otobüs | Kalkış | Varış\n12 | 09.00 | 09.40\n15 | 09.10 | 09.35\n18 | 09.20 | 10.10\nHangi otobüsün yolculuğu **en kısa** sürer?",
+   "sec": [
+    "15 numaranın",
+    "12 numaranın",
+    "18 numaranın",
+    "12 ve 18 eşit kısalıktadır"
+   ],
+   "a": "12 numara 40, 15 numara 25, 18 numara 50 dakika sürer. En kısa 25 dakikadır."
+  },
+  {
+   "s": "Bir fotoğrafta çocuklar var: Ellerinde kürek, yanlarında küçük fidanlar, arkalarında kazılmış çukurlar. Fotoğrafın alt yazısı hangisi olmalıdır?",
+   "sec": [
+    "Öğrenciler okul bahçesine fidan dikiyor.",
+    "Öğrenciler sahilde kumdan kale yapıyor.",
+    "Öğrenciler yaprak koleksiyonu sergiliyor.",
+    "Öğrenciler yarışmada ödül alıyor."
+   ],
+   "a": "Kürek, fidan ve çukur birlikte fidan dikmeyi gösterir."
+  },
+  {
+   "s": "Pasta grafiğine göre hangisi doğrudur?",
+   "sec": [
+    "Öğrencilerin yarısı okula yürüyerek gelmektedir.",
+    "En az öğrenci okula servisle gelmektedir.",
+    "Bisikletle gelenler servisle gelenlerden çoktur.",
+    "Servisle gelenler yürüyenlerden 10 kişi fazladır."
+   ],
+   "a": "Toplam 30 öğrencidir ve 15'i yürür. En az olan bisiklettir.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "30 öğrenci okula nasıl geliyor?",
+    "veri": [
+     [
+      "Yürüyerek",
+      15
+     ],
+     [
+      "Servis",
+      10
+     ],
+     [
+      "Bisiklet",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Krokinin üst kenarı kuzeydir.\n⬜ ⬜ 🌳 ⬜ ⬜\n🎪 ⬜ 🏠 ⬜ 🏊\n⬜ ⬜ 🚌 ⬜ ⬜\nEvin **doğusunda** ne vardır?",
+   "sec": [
+    "Yüzme havuzu",
+    "Gösteri çadırı",
+    "Ağaç",
+    "Otobüs durağı"
+   ],
+   "a": "Üst kenar kuzeyse sağ taraf doğudur. Evin sağında yüzme havuzu vardır."
+  },
+  {
+   "s": "Haritanın lejantı: “Mavi çizgi: akarsu. Siyah çizgi: demir yolu. Üçgen: dağ. Kırmızı nokta: köy.” Haritada gölün yanından geçen siyah çizgi neyi gösterir?",
+   "sec": [
+    "Demir yolunu",
+    "Akarsuyu",
+    "Dağı",
+    "Köyü"
+   ],
+   "a": "Anlamı tahmin etmeyiz, lejanta bakarız: Siyah çizgi demir yoludur."
+  },
+  {
+   "s": "Karikatür: Bir kum saatinin üst bölümünde ağaçlar var. Ağaçlar aşağıya beton binalar olarak dökülüyor. Altına hangi söz yazılabilir?",
+   "sec": [
+    "“Yeşil azalıyor, zaman da öyle.”",
+    "“Kum saati nasıl yapılır?”",
+    "“Yaz tatili ne çabuk geçti!”",
+    "“Binalar kumdan yapılmaz.”"
+   ],
+   "a": "Kum saati tükenen zamanı, ağaçların betona dönüşmesi azalan yeşili anlatır."
+  },
+  {
+   "s": "Şemadaki grafik okuma adımlarında “?” yerine hangisi gelir?",
+   "sec": [
+    "Değerleri karşılaştır",
+    "Grafiği boya",
+    "Başlığı sil",
+    "Nedeni uydur"
+   ],
+   "a": "Konu ve birim bilinince değerler karşılaştırılır, sonuç bundan sonra söylenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Başlığı oku",
+     "Birimi bul",
+     "?",
+     "Sonucu söyle"
+    ]
+   }
+  },
+  {
+   "s": "Kerem grafiğe bakıp “Nisanda müzeye 5 kişi gelmiş, ne kadar az!” dedi. Kerem neyi gözden kaçırmıştır?",
+   "sec": [
+    "Birimi; nisanda 500 kişi gelmiştir.",
+    "Başlığı; grafik müzeyle ilgili değildir.",
+    "Nisanı; nisanda 3 yazmaktadır.",
+    "Sütunları; nisan marttan daha kısadır."
+   ],
+   "a": "Birim “yüz kişi”dir. 5 × 100 = 500 kişi eder.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Müze ziyaretçisi (yüz kişi)",
+    "veri": [
+     [
+      "Mart",
+      3
+     ],
+     [
+      "Nisan",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Krokinin üst kenarı kuzeydir.\n⬜ 🏡 🚂\n⬜ 🌊 ⬜\n⬜ ⬜ 🌲\nMetin: “(1) Köy, gölün kuzeyindedir. (2) İstasyon, köyün doğusundadır. (3) Orman, gölün batısındadır. (4) Göl, köyün güneyindedir.”\nMetnin hangi cümlesi krokiyle **çelişir**?",
+   "sec": [
+    "3. cümle",
+    "1. cümle",
+    "2. cümle",
+    "4. cümle"
+   ],
+   "a": "Orman, gölün sağ altında, yani güneydoğusundadır. Batı sol taraftır. Öteki cümleler krokiye uyar.",
+   "zor": true
+  },
+  {
+   "s": "Karikatür: Kütüphanede raflar boş. Bir görevli tek kalan kitabı camekâna koymuş, altına “Dokunmayınız” yazmış.\nÖğrenciler yorumluyor:\nAda: “Kitap okumanın azalmasından söz ediyor, çünkü kitap müze eşyası gibi gösterilmiş.”\nCan: “Görevli çok titiz biri, çünkü camı temizlemiş.”\nEla: “Kütüphane taşınıyor, ben öyle sanıyorum.”\nİletiyi görsel kanıtla açıklayan kimdir?",
+   "sec": [
+    "Ada",
+    "Can",
+    "Ela",
+    "Can ile Ela"
+   ],
+   "a": "Ada tuhaf ayrıntıyı, yani müze eşyası gibi saklanan kitabı kanıt göstermiş. Ela'nın görüşü tahmindir, Can iletiye değinmemiştir.",
+   "zor": true
+  },
+  {
+   "s": "Gün | Yağmur olasılığı | Rüzgâr\nCuma | %80 | az\nCumartesi | %10 | orta\nPazar | %10 | hiç yok\nPazartesi | %60 | orta\nUçurtma şenliği için yağmursuz ve **rüzgârlı** bir gün aranıyor. Hangi gün seçilmelidir?",
+   "sec": [
+    "Cumartesi",
+    "Cuma",
+    "Pazar",
+    "Pazartesi"
+   ],
+   "a": "Yağmur olasılığı düşük iki gün var: cumartesi ve pazar. Pazar rüzgâr olmadığı için uçurtma uçmaz.",
+   "zor": true
+  },
+  {
+   "s": "Karikatürde bir kişinin ağzından çıkan yuvarlak çerçeveye yazı yazılmış. Bu yazı neyi gösterir?",
+   "sec": [
+    "Kişinin söylediği sözü",
+    "Karikatürün çizildiği yılı",
+    "Haritadaki yerin adını",
+    "Grafiğin birimini"
+   ],
+   "a": "Konuşma balonu, kişinin sözünü verir. İletiyi anlamak için çizimle birlikte okunur."
+  },
+  {
+   "s": "Hangi durumda **kroki** çizmek en uygundur?",
+   "sec": [
+    "Pikniğe gelenlere toplanma yerini göstermek",
+    "Sınıfın en sevdiği meyveleri karşılaştırmak",
+    "Bir haftanın sıcaklık değişimini göstermek",
+    "Bir günün saatlere nasıl bölündüğünü anlatmak"
+   ],
+   "a": "Yer ve yol için kroki gerekir. Ötekiler sütun, çizgi ve daire grafiğiyle gösterilir."
+  },
+  {
+   "s": "Grafiğe göre en çok ve en az okunan kitap türleri hangileridir?",
+   "sec": [
+    "En çok masal, en az şiir",
+    "En çok masal, en az gezi",
+    "En çok hikâye, en az şiir",
+    "En çok şiir, en az masal"
+   ],
+   "a": "En uzun sütun 14 ile masal, en kısa sütun 3 ile şiirdir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Okunan kitap sayısı",
+    "veri": [
+     [
+      "Masal",
+      14
+     ],
+     [
+      "Hikâye",
+      11
+     ],
+     [
+      "Gezi",
+      6
+     ],
+     [
+      "Şiir",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "🌰 ➡️ 🌱 ➡️ 🌳 ➡️ 🐦 🐿️\nBu görsel dizinin iletisi hangisi olabilir?",
+   "sec": [
+    "Küçük bir tohum, birçok canlıya yuva olabilir.",
+    "Kuşlar ve sincaplar ağaçlara zarar verir.",
+    "Ağaçlar bir gecede büyüyüp meyve verir.",
+    "Tohumlar yalnız kuşlar tarafından yenir."
+   ],
+   "a": "Dizi tohumdan başlar, ağaç olur, sonunda canlılar gelir. Süreç emek ve yararı birlikte anlatır."
+  },
+  {
+   "s": "Zaman çizelgesine göre fabrika, kurulduktan **kaç yıl sonra** müze olmuştur?",
+   "sec": [
+    "30",
+    "12",
+    "15",
+    "18"
+   ],
+   "a": "2020 − 1990 = 30 yıl. 15 yangına, 18 yenilenmeye kadar geçen süredir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1990",
+      "Fabrika kuruldu"
+     ],
+     [
+      "2005",
+      "Yangın çıktı"
+     ],
+     [
+      "2008",
+      "Bina yenilendi"
+     ],
+     [
+      "2020",
+      "Müze oldu"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir sütun grafiği okulun dört yıldaki öğrenci sayısını gösteriyor. Hangi sorunun cevabı bu grafikte **bulunmaz**?",
+   "sec": [
+    "Öğrenci sayısı neden arttı?",
+    "En çok öğrenci hangi yıldaydı?",
+    "İlk yıl kaç öğrenci vardı?",
+    "Hangi yıl sayı azaldı?"
+   ],
+   "a": "Grafik sayıları ve değişimi verir. Nedenini öğrenmek için metne ya da başka bir kaynağa bakılır."
+  },
+  {
+   "s": "Harita ile krokinin ortak özelliği Venn şemasında boş bırakılmış. Boşluğa hangisi yazılır?",
+   "sec": [
+    "kuş bakışı çizilir",
+    "bir şarkının notasıdır",
+    "duyguyu anlatır",
+    "yılları sıralar"
+   ],
+   "a": "İkisi de yeri yukarıdan bakılıyormuş gibi gösterir. Farkları ölçü kullanılıp kullanılmamasıdır.",
+   "r": {
+    "tur": "venn",
+    "a": "Harita",
+    "b": "Kroki",
+    "ayriA": [
+     "belli oranda küçük"
+    ],
+    "ayriB": [
+     "ölçüsüz, yaklaşık"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Metin: “Fırın salı 10, çarşamba 15, perşembe 5 tepsi börek sattı.” Öğrenci bu metne göre grafiği çizdi. Hangi sütunu düzeltmelidir?",
+   "sec": [
+    "Perşembe",
+    "Salı",
+    "Çarşamba",
+    "Salı ve çarşamba"
+   ],
+   "a": "Metinde perşembe 5 tepsi, grafikte 8 yazıyor. Öteki iki değer metne uygundur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Satılan börek (tepsi)",
+    "veri": [
+     [
+      "Salı",
+      10
+     ],
+     [
+      "Çarşamba",
+      15
+     ],
+     [
+      "Perşembe",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir krokide kuzey oku yukarıyı değil, **sağ kenarı** gösteriyor. Bu krokinin **sol kenarı** hangi yöndür?",
+   "sec": [
+    "Güney",
+    "Batı",
+    "Kuzey",
+    "Doğu"
+   ],
+   "a": "Kuzeyin tam karşısı güneydir. Ok sağı gösterdiğine göre karşı kenar, yani sol, güneydir. Sol her krokide batı olmaz.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği 40 oyun kulüplere dağılımını gösteriyor.\nI. Satrancın oyu dramanın oyunun iki katıdır.\nII. Koro ile robotiğin oyları toplamı satranca eşittir.\nIII. Oyların yarısı satranca verilmiştir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I ve III"
+   ],
+   "a": "16 = 2 × 8, I doğru. 12 + 4 = 16, II doğru. 40'ın yarısı 20'dir, satranç 16 aldığı için III yanlıştır.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Kulüp seçimi (40 oy)",
+    "veri": [
+     [
+      "Satranç",
+      16
+     ],
+     [
+      "Koro",
+      12
+     ],
+     [
+      "Drama",
+      8
+     ],
+     [
+      "Robotik",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aynı konuda iki ürün var.\nHaber: “İlçede geçen yıl 120 ton cam çöpe atıldı.”\nKarikatür: Çöp kovasındaki cam şişe, geri dönüşüm kutusuna el sallayıp “Beni de al!” diyor.\nİkisi karşılaştırılınca hangisi söylenir?",
+   "sec": [
+    "Haber durumu sayıyla bildirir, karikatür çağrıyı gülümseterek yapar.",
+    "Haber camı över, karikatür camın çöpe atılması gerektiğini savunur.",
+    "Haber bir hayali anlatır, karikatür kesin ölçüm sonuçlarını verir.",
+    "Haber ile karikatür birbirinden ayrı iki konudan söz eder."
+   ],
+   "a": "İkisi de çöpe giden camla ilgilidir. Haber miktar verir, karikatür şişeyi konuşturarak geri dönüşüme çağırır.",
+   "zor": true
+  },
+  {
+   "s": "Krokinin üst kenarı kuzeydir. ⬛ kareler kazı alanıdır, **geçilmez**.\n🏠 ⬜ ⬜\n⬛ ⬛ ⬜\n🏫 ⬜ ⬜\nEvden okula hangi yol izlenebilir?",
+   "sec": [
+    "2 doğu, 2 güney, 2 batı",
+    "2 güney",
+    "1 doğu, 2 güney, 1 batı",
+    "2 doğu, 1 güney, 2 batı"
+   ],
+   "a": "Orta sıranın yalnız sağdaki karesi açıktır. Önce oraya kadar doğuya gidilir, aşağı inilir, sonra batıya dönülür.",
+   "zor": true
+  },
+  {
+   "s": "Fotoğrafta boş bir sınıf var. Sandalyeler ters çevrilip sıraların üstüne konmuş, köşede bir kova ve paspas duruyor. Bu görselden hangi anlam çıkar?",
+   "sec": [
+    "Sınıf temizlenmek üzeredir.",
+    "Sınıfta yazılı sınav vardır.",
+    "Öğrenciler yeni gelmiştir.",
+    "Sınıfta tiyatro oynanıyor."
+   ],
+   "a": "Ters sandalyeler, kova ve paspas birlikte temizliği gösterir."
+  },
+  {
+   "s": "Çizgi grafiğinde çizginin **yatay** gitmesi ne anlatır?",
+   "sec": [
+    "Değerin değişmediğini",
+    "Değerin hızla arttığını",
+    "Değerin sıfır olduğunu",
+    "Ölçümün yapılmadığını"
+   ],
+   "a": "Yatay çizgide değer aynı kalır. Bu değer sıfır olmak zorunda değildir."
+  },
+  {
+   "s": "Amaç ile görsel eşleştirilmiş. Hangisi **yanlıştır**?",
+   "sec": [
+    "Bir düşünceyi güldürerek anlatmak – lejant",
+    "Okuldan parka giden yolu göstermek – kroki",
+    "Üç sınıfın kitap sayısını karşılaştırmak – sütun grafiği",
+    "Harçlığın neye, ne kadar gittiğini göstermek – daire grafiği"
+   ],
+   "a": "Güldürerek anlatmak karikatürün işidir. Lejant, haritadaki işaretleri açıklar."
+  },
+  {
+   "s": "Grafiğe göre 6-A ile 6-C'nin topladığı kapak sayısı arasındaki fark kaçtır?",
+   "sec": [
+    "15",
+    "5",
+    "10",
+    "25"
+   ],
+   "a": "6-A 40, 6-C 25 kapak toplamış: 40 − 25 = 15.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Toplanan kapak sayısı",
+    "veri": [
+     [
+      "6-A",
+      40
+     ],
+     [
+      "6-B",
+      35
+     ],
+     [
+      "6-C",
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Çöllerin sıcak günlerini anlatan bir yazının yanına karla kaplı bir çam ormanı fotoğrafı konmuş. Bu seçim için ne söylenmelidir?",
+   "sec": [
+    "Fotoğraf içeriğe uymuyor, kum tepeleri daha uygun olur.",
+    "Fotoğraf içeriğe uyuyor, çünkü ikisinde de doğa var.",
+    "Fotoğraf içeriğe uymuyor, çünkü renkli basılmış.",
+    "Fotoğraf içeriğe uyuyor, çünkü çölde çam yetişir."
+   ],
+   "a": "Görsel metni desteklemeli. Karlı orman, sıcak çölü anlatan yazıda okuru şaşırtır."
+  },
+  {
+   "s": "Karikatür: Bir saksı çiçeği, penceredeki çocuğa su şişesi uzatıyor ve “Önce sen iç, sonra beni hatırlarsın.” diyor. Çocuğun elinde oyun kolu var. Çiçek ne demek istiyor?",
+   "sec": [
+    "Kendisinin sulanmasının unutulduğunu",
+    "Oyunun kurallarını bilmek istediğini",
+    "Pencerenin açılmasını beklediğini",
+    "Çocuğun çok su içtiğini"
+   ],
+   "a": "“Sonra beni hatırlarsın.” sözü unutulduğunu gösterir. Oyuna dalan çocuk çiçeği sulamayı unutmuş."
+  },
+  {
+   "s": "Çizgi grafiğinin noktaları: 1. gün 2 cm, 2. gün 5 cm, 3. gün 5 cm, 4. gün 9 cm kar. Hangi iki gün arasında artış **en çoktur**?",
+   "sec": [
+    "3. ve 4. gün",
+    "1. ve 2. gün",
+    "2. ve 3. gün",
+    "Artışlar hep eşittir"
+   ],
+   "a": "Artışlar 3, 0 ve 4 cm'dir. En büyüğü 3. günden 4. güne olan 4 cm'lik artıştır."
+  },
+  {
+   "s": "Metin: “Dün sabah pazarda çilek boldu, domates azdı.” Yanındaki resimde yalnız kalabalık ve şemsiyeler görünüyor. Hangi bilgi **yalnız metinden** öğrenilir?",
+   "sec": [
+    "Çileğin bol olduğu",
+    "Pazarın kalabalık olduğu",
+    "Pazarda şemsiyeler bulunduğu",
+    "Pazara insanların geldiği"
+   ],
+   "a": "Resimde ürünler görünmüyor. Kalabalığı ve şemsiyeleri resim gösterir, çilek bilgisi ise metindedir."
+  },
+  {
+   "s": "Müze | Açık günler | Öğrenci ücreti\nOyuncak | Salı – Pazar | 20 TL\nDeniz | Çarşamba – Pazar | 15 TL\nTren | Salı – Cumartesi | ücretsiz\nMasal | Pazartesi – Cuma | 10 TL\nPazar günü **en az** para ödemek isteyen öğrenci hangi müzeye gitmelidir?",
+   "sec": [
+    "Deniz",
+    "Tren",
+    "Masal",
+    "Oyuncak"
+   ],
+   "a": "Tren ve Masal müzeleri pazar günü kapalıdır. Açık olan ikisinden Deniz 15 TL ile daha ucuzdur.",
+   "zor": true
+  },
+  {
+   "s": "Bir broşürde iki sütun var: A okulu 95, B okulu 100 ağaç. Sütunlar 0'dan değil **90'dan** başlatıldığı için B'nin sütunu A'nınkinin iki katı görünüyor. Broşürde “B, A'nın iki katı ağaç dikti!” yazıyor.\nDoğru değerlendirme hangisidir?",
+   "sec": [
+    "Sayılar 5 ağaç fark gösterir, görüntü yanıltmıştır.",
+    "Sütun iki kat uzunsa ağaç sayısı da iki kattır.",
+    "A okulu daha çok ağaç dikmiş, sütunlar karışmıştır.",
+    "Grafiklerde sayılar değil yalnız boylar önemlidir."
+   ],
+   "a": "100 − 95 = 5. İki katı olması için B'nin 190 ağaç dikmesi gerekirdi. Boyu, başlangıç noktası büyütmüştür.",
+   "zor": true
+  },
+  {
+   "s": "Karikatür: Dev bir telefonun içindeki çocuk, camın ardından dışarıda ip atlayan arkadaşlarına bakıyor. Telefonun üstünde “Çıkış yok” yazıyor.\nHangi veri bu karikatürün iletisini **destekler**?",
+   "sec": [
+    "Ekran süresi günde 1 saatten 4 saate çıktı, dışarıda oyun azaldı.",
+    "Sınıftaki çocukların 12'si ip atlamayı futboldan çok seviyor.",
+    "Telefonların ağırlığı son on yılda 40 gram arttı.",
+    "Okulun çıkış kapısı geçen yıl iki kez boyandı."
+   ],
+   "a": "Karikatür ekrana hapsolup oyundan uzak kalmayı anlatıyor. Artan ekran süresi ve azalan oyun bu düşünceyi destekler.",
+   "zor": true
+  },
+  {
+   "s": "Tatbikat krokisinin üst kenarı kuzeydir. 🚪 çıkış, 🔥 yangın var sayılan yer, 📚 sınıfın bulunduğu yerdir.\n🚪 🔥 ⬜\n⬜ ⬜ ⬜\n📚 ⬜ 🚪\nKural: “Yangının hemen yanındaki çıkış kullanılmaz.” Sınıf ne yapmalıdır?",
+   "sec": [
+    "2 kare doğuya gidip oradaki kapıdan çıkmalı",
+    "2 kare kuzeye gidip oradaki kapıdan çıkmalı",
+    "2 kare batıya gidip oradaki kapıdan çıkmalı",
+    "Yerinde kalıp öteki kapının açılmasını beklemeli"
+   ],
+   "a": "Kuzeydeki kapı yangının hemen yanındadır, kural onu yasaklar. Öteki kapı sınıfın 2 kare doğusundadır.",
+   "zor": true
+  }
+ ]
+}
