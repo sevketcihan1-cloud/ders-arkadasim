@@ -177,6 +177,7 @@ window.DERS_EKLE = function (d) { (VERI[d.sinif] = VERI[d.sinif] || {})[d.ders] 
 var EK = {};
 window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] = (EK[id] || []).concat(d[id]); }); };
 </script>
+<script src="soru-anahtar.js?v=1"></script>
 <script src="data/3-matematik.js"></script>
 <script src="data/3-fen.js"></script>
 <script src="data/3-hayat.js"></script>
@@ -235,7 +236,7 @@ var KONULAR = {};
 Object.keys(VERI).forEach(function (s) {
   Object.keys(VERI[s]).forEach(function (d) {
     VERI[s][d].uniteler.forEach(function (u) {
-      u.konular.forEach(function (k) { if (EK[k.id]) k.sorular = k.sorular.concat(EK[k.id]); KONULAR[k.id] = { konu: k, unite: u, sinif: +s, ders: d }; });
+      u.konular.forEach(function (k) { if (EK[k.id]) k.sorular = k.sorular.concat(EK[k.id]); k.sorular.forEach(function (q) { q.kk = k.id; }); KONULAR[k.id] = { konu: k, unite: u, sinif: +s, ders: d }; });
     });
   });
 });
@@ -246,10 +247,16 @@ var kayit = { konu: {} };
 try { var ham = localStorage.getItem(ANAHTAR); if (ham) kayit = JSON.parse(ham) || kayit; if (!kayit.konu) kayit.konu = {}; } catch (e) {}
 function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)); } catch (e) {} }
 function yildizSay(oran) { return oran >= 0.9 ? 3 : oran >= 0.7 ? 2 : oran >= 0.5 ? 1 : 0; }
-function testler(k) {
-  var n = Math.max(1, Math.round(k.sorular.length / 12)), boy = Math.ceil(k.sorular.length / n), l = [];
-  for (var i = 0; i < n; i++) l.push(k.sorular.slice(i * boy, (i + 1) * boy));
-  return l;
+function testler(k) { return TESTLERE_BOL(k.sorular); }
+/* Yanlış yapılan soruyu saklar: y[soru] = [kaç kez yanlış, zaman, sonradan doğru yapıldı mı, son yanlış şık].
+   Zaman ikinci sırada durmalı: hesap.js iki cihazın kaydını birleştirirken yenisini ona göre seçer. */
+function simdiSn() { return Math.floor(Date.now() / 1000); }
+function cevapYaz(q, secilen) {
+  if (!q.kk) return; // sayıları her seferinde değişen üretilmiş sorular saklanmaz
+  var k = kayit.konu[q.kk] || {}, e = k.y && k.y[q.ya];
+  if (secilen === q.d) { if (!e || e[2]) return; k.y[q.ya] = [e[0], simdiSn(), 1, e[3]]; }
+  else { if (!k.y) k.y = {}; k.y[q.ya] = [(e ? e[0] : 0) + 1, simdiSn(), 0, q.asil[secilen]]; }
+  kayit.konu[q.kk] = k; kaydet();
 }
 function testEn(id, i) { var k = kayit.konu[id]; if (!k) return null; if (k.t && typeof k.t[i] === "number") return k.t[i]; return i === 0 && !k.t && typeof k.en === "number" ? k.en : null; }
 function konuOran(id) { var K = KONULAR[id]; if (!K) return 0; var n = testler(K.konu).length, t = 0; for (var i = 0; i < n; i++) t += testEn(id, i) || 0; return t / n; }
@@ -266,7 +273,7 @@ function genelSorular(konular, adet) {
   var sec = [], kullan = {}, tur = 0;
   while (sec.length < adet && tur < 60) {
     var eklendi = false;
-    kuyruk.forEach(function (x) { if (sec.length >= adet) return; var n = kullan[x.k.id] || 0; if (n < x.q.length) { var s0 = x.q[n]; kullan[x.k.id] = n + 1; sec.push({ s: s0.s, a: s0.a, r: s0.r, zor: s0.zor, sec: s0.sec, d: s0.d, kid: x.k.id }); eklendi = true; } });
+    kuyruk.forEach(function (x) { if (sec.length >= adet) return; var n = kullan[x.k.id] || 0; if (n < x.q.length) { var s0 = x.q[n]; kullan[x.k.id] = n + 1; sec.push({ s: s0.s, a: s0.a, r: s0.r, zor: s0.zor, sec: s0.sec, d: s0.d, kid: x.k.id, kk: s0.kk }); eklendi = true; } });
     if (!eklendi) break; tur++;
   }
   return karistir(sec);
@@ -524,7 +531,7 @@ function konuEkrani(id) {
 var T = null;
 function soruHazirla(q) {
   var sira = q.sec.map(function (x, i) { return i; }); if (!q.sabit) sira = karistir(sira);
-  return { s: q.s, a: q.a, r: q.r, zor: q.zor, kid: q.kid, sec: sira.map(function (i) { return q.sec[i]; }), d: sira.indexOf(q.d) };
+  return { s: q.s, a: q.a, r: q.r, zor: q.zor, kid: q.kid, kk: q.kk, ya: q.kk ? SORU_ANAHTAR(q) : null, asil: sira, sec: sira.map(function (i) { return q.sec[i]; }), d: sira.indexOf(q.d) };
 }
 function testBaslat(o) {
   T = { baslik: o.baslik, renk: o.renk, geri: o.geri, dokum: {}, konuId: o.konuId, testNo: o.testNo || 0, sorular: o.sorular.map(soruHazirla), i: 0, dogru: 0, yanlislar: [], secim: null };
@@ -548,7 +555,7 @@ function soruCiz() {
 }
 function sonucCiz() {
   var n = T.sorular.length, oran = T.dogru / n, y = yildizSay(oran);
-  if (T.konuId) { var k = kayit.konu[T.konuId] || {}; if (!k.t) { k.t = {}; if (typeof k.en === "number") k.t[0] = k.en; } k.t[T.testNo] = Math.max(k.t[T.testNo] || 0, oran); k.deneme = (k.deneme || 0) + 1; kayit.konu[T.konuId] = k; kaydet(); }
+  if (T.konuId) { var k = kayit.konu[T.konuId] || {}; if (!k.t) { k.t = {}; if (typeof k.en === "number") k.t[0] = k.en; } k.t[T.testNo] = Math.max(k.t[T.testNo] || 0, oran); if (!k.s) k.s = {}; k.s[T.testNo] = [oran, simdiSn()]; k.deneme = (k.deneme || 0) + 1; kayit.konu[T.konuId] = k; kaydet(); }
   var soz = y === 3 ? "Harikasın! Bu konuyu çok iyi öğrenmişsin." : y === 2 ? "Çok iyi! Birkaç soruya daha bakarsan tamamdır." : y === 1 ? "Fena değil. Konuyu bir daha okuyup yeniden dene." : "Konuyu birlikte bir daha okuyalım, sonra tekrar deneriz.";
   var h = '<div style="--ders:var(' + T.renk + ');display:contents"><section class="test"><div class="sonuc"><h1>' + kac(T.baslik) + '</h1><div class="yildiz">' + yildizHtml(y) + '</div><div class="puan">' + T.dogru + " / " + n + "</div><p>" + soz + '</p><div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="yeniden">Yeniden çöz</button><button type="button" class="dugme ikincil" data-git="' + T.geri + '">Geri dön</button></div></div>';
   var dkl = Object.keys(T.dokum);
@@ -632,6 +639,7 @@ document.addEventListener("click", function (e) {
   if (s && T && T.secim === null) {
     var q = T.sorular[T.i]; T.secim = +s.getAttribute("data-sik");
     if (q.kid) { var dk = T.dokum[q.kid] || (T.dokum[q.kid] = { d: 0, n: 0 }); dk.n++; if (T.secim === q.d) dk.d++; }
+    cevapYaz(q, T.secim);
     if (T.secim === q.d) T.dogru++; else T.yanlislar.push(q);
     return soruCiz();
   }

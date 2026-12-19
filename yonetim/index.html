@@ -72,6 +72,23 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
 .pencere h2{font-size:23px}
 .pencere .alt{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
 .buyuk{font:800 26px/1.2 "Baloo 2",sans-serif;background:var(--sari);border-radius:12px;padding:10px 14px;margin-top:10px;text-align:center;user-select:all;word-break:break-all}
+.ad-d{border:0;background:none;padding:0;color:var(--mavi);cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.dy h2{font-size:22px;margin:22px 0 8px}
+.dy details{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;margin-bottom:8px}
+.dy summary{cursor:pointer;padding:12px 14px;display:flex;gap:10px;align-items:center;list-style:none}
+.dy summary::-webkit-details-marker{display:none}
+.dy summary::before{content:"›";color:var(--soluk);font-size:20px;line-height:1;transition:transform .15s}
+.dy details[open] summary::before{transform:rotate(90deg)}
+.dy .kad{flex:1;min-width:0}.dy .kad small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
+.dy .yz{font:800 19px/1 "Baloo 2",sans-serif;color:var(--yesil);white-space:nowrap}.dy .yz.orta{color:#c2740a}.dy .yz.dusuk{color:var(--kirmizi)}.dy .yz.yok{color:var(--soluk);font-size:14px}
+.dy .icerik{padding:0 14px 14px;border-top:1px solid var(--cizgi)}
+.dy .tst{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px dashed var(--cizgi)}
+.dy .tst small{color:var(--soluk);font-weight:600}
+.dy .ys{border-left:5px solid var(--kirmizi);background:var(--zemin);border-radius:10px;padding:10px 12px;margin-top:10px}
+.dy .ys.duz{border-left-color:var(--yesil)}
+.dy .ys p{margin:0 0 4px;white-space:pre-line}
+.dy .ys .y{color:var(--kirmizi)}.dy .ys .g{color:var(--yesil)}
+.dy .kel{display:flex;flex-wrap:wrap;gap:8px}.dy .kel span{background:var(--kart);border:1px solid var(--cizgi);border-radius:99px;padding:5px 12px}
 </style>
 </head>
 <body>
@@ -129,7 +146,17 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
     </div>
     <p class="not" style="margin-top:14px">Çocukların kodları burada görünmez; şifreli saklanır. Kodunu unutan çocuğa "Kod yenile" ile yeni kod verilir, yıldızları silinmez.</p>
   </section>
+
+  <section id="detay" hidden>
+    <div class="ust">
+      <button class="d ikinci" id="d-geri">← Geri</button>
+      <h1 id="d-ad"></h1>
+      <button class="d ikinci" id="d-yenile">↻ Yenile</button>
+    </div>
+    <div id="d-ic" class="dy" aria-live="polite"></div>
+  </section>
 </main>
+<script src="detay.js?v=1"></script>
 
 <script>
 (function () {
@@ -150,7 +177,7 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
         return j;
       });
   }
-  function goster(k) { ["bekle", "kur", "giris", "pano"].forEach(function (x) { el(x).hidden = x !== k; }); }
+  function goster(k) { ["bekle", "kur", "giris", "pano", "detay"].forEach(function (x) { el(x).hidden = x !== k; }); }
   function jetonYaz(j) { jeton = j; try { if (j) sessionStorage.setItem(ANAHTAR, j); else sessionStorage.removeItem(ANAHTAR); } catch (e) {} }
   function oturumBitti() { jetonYaz(null); goster("giris"); el("giris-hata").textContent = "Oturum kapandı. Yeniden giriş yapın."; }
   function yakala(er) { if (er.kod === 401) oturumBitti(); else alert(er.message); }
@@ -177,7 +204,7 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
     var gor = liste.filter(function (k) { return !ara || k.ad.toLocaleLowerCase("tr").indexOf(ara) >= 0; });
     gor.forEach(function (k) {
       var tr = document.createElement("tr"), td;
-      td = ekle(tr, "td"); ekle(td, "span", k.ad, "ad");
+      td = ekle(tr, "td"); var ab = ekle(td, "button", k.ad, "ad ad-d"); ab.title = "Konu konu başarısını gör"; ab.onclick = function () { detayGit(k.ad); };
       if (n - new Date(k.olusma) < 3 * 864e5) ekle(td, "span", "yeni", "rozet");
       ekle(td, "small", "Kayıt: " + tarih(k.olusma));
       td = ekle(tr, "td", zaman(k.son)); td.setAttribute("data-b", "Son giriş");
@@ -191,6 +218,7 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
       td = ekle(tr, "td"); td.setAttribute("data-b", "İngilizce");
       ekle(td, "span", k.ing_son ? zaman(k.ing_son) : "Henüz başlamadı").style.color = k.ing_son ? "" : "var(--soluk)";
       td = ekle(tr, "td"); var d = ekle(td, "div", null, "isl");
+      var b0 = ekle(d, "button", "📊 Detay", "d kucuk"); b0.onclick = function () { detayGit(k.ad); };
       var b1 = ekle(d, "button", "🔑 Kod yenile", "d ikinci kucuk"); b1.onclick = function () { kodPenceresi(k.ad); };
       var b2 = ekle(d, "button", "Sil", "d tehlike kucuk"); b2.onclick = function () { silPenceresi(k.ad); };
       g.appendChild(tr);
@@ -204,6 +232,19 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
     return rpc("ea_y_liste", { p_jeton: jeton }).then(function (j) { liste = j.liste || []; goster("pano"); ciz(); })
       .catch(yakala).then(function () { el("yenile").disabled = false; });
   }
+
+  var acikAd = null;
+  function detayGit(ad) { history.pushState({ cocuk: ad }, ""); detayAc(ad); }
+  function detayAc(ad) {
+    acikAd = ad; goster("detay"); window.scrollTo(0, 0);
+    el("d-ad").textContent = "📊 " + ad; el("d-ic").innerHTML = '<p class="not">Yükleniyor…</p>';
+    return Promise.all([rpc("ea_y_detay", { p_jeton: jeton, p_ad: ad }), Detay.veriYukle()])
+      .then(function (s) { if (acikAd === ad) Detay.ciz(el("d-ic"), s[0].veriler || {}, zaman); })
+      .catch(function (er) { if (acikAd !== ad) return; if (er.kod === 401) oturumBitti(); else el("d-ic").textContent = er.message; });
+  }
+  el("d-geri").onclick = function () { if (history.state && history.state.cocuk) history.back(); else { acikAd = null; yukle(); } };
+  el("d-yenile").onclick = function () { detayAc(acikAd); };
+  window.addEventListener("popstate", function (e) { if (!jeton) return; if (e.state && e.state.cocuk) detayAc(e.state.cocuk); else { acikAd = null; yukle(); } });
 
   function pencere(baslik, kur) {
     var p = document.createElement("div"); p.className = "perde";
@@ -300,7 +341,7 @@ td small{display:block;color:var(--soluk);font-weight:600;font-size:13px}
   el("cikis").onclick = function () { var j = jeton; jetonYaz(null); el("giris-hata").textContent = ""; goster("giris"); if (j) rpc("ea_y_cikis", { p_jeton: j }).catch(function () {}); };
   el("ara").oninput = ciz;
 
-  if (jeton) yukle();
+  if (jeton) { if (history.state && history.state.cocuk) detayAc(history.state.cocuk); else yukle(); }
   else rpc("ea_y_durum").then(function (j) { goster(j && j.kurulum ? "kur" : "giris"); if (j && !j.hazir && !j.kurulum) el("giris-hata").textContent = "Parola henüz belirlenmemiş ve kurulum süresi dolmuş."; })
     .catch(function (er) { goster("giris"); el("giris-hata").textContent = er.message; });
 })();
