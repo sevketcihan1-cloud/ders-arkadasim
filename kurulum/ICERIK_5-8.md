@@ -38,7 +38,7 @@ Metin, soru, okuma parçası, şiir tamamen senin. Ders kitabından, MEB sorular
 Yalnız `**kalın**`; HTML yok. Metinde çift tırnak yerine “ ” ya da ‘ ’ kullan. Soru metninde satır başı için `\n`.
 
 ## Resimler (program çizer, başka tür yok)
-- `{"tur":"emoji","m":"🍎🍎 ➕ 🍎"}`
+- `{"tur":"emoji","m":"🍎🍎 ➕ 🍎"}` (2020 ve sonrası yeni emojiler eski bilgisayarda boş kutu çıkar, denetçi kabul etmez)
 - `{"tur":"kesir","pay":3,"payda":8,"sekil":"cubuk"}` ya da `"daire"` (payda ≤ 12, pay ≤ payda)
 - `{"tur":"dogru","bas":0,"son":1,"adim":0.1,"isaret":[0.4]}` sayı doğrusu, en çok 12 aralık
 - `{"tur":"basamak","sayi":48306125}` basamak tablosu (en çok 9 basamak)

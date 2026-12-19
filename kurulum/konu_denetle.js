@@ -49,6 +49,8 @@ function denetle(dosya) {
   const ham = JSON.stringify(k), sinif = +ad[0], adet = (TEST[sinif] || 4) * 12, mat = /^\dmat-/.test(ad);
   if (!/^[5-8][a-z]{3}-\d\d$/.test(ad) || k.id !== ad) hata("id dosya adıyla aynı ve 5mat-01 biçiminde olmalı");
   if (/<\/?[a-z]/i.test(ham)) hata("metinde HTML var");
+  const yeniEmoji = ham.match(/[\u{1F6D6}\u{1F6D7}\u{1F6DC}-\u{1F6DF}\u{1F6FB}\u{1F6FC}\u{1F7F0}\u{1F90C}\u{1F972}\u{1F977}-\u{1F979}\u{1F9A3}\u{1F9A4}\u{1F9AB}-\u{1F9AD}\u{1F9CB}\u{1F9CC}\u{1FA74}-\u{1FA77}\u{1FA7B}\u{1FA7C}\u{1FA83}-\u{1FA8F}\u{1FA96}-\u{1FAFF}]/gu);
+  if (yeniEmoji) hata("eski bilgisayarlarda görünmeyen yeni emoji: " + [...new Set(yeniEmoji)].join(" "));
   if (/[A-Za-zÇĞİÖŞÜçğıöşü]"[^,:\]}]/.test("")) hata("");
   for (const [a, en] of [["ad", 60], ["simge", 8], ["ozet", 200]]) if (!yazi(k[a], en)) hata(a + " eksik ya da uzun");
   const metin = (m, yer) => { if (typeof m !== "string" || !m.trim()) return hata(yer + ": boş metin"); if ((m.match(/\*\*/g) || []).length % 2) hata(yer + ": kapanmamış **"); };
