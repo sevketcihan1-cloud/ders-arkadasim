@@ -1,0 +1,834 @@
+{
+ "id": "5bil-14",
+ "ad": "Blok Kodlama ve Hata Ayıklama",
+ "simge": "🧱",
+ "ozet": "Blokları birleştirerek program kurmayı, programı denemeyi ve hatayı adım adım bulup düzeltmeyi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir program yazmak için uzun komutları harf harf yazman gerekmez. **Blok tabanlı kodlamada** her komut hazır bir bloktur. Blokları **sürükleyip bırakır**, yapboz parçaları gibi alt alta birleştirirsin. Bilgisayar da onları yukarıdan aşağıya uygular."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Blok türü",
+    "Ne yapar?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Olay**",
+     "Programın ne zaman başlayacağını söyler",
+     "Başlat'a tıklanınca"
+    ],
+    [
+     "**Hareket**",
+     "Karakteri yürütür, döndürür",
+     "10 adım git"
+    ],
+    [
+     "**Kontrol**",
+     "Yineler, karar verir",
+     "4 kez tekrarla; eğer... ise"
+    ],
+    [
+     "**Görünüm**",
+     "Yazı, renk, kılık değiştirir",
+     "“Merhaba” de"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Program nasıl geliştirilir?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Planla: Ne yapacak, kimin için?",
+     "Tasarla: Ekranı ve adımları çiz",
+     "Oluştur: Blokları birleştir",
+     "Dene: Çalıştır, sonucu izle",
+     "Değerlendir: Amaca ulaştı mı?"
+    ]
+   },
+   "alt": "Yazılım geliştirmenin beş aşaması"
+  },
+  {
+   "t": "p",
+   "m": "Denerken sorun çıkarsa geri dönersin. Bu başarısızlık değildir; programcıların günlük işidir. Programdaki yanlışa **hata**, hatayı bulup düzeltmeye **hata ayıklama** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "En sık görülen üç hata"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Yanlış sıra**: “Kapıdan geç, kapıyı aç.” Adımlar yer değiştirmeli.",
+    "**Eksik adım**: “Kutuya git, masaya git, kutuyu bırak.” Kutuyu **almak** unutulmuş.",
+    "**Yanlış koşul**: “Eğer can > 0 ise oyunu bitir.” Oyun, can **0 olunca** bitmeliydi."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Hata ayıklamanın yolu bellidir: **1.** Ne olmasını bekliyordun, ne oldu? **2.** Programı adım adım izle, ikisinin ayrıldığı **ilk adımı** bul. **3.** Yalnız orayı düzelt. **4.** Yeniden dene."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜⬜🏁\n⬜⬜⬜\n🤖⬜⬜"
+   },
+   "alt": "Sol alt köşedeki robot, sağ üst köşedeki bayrağa gitmeye çalışıyor"
+  },
+  {
+   "t": "ornek",
+   "m": "Izgarada her ok robotu bir kare götürür. Komutlar: ➡️ ⬆️ ⬆️. Robot bayrağın **bir kare soluna** geldi. Demek ki dikey yol doğru, yatayda bir adım eksik. Düzeltilmiş program: ➡️ ➡️ ⬆️ ⬆️. Yeniden deneriz: bayrağa vardı!"
+  },
+  {
+   "t": "p",
+   "m": "Programını yalnız bir değerle deneme. Kural “10 ve üstü” ise 9, 10 ve 11 ile dene. Hatalar çoğu kez **tam sınırda** saklanır."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir seferde **tek şeyi** değiştir. Aynı anda üç yeri değiştirirsen sorunu hangisinin çözdüğünü bilemezsin."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıt ızgarada robot",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda 5'e 5 kare çiz. Bir köşeye robot olarak düğme ya da kapak, başka bir kareye bayrak, aralara üç engel koy. Küçük kâğıtlara oklar çiz: ⬆️ ⬇️ ⬅️ ➡️. Bunlar senin **blokların**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "⬜⬜🏁\n⬜🧱⬜\n🤖⬜⬜"
+     },
+     "alt": "Ortasında engel olan küçük ızgara örneği"
+    },
+    {
+     "t": "p",
+     "m": "Okları alt alta diz, sonra robotu yalnız onlara göre yürüt. Ardından ailenden biri sen bakmazken **bir oku** değiştirsin. Robotu adım adım yürüt, yolun bozulduğu ilk oku bul ve düzelt."
+    },
+    {
+     "t": "ipucu",
+     "m": "Parmağını o an uyguladığın okun üzerinde tut. Hatayı yakalamanın en kolay yolu nerede olduğunu bilmektir. Küçük düğmeyi küçük kardeşinin yanında bırakma."
+    }
+   ],
+   "soru": {
+    "s": "Yukarıdaki ızgarada robot ilk adımda ⬆️, ikinci adımda ➡️ yaparsa ne olur?",
+    "sec": [
+     "Ortadaki engele çarpar",
+     "Bayrağa ulaşır",
+     "Başladığı kareye döner"
+    ],
+    "a": "⬆️ ile orta satıra çıkar. ➡️ ile ortadaki kareye gitmek ister ama orada engel vardır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Tuzlu kurabiyenin sırrı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran ile dedesi kurabiye yaptı. Kurabiyeler çok tuzlu çıktı! Baran “Tarif bozuk, çöpe atalım” dedi. Dedesi gülümsedi: “Önce **nerede** bozulduğunu bulalım.”"
+    },
+    {
+     "t": "p",
+     "m": "Tarifi satır satır okudular. Un tamam, yağ tamam... “1 **kaşık** tuz.” Oysa dedesinin eski defterinde “1 **tutam** tuz” yazıyordu. Hata tek bir adımdaydı."
+    },
+    {
+     "t": "p",
+     "m": "Bütün tarifi değil, yalnız o satırı değiştirdiler. Küçük bir tepsiyle **yeniden denediler**. Bu kez oldu! Baran yeni tarifin altına not düştü: “Tuz düzeltildi.”"
+    },
+    {
+     "t": "p",
+     "m": "Programcılar da böyle çalışır: izle, ilk yanlış adımı bul, düzelt, dene, not al."
+    }
+   ],
+   "soru": {
+    "s": "Baran ile dedesi düzeltmeden hemen sonra ne yaptı?",
+    "sec": [
+     "Küçük bir tepsiyle yeniden denediler",
+     "Bütün tarifi çöpe attılar",
+     "Un miktarını da iki katına çıkardılar"
+    ],
+    "a": "Düzeltmenin işe yarayıp yaramadığı ancak yeniden deneyerek anlaşılır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Oyuncak ördeğe anlat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Programın çalışmıyorsa onu **yüksek sesle birine anlat**. Dinleyen bir oyuncak bile olabilir! Programcılar arasında buna “ördeğe anlatma” yöntemi denir."
+    },
+    {
+     "t": "p",
+     "m": "Her satır için iki cümle kur: “Bu adım **şunu yapıyor**. Ben **şunu yapsın** istiyordum.” İki cümlenin farklı çıktığı yer, aradığın hatadır."
+    },
+    {
+     "t": "ornek",
+     "m": "“Bu blok karakteri 10 adım götürüyor. Ben de bunu istiyordum, tamam. Bu blok 3 kez tekrarlıyor. Ben kare çizmek istiyordum... Karenin 4 kenarı var! Buldum!”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Bu yöntem sorunları küçültmene yardım eder: “Çalışmıyor” yerine “Üçüncü satır bir eksik tekrarlıyor” dersin."
+    }
+   ],
+   "soru": {
+    "s": "Anlatırken “Bu blok puanı 1 azaltıyor. Ben artsın istiyordum” dedin. Ne buldun?",
+    "sec": [
+     "Hatanın olduğu adımı",
+     "Programın bittiği yeri",
+     "Doğru çalışan bir bloğu"
+    ],
+    "a": "Adımın yaptığı ile istediğin farklıdır. Hata o adımdadır; azaltma, artırma olarak düzeltilir."
+   }
+  }
+ ],
+ "derin": [
+  "Blok kodlama neden kolaylık sağlar? Yazılı dillerde bir harfi ya da noktalamayı unutmak programı durdurabilir. Bloklar hazır olduğu için yazım hatası çok azalır, birbirine uymayan parçalar çoğu kez zaten birleşmez. Ama **düşünme hatası** yine yapılabilir: bloklar yerine oturur, yine de robot yanlış yere gider.",
+  "Programdaki hataya İngilizcede “böcek” anlamına gelen bir sözcük kullanılır. 1947'de büyük bir bilgisayarın başındaki ekip, makinenin içinde gerçekten bir güve bulup onu deftere yapıştırmıştı. Söz, teknik aksaklıklar için bundan önce de kullanılıyordu; ama bu olay onu ünlü yaptı.",
+  "Bir program üç denemede doğru çalıştıysa hatasız mıdır? Kesin söyleyemeyiz; yalnız o üç durumda hata görülmemiştir. Bu yüzden değişik durumlar seçilir: sıradan bir değer, tam sınırdaki değer ve beklenmedik bir değer. Çeşitli denemek, aynı şeyi yüz kez denemekten daha öğreticidir.",
+  "Büyük programlarda hatayı bulmak için yol yarıya bölünür: “Ortadaki adıma kadar doğru mu?” Doğruysa hata ikinci yarıdadır, yanlışsa birinci yarıda. Böylece 16 adımlık bir programda hatalı adıma birkaç denetimle yaklaşırsın. Bu, sayı tahmin oyunundaki yarıya bölme düşüncesinin aynısıdır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Robot yan yana dizili karelerden 4 kare sağdaki bayrağa gidecek. ➡️ ➡️ ➡️ ➡️ programını döngüyle kısalt.",
+   "adimlar": [
+    "Yinelenen komut: ➡️.",
+    "Kaç kez yinelenmiş? 4.",
+    "Döngüyle yazarız: 4 kez tekrarla: ➡️."
+   ],
+   "sonuc": "4 kez tekrarla: ➡️"
+  },
+  {
+   "soru": "Program: “Kapıdan geç. Kapıyı aç. Işığı yak.” Robot kapıya çarpıyor. Hata türü nedir, nasıl düzeltilir?",
+   "adimlar": [
+    "Beklenen: robotun içeri girmesi. Olan: kapıya çarpması.",
+    "İlk sorun “kapıdan geç” adımında; kapı hâlâ kapalı.",
+    "“Kapıyı aç” adımı öne alınmalı."
+   ],
+   "sonuc": "Yanlış sıra hatası. Doğrusu: Kapıyı aç, kapıdan geç, ışığı yak."
+  },
+  {
+   "soru": "Kare çizen program: “3 kez tekrarla: 50 adım git, sağa 90 derece dön.” Şekil kapanmıyor. Neden?",
+   "adimlar": [
+    "Her tekrarda bir kenar çizilir.",
+    "3 tekrarda 3 kenar olur; karenin 4 kenarı vardır.",
+    "Tekrar sayısı 4 yapılır ve yeniden denenir."
+   ],
+   "sonuc": "Tekrar sayısı bir eksik; 4 kez tekrarlanmalıdır."
+  },
+  {
+   "soru": "Oyun: puan = 0 ile başlıyor, 100 olunca “Kazandın” yazacak. Yıldızlar 30 puan veriyor, koşul “Eğer puan = 100 ise”. Yazı hiç çıkmıyor. Neden?",
+   "adimlar": [
+    "Puanı izleyelim: 0, 30, 60, 90, 120.",
+    "Puan 100'ün üzerinden atlıyor, hiç tam 100 olmuyor.",
+    "Koşul, 99'dan büyük olma durumuna bakmalı: puan > 99."
+   ],
+   "sonuc": "Koşul yanlıştır. “Eğer puan > 99 ise” yazılırsa 120 olduğunda “Kazandın” görünür."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Programım hata verdiyse başarısız oldum.",
+   "dogru": "Her programcı hata yapar. Hata, nereyi düzelteceğini gösteren bir ipucudur; düzeltip yeniden denersin."
+  },
+  {
+   "yanlis": "Hata varsa bütün programı silip baştan yazmalıyım.",
+   "dogru": "Önce yanlış giden ilk adımı bul. Çoğu kez tek bir adımı düzeltmek yeter."
+  },
+  {
+   "yanlis": "Bloklar birbirine takıldıysa program doğrudur.",
+   "dogru": "Takılması yalnız blokların uyduğunu gösterir. Programın istediğini yapıp yapmadığı denenerek anlaşılır."
+  },
+  {
+   "yanlis": "Program bir kez doğru çalıştıysa her durumda doğru çalışır.",
+   "dogru": "Farklı değerlerle, özellikle sınırdaki değerlerle de denemek gerekir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Hazır komut parçalarını sürükleyip birleştirerek program yapmaya ne denir?",
+   "sec": [
+    "Blok tabanlı kodlama",
+    "Dosya sıkıştırma",
+    "Kaynak gösterme",
+    "Ağ kurma"
+   ],
+   "a": "Komutlar blok hâlindedir; yapboz gibi birleştirilir."
+  },
+  {
+   "s": "Programdaki yanlışı bulup düzeltmeye ne denir?",
+   "sec": [
+    "Hata ayıklama",
+    "Ekran yenileme",
+    "Dosya taşıma",
+    "Şifre belirleme"
+   ],
+   "a": "Hatanın bulunup düzeltilmesi hata ayıklamadır."
+  },
+  {
+   "s": "Yazılım geliştirirken **ilk** aşama hangisidir?",
+   "sec": [
+    "Planlama",
+    "Deneme",
+    "Değerlendirme",
+    "Oluşturma"
+   ],
+   "a": "Önce ne yapılacağı ve kimin için yapılacağı planlanır."
+  },
+  {
+   "s": "Robot bayrağa ulaşmak için ➡️ komutunu kaç kez uygulamalıdır? (Her ok bir kare ilerletir.)",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "a": "Robot ile bayrak arasında iki boş kare var; üçüncü adımda bayrak karesine varır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖⬜⬜🏁"
+   }
+  },
+  {
+   "s": "Geliştirme aşamalarının doğru sırası hangisidir?\nI. Dene\nII. Planla\nIII. Oluştur\nIV. Tasarla",
+   "sec": [
+    "II, IV, III, I",
+    "I, II, III, IV",
+    "II, III, IV, I",
+    "IV, II, I, III"
+   ],
+   "a": "Planla, tasarla, oluştur, dene; ardından değerlendirme gelir."
+  },
+  {
+   "s": "“Yemeği tabağa koy. Yemeği pişir.” programındaki hata türü hangisidir?",
+   "sec": [
+    "Yanlış sıra",
+    "Eksik döngü",
+    "Yanlış değişken adı",
+    "Fazla tekrar"
+   ],
+   "a": "Önce pişirilmeli, sonra tabağa konmalıdır."
+  },
+  {
+   "s": "Bir hatayı düzelttin. Hemen sonra ne yapmalısın?",
+   "sec": [
+    "Programı yeniden denemelisin",
+    "Bütün blokları silmelisin",
+    "Üç yeri daha değiştirmelisin",
+    "Programın adını değiştirmelisin"
+   ],
+   "a": "Düzeltmenin işe yaradığı ancak denenerek anlaşılır."
+  },
+  {
+   "s": "“Başlat'a tıklanınca” bloğunun görevi nedir?",
+   "sec": [
+    "Programın ne zaman çalışacağını belirlemek",
+    "Karakterin rengini koyulaştırmak",
+    "Adımların kaç kez yineleneceğini saymak",
+    "Programdaki bütün hataları bulmak"
+   ],
+   "a": "Bu bir olay bloğudur; tıklama olunca altındaki adımlar başlar."
+  },
+  {
+   "s": "Robot 🧱 karesine giremiyor. Hangi program onu bayrağa götürür?",
+   "sec": [
+    "➡️ ➡️ ⬆️ ⬆️",
+    "⬆️ ➡️ ➡️ ⬆️",
+    "➡️ ⬆️ ⬆️ ➡️",
+    "➡️ ➡️ ⬆️ ➡️"
+   ],
+   "a": "İki sağ, iki yukarı engelin yanından geçer. Ortadaki engelden geçmeye çalışan ya da ızgaradan çıkan programlar bayrağa varamaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜⬜🏁\n⬜🧱⬜\n🤖⬜⬜"
+   },
+   "zor": true
+  },
+  {
+   "s": "Elif kare çizdirmek istiyor: “3 kez tekrarla: 40 adım git, sağa 90 derece dön.” Ekranda üç kenar var, şekil açık. Hangi düzeltme yeterlidir?",
+   "sec": [
+    "Tekrar sayısını 4 yapmak",
+    "Adım sayısını 80 yapmak",
+    "Dönüşü 45 derece yapmak",
+    "Dönme bloğunu silmek"
+   ],
+   "a": "Her tekrar bir kenar çizer. Karenin dört kenarı için dört tekrar gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Robotum yanlış yere gidiyor. 20 bloğun tümünü silip baştan yapacağım.”\nNehir: “Önce robotu adım adım izle, nerede saptığına bak.”\nNehir'in önerisi neden daha iyidir?",
+   "sec": [
+    "Yanlış olan tek bir adım olabilir",
+    "Yirmi blok silinemeyecek kadar çoktur",
+    "Robotlar yalnız bir kez çalıştırılabilir",
+    "Baştan yazılan program hiç çalışmaz"
+   ],
+   "a": "Çoğu kez hata bir adımdadır. Onu bulup düzeltmek daha az emek ister.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın oyununda kural: “Eğer can > 0 ise ‘Oyun bitti’ yaz.” Oyun 3 canla başlıyor. Ne olur, nasıl düzeltilir?",
+   "sec": [
+    "Hemen biter; koşul can = 0 olmalı",
+    "Hiç bitmez; koşul can > 3 olmalı",
+    "Hemen biter; can 5 ile başlamalı",
+    "Doğru çalışır; değişiklik gerekmez"
+   ],
+   "a": "3 > 0 doğru olduğu için yazı daha başta çıkar. Oyun, can 0 olunca bitmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Bloklar programa genellikle nasıl eklenir?",
+   "sec": [
+    "Sürüklenip bırakılarak",
+    "Yazıcıdan çıkarılarak",
+    "Sesle boyanarak",
+    "Kâğıda yapıştırılarak"
+   ],
+   "a": "Bloklar sürüklenir ve uygun yere bırakılır."
+  },
+  {
+   "s": "Hangi blok karakteri **yerinden oynatır**?",
+   "sec": [
+    "10 adım git",
+    "“Merhaba” de",
+    "Puanı 0 yap",
+    "Başlat'a tıklanınca"
+   ],
+   "a": "“10 adım git” bir hareket bloğudur."
+  },
+  {
+   "s": "Hangisi programlarda sık görülen hata türlerinden **değildir**?",
+   "sec": [
+    "Programın adının kısa olması",
+    "Adımların sırasının yanlış olması",
+    "Bir adımın unutulması",
+    "Koşulun yanlış yazılması"
+   ],
+   "a": "Adın kısa olması programın çalışmasını bozmaz."
+  },
+  {
+   "s": "Programı denemeden önce beklediğin sonucu yazmak ne işe yarar?",
+   "sec": [
+    "Olan ile karşılaştırmaya",
+    "Programı hızlandırmaya",
+    "Blokları renklendirmeye",
+    "Denemeyi atlamaya"
+   ],
+   "a": "Beklenen ile olan farklıysa hata olduğunu anlarsın.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🤔 ➡️ 🖥️ 👀"
+   }
+  },
+  {
+   "s": "Robot 🧱 karesinden geçemiyor. Bayrağa götüren komutlar hangisidir?",
+   "sec": [
+    "➡️ ⬇️ ⬇️ ⬅️",
+    "⬇️ ⬇️",
+    "⬇️ ➡️ ⬇️ ⬅️",
+    "➡️ ⬇️ ⬅️ ⬇️"
+   ],
+   "a": "Robot sağ sütuna geçer, iki kare iner ve sola döner. Öteki yollar engele çarpar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖⬜\n🧱⬜\n🏁⬜"
+   }
+  },
+  {
+   "s": "Robot programı: “Rafa git. Masaya git. Kitabı masaya bırak.” Masada kitap yok. Hangi adım eksiktir?",
+   "sec": [
+    "Raftan kitabı almak",
+    "Masanın rengini sormak",
+    "Rafa ikinci kez gitmek",
+    "Programı baştan başlatmak"
+   ],
+   "a": "Robot rafa gitmiş ama kitabı almamıştır. Bu, eksik adım hatasıdır."
+  },
+  {
+   "s": "Hangisi **tasarla** aşamasında yapılır?",
+   "sec": [
+    "Ekranın ve adımların kâğıda çizilmesi",
+    "Bitmiş programın arkadaşa denetilmesi",
+    "Hatalı bloğun bulunup düzeltilmesi",
+    "Programın amaca uyduğunun tartılması"
+   ],
+   "a": "Tasarımda program kurulmadan önce görünüşü ve akışı çizilir."
+  },
+  {
+   "s": "⬆️ ⬆️ ⬆️ ⬆️ ⬆️ programının kısa hâli hangisidir?",
+   "sec": [
+    "5 kez tekrarla: ⬆️",
+    "4 kez tekrarla: ⬆️",
+    "5 kez tekrarla: ⬆️ ⬆️",
+    "Eğer 5 ise: ⬆️"
+   ],
+   "a": "Aynı komut 5 kez yinelenmiştir."
+  },
+  {
+   "s": "Robot ortadaki kareden başlıyor. Program: ⬆️ ➡️ ⬇️ ⬇️. Program bitince robot hangi meyvenin karesinde durur?",
+   "sec": [
+    "Kirazın",
+    "Elmanın",
+    "Muzun",
+    "Üzümün"
+   ],
+   "a": "Yukarı, sonra sağa: muz. İki kez aşağı: önce orta satır, sonra sağ alttaki kiraz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎⬜🍌\n⬜🤖⬜\n🍇⬜🍒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut'un programı: ➡️ ⬆️ ➡️ ⬆️. Robot bayrağa varamadı. Hangi komut **silinirse** bayrağa varır?",
+   "sec": [
+    "3. komut",
+    "2. komut",
+    "4. komut",
+    "2. ve 4. komut"
+   ],
+   "a": "Bayrak bir sağda, iki yukarıdadır. Üçüncü komut robotu fazladan sağa götürür; silinince ➡️ ⬆️ ⬆️ kalır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜🏁⬜\n⬜⬜⬜\n🤖⬜⬜"
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir yıldız sayan bir program yaptı:\n“5 kez tekrarla: puan = 0 yap, yıldız al, puana 1 ekle.” Sonunda puan 5 yerine 1 çıkıyor. Doğru düzeltme hangisidir?",
+   "sec": [
+    "“puan = 0 yap” adımını döngüden önceye almak",
+    "Tekrar sayısını 5'ten 10'a çıkarmak",
+    "“puana 1 ekle” adımını programdan silmek",
+    "“yıldız al” adımını iki kez yazmak"
+   ],
+   "a": "Puan her tekrarda sıfırlanıyor. Sıfırlama bir kez, döngüden önce yapılmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Kural: “10 yaş **ve üstü** binebilir.” Programda “Eğer yaş > 10 ise bin” yazıyor. Bu hatayı hangi deneme ortaya çıkarır?",
+   "sec": [
+    "yaş = 10",
+    "yaş = 9",
+    "yaş = 11",
+    "yaş = 15"
+   ],
+   "a": "10 yaşındaki binebilmeli ama 10 > 10 yanlıştır, program almaz. Öteki yaşlarda sonuç doğru çıkar.",
+   "zor": true
+  },
+  {
+   "s": "**Değerlendir** aşamasında hangi soru sorulur?",
+   "sec": [
+    "Program amacına ulaştı mı?",
+    "Hangi blokları sürükleyeyim?",
+    "Bilgisayarı nasıl açarım?",
+    "Konumuz ne olsun?"
+   ],
+   "a": "Değerlendirmede programın amaca ve kullanana uygunluğuna bakılır."
+  },
+  {
+   "s": "Blok kodlamanın yazılı kodlamaya göre bir kolaylığı nedir?",
+   "sec": [
+    "Yazım hatasının azalması",
+    "Hiç düşünmek gerekmemesi",
+    "Programın hiç hata yapmaması",
+    "Bilgisayara gerek kalmaması"
+   ],
+   "a": "Komutlar hazır olduğu için harf unutulmaz. Düşünme hataları ise yine yapılabilir."
+  },
+  {
+   "s": "Resimdeki bloklardan hangisi **yineleme** yapar?",
+   "sec": [
+    "4 kez tekrarla",
+    "10 adım git",
+    "“Merhaba” de",
+    "Sağa dön"
+   ],
+   "a": "“4 kez tekrarla” içindeki blokları dört kez çalıştırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🟦 10 adım git\n🟪 “Merhaba” de\n🟧 4 kez tekrarla\n🟦 Sağa dön"
+   }
+  },
+  {
+   "s": "Programın beklediğin gibi çalışmıyor. **İlk** ne yaparsın?",
+   "sec": [
+    "Yanlış giden adımı ararım",
+    "Her bloğu değiştiririm",
+    "Programı hemen silerim",
+    "Arkadaşımı suçlarım"
+   ],
+   "a": "Önce sorunun nerede başladığı bulunur, sonra düzeltilir."
+  },
+  {
+   "s": "Hangi program robotu bayrağa götürür?",
+   "sec": [
+    "⬆️ ⬆️ ⬅️ ⬅️",
+    "⬇️ ⬇️ ➡️ ➡️",
+    "⬆️ ⬅️ ⬆️",
+    "⬅️ ⬅️ ⬅️ ⬆️"
+   ],
+   "a": "Bayrak iki yukarıda ve iki soldadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏁⬜⬜\n⬜⬜⬜\n⬜⬜🤖"
+   }
+  },
+  {
+   "s": "Beklenen: Karakter 4 kez alkışlar. Olan: Karakter 3 kez alkışlar. Önce hangi bloğa bakmalısın?",
+   "sec": [
+    "Tekrar sayısının yazıldığı bloğa",
+    "Karakterin rengini seçen bloğa",
+    "Sahnenin zeminini değiştiren bloğa",
+    "Karaktere “Merhaba” dedirten bloğa"
+   ],
+   "a": "Fark, alkışın kaç kez yapıldığıyla ilgilidir; bunu döngünün sayısı belirler."
+  },
+  {
+   "s": "Oyundaki karakter duvarların içinden geçiyor. Hangi ekleme sorunu çözer?",
+   "sec": [
+    "Eğer duvara değerse dur",
+    "5 kez tekrarla: duvara yürü",
+    "Duvarın rengini değiştir",
+    "Puanı 0 yap"
+   ],
+   "a": "Karakterin duvarı denetleyen bir kararı yoktur. Koşul eklenmelidir."
+  },
+  {
+   "s": "Hata ararken neden bir seferde **tek** değişiklik yapılır?",
+   "sec": [
+    "Sorunu neyin çözdüğü anlaşılsın diye",
+    "Bilgisayar ikincisini kabul etmediği için",
+    "Bloklar hemen tükenmesin diye",
+    "Program daha uzun görünsün diye"
+   ],
+   "a": "Birden çok yer değişirse hangisinin etkili olduğu bilinemez."
+  },
+  {
+   "s": "Kapı 🚪 yalnız anahtarla 🔑 açılıyor. Robot kapı karesine girmeden önce anahtar karesinden geçmeli. Hangi program doğrudur?",
+   "sec": [
+    "⬆️ ⬆️ ➡️ ➡️",
+    "➡️ ➡️ ⬆️ ⬆️",
+    "⬆️ ➡️ ➡️ ⬆️",
+    "⬆️ ⬆️ ➡️ ⬇️"
+   ],
+   "a": "İki yukarı çıkınca anahtarı alır, iki sağa gidince kapıya varır. İki program kapıya anahtarsız gider, biri kapıya hiç varmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔑⬜🚪\n⬜⬜⬜\n🤖⬜⬜"
+   },
+   "zor": true
+  },
+  {
+   "s": "Program: “2 kez tekrarla: ➡️ ⬆️”. Robot yolda hangi meyvenin karesinden geçer ve hangisinde durur?",
+   "sec": [
+    "Üzümden geçer, muzda durur",
+    "Kirazdan geçer, muzda durur",
+    "Üzümden geçer, elmada durur",
+    "Elmadan geçer, kirazda durur"
+   ],
+   "a": "Bir tekrarda bir sağ, bir yukarı gider: ortadaki üzüm. İkinci tekrarda sağ üstteki muza varır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎⬜🍌\n⬜🍇⬜\n🤖⬜🍒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Program, sayının 2 katının 4 fazlasını bulmalı. 6 girilince 16 bekleniyor ama 17 çıkıyor. İzleme: “sayı al: 6 → 2 ile çarp: 12 → ekle: 17 → yaz: 17”. Hata hangi adımdadır?",
+   "sec": [
+    "Ekleme adımında; 4 yerine 5 eklenmiş",
+    "Çarpma adımında; 2 yerine 3 ile çarpılmış",
+    "Sayı alma adımında; 6 yerine 7 alınmış",
+    "Yazma adımında; sonuç yanlış yazılmış"
+   ],
+   "a": "6 × 2 = 12 doğrudur. 12 + 4 = 16 olmalıyken 17 çıkmış; ayrılan ilk adım ekleme adımıdır.",
+   "zor": true
+  },
+  {
+   "s": "12 öğrenci bir oyunu denedi. Grafik, öğrencilerin hangi bölümde takılıp **oyunu bıraktığını** gösteriyor. Takım önce nereyi incelemelidir?",
+   "sec": [
+    "2. bölümü",
+    "1. bölümü",
+    "3. bölümü",
+    "Oyunun adını"
+   ],
+   "a": "12 öğrencinin 9'u 2. bölümde bırakmıştır; orada hata ya da aşırı zorluk olabilir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Oyunu bırakan öğrenci",
+    "veri": [
+     [
+      "1. bölüm",
+      1
+     ],
+     [
+      "2. bölüm",
+      9
+     ],
+     [
+      "3. bölüm",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Blokların uygulanma yönü genellikle nasıldır?",
+   "sec": [
+    "Yukarıdan aşağıya",
+    "Aşağıdan yukarıya",
+    "Sağdan sola",
+    "Rastgele"
+   ],
+   "a": "Birleşen bloklar sırayla, yukarıdan aşağıya çalışır."
+  },
+  {
+   "s": "“Dişini fırçala” programında macun sürme adımı unutulmuş. Bu hangi hatadır?",
+   "sec": [
+    "Eksik adım",
+    "Yanlış koşul",
+    "Fazla tekrar",
+    "Yanlış yön"
+   ],
+   "a": "Gereken bir adım programda yoktur."
+  },
+  {
+   "s": "Programı arkadaşına denetmek neden yararlıdır?",
+   "sec": [
+    "Senin görmediğin sorunu fark edebilir",
+    "Program o zaman kendiliğinden düzelir",
+    "Arkadaşın bütün suçu üstlenir",
+    "Denemeye artık gerek kalmaz"
+   ],
+   "a": "Farklı kişi farklı biçimde kullanır ve yeni hatalar görünür.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 🖥️ 👦"
+   }
+  },
+  {
+   "s": "Hata bulmak programcı için ne anlama gelir?",
+   "sec": [
+    "Düzeltilecek yeri öğrenmek",
+    "Programı bırakmak",
+    "Bilgisayarı değiştirmek",
+    "Baştan kaybetmek"
+   ],
+   "a": "Hata, gelişmenin doğal parçasıdır ve nereyi düzelteceğini gösterir."
+  },
+  {
+   "s": "Hangi programda **yanlış koşul** vardır?",
+   "sec": [
+    "Eğer hava karanlıksa ışığı kapat.",
+    "Eğer çanta doluysa fermuarı çek.",
+    "Eğer zil çaldıysa kapıya bak.",
+    "Eğer bitki kuruysa su ver."
+   ],
+   "a": "Işığın karanlıkta açılması beklenir. Koşul ile yapılacak iş birbirine uymuyor."
+  },
+  {
+   "s": "Kapı zili programı zile basınca 3 kez “ding” demeli, ama hiç durmadan çalıyor. En olası neden nedir?",
+   "sec": [
+    "“3 kez” yerine “sürekli” tekrarla seçilmiş",
+    "“Ding” yerine “dong” sesi seçilmiş",
+    "Zile basma olayı programda unutulmuş",
+    "Tekrar sayısı 3 yerine 2 yazılmış"
+   ],
+   "a": "Durmayan yineleme, sonu olmayan bir döngü seçildiğini düşündürür."
+  },
+  {
+   "s": "Robot bayrakta durmalı ama program “3 kez tekrarla: ➡️” yazıyor. Ne olur?",
+   "sec": [
+    "Bayrağı geçer, bir tekrar fazladır",
+    "Bayrağa varamaz, bir tekrar eksiktir",
+    "Tam bayrakta durur",
+    "Olduğu yerde kalır"
+   ],
+   "a": "Bayrak iki kare sağdadır; üçüncü adım robotu bayrağın ötesine götürür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖⬜🏁⬜"
+   }
+  },
+  {
+   "s": "Deneyen çocuklar “Oyun çok hızlı, yetişemiyoruz” dedi. En uygun adım hangisidir?",
+   "sec": [
+    "Hız değerini azaltıp yeniden denetmek",
+    "Çocuklara daha hızlı olmalarını söylemek",
+    "Oyunun yalnız adını değiştirmek",
+    "Hızı artırıp sonucu hiç denememek"
+   ],
+   "a": "Geri bildirim değerlendirilir, tek değer değiştirilir ve yeniden denenir."
+  },
+  {
+   "s": "Robot sağa bakarak başlıyor. “İleri” baktığı yöne bir kare götürür, “sağa dön” yalnız yönünü değiştirir.\nProgram: ileri, sağa dön, ileri, sağa dön, ileri.\nRobot nerede durur?",
+   "sec": [
+    "Üzümde",
+    "Elmada",
+    "Muzda",
+    "Başladığı karede"
+   ],
+   "a": "Sağa gidip elmaya varır. Sağa dönünce aşağı bakar, muza iner. Yeniden dönünce sola bakar ve üzüme gider.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖🍎\n🍇🍌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Robot 🧱 karelerine giremiyor ve her ok bir kare götürüyor. Bayrağa **en az** kaç okla varır?",
+   "sec": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "a": "Bayrak üç kare sağda, iki kare yukarıdadır: 3 + 2 = 5. Engellerin çevresinden 5 okla gidilebilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜⬜⬜🏁\n⬜🧱🧱⬜\n🤖⬜⬜⬜"
+   },
+   "zor": true,
+   "h": "3+2"
+  },
+  {
+   "s": "Program 3 kez alkışlamalı ve sonunda ekrana **3** yazmalı:\n“sayaç = 1. 3 kez tekrarla: alkışla, sayaca 1 ekle. sayacı yaz.”\nKarakter 3 kez alkışlıyor ama ekrana 4 yazıyor. Doğru düzeltme hangisidir?",
+   "sec": [
+    "Sayacı 0 ile başlatmak",
+    "Tekrar sayısını 2 yapmak",
+    "Sayaca 2 eklemek",
+    "Tekrar sayısını 4 yapmak"
+   ],
+   "a": "Sayaç 1'den başladığı için bir fazla çıkıyor. Tekrarı 2 yapmak sayıyı düzeltir ama bu kez yalnız 2 kez alkışlanır.",
+   "zor": true
+  },
+  {
+   "s": "Baran programını 4, 7 ve 12 ile denedi, üçünde de doğru sonuç aldı. Hangi sonuca varabilir?",
+   "sec": [
+    "Denediği değerlerde doğru çalışıyor, başka değerler de denenmeli",
+    "Bütün sayılarda doğru çalışacağı artık kesinleşti, deneme bitti",
+    "Üç deneme az olduğu için programda mutlaka hata vardır",
+    "Program yalnız 4, 7 ve 12 ile çalışır, başka sayı kabul etmez"
+   ],
+   "a": "Üç deneme yalnız o değerler hakkında bilgi verir. Ne hatasız ne de hatalı olduğu kesinleşir; sınır değerler de denenir.",
+   "zor": true
+  }
+ ]
+}

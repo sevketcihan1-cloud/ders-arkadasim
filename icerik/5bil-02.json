@@ -1,0 +1,957 @@
+{
+ "id": "5bil-02",
+ "ad": "Dijital Vatandaşlık ve Dijital Ayak İzi",
+ "simge": "👣",
+ "ozet": "Çevrim içi dünyada saygılı ve sorumlu davranmayı, geride bıraktığın izleri fark etmeyi öğren.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Islak kumda yürürsen arkanda ayak izlerin kalır. İnternette gezerken de iz bırakırsın: bir yorum, bir arama, bir beğeni. Üstelik bu izleri dalga kolay kolay silmez. Bu derste izlerini tanıyacak ve dijital dünyada iyi bir vatandaş olmayı öğreneceksin."
+  },
+  {
+   "t": "baslik",
+   "m": "Dijital vatandaş kimdir?"
+  },
+  {
+   "t": "p",
+   "m": "**Dijital vatandaş**, dijital teknolojileri kullanırken haklarını bilen, sorumluluklarını yerine getiren ve başkalarına saygı gösteren kişidir. Sokakta nasıl kurallara uyuyorsak çevrim içi ortamda da uyarız."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Nazik dil kullanır:** Yüz yüze söylemeyeceği sözü yazmaz.",
+    "**İzin ister:** Birinin fotoğrafını ona ve ailesine sormadan paylaşmaz.",
+    "**Saygı duyar:** Farklı görüşe hakaret etmeden yanıt verir.",
+    "**Sorumluluk alır:** Yanlış bir şey paylaştıysa düzeltir, özür diler."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Günlük hayattaki dijital hizmetler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Hizmet",
+    "Ne işe yarar?",
+    "Kim kullanır?"
+   ],
+   "sat": [
+    [
+     "e-Devlet",
+     "Birçok devlet işlemini tek yerden yapmak",
+     "Yetişkinler, kendi hesaplarıyla"
+    ],
+    [
+     "e-Okul",
+     "Not, devamsızlık gibi okul bilgilerini izlemek",
+     "Okul ve veliler"
+    ],
+    [
+     "MHRS",
+     "Devlet hastanesinden randevu almak",
+     "Hastalar; çocuklar için aileleri"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Bu hizmetler sıra beklemeyi ve yol gitmeyi azaltır. Senin için yapılacak işlemleri ailen yürütür."
+  },
+  {
+   "t": "baslik",
+   "m": "Dijital kimlik ve dijital ayak izi"
+  },
+  {
+   "t": "p",
+   "m": "**Dijital kimlik**, çevrim içi hesaplarının ve seni anlatan bilgilerin bütünüdür: kullanıcı adı, profil resmi, paylaşımlar gibi. **Dijital ayak izi** ise internette yaptıklarından geriye kalan izlerdir. İzler iki türlüdür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Bilerek",
+    "b": "Fark etmeden",
+    "ayriA": [
+     "yorum yazmak",
+     "fotoğraf paylaşmak"
+    ],
+    "ayriB": [
+     "konum kaydı",
+     "arama geçmişi"
+    ],
+    "ortak": [
+     "iz bırakır"
+    ]
+   },
+   "alt": "Bilerek ve çoğu kez fark etmeden bırakılan dijital izler"
+  },
+  {
+   "t": "ornek",
+   "m": "Azra okul gösterisinden bir fotoğraf paylaştı. Bu, **bilerek** bıraktığı izdir. Telefonun fotoğrafa eklediği çekim yeri bilgisini ise hiç düşünmemişti. O da **fark etmeden** bıraktığı izdir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dur",
+     "Düşün: Doğru mu, nazik mi, izinli mi?",
+     "Yıllar sonra da görülmesini ister miyim?",
+     "Evetse paylaş, hayırsa vazgeç"
+    ]
+   },
+   "alt": "Paylaşmadan önce düşünme sırası"
+  },
+  {
+   "t": "ipucu",
+   "m": "Silmek her zaman yok etmek değildir. Sen silmeden önce biri kopyalamış ya da ekran görüntüsü almış olabilir. En güvenli denetim, **paylaşmadan önce** yapılandır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İz haritası çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıdın ortasına bir telefon çiz. Çevresine, bir çocuğun gün içinde yaptığı işleri yaz ve her birinden bir ok çıkar. Bilerek bırakılan izin okunu **düz**, fark etmeden bırakılanınkini **kesik** çiz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yapılan iş",
+      "Ok",
+      "Kalan iz"
+     ],
+     "sat": [
+      [
+       "Yorum yazmak",
+       "Düz ok",
+       "Yorum ve kullanıcı adı"
+      ],
+      [
+       "Arama yapmak",
+       "Kesik ok",
+       "Aranan sözcükler"
+      ],
+      [
+       "Haritayı açmak",
+       "Kesik ok",
+       "Bulunulan yer"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Bir gün",
+        "parca": [
+         {
+          "m": "yorum",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "arama",
+          "oran": 2
+         },
+         {
+          "m": "konum",
+          "oran": 2
+         },
+         {
+          "m": "beğeni",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Boyalı parçalar bilerek, boş parçalar çoğu kez fark etmeden bırakılan izler"
+    },
+    {
+     "t": "p",
+     "m": "Haritana uzaktan bak. Kesik oklar düz oklardan çoksa şaşırma. Dijital izlerimizin büyük bölümünü farkında olmadan bırakırız."
+    }
+   ],
+   "soru": {
+    "s": "İz haritasında “konum kaydı” hangi okla gösterilir?",
+    "sec": [
+     "Kesik okla",
+     "Düz okla",
+     "Ok çizilmez"
+    ],
+    "a": "Konum çoğu kez fark etmeden kaydedilir; kesik ok bunu gösterir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Maç fotoğrafı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem'in takımı maçı kazandı. Kerem saha kenarında toplu bir fotoğraf çekti ve hemen sınıf grubuna atacaktı. Parmağı düğmenin üstündeyken durdu."
+    },
+    {
+     "t": "p",
+     "m": "Fotoğrafta Umut'un gözleri kapalı çıkmıştı, Baran da düştüğü için çamur içindeydi. Kerem arkadaşlarına sordu. Baran “Lütfen atma,” dedi. Kerem fotoğrafı sildi. Sahada, herkesin hazır olduğu yeni bir fotoğraf çektiler; herkes ve aileler izin verince grupta paylaştılar."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Durdu: Hemen paylaşmadı.",
+      "Düşündü: Fotoğraftakiler bunu ister mi?",
+      "Sordu: İzin aldı.",
+      "Değiştirdi: Kimseyi üzmeyen bir çözüm buldu."
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Dijital vatandaşlık büyük işler değil, düğmeye basmadan önceki **o birkaç saniyedir**."
+    }
+   ],
+   "soru": {
+    "s": "Kerem'in davranışında dijital vatandaşlığı en iyi gösteren adım hangisidir?",
+    "sec": [
+     "Paylaşmadan izin istemesi",
+     "Maçı kazanması",
+     "Fotoğrafı hızlı çekmesi"
+    ],
+    "a": "Başkasının görüntüsünü izinsiz paylaşmamak saygının gereğidir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Dedektif gibi düşün: İzden kişiye",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şimdi yön değiştir. İz bırakan değil, izi **okuyan** ol. Bir dedektif uydurma bir hesapta şu paylaşımları görüyor:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Paylaşım",
+      "Dedektifin çıkarımı"
+     ],
+     "sat": [
+      [
+       "“Her salı yüzme kursundayım!”",
+       "Salı günleri evde değil"
+      ],
+      [
+       "“Yeni köpeğim Pamuk!”",
+       "Evde hayvan var"
+      ],
+      [
+       "Okul tabelası önünde fotoğraf",
+       "Hangi okula gittiği belli"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tek tek bakınca hepsi masum. **Yan yana gelince** tanımadığın birine günlük düzeni anlatıyorlar. Dijital ayak izinin gücü buradadır: küçük parçalar birleşip büyük bir resim oluşturur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir şey paylaşmadan önce sor: “Bir dedektif bundan ve öncekilerden ne öğrenirdi?”"
+    }
+   ],
+   "soru": {
+    "s": "Masum görünen paylaşımlar neden birlikte risk oluşturabilir?",
+    "sec": [
+     "Parçalar birleşip çok şey anlatır",
+     "Telefonun belleği dolar",
+     "Fotoğrafların rengi bozulur"
+    ],
+    "a": "Küçük bilgiler yan yana gelince kişinin yeri ve düzeni anlaşılabilir."
+   }
+  }
+ ],
+ "derin": [
+  "İnternette bir iz neden kolay silinmez? Paylaştığın resim yalnız senin telefonunda durmaz. Hizmetin bilgisayarlarına kopyalanır, arkadaşlarının ekranına iner, biri kaydedebilir. Sen kendi kopyanı silsen de **öteki kopyalar** kalabilir. Kuma değil, ıslak betona basmış gibi düşün.",
+  "İnsanlar ekranda neden bazen daha kırıcı yazar? Yüz yüze konuşurken karşımızdakinin üzüldüğünü gözünden anlarız ve sözümüzü yumuşatırız. Ekranda bu işaret yoktur. Bu yüzden yazmadan önce okuyanın yüzünü **hayal etmek** işe yarar. “Bunu yanındayken söyler miydim?” sorusu iyi bir ölçüdür.",
+  "Ayak izi hep kötü bir şey midir? Hayır. Yazdığın güzel bir kitap yorumu, katıldığın bir bilim projesi de izdir ve seni iyi anlatır. Amaç hiç iz bırakmamak değil, **arkasında durabileceğin** izler bırakmaktır.",
+  "Siteler neden bazı izleri tutar? Alışveriş sepetini hatırlamak, dil seçimini korumak ya da ilgine uygun öneri göstermek için. Bu bazen işini kolaylaştırır, bazen de istemediğin kadar bilgi toplanmasına yol açar. Bu yüzden uygulamaların istediği izinlere ailenle birlikte bakmak iyi bir alışkanlıktır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Şu iki izi ayır: Elif bir videoya yorum yazıyor. Elif'in harita uygulaması gittiği yerleri kaydediyor.",
+   "adimlar": [
+    "Yorum yazmak Elif'in seçimi; ne bıraktığını biliyor.",
+    "Konum kaydı arka planda tutuluyor; Elif fark etmeyebilir."
+   ],
+   "sonuc": "Yorum bilerek, konum kaydı çoğu kez fark etmeden bırakılan izdir."
+  },
+  {
+   "soru": "Can sınıf grubunda “Bu fikir çok saçma, sen de anlamıyorsun!” yazdı. İletiyi dijital vatandaşa uygun biçimde değiştir.",
+   "adimlar": [
+    "Sorunu bul: Fikre değil kişiye saldırıyor.",
+    "Görüşü koru: Can fikre katılmıyor, bunu söyleyebilir.",
+    "Nedenini ekle ve dili yumuşat."
+   ],
+   "sonuc": "“Ben farklı düşünüyorum, çünkü süremiz yetmeyebilir. Başka bir yol deneyelim mi?”"
+  },
+  {
+   "soru": "Nehir'in annesi ona göz doktoru randevusu alacak, babası da karne notuna bakacak. Hangi hizmetleri kullanırlar?",
+   "adimlar": [
+    "Devlet hastanesi randevusu için MHRS kullanılır.",
+    "Not bilgisi için e-Okul kullanılır.",
+    "İşlemleri çocuk değil, ailesi yürütür."
+   ],
+   "sonuc": "Annesi MHRS'yi, babası e-Okul'u kullanır."
+  },
+  {
+   "soru": "Mert 3 fotoğraf paylaşmak istiyor: I. Kendi çizdiği resim. II. Uyuyakalan arkadaşının komik hâli. III. Ev adresinin göründüğü zarf. Hangisi paylaşılabilir?",
+   "adimlar": [
+    "I kendi ürünü, kimsenin bilgisi yok.",
+    "II arkadaşının izni yok ve onu utandırabilir.",
+    "III adres kişisel bilgidir, yayılmamalıdır."
+   ],
+   "sonuc": "Yalnız I paylaşılabilir; onu da ailesine danışarak paylaşması iyi olur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Sildim, artık tümüyle yok oldu.”",
+   "dogru": "Başkaları kopyalamış, kaydetmiş ya da ekran görüntüsü almış olabilir. Silmek iyidir ama kesin çözüm değildir."
+  },
+  {
+   "yanlis": "“Hiçbir şey paylaşmıyorum, öyleyse izim yok.”",
+   "dogru": "Aramalar, girilen siteler ve konum kayıtları da izdir. Bunların çoğunu fark etmeden bırakırız."
+  },
+  {
+   "yanlis": "“İnternette adım görünmüyor, istediğimi yazarım.”",
+   "dogru": "Takma ad kullanmak sorumluluğu kaldırmaz. Karşıda gerçek bir insan vardır ve yazılanların kimden geldiği çoğu zaman bulunabilir."
+  },
+  {
+   "yanlis": "“Fotoğrafı ben çektim, istediğim gibi paylaşırım.”",
+   "dogru": "Fotoğraftaki kişinin de hakkı vardır. Önce ona, çocuksa ailesine de sorulur."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Bir Günlük İz Avı",
+  "sure": "Gün içinde 20 dakika",
+  "malzeme": [
+   "Kâğıt ve kalem",
+   "İki renk boya kalemi"
+  ],
+  "adimlar": [
+   "Üç sütunlu bir çizelge çiz: Ne yaptım? Nasıl bir iz kaldı? Bilerek mi, fark etmeden mi?",
+   "Bugün sen ya da ailenden biri hangi dijital işi yaptıysa yaz: arama, mesaj, harita, video gibi.",
+   "Bilerek bırakılan izleri bir renge, fark edilmeyenleri öteki renge boya.",
+   "Hangi renk çok çıktı? Sayıp altına yaz.",
+   "Ailenle konuş: Hangi izi azaltabiliriz? Bir karar yazın."
+  ],
+  "bak": [
+   "Hangi ize en çok şaşırdım?",
+   "Yıllar sonra görsem sevineceğim bir izim var mı?",
+   "Yarın neyi farklı yapacağım?"
+  ],
+  "dikkat": "Çizelgeye hesap adı, şifre, adres ya da telefon numarası yazma. Yalnız işin türünü yaz."
+ },
+ "sorular": [
+  {
+   "s": "İnternette yaptıklarımızdan geriye kalan izlerin bütününe ne denir?",
+   "sec": [
+    "Dijital ayak izi",
+    "Dijital hizmet",
+    "Dijital oyun",
+    "Dijital harita"
+   ],
+   "a": "Yorum, arama ve paylaşım gibi izler dijital ayak izini oluşturur."
+  },
+  {
+   "s": "Devlet hastanesinden randevu almak için hangi hizmet kullanılır?",
+   "sec": [
+    "MHRS",
+    "e-Okul",
+    "Dijital harita",
+    "Müzik uygulaması"
+   ],
+   "a": "MHRS, hekim randevusu alınan sistemdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 📅 👩‍⚕️"
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi iyi bir dijital vatandaşın davranışıdır?",
+   "sec": [
+    "Nazik bir dille yorum yazmak",
+    "Başkasının hesabına girmek",
+    "İzinsiz fotoğraf paylaşmak",
+    "Kırıcı lakaplar takmak"
+   ],
+   "a": "Nazik dil dijital vatandaşlığın temelidir; diğerleri başkasının hakkını çiğner."
+  },
+  {
+   "s": "Arkadaşının fotoğrafını paylaşmadan önce ne yapmalısın?",
+   "sec": [
+    "Ondan izin istemelisin",
+    "Fotoğrafı büyütmelisin",
+    "Altına şaka yazmalısın",
+    "Önce başkasına göndermelisin"
+   ],
+   "a": "Fotoğraftaki kişinin paylaşılıp paylaşılmayacağına karar verme hakkı vardır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi çoğu kez **fark etmeden** bırakılan bir izdir?",
+   "sec": [
+    "Uygulamanın konum kaydı",
+    "Videonun altına yazılan yorum",
+    "Profil resmi yüklemek",
+    "Arkadaşa mesaj göndermek"
+   ],
+   "a": "Konum arka planda kaydedilebilir. Diğerlerini kişi bilerek yapar."
+  },
+  {
+   "s": "Kullanıcı adı, profil resmi ve paylaşımlar birlikte neyi oluşturur?",
+   "sec": [
+    "Dijital kimliği",
+    "Dijital haritayı",
+    "İşletim sistemini",
+    "Bilgisayar belleğini"
+   ],
+   "a": "Dijital kimlik, çevrim içi hesap ve bilgilerimizin bütünüdür."
+  },
+  {
+   "s": "Bir öğrencinin notlarını ve devamsızlığını ailesi hangi hizmetten izleyebilir?",
+   "sec": [
+    "e-Okul",
+    "MHRS",
+    "Hava durumu sitesi",
+    "Dijital harita"
+   ],
+   "a": "e-Okul, okul bilgilerinin izlendiği hizmettir."
+  },
+  {
+   "s": "“Sildim, artık hiçbir yerde yok.” diyen birine hangisi hatırlatılmalıdır?",
+   "sec": [
+    "Başkası kopyalamış olabilir",
+    "Silmek telefonu bozar",
+    "Silmek yasaktır",
+    "Silinen her şey bir günde geri gelir"
+   ],
+   "a": "Paylaşım silinmeden önce kaydedilmiş ya da ekran görüntüsü alınmış olabilir."
+  },
+  {
+   "s": "Baran paylaşımlarını yazıyor:\n• Pazartesi: “Her gün 5'te parktayım.”\n• Salı: “Yeni okulumun önündeyim!”\n• Çarşamba: “Bugün çok güldüm.”\nYabancı birinin onu bulmasına yardım edebilecek paylaşımlar hangileridir?",
+   "sec": [
+    "Pazartesi ve salı",
+    "Salı ve çarşamba",
+    "Pazartesi ve çarşamba",
+    "Yalnız çarşamba"
+   ],
+   "a": "Pazartesi saat ve yer, salı okul bilgisi veriyor. Çarşamba paylaşımı yalnız duygu anlatıyor.",
+   "zor": true
+  },
+  {
+   "s": "Elif, arkadaşının hazırladığı sunumu beğenmedi. Hangi ileti hem görüşünü söyler hem saygılıdır?",
+   "sec": [
+    "Yazıları okumakta zorlandım, büyütmeyi dener misin?",
+    "Bu ne böyle, hiç uğraşmamışsın!",
+    "Sunumun çok kötü ama sana söylemeyeyim dedim.",
+    "Herkes güldü, bence sen bırak bu işi."
+   ],
+   "a": "İleti kişiye değil sunuma yöneliyor, nedenini söylüyor ve çözüm öneriyor.",
+   "zor": true
+  },
+  {
+   "s": "Akıştaki boş bırakılan ikinci adıma hangisi gelmelidir?",
+   "sec": [
+    "İzin ve sonuçları düşün",
+    "Hemen bütün gruplara gönder",
+    "Fotoğrafı yeniden çek",
+    "Telefonun sesini aç"
+   ],
+   "a": "Paylaşmadan önce durup içeriğin izinli, doğru ve nazik olup olmadığı düşünülür.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dur",
+     "?",
+     "Uygunsa paylaş, değilse vazgeç"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Bir kitap için yazdığım özenli yorum\nII. Arkadaşımla alay eden ileti\nIII. Bilim şenliğindeki projemin anlatımı\nYıllar sonra görüldüğünde beni iyi tanıtacak izler hangileridir?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Ayak izi olumlu da olabilir. I ve III emek ve saygı gösterir, II ise kırıcıdır.",
+   "zor": true
+  },
+  {
+   "s": "Dijital vatandaş için hangisi doğrudur?",
+   "sec": [
+    "Haklarını ve sorumluluklarını bilir",
+    "Her gördüğünü paylaşır",
+    "Yalnız oyun oynar",
+    "İnterneti hiç kullanmaz"
+   ],
+   "a": "Dijital vatandaşlık hem hak hem sorumluluk içerir."
+  },
+  {
+   "s": "Birçok devlet işleminin tek yerden yapılabildiği hizmet hangisidir?",
+   "sec": [
+    "e-Devlet",
+    "e-Okul",
+    "MHRS",
+    "E-posta"
+   ],
+   "a": "e-Devlet, birçok kurumun işlemini bir araya getirir. MHRS randevu, e-Okul okul içindir."
+  },
+  {
+   "s": "Resimdeki işlemlerden hangisi dijital ayak izi **bırakmaz**?",
+   "sec": [
+    "Parkta top oynamak",
+    "Telefonla arama yapmak",
+    "Yorum yazmak",
+    "Dijital haritayı açmak"
+   ],
+   "a": "Cihaz kullanmadan parkta oynamak internette kayıt bırakmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ 🔍 💬 🗺️"
+   }
+  },
+  {
+   "s": "Yanlış bir bilgi paylaştığını fark eden kişi ne yapmalıdır?",
+   "sec": [
+    "Düzeltmeli ve özür dilemeli",
+    "Başkasını suçlamalı",
+    "Daha çok kişiye göndermeli",
+    "Görmezden gelmeli"
+   ],
+   "a": "Sorumluluk almak, yanlışı düzeltmeyi içerir."
+  },
+  {
+   "s": "“Bunu yanındayken yüzüne söyler miydim?” sorusu ne işe yarar?",
+   "sec": [
+    "Kırıcı söz yazmayı önler",
+    "İnterneti hızlandırır",
+    "Şifreyi güçlendirir",
+    "Fotoğrafı netleştirir"
+   ],
+   "a": "Ekranda karşımızdakinin yüzünü görmeyiz; soru onu hatırlatır."
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+   "sec": [
+    "e-Okul: hastane randevusu",
+    "MHRS: doktor randevusu",
+    "e-Okul: devamsızlık bilgisi",
+    "e-Devlet: devlet işlemleri"
+   ],
+   "a": "Hastane randevusu için MHRS kullanılır; e-Okul okul bilgileri içindir."
+  },
+  {
+   "s": "Nehir takma adla bir yorum yazacak. Hangisi doğrudur?",
+   "sec": [
+    "Takma adla da sorumludur",
+    "Takma adla her şeyi yazabilir",
+    "Takma ad iz bırakmaz",
+    "Takma ad yalnız oyunda kurallıdır"
+   ],
+   "a": "Ad görünmese de yazılan söz gerçek birine ulaşır ve sorumluluk sürer."
+  },
+  {
+   "s": "Harita uygulaması “Konumuna her zaman erişeyim mi?” diye soruyor. Ne yapmak en uygundur?",
+   "sec": [
+    "Aileyle konuşup gerekli izni seçmek",
+    "Okumadan hemen onaylamak",
+    "Adresi ekrana yazmak",
+    "Telefonu başkasına vermek"
+   ],
+   "a": "İzinlere aileyle bakmak, fark etmeden bırakılan izleri azaltır."
+  },
+  {
+   "s": "Grafik, bir sınıfın bir günde bıraktığı izleri gösteriyor. Arama ve konum çoğu kez fark etmeden, yorum ve fotoğraf bilerek bırakılıyor. Hangisi doğrudur?",
+   "sec": [
+    "Fark edilmeyen izler daha çoktur",
+    "Bilerek bırakılan izler daha çoktur",
+    "İki tür iz birbirine eşittir",
+    "En az iz konum kaydıdır"
+   ],
+   "a": "Arama 30 + konum 20 = 50; yorum 15 + fotoğraf 10 = 25. Fark edilmeyenler daha çok.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bir günlük izler",
+    "veri": [
+     [
+      "Arama",
+      30
+     ],
+     [
+      "Konum",
+      20
+     ],
+     [
+      "Yorum",
+      15
+     ],
+     [
+      "Fotoğraf",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut oyunda kaybedince rakibine hakaret yazdı. Sonra pişman oldu ve iletiyi sildi. Bundan sonra atacağı en doğru adım hangisidir?",
+   "sec": [
+    "Rakibinden özür dilemek",
+    "Hesabın adını değiştirmek",
+    "Olanı hiç konuşmamak",
+    "Rakibini suçlayan bir ileti yazmak"
+   ],
+   "a": "Silmek kırgınlığı gidermez; rakip iletiyi görmüş olabilir. Sorumluluk almak özür dilemektir.",
+   "zor": true
+  },
+  {
+   "s": "Bir çocuk şöyle diyor: “Hiç yorum yazmam, fotoğraf da koymam. Yalnız arama yapar, video izlerim. Demek ki dijital ayak izim yok.” Bu düşüncedeki yanlış nedir?",
+   "sec": [
+    "Arama ve izleme de iz bırakır",
+    "Video izlemek yasaktır",
+    "Yorum yazmak zorunludur",
+    "İz yalnız fotoğrafla oluşur"
+   ],
+   "a": "Arama geçmişi ve izlenen videolar kaydedilebilir; bunlar fark etmeden bırakılan izlerdir.",
+   "zor": true
+  },
+  {
+   "s": "Okul gazetesi için çekilen fotoğrafta altı öğrenci var. Beşi “olur” dedi, Azra “istemiyorum” dedi. En uygun çözüm hangisidir?",
+   "sec": [
+    "Azra'nın olmadığı bir fotoğraf kullanmak",
+    "Çoğunluğa uyup fotoğrafı basmak",
+    "Azra'ya haber vermeden basmak",
+    "Azra'ya küsüp fotoğrafı silmemek"
+   ],
+   "a": "Kişinin kendi görüntüsü için oy çokluğu geçerli değildir; onun izni gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **bilerek** bırakılan izdir?",
+   "sec": [
+    "Bir videoyu yorumlamak",
+    "Konumun kaydedilmesi",
+    "Arama geçmişinin tutulması",
+    "Ziyaret saatinin kaydedilmesi"
+   ],
+   "a": "Yorumu kişi kendisi yazar ve gönderir."
+  },
+  {
+   "s": "Çevrim içi ortamda farklı bir görüşle karşılaşınca ne yapmak uygundur?",
+   "sec": [
+    "Nedenini söyleyerek nazikçe yanıtlamak",
+    "Yazanla alay etmek",
+    "Yazanı gruptan attırmak",
+    "Büyük harflerle bağırmak"
+   ],
+   "a": "Farklı düşünmek doğaldır; saygılı tartışma görüşe yönelir, kişiye değil."
+  },
+  {
+   "s": "Dijital hizmetlerin ortak yararı hangisidir?",
+   "sec": [
+    "Sıra beklemeyi azaltmaları",
+    "Herkesin parolasını göstermeleri",
+    "Yalnız geceleri çalışmaları",
+    "İnternetsiz kullanılmaları"
+   ],
+   "a": "İşlemler evden yapılabildiği için yol ve bekleme azalır."
+  },
+  {
+   "s": "Aşağıdaki paylaşımlardan hangisi en güvenlidir?",
+   "sec": [
+    "Kendi yaptığım gemi maketi",
+    "Ev adresimin yazdığı zarf",
+    "Kardeşimin ağlarken çekilmiş hâli",
+    "Okul kartımın fotoğrafı"
+   ],
+   "a": "Makette kişisel bilgi ya da başkasının görüntüsü yoktur."
+  },
+  {
+   "s": "“Dijital ayak izi” ile “dijital kimlik” arasındaki ilişki nasıldır?",
+   "sec": [
+    "İzler, kimliğin nasıl göründüğünü etkiler",
+    "İkisi de bir cihazın adıdır",
+    "Kimlik silinince bütün izler yok olur",
+    "İzlerin kimlikle ilgisi yoktur"
+   ],
+   "a": "Paylaştığımız ve bıraktığımız izler, çevrim içi ortamda nasıl tanındığımızı etkiler."
+  },
+  {
+   "s": "Venn şemasının ortak bölümüne hangisi yazılabilir?",
+   "sec": [
+    "İkisi de kurallara uyar",
+    "İkisi de sokağı temizler",
+    "İkisi de şifre kullanır",
+    "İkisi de yorum yazar"
+   ],
+   "a": "Hem sokakta hem çevrim içinde başkalarına saygı ve kurallara uyma gerekir.",
+   "r": {
+    "tur": "venn",
+    "a": "Sokakta vatandaş",
+    "b": "Dijital vatandaş",
+    "ayriA": [
+     "yaya geçidi kullanır"
+    ],
+    "ayriB": [
+     "nazik yorum yazar"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Alışveriş sitesinin sepetini hatırlaması neyin sonucudur?",
+   "sec": [
+    "Sitenin bıraktığın izi kaydetmesinin",
+    "Bilgisayarın tahmin etmesinin",
+    "Ekranın parlak olmasının",
+    "Klavyenin yeni olmasının"
+   ],
+   "a": "Site, seçimlerini kaydederek sonraki girişte gösterebilir."
+  },
+  {
+   "s": "Sınıf grubunda biri, izinsiz çekilmiş komik bir fotoğraf attı. Dijital vatandaş ne yapar?",
+   "sec": [
+    "Yaymaz, silinmesini ister",
+    "Başka gruba da gönderir",
+    "Altına gülme işareti koyar",
+    "Fotoğrafı saklayıp sonra kullanır"
+   ],
+   "a": "Yaymak zararı büyütür. Yaymamak, silinmesini istemek ve gerekirse yetişkine söylemek doğrudur."
+  },
+  {
+   "s": "Bir dedektif, uydurma bir hesapta şunları görüyor: “Antrenman bitti, saat 18.00”, aynı spor salonunun fotoğrafı her salı, “Evde yalnızım”. Bu örnek neyi gösterir?",
+   "sec": [
+    "Küçük bilgiler birleşince risk oluşturur",
+    "Spor yapmak tehlikelidir",
+    "Saat yazmak her zaman yasaktır",
+    "Dedektifler her hesaba girebilir"
+   ],
+   "a": "Tek tek zararsız görünen bilgiler; yer, gün ve yalnız olma durumunu birlikte açığa çıkarıyor.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafik bir günün 10 izini gösteriyor. Yorum ve beğeniler bilerek, ötekiler fark etmeden bırakılmış. Fark etmeden bırakılan iz sayısı kaçtır?",
+   "sec": [
+    "6",
+    "4",
+    "2",
+    "8"
+   ],
+   "a": "Arama 4, konum 2 izdir. 4 + 2 = 6.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Bir günün izleri",
+    "veri": [
+     [
+      "Yorum",
+      3
+     ],
+     [
+      "Beğeni",
+      1
+     ],
+     [
+      "Arama",
+      4
+     ],
+     [
+      "Konum",
+      2
+     ]
+    ]
+   },
+   "zor": true,
+   "h": "4+2"
+  },
+  {
+   "s": "Ece: “Bu haber doğru mu bilmiyorum ama herkes görsün diye paylaştım.”\nEce hangi sorumluluğu atlamıştır?",
+   "sec": [
+    "Paylaşmadan önce doğruluğu düşünmeyi",
+    "Haberi büyük harfle yazmayı",
+    "Habere bir fotoğraf eklemeyi",
+    "Haberi daha erken paylaşmayı"
+   ],
+   "a": "Emin olunmayan bilgiyi yaymak başkalarını yanıltabilir.",
+   "zor": true
+  },
+  {
+   "s": "Üç öğrenci bir hafta içinde nasıl iz bırakacağını planlıyor. Can: “Hiç iz bırakmamak için bilgisayarı atacağım.” Mert: “Düşünmeden her şeyi paylaşacağım.” Azra: “İyi işlerimi paylaşıp kişisel bilgilerimi gizleyeceğim.” Amaca en uygun plan kimindir ve neden?",
+   "sec": [
+    "Azra'nın; izini bilinçli seçiyor",
+    "Can'ın; teknoloji hep zararlıdır",
+    "Mert'in; çok iz her zaman iyidir",
+    "Can'ın; iz bırakmak suçtur"
+   ],
+   "a": "Amaç izi sıfırlamak değil, arkasında durulacak izler bırakmaktır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki bilgilerden hangisi doğrudur?",
+   "sec": [
+    "Dijital iz yıllarca kalabilir",
+    "Dijital iz yalnız büyüklerde olur",
+    "Dijital iz gece kendiliğinden silinir",
+    "Dijital iz yalnız fotoğraftır"
+   ],
+   "a": "İzler kaydedilip kopyalanabildiği için uzun süre kalabilir."
+  },
+  {
+   "s": "Bir çocuğun doktor randevusunu MHRS'den kim almalıdır?",
+   "sec": [
+    "Annesi, babası ya da velisi",
+    "Sınıf arkadaşı",
+    "Kendisi gizlice",
+    "Oyun arkadaşı"
+   ],
+   "a": "Çocuk adına bu tür işlemleri ailesi yürütür."
+  },
+  {
+   "s": "Çevrim içi dersin sohbet bölümünde hangi ileti uygundur?",
+   "sec": [
+    "Öğretmenim, ikinci soruyu tekrar eder misiniz?",
+    "Kim bu soruyu bilmez ki, çok komiksiniz!",
+    "aaaaaaaaaaaaaaa sıkıldım",
+    "Can yine yanlış yaptı, hep böyle zaten"
+   ],
+   "a": "İleti dersle ilgilidir ve saygılıdır. Diğerleri kırıcı ya da dersi bozucudur."
+  },
+  {
+   "s": "Hangi durumda izin istemek **gerekmez**?",
+   "sec": [
+    "Kendi çizdiğim resmi dedeme göstermek",
+    "Arkadaşımın videosunu paylaşmak",
+    "Kuzenimin mesajını başkasına iletmek",
+    "Komşunun fotoğrafını gruba atmak"
+   ],
+   "a": "Kendi ürünün için başkasının izni gerekmez. Diğerlerinde başkasının görüntüsü ya da sözü var."
+  },
+  {
+   "s": "İnsanlar ekranda neden bazen daha kırıcı yazabilir?",
+   "sec": [
+    "Karşıdakinin yüzünü görmedikleri için",
+    "Klavye hızlı çalıştığı için",
+    "Ekran küçük olduğu için",
+    "İnternet pahalı olduğu için"
+   ],
+   "a": "Yüz yüzeyken üzüldüğünü görür, sözümüzü yumuşatırız; ekranda bu işaret yoktur."
+  },
+  {
+   "s": "Telefonun fotoğrafa eklediği hangi bilgi, nerede olduğunu ele verebilir?",
+   "sec": [
+    "Çekim yeri bilgisi",
+    "Fotoğrafın rengi",
+    "Fotoğrafın boyu",
+    "Işığın parlaklığı"
+   ],
+   "a": "Bazı telefonlar fotoğrafa konum bilgisi ekler; bu çoğu kez fark edilmez."
+  },
+  {
+   "s": "Resimdeki durumda kişi işlemini nereden yapıyor olabilir?\n(Velisi, çocuğunun devamsızlığına bakıyor.)",
+   "sec": [
+    "e-Okul",
+    "MHRS",
+    "Dijital harita",
+    "Oyun sitesi"
+   ],
+   "a": "Devamsızlık bilgisi e-Okul'da izlenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩 💻 🏫"
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi izlerimizi bilinçli yönetmeye örnek **değildir**?",
+   "sec": [
+    "Bütün izinleri okumadan onaylamak",
+    "Paylaşmadan önce düşünmek",
+    "Gereksiz konum iznini kapatmak",
+    "Eski hesapları aileyle gözden geçirmek"
+   ],
+   "a": "Okumadan onaylamak, hangi bilginin toplandığını bilmemek demektir."
+  },
+  {
+   "s": "Sınıfın hazırladığı kurallar:\n1. Nazik yaz.\n2. İzinsiz fotoğraf atma.\n3. Emin olmadığın bilgiyi yayma.\nMert, arkadaşının söylediği bir sırrı gruba yazdı. Bu davranışı da kapsaması için hangi kural eklenmelidir?",
+   "sec": [
+    "Başkasının özel bilgisini paylaşma",
+    "Gruba gece yazma",
+    "Kısa iletiler yaz",
+    "Her gün bir ileti gönder"
+   ],
+   "a": "Sır nazikçe ve doğru yazılmış olabilir; eksik olan özel bilginin korunmasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul, iki yıl önceki yarışma fotoğraflarını sitesinden sildi. Ama fotoğraflardan biri başka bir sitede hâlâ görünüyor. Bunun en olası açıklaması hangisidir?",
+   "sec": [
+    "Silinmeden önce kopyalanmıştır",
+    "Silinen fotoğraf yeniden çekilmiştir",
+    "Siteler fotoğrafı kendisi çizer",
+    "Bilgisayarın saati yanlıştır"
+   ],
+   "a": "Her kopya ayrı durur; birini silmek ötekileri silmez.",
+   "zor": true
+  },
+  {
+   "s": "Çizelgede bir paylaşımın yolculuğu var. Yayılmayı önlemek için en etkili an hangisidir?",
+   "sec": [
+    "18.00'den önce durup düşünmek",
+    "18.05'te paylaşımı beğenmek",
+    "18.30'da yeni ileti yazmak",
+    "Ertesi gün paylaşımı silmek"
+   ],
+   "a": "Paylaşıldıktan sonra kopyalar denetimden çıkar. En güçlü denetim paylaşmadan öncedir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "18.00",
+      "Fotoğraf gruba atıldı"
+     ],
+     [
+      "18.05",
+      "Üç kişi kaydetti"
+     ],
+     [
+      "18.30",
+      "Başka gruba gönderildi"
+     ],
+     [
+      "Ertesi gün",
+      "İlk paylaşan sildi"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Yorumda “Katılmıyorum, çünkü…” demek\nII. Arkadaşının hesabından şaka iletisi göndermek\nIII. Grup fotoğrafı için herkese sormak\nIV. Yaptığı yanlışı düzeltmek\nDijital vatandaşlığa uygun olanlar hangileridir?",
+   "sec": [
+    "I, III ve IV",
+    "I, II ve III",
+    "II ve IV",
+    "Yalnız III"
+   ],
+   "a": "Başkasının hesabını kullanmak şaka için bile olsa hakkına saygısızlıktır. Diğerleri uygundur.",
+   "zor": true
+  }
+ ]
+}

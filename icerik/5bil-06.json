@@ -1,0 +1,971 @@
+{
+ "id": "5bil-06",
+ "ad": "Kelime İşlemci ile Belge Hazırlama",
+ "simge": "📝",
+ "ozet": "Yazıyı biçimlendirmeyi, görsel ve tablo eklemeyi, denetleyip kaydetmeyi öğren.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Elle yazdığın bir sayfada yanlış yapınca silgiyi alırsın. Bir paragrafın yerini değiştirmek istersen sayfayı baştan yazarsın. **Kelime işlemci**, yani bilgisayarda yazı yazma ve düzenleme programı, bu işleri birkaç dokunuşa indirir."
+  },
+  {
+   "t": "baslik",
+   "m": "Yazıyı biçimlendirme"
+  },
+  {
+   "t": "p",
+   "m": "**Biçimlendirme**, yazının anlamını değil görünüşünü değiştirmektir. Önce biçimlenecek yazıyı **seçersin**, sonra düğmeye basarsın. Seçmeden basarsan program neyi değiştireceğini bilemez."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Araç",
+    "Ne yapar?",
+    "Nerede kullanılır?"
+   ],
+   "sat": [
+    [
+     "Yazı tipi",
+     "Harflerin biçimini değiştirir",
+     "Bütün belgede aynı tip"
+    ],
+    [
+     "Boyut (punto)",
+     "Harfi büyütür, küçültür",
+     "Başlık büyük, metin küçük"
+    ],
+    [
+     "Kalın",
+     "Harfleri koyulaştırır",
+     "Önemli sözcükler"
+    ],
+    [
+     "Hizalama",
+     "Yazıyı sola, ortaya ya da sağa yaslar",
+     "Başlık ortada, metin solda"
+    ],
+    [
+     "Madde işareti",
+     "Satırları liste yapar",
+     "Malzemeler, kurallar"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Paragraf**, bir düşünceyi anlatan cümleler topluluğudur. Kelime işlemcide satır sonuna gelince Enter'a basman gerekmez; program alt satıra kendisi geçer. **Enter yalnız yeni paragrafa** geçerken kullanılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Görsel, tablo ve yazım denetimi"
+  },
+  {
+   "t": "p",
+   "m": "“Ekle” bölümünden belgeye **görsel** ve **tablo** koyabilirsin. Tablo, satır ve sütunlardan oluşur; ders programı gibi düzenli bilgiler için uygundur. **Yazım denetimi** ise sözlüğünde bulamadığı sözcüklerin altını çizer."
+  },
+  {
+   "t": "ornek",
+   "m": "“Kedi süt iççti.” cümlesinde program “iççti”yi işaretler. Ama “Dün okula kat ile gittim.” cümlesinde sorun görmeyebilir: “kat” gerçek bir sözcüktür, oysa yazar “kar” demek istemiştir. Denetim programı **her yanlışı bulmaz**, son okumayı sen yaparsın."
+  },
+  {
+   "t": "baslik",
+   "m": "Kaydetme ve kısayollar"
+  },
+  {
+   "t": "p",
+   "m": "**Kaydet**, dosyayı aynı adla ve aynı yerde günceller. **Farklı kaydet** ise yeni bir ad, yer ya da türle ikinci bir dosya oluşturur; eskisi de durur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Kaydet",
+    "b": "Farklı kaydet",
+    "ayriA": [
+     "eskisini günceller"
+    ],
+    "ayriB": [
+     "yeni dosya açar"
+    ],
+    "ortak": [
+     "işini saklar"
+    ]
+   },
+   "alt": "Kaydet ile farklı kaydetin farkı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kısayol",
+    "İşi"
+   ],
+   "sat": [
+    [
+     "Ctrl + C",
+     "Kopyala"
+    ],
+    [
+     "Ctrl + V",
+     "Yapıştır"
+    ],
+    [
+     "Ctrl + Z",
+     "Geri al"
+    ],
+    [
+     "Ctrl + S",
+     "Kaydet"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Planla",
+     "Yaz",
+     "Denetle ve yüksek sesle oku",
+     "Biçimlendir",
+     "Kaydet"
+    ]
+   },
+   "alt": "Bir belgenin hazırlanma sırası"
+  },
+  {
+   "t": "ipucu",
+   "m": "Önce içeriği yaz, sonra süsle. Her birkaç dakikada bir Ctrl + S'ye bas. Mac bilgisayarlarda Ctrl yerine Cmd tuşu kullanılır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıttan belge iskeleti",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boş bir kâğıda belgenin **yazısız planını** çiz. Yazı yerine kutu kullan: başlık için kalın bir çubuk, paragraf için üç ince çizgi, görsel için çarpı işaretli kare."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Üst",
+        "parca": [
+         {
+          "m": "başlık",
+          "oran": 4,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Orta",
+        "parca": [
+         {
+          "m": "paragraf",
+          "oran": 3
+         },
+         {
+          "m": "görsel",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Alt",
+        "parca": [
+         {
+          "m": "tarih ve yer",
+          "oran": 4
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Bir duyurunun yazısız planı: üstte başlık, ortada paragraf ve görsel, altta tarih ve yer"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi planı konuştur. Başlık kutusuna “büyük, kalın, ortalı”, paragrafa “sola yaslı”, alt satıra “kalın” yaz. Bunlar kelime işlemcide basacağın düğmelerdir."
+    },
+    {
+     "t": "p",
+     "m": "Plana uzaktan bak. Kutular birbirine yapışıksa araya **boşluk** koy. Gözün dinleneceği yer olmalı."
+    }
+   ],
+   "soru": {
+    "s": "Yazısız planda çarpı işaretli kare neyi gösterir?",
+    "sec": [
+     "Görselin yerini",
+     "Yanlış yazılmış sözcüğü",
+     "Silinecek paragrafı"
+    ],
+    "a": "Planda her kutu bir ögenin yerini tutar; çarpılı kare görsel içindir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp atkı duyurusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut mavi atkısını kaybetti. Hemen bilgisayara şunu yazdı: “merhaba atkımı kaybettim mavi beyaz çizgili salı günü bahçede kaldı galiba bulan bana versin 5-B umut teşekkürler.” Tek satır, küçük harf. Panoya astı, kimse okumadı."
+    },
+    {
+     "t": "p",
+     "m": "Ablası yanına oturdu. “Bulan kişi önce neyi bilmeli?” diye sordu. Umut düşündü, yazıyı parçalara ayırdı:"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Başlık** (büyük, kalın, ortalı): KAYIP ATKI",
+      "**Madde 1:** Mavi, beyaz çizgili",
+      "**Madde 2:** Salı günü bahçede kayboldu",
+      "**Madde 3:** Bulan 5-B'ye getirebilir"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sözcükler neredeyse aynıydı, düzen değişmişti. Ertesi gün atkı geri geldi. Umut ikinci duyuruyu **farklı kaydet** ile sakladı; çünkü ablasına eski hâlini de göstermek istiyordu."
+    }
+   ],
+   "soru": {
+    "s": "Umut'un ikinci duyurusunu okunur yapan neydi?",
+    "sec": [
+     "Başlık ve maddelerle düzenlenmesi",
+     "Daha uzun yazılması",
+     "Bütün yazının küçültülmesi"
+    ],
+    "a": "Aynı bilgi parçalara ayrılınca bir bakışta görüldü."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Editör gibi çalış: Üç tur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Editör, başkasının yazısını yayına hazırlayan kişidir. Her şeye aynı anda bakmaz; yazının üstünden **üç ayrı tur** geçer. Sen de kendi yazının editörü ol."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tur",
+      "Yalnız şuna bak",
+      "Araç"
+     ],
+     "sat": [
+      [
+       "1. Anlam",
+       "Eksik ya da fazla cümle var mı?",
+       "Kes, yapıştır, sil"
+      ],
+      [
+       "2. Yazım",
+       "Harf, ek, noktalama doğru mu?",
+       "Yazım denetimi ve yüksek sesle okuma"
+      ],
+      [
+       "3. Görünüş",
+       "Başlık belli mi, boşluk yeterli mi?",
+       "Boyut, kalın, hizalama"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sıranın nedeni basit: Üçüncü turda süslediğin bir cümleyi birinci turda silebilirdin. Önce anlamı düzeltirsen **boşuna biçimlendirme yapmazsın**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Yazını yazar yazmaz denetleme. On dakika ara ver; gözün yanlışları daha kolay yakalar."
+    }
+   ],
+   "soru": {
+    "s": "Üç turda görünüş neden en sona kalır?",
+    "sec": [
+     "Silinebilecek yeri boşuna süslememek için",
+     "Görünüş hiç önemli olmadığı için",
+     "Program önce süslemeye izin vermediği için"
+    ],
+    "a": "Anlam değişirken cümleler silinir ya da taşınır; süsleme en sonda yapılırsa boşa gitmez."
+   }
+  }
+ ],
+ "derin": [
+  "Kopyaladığın yazı nereye gider? Ctrl + C dediğinde yazı, **pano** denilen geçici bir yere konur. Ctrl + V panodakini yapıştırır. Çoğu zaman panoda yalnız en son kopyaladığın durur: önce A'yı, sonra B'yi kopyalarsan yapıştırınca B gelir. Bilgisayar kapanınca pano genellikle boşalır.",
+  "Yazım denetimi yanlışı nasıl bulur? Yazdığın sözcüğü kendi sözlüğüyle karşılaştırır. Orada yoksa altını çizer. Bu yüzden doğru yazılmış bir köy adını da işaretleyebilir, çünkü o adı tanımıyordur. Altı çizili her sözcük **yanlış değildir**, çizilmeyen her sözcük de doğru değildir.",
+  "Neden satır sonunda Enter'a basmamalısın? Diyelim her satırın sonuna bastın. Sonra yazıyı büyüttün. Satırlar yeni yerlerinden kırılır, senin Enter'ların ortada kalır ve yarım satırlar oluşur. Program satırları kendisi ayarlarsa boyut değişince **metin düzgün akar**.",
+  "Basılı kitaplarda metin neden genellikle düz ve sade bir yazı tipiyle yazılır? Çünkü süslü harfler tek sözcükte hoş görünür, ama uzun metinde gözü yorar. İyi biçimlendirme kendini belli etmez; okuyan yazıya değil **anlatılana** bakar. Süslü yazı tipini yalnız kısa bir başlıkta kullan."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Malzemeler: un, yumurta, süt, kabartma tozu” satırını daha kolay okunur yapmak için hangi aracı kullanırsın?",
+   "adimlar": [
+    "Dört ayrı malzeme var.",
+    "Her biri ayrı satırda görülürse atlanmaz.",
+    "Bunu liste aracı yapar."
+   ],
+   "sonuc": "Madde işareti kullanılır."
+  },
+  {
+   "soru": "Azra yanlışlıkla iki paragrafı sildi. Ne yapmalı?",
+   "adimlar": [
+    "Yeni bir şey yazmadan dur.",
+    "Son işlem silmeydi.",
+    "Geri al kısayoluna bas: Ctrl + Z."
+   ],
+   "sonuc": "Ctrl + Z ile paragrafları geri getirir."
+  },
+  {
+   "soru": "Kerem dün yazdığı “davet.docx” dosyasından öğretmenine özel ikinci bir davet yapmak istiyor; ilki de kalsın. Adımları sırala.",
+   "adimlar": [
+    "“davet.docx” dosyasını aç.",
+    "Değiştirmeden önce **farklı kaydet** de.",
+    "Yeni ad ver: “davet-ogretmen.docx”.",
+    "Yeni dosyada değişiklikleri yap ve Ctrl + S ile kaydet."
+   ],
+   "sonuc": "İki ayrı dosyası olur; ilk davet bozulmaz."
+  },
+  {
+   "soru": "Programın hiç işaretlemediği cümle: “Bahçede kırmızı bir gün gördüm, kokladım.” Yanlışı bul.",
+   "adimlar": [
+    "“gün” sözlükte var, bu yüzden altı çizilmez.",
+    "Cümlenin anlamına bak: koklanan bir çiçek olmalı.",
+    "Tek harf değişince anlama uyan sözcük çıkar: gün → gül."
+   ],
+   "sonuc": "“gün” değil “gül” yazılmalıydı. Bunu program değil, okuyan insan bulur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Altı çizilmediyse yazım doğrudur.”",
+   "dogru": "Program yalnız sözlüğünde olmayan sözcükleri işaretler. “kar” yerine “kat” yazmak gibi yanlışları çoğu zaman yakalayamaz."
+  },
+  {
+   "yanlis": "“Her satırın sonunda Enter'a basmalıyım.”",
+   "dogru": "Program alt satıra kendisi geçer. Enter yeni paragraf başlatmak içindir."
+  },
+  {
+   "yanlis": "“Farklı kaydet, eski dosyayı siler.”",
+   "dogru": "Silmez. Yeni ad ya da yerle ikinci bir dosya oluşturur; eski dosya olduğu gibi kalır."
+  },
+  {
+   "yanlis": "“Ne kadar çok yazı tipi, o kadar güzel belge.”",
+   "dogru": "Çok tip belgeyi dağıtır. Bir ya da iki yazı tipi, boyut ve kalınlık farkı yeterlidir."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Kâğıtta Biçimle, Sonra Yaz",
+  "sure": "30 dakika",
+  "malzeme": [
+   "İki boş kâğıt",
+   "Kurşun kalem",
+   "Renkli kalem",
+   "Varsa kelime işlemcisi olan bir bilgisayar"
+  ],
+  "adimlar": [
+   "Bir aile etkinliği seç: film gecesi, oyun akşamı, yürüyüş gibi.",
+   "İlk kâğıda duyurunun bütün bilgisini yaz: ne, ne zaman, nerede, kim, ne getirecek.",
+   "Renkli kalemle düzeltmen ol: başlığın çevresine “büyük, ortalı”, listeye “madde”, önemli saate “kalın” notu yaz.",
+   "İkinci kâğıda notlarına uyarak temiz hâlini yaz. Bilgisayarın varsa kelime işlemcide hazırla ve kaydet.",
+   "Duyuruyu yüksek sesle oku. Yanlışları düzelt ve evde bir yere as."
+  ],
+  "bak": [
+   "Okuyan ne, ne zaman, nerede sorularını yanıtlayabiliyor mu?",
+   "Yüksek sesle okuyunca hangi yanlışı buldum?",
+   "Fazla biçimlendirme yaptım mı?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Bilgisayarda yazı yazmak ve düzenlemek için kullanılan programa ne denir?",
+   "sec": [
+    "Kelime işlemci",
+    "İşletim sistemi",
+    "Müzik çalar",
+    "Çizim aracı"
+   ],
+   "a": "Kelime işlemci yazıyı yazmayı, biçimlendirmeyi ve kaydetmeyi sağlar."
+  },
+  {
+   "s": "Kopyala kısayolu hangisidir?",
+   "sec": [
+    "Ctrl + C",
+    "Ctrl + V",
+    "Ctrl + Z",
+    "Ctrl + S"
+   ],
+   "a": "Ctrl + V yapıştırır, Ctrl + Z geri alır, Ctrl + S kaydeder."
+  },
+  {
+   "s": "Önemli bir sözcüğü koyu göstermek için hangi araç kullanılır?",
+   "sec": [
+    "Kalın",
+    "Hizalama",
+    "Madde işareti",
+    "Tablo"
+   ],
+   "a": "Kalın aracı harfleri koyulaştırır."
+  },
+  {
+   "s": "Satır ve sütunlardan oluşan düzenli bilgi alanına ne denir?",
+   "sec": [
+    "Tablo",
+    "Paragraf",
+    "Pano",
+    "Punto"
+   ],
+   "a": "Ders programı gibi bilgiler tabloda kolay okunur."
+  },
+  {
+   "s": "Bir başlığı sayfanın ortasına almak için hangisi kullanılır?",
+   "sec": [
+    "Ortalama (hizalama)",
+    "Yazım denetimi",
+    "Geri al",
+    "Madde işareti"
+   ],
+   "a": "Hizalama yazıyı sola, ortaya ya da sağa yaslar."
+  },
+  {
+   "s": "Bir sözcüğü kalın yapmak için önce ne yapılır?",
+   "sec": [
+    "Sözcük seçilir",
+    "Belge kapatılır",
+    "Sözcük silinir",
+    "Sayfa yazdırılır"
+   ],
+   "a": "Program neyi değiştireceğini seçimden anlar."
+  },
+  {
+   "s": "“Kaydet” ile “farklı kaydet” arasındaki fark hangisidir?",
+   "sec": [
+    "Farklı kaydet ikinci bir dosya oluşturabilir",
+    "Kaydet dosyayı siler",
+    "Farklı kaydet yalnız resimler içindir",
+    "Kaydet yazıyı yazıcıdan çıkarır"
+   ],
+   "a": "Farklı kaydet yeni ad, yer ya da türle yeni dosya oluşturur; eskisi kalır."
+  },
+  {
+   "s": "Pikniğe götürülecekler listesi için en uygun araç hangisidir?",
+   "sec": [
+    "Madde işareti",
+    "Yazım denetimi",
+    "Geri al",
+    "Sağa hizalama"
+   ],
+   "a": "Her eşya ayrı satırda görünürse liste kolay okunur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 🥪 🍎 💧"
+   }
+  },
+  {
+   "s": "Baran “Dün hava soğuktu, kat yağdı.” yazdı. Program hiçbir sözcüğün altını çizmedi. Bunun nedeni hangisidir?",
+   "sec": [
+    "“kat” da gerçek bir sözcüktür",
+    "“kat” çok kısa bir sözcüktür",
+    "Cümle geçmiş zamanlıdır",
+    "Cümlede virgül kullanılmıştır"
+   ],
+   "a": "Program sözcüğü sözlüğünde bulur ve doğru sayar; anlamca yanlış olduğunu okuyan insan fark eder.",
+   "zor": true
+  },
+  {
+   "s": "Elif önce “Kedi” sözcüğünü, sonra “Köpek” sözcüğünü Ctrl + C ile kopyaladı. Ardından bir kez Ctrl + V yaptı. Ekrana ne gelir?",
+   "sec": [
+    "Köpek",
+    "Kedi",
+    "Kedi Köpek",
+    "Boşluk"
+   ],
+   "a": "Pano genellikle en son kopyalananı tutar; yapıştırınca “Köpek” gelir.",
+   "zor": true
+  },
+  {
+   "s": "I. Başlığı büyütmek\nII. Yanlış yazılan bir eki düzeltmek\nIII. Paragrafı sola yaslamak\nHangileri biçimlendirmedir?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Biçimlendirme görünüşü değiştirir. Eki düzeltmek yazım düzeltmesidir.",
+   "zor": true
+  },
+  {
+   "s": "Akıştaki sırada yanlışlık var. Nehir süslediği üç cümleyi sonradan sildi. Hangi adım daha sona alınmalıydı?",
+   "sec": [
+    "Biçimlendirme",
+    "Planlama",
+    "Anlamı düzeltme",
+    "Yazma"
+   ],
+   "a": "Önce anlam düzeltilirse silinecek cümleler boşuna süslenmez.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Planlama",
+     "Yazma",
+     "Biçimlendirme",
+     "Anlamı düzeltme",
+     "Kaydetme"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ctrl + S ne işe yarar?",
+   "sec": [
+    "Kaydeder",
+    "Siler",
+    "Yapıştırır",
+    "Kopyalar"
+   ],
+   "a": "Çalışırken sık sık kaydetmek yazının kaybolmasını önler."
+  },
+  {
+   "s": "Harflerin büyüklüğünü değiştiren ayar hangisidir?",
+   "sec": [
+    "Boyut (punto)",
+    "Pano",
+    "Hizalama",
+    "Yazım denetimi"
+   ],
+   "a": "Punto büyüdükçe harfler büyür."
+  },
+  {
+   "s": "Kelime işlemcide Enter tuşu en çok ne için kullanılır?",
+   "sec": [
+    "Yeni paragraf başlatmak",
+    "Yazıyı kalın yapmak",
+    "Dosyayı kaydetmek",
+    "Yazıyı kopyalamak"
+   ],
+   "a": "Satır sonuna gelince program kendisi alta geçer; Enter yeni paragraf içindir."
+  },
+  {
+   "s": "Yanlışlıkla silinen paragrafı geri getirmek için hangisi denenmelidir?",
+   "sec": [
+    "Ctrl + Z",
+    "Ctrl + S",
+    "Ctrl + C",
+    "Ctrl + V"
+   ],
+   "a": "Ctrl + Z son işlemi geri alır. Ctrl + V ise panodakini yapıştırır; silinen yazı orada olmayabilir."
+  },
+  {
+   "s": "Haftalık ders programını göstermek için en uygunu hangisidir?",
+   "sec": [
+    "Tablo",
+    "Uzun bir paragraf",
+    "Tek satır yazı",
+    "Süslü bir başlık"
+   ],
+   "a": "Günler sütun, saatler satır olunca bilgi hemen bulunur.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 🕘 📚"
+   }
+  },
+  {
+   "s": "Yazım denetimi doğru yazılmış bir köy adının altını çizdi. Bu ne anlama gelebilir?",
+   "sec": [
+    "Program bu adı tanımıyordur",
+    "Ad kesinlikle yanlıştır",
+    "Bilgisayar bozulmuştur",
+    "Belge kaydedilmemiştir"
+   ],
+   "a": "Program sözcüğü kendi sözlüğünde bulamayınca işaretler; özel adlar orada olmayabilir."
+  },
+  {
+   "s": "Uzun bir metin için hangi yazı tipi seçimi uygundur?",
+   "sec": [
+    "Sade ve okunaklı tek tip",
+    "Her satırda başka tip",
+    "Çok süslü el yazısı tipi",
+    "Yalnız çok küçük harfler"
+   ],
+   "a": "Uzun metinde sade tip gözü yormaz."
+  },
+  {
+   "s": "“Kopyala” ile “kes” arasındaki fark nedir?",
+   "sec": [
+    "Kes, yazıyı eski yerinden alır",
+    "Kopyala, yazıyı eski yerinden siler",
+    "Kes, yazıyı yazıcıya gönderir",
+    "Kopyala, yazının rengini değiştirir"
+   ],
+   "a": "Kopyalanan yazı yerinde durur; kesilen yazı eski yerinden gidip panoya geçer."
+  },
+  {
+   "s": "Can 2 paragrafın yerini değiştirmek istiyor: ikinci paragraf en başa gelecek. En kısa yol hangisidir?",
+   "sec": [
+    "İkinciyi kesip başa yapıştırmak",
+    "Belgeyi baştan yazmak",
+    "İkinciyi kopyalayıp sona yapıştırmak",
+    "Birinciyi silip kaydetmek"
+   ],
+   "a": "Kes-yapıştır yazıyı taşır. Kopyalama ikinci bir tane bırakır; silme bilgi kaybettirir.",
+   "zor": true
+  },
+  {
+   "s": "Mert her satırın sonunda Enter'a basarak bir sayfa yazdı. Yazıyı büyütünce yarım yarım satırlar oluştu. En doğru açıklama hangisidir?",
+   "sec": [
+    "Enter'lar satırları yanlış yerden böldü",
+    "Yazım denetimi satırları sildi",
+    "Pano dolduğu için yazı kaydı",
+    "Tablo eklenmediği için yazı bozuldu"
+   ],
+   "a": "Boyut değişince program satırları yeniden ayarlar; elle konan Enter'lar ortada kalır.",
+   "zor": true
+  },
+  {
+   "s": "Azra, “bilim-raporu.docx” dosyasının ilk hâlini saklayıp ikinci bir hâlini hazırlamak istiyor. Değişiklikleri yaptı ve yalnız Ctrl + S'ye bastı. Ne olur?",
+   "sec": [
+    "İlk hâlin yerine yeni hâl geçer",
+    "İki ayrı dosya oluşur",
+    "Yeni hâl hiç saklanmaz",
+    "Dosya PDF'ye dönüşür"
+   ],
+   "a": "Kaydet aynı dosyayı günceller. İki hâl için önce farklı kaydet gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Duyurudaki bilgileri önem sırasına göre biçimlendiriyorsun. Hangi plan okuyana en çok yardım eder?",
+   "sec": [
+    "Başlık büyük, gün ve saat kalın, açıklama sade",
+    "Başlık küçük, açıklama büyük, saat soluk",
+    "Bütün yazı kalın ve aynı boyda",
+    "Her sözcük başka renk ve başka boyda"
+   ],
+   "a": "Önemli bilgi farkla belli olur. Her şey kalın olursa hiçbir şey öne çıkmaz.",
+   "zor": true
+  },
+  {
+   "s": "Yapıştırma kısayolu hangisidir?",
+   "sec": [
+    "Ctrl + V",
+    "Ctrl + S",
+    "Ctrl + C",
+    "Ctrl + Z"
+   ],
+   "a": "Ctrl + V panodaki yazıyı ya da görseli yapıştırır."
+  },
+  {
+   "s": "Yazının görünüşünü değiştirmeye ne denir?",
+   "sec": [
+    "Biçimlendirme",
+    "Yedekleme",
+    "Adlandırma",
+    "Sıkıştırma"
+   ],
+   "a": "Boyut, kalın ve hizalama biçimlendirme araçlarıdır."
+  },
+  {
+   "s": "Bir düşünceyi anlatan cümleler topluluğuna ne denir?",
+   "sec": [
+    "Paragraf",
+    "Pano",
+    "Tablo",
+    "Kısayol"
+   ],
+   "a": "Yeni düşünceye geçince yeni paragraf açılır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi belgeye “ekle” bölümünden konabilir?",
+   "sec": [
+    "Görsel",
+    "İşlemci",
+    "Klavye",
+    "Hoparlör"
+   ],
+   "a": "Görsel ve tablo belgeye eklenebilir; diğerleri donanımdır."
+  },
+  {
+   "s": "Yazım denetiminden sonra neden yazıyı bir de kendimiz okuruz?",
+   "sec": [
+    "Program her yanlışı bulamaz",
+    "Program yazıyı kendisi siler",
+    "Okumadan belge kaydedilemez",
+    "Okuyunca yazı büyür"
+   ],
+   "a": "Anlamca yanlış ama sözlükte olan sözcükleri insan fark eder."
+  },
+  {
+   "s": "Mac bilgisayarda kopyalama kısayolunda Ctrl yerine hangi tuş kullanılır?",
+   "sec": [
+    "Cmd",
+    "Enter",
+    "Boşluk",
+    "Esc"
+   ],
+   "a": "Mac'te Cmd + C kopyalar.",
+   "r": {
+    "tur": "emoji",
+    "m": "⌨️ 💻"
+   }
+  },
+  {
+   "s": "Bir davetiyede hangi bilginin **eksik** olması gelenleri en çok zorlar?",
+   "sec": [
+    "Yer",
+    "Kenar süsü",
+    "İkinci yazı tipi",
+    "Arka plan rengi"
+   ],
+   "a": "Nereye gideceğini bilmeyen konuk etkinliğe gelemez.",
+   "r": {
+    "tur": "emoji",
+    "m": "💌 🎂 ❓"
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi kelime işlemcinin el yazısına göre üstünlüklerinden **değildir**?",
+   "sec": [
+    "Yanlışların hiç olmaması",
+    "Cümlelerin yerinin kolay değişmesi",
+    "Yazının yeniden biçimlenebilmesi",
+    "Aynı belgenin çok kez basılabilmesi"
+   ],
+   "a": "Yanlış yine yapılabilir; program yalnız düzeltmeyi kolaylaştırır."
+  },
+  {
+   "s": "Ece belgesini saat 14.00'te açtı, 14.20'de kaydetti, 14.35'te bilgisayar birden kapandı. Otomatik kayıt yoksa en çok kaç dakikalık yazısını yeniden yazması gerekir?",
+   "sec": [
+    "15 dakika",
+    "20 dakika",
+    "35 dakika",
+    "55 dakika"
+   ],
+   "a": "Son kayıt 14.20'de. 35 − 20 = 15 dakikalık bölüm kaydedilmemişti.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Ece",
+      "parca": [
+       {
+        "m": "kayıtlı 20 dk",
+        "oran": 4,
+        "dolu": true
+       },
+       {
+        "m": "kayıtsız ?",
+        "oran": 3
+       }
+      ]
+     }
+    ],
+    "toplam": "35 dk"
+   },
+   "zor": true,
+   "h": "35-20"
+  },
+  {
+   "s": "Elinde dört belgenin düzeltmeden önceki ve sonraki yazım yanlışı sayıları var. En çok yanlışı düzeltilen belgeyi nasıl bulursun?",
+   "sec": [
+    "Önceki sayıdan sonraki çıkarılır",
+    "Yalnız önceki sayılara bakılır",
+    "Yalnız sonraki sayılara bakılır",
+    "İki sayı toplanır"
+   ],
+   "a": "Düzeltilen yanlış sayısı iki sayı arasındaki farktır.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, aynı duyurunun üç düzenini okuyan 20'şer kişiden kaçının saati bulduğunu gösteriyor. Buna göre hangi yorum doğrudur?",
+   "sec": [
+    "Maddeli düzen saati bulmayı kolaylaştırmış",
+    "Tek paragraf en başarılı düzen olmuş",
+    "Düzen değişince sonuç değişmemiş",
+    "Maddeli düzende kimse saati bulamamış"
+   ],
+   "a": "Tek paragrafta 7, başlıklıda 12, maddelide 19 kişi bulmuş.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Saati bulan kişi",
+    "veri": [
+     [
+      "Tek paragraf",
+      7
+     ],
+     [
+      "Başlıklı",
+      12
+     ],
+     [
+      "Maddeli",
+      19
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut'un belgesi:\n• Başlık ortalı ve büyük\n• Metin sağa yaslı, her satır başka renkte\n• Malzemeler tek satırda virgülle sıralı\nOkunurluğu artırmak için hangi ikisi değiştirilmelidir?",
+   "sec": [
+    "Metnin biçimi ve malzeme satırı",
+    "Başlığın yeri ve başlığın boyu",
+    "Yalnız başlık ve malzeme satırı",
+    "Başlığın yeri ve metnin biçimi"
+   ],
+   "a": "Başlık uygundur. Metin sola yaslı ve tek renk, malzemeler maddeli olursa daha kolay okunur.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "sec": [
+    "Ctrl + Z – geri al",
+    "Ctrl + C – kaydet",
+    "Ctrl + S – yapıştır",
+    "Ctrl + V – kopyala"
+   ],
+   "a": "C kopyalar, S kaydeder, V yapıştırır, Z geri alır."
+  },
+  {
+   "s": "Tarifteki yapılış basamaklarını sırayla göstermek için en uygunu hangisidir?",
+   "sec": [
+    "Numaralı liste",
+    "Tek uzun cümle",
+    "Ortalanmış paragraf",
+    "Süslü yazı tipi"
+   ],
+   "a": "Sıra önemliyse numaralı liste hangi adımın önce geldiğini gösterir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi belge hazırlarken **ilk** yapılması gerekendir?",
+   "sec": [
+    "Ne anlatacağını planlamak",
+    "Kenar süsü eklemek",
+    "Yazıyı renklendirmek",
+    "Belgeyi yazdırmak"
+   ],
+   "a": "Plan olmadan yazı dağılır; süs en sona kalır."
+  },
+  {
+   "s": "Kopyalanan yazı, yapıştırılana kadar nerede tutulur?",
+   "sec": [
+    "Panoda",
+    "Yazıcıda",
+    "Çöp kutusunda",
+    "Tabloda"
+   ],
+   "a": "Pano, kopyalanan ya da kesilen şeyin geçici durduğu yerdir."
+  },
+  {
+   "s": "Şemada “?” yerine hangisi yazılabilir?",
+   "sec": [
+    "Yazı panoya gider",
+    "Yazı yerinden silinir",
+    "Dosya kapanır",
+    "Yazı kalınlaşır"
+   ],
+   "a": "Hem kopyala hem kes yazıyı panoya koyar. Yalnız kes eski yerinden alır.",
+   "r": {
+    "tur": "venn",
+    "a": "Kopyala",
+    "b": "Kes",
+    "ayriA": [
+     "yazı yerinde durur"
+    ],
+    "ayriB": [
+     "yazı yerinden gider"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir belgede başlığın metinden ayrılmasını en iyi hangisi sağlar?",
+   "sec": [
+    "Daha büyük ve kalın olması",
+    "Metinle aynı boyda olması",
+    "Metnin ortasına yazılması",
+    "Açık griyle yazılması"
+   ],
+   "a": "Boyut ve kalınlık farkı başlığı hemen belli eder."
+  },
+  {
+   "s": "Yazısının bir bölümünü arkadaşına ait bir metinden alan öğrenci ne yapmalıdır?",
+   "sec": [
+    "Alıntıyı ve kaynağını belirtmelidir",
+    "Yazı tipini değiştirip gizlemelidir",
+    "Yalnız adını silmelidir",
+    "Kimseye söylememelidir"
+   ],
+   "a": "Başkasının sözü kaynak gösterilerek kullanılır."
+  },
+  {
+   "s": "Belgeye konan fotoğraf yazının üstünü kapatıyor. Ne yapılmalıdır?",
+   "sec": [
+    "Fotoğraf küçültülüp yeri ayarlanmalı",
+    "Yazı silinip fotoğraf bırakılmalı",
+    "Yazım denetimi yeniden açılmalı",
+    "Yazı da fotoğrafın altında bırakılmalı"
+   ],
+   "a": "Görselin boyutu ve yeri değiştirilebilir; yazı da görsel de okunur olmalıdır."
+  },
+  {
+   "s": "Programın altını çizdiği sözcükler: “Küçükkuyu” (bir yer adı), “gelcem”, “kitabb”. Düzeltilmesi gereken kaç tanedir?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "a": "“Küçükkuyu” özel addır, program tanımamış olabilir. “gelcem” geleceğim, “kitabb” kitap ya da kitabı olmalıdır.",
+   "zor": true,
+   "h": "2"
+  },
+  {
+   "s": "Dört arkadaş aynı belgeyi hazırlıyor. Ece hiç kaydetmiyor, Can yalnız bitince kaydediyor, Nehir her paragraftan sonra Ctrl + S yapıyor, Mert ekranın fotoğrafını aklında tutuyor. Yarıda elektrik kesilirse en az kimin emeği kaybolur?",
+   "sec": [
+    "Nehir",
+    "Can",
+    "Ece",
+    "Mert"
+   ],
+   "a": "Nehir'in son kaydı en yakın zamandadır; yalnız son paragrafı kaybolabilir.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın duyurusu bir sayfaya sığmıyor, iki satır taşıyor. Okunurluğu bozmadan sığdırmak için hangisi en uygundur?",
+   "sec": [
+    "Gereksiz bir cümleyi çıkarmak",
+    "Bütün yazıyı okunmaz boya indirmek",
+    "Tarih ve yer satırını silmek",
+    "Satırları üst üste bindirmek"
+   ],
+   "a": "Fazlalığı atmak hem yer açar hem mesajı güçlendirir. Tarih ve yer gereklidir.",
+   "zor": true
+  },
+  {
+   "s": "Akışta bir dosyanın öyküsü var. Sonunda Kerem'in elinde kaç dosya ve hangi içerikler olur?",
+   "sec": [
+    "2 dosya; biri eski, biri değişmiş",
+    "1 dosya; yalnız değişmiş olan",
+    "1 dosya; yalnız eski olan",
+    "2 dosya; ikisi de değişmiş"
+   ],
+   "a": "Farklı kaydet yeni dosya açar, eskisi durur. Sonraki değişiklik ve kaydet yalnız yeni dosyayı etkiler.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "davet.docx açılır",
+     "Farklı kaydet: davet2.docx",
+     "davet2 içinde tarih değişir",
+     "Kaydet"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

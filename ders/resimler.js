@@ -70,6 +70,56 @@
       });
       return S(W, y + 4, ic);
     },
+    // akış şeması: adim [{s: "uc" | "veri" | "islem" | "karar", m, hayir}]; karar kutusunda "Evet" aşağı, "Hayır" sağa gider
+    sema: function (r) {
+      var y = 4, ic = "", karar = r.adim.some(function (a) { return a.s === "karar"; }), W = karar ? 350 : 250, X = karar ? 115 : 125, son = 0;
+      r.adim.forEach(function (a, i) {
+        var l = bol(a.m, a.s === "karar" ? 15 : 22), h = (a.s === "karar" ? 46 : 18) + l.length * 18, g = 105, o = y + h / 2, f = '" fill="' + (a.s === "karar" ? A : K) + '" stroke="' + M + '" stroke-width="2" stroke-linejoin="round"/>';
+        if (a.s === "uc") ic += '<ellipse cx="' + X + '" cy="' + o + '" rx="70" ry="' + h / 2 + f;
+        else if (a.s === "islem") ic += R(X - g, y, 2 * g, h, K, 2, 0);
+        else ic += '<polygon points="' + (a.s === "veri" ? [[X - g + 14, y], [X + g, y], [X + g - 14, y + h], [X - g, y + h]] : [[X, y], [X + g, o], [X, y + h], [X - g, o]]).map(function (p) { return p.join(","); }).join(" ") + f;
+        l.forEach(function (s, j) { ic += Y(X, o + 5 + (j - (l.length - 1) / 2) * 18, s, 13); });
+        if (a.s === "karar" && a.hayir) { var hl = bol(a.hayir, 13), hh = 16 + hl.length * 17, ty = o + h / 2 + 10; ic += C(X + g, o, 290, o, 3) + ok(290, o, 290, ty) + Y(256, o - 7, "Hayır", 12) + R(236, ty, 108, hh, K, 2, 0); hl.forEach(function (s, j) { ic += Y(290, ty + 20 + j * 17, s, 12); }); son = ty + hh; }
+        y += h; if (i < r.adim.length - 1) { ic += ok(X, y, X, y + 24); if (a.s === "karar") ic += Y(X - 22, y + 16, "Evet", 12); y += 26; }
+      });
+      return S(W, Math.max(y, son) + 4, ic);
+    },
+    // ölçekli çokgen: k [[ad, x, y]] (y yukarı), kenar/aci köşe sırasıyla yazı, kos köşegenler, yuk [köşe no, dikme ayağının x'i, yazı]
+    geo: function (r) {
+      var xs = r.k.map(function (p) { return p[1]; }), ys = r.k.map(function (p) { return p[2]; }), n = r.k.length;
+      if (r.yuk) xs.push(r.yuk[1]);
+      var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), b = Math.min(230 / (x1 - x0), 150 / (y1 - y0)), W = (x1 - x0) * b + 100, H = (y1 - y0) * b + 64;
+      var P = r.k.map(function (p) { return [50 + (p[1] - x0) * b, 32 + (y1 - p[2]) * b]; }), cx = 0, cy = 0, ic = "";
+      P.forEach(function (p) { cx += p[0] / n; cy += p[1] / n; });
+      var it = function (x, y, d) { var u = Math.hypot(x - cx, y - cy) || 1; return [x + (x - cx) / u * d, y + (y - cy) / u * d]; };
+      ic += '<polygon points="' + P.map(function (p) { return p[0].toFixed(1) + "," + p[1].toFixed(1); }).join(" ") + '" fill="' + A + '" stroke="' + M + '" stroke-width="3" stroke-linejoin="round"/>';
+      if (r.kos) { ic += C(P[0][0], P[0][1], P[2][0], P[2][1], 2.5, D) + C(P[1][0], P[1][1], P[3][0], P[3][1], 2.5, D); }
+      if (r.yuk) {
+        var T = P[r.yuk[0]], fx = 50 + (r.yuk[1] - x0) * b, fy = 32 + (y1 - y0) * b, alt = P.filter(function (p) { return Math.abs(p[1] - fy) < 1; }).map(function (p) { return p[0]; }), a0 = Math.min.apply(null, alt), a1 = Math.max.apply(null, alt), yon = fx > (a0 + a1) / 2 ? -1 : 1;
+        if (fx < a0 - 1) ic += C(fx, fy, a0, fy, 2, M, 1); if (fx > a1 + 1) ic += C(a1, fy, fx, fy, 2, M, 1);
+        ic += C(T[0], T[1], fx, fy, 2.5, "#c2410c", 1) + '<path d="M' + (fx + yon * 11) + " " + fy + "v-11h" + -yon * 11 + '" fill="none" stroke="#c2410c" stroke-width="2"/>';
+        if (fx < a0 - 1 || fx > a1 + 1) yon = -yon;
+        if (r.yuk[2]) ic += '<text x="' + (fx + yon * 8) + '" y="' + ((T[1] + fy) / 2 + 5) + '" text-anchor="' + (yon > 0 ? "start" : "end") + '" font-size="14" font-weight="800" fill="#c2410c">' + e(r.yuk[2]) + "</text>";
+      }
+      r.k.forEach(function (p, i) {
+        var q = it(P[i][0], P[i][1], 15), s = P[(i + 1) % n], mx = (P[i][0] + s[0]) / 2, my = (P[i][1] + s[1]) / 2, t = (r.kenar || [])[i], a = (r.aci || [])[i];
+        if (p[0]) ic += Y(q[0], q[1] + 5, p[0], 14);
+        if (t) { var ux = s[1] - P[i][1], uy = P[i][0] - s[0], l = Math.hypot(ux, uy); if ((mx - cx) * ux + (my - cy) * uy < 0) { ux = -ux; uy = -uy; } ic += Y(mx + ux / l * 16, my + uy / l * 14 + 5, t, 13, { yer: ux / l > .5 ? "start" : ux / l < -.5 ? "end" : "middle" }); }
+        if (a) { var v = it(P[i][0], P[i][1], -(a.length > 3 ? 32 : 28)); ic += Y(v[0], v[1] + 5, a, 13); }
+      });
+      if (r.kos) ic += Y(cx + 11, cy - 8, "O", 13);
+      return S(Math.round(W), Math.round(H), ic);
+    },
+    // iki paralel doğru ve kesen; ust/alt açı yazıları: [sağ üst, sol üst, sol alt, sağ alt]
+    kesen: function (r) {
+      var a = r.derece * Math.PI / 180, k = 100 / Math.tan(a), ic = "", ux = 170 + k / 2, ax = 170 - k / 2, t = 42 / Math.tan(a);
+      [[70, "d"], [170, "k"]].forEach(function (d) { ic += C(22, d[0], 318, d[0], 3) + Y(332, d[0] + 5, d[1], 14); });
+      ic += C(ax - t, 212, ux + t, 28, 3, D);
+      [[ux, 70, r.ust], [ax, 170, r.alt]].forEach(function (p) {
+        (p[2] || []).forEach(function (m, i) { if (!m) return; var o = [a / 2, (Math.PI + a) / 2, Math.PI + a / 2, (3 * Math.PI + a) / 2 - 0][i]; if (i === 3) o = Math.PI + (Math.PI + a) / 2; var w = i % 2 ? Math.PI - a : a, u = Math.max(27, 13 / Math.sin(w / 2)); ic += Y(p[0] + u * Math.cos(o), p[1] - u * Math.sin(o) + 5, m, 13); });
+      });
+      return S(350, 228, ic);
+    },
     zaman: function (r) {
       var ic = "", y = 18; r.olay.forEach(function (o, i) {
         var l = bol(o[1], 24); if (i < r.olay.length - 1) ic += C(112, y, 112, y + Math.max(40, l.length * 18 + 14), 4, D);

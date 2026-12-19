@@ -1,0 +1,927 @@
+{
+ "id": "5bil-05",
+ "ad": "Görsel Düzenleme ve Afiş Tasarımı",
+ "simge": "🎨",
+ "ozet": "Dijital görselin nasıl oluştuğunu öğren; mesajı açık, okunaklı bir afiş planla ve değerlendir.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Okul koridorunda yürürken bir afişe yalnız birkaç saniye bakarsın. O birkaç saniyede mesajı anladıysan afiş işini yapmış demektir. Bu derste dijital görselin içine girecek, sonra iyi bir afişin nasıl kurulduğunu göreceksin."
+  },
+  {
+   "t": "baslik",
+   "m": "Piksel: görselin en küçük noktası"
+  },
+  {
+   "t": "p",
+   "m": "Ekrandaki bir fotoğrafı çok büyütürsen küçük renkli kareler görürsün. Bu en küçük renk noktalarına **piksel** denir. Binlerce piksel yan yana gelince göz onları tek resim gibi görür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kareli",
+    "en": 8,
+    "boy": 6,
+    "boyali": 20
+   },
+   "alt": "48 karelik bir alanda 20 boyalı piksel"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Bitmap görsel",
+    "Vektörel görsel"
+   ],
+   "sat": [
+    [
+     "Neyden oluşur?",
+     "Piksellerden",
+     "Çizgi ve şekil tariflerinden"
+    ],
+    [
+     "Çok büyütülünce",
+     "Kareler görünür, bozulur",
+     "Bozulmaz, keskin kalır"
+    ],
+    [
+     "Nerede uygun?",
+     "Fotoğraf",
+     "Logo, simge, çizim"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Görsel programının araçları"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Araç çubuğu:** Fırça, silgi, yazı gibi araçların durduğu yer.",
+    "**Kırpma:** Görselin istenmeyen kenarlarını kesmek.",
+    "**Renk aracı:** Fırçanın, yazının ya da zeminin rengini seçmek.",
+    "**Katman:** Üst üste konmuş saydam kâğıtlar gibidir. Birini değiştirirken ötekine dokunmazsın."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Afiş nasıl hazırlanır?"
+  },
+  {
+   "t": "p",
+   "m": "Programı açmadan önce üç soruyu yanıtla: Hangi **sorunu** anlatıyorum? Tek cümlelik **mesajım** ne? Afişe **kim** bakacak? Afişe bakacak kişilere **hedef kitle** denir. Birinci sınıflar için az yazı ve büyük resim, yetişkinler için biraz daha çok bilgi uygundur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorunu belirle",
+     "Mesajı ve hedef kitleyi seç",
+     "Kâğıtta taslak çiz",
+     "Programda hazırla",
+     "Değerlendir ve düzelt"
+    ]
+   },
+   "alt": "Afiş hazırlama basamakları"
+  },
+  {
+   "t": "ornek",
+   "m": "Sorun: Okulda musluklar açık kalıyor. Mesaj: “Musluğu kapat, suyu koru.” Hedef kitle: 1-4. sınıflar. Taslak: Ortada kocaman bir musluk, altında tek damla, üstte büyük harflerle mesaj."
+  },
+  {
+   "t": "p",
+   "m": "Afişini üç soruyla değerlendir: **Okunuyor mu?** Yazı büyük mü, zeminle renk karşıtlığı var mı? **Mesaj açık mı?** Beş saniyede anlaşılıyor mu? **Görseller izinli mi?** Kendi çizdiğin, kendi çektiğin ya da kullanımına izin verilen görselleri seç; gerekiyorsa kaynağını yaz."
+  },
+  {
+   "t": "ipucu",
+   "m": "**Karşıtlık** kuralı: Koyu zemine açık yazı, açık zemine koyu yazı. Beyaz zemindeki açık sarı yazı uzaktan kaybolur."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kareli kâğıtta piksel kalp",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kareli kâğıtta 7 kare eninde, 6 kare boyunda bir çerçeve çiz. Her kare bir piksel. Bir kareyi ya tümüyle boya ya boş bırak; yarım boyamak yok."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Satır",
+      "Boyanacak sütunlar"
+     ],
+     "sat": [
+      [
+       "1. satır",
+       "2, 3, 5, 6"
+      ],
+      [
+       "2. ve 3. satır",
+       "1'den 7'ye hepsi"
+      ],
+      [
+       "4. satır",
+       "2'den 6'ya"
+      ],
+      [
+       "5. satır",
+       "3, 4, 5"
+      ],
+      [
+       "6. satır",
+       "4"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kâğıdı yakından tut: basamak basamak kenarlar görürsün. Duvara yapıştırıp geri çekil: bir kalp! **Göz uzaktan pikselleri birleştirir.** Ekran da bu yolla çalışır, ama pikselleri çok daha küçüktür."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kareli",
+      "en": 7,
+      "boy": 6,
+      "boyali": 0
+     },
+     "alt": "Kalbin çizileceği 7 sütun ve 6 satırlık piksel alanı"
+    },
+    {
+     "t": "p",
+     "m": "Aynı kalbi 14 × 12 karelik alanda yapsan kenarlar daha yumuşak olurdu. Piksel sayısı artınca ayrıntı artar."
+    }
+   ],
+   "soru": {
+    "s": "Aynı kalbi daha çok ve daha küçük kareyle çizersen ne olur?",
+    "sec": [
+     "Kenarlar daha yumuşak görünür",
+     "Kalp vektörel olur",
+     "Ayrıntı azalır"
+    ],
+    "a": "Piksel sayısı arttıkça basamaklar küçülür, ayrıntı artar."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kermes afişi iki kez asıldı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ece kermes için bir afiş yaptı. Zemine gökkuşağı koydu, altı ayrı yazı tipi kullandı, on iki resim ekledi. Afişi asınca arkadaşları durup baktı, sonra sordu: “Çok renkli! Peki bu neyin afişi?”"
+    },
+    {
+     "t": "p",
+     "m": "Ece kızmadı, bir deney yaptı. Afişi dedesine beş saniye gösterip kapattı. Dedesi “Balonlar vardı,” dedi. Tarihi de yeri de görmemişti. Ece ikinci afişte tek büyük bir kek resmi, üç satır yazı bıraktı: **Kermes – Cuma 12.00 – Okul bahçesi**."
+    },
+    {
+     "t": "p",
+     "m": "Bu kez dedesi beş saniyede üçünü de söyledi. Ece yeni bir şey eklemedi; **fazlalıkları çıkardı**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Beş saniye denemesini sen de yap: göster, kapat, “Aklında ne kaldı?” diye sor."
+    }
+   ],
+   "soru": {
+    "s": "Ece'nin ikinci afişi neden daha başarılı oldu?",
+    "sec": [
+     "Önemli bilgi öne çıktı",
+     "Daha çok renk kullandı",
+     "Daha çok resim ekledi"
+    ],
+    "a": "Fazlalıklar gidince etkinliğin adı, zamanı ve yeri kolayca görüldü."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce eleştir, sonra çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Tasarıma boş kâğıtla başlamak zorunda değilsin. Önce **hazır bir afişi** incele. Evdeki bir broşürü, duvardaki bir duyuruyu al ve şu kartı doldur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Kanıtın ne?"
+     ],
+     "sat": [
+      [
+       "İlk neye baktım?",
+       "En büyük ya da en parlak öge"
+      ],
+      [
+       "İkinci neye baktım?",
+       "Yazının ya da okun yönü"
+      ],
+      [
+       "Neyi zor okudum?",
+       "Küçük, soluk ya da sıkışık yazı"
+      ],
+      [
+       "Neyi silsem eksilmezdi?",
+       "Süs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Yanıtlar sana bir tasarım reçetesi verir. Gözün ilk gittiği yere **mesajı**, ikinci gittiği yere **zaman ve yeri** koy. Zor okunanı büyüt. Silinebileceği zaten hiç ekleme."
+    },
+    {
+     "t": "ipucu",
+     "m": "Eleştirirken afişi yapanı değil, afişi konuş: “Saat çok küçük kalmış” gibi."
+    }
+   ],
+   "soru": {
+    "s": "Bu yola göre afişin mesajı nereye konmalıdır?",
+    "sec": [
+     "Gözün ilk gittiği yere",
+     "En küçük köşeye",
+     "Süslerin arkasına"
+    ],
+    "a": "Bakan kişi birkaç saniye ayırır; ilk görülen şey mesaj olmalıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Vektörel görsel büyütülünce neden bozulmaz? Çünkü içinde kareler değil, **tarif** vardır: “Merkezi şu nokta olan bir daire çiz, içini mavi boya.” Boyut değişince program tarifi yeniden uygular. Bitmapte ise belli sayıda kare vardır; büyütünce kareler de büyür ve göze batar.",
+  "Öyleyse neden her şey vektörel değil? Bir yüz fotoğrafında ışık, gölge ve saç tellerinden oluşan sayısız renk geçişi vardır. Bunu şekil tarifleriyle anlatmak çok zordur. Pikseller ise her noktanın rengini ayrı tutar. Bu yüzden fotoğraf **bitmap**, logo **vektörel** olarak saklanır.",
+  "Katmanlar neden büyük kolaylıktır? Tek kâğıda çizdiğin resimde ağacı silersen arkasındaki gökyüzü de silinir. Katmanlı çalışmada ağaç ayrı, gökyüzü ayrı durur. Ağacı kaydırır, gizler ya da silersin, gökyüzü olduğu gibi kalır. Yazıyı da ayrı katmana koyarsan sonradan düzeltmek kolay olur.",
+  "Boş alan neden önemlidir? Sınıfta herkes aynı anda konuşursa kimseyi duyamazsın. Afişte de her köşe doluysa göz nereye bakacağını bilemez. Çevresi boş bırakılan bir yazı, daha büyük yapılmadan bile **öne çıkar**. Boşluk, unutulmuş yer değil, bir tasarım aracıdır."
+ ],
+ "ornekler": [
+  {
+   "soru": "12 piksel eninde, 8 piksel boyunda küçük bir simge kaç pikselden oluşur?",
+   "adimlar": [
+    "Her satırda 12 piksel var.",
+    "8 satır var: 12 × 8."
+   ],
+   "sonuc": "96 pikselden oluşur."
+  },
+  {
+   "soru": "Okul takımının logosu hem deftere hem de dev pankarta basılacak. Hangi tür görsel seçilmeli?",
+   "adimlar": [
+    "Pankartta logo çok büyüyecek.",
+    "Bitmap büyütülünce kareler görünür.",
+    "Vektörel görsel her boyda keskin kalır."
+   ],
+   "sonuc": "Vektörel görsel seçilmelidir."
+  },
+  {
+   "soru": "“Kütüphanede sessiz olalım” afişi için hedef kitleyi, mesajı ve görseli planla.",
+   "adimlar": [
+    "Hedef kitle: kütüphaneye gelen öğrenciler.",
+    "Mesaj: “Fısılda, herkes okusun.” Kısa ve olumlu.",
+    "Görsel: kendi çizdiğin açık bir kitap.",
+    "Renk: açık zemin, koyu ve büyük yazı."
+   ],
+   "sonuc": "Kısa mesaj, tek görsel ve güçlü karşıtlık içeren bir taslak hazır."
+  },
+  {
+   "soru": "Mert'in afişinde 60 sözcük var, zemin koyu mavi, yazı siyah, resim internetten izinsiz alınmış. Üç sorunu ve çözümünü söyle.",
+   "adimlar": [
+    "Okunurluk: Koyu zeminde siyah yazı seçilmez; yazı beyaz ya da sarı yapılmalı.",
+    "Mesaj: 60 sözcük birkaç saniyede okunmaz; kısa bir cümleye indirilmeli.",
+    "İzin: Kendi çizdiği ya da kullanımına izin verilen bir görsel konmalı."
+   ],
+   "sonuc": "Yazı rengi, yazı miktarı ve görsel değiştirilmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Ne kadar çok renk ve resim, o kadar iyi afiş.”",
+   "dogru": "Fazla öge mesajı gizler. Bir ana görsel, az renk ve kısa yazı daha güçlüdür."
+  },
+  {
+   "yanlis": "“Küçük bir fotoğrafı büyütünce ayrıntısı da artar.”",
+   "dogru": "Büyütmek yeni ayrıntı getirmez; var olan pikseller büyür ve görsel bulanık ya da kareli görünür."
+  },
+  {
+   "yanlis": "“İnternette bulduğum her resmi kullanabilirim.”",
+   "dogru": "Görselin bir sahibi vardır. Kendi ürününü ya da kullanımına izin verilen görselleri seç."
+  },
+  {
+   "yanlis": "“Taslak zaman kaybıdır, doğrudan programda başlarım.”",
+   "dogru": "Kâğıtta bir taslak birkaç dakikada değişir. Yerleşimi baştan görmek, sonradan uzun düzeltmeleri önler."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Pikselden Afişe",
+  "sure": "35 dakika",
+  "malzeme": [
+   "Kareli kâğıt",
+   "Düz kâğıt",
+   "Kurşun kalem ve boya kalemleri",
+   "Silgi"
+  ],
+  "adimlar": [
+   "Kareli kâğıtta 10 × 10 karelik bir alan seç ve kareleri boyayarak bir su damlası çiz.",
+   "Kâğıdı uzaktan ve yakından karşılaştır; ne değiştiğini söyle.",
+   "Su tasarrufu için en çok altı sözcüklük bir mesaj bul.",
+   "Düz kâğıda afiş taslağını çiz: bir ana görsel, büyük mesaj, boş alan.",
+   "Ailenden birine beş saniye göster, kapat ve aklında ne kaldığını sor.",
+   "Yanıta göre bir şeyi düzelt. İstersen taslağı herhangi bir çizim programında yap."
+  ],
+  "bak": [
+   "Beş saniyede mesajım anlaşıldı mı?",
+   "Yazım uzaktan okunuyor mu?",
+   "Afişten neyi çıkarabilirim?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Ekrandaki bir görselin en küçük renk noktasına ne denir?",
+   "sec": [
+    "Piksel",
+    "Katman",
+    "Taslak",
+    "Kırpma"
+   ],
+   "a": "Dijital fotoğraflar yan yana dizilmiş piksellerden oluşur."
+  },
+  {
+   "s": "Görselin istenmeyen kenarlarını kesme işlemine ne denir?",
+   "sec": [
+    "Kırpma",
+    "Kopyalama",
+    "Boyama",
+    "Yazdırma"
+   ],
+   "a": "Kırpma, görselin yalnız istenen bölümünü bırakır."
+  },
+  {
+   "s": "Bir afişe bakması beklenen kişilere ne denir?",
+   "sec": [
+    "Hedef kitle",
+    "Araç çubuğu",
+    "Katman",
+    "Taslak"
+   ],
+   "a": "Afişin dili, yazısı ve resmi hedef kitleye göre seçilir."
+  },
+  {
+   "s": "Aşağıdaki zemin ve yazı rengi ikililerinden hangisi uzaktan en kolay okunur?",
+   "sec": [
+    "Beyaz zemin, siyah yazı",
+    "Beyaz zemin, açık sarı yazı",
+    "Lacivert zemin, siyah yazı",
+    "Gri zemin, gri yazı"
+   ],
+   "a": "Açık zeminde koyu yazı güçlü karşıtlık oluşturur."
+  },
+  {
+   "s": "Resimdeki alanda kaç piksel (kare) vardır?",
+   "sec": [
+    "30",
+    "11",
+    "25",
+    "60"
+   ],
+   "a": "Her satırda 6 kare, 5 satır var: 6 × 5 = 30.",
+   "r": {
+    "tur": "kareli",
+    "en": 6,
+    "boy": 5
+   },
+   "h": "6*5"
+  },
+  {
+   "s": "Çok büyütülünce kareleri görünen görsel türü hangisidir?",
+   "sec": [
+    "Bitmap",
+    "Vektörel",
+    "Katmanlı",
+    "Taslak"
+   ],
+   "a": "Bitmap görselde belli sayıda piksel vardır; büyütünce kareler de büyür."
+  },
+  {
+   "s": "Afiş hazırlarken programı açmadan önce ne yapmak en yararlıdır?",
+   "sec": [
+    "Mesajı ve taslağı belirlemek",
+    "Bütün renkleri denemek",
+    "En süslü yazıyı seçmek",
+    "Afişi yazdırmak"
+   ],
+   "a": "Ne anlatacağını bilmeden seçilen renk ve yazı mesajı taşımaz."
+  },
+  {
+   "s": "Katman kullanmanın yararı hangisidir?",
+   "sec": [
+    "Bir ögeyi ötekine dokunmadan değiştirmek",
+    "Görseli internetten izinsiz almak",
+    "Bilgisayarın daha sessiz çalışmasını sağlamak",
+    "Yazıları kendiliğinden kısaltmak"
+   ],
+   "a": "Her öge ayrı katmanda durursa biri değişirken ötekiler aynı kalır."
+  },
+  {
+   "s": "Kerem kermes afişini beş saniye gösterip kapattı. Üç kişi de “Çok balon vardı” dedi, kimse tarihi söyleyemedi. En uygun düzeltme hangisidir?",
+   "sec": [
+    "Tarihi büyütüp balonları azaltmak",
+    "Balonlara yenilerini eklemek",
+    "Afişi daha uzun süre göstermek",
+    "Tarihi en alt köşeye taşımak"
+   ],
+   "a": "Göz balonlara gidiyor, önemli bilgi kayboluyor. Süs azalıp bilgi büyürse mesaj öne çıkar.",
+   "zor": true
+  },
+  {
+   "s": "Bir takım logosu hem kaleme hem binanın duvarına basılacak. Hangi öneri doğrudur ve neden?",
+   "sec": [
+    "Vektörel olsun, her boyda keskin kalır",
+    "Bitmap olsun, büyüyünce ayrıntısı artar",
+    "Vektörel olsun, yalnız fotoğrafta kullanılır",
+    "Bitmap olsun, hiç piksel içermez"
+   ],
+   "a": "Vektörel görselde tarif yeniden uygulanır, boyut büyüse de kenarlar bozulmaz.",
+   "zor": true
+  },
+  {
+   "s": "I. Yazı zeminden kolayca ayrılıyor.\nII. Resim, sahibine sorulmadan alınmış.\nIII. Mesaj beş saniyede anlaşılıyor.\nAfişin değiştirilmesi gereken yönü hangisi ya da hangileridir?",
+   "sec": [
+    "Yalnız II",
+    "Yalnız I",
+    "I ve III",
+    "II ve III"
+   ],
+   "a": "I ve III iyi özelliktir. İzinsiz görsel değiştirilmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir ağaç ve gökyüzünü tek katmana çizdi. Ağacı silince arkasındaki gökyüzünde beyaz bir boşluk kaldı. Bunu baştan önlemek için ne yapmalıydı?",
+   "sec": [
+    "Ağacı ayrı katmana çizmeliydi",
+    "Gökyüzünü daha koyu boyamalıydı",
+    "Görseli daha çok büyütmeliydi",
+    "Ağacı daha hızlı silmeliydi"
+   ],
+   "a": "Ayrı katmanda duran ağaç silinince alttaki gökyüzü olduğu gibi kalır.",
+   "zor": true
+  },
+  {
+   "s": "Vektörel görseller neyden oluşur?",
+   "sec": [
+    "Çizgi ve şekil tariflerinden",
+    "Yalnız fotoğraf karelerinden",
+    "Ses kayıtlarından",
+    "Yazıcı mürekkebinden"
+   ],
+   "a": "Program bu tarifleri her boyutta yeniden çizer."
+  },
+  {
+   "s": "Fırça, silgi ve yazı araçlarının durduğu bölüme ne denir?",
+   "sec": [
+    "Araç çubuğu",
+    "Çöp kutusu",
+    "Hedef kitle",
+    "Dosya uzantısı"
+   ],
+   "a": "Araçlar bu çubukta bir arada bulunur."
+  },
+  {
+   "s": "Birinci sınıflar için hazırlanan afişte hangisi daha uygundur?",
+   "sec": [
+    "Büyük resim, çok kısa yazı",
+    "Uzun paragraf, küçük yazı",
+    "Yalnız sayı tablosu",
+    "El yazısıyla on satır bilgi"
+   ],
+   "a": "Yeni okumaya başlayan çocuklar büyük resmi ve kısa yazıyı daha kolay anlar."
+  },
+  {
+   "s": "“Suyu boşa harcama” afişi için en uygun ana görsel hangisidir?",
+   "sec": [
+    "Damlayan bir musluk",
+    "Yarış arabası",
+    "Doğum günü pastası",
+    "Uçan balon"
+   ],
+   "a": "Görsel, mesajı yazı okunmadan da sezdirmelidir."
+  },
+  {
+   "s": "Resimdeki alanın 12 pikseli boyalı. Boyalı olmayan kaç piksel vardır?",
+   "sec": [
+    "28",
+    "12",
+    "40",
+    "52"
+   ],
+   "a": "Toplam 8 × 5 = 40 piksel. 40 − 12 = 28.",
+   "r": {
+    "tur": "kareli",
+    "en": 8,
+    "boy": 5,
+    "boyali": 12
+   },
+   "h": "8*5-12"
+  },
+  {
+   "s": "Afişte geniş bir boş alan bırakmanın amacı ne olabilir?",
+   "sec": [
+    "Mesajı öne çıkarmak",
+    "Mesajı gizlemek",
+    "Yazıyı okunmaz yapmak",
+    "Piksel sayısını bölmek"
+   ],
+   "a": "Çevresi boş olan yazı göze daha kolay çarpar."
+  },
+  {
+   "s": "Fotoğraflar neden genellikle bitmap olarak saklanır?",
+   "sec": [
+    "Çok sayıda renk geçişi içerdikleri için",
+    "Hiç renk içermedikleri için",
+    "Yalnız üçgenlerden oluştukları için",
+    "Büyütülünce bozulmadıkları için"
+   ],
+   "a": "Pikseller her noktanın rengini ayrı tutar; bu, fotoğraftaki ayrıntılar için uygundur."
+  },
+  {
+   "s": "Bir afişi değerlendirirken hangi soru **gerekmez**?",
+   "sec": [
+    "Yapan kişinin boyu kaç?",
+    "Yazı uzaktan okunuyor mu?",
+    "Mesaj kısa sürede anlaşılıyor mu?",
+    "Görseller izinli mi?"
+   ],
+   "a": "Değerlendirme tasarıma yöneliktir; yapan kişinin özellikleriyle ilgisi yoktur."
+  },
+  {
+   "s": "Basamakları doğru sıralayan hangisidir?\nI. Programda hazırlamak\nII. Sorunu ve mesajı belirlemek\nIII. Değerlendirip düzeltmek\nIV. Kâğıtta taslak çizmek",
+   "sec": [
+    "II, IV, I, III",
+    "I, II, IV, III",
+    "II, I, III, IV",
+    "IV, III, II, I"
+   ],
+   "a": "Önce ne anlatılacağı, sonra taslak, sonra uygulama, en son değerlendirme gelir.",
+   "zor": true
+  },
+  {
+   "s": "Dört afiş 20 kişiye gösterildi. Grafik, mesajı beş saniyede doğru söyleyen kişi sayısını veriyor. Grafiğe göre hangisi söylenebilir?",
+   "sec": [
+    "En anlaşılır afiş B'dir",
+    "En renkli afiş B'dir",
+    "En çok yazı A'dadır",
+    "D'nin görselleri izinsizdir"
+   ],
+   "a": "Grafik yalnız mesajı anlayanları gösterir; renk, yazı miktarı ve izin hakkında bilgi vermez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Mesajı anlayan kişi",
+    "veri": [
+     [
+      "A",
+      6
+     ],
+     [
+      "B",
+      18
+     ],
+     [
+      "C",
+      11
+     ],
+     [
+      "D",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut 10 × 10 piksellik bir gülen yüz simgesini duvar boyuna büyüttü, kenarları basamak basamak çıktı. Baran “Daha parlak renk seçseydin düzelirdi.” dedi. Baran neden yanılıyor?",
+   "sec": [
+    "Sorun renkte değil, piksel azlığında",
+    "Sorun yazının uzun olmasında",
+    "Sorun duvarın beyaz olmasında",
+    "Sorun katman sayısının çokluğunda"
+   ],
+   "a": "Az sayıda piksel büyütülünce kareler belli olur; renk değiştirmek yeni ayrıntı eklemez.",
+   "r": {
+    "tur": "kareli",
+    "en": 10,
+    "boy": 10
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın afişi: sarı zemin, siyah büyük başlık, kendi çizdiği bisiklet, altta küçük gri harflerle “Yarış cumartesi 10.00, sahil yolu”. Yarışa katılmak isteyenler için **en önemli** düzeltme hangisidir?",
+   "sec": [
+    "Zaman ve yeri büyütüp koyulaştırmak",
+    "Başlığı küçültüp griye boyamak",
+    "Bisikletin yerine fotoğraf koymak",
+    "Zemini de gri yapmak"
+   ],
+   "a": "Yarışa gelmek için gereken bilgi en zor okunan yerde. Önce o belirgin olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Afişteki mesaj nasıl olmalıdır?",
+   "sec": [
+    "Kısa ve açık",
+    "Uzun ve karmaşık",
+    "Gizli ve silik",
+    "Konudan uzak"
+   ],
+   "a": "Afişe yalnız birkaç saniye bakılır."
+  },
+  {
+   "s": "Kendi çektiğin manzara fotoğrafını kendi afişinde kullanman neden uygundur?",
+   "sec": [
+    "Görselin sahibi sensin",
+    "Fotoğraflar hiç bozulmaz",
+    "Her manzara vektöreldir",
+    "Fotoğrafta piksel yoktur"
+   ],
+   "a": "Kendi ürününü kullanmak için başkasından izin gerekmez."
+  },
+  {
+   "s": "Karşıtlık ne demektir?",
+   "sec": [
+    "Yazı ile zeminin belirgin biçimde ayrılması",
+    "Yazı ile zeminin aynı renk olması",
+    "Afişin iki kez basılması",
+    "Resmin kenarının kesilmesi"
+   ],
+   "a": "Koyu-açık farkı büyüdükçe yazı daha kolay okunur."
+  },
+  {
+   "s": "Resimdeki basamaklardan hangisi atlanırsa afişin neyi anlatacağı baştan belirsiz kalır?",
+   "sec": [
+    "Mesajı seçme",
+    "Taslak çizme",
+    "Programda hazırlama",
+    "Düzeltme"
+   ],
+   "a": "Mesaj seçilmeden çizilen taslak ve hazırlanan afiş hedefsiz kalır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Mesajı seçme",
+     "Taslak çizme",
+     "Programda hazırlama",
+     "Düzeltme"
+    ]
+   }
+  },
+  {
+   "s": "Bitmap bir görselde piksel sayısı artarsa (aynı büyüklükte) ne olur?",
+   "sec": [
+    "Ayrıntı artar",
+    "Ayrıntı azalır",
+    "Renkler kaybolur",
+    "Görsel vektörel olur"
+   ],
+   "a": "Aynı alana daha çok ve daha küçük nokta sığar; kenarlar yumuşar."
+  },
+  {
+   "s": "Arkadaşının afişini eleştirirken hangi söz yararlıdır?",
+   "sec": [
+    "“Saat küçük kalmış, büyütürsen görülür.”",
+    "“Sen zaten çizim yapamıyorsun.”",
+    "“Olmamış, at gitsin.”",
+    "“Benimki seninkinden çok daha güzel.”"
+   ],
+   "a": "Yararlı eleştiri kişiye değil işe yönelir ve çözüm önerir."
+  },
+  {
+   "s": "Fotoğrafın sağ kenarında yanlışlıkla çöp kovası çıkmış. Onu görselden çıkarmanın en kolay yolu hangisidir?",
+   "sec": [
+    "Sağ kenarı kırpmak",
+    "Fotoğrafı büyütmek",
+    "Yazı eklemek",
+    "Fotoğrafı yeniden adlandırmak"
+   ],
+   "a": "İstenmeyen öge kenardaysa kırpmak yeterlidir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi vektörel görsel için uygun bir kullanım **değildir**?",
+   "sec": [
+    "Gün batımı fotoğrafı",
+    "Okul logosu",
+    "Trafik simgesi",
+    "Basit yıldız çizimi"
+   ],
+   "a": "Gün batımı fotoğrafında sayısız renk geçişi vardır; bitmap daha uygundur."
+  },
+  {
+   "s": "Bir simge 8 × 8 piksel. Ece her kenarı iki katına çıkarıp 16 × 16 piksellik yeni bir simge çiziyor. Yeni simgede eskisinin kaç katı piksel vardır?",
+   "sec": [
+    "4 katı",
+    "2 katı",
+    "8 katı",
+    "16 katı"
+   ],
+   "a": "8 × 8 = 64, 16 × 16 = 256. 256 ÷ 64 = 4.",
+   "r": {
+    "tur": "kareli",
+    "en": 8,
+    "boy": 8
+   },
+   "zor": true,
+   "h": "(16*16)/(8*8)"
+  },
+  {
+   "s": "Aynı mesaj için iki afiş isteniyor: biri anasınıfına, biri velilere. Hangi plan hedef kitleyi en iyi gözetir?",
+   "sec": [
+    "Anasınıfına resim, velilere tarih ve yer ekli kısa metin",
+    "İkisine de aynı uzun metin",
+    "Anasınıfına uzun metin, velilere yalnız boyama sayfası",
+    "İkisine de yazısız ve resimsiz renkli zemin"
+   ],
+   "a": "Okuma bilmeyen çocuklara resim, plan yapacak velilere zaman ve yer bilgisi gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Mert: “Zemini fotoğraf yaptım, yazıyı da üstüne beyaz yazdım. Gökyüzü ve karların üstüne gelen harfler kayboluyor.” En uygun çözüm hangisidir?",
+   "sec": [
+    "Yazının arkasına koyu bir şerit koymak",
+    "Yazıyı gri ve ince yapmak",
+    "Fotoğrafı daha da aydınlatmak",
+    "Yazıyı karların tam ortasına taşımak"
+   ],
+   "a": "Açık renkli yerlerde beyaz yazı karşıtlık bulamaz. Koyu şerit bunu her yerde sağlar.",
+   "zor": true
+  },
+  {
+   "s": "I. Görsel çok büyütülünce kenarları keskin kaldı.\nII. Dosyada “daire çiz, maviye boya” gibi tarifler var.\nBu iki bilgiye göre görsel için hangisi söylenebilir?",
+   "sec": [
+    "Vektöreldir",
+    "Bitmaptir",
+    "Fotoğraftır",
+    "Taslak aşamasındadır"
+   ],
+   "a": "Tariflerden oluşma ve büyüyünce bozulmama vektörel görselin özellikleridir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi afiş için iyi bir mesajdır?",
+   "sec": [
+    "Pili çöpe değil, kutusuna at!",
+    "Pillerle ilgili bilinmesi gereken her şey aşağıdaki on maddede",
+    "Piller, kutular ve daha birçok değişik şey",
+    "Şey, bence belki pil konusu"
+   ],
+   "a": "İyi mesaj kısa, açık ve ne yapılacağını söyler."
+  },
+  {
+   "s": "Katmanlar en çok hangisine benzer?",
+   "sec": [
+    "Üst üste konmuş saydam kâğıtlara",
+    "Yan yana dizilmiş kitaplara",
+    "Kilitli bir çekmeceye",
+    "Boş bir boya kutusuna"
+   ],
+   "a": "Saydam kâğıtlarda her çizim ayrı durur ama üstten birlikte görünür."
+  },
+  {
+   "s": "Kâğıtta taslak çizmek neden yararlıdır?",
+   "sec": [
+    "Yerleşimi çabucak denemeyi sağlar",
+    "Programın adını öğretir",
+    "Görselin izin sorununu çözer",
+    "Pikselleri büyütür"
+   ],
+   "a": "Kâğıtta yer değiştirmek birkaç saniye sürer; iyi yerleşim baştan bulunur."
+  },
+  {
+   "s": "Afişteki resim internetten alınacaksa ne yapılmalıdır?",
+   "sec": [
+    "Kullanım izni olup olmadığına bakılmalıdır",
+    "Kaynağı gizlenmelidir",
+    "Rengi değiştirilip kendi çizimi gibi gösterilmelidir",
+    "Kenarındaki sahibinin adı kesilmelidir"
+   ],
+   "a": "Görselin bir sahibi vardır; kullanım koşuluna uymak ve kaynağı belirtmek gerekir."
+  },
+  {
+   "s": "Şemada “?” yerine ikisinde de görülen hangi özellik yazılabilir?",
+   "sec": [
+    "Ekranda görünür",
+    "Büyüyünce bozulur",
+    "Yalnız fotoğraftır",
+    "Kâğıda basılamaz"
+   ],
+   "a": "Her iki tür de dijital görseldir ve ekranda gösterilir. Büyüyünce bozulma yalnız bitmapindir.",
+   "r": {
+    "tur": "venn",
+    "a": "Bitmap",
+    "b": "Vektörel",
+    "ayriA": [
+     "piksel tutar"
+    ],
+    "ayriB": [
+     "tarif tutar"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Afişte üçten çok yazı tipi kullanmak neden önerilmez?",
+   "sec": [
+    "Dağınık görünür, okumayı zorlaştırır",
+    "Bilgisayar yazı tiplerini silmeye başlar",
+    "Afişin ana mesajını fazla kısaltır",
+    "Görseli vektörel olmaktan çıkarır"
+   ],
+   "a": "Her satır başka biçimde olursa göz önemli olanı seçemez."
+  },
+  {
+   "s": "Elif zemini koyu yeşil yaptı. Yazı için hangi rengi seçerse en iyi okunur?",
+   "sec": [
+    "Beyaz",
+    "Siyah",
+    "Koyu mavi",
+    "Kahverengi"
+   ],
+   "a": "Koyu zeminde açık renkli yazı karşıtlık sağlar."
+  },
+  {
+   "s": "Küçük bir fotoğrafı büyütüp pankart yapmanın olası sonucu nedir?",
+   "sec": [
+    "Bulanık ya da kareli görünmesi",
+    "Ayrıntısının kendiliğinden artması",
+    "Vektörele dönüşmesi",
+    "Dosyanın silinmesi"
+   ],
+   "a": "Büyütmek yeni piksel bilgisi getirmez, var olanı yayar."
+  },
+  {
+   "s": "Bir okul geri dönüşüm kampanyası yapıyor. Öğrencilerin çoğu zaten kâğıt kutusunu biliyor ama plastikleri yanlış kutuya atıyor. Hangi afiş mesajı bu sorunu doğrudan hedefler?",
+   "sec": [
+    "Plastik şişe sarı kutuya!",
+    "Kâğıtlarını topla!",
+    "Doğa çok güzeldir!",
+    "Okulumuzu seviyoruz!"
+   ],
+   "a": "Sorun plastiğin yanlış kutuya atılması. Mesaj tam olarak ne yapılacağını söylemelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥤 ➡️ 🗑️ ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci aynı afişi değerlendiriyor. Hangisinin görüşü **kanıta** dayanıyor?",
+   "sec": [
+    "Baran: On kişiden sekizi tarihi okuyamadı",
+    "Can: Bence güzel, çünkü sevdim",
+    "Azra: Ben yapsam mor yapardım",
+    "Nehir: Herkes beğenir herhâlde"
+   ],
+   "a": "Baran bir deneme yapmış ve sonucu sayıyla söylüyor. Diğerleri beğeni ya da tahmin belirtiyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir afişte 1 ana görsel, 1 mesaj, 1 tarih-yer satırı ve 6 süs var. Beş saniye denemesinde süsler birer birer çıkarılıyor. Grafik, süs sayısına göre mesajı hatırlayan kişi sayısını gösteriyor. En doğru yorum hangisidir?",
+   "sec": [
+    "Süs azaldıkça mesaj daha çok hatırlanmış",
+    "Süs arttıkça mesaj daha çok hatırlanmış",
+    "Süs sayısı sonucu hiç değiştirmemiş",
+    "Süssüz afişi kimse anlamamış"
+   ],
+   "a": "6 süste 4, 3 süste 9, 0 süste 15 kişi. Süs azaldıkça sayı artıyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Mesajı hatırlayan kişi",
+    "veri": [
+     [
+      "6 süs",
+      4
+     ],
+     [
+      "3 süs",
+      9
+     ],
+     [
+      "0 süs",
+      15
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ece bir afişi dört adımda düzeltti: 1) Yazıyı 60 sözcükten 7'ye indirdi. 2) Açık gri yazıyı siyah yaptı. 3) İzinsiz resmin yerine kendi çizimini koydu. 4) Logoyu vektörel kullandı. Pankart boyunda basılınca logonun bozulmamasını sağlayan adım hangisidir?",
+   "sec": [
+    "4. adım",
+    "1. adım",
+    "2. adım",
+    "3. adım"
+   ],
+   "a": "Vektörel görsel büyüyünce keskin kalır. Öteki adımlar mesaj, okunurluk ve izinle ilgilidir.",
+   "zor": true
+  }
+ ]
+}

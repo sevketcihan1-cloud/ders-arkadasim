@@ -47,10 +47,13 @@ Yalnız `**kalın**`; HTML yok. Metinde çift tırnak yerine “ ” ya da ‘ �
 - `{"tur":"kareli","en":6,"boy":4,"boyali":10}` birim kareler (en ≤ 12, boy ≤ 10; `boyali` yoksa hepsi boyalı)
 - `{"tur":"olculu","ad":"dikdortgen","en":"8 cm","boy":"5 cm"}` ölçüsü yazılı dikdörtgen ya da kare (bilinmeyene "?")
 - `{"tur":"sekil","ad":"besgen"}` kare, dikdortgen, ucgen (eşkenar), daire, besgen, altigen, kup, dikdortgenprizma, silindir, koni, kure; `"simetri":true` dikey simetri çizgisi ekler
+- `{"tur":"geo","k":[["A",0,0],["B",8,0],["C",10,5],["D",2,5]],"kenar":["8 cm","","",""],"aci":["70°","","",""],"yuk":[3,2,"5 cm"],"kos":true}` ölçekli üçgen, yamuk, paralelkenar, eşkenar dörtgen... `k` köşeler (ad, x, y; y yukarı; tabanı y=0 yap). `kenar[i]` i. köşeden sonrakine giden kenarın yazısı, `aci[i]` iç açı yazısı, `yuk` [köşe no (0'dan), dikme ayağının x'i, yazı] kesikli yükseklik (ayak tabanın dışındaysa uzantı çizilir), `kos` köşegenler ve O. Boş yazı "" olur. Köşe koordinatları yazdığın açı ve uzunluklarla **tutarlı** olmalı.
+- `{"tur":"kesen","derece":60,"ust":["60°","","",""],"alt":["?","","",""]}` paralel d ve k doğruları ile kesen (40-140). Açı yazıları sırası: sağ üst, sol üst, sol alt, sağ alt. Sağ üst açı `derece` kadardır.
 - `{"tur":"aci","derece":65}` (10-170), `{"tur":"dogrular","durum":"paralel"}` / `"dik"` / `"kesisen"` + `"derece":60` (dar açıyı yazar)
 - `{"tur":"cember","goster":"yaricap","m":"5 cm"}` yaricap, cap, kiris, merkez
 - `{"tur":"grafik","baslik":"","veri":[["Elma",5]]}` sütun grafiği, `{"tur":"pasta",...}` daire grafiği (2-6 dilim, değerleri yazar)
 - `{"tur":"akis","adim":["",""]}` oklu adımlar (2-6, her biri ≤ 60 harf)
+- `{"tur":"sema","adim":[{"s":"uc","m":"Başla"},{"s":"karar","m":"Yağmur var mı?","hayir":"Şapka al"},{"s":"islem","m":"Şemsiye al"}]}` gerçek şekilleriyle akış şeması (1-7 adım, m ≤ 44 harf). s: `uc` elips, `veri` paralelkenar, `islem` dikdörtgen, `karar` baklava. Kararda Evet aşağı, Hayır sağdaki kutuya (`hayir` ≤ 34 harf) gider.
 - `{"tur":"zaman","olay":[["MÖ 3200","Yazı bulundu"]]}` zaman çizelgesi (2-6)
 - `{"tur":"venn","a":"Kütle","b":"Ağırlık","ayriA":["kg"],"ayriB":["newton"],"ortak":["ölçülür"]}` (her liste ≤ 3, her yazı ≤ 20 harf)
 - `{"tur":"devre","pil":1,"ampul":2,"anahtar":true}` sembollerle basit devre (tek hat; `anahtar` true = kapalı, ampuller yanar)

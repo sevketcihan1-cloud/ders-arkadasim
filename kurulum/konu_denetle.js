@@ -24,6 +24,9 @@ const RESIM = {
   dogrular: (r) => ["paralel", "dik", "kesisen"].includes(r.durum) && (r.durum !== "kesisen" || (r.derece >= 20 && r.derece <= 160)),
   cember: (r) => ["yaricap", "cap", "kiris", "merkez"].includes(r.goster) && (r.m === undefined || yazi(r.m, 12)),
   akis: (r) => Array.isArray(r.adim) && r.adim.length >= 2 && r.adim.length <= 6 && r.adim.every((a) => yazi(a, 60)),
+  sema: (r) => Array.isArray(r.adim) && r.adim.length >= 1 && r.adim.length <= 7 && r.adim.every((a) => ["uc", "veri", "islem", "karar"].includes(a.s) && yazi(a.m, 44) && (a.hayir === undefined || (a.s === "karar" && yazi(a.hayir, 34)))),
+  geo: (r) => Array.isArray(r.k) && r.k.length >= 3 && r.k.length <= 8 && r.k.every((p) => p.length === 3 && typeof p[0] === "string" && p[0].length <= 2 && isFinite(p[1]) && isFinite(p[2])) && ["kenar", "aci"].every((x) => r[x] === undefined || (Array.isArray(r[x]) && r[x].length === r.k.length && r[x].every((t) => typeof t === "string" && t.length <= 8))) && (!r.kos || r.k.length === 4) && (r.yuk === undefined || (Number.isInteger(r.yuk[0]) && r.yuk[0] < r.k.length && isFinite(r.yuk[1]) && typeof r.yuk[2] === "string" && r.yuk[2].length <= 8)),
+  kesen: (r) => r.derece >= 40 && r.derece <= 140 && ["ust", "alt"].every((x) => r[x] === undefined || (Array.isArray(r[x]) && r[x].length === 4 && r[x].every((t) => typeof t === "string" && t.length <= 5))),
   zaman: (r) => Array.isArray(r.olay) && r.olay.length >= 2 && r.olay.length <= 6 && r.olay.every((o) => yazi(o[0], 16) && yazi(o[1], 44)),
   devre: (r) => r.pil >= 1 && r.pil <= 3 && r.ampul >= 1 && r.ampul <= 3 && typeof r.anahtar === "boolean",
   ay: (r) => AY.includes(r.evre),
@@ -70,9 +73,9 @@ function denetle(dosya) {
   bloklar(k.anlatim, "anlatim", tur === "tam" ? 8 : 6, 14);
   if ((k.anlatim || []).filter((b) => b.t === "resim").length < (tur === "tam" ? 2 : 1)) hata("anlatim: en az " + (tur === "tam" ? 2 : 1) + " resim");
   const D = k.derin, O = k.ornekler, H = k.hatalar;
+  const E = k.etkinlik;
+  if (tur !== "tam" || E) if (!E || !yazi(E.ad, 70) || !yazi(E.sure, 20) || !Array.isArray(E.malzeme) || E.malzeme.length > 8 || !Array.isArray(E.adimlar) || E.adimlar.length < 3 || E.adimlar.length > 7 || E.adimlar.some((x) => !yazi(x, 260)) || !Array.isArray(E.bak) || E.bak.length < 2 || E.bak.length > 4 || (E.dikkat !== undefined && !yazi(E.dikkat, 250))) hata("etkinlik: {ad, sure, malzeme[0-8], adimlar[3-7], bak[2-4], dikkat?}");
   if (tur !== "tam") {
-    const E = k.etkinlik;
-    if (!E || !yazi(E.ad, 70) || !yazi(E.sure, 20) || !Array.isArray(E.malzeme) || E.malzeme.length > 8 || !Array.isArray(E.adimlar) || E.adimlar.length < 3 || E.adimlar.length > 7 || E.adimlar.some((x) => !yazi(x, 260)) || !Array.isArray(E.bak) || E.bak.length < 2 || E.bak.length > 4 || (E.dikkat !== undefined && !yazi(E.dikkat, 250))) hata("etkinlik: {ad, sure, malzeme[0-8], adimlar[3-7], bak[2-4], dikkat?}");
     for (const x of ["yollar", "derin", "ornekler"]) if (x in k) hata(x + " bu derste olmaz");
   } else {
   if (!Array.isArray(k.yollar) || k.yollar.length !== 3) hata("yollar: 3 yol olmalı");

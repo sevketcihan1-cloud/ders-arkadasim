@@ -1,0 +1,842 @@
+{
+ "id": "5bil-10",
+ "ad": "Bilişim Etiği ve Güvenli İnternet",
+ "simge": "🔐",
+ "ozet": "İnternette doğru davranışı, kişisel bilgileri korumayı, güçlü şifreyi ve rahatsız eden bir durumda ne yapacağımızı öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sokakta bulduğun bir defteri izinsiz okumazsın, başkasının evine kapıyı çalmadan girmezsin. İnternette de böyle ilkeler vardır. **Etik**, doğru ve yanlış davranış üzerine düşünmemizi sağlayan ilkelerdir. Bunları bilgisayar, telefon ve internet kullanırken uygulamaya **bilişim etiği** denir."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Gizliliğe saygı**: Başkasının fotoğrafını ya da mesajını izinsiz paylaşma.",
+    "**Doğruluk**: Emin olmadığın bilgiyi yayma, başkası gibi davranma.",
+    "**Emeğe saygı**: Başkasının çalışmasını kendininmiş gibi gösterme.",
+    "**Erişilebilirlik**: Dijital ürünü herkesin kullanabilmesini düşün. Videoya alt yazı eklemek, görsele açıklama yazmak buna örnektir."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kişisel veri nedir?"
+  },
+  {
+   "t": "p",
+   "m": "Seni tanıtan ya da sana ulaşmayı sağlayan bilgilere **kişisel veri** denir: ad soyad, ev adresi, okul, telefon numarası, fotoğraf, konum. Tek tek zararsız görünen bilgiler birleşince seni kolayca bulduran bir bulmacaya dönüşebilir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Paylaşmadan önce dur",
+    "Genellikle sakınca yok"
+   ],
+   "sat": [
+    [
+     "Ev adresi, okul adı",
+     "Sevdiğin mevsim"
+    ],
+    [
+     "Telefon numarası, şifre",
+     "Çizdiğin imzasız bir manzara"
+    ],
+    [
+     "Yüzünün ya da evinin fotoğrafı",
+     "Okuduğun kitabın adı"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Güçlü şifre"
+  },
+  {
+   "t": "p",
+   "m": "Şifre, hesabının anahtarıdır. Güçlü şifre **uzundur**, tahmin edilmesi zordur ve her hesapta **farklıdır**. Adın, doğum tarihin, “123456” gibi diziler zayıftır. Şifreni ailen dışında kimseye söyleme; en yakın arkadaşına bile."
+  },
+  {
+   "t": "p",
+   "m": "**İki adımlı doğrulama**, şifreden sonra ikinci bir onay daha ister; örneğin ailenin telefonuna gelen bir kod. Böylece şifre ele geçse bile hesaba girmek zorlaşır. Bu kod da şifre gibi ailen dışında kimseye söylenmez."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Şifreni yaz",
+     "İkinci onay istenir",
+     "Aile telefonuna kod gelir",
+     "Kod doğruysa hesap açılır"
+    ]
+   },
+   "alt": "İki adımlı doğrulamada hesabın açılması"
+  },
+  {
+   "t": "p",
+   "m": "“Tebrikler, telefon kazandın! Hemen tıkla!” gibi iletiler **tuzak** olabilir. Tuzak iletiler acele ettirir, ödül ya da korku kullanır, bilgi ister. Bağlantıya dokunma, bir yetişkine göster. Parktaki ya da kafedeki **ortak Wi-Fi** ağında da şifre ve özel bilgi girmemek daha güvenlidir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁 ❗ ➡️ ✋ 🤔 ➡️ 👨‍👩‍👧"
+   },
+   "alt": "Ödül iletisi gelince önce dur, düşün, sonra ailene göster"
+  },
+  {
+   "t": "ornek",
+   "m": "Elif'e oyunda biri “Hangi okuldasın?” yazdı, sonra kırıcı sözler söyledi. Elif **yanıt vermedi**, iletinin görüntüsünü **sakladı**, kişiyi **engelledi** ve annesine **söyledi**. Elif'in suçu yoktu; rahatsız eden kişinin davranışı yanlıştı."
+  },
+  {
+   "t": "ipucu",
+   "m": "Seni üzen, korkutan ya da “Bunu kimseye söyleme” diyen bir ileti alırsan tek başına çözmeye çalışma. Güvendiğin bir yetişkine ya da rehber öğretmenine anlat."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç halkalı paylaşım çemberi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda iç içe üç çember çiz. En içe **yalnız ailem**, ortaya **tanıdıklarım**, dışa **herkes** yaz. Küçük kartlara bilgi türleri yaz: “ev adresi”, “sevdiğim renk”, “şifre”, “doğum günü partisinin yeri”, “çizdiğim ağaç”."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🔴 yalnız ailem: şifre, adres\n🟡 tanıdıklar: parti yeri\n🟢 herkes: sevdiğim renk"
+     },
+     "alt": "Bilgi türleri kırmızı, sarı ve yeşil gruplara yerleştirilmiş"
+    },
+    {
+     "t": "p",
+     "m": "Her kart için sor: “Bunu tanımadığım biri bilse ne olabilir?” Kararsız kaldığın kartı **bir içteki** çembere koy. Şimdi uydurma örnek şifreleri de güçlü ve zayıf diye ayır: “kedi”, “Mavi!Kayık7Dağ_Limon”, “11111”."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kartlara gerçek adresini ya da gerçek şifreni yazma. Yalnız bilginin **türünü** yaz."
+    }
+   ],
+   "soru": {
+    "s": "“Okul çıkış saatim ve kullandığım yol” kartı hangi çembere konmalı?",
+    "sec": [
+     "Yalnız ailem",
+     "Herkes",
+     "Oyundaki yeni kişiler"
+    ],
+    "a": "Bu bilgi seni nerede bulacaklarını gösterir. Tanımadığın kişiler bilmemelidir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Evin kapısı gibi düşün",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem'in evinin kapısında bir kilit var. Anahtarı paspasın altına koymuyor: herkesin ilk bakacağı yer orası. **“123456”** şifresi tam da paspasın altındaki anahtardır."
+    },
+    {
+     "t": "p",
+     "m": "Kerem ev, bisiklet ve dolap için aynı anahtarı kullanmıyor. Biri kaybolsa ötekiler güvende kalıyor. Her hesaba **farklı şifre** de bu yüzden gerekir."
+    },
+    {
+     "t": "p",
+     "m": "Bir gün kapıyı biri çaldı: “Hediyen var, çabuk aç!” Kerem açmadı, babasını çağırdı. İnternette gelen **“Hemen tıkla!”** iletisine de aynısını yapar. Kapıdaki zincir ise **iki adımlı doğrulama** gibidir: anahtar çalınsa bile kapı hemen açılmaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "İnternette kararsız kalınca sor: “Bunu evin kapısında yapar mıydım?”"
+    }
+   ],
+   "soru": {
+    "s": "Kerem'in kapısındaki zincir, internetteki hangi önleme benziyor?",
+    "sec": [
+     "İki adımlı doğrulamaya",
+     "Her yerde aynı şifreyi kullanmaya",
+     "Şifreyi arkadaşla paylaşmaya"
+    ],
+    "a": "Zincir, anahtardan sonra ikinci bir engeldir. İki adımlı doğrulama da şifreden sonra ikinci onay ister."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce karşındakinin yerine geç",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Bir davranışın doğru olup olmadığına karar verirken rolleri **değiştir**. Yapan sen değil, karşındaki olsaydı ne hissederdin?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yapacağım şey",
+      "Yer değiştirme sorusu"
+     ],
+     "sat": [
+      [
+       "Arkadaşımın komik fotoğrafını göndermek",
+       "Benimki sormadan gönderilse?"
+      ],
+      [
+       "Ödevi kopyalayıp teslim etmek",
+       "Emek verdiğim ödevi biri alsa?"
+      ],
+      [
+       "Alt yazısız video hazırlamak",
+       "Sesi duyamasam nasıl izlerdim?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sonra ikinci soruyu ekle: “Bunu **herkes** yapsaydı internet nasıl bir yer olurdu?” İki sorudan birinin cevabı seni rahatsız ediyorsa dur ve izin iste ya da başka yol bul."
+    },
+    {
+     "t": "ipucu",
+     "m": "İzin sormak tek cümlelik iştir: “Bu fotoğrafı paylaşabilir miyim?” Cevap “hayır” ise paylaşma."
+    }
+   ],
+   "soru": {
+    "s": "Azra, yarışmada düşen arkadaşının videosunu paylaşmak istiyor. Hangi davranış bu yönteme uyar?",
+    "sec": [
+     "Önce arkadaşına sormak",
+     "Herkes gülecek diye paylaşmak",
+     "Arkadaşının adını gizlice yazmak"
+    ],
+    "a": "Kendini onun yerine koyan kişi önce izin ister. Cevap hayırsa paylaşmaz."
+   }
+  }
+ ],
+ "derin": [
+  "Uzun şifre neden daha güçlüdür? Yalnız rakamlardan oluşan 4 haneli bir şifrede 10 × 10 × 10 × 10 = 10 000 olasılık vardır; bir bilgisayar bunları çok kısa sürede deneyebilir. Eklenen her karakter olasılıkları katlar. Bu yüzden birbiriyle ilgisiz birkaç kelimeden oluşan uzun bir şifre hem güçlü hem de akılda kalıcıdır.",
+  "Tuzak iletiler neden acele ettirir? İnsan telaşlanınca ayrıntıya bakmaz. “Beş dakika içinde tıklamazsan hesabın kapanacak” cümlesi düşünmeni engellemek için yazılır. Gerçek kurumlar senden iletiyle şifre istemez. Durup bir yetişkine göstermek, tuzağın en güçlü silahını elinden alır.",
+  "Adres çubuğundaki kilit simgesi, sayfayla aranda giden verinin şifrelendiğini anlatır. Yani yoldaki başkaları veriyi kolayca okuyamaz. Ama kilit, sitenin sahibinin dürüst olduğunu söylemez; tuzak sitelerde de kilit görülebilir. Bu nedenle adresin doğru yazılıp yazılmadığına da bakılır.",
+  "Bulutta bir dosyayı paylaşırken izin seçilir: “yalnız görüntüleyebilir”, “düzenleyebilir” ya da “bağlantısı olan herkes”. Son seçenekte bağlantı elden ele dolaşırsa tanımadığın kişiler de dosyayı açabilir. Güvenli alışkanlık, yalnız gereken kişiye, yalnız gereken izni vermektir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“ayse2015”, “qwerty”, “Limon-Vapur-27-Bulut!” uydurma şifrelerinden hangisi en güçlüdür?",
+   "adimlar": [
+    "“ayse2015” ad ve yıl içeriyor, tahmini kolay.",
+    "“qwerty” klavyede yan yana duran harflerdir, çok bilinir.",
+    "Üçüncüsü uzun, sözcükleri ilgisiz, rakam ve işaret de var."
+   ],
+   "sonuc": "“Limon-Vapur-27-Bulut!” en güçlüsüdür. Yine de burada yazdığı için artık gerçek şifre olarak kullanılmaz."
+  },
+  {
+   "soru": "Umut'a “Kargon bekliyor. 10 dakika içinde bu bağlantıya adresini yaz” iletisi geldi. Kargo beklemiyordu. Ne yapmalı?",
+   "adimlar": [
+    "Beklemediği bir ileti: şüphe nedeni.",
+    "Acele ettiriyor ve kişisel veri istiyor.",
+    "Bağlantıya dokunmaz, ailesine gösterir."
+   ],
+   "sonuc": "İleti büyük olasılıkla tuzaktır; yanıtlanmaz, yetişkine gösterilir."
+  },
+  {
+   "soru": "Nehir gezi fotoğrafını sınıf sitesinde paylaşmak istiyor. Karede dört arkadaşı ve okulun tabelası var. Neleri düşünmeli?",
+   "adimlar": [
+    "Arkadaşlarının yüzü kişisel veridir; onlardan ve ailelerinden izin gerekir.",
+    "Tabela okulun yerini gösterir.",
+    "Öğretmenine danışıp kimsenin görünmediği bir kareyi seçebilir."
+   ],
+   "sonuc": "En güvenlisi, kişilerin ve tabelanın görünmediği manzara fotoğrafını öğretmeninin onayıyla kullanmaktır."
+  },
+  {
+   "soru": "Baran'ın bir oyun şifresi ele geçti. Aynı şifreyi üç hesapta daha kullanıyordu. Kaç hesabın şifresi değişmeli ve nasıl?",
+   "adimlar": [
+    "Aynı şifre toplam 1 + 3 = 4 hesapta var.",
+    "Biri bilinince dördü de tehlikede.",
+    "Ailesiyle birlikte her hesaba ayrı, uzun bir şifre belirler; iki adımlı doğrulamayı açar."
+   ],
+   "sonuc": "4 hesabın şifresi de birbirinden farklı olacak biçimde değişmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "En yakın arkadaşıma şifremi söyleyebilirim.",
+   "dogru": "Şifre ailen dışında kimseyle paylaşılmaz. Arkadaşın istemeden de başkasına gösterebilir."
+  },
+  {
+   "yanlis": "Adres çubuğunda kilit varsa site kesinlikle güvenilirdir.",
+   "dogru": "Kilit yalnız bağlantının şifrelendiğini gösterir. Tuzak sitelerde de bulunabilir; adresi de kontrol et."
+  },
+  {
+   "yanlis": "Bana kötü ileti geldiyse ben yanlış bir şey yapmışımdır, saklamalıyım.",
+   "dogru": "Suç, rahatsız edendedir. Yanıt verme, sakla, engelle ve güvendiğin bir yetişkine söyle."
+  },
+  {
+   "yanlis": "Paylaşıp sonra silersem hiç iz kalmaz.",
+   "dogru": "Sen silmeden önce başkası kopyalamış olabilir. Bu yüzden paylaşmadan önce düşünülür."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Doğru ve yanlış davranış üzerine düşünmemizi sağlayan ilkelere ne denir?",
+   "sec": [
+    "Etik",
+    "Piksel",
+    "Algoritma",
+    "Yerel ağ"
+   ],
+   "a": "Etik, doğru davranışın ilkeleridir."
+  },
+  {
+   "s": "Hangisi **kişisel veridir**?",
+   "sec": [
+    "Ev adresi",
+    "En uzun nehrin adı",
+    "Bir haftadaki gün sayısı",
+    "Üçgenin kenar sayısı"
+   ],
+   "a": "Ev adresi bir kişiye ulaşmayı sağlar."
+  },
+  {
+   "s": "Şifreni kiminle paylaşabilirsin?",
+   "sec": [
+    "Ailenle",
+    "Sıra arkadaşınla",
+    "Oyundaki takımınla",
+    "İletiyle soran kişiyle"
+   ],
+   "a": "Şifre ailen dışında kimseye söylenmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔑 🤫"
+   }
+  },
+  {
+   "s": "Arkadaşının fotoğrafını paylaşmadan önce ne yapmalısın?",
+   "sec": [
+    "Ondan izin istemelisin",
+    "Fotoğrafı büyütmelisin",
+    "Altına şaka yazmalısın",
+    "Adını ve okulunu eklemelisin"
+   ],
+   "a": "Fotoğraf kişisel veridir, izin gerekir."
+  },
+  {
+   "s": "Aşağıdaki **uydurma** şifrelerden hangisi en güçlüdür?",
+   "sec": [
+    "Yosun!Tren48_Fener",
+    "123456789",
+    "elif2014",
+    "sifre"
+   ],
+   "a": "Uzun, ilgisiz sözcüklerden oluşuyor; rakam ve işaret de içeriyor."
+  },
+  {
+   "s": "İki adımlı doğrulama ne sağlar?",
+   "sec": [
+    "Şifreden sonra ikinci bir onay ister",
+    "Şifreyi iki kat kısaltır",
+    "Hesabı iki kişiye birden açar",
+    "İnternetin hızını iki katına çıkarır"
+   ],
+   "a": "Şifre ele geçse bile ikinci onay olmadan hesap açılmaz."
+  },
+  {
+   "s": "“Tebrikler! Tablet kazandın. Hemen bağlantıya gir, adresini yaz.” iletisi gelince ne yapılmalı?",
+   "sec": [
+    "Dokunmadan bir yetişkine gösterilmeli",
+    "Yalnız okulun adı yazılmalı",
+    "Arkadaşlara da gönderilmeli",
+    "Ödül bitmeden hızlıca doldurulmalı"
+   ],
+   "a": "Acele ettiren, ödül sözü verip bilgi isteyen ileti tuzak olabilir."
+  },
+  {
+   "s": "Bir videoya alt yazı eklemek **en çok** hangi ilkeyle ilgilidir?",
+   "sec": [
+    "Erişilebilirlik",
+    "Şifre güvenliği",
+    "Dosya sıkıştırma",
+    "Kablosuz bağlantı"
+   ],
+   "a": "Alt yazı, sesi duyamayan kişilerin de videoyu anlamasını sağlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 👂 ❓"
+   }
+  },
+  {
+   "s": "Elif şu cümleleri herkese açık bir sayfada paylaşmış:\n“Adım Elif.” “Her gün 15.30'da mavi kapılı okuldan çıkarım.” “Parkın yanından tek başıma yürürüm.”\nAsıl sorun nedir?",
+   "sec": [
+    "Bilgiler birleşince onun nerede olduğu anlaşılıyor",
+    "Cümlelerin birbirinden kısa yazılmış olması",
+    "Okul kapısının renginin yanlış seçilmesi",
+    "Yürüyüşün internet bağlantısını yavaşlatması"
+   ],
+   "a": "Ad, saat, yer ve yalnız olduğu bilgisi birleşince tanımayanlar onu bulabilir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir sınıfın hesaplarında kaç **farklı** şifre kullandığını gösteriyor. Her öğrencinin 5 hesabı var. En güvenli alışkanlık kimdedir?",
+   "sec": [
+    "Azra",
+    "Umut",
+    "Baran",
+    "Nehir"
+   ],
+   "a": "Beş hesapta beş farklı şifre kullanan Azra'nın bir şifresi ele geçse ötekiler korunur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "5 hesapta farklı şifre sayısı",
+    "veri": [
+     [
+      "Umut",
+      1
+     ],
+     [
+      "Azra",
+      5
+     ],
+     [
+      "Baran",
+      2
+     ],
+     [
+      "Nehir",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem'in oyun arkadaşı diye tanıdığı biri yazıyor: “Buluşalım ama ailene söyleme.” En doğru davranış hangisidir?",
+   "sec": [
+    "Yanıt vermeyip durumu ailesine anlatmak",
+    "Kalabalık bir yerde tek başına buluşmak",
+    "Önce onun fotoğrafını isteyip gitmek",
+    "Ayıp olmasın diye kısa bir süre gitmek"
+   ],
+   "a": "“Kimseye söyleme” isteği önemli bir uyarıdır. Çevrim içi tanınan kişiyle tek başına buluşulmaz.",
+   "zor": true
+  },
+  {
+   "s": "İki öğrenci tartışıyor.\nNehir: “Sitede kilit simgesi var, demek ki güvenilir.”\nUmut: “Kilit bağlantının şifrelendiğini gösterir, sahibini anlatmaz.”\nHangisi haklıdır?",
+   "sec": [
+    "Umut; çünkü tuzak sitede de kilit olabilir",
+    "Nehir; çünkü kilidi yalnız devlet siteleri alır",
+    "Nehir; çünkü kilit sayfadaki bilgiyi doğrular",
+    "İkisi de; çünkü kilit simgesinin anlamı yoktur"
+   ],
+   "a": "Kilit verinin yolda korunduğunu anlatır. Sitenin sahibine yine ayrıca bakılır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi **zayıf** bir şifredir?",
+   "sec": [
+    "111111",
+    "Kestane*Bisiklet39",
+    "Gölge_Anahtar_Nar8",
+    "Pamuk5!Vagon?Deniz"
+   ],
+   "a": "Aynı rakamın yinelenmesi çok kolay tahmin edilir."
+  },
+  {
+   "s": "Başkasının hazırladığı sunumu kendi çalışman gibi göndermek hangi ilkeye aykırıdır?",
+   "sec": [
+    "Emeğe saygıya",
+    "Şifre uzunluğuna",
+    "Kablosuz bağlantıya",
+    "Ekran parlaklığına"
+   ],
+   "a": "Başkasının emeğini sahiplenmek etik değildir."
+  },
+  {
+   "s": "Seni rahatsız eden bir ileti aldığında hangisini **yapmamalısın**?",
+   "sec": [
+    "Kızıp karşılık yazmayı",
+    "Görüntüsünü saklamayı",
+    "Göndereni engellemeyi",
+    "Bir yetişkine söylemeyi"
+   ],
+   "a": "Karşılık vermek durumu büyütebilir. Öteki üçü önerilen adımlardır."
+  },
+  {
+   "s": "Resimdeki kod kime söylenebilir?",
+   "sec": [
+    "Yalnız ailene",
+    "Arayıp soran yabancıya",
+    "Sınıf arkadaşlarına",
+    "Oyun takımına"
+   ],
+   "a": "Doğrulama kodu da şifre gibidir. Aile dışındaki kimseye söylenmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 💬 4 8 2 7 1 6"
+   }
+  },
+  {
+   "s": "Parktaki ortak Wi-Fi ağına bağlandın. Hangisini eve bırakmak daha doğrudur?",
+   "sec": [
+    "Hesaba şifreyle girmeyi",
+    "Hava durumuna bakmayı",
+    "Ağaç türü aramayı",
+    "Saat kaç diye bakmayı"
+   ],
+   "a": "Ortak ağda şifre ve özel bilgi girmemek daha güvenlidir."
+  },
+  {
+   "s": "Hangi bilgi çiftinin ikisi de kişisel veridir?",
+   "sec": [
+    "Telefon numarası ve okul adı",
+    "Mevsim ve gün adı",
+    "Nehir adı ve ev adresi",
+    "Kitap türü ve renk adı"
+   ],
+   "a": "Telefon numarası ve okul adı bir kişiye ulaşmayı sağlar. Öteki çiftlerde genel bilgiler de var."
+  },
+  {
+   "s": "Bulutta bir ödevi öğretmenine yalnız okuması için göndereceksin. Hangi izin uygundur?",
+   "sec": [
+    "Yalnız görüntüleyebilir",
+    "Herkes düzenleyebilir",
+    "Herkes silebilir",
+    "Bağlantısı olan herkes görebilir"
+   ],
+   "a": "Yalnız gereken kişiye, yalnız gereken izin verilir. Öğretmenin okuması yeterlidir."
+  },
+  {
+   "s": "Her hesapta farklı şifre kullanmanın nedeni nedir?",
+   "sec": [
+    "Biri ele geçerse ötekilerin korunması",
+    "Şifrelerin daha kısa olabilmesi",
+    "Bilgisayarın daha hızlı açılması",
+    "Hesapların birbirine bağlanması"
+   ],
+   "a": "Aynı şifre kullanılırsa biri öğrenilince bütün hesaplar açılabilir."
+  },
+  {
+   "s": "Aşağıdaki iletide kaç **tuzak işareti** vardır?\n“Hesabın 5 dakikada kapanacak! Şifreni bu bağlantıya yaz, yoksa tüm oyunların silinir!”\nİşaretler: acele ettirme, korkutma, şifre isteme, ödül sözü verme.",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Acele ettirme, korkutma ve şifre isteme var. Ödül sözü yok.",
+   "zor": true
+  },
+  {
+   "s": "Baran bir şifre kuralı yazıyor: “En az 12 karakter olsun, adım geçmesin, başka hesapta kullanılmasın.” Adı Baran olan bu öğrencinin kuralına hangisi **uyar**?",
+   "sec": [
+    "Vapur7Çilek!Ay",
+    "baran2015baran",
+    "Zil7!Su",
+    "Çok kullandığı eski şifre"
+   ],
+   "a": "Uzunluğu 14 karakter ve içinde adı yok. Ötekiler ya adını içeriyor ya kısa ya da başka hesapta kullanılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul sitesi görme engelli öğrencilerin ekran okuyucuyla, yani yazıyı seslendiren programla kullanabilmesi için düzenleniyor. Hangi değişiklik en çok yardımcı olur?",
+   "sec": [
+    "Görsellere yazılı açıklama eklemek",
+    "Yazıları resim olarak koymak",
+    "Sayfaya yanıp sönen ışık eklemek",
+    "Menü yazılarını tümüyle kaldırmak"
+   ],
+   "a": "Ekran okuyucu yazıyı seslendirir. Görselin yazılı açıklaması varsa onu da okuyabilir.",
+   "zor": true
+  },
+  {
+   "s": "Azra ablasının açık kalan hesabını gördü. Aşağıdaki davranışların hangileri etik ilkelere uygundur?\nI. Mesajlarını okumak\nII. Ablasına hesabının açık kaldığını söylemek\nIII. Onun adına şaka mesajı atmak",
+   "sec": [
+    "Yalnız II",
+    "I ve II",
+    "II ve III",
+    "I ve III"
+   ],
+   "a": "İzinsiz okumak gizliliğe, onun adına yazmak doğruluğa aykırıdır. Haber vermek doğru davranıştır.",
+   "zor": true
+  },
+  {
+   "s": "İnternette gerçek adın yerine hangisini kullanmak kişisel verini daha iyi korur?",
+   "sec": [
+    "Seni tanıtmayan bir takma ad",
+    "Adın ve doğum yılın",
+    "Okulunun ve sınıfının adı",
+    "Telefonunun son dört hanesi"
+   ],
+   "a": "Takma ad gerçek bilgilerini açık etmemelidir."
+  },
+  {
+   "s": "Aşağıdaki sıralamada soru işaretinin yerine hangisi gelir?",
+   "sec": [
+    "Engelle",
+    "Karşılık yaz",
+    "Herkese yay",
+    "İletiyi unut"
+   ],
+   "a": "Rahatsız eden iletide yanıt vermemek, saklamak, engellemek ve yetişkine söylemek önerilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yanıt verme",
+     "İletiyi sakla",
+     "?",
+     "Yetişkine söyle"
+    ]
+   }
+  },
+  {
+   "s": "Bir uygulama fener açmak için adresini ve fotoğraflarını istiyor. Ne düşünmelisin?",
+   "sec": [
+    "Fener için bu bilgiler gerekmez",
+    "Her fener adresi bilmek zorundadır",
+    "Fotoğraf verirsem ışık artar",
+    "Adres yazmak pili doldurur"
+   ],
+   "a": "Uygulamanın işiyle ilgisiz bilgi istemesi şüphe nedenidir; yetişkine danışılır."
+  },
+  {
+   "s": "Hangisi **etik** bir davranıştır?",
+   "sec": [
+    "Ödevde yararlanılan kaynağı yazmak",
+    "Oyunda başkasının hesabına girmek",
+    "Söylentiyi doğruymuş gibi yaymak",
+    "Grup sohbetini izinsiz yayımlamak"
+   ],
+   "a": "Kaynak yazmak emeğe saygıdır."
+  },
+  {
+   "s": "Nehir kendine ait bir fotoğrafı paylaştı, bir saat sonra sildi. Hangi cümle doğrudur?",
+   "sec": [
+    "Biri silinmeden önce kopyalamış olabilir",
+    "Silinen fotoğrafı hiç kimse görmemiştir",
+    "Bir saatlik paylaşım sayılmaz",
+    "Silinen fotoğraf herkesten geri toplanır"
+   ],
+   "a": "Silmek, başkalarının aldığı kopyaları yok etmez."
+  },
+  {
+   "s": "Şifrelerle ilgili hangi alışkanlık **yanlıştır**?",
+   "sec": [
+    "Şifreyi ekranın kenarına yapıştırmak",
+    "Ortak bilgisayarda oturumu kapatmak",
+    "Şifreyi yazarken etrafa dikkat etmek",
+    "Şifreyi başkası görürse değiştirmek"
+   ],
+   "a": "Ekrana yapıştırılan şifreyi oradan geçen herkes okuyabilir."
+  },
+  {
+   "s": "Kütüphanedeki bilgisayarda işin bitince ne yapmalısın?",
+   "sec": [
+    "Hesaptan çıkış yapmalısın",
+    "Ekranı açık bırakmalısın",
+    "Şifreyi tarayıcıya kaydetmelisin",
+    "Klavyeyi ters çevirmelisin"
+   ],
+   "a": "Oturum açık kalırsa senden sonra gelen kişi hesabına girebilir."
+  },
+  {
+   "s": "Yalnız rakamlardan oluşan 3 haneli bir kilitte kaç olasılık vardır? (Her hane 0'dan 9'a kadar olabilir.)",
+   "sec": [
+    "1000",
+    "30",
+    "100",
+    "999"
+   ],
+   "a": "Her hanede 10 seçenek: 10 × 10 × 10 = 1000.",
+   "h": "10*10*10"
+  },
+  {
+   "s": "Tabloda üç iletinin özellikleri var:\n1. Annen: “Akşam ekmek alır mısın?” diye soruyor.\n2. Bilinmeyen: “Hemen gir, ödülün yanacak!” diyor, bağlantı veriyor.\n3. Arkadaşının hesabı: Her zamanki gibi yazmıyor, senden acele doğrulama kodu istiyor.\nHangilerinde tuzaktan şüphelenilir?",
+   "sec": [
+    "2 ve 3",
+    "Yalnız 1",
+    "1 ve 2",
+    "1 ve 3"
+   ],
+   "a": "Tanıdık hesabı da ele geçirilmiş olabilir. Kod istenmesi ve acele ettirme şüphe nedenidir.",
+   "zor": true
+  },
+  {
+   "s": "Umut afiş yarışmasına katılacak. Form; afişi, takma adı ve **ev telefonunu** istiyor, formu kimin hazırladığı yazmıyor. En doğru adım hangisidir?",
+   "sec": [
+    "Formu doldurmadan ailesine göstermek",
+    "Telefon yerine okulun adresini yazmak",
+    "Arkadaşının telefonunu yazmak",
+    "Formu iki kez göndermek"
+   ],
+   "a": "Sahibi belli olmayan bir form kişisel veri istiyor. Karar aileyle birlikte verilir; başkasının verisi de yazılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf videosunda arka planda öğrenci adlarının yazılı olduğu pano görünüyor. Öğretmen videoyu herkese açmak istemiyor ama ailelerin izlemesini istiyor. Hangi çözüm en uygundur?",
+   "sec": [
+    "Pano kadraj dışına alınıp yalnız ailelere izin vermek",
+    "Panoyu büyütüp videoyu herkese açmak",
+    "Videonun sesini kısıp herkese açmak",
+    "Bağlantıyı herkese açık bir sayfada paylaşmak"
+   ],
+   "a": "Adlar görünmez olur ve yalnız gereken kişiler izler. Ses kısmak adları gizlemez.",
+   "zor": true
+  },
+  {
+   "s": "Grafik bir okulda bildirilen durumları gösteriyor. “Bildirilen durumların yarısı tuzak iletiyle ilgili” diyen öğrenci haklı mıdır?",
+   "sec": [
+    "Evet, 24 bildirimin 12'si tuzak ileti",
+    "Hayır, 12 bildirimin 24'ü tuzak ileti",
+    "Evet, çünkü üç çeşit durum var",
+    "Hayır, çünkü en az olan tuzak ileti"
+   ],
+   "a": "Toplam 12 + 8 + 4 = 24 bildirim var. 12, bunun yarısıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bildirim sayısı",
+    "veri": [
+     [
+      "Tuzak ileti",
+      12
+     ],
+     [
+      "Kırıcı mesaj",
+      8
+     ],
+     [
+      "İzinsiz fotoğraf",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bilişim etiği en çok nerede işe yarar?",
+   "sec": [
+    "Teknolojiyi kullanırken doğru karar vermede",
+    "Klavyenin tuşlarını temizlemede",
+    "Pilin ne zaman biteceğini hesaplamada",
+    "Ekranın boyutunu santimetreyle ölçmede"
+   ],
+   "a": "Bilişim etiği, teknolojiyi kullanırken doğru davranmayı konu alır."
+  },
+  {
+   "s": "Konum bilgisi neden dikkatle paylaşılır?",
+   "sec": [
+    "Nerede olduğunu gösterdiği için",
+    "Yazıyı kalınlaştırdığı için",
+    "Fotoğrafı küçülttüğü için",
+    "Sesi yükselttiği için"
+   ],
+   "a": "Konum, seni bulmayı sağlayan kişisel bir veridir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍 🏠"
+   }
+  },
+  {
+   "s": "Hangisi gizliliğe saygıya örnektir?",
+   "sec": [
+    "Arkadaşı şifre yazarken başını çevirmek",
+    "Sırrını grupta anlatmak",
+    "Günlüğünün resmini çekmek",
+    "Mesajlarını gizlice okumak"
+   ],
+   "a": "Başkasının şifresine bakmamak gizliliğe saygıdır."
+  },
+  {
+   "s": "Güçlü şifrede hangisi **bulunmamalıdır**?",
+   "sec": [
+    "Doğum tarihin",
+    "Rakam",
+    "Büyük harf",
+    "Noktalama işareti"
+   ],
+   "a": "Doğum tarihi kolayca öğrenilebilir, bu yüzden tahmini kolaylaştırır."
+  },
+  {
+   "s": "Arkadaşın sana kırıcı bir ileti aldığını anlattı ve çok üzgün. En yardımcı davranış hangisidir?",
+   "sec": [
+    "Onu dinleyip birlikte bir yetişkine gitmek",
+    "Gönderene daha kırıcı bir ileti yazmak",
+    "“Büyütme” deyip konuyu kapatmak",
+    "İletiyi bütün sınıfa göstermek"
+   ],
+   "a": "Yalnız olmadığını bilmek ve güvenilir bir yetişkinden destek almak ona yardım eder."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Emeğe saygı – ödevi kopyalamak",
+    "Gizlilik – izin istemek",
+    "Erişilebilirlik – alt yazı eklemek",
+    "Doğruluk – kaynağı denetlemek"
+   ],
+   "a": "Ödevi kopyalamak emeğe saygı değil, saygısızlıktır."
+  },
+  {
+   "s": "“Uzun şifre akılda kalmaz” diyen birine ne önerilir?",
+   "sec": [
+    "Birkaç ilgisiz sözcükten cümle gibi bir şifre",
+    "Adını arka arkaya iki kez yazmak",
+    "Bütün hesaplarda tek kısa şifre",
+    "Şifreyi sınıf panosuna asmak"
+   ],
+   "a": "İlgisiz sözcükler zihinde bir resim oluşturur; şifre hem uzun hem akılda kalıcı olur.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛵ 🍋 🥁 ☁️"
+   }
+  },
+  {
+   "s": "Bozulunca teknik servise verilen tablette hesaplar açık kalmış. Tableti vermeden önce ne yapılmalıydı?",
+   "sec": [
+    "Hesaplardan çıkış yapılmalıydı",
+    "Şifreler arkasına yazılmalıydı",
+    "Ekran en parlak yapılmalıydı",
+    "Fotoğraflar herkese açılmalıydı"
+   ],
+   "a": "Başkasının eline geçecek cihazda hesaplar açık bırakılmaz. Bunu ailenle birlikte yaparsın."
+  },
+  {
+   "s": "Üç öğrencinin hesap güvenliği:\nElif: uzun şifre, her hesapta aynı, iki adımlı doğrulama yok\nKerem: kısa şifre, hesaplarda farklı, iki adımlı doğrulama yok\nNehir: uzun şifre, hesaplarda farklı, iki adımlı doğrulama var\nElif'in Nehir'in düzeyine gelmesi için neler yapması gerekir?",
+   "sec": [
+    "Şifreleri farklılaştırmalı ve ikinci onayı açmalı",
+    "Yalnız şifresini biraz daha uzatmalı",
+    "Şifresini kısaltmalı ve ikinci onayı açmalı",
+    "Yalnız her ay aynı şifreyi yeniden yazmalı"
+   ],
+   "a": "Elif'in şifresi zaten uzun. Eksikleri farklı şifre ve iki adımlı doğrulamadır.",
+   "zor": true
+  },
+  {
+   "s": "Bir arkadaşın sana sınıftan birinin **komik** bir görüntüsünü gönderip “Sen de yay” dedi. İlke: Kendini onun yerine koy. Hangisi ilkeye uygundur?",
+   "sec": [
+    "Yaymayıp arkadaşına izinsiz paylaşmamasını söylemek",
+    "Yalnız yakın olduğun üç kişiye göndermek",
+    "Adını silip herkese açık paylaşmak",
+    "Görüntüyü biraz kesip sonra yaymak"
+   ],
+   "a": "Görüntüdeki kişi izin vermemiştir. Az kişiye göndermek ya da kesmek de izinsiz paylaşımdır.",
+   "zor": true
+  },
+  {
+   "s": "4 rakamlı bir şifreye bir rakam daha eklenirse deneme sayısı nasıl değişir?",
+   "sec": [
+    "10 katına çıkar",
+    "5 katına çıkar",
+    "2 katına çıkar",
+    "Hiç değişmez"
+   ],
+   "a": "4 hanede 10 000, 5 hanede 100 000 olasılık vardır: 100 000 ÷ 10 000 = 10 kat.",
+   "zor": true,
+   "h": "100000/10000"
+  },
+  {
+   "s": "Sınıf şu kuralı yazdı: “Bir bilgiyi paylaşmadan önce üç soru sor: Doğru mu? İznim var mı? Birini tehlikeye atar mı?” Baran, kendi çektiği ve boş sahili gösteren fotoğrafı paylaşacak; açıklamaya “Şu an ailecek tatildeyiz, evimiz bir hafta boş” yazmış. Hangi soruda takılır?",
+   "sec": [
+    "Birini tehlikeye atar mı?",
+    "İznim var mı?",
+    "Doğru mu?",
+    "Sahil güzel mi?"
+   ],
+   "a": "Fotoğraf kendisinin ve bilgi doğru. Ama evin boş olduğunu herkese duyurmak güvenli değildir.",
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,851 @@
+{
+ "id": "5bil-13",
+ "ad": "Değişken, Karar ve Döngü",
+ "simge": "🔁",
+ "ozet": "Programların bilgiyi değişkende tutmasını, koşula göre karar vermesini ve işleri döngüyle yinelemesini öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir oyun düşün: puanın artıyor, canın bitince oyun sona eriyor, düşmanlar durmadan geliyor. Bu üç şeyin arkasında programların üç temel parçası var: **değişken**, **karar** ve **döngü**."
+  },
+  {
+   "t": "baslik",
+   "m": "Değişken ve sabit"
+  },
+  {
+   "t": "p",
+   "m": "**Değişken**, değeri program çalışırken değişebilen, adı olan bir bilgi yeridir. Üzerinde “puan” yazan bir kutu gibi düşün. İçindeki değer değişir, kutunun adı aynı kalır. Kutuya yeni değer konunca eskisinin yerini alır. **Sabit** ise değişmez: bir gündeki saat sayısı hep 24'tür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 puan = 0\n⭐ ➡️ 📦 puan = 10\n⭐ ➡️ 📦 puan = 20"
+   },
+   "alt": "Her yıldızda puan değişkeni 10 artıyor: 0, 10, 20"
+  },
+  {
+   "t": "baslik",
+   "m": "İşleçler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "İşleçler",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Matematiksel**",
+     "+  −  ×  ÷",
+     "puan + 10"
+    ],
+    [
+     "**Karşılaştırma**",
+     "<  >  =",
+     "can = 0"
+    ],
+    [
+     "**Mantıksal**",
+     "ve, veya, değil",
+     "anahtar var **ve** kapı yakın"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**ve** için iki koşul da doğru olmalıdır. **veya** için en az biri yeter. **değil** ise doğruyu yanlışa, yanlışı doğruya çevirir."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç akış biçimi"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Doğrusal mantık**: Adımlar yukarıdan aşağıya birer kez yapılır.",
+    "**Karar**: “**Eğer** can = 0 ise oyunu bitir, **değilse** devam et.” Koşula göre yalnız bir yol seçilir.",
+    "**Döngü**: “**10 kez tekrarla**: zıpla.” Aynı adımlar yinelenir. “Duvara gelene kadar tekrarla” gibi koşullu da olabilir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Başla: puan = 0",
+     "3 kez tekrarla: topa vur; eğer gol olduysa puana 1 ekle",
+     "Puanı yaz",
+     "Bitir"
+    ]
+   },
+   "alt": "Değişken, döngü ve kararı birlikte kullanan küçük penaltı oyunu"
+  },
+  {
+   "t": "p",
+   "m": "Döngü, uzun listeleri kısaltır. 10 tane “zıpla” yazmak yerine “10 kez tekrarla: zıpla” dersin. Sayıyı 50 yapmak istersen tek yeri değiştirirsin."
+  },
+  {
+   "t": "ornek",
+   "m": "puan = 5 ile başla. “3 kez tekrarla: puana 2 ekle.” Adım adım izle: 5 → 7 → 9 → 11. Sonra “Eğer puan > 10 ise ‘Kazandın’ yaz, değilse ‘Yeniden dene’ yaz.” 11, 10'dan büyük olduğu için ekranda **Kazandın** yazar."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kafan karışırsa bir **izleme tablosu** çiz: her adımda değişkenin yeni değerini yaz. Bilgisayar da işi böyle sırayla yapar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Bardak, yol ayrımı ve pul",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Plastik bir bardağa **puan** yaz; bu senin **değişkenin**. İçine kâğıttan pullar koyacaksın. Yere iki kâğıt yol ser: birine **evet**, ötekine **hayır** yaz. Bu da **karar**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🔁 5 kez:\n🎲 at\n🔷 Sayı > 3 mü?\n✅ Evet: 📦 +2\n❌ Hayır: 📦 +0"
+     },
+     "alt": "Beş kez zar atılan, 3'ten büyükse puana 2 eklenen oyun"
+    },
+    {
+     "t": "p",
+     "m": "Oyunun kuralı: “5 kez tekrarla: zar at. **Eğer** sayı 3'ten büyükse bardağa 2 pul koy, **değilse** hiç koyma.” Beş tur bitince pulları say. Bardağın içi değişti ama adı hep puan kaldı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Şimdi kuralı sen değiştir: tekrar sayısı 8 olsun ya da koşul “sayı çift mi?” olsun. Sonucun nasıl değiştiğini tahmin et, sonra dene."
+    }
+   ],
+   "soru": {
+    "s": "Beş turda gelen sayılar 4, 2, 6, 3, 5 olsun. Bardakta kaç pul olur?",
+    "sec": [
+     "6",
+     "10",
+     "8"
+    ],
+    "a": "3'ten büyük olanlar 4, 6 ve 5: üç tur. 3 × 2 = 6 pul. 3 sayısı 3'ten büyük değildir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kafenin bir günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif annesinin kafesinde bir gün geçirdi. Kapının yanındaki tahtada **“Boş masa: 8”** yazıyordu. Müşteri geldikçe sayı azaldı, kalktıkça arttı. Elif fark etti: Bu bir **değişken**! Kafenin kapanış saati ise o gün hep aynıydı: **sabit**."
+    },
+    {
+     "t": "p",
+     "m": "Garson her müşteride aynı kararı veriyordu: “**Eğer** boş masa 0'dan büyükse buyur et, **değilse** bekleme listesine yaz.”"
+    },
+    {
+     "t": "p",
+     "m": "Mutfakta ise döngü vardı: “**Bulaşık bitene kadar tekrarla**: bir tabak al, yıka, kurula.” Kaç tabak olduğunu baştan bilmeye gerek yoktu."
+    },
+    {
+     "t": "p",
+     "m": "Akşam boş masa 0 iken bir aile geldi. Garson tahtaya baktı, kararı biliyordu: bekleme listesi."
+    }
+   ],
+   "soru": {
+    "s": "Tahtada “Boş masa: 3” yazarken iki masa doldu, bir masa boşaldı. Değişkenin yeni değeri kaçtır?",
+    "sec": [
+     "2",
+     "1",
+     "6"
+    ],
+    "a": "3 − 2 = 1 olur, boşalan masayla 1 + 1 = 2. Son değer 2'dir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Bilgisayar sen ol",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Programı anlamaya çalışma, **bilgisayarın yerine geç** ve satır satır uygula. Tahmin yok, atlama yok. Yanına değerleri yazdığın bir tablo koy."
+    },
+    {
+     "t": "p",
+     "m": "Program: “sayı = 1. 4 kez tekrarla: sayıyı 2 ile çarp. Eğer sayı > 15 ise ‘büyük’ yaz, değilse ‘küçük’ yaz.”"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Adım",
+      "sayı"
+     ],
+     "sat": [
+      [
+       "Başlangıç",
+       "1"
+      ],
+      [
+       "1. tekrar",
+       "2"
+      ],
+      [
+       "2. tekrar",
+       "4"
+      ],
+      [
+       "3. tekrar",
+       "8"
+      ],
+      [
+       "4. tekrar",
+       "16"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Döngü bitti, şimdi karar: 16 > 15 doğru. Ekrana **büyük** yazılır. Karar döngünün **dışında** olduğu için yalnız bir kez yapılır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Önce sonucu tahmin et, sonra tabloyla denetle. İkisi farklıysa tam o satırda yeni bir şey öğreneceksin."
+    }
+   ],
+   "soru": {
+    "s": "Aynı programda tekrar sayısı 3 olsaydı ekrana ne yazılırdı?",
+    "sec": [
+     "küçük",
+     "büyük",
+     "15"
+    ],
+    "a": "3 tekrarda sayı 8 olur. 8 > 15 yanlış olduğundan “değilse” yolu çalışır: küçük."
+   }
+  }
+ ],
+ "derin": [
+  "Programcılar “puan = puan + 10” diye yazar. Matematikte bu eşitlik tuhaf görünür, çünkü hiçbir sayı kendisinin 10 fazlasına eşit değildir. Programda ise anlamı şudur: “Kutudaki eski değeri al, 10 ekle, sonucu aynı kutuya koy.” Bu yüzden değişkeni eşitlik değil, **yeni değer koyma** olarak okumalısın.",
+  "Değişkene neden açık ad veririz? “a” ya da “x1” adlı on kutu olsaydı hangisinde can, hangisinde süre olduğunu karıştırırdın. “kalanSüre” gibi bir ad, programı okuyan herkese yardım eder. Bilgisayar için ad önemsizdir; açık ad **insanlar** içindir.",
+  "Döngünün ne zaman biteceği baştan düşünülür. “Puan 100 olana kadar tekrarla” yazıp içeride puanı hiç artırmazsan döngü durmaz. Buna **sonsuz döngü** denir. Bazen bilerek de kullanılır: trafik ışığı açık olduğu sürece aynı renk sırasını yineler.",
+  "Arama yapan, oyun çalıştıran ya da robot yürüten programlar çok karmaşık görünür. Ama içlerine bakınca aynı yapı taşları çıkar: sırayla yapma, karar verme ve yineleme. Bu üçünü iç içe kullanarak çok farklı programlar kurulabilir; tıpkı az sayıda harfle sayısız cümle yazmak gibi."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir bilet makinesinde şu bilgiler var: bir haftadaki gün sayısı, kalan bilet sayısı, sırada bekleyen kişi sayısı. Hangisi sabittir?",
+   "adimlar": [
+    "Bilet satıldıkça kalan bilet sayısı azalır: değişken.",
+    "Kişiler gelip gittikçe sıradaki kişi sayısı değişir: değişken.",
+    "Bir hafta her zaman 7 gündür: sabit."
+   ],
+   "sonuc": "Bir haftadaki gün sayısı sabittir."
+  },
+  {
+   "soru": "can = 3. Robot bir engele çarpınca can 1 azalıyor, kalp toplayınca 1 artıyor. Sırayla çarpma, çarpma, kalp, çarpma oldu. can kaç?",
+   "adimlar": [
+    "Başlangıç 3. Çarpma: 2.",
+    "Çarpma: 1.",
+    "Kalp: 2.",
+    "Çarpma: 1."
+   ],
+   "sonuc": "can = 1. Oyun bitmez, çünkü can 0 değildir."
+  },
+  {
+   "soru": "Kural: “Eğer hava yağmurlu **veya** rüzgârlı ise montunu giy.” Hava yağmursuz ama rüzgârlı. Ne yapılır?",
+   "adimlar": [
+    "“veya” için en az bir koşulun doğru olması yeter.",
+    "Yağmurlu: yanlış. Rüzgârlı: doğru.",
+    "Koşulun tamamı doğru olur."
+   ],
+   "sonuc": "Mont giyilir."
+  },
+  {
+   "soru": "toplam = 0. 4 kez tekrarla: toplama 3 ekle; eğer toplam 6'dan büyükse 1 çıkar. Sonunda toplam kaçtır?",
+   "adimlar": [
+    "1. tekrar: 0 + 3 = 3, 6'dan büyük değil → 3.",
+    "2. tekrar: 3 + 3 = 6, 6'dan büyük değil → 6.",
+    "3. tekrar: 6 + 3 = 9, büyük → 8.",
+    "4. tekrar: 8 + 3 = 11, büyük → 10."
+   ],
+   "sonuc": "toplam = 10. Karar döngünün içinde olduğu için her tekrarda yeniden yapılır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Değişkene yeni değer konunca eski değer de içinde kalır.",
+   "dogru": "Yeni değer eskisinin yerini alır. Eskisi gerekiyorsa başka bir değişkende saklanır."
+  },
+  {
+   "yanlis": "“Eğer... değilse...” yapısında iki yol da çalışır.",
+   "dogru": "Koşula göre yalnız bir yol çalışır: doğruysa “eğer”, yanlışsa “değilse” bölümü."
+  },
+  {
+   "yanlis": "“ve” ile “veya” aynı anlama gelir.",
+   "dogru": "“ve” iki koşulun da doğru olmasını ister. “veya” için en az birinin doğru olması yeter."
+  },
+  {
+   "yanlis": "“10'dan büyük” koşulu 10 için de doğrudur.",
+   "dogru": "10, 10'dan büyük değildir, ona eşittir. Tam sınırdaki sayıyı ayrıca denemek iyi alışkanlıktır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Değeri program çalışırken değişebilen, adı olan bilgi yerine ne denir?",
+   "sec": [
+    "Değişken",
+    "Sabit",
+    "Döngü",
+    "İşleç"
+   ],
+   "a": "Puan, can, süre gibi değişen bilgiler değişkende tutulur."
+  },
+  {
+   "s": "Aynı adımların yinelenmesini sağlayan yapı hangisidir?",
+   "sec": [
+    "Döngü",
+    "Sabit",
+    "Girdi",
+    "Elips"
+   ],
+   "a": "“10 kez tekrarla” bir döngüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔁 👏👏👏👏"
+   }
+  },
+  {
+   "s": "Hangisi bir **sabittir**?",
+   "sec": [
+    "Bir gündeki saat sayısı",
+    "Oyundaki puanın",
+    "Telefonun pil yüzdesi",
+    "Sınıftaki öğrenci sayısı"
+   ],
+   "a": "Bir gün her zaman 24 saattir. Ötekiler zamanla değişebilir."
+  },
+  {
+   "s": "“Eğer yağmur yağıyorsa şemsiye al, değilse alma.” cümlesi hangi yapıya örnektir?",
+   "sec": [
+    "Karar",
+    "Döngü",
+    "Sabit",
+    "Değişken"
+   ],
+   "a": "Koşula göre iki yoldan biri seçilir."
+  },
+  {
+   "s": "puan = 12 iken “puana 5 ekle” adımı çalışıyor. puanın yeni değeri kaçtır?",
+   "sec": [
+    "17",
+    "12",
+    "5",
+    "125"
+   ],
+   "a": "Eski değere 5 eklenir: 12 + 5 = 17.",
+   "h": "12+5"
+  },
+  {
+   "s": "“alkışla, alkışla, alkışla, alkışla” yerine hangisi yazılabilir?",
+   "sec": [
+    "4 kez tekrarla: alkışla",
+    "Eğer alkış varsa dur",
+    "alkış = 1",
+    "3 kez tekrarla: alkışla"
+   ],
+   "a": "Dört kez yinelenen adım, 4 tekrarlı döngüyle kısalır."
+  },
+  {
+   "s": "“ve”, “veya”, “değil” sözcükleri hangi işleç türündendir?",
+   "sec": [
+    "Mantıksal",
+    "Matematiksel",
+    "Karşılaştırma",
+    "Sayısal"
+   ],
+   "a": "Bu sözcükler koşulları birleştirir ya da tersine çevirir; mantıksal işleçlerdir."
+  },
+  {
+   "s": "can = 0 koşulu ne zaman doğrudur?",
+   "sec": [
+    "can değeri tam 0 olduğunda",
+    "can değeri 0'dan büyük olduğunda",
+    "can değeri 1 olduğunda",
+    "can değeri her değiştiğinde"
+   ],
+   "a": "Eşittir işleci iki değerin aynı olup olmadığına bakar."
+  },
+  {
+   "s": "Program: sayı = 4. 3 kez tekrarla: sayıya 2 ekle. sayıyı yaz.\nEkrana ne yazılır?",
+   "sec": [
+    "10",
+    "6",
+    "9",
+    "24"
+   ],
+   "a": "4 → 6 → 8 → 10. Üç kez 2 eklemek 6 eklemektir.",
+   "zor": true,
+   "h": "4+3*2"
+  },
+  {
+   "s": "Bir lunapark kuralı: “Eğer boy 120 cm'den büyükse **ve** bilet varsa bin.” Kim binebilir?",
+   "sec": [
+    "Boyu 130 cm, bileti olan Umut",
+    "Boyu 135 cm, biletsiz Nehir",
+    "Boyu 110 cm, bileti olan Baran",
+    "Boyu 115 cm, biletsiz Azra"
+   ],
+   "a": "“ve” iki koşulun da doğru olmasını ister. Yalnız Umut'ta ikisi de doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Kerem sonucu yanlış bulduğunu söylüyor.\nProgram: puan = 10. Puana 5 ekle. Puanı 3 yap. Puanı yaz.\nKerem: “Ekrana 18 yazılır.”\nKerem'in hatası nedir?",
+   "sec": [
+    "“3 yap” adımında eski değerin silindiğini unutmuş",
+    "“5 ekle” adımını hiç hesaba katmamış",
+    "“Puanı yaz” adımını iki kez uygulamış",
+    "Başlangıç değerini 0 olarak düşünmüş"
+   ],
+   "a": "“Puanı 3 yap” eski değerin yerine 3 koyar. Kerem 10 + 5 + 3 diye toplamış; ekrana 3 yazılır.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki program çalışınca kutuda kaç puan olur? (Zarda sırayla 2, 5, 6, 1 geldi.)",
+   "sec": [
+    "20",
+    "40",
+    "10",
+    "30"
+   ],
+   "a": "4'ten büyük olanlar 5 ve 6: iki kez 10 eklenir. 0 + 10 + 10 = 20.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 puan = 0\n🔁 4 kez: 🎲\n🔷 Sayı > 4 mü?\n✅ Evet: +10\n❌ Hayır: +0"
+   },
+   "zor": true,
+   "h": "10+10"
+  },
+  {
+   "s": "Hangisi **karşılaştırma** işlecidir?",
+   "sec": [
+    ">",
+    "+",
+    "×",
+    "ve"
+   ],
+   "a": "“>” iki değeri karşılaştırır. + ve × matematiksel, “ve” mantıksaldır."
+  },
+  {
+   "s": "Bir oyunda değişken olarak tutulması **en uygun** bilgi hangisidir?",
+   "sec": [
+    "Kalan süre",
+    "Bir dakikadaki saniye sayısı",
+    "Bir haftadaki gün sayısı",
+    "Karenin kenar sayısı"
+   ],
+   "a": "Kalan süre oyun boyunca azalır. Ötekiler hiç değişmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏱️ 🎮"
+   }
+  },
+  {
+   "s": "Adımların yukarıdan aşağıya birer kez yapılmasına ne denir?",
+   "sec": [
+    "Doğrusal mantık",
+    "Döngü",
+    "Karar",
+    "Mantıksal işleç"
+   ],
+   "a": "Doğrusal mantıkta adımlar sırayla ve birer kez uygulanır."
+  },
+  {
+   "s": "“5 kez tekrarla: 1 adım ilerle” programında robot kaç adım ilerler?",
+   "sec": [
+    "5",
+    "1",
+    "6",
+    "51"
+   ],
+   "a": "1 adım 5 kez yinelenir: 5 × 1 = 5.",
+   "h": "5*1"
+  },
+  {
+   "s": "Hangi koşul, sayı 8 iken **doğrudur**?",
+   "sec": [
+    "sayı > 5",
+    "sayı < 8",
+    "sayı = 5",
+    "sayı > 8"
+   ],
+   "a": "8, 5'ten büyüktür. 8'den küçük ya da büyük değildir, 8'e eşittir."
+  },
+  {
+   "s": "“Kapı kapalı **değil**” ne demektir?",
+   "sec": [
+    "Kapı açık",
+    "Kapı kapalı",
+    "Kapı kilitli",
+    "Kapı yok"
+   ],
+   "a": "“değil” anlamı tersine çevirir: kapalı değilse açıktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪 ❓"
+   }
+  },
+  {
+   "s": "Aşağıdaki işlerden hangisi **döngüyle** anlatılmaya en uygundur?",
+   "sec": [
+    "Sepetteki 30 elmayı tek tek yıkamak",
+    "Doğum günün için bir pasta seçmek",
+    "Bir kez kapıyı açıp dışarı çıkmak",
+    "Yarın ne giyeceğine karar vermek"
+   ],
+   "a": "Aynı iş 30 kez yinelenir: “30 kez tekrarla: elma al, yıka.”"
+  },
+  {
+   "s": "puan = 20. Programda “Eğer puan > 20 ise ‘Harika’ yaz, değilse ‘Devam’ yaz” var. Ekranda ne görünür?",
+   "sec": [
+    "Devam",
+    "Harika",
+    "Harika Devam",
+    "20"
+   ],
+   "a": "20, 20'den büyük değildir. “değilse” yolu çalışır."
+  },
+  {
+   "s": "Aynı işi yapan iki program:\nA: ilerle, dön, ilerle, dön, ilerle, dön, ilerle, dön\nB: 4 kez tekrarla: ilerle, dön\n“dön” yerine her yerde “zıpla” yazılacak. Hangisi doğrudur?",
+   "sec": [
+    "A'da 4, B'de 1 yerde değişiklik gerekir",
+    "A'da 1, B'de 4 yerde değişiklik gerekir",
+    "İkisinde de 4 yerde değişiklik gerekir",
+    "İkisinde de 8 yerde değişiklik gerekir"
+   ],
+   "a": "Döngüde “dön” bir kez yazılmıştır. Uzun listede dört ayrı yerde geçer.",
+   "zor": true
+  },
+  {
+   "s": "İzleme tablosunda soru işareti yerine hangi sayı gelir?\nProgram: x = 3. 3 kez tekrarla: x'i 2 ile çarp.\nBaşlangıç: 3 | 1. tekrar: 6 | 2. tekrar: ? | 3. tekrar: 24",
+   "sec": [
+    "12",
+    "8",
+    "9",
+    "18"
+   ],
+   "a": "6 × 2 = 12; sonraki tekrarda 12 × 2 = 24 olur.",
+   "zor": true,
+   "h": "3*2*2"
+  },
+  {
+   "s": "Kütüphane kuralı: “Kartın varsa **veya** öğretmenin yanındaysa kitap alabilirsin.” Kim kitap **alamaz**?",
+   "sec": [
+    "Kartı yok, yalnız gelmiş",
+    "Kartı yok, öğretmeniyle gelmiş",
+    "Kartı var, yalnız gelmiş",
+    "Kartı var, öğretmeniyle gelmiş"
+   ],
+   "a": "“veya” için en az bir koşul yeter. İki koşulun da yanlış olduğu kişi alamaz.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in programı: “Puan 50 olana kadar tekrarla: yıldız çiz.” Program hiç durmuyor. En olası neden nedir?",
+   "sec": [
+    "Döngünün içinde puan hiç artırılmıyor",
+    "Yıldızın çizimi çok kısa sürüyor",
+    "Puan baştan 50 olarak verilmiş",
+    "Döngü yerine karar kullanılmış"
+   ],
+   "a": "Puan hiç değişmezse 50 olmaz ve koşul hiç gerçekleşmez. Buna sonsuz döngü denir.",
+   "zor": true
+  },
+  {
+   "s": "Değişkeni bir kutuya benzetirsek kutunun üzerindeki yazı neye karşılık gelir?",
+   "sec": [
+    "Değişkenin adına",
+    "Değişkenin değerine",
+    "Döngünün sayısına",
+    "Programın sonucuna"
+   ],
+   "a": "Yazı ad, içindeki ise değerdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 can ➡️ 3️⃣"
+   }
+  },
+  {
+   "s": "Hangi ikili doğru eşleşmiştir?",
+   "sec": [
+    "Döngü – “6 kez tekrarla”",
+    "Karar – “puan = 0 yap”",
+    "Değişken – “eğer, değilse”",
+    "Sabit – “oyuncunun canı”"
+   ],
+   "a": "“6 kez tekrarla” yinelemeyi anlatır, yani döngüdür."
+  },
+  {
+   "s": "“ve” ile bağlanan iki koşuldan biri yanlışsa sonuç ne olur?",
+   "sec": [
+    "Yanlış",
+    "Doğru",
+    "Önce doğru, sonra yanlış",
+    "Koşul sayısına eşit"
+   ],
+   "a": "“ve” için iki koşul da doğru olmalıdır."
+  },
+  {
+   "s": "+ , − , × ve ÷ hangi işleç türündendir?",
+   "sec": [
+    "Matematiksel",
+    "Mantıksal",
+    "Karşılaştırma",
+    "Koşullu"
+   ],
+   "a": "Dört işlemin işaretleri matematiksel işleçlerdir."
+  },
+  {
+   "s": "Bir oyunda “puan1”, “x”, “b” ve “toplananAltın” adlı değişkenler var. Altın sayısını tutmak için en açıklayıcı ad hangisidir?",
+   "sec": [
+    "toplananAltın",
+    "puan1",
+    "x",
+    "b"
+   ],
+   "a": "Açık ad, kutuda ne olduğunu okuyana hemen söyler."
+  },
+  {
+   "s": "Trafik ışığı programı en iyi hangi yapıyla anlatılır?",
+   "sec": [
+    "Sürekli yinelenen bir döngüyle",
+    "Hiç değişmeyen bir sabitle",
+    "Yalnız bir kez çalışan listeyle",
+    "Tek bir toplama işlemiyle"
+   ],
+   "a": "Kırmızı, sarı, yeşil sırası ışık açık olduğu sürece yinelenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔴 🟡 🟢 🔁"
+   }
+  },
+  {
+   "s": "pil = 15. “Eğer pil < 20 ise uyarı ver, değilse uyarı verme.” Ne olur?",
+   "sec": [
+    "Uyarı verilir",
+    "Uyarı verilmez",
+    "Pil 20 yapılır",
+    "Pil 5 azalır"
+   ],
+   "a": "15, 20'den küçüktür; koşul doğru olduğu için uyarı verilir."
+  },
+  {
+   "s": "Elif programını şöyle yazdı: “3 kez tekrarla: zıpla, dön.” Karakter toplam kaç **hareket** yapar?",
+   "sec": [
+    "6",
+    "3",
+    "5",
+    "2"
+   ],
+   "a": "Her tekrarda 2 hareket vardır: 3 × 2 = 6.",
+   "h": "3*2"
+  },
+  {
+   "s": "Program: a = 5. b = 2. a'ya b'yi ekle. b'yi a yap. b'yi yaz.\nEkrana ne yazılır?",
+   "sec": [
+    "7",
+    "2",
+    "5",
+    "9"
+   ],
+   "a": "a = 5 + 2 = 7 olur. Sonra b'ye a'nın değeri konur: b = 7.",
+   "zor": true,
+   "h": "5+2"
+  },
+  {
+   "s": "Grafikte bir değişkenin döngüdeki değerleri var. Döngünün içinde hangi adım olabilir?",
+   "sec": [
+    "Değere 4 ekle",
+    "Değeri 4 yap",
+    "Değeri 2 ile çarp",
+    "Değerden 4 çıkar"
+   ],
+   "a": "2 → 6 → 10 → 14: her tekrarda 4 artmıştır. İlk adımda 2 ile çarpılsa 4 olurdu.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Değişkenin değeri",
+    "veri": [
+     [
+      "Başlangıç",
+      2
+     ],
+     [
+      "1. tekrar",
+      6
+     ],
+     [
+      "2. tekrar",
+      10
+     ],
+     [
+      "3. tekrar",
+      14
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki program karşılaştırılıyor. İkisinde de puan 0'dan başlıyor.\nA: 4 kez tekrarla: puana 1 ekle. Sonra puanı yaz.\nB: 4 kez tekrarla: puana 1 ekle, puanı yaz.\nEkranda ne görülür?",
+   "sec": [
+    "A'da 4; B'de 1, 2, 3, 4",
+    "A'da 1, 2, 3, 4; B'de 4",
+    "A'da 4; B'de 4, 4, 4, 4",
+    "A'da 1; B'de 1, 1, 1, 1"
+   ],
+   "a": "A'da yazma döngünün dışında, bir kez yapılır. B'de her tekrarda yazılır.",
+   "zor": true
+  },
+  {
+   "s": "Bir sulama robotunun kuralı: “Eğer toprak kuru **ve** hava güneşli **değil** ise sula.” Hangi durumda sular?",
+   "sec": [
+    "Toprak kuru, hava bulutlu",
+    "Toprak kuru, hava güneşli",
+    "Toprak ıslak, hava bulutlu",
+    "Toprak ıslak, hava güneşli"
+   ],
+   "a": "Toprak kuru olmalı ve hava güneşli olmamalıdır. İkisi birlikte yalnız bu durumda sağlanır.",
+   "zor": true
+  },
+  {
+   "s": "“Eğer” sözcüğünden sonra programa ne yazılır?",
+   "sec": [
+    "Doğru ya da yanlış olabilen bir koşul",
+    "Programın kaç kez yineleneceği",
+    "Değişkenin yalnız adı",
+    "Programın son adımı"
+   ],
+   "a": "Karar yapısı, doğru ya da yanlış çıkabilen bir koşula bakar."
+  },
+  {
+   "s": "Hangi programda **karar** vardır?",
+   "sec": [
+    "Kırmızı ışıksa dur, değilse geç.",
+    "Üç kez el çırp.",
+    "Puanı sıfır yap.",
+    "İleri git, sonra otur."
+   ],
+   "a": "“...ise, değilse” yapısı karar bildirir."
+  },
+  {
+   "s": "Resimdeki olayda hangi bilgi **değişmiştir**?",
+   "sec": [
+    "Yıldız sayısı",
+    "Kutunun adı",
+    "Yıldızın biçimi",
+    "Kutunun rengi"
+   ],
+   "a": "Kutudaki yıldız sayısı 1'den 3'e çıkmıştır; bu sayı değişkendir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦⭐ ➡️ 📦⭐⭐ ➡️ 📦⭐⭐⭐"
+   }
+  },
+  {
+   "s": "sıcaklık = 30 iken hangi koşul **yanlıştır**?",
+   "sec": [
+    "sıcaklık < 30",
+    "sıcaklık > 25",
+    "sıcaklık = 30",
+    "sıcaklık < 35"
+   ],
+   "a": "30, 30'dan küçük değildir; ona eşittir."
+  },
+  {
+   "s": "“**Duvara gelene kadar tekrarla**: bir adım ilerle” döngüsü için hangisi doğrudur?",
+   "sec": [
+    "Kaç adım atılacağı baştan bilinmeyebilir",
+    "Her zaman tam 10 adım atılır",
+    "Duvardan sonra da sürer",
+    "Yalnız bir adım atılır"
+   ],
+   "a": "Koşullu döngü, koşul gerçekleşince durur. Adım sayısı duvarın uzaklığına bağlıdır."
+  },
+  {
+   "s": "Bir yarışta tur sayısı tutuluyor. Her turun sonunda hangi adım çalışmalıdır?",
+   "sec": [
+    "tur değişkenine 1 ekle",
+    "tur değişkenini 1 yap",
+    "tur değişkenini sil",
+    "tur değişkenini 1 azalt"
+   ],
+   "a": "Her tur bitince sayı bir artmalıdır. “1 yap” denirse hep 1'de kalır."
+  },
+  {
+   "s": "can = 5. Her çarpmada can 2 azalıyor. “Eğer can < 2 ise ‘Dikkat’ yaz.” Yazı ilk kez kaçıncı çarpmadan sonra görünür?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "5"
+   ],
+   "a": "1. çarpma: 3. 2. çarpma: 1. 1, 2'den küçüktür; yazı ikinci çarpmadan sonra görünür."
+  },
+  {
+   "s": "Program satırları karışmış. “Toplanan 5 elmanın sayısını yazdırma” için doğru sıra hangisidir?\nI. sayıyı yaz\nII. sayı = 0\nIII. 5 kez tekrarla: elma al, sayıya 1 ekle",
+   "sec": [
+    "II, III, I",
+    "I, II, III",
+    "III, II, I",
+    "II, I, III"
+   ],
+   "a": "Önce sayaç sıfırlanır, sonra döngüde artırılır, en son yazılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎🍎🍎🍎🍎 ➡️ 🧺"
+   }
+  },
+  {
+   "s": "Program: toplam = 0. 5 kez tekrarla: zar at; eğer sayı çift ise toplama sayıyı ekle.\nZarda sırayla 3, 4, 6, 1, 2 geldi. toplam kaçtır?",
+   "sec": [
+    "12",
+    "16",
+    "10",
+    "3"
+   ],
+   "a": "Çift olanlar 4, 6 ve 2: 4 + 6 + 2 = 12. Tek sayılar eklenmez.",
+   "zor": true,
+   "h": "4+6+2"
+  },
+  {
+   "s": "Baran oyununda şu kuralı istiyor: “Anahtar varsa **ve** can 0'dan büyükse kapı açılsın.” Yanlışlıkla “ve” yerine “veya” yazdı. Hangi durumda **istenmeyen** bir açılma olur?",
+   "sec": [
+    "Anahtar yok, can 3",
+    "Anahtar var, can 3",
+    "Anahtar yok, can 0",
+    "Kapı hiçbir zaman açılmaz"
+   ],
+   "a": "“veya” ile tek koşul yeter: can 3 olduğu için anahtarsız açılır. Anahtar ve can varken açılması zaten istenendir.",
+   "zor": true
+  },
+  {
+   "s": "Otoparkta boşYer = 2. Kural: “Araç gelince, eğer boşYer > 0 ise içeri al ve boşYer'i 1 azalt; değilse ‘Dolu’ yaz.” Arka arkaya 4 araç geliyor, hiçbiri çıkmıyor. “Dolu” kaç kez yazılır?",
+   "sec": [
+    "2",
+    "4",
+    "1",
+    "0"
+   ],
+   "a": "İlk iki araç girer, boşYer 0 olur. Sonraki iki araç için “Dolu” yazılır: 4 − 2 = 2.",
+   "zor": true,
+   "h": "4-2"
+  },
+  {
+   "s": "Azra 1'den 5'e kadar sayıları toplatmak istiyor. Program: toplam = 0. sayı = 1. 5 kez tekrarla: toplama sayıyı ekle, ? . toplamı yaz.\n“?” yerine ne gelmelidir?",
+   "sec": [
+    "sayıya 1 ekle",
+    "sayıyı 1 yap",
+    "toplamı 0 yap",
+    "toplama 5 ekle"
+   ],
+   "a": "sayı her tekrarda 1 artarsa 1, 2, 3, 4, 5 eklenir ve toplam 15 olur. “1 yap” denirse hep 1 eklenir.",
+   "zor": true
+  }
+ ]
+}

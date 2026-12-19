@@ -1,0 +1,911 @@
+{
+ "id": "5bil-03",
+ "ad": "Bilgisayarın Parçaları: Donanım ve Yazılım",
+ "simge": "🖥️",
+ "ozet": "Donanım ile yazılımı ayırt et; girişten çıkışa bilginin bilgisayardaki yolunu izle.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Klavyede A tuşuna basıyorsun, ekranda A harfi beliriyor. Göz açıp kapayana kadar olan bu işte bir ekip çalışır. Biri haberi alır, biri işler, biri saklar, biri de gösterir. Şimdi ekibi tanıyalım."
+  },
+  {
+   "t": "baslik",
+   "m": "Donanım ve yazılım"
+  },
+  {
+   "t": "p",
+   "m": "Bilgisayarın elle dokunulabilen parçalarına **donanım** denir: ekran, klavye, işlemci gibi. Donanıma ne yapacağını söyleyen programlara ise **yazılım** denir: oyun, çizim programı, internet tarayıcısı gibi. Yazılım olmadan donanım ne yapacağını bilmez, donanım olmadan yazılım çalışacak yer bulamaz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Donanım",
+    "b": "Yazılım",
+    "ayriA": [
+     "elle dokunulur",
+     "fare, ekran"
+    ],
+    "ayriB": [
+     "elle dokunulmaz",
+     "oyun, program"
+    ],
+    "ortak": [
+     "birlikte çalışır"
+    ]
+   },
+   "alt": "Donanım ve yazılımın farkları ile ortak yönü"
+  },
+  {
+   "t": "baslik",
+   "m": "Giriş ve çıkış birimleri"
+  },
+  {
+   "t": "p",
+   "m": "**Giriş birimi** bilgisayara bilgi gönderir. **Çıkış birimi** sonucu bize ulaştırır. Yönü bilgisayara göre düşün: bilgi içeri mi giriyor, dışarı mı çıkıyor?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Parçalar",
+    "Ne yapar?"
+   ],
+   "sat": [
+    [
+     "Giriş",
+     "Klavye, fare, mikrofon, kamera, tarayıcı cihaz",
+     "Yazı, hareket, ses ve görüntü gönderir"
+    ],
+    [
+     "Çıkış",
+     "Ekran, hoparlör, yazıcı, kulaklık",
+     "Görüntü, ses ve baskı verir"
+    ],
+    [
+     "İkisi birden",
+     "Dokunmatik ekran",
+     "Hem gösterir hem dokunuşu algılar"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kasanın içindeki ekip"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**İşlemci:** Komutları yürüten, hesapları yapan parçadır.",
+    "**RAM (geçici bellek):** O an kullanılan bilgileri tutar. Elektrik kesilince içindekiler gider.",
+    "**Disk (kalıcı depolama):** Dosya ve programları saklar. Bilgisayar kapansa da silinmez.",
+    "**Anakart:** Parçaları birbirine bağlayan karttır."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Giriş: klavyeden yazılır",
+     "İşlem: işlemci çalışır, RAM tutar",
+     "Çıkış: ekranda görünür",
+     "Kaydedersen: diske yazılır"
+    ]
+   },
+   "alt": "Bir harfin klavyeden ekrana ve diske yolculuğu"
+  },
+  {
+   "t": "p",
+   "m": "**İşletim sistemi**, donanım ile programlar arasında köprü kuran temel yazılımdır. Bilgisayar açılınca o da açılır; programları başlatır, dosyaları düzenler, parçaları yönetir. Oyun ve çizim programı gibi belli bir iş için kullanılanlara **uygulama yazılımı** denir."
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem bir hikâye yazıyor. Sözcükler yazarken **RAM**'de durur. “Kaydet” deyince **diske** yazılır. Kaydetmeden elektrik kesilirse son yazdıkları gidebilir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Karıştırırsan sor: “Buna dokunabilir miyim?” Evet ise donanım. Sonra bir soru daha: “Bilgi bilgisayara mı giriyor, bana mı geliyor?”"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kartondan bilgisayar",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir karton kutunun ön yüzüne ekran çiz. Yanına kâğıttan klavye, fare ve hoparlör yap. Kutunun içine üç küçük kart koy: **işlemci**, **RAM**, **disk**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Klavye kartı",
+       "İşlemci ve RAM kartı",
+       "Ekran kartonu"
+      ]
+     },
+     "alt": "Modelde bilginin izlediği temel yol: giriş, işlem, çıkış"
+    },
+    {
+     "t": "p",
+     "m": "Küçük bir kâğıda “A” yaz. Bu senin bilgin olsun. Kâğıdı elinle klavyeden kutuya, oradan ekrana götür. “Kaydet” diyorsan bir kopyasını disk kartının altına koy."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi “Elektrik kesildi!” de. RAM kartının üstündeki kâğıtları kaldır, disk kartındakilere dokunma. İkisinin farkını artık **elinle** gördün."
+    }
+   ],
+   "soru": {
+    "s": "Modelde “elektrik kesildi” denince hangi karttaki kâğıtlar kaldırılır?",
+    "sec": [
+     "RAM",
+     "Disk",
+     "Klavye"
+    ],
+    "a": "RAM geçici bellektir; elektrik kesilince içindekiler gider."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Lokantanın mutfağı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra'nın dayısının lokantasına gidelim. Garson siparişi alır ve mutfağa iletir. Aşçı yemeği pişirir. Malzemelerin o an kullanılanları tezgâhta, geri kalanı kilerde durur. Yemek hazır olunca masaya çıkar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Lokanta",
+      "Bilgisayar"
+     ],
+     "sat": [
+      [
+       "Siparişin mutfağa gelmesi",
+       "Giriş"
+      ],
+      [
+       "Aşçı",
+       "İşlemci"
+      ],
+      [
+       "Tezgâh",
+       "RAM"
+      ],
+      [
+       "Kiler",
+       "Disk"
+      ],
+      [
+       "Masaya gelen yemek",
+       "Çıkış"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Akşam olunca tezgâh silinip boşaltılır, ama kiler dolu kalır. RAM ile disk de böyledir. Peki lokantayı kim yönetir? Herkese işini dağıtan müdür, yani **işletim sistemi**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Tezgâh küçükse aşçı sürekli kilere gidip gelir, işler yavaşlar. RAM az olunca bilgisayar da böyle yavaşlayabilir."
+    }
+   ],
+   "soru": {
+    "s": "Lokanta benzetmesinde kiler neyi anlatır?",
+    "sec": [
+     "Diski",
+     "RAM'i",
+     "İşlemciyi"
+    ],
+    "a": "Lokanta kapanınca da malzeme kilerde durur; disk de bilgiyi kalıcı saklar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Bozulanı bul: Teknisyen yolu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Teknisyen parçaları adıyla değil, **belirtisiyle** tanır. “Ne çalışmıyor?” diye sorar ve o işi yapan parçaya gider. Sen de dene."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Belirti",
+      "Çalışan ne?",
+      "Şüpheli"
+     ],
+     "sat": [
+      [
+       "Yazıyorum, ekranda harf çıkmıyor; fare çalışıyor",
+       "Ekran, fare",
+       "Klavye"
+      ],
+      [
+       "Video oynuyor, ses yok",
+       "Ekran",
+       "Hoparlör ya da ses ayarı"
+      ],
+      [
+       "Yalnız çizim programı açılmıyor",
+       "Öteki programlar",
+       "O yazılım"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "İkinci sütun önemlidir. **Çalışanları eleyince** geriye az şüpheli kalır. Üçüncü satırda sorun donanımda değil, yazılımdadır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kasayı açma, kabloları sökme. Dedektiflik düşünerek yapılır; onarım yetişkinin işidir."
+    }
+   ],
+   "soru": {
+    "s": "Fare ve ekran çalışıyor ama yazılan harfler görünmüyor. İlk şüpheli hangisidir?",
+    "sec": [
+     "Klavye",
+     "Yazıcı",
+     "Hoparlör"
+    ],
+    "a": "Harfleri bilgisayara klavye gönderir; ekranın çalıştığını biliyoruz."
+   }
+  }
+ ],
+ "derin": [
+  "Bilgisayar neden iki çeşit bellek kullanır? Çünkü **RAM çok hızlıdır** ama elektrik kesilince unutur. Disk ise daha yavaştır ama unutmaz. Çalışırken hızlı olan, saklarken kalıcı olan kullanılır. Sen de problemi müsvedde kâğıdında çözer, sonucu deftere yazarsın.",
+  "İşlemci çok akıllı mıdır? Aslında yalnız basit işler yapar: toplar, karşılaştırır, bir bilgiyi bir yerden alıp başka yere koyar. Gücü **hızından** gelir. Saniyede milyarlarca küçük adım atabilir. Bu küçük adımlar birleşince oyun, film ve harita ortaya çıkar.",
+  "İşletim sistemi olmasaydı her programcı, her çeşit yazıcı ve fare için ayrı komut yazmak zorunda kalırdı. İşletim sistemi araya girer: program ona “bunu yazdır” der, o da yazıcıyla konuşur. Köprü benzetmesi bu yüzden yerindedir.",
+  "Telefon da bir bilgisayardır. İçinde işlemci, RAM ve depolama vardır; işletim sistemi ve uygulamalar çalışır. Akıllı saat, tablet ve oyun konsolu da aynı düzeni izler: **giriş, işlem, çıkış**. Bu üçlüyü anlayan, karşılaştığı yeni cihazı da kolayca çözer."
+ ],
+ "ornekler": [
+  {
+   "soru": "Şunları donanım ve yazılım olarak ayır: fare, oyun, yazıcı, işletim sistemi.",
+   "adimlar": [
+    "Soruyu sor: Dokunabilir miyim?",
+    "Fare ve yazıcıya dokunulur.",
+    "Oyun ve işletim sistemi birer programdır."
+   ],
+   "sonuc": "Donanım: fare, yazıcı. Yazılım: oyun, işletim sistemi."
+  },
+  {
+   "soru": "Görüntülü konuşmada hangi giriş ve çıkış birimlerini kullanırsın?",
+   "adimlar": [
+    "Görüntün ve sesin bilgisayara girer: kamera, mikrofon.",
+    "Karşıdakinin görüntüsü ve sesi sana çıkar: ekran, hoparlör."
+   ],
+   "sonuc": "Giriş: kamera ve mikrofon. Çıkış: ekran ve hoparlör."
+  },
+  {
+   "soru": "Umut 20 dakika yazı yazdı. 15. dakikada kaydetti, 20. dakikada elektrik kesildi. Otomatik kayıt yoksa ne kadar yazısı kaybolur?",
+   "adimlar": [
+    "Kaydedilen bölüm diskte durur: ilk 15 dakika.",
+    "Sonraki bölüm yalnız RAM'deydi: 20 − 15 = 5 dakika.",
+    "Elektrik kesilince RAM boşalır."
+   ],
+   "sonuc": "Son 5 dakikada yazdıkları kaybolur."
+  },
+  {
+   "soru": "Nehir'in bilgisayarında müzik programı ses çıkarmıyor, ama oyunlarda ses var. Sorun hoparlörde mi?",
+   "adimlar": [
+    "Oyunda ses geldiğine göre hoparlör çalışıyor.",
+    "Öteki yazılımlarda sorun yok.",
+    "Sorun yalnız müzik programında görülüyor."
+   ],
+   "sonuc": "Hayır. Sorun büyük olasılıkla müzik programında ya da onun ses ayarındadır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Bilgisayar kasası işlemcidir.”",
+   "dogru": "Kasa bir kutudur. İşlemci, kasanın içindeki küçük bir parçadır. Yanında RAM, disk ve anakart da vardır."
+  },
+  {
+   "yanlis": "“RAM dosyalarımı saklar.”",
+   "dogru": "RAM yalnız o an kullanılanları geçici tutar. Dosyalar diskte saklanır; bunun için kaydetmek gerekir."
+  },
+  {
+   "yanlis": "“Mikrofon ses verir, öyleyse çıkış birimidir.”",
+   "dogru": "Mikrofon senin sesini bilgisayara gönderir; giriş birimidir. Sesi sana ulaştıran hoparlör ve kulaklıktır."
+  },
+  {
+   "yanlis": "“İşletim sistemi bir donanımdır.”",
+   "dogru": "İşletim sistemine dokunamazsın; o, donanımı ve programları yöneten temel yazılımdır."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Kutudan Bilgisayar",
+  "sure": "30 dakika",
+  "malzeme": [
+   "Boş karton kutu",
+   "Kâğıt ve boya kalemleri",
+   "Kör uçlu makas",
+   "Bant ya da yapıştırıcı"
+  ],
+  "adimlar": [
+   "Kutunun önüne ekran çiz. Kâğıttan klavye, fare ve hoparlör yap.",
+   "Üç karta “işlemci”, “RAM” ve “disk” yazıp kutunun içine yapıştır.",
+   "Kâğıttan oklar kes: giriş okları bir renk, çıkış okları başka renk olsun. Doğru yönde yapıştır.",
+   "Küçük bir kâğıda bir sözcük yaz ve klavyeden ekrana götürerek yolunu anlat.",
+   "Ailenden birine “elektrik kesildi” oyununu oynat: RAM'dekiler gider, disktekiler kalır."
+  ],
+  "bak": [
+   "Oklarım doğru yönü gösteriyor mu?",
+   "RAM ile diskin farkını bir cümleyle anlatabiliyor muyum?",
+   "Dokunmatik ekran yapsaydım okları nasıl çizerdim?"
+  ],
+  "dikkat": "Gerçek bilgisayarın kasasını açma. Makası bir yetişkin yanındayken kullan; kalın kartonu yetişkin kessin."
+ },
+ "sorular": [
+  {
+   "s": "Bilgisayarın elle dokunulabilen parçalarına ne denir?",
+   "sec": [
+    "Donanım",
+    "Yazılım",
+    "Dosya",
+    "Program"
+   ],
+   "a": "Ekran, klavye, fare gibi dokunulan parçalar donanımdır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi yazılımdır?",
+   "sec": [
+    "Çizim programı",
+    "Yazıcı",
+    "Hoparlör",
+    "Klavye"
+   ],
+   "a": "Programlara dokunulmaz; donanıma ne yapacağını söylerler."
+  },
+  {
+   "s": "Resimdeki parça hangi gruptadır?",
+   "sec": [
+    "Giriş birimi",
+    "Çıkış birimi",
+    "Depolama birimi",
+    "Uygulama yazılımı"
+   ],
+   "a": "Fare, elimizin hareketini ve tıklamayı bilgisayara gönderir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖱️"
+   }
+  },
+  {
+   "s": "Hesapları yapan ve komutları yürüten parça hangisidir?",
+   "sec": [
+    "İşlemci",
+    "Hoparlör",
+    "Ekran",
+    "Disk"
+   ],
+   "a": "İşlemci, bilgisayarın işlem yapan parçasıdır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi çıkış birimidir?",
+   "sec": [
+    "Yazıcı",
+    "Mikrofon",
+    "Klavye",
+    "Kamera"
+   ],
+   "a": "Yazıcı, bilgisayardaki bilgiyi kâğıda çıkarır; diğerleri bilgi gönderir."
+  },
+  {
+   "s": "Dokunmatik ekran neden hem giriş hem çıkış birimidir?",
+   "sec": [
+    "Hem gösterir hem dokunuşu algılar",
+    "Hem büyük hem küçük olabilir",
+    "Hem evde hem okulda kullanılır",
+    "Hem işler hem kalıcı saklar"
+   ],
+   "a": "Görüntü vermesi çıkış, dokunuşu algılaması giriştir."
+  },
+  {
+   "s": "Elektrik kesilince içindeki bilgiler giden parça hangisidir?",
+   "sec": [
+    "RAM",
+    "Disk",
+    "USB bellek",
+    "Hafıza kartı"
+   ],
+   "a": "RAM geçici bellektir, bilgiyi tutmak için sürekli elektrik gerekir. Diğerleri kalıcı saklar."
+  },
+  {
+   "s": "İşletim sisteminin görevi hangisidir?",
+   "sec": [
+    "Donanımla programlar arasında köprü kurmak",
+    "Elektrik kesilince bilgisayara güç vermek",
+    "Kâğıttaki resmi bilgisayara aktarmak",
+    "Parçaları tozdan ve nemden korumak"
+   ],
+   "a": "İşletim sistemi parçaları ve programları yöneten temel yazılımdır."
+  },
+  {
+   "s": "Baran yazı yazıyor. Klavyeden basılan harfler ekranda görünüyor, ancak “yazdır” dediğinde kâğıda hiçbir şey çıkmıyor. Yazıcının ışığı da yanmıyor. İlk bakılması gereken hangisidir?",
+   "sec": [
+    "Yazıcının açık ve bağlı olması",
+    "Klavyenin tuşlarının temiz olması",
+    "Farenin hızlı hareket etmesi",
+    "Hoparlörün sesinin açık olması"
+   ],
+   "a": "Klavye ve ekran çalışıyor. Işığı yanmayan yazıcının açık ve bağlı olup olmadığına bakılır.",
+   "zor": true
+  },
+  {
+   "s": "I. Mikrofon – çıkış\nII. Kulaklık – çıkış\nIII. Kamera – giriş\nHangi eşleştirmeler doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız III"
+   ],
+   "a": "Mikrofon sesi bilgisayara gönderdiği için giriş birimidir. Kulaklık ve kamera doğru eşleşmiş.",
+   "zor": true
+  },
+  {
+   "s": "Ece 40 dakikadır resim yapıyor. 25. dakikada kaydetti. 40. dakikada elektrik kesildi. Otomatik kayıt olmadığına göre kaç dakikalık çalışması kaybolur?",
+   "sec": [
+    "15 dakika",
+    "25 dakika",
+    "40 dakika",
+    "65 dakika"
+   ],
+   "a": "Kaydedilen ilk 25 dakika diskte durur. 40 − 25 = 15 dakikalık bölüm yalnız RAM'deydi.",
+   "zor": true,
+   "h": "40-25"
+  },
+  {
+   "s": "Akışta “?” yerine hangi iş gelir?",
+   "sec": [
+    "İşlemcinin toplamayı yapması",
+    "Yazıcının kâğıt alması",
+    "Hoparlörün ses çıkarması",
+    "Kameranın görüntü çekmesi"
+   ],
+   "a": "Giriş ile çıkış arasında işlem vardır; sayıları işlemci toplar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Klavyeden 3 + 4 yazılır",
+     "?",
+     "Ekranda 7 görünür"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi donanımdır?",
+   "sec": [
+    "Anakart",
+    "Oyun",
+    "Müzik programı",
+    "İşletim sistemi"
+   ],
+   "a": "Anakart dokunulabilen bir karttır, öteki parçaları birbirine bağlar."
+  },
+  {
+   "s": "Sesini bilgisayara kaydetmek için hangi birim gerekir?",
+   "sec": [
+    "Mikrofon",
+    "Hoparlör",
+    "Yazıcı",
+    "Ekran"
+   ],
+   "a": "Mikrofon sesi alır ve bilgisayara gönderir."
+  },
+  {
+   "s": "Dosyalar, bilgisayar kapalıyken de nerede saklanır?",
+   "sec": [
+    "Diskte",
+    "RAM'de",
+    "İşlemcide",
+    "Ekranda"
+   ],
+   "a": "Disk kalıcı depolamadır."
+  },
+  {
+   "s": "Bilgisayar açıldığında hangi yazılım çalışır ve ötekileri yönetir?",
+   "sec": [
+    "İşletim sistemi",
+    "Çizim programı",
+    "Oyun",
+    "Hesap makinesi"
+   ],
+   "a": "İşletim sistemi programları başlatır ve parçaları yönetir."
+  },
+  {
+   "s": "Resimdeki parçaların ortak özelliği nedir?",
+   "sec": [
+    "Bilgiyi bilgisayardan bize ulaştırmaları",
+    "Bilgiyi bilgisayara göndermeleri",
+    "Bilgiyi kalıcı olarak saklamaları",
+    "Birer yazılım olmaları"
+   ],
+   "a": "Yazıcı ve hoparlör çıkış birimidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖨️ 🔊"
+   }
+  },
+  {
+   "s": "Donanım ve yazılım için hangisi doğrudur?",
+   "sec": [
+    "Birlikte çalışırlar",
+    "Yazılıma elle dokunulur",
+    "Donanım bir programdır",
+    "Biri varsa öteki gerekmez"
+   ],
+   "a": "Donanım yazılımsız ne yapacağını bilmez; yazılım da donanımsız çalışamaz."
+  },
+  {
+   "s": "Klavyeden basılan bir harfin temel yolu hangisidir?",
+   "sec": [
+    "Giriş → işlem → çıkış",
+    "Çıkış → işlem → giriş",
+    "İşlem → giriş → çıkış",
+    "Giriş → çıkış → işlem"
+   ],
+   "a": "Harf klavyeden girer, işlenir, ekranda çıkar."
+  },
+  {
+   "s": "Mutfak benzetmesinde tezgâh RAM'e benzetilir. Bunun nedeni hangisidir?",
+   "sec": [
+    "O an kullanılanları geçici tutması",
+    "Yemekleri pişirmesi",
+    "Her şeyi yıllarca saklaması",
+    "Siparişi masaya götürmesi"
+   ],
+   "a": "Tezgâhta o an gereken malzeme durur, iş bitince boşalır."
+  },
+  {
+   "s": "Görüntülü derste öğretmen Can'ı görüyor ama duyamıyor. Can ise öğretmeni hem görüyor hem duyuyor. Can'ın hangi birimine bakılmalıdır?",
+   "sec": [
+    "Mikrofonuna",
+    "Kamerasına",
+    "Hoparlörüne",
+    "Ekranına"
+   ],
+   "a": "Can'ın sesi gitmiyor; sesi gönderen mikrofondur. Görüntü gittiği için kamera, duyduğu için hoparlör çalışıyor.",
+   "zor": true
+  },
+  {
+   "s": "Boşlukları sırasıyla hangisi tamamlar?\nKlavye: yazı gönderir.\nKamera: ... gönderir.\nHoparlör: ses ... .",
+   "sec": [
+    "görüntü – verir",
+    "ses – alır",
+    "yazı – saklar",
+    "görüntü – siler"
+   ],
+   "a": "Kamera giriş birimidir ve görüntü gönderir; hoparlör çıkış birimidir ve ses verir.",
+   "zor": true
+  },
+  {
+   "s": "Mert'in bilgisayarında aynı anda 12 program açıktı ve bilgisayar yavaşladı. Programların çoğunu kapatınca hızlandı. Bunun en olası açıklaması nedir?",
+   "sec": [
+    "RAM'de yer açılmıştır",
+    "Ekran büyümüştür",
+    "Klavye değişmiştir",
+    "Disk boşalmıştır"
+   ],
+   "a": "Açık programlar RAM'de yer tutar; kapanınca bu yer boşalır. Kapatmak programı diskten silmez.",
+   "zor": true
+  },
+  {
+   "s": "Yeni alınan bir cihaz, parmakla çizilen şekli algılıyor, çizgiyi ekranında gösteriyor ve resmi kapanınca da unutmuyor. Bu cihazda hangisi **kesin olarak** vardır?",
+   "sec": [
+    "Kalıcı depolama",
+    "Kablolu fare",
+    "Yazıcı",
+    "Kulaklık"
+   ],
+   "a": "Kapanınca unutmaması kalıcı depolama olduğunu gösterir. Fare, yazıcı ve kulaklık gerekmez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi uygulama yazılımıdır?",
+   "sec": [
+    "Müzik çalma programı",
+    "İşletim sistemi",
+    "Hoparlör",
+    "İşlemci"
+   ],
+   "a": "Uygulama yazılımı belli bir iş için kullanılır. İşletim sistemi temel yazılımdır, ötekiler donanımdır."
+  },
+  {
+   "s": "Fare, klavye, mikrofon ve yazıcıdan hangisi ötekilerle aynı grupta **değildir**?",
+   "sec": [
+    "Yazıcı",
+    "Klavye",
+    "Fare",
+    "Mikrofon"
+   ],
+   "a": "Yazıcı çıkış birimidir; diğerleri giriş birimidir."
+  },
+  {
+   "s": "Kâğıttaki bir resmi bilgisayara aktarmak için hangisi kullanılır?",
+   "sec": [
+    "Tarayıcı cihaz",
+    "Hoparlör",
+    "Yazıcı",
+    "Kulaklık"
+   ],
+   "a": "Tarayıcı cihaz kâğıttaki görüntüyü bilgisayara gönderen giriş birimidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ ➡️ ❓ ➡️ 💻"
+   }
+  },
+  {
+   "s": "Anakartın görevi hangisidir?",
+   "sec": [
+    "Parçaları birbirine bağlamak",
+    "Sesi yükseltmek",
+    "Dosyaları kalıcı saklamak",
+    "Kâğıda baskı almak"
+   ],
+   "a": "İşlemci, RAM ve öteki parçalar anakart üzerinden haberleşir."
+  },
+  {
+   "s": "Bir bilgisayara yeni bir oyun yüklendi. Bu işlem sonucunda ne değişti?",
+   "sec": [
+    "Yazılım eklendi",
+    "Donanım eklendi",
+    "Ekran büyüdü",
+    "İşlemci değişti"
+   ],
+   "a": "Oyun bir programdır; bilgisayara yazılım eklenmiştir."
+  },
+  {
+   "s": "“İşlemci bir insan gibi düşünür ve ne yapacağına kendisi karar verir.” sözü neden yanlıştır?",
+   "sec": [
+    "İşlemci verilen komutları yürütür",
+    "İşlemci yalnız ses çıkarır",
+    "İşlemci bir yazılımdır",
+    "İşlemci kasanın adıdır"
+   ],
+   "a": "İşlemci kendiliğinden düşünmez; programdaki komutları çok hızlı yürütür."
+  },
+  {
+   "s": "Kaydet düğmesine basınca bilgi nereden nereye yazılır?",
+   "sec": [
+    "RAM'den diske",
+    "Diskten klavyeye",
+    "Ekrandan hoparlöre",
+    "Yazıcıdan RAM'e"
+   ],
+   "a": "Çalışırken RAM'de duran bilgi, kaydedince diske yazılır."
+  },
+  {
+   "s": "Akıllı telefon için hangisi **söylenemez**?",
+   "sec": [
+    "İçinde yazılım bulunmaz",
+    "İçinde işlemci vardır",
+    "Dokunmatik ekranı vardır",
+    "İşletim sistemiyle çalışır"
+   ],
+   "a": "Telefon da bir bilgisayardır; uygulamaları ve işletim sistemi yazılımdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱"
+   }
+  },
+  {
+   "s": "Venn şemasında ortak alana hangi parça yazılmalıdır?",
+   "sec": [
+    "Dokunmatik ekran",
+    "Yazıcı",
+    "Klavye",
+    "İşlemci"
+   ],
+   "a": "Dokunmatik ekran hem bilgi gönderir hem gösterir. Yazıcı yalnız çıkışa, klavye yalnız girişe aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Giriş",
+    "b": "Çıkış",
+    "ayriA": [
+     "fare"
+    ],
+    "ayriB": [
+     "hoparlör"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki belirti ve neden eşleştirmelerinden hangisi **yanlıştır**?",
+   "sec": [
+    "Yalnız bir oyun açılmıyor – ekran bozuk",
+    "Harfler yazılmıyor, fare çalışıyor – klavye bozuk",
+    "Hiçbir programda ses yok – hoparlör bozuk",
+    "İmleç kıpırdamıyor, klavye çalışıyor – fare bozuk"
+   ],
+   "a": "Ekran bozuk olsaydı öteki programlar da görünmezdi. Sorun o oyunun yazılımındadır.",
+   "zor": true
+  },
+  {
+   "s": "Bir bilgisayarda disk bozuldu; RAM, işlemci ve ekran sağlam. En çok hangisi için endişelenilir?",
+   "sec": [
+    "Kayıtlı dosyalar",
+    "Ekranın parlaklığı",
+    "Farenin kablosu",
+    "Klavyenin tuşları"
+   ],
+   "a": "Dosyalar diskte durur. Bu yüzden önemli dosyaların bir kopyasını başka yerde tutmak iyidir.",
+   "zor": true
+  },
+  {
+   "s": "RAM'inde toplam 10 birim yer olan bir bilgisayarda grafikteki dört program açık. 3 birim isteyen beşinci bir program için yalnız bir program kapatılacak. Hangisini kapatmak **yetmez**?",
+   "sec": [
+    "Müzik",
+    "Oyun",
+    "Çizim",
+    "Yazı"
+   ],
+   "a": "Dolu yer 4 + 2 + 2 + 1 = 9, boş yer 1 birimdir. Müzik kapanınca boş yer 2 olur, 3 birime yetmez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "RAM'de tuttuğu yer (birim)",
+    "veri": [
+     [
+      "Oyun",
+      4
+     ],
+     [
+      "Çizim",
+      2
+     ],
+     [
+      "Yazı",
+      2
+     ],
+     [
+      "Müzik",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangisinde yalnız giriş birimleri vardır?",
+   "sec": [
+    "Klavye, fare, kamera",
+    "Ekran, yazıcı, hoparlör",
+    "Klavye, yazıcı, fare",
+    "Mikrofon, hoparlör, kamera"
+   ],
+   "a": "Klavye, fare ve kamera bilgisayara bilgi gönderir."
+  },
+  {
+   "s": "RAM için hangisi doğrudur?",
+   "sec": [
+    "Geçici bellektir",
+    "Çıkış birimidir",
+    "Bir programdır",
+    "Dosyaları yıllarca saklar"
+   ],
+   "a": "RAM o an kullanılan bilgileri geçici olarak tutar."
+  },
+  {
+   "s": "Aşağıdakilerden hangisine elle **dokunulamaz**?",
+   "sec": [
+    "İşletim sistemi",
+    "İşlemci",
+    "Kamera",
+    "Disk"
+   ],
+   "a": "İşletim sistemi yazılımdır. Diğerleri donanımdır."
+  },
+  {
+   "s": "Bilgisayardaki bir resmi kâğıtta görmek için ne kullanılır?",
+   "sec": [
+    "Yazıcı",
+    "Mikrofon",
+    "Fare",
+    "RAM"
+   ],
+   "a": "Yazıcı, bilgisayardaki resmi kâğıda aktarır."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisinde donanım ve yazılım **birlikte** geçer?",
+   "sec": [
+    "Fareyle çizim programını açtım",
+    "Klavyemi kuru bezle sildim",
+    "Oyunu ve müzik programını güncelledim",
+    "Yazıcıyı ekranın yanına koydum"
+   ],
+   "a": "Fare donanım, çizim programı yazılımdır. Diğer cümlelerde yalnız biri var."
+  },
+  {
+   "s": "Resimdeki durumda sesi bilgisayardan kulağa ulaştıran hangi tür birimdir?",
+   "sec": [
+    "Çıkış birimi",
+    "Giriş birimi",
+    "Depolama birimi",
+    "İşlem birimi"
+   ],
+   "a": "Kulaklık sesi bilgisayardan alır, bize ulaştırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💻 ➡️ 🎧 ➡️ 👂"
+   }
+  },
+  {
+   "s": "Disk ile RAM arasındaki temel fark nedir?",
+   "sec": [
+    "Disk kalıcı, RAM geçici tutar",
+    "Disk yazılım, RAM donanımdır",
+    "Disk gösterir, RAM ses verir",
+    "Disk giriş, RAM çıkış birimidir"
+   ],
+   "a": "Elektrik kesilince disktekiler kalır, RAM'dekiler gider."
+  },
+  {
+   "s": "Bir programın yazıcı, fare ve ekranla anlaşmasını kolaylaştıran hangisidir?",
+   "sec": [
+    "İşletim sistemi",
+    "Hoparlör",
+    "Bilgisayar kasası",
+    "Müzik programı"
+   ],
+   "a": "Program isteğini işletim sistemine söyler, o da donanımı yönetir."
+  },
+  {
+   "s": "Azra bir akıllı saati inceliyor:\n• Parmağıyla “adımlarım” yazısına dokunuyor.\n• Saat adımları topluyor.\n• Sonuç küçük ekranda görünüyor.\nBu üç olay sırasıyla hangileridir?",
+   "sec": [
+    "Giriş, işlem, çıkış",
+    "İşlem, giriş, çıkış",
+    "Çıkış, işlem, giriş",
+    "Giriş, çıkış, depolama"
+   ],
+   "a": "Dokunmak giriş, toplamak işlem, görünmek çıkıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👆 ⌚ 👟"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kütüphane, görme engelli bir okur için yazıları sesli okuyan bir bilgisayar kuruyor. Okur, tuşlara basarak kitabı seçecek ve kitabı duyacak. En az hangi ikili gerekir?",
+   "sec": [
+    "Klavye ve kulaklık",
+    "Kamera ve yazıcı",
+    "Mikrofon ve ekran",
+    "Ekran ve fare"
+   ],
+   "a": "Seçim için giriş (klavye), duymak için çıkış (kulaklık) birimi gerekir. Ekran görmeye dayanır.",
+   "zor": true
+  },
+  {
+   "s": "I. Ekranda görüntü var, hiçbir programda ses yok.\nII. Aynı ayarlarla kulaklık takılınca ses geliyor.\nBu iki gözlemden hangisi çıkarılır?",
+   "sec": [
+    "Sorun hoparlörde olabilir",
+    "Sorun bütün programlardadır",
+    "Sorun işlemcidedir",
+    "Sorun klavyededir"
+   ],
+   "a": "Kulaklıkta ses geldiğine göre programlar ve işlemci ses üretiyor. Şüpheli, sesi dışarı veren hoparlördür.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci bilgisayarı okula benzetiyor. Ece: “İşletim sistemi müdürdür, işleri düzenler.” Can: “Disk arşivdir, yıllarca saklar.” Nehir: “RAM arşivdir, yıllarca saklar.” Umut: “Klavye dilek kutusudur, istekler oradan girer.” Kimin benzetmesi yanlıştır?",
+   "sec": [
+    "Nehir",
+    "Ece",
+    "Can",
+    "Umut"
+   ],
+   "a": "RAM geçici bellektir. Arşiv gibi uzun süre saklayan disktir.",
+   "zor": true
+  }
+ ]
+}

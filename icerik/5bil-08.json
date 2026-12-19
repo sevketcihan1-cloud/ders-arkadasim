@@ -1,0 +1,875 @@
+{
+ "id": "5bil-08",
+ "ad": "Bilgisayar Ağları Nasıl Çalışır?",
+ "simge": "🌐",
+ "ozet": "Cihazların birbirine nasıl bağlandığını, ağ çeşitlerini ve bir mesajın paketler hâlinde yolculuğunu öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Telefondan gönderdiğin fotoğraf saniyeler içinde başka bir şehirdeki teyzene ulaşır. Bunu sağlayan şey ağlardır. Veri ve kaynak paylaşmak için birbirine bağlanan cihazların oluşturduğu yapıya **bilgisayar ağı** denir. Ağ kurmak için iki cihaz bile yeter."
+  },
+  {
+   "t": "p",
+   "m": "Ağ ne işe yarar? Dosya paylaşırız, mesajlaşırız, sınıftaki bütün bilgisayarlardan **aynı yazıcıyı** kullanırız. Ağa yalnız bilgisayar değil telefon, tablet, televizyon, yazıcı ve oyun konsolu da bağlanabilir."
+  },
+  {
+   "t": "baslik",
+   "m": "Büyüklüğüne göre ağlar"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ağ",
+    "Kapladığı alan",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Yerel ağ (LAN)**",
+     "Ev, okul, iş yeri gibi küçük alan",
+     "Okulun bilgisayar sınıfı"
+    ],
+    [
+     "**Geniş ağ (WAN)**",
+     "Şehirler, ülkeler",
+     "Bir bankanın farklı şehirlerdeki şubelerini bağlayan ağ"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**İnternet**, dünyadaki sayısız ağın birbirine bağlanmasıyla oluşan **ağların ağıdır**. Yani internet tek bir bilgisayar ya da tek bir şirket değildir. Evindeki küçük ağ da internete bağlandığında bu dev yapının bir parçası olur."
+  },
+  {
+   "t": "baslik",
+   "m": "Ağın parçaları"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Ağ kartı**: Cihazın ağa bağlanmasını sağlayan parçadır. Telefon ve dizüstü bilgisayarlarda içeride durur.",
+    "**Modem**: Evi internet hizmeti veren şirketin hattına bağlar; hattaki sinyali cihazların anlayacağı veriye çevirir.",
+    "**Yönlendirici**: Ağlar arasında veriyi doğru yere yollar. Evdeki cihazlara internet bağlantısını dağıtır.",
+    "**Sunucu**: İstenen sayfayı, dosyayı ya da hizmeti veren bilgisayardır.",
+    "**İstemci**: Sunucudan hizmet isteyen cihazdır. Web sayfası açan tabletin bir istemcidir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tablet (istemci) sayfayı ister",
+     "Yönlendirici ve modem isteği iletir",
+     "İnternet üzerinden yol alır",
+     "Sunucu isteği alır, sayfayı gönderir",
+     "Sayfa tablete geri gelir"
+    ]
+   },
+   "alt": "Bir web sayfası açılırken isteğin gidişi ve cevabın dönüşü"
+  },
+  {
+   "t": "baslik",
+   "m": "Nasıl bağlanırız?"
+  },
+  {
+   "t": "p",
+   "m": "**Kablolu bağlantıda** veri, ağ kablosundan geçer. Buna çoğunlukla **ethernet** denir. **Kablosuz bağlantıda** veri havadan, radyo dalgalarıyla taşınır: evde **Wi-Fi**, dışarıda telefon şebekesinin **mobil verisi**. Kablo genellikle daha kararlıdır; kablosuz ise hareket özgürlüğü verir."
+  },
+  {
+   "t": "p",
+   "m": "Veri tek parça hâlinde gitmez. Küçük parçalara, yani **paketlere** bölünür. Her pakette gideceği adres ve sıra bilgisi bulunur. Paketler farklı yollardan gidip karışık sırada varabilir; karşı cihaz onları sıraya koyup birleştirir. Eksik paket varsa yeniden istenir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ ➡️ 1️⃣ 2️⃣ 3️⃣ 4️⃣\n🌐 3️⃣ 1️⃣ 4️⃣ 2️⃣\n1️⃣ 2️⃣ 3️⃣ 4️⃣ ➡️ 🖼️"
+   },
+   "alt": "Fotoğraf dört pakete bölünür, paketler karışık sırada varır, sonra sıraya konup birleştirilir"
+  },
+  {
+   "t": "ornek",
+   "m": "Azra okuldaki bilgisayardan “Yazdır”a basıyor, çıktı koridordaki yazıcıdan çıkıyor. Bilgisayar ve yazıcı aynı okulun içinde bağlı olduğu için bu bir **yerel ağdır**. İnternet o an kesik olsa bile yerel ağ çalışabilir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bağlantı kopunca sırayla bak: Cihazın Wi-Fi'ı açık mı? Modemin ışıkları yanıyor mu? Başka cihaz bağlanabiliyor mu? Böylece sorunun cihazda mı, hatta mı olduğunu daraltırsın."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıttan paketlerle mesaj yolculuğu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kısa bir mesaj yaz: “Akşam yemeğinden sonra parka gidelim.” Kâğıdı dört parçaya böl. Her parçanın köşesine **kime** gideceğini ve **kaçıncı** parça olduğunu yaz: 1/4, 2/4, 3/4, 4/4."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Mesajı yaz",
+       "Dört parçaya böl, numara ver",
+       "Parçaları karıştırıp elden ele yolla",
+       "Alan kişi numaraya göre dizer",
+       "Mesaj okunur"
+      ]
+     },
+     "alt": "Kâğıt mesajın paketlere bölünüp yeniden birleşmesi"
+    },
+    {
+     "t": "p",
+     "m": "Parçaları karışık sırada ailenden birine ver. Numaralara bakarak mesajı kursun. Sonra bir parçayı sakla ve yeniden dene. Alan kişi “3/4 eksik, yeniden gönder” diyebiliyor mu?"
+    },
+    {
+     "t": "ipucu",
+     "m": "Numara yazmadan da dene. Sıra bilgisi olmayınca mesajı kurmanın ne kadar zorlaştığını göreceksin."
+    }
+   ],
+   "soru": {
+    "s": "Alan kişinin elinde 1/4, 4/4 ve 2/4 numaralı parçalar var. Ne yapmalı?",
+    "sec": [
+     "3/4 numaralı parçayı yeniden istemeli",
+     "Mesajın tamamını yok saymalı",
+     "Parçaları geliş sırasıyla okumalı"
+    ],
+    "a": "Dört parçadan üçü gelmiş. Yalnız eksik olan 3/4 yeniden istenirse mesaj tamamlanır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Apartmandaki mektuplar",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran'ın apartmanında komşular birbirine not bırakıyor. Notlar apartmandan hiç çıkmıyor. Bu, **yerel ağa** benzer: küçük bir alan, birkaç daire."
+    },
+    {
+     "t": "p",
+     "m": "Baran başka şehirdeki dedesine mektup yazınca iş değişiyor. Mektup kapıdaki görevliden geçiyor, dağıtım merkezine gidiyor, oradan doğru şehre yollanıyor. Görevli **yönlendiriciye**, şehirleri bağlayan büyük düzen **geniş ağa** benziyor."
+    },
+    {
+     "t": "p",
+     "m": "Baran belediyeye de yazmış: “Kütüphane saatlerini gönderir misiniz?” Belediye cevap yollamış. İsteyen Baran **istemci**, isteneni veren belediye **sunucu** gibi davranmış."
+    },
+    {
+     "t": "p",
+     "m": "Benzetmenin bir sınırı var: Ağda mektup tek zarfta gitmez, numaralı pek çok küçük zarfa bölünür."
+    }
+   ],
+   "soru": {
+    "s": "Baran'ın hikâyesinde belediyenin yaptığı iş, ağdaki hangi parçaya benzer?",
+    "sec": [
+     "Sunucuya",
+     "İstemciye",
+     "Ağ kartına"
+    ],
+    "a": "Belediye, istenen bilgiyi veren taraftır. Ağda istenen hizmeti veren bilgisayara sunucu denir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Bir parça kaybolsa ne olur?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Bir şeyi anlamak için onu **yokmuş gibi** düşün. Her parça için sor: “Bu olmasaydı ne çalışmazdı?”"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Çalışmayan parça",
+      "Ne olur?",
+      "Ne olmaya devam eder?"
+     ],
+     "sat": [
+      [
+       "Bir tabletin ağ kartı",
+       "Yalnız o tablet bağlanamaz",
+       "Öteki cihazlar bağlanır"
+      ],
+      [
+       "Evin modemi",
+       "Evde internet gider",
+       "Telefon mobil veriyle bağlanabilir"
+      ],
+      [
+       "Bir sitenin sunucusu",
+       "O site açılmaz",
+       "Başka siteler açılır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tablo sana bir de arıza bulma yöntemi verir: **Kimde sorun var?** Tek cihazdaysa cihaza, bütün evdeyse modeme ya da hatta, tek sitedeyse o sitenin sunucusuna bakarsın."
+    },
+    {
+     "t": "ipucu",
+     "m": "“Nerede çalışıyor, nerede çalışmıyor?” sorusu, tek başına “Bozuldu!” demekten çok daha fazla bilgi verir."
+    }
+   ],
+   "soru": {
+    "s": "Evde bütün siteler açılıyor, yalnız bir oyun sitesi açılmıyor. Sorun büyük olasılıkla nerededir?",
+    "sec": [
+     "O sitenin sunucusunda",
+     "Evin modeminde",
+     "Tabletin ağ kartında"
+    ],
+    "a": "Başka siteler açıldığına göre modem ve ağ kartı çalışıyor. Sorun o sitenin tarafında olmalı."
+   }
+  }
+ ],
+ "derin": [
+  "Veri neden paketlere bölünür? Büyük bir dosya tek parça gitseydi yolu uzun süre kapatır, küçücük bir hata olduğunda baştan gönderilmesi gerekirdi. Paketler sayesinde aynı hattı çok sayıda kişi paylaşır ve yalnız bozulan ya da kaybolan paket yeniden yollanır.",
+  "İnternetin tek bir merkezi yoktur. Ağlar birbirine pek çok yoldan bağlıdır. Bir yol bozulduğunda yönlendiriciler paketleri çoğu zaman başka yoldan gönderebilir. Bu, bir sokak kapandığında trafiğin yan sokaktan akmasına benzer. Bu yüzden tek bir arıza bütün interneti durdurmaz.",
+  "Kablosuz bağlanıyoruz diye internetin tamamı havadan geliyor sanabiliriz. Oysa Wi-Fi yalnız tabletinle modem arasındaki kısa yoldur. Ülkeler ve kıtalar arasındaki verinin çok büyük bölümü, bir kısmı deniz tabanına döşenmiş **fiber optik kablolardan** ışık olarak geçer.",
+  "Bir bilgisayar hem istemci hem sunucu olabilir. Önemli olan o anda ne yaptığıdır: isteyen taraf istemci, veren taraf sunucudur. Büyük siteler tek sunucuyla yetinmez; aynı işi yapan çok sayıda sunucu kullanır. Böylece biri bozulsa ya da ziyaretçi artsa da site açık kalabilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir evdeki iki tablet, bir yazıcı ve bir televizyon aynı modeme bağlı. Bu ağ yerel mi, geniş ağ mı?",
+   "adimlar": [
+    "Ağın kapladığı alana bakarız: tek bir ev.",
+    "Ev, okul, iş yeri gibi küçük alandaki ağlar yerel ağdır."
+   ],
+   "sonuc": "Yerel ağ (LAN)."
+  },
+  {
+   "soru": "Umut tabletinden hava durumu sayfasını açıyor. İstemci ve sunucu hangisidir?",
+   "adimlar": [
+    "İsteği kim yapıyor? Umut'un tableti.",
+    "Sayfayı kim gönderiyor? Hava durumu sitesinin bilgisayarı.",
+    "İsteyen istemci, veren sunucudur."
+   ],
+   "sonuc": "Tablet istemci, sitenin bilgisayarı sunucudur."
+  },
+  {
+   "soru": "Bir fotoğraf 12 pakete bölündü. Telefona 9 paket ulaştı, 2 paket de hâlâ yolda. Kaç paket kayboldu?",
+   "adimlar": [
+    "Ulaşan ve yolda olanları toplarız: 9 + 2 = 11.",
+    "Toplam paketten çıkarırız: 12 − 11 = 1."
+   ],
+   "sonuc": "1 paket kaybolmuştur; yalnız o paketin yeniden gönderilmesi yeterlidir."
+  },
+  {
+   "soru": "Nehir'in dizüstü bilgisayarı salonda hızlı, en uçtaki odada yavaş. Kablo takınca o odada da hızlı. Sorunun kaynağı ne olabilir?",
+   "adimlar": [
+    "Salonda hızlı olduğuna göre bilgisayar ve internet hattı çalışıyor.",
+    "Uzak odada kabloyla hızlı olduğuna göre modem de çalışıyor.",
+    "Değişen tek şey, Wi-Fi sinyalinin aldığı yol: uzaklık ve duvarlar sinyali zayıflatır."
+   ],
+   "sonuc": "Uzak odaya Wi-Fi sinyali zayıf ulaşıyor. Modeme yaklaşmak ya da kablo kullanmak çözüm olur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Wi-Fi ile internet aynı şeydir.",
+   "dogru": "Wi-Fi, cihazın modeme kablosuz bağlanma yoludur. Wi-Fi bağlıyken dış hat kesikse internete giremezsin."
+  },
+  {
+   "yanlis": "İnternet tek bir dev bilgisayardır.",
+   "dogru": "İnternet, dünyadaki çok sayıda ağın birbirine bağlanmasıyla oluşur; tek bir merkezi yoktur."
+  },
+  {
+   "yanlis": "Gönderdiğim fotoğraf tek parça hâlinde gider.",
+   "dogru": "Veri numaralı küçük paketlere bölünür, varınca sırayla birleştirilir."
+  },
+  {
+   "yanlis": "İnternet kesilince evdeki ağ da yok olur.",
+   "dogru": "Yerel ağ çalışmayı sürdürebilir. Bilgisayar, aynı ağdaki yazıcıdan yine çıktı alabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Veri ve kaynak paylaşmak için birbirine bağlanan cihazların oluşturduğu yapıya ne denir?",
+   "sec": [
+    "Bilgisayar ağı",
+    "İşletim sistemi",
+    "Klasör ağacı",
+    "Dosya uzantısı"
+   ],
+   "a": "Birbirine bağlı cihazlar bilgisayar ağını oluşturur."
+  },
+  {
+   "s": "Bir okulun bilgisayar sınıfındaki ağ hangi türdendir?",
+   "sec": [
+    "Yerel ağ",
+    "Geniş ağ",
+    "Mobil ağ",
+    "Küresel ağ"
+   ],
+   "a": "Okul gibi küçük bir alandaki ağ yerel ağdır (LAN)."
+  },
+  {
+   "s": "Hangisi **kablosuz** bir bağlantı yoludur?",
+   "sec": [
+    "Wi-Fi",
+    "Ethernet kablosu",
+    "Yazıcı kablosu",
+    "Fiber kablo"
+   ],
+   "a": "Wi-Fi veriyi radyo dalgalarıyla havadan taşır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 📶 📡"
+   }
+  },
+  {
+   "s": "“Ağların ağı” sözü neyi anlatır?",
+   "sec": [
+    "İnterneti",
+    "Yazıcıyı",
+    "Modemi",
+    "Yerel ağı"
+   ],
+   "a": "İnternet, dünyadaki pek çok ağın birbirine bağlanmasıyla oluşur."
+  },
+  {
+   "s": "Elif tabletinden bir müzenin sayfasını açıyor. Sayfayı gönderen bilgisayara ne denir?",
+   "sec": [
+    "Sunucu",
+    "İstemci",
+    "Ağ kartı",
+    "Yazıcı"
+   ],
+   "a": "İstenen hizmeti ya da sayfayı veren bilgisayar sunucudur."
+  },
+  {
+   "s": "Hangi iş için cihazların aynı **yerel ağda** bağlı olması yeterlidir, internet gerekmez?",
+   "sec": [
+    "Sınıf yazıcısından çıktı almak",
+    "Başka ülkedeki birine e-posta atmak",
+    "Çevrim içi bir müzeyi gezmek",
+    "Uzaktaki dedeyle görüntülü konuşmak"
+   ],
+   "a": "Yazıcı aynı okulun içindedir. Ötekiler okulun dışındaki ağlara ulaşmayı gerektirir."
+  },
+  {
+   "s": "Kerem'in telefonu parkta, evdeki Wi-Fi'dan uzakta internete giriyor. Büyük olasılıkla neyi kullanıyor?",
+   "sec": [
+    "Mobil veriyi",
+    "Ethernet kablosunu",
+    "Evdeki yazıcıyı",
+    "Okulun yerel ağını"
+   ],
+   "a": "Ev dışında telefon, telefon şebekesinin mobil verisiyle bağlanabilir."
+  },
+  {
+   "s": "Mesaj gönderilirken yaşanan olayların doğru sırası hangisidir?\nI. Alan cihaz paketleri birleştirir.\nII. Mesaj paketlere bölünür.\nIII. Paketler ağda yol alır.",
+   "sec": [
+    "II, III, I",
+    "I, II, III",
+    "III, II, I",
+    "II, I, III"
+   ],
+   "a": "Önce bölünür, sonra yolculuk eder, en son alan cihazda birleştirilir."
+  },
+  {
+   "s": "Aşağıda bir okulun ağ kullanımı görülüyor. Okulda bağlı **bilgisayar olmayan** cihaz sayısı kaçtır?",
+   "sec": [
+    "13",
+    "8",
+    "5",
+    "25"
+   ],
+   "a": "Tablet 8 ve yazıcı 5: 8 + 5 = 13. Bilgisayarlar bu toplama girmez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ağa bağlı cihazlar",
+    "veri": [
+     [
+      "Bilgisayar",
+      12
+     ],
+     [
+      "Tablet",
+      8
+     ],
+     [
+      "Yazıcı",
+      5
+     ]
+    ]
+   },
+   "zor": true,
+   "h": "8+5"
+  },
+  {
+   "s": "Azra'nın evinde telefon, tablet ve televizyon internete giremiyor. Komşunun interneti çalışıyor. Önce nereye bakmak en mantıklıdır?",
+   "sec": [
+    "Evin modemine",
+    "Tabletin ekranına",
+    "Televizyonun kumandasına",
+    "Komşunun bilgisayarına"
+   ],
+   "a": "Sorun evdeki cihazların tümünde. Ortak noktaları modemdir, bu yüzden önce ona bakılır.",
+   "zor": true
+  },
+  {
+   "s": "Baran bir dosyayı 5 pakette gönderdi. Paketler alıcıya 2, 5, 1, 4 sırasıyla geldi. Hangisi doğrudur?",
+   "sec": [
+    "3. paket yeniden istenir, sonra paketler sıralanır",
+    "Dosya 2. paketten başlanarak okunur",
+    "Beş paketin beşi de baştan gönderilir",
+    "Sıra bozulduğu için dosya tümüyle silinir"
+   ],
+   "a": "Karışık sıra sorun değildir, numaralara bakılır. Eksik olan 3. paket yeniden istenir.",
+   "zor": true
+  },
+  {
+   "s": "İki arkadaş konuşuyor.\nUmut: “Wi-Fi simgesi tam dolu ama hiçbir sayfa açılmıyor.”\nNehir: “Demek ki tabletin modeme bağlı, sorun modemden sonrasında olabilir.”\nNehir'in düşüncesi için ne söylenir?",
+   "sec": [
+    "Doğrudur; Wi-Fi bağı internetin çalıştığını kanıtlamaz",
+    "Yanlıştır; Wi-Fi doluysa internet mutlaka çalışır",
+    "Yanlıştır; tabletin modemle hiçbir bağı yoktur",
+    "Doğrudur; çünkü Wi-Fi yalnız kabloyla çalışır"
+   ],
+   "a": "Wi-Fi simgesi cihazla modem arasındaki bağı gösterir. Dış hat kesikse sayfa açılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Cihazın ağa bağlanmasını sağlayan ve çoğu dizüstü bilgisayarda içeride bulunan parça hangisidir?",
+   "sec": [
+    "Ağ kartı",
+    "Ekran",
+    "Hoparlör",
+    "Klavye"
+   ],
+   "a": "Ağ kartı, cihazın kablolu ya da kablosuz ağa bağlanmasını sağlar."
+  },
+  {
+   "s": "Ethernet sözü hangi bağlantıyla birlikte kullanılır?",
+   "sec": [
+    "Kablolu ağ bağlantısıyla",
+    "Telefonun mobil verisiyle",
+    "Uzaktan kumandayla",
+    "Pille çalışan fenerle"
+   ],
+   "a": "Ethernet, ağ kablosuyla yapılan bağlantının yaygın adıdır."
+  },
+  {
+   "s": "Verinin ağda yol alırken bölündüğü küçük parçalara ne denir?",
+   "sec": [
+    "Paket",
+    "Piksel",
+    "Klasör",
+    "Sekme"
+   ],
+   "a": "Veri numaralı paketlere bölünerek gönderilir."
+  },
+  {
+   "s": "Farklı ülkelerdeki ofisleri birbirine bağlayan şirket ağı hangi türdür?",
+   "sec": [
+    "Geniş ağ",
+    "Yerel ağ",
+    "Ev ağı",
+    "Sınıf ağı"
+   ],
+   "a": "Şehirleri ve ülkeleri kapsayan ağ geniş ağdır (WAN).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🌍 🏢"
+   }
+  },
+  {
+   "s": "Modem ile yönlendiricinin görevleri hangisinde doğru eşleşmiştir?",
+   "sec": [
+    "Modem evi dış hatta bağlar, yönlendirici veriyi doğru yere yollar",
+    "Modem sayfaları saklar, yönlendirici kâğıda basar",
+    "Modem ekrana görüntü verir, yönlendirici ses çıkarır",
+    "Modem pili doldurur, yönlendirici dosyaları siler"
+   ],
+   "a": "Modem hattaki sinyali çevirir; yönlendirici veriyi ağlar ve cihazlar arasında yollar. Evde ikisi tek kutuda olabilir."
+  },
+  {
+   "s": "Hangi cümledeki tablet **istemci** görevindedir?",
+   "sec": [
+    "Tablet bir siteden hikâye sayfası istiyor.",
+    "Tablet çantada kapalı duruyor.",
+    "Tablet şarj kablosuyla doluyor.",
+    "Tabletin ekranı bezle siliniyor."
+   ],
+   "a": "Sunucudan sayfa isteyen cihaz istemcidir."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Sunucu",
+    "Yazıcı",
+    "Ağ kablosu",
+    "Klavye"
+   ],
+   "a": "İsteği alıp sayfayı gönderen bilgisayar sunucudur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tablet sayfayı ister",
+     "Modem isteği iletir",
+     "? sayfayı gönderir",
+     "Sayfa tablette açılır"
+    ]
+   }
+  },
+  {
+   "s": "Wi-Fi sinyalini hangisi **zayıflatabilir**?",
+   "sec": [
+    "Araya kalın duvarların girmesi",
+    "Ekran parlaklığının azalması",
+    "Klavyenin temizlenmesi",
+    "Masanın renginin koyu olması"
+   ],
+   "a": "Uzaklık ve duvarlar radyo dalgalarını zayıflatır."
+  },
+  {
+   "s": "Grafik, aynı dosyanın evin farklı yerlerinde kaç saniyede indiğini gösteriyor. Aynı tablet kullanılmış. Hangi yorum en uygundur?",
+   "sec": [
+    "Modemden uzaklaştıkça inme süresi uzamıştır",
+    "En hızlı iniş balkonda olmuştur",
+    "Dosyanın boyutu balkonda büyümüştür",
+    "Oda değişince süre hiç değişmemiştir"
+   ],
+   "a": "Süreler 10, 20 ve 45 saniye. Modemin yanında en kısa, balkonda en uzundur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "İnme süresi (saniye)",
+    "veri": [
+     [
+      "Modemin yanı",
+      10
+     ],
+     [
+      "Yan oda",
+      20
+     ],
+     [
+      "Balkon",
+      45
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir sitenin sunucusu bakıma alındı. Bu sırada hangisi beklenir?",
+   "sec": [
+    "O site açılmaz, öteki siteler açılabilir",
+    "Dünyadaki bütün siteler birden kapanır",
+    "Evdeki tabletlerin ağ kartı bozulur",
+    "Okuldaki yazıcı çalışmaz hâle gelir"
+   ],
+   "a": "Her sitenin kendi sunucusu vardır. Bir sunucunun durması öteki siteleri kapatmaz.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen şöyle dedi: “Okulun dış hattı kesildi.” Buna göre hangileri yine yapılabilir?\nI. Aynı ağdaki yazıcıdan çıktı almak\nII. Başka şehirdeki okulla görüntülü görüşmek\nIII. Sınıftaki bilgisayardan aynı ağdaki ortak klasörü açmak",
+   "sec": [
+    "I ve III",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "a": "Yazıcı ve ortak klasör yerel ağdadır. Başka şehre ulaşmak için dış hat gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir evde çevrim içi sınava girecek ve bağlantısının kopmasını istemiyor. Wi-Fi'ı bazen zayıflıyor. Hangi seçim en uygundur?",
+   "sec": [
+    "Bilgisayarı ağ kablosuyla modeme bağlamak",
+    "Modemden en uzak odaya geçmek",
+    "Ekranın parlaklığını artırmak",
+    "Aynı anda üç film indirmeye başlamak"
+   ],
+   "a": "Kablolu bağlantı genellikle daha kararlıdır; uzak oda sinyali zayıflatır, indirmeler de hattı doldurur.",
+   "zor": true
+  },
+  {
+   "s": "İki tablet bir evde aynı modeme bağlıysa aralarında ne oluşmuştur?",
+   "sec": [
+    "Yerel ağ",
+    "Geniş ağ",
+    "Yeni bir site",
+    "Yeni bir sunucu"
+   ],
+   "a": "Küçük alandaki bu bağlantı yerel ağdır. Ağ için iki cihaz yeterlidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 📡 📱"
+   }
+  },
+  {
+   "s": "Hangisi bir ağa bağlanarak kullanılabilen cihazlardan **değildir**?",
+   "sec": [
+    "Tahta cetvel",
+    "Yazıcı",
+    "Akıllı televizyon",
+    "Oyun konsolu"
+   ],
+   "a": "Cetvelin ağ kartı yoktur, veri alıp veremez. Öteki cihazlar ağa bağlanabilir."
+  },
+  {
+   "s": "Paketlerin üzerinde sıra bilgisi neden bulunur?",
+   "sec": [
+    "Doğru sırayla birleştirilebilsinler diye",
+    "Kâğıda daha güzel basılsınlar diye",
+    "Ekranda renkli görünsünler diye",
+    "Gönderen kişiyi gizlesinler diye"
+   ],
+   "a": "Paketler karışık varabilir. Sıra bilgisi onları yeniden dizmeyi sağlar."
+  },
+  {
+   "s": "Kablosuz bağlantının kabloluya göre en belirgin kolaylığı nedir?",
+   "sec": [
+    "Cihazla odada rahatça dolaşabilmek",
+    "Duvarlardan hiç etkilenmemek",
+    "Her zaman daha hızlı olmak",
+    "Modeme gerek duymamak"
+   ],
+   "a": "Kablo olmayınca hareket serbestliği artar. Ama duvar ve uzaklık kablosuz sinyali etkiler."
+  },
+  {
+   "s": "Hangi numaralı eşleştirme **yanlıştır**?\n1. Wi-Fi: kablosuz\n2. Mobil veri: kablosuz\n3. Ethernet: kablosuz\n4. Ağ kablosu: kablolu",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Ethernet bağlantısı ağ kablosuyla kurulur, yani kabloludur."
+  },
+  {
+   "s": "Bir fotoğraf 20 pakete bölündü, telefona 17 paket ulaştı. Ötekiler kayboldu. Kaç paket yeniden gönderilmelidir?",
+   "sec": [
+    "3",
+    "17",
+    "20",
+    "37"
+   ],
+   "a": "Yalnız kaybolanlar yeniden gönderilir: 20 − 17 = 3.",
+   "h": "20-17"
+  },
+  {
+   "s": "Venn şemasının ortak bölümüne hangisi yazılabilir?",
+   "sec": [
+    "Cihazları birbirine bağlar",
+    "Yalnız bir evi kapsar",
+    "Kıtaları birbirine bağlar",
+    "Yalnız okulda kullanılır"
+   ],
+   "a": "İki ağ türü de cihazları bağlar. Kapladıkları alan ise farklıdır.",
+   "r": {
+    "tur": "venn",
+    "a": "Yerel ağ",
+    "b": "Geniş ağ",
+    "ayriA": [
+     "Küçük alan"
+    ],
+    "ayriB": [
+     "Şehirler, ülkeler"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Baran “Dosyamı gönderdim, bir yol bozulmuş ama yine de ulaşmış” diyor. Bunun nedeni hangisi olabilir?",
+   "sec": [
+    "Paketler başka bir yoldan gönderilmiştir",
+    "Dosya postaneyle elden taşınmıştır",
+    "Bozulan yol dosyayı büyütmüştür",
+    "Ekran dosyayı kendi çizmiştir"
+   ],
+   "a": "Ağlar birbirine pek çok yoldan bağlıdır; paketler başka yoldan gidebilir."
+  },
+  {
+   "s": "Bir arıza notu: “Salondaki bilgisayar, yatak odasındaki tablet ve telefon siteleri açıyor. Yalnız Umut'un dizüstü bilgisayarı hiçbir ağa bağlanamıyor, komşuda da bağlanamadı.” Sorun büyük olasılıkla nerededir?",
+   "sec": [
+    "Dizüstü bilgisayarın ağ kartı ya da ayarında",
+    "Evin modeminde ya da dış hattında",
+    "Sitelerin sunucularında",
+    "Komşunun modeminde"
+   ],
+   "a": "Öteki cihazlar çalışıyor, bu bilgisayar ise iki ayrı yerde bağlanamıyor. Ortak nokta bilgisayarın kendisidir.",
+   "zor": true
+  },
+  {
+   "s": "Kütüphanede 10 bilgisayar ve 1 yazıcı var. Görevli her bilgisayara ayrı yazıcı almak yerine ne yaparsa hem yer hem eşya tasarrufu sağlar?",
+   "sec": [
+    "Cihazları ağa bağlayıp yazıcıyı paylaştırırsa",
+    "Bilgisayarların ekranlarını kapatırsa",
+    "Yazıcıyı her saat başka masaya taşırsa",
+    "Her bilgisayara bir modem daha alırsa"
+   ],
+   "a": "Ağın yararlarından biri kaynak paylaşımıdır: on bilgisayar bir yazıcıyı kullanabilir.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu bir öğrenci doldurdu. Hangi satırda hata vardır?\nAğ kartı – cihazı ağa bağlar\nSunucu – hizmet ister\nModem – evi dış hatta bağlar\nYönlendirici – veriyi yollar",
+   "sec": [
+    "Sunucu",
+    "Ağ kartı",
+    "Modem",
+    "Yönlendirici"
+   ],
+   "a": "Hizmet isteyen istemcidir. Sunucu, istenen hizmeti verir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı video iki evde izleniyor. Birinci evde yalnız video açık, akıcı oynuyor. İkinci evde aynı hızdaki hatta dört kişi birden büyük dosya indiriyor, video takılıyor. En uygun açıklama hangisidir?",
+   "sec": [
+    "İkinci evde hat birçok iş arasında paylaşılıyor",
+    "İkinci evdeki videonun konusu daha uzun",
+    "Birinci evde video paketlere bölünmüyor",
+    "Birinci evdeki hat başka ülkeden geliyor"
+   ],
+   "a": "Aynı hattı aynı anda çok iş kullanınca her birine düşen pay azalır ve video takılabilir.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi ağın yararlarından **değildir**?",
+   "sec": [
+    "Cihazın hiç enerji harcamaması",
+    "Dosyaların paylaşılabilmesi",
+    "Mesajlaşabilmek",
+    "Ortak yazıcı kullanabilmek"
+   ],
+   "a": "Ağ, veri ve kaynak paylaşımını sağlar. Cihazlar yine enerji harcar."
+  },
+  {
+   "s": "Küçükten büyüğe doğru sıralama hangisidir?",
+   "sec": [
+    "Ev ağı, ülkeyi kapsayan ağ, internet",
+    "İnternet, ev ağı, ülkeyi kapsayan ağ",
+    "Ülkeyi kapsayan ağ, ev ağı, internet",
+    "Ev ağı, internet, ülkeyi kapsayan ağ"
+   ],
+   "a": "Ev ağı en küçüğüdür. İnternet, bütün bu ağların birleşmesiyle oluşan en büyük yapıdır."
+  },
+  {
+   "s": "“Hizmeti isteyen” ve “hizmeti veren” sözlerinin ağdaki karşılıkları sırasıyla hangisidir?",
+   "sec": [
+    "İstemci ve sunucu",
+    "Sunucu ve istemci",
+    "Modem ve ağ kartı",
+    "Paket ve kablo"
+   ],
+   "a": "İsteyen istemci, veren sunucudur."
+  },
+  {
+   "s": "Resimdeki bağlantı simgesi hangi bağlantı türünü anlatır?",
+   "sec": [
+    "Kablosuz",
+    "Kablolu",
+    "Basılı",
+    "Pilli"
+   ],
+   "a": "Anten ve dalga işareti kablosuz bağlantıyı anlatır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📶"
+   }
+  },
+  {
+   "s": "Elif “Ağımız yok çünkü evde bilgisayar yok, yalnız iki telefon ve bir televizyon modeme bağlı” diyor. Hatası nedir?",
+   "sec": [
+    "Ağa yalnız bilgisayarların bağlanabildiğini sanmak",
+    "Modemin evde olabileceğini düşünmek",
+    "Telefonun kablosuz bağlanabildiğini bilmek",
+    "Televizyonu bir cihaz saymak"
+   ],
+   "a": "Telefon ve televizyon da ağa bağlanan cihazlardır. Bu evde bir yerel ağ vardır."
+  },
+  {
+   "s": "Hangi bilgi, bir ağın yerel ağ mı geniş ağ mı olduğuna karar vermeyi sağlar?",
+   "sec": [
+    "Ağın ne kadar alana yayıldığı",
+    "Cihazların hangi renkte olduğu",
+    "Cihazların kaç yaşında olduğu",
+    "Ekranların kaç parça olduğu"
+   ],
+   "a": "Yerel ve geniş ağ ayrımı kapladığı alana göre yapılır."
+  },
+  {
+   "s": "Bir videoyu izlemek istiyorsun. Şemada hangi adım **yanlış yere** konmuştur?",
+   "sec": [
+    "Videonun oynaması",
+    "Videoyu istemek",
+    "İsteğin iletilmesi",
+    "Sunucunun göndermesi"
+   ],
+   "a": "Video, sunucu göndermeden oynayamaz. Oynama adımı en sonda olmalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tablet videoyu ister",
+     "Video ekranda oynar",
+     "İstek sunucuya iletilir",
+     "Sunucu paketleri gönderir"
+    ]
+   }
+  },
+  {
+   "s": "“Kıtalar arasındaki internet verisinin çoğu havadan, Wi-Fi ile gider.” Bu cümle için ne söylenir?",
+   "sec": [
+    "Yanlış; çoğu deniz altındaki kablolardan geçer",
+    "Doğru; Wi-Fi sinyali okyanusları aşabilir",
+    "Yanlış; kıtalar arasında hiç veri gitmez",
+    "Doğru; deniz altında kablo bulunamaz"
+   ],
+   "a": "Wi-Fi kısa mesafelidir. Kıtalar arası verinin çok büyük bölümü fiber optik kablolardan geçer."
+  },
+  {
+   "s": "Tabloda üç evin durumu var:\nMaviler: Wi-Fi var, dış hat kesik.\nYeşiller: Wi-Fi kapalı, modem kablosu bilgisayara takılı, dış hat açık.\nSarılar: Wi-Fi ve dış hat açık, elektrik kesik.\nModem elektrikle çalıştığına göre hangi evde modem üzerinden internete girilebilir?",
+   "sec": [
+    "Yalnız Yeşiller",
+    "Yalnız Maviler",
+    "Maviler ve Sarılar",
+    "Yeşiller ve Sarılar"
+   ],
+   "a": "Mavilerin dış hattı yok, Sarıların modemi çalışmaz. Yeşiller kabloyla girebilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir mesaj 8 pakete bölündü. Her paketin yolculuğu 2 saniye sürüyor. Paketler arka arkaya değil, aynı anda farklı yollardan gidiyor. 5. paket kayboluyor. Kayıp, öteki paketler varınca fark ediliyor ve 5. paket hemen yeniden gönderiliyor. Mesaj en az kaç saniyede tamamlanır?",
+   "sec": [
+    "4",
+    "2",
+    "16",
+    "18"
+   ],
+   "a": "Hepsi aynı anda 2 saniyede gider. Kaybolan paket için 2 saniye daha gerekir: 2 + 2 = 4.",
+   "zor": true,
+   "h": "2+2"
+  },
+  {
+   "s": "Kerem şu sonuca vardı: “Okulda internet yavaş, demek ki benim tabletim bozuk.” Bu sonucu denemek için en iyi yol hangisidir?",
+   "sec": [
+    "Aynı yerde, aynı anda başka bir tabletle denemek",
+    "Tabletin kabını değiştirip yeniden bakmak",
+    "Aynı tabletle aynı sayfayı bir kez daha açmak",
+    "Yavaş olan siteyi arkadaşlarına sormadan silmek"
+   ],
+   "a": "Yalnız tableti değiştirip öteki koşulları aynı tutarsak sorunun tabletten olup olmadığını anlarız.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul yeni bir ağ kuruyor. İstekler: Masaüstü bilgisayarlar hiç taşınmayacak ve kararlı bağlanacak; tabletler sınıflar arasında dolaşacak. En uygun plan hangisidir?",
+   "sec": [
+    "Bilgisayarlara kablo, tabletlere Wi-Fi",
+    "Bilgisayarlara Wi-Fi, tabletlere kablo",
+    "Tümüne yalnız kablo",
+    "Tabletlere kablo, bilgisayarlara mobil veri"
+   ],
+   "a": "Taşınmayan cihaz için kablo kararlıdır. Dolaşan cihaz için kablosuz bağlantı gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖥️ 🔌    📱 📶"
+   },
+   "zor": true
+  }
+ ]
+}

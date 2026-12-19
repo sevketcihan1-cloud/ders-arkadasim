@@ -1,0 +1,906 @@
+{
+ "id": "5bil-09",
+ "ad": "İnternette Doğru Bilgiye Ulaşma",
+ "simge": "🔎",
+ "ozet": "Doğru anahtar kelimelerle arama yapmayı, sonuçları karşılaştırmayı ve bir kaynağa ne kadar güvenebileceğimizi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "İnternette neredeyse her sorunun cevabı var gibi görünür. Ama aynı soruya birbirine uymayan cevaplar da var! Çünkü internete hemen herkes yazı koyabilir. Bu yüzden iki beceriye ihtiyacın var: **aradığını bulmak** ve **bulduğunu denetlemek**."
+  },
+  {
+   "t": "baslik",
+   "m": "Tarayıcı mı, arama motoru mu?"
+  },
+  {
+   "t": "p",
+   "m": "**Web tarayıcı**, web sayfalarını açıp gösteren programdır; cihazına kuruludur. **Arama motoru** ise yazdığın kelimelerle ilgili sayfaları bulup listeleyen bir hizmettir. Arama motorunu tarayıcının içinde açarsın. Sitenin adresini biliyorsan arama yapmadan adres çubuğuna yazabilirsin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Tarayıcı",
+    "b": "Arama motoru",
+    "ayriA": [
+     "Sayfayı gösterir",
+     "Cihaza kuruludur"
+    ],
+    "ayriB": [
+     "Sayfaları bulur",
+     "Sonuç listeler"
+    ],
+    "ortak": [
+     "İnternette gezdirir"
+    ]
+   },
+   "alt": "Tarayıcı ile arama motorunun farkları ve ortak yanı"
+  },
+  {
+   "t": "baslik",
+   "m": "Doğru kelimeyi seç"
+  },
+  {
+   "t": "p",
+   "m": "Aramaya konuyu en iyi anlatan sözcükleri yaz. Bunlara **anahtar kelime** denir. Çok genel kelime binlerce ilgisiz sonuç getirir. Yazmadan önce kendine sor: “Tam olarak neyi öğrenmek istiyorum?”"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Merak ettiğin",
+    "Çok genel",
+    "Daha iyi"
+   ],
+   "sat": [
+    [
+     "Kirpiler kışın ne yapar?",
+     "hayvanlar",
+     "kirpi kış uykusu"
+    ],
+    [
+     "Köprüler neden yıkılmaz?",
+     "köprü",
+     "köprü çeşitleri dayanıklılık"
+    ],
+    [
+     "Ankara'da yarın yağmur var mı?",
+     "hava",
+     "Ankara yarın hava durumu"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "En üstteki sonuç en doğru sonuç demek değildir. Bazı sonuçlar üstte yer almak için para ödemiştir; yanlarında **“Reklam”** ya da **“Sponsorlu”** yazar. Sayfaya girmeden başlığı, adresi ve kısa açıklamayı oku."
+  },
+  {
+   "t": "baslik",
+   "m": "Kaynağa beş soru"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Kim** yazmış? Yazarın ya da kurumun adı belli mi?",
+    "**Ne zaman** yazılmış ya da güncellenmiş?",
+    "**Kanıtı** var mı? Bilginin nereden geldiğini söylüyor mu?",
+    "**Neden** yazılmış? Bilgi mi veriyor, bir şey mi satmaya çalışıyor?",
+    "**Başka** kaynaklar ne diyor?"
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Adresin sonu da ipucu verir. **.gov.tr** devlet kurumlarını, **.edu.tr** üniversite gibi yükseköğretim kurumlarını gösterir. Bunlar iyi bir başlangıçtır ama yine de okur, tarihine bakar ve başka kaynakla karşılaştırırsın. Öteki adreslerde de doğru bilgi bulunabilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Ne öğrenmek istediğini belirle",
+     "Anahtar kelimeleri yaz",
+     "Sonuçları oku ve seç",
+     "Kaynağa beş soruyu sor",
+     "En az iki kaynağı karşılaştır",
+     "Kendi cümlenle yaz, kaynağı belirt"
+    ]
+   },
+   "alt": "Doğru bilgiye ulaşmanın altı adımı"
+  },
+  {
+   "t": "ornek",
+   "m": "Umut “Zürafalar hiç uyumaz” diye bir yazı buldu. Yazarı ve tarihi yoktu. Bir hayvanat bahçesinin sayfası ile bir ansiklopedi ise zürafaların kısa sürelerle uyuduğunu yazıyordu. Umut uyuşan ve sahibi belli olan iki kaynağı seçti, kaynaklarını ödevine yazdı."
+  },
+  {
+   "t": "ipucu",
+   "m": "Başlık “İNANAMAYACAKSIN!” diye bağırıyorsa yavaşla. Şaşırtıcı bilgi, daha çok denetim ister. Paylaşmadan önce bir kaynağa daha bak."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kaynak puan kartı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda beş satır çiz: **Kim? Ne zaman? Kanıt? Neden? Başka kaynak?** Bulduğun her sayfaya satır satır bak. Cevap açıksa 1, yoksa 0 puan ver."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "A sayfası",
+      "B sayfası"
+     ],
+     "sat": [
+      [
+       "Kim yazmış?",
+       "1",
+       "0"
+      ],
+      [
+       "Tarihi var mı?",
+       "1",
+       "0"
+      ],
+      [
+       "Kanıt gösteriyor mu?",
+       "1",
+       "0"
+      ],
+      [
+       "Amacı bilgi vermek mi?",
+       "1",
+       "1"
+      ],
+      [
+       "Başka kaynak doğruluyor mu?",
+       "1",
+       "0"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Kaynak puanı (en çok 5)",
+      "veri": [
+       [
+        "A sayfası",
+        5
+       ],
+       [
+        "B sayfası",
+        1
+       ]
+      ]
+     },
+     "alt": "A sayfası 5, B sayfası 1 puan almış"
+    },
+    {
+     "t": "p",
+     "m": "Bu kartla sevdiğin bir hayvan hakkında iki kaynağı dene. Bilgisayar yoksa biri kitap, biri dergi olabilir. **Uyuşan** bilgileri bir sütuna, **uyuşmayanları** öteki sütuna yaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Puan kesin karar vermez. Düşük puan “yanlış” değil, “henüz güvenme, biraz daha araştır” demektir."
+    }
+   ],
+   "soru": {
+    "s": "Puan kartında 1 puan alan sayfa için en doğru karar hangisidir?",
+    "sec": [
+     "Bilgiyi başka kaynaklarla denetlemek",
+     "Bilgiyi hemen ödeve yazmak",
+     "Sayfadaki her şeyin yanlış olduğunu söylemek"
+    ],
+    "a": "Düşük puan bilginin yanlış olduğunu kanıtlamaz. Güvenmeden önce denetlemek gerektiğini söyler."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Mahalledeki kayıp kedi söylentisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra'ya biri “Parkta kaplan görülmüş!” dedi. Azra koşup herkese yaymadı. Önce sordu: “**Kim** görmüş?” “Bilmiyorum, öyle diyorlar.”"
+    },
+    {
+     "t": "p",
+     "m": "“**Ne zaman** görülmüş?” “Geçen hafta mı, geçen yıl mı, emin değilim.” “**Kanıtı** var mı?” “Bulanık bir fotoğraf varmış.” Azra park görevlisine de sordu. Görevli güldü: “O, komşunun çizgili sarı kedisi!”"
+    },
+    {
+     "t": "p",
+     "m": "İnternette de aynı şey olur. Kulaktan kulağa yayılan söz ile kimin yazdığı belli olmayan sayfa birbirine benzer. Çok kişinin söylemesi bir bilgiyi doğru yapmaz; belki hepsi aynı kişiden duymuştur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Azra'nın üç sorusu aklında kalsın: Kim? Ne zaman? Kanıtı ne?"
+    }
+   ],
+   "soru": {
+    "s": "Azra gerçeği en çok kime sorarak öğrendi?",
+    "sec": [
+     "Parktan sorumlu görevliye",
+     "Haberi duyup yayan kişiye",
+     "Fotoğrafı hiç görmeyen komşuya"
+    ],
+    "a": "Olayı doğrudan bilen kişiye gitmek, söylentiyi tekrarlayanlara sormaktan daha güvenilirdir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Yanlış olduğunu göstermeye çalış",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Bir bilgi bulunca “Bu doğru mu?” yerine **“Bu yanlış olsaydı nereden anlardım?”** diye sor. Bilim insanları da düşüncelerini böyle sınar."
+    },
+    {
+     "t": "p",
+     "m": "Örnek: “Bütün kuşlar uçar.” Bunu çürütmek için tek bir uçamayan kuş yeter. Aramaya “uçan kuşlar” yazarsan yalnız kendini haklı çıkarırsın. “Uçamayan kuşlar” yazınca deve kuşu ve penguen karşına çıkar."
+    },
+    {
+     "t": "p",
+     "m": "Sonra cümleyi düzelt: “Kuşların çoğu uçar.” Böylece yanlış bilgiyi yalnız yakalamaz, daha doğrusunu kurarsın."
+    },
+    {
+     "t": "ipucu",
+     "m": "“Her zaman”, “asla”, “bütün”, “hiç” geçen cümlelerde bu yöntem çok işe yarar."
+    }
+   ],
+   "soru": {
+    "s": "“Balıkların hiçbiri sudan çıkamaz” cümlesini sınamak için hangi arama en uygundur?",
+    "sec": [
+     "sudan çıkabilen balıklar",
+     "suda yüzen balıklar",
+     "en renkli balıklar"
+    ],
+    "a": "Cümleyi çürütebilecek örneği aramak onu gerçekten sınar. Çamur zıpzıpı gibi balıklar bir süre karada kalabilir."
+   }
+  }
+ ],
+ "derin": [
+  "Arama motoru bütün interneti o anda tek tek gezmez. Önceden dolaşıp kaydettiği sayfaların dev bir dizininde arama yapar. Bu dizin, kitapların arkasındaki dizine benzer: kelimeyi bulur, hangi sayfalarda geçtiğine bakar. Henüz dizine girmemiş sayfa sonuçlarda görünmez.",
+  "Sonuçların sırası nasıl belirlenir? Kelimelerin sayfada geçmesi, sayfaya başka sitelerin bağlantı vermesi, bulunduğun yer gibi pek çok ölçüt kullanılır. Bu ölçütler ilgiyi tahmin eder, doğruluğu garanti etmez. Bu yüzden üst sırada olmak, bilginin doğruluk belgesi sayılmaz.",
+  "İki kaynak aynı şeyi söylüyorsa güven artar; ama biri ötekinden kopyaladıysa elinde aslında tek kaynak vardır. Cümleler kelimesi kelimesine aynıysa dikkat et. Gerçek karşılaştırma, birbirinden **bağımsız** kaynaklar arasında yapılır.",
+  "Her bilginin yaşı aynı hızda önemini yitirmez. Bir kentin nüfusu, spor rekorları ya da otobüs saatleri değişir; eski tarihli sayfa seni yanıltır. Bir yazarın doğum yeri ise değişmez. Tarihe bakarken “Bu bilgi zamanla değişir mi?” diye sormak akıllıcadır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Elif, Van kedisinin göz rengini merak ediyor. “kedi” mi, “Van kedisi göz rengi” mi yazmalı?",
+   "adimlar": [
+    "“kedi” bütün kediler hakkında sonuç getirir.",
+    "Merak ettiği şey bir tür ve bir özellik.",
+    "Anahtar kelimeler ikisini de anlatmalı."
+   ],
+   "sonuc": "“Van kedisi göz rengi” yazmalı; sonuçlar doğrudan sorusuyla ilgili olur."
+  },
+  {
+   "soru": "Arama sonucunda en üstte “Reklam” yazan bir bisiklet satış sayfası, altında bir bisiklet federasyonunun güvenlik sayfası var. Bisiklet güvenliği ödevi için hangisi uygun?",
+   "adimlar": [
+    "“Reklam” etiketi o sırayı para ödeyerek aldığını gösterir; amacı satış.",
+    "Federasyonun amacı bilgi vermek, sahibi de belli.",
+    "Yine de tarihine ve içeriğine bakarız."
+   ],
+   "sonuc": "Federasyonun sayfası daha uygundur."
+  },
+  {
+   "soru": "Bir sayfa “İlçemizin nüfusu 40 000” diyor, tarihi 2009. Resmî istatistik sayfası bu yıl için 52 000 diyor. Hangisini yazmalı?",
+   "adimlar": [
+    "Nüfus zamanla değişen bir bilgidir.",
+    "Birinci sayfanın tarihi çok eski.",
+    "İkinci sayfanın hem sahibi belli hem de tarihi yeni."
+   ],
+   "sonuc": "Güncel ve resmî olan 52 000 yazılır, yanına kaynağı ve yılı eklenir."
+  },
+  {
+   "soru": "Baran üç sitede “Ayı Mehmet ağacı 3 000 yaşında” cümlesini kelimesi kelimesine aynı buldu. “Üç kaynak doğruladı” diyebilir mi?",
+   "adimlar": [
+    "Cümlelerin aynı olması, birbirinden kopyalandıklarını düşündürür.",
+    "Kopyaysa üç değil, tek kaynak vardır.",
+    "Bağımsız bir kaynak aranır: örneğin orman kurumunun sayfası."
+   ],
+   "sonuc": "Henüz diyemez. Bağımsız bir kaynak daha bulmalıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Arama motorunda en üstte çıkan sonuç en doğru olandır.",
+   "dogru": "Sıra doğruluğu göstermez. Üstteki sonuç reklam da olabilir; kaynağı denetlemek gerekir."
+  },
+  {
+   "yanlis": "Tarayıcı ile arama motoru aynı şeydir.",
+   "dogru": "Tarayıcı sayfaları gösteren program, arama motoru sayfaları bulup listeleyen hizmettir."
+  },
+  {
+   "yanlis": "Adresi .gov.tr ya da .edu.tr ise okumadan, tarihine bakmadan güvenebilirim.",
+   "dogru": "Bu uzantılar kurumu gösterir ve iyi bir başlangıçtır. Yine de tarih ve içerik okunur, karşılaştırılır."
+  },
+  {
+   "yanlis": "Bir bilgi çok paylaşıldıysa doğrudur.",
+   "dogru": "Yanlış bilgi de hızla yayılabilir. Paylaşım sayısı değil, kanıt ve güvenilir kaynak önemlidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Web sayfalarını açıp gösteren programa ne denir?",
+   "sec": [
+    "Web tarayıcı",
+    "Kelime işlemci",
+    "Arama motoru",
+    "Ağ kartı"
+   ],
+   "a": "Tarayıcı web sayfalarını açıp ekranda gösterir."
+  },
+  {
+   "s": "Yazdığın kelimelerle ilgili sayfaları bulup listeleyen hizmet hangisidir?",
+   "sec": [
+    "Arama motoru",
+    "İşletim sistemi",
+    "Sunum programı",
+    "Adres çubuğu"
+   ],
+   "a": "Arama motoru ilgili sayfaları bulur ve sonuç listesi verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔎 📄📄📄"
+   }
+  },
+  {
+   "s": "Aramaya yazılan, konuyu en iyi anlatan sözcüklere ne ad verilir?",
+   "sec": [
+    "Anahtar kelime",
+    "Dosya uzantısı",
+    "Dijital iz",
+    "Gizli şifre"
+   ],
+   "a": "Anahtar kelimeler, aradığın konuyu kısa ve açık anlatır."
+  },
+  {
+   "s": "Adresinin sonunda **.gov.tr** bulunan site neyi gösterir?",
+   "sec": [
+    "Bir devlet kurumunu",
+    "Bir oyun mağazasını",
+    "Kişisel bir günlüğü",
+    "Bir alışveriş sitesini"
+   ],
+   "a": ".gov.tr uzantısını Türkiye'deki devlet kurumları kullanır."
+  },
+  {
+   "s": "Kerem karıncaların yuvalarını nasıl yaptığını araştıracak. Hangi arama en uygundur?",
+   "sec": [
+    "karınca yuvası nasıl yapılır",
+    "böceklerin doğadaki yaşamı",
+    "karınca resimleri indir",
+    "yuva"
+   ],
+   "a": "Hem hayvan hem merak edilen konu yazılmıştır. Ötekiler çok geneldir."
+  },
+  {
+   "s": "Bir sonucun yanında “Reklam” yazıyorsa bu ne anlama gelir?",
+   "sec": [
+    "O yerde görünmek için para ödendiği",
+    "Bilginin uzmanlarca onaylandığı",
+    "Sayfanın en yeni sayfa olduğu",
+    "Sayfanın bir okula ait olduğu"
+   ],
+   "a": "Reklam etiketi, sonucun ücretli olarak gösterildiğini anlatır; doğruluk belgesi değildir."
+  },
+  {
+   "s": "Okulunun web adresini tam olarak biliyorsun. En kısa yol hangisidir?",
+   "sec": [
+    "Adresi adres çubuğuna yazmak",
+    "Arama motoruna “okul” yazmak",
+    "Reklam sonuçlarına tek tek girmek",
+    "Bütün okulların sayfasını açmak"
+   ],
+   "a": "Adres biliniyorsa arama yapmaya gerek yoktur, tarayıcının adres çubuğuna yazılır."
+  },
+  {
+   "s": "Hangisi bir kaynağın güvenilirliğini anlamaya **yardım etmez**?",
+   "sec": [
+    "Sayfanın zemin rengine bakmak",
+    "Yazarın kim olduğuna bakmak",
+    "Yayın tarihine bakmak",
+    "Başka kaynakla karşılaştırmak"
+   ],
+   "a": "Renk, bilginin doğruluğu hakkında bir şey söylemez."
+  },
+  {
+   "s": "Nehir “Yıldızlar neden parlar?” sorusu için iki sayfa buldu.\nA: Yazarı gökbilimci, tarihi yeni, kaynakları yazılı.\nB: Yazarı yok, tarihi yok, sayfa yıldız haritası satıyor.\nNehir'in kararı ne olmalı?",
+   "sec": [
+    "A'dan başlayıp bilgiyi bir kaynakla daha karşılaştırmak",
+    "B'yi kullanmak, çünkü konusu yıldızlarla ilgili",
+    "İkisini de okumadan B'nin haritasını almak",
+    "A'yı bırakmak, çünkü yazarının adı verilmiş"
+   ],
+   "a": "A'nın sahibi, tarihi ve kanıtı bellidir. Yine de karşılaştırmak iyi alışkanlıktır.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir aramanın sonuç sayısı görülüyor. Araştırma sorusu “Kaplumbağalar kaç yıl yaşar?” Hangi yorum doğrudur?",
+   "sec": [
+    "Arama özelleştikçe sonuç sayısı azalmıştır",
+    "Sonucu en çok olan arama en doğrusudur",
+    "Üç arama da aynı sayıda sonuç getirmiştir",
+    "Kelime eklendikçe sonuç sayısı artmıştır"
+   ],
+   "a": "Kelimeler soruyu daha iyi anlattıkça sonuç sayısı düşmüş, liste konuya yaklaşmıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sonuç sayısı (bin)",
+    "veri": [
+     [
+      "hayvan",
+      900
+     ],
+     [
+      "kaplumbağa",
+      300
+     ],
+     [
+      "kaplumbağa ömrü",
+      40
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki arkadaş konuşuyor.\nUmut: “Bu haberi 5 000 kişi paylaşmış, kesin doğru!”\nAzra: “Haberi kim yazmış, nereden öğrenmiş?”\nAzra'nın sorusu neden önemlidir?",
+   "sec": [
+    "Paylaşım sayısı kanıt yerine geçmediği için",
+    "Az paylaşılan haberler her zaman doğru olduğu için",
+    "Haberleri yalnız yetişkinler yazabildiği için",
+    "Paylaşılan haberler mutlaka yanlış olduğu için"
+   ],
+   "a": "Yanlış bilgi de çok paylaşılabilir. Güven için yazar ve kanıt aranır.",
+   "zor": true
+  },
+  {
+   "s": "Bir ödev için hangi kaynak çiftini karşılaştırmak **en yararlıdır**?",
+   "sec": [
+    "Bir müze sayfası ile bir ansiklopedi",
+    "Aynı yazıyı kopyalayan iki site",
+    "İki ayrı ürün reklamı",
+    "Yazarı belli olmayan iki yorum"
+   ],
+   "a": "Birbirinden bağımsız ve sahibi belli iki kaynağın uyuşması güveni artırır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi bir arama yaparken tarayıcının içinde açtığın hizmettir?",
+   "sec": [
+    "Arama motoru",
+    "Yazıcı",
+    "İşletim sistemi",
+    "Klavye"
+   ],
+   "a": "Arama motoru bir hizmettir ve tarayıcı programında açılır."
+  },
+  {
+   "s": "Üniversite gibi yükseköğretim kurumlarının sitelerinde hangi uzantı görülür?",
+   "sec": [
+    ".edu.tr",
+    ".gov.tr",
+    ".jpg",
+    ".zip"
+   ],
+   "a": ".edu.tr yükseköğretim kurumlarının adresinde bulunur. .jpg ve .zip ise dosya uzantısıdır."
+  },
+  {
+   "s": "Bir sayfadaki bilginin güncel olup olmadığını anlamak için önce neye bakarsın?",
+   "sec": [
+    "Yayın ya da güncelleme tarihine",
+    "Sayfadaki resim sayısına",
+    "Sayfanın yazı rengine",
+    "Sayfanın başlık uzunluğuna"
+   ],
+   "a": "Tarih, bilginin ne zaman yazıldığını gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📰 📅 ❓"
+   }
+  },
+  {
+   "s": "Ödevinde kullandığın bilginin nereden alındığını yazmaya ne denir?",
+   "sec": [
+    "Kaynak göstermek",
+    "Dosya sıkıştırmak",
+    "Sayfa yenilemek",
+    "Geçmişi silmek"
+   ],
+   "a": "Kaynak göstermek hem emeğe saygıdır hem de okuyanın denetlemesini sağlar."
+  },
+  {
+   "s": "Anahtar kelimeler ile araştırma soruları eşleştirilecek. “Çay nerede yetişir?” sorusuna en uygunu hangisidir?",
+   "sec": [
+    "çay yetişen bölgeler",
+    "çay bardağı çeşitleri",
+    "çay demleme süresi",
+    "çay saati tarifleri"
+   ],
+   "a": "Soru yer soruyor; “yetişen bölgeler” tam bunu anlatır."
+  },
+  {
+   "s": "Hangi bilgi için yayın tarihi **en çok** önem taşır?",
+   "sec": [
+    "Bu haftanın otobüs saatleri",
+    "Bir üçgenin kenar sayısı",
+    "Bir şairin doğduğu şehir",
+    "Suyu oluşturan maddeler"
+   ],
+   "a": "Otobüs saatleri değişebilir, eski sayfa yanıltır. Ötekiler zamanla değişmez."
+  },
+  {
+   "s": "Bir sitenin amacı öncelikle satış yapmaksa, sitedeki ürün övgülerini nasıl okumalısın?",
+   "sec": [
+    "Yararlı ama tarafsız olmayabilir diye",
+    "Uzman raporu kadar kesin diye",
+    "Yalnız doğru cümle içerir diye",
+    "Devlet kurumunun yazısı diye"
+   ],
+   "a": "Satmak isteyen kişi iyi yanları öne çıkarabilir. Başka kaynağa da bakılır."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Kaynakları karşılaştır",
+    "Sayfanın rengini değiştir",
+    "Bilgiyi hemen paylaş",
+    "Aramayı baştan sil"
+   ],
+   "a": "Bulunan bilgi, kullanılmadan önce başka kaynakla karşılaştırılır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Anahtar kelime yaz",
+     "Uygun sonuçları aç",
+     "?",
+     "Kendi cümlenle yaz"
+    ]
+   }
+  },
+  {
+   "s": "Elif kısa bir metin buldu: “Yapılan araştırmalara göre bu bitki her derde iyi geliyor. Hemen sipariş ver!” Metinde hangi bilgi **eksiktir**?",
+   "sec": [
+    "Araştırmayı kimin, ne zaman yaptığı",
+    "Okuyanın sipariş verebileceği",
+    "Metnin bir bitkiyle ilgili olduğu",
+    "Bitkinin övüldüğü"
+   ],
+   "a": "“Araştırmalara göre” deyip araştırmayı göstermemek kanıt sayılmaz. Metin ayrıca satış amaçlıdır.",
+   "zor": true
+  },
+  {
+   "s": "Üç sayfa aynı gölün derinliğini veriyor:\nGöl kurumu (bu yıl): 24 m\nÜniversite (geçen yıl): 24 m\nAdsız günlük (tarihsiz): 240 m\nEn mantıklı sonuç hangisidir?",
+   "sec": [
+    "Derinlik 24 m; günlükte yazım hatası olabilir",
+    "Derinlik 240 m; çünkü en büyük sayı",
+    "Üç sayının toplamı alınmalıdır",
+    "Gölün derinliği hiçbir zaman bilinemez"
+   ],
+   "a": "Sahibi ve tarihi belli, bağımsız iki kaynak uyuşuyor. Tarihsiz kaynakta fazladan bir sıfır olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Baran şu aramaları sırayla yaptı:\n1. uzay\n2. gezegen\n3. Satürn halkaları neden oluşur\nBaran'ın aramalarında ne değişmiştir?",
+   "sec": [
+    "Sorusunu giderek daraltmıştır",
+    "Konusunu tümüyle değiştirmiştir",
+    "Giderek daha genel sormuştur",
+    "Aynı aramayı yinelemiştir"
+   ],
+   "a": "Uzaydan gezegene, oradan tek bir gezegenin halkalarına geçerek daha belirli sormuştur.",
+   "zor": true
+  },
+  {
+   "s": "Nehir “Penguenler yalnız buzda yaşar” bilgisini sınamak istiyor. Hangi arama bilgiyi **gerçekten sınar**?",
+   "sec": [
+    "sıcak bölgede yaşayan penguenler",
+    "buzda yaşayan penguenler",
+    "buz üstünde penguen resimleri",
+    "penguenler buzu neden sever"
+   ],
+   "a": "Bilgiyi çürütebilecek örnek aranmalıdır. Ilıman ve sıcak kıyılarda yaşayan penguen türleri vardır.",
+   "zor": true
+  },
+  {
+   "s": "Tarayıcı ve arama motoru için hangisi doğrudur?",
+   "sec": [
+    "Arama motoru tarayıcıda açılabilir",
+    "Tarayıcı sonuç listesinde yer alan bir reklamdır",
+    "İkisi de bir ağ kablosudur",
+    "Arama motoru olmadan hiçbir site açılamaz"
+   ],
+   "a": "Tarayıcı programdır; arama motoru onun içinde açılır. Adres bilinirse arama yapmadan da site açılır."
+  },
+  {
+   "s": "“Van Gölü derinliği” araması için yazılan sözcükler hangi iki bilgiyi veriyor?",
+   "sec": [
+    "Yer ve merak edilen özellik",
+    "Yazar ve tarih",
+    "Reklam ve fiyat",
+    "Tarayıcı ve adres"
+   ],
+   "a": "“Van Gölü” yeri, “derinliği” aranan özelliği belirtir."
+  },
+  {
+   "s": "Hangisi bir kaynağa sorulacak sorulardan biri **değildir**?",
+   "sec": [
+    "Yazı tipi hangi boyutta?",
+    "Kim yazmış?",
+    "Ne zaman yazılmış?",
+    "Kanıtı var mı?"
+   ],
+   "a": "Yazı boyutu okumayı kolaylaştırabilir ama bilginin doğruluğunu göstermez."
+  },
+  {
+   "s": "Bir gün önce değişen müze saatlerini en iyi nereden öğrenirsin?",
+   "sec": [
+    "Müzenin kendi güncel sayfasından",
+    "Beş yıllık bir gezi yazısından",
+    "Bir arkadaşın eski ödevinden",
+    "Müzenin geçen yılki afişinden"
+   ],
+   "a": "Saatleri belirleyen müzedir ve sayfası günceldir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️ 🕘 ❓"
+   }
+  },
+  {
+   "s": "Pasta grafiği, bir sınıfın ödevde ilk kullandığı kaynakları gösteriyor. Hangi sonuç grafikten **çıkarılabilir**?",
+   "sec": [
+    "En çok kullanılan kaynak arama sonucudur",
+    "Kitap kullananların notu daha yüksektir",
+    "Arama sonuçlarının tümü doğrudur",
+    "Ansiklopedi kullanan yoktur"
+   ],
+   "a": "Arama sonucu 14 öğrenciyle en büyük dilimdir. Notlar ve doğruluk hakkında grafikte bilgi yoktur.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "İlk kullanılan kaynak",
+    "veri": [
+     [
+      "Arama sonucu",
+      14
+     ],
+     [
+      "Kitap",
+      6
+     ],
+     [
+      "Ansiklopedi",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Arama sonucunda sayfaya girmeden önce ne okunabilir?",
+   "sec": [
+    "Başlık, adres ve kısa açıklama",
+    "Sayfanın tüm yorumları",
+    "Yazarın telefon numarası",
+    "Sitenin gizli tutulan dosyaları"
+   ],
+   "a": "Sonuç listesinde başlık, adres ve kısa açıklama görünür; bunlar seçim yapmayı kolaylaştırır."
+  },
+  {
+   "s": "Umut ansiklopediden bir paragrafı olduğu gibi ödevine yapıştırdı. Daha iyisi nedir?",
+   "sec": [
+    "Kendi cümleleriyle yazıp kaynağı belirtmek",
+    "Yazının yalnız rengini değiştirmek",
+    "Kaynağı silip adını yazmak",
+    "Paragrafı iki kez yapıştırmak"
+   ],
+   "a": "Kendi cümlenle yazmak anladığını gösterir, kaynak yazmak da emeğe saygıdır."
+  },
+  {
+   "s": "İnterneti **amacına uygun** kullanan öğrenci hangisidir?",
+   "sec": [
+    "Ödev için aradığını bulup not alan Azra",
+    "Ödev ararken bir saat reklamlarda gezen Kerem",
+    "Okumadan on sayfa yazdıran Elif",
+    "Sonuç listesini hiç açmayan Baran"
+   ],
+   "a": "Azra ne aradığını biliyor, bulduğunu kaydediyor ve amacından uzaklaşmıyor."
+  },
+  {
+   "s": "Bir metin: “Köyümüzdeki çınar tam 800 yaşında. Dedem öyle derdi.” Aynı konuda orman kurumunun ölçüm raporu çınarın yaklaşık 450 yaşında olduğunu yazıyor. Hangi cümle en dikkatli sonuçtur?",
+   "sec": [
+    "Ölçüme göre yaklaşık 450; 800 köyde anlatılan bir söz",
+    "Dede söylediği için 800 olduğu kesinleşmiştir",
+    "İki sayı farklı olduğu için çınar yoktur",
+    "Rapor yanlış; çünkü köyden biri yazmamış"
+   ],
+   "a": "Rapor ölçüme dayanır. Anlatılan söz de aktarılabilir ama ölçüm gibi sunulmaz.",
+   "zor": true
+  },
+  {
+   "s": "Puan kartına göre hangi sayfa için “Önce başka kaynakla denetle” uyarısı **en gereklidir**?",
+   "sec": [
+    "C sayfası",
+    "A sayfası",
+    "B sayfası",
+    "D sayfası"
+   ],
+   "a": "C sayfası beş sorudan yalnız birinde açık cevap vermiş, en düşük puanı almıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kaynak puanı (en çok 5)",
+    "veri": [
+     [
+      "A",
+      5
+     ],
+     [
+      "B",
+      3
+     ],
+     [
+      "C",
+      1
+     ],
+     [
+      "D",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir haberin başlığı: “Çikolata yiyenler daha hızlı koşuyor!” İçeriği: “10 kişilik bir grupta çikolata sevenlerden ikisi yarışta birinci ve ikinci oldu.” Başlık için ne söylenir?",
+   "sec": [
+    "Çok az kişiden büyük sonuç çıkarmış",
+    "Deneyi bütün ülkede yapmış",
+    "Deneyi yıllarca yinelemiş",
+    "İçerikte hiç sayı vermemiş"
+   ],
+   "a": "On kişilik tek yarış, herkes için geçerli bir sonuca yetmez; hızın başka nedenleri olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Üç öğrencinin yöntemi:\nI. Nehir: İlk sonucu açıp kopyaladı.\nII. Umut: İki bağımsız kaynağa baktı, tarihlerini yazdı.\nIII. Azra: Reklam sonuçlarını atlayıp yazarı belli sayfayı seçti, ansiklopediyle karşılaştırdı.\nHangileri kaynağını denetlemiştir?",
+   "sec": [
+    "II ve III",
+    "Yalnız I",
+    "I ve II",
+    "I ve III"
+   ],
+   "a": "Umut ve Azra karşılaştırma yapmış. Nehir denetlemeden kopyalamıştır.",
+   "zor": true
+  },
+  {
+   "s": "İnternete kimler bilgi koyabilir?",
+   "sec": [
+    "Hemen herkes",
+    "Yalnız öğretmenler",
+    "Yalnız bilim insanları",
+    "Yalnız devlet kurumları"
+   ],
+   "a": "Hemen herkes yazabildiği için okuyan kişi bilgiyi denetlemelidir."
+  },
+  {
+   "s": "“Sponsorlu” yazısı hangi yazıyla yakın anlamda kullanılır?",
+   "sec": [
+    "Reklam",
+    "Ansiklopedi",
+    "Güncel",
+    "Kaynakça"
+   ],
+   "a": "İkisi de içeriğin para karşılığında gösterildiğini anlatır."
+  },
+  {
+   "s": "Hangi ikili doğru eşleşmiştir?",
+   "sec": [
+    "Tarayıcı – sayfayı gösterir",
+    "Arama motoru – kâğıda basar",
+    "Adres çubuğu – ses çıkarır",
+    "Reklam – bilgiyi kanıtlar"
+   ],
+   "a": "Tarayıcının görevi web sayfalarını göstermektir."
+  },
+  {
+   "s": "Hangi arama, resimdeki konuya en uygundur?",
+   "sec": [
+    "arılar balı nasıl yapar",
+    "çiçek sulama zamanı",
+    "kavanoz kapağı açma",
+    "sarı renkli eşyalar"
+   ],
+   "a": "Resimde arıdan bala giden bir yol var; arama da balın nasıl yapıldığını sormalıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐝 ➡️ 🌼 ➡️ 🍯"
+   }
+  },
+  {
+   "s": "İki güvenilir kaynak aynı nehrin uzunluğunu 560 km ve 565 km veriyor. İlk ne düşünülür?",
+   "sec": [
+    "Ölçme yöntemi ya da tarihi farklı olabilir",
+    "Kaynakların ikisi de kesin uydurmadır",
+    "Nehir aslında hiç yoktur",
+    "Büyük sayı her zaman doğrudur"
+   ],
+   "a": "Küçük farklar ölçme yöntemi ya da tarihten doğabilir. Üçüncü bir kaynağa bakılabilir."
+  },
+  {
+   "s": "Sonuçların en üstünde çıkan sayfaya ilişkin hangi cümle doğrudur?",
+   "sec": [
+    "İlgili olabilir ama yine denetlenmelidir",
+    "Doğruluğu sınavla ölçülmüştür",
+    "Okunmadan kullanılabilir",
+    "Mutlaka bir devlet sitesidir"
+   ],
+   "a": "Sıra, ilgiyi ya da reklamı yansıtabilir; doğruluğu garanti etmez."
+  },
+  {
+   "s": "Doğru araştırma sırası hangisidir?\nI. Kaynakları karşılaştır.\nII. Ne merak ettiğini belirle.\nIII. Kaynağı belirterek yaz.\nIV. Anahtar kelimeyle ara.",
+   "sec": [
+    "II, IV, I, III",
+    "IV, II, III, I",
+    "I, II, III, IV",
+    "II, I, IV, III"
+   ],
+   "a": "Önce soru, sonra arama, ardından karşılaştırma, en son yazma gelir."
+  },
+  {
+   "s": "Aynı cümlenin beş sitede kelimesi kelimesine aynı olması neyi düşündürür?",
+   "sec": [
+    "Sitelerin birbirinden kopyaladığını",
+    "Beş uzmanın ayrı ayrı ölçtüğünü",
+    "Cümlenin kesin olarak doğru olduğunu",
+    "Cümlenin kesin olarak yanlış olduğunu"
+   ],
+   "a": "Aynı sözler kopyayı düşündürür. Bu, bilginin doğru ya da yanlış olduğunu tek başına kanıtlamaz."
+  },
+  {
+   "s": "Kerem bir site buldu: adresi .edu.tr, yazarı belli, ama sayfa “2004 yılında ülkemizde kaç müze var?” başlığını taşıyor. Kerem bugünkü müze sayısını arıyor. Ne yapmalı?",
+   "sec": [
+    "Daha yeni tarihli bir kaynak aramalı",
+    "Adresi .edu.tr olduğu için sayıyı bugün diye yazmalı",
+    "Sayıya kendisi yüz müze eklemeli",
+    "Sayfanın yazarını ödevinden gizlemeli"
+   ],
+   "a": "Kaynak güvenilir görünse de bilgi eskidir. Müze sayısı zamanla değişir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki aramalardan hangisi, “Deniz yıldızı kopan kolunu yenileyebilir mi?” sorusuna **tarafsız** bir başlangıçtır?",
+   "sec": [
+    "deniz yıldızı kol yenileme",
+    "deniz yıldızı kolunu asla yenileyemez",
+    "deniz yıldızı yenileyemediğinin kanıtı",
+    "deniz yıldızı resimleri güzel"
+   ],
+   "a": "Cevabı baştan kabul eden aramalar, yalnız o düşünceyi destekleyen sayfaları öne getirebilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir grup çalışması planlıyor. Süre 40 dakika: 5 dakika soru belirleme, 10 dakika arama, geri kalanı eşit olarak karşılaştırma ve yazmaya ayrılacak. Karşılaştırmaya kaç dakika düşer?",
+   "sec": [
+    "12,5",
+    "25",
+    "15",
+    "20"
+   ],
+   "a": "5 + 10 = 15 dakika gider, 25 dakika kalır. İkiye bölünce 12,5 dakika olur.",
+   "zor": true,
+   "h": "(40-5-10)/2"
+  },
+  {
+   "s": "Bir site “Uzmanlar bu oyuncağın zekâyı artırdığını söylüyor” yazıyor; sayfanın altında “Bu içerik oyuncak firmasınca hazırlanmıştır” notu var. Hangi iki soru **en çok** işe yarar?",
+   "sec": [
+    "Neden yazılmış ve hangi uzmanlar, hangi kanıtla?",
+    "Oyuncağın rengi ne ve kutusu büyük mü?",
+    "Sayfa kaç resimli ve yazısı hangi boyda?",
+    "Oyuncak nerede satılıyor ve kaç lira?"
+   ],
+   "a": "Yazıyı satan firma hazırlamış ve uzmanların adı yok. Amaç ve kanıt sorulmalıdır.",
+   "zor": true
+  }
+ ]
+}

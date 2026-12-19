@@ -1,0 +1,883 @@
+{
+ "id": "5bil-11",
+ "ad": "Yapay Zekâyla Tanışma",
+ "simge": "🤖",
+ "ozet": "Yapay zekânın ne olduğunu, örneklerden nasıl öğrendiğini, nerelerde kullanıldığını ve neden denetlenmesi gerektiğini öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir program fotoğraftaki kediyi tanıyor, başka bir program konuşmanı yazıya çeviriyor. Bunu nasıl yapıyorlar? **Yapay zekâ**, normalde insan zekâsı gerektiren bazı işleri (tanıma, tahmin etme, dil kullanma gibi) yapabilen bilgisayar sistemleridir."
+  },
+  {
+   "t": "p",
+   "m": "**Doğal zekâ** canlılara özgüdür. İnsan düşünür, hisseder, merak eder, yepyeni bir durumda karar verir. Yapay zekâ ise makinelere özgüdür; insanların yazdığı programlara ve verdiği örneklere dayanır. Duyguları yoktur; “Üzgünüm” yazsa bile üzülmez."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Doğal zekâ",
+    "b": "Yapay zekâ",
+    "ayriA": [
+     "Canlılarda bulunur",
+     "Duygu hisseder"
+    ],
+    "ayriB": [
+     "Makinelerde bulunur",
+     "Veriyle eğitilir"
+    ],
+    "ortak": [
+     "Örnekten öğrenir"
+    ]
+   },
+   "alt": "Doğal ve yapay zekânın farkları ve ortak yanı"
+  },
+  {
+   "t": "p",
+   "m": "Her elektronik alet yapay zekâlı değildir. Düğmesine basınca dönen vantilatör yalnız verilen komutu uygular. Hesap makinesi de hep aynı kuralla işlem yapar. Yapay zekâ ise çoğu zaman **örneklerden çıkardığı örüntüye** göre tahminde bulunur."
+  },
+  {
+   "t": "baslik",
+   "m": "Makine örnekten nasıl öğrenir?"
+  },
+  {
+   "t": "p",
+   "m": "Programa meyveleri öğretmek isteyelim. Ona çok sayıda fotoğraf verir, her birinin altına adını yazarız: “elma”, “muz”. Bu ada **etiket** denir. Program renk, biçim gibi **özelliklerde** ortak yanlar arar. Sonra hiç görmediği bir fotoğraf için **tahmin** yapar. Tahmin yanlış da çıkabilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Etiketli örnekler verilir",
+     "Program ortak özellikleri bulur",
+     "Yeni bir fotoğraf gösterilir",
+     "Program tahmin yapar",
+     "İnsan sonucu denetler"
+    ]
+   },
+   "alt": "Örnekten öğrenmenin beş adımı"
+  },
+  {
+   "t": "baslik",
+   "m": "Nerelerde kullanılır?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Alan",
+    "Ne yapar?"
+   ],
+   "sat": [
+    [
+     "Öneri",
+     "İzlediklerine bakıp yeni bir film önerir"
+    ],
+    [
+     "Çeviri",
+     "Cümleyi başka dile çevirir"
+    ],
+    [
+     "Ses tanıma",
+     "Konuşmayı yazıya döker"
+    ],
+    [
+     "Görüntü tanıma",
+     "Fotoğraftaki bitkinin türünü tahmin eder"
+    ],
+    [
+     "Sağlık",
+     "Görüntüleri inceleyip doktora yardımcı olur; kararı doktor verir"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Yapay zekâ **yanılabilir**. Emin bir dille yanlış bilgi de yazabilir. Örnekleri tek yanlıysa sonucu da **yanlı**, yani bir tarafı haksızca öne çıkaran bir sonuç olur. Bu yüzden önemli bilgiyi kitaptan, güvenilir siteden ya da bir uzmandan denetle."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Yapay zekâ aracına **adını, adresini, okulunu, fotoğrafını** yazma ya da yükleme.",
+    "Araçların **yaş sınırı** vardır; yetişkin olmadan kullanma.",
+    "Yardım aldıysan bunu söyle; ödevi senin yerine yapmasına izin verme.",
+    "Sonuçtan **insan** sorumludur. “Makine söyledi” geçerli bir özür değildir."
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir bir bitki tanıma programına yaprak fotoğrafı gösterdi. Program “%80 nane” dedi. Nehir “Öyleyse yiyebilirim” demedi; bahçeyle uğraşan dedesine sordu. Yaprak melisaydı! Program yalnız bir **tahmin** vermişti."
+  },
+  {
+   "t": "ipucu",
+   "m": "Yapay zekâdan gelen her bilgiye iki soru sor: “Bunu nereden doğrularım?” ve “Yanlışsa ne olur?”"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Makineye öğretme oyunu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıttan 16 düğme çiz ve kes: büyük-küçük, yuvarlak-kare, kırmızı-mavi. Aklından bir kural tut: örneğin “yuvarlak olanlar A grubu, kareler B grubu”. Kuralı **söyleme**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🔴 🔵 ➡️ A\n🟥 🟦 ➡️ B\n🟢 ➡️ ❓"
+     },
+     "alt": "Yuvarlak örnekler A, kare örnekler B etiketli; yeni yeşil yuvarlağın etiketi soruluyor"
+    },
+    {
+     "t": "p",
+     "m": "Ailenden biri “makine” olsun. Ona altı kart göster ve yalnız etiketi söyle: “Bu A, bu B.” Sonra yeni kart ver ve tahmin ettir. Yanılırsa birkaç örnek daha göster."
+    },
+    {
+     "t": "p",
+     "m": "İkinci turda bütün A örneklerini **kırmızı** seç. Makine kuralı “kırmızı olanlar A” sanabilir! Örnekler çeşitli olmayınca neden yanlış öğrenildiğini görürsün."
+    },
+    {
+     "t": "ipucu",
+     "m": "Gerçek düğme ya da kapak kullanırsan küçük parçaları küçük kardeşinin yanında bırakma."
+    }
+   ],
+   "soru": {
+    "s": "Makineye A için yalnız kırmızı yuvarlaklar gösterildi. Mavi yuvarlağa “A değil” dedi. Nedeni hangisidir?",
+    "sec": [
+     "Örnekler renk bakımından çeşitli değildi",
+     "Makine mavi rengi sevmiyordu",
+     "Gösterilen kartların sayısı çok fazlaydı"
+    ],
+    "a": "Yalnız kırmızı örnek gören “makine”, rengi kural sanmıştır. Çeşitli örnek gerekir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Küçük Ege köpeği öğreniyor",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif'in kardeşi Ege iki yaşında. Parkta bir köpek görünce ablası “köpek” dedi. Birkaç gün boyunca her köpekte aynı sözü duydu. Bu, Ege için **etiketli örnekti**."
+    },
+    {
+     "t": "p",
+     "m": "Sonra Ege bir kuzu gördü ve sevinçle “Köpek!” dedi. Dört ayak, tüy, kuyruk... Gördüğü **özelliklere** göre tahmin yapmıştı. Ablası düzeltti: “Bu kuzu.” Ege yeni bir etiket öğrendi."
+    },
+    {
+     "t": "p",
+     "m": "Yapay zekâ da benzer biçimde örnekten tahmin yapar ve düzeltilir. Ama büyük bir fark var: Ege birkaç örnekle öğrendi, köpeği sevdi, havlayınca irkildi. Program çoğu zaman çok daha fazla örnek ister ve **hiçbir şey hissetmez**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Benzetmeler anlamayı kolaylaştırır ama iki şeyi aynı yapmaz. Farkı da söylemeyi unutma."
+    }
+   ],
+   "soru": {
+    "s": "Ege'nin kuzuya “köpek” demesi yapay zekâdaki hangi duruma benzer?",
+    "sec": [
+     "Yanlış tahmine",
+     "Duygulanmaya",
+     "Elektriğin kesilmesine"
+    ],
+    "a": "Ege gördüğü özelliklere bakarak tahmin yapmış ve yanılmıştır. Yapay zekâ da benzer biçimde yanılabilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Bu iş kimin işi?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Yapay zekâyı tanımlamak yerine **işleri paylaştır**. Her iş için sor: Yalnız kuralla mı yapılır, örnekten tahmin mi gerekir, yoksa insanın kararı mı gerekir?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İş",
+      "En uygun yapan"
+     ],
+     "sat": [
+      [
+       "İki sayıyı toplamak",
+       "Kurallı program"
+      ],
+      [
+       "Fotoğraftaki kuşun türünü tahmin etmek",
+       "Yapay zekâ, sonra insan denetimi"
+      ],
+      [
+       "Küsen arkadaşla barışmak",
+       "İnsan"
+      ],
+      [
+       "Hastaya hangi tedavinin verileceği",
+       "Doktor; programdan yardım alabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tabloya evinden üç iş ekle. Çamaşır makinesinin düğmeyle seçilen programı, telefonun yüz tanıması, akşam ne pişirileceğine karar vermek nereye girer?"
+    },
+    {
+     "t": "ipucu",
+     "m": "Duygu, sorumluluk ve adalet gereken yerde son söz insanındır."
+    }
+   ],
+   "soru": {
+    "s": "“Üzülen büyükanneni teselli etmek” işi kime uygundur?",
+    "sec": [
+     "Bir insana",
+     "Hesap makinesine",
+     "Kurallı programa"
+    ],
+    "a": "Teselli etmek duygu ve gerçek bir ilişki ister. Makine duygu hissetmez."
+   }
+  }
+ ],
+ "derin": [
+  "Neden örnekle öğretiyoruz da kural yazmıyoruz? Bazı işlerin kuralını yazmak çok zordur. “Kedi nedir?” sorusuna “dört ayaklı, tüylü” dersen köpek de uyar. Üstelik kedi kıvrılmış ya da yarısı görünmüyor olabilir. Binlerce örnek vermek, bütün bu durumları tek tek yazmaktan daha kullanışlıdır.",
+  "Yapay zekâ bizim gibi anlamaz, örüntü bulur. Yazı yazan araçlar, çok miktarda metinden hangi sözcüğün ardından hangisinin gelebileceğini öğrenir. Bu yüzden cümleleri düzgün ve emin görünür; ama içindeki bilgi yanlış olabilir. Düzgün yazılmış olmak, doğru olmak demek değildir.",
+  "Yanlılık çoğu kez kötü niyetten değil, eksik örnekten doğar. Yalnız güneşli havada çekilmiş trafik levhalarıyla eğitilen bir program, karda levhayı tanımakta zorlanabilir. Sorunu görmek için “Örneklerde kim ya da ne eksik?” diye sormak gerekir.",
+  "Yapay zekâ yeni bir hayal değildir. Bilim insanları bilgisayarların “düşünüp düşünemeyeceğini” daha 1950'lerde tartışıyordu. Bugün daha çok duymamızın başlıca nedenleri bilgisayarların hızlanması ve eğitim için çok büyük miktarda veri bulunmasıdır. Yine de amacı, sınırı ve kullanımını belirleyen insandır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Duvar saati, hesap makinesi ve konuşmayı yazıya çeviren programdan hangisi yapay zekâ kullanır?",
+   "adimlar": [
+    "Duvar saati belli bir düzenekle ilerler.",
+    "Hesap makinesi hep aynı işlem kurallarını uygular.",
+    "Konuşmalar kişiden kişiye değişir; program çok sayıda ses örneğinden öğrenip tahmin yapar."
+   ],
+   "sonuc": "Konuşmayı yazıya çeviren program."
+  },
+  {
+   "soru": "Bir programa 50 kedi ve 50 köpek fotoğrafı verildi; her birinin altında adı yazıyor. Etiket nedir, tahmin nedir?",
+   "adimlar": [
+    "Fotoğrafların altındaki “kedi” ve “köpek” adları etikettir.",
+    "Program ortak özellikleri arar.",
+    "Yeni fotoğrafa verdiği cevap tahmindir."
+   ],
+   "sonuc": "Verilen adlar etiket, programın yeni fotoğrafa verdiği ad tahmindir."
+  },
+  {
+   "soru": "Çeviri programı “gözden düşmek” deyimini “gözün içinden yere düşmek” anlamında çevirdi. Sorun nedir, ne yapılmalı?",
+   "adimlar": [
+    "Deyimler gerçek anlamıyla anlaşılmaz.",
+    "Program sözcükleri çevirmiş, anlamı kaçırmış.",
+    "İnsan anlamı denetler; sözlüğe ya da öğretmene danışır."
+   ],
+   "sonuc": "Program yanılmıştır; çeviri denetlenip anlamca düzeltilmelidir."
+  },
+  {
+   "soru": "Bir program kuş fotoğraflarını tanımayı öğrendi. Örneklerinin tümü uçarken çekilmişti. Yerde duran güvercine “kuş değil” dedi. Neden ve çözüm nedir?",
+   "adimlar": [
+    "Örneklerde ortak olan şey yalnız kuş değil, açık kanat ve gökyüzüydü.",
+    "Program bunları da özellik sanmış olabilir.",
+    "Yerde, dalda, suda duran kuş örnekleri eklenir.",
+    "Yeniden eğitilir ve denenir."
+   ],
+   "sonuc": "Örnekler çeşitli değildi; farklı duruşlardaki kuşlar eklenmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Elektrikle çalışan her alet yapay zekâlıdır.",
+   "dogru": "Birçok alet yalnız düğmenin ya da sabit kuralın söylediğini yapar. Yapay zekâ çoğu zaman örneklerden öğrendiğiyle tahmin yapar."
+  },
+  {
+   "yanlis": "Yapay zekâ bilgisayar olduğu için yanılmaz.",
+   "dogru": "Yanılır, hatta yanlışı emin bir dille söyleyebilir. Önemli bilgi başka kaynaktan denetlenir."
+  },
+  {
+   "yanlis": "Sohbet programı benim arkadaşım, beni anlıyor ve seviyor.",
+   "dogru": "Duygu hissetmez; öğrendiği örüntülere göre cümle kurar. Sırrını ve üzüntünü güvendiğin bir insana anlat."
+  },
+  {
+   "yanlis": "Yanlış sonuçtan makine sorumludur.",
+   "dogru": "Aracı seçen, kullanan ve sonuca göre davranan insandır. Sorumluluk da insandadır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "İnsan zekâsı gerektiren bazı işleri yapabilen bilgisayar sistemlerine ne denir?",
+   "sec": [
+    "Yapay zekâ",
+    "Doğal zekâ",
+    "Ağ kartı",
+    "Dosya uzantısı"
+   ],
+   "a": "Tanıma ve tahmin gibi işleri yapabilen sistemler yapay zekâdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤖 💡"
+   }
+  },
+  {
+   "s": "Doğal zekâ kimlere özgüdür?",
+   "sec": [
+    "Canlılara",
+    "Robotlara",
+    "Telefonlara",
+    "Programlara"
+   ],
+   "a": "Doğal zekâ canlılarda bulunur; yapay zekâ makinelere özgüdür."
+  },
+  {
+   "s": "Programı eğitirken fotoğrafın altına yazılan “elma” adına ne denir?",
+   "sec": [
+    "Etiket",
+    "Şifre",
+    "Piksel",
+    "Paket"
+   ],
+   "a": "Örneğin ne olduğunu söyleyen ada etiket denir."
+  },
+  {
+   "s": "Yapay zekâ aracına hangisini yazmak **sakıncalıdır**?",
+   "sec": [
+    "Ev adresini",
+    "Bir bitkinin adını",
+    "Bir matematik terimini",
+    "Bir mevsimin adını"
+   ],
+   "a": "Ev adresi kişisel veridir, yazılmaz."
+  },
+  {
+   "s": "Hangisi yapay zekâ kullanan bir uygulamaya örnektir?",
+   "sec": [
+    "Konuşmayı yazıya döken program",
+    "Düğmeyle açılan masa lambası",
+    "Elle kurulan oyuncak araba",
+    "Pille çalışan duvar saati"
+   ],
+   "a": "Ses tanıma, çok sayıda ses örneğinden öğrenmeye dayanır. Ötekiler tek bir düzeneği uygular."
+  },
+  {
+   "s": "Örnekten öğrenmede doğru sıra hangisidir?\nI. Yeni fotoğraf için tahmin\nII. Etiketli örnekleri verme\nIII. Ortak özellikleri bulma",
+   "sec": [
+    "II, III, I",
+    "I, II, III",
+    "III, I, II",
+    "II, I, III"
+   ],
+   "a": "Önce örnek verilir, program özellikleri bulur, sonra yeni fotoğraf için tahmin yapar."
+  },
+  {
+   "s": "Film sitesi, izlediğin uzay filmlerinden sonra yeni bir uzay filmi gösteriyor. Bu hangi kullanım alanıdır?",
+   "sec": [
+    "Öneri",
+    "Çeviri",
+    "Ses tanıma",
+    "Sağlık"
+   ],
+   "a": "Önceki seçimlere bakılarak yeni içerik önerilmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🚀 ➡️ 🎬 ❓"
+   }
+  },
+  {
+   "s": "Yapay zekânın hazırladığı bilgi için hangisi doğrudur?",
+   "sec": [
+    "Yanlış olabilir, denetlenmelidir",
+    "Bilgisayar yazdığı için kesindir",
+    "Uzun yazıldıysa mutlaka doğrudur",
+    "Başka kaynağa bakılırsa bozulur"
+   ],
+   "a": "Yapay zekâ yanılabilir; önemli bilgi başka kaynaktan doğrulanır."
+  },
+  {
+   "s": "Bir programa kedi olarak yalnız **beyaz** kediler gösterildi. Siyah bir kediye “kedi değil” dedi. En uygun çözüm hangisidir?",
+   "sec": [
+    "Farklı renklerde kedi örnekleri eklemek",
+    "Aynı beyaz kediyi yüz kez göstermek",
+    "Yalnız daha büyük beyaz kediler eklemek",
+    "Bütün kedi etiketlerini silip bırakmak"
+   ],
+   "a": "Örnekler renk bakımından çeşitlenmelidir; aynı fotoğrafı yinelemek çeşit katmaz.",
+   "zor": true
+  },
+  {
+   "s": "Grafik bir programın denemesini gösteriyor. Program kaç fotoğrafta **yanılmıştır**?",
+   "sec": [
+    "6",
+    "24",
+    "30",
+    "54"
+   ],
+   "a": "30 fotoğrafın 24'ünü doğru bilmiş: 30 − 24 = 6.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Deneme sonucu",
+    "veri": [
+     [
+      "Gösterilen fotoğraf",
+      30
+     ],
+     [
+      "Doğru tahmin",
+      24
+     ]
+    ]
+   },
+   "zor": true,
+   "h": "30-24"
+  },
+  {
+   "s": "İki arkadaş konuşuyor.\nKerem: “Sohbet programı ‘Seni özledim’ yazdı, demek ki duyguları var.”\nAzra: “Duygulu cümle kurmak ile duyguyu hissetmek aynı şey değildir.”\nHangisi doğru söylüyor?",
+   "sec": [
+    "Azra; program örüntülere göre cümle kurar",
+    "Kerem; program özlem duygusu yaşamıştır",
+    "Kerem; yazılan her cümle hissedilmiştir",
+    "İkisi de; programlar yalnız geceleri üzülür"
+   ],
+   "a": "Program metin örneklerinden öğrendiği biçimde cümle üretir, duygu yaşamaz.",
+   "zor": true
+  },
+  {
+   "s": "Umut kırda gördüğü mantarı programa gösterdi. Program “%90 yenilebilir mantar” yazdı. Ne yapmalı?",
+   "sec": [
+    "Mantara dokunmayıp ailesine danışmalı",
+    "Yüzde 90 yüksek diye tadına bakmalı",
+    "Yeniden fotoğraf çekip tadına bakmalı",
+    "Yalnız küçük bir parçasını yemeli"
+   ],
+   "a": "Tahmin yanlışsa sonuç çok ağır olur. Yabani mantar programa bakılarak asla yenmez.",
+   "zor": true
+  },
+  {
+   "s": "Yapay zekânın yeni bir fotoğraf için verdiği cevaba ne denir?",
+   "sec": [
+    "Tahmin",
+    "Etiketli örnek",
+    "Yerel ağ",
+    "Yazı tipi"
+   ],
+   "a": "Program öğrendiklerine dayanarak tahmin yapar."
+  },
+  {
+   "s": "Hangisi **yalnız sabit kural uygulayan** bir alettir?",
+   "sec": [
+    "Dört işlem yapan hesap makinesi",
+    "Fotoğraftan kuş türü bulan uygulama",
+    "Konuşmayı başka dile çeviren program",
+    "İzlediklerine göre film öneren site"
+   ],
+   "a": "Hesap makinesi her zaman aynı işlem kurallarını uygular, örnekten öğrenmez."
+  },
+  {
+   "s": "Yapay zekâ bir sonuç verdiğinde son karardan kim sorumludur?",
+   "sec": [
+    "Aracı kullanan insan",
+    "Bilgisayarın ekranı",
+    "Programın kendisi",
+    "İnternet kablosu"
+   ],
+   "a": "Makine sorumluluk taşıyamaz; karar ve sorumluluk insanındır."
+  },
+  {
+   "s": "Venn şemasında soru işareti yerine hangisi yazılabilir?",
+   "sec": [
+    "Örnekten öğrenebilir",
+    "Duygu hisseder",
+    "Elektrikle çalışır",
+    "Yalnız canlıda bulunur"
+   ],
+   "a": "İkisi de örneklerden öğrenebilir. Ötekiler yalnız bir tarafa aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Doğal zekâ",
+    "b": "Yapay zekâ",
+    "ayriA": [
+     "Acı, sevinç duyar"
+    ],
+    "ayriB": [
+     "Makinede bulunur"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Görüntü tanıma hangi işte kullanılır?",
+   "sec": [
+    "Fotoğraftaki yaprağın türünü tahminde",
+    "Odanın kapısını elle açmada",
+    "Kalemin ucunu sivriltmede",
+    "Kâğıda cetvelle çizgi çizmede"
+   ],
+   "a": "Görüntü tanıma, görseldeki nesneyi tahmin eder.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍃 📷 ❓"
+   }
+  },
+  {
+   "s": "“Yanlı sonuç” ne demektir?",
+   "sec": [
+    "Bir tarafı haksızca öne çıkaran sonuç",
+    "Yazının yan yana yazıldığı sonuç",
+    "Her kişiye eşit ve adil davranan sonuç",
+    "Ekranın yan tarafında çıkan sonuç"
+   ],
+   "a": "Örnekler tek yanlıysa sonuç da bir tarafı haksızca öne çıkarabilir."
+  },
+  {
+   "s": "Öğretmenin ödevde yapay zekâ yardımına izin verdi. Hangisi dürüst bir davranıştır?",
+   "sec": [
+    "Hangi bölümde yardım aldığını yazmak",
+    "Tümünü yazdırıp “Ben yaptım” demek",
+    "Yanlışları görüp hiç söylememek",
+    "Arkadaşının adıyla teslim etmek"
+   ],
+   "a": "Alınan yardımı açıkça söylemek dürüstlüktür."
+  },
+  {
+   "s": "Yaş sınırı olan bir yapay zekâ aracını merak ediyorsun. Ne yapmalısın?",
+   "sec": [
+    "Merakını bir yetişkine söylemelisin",
+    "Doğum yılını değiştirip girmelisin",
+    "Arkadaşının hesabıyla girmelisin",
+    "Ailenin haberi olmadan denemelisin"
+   ],
+   "a": "Yaş sınırı çocukları korumak içindir; karar yetişkinle birlikte verilir."
+  },
+  {
+   "s": "Bir programa verilen örnekler:\n2 kanat, gagası var → kuş\n4 ayak, tüylü → memeli\nProgram yarasa için “kuş” dedi. Yanılmasının en olası nedeni nedir?",
+   "sec": [
+    "Kanadı, kuş olmak için yeterli sayması",
+    "Yarasaların gerçekten bir kuş olması",
+    "Yarasaların kanatlarının bulunmaması",
+    "Programın yarasadan korkmuş olması"
+   ],
+   "a": "Yarasa kanatlı bir memelidir. Programın örneklerinde kanat yalnız kuşlarda vardı.",
+   "zor": true
+  },
+  {
+   "s": "Doktor bir akciğer görüntüsünü yapay zekâyla inceletti. Program “Şüpheli bir yer yok” dedi ama doktor bir leke gördü. En doğru adım hangisidir?",
+   "sec": [
+    "Doktorun incelemeyi sürdürmesi",
+    "Programın sözüyle işin bitirilmesi",
+    "Görüntünün hemen silinmesi",
+    "Kararın programa bırakılması"
+   ],
+   "a": "Program yardımcıdır, yanılabilir. Uzmanın şüphesi varsa inceleme sürer.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki durumların hangilerinde **kişisel bilgi** verilmiştir?\nI. “Bana kirpileri anlat.”\nII. “Adım Nehir, Çamlı Ortaokulu'ndayım, bana şiir yaz.”\nIII. “Bu fotoğraftaki benim, beni çiz.”",
+   "sec": [
+    "II ve III",
+    "Yalnız I",
+    "I ve II",
+    "I ve III"
+   ],
+   "a": "İkincide ad ve okul, üçüncüde yüz fotoğrafı paylaşılmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Baran yapay zekâdan köyünün tarihini istedi. Yazı çok akıcıydı, ama köyde hiç bulunmamış bir kaleyi anlatıyordu. Bundan ne öğrenilir?",
+   "sec": [
+    "Akıcı yazı doğru bilgi anlamına gelmez",
+    "Köydeki kale gizlice yıkılmıştır",
+    "Akıcı yazıda hiç yanlış bulunmaz",
+    "Yapay zekâ köyü gezip gelmiştir"
+   ],
+   "a": "Program düzgün cümle kurabilir ama içeriği uydurma olabilir. Yerel kaynaklardan denetlenir.",
+   "zor": true
+  },
+  {
+   "s": "Yapay zekânın öğrenmek için en çok ihtiyaç duyduğu şey hangisidir?",
+   "sec": [
+    "Örnekler, yani veri",
+    "Uyku ve yemek",
+    "Renkli bir kutu",
+    "Oyuncak tekerlek"
+   ],
+   "a": "Yapay zekâ verideki örüntülerden öğrenir."
+  },
+  {
+   "s": "Hangisi yapay zekânın **yapamadığı** bir şeydir?",
+   "sec": [
+    "Gerçekten sevinmek",
+    "Cümle çevirmek",
+    "Film önermek",
+    "Ses tanımak"
+   ],
+   "a": "Yapay zekâ duygu hissetmez. Öteki işleri yapan programlar vardır."
+  },
+  {
+   "s": "Hangi alan–örnek eşleşmesi **yanlıştır**?",
+   "sec": [
+    "Çeviri – fotoğrafın rengini açmak",
+    "Öneri – yeni bir şarkı listesi sunmak",
+    "Ses tanıma – söyleneni yazıya dökmek",
+    "Görüntü tanıma – fotoğrafta köpeği bulmak"
+   ],
+   "a": "Çeviri, bir dildeki sözü başka dile aktarmaktır."
+  },
+  {
+   "s": "Programın meyveleri ayırmak için kullandığı renk ve biçim gibi bilgilere ne denir?",
+   "sec": [
+    "Özellik",
+    "Şifre",
+    "Adres",
+    "Reklam"
+   ],
+   "a": "Örneklerin renk, biçim gibi yanları özelliktir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎 🍌 🍇"
+   }
+  },
+  {
+   "s": "Şemada soru işareti yerine hangi adım gelmelidir?",
+   "sec": [
+    "Sonucu insanın denetlemesi",
+    "Programın uykuya dalması",
+    "Fotoğrafların yırtılması",
+    "Etiketlerin gizlenmesi"
+   ],
+   "a": "Tahmin kullanılmadan önce insan denetler.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Etiketli örnek ver",
+     "Program özellikleri bulur",
+     "Program tahmin yapar",
+     "?",
+     "Sonucu kullan"
+    ]
+   }
+  },
+  {
+   "s": "Bir kapı, önüne biri gelince sabit bir kuralla açılıyor. Elif “Bu kapı öğreniyor” diyor. Neden yanılıyor?",
+   "sec": [
+    "Kapı örnekten öğrenmiyor, tek kuralı uyguluyor",
+    "Kapının rengi zekâlı olmaya uygun değil",
+    "Kapılar hiçbir zaman elektrikle çalışamaz",
+    "Kapı açılmadan önce uzun uzun düşünüyor"
+   ],
+   "a": "Algılayıcı önünde birini fark edince kapı açılır; kural değişmez, öğrenme yoktur."
+  },
+  {
+   "s": "Yapay zekâ ile yazılmış bir bilgiyi denetlemek için en iyi yol hangisidir?",
+   "sec": [
+    "Güvenilir bir kitaba ya da kuruma bakmak",
+    "Aynı programa “Emin misin?” diye sormak",
+    "Yazıyı daha büyük harflerle yazdırmak",
+    "Yazıyı yüksek sesle iki kez okumak"
+   ],
+   "a": "Denetim bağımsız bir kaynakla yapılır. Aynı program yanlışını yineleyebilir."
+  },
+  {
+   "s": "Hangi iş için insan, yapay zekâdan **daha uygundur**?",
+   "sec": [
+    "Üzgün arkadaşına içtenlikle destek olmak",
+    "Bir milyon sayıyı kısa sürede sıralamak",
+    "Binlerce fotoğrafı bir dakikada taramak",
+    "Uzun bir listede bir sözcüğü hemen bulmak"
+   ],
+   "a": "Duyguyu paylaşmak ve ilgi göstermek insana özgüdür. Ötekilerde bilgisayar hızlıdır."
+  },
+  {
+   "s": "Bir programa verilen örnek sayıları:\nElma 100, muz 100, armut 4\nProgram yeni armutların çoğuna “elma” diyor. En uygun açıklama hangisidir?",
+   "sec": [
+    "Armut örneği iyi öğrenmeye yetmeyecek kadar az",
+    "Armut aslında bir elma çeşidi sayılır",
+    "Muz örneği çok olduğu için elmayı unutmuş",
+    "Elma örneği az olduğu için onu seçmiş"
+   ],
+   "a": "Dört örnek armudun özelliklerini öğrenmeye yetmez; program en yakın bildiğine benzetir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in kuralı şuydu: “Üçgenler A, kareler B.” Örnek kartlar: büyük üçgen A, büyük üçgen A, küçük kare B, küçük kare B. Azra küçük üçgene “B” dedi. Azra hangi yanlış kuralı öğrenmiş olabilir?",
+   "sec": [
+    "Büyükler A, küçükler B",
+    "Üçgenler A, kareler B",
+    "Küçükler A, büyükler B",
+    "Bütün kartlar A"
+   ],
+   "a": "Örneklerde A'lar hep büyük, B'ler hep küçüktü. Boyut kural sanılmış olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir öneri sitesi Kerem'e hep futbol videosu gösteriyor. Kerem bilim videolarını da seviyor ama o sitede hiç açmamış. En uygun açıklama hangisidir?",
+   "sec": [
+    "Site yalnız açtıklarına bakarak tahmin yapmış",
+    "Site Kerem'in aklından geçeni okumuş",
+    "Site bilimi sevmediği için göstermemiş",
+    "Kerem bilim videolarını artık sevmiyor"
+   ],
+   "a": "Öneri geçmiş seçimlere dayanır. Kerem arama yaparak farklı konulara kendisi ulaşabilir.",
+   "zor": true
+  },
+  {
+   "s": "Herkese açık bir okul kulübü için yapay zekâyla afiş hazırlandı. Afişte yalnız erkek öğrenciler var ve “Kulüp yalnız onlar için” izlenimi veriyor. En doğru adım hangisidir?",
+   "sec": [
+    "Yanlılığı fark edip afişi düzeltmek",
+    "Programın kararı diye aynen asmak",
+    "Kız öğrencileri kulüpten çıkarmak",
+    "Afişi daha büyük kâğıda bastırmak"
+   ],
+   "a": "Sonuç yanlıdır. İnsan denetler ve herkesi kapsayacak biçimde düzeltir.",
+   "zor": true
+  },
+  {
+   "s": "Yapay zekâ için hangisi doğrudur?",
+   "sec": [
+    "İnsanların geliştirdiği bir teknolojidir",
+    "Doğada kendiliğinden oluşan bir olaydır",
+    "Canlıların içindeki bir organdır",
+    "Hiç veri kullanmadan öğrenen bir canlıdır"
+   ],
+   "a": "Yapay zekâyı insanlar geliştirir ve veriyle eğitir."
+  },
+  {
+   "s": "Telefona konuşarak “Yarın hava nasıl?” diye sorabilmek hangi yapay zekâ becerisini gerektirir?",
+   "sec": [
+    "Ses tanıma",
+    "Koku alma",
+    "Fotoğraf basma",
+    "Kâğıt kesme"
+   ],
+   "a": "Programın önce söyleneni tanıması gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 💬 ☀️ ❓"
+   }
+  },
+  {
+   "s": "Bir yapay zekâ aracı fotoğrafını yüklemeni istiyor. En güvenli davranış hangisidir?",
+   "sec": [
+    "Yüklememek ve yetişkine danışmak",
+    "Yalnız yandan çekilmişini yüklemek",
+    "Kardeşinin fotoğrafını yüklemek",
+    "Okul önünde çekilmişini yüklemek"
+   ],
+   "a": "Yüz fotoğrafı kişisel veridir; başkasınınki de yüklenmez."
+  },
+  {
+   "s": "Hangi ifade yapay zekânın bir **sınırını** anlatır?",
+   "sec": [
+    "Emin görünse de yanlış söyleyebilir",
+    "Birçok dilde yazı üretebilir",
+    "Çok sayıda örneği tarayabilir",
+    "Fotoğraftaki nesneyi tanıyabilir"
+   ],
+   "a": "Yanılabilmesi bir sınırdır. Ötekiler yapabildikleridir."
+  },
+  {
+   "s": "Hangi cümlede “etiket” sözcüğü yapay zekâ konusundaki anlamıyla kullanılmıştır?",
+   "sec": [
+    "Örnek fotoğraflara hayvan adlarını etiket yazdık.",
+    "Gömleğin etiketinde fiyatı da yazıyordu.",
+    "Defterime adımın yazdığı etiketi yapıştırdım.",
+    "Kavanozun etiketi ıslanınca yerinden çıktı."
+   ],
+   "a": "Eğitim örneğinin ne olduğunu belirten ad etikettir."
+  },
+  {
+   "s": "“Köpek” örneklerinin arasına yanlışlıkla “köpek” etiketli tilki fotoğrafları karışmış. Ne beklenir?",
+   "sec": [
+    "Program tilkilere de köpek diyebilir",
+    "Program tilkileri kendisi ayıklayıp siler",
+    "Program yanlış etiketi görüp kızar",
+    "Program tilkiyi mutlaka doğru bilir"
+   ],
+   "a": "Program verilen etiketi doğru kabul eder; yanlış etiket yanlış öğrenmeye yol açar."
+  },
+  {
+   "s": "Yapay zekâ ile insanın birlikte çalışmasına en iyi örnek hangisidir?",
+   "sec": [
+    "Programın çevirdiği metni öğretmenin düzeltmesi",
+    "Çeviri metninin hiç okunmadan kitaba basılması",
+    "Programın verdiği her sonucun doğru sayılması",
+    "İnsanın bütün kararları programa bırakması"
+   ],
+   "a": "Program hız sağlar, insan anlamı denetler."
+  },
+  {
+   "s": "Hangisi yapay zekâ konusunda **yanlış** bir düşüncedir?",
+   "sec": [
+    "Aldığım cevap hatalıysa suç bilgisayarındır",
+    "Cevabı başka bir kaynakla karşılaştırmalıyım",
+    "Araca kişisel bilgimi yazmamalıyım",
+    "Yardım aldığımı söylemeliyim"
+   ],
+   "a": "Cevabı kullanan insan sorumludur; denetlemek de onun görevidir."
+  },
+  {
+   "s": "Bir yarışmada program 20 resmin 15'ini, bir çocuk ise aynı resimlerin 17'sini doğru bildi. Çocuk, programdan kaç resim fazla bilmiştir?",
+   "sec": [
+    "2",
+    "5",
+    "3",
+    "32"
+   ],
+   "a": "17 − 15 = 2. Bu yarışmada çocuk daha çok doğru bilmiştir.",
+   "zor": true,
+   "h": "17-15"
+  },
+  {
+   "s": "Grafikte bir programın dört hava durumunda 10 levhadan kaçını tanıdığı gösterilmiş. Programı geliştirmek için **en çok** hangi örnekler eklenmelidir?",
+   "sec": [
+    "Karlı havada çekilmiş levhalar",
+    "Güneşli havada çekilmiş levhalar",
+    "Bulutlu havada çekilmiş levhalar",
+    "Hiç levha bulunmayan manzaralar"
+   ],
+   "a": "En düşük başarı karlı havadadır; bu durumdan örnek eklemek gerekir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "10 levhada doğru tahmin",
+    "veri": [
+     [
+      "Güneşli",
+      10
+     ],
+     [
+      "Bulutlu",
+      9
+     ],
+     [
+      "Yağmurlu",
+      7
+     ],
+     [
+      "Karlı",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın ödev planı:\n1. Konuyu kitaptan okumak\n2. Anlamadığı sözcüğü öğretmeniyle birlikte yapay zekâ aracına sormak\n3. Cevabı sözlükle karşılaştırmak\n4. Aracın yazdığı paragrafı kendi yazısı gibi teslim etmek\nHangi numaralı adım değiştirilmelidir?",
+   "sec": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": "Aracın yazdığını kendi yazısı gibi göstermek dürüst değildir. Azra kendi cümleleriyle yazmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir kütüphane kitap önermek için yapay zekâ kullanacak. Örnek olarak yalnız **yetişkinlerin** ödünç aldığı kitaplar verilmiş. 10 yaşındaki okurlar öneriden hoşlanmıyor. En uygun düzeltme hangisidir?",
+   "sec": [
+    "Çocukların seçtiği kitapları da örneklere eklemek",
+    "Çocuklara aynı önerileri daha sık göstermek",
+    "Yetişkin kitaplarının kapağını renklendirmek",
+    "Örneklere daha çok yetişkin seçimi eklemek"
+   ],
+   "a": "Örneklerde çocuklar eksiktir. Veriye onların seçimleri de girmelidir.",
+   "zor": true
+  }
+ ]
+}

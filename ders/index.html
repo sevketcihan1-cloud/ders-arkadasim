@@ -210,7 +210,7 @@ window.SORU_EKLE = function (d) { Object.keys(d).forEach(function (id) { EK[id] 
 /* 5-8. sınıflar: açılışta yalnız kısa liste yüklenir, dersin kendisi o derse girilince iner. */
 window.OZET = {}; window.OZET_EKLE = function (s, o) { OZET[s] = o; };
 </script>
-<script src="data/ozet-3.js?v=1"></script><script src="data/ozet-4.js?v=1"></script><script src="data/ozet-5.js?v=2"></script>
+<script src="data/ozet-3.js?v=1"></script><script src="data/ozet-4.js?v=1"></script><script src="data/ozet-5.js?v=3"></script>
 <script>window.DETAY = {}; window.DETAY_EKLE = function (d) { Object.keys(d).forEach(function (id) { window.DETAY[id] = d[id]; }); };</script>
 <script src="detay/3-matematik.js?v=1"></script>
 <script src="detay/3-fen.js?v=1"></script>
@@ -227,7 +227,7 @@ window.OZET = {}; window.OZET_EKLE = function (s, o) { OZET[s] = o; };
 <script src="videolar.js?v=1"></script>
 <script src="detayses/liste.js?v=3"></script>
 <script src="uretec.js?v=1"></script><script src="uretec-5.js?v=1"></script><script src="cesit.js?v=1"></script>
-<script src="baskayol.js?v=1"></script><link rel="stylesheet" href="kelime.css?v=1"><script src="resimler.js?v=1"></script>
+<script src="baskayol.js?v=1"></script><link rel="stylesheet" href="kelime.css?v=1"><script src="resimler.js?v=2"></script>
 <script src="anlatim/ses/liste.js?v=1"></script><script src="anlatim/oynatici.js?v=3"></script>
 <script src="anlatim/veri.js?v=3"></script>
 <script>
@@ -261,7 +261,7 @@ function dersKur(s, d) {
 Object.keys(VERI).forEach(function (s) { Object.keys(VERI[s]).forEach(function (d) { dersKur(s, d); }); });
 
 /* ---------- 5-8. sınıfların dosyalarını gerektiğinde indirme ---------- */
-var SURUM58 = 2, inen = {}, SINIFLAR = [3, 4].concat(Object.keys(OZET).map(Number).filter(function (s) { return s > 4; }));
+var SURUM58 = 3, inen = {}, SINIFLAR = [3, 4].concat(Object.keys(OZET).map(Number).filter(function (s) { return s > 4; }));
 var OZET_KONU = {}; // konu id'si -> { sinif, ders, n: soru sayısı }
 Object.keys(OZET).forEach(function (s) { Object.keys(OZET[s]).forEach(function (d) { OZET[s][d].forEach(function (x) { OZET_KONU[x[0]] = { sinif: +s, ders: d, n: x[1] }; }); }); });
 function betikIndir(yol) {

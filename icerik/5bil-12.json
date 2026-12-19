@@ -1,0 +1,903 @@
+{
+ "id": "5bil-12",
+ "ad": "Problem Çözme, Algoritma ve Akış Şeması",
+ "simge": "🧩",
+ "ozet": "Bir problemi parçalara ayırmayı, çözümünü adım adım algoritma olarak yazmayı ve akış şemasıyla göstermeyi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sabah okula hazırlanırken bile bir plan izlersin: kalk, yüzünü yıka, giyin, kahvaltı et, çık. Çözülmesi gereken duruma **problem** denir. Problemi çözmek için izlenen **sıralı, açık ve sonu olan** adımlara da **algoritma** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Önce problemi anla"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Girdi**: Elimizde olan, işe başlarken verilen bilgi ya da malzeme.",
+    "**İşlem**: Girdiyle yapılanlar.",
+    "**Çıktı**: Ulaşılan sonuç."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Girdi: portakal",
+     "İşlem: sık ve süz",
+     "Çıktı: portakal suyu"
+    ]
+   },
+   "alt": "Portakaldan meyve suyuna girdi, işlem ve çıktı"
+  },
+  {
+   "t": "p",
+   "m": "Problem büyükse **küçük parçalara ayır**. “Sınıf pikniği düzenle” göz korkutur; “yer seç, gün belirle, izin al, yiyecekleri paylaş” ise tek tek çözülebilir."
+  },
+  {
+   "t": "baslik",
+   "m": "İyi algoritma nasıl olur?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Başla** ile başlar, **bitir** ile biter.",
+    "Adımları **doğru sıradadır**. Önce çorap, sonra ayakkabı.",
+    "Her adımı **açıktır**. “Biraz yürü” yerine “10 adım yürü” der.",
+    "**Sonu vardır**; sonsuza kadar sürmez."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Bilgisayar ne demek istediğini tahmin etmez, yazdığını yapar. Aynı sonuca giden birden çok doğru algoritma olabilir; hangisinin daha kısa ya da daha kolay olduğunu karşılaştırırız."
+  },
+  {
+   "t": "baslik",
+   "m": "Akış şeması"
+  },
+  {
+   "t": "p",
+   "m": "Algoritmanın şekillerle ve oklarla çizilmiş hâline **akış şeması** denir. Her şeklin bir görevi vardır:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Şekil",
+    "Görevi",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Elips** (yassı daire)",
+     "Başla / bitir",
+     "Başla"
+    ],
+    [
+     "**Paralelkenar** (yana yatık dikdörtgen)",
+     "Girdi / çıktı",
+     "Yaşı al; sonucu yaz"
+    ],
+    [
+     "**Dikdörtgen**",
+     "İşlem",
+     "İki sayıyı topla"
+    ],
+    [
+     "**Eşkenar dörtgen** (baklava)",
+     "Karar: evet / hayır",
+     "Yağmur yağıyor mu?"
+    ],
+    [
+     "**Ok**",
+     "Yön",
+     "Sonraki adıma geç"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Başla"
+     },
+     {
+      "s": "veri",
+      "m": "Havaya bak"
+     },
+     {
+      "s": "karar",
+      "m": "Yağmur var mı?",
+      "hayir": "Şapka al"
+     },
+     {
+      "s": "islem",
+      "m": "Şemsiye al"
+     },
+     {
+      "s": "uc",
+      "m": "Bitir"
+     }
+    ]
+   },
+   "alt": "Yağmur varsa şemsiye, yoksa şapka alınır. Şapka alan da sonra “Bitir”e gider."
+  },
+  {
+   "t": "ornek",
+   "m": "Dikdörtgenin çevresini bulan algoritma: **1.** Başla. **2.** Kısa ve uzun kenarı al (girdi). **3.** İkisini topla, 2 ile çarp (işlem). **4.** Sonucu yaz (çıktı). **5.** Bitir. Kenarlar 3 ve 5 ise sonuç (3 + 5) × 2 = 16 olur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Algoritmanı, o işi hiç bilmeyen birine okuyormuş gibi yaz. “Bunu nasıl yapacağım?” diye soracağı adım varsa o adımı daha küçük adımlara böl."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Şekil kartlarıyla sandviç algoritması",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıttan şekiller kes: 2 elips, 2 paralelkenar, 4 dikdörtgen, 1 baklava ve birkaç ok. Görevin: **sandviç yapmak**. Bıçak yok; dilimlenmiş ekmek ve hazır dilim peynir kullan."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "Başla"
+       },
+       {
+        "s": "veri",
+        "m": "Ekmek ve peyniri al"
+       },
+       {
+        "s": "karar",
+        "m": "İki dilim peynir mi?",
+        "hayir": "Bir dilim koy"
+       },
+       {
+        "s": "islem",
+        "m": "İki dilim peynir koy"
+       },
+       {
+        "s": "veri",
+        "m": "Sandviçi ver"
+       },
+       {
+        "s": "uc",
+        "m": "Bitir"
+       }
+      ]
+     },
+     "alt": "Sandviç algoritmasının şekilleriyle sıralanmış adımları"
+    },
+    {
+     "t": "p",
+     "m": "Adımları ailenden birine **harfi harfine** uygulat. “Peyniri koy” dedin ama ekmeği tabağa koymayı söylemediysen peynir masaya konabilir! Eksik adımı bulup kartlara ekle."
+    },
+    {
+     "t": "ipucu",
+     "m": "Uygulayan kişi tahmin yürütmesin, yalnız yazanı yapsın. Asıl eğlence orada."
+    }
+   ],
+   "soru": {
+    "s": "“İki dilim peynir ister misin?” sorusu hangi şekle yazılır?",
+    "sec": [
+     "Eşkenar dörtgene",
+     "Elipse",
+     "Oka"
+    ],
+    "a": "Cevabı evet ya da hayır olan karar, eşkenar dörtgen (baklava) içine yazılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Umut'un kayıp forması",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Maça on dakika var ve Umut formasını bulamıyor. Odada gelişigüzel koşturuyor, aynı yere üç kez bakıyor. Ablası “Dur, algoritma yapalım” diyor."
+    },
+    {
+     "t": "p",
+     "m": "**Girdi**: formanın olabileceği yerler: dolap, çamaşır sepeti, spor çantası. **Çıktı**: bulunmuş forma. İşlem: “Dolaba bak. Orada mı? Evetse al ve bitir. Değilse sepete bak...” Her yere **bir kez** bakılıyor."
+    },
+    {
+     "t": "p",
+     "m": "Umut formayı ikinci bakışta, sepette buluyor. Ablası ekliyor: “Çoğu kez sepette oluyorsa önce sepete bakmak daha iyi.” Böylece algoritmanın **sırasını** değiştirip onu hızlandırıyorlar."
+    },
+    {
+     "t": "p",
+     "m": "Forma üç yerde de yoksa ne olacak? Algoritmanın orada da bir sonu olmalı: “Yedek formayı al ve bitir.”"
+    }
+   ],
+   "soru": {
+    "s": "Ablasının son önerisi algoritmada neyi iyileştirir?",
+    "sec": [
+     "Formayı genellikle daha az adımda bulmayı",
+     "Bakılacak yerlerin sayısını artırmayı",
+     "Formanın artık hiç kaybolmamasını"
+    ],
+    "a": "Olma ihtimali en yüksek yere önce bakılırsa çoğu zaman daha az adımda sonuca varılır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Sondan başa düşünmek",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Algoritmayı baştan değil **sondan** kur. Önce istediğin sonucu yaz, sonra her adımda sor: “Bunun olabilmesi için hemen önce ne olmalı?”"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olmasını istediğim",
+      "Hemen öncesinde gereken"
+     ],
+     "sat": [
+      [
+       "Mektup postada",
+       "Pullu zarf hazır olmalı"
+      ],
+      [
+       "Pullu zarf hazır",
+       "Mektup zarfın içinde olmalı"
+      ],
+      [
+       "Mektup zarfta",
+       "Mektup yazılmış olmalı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi tabloyu aşağıdan yukarı oku: yaz, zarfa koy, pul yapıştır, postaya ver. Algoritman hazır! Bu yol, adım unuttuğunu fark etmeni kolaylaştırır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Saati belli işlerde çok işe yarar: 08.30'da okulda olmak için geriye doğru say."
+    }
+   ],
+   "soru": {
+    "s": "08.30'da okulda olmalısın. Yol 20, hazırlanmak 40 dakika. En geç kaçta kalkmalısın?",
+    "sec": [
+     "07.30'da",
+     "07.50'de",
+     "08.10'da"
+    ],
+    "a": "Geriye doğru: 08.30'dan 20 dakika önce, 08.10'da çık; ondan 40 dakika önce, 07.30'da kalk."
+   }
+  }
+ ],
+ "derin": [
+  "Algoritma sözcüğü, 9. yüzyılda yaşamış bilgin **Hârizmî**'nin adının Latinceye uyarlanmış biçiminden gelir. Hârizmî, hesaplamanın adım adım nasıl yapılacağını anlatan kitaplar yazmıştı. Yani algoritmalar bilgisayardan çok daha eskidir: yemek tarifleri ve dört işlem yöntemleri de birer algoritmadır.",
+  "Neden akış şeması çizeriz? Yazılı adımlar uzadıkça kararların nereye gittiğini izlemek zorlaşır. Şekiller ve oklar yolu göze gösterir: eşkenar dörtgeni gördüğün an orada bir yol ayrımı olduğunu anlarsın. Dünyanın farklı yerlerinden kişiler de ortak şekiller sayesinde aynı şemayı okuyabilir.",
+  "İki algoritma da doğruysa hangisi daha iyidir? 1'den 100'e kadar tutulan bir sayıyı “1 mi, 2 mi?” diye tek tek sorarsan yüze yakın soru gerekebilir. Her seferinde ortadaki sayıyı sorup “daha büyük mü, küçük mü?” diye yarıya indirirsen en çok 7 soru yeter. Doğruluk kadar **adım sayısı** da önemlidir.",
+  "Algoritmik düşünmenin dört yardımcısı vardır: problemi parçalara ayırmak, benzer durumlardaki örüntüyü görmek, gereksiz ayrıntıyı bir kenara bırakmak ve adımları sıralamak. Bunları oda toplarken, matematik problemi çözerken ya da gezi planlarken de kullanırsın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“İki sayının toplamını bulma” probleminde girdi, işlem ve çıktı nedir?",
+   "adimlar": [
+    "Başlarken verilenler: iki sayı. Bu girdidir.",
+    "Yapılan iş: toplama. Bu işlemdir.",
+    "Ulaşılan sonuç: toplam. Bu çıktıdır."
+   ],
+   "sonuc": "Girdi iki sayı, işlem toplama, çıktı toplamdır."
+  },
+  {
+   "soru": "Tohum dikme adımlarını sırala: suyu dök, üstünü toprakla ört, toprağı saksıya koy, tohumu yerleştir, toprakta çukur aç.",
+   "adimlar": [
+    "Çukur açmak için önce toprak olmalı.",
+    "Tohum için önce çukur olmalı.",
+    "Su en son verilir."
+   ],
+   "sonuc": "Toprağı koy, çukur aç, tohumu yerleştir, üstünü toprakla ört, suyu dök."
+  },
+  {
+   "soru": "Sinemada 12 yaşından küçüklere indirimli bilet veriliyor. Kararı akış şemasında nasıl gösterirsin?",
+   "adimlar": [
+    "Paralelkenar: yaşı al.",
+    "Eşkenar dörtgen: “Yaş 12'den küçük mü?”",
+    "Evet oku: indirimli bilet ver. Hayır oku: tam bilet ver.",
+    "İki yol elipste birleşir: bitir."
+   ],
+   "sonuc": "Karar eşkenar dörtgene yazılır; ondan evet ve hayır diye iki ok çıkar."
+  },
+  {
+   "soru": "Algoritma: Başla. Sayıyı al. 4 ile çarp. 6 ekle. Sonucu yaz. Bitir. Sonuç 26 çıktıysa girilen sayı kaçtı?",
+   "adimlar": [
+    "Sondan başa gideriz. 6 eklenmişti: 26 − 6 = 20.",
+    "4 ile çarpılmıştı: 20 ÷ 4 = 5.",
+    "Denetleyelim: 5 × 4 = 20, 20 + 6 = 26."
+   ],
+   "sonuc": "Girilen sayı 5'tir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Algoritma yalnız bilgisayarda olur.",
+   "dogru": "Yemek tarifi, oyun kuralı, okula gidiş yolu da algoritma olabilir. Önemli olan sıralı, açık ve sonu olan adımlardır."
+  },
+  {
+   "yanlis": "Adımların sırası önemli değildir, yeter ki tümü yapılsın.",
+   "dogru": "Çoğu işte sıra sonucu değiştirir. Önce ayakkabı, sonra çorap giyemezsin."
+  },
+  {
+   "yanlis": "Akış şemasında her şey dikdörtgene yazılır.",
+   "dogru": "Dikdörtgen işlem içindir. Karar eşkenar dörtgene, girdi-çıktı paralelkenara, başla-bitir elipse yazılır."
+  },
+  {
+   "yanlis": "Bir problemin tek bir doğru algoritması vardır.",
+   "dogru": "Aynı sonuca farklı yollardan ulaşılabilir. Doğru olanlar arasından daha kısa ve açık olan seçilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir problemi çözmek için izlenen sıralı, açık ve sonu olan adımlara ne denir?",
+   "sec": [
+    "Algoritma",
+    "Yerel ağ",
+    "Donanım",
+    "Kişisel veri"
+   ],
+   "a": "Algoritma, çözümün adım adım yazılmış hâlidir."
+  },
+  {
+   "s": "Bir algoritmanın en başındaki adım hangisidir?",
+   "sec": [
+    "Başla",
+    "Bitir",
+    "Sonucu yaz",
+    "Karar ver"
+   ],
+   "a": "Algoritma “başla” ile başlar, “bitir” ile biter."
+  },
+  {
+   "s": "Akış şemasında karar hangi şekille gösterilir?",
+   "sec": [
+    "Eşkenar dörtgen",
+    "Elips",
+    "Dikdörtgen",
+    "Paralelkenar"
+   ],
+   "a": "Evet-hayır kararları eşkenar dörtgene yazılır."
+  },
+  {
+   "s": "Limonata yaparken limon, su ve şeker neyin örneğidir?",
+   "sec": [
+    "Girdinin",
+    "Çıktının",
+    "Kararın",
+    "Bitişin"
+   ],
+   "a": "İşe başlarken elde olan malzemeler girdidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 💧 ➡️ 🥤"
+   }
+  },
+  {
+   "s": "Hangi adım **en açık** yazılmıştır?",
+   "sec": [
+    "10 adım düz yürü.",
+    "Biraz daha ileri git.",
+    "Elini çabuk tut.",
+    "Uygun bir yerde dur."
+   ],
+   "a": "“10 adım düz” ifadesinde sayı ve yön bellidir."
+  },
+  {
+   "s": "Diş fırçalama adımlarının doğru sırası hangisidir?\nI. Dişleri fırçala.\nII. Fırçaya macun sür.\nIII. Ağzını çalkala.",
+   "sec": [
+    "II, I, III",
+    "I, II, III",
+    "III, I, II",
+    "II, III, I"
+   ],
+   "a": "Önce macun sürülür, sonra fırçalanır, en son çalkalanır."
+  },
+  {
+   "s": "“Dikdörtgenin alanını bulma” probleminde **işlem** hangisidir?",
+   "sec": [
+    "İki kenarı çarpmak",
+    "Kısa kenarın uzunluğu",
+    "Uzun kenarın uzunluğu",
+    "Bulunan alanı yazmak"
+   ],
+   "a": "Kenarlar girdi, çarpma işlem, yazılan alan çıktıdır."
+  },
+  {
+   "s": "“Yaşı al” adımı akış şemasında hangi şekle yazılır?",
+   "sec": [
+    "Paralelkenar",
+    "Elips",
+    "Eşkenar dörtgen",
+    "Ok"
+   ],
+   "a": "Bilgi alma bir girdidir; girdi ve çıktı paralelkenarla gösterilir."
+  },
+  {
+   "s": "Algoritma: Başla. Sayıyı al. 3 ile çarp. 4 çıkar. Sonucu yaz. Bitir.\nGirilen sayı 7 ise ne yazılır?",
+   "sec": [
+    "17",
+    "21",
+    "25",
+    "9"
+   ],
+   "a": "7 × 3 = 21, 21 − 4 = 17.",
+   "zor": true,
+   "h": "7*3-4"
+  },
+  {
+   "s": "Elif'in algoritması: Başla. Mutfakta sürahiyi doldur. Saksıyı sula. Bitir.\nKardeşi adımları aynen uyguladı ama saksıya ulaşamadı; saksı balkondaydı. Hangi adım nereye eklenmeli?",
+   "sec": [
+    "“Balkona git”, sulamadan önce",
+    "“Balkona git”, bitirden sonra",
+    "“Sürahiyi yıka”, başladan önce",
+    "“Yaprakları say”, en sona"
+   ],
+   "a": "Saksıya ulaşmadan sulanamaz. Gitme adımı sulamadan hemen önce gelmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Akışa göre Baran bugün şapka aldı. Hava için hangisi kesindir?",
+   "sec": [
+    "Yağmur yoktur",
+    "Yağmur vardır",
+    "Kar yağıyordur",
+    "Hava güneşlidir"
+   ],
+   "a": "Şapka “hayır” yolundadır; yani “Yağmur var mı?” sorusunun cevabı hayırdır. Bu, güneş olduğunu göstermez; bulutlu da olabilir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "karar",
+      "m": "Yağmur var mı?",
+      "hayir": "Şapka al"
+     },
+     {
+      "s": "islem",
+      "m": "Şemsiye al"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki arkadaş rafta aynı kitabı buluyor.\nKerem: Baştan başlayıp 20 kitaba tek tek bakıyor.\nNehir: Kitaplar alfabetik dizildiği için doğrudan o harfin bölümüne gidiyor.\nHangisi doğrudur?",
+   "sec": [
+    "İkisi de doğru, Nehir'inki genellikle daha kısa",
+    "Yalnız Kerem'inki doğru, çünkü tek tek bakıyor",
+    "İkisi de yanlış, çünkü yolları birbirinden farklı",
+    "Yalnız Nehir'inki doğru, çünkü harfleri biliyor"
+   ],
+   "a": "Aynı sonuca farklı yollardan ulaşılabilir. Nehir sıralamadan yararlanıp adım azaltmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Akış şemasında “Bitir” hangi şekle yazılır?",
+   "sec": [
+    "Elips",
+    "Dikdörtgen",
+    "Eşkenar dörtgen",
+    "Paralelkenar"
+   ],
+   "a": "Başla ve bitir elipsle gösterilir."
+  },
+  {
+   "s": "Hangisi algoritmanın özelliklerinden **değildir**?",
+   "sec": [
+    "Sonsuza kadar sürmesi",
+    "Adımlarının sıralı olması",
+    "Adımlarının açık olması",
+    "Bir sonunun bulunması"
+   ],
+   "a": "Algoritmanın bir sonu olmalıdır."
+  },
+  {
+   "s": "Akış şemasındaki oklar neyi gösterir?",
+   "sec": [
+    "Sonraki adımın yönünü",
+    "Adımın önem derecesini",
+    "Yapılacak işlemin sonucunu",
+    "Şeklin hangi renge boyanacağını"
+   ],
+   "a": "Oklar hangi adımdan hangisine geçileceğini gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜ ➡️ ⬜ ➡️ ⬜"
+   }
+  },
+  {
+   "s": "İşlemin sonunda ulaşılan sonuca ne ad verilir?",
+   "sec": [
+    "Çıktı",
+    "Girdi",
+    "Karar",
+    "Problem"
+   ],
+   "a": "İşlemin sonunda elde edilen şey çıktıdır."
+  },
+  {
+   "s": "“Doğum günü düzenle” problemini **parçalara ayıran** öğrenci hangisidir?",
+   "sec": [
+    "“Davetli, yer ve yiyecek işlerini ayırdım.”",
+    "“Çok zor görünüyor, hiç başlamayalım.”",
+    "“Aklımıza ne gelirse aynı anda yapalım.”",
+    "“Doğum günü güzel geçsin, yeter.”"
+   ],
+   "a": "Büyük iş, tek tek çözülebilen küçük işlere bölünmüştür."
+  },
+  {
+   "s": "Hangi cümle bir **karar** adımıdır?",
+   "sec": [
+    "Çanta dolu mu?",
+    "Çantayı aç.",
+    "Kitabı koy.",
+    "Çantayı kapat."
+   ],
+   "a": "Cevabı evet ya da hayır olan soru karardır; ötekiler işlemdir."
+  },
+  {
+   "s": "Şemada soru işareti yerine ne gelir?",
+   "sec": [
+    "2 ile çarp",
+    "2 ile topla",
+    "2'ye böl",
+    "2 çıkar"
+   ],
+   "a": "6'nın 12 olması için 2 ile çarpılması gerekir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Girdi: 6",
+     "İşlem: ?",
+     "Çıktı: 12"
+    ]
+   }
+  },
+  {
+   "s": "Kâğıttan uçak algoritmasında “Kanatları katla” yazıyor ama yapan kişi nasıl katlayacağını bilmiyor. Ne yapılmalı?",
+   "sec": [
+    "Adım daha küçük adımlara bölünmeli",
+    "Adım algoritmadan tümüyle silinmeli",
+    "Aynı adım iki kez alt alta yazılmalı",
+    "“Bitir” adımı en başa alınmalı"
+   ],
+   "a": "Anlaşılmayan adım, herkesin uygulayabileceği küçük adımlara ayrılır."
+  },
+  {
+   "s": "Algoritma: Başla. Sayıyı al. Sayı 10'dan büyük mü? Evetse 10 çıkar. Hayırsa 5 ekle. Sonucu yaz. Bitir.\nSırayla 8 ve 14 girilirse yazılan sonuçlar hangisidir?",
+   "sec": [
+    "13 ve 4",
+    "18 ve 4",
+    "13 ve 19",
+    "3 ve 19"
+   ],
+   "a": "8, 10'dan büyük değildir: 8 + 5 = 13. 14 büyüktür: 14 − 10 = 4.",
+   "zor": true
+  },
+  {
+   "s": "Baran cacık tarifini şöyle yazdı:\n1. Yoğurdu kâseye koy.\n2. Servis et.\n3. Salatalığı rendele.\n4. Salatalığı yoğurda karıştır.\nTarifi **tek değişiklikle** düzeltmek için ne yapılmalı?",
+   "sec": [
+    "2. adım en sona alınmalı",
+    "1. adım en sona alınmalı",
+    "3. adım tümüyle silinmeli",
+    "4. adım en başa alınmalı"
+   ],
+   "a": "Servis, karıştırma bittikten sonra yapılır. Geri kalan sıra uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Algoritma: Başla. Sayıyı al. 2'ye böl. 20 ekle. Yaz. Bitir.\nEkrana 30 yazıldıysa girilen sayı kaçtır?",
+   "sec": [
+    "20",
+    "35",
+    "5",
+    "100"
+   ],
+   "a": "Sondan başa: 30 − 20 = 10, 10 × 2 = 20.",
+   "zor": true,
+   "h": "(30-20)*2"
+  },
+  {
+   "s": "Bir kantin akışı: “Ürün seç → Paran yetiyor mu? → Evet: öde, al, bitir. Hayır: ?” Akışın her durumda bir **sona ulaşması** için “?” yerine hangisi yazılmalıdır?",
+   "sec": [
+    "Yetecek ürün var mı bak, yoksa bitir",
+    "Ödeme yapmadan ürünü çantana koy",
+    "Aynı ürünün önünde beklemeyi sürdür",
+    "Aynı soruyu durmadan yeniden sor"
+   ],
+   "a": "Hayır yolunun da bir sonu olmalıdır. Bekleme ya da aynı soruyu yineleme akışı bitirmez; ödemeden almak ise doğru değildir.",
+   "zor": true
+  },
+  {
+   "s": "“İki sayıyı topla” adımı hangi şekle yazılır?",
+   "sec": [
+    "Dikdörtgen",
+    "Elips",
+    "Eşkenar dörtgen",
+    "Ok"
+   ],
+   "a": "Toplama bir işlemdir; işlem dikdörtgene yazılır."
+  },
+  {
+   "s": "Günlük hayatta algoritmaya en uygun örnek hangisidir?",
+   "sec": [
+    "Adım adım yazılmış kurabiye tarifi",
+    "Duvara asılmış bir manzara resmi",
+    "Rafta duran boş bir kutu",
+    "Gökyüzünde duran bir bulut"
+   ],
+   "a": "Tarifte sıralı ve açık adımlar vardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋 🥣 🍪"
+   }
+  },
+  {
+   "s": "Problem çözerken yapılacak **ilk** iş hangisidir?",
+   "sec": [
+    "Problemi anlamak",
+    "Sonucu yazmak",
+    "Çözümü denemek",
+    "Çözümleri karşılaştırmak"
+   ],
+   "a": "Ne istendiğini ve elde ne olduğunu anlamadan çözüm kurulamaz."
+  },
+  {
+   "s": "Çamaşır yıkarken kirli çamaşır, su ve deterjan girdiyse **çıktı** nedir?",
+   "sec": [
+    "Temiz çamaşır",
+    "Deterjan kutusu",
+    "Makinenin düğmesi",
+    "Çamaşır sepeti"
+   ],
+   "a": "Yıkama işleminin sonunda elde edilen temiz çamaşırdır."
+  },
+  {
+   "s": "Şekil ve görev eşleştirmelerinden hangisi **yanlıştır**?",
+   "sec": [
+    "Paralelkenar – karar verme",
+    "Elips – başla ve bitir",
+    "Dikdörtgen – işlem yapma",
+    "Ok – yön gösterme"
+   ],
+   "a": "Paralelkenar girdi ve çıktı içindir; karar eşkenar dörtgenle gösterilir."
+  },
+  {
+   "s": "Kütüphaneden kitap alma akışında hangi adımdan sonra **iki farklı yol** çıkar?",
+   "sec": [
+    "Kitap rafta mı?",
+    "Kitabı görevliye götür.",
+    "Kartını göster.",
+    "Kütüphaneye gir."
+   ],
+   "a": "Soru bir karardır; evet ve hayır diye iki yol ayrılır."
+  },
+  {
+   "s": "Azra'nın evden çıkış algoritmasında “Kapıyı kilitle” adımı “Anahtarı al” adımından önce. Sorun nedir?",
+   "sec": [
+    "Adımların sırası yanlış",
+    "Algoritmanın adı eksik",
+    "Adımlar fazla açık yazılmış",
+    "Algoritmanın sonu yok"
+   ],
+   "a": "Kilitlemek için önce anahtar alınmalıdır. Sıra değişmelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔒 ➡️ 🔑 ❓"
+   }
+  },
+  {
+   "s": "Bir kişiye yalnız “Resim çiz”, başkasına “Kâğıdın ortasına bir daire, içine iki nokta çiz” deniyor. İkinci sonuç neden daha kolay tahmin edilir?",
+   "sec": [
+    "Adımlar daha açık olduğu için",
+    "Cümle daha kısa olduğu için",
+    "Kâğıt daha büyük olduğu için",
+    "Çizen kişi daha hızlı olduğu için"
+   ],
+   "a": "Açık yönergede ne çizileceği ve nereye çizileceği bellidir."
+  },
+  {
+   "s": "Nehir 08.45'te başlayan kursa yetişecek. Kahvaltı 20, giyinme 10, yol 25 dakika sürüyor. İşler sırayla yapılacaksa en geç kaçta başlamalıdır?",
+   "sec": [
+    "07.50",
+    "08.00",
+    "08.20",
+    "07.40"
+   ],
+   "a": "25 + 20 + 10 = 55 dakika gerekir. 08.45'ten 55 dakika önce 07.50'dir.",
+   "zor": true
+  },
+  {
+   "s": "Robot yalnız “1 kare ileri” ve “sağa dön” komutlarını biliyor. Doğuya bakan robotu **kuzeye** çevirmek için en az kaç kez “sağa dön” komutu gerekir?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Doğudan sağa dönünce güney, sonra batı, sonra kuzey olur: 3 dönüş.",
+   "zor": true
+  },
+  {
+   "s": "Bir oyunun akışı: Puanı 0 yap. Zar at. Gelen sayı 4'ten büyük mü? Evet: 10 puan ekle. Hayır: 2 puan ekle. Üç atış yapılıp resimdeki sayılar geliyor. Toplam puan kaçtır?",
+   "sec": [
+    "22",
+    "30",
+    "14",
+    "15"
+   ],
+   "a": "5 → 10 puan. 4, 4'ten büyük değildir → 2 puan. 6 → 10 puan. Toplam 22.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎲 5️⃣   🎲 4️⃣   🎲 6️⃣"
+   },
+   "zor": true,
+   "h": "10+2+10"
+  },
+  {
+   "s": "Aynı sonuca ulaşan üç yol var:\nA: 12 adım, adımları açık\nB: 7 adım, adımları açık\nC: 5 adım, iki adımı anlaşılmıyor\nİşi hiç bilmeyen birine hangisi verilmelidir?",
+   "sec": [
+    "B; hem açık hem de A'dan kısa",
+    "C; en az adım onda olduğu için",
+    "A; uzun olan her zaman daha iyidir",
+    "C; anlaşılmayan adımlar atlanabilir"
+   ],
+   "a": "Adım azlığı tek başına yetmez. B açık ve A'dan kısadır; C ise uygulanamayabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir algoritmada “Sonucu yaz” adımı nedir?",
+   "sec": [
+    "Çıktı",
+    "Girdi",
+    "Karar",
+    "Başlangıç"
+   ],
+   "a": "Sonucun gösterilmesi çıktıdır."
+  },
+  {
+   "s": "Akış şeması nedir?",
+   "sec": [
+    "Algoritmanın şekil ve oklarla gösterimi",
+    "Bir akarsuyun haritadaki çizimi",
+    "Bilgisayar parçalarının sıralı listesi",
+    "İnternetteki sayfaların dizini"
+   ],
+   "a": "Akış şeması, algoritmayı görsel olarak gösterir."
+  },
+  {
+   "s": "Resimdeki şekil akış şemasında neyi anlatır?",
+   "sec": [
+    "Karar verilecek yeri",
+    "Şemanın bittiği yeri",
+    "Bilginin yazıldığı yeri",
+    "Şemanın başladığı yeri"
+   ],
+   "a": "Baklava biçimi, yani eşkenar dörtgen, karar demektir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "karar",
+      "m": "?"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Hangisi **çıktı** örneğidir?",
+   "sec": [
+    "Hesaplanan ortalamanın ekrana yazılması",
+    "Öğrencinin iki notunun bilgisayara girilmesi",
+    "Girilen notların birbiriyle toplanması",
+    "Bulunan toplamın ikiye bölünmesi"
+   ],
+   "a": "Notlar girdi, toplama ve bölme işlem, ekrana yazma çıktıdır."
+  },
+  {
+   "s": "Kenarları 10 cm olan kareyi çizmek için “10 cm çiz, sağa dön” adımları en az kaç kez uygulanmalıdır?",
+   "sec": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "a": "Karenin 4 eşit kenarı vardır; her kenar için bir kez uygulanır.",
+   "r": {
+    "tur": "sekil",
+    "ad": "kare"
+   }
+  },
+  {
+   "s": "Bir algoritmanın işe yarayıp yaramadığını **en iyi** hangi soru gösterir?",
+   "sec": [
+    "Adımlar aynen uygulanınca sonuca varılıyor mu?",
+    "Yazısı ve çizimi güzel görünüyor mu?",
+    "Algoritmadaki adımların sayısı çift mi?",
+    "Arkadaşım okumadan beğendiğini söyledi mi?"
+   ],
+   "a": "Algoritmanın değeri, uygulandığında istenen sonucu vermesidir."
+  },
+  {
+   "s": "Çay taşıyan kişiye “Bardak doluysa yavaş yürü, değilse normal yürü” deniyor. Karar neye bağlıdır?",
+   "sec": [
+    "Bardağın dolu olup olmadığına",
+    "Kişinin ne renk giydiğine",
+    "Çayın ne zaman demlendiğine",
+    "Masanın kaç ayaklı olduğuna"
+   ],
+   "a": "Davranış, bardağın dolu olup olmamasına göre değişir."
+  },
+  {
+   "s": "“Elmayı al, yıka, ye” algoritmasını **uygulanamaz** yapan değişiklik hangisidir?",
+   "sec": [
+    "“Ye” adımını “al” adımından önce yazmak",
+    "Başına “başla”, sonuna “bitir” eklemek",
+    "“Yıka” yerine “musluk suyuyla yıka” yazmak",
+    "“Elma” yerine her yerde “armut” yazmak"
+   ],
+   "a": "Alınmamış elma yenemez. Öteki değişiklikler algoritmayı bozmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎 💧 😋"
+   }
+  },
+  {
+   "s": "1'den 16'ya kadar tutulan bir sayıyı bulmaya çalışıyorsun. Her soruda kalan sayıların **tam yarısını** eliyorsun. Tek sayı kalması için kaç soru gerekir?",
+   "sec": [
+    "4",
+    "8",
+    "15",
+    "2"
+   ],
+   "a": "16 → 8 → 4 → 2 → 1: dört soruda tek sayı kalır.",
+   "zor": true
+  },
+  {
+   "s": "Akışı incele: “Başla → Kutudan kart çek → Kart kırmızı mı? → Evet: A kutusuna koy. Hayır: B kutusuna koy → Çekilen kutu boş mu? → Hayır: yeniden kart çek. Evet: bitir.” Çekilen kutuda başta 3 kırmızı, 5 mavi kart varsa akış bitince ne olur?",
+   "sec": [
+    "A'da 3, B'de 5 kart bulunur",
+    "A'da 5, B'de 3 kart bulunur",
+    "A'da 8 kart bulunur, B boş kalır",
+    "A ve B'de dörder kart bulunur"
+   ],
+   "a": "Kutu boşalana dek çekilir. Kırmızılar A'ya, kırmızı olmayanlar B'ye gider.",
+   "zor": true
+  },
+  {
+   "s": "Umut gezi işlerini sıralıyor:\n• Otobüs ayarla (izinlerden sonra)\n• İzin topla (tarihten sonra)\n• Tarih belirle\n• Yola çık (otobüsten sonra)\n**Üçüncü** sırada hangi iş vardır?",
+   "sec": [
+    "Otobüs ayarla",
+    "İzin topla",
+    "Tarih belirle",
+    "Yola çık"
+   ],
+   "a": "Sıra: tarih belirle, izin topla, otobüs ayarla, yola çık.",
+   "zor": true
+  },
+  {
+   "s": "Bir asansörün akışı: “Kata bas → Kapı kapalı mı? → Evet: hareket et. Hayır: kapıyı kapat.” Kapı açıkken kata basan kişi, kapı kapandıktan sonra asansörün hiç hareket etmediğini görüyor. Şemada ne eksiktir?",
+   "sec": [
+    "Kapıyı kapattıktan sonra soruya dönen bir ok",
+    "Kata basma adımından önce ikinci bir “başla”",
+    "Kapının hangi renk olduğunu soran bir karar",
+    "Asansörün kaç kişilik olduğunu yazan bir çıktı"
+   ],
+   "a": "Hayır yolunda kapı kapanınca akış yeniden “Kapı kapalı mı?” sorusuna dönmelidir; o zaman hareket edilir.",
+   "zor": true
+  }
+ ]
+}

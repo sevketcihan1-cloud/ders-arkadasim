@@ -1,0 +1,976 @@
+{
+ "id": "5bil-04",
+ "ad": "Dosya ve Klasör Yönetimi",
+ "simge": "🗂️",
+ "ozet": "Dosyalarını adlandırmayı, klasörlere ayırmayı, taşımayı, sıkıştırmayı ve güvenle saklamayı öğren.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dolabında çoraplar, kazaklar ve kitaplar karışık dursa sabah aradığını bulabilir misin? Bilgisayar da koca bir dolaptır. Düzeni sen kurarsan aradığını saniyeler içinde bulursun."
+  },
+  {
+   "t": "baslik",
+   "m": "Dosya ve klasör"
+  },
+  {
+   "t": "p",
+   "m": "**Dosya**, bilgisayarda bir ad altında saklanan bilgidir: bir resim, bir şarkı, bir ödev. **Klasör** ise dosyaları gruplayan kutudur. Klasörün içine dosya da başka klasör de konabilir. İçteki klasöre **alt klasör** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Okul klasörü",
+     "Fen alt klasörü",
+     "bitkiler-odevi.docx dosyası"
+    ]
+   },
+   "alt": "Klasör, alt klasör ve dosyanın iç içe sırası"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İşlem",
+    "Ne olur?"
+   ],
+   "sat": [
+    [
+     "Kopyala ve yapıştır",
+     "Dosya eski yerinde kalır, yenisi de oluşur"
+    ],
+    [
+     "Kes ve yapıştır (taşı)",
+     "Dosya eski yerinden gider, yeni yere geçer"
+    ],
+    [
+     "Yeniden adlandır",
+     "İçerik aynı kalır, ad değişir"
+    ],
+    [
+     "Sil",
+     "Dosya çoğu bilgisayarda önce çöp kutusuna gider"
+    ],
+    [
+     "Geri al (Ctrl+Z)",
+     "Son işlemi geri çevirir"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Dosya adı ve uzantısı"
+  },
+  {
+   "t": "p",
+   "m": "Dosya adının sonunda noktadan sonra gelen bölüm **uzantıdır**. Uzantı dosyanın türünü gösterir; bilgisayar da onu hangi programla açacağını buradan anlar. İyi bir ad ise **konuyu** söyler: “yeni1” yerine “su-dongusu-sunum” gibi. Adında / : * ? işaretlerini kullanma; bazı bilgisayarlar kabul etmez."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Uzantı",
+    "Türü"
+   ],
+   "sat": [
+    [
+     ".jpg, .png",
+     "Resim"
+    ],
+    [
+     ".mp3",
+     "Ses"
+    ],
+    [
+     ".docx",
+     "Yazı belgesi"
+    ],
+    [
+     ".pdf",
+     "Her cihazda aynı görünen belge"
+    ],
+    [
+     ".zip",
+     "Sıkıştırılmış paket"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Elif'in “fen-su-dongusu.docx” dosyasına bak. Adı konuyu söylüyor, uzantısı yazı belgesi olduğunu gösteriyor. Üç ay sonra da bir bakışta tanır. “asdf.docx” olsaydı açıp bakmadan bilemezdi."
+  },
+  {
+   "t": "baslik",
+   "m": "Sıkıştırma ve saklama yerleri"
+  },
+  {
+   "t": "p",
+   "m": "**Sıkıştırma**, birçok dosyayı tek pakette toplar ve yer kazandırabilir. Paketi kullanmak için önce içindekileri **çıkarmak** gerekir. Düz yazı dosyaları çoğu zaman resimlerden daha çok küçülür. Resim, ses ve video dosyalarının çoğu zaten sıkışık olduğu için pek az küçülür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Yerel depolama",
+    "b": "Bulut",
+    "ayriA": [
+     "internetsiz açılır"
+    ],
+    "ayriB": [
+     "her yerden ulaşılır"
+    ],
+    "ortak": [
+     "dosya saklar"
+    ]
+   },
+   "alt": "Yerel depolama ile bulutun farkı ve ortak yönü"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Yerel depolama**, bilgisayarın diski ya da USB bellek gibi elindeki yerdir. **Bulut**, dosyanın internet üzerinden ulaşılan bilgisayarlarda saklanmasıdır. Önemli dosyanın bir kopyasını ikinci bir yerde tut; buna **yedekleme** denir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Klasör ağacı çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıdın üstüne bir kutu çiz ve “Belgelerim” yaz. Ondan aşağı üç dal indir: Okul, Fotoğraflar, Müzik. Okul'dan da iki dal: Fen, Türkçe. Baş aşağı duran bir ağaç elde ettin."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dal",
+      "Alt dal",
+      "Yaprak (dosya)"
+     ],
+     "sat": [
+      [
+       "Okul",
+       "Fen",
+       "bitkiler.docx"
+      ],
+      [
+       "Okul",
+       "Türkçe",
+       "kitap-ozeti.docx"
+      ],
+      [
+       "Fotoğraflar",
+       "Piknik",
+       "gol.jpg"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Belgelerim",
+       "Okul",
+       "Türkçe",
+       "kitap-ozeti.docx"
+      ]
+     },
+     "alt": "Ağaçta bir dosyaya giden yol"
+    },
+    {
+     "t": "p",
+     "m": "Bir dosyaya ulaşmak için yukarıdan başlayıp doğru dallardan inersin. Bu sıraya **dosya yolu** denir. Parmağınla yürü: Belgelerim → Okul → Türkçe → kitap-ozeti. Yanlış dala sapan, dosyayı bulamaz."
+    }
+   ],
+   "soru": {
+    "s": "Ağaçta “gol.jpg” dosyasına ulaşmak için önce hangi dala inilir?",
+    "sec": [
+     "Fotoğraflar",
+     "Okul",
+     "Müzik"
+    ],
+    "a": "gol.jpg, Fotoğraflar dalındaki Piknik alt klasöründedir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Taşınma günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut'un ailesi yeni eve taşınıyor. Annesi kolilerin üstüne yazıyor: “Mutfak”, “Umut'un kitapları”. Umut bir kolinin üstüne şaka olsun diye “şey” yazıyor. Yeni evde herkes kolisini bulurken “şey” kolisi saatlerce aranıyor."
+    },
+    {
+     "t": "p",
+     "m": "Umut evin anahtarının **kopyasını** dayısına veriyor; kendi anahtarı da duruyor. Bisikletini ise eski evden yeni eve **taşıyor**; artık eski evde bisiklet yok. Yorganı havası alınan poşete koyup **sıkıştırıyor**; kullanmak için poşeti açması gerekecek."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Taşınmada",
+      "Bilgisayarda"
+     ],
+     "sat": [
+      [
+       "Koli etiketi",
+       "Klasör ve dosya adı"
+      ],
+      [
+       "Anahtarın kopyası",
+       "Kopyala ve yapıştır"
+      ],
+      [
+       "Bisikletin gitmesi",
+       "Kes ve yapıştır"
+      ],
+      [
+       "Havası alınan poşet",
+       "Sıkıştırma (.zip)"
+      ]
+     ]
+    }
+   ],
+   "soru": {
+    "s": "Umut'un bisikletini yeni eve götürmesi hangi işleme benzer?",
+    "sec": [
+     "Kes ve yapıştıra",
+     "Kopyala ve yapıştıra",
+     "Yeniden adlandırmaya"
+    ],
+    "a": "Bisiklet eski yerinde kalmadı; taşıma işlemi budur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Sondan başla: Nasıl arayacaksın?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Çoğu kişi dosyayı kaydeder, sonra arar. Biz **aramadan** başlayalım. Kendine sor: “Üç ay sonra bu dosyayı bulmak için hangi sözcüğü yazarım?” Yanıtın dosyanın adıdır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Üç ay sonra soracağın",
+      "İyi ad",
+      "Kötü ad"
+     ],
+     "sat": [
+      [
+       "Kaplumbağa ödevim nerede?",
+       "kaplumbaga-odevi.docx",
+       "belge7.docx"
+      ],
+      [
+       "Dedemin doğum günü fotoğrafı?",
+       "dede-dogum-gunu.jpg",
+       "resim0412.jpg"
+      ],
+      [
+       "Su konusundaki sunumum?",
+       "su-sunumu.pdf",
+       "asdf.pdf"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Aynı soruyu klasör için de sor: “Bunu ararken önce nereye bakarım?” İlk aklına gelen yer, dosyanın doğru klasörüdür."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kural: Ad, kaydeden sana değil, **arayan sana** yardım etmeli."
+    }
+   ],
+   "soru": {
+    "s": "Bu yola göre dosya adını belirleyen soru hangisidir?",
+    "sec": [
+     "Ararken ne yazarım?",
+     "En kısa ad hangisi?",
+     "Hangi tuş daha yakın?"
+    ],
+    "a": "Ad, ileride arayacağın sözcüğü taşımalıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Sıkıştırma yeri nasıl kazanır? Metinde aynı sözcük çok geçiyorsa program onu her seferinde yazmak yerine kısa bir işaretle gösterir. “kaplumbağa” yerine 1 yazıp kenara “1 = kaplumbağa” notu düşmek gibi. Paket açılınca işaretler yerine sözcükler döner ve **hiçbir harf kaybolmaz**.",
+  "Resimler neden az küçülür? .jpg ve .mp3 gibi türler kaydedilirken zaten sıkıştırılır. Havası alınmış bir yorganı ikinci kez sıkıştırmak gibi, geriye alınacak pek hava kalmamıştır. Yine de paketlemek işe yarar: 30 fotoğrafı **tek dosya** hâlinde göndermek kolaydır.",
+  "Uzantıyı elle değiştirirsek tür değişir mi? Hayır. “sarki.mp3” dosyasının adını “sarki.jpg” yapmak, reçel kavanozuna “turşu” etiketi yapıştırmaya benzer. İçerik aynı kalır, ama bilgisayar yanlış programla açmaya çalışır ve dosya **açılmayabilir**. Tür değiştirmek için programda “farklı kaydet” kullanılır.",
+  "Bulut gökyüzünde midir? Hayır. Dosyan, büyük binalardaki binlerce bilgisayardan birinde durur. Bu sayede telefonunda çektiğin fotoğrafı bilgisayarında açabilirsin. Ama ulaşmak için çoğu zaman **internet** gerekir. Buluttaki dosyayı kimin görebileceğine de dikkat etmek gerekir; bunu güvenli internet konusunda göreceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "“tatil.jpg”, “ninni.mp3” ve “mektup.docx” dosyalarının türünü bul.",
+   "adimlar": [
+    "Noktadan sonraki bölüme bak.",
+    ".jpg resim, .mp3 ses, .docx yazı belgesidir."
+   ],
+   "sonuc": "tatil resim, ninni ses, mektup yazı belgesidir."
+  },
+  {
+   "soru": "Elif ödevini USB belleğe koymak istiyor, ama bilgisayarında da kalsın. Hangi işlemi yapmalı?",
+   "adimlar": [
+    "Taşırsa (kes-yapıştır) bilgisayardan gider.",
+    "Kopyalarsa iki yerde de olur."
+   ],
+   "sonuc": "Kopyala ve yapıştır kullanmalı. Böylece yedeği de olur."
+  },
+  {
+   "soru": "Bir klasörde 5 resim ve 3 yazı belgesi var. Can klasörü kopyalayıp USB belleğe yapıştırdı, sonra bilgisayardaki 2 resmi sildi. Her iki yerde kaçar dosya var?",
+   "adimlar": [
+    "Başlangıçta 5 + 3 = 8 dosya.",
+    "Kopyalama USB'de 8 dosya oluşturur, bilgisayardakiler durur.",
+    "Bilgisayardan 2 silinir: 8 − 2 = 6.",
+    "Silme, USB'deki kopyayı etkilemez."
+   ],
+   "sonuc": "Bilgisayarda 6, USB bellekte 8 dosya vardır."
+  },
+  {
+   "soru": "Nehir iki klasörü sıkıştırdı. Düz yazılar 100 birimden 30 birime, fotoğraflar 100 birimden 97 birime indi. Nedenini açıkla.",
+   "adimlar": [
+    "Kazancı bul: yazılarda 70, fotoğraflarda 3 birim.",
+    "Yazılarda tekrar eden bölümler kısaltılabilir.",
+    "Fotoğraflar kaydedilirken zaten sıkıştırılmıştır."
+   ],
+   "sonuc": "Fotoğraflar önceden sıkışık olduğu için az, yazılar çok küçülmüştür."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Kopyalayınca dosya eski yerinden gider.”",
+   "dogru": "Kopyala-yapıştırda dosya iki yerde olur. Dosyayı eski yerinden götüren, kes-yapıştırdır."
+  },
+  {
+   "yanlis": "“Uzantıyı değiştirirsem dosyanın türü değişir.”",
+   "dogru": "Yalnız etiketi değiştirmiş olursun. İçerik aynı kalır ve dosya açılmayabilir."
+  },
+  {
+   "yanlis": "“Sıkıştırılan her dosya çok küçülür.”",
+   "dogru": "Düz yazılar iyi küçülür. Resim, ses ve videoların çoğu zaten sıkışık olduğundan az küçülür."
+  },
+  {
+   "yanlis": "“Bulutta olan dosyaya her zaman ulaşırım.”",
+   "dogru": "Çoğu zaman internet gerekir. Yolda ya da internet yokken lazım olacak dosyayı cihazına da indir."
+  }
+ ],
+ "etkinlik": {
+  "ad": "On İki Dosyayı Kurtar",
+  "sure": "25 dakika",
+  "malzeme": [
+   "12 küçük kâğıt",
+   "4 boş kâğıt (klasör için)",
+   "Kalem"
+  ],
+  "adimlar": [
+   "Küçük kâğıtlara karışık 12 dosya adı uydur: kek-tarifi.docx, kedi.jpg, flut.mp3 gibi.",
+   "Boş kâğıtları ikiye katla ve üstlerine klasör adlarını sen belirle.",
+   "Dosyaları klasörlere yerleştir. Gerekirse bir klasörün içine alt klasör koy.",
+   "Ailenden biri bir dosya adı söylesin. Kaç saniyede bulduğunu say.",
+   "Zor bulunan dosyanın adını ya da klasörünü değiştirip yeniden dene.",
+   "Bilgisayarın varsa aynı klasör ağacını orada da kur."
+  ],
+  "bak": [
+   "Klasörlerimi neye göre ayırdım: türe mi, konuya mı?",
+   "Hangi dosya adını değiştirmem gerekti?",
+   "Üç ay sonra da bulabilir miyim?"
+  ],
+  "dikkat": "Gerçek bilgisayarda ne olduğunu bilmediğin dosyaları silme; önce bir yetişkine sor."
+ },
+ "sorular": [
+  {
+   "s": "Dosyaları gruplayıp düzenli tutan kutuya ne denir?",
+   "sec": [
+    "Klasör",
+    "Uzantı",
+    "İşlemci",
+    "Yazıcı"
+   ],
+   "a": "Klasörün içine dosyalar ve alt klasörler konur."
+  },
+  {
+   "s": "“kedi.jpg” nasıl bir dosyadır?",
+   "sec": [
+    "Resim",
+    "Ses",
+    "Yazı belgesi",
+    "Sıkıştırılmış paket"
+   ],
+   "a": ".jpg uzantısı resim dosyalarında kullanılır."
+  },
+  {
+   "s": "Bir dosyayı kopyalayıp başka klasöre yapıştırırsan ne olur?",
+   "sec": [
+    "Dosya iki yerde de olur",
+    "Dosya tümüyle silinir",
+    "Dosyanın türü değişir",
+    "Dosya yalnız yeni yerde olur"
+   ],
+   "a": "Kopyalama asıl dosyaya dokunmaz, ikinci bir tane oluşturur."
+  },
+  {
+   "s": "Birçok dosyayı tek pakette toplamak için hangisi yapılır?",
+   "sec": [
+    "Sıkıştırma",
+    "Yazdırma",
+    "Geri alma",
+    "Adlandırma"
+   ],
+   "a": "Sıkıştırma, dosyaları .zip gibi tek pakette toplar."
+  },
+  {
+   "s": "Fen dersindeki yaprak ödevi için en iyi dosya adı hangisidir?",
+   "sec": [
+    "fen-yaprak-odevi",
+    "yeni-belge-1",
+    "asdfgh-jkl",
+    "odev-odev-odev"
+   ],
+   "a": "Ad hem dersi hem konuyu söylüyor; “odev” hangi ödev olduğunu söylemez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍃 📝 💻"
+   }
+  },
+  {
+   "s": "Yanlışlıkla bir dosyanın adını değiştirdin. Son işlemi geri çevirmek için ne yapabilirsin?",
+   "sec": [
+    "Ctrl+Z ile geri alırım",
+    "Ekranı kapatırım",
+    "Dosyayı sıkıştırırım",
+    "Dosyayı yazdırırım"
+   ],
+   "a": "Geri al, son yapılan işlemi geri çevirir."
+  },
+  {
+   "s": "Bulutta saklanan dosyalar nerede durur?",
+   "sec": [
+    "İnternetle ulaşılan bilgisayarlarda",
+    "Gökyüzündeki bulutların içinde",
+    "Klavyenin altındaki bir kutuda",
+    "Yazıcının kâğıt bölmesinde"
+   ],
+   "a": "Bulut, internet üzerinden ulaşılan bilgisayarlardaki depolama alanıdır."
+  },
+  {
+   "s": "Silinen bir dosya çoğu bilgisayarda önce nereye gider?",
+   "sec": [
+    "Çöp kutusuna",
+    "Yazıcıya",
+    "RAM'e",
+    "Müzik klasörüne"
+   ],
+   "a": "Çöp kutusu boşaltılmadıysa dosya geri getirilebilir."
+  },
+  {
+   "s": "Bir klasörde 6 dosya var. Azra klasörü USB belleğe kopyaladı, sonra bilgisayardaki klasöre 2 yeni dosya ekledi. Başka işlem yapmadığına göre USB bellekte kaç dosya vardır?",
+   "sec": [
+    "6",
+    "8",
+    "4",
+    "2"
+   ],
+   "a": "Kopyalama anında 6 dosya vardı. Sonradan eklenenler USB'deki kopyaya kendiliğinden geçmez.",
+   "zor": true,
+   "h": "6"
+  },
+  {
+   "s": "Akış bir dosyaya giden yolu gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "Fen, Okul'un alt klasörüdür",
+    "Okul, Fen'in alt klasörüdür",
+    "Dosya Fen klasörünün dışındadır",
+    "Dosya bir ses kaydıdır"
+   ],
+   "a": "Yol soldan sağa okunur: Okul içinde Fen, Fen içinde dosya var. .docx yazı belgesidir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Belgelerim",
+     "Okul",
+     "Fen",
+     "miknatis.docx"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran “sarki.mp3” dosyasının adını “sarki.jpg” yaptı. Resim programı dosyayı açamadı. Nedeni hangisidir?",
+   "sec": [
+    "İçerik hâlâ ses bilgisidir",
+    "Dosya çok küçülmüştür",
+    "Dosyanın adı çok kısadır",
+    "Dosya buluta taşınmıştır"
+   ],
+   "a": "Uzantı bir etikettir. Değiştirmek, içindeki sesi resme dönüştürmez.",
+   "zor": true
+  },
+  {
+   "s": "I. Kopyala-yapıştır\nII. Kes-yapıştır\nIII. Yeniden adlandır\nToplam dosya sayısını artıran işlem hangisi ya da hangileridir?",
+   "sec": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "a": "Kopyalama yeni bir dosya oluşturur. Taşıma yalnız yeri, adlandırma yalnız adı değiştirir.",
+   "zor": true
+  },
+  {
+   "s": "Dosya adının sonunda, noktadan sonra gelen bölüme ne denir?",
+   "sec": [
+    "Uzantı",
+    "Klasör",
+    "Yol",
+    "Yedek"
+   ],
+   "a": "Uzantı, dosyanın türünü gösterir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi ses dosyasıdır?",
+   "sec": [
+    "ninni.mp3",
+    "ninni.png",
+    "ninni.docx",
+    "ninni.zip"
+   ],
+   "a": ".mp3 ses dosyalarında kullanılan bir uzantıdır."
+  },
+  {
+   "s": "Sıkıştırılmış bir paketin içindeki dosyaları rahatça kullanmak için önce ne yapılır?",
+   "sec": [
+    "Paketten dosyalar çıkarılır",
+    "Paket çöp kutusuna atılır",
+    "Paket yazıcıdan bastırılır",
+    "Paketin adı silinir"
+   ],
+   "a": "Çıkarma işlemi, dosyaları eski hâline getirir."
+  },
+  {
+   "s": "Çantanda taşıdığın USB bellek hangi saklama türüne örnektir?",
+   "sec": [
+    "Yerel depolama",
+    "Bulut depolama",
+    "Geçici bellek",
+    "Çöp kutusu"
+   ],
+   "a": "Elimizde tuttuğumuz bellek yerel depolamadır; açmak için internet gerekmez."
+  },
+  {
+   "s": "Önemli bir dosyanın kopyasını ikinci bir yerde tutmaya ne denir?",
+   "sec": [
+    "Yedekleme",
+    "Kesme",
+    "Yazdırma",
+    "Adlandırma"
+   ],
+   "a": "Yedek varsa dosyalardan biri bozulsa da öteki kalır."
+  },
+  {
+   "s": "“piknik1.jpg”, “piknik2.jpg” ve “piknik3.jpg” için en uygun yer hangisidir?",
+   "sec": [
+    "Fotoğraflar → Piknik",
+    "Okul → Türkçe",
+    "Müzik → Türküler",
+    "Belgeler → Mektuplar"
+   ],
+   "a": "Hem türe (fotoğraf) hem konuya (piknik) uyan klasördür."
+  },
+  {
+   "s": "Dosyayı “kes” ve başka klasöre “yapıştır” dersen ne olur?",
+   "sec": [
+    "Yalnız yeni klasörde bulunur",
+    "İki klasörde de bulunur",
+    "Türü değişip resim olur",
+    "Boyutu yarıya iner"
+   ],
+   "a": "Kes-yapıştır taşıma işlemidir."
+  },
+  {
+   "s": "Hangisi yedekleme için en güvenli yoldur?",
+   "sec": [
+    "Biri diskte, biri bulutta iki kopya",
+    "Aynı diskteki aynı klasörde iki kopya",
+    "Yalnız USB bellekte duran tek kopya",
+    "Masaüstünde adı değişmiş tek kopya"
+   ],
+   "a": "Aynı diskteki iki kopya, disk bozulunca birlikte gider. Ayrı yerler daha güvenlidir."
+  },
+  {
+   "s": "Dört klasörün her biri 100 birimdi. Grafik, sıkıştırınca kaç birime indiklerini gösteriyor. Biri düz yazılardan, üçü fotoğraflardan oluşuyor. Düz yazı klasörü büyük olasılıkla hangisidir?",
+   "sec": [
+    "K klasörü",
+    "L klasörü",
+    "M klasörü",
+    "N klasörü"
+   ],
+   "a": "Düz yazılar çok, fotoğraflar az küçülür. En çok küçülen, 25 birime inen K klasörüdür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sıkıştırınca boyut (birim)",
+    "veri": [
+     [
+      "K",
+      25
+     ],
+     [
+      "L",
+      95
+     ],
+     [
+      "M",
+      97
+     ],
+     [
+      "N",
+      92
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem “odev-son”, “odev-son2”, “odev-gercek-son” adlı üç dosya kaydetti. Hangisinin en yeni olduğunu karıştırdı. Karışıklığı en iyi hangi ad düzeni önler?",
+   "sec": [
+    "odev-01, odev-02, odev-03",
+    "odev-son, odev-sonson, odev-enson",
+    "odev-a1, odev-x, odev-c7",
+    "odev-yeni, odev-taze, odev-guncel"
+   ],
+   "a": "Sıra numarası hangisinin en yeni olduğunu açıkça gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in ödevi yalnız bulutta. Yarın internet olmayan bir yerde sunum yapacak. Bugün ne yapmalıdır?",
+   "sec": [
+    "Dosyayı cihazına indirmelidir",
+    "Dosyayı buluttan silmelidir",
+    "Dosyanın adını kısaltmalıdır",
+    "Dosyayı bulutta başka klasöre taşımalıdır"
+   ],
+   "a": "İnternet yokken buluta çoğu zaman ulaşılamaz; indirilen kopya internetsiz açılır.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci yaptığı işlemi anlatıyor:\nEce: “Kopyaladım, ikisi de duruyor.”\nCan: “Kesip yapıştırdım, eski yerinde de duruyor.”\nMert: “Yeniden adlandırdım, içerik aynı.”\nAzra: “Sildim, çöp kutusundan geri aldım.”\nKimin anlattığı sonuç işlemle uyuşmaz?",
+   "sec": [
+    "Can",
+    "Ece",
+    "Mert",
+    "Azra"
+   ],
+   "a": "Kesilip yapıştırılan dosya eski yerinde kalmaz. Can büyük olasılıkla kopyalamıştır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **dosyadır**?",
+   "sec": [
+    "mektup.docx",
+    "Okul klasörü",
+    "İşlemci",
+    "Klavye"
+   ],
+   "a": "mektup.docx, adı ve uzantısı olan bir yazı belgesidir."
+  },
+  {
+   "s": "Bir klasörün içindeki klasöre ne denir?",
+   "sec": [
+    "Alt klasör",
+    "Üst dosya",
+    "Uzantı",
+    "Yedek"
+   ],
+   "a": "Alt klasör, düzeni ayrıntılandırmaya yarar."
+  },
+  {
+   "s": "Her cihazda aynı görünmesi istenen bir belge için hangi uzantı uygundur?",
+   "sec": [
+    ".pdf",
+    ".mp3",
+    ".zip",
+    ".mp4"
+   ],
+   "a": "PDF belgesinin yazı ve düzeni farklı cihazlarda aynı kalır."
+  },
+  {
+   "s": "Dosyayı yeniden adlandırınca ne değişir?",
+   "sec": [
+    "Yalnız adı",
+    "İçindeki yazılar",
+    "İçindeki resimler",
+    "Kapladığı yer iki katına çıkar"
+   ],
+   "a": "Ad bir etikettir; içerik aynı kalır."
+  },
+  {
+   "s": "Resim sırasıyla fotoğraf, müzik ve yazı dosyalarını anlatıyor. Uzantılar sırasıyla hangisi olabilir?",
+   "sec": [
+    ".png, .mp3, .docx",
+    ".mp3, .docx, .png",
+    ".docx, .png, .mp3",
+    ".zip, .jpg, .mp3"
+   ],
+   "a": ".png resim, .mp3 ses, .docx yazı belgesidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 🎵 📝"
+   }
+  },
+  {
+   "s": "Klasörler konuya göre ayrılmışsa “su-dongusu.docx” nereye konur?",
+   "sec": [
+    "Okul → Fen",
+    "Okul → Beden Eğitimi",
+    "Müzik → Ninniler",
+    "Fotoğraflar → Piknik"
+   ],
+   "a": "Su döngüsü fen dersinin konusudur."
+  },
+  {
+   "s": "Bulutun yerel depolamaya göre üstünlüğü hangisidir?",
+   "sec": [
+    "Farklı cihazlardan ulaşılabilmesi",
+    "İnternetsiz her zaman açılması",
+    "Dosyaların hiç silinememesi",
+    "Yedeklemeyi gereksiz kılması"
+   ],
+   "a": "Bulutta duran dosyaya telefondan da bilgisayardan da ulaşılabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 ☁️ 💻"
+   }
+  },
+  {
+   "s": "Fotoğraflar sıkıştırılınca neden az küçülür?",
+   "sec": [
+    "Zaten sıkıştırılmış olduklarından",
+    "Renkli çekilmiş olduklarından",
+    "Klasör içinde durduklarından",
+    "Adları kısa yazıldığından"
+   ],
+   "a": ".jpg gibi türler kaydedilirken sıkıştırılır; geriye az kazanç kalır."
+  },
+  {
+   "s": "Umut'un belleğinde 40 birim boş yer var. 60 birimlik düz yazı klasörünü sıkıştırınca 20 birime iniyor. 60 birimlik video klasörü ise 58 birime iniyor. Hangisi doğrudur?",
+   "sec": [
+    "Yalnız yazıların paketi sığar",
+    "Yalnız videoların paketi sığar",
+    "Paketlerin ikisi de tek başına sığar",
+    "Paketlerin ikisi de sığmaz"
+   ],
+   "a": "20, 40'tan küçüktür ve sığar. 58, 40'tan büyüktür ve sığmaz.",
+   "zor": true
+  },
+  {
+   "s": "Elif klasörlerini “Pazartesi”, “Salı”, “Çarşamba” diye kurdu. Üç ay sonra mıknatıs ödevini hangi gün yazdığını hatırlayamadı. En uygun düzeltme hangisidir?",
+   "sec": [
+    "Klasörleri derslere göre ayırmak",
+    "Gün adlarını büyük harfle yazmak",
+    "Bütün dosyaları masaüstüne dökmek",
+    "Her günü haftalara bölmek"
+   ],
+   "a": "Ödev ararken akla gelen gün değil, derstir. Klasör, arama biçimine uymalıdır.",
+   "zor": true
+  },
+  {
+   "s": "“Okul” klasörünün içinde 3 ders klasörü, her ders klasöründe 4 dosya var. “Okul” içinde ayrıca ders klasörlerine konmamış 2 dosya duruyor. Toplam kaç dosya vardır?",
+   "sec": [
+    "14",
+    "12",
+    "9",
+    "24"
+   ],
+   "a": "3 × 4 = 12, ayrıca 2 dosya: 12 + 2 = 14. Klasörler dosya sayılmaz.",
+   "zor": true,
+   "h": "3*4+2"
+  },
+  {
+   "s": "Baran ödevini tek USB bellekte taşıyordu, belleği kaybetti ve ödevi gitti. Ece'nin de belleği bozuldu ama o, ödevini aynı gün verebildi. Ece'nin farkı en olası hangisidir?",
+   "sec": [
+    "Başka yerde yedeği vardı",
+    "Dosya adı daha kısaydı",
+    "Belleği daha büyüktü",
+    "Ödevi sıkıştırılmıştı"
+   ],
+   "a": "Bellek bozulsa da ikinci yerdeki kopya kullanılabilir. Aynı bellekteki paket de bellekle birlikte gider.",
+   "zor": true
+  },
+  {
+   "s": "Hangi uzantı bir yazı belgesini gösterir?",
+   "sec": [
+    ".docx",
+    ".jpg",
+    ".mp3",
+    ".png"
+   ],
+   "a": ".docx yazı belgesidir. .jpg ve .png resim, .mp3 ses dosyasıdır."
+  },
+  {
+   "s": "Klasörler için hangisi doğrudur?",
+   "sec": [
+    "İçine başka klasör konabilir",
+    "İçine yalnız bir dosya konabilir",
+    "Adları değiştirilemez",
+    "Yalnız resim saklar"
+   ],
+   "a": "Klasörün içinde dosyalar ve alt klasörler bulunabilir."
+  },
+  {
+   "s": "Bir dosyanın adını yazarken hangisinden kaçınmalısın?",
+   "sec": [
+    "Soru işareti kullanmaktan",
+    "Konuyu yazmaktan",
+    "Kısa sözcük seçmekten",
+    "Sıra numarası vermekten"
+   ],
+   "a": "? / : * gibi işaretleri bazı bilgisayarlar dosya adında kabul etmez."
+  },
+  {
+   "s": "Bir arkadaşına 30 fotoğrafı tek dosya olarak göndermek istiyorsun. Ne yaparsın?",
+   "sec": [
+    "Fotoğrafları .zip paketinde toplarım",
+    "Fotoğrafların adlarını silerim",
+    "Uzantılarını .mp3 yaparım",
+    "Fotoğrafları çöp kutusuna taşırım"
+   ],
+   "a": "Az küçülseler bile paket, göndermeyi tek dosyaya indirir."
+  },
+  {
+   "s": "Şemada “?” yerine hangisi yazılmalıdır?",
+   "sec": [
+    "Dosya saklar",
+    "İnternet gerektirir",
+    "Cepte taşınır",
+    "Yalnız resim tutar"
+   ],
+   "a": "İkisi de depolama yoludur; internet ve taşınma yönünden ayrılırlar.",
+   "r": {
+    "tur": "venn",
+    "a": "USB bellek",
+    "b": "Bulut",
+    "ayriA": [
+     "elde tutulur"
+    ],
+    "ayriB": [
+     "internetle açılır"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Sıkıştırılıp sonra paketten çıkarılan bir yazı belgesinde ne olur?",
+   "sec": [
+    "Yazılar eksiksiz geri gelir",
+    "Yazıların yarısı silinir",
+    "Yazılar resme dönüşür",
+    "Yazıların yazı tipi bozulur"
+   ],
+   "a": "Sıkıştırma tekrarları kısaltır, açınca bütün harfler eski yerine döner."
+  },
+  {
+   "s": "Akıştaki yolu izlersen hangi dosyayı bulman beklenir?",
+   "sec": [
+    "zeybek.mp3",
+    "zeybek.docx",
+    "fen-odevi.zip",
+    "gol.jpg"
+   ],
+   "a": "Yol Müzik içindeki Türküler'i gösteriyor; burada ses dosyası beklenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Belgelerim",
+     "Müzik",
+     "Türküler",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Öğretmenin “Ödevi belleğime koy, sende de kalsın.” dedi. Hangi işlem bu isteğe **uymaz**?",
+   "sec": [
+    "Kesip belleğe yapıştırmak",
+    "Kopyalayıp belleğe yapıştırmak",
+    "Belleğe kopyalayıp adını düzeltmek",
+    "Belleğe ve buluta birer kopya koymak"
+   ],
+   "a": "Kes-yapıştır dosyayı senden alıp götürür; sende kalmaz."
+  },
+  {
+   "s": "Grafik, 10 birimlik bir belleğin nasıl kullanıldığını gösteriyor. Fotoğraflar silinmeyecek. 3 birimlik bir video eklemek için en az ne yapılmalıdır?",
+   "sec": [
+    "Müzikler başka yere taşınmalı",
+    "Belgeler başka yere taşınmalı",
+    "Videonun adı kısaltılmalı",
+    "Hiçbir şey yapılmamalı"
+   ],
+   "a": "Boş yer 1 birim, 3 birim gerekiyor. Müzikler gidince 1 + 2 = 3 birim olur; belgeler gidince yalnız 2 birim olur.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Bellekteki yer (birim)",
+    "veri": [
+     [
+      "Fotoğraflar",
+      6
+     ],
+     [
+      "Müzikler",
+      2
+     ],
+     [
+      "Belgeler",
+      1
+     ],
+     [
+      "Boş",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir kulüp dosyalarını “ders-konu-tarih” sırasıyla adlandırıyor. Hangi ad bu kurala **uymaz**?",
+   "sec": [
+    "3aralik-fen-mercek",
+    "fen-kuvvet-9aralik",
+    "turkce-siir-5ocak",
+    "muzik-ritim-12mart"
+   ],
+   "a": "Sıra ders, konu, tarih olmalı. Bu adda tarih en başta yazılmış.",
+   "zor": true
+  },
+  {
+   "s": "Can “resimler” klasörünü kopyaladı, sonra kopyanın içindeki bir resmi sildi. Asıl klasöre bakınca resmin durduğunu görüp şaşırdı. En doğru açıklama hangisidir?",
+   "sec": [
+    "Kopya ile asıl birbirinden ayrıdır",
+    "Silme yalnız yazılarda çalışır",
+    "Resim sıkışık olduğu için silinmemiştir",
+    "Silinen resim kendiliğinden yeniden oluşmuştur"
+   ],
+   "a": "Kopya yapıldıktan sonra iki klasör ayrıdır; birindeki değişiklik ötekine geçmez.",
+   "zor": true
+  },
+  {
+   "s": "Akışta bir ödevin yolculuğu var. Bilgisayarın diski bozulursa ödevi kurtaran adım hangisidir?",
+   "sec": [
+    "Buluta kopyalama",
+    "Yazıyı bitirme",
+    "İyi bir ad verme",
+    "Klasöre koyma"
+   ],
+   "a": "İkinci bir yerdeki kopya yedektir. Ad ve klasör bulmayı kolaylaştırır ama kaybı önlemez.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yazıyı bitirme",
+     "İyi bir ad verme",
+     "Klasöre koyma",
+     "Buluta kopyalama"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

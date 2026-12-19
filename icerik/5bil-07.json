@@ -1,0 +1,892 @@
+{
+ "id": "5bil-07",
+ "ad": "Etkili Sunum Hazırlama",
+ "simge": "📊",
+ "ozet": "Slaytlarını sade ve okunaklı hazırla, konunu sırayla anlat, sunumunu değerlendir.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sınıfta sunum yapan biri sırtını dönüp duvardaki uzun yazıları okusa ne olur? Herkes ondan önce okuyup bitirir, sonra sıkılır. İyi bir sunumda yıldız slayt değil, **anlatan kişidir**. Slayt ona yardım eder."
+  },
+  {
+   "t": "baslik",
+   "m": "Sunum programının parçaları"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Slayt:** Sunumun bir sayfasıdır.",
+    "**Düzen:** Başlık, yazı ve görselin slayttaki yerleşimidir.",
+    "**Tema:** Bütün slaytların ortak renk ve yazı takımıdır.",
+    "**Geçiş:** Bir slayttan ötekine giderken görülen harekettir.",
+    "**Animasyon:** Slaytın içindeki bir ögenin hareketidir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Geçiş",
+    "b": "Animasyon",
+    "ayriA": [
+     "slaytlar arasında"
+    ],
+    "ayriB": [
+     "slaytın içinde"
+    ],
+    "ortak": [
+     "hareket ekler"
+    ]
+   },
+   "alt": "Geçiş ile animasyonun farkı"
+  },
+  {
+   "t": "baslik",
+   "m": "Giriş, gelişme, sonuç"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Giriş: Konum ne, neden ilginç?",
+     "Gelişme: 3 ana bilgi, örnek, görsel",
+     "Sonuç: Özet ve son cümle",
+     "Kaynaklar ve sorular"
+    ]
+   },
+   "alt": "Sunumun sırası"
+  },
+  {
+   "t": "p",
+   "m": "**Giriş** merak uyandırır ve konuyu söyler. **Gelişme** asıl bilgileri sırayla verir. **Sonuç** akılda kalmasını istediğini özetler. Aradaki bilgiler bir ipe dizilmiş gibi birbirine bağlanmalıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "İyi slayt nasıl olur?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İlke",
+    "Uygun",
+    "Uygun değil"
+   ],
+   "sat": [
+    [
+     "Az yazı",
+     "Kısa maddeler",
+     "Bütün paragraf"
+    ],
+    [
+     "Büyük yazı",
+     "En arkadan okunur",
+     "Yalnız ön sıra okur"
+    ],
+    [
+     "Karşıtlık",
+     "Açık zemin, koyu yazı",
+     "Sarı zemin, beyaz yazı"
+    ],
+    [
+     "Tek konu",
+     "Her slaytta bir fikir",
+     "Bir slaytta beş fikir"
+    ],
+    [
+     "Ölçülü hareket",
+     "Gerekirse tek, sade geçiş",
+     "Her harf dönerek geliyor"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Yararlandığın kitap ve siteleri son slayta yaz. **Kaynak yazmak** hem emeğe saygıdır hem dinleyenlere bilgiyi denetleme yolu verir. Görselleri de kendin yap ya da kullanımına izin verilenlerden seç."
+  },
+  {
+   "t": "ornek",
+   "m": "Uzun slayt: “Arılar çiçekten çiçeğe konarken üzerlerine yapışan çiçek tozlarını taşır ve bitkilerin çoğalmasına yardım eder.” Kısa slayt: “Arı = çiçek tozu taşıyıcısı 🐝”. Cümlenin geri kalanını **sen anlatırsın**."
+  },
+  {
+   "t": "ipucu",
+   "m": "Sunmadan önce en az bir kez ayakta, yüksek sesle ve süre tutarak prova yap. Konuşurken slayta değil dinleyicilere bak."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kartlarla film şeridi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Beş küçük kart kes. Her kart bir slayt olsun. Kartın üstüne yalnız **bir başlık** ve bir küçük çizim koy. Kartın arkasına, o slaytta söyleyeceklerini üç sözcükle yaz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "1. kart: Başlık ve merak sorusu",
+       "2. kart: Birinci bilgi",
+       "3. kart: İkinci bilgi",
+       "4. kart: Üçüncü bilgi",
+       "5. kart: Özet ve kaynak"
+      ]
+     },
+     "alt": "Beş kartlık sunum şeridi"
+    },
+    {
+     "t": "p",
+     "m": "Kartları masaya yan yana diz ve sırayla anlat. Takıldığın yer, iki kart arasındaki **bağın zayıf** olduğu yerdir. Kartların yerini değiştir, yeniden dene."
+    },
+    {
+     "t": "p",
+     "m": "Bir kartın önü yazıyla doluyorsa iki seçeneğin var: ya fazlasını arkaya, yani sözüne taşı, ya da kartı ikiye böl."
+    }
+   ],
+   "soru": {
+    "s": "Kartın arkasına yazılanlar gerçek sunumda neye dönüşür?",
+    "sec": [
+     "Sunucunun sözlerine",
+     "Slayttaki uzun paragrafa",
+     "Geçiş hareketine"
+    ],
+    "a": "Ön yüz ekranda görünür; arkadaki notları konuşan kişi anlatır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in kaplumbağa sunumu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir kaplumbağaları çok seviyor. İlk sunumunda tek slayta yirmi satır yazdı, başlığı döndüre döndüre getirdi. Evde babasına sundu. Babası, “Yazıları okumaktan seni duyamadım,” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Nehir slaytı kapattı ve yalnızca **anlattı**: “Bir kaplumbağa kabuğundan çıkabilir mi? Çıkamaz! Çünkü kabuk, iskeletinin parçasıdır.” Babası gözünü ayırmadan dinledi."
+    },
+    {
+     "t": "p",
+     "m": "Sonra slaytları bu anlatıma göre yeniden yaptı. İlk slaytta kocaman bir soru: “Kabuğundan çıkabilir mi?” İkincisinde kendi çizdiği iskelet, altında üç sözcük. Önce ne **anlatacağını** bulmuş, slaytı ona göre seçmişti."
+    },
+    {
+     "t": "ipucu",
+     "m": "Slayt hazırlamadan önce konunu birine slaytsız anlat. En çok ilgilendiği yer, sunumunun merkezidir."
+    }
+   ],
+   "soru": {
+    "s": "Nehir'in ikinci sunumu neden daha iyi oldu?",
+    "sec": [
+     "Önce anlatımını kurdu, slaytı ona uydurdu",
+     "Daha çok satır yazdı",
+     "Başlığı daha hızlı döndürdü"
+    ],
+    "a": "Slayt anlatıma yardım etmeli; dinleyici yazı okumaktan anlatanı kaçırmamalıdır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Arka sıradan bak: Dinleyici koltuğu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şimdi sunan değil, **en arka sırada oturan** ol. Sunumunu kendi gözünden değil, onun gözünden yargıla. Her slayt için üç soru sor."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Arka sıradakinin sorusu",
+      "Yanıt hayırsa"
+     ],
+     "sat": [
+      [
+       "Yazıyı görebiliyor muyum?",
+       "Yazıyı büyüt, karşıtlığı artır"
+      ],
+      [
+       "Üç saniyede konuyu anladım mı?",
+       "Yazıyı azalt, tek fikir bırak"
+      ],
+      [
+       "Bunu bilmek ne işime yarar?",
+       "Bir örnek ya da soru ekle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Denemek kolaydır: Slaytı ekranda aç ya da kartını masaya dik, odanın öbür ucuna yürü. Buradan okuyamadığın yazıyı arka sıradaki arkadaşın da okuyamaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendine değil dinleyene göre düzelt. “Ben beğendim” yetmez; “O anladı mı?” sorusu ölçüdür."
+    }
+   ],
+   "soru": {
+    "s": "Odanın öbür ucundan slayttaki yazı okunmuyor. İlk düzeltme ne olmalıdır?",
+    "sec": [
+     "Yazıyı büyütmek",
+     "Yeni animasyon eklemek",
+     "Daha çok yazı yazmak"
+    ],
+    "a": "Arka sıradan okunmayan yazı işe yaramaz; önce boyut ve karşıtlık düzeltilir."
+   }
+  }
+ ],
+ "derin": [
+  "Slayttaki uzun yazı neden dinlemeyi bozar? Beynimiz aynı anda hem bir yazıyı okuyup hem de başka sözleri anlamakta zorlanır; ikisi de **dil** işidir. Resme bakarken dinlemek ise daha kolaydır. Bu yüzden bir görsel ve iki üç sözcük, bir paragraftan daha çok yardımcı olur.",
+  "Animasyon ne zaman işe yarar? Bir deneyin basamaklarını tek tek göstermek istiyorsan sıradaki maddeyi zamanı gelince açmak dinleyeni doğru yere baktırır. Ama her öge uçup dönerse göz **hareketi izler, anlamı kaçırır**. Ölçü şu: “Bu hareket anlatmaya yardım ediyor mu?”",
+  "Tema neden önemlidir? Her slaytta renk ve yazı tipi değişirse dinleyici her seferinde yeni düzene alışmak zorunda kalır. Aynı tema, başlığın yerini ve renklerin anlamını **tanıdık** yapar. Göz düzeni aramaz, bilgiye bakar.",
+  "Topluluk önünde heyecanlanmak normaldir; birçok usta konuşmacı da heyecanlanır. Prova bu yüzden değerlidir. İlk cümleni iyi bilirsen başlaman kolaylaşır. Takılırsan durup nefes al, slaytındaki kısa maddeye bak ve sürdür. Dinleyiciler küçük duraklamaları çoğu zaman **fark etmez** bile."
+ ],
+ "ornekler": [
+  {
+   "soru": "Şu slaytı üç kısa maddeye indir: “Kediler günün büyük bölümünü uyuyarak geçirir, karanlıkta bizden iyi görür ve bıyıklarıyla çevrelerini algılar.”",
+   "adimlar": [
+    "Cümledeki ayrı bilgileri bul: uyku, görme, bıyık.",
+    "Her birini iki üç sözcüğe indir."
+   ],
+   "sonuc": "• Çok uyur • Karanlıkta iyi görür • Bıyığıyla algılar"
+  },
+  {
+   "soru": "Baran'ın 6 dakikası, 5 slaytı var. Giriş ve sonuca 1'er dakika ayırırsa ortadaki 3 slaytın her birine eşit olarak kaç dakika kalır?",
+   "adimlar": [
+    "Giriş ve sonuç: 1 + 1 = 2 dakika.",
+    "Kalan: 6 − 2 = 4 dakika, yani 240 saniye.",
+    "240 ÷ 3 = 80 saniye."
+   ],
+   "sonuc": "Her slayta 80 saniye, yani 1 dakika 20 saniye kalır."
+  },
+  {
+   "soru": "Slaytlar karışmış: I. “Özet: Yağmuru toplayabiliriz.” II. “Bir damla yağmur nereye gider?” III. “Damla toprağa sızar.” IV. “Kaynaklar”. Sırala.",
+   "adimlar": [
+    "Merak uyandıran soru girişe uygundur: II.",
+    "Bilgi veren slayt gelişmedir: III.",
+    "Özet sonuçtur: I.",
+    "Kaynaklar en sonda yer alır: IV."
+   ],
+   "sonuc": "II, III, I, IV"
+  },
+  {
+   "soru": "Can'ın sunumu: 9 slayt, her birinde 12 satır, 4 ayrı tema, kaynak yok. Süre 5 dakika. En gerekli üç düzeltmeyi yaz.",
+   "adimlar": [
+    "Süre: 5 dakikada 9 dolu slayt anlatılamaz; slayt ve satır azaltılmalı.",
+    "Tutarlılık: Dört tema yerine tek tema seçilmeli.",
+    "Dürüstlük: Bilgilerin alındığı kaynaklar eklenmeli."
+   ],
+   "sonuc": "Slaytlar azaltılıp kısaltılır, tek tema kullanılır, kaynaklar yazılır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Slayta her şeyi yazarsam unutmam.”",
+   "dogru": "Dinleyiciler okumaya dalar, seni duymaz. Slayta kısa maddeler yaz, ayrıntıyı küçük not kartlarında tut."
+  },
+  {
+   "yanlis": "“Geçiş ve animasyon aynı şeydir.”",
+   "dogru": "Geçiş slaytlar arasında, animasyon slaytın içindeki ögede olur."
+  },
+  {
+   "yanlis": "“Çok hareketli sunum daha etkilidir.”",
+   "dogru": "Fazla hareket dikkati konudan alır. Yalnız anlatmaya yardım eden hareketi kullan."
+  },
+  {
+   "yanlis": "“Kaynak yazarsam kendim çalışmamış gibi görünürüm.”",
+   "dogru": "Tam tersi: Kaynak, araştırdığını gösterir ve bilgiyi bulan kişilerin emeğine saygıdır."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Beş Kartlık Sunum",
+  "sure": "30 dakika",
+  "malzeme": [
+   "5 küçük kart ya da kâğıt",
+   "Kalem ve boya kalemleri",
+   "Saat"
+  ],
+  "adimlar": [
+   "Sevdiğin bir uğraşı seç: futbol, örgü, yapboz, bitki büyütmek gibi.",
+   "Beş karta sırayla yaz: başlık ve merak sorusu, üç bilgi, özet.",
+   "Her kartın önüne en çok beş sözcük ve bir çizim koy. Arkasına söyleyeceklerini kısa notlarla yaz.",
+   "Ayakta bir kez prova yap ve süreni ölç. Üç dakikayı geçiyorsan bir şeyi çıkar.",
+   "Kartları tek tek göstererek ailene anlat. Bilgisayarın varsa aynı beş kartı slayta çevirebilirsin.",
+   "Dinleyenlere sor: “Aklında kalan tek şey ne?”"
+  ],
+  "bak": [
+   "Karta mı, dinleyenlere mi baktım?",
+   "Akıllarında kalan, benim istediğim şey miydi?",
+   "Bir dahaki sefere neyi değiştiririm?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Sunum programındaki her bir sayfaya ne denir?",
+   "sec": [
+    "Slayt",
+    "Tema",
+    "Geçiş",
+    "Klasör"
+   ],
+   "a": "Sunum, sırayla gösterilen slaytlardan oluşur."
+  },
+  {
+   "s": "Bir slayttan ötekine giderken görülen harekete ne denir?",
+   "sec": [
+    "Geçiş",
+    "Düzen",
+    "Tema",
+    "Kaynak"
+   ],
+   "a": "Geçiş slaytlar arasında olur; animasyon slaytın içindeki ögededir."
+  },
+  {
+   "s": "Slayttaki yazı nasıl olmalıdır?",
+   "sec": [
+    "Kısa ve büyük",
+    "Uzun ve küçük",
+    "Silik ve sıkışık",
+    "Çok renkli ve eğik"
+   ],
+   "a": "En arkadaki dinleyici de yazıyı bir bakışta okuyabilmelidir."
+  },
+  {
+   "s": "Konunun söylendiği ve merak uyandırıldığı bölüm hangisidir?",
+   "sec": [
+    "Giriş",
+    "Gelişme",
+    "Sonuç",
+    "Kaynaklar"
+   ],
+   "a": "Giriş, dinleyeni konuya hazırlar."
+  },
+  {
+   "s": "Bütün slaytlarda ortak renk ve yazı takımını sağlayan hangisidir?",
+   "sec": [
+    "Tema",
+    "Geçiş",
+    "Animasyon",
+    "Kaynak"
+   ],
+   "a": "Tema sunuma bütünlük verir."
+  },
+  {
+   "s": "Sunum yapan kişi çoğunlukla nereye bakmalıdır?",
+   "sec": [
+    "Dinleyicilere",
+    "Duvardaki slayta",
+    "Yere",
+    "Saate"
+   ],
+   "a": "Göz teması dinleyicinin ilgisini canlı tutar; slayta ara sıra bakılabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🏫 📊 👧 👦 👧"
+   }
+  },
+  {
+   "s": "Sunumun sonuna kaynakları yazmak neden gereklidir?",
+   "sec": [
+    "Emeğe saygı ve denetleme için",
+    "Süreyi uzatmak için",
+    "Slaytı doldurmak için",
+    "Yazıyı büyütmek için"
+   ],
+   "a": "Kaynak, bilginin nereden geldiğini gösterir; dinleyen isterse oraya bakıp denetler."
+  },
+  {
+   "s": "Aşağıdaki zemin ve yazı ikililerinden hangisi slaytta **kullanılmamalıdır**?",
+   "sec": [
+    "Sarı zemin, beyaz yazı",
+    "Beyaz zemin, siyah yazı",
+    "Lacivert zemin, beyaz yazı",
+    "Krem zemin, koyu yeşil yazı"
+   ],
+   "a": "Sarı ile beyaz birbirine yakın açıklıktadır; yazı seçilemez."
+  },
+  {
+   "s": "Elif'in slaytında 15 satır yazı var. Arkadaşları “Okurken seni duymadık” dedi. En iyi çözüm hangisidir?",
+   "sec": [
+    "Kısa maddeler yazıp gerisini anlatmak",
+    "Satırları küçültüp 20 satır yapmak",
+    "Slaytı hızlıca geçmek",
+    "Satırları tek tek yüksek sesle okumak"
+   ],
+   "a": "Uzun yazı dinlemeyi zorlaştırır. Ayrıntı slaytta değil, konuşmada olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Karışmış slaytlar:\nI. Özet: Pili kutusuna atalım\nII. Pil toprağa karışırsa ne olur?\nIII. Pildeki maddeler toprağa ve suya zarar verir\nGiriş, gelişme, sonuç sırası hangisidir?",
+   "sec": [
+    "II, III, I",
+    "I, II, III",
+    "III, I, II",
+    "II, I, III"
+   ],
+   "a": "Soru merak uyandırır, bilgi gelişmeyi oluşturur, özet sonucu verir.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un 7 dakikası var. Girişe 1, sonuca 1, sorulara 2 dakika ayırdı. Gelişme bölümüne kaç dakika kalır?",
+   "sec": [
+    "3 dakika",
+    "4 dakika",
+    "5 dakika",
+    "6 dakika"
+   ],
+   "a": "1 + 1 + 2 = 4 dakika ayrıldı. 7 − 4 = 3.",
+   "zor": true,
+   "h": "7-(1+1+2)"
+  },
+  {
+   "s": "Grafik, aynı konuyu farklı slaytlarla dinleyen gruplarda hatırlanan bilgi sayısını gösteriyor. Hangi yorum grafiğe uygundur?",
+   "sec": [
+    "Görsel ve kısa yazı grubu en çok hatırlamış",
+    "Uzun yazı grubu en çok hatırlamış",
+    "Üç grup eşit sayıda hatırlamış",
+    "Yalnız görsel grubu hiç hatırlamamış"
+   ],
+   "a": "Uzun yazıda 3, yalnız görselde 5, görsel ve kısa yazıda 8 bilgi hatırlanmış.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hatırlanan bilgi sayısı",
+    "veri": [
+     [
+      "Uzun yazı",
+      3
+     ],
+     [
+      "Yalnız görsel",
+      5
+     ],
+     [
+      "Görsel+kısa yazı",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Slaytın içindeki bir ögenin hareket etmesine ne denir?",
+   "sec": [
+    "Animasyon",
+    "Geçiş",
+    "Tema",
+    "Düzen"
+   ],
+   "a": "Animasyon tek bir yazı ya da resme verilir."
+  },
+  {
+   "s": "Başlık, yazı ve görselin slayttaki yerleşimine ne denir?",
+   "sec": [
+    "Düzen",
+    "Kaynak",
+    "Geçiş",
+    "Prova"
+   ],
+   "a": "Düzen, ögelerin nerede duracağını belirler."
+  },
+  {
+   "s": "Sunumdan önce yüksek sesle deneme yapmaya ne denir?",
+   "sec": [
+    "Prova",
+    "Tema",
+    "Özet",
+    "Animasyon"
+   ],
+   "a": "Prova süreyi ölçmeye ve takılınan yerleri bulmaya yarar."
+  },
+  {
+   "s": "Sunumun sonuç bölümünde ne yapılır?",
+   "sec": [
+    "Ana düşünce özetlenir",
+    "Yeni bir konuya başlanır",
+    "Merak sorusu ilk kez sorulur",
+    "Yalnız geçişler gösterilir"
+   ],
+   "a": "Sonuç, akılda kalması istenen bilgiyi toparlar."
+  },
+  {
+   "s": "Bir slaytta kaç ana fikir anlatmak en uygundur?",
+   "sec": [
+    "Bir",
+    "Beş",
+    "Sekiz",
+    "On"
+   ],
+   "a": "Tek fikir olunca dinleyen neye bakacağını bilir."
+  },
+  {
+   "s": "Her slaytta başka renk ve yazı tipi kullanmanın sonucu ne olabilir?",
+   "sec": [
+    "Sunumun dağınık görünmesi",
+    "Kaynakların kendiliğinden yazılması",
+    "Sürenin tam tutması",
+    "Bilgilerin doğrulanması"
+   ],
+   "a": "Ortak tema, gözün düzene alışmasını sağlar."
+  },
+  {
+   "s": "Sunum sırasında söyleyeceklerini unutmaktan çekinen biri için en uygun çözüm hangisidir?",
+   "sec": [
+    "Küçük not kartları hazırlamak",
+    "Bütün metni slayta yazmak",
+    "Sunumu sırtı dönük yapmak",
+    "Provayı hiç yapmamak"
+   ],
+   "a": "Not kartı sana yardım eder, dinleyeni okumaya zorlamaz."
+  },
+  {
+   "s": "Aşağıdaki başlıklardan hangisi dinleyicide en çok merak uyandırır?",
+   "sec": [
+    "Ahtapotun kaç kalbi var?",
+    "Sunumumun birinci slaytı",
+    "Ahtapot konusu hakkında bilgiler",
+    "Konu başlığı"
+   ],
+   "a": "Yanıtı bilinmeyen bir soru, dinleyeni düşünmeye çağırır. Diğerleri yalnız konuyu ya da sayfayı bildirir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐙"
+   }
+  },
+  {
+   "s": "Kerem su döngüsünü anlatırken buharlaşma, yoğuşma ve yağışı tek tek, sırası gelince gösteriyor. Mert ise her harfi döndürerek getiriyor. Hangisi doğrudur?",
+   "sec": [
+    "Kerem'in animasyonu anlatmaya yardım ediyor",
+    "Mert'in animasyonu bilgiyi netleştiriyor",
+    "İkisinin de animasyonu aynı işi görüyor",
+    "Animasyon hiçbir sunumda kullanılmaz"
+   ],
+   "a": "Kerem dikkat edilecek yeri gösteriyor; Mert'in hareketi ise dikkati yazının anlamından alıyor.",
+   "zor": true
+  },
+  {
+   "s": "Akışta bir sunumun slaytları var. Bu sırada eksik olan bölüm hangisidir?",
+   "sec": [
+    "Sonuç",
+    "Giriş",
+    "Gelişme",
+    "Başlık"
+   ],
+   "a": "Başlık ve soru giriş, üç bilgi gelişmedir. Özet yapılmadan kaynaklara geçilmiş.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Başlık ve merak sorusu",
+     "Birinci bilgi",
+     "İkinci bilgi",
+     "Üçüncü bilgi",
+     "Kaynaklar"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra sunumunu prova etti: 8 dakika sürdü, süre 5 dakika. En uygun karar hangisidir?",
+   "sec": [
+    "Daha az önemli bilgileri çıkarmak",
+    "Çok hızlı konuşmak",
+    "Sonuç bölümünü atlamak",
+    "Yazıları küçültmek"
+   ],
+   "a": "Çok hızlı konuşunca anlaşılmaz, sonuç ise gereklidir. Az önemli bilgi çıkarılmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in değerlendirme formunda dinleyenler şunları işaretledi:\n• Yazılar okunuyor: evet\n• Konu ilgimi çekti: evet\n• Bilgilerin nereden alındığı belli: hayır\nNehir neyi düzeltmelidir?",
+   "sec": [
+    "Kaynakları eklemeli",
+    "Yazıları büyütmeli",
+    "Konuyu değiştirmeli",
+    "Temayı koyulaştırmalı"
+   ],
+   "a": "İlk iki özellik yeterli. Eksik olan, bilgilerin kaynağıdır.",
+   "zor": true
+  },
+  {
+   "s": "Sunumun asıl bilgilerinin verildiği bölüm hangisidir?",
+   "sec": [
+    "Gelişme",
+    "Giriş",
+    "Sonuç",
+    "Kapak"
+   ],
+   "a": "Gelişme, ana bilgileri örnek ve görsellerle sunar."
+  },
+  {
+   "s": "Uzun bir cümleyi slayta nasıl aktarmalısın?",
+   "sec": [
+    "Birkaç sözcüklük maddeye indirerek",
+    "Olduğu gibi küçük yazıyla",
+    "İki kez art arda yazarak",
+    "Zeminle aynı renge boyayarak"
+   ],
+   "a": "Madde hatırlatıcıdır; cümlenin tamamını sen söylersin."
+  },
+  {
+   "s": "Slayttaki görsel nasıl seçilmelidir?",
+   "sec": [
+    "Konuyu açıklayacak biçimde",
+    "Konuyla ilgisiz ama komik",
+    "Yazıyı kapatacak kadar büyük",
+    "Kime ait olduğu sorulmadan"
+   ],
+   "a": "Görsel, anlatılanı desteklemeli ve kullanımına izin verilmiş olmalıdır."
+  },
+  {
+   "s": "Arkadaşın sunum yaparken dinleyici olarak ne yapmalısın?",
+   "sec": [
+    "Sorumu sonuna saklayıp dinlemeliyim",
+    "Sözünü sık sık kesmeliyim",
+    "Yanlışlarına yüksek sesle gülmeliyim",
+    "Arkamı dönüp konuşmalıyım"
+   ],
+   "a": "Saygılı dinleyici sözü kesmez; sorusunu uygun zamanda sorar."
+  },
+  {
+   "s": "En arka sıradaki öğrenci yazıyı okuyamıyor. Hangi ikisi sorunu çözmeye yardım eder?",
+   "sec": [
+    "Yazıyı büyütmek, karşıtlığı artırmak",
+    "Yazıyı çoğaltmak, geçiş eklemek",
+    "Temayı değiştirmek, sesi kısmak",
+    "Görseli silmek, yazıyı soluklaştırmak"
+   ],
+   "a": "Boyut ve karşıtlık okunurluğu belirler."
+  },
+  {
+   "s": "Geçiş ve animasyon için ortak olan nedir?",
+   "sec": [
+    "İkisi de hareket ekler",
+    "İkisi de slaytlar arasındadır",
+    "İkisi de yazıyı siler",
+    "İkisi de kaynak gösterir"
+   ],
+   "a": "Yerleri farklıdır: geçiş slaytlar arasında, animasyon slaytın içindedir."
+  },
+  {
+   "s": "Slayt hazırlamadan önce hangisini yapmak en doğrudur?",
+   "sec": [
+    "Ne anlatacağını planlamak",
+    "Bütün geçişleri denemek",
+    "Slayt sayısını rastgele seçmek",
+    "Teşekkür slaytını süslemek"
+   ],
+   "a": "Plan olursa slaytlar anlatıma yardım edecek biçimde hazırlanır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi iyi bir sunumun özelliği **değildir**?",
+   "sec": [
+    "Slaytların kelimesi kelimesine okunması",
+    "Bilgilerin sırayla verilmesi",
+    "Yazının uzaktan görülmesi",
+    "Örneklerle desteklenmesi"
+   ],
+   "a": "Slayt okunmaz, anlatılır."
+  },
+  {
+   "s": "Baran aynı sunumu önce 1. sınıflara, sonra öğretmenlere yapacak. Hangisini değiştirmesi en gereklidir?",
+   "sec": [
+    "Anlatım dilini ve örnekleri",
+    "Bilgilerin doğruluğunu",
+    "Dosyanın uzantısını",
+    "Kaynakların gerçek olmasını"
+   ],
+   "a": "Dinleyici değişince dil ve örnek değişir; doğruluk ve kaynak her dinleyici için aynı kalır.",
+   "zor": true
+  },
+  {
+   "s": "Bir slayt: Başlık “Arılar”, altında 4 satırlık paragraf, küçük bir arı fotoğrafı, sağda oyun karakteri resmi, dönen bir yıldız. Çıkarılması konuya hiç zarar vermeyecek iki öge hangisidir?",
+   "sec": [
+    "Oyun karakteri ve dönen yıldız",
+    "Başlık ve arı fotoğrafı",
+    "Paragraf ve başlık",
+    "Arı fotoğrafı ve paragraf"
+   ],
+   "a": "Karakter ve yıldızın arılarla ilgisi yok. Paragraf ise silinmez, kısaltılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐝 🌼 🎮 ⭐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört grubun sunum süreleri grafikte. Her gruba en çok 6 dakika verilmiş. Hangisi doğrudur?",
+   "sec": [
+    "Yalnız C süreyi aşmıştır",
+    "A ve C süreyi aşmıştır",
+    "B süreyi 2 dakika aşmıştır",
+    "Hiçbir grup süreyi aşmamıştır"
+   ],
+   "a": "A 6, B 4, C 9, D 5 dakika. 6 dakika sınırdır, aşma sayılmaz; yalnız C 3 dakika aşmıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sunum süresi (dakika)",
+    "veri": [
+     [
+      "A",
+      6
+     ],
+     [
+      "B",
+      4
+     ],
+     [
+      "C",
+      9
+     ],
+     [
+      "D",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Can sunumunda “Yunuslar balıktır.” dedi. Bir dinleyici bunun yanlış olduğunu, yunusun memeli olduğunu söyledi. Can'ın en uygun tepkisi hangisidir?",
+   "sec": [
+    "Teşekkür edip düzeltmek",
+    "Duymamış gibi geçmek",
+    "Dinleyiciyi susturmak",
+    "Sunumu hemen bırakmak"
+   ],
+   "a": "Yanlış yapmak olağandır; düzeltmek sunumu daha güvenilir yapar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "sec": [
+    "Tema – ortak görünüm",
+    "Geçiş – kaynak listesi",
+    "Slayt – prova süresi",
+    "Animasyon – sunumun özeti"
+   ],
+   "a": "Tema, bütün slaytlara ortak renk ve yazı takımı verir."
+  },
+  {
+   "s": "İyi bir sunumda en önemli öge hangisidir?",
+   "sec": [
+    "Konuyu anlaşılır anlatan kişi",
+    "Slaytların sayısının çokluğu",
+    "Geçişlerin hızlı olması",
+    "Yazıların çok süslü olması"
+   ],
+   "a": "Slayt yardımcıdır; bilgiyi dinleyene ulaştıran anlatıcıdır."
+  },
+  {
+   "s": "Sunumda heyecanlanan birine hangi öneri yardımcı olur?",
+   "sec": [
+    "İlk cümleni iyi öğren ve prova yap",
+    "Hiç nefes almadan konuş",
+    "Yalnız yere bak",
+    "Bütün sunumu slayttan oku"
+   ],
+   "a": "İyi bilinen ilk cümle başlamayı kolaylaştırır, prova güven verir."
+  },
+  {
+   "s": "Hangi cümle sunumun sonuç bölümüne uygundur?",
+   "sec": [
+    "Kısacası, ağaçlar havamızı temizler",
+    "Bugün size ağaçları anlatacağım",
+    "Peki ağaçlar nasıl beslenir?",
+    "Şimdi ikinci bilgiye geçelim"
+   ],
+   "a": "“Kısacası” sözü özet bildirir. Diğerleri giriş ya da gelişme cümlesidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳"
+   }
+  },
+  {
+   "s": "Slayttaki üç maddeyi sırası geldikçe göstermek neden yararlı olabilir?",
+   "sec": [
+    "Dinleyen anlatılan maddeye odaklanır",
+    "Slaytın dosyası küçülür",
+    "Maddelerin doğruluğu artar",
+    "Kaynak yazmaya gerek kalmaz"
+   ],
+   "a": "Ekranda yalnız konuşulan madde varsa dinleyen ileriyi okumaz."
+  },
+  {
+   "s": "Arkadaşının sunumu için en yararlı geri bildirim hangisidir?",
+   "sec": [
+    "Örneğin çok iyiydi, ikinci slaytta yazı küçük kaldı",
+    "Fena değildi, öyle bir şeydi işte",
+    "Hiç beğenmedim, niye yaptın ki",
+    "Süperdi, hiçbir şeyi hatırlamıyorum ama"
+   ],
+   "a": "Hem iyi yanı hem düzeltilecek yeri somut biçimde söylüyor."
+  },
+  {
+   "s": "Kaynak slaytına hangisi yazılmalıdır?",
+   "sec": [
+    "Yararlanılan kitabın adı ve yazarı",
+    "Dinleyicilerin adları",
+    "Sunumda kullanılan geçişler",
+    "Bilgisayarın modeli"
+   ],
+   "a": "Dinleyen, bilginin alındığı yeri bulabilmelidir."
+  },
+  {
+   "s": "Slaytta “Güneş sistemi 🪐” yerine “Gezegenler Güneş'in çevresinde dolanır” yazan kısa bir başlık seçmek neden daha güçlü olabilir?",
+   "sec": [
+    "Başlık ana bilgiyi doğrudan söyler",
+    "Uzun başlık her zaman iyidir",
+    "Başlıkta bilgi olması yasaktır",
+    "Simge kullanmak slaytı siler"
+   ],
+   "a": "Cümle hâlindeki kısa başlık, slayttan akılda kalacak bilgiyi verir."
+  },
+  {
+   "s": "Ece'nin planı: 10 slayt, her slayt 1 dakika. Toplam süresi 6 dakika. Bu sürenin 1 dakikasını sorulara ayırmak istiyor ve slayt başına süreyi değiştirmeyecek. En az kaç slayt çıkarmalıdır?",
+   "sec": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "a": "Anlatıma 6 − 1 = 5 dakika kalır, yani 5 slayt. 10 − 5 = 5 slayt çıkar.",
+   "zor": true,
+   "h": "10-(6-1)"
+  },
+  {
+   "s": "Bir sunum taslağı:\n1. Başlık\n2. Kaynaklar\n3. Depremde ne yapmalıyız?\n4. Deprem nedir?\n5. Özet\nDinleyenin en kolay anlaması için hangi sıra uygundur?",
+   "sec": [
+    "1, 4, 3, 5, 2",
+    "1, 3, 4, 2, 5",
+    "2, 1, 4, 3, 5",
+    "1, 5, 4, 3, 2"
+   ],
+   "a": "Önce başlık, sonra kavram, ardından yapılacaklar, özet ve en sonda kaynaklar gelir.",
+   "zor": true
+  },
+  {
+   "s": "Mert ile Azra aynı konuyu sundu. Mert'in slaytları çok süslüydü, dinleyenlerden 4'ü ana mesajı söyleyebildi. Azra'nınki sadeydi, 17'si söyleyebildi. Her grupta 20 kişi vardı. Bu sonuçtan hangisi çıkarılabilir?",
+   "sec": [
+    "Bu gruplarda Azra'nın mesajı daha çok kişiye ulaşmış",
+    "Mert konuyu hiç bilmiyormuş",
+    "Her sade sunum her zaman başarılıdır",
+    "Azra daha uzun süre konuşmuş"
+   ],
+   "a": "Eldeki bilgi yalnız mesajı söyleyebilenleri gösteriyor. Bilgi düzeyi, süre ve bütün sunumlar hakkında kesin yargı veremez.",
+   "zor": true
+  },
+  {
+   "s": "I. Yazı en arkadan okunuyor mu?\nII. Slaytlarda en çok hangi rengi seviyorum?\nIII. Bilgilerin kaynağı yazılı mı?\nIV. Dinleyen ana mesajı söyleyebiliyor mu?\nSunumu değerlendirmek için uygun sorular hangileridir?",
+   "sec": [
+    "I, III ve IV",
+    "I, II ve III",
+    "II ve IV",
+    "Yalnız II"
+   ],
+   "a": "Sevilen renk kişisel beğenidir. Öteki sorular okunurluk, güvenilirlik ve anlaşılırlığı ölçer.",
+   "zor": true
+  }
+ ]
+}
