@@ -1,0 +1,863 @@
+{
+ "id": "5tur-08",
+ "ad": "Konu, Ana Fikir ve Anahtar Kelimeler",
+ "simge": "🔑",
+ "ozet": "Bir metnin neden söz ettiğini, ne demek istediğini ve hangi kelimelerin onu taşıdığını bulmayı öğreniyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir arkadaşın sana uzun bir şey anlattı. Sonra kardeşin geldi ve sordu: “Neden söz ettiniz?” Kısacık cevap verdin: “Sokağa bırakılan bir kediden.” İşte bu, konuşmanın **konusudur**. Peki arkadaşın sana aslında ne demek istiyordu? “Hayvan sahiplenmeden önce iyi düşünmeliyiz.” Bu da **ana fikirdir**."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç kavram, üç soru"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kavram",
+    "Sorusu",
+    "Nasıl söylenir?"
+   ],
+   "sat": [
+    [
+     "**Konu**",
+     "Metin neyden söz ediyor?",
+     "Kısa bir söz öbeğiyle: “uykunun önemi”"
+    ],
+    [
+     "**Ana fikir**",
+     "Yazar bana ne demek istiyor?",
+     "Tam bir yargıyla: “Yeterince uyuyan insan daha kolay öğrenir.”"
+    ],
+    [
+     "**Anahtar kelimeler**",
+     "Hangi kelimeler olmazsa metin anlaşılmaz?",
+     "Birkaç kelimeyle: uyku, beyin, öğrenme, dinlenme"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Aşağıdaki metni oku. Bütün kavramları onun üzerinde göreceğiz.\n“Okulumuzun bahçesine geçen yıl yirmi fidan diktik. İlk hafta herkes sulamaya koştu. Sonra fidanlar unutuldu ve yarısı kurudu. Bu yıl yeni fidanlar diktik ve bir nöbet çizelgesi hazırladık. Her gün iki kişi sulama yapıyor. Şimdi bütün fidanlar yemyeşil.”"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Konu: okul bahçesindeki fidanların bakımı",
+     "Yardımcı fikir: Unutulan fidanlar kurudu",
+     "Yardımcı fikir: Nöbetle sulananlar yaşadı",
+     "Ana fikir: Bir işi başlatmak yetmez, sürdürmek gerekir"
+    ]
+   },
+   "alt": "Fidan metninin konusu, iki yardımcı fikri ve ana fikri sırayla"
+  },
+  {
+   "t": "p",
+   "m": "Ana fikri destekleyen, açıklayan, örnekleyen düşüncelere **yardımcı fikir** denir. Yardımcı fikir metnin bir parçasını anlatır; ana fikir ise bütününü kucaklar. Ana fikir bazen metnin başında ya da sonunda açıkça yazar. Bazen de hiç yazmaz, onu sen çıkarırsın. Fidan metninde olduğu gibi."
+  },
+  {
+   "t": "baslik",
+   "m": "Anahtar kelime nasıl bulunur?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Metinde sık geçen ya da farklı sözlerle tekrar eden kavramları işaretle: fidan, sulama, nöbet, kurumak.",
+    "“Bu kelimeyi silersem metin hâlâ aynı şeyi anlatır mı?” diye sor. Anlatıyorsa anahtar değildir.",
+    "“Ve, bu, şimdi, çok” gibi her metinde bulunan kelimeleri alma.",
+    "Seçtiğin kelimelerle konuyu tek cümlede anlatabiliyorsan seçimin doğrudur."
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Metin: “Martılar balık yer. Ama limanda ekmek kırıntısı, simit, hatta patates de yerler. Yiyecek azalınca yeni yiyeceklere alışırlar.”\n**Konu:** martıların beslenmesi. **Ana fikir:** Martılar değişen koşullara uyum sağlar. **Anahtar kelimeler:** martı, yiyecek, alışmak."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Konu",
+    "b": "Ana fikir",
+    "ayriA": [
+     "neyden söz eder",
+     "kısa söz öbeği"
+    ],
+    "ayriB": [
+     "ne demek ister",
+     "tam yargı"
+    ],
+    "ortak": [
+     "metnin bütünü"
+    ]
+   },
+   "alt": "Konu ile ana fikrin farkları ve ortak yanı"
+  },
+  {
+   "t": "p",
+   "m": "**Başlık** metnin kapısındaki tabeladır. İyi bir başlık konuyu sezdirir, merak uyandırır ve kısadır. Ne metinden geniş olmalı ne de yalnız bir cümlesini anlatmalıdır. Fidan metnine “Ağaçlar” dersek çok geniş, “İlk Hafta” dersek çok dar olur. “Nöbetçi Fidanlar” tam oturur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Ana fikir adayını metnin her cümlesine tut ve sor: “Bu cümle onu destekliyor mu?” Cümlelerin çoğu destekliyorsa buldun. Yalnız biri destekliyorsa elindeki bir yardımcı fikirdir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Şemsiye çizimi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda büyük bir şemsiye çiz. Şemsiyenin altına metnin her cümlesini küçük bir not olarak yaz. Üstüne öyle bir cümle yazacaksın ki altındaki notların hepsini örtsün. Üstteki cümle **ana fikirdir**, alttaki notlar **yardımcı fikirler**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "☂️ Küçük tasarruflar birleşince büyük olur",
+       "Diş fırçalarken musluğu kapatırız",
+       "Yağmur suyuyla çiçek sularız",
+       "Damlatan musluğu hemen onarırız"
+      ]
+     },
+     "alt": "En üstte ana fikir, altında onu destekleyen üç yardımcı fikir"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi üstteki cümleyi “Damlatan musluk onarılmalıdır.” ile değiştir. Diş fırçalama ve yağmur suyu notları ıslanır, şemsiye küçük kalır. “Hayat güzeldir.” yazsan bu kez şemsiye o kadar büyük olur ki her metni örter, bu metni özel olarak anlatmaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Şemsiye ne dar ne dev olmalı: bütün notları örtsün, başka metinlerin üstüne taşmasın."
+    }
+   ],
+   "soru": {
+    "s": "Şemsiyenin altında şu notlar var: “Kirpi dikenlerini kabartır.”, “Kaplumbağa kabuğuna çekilir.”, “Mürekkep balığı suyu bulandırır.” Üste hangisi yazılmalı?",
+    "sec": [
+     "Hayvanlar kendilerini farklı yollarla korur.",
+     "Kaplumbağanın kabuğu oldukça sert ve dayanıklıdır.",
+     "Denizlerde birbirinden farklı canlılar yaşar."
+    ],
+    "a": "Üç not da korunma yollarını anlatıyor. Kabuk cümlesi yalnız bir notu örter, deniz cümlesi ise kirpiyi dışarıda bırakır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Anneanneye telefonda haber vermek",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra okul gezisinden döndü. Anneannesi telefonda “Şarjım bitmek üzere yavrum, çabuk anlat!” dedi. Azra'nın anlatacak yirmi dakikalık olayı vardı ama bir dakikası kalmıştı."
+    },
+    {
+     "t": "p",
+     "m": "Önce konuyu söyledi: “Seramik atölyesine gittik.” Sonra en önemli sözcükleri sıraladı: “Çamur, çark, fırın, çatlayan vazo.” Son cümlede ne anladığını verdi: “Vazom iki kez çatladı ama anladım ki acele eden güzel iş çıkaramıyor.”"
+    },
+    {
+     "t": "p",
+     "m": "Anneannesi servisin rengini, öğle yemeğini, yolda dinledikleri şarkıyı duymadı. Ama geziyi anladı. Çünkü Azra ona konuyu, anahtar kelimeleri ve ana fikri vermişti. Geri kalanlar ayrıntıydı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Okuduğun bir metni de böyle dene: Bir dakikan olsa ne söylerdin?"
+    }
+   ],
+   "soru": {
+    "s": "Azra'nın telefonda söylediklerinden hangisi gezinin ana fikridir?",
+    "sec": [
+     "Acele eden güzel iş çıkaramıyor.",
+     "Seramik atölyesine gittik.",
+     "Çamur, çark, fırın, çatlayan vazo."
+    ],
+    "a": "Atölyeye gitmek konudur, sıralanan sözcükler anahtar kelimelerdir. Geziden çıkarılan yargı ise ana fikirdir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'nin programından: ana düşünce ve ayrıntıları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5-6. yıl öğrencilerinden (9-11 yaş), birkaç paragraflık bir metnin ana düşüncelerini özetlemeleri ve onları destekleyen ayrıntıları bulmaları beklenir. Yani “Ana fikir şu.” demek yetmez, “Çünkü metinde şu yazıyor.” demek de gerekir."
+    },
+    {
+     "t": "p",
+     "m": "Sen de şöyle bir oyun dene. Evden biriyle bir paragraf okuyun ve görevleri paylaşın: biri özetlesin, öteki soru sorsun. Sonra anlaşılmayan bir sözü birlikte açıklayın ve sonraki paragrafta ne geleceğini tahmin edin. Yeni paragrafta görevleri değiştirin."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Özetle: Paragraf ne dedi?",
+       "Sor: Neden, nasıl?",
+       "Açıkla: Anlaşılmayan söz ne demek?",
+       "Tahmin et: Şimdi ne gelecek?"
+      ]
+     },
+     "alt": "İki kişilik okuma oyununun dört adımı"
+    },
+    {
+     "t": "ornek",
+     "m": "Ana fikir: “Kitap okumak dikkati güçlendirir.” Kanıt ara: “Her gün on beş dakika okuyan Umut, artık uzun soruları yarıda bırakmıyor.” Kanıt var, demek ki ana fikir havada kalmıyor."
+    }
+   ],
+   "soru": {
+    "s": "“Düzenli çalışmak yeteneği geliştirir.” ana fikrini metindeki hangi cümle destekler?",
+    "sec": [
+     "Nehir her akşam gitar çaldı, altı ay sonra konsere çıktı.",
+     "Nehir'in kahverengi gitarı, ışığın altında parlıyordu.",
+     "Konser salonu şehrin tam ortasında, meydanın yanındaydı."
+    ],
+    "a": "Her akşam çalışıp konsere çıkması, düzenli çalışmanın işe yaradığını gösterir. Gitarın rengi ve salonun yeri ana fikri desteklemez."
+   }
+  }
+ ],
+ "derin": [
+  "Neden aynı konudan farklı ana fikirler çıkar? Çünkü konu bir alandır, ana fikir ise yazarın o alanda seçtiği yoldur. “Yağmur” konusunu üç kişiye ver: Çiftçi “Yağmur berekettir.” der, yolda kalan sürücü “Yağmurda yola hazırlıksız çıkılmaz.” der, bir çocuk “Islanmak da oyundur.” der. Konu aynı kaldı, ama söylenmek istenen değişti.",
+  "Ana fikir neden bazen yazılmaz? Yazar sana güvenir. Düşünceyi hazır vermek yerine olayı gösterir ve sonucu senin bulmanı ister. Kendi bulduğun düşünceyi daha zor unutursun. Bu tür metinlerde olayın sonuna bak: Ne değişti, kim ne öğrendi? Cevap seni ana fikre götürür.",
+  "Anahtar kelimeler yalnız okurken değil, arama yaparken de işine yarar. Kütüphanede ya da internette bir şey ararken cümlenin tamamını değil, onu taşıyan kelimeleri yazarsın: “arı, kovan, iletişim” gibi. Doğru anahtar doğru kapıyı açar; “şey, güzel, çok” gibi kelimeler ise seni aradığın yere götürmez.",
+  "İleride şiirlerde **ana duygu**, hikâyelerde **tema** kavramlarıyla da karşılaşacaksın. Temelleri benzerdir: Parçalara tek tek bakıp onları bir arada tutan şeyi bulmak. Bu, fen deneyinden sonuç çıkarırken ya da bir haberi değerlendirirken de kullandığın bir beceridir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Sofraya birlikte oturduğumuz akşamlar evde kimse telefonuna bakmaz. Babam işini, ben okulu, kardeşim çizdiği resmi anlatır. O yarım saatte birbirimizin gününü öğreniriz.” Metnin konusu nedir?",
+   "adimlar": [
+    "“Metin neyden söz ediyor?” diye sor.",
+    "Her cümlede ortak olan şeyi bul: hep birlikte yenen akşam yemeği.",
+    "Kısa bir söz öbeğiyle yaz."
+   ],
+   "sonuc": "Konu: ailece yenen akşam yemekleri."
+  },
+  {
+   "soru": "Aynı sofra metninin ana fikri nedir?",
+   "adimlar": [
+    "“Yazar bana ne demek istiyor?” diye sor.",
+    "Ayrıntıları birleştir: telefon yok, herkes anlatıyor, birbirini öğreniyor.",
+    "Tam bir yargı kur ve her cümleye uyup uymadığına bak."
+   ],
+   "sonuc": "Ana fikir: Birlikte oturulan sofra, aileyi birbirine yaklaştırır."
+  },
+  {
+   "soru": "“Deniz çayırları balıklara yuva olur. Kökleriyle kumu tutar, kıyının aşınmasını yavaşlatır. Ayrıca suya oksijen verir. Teknelerin çapaları bu çayırları sökebilir.” Üç anahtar kelime seç ve bir başlık bul.",
+   "adimlar": [
+    "Silinince metni bozan kelimeleri ara: deniz çayırı, yuva, kıyı, oksijen, çapa.",
+    "Metnin çoğu çayırların yararını anlatıyor; çapa tek cümlede geçiyor.",
+    "En çok yük taşıyan üçünü seç: deniz çayırı, yuva, oksijen.",
+    "Başlığı bu kelimelerin ortak düşüncesinden kur."
+   ],
+   "sonuc": "Anahtar kelimeler: deniz çayırı, yuva, oksijen. Başlık: “Denizin Yararlı Çayırları”."
+  },
+  {
+   "soru": "Kerem, anlatımdaki fidan metninin ana fikrini “Fidanlar sulanmazsa kurur.” diye yazdı. Öğretmeni “Doğru bir bilgi ama ana fikir değil.” dedi. Neden?",
+   "adimlar": [
+    "Cümleyi metnin bütününe tut: Nöbet çizelgesi bu cümlenin neresinde?",
+    "Cümle yalnız “yarısı kurudu” bölümünü açıklıyor, yani dar kalıyor.",
+    "Metindeki değişimi bul: İlk yıl ilgi sürmedi, ikinci yıl düzen kuruldu.",
+    "Değişimden çıkan yargıyı yaz."
+   ],
+   "sonuc": "Kerem'in cümlesi yardımcı fikirdir. Ana fikir: Bir işi başlatmak yetmez, onu düzenli sürdürmek gerekir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Konu ile ana fikri aynı şey sanmak: “Ana fikir: kitaplar.”",
+   "dogru": "“Kitaplar” yalnız konu olabilir, çünkü bir şey söylemez. Ana fikir tam bir yargıdır: “Kitaplar insana başka hayatları tanıtır.”"
+  },
+  {
+   "yanlis": "Metindeki en ilginç ayrıntıyı ana fikir diye yazmak.",
+   "dogru": "İlginç olmak yetmez. Ana fikir metnin bütününü kapsamalı, öteki cümleler onu desteklemelidir."
+  },
+  {
+   "yanlis": "Ana fikrin mutlaka son cümlede olduğunu düşünmek.",
+   "dogru": "Başta, ortada ya da sonda olabilir. Hiç yazılmamış da olabilir; o zaman metinden sen çıkarırsın."
+  },
+  {
+   "yanlis": "En çok geçen her kelimeyi anahtar kelime saymak.",
+   "dogru": "“Ve, bir, bu, için” her metinde çok geçer. Anahtar kelime, silindiğinde metnin anlamının bozulduğu kelimedir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir metnin neyden söz ettiğini bildiren kavram hangisidir?",
+   "sec": [
+    "Konu",
+    "Ana fikir",
+    "Noktalama",
+    "Yardımcı fikir"
+   ],
+   "a": "“Metin neyden söz ediyor?” sorusunun cevabı konudur."
+  },
+  {
+   "s": "“Yazar bu metinle bana ne demek istiyor?” sorusu neyi buldurur?",
+   "sec": [
+    "Ana fikri",
+    "Konuyu",
+    "Yazarın adını",
+    "Paragraf sayısını"
+   ],
+   "a": "Yazarın vermek istediği asıl düşünce ana fikirdir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **ana fikir** cümlesi olabilir?",
+   "sec": [
+    "Paylaşılan iş çabuk biter.",
+    "Köyde birlikte yapılan işler",
+    "Hasat zamanının zorlukları",
+    "İş, köy, hasat, yardım"
+   ],
+   "a": "Ana fikir tam bir yargı bildirir. Diğerleri konu ya da anahtar kelime biçimindedir."
+  },
+  {
+   "s": "“Karıncalar kış yiyeceklerini yazdan toplar. Yuvalarında yiyecek saklamak için ayrı odalar vardır. Kimi işçiler taşır, kimileri yerleştirir.” Bu metnin konusu nedir?",
+   "sec": [
+    "Karıncaların yiyecek depolaması",
+    "Kış aylarında havanın soğuması",
+    "Karıncaların korktuğu düşmanlar",
+    "Bütün hayvanların yuva yapması"
+   ],
+   "a": "Üç cümle de yiyeceğin toplanması ve saklanmasıyla ilgilidir. “Bütün hayvanlar” çok geniş kalır."
+  },
+  {
+   "s": "“Her sabah yarım saat yürüyen dedem merdivenleri benden hızlı çıkıyor. Doktoru da durumundan çok memnun. Dedem, ‘Benim eczanem sokak.’ diyor.” Metnin ana fikri hangisidir?",
+   "sec": [
+    "Düzenli yürüyüş sağlığı korur.",
+    "Merdiven çıkmak insanı çok yorar.",
+    "Doktora her sabah gidilmelidir.",
+    "Eczaneler sokak üstünde olmalıdır."
+   ],
+   "a": "Dedenin çevikliği ve doktorun memnuniyeti yürüyüşün yararını gösterir. “Eczanem sokak” sözü de bunu destekler."
+  },
+  {
+   "s": "“Baykuşun gözleri öne bakar ve yuvasında dönemez. Bu yüzden baykuş, çevresini görmek için başını çok geniş bir açıyla çevirir.” Bu metnin anahtar kelimeleri hangi grupta en iyi verilmiştir?",
+   "sec": [
+    "baykuş, göz, baş, çevirmek",
+    "bu, yüzden, çok, için",
+    "baykuş, gece, orman, tüy",
+    "geniş, bir, öne, ve"
+   ],
+   "a": "Metin baykuşun gözü ve başı üzerine kuruludur. Gece, orman ve tüy metinde hiç geçmez."
+  },
+  {
+   "s": "“Pazardan aldığımız domatesleri kuruttuk, biberleri ipe dizdik, salçayı kavanozlara doldurduk. Kışın rafı her açtığımızda yaz kokusu gelir.” Metne en uygun başlık hangisidir?",
+   "sec": [
+    "Raftaki Yaz",
+    "Domatesin Rengi",
+    "Bütün Mevsimler",
+    "Pazarda Bir Gün"
+   ],
+   "a": "Metin yazın hazırlanan kışlıkları anlatır. Pazar yalnız başlangıçta geçer, “Bütün Mevsimler” çok geniş kalır."
+  },
+  {
+   "s": "Resimdeki kutularda bir metnin düşünceleri var. Soru işaretinin yerine yazılacak **ana fikir** hangisidir?",
+   "sec": [
+    "Geri dönüşüm, atığı yeniden değerli kılar.",
+    "Cam şişeler yere düşünce çabuk kırılır.",
+    "Kâğıt, ağaçtan elde edilen bir maddedir.",
+    "Oyuncaklar çocukları her zaman mutlu eder."
+   ],
+   "a": "Üç düşünce de atığın yeni bir ürüne dönüştüğünü söyler. Ortak düşünce geri dönüşümün değeridir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Eski gazeteden yeni defter yapılır",
+     "Cam şişe eritilip vazo olur",
+     "Plastik kapaktan oyuncak üretilir",
+     "Ana fikir: ?"
+    ]
+   }
+  },
+  {
+   "s": "“Eskiden mahallemizde kimse kimseyi tanımazdı. Baran'ın dedesi boş arsaya bir masa ve iki sandalye koydu, üstüne de ‘Çay benden.’ yazdı. İlk gün bir kişi geldi. Bir ay sonra masalar birleşmiş, sandalyeler yetmez olmuştu.” Bu metnin ana fikri hangisidir?",
+   "sec": [
+    "Küçük bir adım insanları yakınlaştırabilir.",
+    "Çay, misafire sunulan en güzel içecektir.",
+    "Şehirdeki boş arsalara park yapılmalıdır.",
+    "Kalabalık yerlerde oturacak yer bulunmaz."
+   ],
+   "a": "Bir masayla başlayan iş komşuları bir araya getirdi. Ana fikir yazılmamış, olaydan çıkarılıyor. Çay ve sandalye yalnız ayrıntıdır.",
+   "zor": true
+  },
+  {
+   "s": "Elif bir metin için şu notları aldı:\nI. Kutup ayısının soğuktan korunması\nII. Kutup ayısı, kalın kürkü ve yağı sayesinde soğuğa dayanır.\nIII. kutup ayısı, kürk, yağ, soğuk\nBu notlar sırasıyla nedir?",
+   "sec": [
+    "Konu – ana fikir – anahtar kelimeler",
+    "Ana fikir – konu – anahtar kelimeler",
+    "Konu – anahtar kelimeler – ana fikir",
+    "Anahtar kelimeler – ana fikir – konu"
+   ],
+   "a": "I kısa bir söz öbeği, yani konu. II tam bir yargı, yani ana fikir. III ise sıralanmış anahtar kelimelerdir.",
+   "zor": true
+  },
+  {
+   "s": "“Umut satranç kursuna yazıldığında ilk on oyununu kaybetti. Her oyundan sonra hamlelerini deftere yazıp nerede yanıldığını buldu. On birinci oyunda rakibi elini uzatıp onu kutladı.” Ana fikir için dört öneri var. Hangisi metnin **bütününü** kapsar?",
+   "sec": [
+    "Hatasını inceleyen insan gelişir.",
+    "Umut ilk on oyununu kaybetmiştir.",
+    "Satranç iki kişiyle oynanan bir oyundur.",
+    "Oyun sonunda rakip kutlanmalıdır."
+   ],
+   "a": "Kaybetme, not tutma ve kazanma tek düşüncede birleşir: hatadan öğrenmek. Kutlama ve kaybetme yalnız birer bölümdür.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir metinde geçen kelimelerin sayısını gösteriyor. Nehir anahtar kelime olarak “bir” ve “için” kelimelerini seçti. Nehir'in hatası nedir?",
+   "sec": [
+    "Her metinde geçebilecek kelimeleri seçmesi",
+    "En az geçen iki kelimeyi seçmiş olması",
+    "Anahtar kelime sayısını çok fazla tutması",
+    "Metinde hiç geçmeyen kelimeleri yazması"
+   ],
+   "a": "“Bir” ve “için” sık geçer ama metnin konusunu taşımaz. “Rüzgâr” ve “türbin” ise metnin neden söz ettiğini gösterir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Metinde geçme sayısı",
+    "veri": [
+     [
+      "bir",
+      9
+     ],
+     [
+      "için",
+      7
+     ],
+     [
+      "rüzgâr",
+      6
+     ],
+     [
+      "türbin",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ana fikri destekleyen ve açıklayan düşüncelere ne ad verilir?",
+   "sec": [
+    "Yardımcı fikir",
+    "Başlık",
+    "Konu",
+    "Anahtar kelime"
+   ],
+   "a": "Yardımcı fikirler, ana fikri örnekleyen ve güçlendiren düşüncelerdir."
+  },
+  {
+   "s": "Ana fikrin metindeki yeri için hangisi doğrudur?",
+   "sec": [
+    "Yeri değişebilir, hiç yazılmamış da olabilir.",
+    "Her zaman metnin ilk cümlesinde bulunur.",
+    "Her zaman metnin son cümlesinde bulunur.",
+    "Yalnız metnin başlığında açıkça yazar."
+   ],
+   "a": "Ana fikrin sabit bir yeri yoktur. Yazılmamışsa okur onu metinden çıkarır."
+  },
+  {
+   "s": "Emojiler bir metnin akışını gösteriyor. Bu metnin konusu hangisi olabilir?",
+   "sec": [
+    "Boş şişenin geri dönüşümü",
+    "Çiçeklerin ilkbaharda açması",
+    "Kitapların raflara dizilmesi",
+    "Yağmurdan sonra gökkuşağı"
+   ],
+   "a": "Şişe, geri dönüşüm işareti ve yeni bardak, geri dönüşümü düşündürür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍾 ➡️ ♻️ ➡️ 🥛"
+   }
+  },
+  {
+   "s": "Anahtar kelime seçerken hangi soruyu sormak en yararlıdır?",
+   "sec": [
+    "Bu kelimeyi silersem metin aynı şeyi anlatır mı?",
+    "Bu kelimenin içinde kaç tane ünlü harf bulunuyor?",
+    "Bu kelime satırın başında mı, yoksa sonunda mı?",
+    "Bu kelime öteki kelimelerden daha mı uzun?"
+   ],
+   "a": "Silinince metnin anlamı bozuluyorsa kelime anahtardır."
+  },
+  {
+   "s": "“Kâğıt uçağın burnu hafifse uçak havada dengesini kaybeder. Burna küçük bir ataş takarsan daha düzgün süzülür. Kanatları eşit katlamazsan uçak bir yana döner.” Bu metnin konusu nedir?",
+   "sec": [
+    "Kâğıt uçağın düzgün uçması için gerekenler",
+    "Ataçların günlük hayatta kullanıldığı yerler",
+    "Uçakların havada kalmasını sağlayan motorlar",
+    "Kâğıdın hangi ağaçlardan nasıl yapıldığı"
+   ],
+   "a": "Burun, ataş ve kanat bilgilerinin hepsi kâğıt uçağın düzgün uçmasıyla ilgilidir."
+  },
+  {
+   "s": "“Otobüste yer vermek, kapıyı tutmak, ‘Günaydın.’ demek birkaç saniye sürer. Ama karşındakinin bütün günü değişebilir.” Metnin ana fikri hangisidir?",
+   "sec": [
+    "Küçük incelikler insanları mutlu eder.",
+    "Otobüsler sabahları kalabalık olur.",
+    "Kapılar gereksiz yere açık bırakılmamalıdır.",
+    "Her sabah aynı saatte kalkılmalıdır."
+   ],
+   "a": "Metindeki örneklerin hepsi küçük inceliklerdir, son cümle de bunların etkisini söyler."
+  },
+  {
+   "s": "“Fener balığı çok derin ve karanlık sularda yaşar. Başındaki ışıklı uzantıyı sallar. Buna gelen küçük balıkları yakalar.” metninde hangi kelime olmazsa balığın nasıl avlandığı **anlaşılmaz**?",
+   "sec": [
+    "ışıklı",
+    "çok",
+    "ve",
+    "derin"
+   ],
+   "a": "Metin, fener balığının ışıkla avını kendine çektiğini anlatır. “Işıklı” silinirse avın neden geldiği bilinmez."
+  },
+  {
+   "s": "Bir metin, tarhananın evde yapılışını adım adım anlatıyor. Hangi başlık bu metin için **fazla geniş** kalır?",
+   "sec": [
+    "Yemekler",
+    "Evde Tarhana",
+    "Tarhana Nasıl Yapılır?",
+    "Tarhananın Yolculuğu"
+   ],
+   "a": "“Yemekler” başlığı binlerce yemeği kapsar. Okur, metnin tarhanayı anlattığını sezemez."
+  },
+  {
+   "s": "“Göçmen kuşlar binlerce kilometre uçar. Yolda dinlenip beslenecekleri sulak alanlara ihtiyaçları vardır. Bu alanlardan biri kurursa kuşlar yorgun düşer, bazıları yolunu tamamlayamaz.”\nBir öğrenci ana fikri “Kuşlar çok uzağa uçar.” diye yazdı. Öğretmeni hangi uyarıyı yapmalıdır?",
+   "sec": [
+    "Bu bilgi doğru ama sulak alanların önemini dışarıda bırakıyor.",
+    "Bu bilgi yanlış, çünkü metinde uzun uçuşlardan söz edilmiyor.",
+    "Bu cümle ana fikir, yalnızca biraz daha uzun yazılması gerekir.",
+    "Bu cümle ana fikir olamaz, çünkü tam bir yargı bildirmiyor."
+   ],
+   "a": "Metnin iki cümlesi sulak alanları anlatır. Öğrencinin cümlesi yalnız ilk cümleyi kapsadığı için yardımcı fikirdir.",
+   "zor": true
+  },
+  {
+   "s": "Azra ile Kerem aynı metni okudu. Metinde güneş saati, su saati ve sarkaçlı saat anlatılıyordu.\nAzra: “Saatlerin tarihi.”\nKerem: “İnsanlar zamanı hep daha kesin ölçmenin yolunu aramıştır.”\nHangisi doğrudur?",
+   "sec": [
+    "Azra konuyu, Kerem ana fikri söylemiştir.",
+    "Kerem konuyu, Azra ana fikri söylemiştir.",
+    "İkisi de yalnız metnin konusunu söylemiştir.",
+    "İkisi de anahtar kelimeleri sıralamıştır."
+   ],
+   "a": "“Saatlerin tarihi” neyden söz edildiğini bildirir. Kerem'in cümlesi ise bütün örneklerden çıkan yargıdır.",
+   "zor": true
+  },
+  {
+   "s": "“Dedem marangozdur. Bir sandalyeyi bitirmesi bir hafta sürer. Fabrikada aynı sürede yüzlercesi yapılır. Ama dedemin sandalyesinde kırk yıldır oturuyoruz, hâlâ sallanmadı.” Yazar hangi düşünceyi vermek istemiştir?",
+   "sec": [
+    "Özenle yapılan iş uzun ömürlü olur.",
+    "Fabrikalar sandalye üretmeyi bırakmalıdır.",
+    "Marangozlar haftada tek sandalye yapmalıdır.",
+    "Eski eşyalar her zaman yenilerden ucuzdur."
+   ],
+   "a": "Bir haftalık emek ile kırk yıllık dayanıklılık yan yana verilmiş. Ucuzluk ya da fabrikaların durması metinde yok.",
+   "zor": true
+  },
+  {
+   "s": "Bir metnin yardımcı fikirleri şunlar:\n• Nane, pencere önünde kolayca büyür.\n• Yoğurt kabı saksı olarak kullanılabilir.\n• Maydanoz az yerde bol yaprak verir.\nAşağıdakilerden hangisi bu metne **eklenemez**?",
+   "sec": [
+    "Buğday tarlaları geniş ovalarda bulunur.",
+    "Fesleğen mutfak balkonunda yetişebilir.",
+    "Taze soğan bir bardak suda bile filizlenir.",
+    "Küçük saksılar ışık alan yere konmalıdır."
+   ],
+   "a": "Metnin ana fikri, evde az yerde bitki yetiştirilebileceğidir. Ovadaki buğday tarlası bu düşünceyi desteklemez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **konu** olarak söylenebilir?",
+   "sec": [
+    "Arkadaşlıkta güven",
+    "Güven, arkadaşlığın temelidir.",
+    "Arkadaşına her zaman güven.",
+    "Güvenmeyen yalnız kalır."
+   ],
+   "a": "Konu, yargı bildirmeyen kısa bir söz öbeğidir. Diğerleri birer düşünce ya da öğüttür."
+  },
+  {
+   "s": "Başlık için hangisi doğrudur?",
+   "sec": [
+    "Metnin içeriğini sezdirmelidir.",
+    "Metnin ilk cümlesiyle aynı olmalıdır.",
+    "Metnin bütün bilgilerini içermelidir.",
+    "Metinden daha geniş bir alanı anlatmalıdır."
+   ],
+   "a": "İyi bir başlık kısa olur ve konuyu sezdirir. Bütün bilgileri içermesi gerekmez."
+  },
+  {
+   "s": "“Yoğurt, peynir ve ayran sütten yapılır.” cümlesi, “Süt birçok besinin kaynağıdır.” ana fikri için nedir?",
+   "sec": [
+    "Yardımcı fikir",
+    "Konu",
+    "Başlık",
+    "Anahtar kelime"
+   ],
+   "a": "Cümle, ana fikri örneklerle destekliyor. Bu yüzden yardımcı fikirdir."
+  },
+  {
+   "s": "Resimdeki kelimeler aynı metnin anahtar kelimeleridir. Soru işaretinin yerine hangisi gelebilir?",
+   "sec": [
+    "yanardağ",
+    "çilek",
+    "trafik",
+    "gitar"
+   ],
+   "a": "Lav, krater ve kül yanardağla ilgilidir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "lav",
+     "krater",
+     "kül",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Bisikletin zinciri yağlanmazsa paslanır. Freni bakımsızsa geç tutar. Lastiği inikse sürücüyü yorar.” Bu cümlelerin ortak ana fikri hangisidir?",
+   "sec": [
+    "Bisikletin düzenli bakıma ihtiyacı vardır.",
+    "Bisiklet, arabadan daha yavaş gider.",
+    "Paslanan zincir yağlanınca eski hâline döner.",
+    "Bisiklet sürmek insanı her zaman yorar."
+   ],
+   "a": "Zincir, fren ve lastik örnekleri bakımın gerekliliğini gösterir. Zincir cümlesi yalnız birini kapsar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚲 🔧"
+   }
+  },
+  {
+   "s": "Baran şu cümleyi anahtar kelimelerle not edecek: “Deprem çantasında su, fener, düdük ve ilk yardım malzemesi bulunmalıdır.” Hangi grup işine en çok yarar?",
+   "sec": [
+    "deprem çantası, su, fener, düdük",
+    "bulunmalı, ve, malzeme, çantasında",
+    "deprem, bina, sokak, sarsıntı",
+    "su, deniz, dalga, balık"
+   ],
+   "a": "Çantanın adı ve içindekiler cümleyi taşır. Bina, sokak ve dalga cümlede yoktur."
+  },
+  {
+   "s": "“Kitaplıktaki kitapları renklerine göre dizdim. Çok güzel oldu ama aradığımı bulamadım. Sonra türlerine göre dizdim. Görüntüsü karıştı, işim kolaylaştı.” Yazar neyi anlatmak istiyor?",
+   "sec": [
+    "İyi düzen, işe yarayan düzendir.",
+    "Renkli kitaplar daha çok okunur.",
+    "Kitaplık her hafta değiştirilmelidir.",
+    "Güzel görünen şey hep kullanışlıdır."
+   ],
+   "a": "Güzel ama işe yaramayan düzenle, karışık görünen ama kullanışlı düzen karşılaştırılmış. “Güzel hep kullanışlıdır” metnin tersini söyler."
+  },
+  {
+   "s": "“Yunuslar topluluk hâlinde yaşar. Yaralı bir yunusu, nefes alabilmesi için yüzeye doğru ittikleri görülmüştür.” Bu metinde vurgulanan düşünce hangisidir?",
+   "sec": [
+    "Yunuslar birbirine yardım eder.",
+    "Yunuslar suyun altında nefes alır.",
+    "Yunuslar tek başına yaşamayı sever.",
+    "Yunuslar hiçbir zaman yaralanmaz."
+   ],
+   "a": "Yaralıyı yüzeye itmek yardımlaşma örneğidir. Öteki cümleler metinle çelişir."
+  },
+  {
+   "s": "“Kentimizde iki kitapçı vardı. Biri vitrinini her hafta değiştirdi, ışıklar taktı. Öteki, her çocuğun adını ve sevdiği kitabı aklında tuttu. On yıl sonra ikincinin kapısında hâlâ çocuklar bekliyor.” Metnin ana fikri hangisidir?",
+   "sec": [
+    "İnsana verilen değer, gösterişten kalıcıdır.",
+    "Işıklı vitrinler çocukları her zaman korkutur.",
+    "Her kentte en az iki tane kitapçı bulunmalıdır.",
+    "Vitrinler her hafta yeniden düzenlenmelidir."
+   ],
+   "a": "Metin iki kitapçıyı karşılaştırır ve çocukların kendilerini tanıyan kitapçıdan vazgeçmediğini gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Bir dergi, yazısını şu kelimelerle etiketlemiş: **mercan, sıcaklık, beyazlamak, korumak**. Yazının ana fikri büyük olasılıkla hangisidir?",
+   "sec": [
+    "Isınan denizlerde zarar gören mercanlar korunmalıdır.",
+    "Mercan rengi elbiseler yaz aylarında çok beğenilir.",
+    "Deniz suyunun sıcaklığı mevsimlere göre değişir.",
+    "Beyaz çamaşırlar yüksek sıcaklıkta yıkanmalıdır."
+   ],
+   "a": "Dört etiketi birden karşılayan tek cümle budur. Diğerleri etiketlerin yalnız bir ikisine dokunur.",
+   "zor": true
+  },
+  {
+   "s": "“(1) Ekmeğin bayatı çöpe gitmez. (2) Köfteye katılır, tatlısı yapılır. (3) Fırınımız sabah altıda açılır. (4) Evde bayatlayan ekmeğin mutlaka bir işi vardır.” Numaralı cümlelerden hangisi metnin ana fikrini **desteklemez**?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Metin bayat ekmeğin değerlendirilmesini anlatır. Fırının açılış saati bu düşünceye katkı sağlamaz.",
+   "zor": true
+  },
+  {
+   "s": "Şemada iki metnin anahtar kelimeleri var. Hangi yorum doğrudur?",
+   "sec": [
+    "İkisi de ormanla ilgilidir ama farklı yönlerini anlatır.",
+    "İkisinin konusu da ana fikri de tamamen aynıdır.",
+    "Birinci metin büyük olasılıkla orman hayvanlarını anlatır.",
+    "İkinci metin büyük olasılıkla yangın söndürmeyi anlatır."
+   ],
+   "a": "“Orman” ortaktır. Yangın ve itfaiye birinci metni, sincap ve yuva ikinci metni başka yöne götürür.",
+   "r": {
+    "tur": "venn",
+    "a": "1. metin",
+    "b": "2. metin",
+    "ayriA": [
+     "yangın",
+     "itfaiye"
+    ],
+    "ayriB": [
+     "sincap",
+     "yuva"
+    ],
+    "ortak": [
+     "orman"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ana fikri bulmaya çalışan biri için hangisi **yanlış** bir yoldur?",
+   "sec": [
+    "İlginç bulduğu tek ayrıntıyı seçmek",
+    "Metnin tamamını dikkatle okumak",
+    "Cümlelerin ortak düşüncesini aramak",
+    "Bulduğu yargıyı metinle sınamak"
+   ],
+   "a": "İlginç ayrıntı çoğu zaman yalnız bir bölümü anlatır. Ana fikir bütünü kapsamalıdır."
+  },
+  {
+   "s": "“Sessiz olmak”, “eserlere dokunmamak”, “sıraya girmek” sözlerini anlatan bir metnin konusu hangisi olabilir?",
+   "sec": [
+    "Müzede uyulacak kurallar",
+    "Müzelerin kuruluş tarihi",
+    "Müzedeki ünlü eserler",
+    "Müze biletlerinin fiyatı"
+   ],
+   "a": "Üç söz de müze gezerken nasıl davranılacağını bildirir."
+  },
+  {
+   "s": "“Su; buz, sıvı ve buhar hâlinde bulunabilir.” cümlesi için en uygun anahtar kelimeler hangileridir?",
+   "sec": [
+    "su, buz, sıvı, buhar",
+    "hâlinde, bulunabilir, ve",
+    "ve, su, bulunabilir",
+    "deniz, göl, ırmak, yağmur"
+   ],
+   "a": "Cümleyi taşıyan kavramlar su ve onun hâlleridir. Deniz, göl ve ırmak cümlede geçmez."
+  },
+  {
+   "s": "Resimde bir metnin akışı var. Metnin konusu hangisidir?",
+   "sec": [
+    "Tohumun bitkiye dönüşmesi",
+    "Ağaçların kesilip taşınması",
+    "Meyvelerin pazarda satılması",
+    "Bahçe aletlerinin kullanımı"
+   ],
+   "a": "Bütün adımlar tohumun büyüme yolculuğunu gösterir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tohum toprağa düşer",
+     "Kök salar",
+     "Filiz verir",
+     "Yaprak açar"
+    ]
+   }
+  },
+  {
+   "s": "“Telefonumu başka odada bıraktığım gün ödevim kırk dakikada bitti. Yanıma aldığım gün aynı uzunlukta ödev iki saat sürdü.” Bu iki cümleden çıkan ana fikir hangisidir?",
+   "sec": [
+    "Dikkati dağıtan şeyler işi uzatır.",
+    "Ödevler kırk dakikadan uzun olmamalıdır.",
+    "Telefonlar başka odada daha iyi çalışır.",
+    "Ödev yapmak için telefon gereklidir."
+   ],
+   "a": "Aynı uzunlukta iş telefon yokken kısa, varken uzun sürmüş. Sebep dikkatin dağılmasıdır."
+  },
+  {
+   "s": "“Ninem yün eğirirken türkü söyler, ben yumak sararım. O bana eskileri anlatır, ben ona okulu. Kazak bittiğinde içinde ikimizin de sesi vardır sanki.” Metnin **konusu** hangisidir?",
+   "sec": [
+    "Nine ile torunun birlikte kazak yapması",
+    "Yünün koyundan nasıl elde edildiği",
+    "Türkülerin doğduğu yöreler",
+    "Okulda öğrenilen yeni bilgiler"
+   ],
+   "a": "Yün eğirme, yumak sarma ve kazak ikisinin ortak işini anlatır. Türkü ve okul ayrıntıdır."
+  },
+  {
+   "s": "Bir öğrenci metnine “Uzay” başlığını koydu. Metin yalnız astronotların uzayda nasıl uyuduğunu anlatıyor. Daha uygun başlık hangisidir?",
+   "sec": [
+    "Uzayda İyi Geceler",
+    "Gezegenler ve Yıldızlar",
+    "Dünya'nın Hareketleri",
+    "Astronotların Kıyafetleri"
+   ],
+   "a": "Yeni başlık hem uzayı hem uykuyu sezdirir. Diğerleri metnin anlatmadığı konulardır."
+  },
+  {
+   "s": "“Pandalar günün büyük bölümünü yemek yiyerek geçirir. Çünkü bambunun besleyiciliği azdır; doymak için çok yemeleri gerekir.” Bu metin hangi soruya cevap olarak yazılmış olabilir?",
+   "sec": [
+    "Pandalar neden sürekli yer?",
+    "Pandalar kaç yıl yaşar?",
+    "Pandalar nasıl iletişim kurar?",
+    "Pandalar kaç kilo gelir?"
+   ],
+   "a": "Metin, pandaların çok yemesini bambunun az besleyici olmasıyla açıklar. Öteki soruların cevabı metinde yoktur."
+  },
+  {
+   "s": "Okul gazetesindeki bir yazının dört cümlesi:\nI. Kütüphanemize bu yıl iki yüz kitap bağışlandı.\nII. Kitapların yarısı macera türünde.\nIII. Bağışlanan her kitap yeni okurlar kazandırıyor.\nIV. Geçen yıl elli üyemiz vardı, şimdi yüz yirmi üyemiz var.\nBu yazının ana fikri hangisidir?",
+   "sec": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "a": "III, hem bağışı hem okur artışını birleştiren yargıdır. I ve II kitapları, IV üye sayısını bildirir; bunlar ayrıntıdır.",
+   "zor": true
+  },
+  {
+   "s": "“Gölün kıyısına bir çöp kutusu konmasını istedik, kondu. Ertesi hafta yine çöpler yerdeydi. Kutunun yanına, gölde yaşayan ördeklerin resmini astık. O günden sonra kıyı temiz kaldı.” Aşağıdakilerden hangisi bu metinden **çıkarılamaz**?",
+   "sec": [
+    "Gölde ördekten başka canlı yaşamaz.",
+    "Çöp kutusu koymak tek başına yetmemiştir.",
+    "Resim, insanların davranışını etkilemiştir.",
+    "Neyi koruduğunu gören daha özenli davranır."
+   ],
+   "a": "Metinde ördeklerden söz edilir ama başka canlı olmadığı söylenmez. Diğerleri olayların akışından çıkar.",
+   "zor": true
+  },
+  {
+   "s": "İki metnin bilgileri:\n1. metin → Konu: kar, Ana fikir: Kar, topraktaki tohumu soğuktan korur.\n2. metin → Konu: kar, Ana fikir: ?\n2. metinde kapanan yollar, kayan araçlar ve zincir takma anlatılıyor. Soru işaretine hangisi gelmelidir?",
+   "sec": [
+    "Karlı havada yola hazırlıklı çıkılmalıdır.",
+    "Kar yağışı, çiftçinin yüzünü güldürür.",
+    "Kar tanelerinin biçimleri birbirinden farklıdır.",
+    "Araçlar kışın daha çok yakıt harcar."
+   ],
+   "a": "Konu aynı olsa da ayrıntılar yolculukla ilgili. Bu yüzden ana fikir yola hazırlıklı çıkmaktır.",
+   "zor": true
+  },
+  {
+   "s": "Emine'nin yazısının akışı resimde verilmiş. Yazının **konu**, **ana fikir** ve bir **anahtar kelimesi** sırasıyla hangi seçenekte doğru verilmiştir?",
+   "sec": [
+    "Sınıf orkestrası – Uyum, birbirini dinlemekle başlar. – dinlemek",
+    "Uyum, birbirini dinlemekle başlar. – Sınıf orkestrası – dinlemek",
+    "Sınıf orkestrası – Çalgılar çok pahalıdır. – üçüncü",
+    "Dinlemek – Sınıf orkestrası – Uyum, dinlemekle başlar."
+   ],
+   "a": "Konu kısa bir söz öbeği, ana fikir olaylardan çıkan yargı, anahtar kelime de değişimi sağlayan “dinlemek”tir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "1. gün: herkes kendi bildiğini çaldı, gürültü çıktı",
+     "2. gün: birbirimizi dinledik",
+     "3. gün: aynı çalgılarla ilk şarkımızı çaldık"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

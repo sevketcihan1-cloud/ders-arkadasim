@@ -1,0 +1,106 @@
+{
+"id":"5mat-15","ad":"Açılar ve Doğruların Oluşturduğu Açılar","simge":"📏","ozet":"Açıyı dönme miktarı olarak düşün, açıölçerle ölç, kesişen doğruların oluşturduğu ters, komşu, tümler ve bütünler açıları bul.",
+"anlatim":[
+{"t":"p","m":"Bir kapıyı araladığında kapı menteşesinin çevresinde döner. **Açı**, bir ışının başlangıç noktası çevresinde ne kadar döndüğünü gösterir. Işının tam bir tur dönüp yerine gelmesi **tam açı**, yarım tur dönmesi **doğru açıdır**."},
+{"t":"p","m":"Tam açıyı 360 eş parçaya bölersek her parça **1 derece** olur; 1° diye yazılır. Öyleyse tam açı 360°, yarısı olan doğru açı 180°, çeyrek tur olan **dik açı** 90°dir."},
+{"t":"tablo","bas":["Açı","Ölçüsü"],"sat":[["Dar açı","0° ile 90° arasında"],["Dik açı","90°"],["Geniş açı","90° ile 180° arasında"],["Doğru açı","180°"],["Tam açı","360°"]]},
+{"t":"p","m":"Açıyı **açıölçerle** ölçeriz. Açıölçerin merkezini köşeye, sıfır çizgisini kollardan birine yerleştir. Öteki kolun geçtiği sayıyı, 0'dan başlayan sıradan oku. Açıölçerde iki sayı sırası vardır; hangi sayıyı alacağına karar vermek için önce açının dar mı geniş mi olduğuna bak."},
+{"t":"resim","r":{"tur":"aci","derece":60},"alt":"Kolları açılmış 60 derecelik bir dar açı"},
+{"t":"p","m":"Ölçüleri eşit olan açılara **eş açılar** denir. Kolların kısa ya da uzun çizilmesi açının ölçüsünü değiştirmez."},
+{"t":"p","m":"Düzlemde iki doğrunun üç durumu vardır: **Paralel doğruların** ortak noktası yoktur, açı oluşturmazlar. **Çakışık doğruların** tüm noktaları ortaktır. **Kesişen doğruların** bir ortak noktası vardır ve dört açı oluştururlar. Dört açı da 90° ise doğrular diktir."},
+{"t":"resim","r":{"tur":"dogrular","durum":"kesisen","derece":70},"alt":"Kesişen iki doğru, dar açılardan biri 70 derece"},
+{"t":"ornek","m":"Şekilde 70°nin tam karşısındaki açı da 70°dir. Yanındaki açıyla birlikte yarım tur, yani 180° oluştururlar. Yandaki açı 180° − 70° = 110°dir. Dört açı sırasıyla 70°, 110°, 70°, 110° olur."},
+{"t":"tablo","bas":["Ad","Anlamı"],"sat":[["Ters açılar","Kesişen iki doğruda karşılıklı duran açılar; ölçüleri eşittir"],["Komşu açılar","Köşesi ve bir kolu ortak, yan yana duran açılar"],["Tümler açılar","Ölçüleri toplamı 90° olan iki açı"],["Bütünler açılar","Ölçüleri toplamı 180° olan iki açı"]]},
+{"t":"p","m":"Tümler iki açı yan yanaysa **komşu tümler**, bütünler iki açı yan yanaysa **komşu bütünler** olur. Tümler ya da bütünler olmak için yan yana durmak şart değildir; toplam yeterlidir."},
+{"t":"p","m":"İki doğruyu **farklı iki noktada** kesen üçüncü doğruya bu doğruların **keseni** denir. Her kesişimde 4 açı olduğu için toplam 8 açı oluşur. Üç doğru **aynı noktada** kesişirse yan yana 6 açı oluşur; bu altı açının toplamı bir tam tur, 360°dir."},
+{"t":"p","m":"Yan yana açılar bir doğrunun aynı tarafını dolduruyorsa toplamları 180°dir. Örneğin 50°, 60° ve bir açı daha varsa üçüncüsü 180° − 50° − 60° = 70° olur. Saat kadranı da işine yarar: 12 eş aralık vardır, her biri 360° ÷ 12 = 30°dir."},
+{"t":"ipucu","m":"Karıştırma: **Tümler** dik açıyı (90°) tamamlar, **bütünler** doğru açıyı (180°) bütünler."}
+],
+"yollar":[
+{"tur":"model","ad":"İki karton şerit ve bir raptiye","bloklar":[
+{"t":"p","m":"İki karton şeridi ortalarından bir raptiyeyle birleştir. Elinde kesişen iki doğru var. Birini sabit tut, ötekini yavaşça döndür."},
+{"t":"resim","r":{"tur":"dogrular","durum":"kesisen","derece":40},"alt":"Ortadan birleşen iki şerit, aralarındaki dar açı 40 derece"},
+{"t":"p","m":"Sağdaki aralık açılınca karşısındaki soldaki aralık da **aynı kadar** açılır: ters açılar eştir. Üstteki aralık ise o kadar daralır; çünkü yan yana iki açı hep yarım turu, 180°yi paylaşır."},
+{"t":"p","m":"Döndürmeye devam et. Bir an gelir, dört aralık da eşit olur. İşte o an şeritler diktir ve her açı 360° ÷ 4 = 90°dir."}
+],"soru":{"s":"Şeritlerin sağındaki dar açıyı 40°den 55°ye açtın. Soldaki karşı açı kaç derece olur?","sec":["55°","40°","125°"],"a":"Karşılıklı duran ters açılar her zaman eşittir, o da 55° olur."}},
+{"tur":"gunluk","ad":"Kaykay parkında dönüşler","bloklar":[
+{"t":"p","m":"Elif kaykayıyla olduğu yerde dönüyor. Yarım dönünce arkasına bakıyor: 180°. Tam tur atınca yine öne bakıyor: 360°. Çeyrek dönünce yana bakıyor: 90°."},
+{"t":"p","m":"Umut'un kaykayı Elif'inkinden uzun. Umut da çeyrek dönüyor ve “Benim kaykayım uzun, ben daha çok döndüm,” diyor. Ama ikisi de çeyrek döndü. **Dönme miktarı** aynı olduğu için açı da aynı: 90°."},
+{"t":"p","m":"Elif rampaya bakıyor. Rampa zeminle ön tarafta 150° yapıyor. Rampanın altındaki dar açıyı ölçmeden buluyor: 180° − 150° = 30°."},
+{"t":"p","m":"Bu iki açı yan yana ve zeminin düz çizgisini paylaşıyor: komşu bütünler açılar. Rampa dikleştirilip dar açı 45° yapılırsa öndeki açı 135°ye iner."}
+],"soru":{"s":"Elif önce sağa 90°, sonra aynı yöne 180° döndü. Tam tur olması için kaç derece daha dönmeli?","sec":["90°","180°","270°"],"a":"90 + 180 = 270. Tam tur 360° olduğundan 360 − 270 = 90° kalır."}},
+{"tur":"ulke","ad":"Japonya'dan: önce tahmin, sonra ölçme","bloklar":[
+{"t":"p","m":"Japonya'da 4. sınıfta açı bir **dönme miktarı** olarak anlatılır. Çocuk önce açıyı dik açıyla karşılaştırıp tahmin eder, sonra açıölçerle ölçer."},
+{"t":"resim","r":{"tur":"aci","derece":130},"alt":"Dik açıdan büyük bir açı"},
+{"t":"p","m":"Bu açıya bak. Dik açıdan büyük mü? Evet. Dik açıyı aştığı bölüm, dik açının yarısına yakın. Dik açının yarısı 45° olduğuna göre tahmin: 90 + 45 = 135'ten biraz az, 130 dolayında. Açıölçerde 50 ve 130 yan yana yazıyorsa artık hangisini alacağını biliyorsun."},
+{"t":"p","m":"Orada kol uzunluğunun önemsiz olduğu da gösterilir. Sen de kolları cetvelle uzat ve yeniden ölç: Sayı değişmez. Çünkü açı kolun boyunu değil, ne kadar döndüğünü söyler. Çevrendeki üç açıyı önce tahmin et, sonra ölç."}
+],"soru":{"s":"Bir açı dik açıdan küçük görünüyor. Kolu açıölçerde 65 ve 115 yazan çizgiden geçiyor. Ölçüsü kaçtır?","sec":["65°","115°","90°"],"a":"Açı dar olduğuna göre 90'dan küçük olan sayı, 65 okunur."}}
+],
+"derin":[
+"**Tam açı neden 100 değil de 360 parça?** Bu seçim çok eski çağlardan gelir. 360 sayısı pek çok sayıya tam bölünür: 2, 3, 4, 5, 6, 8, 9, 10, 12... Bu yüzden tam turu eş parçalara ayırmak kolaydır. Yuvarlak bir pastayı 8 kişiye bölsen her dilimin ucu 45°, 12 kişiye bölsen 30° olur.",
+"**Ters açılar neden eşittir?** Kesişen iki doğruda açıların biri 70° olsun. Yanındaki açı 110°dir, çünkü ikisi 180° eder. Öteki taraftaki açı da o 110°lik açıyla 180° etmek zorundadır; öyleyse o da 70°dir. İki açı da aynı açıyı 180°ye tamamladığı için eşittir. Ölçmeden gerekçesini buldun!",
+"**Bir ölçüm, dört açı.** Kesişen iki doğruda tek açıyı bilmek öteki üçünü bulmaya yeter. Üç doğru aynı noktada kesişince ise iki yan yana açıyı bilmen gerekir. Üçüncüyü 180°den bulursun; ters açılar da kalan üçünü verir. Doğru sayısı artınca bu iki kural yine işe yarar.",
+"**Kaç farklı durum olabilir?** İki doğru kesişince iki dar, iki geniş açı ya da dört dik açı oluşur. Üç doğru aynı noktada kesişince durum çeşitlenir: Altı dar açı olabilir. İki dik ve dört dar açı da olabilir. Ya da iki geniş ve dört dar açı. Kâğıda çizip bu üç durumu kendin yakalamayı dene."
+],
+"ornekler":[
+{"soru":"42°lik açının tümleri ve bütünleri kaç derecedir?","adimlar":["Tümler 90°ye tamamlar: 90 − 42 = 48","Bütünler 180°ye tamamlar: 180 − 42 = 138"],"sonuc":"Tümleri 48°, bütünleri 138°dir."},
+{"soru":"Kesişen iki doğrunun oluşturduğu açılardan biri 125°. Öteki üç açıyı bul.","adimlar":["Ters açısı eşittir: 125°","Yanındaki açı bütünleridir: 180 − 125 = 55","Onun ters açısı da 55°dir.","Kontrol: 125 + 55 + 125 + 55 = 360"],"sonuc":"125°, 55° ve 55°"},
+{"soru":"Saat tam 5'te akreple yelkovan arasındaki küçük açı kaç derecedir?","adimlar":["Saat kadranında 12 eş aralık var: 360 ÷ 12 = 30","12 ile 5 arasında 5 aralık var.","5 × 30 = 150"],"sonuc":"150°"},
+{"soru":"Bir açının bütünleri, kendisinin 5 katı. Bu açı kaç derecedir?","adimlar":["Açıyı 1 pay, bütünlerini 5 pay düşün.","Toplam 6 pay, 180° eder.","180 ÷ 6 = 30","Kontrol: 30 × 5 = 150 ve 30 + 150 = 180"],"sonuc":"30°"}
+],
+"hatalar":[
+{"yanlis":"“Kolları uzun olan açı daha büyüktür.”","dogru":"Açının büyüklüğü kolların arasındaki açıklığa bağlıdır. Kolları uzatsan da kısaltsan da ölçü aynı kalır."},
+{"yanlis":"Açıölçerde yanlış sırayı okuyup dar açıya 110° demek.","dogru":"Önce gözünle karar ver: dar mı, geniş mi? Dar açıda 90'dan küçük, geniş açıda 90'dan büyük sayıyı oku."},
+{"yanlis":"“Tümler açıların toplamı 180°dir.”","dogru":"Tümler 90°, bütünler 180° eder. 30° ile 60° tümler, 30° ile 150° bütünlerdir."},
+{"yanlis":"“Kesişen doğrularda yan yana duran açılar eşittir.”","dogru":"Eşit olan karşılıklı, yani ters açılardır. Yan yana duranlar bütünlerdir; ancak doğrular dikse eşit olurlar."}
+],
+"sorular":[
+{"s":"Dik açı kaç derecedir?","sec":["90","180","45","360"],"a":"Dik açı çeyrek turdur: 360 ÷ 4 = 90°.","h":"360/4"},
+{"s":"Ölçüsü 125° olan açının çeşidi nedir?","sec":["Geniş açı","Dar açı","Dik açı","Doğru açı"],"a":"125°, 90° ile 180° arasındadır; geniş açıdır."},
+{"s":"Bir açının kaç derece olduğunu bulmak için hangi araç kullanılır?","sec":["Açıölçer","Pergel","Çizgeç","Terazi"],"a":"Açıölçerin üzerinde derece sayıları yazar."},
+{"s":"Şekilde ölçüsü yazılı açının ters açısı kaç derecedir?","r":{"tur":"dogrular","durum":"kesisen","derece":50},"sec":["50","130","40","100"],"a":"Ters açıların ölçüleri eşittir.","h":"50"},
+{"s":"Şekilde 65°lik açının komşu bütünleri kaç derecedir?","r":{"tur":"dogrular","durum":"kesisen","derece":65},"sec":["115","25","65","125"],"a":"Bütünler açıların toplamı 180°dir: 180 − 65 = 115.","h":"180-65"},
+{"s":"35°lik bir açının tümleri kaç derecedir?","sec":["55","145","65","35"],"a":"Tümler açıların toplamı 90°dir: 90 − 35 = 55.","h":"90-35"},
+{"s":"Kerem, 48°lik açının kollarını cetvelle iki katına uzatıyor. Açı için hangisi doğrudur?","sec":["Ölçüsü 48° kalır","Ölçüsü 96° olur","Ölçüsü 24° olur","Geniş açıya dönüşür"],"a":"Açı, kolların uzunluğuna değil aralarındaki açıklığa bağlıdır."},
+{"s":"Düzlemde hiç ortak noktası olmayan iki doğruya ne denir?","sec":["Paralel doğrular","Kesişen doğrular","Çakışık doğrular","Dik doğrular"],"a":"Paralel doğrular kesişmez; bu yüzden açı da oluşturmaz."},
+{"s":"Baran, açıölçerin sıfır çizgisini açının bir koluna yerleştiriyor. Öteki kol, üzerinde hem 70 hem 110 yazan çizgiden geçiyor. Açı, dik açıdan küçük görünüyor.\nAçının ölçüsü kaç derecedir?","sec":["70","110","90","40"],"a":"Dik açıdan küçükse ölçüsü 90'dan küçük olmalıdır; 70 okunur.","h":"180-110","zor":true},
+{"s":"Saat tam 4'te akreple yelkovan arasındaki küçük açı kaç derecedir?","r":{"tur":"saat","saat":4,"dakika":0},"sec":["120","20","100","150"],"a":"Kadranda 12 eş aralık var, her biri 30°. 12 ile 4 arasında 4 aralık: 4 × 30 = 120.","h":"360/12*4","zor":true},
+{"s":"Bir açının bütünleri, bu açının 4 katıdır. Açı kaç derecedir?","sec":["36","45","144","18"],"a":"Toplam 1 + 4 = 5 pay, 180° eder. 180 ÷ 5 = 36. Kontrol: 36 × 4 = 144 ve 36 + 144 = 180.","h":"180/(4+1)","zor":true},
+{"s":"Üç doğru aynı noktada kesişiyor. Doğrulardan birinin üst tarafında yan yana üç açı oluşuyor. İkisi 40° ve 75° ise üçüncüsü kaç derecedir?","sec":["65","115","105","55"],"a":"Üç açı birlikte doğru açıyı doldurur: 180 − 40 − 75 = 65.","h":"180-40-75","zor":true},
+{"s":"Şekildeki açının çeşidi nedir?","r":{"tur":"aci","derece":140},"sec":["Geniş açı","Dar açı","Dik açı","Tam açı"],"a":"Açı, dik açıdan büyük ve düz çizgiden küçüktür; geniş açıdır."},
+{"s":"Bir ışın, başlangıç noktası çevresinde yarım tur dönüyor. Oluşan açı hangisidir?","sec":["Doğru açı","Dik açı","Tam açı","Dar açı"],"a":"Yarım tur 360 ÷ 2 = 180° eder; bu doğru açıdır."},
+{"s":"Köşesi ve bir kolu ortak olan, yan yana duran iki açıya ne denir?","sec":["Komşu açılar","Ters açılar","Eş açılar","Tam açılar"],"a":"Yan yana duran ve bir kolu paylaşan açılar komşudur. Ters açılar ise karşılıklı durur."},
+{"s":"Bütünler iki açının ölçüleri toplamı kaç derecedir?","sec":["180","90","360","100"],"a":"Bütünler açılar birlikte bir doğru açı eder. Toplamı 90° olanlar tümlerdir.","h":"180"},
+{"s":"Şekildeki iki doğrunun oluşturduğu dört açı için hangisi doğrudur?","r":{"tur":"dogrular","durum":"dik"},"sec":["Dördü de 90°dir","Dördü de 45°dir","İkisi dar, ikisi geniştir","İkisi 80°, ikisi 100°dir"],"a":"Doğrular dik kesişiyor. Dört eş açı oluşur: 360 ÷ 4 = 90."},
+{"s":"Hangi iki açı bütünlerdir?","sec":["72° ile 108°","72° ile 18°","108° ile 82°","90° ile 80°"],"a":"72 + 108 = 180. 72° ile 18° tümlerdir; toplamları 90° eder."},
+{"s":"90° açık duran bir kapı, aynı yönde 35° daha açılıyor. Kapı toplam kaç derece açılmış olur?","sec":["125","55","145","115"],"a":"Dönmeler aynı yönde olduğu için toplanır: 90 + 35 = 125.","h":"90+35"},
+{"s":"Şekildeki iki doğrunun kesişim noktası çevresinde oluşan dört açının toplamı kaç derecedir?","r":{"tur":"dogrular","durum":"kesisen","derece":30},"sec":["360","180","120","300"],"a":"Dört açı birlikte tam tur eder: 30 + 150 + 30 + 150 = 360.","h":"2*30+2*(180-30)"},
+{"s":"Bir robot olduğu yerde 5 kez 30'ar derece sola dönüyor, sonra 60° sağa dönüyor. Başlangıçtaki yönüne göre kaç derece sola dönmüş durumdadır?","sec":["90","150","210","60"],"a":"5 × 30 = 150° sola döner, 60° geri gelir: 150 − 60 = 90.","h":"5*30-60","zor":true},
+{"s":"d ve k paralel iki doğrudur. m doğrusu ikisini de dik kesiyor. İki kesişimde toplam kaç dik açı oluşur?","sec":["8","4","2","6"],"a":"m, d'yi dik keserken 4, k'yi dik keserken 4 dik açı oluşur: 4 + 4 = 8.","h":"4+4","zor":true},
+{"s":"Azra kesişen iki doğrunun açılarını sırayla 48°, 132°, 48°, 122° diye ölçmüş. Ölçümlerden yalnız biri yanlış.\nNasıl düzeltilmelidir?","sec":["122° yerine 132° yazılmalı","132° yerine 122° yazılmalı","48° yerine 58° yazılmalı","48° yerine 42° yazılmalı"],"a":"48° ile 132° bütünlerdir. 132°nin ters açısı da 132° olmalı; toplam o zaman 360° eder.","zor":true},
+{"s":"50°lik bir açının tümleri ile bütünlerinin ölçüleri toplamı kaç derecedir?","sec":["170","90","190","270"],"a":"Tümleri 90 − 50 = 40, bütünleri 180 − 50 = 130. Toplam 40 + 130 = 170.","h":"(90-50)+(180-50)","zor":true},
+{"s":"1 derecelik açı nedir?","sec":["Tam açının 360 eş parçasından biri","Dik açının 100 eş parçasından biri","Doğru açının 360 eş parçasından biri","Tam açının 100 eş parçasından biri"],"a":"Tam tur 360 eş parçaya ayrılır; her parça 1 derecedir."},
+{"s":"Eş iki açı için hangisi kesinlikle doğrudur?","sec":["Ölçüleri eşittir","Kolları aynı uzunluktadır","Köşeleri ortaktır","Toplamları 180°dir"],"a":"Eş açı demek, ölçüsü eşit açı demektir. Farklı yerlerde durabilir, kolları farklı uzunlukta çizilebilir."},
+{"s":"İki doğruyu farklı iki noktada kesen üçüncü doğruya bu iki doğrunun nesi denir?","sec":["Keseni","Köşesi","Tümleri","Komşusu"],"a":"İki doğruyu ayrı ayrı noktalarda kesen doğru, onların kesenidir."},
+{"s":"Şekildeki açının ölçüsü aşağıdakilerden hangisine en yakındır?","r":{"tur":"aci","derece":40},"sec":["40°","85°","130°","170°"],"a":"Açı, dik açının yarısı kadar görünüyor. Dik açının yarısı 45° olduğundan en yakın ölçü 40°dir.","h":"40"},
+{"s":"Hangi açının tümleri **yoktur**?","sec":["95°","5°","45°","89°"],"a":"Tümler açıların toplamı 90°dir. 95° zaten 90°den büyük olduğu için onu 90°ye tamamlayan açı yoktur."},
+{"s":"Çakışık iki doğru için hangisi doğrudur?","sec":["Bütün noktaları ortaktır","Yalnız bir noktaları ortaktır","Hiç ortak noktaları yoktur","Dik açıyla kesişirler"],"a":"Çakışık doğrular üst üstedir; birinin her noktası ötekinin de noktasıdır."},
+{"s":"Birbirinin bütünleri olan iki açı aynı zamanda eştir. Her biri kaç derecedir?","sec":["90","45","60","180"],"a":"Toplam 180°yi iki eşit parçaya böleriz: 180 ÷ 2 = 90.","h":"180/2"},
+{"s":"Yuvarlak bir pide, merkezinden 8 eş dilime ayrılıyor. Bir dilimin merkezdeki açısı kaç derecedir?","sec":["45","40","60","80"],"a":"Merkezin çevresi tam açıdır: 360 ÷ 8 = 45.","h":"360/8"},
+{"s":"Yelkovan 60 dakikada tam tur döner. 25 dakikada kaç derece döner?","sec":["150","25","125","100"],"a":"1 dakikada 360 ÷ 60 = 6° döner. 25 dakikada 25 × 6 = 150°.","h":"360/60*25","zor":true},
+{"s":"Bir dik açı, yan yana üç açıya ayrılıyor. İkinci açı birincinin 2 katı, üçüncü açı birincinin 3 katı.\nEn büyük açı kaç derecedir?","sec":["45","15","30","60"],"a":"1 + 2 + 3 = 6 pay, 90° eder. Bir pay 15°, üç pay 45°dir.","h":"90/(1+2+3)*3","zor":true},
+{"s":"Üç farklı doğru aynı noktada kesişiyor.\nI. Yan yana 6 açı oluşur.\nII. Bu 6 açının her birinin karşısında ona eş bir açı vardır.\nIII. Bu 6 açının toplamı 180°dir.\nHangileri doğrudur?","sec":["I ve II","Yalnız I","II ve III","I ve III"],"a":"Altı açı bir tam turu doldurur; toplam 360°dir. Karşılıklı duranlar ters açılardır ve eştir. III yanlış, I ve II doğrudur.","zor":true},
+{"s":"Bir şezlongun arkalığı, zeminle ön tarafta 110° yapıyor. Arkalık geriye doğru 25° daha yatırılıyor.\nArkalığın arka tarafta zeminle yaptığı açı kaç derece olur?","sec":["45","95","70","135"],"a":"Öndeki açı 110 + 25 = 135° olur. Arkadaki açı onun bütünleridir: 180 − 135 = 45.","h":"180-(110+25)","zor":true},
+{"s":"Açı çeşitlerinin küçükten büyüğe doğru sıralanışı hangisidir?","sec":["Dar, dik, geniş, doğru","Dik, dar, geniş, doğru","Dar, geniş, dik, doğru","Dar, dik, doğru, geniş"],"a":"Dar açı 90°den küçük, dik açı 90°, geniş açı 90° ile 180° arası, doğru açı 180°dir."},
+{"s":"Şekildeki iki doğru, kesişim noktasında yan yana dört açı oluşturmuştur. Bunların kaçı dar açıdır?","r":{"tur":"dogrular","durum":"kesisen","derece":110},"sec":["2","1","3","4"],"a":"110°nin ters açısı da 110°dir. Kalan iki açı 70°dir ve ikisi de dardır.","h":"4-2"},
+{"s":"Açıölçerle ölçüm yaparken ilk iş hangisidir?","sec":["Açıölçerin merkezini köşeye koymak","Öteki kolun geçtiği sayıyı okumak","Kolların kaç cm olduğunu ölçmek","İki sıradaki sayıları toplamak"],"a":"Önce merkez köşeye, sonra sıfır çizgisi bir kola yerleştirilir. Sayı en son okunur."},
+{"s":"Kuzeye bakan Nehir, olduğu yerde sağa doğru çeyrek tur dönüyor. Hangi yöne bakar ve kaç derece dönmüştür?","sec":["Doğuya, 90°","Batıya, 90°","Doğuya, 45°","Güneye, 180°"],"a":"Kuzeye bakarken sağımız doğudur. Çeyrek tur 90°dir."},
+{"s":"Kesişen iki doğruda karşılıklı duran iki ters açının ölçüleri toplamı 140°dir. Bu açılardan biri kaç derecedir?","sec":["70","40","110","140"],"a":"Ters açılar eştir: 140 ÷ 2 = 70.","h":"140/2"},
+{"s":"Kesişen iki doğrunun oluşturduğu dört açı için hangisi **yanlıştır**?","sec":["Dördü birden dar açı olabilir","Dördü birden dik açı olabilir","Karşılıklı duranlar eştir","Yan yana duranlar bütünlerdir"],"a":"Dört açının toplamı 360°dir. Dördü de 90°den küçük olsaydı toplam 360°ye ulaşamazdı."},
+{"s":"Grafik, beş kişinin çizdiği açıların ölçülerini gösteriyor. Kaç kişi geniş açı çizmiştir?","r":{"tur":"grafik","baslik":"Çizilen açı (derece)","veri":[["Elif",85],["Baran",90],["Nehir",95],["Kerem",60],["Azra",150]]},"sec":["2","1","3","4"],"a":"Geniş açı 90°den büyüktür: 95° ve 150°. 90° dik açıdır, sayılmaz.","h":"1+1"},
+{"s":"Umut açıölçeri sıfırdan başlatmamış. Aynı sayı sırasında açının bir kolu 20'den, öteki kolu 85'ten geçiyor. Açı kaç derecedir?","sec":["65","85","105","75"],"a":"Kollar arasındaki dönme farkla bulunur: 85 − 20 = 65.","h":"85-20"},
+{"s":"Şekildeki iki doğrunun kesişim noktasından üçüncü bir doğru geçiriliyor. Bu doğru, geniş açıların ikisini de iki eş parçaya bölüyor.\nYan yana duran 6 açıdan kaçı 70°dir?","r":{"tur":"dogrular","durum":"kesisen","derece":40},"sec":["4","2","1","6"],"a":"Geniş açılar 180 − 40 = 140°dir. Her biri 70° + 70° olur. İki geniş açıdan 2 × 2 = 4 tane 70°lik açı çıkar.","h":"2*2","zor":true},
+{"s":"Bir makasın bıçakları arasında 34° var. Elif makası biraz kapatınca bu açı 10° küçülüyor. Makası kesişen iki doğru gibi düşünürsek bu açının komşu bütünleri şimdi kaç derecedir?","sec":["156","146","136","24"],"a":"Yeni açı 34 − 10 = 24°. Komşu bütünleri 180 − 24 = 156°.","h":"180-(34-10)","zor":true},
+{"s":"Bütünler iki açıdan biri, ötekinden 40° büyüktür. Küçük açı kaç derecedir?","sec":["70","50","110","140"],"a":"Fazlalığı ayır: 180 − 40 = 140. İki eşit parça: 140 ÷ 2 = 70. Kontrol: 70 + 110 = 180.","h":"(180-40)/2","zor":true},
+{"s":"Parkta iki yürüyüş yolu var. Üçüncü bir yol ikisini de farklı noktalarda, dik olmayacak biçimde kesiyor. Yollar doğru gibi düşünülürse iki kesişimde oluşan 8 açı için hangisi doğrudur?","sec":["4 dar, 4 geniş açı vardır","8 dik açı vardır","2 dar, 6 geniş açı vardır","6 dar, 2 geniş açı vardır"],"a":"Dik olmayan her kesişimde 2 dar, 2 geniş açı oluşur. İki kesişimde 4 dar, 4 geniş açı olur.","zor":true}
+]}

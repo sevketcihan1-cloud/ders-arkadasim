@@ -1,0 +1,865 @@
+{
+ "id": "5tur-10",
+ "ad": "Hikâye Unsurları",
+ "simge": "🎭",
+ "ozet": "Bir hikâyeyi kuran olay, kişiler, yer, zaman ve anlatıcıyı metinden kanıt göstererek bulmayı öğreniyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir çadırı ayakta tutan direkler gibi, bir hikâyeyi de beş parça ayakta tutar: **olay, kişiler, yer, zaman** ve **anlatıcı**. Bunlara **hikâye unsurları** denir. Birini çekip alırsan hikâye eksik kalır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Unsur",
+    "Sorusu",
+    "Dikkat et"
+   ],
+   "sat": [
+    [
+     "**Olay**",
+     "Ne oldu?",
+     "Hikâye bir ana olay çevresinde döner."
+    ],
+    [
+     "**Kişiler**",
+     "Kim yaşadı?",
+     "Hayvan ya da eşya da kişi gibi davranabilir."
+    ],
+    [
+     "**Yer**",
+     "Nerede oldu?",
+     "Birden çok yer olabilir."
+    ],
+    [
+     "**Zaman**",
+     "Ne zaman oldu?",
+     "Saat, gün, mevsim ya da “bir gün” olabilir."
+    ],
+    [
+     "**Anlatıcı**",
+     "Kim anlatıyor?",
+     "Olayı yaşayan biri ya da dışarıdan anlatan bir ses."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Şu kısa hikâyeyi oku:\n“Kar, sabaha kadar yağmıştı. Nehir istasyonun camından baktı, tren görünmüyordu. Cebindeki bileti buruşturup duruyordu. Yanındaki yaşlı kadın termosunu açtı. ‘Ben de torunuma gidiyorum, gel paylaşalım.’ dedi. İki yudum ıhlamurdan sonra Nehir'in omuzları gevşedi. Öğleye doğru uzaktan bir düdük duyuldu.”"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Olay: Kar yüzünden geciken trenin beklenmesi",
+     "Kişiler: Nehir ve yaşlı kadın",
+     "Yer: tren istasyonu",
+     "Zaman: bir kış günü, sabahtan öğleye",
+     "Anlatıcı: olayın dışında biri"
+    ]
+   },
+   "alt": "İstasyon hikâyesinin beş unsuru"
+  },
+  {
+   "t": "baslik",
+   "m": "Kişileri tanımak"
+  },
+  {
+   "t": "p",
+   "m": "Olayın en çok çevresinde döndüğü kişiye **ana kişi** (başkahraman), ona eşlik edenlere **yardımcı kişi** denir. Yazar her şeyi açıkça söylemez. Nehir'in kaygılandığı yazmıyor; ama bileti buruşturuyor. Omuzları gevşeyince de rahatladığını anlıyoruz. **Davranış, duygunun kanıtıdır.**"
+  },
+  {
+   "t": "baslik",
+   "m": "Anlatan kim?"
+  },
+  {
+   "t": "p",
+   "m": "Olayı yaşayan kişi anlatıyorsa fiiller “ben” ya da “biz” der: “Bileti buruştur**dum**.” Buna **birinci kişi ağzından anlatım** denir. Olayın dışındaki bir ses anlatıyorsa “o” ya da “onlar” der: “Nehir bileti buruşturdu.” Buna **üçüncü kişi ağzından anlatım** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Ben anlatır",
+    "b": "O anlatılır",
+    "ayriA": [
+     "-dım, -dık",
+     "olayın içindedir"
+    ],
+    "ayriB": [
+     "-dı, -dılar",
+     "olayın dışındadır"
+    ],
+    "ortak": [
+     "olayı aktarır"
+    ]
+   },
+   "alt": "Birinci ve üçüncü kişi ağzından anlatımın karşılaştırması"
+  },
+  {
+   "t": "ornek",
+   "m": "**Gizli zaman ve yer:** “Teneffüs zili çalınca tebeşir tozlu ellerimi yıkadım.” Yer yazmıyor ama zil ve tebeşir okulu gösteriyor. “Orağını biledi, sarı başaklara baktı.” Mevsim yazmıyor ama olgun ekin hasat zamanını, yani yazı düşündürüyor."
+  },
+  {
+   "t": "ipucu",
+   "m": "Konuşma çizgisinden ya da tırnak içinden sonraki “ben” seni yanıltmasın. Anlatıcıyı bulmak için konuşmaları değil, konuşmaların **dışındaki** cümleleri oku."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Hikâyenin sahnesini kur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boş bir ayakkabı kutusunu yan yatır; o senin sahnen olsun. Arka yüze **yeri**, kutunun tavanına **zamanı** (güneş, ay, kar tanesi) çiz. Kartondan **kişileri** kes. Kişileri oynatarak **olayı** canlandır. Kutunun dışından konuşan ses de **anlatıcıdır**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "🏠 Arka duvar: yer",
+       "🌙 Tavan: zaman",
+       "🧍 Karton figürler: kişiler",
+       "🎬 Hareket: olay",
+       "🗣️ Kutunun dışındaki ses: anlatıcı"
+      ]
+     },
+     "alt": "Kutu sahnenin parçaları ve karşılık geldiği hikâye unsurları"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi yalnız arka duvarı değiştir. İstasyonun yerine bir liman koy. Olay neredeyse aynı kalır ama tren gemi olur, düdük vapur düdüğüne döner. Bir unsuru değiştirince öbürlerinin de kıpırdadığını göreceksin."
+    }
+   ],
+   "soru": {
+    "s": "Kutu sahnede tavana yıldızlar ve ay çizildi. Hangi hikâye unsuru gösterilmiş oldu?",
+    "sec": [
+     "Zaman",
+     "Kişiler",
+     "Anlatıcı"
+    ],
+    "a": "Ay ve yıldızlar gece olduğunu bildirir. Bu, “Ne zaman?” sorusunun cevabıdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kaybolan çorbanın tanıkları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yaz kampında bir kazan çorba ortadan kayboldu. Görevli, üç öğrenciye beş soru sordu: “Ne oldu? Kim vardı? Nerede? Ne zaman? Bunu kendin mi gördün?”"
+    },
+    {
+     "t": "p",
+     "m": "Baran “Kazanı **ben** taşıdım, çünkü altı delinmişti.” dedi. Elif “Baran'ı mutfağın arkasında **gördüm**.” dedi. Mert ise “Baran onu taşımış, öyle duydum.” dedi. Olay aynıydı, anlatanlar farklı."
+    },
+    {
+     "t": "p",
+     "m": "Görevlinin beş sorusu, hikâye unsurlarının beş sorusudur. Baran olayı yaşayan, Mert ise dışarıdan aktaran anlatıcıya benziyor. Aynı hikâye kimin ağzından anlatılırsa o kadarını biliriz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir hikâyeyi okurken sen de görevli ol. Beş soruya cevap bulduysan unsurları buldun."
+    }
+   ],
+   "soru": {
+    "s": "Görevlinin “Bunu kendin mi gördün?” sorusu en çok hangi unsurla ilgilidir?",
+    "sec": [
+     "Anlatıcı",
+     "Yer",
+     "Zaman"
+    ],
+    "a": "Soru, olayı kimin anlattığını ve olayın içinde olup olmadığını araştırır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'nin programından: davranıştan duyguya",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5-6. yıl öğrencileri hikâyedeki yerleri, olayları ve kişileri inceler. Bir kişinin duygusunu, düşüncesini ya da niyetini **davranışından** çıkarır ve bunu metinden kanıtla destekler."
+    },
+    {
+     "t": "p",
+     "m": "Biz de bir kanıt tablosu yapalım. Sol sütuna kişinin ne yaptığını, ortaya ne hissettiğini, sağa da nasıl anladığını yaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Metindeki davranış",
+      "Duygusu",
+      "Neden böyle düşündüm?"
+     ],
+     "sat": [
+      [
+       "Kapının önünde üç kez geri döndü.",
+       "Çekingenlik",
+       "İçeri girmek istiyor ama cesaret edemiyor."
+      ],
+      [
+       "Kupasını pencereye, herkesin göreceği yere koydu.",
+       "Gurur",
+       "Başarısını göstermek istiyor."
+      ],
+      [
+       "Yemeğe dokunmadan masadan kalktı.",
+       "Üzüntü ya da kaygı",
+       "İştahı kaçmış; nedenini sonraki cümlelerde ararım."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satıra dikkat et: Bazen tek davranış yetmez. İki olasılık varsa okumaya devam eder, yeni kanıt ararsın."
+    }
+   ],
+   "soru": {
+    "s": "“Umut sınav kâğıdını ikiye, dörde, sekize katlayıp çantasının en dibine soktu.” Umut'un duygusu için en uygun çıkarım hangisidir?",
+    "sec": [
+     "Notundan hoşnut değil, kimse görsün istemiyor.",
+     "Notuyla gurur duyuyor, herkese göstermek istiyor.",
+     "Kâğıttan uçak yapmayı seviyor, çok eğleniyor."
+    ],
+    "a": "Kâğıdı küçültüp en dibe saklaması, onu gizlemek istediğinin kanıtıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Yazar yeri ve zamanı neden dikkatle seçer? Çünkü onlar yalnız dekor değildir, olayı etkiler. Kaybolan anahtar yazın parkta geçen bir hikâyede küçük bir sorundur; kar fırtınasında dağ evinin önünde ise büyük bir tehlike. Aynı olay, yer ve zaman değişince bambaşka bir heyecan taşır.",
+  "Anlatıcının kim olduğu, bize neyi bileceğimizi de söyler. “Ben” diye anlatan kişi kendi içinden geçenleri açar ama başkalarının aklını okuyamaz. Dışarıdaki anlatıcı ise bazen herkesin ne düşündüğünü bilir. Bir hikâyeyi öbür kişinin ağzından yeniden yazmayı dene; haklı sandığın kişi değişebilir.",
+  "Anlatıcı ile yazar aynı kişi değildir. Yazar yetişkin bir kadın olabilir ama hikâyeyi on yaşındaki bir çocuğa, hatta eski bir saate anlattırabilir. Yazar gerçek dünyada yaşar ve kitabın kapağında adı yazar. Anlatıcı ise hikâyenin içinde duyduğumuz sestir.",
+  "Bu beş unsur yalnız kitaplarda değil; filmlerde, çizgi romanlarda, hatta bilgisayar oyunlarında da vardır. İleride romanları incelerken kişiler arasındaki **çatışmayı** ve olayların birbirini nasıl doğurduğunu göreceksin. Temeli bugün sorduğun beş kısa sorudur."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Gün batarken Kerem iskeleye indi. Dedesinin kayığı boştu, kürekler yerindeydi. ‘Balığa çıkmamış.’ diye sevindi.” Kişi, yer ve zamanı bul.",
+   "adimlar": [
+    "Kim? Kerem var, dedesinden de söz ediliyor.",
+    "Nerede? “İskele” yazıyor.",
+    "Ne zaman? “Gün batarken” yazıyor."
+   ],
+   "sonuc": "Kişiler: Kerem ve sözü edilen dedesi. Yer: iskele. Zaman: gün batımı."
+  },
+  {
+   "soru": "“Annem ‘Ben bu merdivene çıkmam.’ dedi. Babam merdiveni tuttu, ben de tavana uzanıp ampulü değiştirdim.” Anlatıcı kim?",
+   "adimlar": [
+    "Tırnak içindeki “ben” anneye ait, onu kenara ayır.",
+    "Tırnağın dışına bak: “ben de ... değiştirdim”.",
+    "Fiil “-dim” ile bitiyor, anlatan olayın içinde."
+   ],
+   "sonuc": "Anlatıcı, ampulü değiştiren çocuktur. Metin birinci kişi ağzından anlatılmıştır."
+  },
+  {
+   "soru": "“Çınar yaprakları ayaklarının altında çıtırdıyordu. Defterlerini yeni çantasına yerleştirmiş, siperi düzgün duran şapkasını takmıştı. Bahçe kapısında onlarca çocuk sıra oluyordu.” Yer ve mevsim yazmıyor. Nasıl bulursun?",
+   "adimlar": [
+    "Mevsim ipucu: kuru yapraklar yere dökülmüş.",
+    "Yer ipucu: defter, çanta, sıra olan çocuklar.",
+    "İpuçlarını birleştir: yeni çanta, okulun açıldığı günleri de destekler."
+   ],
+   "sonuc": "Yer okul, mevsim sonbahardır."
+  },
+  {
+   "soru": "Aynı olay iki cümleyle anlatılmış: A) “Elif kapıyı çaldı, içeriden ses gelmedi.” B) “Kapıyı çaldı. Nefesimi tuttum, beni bulmasını istemiyordum.” Anlatıcıları karşılaştır. B'yi anlatan nerede?",
+   "adimlar": [
+    "A'da “ben” yok; Elif'i dışarıdan biri anlatıyor.",
+    "B'de “tuttum, istemiyordum” var; anlatan olayın içinde.",
+    "B'deki kişi kapının çalındığını duyuyor ve bulunmak istemiyor.",
+    "Demek ki kapıyı çalan değil, içeride saklanan kişi."
+   ],
+   "sonuc": "A üçüncü kişi, B birinci kişi ağzındandır. B'yi anlatan, evin içinde saklanan kişidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Konuşmalarda “ben” geçiyorsa metnin birinci kişi ağzından anlatıldığını sanmak.",
+   "dogru": "Konuşmaları çıkar, kalan cümlelere bak. Anlatıcı orada “ben” diyorsa birinci kişi anlatımıdır."
+  },
+  {
+   "yanlis": "Adı geçen herkesi ana kişi saymak.",
+   "dogru": "Ana kişi, olayın en çok çevresinde döndüğü kişidir. Yalnız selam verip geçen biri yardımcı kişidir."
+  },
+  {
+   "yanlis": "Yer ya da zaman açıkça yazmıyorsa “Yok.” demek.",
+   "dogru": "İpuçlarına bak. Çan, sıra ve tahta okulu; kızak ve eldiven kışı gösterir."
+  },
+  {
+   "yanlis": "Anlatıcının mutlaka yazarın kendisi olduğunu düşünmek.",
+   "dogru": "Anlatıcı yazarın kurduğu bir sestir. Bir kedi ya da bir çocuk bile olabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Hikâye nerede geçiyor?” sorusu hangi unsuru buldurur?",
+   "sec": [
+    "Yer",
+    "Zaman",
+    "Kişiler",
+    "Anlatıcı"
+   ],
+   "a": "“Nerede?” sorusunun cevabı yerdir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir hikâye unsuru **değildir**?",
+   "sec": [
+    "Sayfa sayısı",
+    "Olay",
+    "Kişiler",
+    "Zaman"
+   ],
+   "a": "Hikâye unsurları olay, kişiler, yer, zaman ve anlatıcıdır."
+  },
+  {
+   "s": "“Ertesi sabah, tan yeri ağarırken” sözü hikâyenin hangi unsurunu bildirir?",
+   "sec": [
+    "Zaman",
+    "Yer",
+    "Olay",
+    "Anlatıcı"
+   ],
+   "a": "Söz, olayın ne zaman olduğunu söyler."
+  },
+  {
+   "s": "Olayın en çok çevresinde döndüğü kişiye ne denir?",
+   "sec": [
+    "Ana kişi",
+    "Yardımcı kişi",
+    "Yazar",
+    "Okur"
+   ],
+   "a": "Ana kişi ya da başkahraman, olayın merkezindeki kişidir."
+  },
+  {
+   "s": "“Çiftliğin ahırında yeni doğan tay ayağa kalkmaya çalışıyordu. Azra nefesini tutmuş bekliyordu.” Bu metinde olay hangisidir?",
+   "sec": [
+    "Tayın ayağa kalkmaya çalışması",
+    "Çiftliğin ahırının bulunması",
+    "Azra'nın çiftlikte yaşaması",
+    "Tayın annesinden ayrılması"
+   ],
+   "a": "“Ne oluyor?” sorusunun cevabı tayın ayağa kalkma çabasıdır. Son iki bilgi metinde yok."
+  },
+  {
+   "s": "“Valizimi bagaja koydum, cam kenarına oturdum. Muavin çay dağıttı.” Bu olay nerede geçmektedir?",
+   "sec": [
+    "Otobüste",
+    "Sinemada",
+    "Hastanede",
+    "Asansörde"
+   ],
+   "a": "Bagaj, cam kenarı ve çay dağıtan muavin otobüsü gösterir."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi olayı **yaşayan** kişinin ağzından anlatılmıştır?",
+   "sec": [
+    "Merdiveni tırmandım, çatıya ulaştım.",
+    "Merdiveni tırmandı, çatıya ulaştı.",
+    "Merdiveni tırmandılar, çatıya ulaştılar.",
+    "Baran merdiveni tırmanıp çatıya ulaştı."
+   ],
+   "a": "“Tırmandım, ulaştım” fiilleri “ben” der. Öbürlerinde olay dışarıdan anlatılır."
+  },
+  {
+   "s": "Resimdeki ipuçları bir hikâyenin zamanını gösteriyor. Hikâye ne zaman geçiyor olabilir?",
+   "sec": [
+    "Bir kış gecesi",
+    "Bir yaz öğlesi",
+    "Bir bahar sabahı",
+    "Bir yaz gecesi"
+   ],
+   "a": "Ay geceyi, kar ve eldiven kışı düşündürür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 ❄️ 🧤 🕯️"
+   }
+  },
+  {
+   "s": "“Selin sahneye çıkmadan önce notalarını üç kez düzeltti, parmaklarını birbirine sürttü. Adı okununca derin bir nefes aldı.” Selin'in duygusu ve kanıtı hangisinde doğru verilmiştir?",
+   "sec": [
+    "Heyecanlı – notalarını tekrar tekrar düzeltiyor",
+    "Öfkeli – derin bir nefes alıp sahneye çıkıyor",
+    "Sıkılmış – adının okunmasını hiç istemiyor",
+    "Kırgın – parmaklarını birbirine sürtüyor"
+   ],
+   "a": "Üç kez düzeltilen notalar ve derin nefes sahne heyecanının belirtileridir. Öfke, sıkıntı ya da kırgınlık gösteren bir şey yok.",
+   "zor": true
+  },
+  {
+   "s": "“‘Ben bu işte yokum.’ dedi Mert. Kerem ona gülümsedi, küreği kumdan çıkardı. ‘O zaman kaleyi ben yaparım.’”\nBir öğrenci “Metin birinci kişi ağzından anlatılmış.” dedi. Yanılgısı nereden geliyor?",
+   "sec": [
+    "Konuşmalardaki “ben” sözüne bakmasından",
+    "Metindeki kişi sayısını yanlış saymasından",
+    "Olayın yerini kumsal sanmasından",
+    "Geçmiş zamanlı fiilleri görmemesinden"
+   ],
+   "a": "“Ben” yalnız konuşmalarda geçiyor. Dışarıdaki cümleler “dedi, gülümsedi, çıkardı” diyor; anlatım üçüncü kişi ağzındandır.",
+   "zor": true
+  },
+  {
+   "s": "“Pazar yeri boşalmış, tezgâhlar toplanmıştı. Nehir elindeki cüzdanın sahibini hâlâ bulamamıştı. Son kamyonet çalışırken şoför ceplerini yoklamaya başladı.” Bu bölümden sonra hangi olayın gelmesi **en beklenen** gelişmedir?",
+   "sec": [
+    "Nehir'in cüzdanı şoföre göstermesi",
+    "Pazarın yeniden kurulmaya başlaması",
+    "Nehir'in tezgâhtan sebze alması",
+    "Şoförün kamyonetini yıkaması"
+   ],
+   "a": "Nehir sahibini arıyor, şoför de ceplerini yokluyor. İki ipucu birleşince cüzdanın ona ait olabileceği anlaşılır.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci aynı hikâyenin unsurlarını yazdı. Hikâye: “Dağ evinde mahsur kalan üç kardeş, gece boyunca ateşi sönmesin diye nöbetleşe uyanık kaldı.”\nHangisi bir unsuru **yanlış** yazmıştır?",
+   "sec": [
+    "Azra: Zaman, kar fırtınasının olduğu gündüz",
+    "Umut: Yer, dağ evi",
+    "Elif: Kişiler, üç kardeş",
+    "Baran: Olay, ateşi sönmekten korumak"
+   ],
+   "a": "Metinde “gece boyunca” yazıyor. Ayrıca kar fırtınasından hiç söz edilmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Olayı dışarıdan aktaran anlatıcı hangi cümleyi kurar?",
+   "sec": [
+    "Umut mektubu gizlice okudu.",
+    "Mektubu bahçede gizlice okudum.",
+    "Mektubu gizlice okuduk.",
+    "Mektubu ben okumadım."
+   ],
+   "a": "“Umut okudu” diyen kişi olayın dışındadır. Diğerlerinde anlatan olayın içindedir."
+  },
+  {
+   "s": "“Kişiler” unsuru için hangisi doğrudur?",
+   "sec": [
+    "Hayvanlar ve eşyalar da hikâye kişisi olabilir.",
+    "Yalnız çocuklar hikâye kişisi olabilir.",
+    "Her hikâyede en az dört kişi olmalıdır.",
+    "Kişilerin adı mutlaka söylenmelidir."
+   ],
+   "a": "Masalda konuşan bir tilki ya da saat kişi gibi davranabilir. Kişi sayısı ve ad zorunluluğu yoktur."
+  },
+  {
+   "s": "“Eski değirmen”, “köy meydanı”, “geminin güvertesi” sözleri hangi unsurla ilgilidir?",
+   "sec": [
+    "Yer",
+    "Zaman",
+    "Olay",
+    "Anlatıcı"
+   ],
+   "a": "Üçü de olayın geçebileceği mekânlardır."
+  },
+  {
+   "s": "Resimdeki olaylar bir hikâyeye aittir. Hikâyenin **ana kişisi** kimdir?",
+   "sec": [
+    "Duru",
+    "Öğretmen",
+    "Komşu",
+    "Kedi"
+   ],
+   "a": "Olayların hepsi Duru'nun yaptıklarıyla ilerliyor. Komşu ve kedi yardımcıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Duru sokakta yaralı bir kedi bulur",
+     "Duru komşudan kutu ister",
+     "Duru kediyi veterinere götürür",
+     "Duru kediyi iyileşince evine alır"
+    ]
+   }
+  },
+  {
+   "s": "“Dedem ben doğmadan önce bu köprüden geçermiş. Bugün onun bastonuyla aynı taşlara dokunuyorum.” Anlatıcı kimdir?",
+   "sec": [
+    "Torun",
+    "Dede",
+    "Köprü ustası",
+    "Olayın dışında biri"
+   ],
+   "a": "“Dedem” ve “dokunuyorum” sözleri, anlatanın torun olduğunu gösterir."
+  },
+  {
+   "s": "“Kumda çıplak ayakla koşarken ayakları yandı. Şemsiyenin gölgesine attı kendini.” Mevsim hangi ipucundan anlaşılır?",
+   "sec": [
+    "Kumun ayakları yakmasından",
+    "Kişinin hızlı koşmasından",
+    "Ayaklarının çıplak olmasından",
+    "Şemsiyenin renginden"
+   ],
+   "a": "Ayak yakacak kadar ısınan kum yaz güneşini gösterir. Şemsiyenin rengi metinde verilmemiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛱️ 👣"
+   }
+  },
+  {
+   "s": "“Terzi Sabri Usta makasını masaya bıraktı, gözlüğünü çıkarıp sildi. Kırk yıl sonra ilk kez dükkânını erken kapatıyordu.” Bu cümlelerde **hangi unsur yoktur**?",
+   "sec": [
+    "Olayı yaşayan bir anlatıcı",
+    "Adı verilen bir hikâye kişisi",
+    "Olayın geçtiği bir yer",
+    "Kişinin yaptığı bir iş"
+   ],
+   "a": "Sabri Usta'yı dışarıdan biri anlatıyor; “ben” diyen yok. Kişi Sabri Usta, yer dükkân, iş de dükkânı kapatmaktır."
+  },
+  {
+   "s": "Bir hikâyede “öğle ezanı, sokaktaki uzun kuyruk, sıcak pide kokusu, çırağın unlu elleri” geçiyor. Olayın yeri en çok neresi olabilir?",
+   "sec": [
+    "Fırın",
+    "Kütüphane",
+    "Berber",
+    "Liman"
+   ],
+   "a": "Pide kokusu, unlu eller ve kuyruk fırını gösterir."
+  },
+  {
+   "s": "“Kaptan haritaya baktı, sonra ufka. Tayfalara hiçbir şey söylemedi, yalnız yakasını kaldırdı ve dümeni limana çevirdi. Bir saat sonra ilk dalga güverteyi dövdü.” Kaptan neden limana dönmüştür?",
+   "sec": [
+    "Fırtınanın geleceğini sezdiği için",
+    "Tayfalara kızdığı için",
+    "Haritayı kaybettiği için",
+    "Yolculuğu bitirdiği için"
+   ],
+   "a": "Ufka bakması, yakasını kaldırması ve ardından gelen dalga, fırtınayı önceden anladığını gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Şemada iki hikâyenin unsurları karşılaştırılmış. Hangisi **söylenemez**?",
+   "sec": [
+    "İki hikâyenin anlatıcısı da aynıdır.",
+    "İki hikâyenin yeri birbirinden farklıdır.",
+    "İki hikâyenin ana kişisi aynıdır.",
+    "İki hikâyede zaman birbirinden farklıdır."
+   ],
+   "a": "Şemada anlatıcıdan hiç söz edilmiyor; bu yüzden bir şey söyleyemeyiz. Kişi ortak, yer ve zaman ayrı bölümlerdedir.",
+   "r": {
+    "tur": "venn",
+    "a": "1. hikâye",
+    "b": "2. hikâye",
+    "ayriA": [
+     "Yer: göl",
+     "Zaman: gece"
+    ],
+    "ayriB": [
+     "Yer: çarşı",
+     "Zaman: öğle"
+    ],
+    "ortak": [
+     "Ana kişi: Baran"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğretmen “Hikâyeyi öbür kişinin ağzından yeniden yazın.” dedi. Asıl cümle: “Kapıyı açtım, karşımda Elif'i görünce şaşırdım.”\nHikâyeyi Elif anlatırsa cümle nasıl olur?",
+   "sec": [
+    "Kapıyı açtı, beni karşısında görünce şaşırdı.",
+    "Kapıyı açtım, beni karşımda görünce şaşırdım.",
+    "Kapıyı açtı, Elif'i karşısında görünce şaşırdı.",
+    "Kapıyı açtık, onu karşımızda görünce şaşırdık."
+   ],
+   "a": "Kapıyı açan artık “o”, kapıdaki Elif ise “ben” olur. Üçüncü cümlede Elif dışarıdan anlatılmaktadır.",
+   "zor": true
+  },
+  {
+   "s": "“Sınıfa yeni gelen Yağız teneffüste hep pencerenin önünde durdu. Azra bir gün elinde iki ip atlama ipiyle yanına geldi, birini uzattı. Yağız ipi aldı; ertesi gün pencere boştu.”\n“Pencere boştu.” cümlesi ne anlatmaktadır?",
+   "sec": [
+    "Yağız artık oyuna katılıyor, yalnız durmuyor.",
+    "Yağız okuldan ayrılıp eski şehrine dönüyor.",
+    "Sınıfın penceresi onarılmak için sökülüyor.",
+    "Azra'nın ip atlama ipi pencereden düşüyor."
+   ],
+   "a": "Pencere önünde yalnız durmak Yağız'ın yalnızlığını gösteriyordu. İpi aldıktan sonra orada olmaması oyuna katıldığını düşündürür.",
+   "zor": true
+  },
+  {
+   "s": "“Ne oldu?” sorusu hikâyenin hangi unsurunu buldurur?",
+   "sec": [
+    "Olay",
+    "Yer",
+    "Kişiler",
+    "Zaman"
+   ],
+   "a": "Yaşanan şey olaydır."
+  },
+  {
+   "s": "Aşağıdaki fiillerden hangisi birinci kişi ağzından anlatımı gösterir?",
+   "sec": [
+    "yürüdük",
+    "yürüdü",
+    "yürüdüler",
+    "yürümüş"
+   ],
+   "a": "“Yürüdük” fiilinde “biz” vardır. Anlatan olayın içindedir."
+  },
+  {
+   "s": "“Gökyüzünde uçurtmalar vardı. Baran en büyüğünün ipini tutuyordu. Yanından geçen simitçi ona el salladı.” Bu metinde simitçi nasıl bir kişidir?",
+   "sec": [
+    "Yardımcı kişi",
+    "Ana kişi",
+    "Anlatıcı",
+    "Yazar"
+   ],
+   "a": "Olay Baran'ın çevresindedir. Simitçi yalnız el sallayıp geçer."
+  },
+  {
+   "s": "Grafik bir hikâyede kişilerin kaç kez konuştuğunu gösteriyor. Bu bilgiye göre ana kişi **büyük olasılıkla** kimdir?",
+   "sec": [
+    "Umut",
+    "Bekçi",
+    "Pilot",
+    "Garson"
+   ],
+   "a": "En çok konuşan Umut, olayın merkezinde olabilir. Kesin karar için olaya da bakılmalıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Konuşma sayısı",
+    "veri": [
+     [
+      "Umut",
+      14
+     ],
+     [
+      "Bekçi",
+      4
+     ],
+     [
+      "Pilot",
+      3
+     ],
+     [
+      "Garson",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Eve geldiğimde masada bir not vardı: ‘Çorban ocakta. Geç kalacağım. Annen.’” Bu bölümde hangisi **kesin olarak** bilinir?",
+   "sec": [
+    "Anne o sırada evde değildir.",
+    "Anlatıcı çorbayı hiç sevmez.",
+    "Olay bir kış akşamı geçmektedir.",
+    "Evde başka kardeşler de vardır."
+   ],
+   "a": "Notta “Geç kalacağım.” yazıyor, demek ki anne dışarıdadır. Öbür bilgiler metinde yoktur."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisinde hem **yer** hem **zaman** bildirilmiştir?",
+   "sec": [
+    "Geceleri çatı katında yıldızlara bakardı.",
+    "Yıllar sonra eski arkadaşına mektup yazdı.",
+    "Bodrumdaki sandığı kimse açmamıştı.",
+    "Erken kalkıp hemen yola koyuldular."
+   ],
+   "a": "“Geceleri” zamanı, “çatı katında” yeri bildirir. Öbürlerinde ikisinden yalnız biri vardır."
+  },
+  {
+   "s": "“Kardeşi uyuyunca ayaklarının ucuna basarak odadan çıktı, kapıyı sessizce çekti.” Kişinin hangi özelliği davranışından anlaşılır?",
+   "sec": [
+    "Düşünceli",
+    "Cimri",
+    "Unutkan",
+    "Sabırsız"
+   ],
+   "a": "Kardeşi uyanmasın diye sessiz davranıyor. Bu, düşünceli biri olduğunu gösterir."
+  },
+  {
+   "s": "Bir hikâyede saatin kendisi konuşuyor: “Yüz yıldır bu duvardayım. Kimler geçti önümden!” Anlatıcı için hangisi doğrudur?",
+   "sec": [
+    "Anlatıcı duvar saatidir.",
+    "Anlatıcı evin sahibidir.",
+    "Anlatıcı saati yapan ustadır.",
+    "Hikâyenin anlatıcısı yoktur."
+   ],
+   "a": "“Duvardayım, önümden” diyen ses saattir. Eşya da anlatıcı olabilir."
+  },
+  {
+   "s": "Bir hikâyenin ilk cümlesi: “Tren üçüncü kez düdük çaldığında hâlâ perondaydım.”\nAnlatıcı, yer ve olay sırasıyla nasıldır?",
+   "sec": [
+    "Olayın içinden biri – gar – trene yetişememe tehlikesi",
+    "Olayın dışından biri – gar – trenin bozulması",
+    "Olayın içinden biri – trenin içi – yolculuğun bitmesi",
+    "Olayın dışından biri – liman – geminin kalkması"
+   ],
+   "a": "“Perondaydım” diyen anlatıcı olayın içindedir. Peron garda olur, üçüncü düdük de trenin kalkacağını sezdirir.",
+   "zor": true
+  },
+  {
+   "s": "“Balıkçılar fırtınada kaybolan tekneyi arıyordu. Deniz fenerinin bekçisi Cemal Dede ışığı bütün gece kendi eliyle çevirdi, çünkü motor bozulmuştu. Sabaha karşı tekne ışığı izleyip limana girdi. Kimse Cemal Dede'nin su toplamış ellerini fark etmedi.”\nSon cümle Cemal Dede hakkında ne düşündürür?",
+   "sec": [
+    "Yaptığı iyiliği göstermeye çalışmamıştır.",
+    "Balıkçılara kızdığı için onlarla konuşmamıştır.",
+    "Motoru onarmayı bilmediği için utanmıştır.",
+    "Ellerini yıkamayı unutacak kadar dağınıktır."
+   ],
+   "a": "Elleri yara olmasına rağmen kimseye söylememiş. Bu, gösterişsiz biri olduğunu düşündürür.",
+   "zor": true
+  },
+  {
+   "s": "Hikâyede yer çölden kutba değiştirilirse hangi cümlenin **aynen kalması** en güçtür?",
+   "sec": [
+    "Serap, ısınan kumların üstünde titriyordu.",
+    "Yolcular pusulaya bakıp yön değiştirdi.",
+    "Rehber, herkese dinlenmelerini söyledi.",
+    "Kervandaki en küçük çocuk şarkı mırıldandı."
+   ],
+   "a": "Isınan kum ve serap çölün özelliğidir. Yön bulma, dinlenme ve şarkı başka yerde de olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı olay iki kişi tarafından anlatılıyor:\nTuna: “Kalemimi izinsiz aldı, çok kızdım.”\nEce: “Kalemi yere düşmüştü, kaldırıp masasına koyuyordum.”\nBu iki anlatımdan çıkarılacak **en doğru** sonuç hangisidir?",
+   "sec": [
+    "Anlatıcı değişince olayı farklı bir yönden görürüz.",
+    "Birinci kişi ağzından anlatılan her olay yalandır.",
+    "İki kişi anlatıyorsa olayın yeri de değişmiştir.",
+    "Kalemi alan kişi her durumda Tuna'nın kendisidir."
+   ],
+   "a": "Olay aynı, bakış farklıdır. Her anlatıcı yalnız kendi gördüğünü ve hissettiğini bilir.",
+   "zor": true
+  },
+  {
+   "s": "“Anlatıcı” için hangisi doğrudur?",
+   "sec": [
+    "Hikâyede olayı bize aktaran sestir.",
+    "Kitabı basıp satan kişidir.",
+    "Hikâyenin en yaşlı kişisidir.",
+    "Kitabın kapağını çizen kişidir."
+   ],
+   "a": "Anlatıcı, olayın içinde ya da dışında olabilen, bize hikâyeyi aktaran sestir."
+  },
+  {
+   "s": "“Buzdolabının arkasına saklanan fındık faresi, mutfağın ışığı sönünce dışarı çıktı.” cümlesinde kişi gibi davranan varlık hangisidir?",
+   "sec": [
+    "Fındık faresi",
+    "Buzdolabı",
+    "Mutfak",
+    "Işık"
+   ],
+   "a": "Saklanan ve dışarı çıkan faredir; olayı o yaşar."
+  },
+  {
+   "s": "Aşağıdaki sözlerden hangisi zaman bildirmez?",
+   "sec": [
+    "Tozlu bir yolda",
+    "Bayramın ilk günü",
+    "Güneş doğarken",
+    "Yıllar önce"
+   ],
+   "a": "“Tozlu bir yolda” yer bildirir."
+  },
+  {
+   "s": "Bir hikâyenin ana kişisinin en çok değiştiği yer neresidir diye merak ediyorsan neye bakmalısın?",
+   "sec": [
+    "Kişinin başta ve sonda nasıl davrandığına",
+    "Kitabın kaç sayfa olduğuna ve kapağına",
+    "Hikâyede en çok geçen noktalama işaretine",
+    "Yazarın bundan sonra yazacağı kitaba"
+   ],
+   "a": "Baş ile sonu karşılaştırınca kişinin neyi öğrendiği görülür."
+  },
+  {
+   "s": "“Üç gündür yağmur dinmemişti. Barakanın damı akıyor, kazılardan çıkan çömlekler ıslanıyordu. Arkeolog Leyla Hanım montunu çıkarıp çömleklerin üstüne örttü.” Leyla Hanım için hangi çıkarım kanıtıyla birlikte verilmiştir?",
+   "sec": [
+    "İşine değer veriyor, çünkü kendi yerine çömlekleri koruyor.",
+    "Yağmuru seviyor, çünkü montunu çıkarıp dışarı koşuyor.",
+    "Çok sıcaklamış, çünkü kazı yaz ortasında yapılıyor.",
+    "Aceleci biri, çünkü çömlekleri kırıp yere atıyor."
+   ],
+   "a": "Islanmayı göze alıp montunu çömleklere örtmesi işine verdiği değeri gösterir. Diğer nedenler metinde yoktur."
+  },
+  {
+   "s": "Resimde bir hikâyenin unsurları var. Soru işaretine hangisi gelmelidir?",
+   "sec": [
+    "Anlatıcı",
+    "Başlık",
+    "Paragraf",
+    "Özet"
+   ],
+   "a": "Olay, kişi, yer ve zaman verilmiş. Eksik olan beşinci unsur anlatıcıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Olay: kayıp keman",
+     "Kişi: Ada ve müzik öğretmeni",
+     "Yer: konser salonu",
+     "Zaman: konserden bir saat önce",
+     "?: Ada'nın kendisi"
+    ]
+   }
+  },
+  {
+   "s": "“Ali fısıldadı: ‘Sence bizi duydular mı?’ Can başını iki yana salladı. Mağaranın ağzındaki ışık yavaşça uzaklaştı. İkisi de gülümsedi.” Çocuklar neden gülümsemiştir?",
+   "sec": [
+    "Arayanlar uzaklaştığı için",
+    "Mağarada bir hazine buldukları için",
+    "Işık onlara doğru geldiği için",
+    "Birbirlerine fıkra anlattıkları için"
+   ],
+   "a": "Fısıldamaları ve duyulma kaygısı saklandıklarını gösterir. Işık uzaklaşınca bulunmadıkları için sevinirler."
+  },
+  {
+   "s": "“Mehtap” kelimesi ay ışığı demektir. “Mehtapta yüzen kayık, kıyıya yaklaştı.” cümlesinde zaman nedir?",
+   "sec": [
+    "Gece",
+    "Öğle",
+    "İkindi",
+    "Sabah"
+   ],
+   "a": "Ay ışığının suya vurduğu zaman gecedir."
+  },
+  {
+   "s": "“Gül Teyze her sabah kapısının önünü süpürür, sonra sırayla üç komşunun önünü de süpürürdü. Bir sabah kalkamadı. Öğleyin uyandığında dört kapının önü de tertemizdi; süpürgesi de duvara dayanmıştı.”\nHikâyede **söylenmeyen ama anlaşılan** olay hangisidir?",
+   "sec": [
+    "Komşular onun işini yapmıştır.",
+    "Gül Teyze gece kalkıp süpürmüştür.",
+    "Rüzgâr bütün tozu süpürüp götürmüştür.",
+    "Süpürge kendi kendine çalışmıştır."
+   ],
+   "a": "Gül Teyze kalkamamış ama önler temiz. Yıllarca yardım ettiği komşuların karşılık verdiği anlaşılır.",
+   "zor": true
+  },
+  {
+   "s": "I. Geminin ambarında ışık yoktu.\nII. Kaçak yolcu olduğumu kimse bilmiyordu.\nIII. Üçüncü gece ayak sesleri duydum.\nIV. Kapı aralandı, fener yüzüme vurdu.\nBu cümlelerle ilgili hangisi **yanlıştır**?",
+   "sec": [
+    "Anlatıcı, kaçak yolcuyu arayan görevlidir.",
+    "Olayın yeri I. cümlede verilmiştir.",
+    "Zaman bildiren söz III. cümlededir.",
+    "Anlatıcının bulunduğu an IV. cümlededir."
+   ],
+   "a": "“Olduğumu, duydum, yüzüme” sözleri anlatıcının kaçak yolcunun kendisi olduğunu gösterir.",
+   "zor": true
+  },
+  {
+   "s": "“Her yarışta sonuncu olan Poyraz bu kez öndeydi. Bitişe on adım kala arkasında bir ses duydu: Rakibi düşmüştü. Poyraz durdu, geri döndü. İkisi bitiş çizgisini birlikte geçti.” Yazar Poyraz'ı tanıtmak için hangi yolu kullanmıştır?",
+   "sec": [
+    "Zor bir anda yaptığı seçimi göstermiştir.",
+    "Dış görünüşünü ayrıntılarıyla anlatmıştır.",
+    "İyi biri olduğunu doğrudan söylemiştir.",
+    "Arkadaşlarının onun hakkındaki sözlerini vermiştir."
+   ],
+   "a": "Metinde “iyi biriydi” yazmaz, görünüşü de anlatılmaz. Kazanmak üzereyken geri dönmesi onu tanıtır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃 🏃 🏁"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci hikâye planı yaptı:\n• Kişi: deniz biyoloğu Asya\n• Yer: araştırma gemisi\n• Zaman: fırtınalı bir gece\n• Anlatıcı: Asya'nın kendisi\nBu plana uyan ilk cümle hangisidir?",
+   "sec": [
+    "Dalga gemiyi yana yatırdı, defterime sarıldım; gece yeni başlıyordu.",
+    "Asya sabah güneşinde gemisinin güvertesine çıktı, martılara ekmek attı.",
+    "Fırtınalı gecede Asya kıyıdaki evinde oturup sıcak çorbasını içiyordu.",
+    "O gece laboratuvarımda uyuyakaldım, rüyamda kocaman bir gemi gördüm."
+   ],
+   "a": "Cümlede “ben” anlatımı, gemi, dalga ve gece birlikte var. Öbürlerinde zaman, yer ya da anlatıcı plana uymuyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🔬 🚢 ⛈️ 🌙"
+   },
+   "zor": true
+  }
+ ]
+}

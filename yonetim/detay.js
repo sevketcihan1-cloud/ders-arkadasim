@@ -1,8 +1,8 @@
 /* Yönetim: bir çocuğun konu konu başarısı. Konu adları ve sorular ders programının kendi dosyalarından okunur. */
 (function () {
   "use strict";
-  var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü" };
-  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din",
+  var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü", inkilap: "🇹🇷 İnkılap Tarihi" };
+  var DOSYA = ["3-matematik", "3-fen", "3-hayat", "3-turkce", "4-matematik", "4-fen", "4-sosyal", "4-turkce", "4-insanhaklari", "4-trafik", "4-din", "5-matematik", "5-turkce", "5-fen", "5-sosyal", "5-din",
     "ek-3-matematik", "ek-3-fen", "ek-3-hayat", "ek-3-turkce", "ek-4-matematik", "ek-4-fen", "ek-4-sosyal", "ek-4-turkce", "ek-4-insanhaklari", "ek-4-trafik"];
   var KONU = null, yukleme = null;
 
@@ -106,7 +106,7 @@
     if (!l.length) h += '<div class="kutu bos">Henüz çözülmüş konu testi yok.</div>';
     var eksik = l.filter(function (x) { return x.oran != null && x.oran < 1 || x.acik; }).sort(function (a, b) { return (a.oran == null ? 2 : a.oran) - (b.oran == null ? 2 : b.oran); });
     if (l.length) h += "<h2>🎯 Eksik olduğu konular</h2>" + (eksik.length ? eksik.map(function (x) { return konuHtml(x, zaman, true); }).join("") : '<div class="kutu">Eksik yok: çözdüğü bütün testlerde tam puan almış. 🎉</div>');
-    [3, 4].forEach(function (s) {
+    [3, 4, 5, 6, 7, 8].forEach(function (s) {
       Object.keys(DERS).forEach(function (d) {
         var g = l.filter(function (x) { return x.K.sinif === s && x.K.ders === d; });
         if (g.length) h += "<h2>" + DERS[d] + " · " + s + ". sınıf</h2>" + g.map(function (x) { return konuHtml(x, zaman, false); }).join("");

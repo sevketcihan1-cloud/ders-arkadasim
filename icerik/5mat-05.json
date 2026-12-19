@@ -1,0 +1,109 @@
+{
+"id":"5mat-05","ad":"Kesirler ve Denk Kesirler","simge":"🍕","ozet":"Kesrin neyi anlattığını hatırlıyor, genişletme ve sadeleştirmeyle denk kesirler buluyoruz.",
+"anlatim":[
+{"t":"p","m":"Bir pideyi 8 **eş** dilime ayırıp 3 dilimini yersen pidenin 3/8'ini yemiş olursun. Kesir, bir bütünün eş parçalarından kaç tanesini aldığımızı anlatır."},
+{"t":"resim","r":{"tur":"kesir","pay":3,"payda":8,"sekil":"daire"},"alt":"8 eş dilime ayrılmış dairenin 3 dilimi boyalı"},
+{"t":"p","m":"Alttaki sayıya **payda** denir; bütünün kaç eş parçaya ayrıldığını söyler. Üstteki sayıya **pay** denir; kaç parça alındığını söyler. Payı 1 olan kesirlere **birim kesir** denir: 1/8, 1/5, 1/2 gibi. 3/8, üç tane 1/8'den oluşur."},
+{"t":"baslik","m":"Aynı miktar, farklı yazılış"},
+{"t":"p","m":"Bir şeridin 1/2'sini boyadığını düşün. Şeridi 8 eş parçaya ayırsan boyalı kısım 4/8 olur. Boya artmadı, azalmadı; yalnız çizgiler çoğaldı. Aynı büyüklüğü gösteren kesirlere **denk kesirler** denir: 1/2 = 4/8."},
+{"t":"resim","r":{"tur":"kesir","pay":4,"payda":8,"sekil":"cubuk"},"alt":"8 eş parçalı çubuğun 4 parçası boyalı, çubuğun yarısı"},
+{"t":"baslik","m":"Genişletme ve sadeleştirme"},
+{"t":"liste","m":["**Genişletme:** Pay ve paydayı 0'dan farklı aynı sayıyla **çarpmak**. 2/3 kesri 4 ile genişletilince 8/12 olur.","**Sadeleştirme:** Pay ve paydayı 0'dan farklı aynı sayıya kalansız **bölmek**. 12/18 kesri 6 ile sadeleştirilince 2/3 olur."]},
+{"t":"p","m":"İki işlemde de kesrin yazılışı değişir, değeri değişmez. Pay ve paydayı 1'den büyük aynı sayıya kalansız bölemiyorsan kesir **en sade** hâlindedir."},
+{"t":"ornek","m":"18/24'ü en sade hâline getirelim. İkisi de 2'ye bölünür: 9/12. İkisi de 3'e bölünür: 3/4. Artık ortak bölen kalmadı. 18/24 = **3/4**. Doğrudan 6'ya bölerek de aynı yere varırdın."},
+{"t":"p","m":"Eksik sayıyı bulurken çarpanı ara: 3/5 = ☐/20. Payda 5'ten 20'ye 4 ile çarpılarak gelmiş. Pay da 4 ile çarpılır: 3 × 4 = 12."},
+{"t":"ipucu","m":"Kendine hep şunu sor: “Aşağıya ne yaptım? Yukarıya da aynısını yaptım mı?” Yaptığın şey çarpma ya da bölme olmalı; toplama ve çıkarma kesrin değerini bozar."}
+],
+"yollar":[
+{"tur":"model","ad":"Kâğıt katlayarak denk kesir","bloklar":[
+{"t":"p","m":"Dikdörtgen bir kâğıdı boyuna üç eş parçaya katla, aç ve iki parçasını boya. Kâğıdın 2/3'ü boyalı."},
+{"t":"resim","r":{"tur":"kareli","en":3,"boy":1,"boyali":2},"alt":"Üç eş parçanın ikisi boyalı"},
+{"t":"p","m":"Şimdi kâğıdı enine bir kez ortadan katla ve aç. Her parça ikiye ayrıldı: toplam 6 parça, 4'ü boyalı."},
+{"t":"resim","r":{"tur":"kareli","en":3,"boy":2,"boyali":4},"alt":"Altı eş parçanın dördü boyalı"},
+{"t":"p","m":"Boyaya hiç dokunmadın ama kesrin adı 4/6 oldu. Katlama çizgisi pay ile paydayı **aynı anda** 2 katına çıkardı. Genişletme tam olarak budur."}
+],"soru":{"s":"2/3'ü boyalı kâğıt enine dört eş parçaya katlanıp açılırsa boyalı kısım nasıl yazılır?","sec":["8/12","6/7","2/12"],"a":"Her parça dörde ayrılır: 3 × 4 = 12 parça olur, 2 × 4 = 8'i boyalıdır."}},
+{"tur":"gunluk","ad":"Pizzacıda adil paylaşım","bloklar":[
+{"t":"p","m":"Elif ile Kerem aynı boy iki pizza söyledi. Elif'inki 6 eş dilime, Kerem'inki 12 eş dilime kesilmiş. Elif 2 dilim, Kerem 4 dilim yedi. Kerem, “Senden iki kat fazla yedim!” dedi."},
+{"t":"p","m":"Elif gülümsedi: “Dilim sayısına değil, **pizzanın ne kadarına** bakalım.” Elif 2/6, Kerem 4/12 yemişti. 2/6 kesri 2 ile genişletilince 4/12 olur."},
+{"t":"ornek","m":"İkisi de pizzasının 1/3'ünü yedi. Kerem'in dilimi çok ama küçük, Elif'in dilimi az ama büyüktü."},
+{"t":"ipucu","m":"Bu karşılaştırma yalnız bütünler **aynı büyüklükteyse** geçerlidir. Küçük pizzanın 1/3'ü, büyük pizzanın 1/3'ü kadar değildir."}
+],"soru":{"s":"Aynı boy bir pizza 3 eş dilime kesilseydi, her birinin yediği kadar yemek için kaç dilim gerekirdi?","sec":["1","2","3"],"a":"2/6 = 4/12 = 1/3. Üç dilimden 1'i aynı miktardır."}},
+{"tur":"ulke","ad":"İngiltere'den: kesir aileleri","bloklar":[
+{"t":"p","m":"İngiltere'nin programında 4. yılda (8-9 yaş) denk kesirler çizimle gösterilir: **aynı bütün** farklı sayıda eş parçaya ayrılır ve boyalı alanın değişmediği görülür. Aynı kesirler sayı doğrusunda da gösterilir."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Dörtte","parca":[{"m":"1/4","oran":3,"dolu":true},{"m":"1/4","oran":3},{"m":"1/4","oran":3},{"m":"1/4","oran":3}]},{"ad":"Sekizde","parca":[{"m":"1/8","oran":1.5,"dolu":true},{"m":"1/8","oran":1.5,"dolu":true},{"m":"1/8","oran":1.5},{"m":"1/8","oran":1.5},{"m":"1/8","oran":1.5},{"m":"1/8","oran":1.5},{"m":"1/8","oran":1.5},{"m":"1/8","oran":1.5}]}]},"alt":"Aynı uzunlukta iki çubuk: birinde 1/4, diğerinde 2/8 boyalı; boyalı uçlar aynı hizada"},
+{"t":"p","m":"Boyalı uçlar aynı hizada bitiyor: 1/4 = 2/8. Bu ikisi aynı **ailedendir**. Aile büyür gider: 1/4, 2/8, 3/12, 4/16, 5/20..."},
+{"t":"p","m":"Sayı doğrusunda ailenin bütün üyeleri aynı noktada oturur. 0 ile 1 arasını 4'e de bölsen 8'e de bölsen o nokta yerinden kıpırdamaz."}
+],"soru":{"s":"1/4 ailesinin paydası 24 olan üyesi hangisidir?","sec":["6/24","4/24","21/24"],"a":"4 × 6 = 24 olduğu için pay da 6 ile çarpılır: 1 × 6 = 6."}}
+],
+"derin":[
+"Genişletince kesrin değeri neden değişmiyor? Çünkü pay ve paydayı 4 ile çarpmak, her parçayı 4 küçük parçaya ayırmaktır. Parçalar 4 kat küçülür ama sayıları 4 kat artar. Bu iki değişim birbirini tam olarak dengeler.",
+"Peki pay ve paydaya aynı sayıyı **eklersek**? 1/2'nin payına ve paydasına 1 ekle: 2/3 olur. Yarım pideyle üçte iki pide aynı mı? Değil! Eklemek parçaları eşit biçimde bölmez, yeni bir durum oluşturur. Denklik yalnız çarpma ve bölmeyle korunur.",
+"Bir kesrin sonsuz sayıda denk kesri vardır, çünkü istediğin kadar büyük sayılarla genişletebilirsin. Ama en sade hâli tektir. Bu yüzden insanlar anlaşmak için çoğu zaman en sade hâli kullanır: “30/60 saat” yerine “yarım saat” deriz.",
+"Denk kesirler az sonra göreceğin pek çok konunun anahtarıdır. Paydası 10 ya da 100 olan bir denk kesir bulabilirsen o kesri ondalık gösterimle ve yüzdeyle de yazabilirsin. 1/2 = 5/10 = 50/100 zinciri bu kapıyı açar."
+],
+"ornekler":[
+{"soru":"3/7 kesrini 5 ile genişletelim.","adimlar":["Payı 5 ile çarp: 3 × 5 = 15.","Paydayı 5 ile çarp: 7 × 5 = 35."],"sonuc":"3/7 = 15/35"},
+{"soru":"42/56 kesrini en sade hâline getirelim.","adimlar":["İkisi de çift: 2'ye böl, 21/28.","21 ve 28, 7'ye bölünür: 3/4.","3 ile 4'ün 1'den büyük ortak böleni yok."],"sonuc":"42/56 = 3/4"},
+{"soru":"4/9 = ☐/36 = 20/△ eşitliklerinde ☐ ve △ sayılarını bulalım.","adimlar":["9'dan 36'ya 4 ile çarpılarak gidilir. ☐ = 4 × 4 = 16.","4'ten 20'ye 5 ile çarpılarak gidilir. △ = 9 × 5 = 45.","Denetle: 16/36 ve 20/45 sadeleşince 4/9 olur."],"sonuc":"☐ = 16, △ = 45"},
+{"soru":"30 kişilik sınıfta 12 öğrenci satranç kulübünde. 20 kişilik başka bir sınıfta 8 öğrenci aynı kulüpte. Hangi sınıfın daha büyük bölümü satranç kulübündedir?","adimlar":["Birinci sınıf: 12/30. 6 ile sadeleştir: 2/5.","İkinci sınıf: 8/20. 4 ile sadeleştir: 2/5.","İki kesir denk."],"sonuc":"İki sınıfın da aynı bölümü, 2/5'i satranç kulübündedir."}
+],
+"hatalar":[
+{"yanlis":"Genişletirken yalnız payı çarpmak: 2/5 = 6/5.","dogru":"Pay ve payda aynı sayıyla çarpılır: 2/5 = 6/15."},
+{"yanlis":"Pay ve paydaya aynı sayıyı ekleyince denk kesir çıkar sanmak: 3/4 = 5/6.","dogru":"Denk kesir çarpma ya da bölmeyle bulunur: 3/4 = 6/8 = 9/12."},
+{"yanlis":"Sayıları büyük olan kesir daha büyüktür demek: 6/12, 1/2'den büyüktür.","dogru":"6/12 ile 1/2 denktir. Parça sayısı artmış ama parçalar küçülmüştür."},
+{"yanlis":"Eş olmayan parçalarda da kesir yazmak: üç farklı büyüklükte dilimden birine 1/3 demek.","dogru":"Payda, bütünün kaç **eş** parçaya ayrıldığını gösterir. Parçalar eş değilse dilim saymak yetmez."}
+],
+"sorular":[
+{"s":"Çubuğun boyalı kısmını hangi kesir gösterir?","r":{"tur":"kesir","pay":5,"payda":9,"sekil":"cubuk"},"sec":["5/9","4/9","5/4","9/5"],"a":"Çubuk 9 eş parçaya ayrılmış, 5 parçası boyanmış: 5/9.","h":"5/9"},
+{"s":"Hangisi birim kesirdir?","sec":["1/7","2/7","6/7","7/2"],"a":"Payı 1 olan kesirlere birim kesir denir."},
+{"s":"2/3 kesri 4 ile genişletilirse hangi kesir elde edilir?","sec":["8/12","8/3","2/12","6/7"],"a":"Pay ve payda 4 ile çarpılır: 2 × 4 = 8, 3 × 4 = 12.","h":"2/3"},
+{"s":"12/18 kesri 6 ile sadeleştirilirse hangi kesir elde edilir?","sec":["2/3","6/12","2/18","3/2"],"a":"12 ÷ 6 = 2 ve 18 ÷ 6 = 3 olduğundan 2/3 bulunur.","h":"12/18"},
+{"s":"5/6 = ☐/24 eşitliğinde ☐ yerine hangi sayı gelmelidir?","sec":["20","23","4","15"],"a":"6 × 4 = 24 olduğundan pay da 4 ile çarpılır: 5 × 4 = 20.","h":"5*24/6"},
+{"s":"Hangisi 3/5 kesrine denk **değildir**?","sec":["9/12","6/10","12/20","15/25"],"a":"6/10, 12/20 ve 15/25; 3/5'in 2, 4 ve 5 ile genişletilmiş hâlidir. 9/12 ise 3/4'e denktir."},
+{"s":"Dairenin boyalı kısmına denk olan kesir hangisidir?","r":{"tur":"kesir","pay":2,"payda":8,"sekil":"daire"},"sec":["1/4","2/6","1/8","1/2"],"a":"8 eş parçanın 2'si boyalı: 2/8. 2 ile sadeleşince 1/4 olur.","h":"2/8"},
+{"s":"7/8 kesri kaç tane 1/8'den oluşur?","sec":["7","8","1","15"],"a":"Pay, kaç tane birim kesir olduğunu söyler: 7 tane 1/8.","h":"7"},
+{"s":"Aynı boyda iki pastadan birini Elif 8, diğerini Kerem 12 eş dilime kesti. Elif 2 dilim, Kerem 3 dilim yedi. Hangisi doğrudur?","sec":["İkisi aynı miktarda yedi, çünkü 2/8 ile 3/12 denktir.","Kerem daha çok yedi, çünkü 3 dilim 2 dilimden fazladır.","Elif daha çok yedi, çünkü onun dilimleri daha büyüktür.","Karşılaştırılamaz, çünkü dilim sayıları birbirinden farklıdır."],"a":"2/8 = 1/4 ve 3/12 = 1/4. İkisi de pastasının dörtte birini yemiştir.","zor":true},
+{"s":"3/4 kesrine denk ve paydası 36 olan kesrin payı ile paydasının toplamı kaçtır?","sec":["63","27","39","43"],"a":"4 × 9 = 36 olduğundan kesir 27/36'dır. 27 + 36 = 63.","h":"3*9+4*9","zor":true},
+{"s":"Kareli çizimde boyalı bölgeyi gösteren kesrin **en sade** hâli hangisidir?","r":{"tur":"kareli","en":6,"boy":4,"boyali":16},"sec":["2/3","4/6","1/3","3/2"],"a":"24 kareden 16'sı boyalı: 16/24. 8 ile sadeleşince 2/3 olur. 4/6 denktir ama en sade değildir.","zor":true},
+{"s":"48 kişilik bir yaz kampında herkes bir etkinlik seçti. Grafikte seçimler görülüyor. Kampın 3/8'inin seçtiği etkinlik hangisidir?","r":{"tur":"pasta","baslik":"Etkinlik seçimi (kişi)","veri":[["Yüzme",18],["Satranç",12],["Drama",8],["Resim",10]]},"sec":["Yüzme","Satranç","Drama","Resim"],"a":"3/8'in paydasını 48 yapmak için 6 ile genişlet: 18/48. 18 kişinin seçtiği etkinlik yüzmedir.","zor":true},
+
+{"s":"7/10 kesri nasıl okunur?","sec":["Onda yedi","Yedide on","Yüzde yedi","On yedide bir"],"a":"Önce payda, sonra pay okunur: onda yedi."},
+{"s":"Bir bahçe 9 eş bölüme ayrıldı, 4 bölümüne domates ekildi. Domates ekilen kısım bahçenin kaçta kaçıdır?","sec":["4/9","4/5","5/9","9/4"],"a":"Bütün 9 eş bölüm olduğu için payda 9, ekilen bölüm sayısı olan 4 paydır.","h":"4/9"},
+{"s":"Hangi kesir 1/2'ye denktir?","sec":["7/14","5/12","6/14","7/12"],"a":"7, 14'ün yarısıdır. 7/14 kesri 7 ile sadeleşince 1/2 olur.","h":"1/2"},
+{"s":"Sayı doğrusunda 0 ile 1 arası 5 eş aralığa bölünüyor. 0'dan sağa doğru 3 aralık ilerleyince gelinen nokta hangi kesirdir?","sec":["3/5","2/5","3/4","1/3"],"a":"Her aralık 1/5'tir. Üç aralık 3/5 eder.","h":"3/5"},
+{"s":"36/60 kesrinin **en sade** hâli hangisidir?","sec":["3/5","6/10","18/30","9/15"],"a":"36 ve 60, 12'ye bölünür: 3/5. Diğerleri denktir ama daha sadeleşebilir."},
+{"s":"Baran 3/4 kesrine denk bir kesir ararken 5/6 yazdı. Baran'ın hatası nedir?","sec":["Pay ve paydaya 2 eklemiş; oysa çarpması gerekirdi.","Pay ve paydayı 2 ile çarpmış; oysa eklemesi gerekirdi.","Yalnız paydayı değiştirmiş; payı da değiştirmeliydi.","Pay ile paydanın yerlerini birbiriyle değiştirmiş."],"a":"3 + 2 = 5 ve 4 + 2 = 6. Ekleme kesrin değerini değiştirir. 2 ile genişletseydi 6/8 bulurdu."},
+{"s":"☐/7 = 12/21 eşitliğinde ☐ kaçtır?","sec":["4","3","5","12"],"a":"21 ÷ 3 = 7 olduğu için pay da 3'e bölünür: 12 ÷ 3 = 4.","h":"12*7/21"},
+{"s":"Sepetteki meyvelerin kaçta kaçı elmadır?","r":{"tur":"emoji","m":"🍎🍎🍎🍎🍐🍐🍐🍐🍐🍐🍐🍐"},"sec":["1/3","1/2","1/4","2/3"],"a":"12 meyvenin 4'ü elma: 4/12. 4 ile sadeleşince 1/3 olur.","h":"4/12"},
+{"s":"Azra 5/9 kesrini 4 ile genişletti. Bulduğu kesrin yalnız payından 2 çıkardı ve yeni kesri en sade hâle getirdi. Hangi kesri buldu?","sec":["1/2","5/9","2/3","11/18"],"a":"5/9 = 20/36. Pay 2 azalınca 18/36 olur; en sade hâli 1/2'dir.","h":"(5*4-2)/(9*4)","zor":true},
+{"s":"I. Bir kesir genişletilince değeri büyür.\nII. 4/6 ile 6/9 denk kesirlerdir.\nIII. En sade hâldeki bir kesrin payı ile paydası, 1'den büyük aynı sayıya kalansız bölünemez.\nHangileri doğrudur?","sec":["II ve III","I ve II","I ve III","Yalnız II"],"a":"Genişletme kesrin değerini değiştirmez, I yanlış. 4/6 ve 6/9'un ikisi de 2/3'tür. III en sade hâlin anlamıdır.","zor":true},
+{"s":"Bir kek tarifinde 3/4 su bardağı süt isteniyor. Umut'un elinde yalnız 1/8 su bardaklık bir ölçek var. Ölçeği kaç kez tam doldurup dökmelidir?","sec":["6","3","4","8"],"a":"3/4 kesri 2 ile genişletilince 6/8 olur. 6/8, altı tane 1/8 demektir.","h":"3/4*8","zor":true},
+{"s":"Umut aynı uzunluktaki üç şeridi boyadı:\nKırmızı: 4 eş parçanın 3'ü\nMavi: 12 eş parçanın 8'i\nYeşil: 8 eş parçanın 6'sı\nBoyalı uzunluğu eşit olan şeritler hangileridir?","sec":["Kırmızı ve yeşil","Kırmızı ve mavi","Mavi ve yeşil","Kırmızı, mavi ve yeşil"],"a":"Kırmızı 3/4, mavi 8/12 = 2/3, yeşil 6/8 = 3/4. Kırmızı ile yeşil eşittir.","zor":true},
+
+{"s":"24/32 kesri 8 ile sadeleştirilince hangi kesir bulunur?","sec":["3/4","3/32","16/24","4/3"],"a":"24 ÷ 8 = 3 ve 32 ÷ 8 = 4: 3/4.","h":"24/32"},
+{"s":"Dairenin **boyanmamış** kısmı hangi kesirle gösterilir?","r":{"tur":"kesir","pay":5,"payda":6,"sekil":"daire"},"sec":["1/6","5/6","1/5","6/5"],"a":"6 eş parçanın 5'i boyalı, 1'i boyasızdır: 1/6.","h":"(6-5)/6"},
+{"s":"Aynı boy ekmekten hangi birim kesir kadar alınırsa **en büyük** parça alınmış olur?","sec":["1/3","1/5","1/8","1/12"],"a":"Bütün ne kadar az eş parçaya ayrılırsa her parça o kadar büyük olur. 3 parçadan biri en büyüktür."},
+{"s":"Bir bütün kaç tane 1/9'dan oluşur?","sec":["9","1","10","8"],"a":"Bütün 9 eş parçaya ayrılınca her parça 1/9'dur. 9 tanesi 9/9, yani 1 bütün eder.","h":"9"},
+{"s":"Nehir 40 sayfalık kitabının 24 sayfasını okudu. Okuduğu kısım kitabın kaçta kaçıdır?","sec":["3/5","2/5","3/4","5/8"],"a":"24/40 kesri 8 ile sadeleşince 3/5 olur.","h":"24/40"},
+{"s":"2/5 = 8/☐ eşitliğinde ☐ kaçtır?","sec":["20","11","10","16"],"a":"2 × 4 = 8 olduğundan payda da 4 ile çarpılır: 5 × 4 = 20.","h":"5*(8/2)"},
+{"s":"Aynı uzunlukta başka bir çubuk 5 eş parçaya ayrılacak. Resimdeki boyalı uzunluk kadar boyamak için bu çubuğun kaç parçası boyanmalıdır?","r":{"tur":"kesir","pay":4,"payda":10,"sekil":"cubuk"},"sec":["2","4","5","3"],"a":"4/10 kesri 2 ile sadeleşince 2/5 olur. 5 parçanın 2'si boyanır.","h":"4*5/10"},
+{"s":"Hangi kesir en sade hâlindedir?","sec":["9/14","9/15","8/14","21/28"],"a":"9 ile 14'ün 1'den büyük ortak böleni yoktur. 9/15 üçe, 8/14 ikiye, 21/28 yediye bölünerek sadeleşir."},
+{"s":"Yüzlük tablonun boyalı kısmı, aynı büyüklükte ama 25 eş kareye ayrılmış bir tabloda gösterilecek. Yeni tabloda kaç kare boyanmalıdır?","r":{"tur":"yuzluk","n":40},"sec":["10","40","15","4"],"a":"40/100 kesri 4 ile sadeleşince 10/25 olur. 25 karenin 10'u boyanır.","h":"40*25/100","zor":true},
+{"s":"Aynı büyüklükteki dört sürahinin doluluk kısımları:\nBirinci sürahi: 6/8\nİkinci sürahi: 9/12\nÜçüncü sürahi: 10/15\nDördüncü sürahi: 12/16\nHangi sürahideki su miktarı diğerlerinden farklıdır?","sec":["10/15'i dolu olan","6/8'i dolu olan","9/12'si dolu olan","12/16'sı dolu olan"],"a":"6/8, 9/12 ve 12/16 sadeleşince 3/4 olur. 10/15 ise 2/3'tür.","zor":true},
+{"s":"3/7 kesrine denk olan ve payı ile paydasının toplamı 50 olan kesir hangisidir?","sec":["15/35","20/30","21/29","12/38"],"a":"3 + 7 = 10. Toplamın 50 olması için kesir 5 ile genişletilir: 15/35.","h":"3/7","zor":true},
+{"s":"Baran bir saatin 15 dakikasında gitar çaldı, 20 dakikasında kitap okudu, kalan sürede resim yaptı. Resim yaptığı süre saatin kaçta kaçıdır?","sec":["5/12","1/4","1/3","7/12"],"a":"60 − 15 − 20 = 25 dakika resim yaptı. 25/60 kesri 5 ile sadeleşince 5/12 olur.","h":"(60-15-20)/60","zor":true},
+
+{"s":"Hangi kesir 6/7'ye denktir?","sec":["18/21","12/21","16/17","7/6"],"a":"6/7 kesri 3 ile genişletilince 18/21 olur.","h":"6/7"},
+{"s":"Bir kesri 7 ile genişletmek ne demektir?","sec":["Pay ve paydayı 7 ile çarpmak","Yalnız payı 7 ile çarpmak","Pay ve paydaya 7 eklemek","Pay ve paydayı 7'ye bölmek"],"a":"Genişletmede pay ve payda aynı sayıyla çarpılır, kesrin değeri değişmez."},
+{"s":"Kareli bölgenin boyalı kısmına denk olan kesir hangisidir?","r":{"tur":"kareli","en":8,"boy":2,"boyali":12},"sec":["3/4","1/4","2/3","4/5"],"a":"16 kareden 12'si boyalı: 12/16. 4 ile sadeleşince 3/4 olur.","h":"12/16"},
+{"s":"10 eş dilime ayrılan kekin **tamamı** hangi kesirle gösterilir?","sec":["10/10","1/10","9/10","0/10"],"a":"10 eş parçanın 10'u alınırsa bütün elde edilir: 10/10 = 1.","h":"1"},
+{"s":"3/8 kesri 5 ile genişletiliyor. Elde edilen kesrin paydası, payından kaç fazladır?","sec":["25","5","15","55"],"a":"Yeni kesir 15/40'tır. 40 − 15 = 25.","h":"8*5-3*5"},
+{"s":"Bir sayı doğrusunda 1/3 ile 4/12 gösterilecek. Bu iki kesrin yeri için hangisi doğrudur?","sec":["Aynı noktadadırlar, çünkü denktirler.","4/12 daha sağdadır, çünkü sayıları daha büyüktür.","1/3 daha sağdadır, çünkü paydası daha küçüktür.","4/12 daha soldadır, çünkü parçaları daha küçüktür."],"a":"4/12 kesri 4 ile sadeleşince 1/3 olur. Denk kesirler sayı doğrusunda aynı noktayı gösterir."},
+{"s":"30 kişilik bir sınıfta 18 kız öğrenci var. Erkek öğrenciler sınıfın kaçta kaçıdır?","sec":["2/5","3/5","2/3","4/5"],"a":"30 − 18 = 12 erkek var. 12/30 kesri 6 ile sadeleşince 2/5 olur.","h":"(30-18)/30"},
+{"s":"2/3 = ☐/12 = 14/△ eşitliklerine göre ☐ + △ kaçtır?","sec":["29","26","22","36"],"a":"☐ = 2 × 4 = 8 ve △ = 3 × 7 = 21. Toplam 29.","h":"2*12/3+3*14/2"},
+{"s":"Grafikte 40 öğrencinin okula geliş yolları görülüyor. Servisle gelenlerden 2 kişi bisikletle gelmeye başlarsa bisikletle gelenler tüm öğrencilerin kaçta kaçı olur?","r":{"tur":"grafik","baslik":"Okula geliş (kişi)","veri":[["Bisiklet",10],["Yürüyüş",16],["Servis",8],["Araba",6]]},"sec":["3/10","1/4","3/8","1/5"],"a":"Bisikletle gelenler 10 + 2 = 12 olur, toplam yine 40'tır. 12/40 = 3/10.","h":"(10+2)/40","zor":true},
+{"s":"Bir kesir için ipuçları:\n• 2/5'e denktir.\n• Payı 4'ten büyüktür.\n• Paydası 20'den küçüktür.\nBu kesir hangisidir?","sec":["6/15","4/10","8/20","6/18"],"a":"2/5 ailesi: 2/5, 4/10, 6/15, 8/20... Payı 4'ten büyük ve paydası 20'den küçük olan 6/15'tir.","zor":true},
+{"s":"Nehir 24 eş kareli bir panonun 1/3'ünü maviye, 1/4'ünü sarıya boyadı. Hiçbir kareyi iki kez boyamadı. Boyanmayan kareler panonun kaçta kaçıdır?","sec":["5/12","7/12","1/2","5/6"],"a":"1/3 = 8/24 ve 1/4 = 6/24. Boyanmayan 24 − 8 − 6 = 10 kare: 10/24 = 5/12.","h":"(24-24/3-24/4)/24","zor":true},
+{"s":"18/24 kesri için hangisi **söylenemez**?","sec":["3 ile sadeleştirilince 6/12 olur.","6 ile sadeleştirilince 3/4 olur.","9/12 kesri ile denktir.","2 ile genişletilince 36/48 olur."],"a":"3 ile sadeleştirilince 18 ÷ 3 = 6 ve 24 ÷ 3 = 8 olur; yani 6/8 bulunur, 6/12 değil.","zor":true}
+]
+}

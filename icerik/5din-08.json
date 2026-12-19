@@ -1,0 +1,891 @@
+{
+ "id": "5din-08",
+ "ad": "Kur'an'ın Ana Konuları",
+ "simge": "🗂️",
+ "ozet": "Kur'an-ı Kerim'deki inanç, ibadet, ahlak, sosyal hayat ve kıssa konularını ayet anlamlarıyla tanıyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kur'an-ı Kerim, insanın hem tek başına yaşadığı hem de başkalarıyla paylaştığı hayata yol gösteren ilahi bir kitaptır. İçinde yüzlerce farklı bilgi ve öğüt vardır. Bunları beş ana konuda toplayabiliriz: **inanç, ibadet, ahlak, sosyal hayat ve kıssalar**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İnanç: Neye inanırım?",
+     "İbadet: Allah'a kulluğumu nasıl gösteririm?",
+     "Ahlak: Nasıl iyi bir insan olurum?",
+     "Sosyal hayat: Birlikte nasıl yaşarız?",
+     "Kıssa: Geçmişten ne öğrenirim?"
+    ]
+   },
+   "alt": "Beş ana konu ve her birinin cevapladığı soru"
+  },
+  {
+   "t": "baslik",
+   "m": "İnanç ve ibadet"
+  },
+  {
+   "t": "p",
+   "m": "**İnanç** ayetleri, Müslümanın neye inandığını anlatır: Allah'ın varlığı ve birliği, melekler, kitaplar, peygamberler ve ahiret. Örneğin Bakara suresinde anlamca “İlahınız tek bir ilahtır.” buyrulur."
+  },
+  {
+   "t": "p",
+   "m": "**İbadet**, Allah'a saygı ve sevgiyi göstermek için O'nun istediği biçimde yapılan kulluk davranışlarıdır. Namaz, oruç, zekât ve hac Kur'an'da geçen ibadetlerdir. Bakara suresinde anlamca “Namazı kılın, zekâtı verin.” buyrulur."
+  },
+  {
+   "t": "baslik",
+   "m": "Ahlak ve sosyal hayat"
+  },
+  {
+   "t": "p",
+   "m": "**Ahlak** ayetleri güzel huyları öğütler, kötü huylardan sakındırır. Doğru sözlü olmak, anne babaya iyi davranmak, kibirlenmemek, öfkesini yenmek böyledir. Tevbe suresinde anlamca “Doğrularla beraber olun.” denir."
+  },
+  {
+   "t": "p",
+   "m": "**Sosyal hayat** ayetleri, insanların bir arada adaletle ve huzurla yaşaması için ilkeler koyar. Alışverişte ölçüyü tam tutmak, borcu yazmak, ortak işlerde danışmak, küsleri barıştırmak ve adaletli karar vermek bunlardandır. Şûrâ suresinde müminlerin işlerini aralarında danışarak yürüttükleri anlatılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Kıssalar"
+  },
+  {
+   "t": "p",
+   "m": "**Kıssa**, Kur'an'da geçmiş peygamberler ve toplumlarla ilgili anlatılan, ders çıkarılması istenen gerçek olaylardır. Amaç vakit geçirmek değil, ibret almaktır. Yûsuf suresinde, kıssalarda akıl sahipleri için ibret bulunduğu bildirilir. **İbret**, bir olaydan alınan derstir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ana konu",
+    "Ayetin anlamca özeti",
+    "Sure"
+   ],
+   "sat": [
+    [
+     "İnanç",
+     "Allah'a, peygamberlerine ve kitaplara inanın.",
+     "Nisâ"
+    ],
+    [
+     "İbadet",
+     "Oruç size farz kılındı.",
+     "Bakara"
+    ],
+    [
+     "Ahlak",
+     "İnsanlara güzel söz söyleyin.",
+     "Bakara"
+    ],
+    [
+     "Sosyal hayat",
+     "Ölçtüğünüzde ölçüyü tam tutun.",
+     "İsrâ"
+    ],
+    [
+     "Kıssa",
+     "Yûsuf Peygamber ile kardeşleri",
+     "Yûsuf"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Ahlak",
+    "b": "Sosyal hayat",
+    "ayriA": [
+     "kibirlenmemek",
+     "öfkesini yenmek"
+    ],
+    "ayriB": [
+     "borcu yazmak",
+     "işleri danışmak"
+    ],
+    "ortak": [
+     "dürüstlük"
+    ]
+   },
+   "alt": "Ahlak ve sosyal hayat konularının ayrı ve ortak yönleri"
+  },
+  {
+   "t": "ornek",
+   "m": "“Ey iman edenler! Belirli bir süre için borçlandığınızda onu yazın.” anlamındaki ayet (Bakara suresi) hangi konudadır? Ayet, insanlar arasındaki borç ilişkisini düzenliyor. Unutma ve anlaşmazlık önlensin istiyor. Öyleyse konusu **sosyal hayattır**."
+  },
+  {
+   "t": "ipucu",
+   "m": "Konuyu bulmak için ayete tek bir soru sor: “Benden ne istiyor?” İnanmamı mı, kulluk görevi yapmamı mı, güzel huylu olmamı mı, toplumda bir kurala uymamı mı? Yoksa bana geçmiş bir olayı mı anlatıyor?"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Beş çekmeceli dolap",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda beş çekmeceli bir dolap çiz. Çekmecelere inanç, ibadet, ahlak, sosyal hayat ve kıssa yaz. Küçük kâğıtlara da ayet anlamlarından anahtar sözler yazıp doğru çekmeceye koy."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Ayetin anlamını oku",
+       "Anahtar sözü bul: oruç, ölçü, inanmak...",
+       "“Benden ne istiyor?” diye sor",
+       "Uygun çekmeceye koy",
+       "Nedenini bir cümleyle söyle"
+      ]
+     },
+     "alt": "Ayet anlamını sınıflandırma adımları"
+    },
+    {
+     "t": "p",
+     "m": "Bir kâğıt iki çekmeceye de uyuyor gibi gelirse asıl vurguya bak. Dürüstlük güzel bir huydur, ahlaktır. Ama ayet pazardaki teraziden söz ediyorsa toplum düzenini, yani sosyal hayatı anlatır."
+    }
+   ],
+   "soru": {
+    "s": "Üzerinde “hac” yazan kâğıt hangi çekmeceye konur?",
+    "sec": [
+     "İbadet",
+     "Kıssa",
+     "Ahlak"
+    ],
+    "a": "Hac, belirli zamanda Kâbe'yi ziyaret ederek yapılan bir ibadettir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in bir günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir sabah namazını kılan dedesine günaydın dedi (**ibadet**). Kahvaltıda kardeşi bardağı devirdi. Nehir öfkesini yendi, bağırmadı (**ahlak**)."
+    },
+    {
+     "t": "p",
+     "m": "Okuldan sonra dayısının manav dükkânına uğradı. Dayısı teraziyi müşterinin önünde dikkatle sıfırladı: “Ölçüyü tam tutmak gerekir.” dedi (**sosyal hayat**)."
+    },
+    {
+     "t": "p",
+     "m": "Akşam gökyüzüne bakıp her şeyi Allah'ın yarattığını düşündü (**inanç**). Yatmadan önce annesi ona Hz. Yûsuf'un kardeşlerini bağışlamasını anlattı (**kıssa**)."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kur'an'ın konuları raftaki bilgiler değildir, bir günün içinde hepsiyle karşılaşabilirsin."
+    }
+   ],
+   "soru": {
+    "s": "Nehir'in dayısının davranışı hangi ana konuya örnektir?",
+    "sec": [
+     "Sosyal hayat",
+     "İnanç",
+     "Kıssa"
+    ],
+    "a": "Alışverişte ölçüyü tam tutmak insanlar arasındaki ilişkiyi düzenler."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Eşle ve nedenini söyle",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kısa anlam cümlelerini konularla eşle. Asıl önemlisi, her seçimden sonra “çünkü” ile başlayan bir cümle kurmaktır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Anlamca",
+      "Konu",
+      "Çünkü..."
+     ],
+     "sat": [
+      [
+       "Yeryüzünde böbürlenerek yürüme. (İsrâ)",
+       "Ahlak",
+       "kibirden sakındırıyor."
+      ],
+      [
+       "Kim Allah'a ve ahiret gününe inanırsa... (Bakara)",
+       "İnanç",
+       "neye inanılacağını söylüyor."
+      ],
+      [
+       "İyilikte yardımlaşın. (Mâide)",
+       "Sosyal hayat",
+       "insanların dayanışmasını istiyor."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Çünkü” kısmını söyleyemiyorsan ayetin anlamını bir daha oku. Böylece tahminle değil, kanıtla karar verirsin."
+    }
+   ],
+   "soru": {
+    "s": "“Oruç size farz kılındı.” anlamındaki ayet için hangi “çünkü” doğrudur?",
+    "sec": [
+     "İbadet, çünkü bir kulluk görevini bildiriyor.",
+     "Kıssa, çünkü geçmiş bir olayı anlatıyor.",
+     "Sosyal hayat, çünkü alışverişi düzenliyor."
+    ],
+    "a": "Oruç bir ibadettir. Ayet bu kulluk görevinin farz olduğunu bildirir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden tek konu yerine beş konu var? Çünkü insan yalnız düşünen bir varlık değildir. İnanır, ibadet eder, huy edinir, başkalarıyla yaşar ve geçmişten öğrenir. Kur'an insanın bu yönlerinin hepsine seslenir. Bu yüzden ona yalnız bir dua kitabı ya da yalnız bir tarih kitabı demek eksik kalır.",
+  "Konular birbirinden kopuk adalar değildir. Ankebût suresinde, namazın insanı çirkin ve kötü işlerden alıkoyduğu bildirilir. Burada ibadetten söz edilir ama sonucu ahlakta görülür. Allah'ın her şeyi bildiğine inanan kişi de kimse görmezken dürüst davranmaya özen gösterir. İnanç böylece davranışa dönüşür.",
+  "Kıssalar öteki konuları canlı örneklerle gösterir. Yalnızca “Sabırlı ol.” demek bir öğüttür. Hz. Yûsuf'un yaşadıklarını okumak ise sabrın ve bağışlamanın gerçek hayatta neye benzediğini gösterir. Olaylar akılda daha kolay kalır ve insan kendini o durumda düşünebilir.",
+  "Ayetlerin Türkçe anlamına **meal** denir. Meal okurken cümlenin öncesine ve sonrasına da bakmak gerekir. Tek bir cümle bütünden ayrılınca yanlış anlaşılabilir. Anlamadığımız yerde bir büyüğümüze, öğretmenimize ya da güvenilir açıklamalara başvururuz. Ayetlerin geniş açıklamasına **tefsir** denir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Yiyin, için, fakat israf etmeyin.” anlamındaki ayet (A'râf suresi) günlük hayatta hangi davranışa yol gösterir?",
+   "adimlar": [
+    "Anahtar söz “israf etmeyin”.",
+    "İsraf, gereğinden fazla harcamak ve boşa tüketmektir.",
+    "Demek ki ayet yiyebileceğimiz kadar almamızı öğütler."
+   ],
+   "sonuc": "Tabağına yiyeceğin kadar yemek almak bu ayete uygundur."
+  },
+  {
+   "soru": "Şu iki anlamı konularına ayır: “Anne babanıza iyi davranın.” (İsrâ) ve “Haccı Allah için tamamlayın.” (Bakara)",
+   "adimlar": [
+    "İlki aileye güzel davranmayı öğütlüyor, bir güzel huydan söz ediyor.",
+    "İkincisi hac adlı kulluk görevini anlatıyor."
+   ],
+   "sonuc": "İlki ahlak, ikincisi ibadet konusundadır."
+  },
+  {
+   "soru": "Baran, “Fil suresi, Kâbe'yi yıkmaya gelen ordunun başına geleni anlatır. Geçmişte kalmış bir olay, bana bir şey söylemez.” diyor. Ona ne dersin?",
+   "adimlar": [
+    "Sure geçmişte yaşanan bir olayı anlatıyor, bu yüzden kıssa konusundadır.",
+    "Kur'an'da kıssaların amacı ibret almaktır.",
+    "Bu olaydan, gücüne güvenip haksızlık edenin kazanamayacağı dersi çıkar."
+   ],
+   "sonuc": "Olay geçmişte kalsa da verdiği ders bugün için de geçerlidir."
+  },
+  {
+   "soru": "Bir sınıf ayet kartlarını ayırıyor: inanç 6, ibadet 5, ahlak 8, sosyal hayat 4 kart. Sonra “Ölçüyü tam tutun.” kartının yanlışlıkla ibadete konduğu fark ediliyor. Düzeltince ibadet ve sosyal hayatta kaçar kart olur?",
+   "adimlar": [
+    "Ölçüyü tam tutmak alışverişle ilgilidir, konusu sosyal hayattır.",
+    "Kart ibadetten çıkar: 5 − 1 = 4.",
+    "Sosyal hayata eklenir: 4 + 1 = 5."
+   ],
+   "sonuc": "İbadette 4, sosyal hayatta 5 kart olur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kur'an yalnız namaz ve oruçtan söz eder.",
+   "dogru": "İbadet ana konulardan yalnız biridir. İnanç, ahlak, sosyal hayat ve kıssalar da vardır."
+  },
+  {
+   "yanlis": "Kıssalar masal gibi uydurulmuş öykülerdir.",
+   "dogru": "Kıssalar Kur'an'ın bildirdiği gerçek olaylardır ve ibret alınması için anlatılır."
+  },
+  {
+   "yanlis": "Bir ayet yalnız geçmişteki insanları ilgilendirir.",
+   "dogru": "Ayetlerin öğütleri bugüne de seslenir. Ölçüyü tam tutmak ve güzel söz söylemek bugün de gereklidir."
+  },
+  {
+   "yanlis": "Sosyal hayat konusu yalnız eğlence ve arkadaşlıktır.",
+   "dogru": "Adalet, borç, ticaret, danışma ve yardımlaşma gibi birlikte yaşama ilkelerini kapsar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in ana konularından biridir?",
+   "sec": [
+    "Ahlak",
+    "Coğrafya",
+    "Dil bilgisi",
+    "Geometri"
+   ],
+   "a": "Ana konular inanç, ibadet, ahlak, sosyal hayat ve kıssalardır."
+  },
+  {
+   "s": "Kur'an'da ders alınması için anlatılan geçmiş olaylara ne denir?",
+   "sec": [
+    "Kıssa",
+    "Meal",
+    "Cüz",
+    "Tefsir"
+   ],
+   "a": "Geçmiş peygamber ve toplumlarla ilgili anlatılan gerçek olaylara kıssa denir."
+  },
+  {
+   "s": "“Allah birdir, O'ndan başka ilah yoktur.” düşüncesini anlatan ayetler hangi konudadır?",
+   "sec": [
+    "İnanç",
+    "İbadet",
+    "Kıssa",
+    "Sosyal hayat"
+   ],
+   "a": "Bu ayetler neye inanılacağını bildirir. Allah'ın birliği inanç konusudur."
+  },
+  {
+   "s": "Resimdeki ibadet, Kur'an'ın hangi ana konusuna girer?",
+   "sec": [
+    "İbadet",
+    "Kıssa",
+    "Ahlak",
+    "Sosyal hayat"
+   ],
+   "a": "Resimde ramazan ve iftar sofrası var. Oruç bir ibadettir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 🍽️ oruç"
+   }
+  },
+  {
+   "s": "“İbret almak” ne demektir?",
+   "sec": [
+    "Bir olaydan ders çıkarmak",
+    "Bir olayı çabuk unutmak",
+    "Bir olayı ezbere yazmak",
+    "Bir olayı gizli tutmak"
+   ],
+   "a": "İbret, yaşanan bir olaydan alınan derstir."
+  },
+  {
+   "s": "“Öfkesini yenenler ve insanları bağışlayanlar” (Âl-i İmrân suresi, anlamca) övülmektedir. Bu ayet hangi huyu öğütler?",
+   "sec": [
+    "Bağışlayıcı olmayı",
+    "Cömert görünmeyi",
+    "Çok konuşmayı",
+    "Acele etmeyi"
+   ],
+   "a": "Ayet öfkeyi yenmeyi ve insanları affetmeyi över."
+  },
+  {
+   "s": "Hangisi sosyal hayatla ilgili ayetlerde geçen bir ilkedir?",
+   "sec": [
+    "Ortak işlerde danışmak",
+    "Ramazanda oruç tutmak",
+    "Meleklere inanmak",
+    "Namazı vaktinde kılmak"
+   ],
+   "a": "Danışmak birlikte yaşamayı düzenler. Oruç ve namaz ibadet, meleklere inanmak inançtır."
+  },
+  {
+   "s": "Tabloda boş kalan yere ne gelmelidir?\nAllah'a inanmak → inanç\nZekât vermek → ?",
+   "sec": [
+    "İbadet",
+    "Kıssa",
+    "İnanç",
+    "İbret"
+   ],
+   "a": "Zekât, Kur'an'da namazla birlikte anılan bir ibadettir."
+  },
+  {
+   "s": "Kerem bir ayetin anlamını okuyor: “Namazı kılın, zekâtı verin.” (Bakara suresi) Şöyle diyor: “İçinde vermek sözü var, öyleyse alışveriş kuralıdır.” Kerem'in hatası nedir?",
+   "sec": [
+    "Zekâtın ibadet olduğunu gözden kaçırmış",
+    "Ayette namazın geçtiğini hiç söylememiş",
+    "Bakara suresinin adını yanlış yazmış",
+    "Ayeti geçmiş bir olay sanmış"
+   ],
+   "a": "Zekât bir alışveriş değil, ibadettir. Ayet onu namazla birlikte anar.",
+   "zor": true
+  },
+  {
+   "s": "Elif üç kart hazırladı:\nI. Hz. Nûh'un gemi yapması\nII. Orucun farz oluşu\nIII. Hz. Yûsuf'un kardeşlerini bağışlaması\nKıssa konusuna hangi kartlar konur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "I ve III geçmiş peygamberlerin yaşadıklarıdır. Oruç ise ibadet konusudur.",
+   "zor": true
+  },
+  {
+   "s": "Bir pazarcı, müşteri uzaklaşınca eksik tarttığını fark etti ve koşup eksiği tamamladı. “Ölçtüğünüzde ölçüyü tam tutun.” (İsrâ suresi, anlamca) ayetine göre bu davranış için ne söylenir?",
+   "sec": [
+    "Ayete uygundur, çünkü hakkı sahibine ulaştırmıştır",
+    "Gereksizdir, çünkü müşteri eksikliği fark etmemiştir",
+    "Ayete aykırıdır, çünkü satış çoktan bitmiştir",
+    "Ayetle ilgisizdir, çünkü ayet yalnız namazı anlatır"
+   ],
+   "a": "Ölçüyü tam tutmak karşıdakinin hakkını korumaktır. Fark edilmese de hak haktır.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir sınıfın topladığı ayet kartlarını gösteriyor. Kıssa kartlarının sayısı, ibadet ile sosyal hayat kartlarının toplamından kaç eksiktir?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": "İbadet 5 ve sosyal hayat 4, toplam 9 eder. Kıssa 6. Fark 9 − 6 = 3.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ayet kartları",
+    "veri": [
+     [
+      "İnanç",
+      7
+     ],
+     [
+      "İbadet",
+      5
+     ],
+     [
+      "Ahlak",
+      8
+     ],
+     [
+      "Sosyal hayat",
+      4
+     ],
+     [
+      "Kıssa",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangisi Kur'an'da geçen bir ibadettir?",
+   "sec": [
+    "Hac",
+    "Ticaret",
+    "Danışma",
+    "Yolculuk"
+   ],
+   "a": "Hac, belirli zamanda Kâbe'yi ziyaret ederek yapılan bir ibadettir."
+  },
+  {
+   "s": "“Doğrularla beraber olun.” (Tevbe suresi, anlamca) ayeti hangi güzel huya çağırır?",
+   "sec": [
+    "Dürüstlüğe",
+    "Temizliğe",
+    "Cömertliğe",
+    "Çalışkanlığa"
+   ],
+   "a": "Doğru insanlarla birlikte olmak, doğru sözlü ve dürüst yaşamaya çağırır."
+  },
+  {
+   "s": "Ayetlerin Türkçe anlamına ne denir?",
+   "sec": [
+    "Meal",
+    "Kıssa",
+    "Cüz",
+    "Sure"
+   ],
+   "a": "Ayetlerin başka bir dildeki anlamına meal denir."
+  },
+  {
+   "s": "Ahirete inanmak hangi ana konudadır?",
+   "sec": [
+    "İnanç",
+    "Ahlak",
+    "İbadet",
+    "Kıssa"
+   ],
+   "a": "Ahiret, ölümden sonraki sonsuz hayattır. Ona iman inanç esaslarındandır."
+  },
+  {
+   "s": "“Kibirlenip insanlardan yüz çevirme.” (Lokmân suresi, anlamca) öğüdüne hangisi **uymaz**?",
+   "sec": [
+    "Yeni gelen öğrenciye tepeden bakmak",
+    "Oyunu kaybedince rakibini kutlamak",
+    "Hatasını söyleyen arkadaşını dinlemek",
+    "Küçük kardeşinin sorusunu yanıtlamak"
+   ],
+   "a": "Tepeden bakmak kibirdir. Ayet kibirden sakındırır."
+  },
+  {
+   "s": "Şemadaki soru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "Sosyal hayat",
+    "Namaz vakitleri",
+    "Kutsal kitaplar",
+    "Peygamberler"
+   ],
+   "a": "Şemada beş ana konu sıralanıyor. Eksik olan sosyal hayattır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İnanç",
+     "İbadet",
+     "Ahlak",
+     "?",
+     "Kıssa"
+    ]
+   }
+  },
+  {
+   "s": "“İyilikte yardımlaşın.” (Mâide suresi, anlamca) ayetini en iyi gösteren davranış hangisidir?",
+   "sec": [
+    "Mahallece yaşlı komşunun odununu taşımak",
+    "Ödevini herkesten önce bitirip övünmek",
+    "Oyuncağını kimse görmesin diye saklamak",
+    "Arkadaşının yaptığı şakaya ortak olmak"
+   ],
+   "a": "Yardımlaşmak, bir iyiliği birlikte yapmaktır. Komşuya yardım etmek buna örnektir."
+  },
+  {
+   "s": "Kıssaların Kur'an'da yer almasının amacı nedir?",
+   "sec": [
+    "İnsanların ders çıkarmasını sağlamak",
+    "Okuyanların hızlı okumasını sağlamak",
+    "Eski şehirlerin haritasını çizmek",
+    "Olayların gününü saatini bildirmek"
+   ],
+   "a": "Yûsuf suresinde kıssalarda akıl sahipleri için ibret olduğu bildirilir."
+  },
+  {
+   "s": "Azra ve Umut oyunda tartışıyor. Kavgayı gören Baran ikisini dinleyip barıştırıyor. “Kardeşlerinizin arasını düzeltin.” (Hucurât suresi, anlamca) ayetine göre Baran'ın yaptığı hangisidir?",
+   "sec": [
+    "Toplumda barışı korumak",
+    "Bir ibadeti öğretmek",
+    "Bir kıssayı anlatmak",
+    "Bir sırrı açıklamak"
+   ],
+   "a": "Ayet, araları bozulanları barıştırmayı ister. Baran barışı korumuştur.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen bir ipucu veriyor: “Bu konudaki ayetler bana emir gibi değil, yaşanmış bir olay gibi gelir. Sonunda kendime ‘Ben ne öğrendim?’ derim.” Hangi konu anlatılıyor?",
+   "sec": [
+    "Kıssa",
+    "İbadet",
+    "İnanç",
+    "Sosyal hayat"
+   ],
+   "a": "Yaşanmış olay anlatıp ders çıkarmayı isteyen konu kıssadır.",
+   "zor": true
+  },
+  {
+   "s": "Daire grafiği bir afişteki 12 ayet anlamını gösteriyor. Hangisi **söylenemez**?",
+   "sec": [
+    "İbadet ayetleri afişin yarısını oluşturur",
+    "Ahlak ayetleri öteki konulardan fazladır",
+    "İnanç ayetleri kıssalardan daha çoktur",
+    "Kıssa ve inanç toplamı ibadetten fazladır"
+   ],
+   "a": "İbadet 3 ayettir, 12'nin yarısı ise 6'dır. Ötekiler doğrudur: 5 en büyük, 3 > 1 ve 1 + 3 = 4 > 3.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Afişteki ayetler",
+    "veri": [
+     [
+      "Ahlak",
+      5
+     ],
+     [
+      "İbadet",
+      3
+     ],
+     [
+      "İnanç",
+      3
+     ],
+     [
+      "Kıssa",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Ankebût suresine göre namaz insanı kötü işlerden alıkoyar.” Bu cümleden hangi sonuç çıkar?",
+   "sec": [
+    "İbadetin davranışlara da etkisi vardır",
+    "İbadet edenin ahlaka ihtiyacı yoktur",
+    "Kur'an'da konular birbirine karşıdır",
+    "Ahlak konusu yalnız kıssalarda geçer"
+   ],
+   "a": "Namaz ibadettir, kötülükten uzak durmak ahlaktır. Demek ki konular birbirine bağlıdır.",
+   "zor": true
+  },
+  {
+   "s": "Borçların yazılmasını isteyen ayet (Bakara suresi) neyi önlemeye yardım eder?",
+   "sec": [
+    "Unutmayı ve anlaşmazlığı",
+    "Yemekte israfı",
+    "Namaza geç kalmayı",
+    "Yolda kaybolmayı"
+   ],
+   "a": "Yazılan borç unutulmaz, iki taraf da neyin verildiğini bilir."
+  },
+  {
+   "s": "Hangisi inanç konusuna **girmez**?",
+   "sec": [
+    "Borcunu zamanında ödemek",
+    "Meleklerin varlığı",
+    "Peygamberlerin elçiliği",
+    "Ahiret hayatı"
+   ],
+   "a": "Borç ödemek insanlar arası ilişkiyle ilgilidir, sosyal hayat konusudur."
+  },
+  {
+   "s": "“İnsanlara güzel söz söyleyin.” (Bakara suresi, anlamca) öğüdüne uygun cümle hangisidir?",
+   "sec": [
+    "“Yanlış olmuş ama birlikte düzeltebiliriz.”",
+    "“Sen zaten hiçbir zaman beceremezsin.”",
+    "“Bu soruyu bir tek sen bilemedin.”",
+    "“Seninle aynı grupta olmak istemem.”"
+   ],
+   "a": "Güzel söz, hatayı söylerken bile kırmadan konuşmaktır."
+  },
+  {
+   "s": "Resimdeki araç, Kur'an'ın hangi öğüdünü hatırlatır?",
+   "sec": [
+    "Ölçüyü tam tutmayı",
+    "Orucu vaktinde açmayı",
+    "Anne babaya iyi davranmayı",
+    "Geçmişten ibret almayı"
+   ],
+   "a": "Terazi ölçüp tartmada kullanılır. Kur'an ölçünün tam tutulmasını ister.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚖️ 🍎🍎"
+   }
+  },
+  {
+   "s": "Bir ayet hem ibadetten hem onun insana kazandırdığı güzel huydan söz ediyorsa ne söylenebilir?",
+   "sec": [
+    "Konular birbiriyle bağlantılıdır",
+    "Ayet iki ayrı surede geçiyordur",
+    "Ayet yalnız kıssa konusuna girer",
+    "Konulardan biri yanlış yazılmıştır"
+   ],
+   "a": "Kur'an'ın konuları birbirini tamamlar, bir ayet iki konuya da değinebilir."
+  },
+  {
+   "s": "Yûsuf suresinde Hz. Yûsuf'un kendisine kötülük eden kardeşlerini bağışladığı anlatılır. Bu kıssa en çok hangi ahlaki değeri öğretir?",
+   "sec": [
+    "Affetmeyi",
+    "Tutumlu olmayı",
+    "Temiz kalmayı",
+    "Erken kalkmayı"
+   ],
+   "a": "Güçlü olduğu hâlde bağışlamak affetmenin güzel bir örneğidir."
+  },
+  {
+   "s": "“İşlerini aralarında danışarak yürütürler.” (Şûrâ suresi, anlamca) ayetini sınıfında uygulamak isteyen başkan ne yapar?",
+   "sec": [
+    "Gezi yeri için herkesin görüşünü alır",
+    "Gezi yerini kendisi seçip listeyi asar",
+    "Kararı bir tek en yakın arkadaşına sorar",
+    "Farklı düşünenleri toplantıya çağırmaz"
+   ],
+   "a": "Danışmak, işle ilgili kişilerin görüşünü dinleyip ortak karara varmaktır."
+  },
+  {
+   "s": "Venn şemasında ortadaki boşluğa hangisi yazılabilir?",
+   "sec": [
+    "Kur'an'ın konusudur",
+    "Yalnız geçmişi anlatır",
+    "Yalnız ramazanda olur",
+    "Alışveriş kuralıdır"
+   ],
+   "a": "İbadet ve ahlakın ortak yönü ikisinin de Kur'an'ın ana konularından olmasıdır.",
+   "r": {
+    "tur": "venn",
+    "a": "İbadet",
+    "b": "Ahlak",
+    "ayriA": [
+     "oruç"
+    ],
+    "ayriB": [
+     "güzel söz"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Zeynep dört notu dört konuya ayırdı:\n1. Peygamberlere inanmak → inanç\n2. Ortak işte danışmak → sosyal hayat\n3. Hacca gitmek → kıssa\n4. Kibirlenmemek → ahlak\nHangi notun konusu düzeltilmelidir?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Hac bir ibadettir. Geçmişte yaşanmış bir olay değildir.",
+   "zor": true
+  },
+  {
+   "s": "Okul kantininde Umut'a 10 lira fazla para üstü verildi. Görevli fark etmedi. “Emanetleri sahiplerine verin.” (Nisâ suresi, anlamca) ayetini bilen Umut için en uygun karar hangisidir?",
+   "sec": [
+    "Fazla parayı hemen geri vermek",
+    "Parayla arkadaşlarına simit almak",
+    "Görevli sorarsa parayı geri vermek",
+    "Parayı bir sonraki alışverişe saklamak"
+   ],
+   "a": "Fazla para Umut'un değildir. Sorulmasını beklemeden sahibine verilmelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧾 💰"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir kitapta şöyle yazıyor: “Kur'an, insanın yalnız Allah ile ilişkisini düzenler.” Hangi bilgi bu cümlenin eksik olduğunu gösterir?",
+   "sec": [
+    "Adalet ve ölçüyle ilgili ayetlerin bulunması",
+    "Namazla ilgili ayetlerin bulunması",
+    "Dua içeren ayetlerin bulunması",
+    "Orucu anlatan ayetlerin bulunması"
+   ],
+   "a": "Adalet ve ölçü, insanların birbiriyle ilişkisini düzenler. Cümle bunu atlamıştır.",
+   "zor": true
+  },
+  {
+   "s": "Hangi ikili aynı ana konudadır?",
+   "sec": [
+    "Zekât ve oruç",
+    "Hac ve borcu yazmak",
+    "Meleklere iman ve namaz",
+    "Ölçüyü tam tutmak ve ahirete iman"
+   ],
+   "a": "Zekât da oruç da ibadettir. Öteki ikililerde iki farklı konu vardır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi ahlak konusundaki ayetlerin sakındırdığı bir davranıştır?",
+   "sec": [
+    "Alay etmek",
+    "Danışmak",
+    "Yardımlaşmak",
+    "Bağışlamak"
+   ],
+   "a": "Hucurât suresinde insanların birbiriyle alay etmemesi istenir."
+  },
+  {
+   "s": "Kur'an'ın beş ana konusundan hangisi “Neye inanıyorum?” sorusunu yanıtlar?",
+   "sec": [
+    "İnanç",
+    "İbadet",
+    "Ahlak",
+    "Kıssa"
+   ],
+   "a": "İnanç ayetleri Allah'a, meleklere, kitaplara, peygamberlere ve ahirete imanı anlatır."
+  },
+  {
+   "s": "Ayetlerin geniş açıklamasına ne denir?",
+   "sec": [
+    "Tefsir",
+    "Cüz",
+    "Kıssa",
+    "Sure"
+   ],
+   "a": "Ayetlerin ayrıntılı açıklanmasına tefsir denir. Meal ise kısa anlamıdır."
+  },
+  {
+   "s": "Akış şemasında ayet sınıflandırılıyor. Boş adıma hangisi uygundur?",
+   "sec": [
+    "Ayetin ne istediğini düşün",
+    "Ayetin harflerini tek tek say",
+    "Ayeti en kısa olanla değiştir",
+    "Ayetin konusunu kurayla seç"
+   ],
+   "a": "Konuyu bulmak için ayetin bizden ne istediğine bakılır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Meali oku",
+     "Anahtar sözü bul",
+     "?",
+     "Konusunu yaz"
+    ]
+   }
+  },
+  {
+   "s": "“Size bir selam verildiğinde daha güzeliyle ya da aynıyla karşılık verin.” (Nisâ suresi, anlamca) Bu ayet neyi güçlendirir?",
+   "sec": [
+    "İnsanlar arasındaki iyi ilişkileri",
+    "Geçmiş olaylar hakkındaki bilgileri",
+    "Hac görevini yerine getirmeyi",
+    "Meleklere olan inancı"
+   ],
+   "a": "Selamlaşmak insanların birbirine iyi niyet göstermesidir."
+  },
+  {
+   "s": "Mert, “Kıssayı okudum, olay bitti, kitabı kapattım.” diyor. Kıssanın amacına ulaşması için ne yapmalıdır?",
+   "sec": [
+    "Kendisi için çıkan dersi düşünmeli",
+    "Aynı olayı tarih sırasıyla ezberlemeli",
+    "Olayda geçen yerleri resim yapmalı",
+    "Kıssayı en hızlı kim okur diye yarışmalı"
+   ],
+   "a": "Kıssalar ibret almak içindir. Kendimize ders çıkarmak gerekir."
+  },
+  {
+   "s": "“Akrabaya, yetime, yoksula ve komşuya iyilik edin.” (Nisâ suresi, anlamca) ayeti için hangisi doğrudur?",
+   "sec": [
+    "Yakından uzağa çevremizi düşünmemizi ister",
+    "İyiliği yalnız aile içinde tutmamızı ister",
+    "Önce iyilik gördüklerimize karşılık vermemizi ister",
+    "İyiliği yalnız ramazan ayında yapmamızı ister"
+   ],
+   "a": "Ayet akrabadan komşuya, yetimden yoksula geniş bir çevreye iyiliği öğütler."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Hz. Nûh'un kavmi – ibadet",
+    "Allah'ın birliği – inanç",
+    "Ölçü ve tartı – sosyal hayat",
+    "Anne babaya saygı – ahlak"
+   ],
+   "a": "Hz. Nûh ve kavmi kıssa konusudur."
+  },
+  {
+   "s": "Bir öğrenci duvar gazetesine şu başlıkları yazdı: “Adil Terazi”, “Komşuma Yardım”, “Birlikte Karar”. Gazetenin ortak konusu hangisidir?",
+   "sec": [
+    "Sosyal hayat",
+    "İbadet",
+    "İnanç",
+    "Kıssa"
+   ],
+   "a": "Adalet, yardımlaşma ve danışma insanların birlikte yaşamasıyla ilgilidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir arkadaş grubunda Arda'nın olmadığı bir anda kusurları konuşuluyor. “Birbirinizin kusurunu araştırmayın, arkasından çekiştirmeyin.” (Hucurât suresi, anlamca) ayetini hatırlayan Elif için en doğru davranış hangisidir?",
+   "sec": [
+    "Konuyu nazikçe değiştirmeyi önermek",
+    "Dinleyip söylenenleri Arda'ya taşımak",
+    "Arda'nın bildiği başka kusurunu eklemek",
+    "Sonuna kadar dinleyip sessizce gülmek"
+   ],
+   "a": "Arkadan çekiştirmeye katılmamak ve onu durdurmaya çalışmak ayetin öğüdüne uyar.",
+   "zor": true
+  },
+  {
+   "s": "Tablodaki kartlardan iki tanesi yer değiştirirse sınıflama doğru olur. Hangileri?\nİnanç: ahirete iman\nİbadet: güzel söz söylemek\nAhlak: ramazan orucu\nKıssa: Hz. Mûsâ'nın yaşadıkları",
+   "sec": [
+    "Güzel söz ile ramazan orucu",
+    "Ahirete iman ile güzel söz",
+    "Ramazan orucu ile Hz. Mûsâ",
+    "Hz. Mûsâ ile ahirete iman"
+   ],
+   "a": "Oruç ibadet, güzel söz ahlaktır. İkisi yer değiştirince tablo doğru olur.",
+   "zor": true
+  },
+  {
+   "s": "Derya, “Allah'ın her şeyi gördüğüne inanıyorum, bu yüzden kimse bakmasa da kopya çekmem.” diyor. Bu sözde hangi iki konu arasında bağ kurulmuştur?",
+   "sec": [
+    "İnanç ve ahlak",
+    "Kıssa ve ibadet",
+    "İbadet ve inanç",
+    "Sosyal hayat ve kıssa"
+   ],
+   "a": "Allah'ın görmesi inançla, dürüst davranmak ahlakla ilgilidir.",
+   "zor": true
+  }
+ ]
+}

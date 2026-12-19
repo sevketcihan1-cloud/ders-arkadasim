@@ -1,0 +1,106 @@
+{
+"id":"5mat-16","ad":"Çokgenler","simge":"🔷","ozet":"Ardışık kesişen doğrulardan çokgen oluştur, elemanlarını tanı, düzgün çokgenleri ve üçgen çeşitlerini ayırt et.",
+"anlatim":[
+{"t":"p","m":"Kâğıda bir doğru çiz. İkinci doğru birinciyi, üçüncü doğru ikinciyi kessin. Son doğru da ilk doğruyu kessin. Ortada her yanı kapalı bir bölge kalır. Doğru parçalarından oluşan böyle kapalı şekillere **çokgen** denir. Kapanmak için **en az üç** doğru gerekir."},
+{"t":"p","m":"Çokgeni oluşturan doğru parçaları **kenar**, kenarların birleştiği noktalar **köşe**, köşede içeride kalan açı **iç açıdır**. Bir çokgende kenar, köşe ve iç açı sayısı birbirine eşittir. Çokgen, kenar sayısına göre adlandırılır: üçgen, dörtgen, beşgen, altıgen, sekizgen..."},
+{"t":"resim","r":{"tur":"sekil","ad":"besgen"},"alt":"Beş kenarı ve beş köşesi olan bir beşgen"},
+{"t":"p","m":"Bir kenarı köşeden dışarıya uzatırsan, uzantı ile öteki kenar arasında **dış açı** oluşur. İç açı ile dış açı bütünlerdir, toplamları 180°dir. İç açı 120° ise dış açı 180° − 120° = 60° olur."},
+{"t":"p","m":"Yan yana olmayan, yani **ardışık olmayan** iki köşeyi birleştiren doğru parçasına **köşegen** denir. Çokgen köşeleri sırayla okunarak adlandırılır. ABCD dörtgeninde [AB] kenardır, [AC] ise köşegendir. Üçgende bütün köşeler ardışıktır; bu yüzden köşegen yoktur."},
+{"t":"p","m":"**Bütün** kenarları eşit **ve bütün** iç açıları eşit olan çokgenlere **düzgün çokgen** denir. Eşkenar üçgen ve kare düzgündür. Kenarları 4 cm ve 7 cm olan dikdörtgenin açıları eşittir ama kenarları eşit değildir; düzgün sayılmaz."},
+{"t":"resim","r":{"tur":"sekil","ad":"altigen"},"alt":"Kenarları ve iç açıları eşit olan düzgün altıgen"},
+{"t":"tablo","bas":["Kenarlarına göre üçgen","Özelliği"],"sat":[["Çeşitkenar","Üç kenarının uzunluğu da farklı"],["İkizkenar","İki kenarı eşit; eşit kenarların karşısındaki açılar da eşit"],["Eşkenar","Üç kenarı eşit; her iç açısı 60°"]]},
+{"t":"tablo","bas":["Açılarına göre üçgen","Özelliği"],"sat":[["Dar açılı","Üç iç açısı da 90°den küçük"],["Dik açılı","Bir iç açısı 90°"],["Geniş açılı","Bir iç açısı 90°den büyük"]]},
+{"t":"p","m":"**Üçgenin iç açılarının toplamı 180°dir.** Kâğıttan bir üçgen kes, üç köşesini kopar ve uçlarını yan yana getir: Dümdüz bir çizgi, yani doğru açı oluşur. Bu yüzden bir üçgende iki dik ya da iki geniş açı olamaz."},
+{"t":"ornek","m":"İki iç açısı 50° ve 70° olan üçgende üçüncü açı 180° − 50° − 70° = 60°dir. Üç açı da 90°den küçük, üçgen dar açılıdır."},
+{"t":"ornek","m":"İkizkenar bir üçgende eşit kenarların arasındaki açı, yani **tepe açısı** 80° olsun. Kalan 180° − 80° = 100°, **tabandaki** iki eşit açıya bölünür: her biri 50°."},
+{"t":"p","m":"Bir üçgenin iki adı birden olabilir. Kenarlarına göre ikizkenar, açılarına göre dik açılı olabilir: açıları 90°, 45°, 45°. Eşkenar üçgen ise her zaman dar açılıdır, çünkü bütün açıları 60°dir."},
+{"t":"ipucu","m":"Bir şeklin çokgen olup olmadığını üç soruyla anla: Kapalı mı? Kenarlarının hepsi düz mü? Kenarlar yalnız uçlarında mı birleşiyor? Daire bu yüzden çokgen değildir."}
+],
+"yollar":[
+{"tur":"model","ad":"Çubuklarla kur, makasla sına","bloklar":[
+{"t":"p","m":"Aynı boyda çubuklar ve uçlarını birleştirmek için hamur al. 3 çubukla eşkenar üçgen, 6 çubukla altıgen kur. Kenar, köşe ve iç açıları parmağınla say: Sayılar hep aynı çıkar."},
+{"t":"resim","r":{"tur":"sekil","ad":"ucgen"},"alt":"Üç eş çubuktan yapılmış eşkenar üçgen"},
+{"t":"p","m":"4 çubukla kare kur ve bir köşesinden hafifçe it. Kenarlar eşit kalır ama açılar değişir; şekil yana yatar. Artık kare değil! Demek ki düzgün olmak için kenarların eşit olması **yetmez**, açıların da eşit olması gerekir."},
+{"t":"p","m":"Aynı itme işini üçgende dene. Üçgen bozulmaz. Köprülerde ve çatılarda üçgenlerin çok kullanılmasının bir nedeni budur."}
+],"soru":{"s":"Dört eş çubuktan yapılan kare yana yatırıldı. Hangisi değişti?","sec":["İç açıların ölçüsü","Kenarların uzunluğu","Köşe sayısı"],"a":"Çubuklar aynı kaldı, köşe sayısı hâlâ 4. Yalnız açılar değişti; şekil artık düzgün değil."}},
+{"tur":"gunluk","ad":"Baran'ın uçurtma atölyesi","bloklar":[
+{"t":"p","m":"Baran düzgün altıgen bir uçurtma yapacak. Her kenar için 30 cm çıta gerekiyor. Altı kenar var: 6 × 30 = 180 cm çıta alıyor."},
+{"t":"p","m":"Çerçeve yalpalayınca ablası karşılıklı köşeler arasına ip geriyor. Baran soruyor: “Bunlar yeni kenar mı?” Hayır; ardışık olmayan köşeleri birleştirdikleri için **köşegen**. Altıgen hâlâ altı kenarlı."},
+{"t":"p","m":"Süs olarak üçgen bir bayrak kesiyor. İki kenarı 20'şer cm, üçüncüsü daha kısa: ikizkenar. Tepe açısını 36° ölçüyor. Öteki iki açıyı ölçmeden buluyor: 180 − 36 = 144, yarısı 72. İki açı da 72°."},
+{"t":"p","m":"Üç açı da 90°den küçük. Demek ki bayrak hem ikizkenar hem dar açılı bir üçgen."}
+],"soru":{"s":"Baran bu kez kenarı 30 cm olan düzgün beşgen yapacak. Kaç cm çıta gerekir?","sec":["150 cm","180 cm","120 cm"],"a":"Düzgün beşgenin 5 eşit kenarı vardır: 5 × 30 = 150 cm."}},
+{"tur":"ulke","ad":"Japonya'dan: çemberden düzgün çokgen","bloklar":[
+{"t":"p","m":"Japonya'da 5. sınıfta düzgün çokgen **çember yardımıyla** kurulur: Merkez eş parçalara ayrılır, çember üzerindeki noktalar birleştirilir, oluşan üçgenler incelenir."},
+{"t":"resim","r":{"tur":"cember","goster":"yaricap","m":"4 cm"},"alt":"Yarıçapı 4 cm olan çember"},
+{"t":"p","m":"Altıgen için dene: Merkezin çevresi 360°. 360 ÷ 6 = 60. Merkezde açıölçerle 60'ar derece arayla yarıçaplar çiz. Uçlarını sırayla birleştir. Düzgün altıgen hazır!"},
+{"t":"p","m":"Şimdi içerideki 6 üçgenden birine bak. İki kenarı yarıçaptır, yani eşittir. Aralarındaki açı 60°. Kalan 120° iki eşit açıya bölünür: 60° ve 60°. Üç açısı da 60° olduğuna göre üçgen eşkenardır; altıgenin kenarı da yarıçap kadar, 4 cm'dir."}
+],"soru":{"s":"Çemberin merkezini eş parçalara ayırıp düzgün sekizgen çizeceksin. Yarıçapların arası kaç derece olmalı?","sec":["45°","60°","80°"],"a":"Tam tur 8 eş parçaya ayrılır: 360 ÷ 8 = 45°."}}
+],
+"derin":[
+"**Neden iki doğru yetmez?** Farklı iki doğru en çok bir noktada kesişir; aralarında kalan bölge bir yandan hep açık kalır. Üçüncü doğru bu açıklığı kapatır. Bu yüzden en az kenarlı çokgen üçgendir. “İkigen” diye bir çokgen çizmeyi dene, kenarları düz tuttuğun sürece başaramazsın.",
+"**Üçgenin açıları neden birbirini etkiler?** Toplam 180°ye sabitlenmiştir. Bir açı büyürse ötekilerden en az biri küçülmek zorundadır. Bir açı 90° olunca öteki ikisine toplam 90° kalır; yani ikisi de dardır. İki açı 90° olsaydı üçüncüye 0° kalırdı ve şekil kapanmazdı.",
+"**Eşit kenar, eşit açı.** Kâğıttan ikizkenar bir üçgen kes ve eşit kenarlar üst üste gelecek biçimde ikiye katla. Tabandaki iki açı tam üst üste oturur. Kat izi bir simetri çizgisidir. Eşkenar üçgeni üç ayrı yerden katlayabilirsin; bu yüzden üç açısı da eşittir ve 180 ÷ 3 = 60° olur.",
+"**Bu sözcükler nereden geliyor?** Üçgen, dörtgen, beşgen, açı gibi sözcükleri bugün kolayca anlıyoruz. Atatürk, 1930'lu yıllarda yazdığı “Geometri” adlı kitapta geometri terimlerinin Türkçe karşılıklarını topladı. “Beşgen” sözcüğünü ilk kez duyan biri bile beş sayısını tanıdığı için anlamını tahmin edebilir."
+],
+"ornekler":[
+{"soru":"Bir iç açısı 90°, biri 37° olan üçgenin üçüncü iç açısını bul ve üçgeni adlandır.","adimlar":["Bilinenleri topla: 90 + 37 = 127","180 − 127 = 53","Bir açısı 90° olduğu için dik açılıdır."],"sonuc":"Üçüncü açı 53°, üçgen dik açılıdır."},
+{"soru":"KLMN dörtgeninde [KL], [KM] ve [LN] doğru parçalarından hangileri köşegendir?","adimlar":["Köşelerin sırası: K, L, M, N.","K ile L yan yana: [KL] kenardır.","K ile M yan yana değil, L ile N de yan yana değil."],"sonuc":"[KM] ve [LN] köşegendir."},
+{"soru":"İkizkenar bir üçgenin tabanındaki eşit açılardan biri 35°. Tepe açısı kaç derecedir, üçgen açılarına göre hangi çeşittir?","adimlar":["Öteki taban açısı da 35°dir.","35 + 35 = 70","180 − 70 = 110","110°, 90°den büyüktür."],"sonuc":"Tepe açısı 110°, üçgen geniş açılıdır."},
+{"soru":"Nehir 60 cm telle önce bir düzgün beşgen yapıyor. Teli açıp hepsiyle bu kez eşkenar üçgen yapıyor. Üçgenin kenarı beşgeninkinden kaç cm uzundur?","adimlar":["Beşgenin kenarı: 60 ÷ 5 = 12 cm","Üçgenin kenarı: 60 ÷ 3 = 20 cm","Fark: 20 − 12 = 8"],"sonuc":"8 cm uzundur."}
+],
+"hatalar":[
+{"yanlis":"“Kenarları eşit olan her çokgen düzgündür.”","dogru":"Yana yatmış bir karenin kenarları eşittir ama açıları eşit değildir. Düzgün olmak için hem kenarlar hem iç açılar eşit olmalıdır."},
+{"yanlis":"“Büyük üçgenin açıları toplamı daha büyüktür.”","dogru":"Üçgen küçük de olsa büyük de olsa iç açıların toplamı 180°dir. Kenarların uzaması bu toplamı değiştirmez."},
+{"yanlis":"“İkizkenar üçgen her zaman dar açılıdır.”","dogru":"Açıları 45°, 45°, 90° ya da 30°, 30°, 120° olabilir. Hep dar açılı olan eşkenar üçgendir."},
+{"yanlis":"“Daire de kapalı bir şekildir, öyleyse çokgendir.”","dogru":"Çokgenin kenarları doğru parçasıdır. Dairenin düz kenarı ve köşesi yoktur."}
+],
+"sorular":[
+{"s":"Kenar sayısı en az olan çokgen hangisidir?","sec":["Üçgen","Dörtgen","Beşgen","Altıgen"],"a":"Kapalı bir şekil için en az üç doğru parçası gerekir; bu da üçgendir."},
+{"s":"Şekildeki çokgenin kaç köşesi vardır?","r":{"tur":"sekil","ad":"besgen"},"sec":["5","4","6","10"],"a":"Şekil beşgendir; 5 kenarı ve 5 köşesi vardır.","h":"5"},
+{"s":"Hangisi çokgen **değildir**?","sec":["Daire","Kare","Üçgen","Altıgen"],"a":"Dairenin sınırı doğru parçalarından oluşmaz, köşesi de yoktur."},
+{"s":"Üç kenarının uzunluğu da eşit olan üçgene ne ad verilir?","sec":["Eşkenar üçgen","Çeşitkenar üçgen","Dik açılı üçgen","Geniş açılı üçgen"],"a":"Bütün kenarları eşit olan üçgen eşkenardır. Her iç açısı 60° olduğu için dik ya da geniş açılı olamaz."},
+{"s":"Bir üçgenin iki iç açısı 50° ve 60°dir. Üçüncü iç açısı kaç derecedir?","sec":["70","80","110","60"],"a":"180 − 50 − 60 = 70.","h":"180-50-60"},
+{"s":"Kenar uzunlukları 5 cm, 7 cm ve 9 cm olan üçgen kenarlarına göre hangi çeşittir?","sec":["Çeşitkenar","İkizkenar","Eşkenar","Düzgün"],"a":"Üç kenarın uzunluğu da farklıdır; çeşitkenar üçgendir."},
+{"s":"Köşegen, bir çokgende neyi birleştirir?","sec":["Ardışık olmayan iki köşeyi","Ardışık olan iki köşeyi","İki kenarın orta noktasını","Bir köşeyle bir kenarın ortasını"],"a":"Yan yana olan köşeleri kenar birleştirir. Yan yana olmayanları birleştiren doğru parçası köşegendir."},
+{"s":"Düzgün çokgenin özelliği nedir?","sec":["Kenarları da iç açıları da eşittir","Kenarları eşit, iç açıları farklıdır","İç açıları eşit, kenarları farklıdır","Kenar sayısı her zaman çifttir"],"a":"Düzgün çokgende hem bütün kenarlar hem bütün iç açılar eşit olmalıdır."},
+{"s":"İkizkenar bir üçgende eşit kenarların arasındaki açı 40°dir. Öteki iç açılardan biri kaç derecedir?","sec":["70","40","140","60"],"a":"180 − 40 = 140. Kalan iki açı eşittir: 140 ÷ 2 = 70.","h":"(180-40)/2","zor":true},
+{"s":"48 cm telin hepsiyle bir düzgün altıgen yapılıyor. Sonra tel açılıp hepsiyle bir kare yapılıyor. Karenin kenarı altıgenin kenarından kaç cm uzundur?","r":{"tur":"sekil","ad":"altigen"},"sec":["4","8","12","2"],"a":"Altıgen: 48 ÷ 6 = 8 cm. Kare: 48 ÷ 4 = 12 cm. Fark 12 − 8 = 4 cm.","h":"48/4-48/6","zor":true},
+{"s":"Hangi özellikte bir üçgen çizilemez?","sec":["İki iç açısı dik olan","İkizkenar ve dik açılı olan","Çeşitkenar ve geniş açılı olan","Eşkenar ve dar açılı olan"],"a":"İki dik açı 180° eder; üçüncü açıya 0° kalır ve üçgen oluşmaz. Ötekiler çizilebilir.","zor":true},
+{"s":"Kerem dört üçgenin iç açılarını ölçmüş:\nI. 90°, 45°, 45°\nII. 60°, 60°, 60°\nIII. 100°, 50°, 40°\nIV. 30°, 60°, 90°\nHangi ölçümde kesinlikle hata vardır?","sec":["III","I","II","IV"],"a":"III'te toplam 100 + 50 + 40 = 190° olur. Üçgenin iç açıları toplamı 180° olmalıdır.","zor":true},
+{"s":"Şekildeki çokgenin adı nedir?","r":{"tur":"sekil","ad":"altigen"},"sec":["Altıgen","Beşgen","Sekizgen","Dörtgen"],"a":"Şeklin 6 kenarı ve 6 köşesi vardır."},
+{"s":"İç açıları 90°, 35° ve 55° olan üçgen açılarına göre hangi çeşittir?","sec":["Dik açılı","Dar açılı","Geniş açılı","Eş açılı"],"a":"Bir açısı 90° olduğu için dik açılıdır."},
+{"s":"Son doğru ilk doğruyu kesecek biçimde, ardışık kesişen en az kaç doğruyla kapalı bir şekil oluşur?","sec":["3","2","4","1"],"a":"İki doğru bölgeyi kapatamaz. Üçüncü doğru kapatır ve üçgen oluşur.","h":"3"},
+{"s":"Aşağıda kenar uzunlukları verilen üçgenlerden hangisi ikizkenardır?","sec":["6 cm, 6 cm, 10 cm","6 cm, 8 cm, 10 cm","5 cm, 6 cm, 7 cm","4 cm, 5 cm, 8 cm"],"a":"İkizkenar üçgende iki kenar eşittir: 6 cm ve 6 cm."},
+{"s":"Bir çokgenin bir köşesindeki iç açı 110°dir. Aynı köşedeki dış açı kaç derecedir?","sec":["70","110","20","90"],"a":"İç açı ile dış açı bütünlerdir: 180 − 110 = 70.","h":"180-110"},
+{"s":"Şekildeki üçgenin bütün kenarları eşittir. Bir iç açısı kaç derecedir?","r":{"tur":"sekil","ad":"ucgen"},"sec":["60","90","45","180"],"a":"Üç açı da eşittir: 180 ÷ 3 = 60.","h":"180/3"},
+{"s":"Köşeleri sırayla A, B, C ve D olan dörtgende hangisi köşegendir?","sec":["[AC]","[AB]","[BC]","[CD]"],"a":"A ile C ardışık değildir. Ötekiler yan yana köşeleri birleştirir, yani kenardır."},
+{"s":"Düzgün beşgen biçimindeki bir rozetin kenarına şerit yapıştırılacak. Bir kenarı 7 cm ise bütün kenarlar için kaç cm şerit gerekir?","r":{"tur":"sekil","ad":"besgen"},"sec":["35","28","42","12"],"a":"5 eşit kenar vardır: 5 × 7 = 35 cm.","h":"5*7"},
+{"s":"Bir üçgenin iki iç açısı 35° ve 35°dir. Bu üçgen hangisidir?","sec":["Geniş açılı ikizkenar","Dar açılı ikizkenar","Dik açılı ikizkenar","Geniş açılı çeşitkenar"],"a":"Üçüncü açı 180 − 70 = 110°, yani geniş açıdır. İki açı eşit olduğundan iki kenar da eşittir.","zor":true},
+{"s":"Azra çubuklarla birbirinden ayrı 4 üçgen, 3 dörtgen ve 2 altıgen yapıyor. Her kenar için bir çubuk kullanıyor.\nToplam kaç çubuk kullanır?","sec":["36","9","24","39"],"a":"4 × 3 = 12, 3 × 4 = 12, 2 × 6 = 12. Toplam 36 çubuk.","h":"4*3+3*4+2*6","zor":true},
+{"s":"Bir üçgenin birinci iç açısı 30°, ikinci iç açısı birincinin 2 katıdır. Üçüncü iç açı kaç derecedir?","sec":["90","60","120","80"],"a":"İkinci açı 60°dir. 180 − 30 − 60 = 90; üçgen dik açılıdır.","h":"180-30-2*30","zor":true},
+{"s":"Elif, “Kenarları eşit olan her dörtgen düzgün çokgendir,” diyor. Hangi örnek bu sözün yanlış olduğunu gösterir?","sec":["Kenarları 5 cm, açıları 70° ve 110° olan dörtgen","Kenarları 5 cm, açılarının her biri 90° olan dörtgen","Kenarları 5 cm ve 8 cm, açıları 90° olan dörtgen","Kenarları 5 cm, açılarının her biri 60° olan üçgen"],"a":"Kenarları eşit ama açıları farklı bir dörtgen gerekir. 70° ve 110°lik açıları olan dörtgen düzgün değildir.","zor":true},
+{"s":"Çokgende iki kenarın birleştiği noktaya ne denir?","sec":["Köşe","Köşegen","Merkez","Dış açı"],"a":"Kenarlar köşelerde birleşir."},
+{"s":"Üç iç açısı da 90°den küçük olan üçgen hangisidir?","sec":["Dar açılı üçgen","Dik açılı üçgen","Geniş açılı üçgen","Doğru açılı üçgen"],"a":"Üç açısı da dar olan üçgene dar açılı üçgen denir. Dik ya da geniş açılı üçgende ise bir açı 90° ya da daha büyüktür."},
+{"s":"Trafikteki “DUR” levhasının 8 kenarı vardır. Bu levha hangi çokgen biçimindedir?","sec":["Sekizgen","Altıgen","Beşgen","Dörtgen"],"a":"8 kenarlı çokgene sekizgen denir."},
+{"s":"9 kenarı olan bir çokgenin kaç iç açısı vardır?","sec":["9","8","10","18"],"a":"Çokgende kenar, köşe ve iç açı sayıları eşittir.","h":"9"},
+{"s":"Dik açılı bir üçgenin dar açılarından biri 28°dir. Öteki dar açı kaç derecedir?","sec":["62","52","152","72"],"a":"Dik açıdan sonra iki dar açıya 90° kalır: 90 − 28 = 62.","h":"180-90-28"},
+{"s":"Bir üçgenin üç iç açısı da 60°, bir kenarı 8 cm'dir. Üç kenarının uzunlukları toplamı kaç cm'dir?","sec":["24","16","32","64"],"a":"Açıları eşit olan üçgen eşkenardır: 3 × 8 = 24 cm.","h":"3*8"},
+{"s":"Şekildeki karenin yalnız bir köşegeni çizilirse kare hangi iki şekle ayrılır?","r":{"tur":"sekil","ad":"kare"},"sec":["İki üçgene","İki kareye","İki dikdörtgene","Bir üçgen ve bir kareye"],"a":"Köşegen, karşılıklı iki köşeyi birleştirir ve kareyi iki üçgene ayırır."},
+{"s":"İkizkenar bir üçgende birbirine eşit olan iki iç açıdan biri 65°dir. Üçüncü iç açı kaç derecedir?","sec":["50","65","115","60"],"a":"Eşit açılar 65 + 65 = 130° eder. 180 − 130 = 50.","h":"180-2*65"},
+{"s":"Baran altı doğru çiziyor. Her doğru bir öncekini kesiyor ama son doğru ilk doğruyu kesmiyor; şeklin bir yanı açık kalıyor.\nBu şekil için hangisi doğrudur?","sec":["Kapalı olmadığı için çokgen değildir","Altı doğru kullanıldığı için altıgendir","Beş köşe oluştuğu için beşgendir","Çizgileri düz olduğu için çokgendir"],"a":"Çokgen kapalı bir şekildir. Son doğru ilk doğruyu kesmezse şekil kapanmaz.","zor":true},
+{"s":"Bir üçgenin bir köşesindeki dış açı 130°, başka bir köşesindeki iç açı 75°dir. Üçüncü köşedeki iç açı kaç derecedir?","sec":["55","50","105","65"],"a":"130°lik dış açının iç açısı 180 − 130 = 50°. Üçüncü açı 180 − 50 − 75 = 55°.","h":"180-(180-130)-75","zor":true},
+{"s":"Şekildeki gibi eş eşkenar üçgen taşlar, birer köşeleri aynı noktada buluşacak biçimde boşluk bırakmadan diziliyor.\nBir noktanın çevresini kapatmak için kaç taş gerekir?","r":{"tur":"sekil","ad":"ucgen"},"sec":["6","3","4","8"],"a":"Noktanın çevresi 360°, her taşın köşesi 60°dir: 360 ÷ 60 = 6.","h":"360/60","zor":true},
+{"s":"I. Eşkenar üçgen her zaman dar açılıdır.\nII. Dik açılı bir üçgen ikizkenar olabilir.\nIII. Geniş açılı bir üçgen eşkenar olabilir.\nHangileri doğrudur?","sec":["I ve II","Yalnız II","I ve III","II ve III"],"a":"Eşkenar üçgenin bütün açıları 60°dir; geniş açılı olamaz. 90°, 45°, 45° açılı üçgen ise hem dik açılı hem ikizkenardır.","zor":true},
+{"s":"Hangisi düzgün çokgendir?","sec":["Kare","Kenarları 4 cm ve 6 cm olan dikdörtgen","Dik açılı üçgen","Çeşitkenar üçgen"],"a":"Karenin dört kenarı da dört iç açısı da eşittir. Ötekilerde kenarlar ya da açılar eşit değildir."},
+{"s":"Şemada soru işaretinin yerine hangisi yazılabilir?","r":{"tur":"venn","a":"Kare","b":"Eşkenar üçgen","ayriA":["4 köşe"],"ayriB":["3 köşe"],"ortak":["?"]},"sec":["Kenarları eşittir","Köşegeni vardır","İç açıları 60°dir","İç açıları 90°dir"],"a":"İki şeklin de kendi kenarları birbirine eşittir. Üçgenin köşegeni yoktur; iç açıları ise 90° ve 60° olarak farklıdır."},
+{"s":"İki iç açısı 20° ve 40° olan üçgen açılarına göre hangi çeşittir?","sec":["Geniş açılı","Dar açılı","Dik açılı","Eş açılı"],"a":"Üçüncü açı 180 − 20 − 40 = 120°dir; bu bir geniş açıdır."},
+{"s":"ABC üçgeninde A köşesinin karşısındaki kenar hangisidir?","sec":["[BC]","[AB]","[AC]","Karşısında kenar yoktur"],"a":"A köşesinden [AB] ve [AC] çıkar. A'ya değmeyen, karşıdaki kenar [BC]'dir."},
+{"s":"İkizkenar bir üçgenin üç kenarının toplamı 22 cm'dir. Eşit kenarlardan biri 8 cm ise üçüncü kenar kaç cm'dir?","sec":["6","14","8","7"],"a":"Eşit kenarlar 8 + 8 = 16 cm eder. 22 − 16 = 6 cm.","h":"22-2*8"},
+{"s":"Grafik, bir panodaki ayrı ayrı yapıştırılmış çokgenlerin sayısını gösteriyor. Toplam kenar sayısı en çok olan grup hangisidir?","r":{"tur":"grafik","baslik":"Panodaki şekiller","veri":[["Üçgen",6],["Kare",5],["Beşgen",3],["Altıgen",3]]},"sec":["Kareler","Üçgenler","Altıgenler","Beşgenler"],"a":"Üçgen 6 × 3 = 18, kare 5 × 4 = 20, beşgen 3 × 5 = 15, altıgen 3 × 6 = 18. En çok karelerdedir."},
+{"s":"Azra kâğıttan bir üçgenin üç köşesini koparıp uçlarını bir noktada, yan yana boşluksuz birleştiriyor. Hangi açı oluşur?","sec":["Doğru açı","Dik açı","Tam açı","Dar açı"],"a":"Üçgenin iç açıları toplamı 180°dir; bu bir doğru açıdır."},
+{"s":"Dikdörtgen bir kartonun yalnız bir köşesi, iki komşu kenarın ortalarından geçen düz bir kesikle atılıyor. Kalan parçanın kaç kenarı olur?","sec":["5","3","4","6"],"a":"Kesilen iki kenar kısalır ama yine kalır. Kesik yeri yeni bir kenar olur: 4 + 1 = 5.","h":"4+1"},
+{"s":"Bir üçgenin ikinci iç açısı birinciden 20°, üçüncü iç açısı birinciden 40° büyüktür. En büyük iç açı kaç derecedir?","sec":["80","40","60","100"],"a":"Fazlalıkları çıkar: 180 − 20 − 40 = 120. Birinci açı 120 ÷ 3 = 40°. En büyüğü 40 + 40 = 80°.","h":"(180-20-40)/3+40","zor":true},
+{"s":"Bir ikizkenar üçgenin iç açılarından biri 100°dir. Öteki iki iç açısı kaçar derecedir?","sec":["40° ve 40°","100° ve 40°","50° ve 30°","80° ve 80°"],"a":"İki tane 100° olsaydı toplam 180°yi aşardı. Öyleyse eşit olanlar öteki ikisidir: (180 − 100) ÷ 2 = 40.","zor":true},
+{"s":"Umut'un 100 cm çıtası var. Kenarı 8 cm olan bir düzgün altıgen ile kenarı 8 cm olan bir düzgün beşgen çerçeve yapıyor. Şekiller birbirinden ayrı.\nKaç cm çıta artar?","sec":["12","52","60","4"],"a":"Altıgen 6 × 8 = 48, beşgen 5 × 8 = 40 cm ister. 100 − 48 − 40 = 12 cm artar.","h":"100-6*8-5*8","zor":true},
+{"s":"“Bütün kenarlarım eşit, bütün iç açılarım da eşit. Köşe sayım, bir üçgenin köşe sayısının 2 katı.”\nBen hangi şekilim?","sec":["Düzgün altıgen","Düzgün beşgen","Eşkenar üçgen","Kare"],"a":"Üçgenin 3 köşesi vardır, 2 katı 6 eder. Kenarları ve açıları eşit 6 köşeli şekil düzgün altıgendir.","zor":true}
+]}

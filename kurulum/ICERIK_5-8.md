@@ -1,0 +1,79 @@
+# 5-8. sınıf konu dosyası kuralları
+
+Her konu tek dosya: `icerik/<id>.json` (UTF-8, düz JSON). Yalnız sana verilen konuları yaz, başka dosyaya dokunma.
+
+```json
+{
+  "id": "5mat-01", "ad": "Çok Basamaklı Sayılar", "simge": "🔢", "ozet": "Tek cümle.",
+  "anlatim":  [ bloklar ],
+  "yollar":   [ {"tur":"model", ...}, {"tur":"gunluk", ...}, {"tur":"ulke", ...} ],
+  "derin":    [ "paragraf", ... ],
+  "ornekler": [ {"soru":"", "adimlar":["",""], "sonuc":""} ],
+  "hatalar":  [ {"yanlis":"", "dogru":""} ],
+  "sorular":  [ 48 soru (8. sınıfta 60) ]
+}
+```
+
+## Dil
+Öğrenciye "sen" diye seslen, sıcak ve açık yaz. 5. sınıf 10-11 yaş: kısa cümle, yeni kavram **kalın** ve ilk geçtiği yerde tanımlı. Bebek dili kullanma. Adlar çeşitli olsun (Elif, Kerem, Nehir, Baran, Azra, Umut...). İçerik gündelik siyasete, markaya, korkutucu ayrıntıya girmez. Kız-erkek, şehir-köy dengeli olsun.
+
+## Özgünlük
+Metin, soru, okuma parçası, şiir tamamen senin. Ders kitabından, MEB sorularından, sitelerden, yazarlardan alıntı ya da uyarlama yok. (Atasözü, deyim, İstiklal Marşı'nın adı, Kur'an'dan kısa meal gibi ortak bilgiler serbest; meal verirken sure adını yaz, kelimesi kelimesine emin değilsen "anlamca" de.)
+
+## Bölümler
+- `anlatim`: 8-14 blok, en az 2 resim, en az 1 örnek, 1 ipucu. Konunun düz, tam anlatımı.
+- `yollar`: aynı konunun üç başka anlatımı. Her biri gerçekten farklı bir düşünme yolu, anlatımın tekrarı değil. Her biri `{"tur", "ad", "bloklar":[3-6 blok], "soru":{"s","sec":[3 şık, doğrusu İLK],"a"}}`.
+  1. `model`: çizimle, şemayla, elle yapılan modelle. En az 1 resim bloğu.
+  2. `gunluk`: gerçek bir durum ya da hikâye içinde (pazar, maç, mutfak, yol, oyun).
+  3. `ulke`: eşleştirme dosyasındaki satır. Ülke adı ancak kaynağın söylediği kadar anılır:
+     - Satırda `[içerik]` yazıyorsa kaynak yalnız konunun o ülkede işlendiğini söyler. "İngiltere'de de bu konu işlenir" diyebilirsin; "İngiltere'de böyle öğretilir" DEME. Yöntemi "şöyle bir yol deneyelim" diye anlat.
+     - Yöntemin kaynağı açıksa "Japonya'nın programında bu, şerit çizerek anlatılır" gibi yaz. Sınıf düzeyi satırda nasılsa öyle.
+     - "Genel yöntem" yazıyorsa ülke adı yok; `ad` alanı da ülke söylemez. "Singapur çubuk modeli" deme.
+- `derin`: 3-5 paragraf, her biri 120-600 harf. "Neden böyle?" sorusunu açar, ileri bağlantı kurar.
+- `ornekler`: 3-5 çözümlü örnek, 2-6 adım, kolaydan zora; sonuncusu beceri sorusu düzeyinde.
+- `hatalar`: 3-4 gerçek yanılgı ve doğrusu.
+
+## Bloklar
+`{"t":"p","m":""}` `{"t":"baslik","m":""}` `{"t":"liste","m":["",""]}` `{"t":"ornek","m":""}` `{"t":"ipucu","m":""}` `{"t":"tablo","bas":["",""],"sat":[["",""]]}` (en çok 4 sütun) `{"t":"resim","r":{...},"alt":"açıklama"}`
+Yalnız `**kalın**`; HTML yok. Metinde çift tırnak yerine “ ” ya da ‘ ’ kullan. Soru metninde satır başı için `\n`.
+
+## Resimler (program çizer, başka tür yok)
+- `{"tur":"emoji","m":"🍎🍎 ➕ 🍎"}`
+- `{"tur":"kesir","pay":3,"payda":8,"sekil":"cubuk"}` ya da `"daire"` (payda ≤ 12, pay ≤ payda)
+- `{"tur":"dogru","bas":0,"son":1,"adim":0.1,"isaret":[0.4]}` sayı doğrusu, en çok 12 aralık
+- `{"tur":"basamak","sayi":48306125}` basamak tablosu (en çok 9 basamak)
+- `{"tur":"yuzluk","n":35}` 100 karelik tabloda n kare boyalı
+- `{"tur":"cubukmodel","satir":[{"ad":"Elif","parca":[{"m":"24","oran":2,"dolu":true},{"m":"?","oran":1}]}],"toplam":"36"}` çubuk modeli: 1-3 satır, satırda en çok 10 parça, `oran` genişlik, `toplam` isteğe bağlı
+- `{"tur":"kareli","en":6,"boy":4,"boyali":10}` birim kareler (en ≤ 12, boy ≤ 10; `boyali` yoksa hepsi boyalı)
+- `{"tur":"olculu","ad":"dikdortgen","en":"8 cm","boy":"5 cm"}` ölçüsü yazılı dikdörtgen ya da kare (bilinmeyene "?")
+- `{"tur":"sekil","ad":"besgen"}` kare, dikdortgen, ucgen (eşkenar), daire, besgen, altigen, kup, dikdortgenprizma, silindir, koni, kure; `"simetri":true` dikey simetri çizgisi ekler
+- `{"tur":"aci","derece":65}` (10-170), `{"tur":"dogrular","durum":"paralel"}` / `"dik"` / `"kesisen"` + `"derece":60` (dar açıyı yazar)
+- `{"tur":"cember","goster":"yaricap","m":"5 cm"}` yaricap, cap, kiris, merkez
+- `{"tur":"grafik","baslik":"","veri":[["Elma",5]]}` sütun grafiği, `{"tur":"pasta",...}` daire grafiği (2-6 dilim, değerleri yazar)
+- `{"tur":"akis","adim":["",""]}` oklu adımlar (2-6, her biri ≤ 60 harf)
+- `{"tur":"zaman","olay":[["MÖ 3200","Yazı bulundu"]]}` zaman çizelgesi (2-6)
+- `{"tur":"venn","a":"Kütle","b":"Ağırlık","ayriA":["kg"],"ayriB":["newton"],"ortak":["ölçülür"]}` (her liste ≤ 3, her yazı ≤ 20 harf)
+- `{"tur":"devre","pil":1,"ampul":2,"anahtar":true}` sembollerle basit devre (tek hat; `anahtar` true = kapalı, ampuller yanar)
+- `{"tur":"ay","evre":"ilkdordun"}` yeniay, hilal-buyuyen, ilkdordun, siskin-buyuyen, dolunay, siskin-kuculen, sondordun, hilal-kuculen (Türkiye'den görünüş: ilk dördünde sağ yarı aydınlık)
+- `{"tur":"dinamometre","deger":3,"son":5}` newton; `{"tur":"hucre","ad":"bitki"}` / `"hayvan"` kısımları yazılı hücre; `{"tur":"olasilik","yer":0.5}` imkânsız-kesin çizgisi; `{"tur":"saat","saat":3,"dakika":30}`
+
+Resim soruyla çelişmesin, cevabı da açık etmesin (hücre resmi adları yazar; "bu kısmın adı ne" diye sorma).
+
+## Sorular
+`{"s":"", "sec":["DOĞRU","yanlış","yanlış","yanlış"], "a":"1-2 cümle çözüm", "r":{...}, "zor":true, "h":"(48-12)*3"}`
+- **Doğru şık her zaman ilk sıraya yazılır**; `d` alanı yok, program karıştırır. Bu yüzden ne soru ne açıklama şıkkın sırasından söz eder.
+- 48 soru = 4 test × 12. Her testte sıra: 4 kolay, 4 orta, 4 zor. İlk 8'de `zor` yazma, son 4'te `"zor":true`. Testler giderek biraz zorlaşsın; 4. test konunun tamamını karıştırsın.
+- Zor sorular yeni nesil beceri sorusu: kısa bir durum, tablo, grafik, konuşma, deney; 2-3 adım düşünme. Salt uzun metin zorluk değildir.
+- 48 soru birbirinden farklı olsun: sayı değiştirip tekrar etme. Çeşit kullan: hata bulma, öncül (I, II, III), eşleştirme, sıralama, eksik bilgi, grafik yorumu, "hangisi söylenemez", tahmin, günlük karar. Olumsuz kökü kalın yaz: **değildir**.
+- Şıklar aynı türden ve yakın uzunlukta; yanlışlar gerçek öğrenci hatalarından gelsin. Doğru şık en uzun şık olarak sırıtmasın. "Hepsi", "hiçbiri" yok. Yalnız BİR şık savunulabilir olmalı.
+- En az 8 resimli soru.
+- Okuma soruları kökünde kendi özgün metnini taşısın (2-6 cümle) ya da `anlatim` içindeki metne açıkça bağlansın.
+- `h` (matematik ve hesaplı fen): cevabı sayı olan her soruda yaz. Yalnız sayılar ve `+ - * / ( )`. Denetçi sonucu doğru şıkla karşılaştırır. Soruyu baştan çözerek yaz, cevaptan geriye uydurma.
+- Sayı yazımı: `48 306`, ondalık `2,5`, kesir `3/4`, tam sayılı `2 tam 3/4`, yüzde `%35`, çarpma `×`, bölme `÷`, çıkarma `−`.
+
+## Bitince
+Her konuyu yazar yazmaz denetle, TAMAM çıkana kadar düzelt:
+```
+"C:/Users/sevke/AppData/Local/CapCut/Apps/9.9.0.4252/bun.exe" C:/Users/sevke/Documents/eysaneliz-site-5-8/kurulum/konu_denetle.js C:/Users/sevke/Documents/eysaneliz-site-5-8/icerik/5mat-01.json
+```
+Sonra kendi sorularını bir kez eleştirel oku: iki doğru şık, belirsiz kök, bilgi hatası var mı? Rapor kısa: konu başına tek satır sonuç ve emin olamadığın bilgiler.

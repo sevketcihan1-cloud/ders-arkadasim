@@ -1,0 +1,875 @@
+{
+ "id": "5tur-18",
+ "ad": "Niteleyen, Belirten ve Betimleyen Sözcükler",
+ "simge": "🎨",
+ "ozet": "İsimlerin nasıl, hangi ve kaç tane olduğunu söyleyen, onları gözümüzde canlandıran sözcükleri öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "“Bana kalemi ver.” desem, önünde beş kalem varsa hangisini vereceksin? “Kırmızı kalemi ver.” dersem iş kolaylaşır. İsmin önüne gelen bazı sözcükler onu ötekilerden ayırır ve gözümüzde canlandırır."
+  },
+  {
+   "t": "baslik",
+   "m": "1. Niteleyen sözcükler: Nasıl?"
+  },
+  {
+   "t": "p",
+   "m": "Bir varlığın rengini, biçimini, durumunu ya da huyunu bildiren sözcükler onu **niteler**. İsme “**Nasıl?**” diye sorunca cevap verirler: **mavi** kapı, **yuvarlak** masa, **yorgun** yolcu, **cömert** komşu."
+  },
+  {
+   "t": "baslik",
+   "m": "2. Belirten sözcükler: Hangi? Kaç?"
+  },
+  {
+   "t": "p",
+   "m": "Bazı sözcükler varlığın nasıl olduğunu söylemez; yerini, sayısını, sırasını gösterir ya da onu sorar. Bunlar ismi **belirtir**."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ne yapar?",
+    "Sorusu",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Gösterir",
+     "Hangi?",
+     "**bu** sokak, **şu** ağaç"
+    ],
+    [
+     "Sayı ya da sıra bildirir",
+     "Kaç? Kaçıncı?",
+     "**üç** elma, **ikinci** kat"
+    ],
+    [
+     "Kabaca belirtir",
+     "-",
+     "**birkaç** gün, **bazı** evler, **her** çocuk"
+    ],
+    [
+     "Sorar",
+     "-",
+     "**hangi** kitap, **kaç** kişi"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Söz grubu",
+      "parca": [
+       {
+        "m": "şu",
+        "oran": 1
+       },
+       {
+        "m": "iki",
+        "oran": 1
+       },
+       {
+        "m": "küçük",
+        "oran": 2
+       },
+       {
+        "m": "kuş",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Şu iki küçük kuş söz grubu; kuş ismi dolu kutuda, önündeki sözcükler boş kutuda"
+  },
+  {
+   "t": "p",
+   "m": "Çizimde “kuş” isimdir. **Şu** ve **iki** onu belirtir, **küçük** ise niteler. Bir ismin önünde birden çok yardımcı sözcük bulunabilir."
+  },
+  {
+   "t": "baslik",
+   "m": "3. Fiilden gelen betimleyici sözler"
+  },
+  {
+   "t": "p",
+   "m": "Bir varlığı yaptığı ya da başına gelen işle de anlatabiliriz. Bunun için fiile **-an/-en, -mış/-miş, -acak/-ecek, -dık/-dik, -maz/-mez** gibi ekler getiririz: **gülen** bebek, **kırılmış** vazo, **okunacak** kitap, **tanıdık** yüz, **sönmez** ateş. Bu sözler fiilden gelir ama cümlede işi bildirmez, ismi **betimler**; yani sözle resmini çizer."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🐕 ➡️ 🐕💨 ➡️ 🐕💨🦴"
+   },
+   "alt": "Önce köpek, sonra koşan köpek, sonra kemiğe koşan köpek"
+  },
+  {
+   "t": "ornek",
+   "m": "“Köpek koşuyor.” cümlesinde “koşuyor” işi bildirir. “**Koşan** köpek bize baktı.” cümlesinde iş “baktı”dır; “koşan” ise hangi köpekten söz edildiğini anlatır."
+  },
+  {
+   "t": "ipucu",
+   "m": "İsmi bul, önüne bak, sor: **Nasıl?** (niteler) **Hangi? Kaç?** (belirtir). Sayı sözünden sonra gelen isim genellikle çoğul eki almaz: “beş elmalar” değil, “beş elma”."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İsme basamak basamak boya sür",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Boş bir kâğıdın ortasına yalnız bir **ev** çiz. Bu, çıplak isimdir. Şimdi her eklenen sözcükte resme bir şey ekle."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "ev",
+       "eski ev",
+       "eski, taş ev",
+       "bacası tüten eski, taş ev",
+       "tepedeki bacası tüten eski, taş ev"
+      ]
+     },
+     "alt": "Ev sözcüğüne adım adım yeni betimleyici sözler eklenmesi"
+    },
+    {
+     "t": "p",
+     "m": "Her adımda resmin değişti: Duvarlar eskidi, taş oldu, bacadan duman çıktı, ev tepeye yerleşti. Şimdi resmi bir arkadaşına göstermeden yalnız söz grubunu oku; o da çizsin. Resimleriniz ne kadar benziyor?"
+    },
+    {
+     "t": "p",
+     "m": "Son olarak üç renk kalem al: nitelik bildirenleri yeşile, belirtenleri maviye, fiilden gelenleri turuncuya boya. “Tüten” turuncu, “eski” ve “taş” yeşil olacak. Başa “o iki” eklersen maviye de iş çıkar."
+    }
+   ],
+   "soru": {
+    "s": "“Dalda öten iki sarı kuş” söz grubunda hangi sözcük fiilden gelerek kuşu betimler?",
+    "sec": [
+     "öten",
+     "iki",
+     "sarı"
+    ],
+    "a": "“Öten”, öt- fiiline -en eki gelerek oluşmuştur. “İki” sayı, “sarı” renk bildirir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp atkı ilanı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif atkısını okulda kaybetti. Duvara şu ilanı astı: “**Atkımı kaybettim. Bulan getirsin.**” Öğleye kadar ona yedi ayrı atkı getirdiler, hiçbiri onun değildi."
+    },
+    {
+     "t": "p",
+     "m": "Arkadaşı Umut ilanı birlikte yenilemeyi önerdi. Elif atkısını düşündü: Rengi? Yeşil. Deseni? Çizgili. Başına ne gelmişti? Bir ucu sökülmüştü. Kim örmüştü? Ninesi."
+    },
+    {
+     "t": "ornek",
+     "m": "Yeni ilan: “**Yeşil, çizgili, bir ucu sökülmüş, ninemin ördüğü** atkımı kaybettim.”"
+    },
+    {
+     "t": "p",
+     "m": "On dakika sonra doğru atkı geldi. İlk ilandaki “atkı” bütün atkılara uyuyordu. Eklenen her sözcük, uygun atkıların sayısını azalttı ve sonunda yalnız bir tane kaldı. Betimleyen sözcükler süs değildir; doğru şeyi bulduran ipuçlarıdır."
+    }
+   ],
+   "soru": {
+    "s": "İkinci ilan neden daha çok işe yaradı?",
+    "sec": [
+     "Atkıyı ötekilerden ayıran özellikleri söylüyordu",
+     "İlk ilandan daha büyük harflerle yazılmıştı",
+     "Atkıyı bulana ödül verileceğini söylüyordu"
+    ],
+    "a": "Renk, desen ve durum bildiren sözler, hangi atkının arandığını belli etti."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir yol: Tek ismi adım adım büyüt",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin dil programında 2-4. yıl öğrencileri kısa bir ismi önüne ve çevresine sözcükler ekleyerek genişletir. Her yeni sözcük okurun aklındaki resmi değiştirir. Bunu Türkçeyle yapalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Adım",
+      "Söz grubu",
+      "Aklındaki resim"
+     ],
+     "sat": [
+      [
+       "1",
+       "gemi",
+       "herhangi bir gemi"
+      ],
+      [
+       "2",
+       "paslı gemi",
+       "rengi solmuş, eski"
+      ],
+      [
+       "3",
+       "kıyıya vurmuş paslı gemi",
+       "artık yüzmüyor"
+      ],
+      [
+       "4",
+       "kıyıya vurmuş o paslı gemi",
+       "daha önce sözü edilen gemi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Dikkat et: Türkçede bu sözler genellikle ismin **önüne** gelir. En sondaki sözcüğü silersen söz grubu çöker çünkü asıl anlatılan odur."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sen dene: “**bisiklet**” ismini dört adımda büyüt. Bir adımda renk, bir adımda sayı ya da gösterme, bir adımda da fiilden gelen bir söz kullan. Sonra gereksiz bulduğun bir sözü çıkar; iyi yazarlar eklemeyi de çıkarmayı da bilir."
+    }
+   ],
+   "soru": {
+    "s": "“Paslı gemi” söz grubuna hangisi eklenirse geminin **sayısı** belirtilmiş olur?",
+    "sec": [
+     "üç paslı gemi",
+     "yıpranmış paslı gemi",
+     "yan yatmış paslı gemi"
+    ],
+    "a": "“Üç” sayı bildirir. Yıpranmış ve yan yatmış geminin durumunu anlatır."
+   }
+  }
+ ],
+ "derin": [
+  "Bu sözcüklere niçin ihtiyaç duyarız? Dünyadaki her kedi için ayrı bir isim üretseydik ezberleyecek milyonlarca sözcüğümüz olurdu. Onun yerine tek bir “kedi” sözcüğümüz var; önüne “tekir, uykucu, şu” gibi sözcükler koyup istediğimiz kediyi anlatıyoruz. Az sözcükle sonsuz resim çizeriz.",
+  "Aynı sözcük her zaman aynı işi yapmaz. “**Güzel** resim” derken “güzel” bir ismi niteler. “**Güzel** çiziyor.” derken ise çizme işinin nasıl yapıldığını anlatır. Bu konuda biz ismin önündeki görevine bakıyoruz. Yani soru yine aynı: Bu sözcük cümlede neyi anlatıyor?",
+  "Fiilden gelen betimleyici sözler, iki cümleyi tek cümlede toplar. “Çocuk ağlıyordu. Çocuk annesini gördü.” yerine “Ağlayan çocuk annesini gördü.” deriz. Cümle kısalır, anlatım akıcılaşır. Roman yazarları uzun betimlemeleri çoğu zaman böyle kurar.",
+  "Çok sözcük her zaman iyi betimleme demek değildir. “Kocaman, büyük, iri taş” derken aynı şeyi üç kez söylemiş oluruz. “Yosun tutmuş iri taş” ise yeni bir bilgi verir. İyi betimleyen sözcük okura daha önce bilmediği bir şeyi gösterir. İleriki sınıflarda isimleri niteleyen ve belirten sözcükleri **sıfat** adıyla göreceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Dedem bana iki ahşap oyuncak yaptı.” cümlesinde “oyuncak” isminin önündeki sözcüklerin görevlerini bul.",
+   "adimlar": [
+    "“Kaç oyuncak?” diye sorarız: iki. Belirtir.",
+    "“Nasıl oyuncak?” diye sorarız: ahşap. Niteler."
+   ],
+   "sonuc": "“İki” sayısını belirtir, “ahşap” neden yapıldığını söyleyerek niteler."
+  },
+  {
+   "soru": "“Bu çorba sıcak.” ve “Bu sıcak.” cümlelerinin hangisinde “bu” bir ismi belirtir?",
+   "adimlar": [
+    "“Bu çorba” derken “bu”nun yanında çorba ismi var.",
+    "“Bu sıcak.” cümlesinde isim söylenmemiş; “bu” çorbanın yerini tutuyor."
+   ],
+   "sonuc": "“Bu çorba sıcak.” cümlesinde “bu” ismi belirtir."
+  },
+  {
+   "soru": "“Çocuk topu yakaladı. Çocuk sevindi.” cümlelerini, fiilden gelen betimleyici bir sözle tek cümle yap.",
+   "adimlar": [
+    "İki cümlenin ortak ismini buluruz: çocuk.",
+    "Birinci işi betimleyici söze çeviririz: topu yakalayan.",
+    "Onu ismin önüne getiririz: topu yakalayan çocuk."
+   ],
+   "sonuc": "“Topu yakalayan çocuk sevindi.”"
+  },
+  {
+   "soru": "“Durakta bekleyen yaşlı adam, kırık şemsiyesini açmaya çalışıyordu.” cümlesinde isimleri betimleyen sözleri ve cümlenin asıl işini ayır.",
+   "adimlar": [
+    "Adam: “durakta bekleyen” ve “yaşlı” sözleriyle betimlenmiş.",
+    "Şemsiye: “kırık” sözüyle nitelenmiş.",
+    "Cümlede asıl yapılan işi ararız: açmaya çalışıyordu."
+   ],
+   "sonuc": "Betimleyenler: durakta bekleyen, yaşlı, kırık. “Bekleyen” fiilden gelse de cümlenin asıl işini bildirmez."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Koşan, gülen, kırılan sözcükleri iş anlatıyor, cümlenin fiili bunlardır.”",
+   "dogru": "“Koşan çocuk düştü.” cümlesinde asıl iş “düştü”dür. “Koşan” yalnız hangi çocuk olduğunu anlatır."
+  },
+  {
+   "yanlis": "“Üç çocuklar geldi.” diye yazmak.",
+   "dogru": "Sayı sözü zaten çokluğu bildirir. Doğrusu: “Üç çocuk geldi.”"
+  },
+  {
+   "yanlis": "“‘Bu’ sözcüğü her yerde aynı işi yapar.”",
+   "dogru": "“Bu defter” derken ismi belirtir; “Bu benim.” derken ismin yerini tutar. Yanında isim olup olmadığına bak."
+  },
+  {
+   "yanlis": "“Ne kadar çok niteleyen sözcük dizersem yazım o kadar güzel olur.”",
+   "dogru": "Aynı anlamı tekrarlayan sözcükler yazıyı ağırlaştırır. Yeni bir özellik gösteren bir iki sözcük daha etkilidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Yeşil defter” sözünde “yeşil” ne bildirir?",
+   "sec": [
+    "defterin rengini",
+    "defterin sayısını",
+    "defterin sahibini",
+    "defterin yerini"
+   ],
+   "a": "“Nasıl defter?” sorusuna “yeşil” cevabını veririz; rengi söyler."
+  },
+  {
+   "s": "Hangi söz grubunda ismin **sayısı** belirtilmiştir?",
+   "sec": [
+    "dört kaşık",
+    "tahta kaşık",
+    "temiz kaşık",
+    "şu kaşık"
+   ],
+   "a": "“Kaç kaşık?” sorusunun cevabı “dört”tür."
+  },
+  {
+   "s": "Resimdeki balonu en doğru hangi söz grubu anlatır?",
+   "sec": [
+    "kırmızı balon",
+    "patlamış balon",
+    "üç balon",
+    "ikinci balon"
+   ],
+   "a": "Resimde tek, sağlam ve kırmızı bir balon vardır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎈"
+   }
+  },
+  {
+   "s": "“Uçan balon” sözünde “uçan” hangi fiilden gelmiştir?",
+   "sec": [
+    "uçmak",
+    "uçurtma",
+    "balon",
+    "uçak"
+   ],
+   "a": "“Uç-” fiiline -an eki gelmiş ve balonu betimleyen bir söz oluşmuştur. Uçurtma ve uçak da aynı kökten gelir ama birer eşyanın ve aracın adıdır."
+  },
+  {
+   "s": "Hangi sözcük “çorba” ismini **niteler**?",
+   "sec": [
+    "mercimekli çorba",
+    "bu çorba",
+    "iki çorba",
+    "hangi çorba"
+   ],
+   "a": "“Mercimekli” çorbanın nasıl olduğunu söyler. Bu, iki ve hangi sözcükleri belirtir."
+  },
+  {
+   "s": "Hangisinin yazımı doğrudur?",
+   "sec": [
+    "yedi kitap",
+    "yedi kitaplar",
+    "yediler kitap",
+    "yedi tane kitaplar"
+   ],
+   "a": "Sayı sözünden sonra gelen isim çoğul eki almaz."
+  },
+  {
+   "s": "“Şu köprüden geçelim.” cümlesinde “şu” ne yapar?",
+   "sec": [
+    "Hangi köprü olduğunu gösterir.",
+    "Köprünün uzunluğunu söyler.",
+    "Köprünün yerini tutar.",
+    "Köprülerin sayısını söyler."
+   ],
+   "a": "“Şu”, köprü isminin önünde onu göstererek belirtir."
+  },
+  {
+   "s": "“Ninemin evinde ... bir sandık vardı.” cümlesinde boşluğa sandığı **niteleyen** hangi sözcük gelebilir?",
+   "sec": [
+    "oymalı",
+    "yavaşça",
+    "dün",
+    "sandalye"
+   ],
+   "a": "“Oymalı bir sandık” nasıl sandık olduğunu anlatır."
+  },
+  {
+   "s": "Nehir, kaybolan kedisi için ilan yazacak. Hangi söz grubu kediyi bulmayı **en çok** kolaylaştırır?",
+   "sec": [
+    "sağ kulağı beyaz, gri kedi",
+    "dünyanın en tatlı kedisi",
+    "çok sevdiğimiz bir kedi",
+    "evden kaçan bizim kedi"
+   ],
+   "a": "Renk ve kulak ayrıntısı kediyi ötekilerden ayırır. Öteki sözler duyguyu anlatır ya da görünüşle ilgili ipucu vermez.",
+   "zor": true
+  },
+  {
+   "s": "“Pencereden bakan çocuk el salladı.” cümlesi için hangisi doğrudur?",
+   "sec": [
+    "Asıl iş “el salladı”dır, “bakan” çocuğu betimler.",
+    "Asıl iş “bakan”dır, “el salladı” çocuğu betimler.",
+    "“Bakan” sözcüğü pencereyi betimler.",
+    "Cümlede çocuğu betimleyen söz yoktur."
+   ],
+   "a": "“Hangi çocuk?” diye sorarız: pencereden bakan çocuk. Yaptığı iş el sallamaktır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde “bir” sözcüğü **kesin sayı** bildirir?",
+   "sec": [
+    "Sepette bir yumurta kalmış, ikincisini yemişler.",
+    "Bir gün yine görüşürüz.",
+    "Bana güzel bir masal anlat.",
+    "Uzakta bir köy görünüyordu."
+   ],
+   "a": "Yumurtaların ikincisinden söz edildiği için “bir” burada gerçekten 1 tanedir. Ötekilerde “herhangi bir” anlamı vardır.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un yazısı: “Kocaman, büyük, iri bir kaya yolu kapatmıştı.” Öğretmeni “Aynı şeyi üç kez söylemişsin.” dedi. Cümleyi **yeni bilgi vererek** düzelten hangisidir?",
+   "sec": [
+    "Yosun tutmuş iri bir kaya yolu kapatmıştı.",
+    "İri, kocaman bir kaya yolu kapatmıştı.",
+    "Büyük, çok büyük bir kaya yolu kapatmıştı.",
+    "Bir kaya, iri bir kaya yolu kapatmıştı."
+   ],
+   "a": "“Yosun tutmuş” kayanın başka bir özelliğini gösterir. Öteki cümleler büyüklüğü tekrar eder.",
+   "zor": true
+  },
+  {
+   "s": "Niteleyen sözcüğü bulmak için isme hangi soruyu sorarız?",
+   "sec": [
+    "Nasıl?",
+    "Kim?",
+    "Nereye?",
+    "Ne zaman?"
+   ],
+   "a": "“Nasıl ev?” – “Eski ev.” Nitelik “nasıl” sorusuyla bulunur."
+  },
+  {
+   "s": "“Üçüncü sıra” sözünde “üçüncü” ne bildirir?",
+   "sec": [
+    "sıralamadaki yeri",
+    "sıranın rengini",
+    "sıraların toplam sayısını",
+    "sıranın neden yapıldığını"
+   ],
+   "a": "“-üncü” eki sırayı gösterir; üç sıra olduğunu söylemez."
+  },
+  {
+   "s": "Hangi söz grubunda fiilden gelen bir betimleyici söz vardır?",
+   "sec": [
+    "eriyen kar",
+    "beyaz kar",
+    "ilk kar",
+    "bu kar"
+   ],
+   "a": "“Eriyen”, eri- fiiline -yen eki gelerek oluşmuştur."
+  },
+  {
+   "s": "“Sessiz, karanlık, dar” sözcükleri hangi ismi nitelemeye en uygundur?",
+   "sec": [
+    "geçit",
+    "şimşek",
+    "alkış",
+    "dondurma"
+   ],
+   "a": "Geçit sessiz, karanlık ve dar olabilir. Ötekilere bu üç nitelik birlikte uymaz."
+  },
+  {
+   "s": "Çizimdeki söz grubunda ismi **belirten** sözcükler hangileridir?",
+   "sec": [
+    "o, beş",
+    "cesur, itfaiyeci",
+    "beş, cesur",
+    "o, cesur"
+   ],
+   "a": "“O” gösterir, “beş” sayısını bildirir. “Cesur” ise niteler.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Söz grubu",
+      "parca": [
+       {
+        "m": "o",
+        "oran": 1
+       },
+       {
+        "m": "beş",
+        "oran": 1
+       },
+       {
+        "m": "cesur",
+        "oran": 2
+       },
+       {
+        "m": "itfaiyeci",
+        "oran": 3,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "“Solmuş çiçek” sözünü anlamca karşılayan cümle hangisidir?",
+   "sec": [
+    "Çiçek soldu.",
+    "Çiçek solacak.",
+    "Çiçek hiç solmaz.",
+    "Çiçek yeni açtı."
+   ],
+   "a": "“-muş” eki solma işinin olup bittiğini gösterir."
+  },
+  {
+   "s": "“Her, bazı, birkaç, yumuşak” sözcüklerinden hangisi ötekilerden farklı bir görev yapar?",
+   "sec": [
+    "yumuşak",
+    "her",
+    "bazı",
+    "birkaç"
+   ],
+   "a": "Yumuşak nitelik bildirir. Ötekiler varlıkları sayı ya da kapsam yönünden kabaca belirtir."
+  },
+  {
+   "s": "Hangi cümlede **soru** yoluyla bir isim belirtilmiştir?",
+   "sec": [
+    "Hangi şarkıyı söyleyelim?",
+    "Bu şarkıyı söyler misin?",
+    "Yeni şarkıyı duydun mu?",
+    "Şarkıyı kim söyledi?"
+   ],
+   "a": "“Hangi” şarkı isminin önüne gelerek onu sormuştur. Öteki cümlelerde şarkı isminin önünde soru sözü yoktur."
+  },
+  {
+   "s": "İki cümle birleştirilecek: “Kuş kanadını incitti. Kuşu veterinere götürdük.” Hangi cümle anlamı **bozmadan** birleştirir?",
+   "sec": [
+    "Kanadını inciten kuşu veterinere götürdük.",
+    "Kanadını inciten veterinere kuşu götürdük.",
+    "Veterinere götürülen kuş kanadını incitti.",
+    "Kuşu götüren veteriner kanadını incitti."
+   ],
+   "a": "İnciten kuştur; söz “kuş”un hemen önüne gelmeli. “Veterinere götürülen kuş...” cümlesinde ise kuş götürüldükten sonra incinmiş gibi anlaşılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 🩹 🧑‍⚕️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenciler “güzel” sözcüğünü cümlelerde inceliyor.\nI. Güzel bir gün geçirdik.\nII. Kardeşim çok güzel çiziyor.\nIII. Bahçedeki güzel çiçekleri suladık.\nHangilerinde “güzel” hemen ardından gelen **ismin nasıl olduğunu** anlatır?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "“Güzel bir gün” ve “güzel çiçekler” sözlerinde isim nitelenir. II'de çizme işinin nasıl yapıldığı anlatılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir öykünün ilk ve son yazımındaki niteleyen sözcük sayısı var. Son yazımda yazar aynı anlama gelen sözcükleri silmiş. Grafikten hangisi çıkar?",
+   "sec": [
+    "Yazar 12 niteleyen sözcük azaltmıştır.",
+    "Yazar 18 niteleyen sözcük silmiştir.",
+    "Son yazımda hiç betimleme kalmamıştır.",
+    "İlk yazım son yazımdan daha güzeldir."
+   ],
+   "a": "30 − 18 = 12. Hangisinin güzel olduğunu ise grafik söylemez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Niteleyen sözcük sayısı",
+    "veri": [
+     [
+      "İlk yazım",
+      30
+     ],
+     [
+      "Son yazım",
+      18
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir odanın betimlemesi: “İçeride kitaplarla dolu üç raf, pencerenin önünde uyuyan tekir bir kedi ve köşede çalışmayan eski bir saat vardı.” Metne göre hangisi **yanlıştır**?",
+   "sec": [
+    "Saat odada düzenli olarak çalıyordu.",
+    "Kedi o sırada uyumaktaydı.",
+    "Odada birden çok raf vardı.",
+    "Raflarda kitap bulunuyordu."
+   ],
+   "a": "Saat “çalışmayan eski bir saat” diye betimlenmiş; çalması beklenemez.",
+   "zor": true
+  },
+  {
+   "s": "“Neşeli küçük çocuk kapıyı açtı.” cümlesinde “neşeli” ve “küçük” sözcükleri hangi ismi niteler?",
+   "sec": [
+    "çocuk",
+    "kapı",
+    "neşe",
+    "açtı"
+   ],
+   "a": "Neşeli ve küçük olan çocuktur; iki sözcük de onun nasıl olduğunu söyler."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi ismin **biçimini** bildirir?",
+   "sec": [
+    "yuvarlak ayna",
+    "kırık ayna",
+    "ikinci ayna",
+    "öteki ayna"
+   ],
+   "a": "Yuvarlak biçim bildirir. Kırık durum, ikinci sıra bildirir; öteki ise gösterir."
+  },
+  {
+   "s": "“Pişmiş aş” sözündeki “pişmiş” gibi fiilden gelen söz hangisidir?",
+   "sec": [
+    "dikilmiş düğme",
+    "gümüş düğme",
+    "büyük düğme",
+    "altı düğme"
+   ],
+   "a": "“Dikilmiş”, dikil- fiilinden gelir. Gümüş bir maden adıdır; “-müş” sesleri ek değildir."
+  },
+  {
+   "s": "“Birkaç öğrenci kaldı.” cümlesinden ne anlarız?",
+   "sec": [
+    "Az sayıda ama birden çok öğrenci kaldığını",
+    "Bütün öğrencilerin kaldığını",
+    "Tam olarak iki öğrenci kaldığını",
+    "Hiç öğrenci kalmadığını"
+   ],
+   "a": "“Birkaç”, kesin sayı vermeden az sayıda olduğunu belirtir."
+  },
+  {
+   "s": "“Yarın okuyacağım kitap masada.” cümlesinde kitap nasıl betimlenmiştir?",
+   "sec": [
+    "Henüz okunmamış, okunacak bir kitap olarak",
+    "Dün okunup bitirilmiş bir kitap olarak",
+    "Hiçbir zaman okunmayacak bir kitap olarak",
+    "Masadan düşmüş bir kitap olarak"
+   ],
+   "a": "“Okuyacağım” sözü okuma işinin ileride yapılacağını gösterir."
+  },
+  {
+   "s": "Hangi cümlede “o” bir ismi **belirtir**?",
+   "sec": [
+    "O evde kimse oturmuyor.",
+    "O, evde kitap okuyor.",
+    "Evde yalnız o kaldı.",
+    "Onu evde gördüm."
+   ],
+   "a": "“O ev” derken “o”, ev ismini gösterir. Ötekilerde bir kişinin ya da varlığın yerini tutar."
+  },
+  {
+   "s": "Adımlara göre “deniz” isminin betimlemesine son adımda ne eklenmiştir?",
+   "sec": [
+    "Fiilden gelen bir söz",
+    "Sayı bildiren bir söz",
+    "Soru bildiren bir söz",
+    "Denizin özel adı"
+   ],
+   "a": "“Dalgalanan”, dalgalan- fiilinden gelerek denizi betimler.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "deniz",
+     "mavi deniz",
+     "dalgalanan mavi deniz"
+    ]
+   }
+  },
+  {
+   "s": "“Tuzlu, tuzluk, tuz, tuzcu” sözcüklerinden hangisi “peynir” ismini niteler?",
+   "sec": [
+    "Tuzlu",
+    "Tuzluk",
+    "Tuz",
+    "Tuzcu"
+   ],
+   "a": "“Tuzlu peynir” nasıl peynir olduğunu söyler. Tuzluk, tuz ve tuzcu birer varlığın adıdır."
+  },
+  {
+   "s": "Baran, masal kahramanını arkadaşlarına çizdirecek. Şu betimlemeyi okudu: “Uzun burunlu, yamalı pelerinli, elinde yanan bir fener tutan ihtiyar.” Arkadaşlarından kimin çizimi betimlemeye **uymaz**?",
+   "sec": [
+    "Fenerini söndürüp koltuğunda uyuyan ihtiyar çizen",
+    "Pelerininde renkli yamalar olan ihtiyar çizen",
+    "Burnu uzun ve gülümseyen ihtiyar çizen",
+    "Fenerinin ışığı yolu aydınlatan ihtiyar çizen"
+   ],
+   "a": "Betimlemede fener yanıyor ve ihtiyar onu elinde tutuyor. Gülümseme söylenmemiş ama betimlemeyle çelişmez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerde kalın yazılan sözler inceleniyor.\n1. **Kaynayan** suyu ocaktan al.\n2. Su beş dakikadır **kaynıyor**.\nHangi açıklama doğrudur?",
+   "sec": [
+    "1'deki suyu betimler, 2'deki cümlenin işini bildirir.",
+    "1'deki cümlenin işini bildirir, 2'deki suyu betimler.",
+    "İkisi de suyun sayısını belirtir.",
+    "İkisi de cümlenin asıl işini bildirir."
+   ],
+   "a": "Birinci cümlede asıl iş “al”dır; “kaynayan” hangi su olduğunu anlatır. İkinci cümlenin işi “kaynıyor”dur.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen “Arkadaki uzun boylu iki öğrenci öne gelsin.” dedi. Arka sırada şu öğrenciler var: Kerem (uzun), Elif (kısa), Azra (uzun). Öndeki sırada uzun boylu Umut oturuyor. Kimler öne gelmelidir?",
+   "sec": [
+    "Kerem ile Azra",
+    "Kerem ile Umut",
+    "Elif ile Azra",
+    "Azra ile Umut"
+   ],
+   "a": "Üç ipucu var: arkadaki, uzun boylu, iki. Umut arkada değil, Elif uzun değil.",
+   "zor": true
+  },
+  {
+   "s": "“Kırmızı kalemli çocuk” ile “kırmızı, kalemli çocuk” sözleri farklıdır. Virgülsüz olan sözde kırmızı olan nedir?",
+   "sec": [
+    "kalem",
+    "çocuk",
+    "çocuğun saçı",
+    "çocuğun çantası"
+   ],
+   "a": "Virgül yokken “kırmızı” hemen yanındaki kalemi niteler: kırmızı kalemi olan çocuk.",
+   "zor": true
+  },
+  {
+   "s": "“Yüksek duvar” sözündeki “yüksek” yerine hangisi gelirse ismin **sırası** belirtilir?",
+   "sec": [
+    "son duvar",
+    "alçak duvar",
+    "boyalı duvar",
+    "yıkılmış duvar"
+   ],
+   "a": "“Son”, sıradaki yeri söyler. Ötekiler duvarın nasıl olduğunu anlatır."
+  },
+  {
+   "s": "Hangi söz grubunda **iki** niteleyen sözcük vardır?",
+   "sec": [
+    "ince, uzun çubuk",
+    "bu uzun çubuk",
+    "üç uzun çubuk",
+    "hangi ince çubuk"
+   ],
+   "a": "İnce ve uzun çubuğun nasıl olduğunu söyler. Bu, üç ve hangi belirtir."
+  },
+  {
+   "s": "Hangi resim “açılmış şemsiye” sözünü canlandırır?",
+   "sec": [
+    "Yağmurda altında yürünen şemsiye",
+    "Kılıfında duran yeni şemsiye",
+    "Dükkânda asılı katlı şemsiye",
+    "Çantada taşınan küçük şemsiye"
+   ],
+   "a": "“Açılmış”, açılma işinin gerçekleştiğini gösterir. Altında yürünüyorsa şemsiye açıktır."
+  },
+  {
+   "s": "“Çalışkan” sözcüğü hangi cümlede **bir ismi niteler**?",
+   "sec": [
+    "Çalışkan karınca yuvasına döndü.",
+    "Karınca çok çalışkandı.",
+    "Çalışkanlar ödül aldı.",
+    "En çalışkanı seçildi."
+   ],
+   "a": "“Çalışkan karınca” sözünde sözcük karınca isminin önünde, onun nasıl olduğunu söyler."
+  },
+  {
+   "s": "“Sönen ateşin başında bekleyen izciler şarkı söyledi.” cümlesinde fiilden gelen kaç betimleyici söz vardır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "“Sönen” ateşi, “bekleyen” izcileri betimler. “Söyledi” cümlenin asıl işidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔥 🏕️ 🎶"
+   }
+  },
+  {
+   "s": "Hangi cümlede betimleyici söz anlamca **yanlış** kullanılmıştır?",
+   "sec": [
+    "Susuz kalan ağaç yemyeşil açtı.",
+    "Budanan ağaç yeni dallar verdi.",
+    "Devrilen ağaç yolu kapattı.",
+    "Meyve veren ağaç eğilmişti."
+   ],
+   "a": "Susuz kalan ağacın kuruması beklenir. Betimleyen söz ile işin anlamı birbirine uymalıdır."
+  },
+  {
+   "s": "Dört öğrenci “ekmek” ismini genişletti:\nElif: taze ekmek\nBaran: fırından yeni çıkmış ekmek\nNehir: iki ekmek\nKerem: şu ekmek\nKimin söz grubu, ekmeğin **nasıl** olduğunu **fiilden gelen** bir sözle anlatır?",
+   "sec": [
+    "Baran'ın",
+    "Elif'in",
+    "Nehir'in",
+    "Kerem'in"
+   ],
+   "a": "“Çıkmış”, çık- fiilinden gelir. “Taze” de nitelik bildirir ama fiilden gelmemiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞"
+   }
+  },
+  {
+   "s": "Bir betimlemede önce yalnız **görme** duyusu kullanılmış: “Yeşil yapraklı, uzun gövdeli çam.” Azra buna **işitme** duyusuna seslenen bir söz eklemek istiyor. Hangisini seçmelidir?",
+   "sec": [
+    "rüzgârda uğuldayan",
+    "reçine kokan",
+    "gölgesi geniş",
+    "kabuğu pürüzlü"
+   ],
+   "a": "Uğultuyu kulağımızla işitiriz. Koku buruna, gölge göze, pürüz dokunmaya seslenir."
+  },
+  {
+   "s": "Aşağıdaki metinde boşluklara sırasıyla hangi sözler gelmelidir? Birincisi **sayı**, ikincisi **nitelik**, üçüncüsü **fiilden gelen** söz olacak.\n“Parkta ___ çocuk, ___ bir uçurtmayı ___ ipinden çekiyordu.”",
+   "sec": [
+    "üç, renkli, kopan",
+    "renkli, üç, kopan",
+    "üç, kopan, renkli",
+    "bu, renkli, uzun"
+   ],
+   "a": "Üç sayı, renkli nitelik bildirir; “kopan” kop- fiilinden gelir. “Bu” sayı değildir, “uzun” da fiilden gelmez.",
+   "zor": true
+  },
+  {
+   "s": "Bir trafik duyurusu: “Yol çalışması nedeniyle ilk iki köprü kapalı, üçüncü köprü yalnız küçük araçlara açıktır.” Büyük bir kamyonla gelen bir sürücü ne anlamalıdır?",
+   "sec": [
+    "Bu üç köprüden hiçbirini kullanamayacağını",
+    "Yalnız üçüncü köprüden geçebileceğini",
+    "İlk iki köprüden birini seçebileceğini",
+    "Üçüncü köprünün herkese açık olduğunu"
+   ],
+   "a": "İlk iki köprü kapalı. Üçüncüsü “küçük araçlara” açık; kamyon büyük araçtır.",
+   "zor": true
+  },
+  {
+   "s": "“Yaşlı bahçıvanın diktiği fidanlar büyüdü.” cümlesi şöyle değiştirildi: “Bahçıvanın diktiği yaşlı fidanlar büyüdü.” Anlam nasıl değişti?",
+   "sec": [
+    "Önce bahçıvan yaşlıydı, sonra fidanlar yaşlı oldu.",
+    "Önce fidanlar yaşlıydı, sonra bahçıvan yaşlı oldu.",
+    "İki cümlede de yaşlı olan bahçıvandır.",
+    "İkinci cümlede fidanları diken kişi değişti."
+   ],
+   "a": "Niteleyen söz hangi ismin önündeyse onu anlatır. “Yaşlı” yer değiştirince nitelediği isim de değişti.",
+   "zor": true
+  },
+  {
+   "s": "Nehir bir paragrafı düzeltiyor: “Dört kuzular, akan derenin başında su içti. Beyaz olan kuzu en öndeydi.” Hangi düzeltme yapılmalıdır?",
+   "sec": [
+    "“Dört kuzular” yerine “dört kuzu” yazılmalıdır.",
+    "“Akan derenin” yerine “dereler” yazılmalıdır.",
+    "“Beyaz” yerine “beyazlar” yazılmalıdır.",
+    "“Su içti” yerine “su içen” yazılmalıdır."
+   ],
+   "a": "Sayı sözünden sonra isim çoğul eki almaz. Öteki değişiklikler cümleyi bozar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐑🐑🐑🐑 💧"
+   },
+   "zor": true
+  }
+ ]
+}

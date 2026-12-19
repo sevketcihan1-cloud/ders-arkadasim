@@ -1,0 +1,108 @@
+{
+"id":"5mat-09","ad":"Eşitliğin Korunumu","simge":"⚖️","ozet":"Eşit işaretinin bir denge anlattığını ve iki yana aynı işlem yapılınca dengenin bozulmadığını öğrenirsin.",
+"anlatim":[
+{"t":"p","m":"8 + 4 = ▲ + 5 sorusunda ▲ yerine ne gelir? Birçok kişi hemen 12 der. Oysa 12 + 5 = 17 eder ve sol taraftaki 12’ye uymaz. Doğru cevap **7**’dir. Bu konu, eşit işaretini doğru okumayı öğretecek."},
+{"t":"p","m":"**Eşitlik**, iki yanın değerinin aynı olduğunu söyleyen yazıdır. “=” işareti “işte cevap” demez, “iki yan dengede” der. Bu yüzden 12 = 8 + 4 yazmak da 8 + 4 = 7 + 5 yazmak da doğrudur."},
+{"t":"baslik","m":"Terazi gibi düşün"},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Sol","parca":[{"m":"8","oran":8,"dolu":true},{"m":"4","oran":4,"dolu":true}]},{"ad":"Sağ","parca":[{"m":"7","oran":7},{"m":"5","oran":5,"dolu":true}]}]},"alt":"Aynı boyda iki çubuk: solda 8 ve 4, sağda 7 ve 5"},
+{"t":"p","m":"Dengede duran iki kefeli bir teraziyi gözünde canlandır. Yalnız bir kefeye ağırlık koyarsan terazi o yana eğilir. İki kefeye de aynı ağırlığı koyarsan denge sürer. Eşitlik de böyledir. Buna **eşitliğin korunumu** denir."},
+{"t":"liste","m":["İki yana **aynı sayı eklenirse** eşitlik korunur: 9 = 5 + 4 ise 9 + 3 = 5 + 4 + 3, yani 12 = 12.","İki yandan **aynı sayı çıkarılırsa** eşitlik korunur: 15 = 9 + 6 ise 15 − 6 = 9 + 6 − 6, yani 9 = 9.","İki yan **aynı sayıyla çarpılırsa** eşitlik korunur: 6 = 4 + 2 ise 12 = 8 + 4.","İki yan **0’dan farklı aynı sayıya bölünürse** eşitlik korunur: 20 = 12 + 8 ise 5 = 3 + 2."]},
+{"t":"baslik","m":"Bilinmeyeni bulmak"},
+{"t":"p","m":"Bilmediğimiz sayıyı ▲, ★ ya da boş kutu ile gösteririz. Amacımız onu bir yanda yalnız bırakmaktır. Bunu yaparken iki yana hep aynı işlemi uygularız."},
+{"t":"ornek","m":"2 × ▲ + 3 = 17 olsun. İki yandan 3 çıkar: 2 × ▲ = 14. İki yanı 2’ye böl: ▲ = 7. Sınayalım: 2 × 7 + 3 = 17. Tuttu!"},
+{"t":"resim","r":{"tur":"akis","adim":["2 × ▲ + 3 = 17","İki yandan 3 çıkar: 2 × ▲ = 14","İki yanı 2’ye böl: ▲ = 7","Yerine koy, sına: 14 + 3 = 17"]},"alt":"Bilinmeyeni bulmanın dört adımı"},
+{"t":"p","m":"Bazen hiç hesap yapmadan da bulursun. 58 + 37 = 60 + ▲ eşitliğinde 58’den 60’a çıkarken 2 arttı. Toplam aynı kalsın diye 37 de 2 azalmalı: ▲ = 35. Çıkarmada ise durum başkadır: 82 − 39 = 83 − ▲ eşitliğinde ilk sayı 1 artınca, fark aynı kalsın diye çıkan sayı da 1 **artar**: ▲ = 40."},
+{"t":"ipucu","m":"Bulduğun sayıyı yerine yaz, iki yanı ayrı ayrı hesapla. İki yan aynı çıkıyorsa doğru yoldasın."}
+],
+"yollar":[
+{"tur":"model","ad":"Kutulu terazi çizimi","bloklar":[
+{"t":"p","m":"Kâğıda bir terazi çiz. Sol kefeye 3 eş kutu ve 4 kilogramlık ağırlık, sağ kefeye 1 kutu ve 10 kilogramlık ağırlık koy. Terazi dengede. Bir kutu kaç kilogram?"},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Sol","parca":[{"m":"Kutu","oran":3,"dolu":true},{"m":"Kutu","oran":3,"dolu":true},{"m":"Kutu","oran":3,"dolu":true},{"m":"4 kg","oran":4}]},{"ad":"Sağ","parca":[{"m":"Kutu","oran":3,"dolu":true},{"m":"10 kg","oran":10}]}]},"alt":"Solda üç kutu ve 4 kg, sağda bir kutu ve 10 kg; çubuklar eşit boyda"},
+{"t":"p","m":"İki yandan birer kutuyu sil: solda 2 kutu ve 4 kg, sağda 10 kg kalır. İki yandan 4 kg sil: 2 kutu = 6 kg. İki yanı 2’ye böl: 1 kutu = **3 kg**."},
+{"t":"ipucu","m":"Çizimde üstünü çizdiğin her şeyin eşini öteki yanda da çiz. Eşi yoksa silemezsin."}],
+"soru":{"s":"2 kutu ve 1 kg, 9 kg ile dengede. Önce ne silinir, bir kutu kaç kg’dır?","sec":["İki yandan 1 kg; kutu 4 kg","Yalnız soldan 1 kg; kutu 9 kg","İki yandan 2 kg; kutu 7 kg"],"a":"İki yandan 1 kg silinince 2 kutu = 8 kg kalır. 8 ÷ 2 = 4 kg."}},
+{"tur":"gunluk","ad":"Harçlık kavanozları","bloklar":[
+{"t":"p","m":"İkizler Azra ile Umut’un birer kavanozu var. Azra’nınkinde 40 TL ve 15 TL, Umut’unkinde 30 TL ve 25 TL. 40 + 15 = 30 + 25; ikisinde de 55 TL var."},
+{"t":"p","m":"Bayramda dedeleri ikisine de 50’şer TL verir. Kavanozlar hâlâ eşittir. Sonra ikisi de 20’şer TL’ye boya kalemi alır. Kavanozlar yine eşittir: 85 TL ve 85 TL."},
+{"t":"p","m":"Ertesi gün yalnız Umut 10 TL’lik simit alır. Denge bozulur: 85 ile 75. Azra kardeşini düşünüp kendi kavanozundan 5 TL’yi onunkine aktarır. Şimdi ikisinde de 80 TL var."},
+{"t":"p","m":"Dikkat et: Fark 10 TL iken 5 TL aktarmak yetti. Çünkü para bir kavanozdan çıkınca öteki büyürken o da küçülür."}],
+"soru":{"s":"Azra’da 60 TL, Umut’ta 48 TL var. Azra kaç TL verirse paraları eşitlenir?","sec":["6 TL","12 TL","54 TL"],"a":"Fark 12 TL’dir. Yarısı, 6 TL, aktarılınca ikisinde de 54 TL olur."}},
+{"tur":"ulke","ad":"Dene, düzelt, dengele","bloklar":[
+{"t":"p","m":"Finlandiya’da da bilinmeyen sayıyı akıl yürüterek ve deneyerek bulmak 3-6. sınıflarda işlenir. Biz de şöyle bir yol deneyelim: tahmin et, iki yanı karşılaştır, tahminini düzelt."},
+{"t":"p","m":"Eşitliğimiz 3 × ▲ + 2 = 23. Sağ yan 23’te sabit. ▲ için sayı deneyip sol yanın ne kadar yaklaştığına bakalım."},
+{"t":"tablo","bas":["▲","3 × ▲ + 2","23’e göre"],"sat":[["5","17","6 eksik"],["8","26","3 fazla"],["7","23","dengede"]]},
+{"t":"p","m":"▲’yi 1 artırınca sol yan 3 artıyor. 8 denendiğinde 3 fazla çıktı; öyleyse 1 azaltmak yeter. Deneme, rastgele değil **ipucu toplayarak** yapılınca hızlıdır."},
+{"t":"ipucu","m":"Sonra aynı soruyu terazi yoluyla çöz: iki yandan 2 çıkar, iki yanı 3’e böl. İki yol da 7’yi vermeli."}],
+"soru":{"s":"4 × ▲ + 1 = 25 için ▲ = 5 denendi. Sonuç ne der?","sec":["21 çıkar, sayı artırılmalı","29 çıkar, sayı azaltılmalı","25 çıkar, sayı doğrudur"],"a":"4 × 5 + 1 = 21, 25’ten 4 eksik. ▲ 1 artınca 6 olur ve denge sağlanır."}}
+],
+"derin":[
+"Neden 0’a bölmeyi dışarıda bırakıyoruz? Bölme, “kaçar kaçar paylaştırayım?” sorusudur. 12 elmayı 0 kişiye paylaştırmak anlamlı bir soru değildir; bu işlemin sonucu yoktur. İki yana uygulayamayacağımız bir işlem dengeyi de koruyamaz.",
+"0 ile çarpmak eşitliği bozmaz ama bilgiyi yok eder. 5 ile 3 eşit değildir, yine de ikisini 0 ile çarparsan 0 = 0 çıkar. Demek ki 0 ile çarpılmış bir eşitliğe bakıp baştaki sayıların eşit olduğunu söyleyemezsin. Bu yüzden bilinmeyen ararken 0 ile çarpmak işe yaramaz.",
+"“İki yana aynı işlem” kuralı, yapılan işlemi geri almak için kullanılır. ▲’ye 3 eklenmişse 3 çıkarırız, 2 ile çarpılmışsa 2’ye böleriz. Toplama ile çıkarma, çarpma ile bölme birbirinin geri dönüş yoludur. Çorabın üstüne ayakkabı giydiysen önce ayakkabıyı çıkarırsın; burada da son yapılan işlem ilk geri alınır.",
+"İleriki sınıflarda ▲ yerine harf göreceksin ve bu cümlelere denklem diyeceksin. Yöntem değişmeyecek: iki yana aynı işlem, bilinmeyen yalnız kalana kadar. Bugün teraziyle kurduğun düşünce, ortaokul boyunca kullanacağın en sağlam araçlardan biridir."
+],
+"ornekler":[
+{"soru":"14 + 6 = 11 + ▲ eşitliğinde ▲ kaçtır?","adimlar":["Sol yan: 14 + 6 = 20.","Sağ yan da 20 olmalı.","20 − 11 = 9."],"sonuc":"▲ = 9"},
+{"soru":"▲ ÷ 4 = 2 + 5 eşitliğinde ▲ kaçtır?","adimlar":["Sağ yan: 2 + 5 = 7.","▲ 4’e bölünmüş; iki yanı 4 ile çarparız.","▲ = 7 × 4 = 28.","Sınama: 28 ÷ 4 = 7."],"sonuc":"▲ = 28"},
+{"soru":"Dengede duran terazinin solunda 5 eş paket, sağında 2 eş paket ve 12 kg var. Bir paket kaç kg’dır?","adimlar":["İki yandan 2’şer paket alınır.","Solda 3 paket, sağda 12 kg kalır.","İki yan 3’e bölünür: 12 ÷ 3 = 4."],"sonuc":"Bir paket 4 kg’dır."},
+{"soru":"1 defter, 2 kalem ile aynı fiyatta. 2 defter ve 3 kalem 140 TL. Bir kalem kaç TL’dir?","adimlar":["1 defter = 2 kalem ise iki yan 2 ile çarpılır: 2 defter = 4 kalem.","2 defter yerine 4 kalem yazarız: 4 kalem + 3 kalem = 7 kalem.","7 kalem = 140 TL.","İki yanı 7’ye böleriz: 140 ÷ 7 = 20."],"sonuc":"Bir kalem 20 TL, bir defter 40 TL’dir."}
+],
+"hatalar":[
+{"yanlis":"9 + 6 = ▲ + 5 için ▲ = 15 demek.","dogru":"“=” işaretinin hemen sağı cevap yeri değildir. Sağ yanın **tamamı** 15 olmalı: ▲ = 10."},
+{"yanlis":"▲ + 7 = 20 için yalnız sol yandan 7 silip ▲ = 20 yazmak.","dogru":"İşlem iki yana da uygulanır: 20 − 7 = 13, yani ▲ = 13."},
+{"yanlis":"15 = 9 + 6 yazısını “ters yazılmış” sanmak.","dogru":"Eşitliğin iki yanı yer değiştirebilir. 15 = 9 + 6 ile 9 + 6 = 15 aynı şeyi söyler."},
+{"yanlis":"20 = 12 + 8’in iki yanını 4’e bölerken yalnız 12’yi bölmek: 5 = 3 + 8.","dogru":"Yanın tamamı bölünür: 5 = 3 + 2. Sınayınca 3 + 8 = 11’in 5’e eşit olmadığını görürsün."}
+],
+"sorular":[
+{"s":"8 + 5 = ▲ + 6 eşitliğinde ▲ kaçtır?","sec":["7","13","19","8"],"a":"Sol yan 13’tür. 13 − 6 = 7.","h":"8+5-6"},
+{"s":"“=” işareti bize neyi söyler?","sec":["İki yanın değeri aynıdır","İşlemin cevabı sağa yazılır","Soldaki sayı daha büyüktür","İşlem artık bitmiştir"],"a":"Eşit işareti denge anlatır: iki yanın değeri aynıdır."},
+{"s":"Terazi dengedeyken sol kefeye 3 eş elma daha kondu. Denge nasıl yeniden sağlanır?","r":{"tur":"emoji","m":"🍎🍎🍎🍎 ⚖️ 🍎🍎🍎🍎"},"sec":["Sağ kefeye de aynı elmalardan 3 tane konur","Sağ kefeden aynı elmalardan 3 tane alınır","Sol kefeye aynı elmalardan 3 tane daha konur","Sağ kefeye aynı elmalardan 6 tane konur"],"a":"İki yana aynı miktar eklenirse denge korunur."},
+{"s":"Hangi eşitlik doğrudur?","sec":["9 + 4 = 10 + 3","9 + 4 = 13 + 3","12 − 5 = 6 + 2","3 × 4 = 6 + 5"],"a":"9 + 4 = 13 ve 10 + 3 = 13. Ötekilerde iki yan farklıdır: 13-16, 7-8, 12-11."},
+{"s":"15 = 9 + 6 eşitliğinin iki yanından 4 çıkarılıyor. Hangisi elde edilebilir?","sec":["11 = 9 + 2","11 = 9 + 6","15 = 9 + 2","11 = 5 + 2"],"a":"Sol yan 15 − 4 = 11. Sağ yanda 6’dan 4 çıkınca 9 + 2 = 11 kalır."},
+{"s":"24 ÷ ▲ = 2 × 4 eşitliğinde ▲ kaçtır?","sec":["3","8","4","16"],"a":"Sağ yan 8’dir. 24 ÷ 3 = 8 olduğundan ▲ = 3.","h":"24/(2*4)"},
+{"s":"Çubuk modeline göre ▲ kaçtır?","r":{"tur":"cubukmodel","satir":[{"ad":"","parca":[{"m":"▲","oran":1,"dolu":true},{"m":"▲","oran":1,"dolu":true},{"m":"▲","oran":1,"dolu":true}]}],"toplam":"21"},"sec":["7","18","24","63"],"a":"3 × ▲ = 21. İki yanı 3’e bölersek ▲ = 7.","h":"21/3"},
+{"s":"Baran, 7 + 3 = ▲ + 4 eşitliğinde ▲ yerine 10 yazdı. Hangisi doğrudur?","sec":["Yanıldı, 6 yazmalıydı","Doğru yazdı, çünkü 7 + 3 = 10","Yanıldı, 14 yazmalıydı","Yanıldı, 3 yazmalıydı"],"a":"Sağ yanın tamamı 10 olmalı: 10 − 4 = 6."},
+{"s":"Dengedeki terazinin solunda 2 eş karpuz, sağında aynı karpuzdan 1 tane ve 5 kg’lık ağırlık var. Bir karpuz kaç kg’dır?","r":{"tur":"cubukmodel","satir":[{"ad":"Sol","parca":[{"m":"Karpuz","oran":5,"dolu":true},{"m":"Karpuz","oran":5,"dolu":true}]},{"ad":"Sağ","parca":[{"m":"Karpuz","oran":5,"dolu":true},{"m":"5 kg","oran":5}]}]},"sec":["5","10","2","3"],"a":"İki yandan birer karpuz alınır. Solda 1 karpuz, sağda 5 kg kalır.","h":"5/(2-1)","zor":true},
+{"s":"▲ + 8 = ■ + 5 eşitliği doğrudur. ▲ ile ■ için hangisi söylenebilir?","sec":["■, ▲’den 3 fazladır","▲, ■’den 3 fazladır","■, ▲’den 13 fazladır","▲ ile ■ birbirine eşittir"],"a":"■’nin yanına daha az eklenmiş (5), yine de denge var. Demek ki ■ 3 fazladır. Örneğin ▲ = 1, ■ = 4.","zor":true},
+{"s":"★ = ◆ olduğu ve ikisinin de 10’dan büyük olduğu biliniyor.\nI. ★ + 6 = ◆ + 6\nII. ★ × 4 = ◆ × 4\nIII. ★ − 2 = ◆ − 3\nHangileri kesinlikle doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız I"],"a":"I ve II’de iki yana aynı işlem yapılmış. III’te farklı sayılar çıkarılmış, denge bozulur.","zor":true},
+{"s":"Elif’in 46, Kerem’in 30 çıkartması var. Elif, Kerem’e kaç çıkartma verirse sayıları eşit olur?","r":{"tur":"cubukmodel","satir":[{"ad":"Elif","parca":[{"m":"46","oran":46,"dolu":true}]},{"ad":"Kerem","parca":[{"m":"30","oran":30,"dolu":true}]}]},"sec":["8","16","38","4"],"a":"Fark 16’dır. Elif verdikçe kendisi azalır, Kerem artar; farkın yarısı yeter: 8. İkisi de 38 olur.","h":"(46-30)/2","zor":true},
+
+{"s":"20 − 6 = 10 + ▲ eşitliğinde ▲ kaçtır?","sec":["4","14","16","6"],"a":"Sol yan 14’tür. 14 − 10 = 4.","h":"20-6-10"},
+{"s":"6 = 4 + 2 eşitliğinin iki yanı 2 ile çarpılırsa hangisi bulunur?","sec":["12 = 8 + 4","12 = 8 + 2","12 = 4 + 4","8 = 6 + 4"],"a":"Sol yan 12 olur. Sağ yanın iki parçası da 2 ile çarpılır: 8 + 4 = 12."},
+{"s":"4 eş elma, 2 eş armutla dengede. 1 armut kaç elmayla dengede olur?","r":{"tur":"emoji","m":"🍎🍎🍎🍎 ⚖️ 🍐🍐"},"sec":["2","4","1","3"],"a":"İki yanı 2’ye bölersek 2 elma = 1 armut olur.","h":"4/2"},
+{"s":"Dengede duran bir terazide hangisi dengeyi **bozar**?","sec":["Yalnız bir kefeye 2 kg koymak","İki kefeye de 2’şer kg koymak","İki kefeden de 1’er kg almak","İki kefedeki yükü de iki katına çıkarmak"],"a":"Denge, ancak iki yana aynı işlem yapılırsa korunur."},
+{"s":"58 + 37 = 60 + ▲ eşitliğinde ▲ kaçtır?","sec":["35","39","37","95"],"a":"58, 2 artarak 60 oldu. Toplamın aynı kalması için 37, 2 azalır: 35.","h":"58+37-60"},
+{"s":"5 × ▲ = 45 − 5 eşitliğinde ▲ kaçtır?","sec":["8","9","40","10"],"a":"Sağ yan 40’tır. 40 ÷ 5 = 8.","h":"(45-5)/5"},
+{"s":"36 ÷ 4 = ▲ − 3 eşitliğinde ▲ kaçtır?","sec":["12","9","6","39"],"a":"Sol yan 9’dur. İki yana 3 eklenirse ▲ = 12.","h":"36/4+3"},
+{"s":"18 + ▲ = 30 eşitliğinin iki yanından 18 çıkarılırsa hangisi bulunur?","sec":["▲ = 12","▲ = 48","▲ = 30","▲ = 18"],"a":"Solda yalnız ▲, sağda 30 − 18 = 12 kalır.","h":"30-18"},
+{"s":"Üç eş kutu ve 4 kg’lık ağırlığın toplamı 19 kg’dır. Bir kutu kaç kg’dır?","r":{"tur":"cubukmodel","satir":[{"ad":"","parca":[{"m":"Kutu","oran":5,"dolu":true},{"m":"Kutu","oran":5,"dolu":true},{"m":"Kutu","oran":5,"dolu":true},{"m":"4 kg","oran":4}]}],"toplam":"19 kg"},"sec":["5","15","6","12"],"a":"İki yandan 4 çıkar: 3 kutu = 15 kg. 3’e böl: 1 kutu = 5 kg.","h":"(19-4)/3","zor":true},
+{"s":"Nehir’in 4 kasasında 12’şer, Umut’un 6 kasasında eşit sayıda portakal var. İkisinin toplam portakal sayısı aynı. Umut’un bir kasasında kaç portakal vardır?","sec":["8","10","48","14"],"a":"4 × 12 = 6 × ▲. Sol yan 48, 48 ÷ 6 = 8.","h":"4*12/6","zor":true},
+{"s":"2 × ▲ + 6 = 20 eşitliğini çözen doğru yol hangisidir?","sec":["İki yandan 6 çıkar, iki yanı 2’ye böl: ▲ = 7","Yalnız soldan 6 çıkar, iki yanı 2’ye böl: ▲ = 10","İki yana 6 ekle, iki yanı 2’ye böl: ▲ = 13","İki yanı 2 ile çarp, iki yandan 6 çıkar: ▲ = 34"],"a":"2 × ▲ = 14, sonra ▲ = 7. Sınama: 14 + 6 = 20.","zor":true},
+{"s":"5 ile 3 eşit değildir ama ikisi de 0 ile çarpılınca 0 = 0 bulunur. Bu bize ne gösterir?","sec":["0 ile çarpmak, farklı sayıları da eşit sonuca götürür","5 ile 3’ün değeri aslında birbirine eşittir","Bir eşitliğin iki yanı hiçbir sayıyla çarpılamaz","0, bütün doğal sayılardan daha büyük bir sayıdır"],"a":"Her sayının 0 katı 0’dır. Bu yüzden 0 = 0 sonucuna bakıp baştaki sayılar eşitti denemez.","zor":true},
+
+{"s":"100 = 64 + ▲ eşitliğinde ▲ kaçtır?","sec":["36","46","164","44"],"a":"İki yandan 64 çıkar: 100 − 64 = 36.","h":"100-64"},
+{"s":"7 × 6 = 40 + ▲ eşitliğinde ▲ kaçtır?","sec":["2","42","82","3"],"a":"7 × 6 = 42 ve 42 − 40 = 2.","h":"7*6-40"},
+{"s":"Umut, 12 = 5 + 7 yazısını görüp “Tek sayı sağda olmalı, bu yanlış” dedi. Doğru yorum hangisidir?","sec":["Yazı doğrudur, iki yanın değeri de 12’dir","Yazı yanlıştır, tek sayı hep sağa yazılır","Yazı yanlıştır, 5 + 7 işlemi 13 eder","Yazı doğrudur, çünkü 12 sayısı çifttir"],"a":"İki yan eşit olduğu sürece hangisinin solda durduğu önemli değildir."},
+{"s":"Dengede duran tahterevallinin iki ucunda Elif ile Baran oturuyor. İkisi ortaya eşit uzaklıkta. Yerlerinden kalkmadan ikisi de kucağına 2’şer kg’lık çanta aldı. Ne olur?","sec":["Denge korunur","Elif’in ucu yere iner","Baran’ın ucu yere iner","İki uç birden yere iner"],"a":"İki yana aynı miktar eklendi, denge bozulmaz."},
+{"s":"3 + 9 = 14 − 2 eşitliğinin iki yanına da 5 ekleniyor. Doğru yazılış hangisidir?","sec":["3 + 9 + 5 = 14 − 2 + 5","3 + 9 + 5 = 14 − 2","3 + 9 + 5 = 14 − 2 − 5","3 + 9 = 14 − 2 + 5"],"a":"Ekleme iki yana da yapılır; iki yan da 17 olur."},
+{"s":"48 = 6 × 8 eşitliğinin iki yanı 4’e bölünürse hangisi bulunabilir?","sec":["12 = 6 × 2","12 = 6 × 8","44 = 6 × 4","12 = 2 × 2"],"a":"Sol yan 48 ÷ 4 = 12. Sağda 8’i 4’e bölmek çarpımı 4’e böler: 6 × 2 = 12."},
+{"s":"Çarpmayla kurulan bu yazılardan hangisi doğru bir eşitliktir?","sec":["25 × 4 = 50 × 2","15 × 6 = 30 × 12","16 × 5 = 8 × 2","14 × 3 = 7 × 1"],"a":"25 × 4 = 100 ve 50 × 2 = 100. Ötekilerde iki yan farklıdır: 90-360, 80-16, 42-7."},
+{"s":"▲ ÷ 6 = 5 + 4 eşitliğinde ▲ kaçtır?","sec":["54","9","3","15"],"a":"Sağ yan 9’dur. İki yan 6 ile çarpılır: 9 × 6 = 54.","h":"(5+4)*6"},
+{"s":"Grafik sınıfların topladığı kapakları gösteriyor. 5-A kaç kapak daha toplarsa, 5-B ile 5-C’nin toplamına eşitlenir?","r":{"tur":"grafik","baslik":"Toplanan kapak","veri":[["5-A",124],["5-B",96],["5-C",70]]},"sec":["42","166","28","54"],"a":"124 + ▲ = 96 + 70 = 166. ▲ = 166 − 124 = 42.","h":"96+70-124","zor":true},
+{"s":"1 kavun 3 portakalla, 1 portakal 2 mandalinayla dengede. 2 kavun kaç mandalinayla dengede olur?","sec":["12","6","7","8"],"a":"2 kavun = 6 portakal. Her portakal 2 mandalina olduğundan 6 × 2 = 12.","h":"2*3*2","zor":true},
+{"s":"Azra şöyle çözdü:\n▲ × 3 − 6 = 18\n1. adım: ▲ × 3 = 12\n2. adım: ▲ = 4\nHata nerededir?","sec":["1. adımda iki yana 6 eklemeliydi","1. adımda iki yanı 6’ya bölmeliydi","2. adımda iki yanı 3 ile çarpmalıydı","2. adımda iki yandan 3 çıkarmalıydı"],"a":"− 6’yı geri almak için 6 eklenir: ▲ × 3 = 24, ▲ = 8. Sınama: 24 − 6 = 18.","zor":true},
+{"s":"Müzede 1 yetişkin bileti, 3 çocuk biletiyle aynı fiyatta. 2 çocuk ve 1 yetişkin bileti 110 TL tuttu. Çocuk bileti kaç TL’dir?","sec":["22","55","66","37"],"a":"Yetişkin bileti yerine 3 çocuk bileti yazılır: 5 çocuk bileti = 110 TL. 110 ÷ 5 = 22.","h":"110/(2+3)","zor":true},
+
+{"s":"▲ − 9 = 11 eşitliğinde ▲ kaçtır?","sec":["20","2","11","18"],"a":"İki yana 9 eklenir: 11 + 9 = 20.","h":"11+9"},
+{"s":"Hangi eşitlik **yanlıştır**?","sec":["7 + 8 = 16 − 2","5 × 4 = 10 + 10","30 ÷ 3 = 10","9 = 14 − 5"],"a":"7 + 8 = 15, 16 − 2 = 14’tür. Ötekilerde iki yan eşittir."},
+{"s":"Baran ile Azra’nın çubukları eşit uzunlukta. “?” yerine hangi sayı gelir?","r":{"tur":"cubukmodel","satir":[{"ad":"Baran","parca":[{"m":"35","oran":35,"dolu":true},{"m":"15","oran":15}]},{"ad":"Azra","parca":[{"m":"20","oran":20,"dolu":true},{"m":"?","oran":30}]}]},"sec":["30","50","70","15"],"a":"35 + 15 = 20 + ?. Sol yan 50, 50 − 20 = 30.","h":"35+15-20"},
+{"s":"35 = 20 + 15 eşitliğinin iki yanı 5’e bölünürse hangisi bulunur?","sec":["7 = 4 + 3","7 = 20 + 3","7 = 4 + 15","30 = 15 + 10"],"a":"Her parça 5’e bölünür: 35 ÷ 5 = 7, 20 ÷ 5 = 4, 15 ÷ 5 = 3."},
+{"s":"82 − 39 = 83 − ▲ eşitliğinde ▲ kaçtır?","sec":["40","38","39","43"],"a":"İlk sayı 1 arttı. Farkın aynı kalması için çıkan sayı da 1 artar: 40. İki yan da 43’tür.","h":"83-(82-39)"},
+{"s":"4 × ▲ = 6 × 6 eşitliğinde ▲ kaçtır?","sec":["9","32","6","8"],"a":"Sağ yan 36’dır. 36 ÷ 4 = 9.","h":"6*6/4"},
+{"s":"▲ + ★ = 12 ve ▲ = ★ olduğuna göre ▲ kaçtır?","sec":["6","12","24","4"],"a":"★ yerine ▲ yazılır: 2 × ▲ = 12, ▲ = 6.","h":"12/2"},
+{"s":"Terazinin solunda 500 g ve 250 g, sağında 400 g ve bir paket pirinç var. Terazi dengede olduğuna göre pirinç kaç gramdır?","sec":["350","750","250","150"],"a":"Sol yan 750 g’dır. 750 − 400 = 350.","h":"500+250-400"},
+{"s":"Dengedeki terazide solda 4 kutu ve 2 kg, sağda 2 kutu ve 10 kg var. Kutular eş olduğuna göre bir kutu kaç kg’dır?","r":{"tur":"cubukmodel","satir":[{"ad":"Sol","parca":[{"m":"Kutu","oran":4,"dolu":true},{"m":"Kutu","oran":4,"dolu":true},{"m":"Kutu","oran":4,"dolu":true},{"m":"Kutu","oran":4,"dolu":true},{"m":"2 kg","oran":2}]},{"ad":"Sağ","parca":[{"m":"Kutu","oran":4,"dolu":true},{"m":"Kutu","oran":4,"dolu":true},{"m":"10 kg","oran":10}]}]},"sec":["4","8","2","6"],"a":"İki yandan 2 kutu ve 2 kg alınır: 2 kutu = 8 kg. 1 kutu = 4 kg.","h":"(10-2)/(4-2)","zor":true},
+{"s":"12 + ▲ = 40 ve 5 × ★ = 40 eşitlikleri veriliyor. ▲ + ★ kaçtır?","sec":["36","28","8","20"],"a":"▲ = 40 − 12 = 28, ★ = 40 ÷ 5 = 8. Toplamları 36’dır.","h":"(40-12)+40/5","zor":true},
+{"s":"3 eş defterin fiyatı, 2 defter ile 4 kalemin fiyatına eşit. Bir kalem 15 TL olduğuna göre bir defter kaç TL’dir?","sec":["60","15","19","30"],"a":"İki yandan 2 defter çıkar: 1 defter = 4 kalem. 4 × 15 = 60.","h":"4*15","zor":true},
+{"s":"▲ × 5 = ■ × 5 olduğu biliniyor. Buna göre hangisi **doğru olamaz**?","sec":["▲ + 2 = ■ + 3","▲ = ■","▲ + 7 = ■ + 7","▲ × 2 = ■ × 2"],"a":"İki yan 5’e bölünürse ▲ = ■ bulunur. Eşit sayılara farklı sayılar eklenince sonuçlar eşit olamaz.","zor":true}
+]}

@@ -1,0 +1,113 @@
+{
+"id": "5mat-19", "ad": "Dikdörtgenin Alanı ve Çevre-Alan Problemleri", "simge": "🟦",
+"ozet": "Birim karelerden alan kuralına ulaşır, alan ile çevreyi karıştırmadan problem çözersin.",
+"anlatim": [
+{"t":"p","m":"Bir kâğıdın etrafını ölçersen çevresini bulursun. Peki kâğıt masada ne kadar yer kaplıyor? İşte bu büyüklüğe **alan** denir. **Alan**, bir şeklin kapladığı yüzeyin büyüklüğüdür."},
+{"t":"p","m":"Alanı ölçmek için şekli, boşluk bırakmadan ve üst üste bindirmeden eş karelerle kaplarız. Ölçü olarak kullandığımız bu karelere **birim kare** denir. Kaç birim kare sığıyorsa alan o kadardır."},
+{"t":"resim","r":{"tur":"kareli","en":6,"boy":4},"alt":"Her satırında 6 kare olan 4 satırlık dikdörtgen"},
+{"t":"p","m":"Resimdeki kareleri tek tek saymana gerek yok. Her satırda 6 kare, toplam 4 satır var: 4 × 6 = 24 birim kare. Satırdaki kare sayısı bir kenarın, satır sayısı öteki kenarın uzunluğudur. Öyleyse kural şu: **Dikdörtgenin alanı = uzun kenar × kısa kenar.**"},
+{"t":"liste","m":["Kenarı 1 cm olan karenin alanı **1 cm²** (santimetrekare) olur. Defter, kart gibi küçük yüzeylerde kullanılır.","Kenarı 1 m olan karenin alanı **1 m²** (metrekare) olur. Oda, bahçe gibi büyük yüzeylerde kullanılır.","ABCD dikdörtgeninin alanı kısaca **A(ABCD)**, çevresi **Ç(ABCD)** diye yazılır."]},
+{"t":"ornek","m":"Kenarları 9 cm ve 5 cm olan kartın alanı 9 × 5 = 45 cm², çevresi ise 2 × (9 + 5) = 28 cm’dir. Biri kartın kapladığı yer, öteki etrafındaki yoldur. Birimleri de bu yüzden farklıdır."},
+{"t":"p","m":"Karede iki kenar da aynıdır: Kenarı 6 cm olan karenin alanı 6 × 6 = 36 cm²’dir. Geriye gitmek de kolaydır: Alanı 32 cm² ve bir kenarı 8 cm olan dikdörtgenin öteki kenarı 32 ÷ 8 = 4 cm’dir."},
+{"t":"baslik","m":"Çevre aynı, alan farklı"},
+{"t":"tablo","bas":["Kenarlar","Çevre","Alan"],"sat":[["7 cm ve 1 cm","16 cm","7 cm²"],["6 cm ve 2 cm","16 cm","12 cm²"],["5 cm ve 3 cm","16 cm","15 cm²"],["4 cm ve 4 cm","16 cm","16 cm²"]]},
+{"t":"p","m":"Dört dikdörtgenin de çevresi 16 cm, ama alanları farklı. Kenarlar birbirine yaklaştıkça alan büyüyor; en büyük alan karede."},
+{"t":"baslik","m":"Alan aynı, çevre farklı"},
+{"t":"tablo","bas":["Kenarlar","Alan","Çevre"],"sat":[["24 cm ve 1 cm","24 cm²","50 cm"],["12 cm ve 2 cm","24 cm²","28 cm"],["8 cm ve 3 cm","24 cm²","22 cm"],["6 cm ve 4 cm","24 cm²","20 cm"]]},
+{"t":"resim","r":{"tur":"kareli","en":8,"boy":3},"alt":"24 birim kareden oluşan 8’e 3’lük dikdörtgen"},
+{"t":"ipucu","m":"Problemde önce şunu sor: **Etrafını mı dolaşıyorum, içini mi kaplıyorum?** Etrafıysa çevre (tel, kurdele, çerçeve), içiyse alan (boya, halı, karo). Parçalı şekillerde büyük dikdörtgenden eksik parçayı çıkarabilirsin."}
+],
+"yollar": [
+{"tur":"model","ad":"Kareli kâğıtta satır satır boyamak","bloklar":[
+{"t":"p","m":"Kareli kâğıda 7 kare eninde, 3 kare boyunda bir dikdörtgen çiz. Şimdi satırları farklı renklere boya. Birinci satırı bitirdiğinde 7 kare boyadın."},
+{"t":"resim","r":{"tur":"kareli","en":7,"boy":3,"boyali":7},"alt":"7’ye 3 dikdörtgende yalnız ilk satır boyalı"},
+{"t":"p","m":"İkinci satır 7 kare daha: 14. Üçüncü satır 7 kare daha: 21. Yani alan 7 + 7 + 7, kısaca 3 × 7 = 21 birim kare. Çarpma, satırları tek tek saymanın hızlı yoludur."},
+{"t":"p","m":"Kâğıdı yan çevir. Artık her satırda 3 kare, toplam 7 satır var: 7 × 3 = 21. Dikdörtgen aynı kaldı, yalnız bakış yönün değişti. Bu yüzden hangi kenarı önce yazdığın önemli değildir."},
+{"t":"ipucu","m":"Dikdörtgeni makasla ikiye kesip parçaları başka biçimde dizersen hiçbir kare kaybolmaz: Alan aynı kalır. Ama etrafındaki yol değişebilir."}],
+"soru":{"s":"Her satırında 9 kare bulunan bir dikdörtgende 4 satır var. Bu dikdörtgende kaç birim kare vardır?","sec":["36","26","13"],"a":"9 karelik satırdan 4 tane var: 4 × 9 = 36. 26 ise dikdörtgenin çevresidir."}},
+{"tur":"gunluk","ad":"Deponun zemini ve süpürgeliği","bloklar":[
+{"t":"p","m":"Umut’un dedesi bahçedeki küçük depoyu yeniliyor. Deponun zemini 5 m’ye 3 m. Dede iki liste yapıyor: zemine döşenecek karo ve duvar dibine çakılacak süpürgelik."},
+{"t":"p","m":"Umut önce karoya bakıyor. Karo zeminin **içini** kaplayacak. 5 × 3 = 15, yani 15 m² karo gerekir. Süpürgelik ise zeminin **etrafını** dolaşacak: 2 × (5 + 3) = 16 m. Kapının 1 m’lik yerine süpürgelik konmaz, 15 m yeter."},
+{"t":"p","m":"Dede gülüyor: “İkisi de 15 çıktı ama biri metrekare, öteki metre. Mağazada birimi karıştırırsan yanlış malzemeyle dönersin.”"},
+{"t":"tablo","bas":["İş","Ne hesaplanır?","Birim"],"sat":[["Zemine karo döşemek","Alan","m²"],["Duvar dibine süpürgelik","Çevre","m"],["Duvarı boyamak","Alan","m²"],["Bahçeye çit çekmek","Çevre","m"]]}],
+"soru":{"s":"Umut 4 m’ye 3 m’lik odanın zeminine halıfleks kaplatacak. Kaç m² halıfleks gerekir?","sec":["12","14","7"],"a":"Zeminin içi kaplanacak: 4 × 3 = 12 m². 14, odanın çevresidir."}},
+{"tur":"ulke","ad":"Japonya’dan: karelerle kapla, parçala, tamamla","bloklar":[
+{"t":"p","m":"Japonya’nın programında bu konu 4. sınıftadır. Şekil birim karelerle kaplanır, alan kuralı satır ve sütun sayısının çarpımından çıkarılır. Sonra dikdörtgenlerden oluşan birleşik şekiller birkaç ayrı yoldan çözülür."},
+{"t":"resim","r":{"tur":"kareli","en":6,"boy":4,"boyali":20},"alt":"6’ya 4 karelik çerçevede üç dolu satır ve dördüncü satırda 2 boyalı kare"},
+{"t":"p","m":"Boyalı şeklin alanını arayalım. **Parçalama yolu:** Üstte 6’ya 3’lük dikdörtgen var, 18 kare. Altta 2’ye 1’lik parça var, 2 kare. Toplam 18 + 2 = 20."},
+{"t":"p","m":"**Tamamlama yolu:** Şekli 6’ya 4’lük büyük dikdörtgene tamamla, 24 kare. Boyalı olmayan 4 kareyi çıkar: 24 − 4 = 20. İki ayrı yol aynı sayıya çıktı."},
+{"t":"ipucu","m":"Aynı şekli iki yoldan çözmek en iyi sağlamadır. Sonuçlar farklıysa bir yerde kare kaçırmış ya da iki kez saymışsındır."}],
+"soru":{"s":"8’e 5 karelik bir dikdörtgenin köşesinden 3’e 2 karelik parça çıkarılıyor. Tamamlama yoluyla kalan alanı bul.","sec":["34 birim kare","46 birim kare","40 birim kare"],"a":"Bütün dikdörtgen 8 × 5 = 40, eksik parça 3 × 2 = 6. 40 − 6 = 34."}}
+],
+"derin": [
+"Neden yüzeyi daireyle değil de kareyle ölçüyoruz? Daireleri yan yana koyunca aralarında boşluk kalır, üst üste bindirmeden o boşlukları dolduramazsın. Kareler ise boşluksuz dizilir, sıra sıra durur ve çarpmayla hemen sayılır. Ölçü olarak bu yüzden birim kare seçilmiştir.",
+"cm² yazısındaki küçük 2 süs değildir. Santimetreyi santimetreyle çarptığımızı, yani iki yönde birden ölçtüğümüzü anlatır. Çevrede tek yönde, bir yol boyunca ilerleriz; o yüzden birimi yalnız cm’dir. Cevabının birimine bakarak doğru şeyi hesaplayıp hesaplamadığını anlayabilirsin.",
+"Aynı telle çevrilen dikdörtgenlerden en çok yeri neden kare verir? 7’ye 1’lik şeritte kısa kenarı 1 uzatıp uzun kenarı 1 kısaltırsan 6’ya 2 olur: Alan 7’den 12’ye çıkar. Bu alışverişi kenarlar eşitlenene kadar sürdürürsen alan hep büyür. Kareden sonra devam edersen yeniden küçülmeye başlar.",
+"Uzun kenarı iki katına çıkarırsan alan da iki katına çıkar, çünkü aynı dikdörtgenden iki tane yan yana koymuş olursun. İki kenarı birden iki katına çıkarırsan bu kez dört tane dikdörtgen sığar, alan dört katına çıkar. Çevre ise yalnız iki katına çıkar. Alan ile çevre aynı hızla büyümez."
+],
+"ornekler": [
+{"soru":"Kenarları 12 cm ve 7 cm olan dikdörtgenin alanı kaç cm²’dir?","adimlar":["Bir satıra 12 birim kare sığar, 7 satır vardır.","Çarp: 12 × 7 = 84."],"sonuc":"84 cm²"},
+{"soru":"Alanı 30 cm², kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm’dir?","adimlar":["Uzun kenarı bul: 30 ÷ 5 = 6 cm.","Çevre: 2 × (6 + 5) = 22 cm."],"sonuc":"22 cm"},
+{"soru":"Çevresi 22 cm, uzun kenarı 8 cm olan dikdörtgenin alanı kaç cm²’dir?","adimlar":["Çevrenin yarısı: 22 ÷ 2 = 11 cm.","Kısa kenar: 11 − 8 = 3 cm.","Alan: 8 × 3 = 24 cm²."],"sonuc":"24 cm²"},
+{"soru":"10 m’ye 6 m’lik dikdörtgen bahçenin içinde 3 m’ye 2 m’lik bir havuz var. Havuz dışındaki yere çim ekilecek. 1 m² çim 50 TL ise kaç TL gerekir?","adimlar":["Bahçenin alanı: 10 × 6 = 60 m².","Havuzun alanı: 3 × 2 = 6 m².","Çim ekilecek yer: 60 − 6 = 54 m².","Ücret: 54 × 50 = 2700 TL."],"sonuc":"2700 TL"}
+],
+"hatalar": [
+{"yanlis":"Kenarları 9 cm ve 4 cm olan dikdörtgenin alanı 9 + 4 = 13’tür.","dogru":"Toplama, kenarları art arda dizer; içini doldurmaz. Her satırda 9 kare, 4 satır vardır: 9 × 4 = 36 cm²."},
+{"yanlis":"Alanı 36 cm diye yazmak yeterlidir.","dogru":"cm uzunluk birimidir. Alan birim karelerle ölçüldüğü için 36 cm² (santimetrekare) yazılır."},
+{"yanlis":"Çevresi uzun olan dikdörtgenin alanı da büyüktür.","dogru":"7’ye 1 dikdörtgenin çevresi 16, alanı 7’dir. 4’e 3 dikdörtgenin çevresi 14, alanı 12’dir. Çevresi kısa olanın alanı daha büyük olabilir."},
+{"yanlis":"Kâğıdı kesip parçalarını başka biçimde dizersem alanı değişir.","dogru":"Hiçbir parça kaybolmadıkça ve üst üste binmedikçe kaplanan yer aynı kalır. Değişebilen, çevredir."}
+],
+"sorular": [
+{"s":"Şekildeki dikdörtgenin alanı kaç birim karedir?","sec":["21","20","10","24"],"a":"Her satırda 7 kare, toplam 3 satır var: 7 × 3 = 21.","r":{"tur":"kareli","en":7,"boy":3},"h":"7*3"},
+{"s":"Şekildeki dikdörtgenin alanı kaç cm²’dir?","sec":["45","28","14","40"],"a":"Alan iki kenarın çarpımıdır: 9 × 5 = 45 cm².","r":{"tur":"olculu","ad":"dikdortgen","en":"9 cm","boy":"5 cm"},"h":"9*5"},
+{"s":"Aşağıdaki işlerden hangisi için **alan** hesaplanır?","sec":["Mutfağın zeminine döşenecek karo","Bahçenin etrafına çekilecek tel","Masanın kenarına geçecek şerit","Sahanın çevresinde koşulan bir tur"],"a":"Karo, zeminin içini kaplar; bu alandır. Ötekiler etrafı dolaşan uzunluklardır."},
+{"s":"Bir sınıfın zemininin alanını söylemek için en uygun birim hangisidir?","sec":["Metrekare","Metre","Santimetre","Kilogram"],"a":"Alan karelerle ölçülür. Sınıf gibi büyük yüzeylerde metrekare (m²) uygundur."},
+{"s":"Alanı 32 cm² olan dikdörtgenin bir kenarı 8 cm’dir. Öteki kenarı kaç cm’dir?","sec":["4","24","16","40"],"a":"8 ile kaçı çarpınca 32 olur? 32 ÷ 8 = 4 cm.","h":"32/8"},
+{"s":"Bir kenarı 6 m olan kare biçimindeki terasın alanı kaç m²’dir?","sec":["36","24","12","30"],"a":"6 × 6 = 36 m². 24, terasın çevresidir.","h":"6*6"},
+{"s":"Nehir, şekildeki dikdörtgenin ilk satırını boyadı. Tamamını boyamak için kaç kare **daha** boyamalıdır?","sec":["24","32","16","12"],"a":"Toplam 8 × 4 = 32 kare var, 8’i boyalı. 32 − 8 = 24.","r":{"tur":"kareli","en":8,"boy":4,"boyali":8},"h":"8*4-8"},
+{"s":"Duru, kenarları 9 cm ve 4 cm olan dikdörtgen için “Alanı 36 **cm**” yazdı. Neyi düzeltmelidir?","sec":["Birimi cm² yazmalıdır.","Kenarları toplamalıdır.","Sonucu 2 ile çarpmalıdır.","Kenarları çıkarmalıdır."],"a":"9 × 4 = 36 doğru, ama alan santimetrekare ile söylenir: 36 cm²."},
+{"s":"5 m’ye 4 m’lik odanın zeminine 3 m’ye 2 m’lik halı seriliyor. Zeminin halısız kalan bölümü kaç m²’dir?","sec":["14","20","26","6"],"a":"Oda 20 m², halı 6 m². 20 − 6 = 14 m².","zor":true,"h":"5*4-3*2"},
+{"s":"Kenarları doğal sayı olan ve çevresi 20 cm olan dikdörtgenlerden alanı **en büyük** olanın alanı kaç cm²’dir? (Kare de sayılır.)","sec":["25","24","20","21"],"a":"Kenarların toplamı 10’dur. Kenarlar eşitlenince alan en büyük olur: 5 × 5 = 25 cm².","zor":true,"h":"(20/4)*(20/4)"},
+{"s":"Birinci dikdörtgen 12 cm’ye 3 cm, ikinci dikdörtgen 9 cm’ye 4 cm’dir.\nI. Alanları eşittir.\nII. Çevreleri eşittir.\nIII. Birincinin çevresi daha uzundur.\nHangileri doğrudur?","sec":["I ve III","I ve II","Yalnız I","II ve III"],"a":"Alanlar 36 cm² ve 36 cm². Çevreler 30 cm ve 26 cm. Alan eşit, birincinin çevresi uzundur.","zor":true},
+{"s":"6 m’ye 3 m’lik bir zemine karo döşenecek. Her metrekareye 4 karo giriyor. Kaç karo gerekir?","sec":["72","18","36","22"],"a":"Zemin 6 × 3 = 18 m². 18 × 4 = 72 karo.","zor":true,"h":"6*3*4"},
+
+{"s":"Şekildeki tarlanın alanı kaç m²’dir?","sec":["48","32","16","44"],"a":"12 × 4 = 48 m².","r":{"tur":"olculu","ad":"dikdortgen","en":"12 m","boy":"4 m"},"h":"12*4"},
+{"s":"Bir çikolata dikdörtgen biçiminde ve 3 sıradan oluşuyor. Her sırada 8 eş kare parça var. Çikolatada kaç parça vardır?","sec":["24","11","22","16"],"a":"8 parçalık 3 sıra: 3 × 8 = 24 parça.","h":"3*8"},
+{"s":"Kenarları aşağıdakilerden hangisi olan dikdörtgenin alanı 18 cm²’dir?","sec":["6 cm ve 3 cm","9 cm ve 9 cm","5 cm ve 4 cm","12 cm ve 6 cm"],"a":"6 × 3 = 18. 9 ile 9’un toplamı 18’dir ama alan toplamayla bulunmaz."},
+{"s":"“Alan” sözcüğü neyi anlatır?","sec":["Bir şeklin kapladığı yüzeyin büyüklüğünü","Bir şeklin etrafını dolaşan yolun boyunu","Bir şeklin en uzun kenarının ölçüsünü","Bir şeklin kaç tane köşesi olduğunu"],"a":"Alan, kaplanan yüzeyin büyüklüğüdür; birim karelerle ölçülür."},
+{"s":"Alanı 28 m² olan dikdörtgen odanın kısa kenarı 4 m’dir. Odanın **çevresi** kaç m’dir?","sec":["22","11","24","56"],"a":"Uzun kenar 28 ÷ 4 = 7 m. Çevre 2 × (7 + 4) = 22 m.","h":"2*(28/4+4)"},
+{"s":"Çevresi 26 cm, uzun kenarı 9 cm olan dikdörtgenin **alanı** kaç cm²’dir?","sec":["36","13","18","153"],"a":"Yarısı 13 cm, kısa kenar 13 − 9 = 4 cm. Alan 9 × 4 = 36 cm².","h":"9*(26/2-9)"},
+{"s":"12 birim karenin tamamı kullanılarak kaç **farklı** dikdörtgen kurulabilir? (Yan çevrilmiş şekil aynı sayılır.)","sec":["3","6","2","12"],"a":"12’ye 1, 6’ya 2 ve 4’e 3. Üç dikdörtgen vardır.","h":"6/2"},
+{"s":"8 cm’ye 4 cm’lik kâğıt, 8 cm’ye 2 cm’lik iki eş şeride kesiliyor. Şeritler uç uca eklenip 16 cm’ye 2 cm’lik dikdörtgen yapılıyor. Ne değişir?","sec":["Alan aynı kalır, çevre uzar.","Alan büyür, çevre aynı kalır.","Alan da çevre de aynı kalır.","Alan küçülür, çevre uzar."],"a":"Alan iki durumda da 32 cm². Çevre 24 cm’den 36 cm’ye çıkar."},
+{"s":"Baran’ın 24 m teli var. Telin tamamıyla tavukları için dikdörtgen bir bahçe çevirecek. Tavuklara **en geniş** yeri hangi ölçü sağlar?","sec":["7 m ve 5 m","8 m ve 4 m","9 m ve 3 m","11 m ve 1 m"],"a":"Alanlar sırayla 35, 32, 27 ve 11 m²’dir. Kenarlar birbirine yakın olunca yer genişler.","zor":true},
+{"s":"Şekildeki kartonun köşesinden 4 cm’ye 2 cm’lik bir dikdörtgen kesilip atılıyor. Kalan parçanın alanı kaç cm²’dir?","sec":["52","60","68","44"],"a":"Karton 10 × 6 = 60 cm², kesilen 4 × 2 = 8 cm². 60 − 8 = 52 cm².","r":{"tur":"olculu","ad":"dikdortgen","en":"10 cm","boy":"6 cm"},"zor":true,"h":"10*6-4*2"},
+{"s":"5 m’ye 3 m’lik duvarda 2 m’ye 1 m’lik bir pencere var. Pencere dışında kalan yer boyanacak. Bir kutu boya 4 m² boyuyor. **En az** kaç kutu alınmalıdır?","sec":["4","3","5","13"],"a":"Boyanacak yer 15 − 2 = 13 m². 3 kutu 12 m²’ye yeter, 1 m² açıkta kalır. Bu yüzden 4 kutu gerekir.","zor":true,"h":"(5*3-2*1+3)/4"},
+{"s":"Baran: “Alanları eşit olan iki dikdörtgenin çevreleri de eşittir.”\nHangi iki dikdörtgen Baran’ın **yanıldığını** gösterir?","sec":["8’e 2 ile 4’e 4","5’e 3 ile 3’e 5","6’ya 4 ile 7’ye 3","5’e 5 ile 6’ya 4"],"a":"8 × 2 ve 4 × 4 ikisi de 16’dır, ama çevreleri 20 ve 16’dır. Öteki çiftlerde ya çevreler de aynıdır ya alanlar zaten farklıdır.","zor":true},
+
+{"s":"15 cm’ye 10 cm’lik bir kartpostalın alanı kaç cm²’dir?","sec":["150","50","25","125"],"a":"15 × 10 = 150 cm².","h":"15*10"},
+{"s":"Bir dikdörtgenin alanını bulmanın yolu hangisidir?","sec":["Uzun kenar ile kısa kenarı çarpmak","Dört kenarın uzunluğunu toplamak","Uzun kenar ile kısa kenarı toplamak","Uzun kenarın uzunluğunu 4 ile çarpmak"],"a":"Bir satırdaki kare sayısı uzun kenar, satır sayısı kısa kenardır; ikisi çarpılır."},
+{"s":"Küçük karelerin kenarı 1 cm’dir. Şeklin alanı ve çevresi için hangisi doğrudur?","sec":["Alan 25 cm², çevre 20 cm","Alan 20 cm², çevre 25 cm","Alan 25 cm², çevre 10 cm","Alan 10 cm², çevre 25 cm"],"a":"5 × 5 = 25 kare var, alan 25 cm². Etrafı 4 × 5 = 20 cm.","r":{"tur":"kareli","en":5,"boy":5}},
+{"s":"4 m’ye 2 m’lik bir duvar, her biri 1 m² yer kaplayan posterlerle tamamen kaplanacak. Kaç poster gerekir?","sec":["8","6","12","16"],"a":"Duvarın alanı 4 × 2 = 8 m². Her poster 1 m² kaplar, 8 poster gerekir.","h":"4*2"},
+{"s":"6 cm’ye 4 cm’lik dikdörtgenin yalnız uzun kenarı iki katına çıkarılıyor. Yeni alan kaç cm² olur?","sec":["48","96","36","28"],"a":"Yeni kenarlar 12 cm ve 4 cm. 12 × 4 = 48 cm². Alan da iki katına çıktı.","h":"6*2*4"},
+{"s":"Alanı 36 cm² olan karenin **çevresi** kaç cm’dir?","sec":["24","36","12","18"],"a":"Kendisiyle çarpılınca 36 eden sayı 6’dır. Kenar 6 cm, çevre 4 × 6 = 24 cm.","h":"4*36/6"},
+{"s":"Kenarları doğal sayı olan ve çevresi 14 cm olan dikdörtgenlerden alanı **en küçük** olanın alanı kaç cm²’dir?","sec":["6","7","12","10"],"a":"Kenarların toplamı 7’dir: 1-6, 2-5, 3-4. Alanlar 6, 10 ve 12 cm². En küçüğü 6’dır.","h":"1*(14/2-1)"},
+{"s":"6 m’ye 5 m’lik bahçeye hazır çim serilecek. Metrekaresi 30 TL olan çim için kaç TL ödenir?","sec":["900","660","330","180"],"a":"Alan 6 × 5 = 30 m². 30 × 30 = 900 TL. 660, çevreyle hesap yapanların bulacağı yanlış sonuçtur.","h":"6*5*30"},
+{"s":"80 cm’ye 60 cm’lik bir tepsinin içi, kenarı 20 cm olan kare karolarla boşluksuz kaplanıyor. Kaç karo kullanılır?","sec":["12","14","7","24"],"a":"Uzun kenara 80 ÷ 20 = 4, kısa kenara 60 ÷ 20 = 3 karo sığar. 4 × 3 = 12.","zor":true,"h":"(80/20)*(60/20)"},
+{"s":"A tarlası 12 m’ye 3 m, B tarlası 6 m’ye 6 m’dir. Hangisi **söylenemez**?","sec":["A tarlası daha çok yer kaplar.","A tarlasına daha uzun çit gerekir.","İki tarlanın alanları eşittir.","B tarlasının çevresi 24 m’dir."],"a":"İki tarla da 36 m²’dir; A daha çok yer kaplamaz. A’nın çevresi 30 m, B’ninki 24 m’dir.","zor":true},
+{"s":"10 cm’ye 8 cm’lik bir fotoğraf, her yanından 1 cm taşan dikdörtgen bir kartona ortalanarak yapıştırılıyor. Kartonun fotoğrafın dışında kalan kısmı kaç cm²’dir?","sec":["40","36","120","18"],"a":"Karton 12 cm’ye 10 cm olur: 120 cm². Fotoğraf 80 cm². 120 − 80 = 40 cm².","zor":true,"h":"12*10-10*8"},
+{"s":"Üç eş kare şekildeki gibi yan yana konunca çevresi 32 cm olan bir dikdörtgen oluşuyor. Bu dikdörtgenin alanı kaç cm²’dir?","sec":["48","16","64","32"],"a":"Çevrede 8 eş kenar vardır: 32 ÷ 8 = 4 cm. Bir kare 16 cm², üçü 48 cm².","r":{"tur":"kareli","en":3,"boy":1},"zor":true,"h":"3*(32/8)*(32/8)"},
+
+{"s":"Şekildeki dikdörtgen otoparkın alanı kaç m²’dir?","sec":["66","34","17","60"],"a":"11 × 6 = 66 m². 34 m ise çevresidir.","r":{"tur":"olculu","ad":"dikdortgen","en":"11 m","boy":"6 m"},"h":"11*6"},
+{"s":"I. Duvarı duvar kâğıdıyla kaplamak\nII. Tarlanın etrafına tel çekmek\nIII. Odanın zeminine parke döşemek\nHangilerinde alan hesabı yapılır?","sec":["I ve III","Yalnız II","I ve II","II ve III"],"a":"Duvar kâğıdı ve parke yüzeyi kaplar: alan. Tel etrafı dolaşır: çevre."},
+{"s":"A dikdörtgeni 6’ya 2, B karesi 4’e 4, C dikdörtgeni 5’e 3 birimdir. Alanları **küçükten büyüğe** nasıl sıralanır?","sec":["A, C, B","A, B, C","C, A, B","B, C, A"],"a":"A = 12, C = 15, B = 16 birim kare. Üçünün de çevresi 16 birimdir, alanları farklıdır."},
+{"s":"Üst yüzü 2 m’ye 1 m olan iki eş masa, uzun kenarları birbirine değecek biçimde birleştiriliyor. Oluşan yüzeyin alanı kaç m²’dir?","sec":["4","2","6","8"],"a":"Bir masa 2 m², iki masa 4 m² eder. Birleşince hiçbir yer kaybolmaz.","r":{"tur":"kareli","en":2,"boy":2},"h":"2*(2*1)"},
+{"s":"Azra 30 birim karenin **tamamını** kullanarak bir dikdörtgen kuracak. Hangi ölçüde dikdörtgen **kuramaz**?","sec":["8’e 4","6’ya 5","10’a 3","15’e 2"],"a":"8 × 4 = 32 eder, 2 kare eksik kalır. Ötekilerin çarpımı 30’dur."},
+{"s":"Kenarları doğal sayı olan ve alanı 24 cm² olan dikdörtgenlerden çevresi **en kısa** olanın çevresi kaç cm’dir?","sec":["20","22","28","24"],"a":"Kenarları birbirine en yakın çift 6 ve 4’tür: 2 × (6 + 4) = 20 cm.","h":"2*(6+4)"},
+{"s":"9 cm’ye 7 cm’lik dikdörtgenin yalnız kısa kenarı 2 cm uzatılıyor. Alan kaç cm² **artar**?","sec":["18","2","4","14"],"a":"9 karelik 2 yeni satır eklenir: 2 × 9 = 18 cm². Önce 63, sonra 81 cm².","h":"9*(7+2)-9*7"},
+{"s":"Umut, çevresi 18 cm ve kısa kenarı 4 cm olan dikdörtgenin alanını şöyle aradı:\n1. adım: 18 − 4 = 14\n2. adım: 14 × 4 = 56\nUmut’un ilk hatası nedir?","sec":["Önce çevrenin yarısını almadı.","Kısa kenarı 4 ile çarpmadı.","İkinci adımda toplama yapmadı.","Çevreyi önce 2 ile çarpmadı."],"a":"18 ÷ 2 = 9, 9 − 4 = 5 cm uzun kenardır. Doğru alan 5 × 4 = 20 cm²."},
+{"s":"12 m’ye 8 m’lik dikdörtgen bahçenin içinden, uzun kenara paralel ve bahçeyi boydan boya geçen 2 m genişliğinde bir yol yapılıyor. Ekim için kaç m² yer kalır?","sec":["72","96","24","80"],"a":"Bahçe 96 m², yol 12 × 2 = 24 m². 96 − 24 = 72 m².","zor":true,"h":"12*8-12*2"},
+{"s":"20 cm’ye 15 cm’lik kartondan 5 cm’ye 3 cm’lik kartlar kesiliyor. Hiç karton artmıyor. Kaç kart çıkar?","sec":["20","9","15","10"],"a":"Karton 300 cm², kart 15 cm². 300 ÷ 15 = 20. Uzun kenara 4, kısa kenara 5 kart sığar.","zor":true,"h":"(20*15)/(5*3)"},
+{"s":"Elif: “Dikdörtgenimin alanı 24 cm², uzun kenarı 6 cm.”\nKerem: “Benimkinin alanı da 24 cm², ama çevresi seninkinden 2 cm uzun.”\nKerem’in dikdörtgeninin uzun kenarı kaç cm’dir?","sec":["8","12","7","11"],"a":"Elif: 6’ya 4, çevre 20 cm. Kerem’in çevresi 22 cm, kenarlar toplamı 11, çarpımı 24: 8 ve 3.","zor":true,"h":"24/(22/2-8)"},
+{"s":"5 m’ye 4 m’lik odanın zeminine metrekaresi 200 TL’den parke, duvar dibine metresi 20 TL’den süpürgelik konacak. Kapının 1 m’lik yerine süpürgelik konmayacak. Toplam kaç TL tutar?","sec":["4340","4360","4180","4000"],"a":"Parke 20 m² × 200 = 4000 TL. Süpürgelik 18 − 1 = 17 m, 17 × 20 = 340 TL. Toplam 4340 TL.","zor":true,"h":"5*4*200+(2*(5+4)-1)*20"}
+]
+}

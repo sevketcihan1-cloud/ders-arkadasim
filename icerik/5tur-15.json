@@ -1,0 +1,1096 @@
+{
+ "id": "5tur-15",
+ "ad": "Görsel, Tablo ve Grafik Okuma",
+ "simge": "📊",
+ "ozet": "Resim, işaret, tablo ve grafiklerin ne anlattığını bulur, onlardan doğru sonuç çıkarırız.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bilgi her zaman cümlelerle gelmez. Bir trafik işareti, hava durumu tablosu ya da bir grafik de sana bir şey anlatır. Bunları anlamaya **görsel okuma** denir. Görsel okurken de kitap okur gibi dikkatli olursun: Önce bakar, sonra anlamlandırırsın."
+  },
+  {
+   "t": "baslik",
+   "m": "Resim, afiş ve işaret okuma"
+  },
+  {
+   "t": "p",
+   "m": "Bir resme bakarken iki soru sor: “Ne **görüyorum**?” ve “Bundan ne **anlıyorum**?” Islak şemsiye görürsün, yağmur yağdığını anlarsın. Afişlerde resim ve kısa yazı birlikte çalışır. Afişin vermek istediği düşünceye **ileti** (mesaj) denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🚰 💧 ➡️ 🌍 😊"
+   },
+   "alt": "Musluk, su damlası ve gülümseyen yüzle su tasarrufunu anlatan resimli ileti"
+  },
+  {
+   "t": "p",
+   "m": "Yukarıdaki dizide musluk, damla, Dünya ve gülen yüz var. Bir afişte böyle bir dizinin altına “Suyu boşa akıtma!” yazılsa ileti hemen anlaşılır: Su tasarrufu Dünya'mıza iyi gelir."
+  },
+  {
+   "t": "baslik",
+   "m": "Tablo okuma"
+  },
+  {
+   "t": "p",
+   "m": "**Tablo**, bilgiyi satır ve sütunlara yerleştirir. **Satır** soldan sağa, **sütun** yukarıdan aşağıya uzanır. Aradığın bilgi, doğru satır ile doğru sütunun buluştuğu kutudadır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kulüp",
+    "Gün",
+    "Saat",
+    "Yer"
+   ],
+   "sat": [
+    [
+     "Satranç",
+     "Salı",
+     "14.00",
+     "Kütüphane"
+    ],
+    [
+     "Koro",
+     "Çarşamba",
+     "15.00",
+     "Müzik odası"
+    ],
+    [
+     "Gezi",
+     "Cuma",
+     "14.30",
+     "Bahçe"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Koro nerede toplanıyor? Önce “Koro” satırını bul, sonra “Yer” sütununa git. Buluştukları kutuda “Müzik odası” yazar."
+  },
+  {
+   "t": "baslik",
+   "m": "Grafik okuma"
+  },
+  {
+   "t": "p",
+   "m": "**Sütun grafiği** miktarları sütunların boyuyla karşılaştırır: Uzun sütun, büyük miktar demektir. **Daire grafiği** ise bir bütünün nasıl paylaşıldığını gösterir: Büyük dilim, büyük pay demektir. Grafiğin **başlığı** konuyu, altındaki adlar neyin karşılaştırıldığını söyler."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sınıfça okunan kitap sayısı",
+    "veri": [
+     [
+      "Ekim",
+      12
+     ],
+     [
+      "Kasım",
+      18
+     ],
+     [
+      "Aralık",
+      15
+     ]
+    ]
+   },
+   "alt": "Ekimde 12, kasımda 18, aralıkta 15 kitap okunduğunu gösteren sütun grafiği"
+  },
+  {
+   "t": "p",
+   "m": "Bu grafikten en çok kitabın kasımda okunduğunu **söyleyebilirsin**. Ama kasımda neden çok okunduğunu **söyleyemezsin**; grafik nedenini göstermez. İyi bir okuyucu, görselin söylediğiyle kendi tahminini karıştırmaz."
+  },
+  {
+   "t": "ipucu",
+   "m": "Sırayı unutma: 1) Başlığı oku. 2) Satır, sütun adlarına ve birimlere bak. 3) Aranan bilgiyi bul. 4) “Bu bilgi görselde gerçekten var mı?” diye kendini sına."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Parmağınla iz sür",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Tablo okurken iki elini kullan. Sol işaret parmağını aradığın **satırın** başına, sağ işaret parmağını aradığın **sütunun** tepesine koy. Soldaki sağa, sağdaki aşağı kaysın. Buluştukları yer cevaptır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Satırı bul",
+       "Sütunu bul",
+       "Buluştukları kutuya git",
+       "Cevabı birimiyle söyle"
+      ]
+     },
+     "alt": "Tablodan bilgi bulmanın dört adımı"
+    },
+    {
+     "t": "p",
+     "m": "Aynı izi grafikte de sürebilirsin. Parmağını sütunun tepesine koy ve sola doğru kaydır; sayıların dizildiği çizgide miktarı görürsün. İki sütunu karşılaştırırken parmaklarını iki tepeye koy: Yüksekte kalan, çok olandır."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi bir kâğıda üç satırlı küçük bir tablo çiz: kahvaltıda, öğlende ve akşam içtiğin su bardağı sayısı. Sonra aynı bilgiyi yan yana üç sütunla göster. Bilgi aynı kaldı, yalnız kılığı değişti."
+    }
+   ],
+   "soru": {
+    "s": "Bir tabloda pazartesi gününün yemeğini arıyorsun. Günler satırlarda, öğünler sütunlarda yazılı. Öğle yemeğini bulmak için ne yaparsın?",
+    "sec": [
+     "Pazartesi satırı ile öğle sütununun buluştuğu kutuya bakarım",
+     "Öğle sütununun en altındaki kutuya bakarım",
+     "Pazartesi satırının en başındaki kutuya bakarım"
+    ],
+    "a": "Aranan bilgi, doğru satır ile doğru sütunun kesiştiği kutudadır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Otogarda kaybolmayan Baran",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran ile babası, dedesinin yanına gitmek için otogara geldi. Duvarda büyük bir tablo vardı. Babası “Bakalım bizi doğru otobüse kim götürecek?” dedi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Nereye",
+      "Kalkış",
+      "Peron"
+     ],
+     "sat": [
+      [
+       "Bolu",
+       "09.30",
+       "4"
+      ],
+      [
+       "Düzce",
+       "09.45",
+       "7"
+      ],
+      [
+       "Bolu",
+       "11.00",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Baran önce sütun adlarını okudu. Sonra Bolu satırlarını buldu: İki tane vardı! Saat 10.15'ti. “09.30 otobüsü kaçtı.” dedi. “Bize 11.00 otobüsü uyar. 2 numaralı perona gitmeliyiz.”"
+    },
+    {
+     "t": "p",
+     "m": "Yolda bir levha gördüler: çatal ve kaşık resmi. Yazı yoktu ama Baran lokantanın orada olduğunu anladı. Tablo, saat ve levha birleşince otogar onun için kolay okunan bir kitaba dönüştü."
+    }
+   ],
+   "soru": {
+    "s": "Baran neden 4 numaralı perona gitmedi?",
+    "sec": [
+     "Oradaki Bolu otobüsü saat 10.15'ten önce kalkmıştı",
+     "Oradan Düzce otobüsü kalkıyordu",
+     "Orada lokanta vardı"
+    ],
+    "a": "4 numaralı perondan kalkan Bolu otobüsünün saati 09.30'du. Saat 10.15 olduğu için o otobüs gitmişti."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'de de işlenen bir konu: Önce çerçeve, sonra bilgi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 9-10 yaşındaki 5. yıl öğrencileri de tablo ve çizelgelerden bilgi bulma konusunu işler. Biz bu konuda şöyle bir yol deneyelim: Sayılara bakmadan önce yalnız **çerçeveyi** okuyalım."
+    },
+    {
+     "t": "p",
+     "m": "Çerçeve; başlık, satır ve sütun adları, bir de birimlerdir. Bir tablonun başlığı “Haftalık Sıcaklıklar”, birimi °C ise içindeki 12 sayısı 12 kişi ya da 12 saat olamaz. Çerçeveyi bilen kişi sayının anlamını da bilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Gün",
+      "Gündüz (°C)",
+      "Gece (°C)"
+     ],
+     "sat": [
+      [
+       "Pazartesi",
+       "14",
+       "6"
+      ],
+      [
+       "Salı",
+       "12",
+       "7"
+      ],
+      [
+       "Çarşamba",
+       "15",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Deneyelim: Önce üstteki yazıları oku. Kaç çeşit sıcaklık var? Hangi günler var? Şimdi soruyu sor: En soğuk gece hangisi? “Gece” sütununda en küçük sayı 5; o satırın başında çarşamba yazıyor."
+    }
+   ],
+   "soru": {
+    "s": "Yukarıdaki sıcaklık tablosunda gündüzün en sıcak olduğu gün hangisidir?",
+    "sec": [
+     "Çarşamba",
+     "Pazartesi",
+     "Salı"
+    ],
+    "a": "Gündüz sütununda en büyük sayı 15'tir. 15'in bulunduğu satırın başında çarşamba yazar."
+   }
+  }
+ ],
+ "derin": [
+  "Neden grafik kullanırız? Gözümüz uzunlukları ve büyüklükleri sayılardan daha hızlı karşılaştırır. On ayrı sayıyı okuyup en büyüğünü aramak zaman alır. Aynı sayılar sütun olunca en uzun sütun hemen göze çarpar. Grafik, uzun bir açıklamanın kısa yoludur.",
+  "Her bilgi her görsele uymaz. Kulüplerin gününü, saatini ve yerini birlikte vermek istiyorsan tablo iyi iştir. Miktarları yarıştırmak istiyorsan sütun grafiği, bir bütünün paylarını göstermek istiyorsan daire grafiği uygundur. Bir işin basamaklarını ise oklu bir şema güzel anlatır.",
+  "Görseller bazen yanıltabilir. Sütunların başladığı sayı sıfır değilse küçük farklar kocaman görünür. Bir reklam resmi, ürünü olduğundan büyük gösterebilir. Bu yüzden iyi bir okuyucu yalnız şekle bakmaz; başlığı, sayıları ve bilginin kimden geldiğini de kontrol eder.",
+  "Kitaplarda resim ile yazı birbirine yardım eder. Bazen resim yazıdaki bilgiyi gösterir, bazen yazıda olmayan bir bilgi ekler. Bir masalda “Çocuk eve döndü.” yazarken resimde çamurlu ayakkabılar varsa çocuğun nereden geçtiğini resimden çıkarırsın. Buna metni görselle tamamlamak denir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Kulüp tablosunda satranç salı 14.00'te kütüphanede, koro çarşamba 15.00'te müzik odasında, gezi cuma 14.30'da bahçede. Cuma günü saat kaçta, nerede olmalısın?",
+   "adimlar": [
+    "Gün sütununda cumayı ararız; gezi satırındadır.",
+    "Aynı satırda saat sütununa gideriz: 14.30.",
+    "Aynı satırda yer sütununa gideriz: bahçe."
+   ],
+   "sonuc": "Cuma günü 14.30'da bahçede olmalısın."
+  },
+  {
+   "soru": "Bir sütun grafiğinde kütüphaneden alınan kitaplar gösteriliyor: masal 20, bilim 15, şiir 5. “Bilim kitapları şiir kitaplarından çok alınmış.” cümlesi doğru mu?",
+   "adimlar": [
+    "Bilim sütununu okuruz: 15.",
+    "Şiir sütununu okuruz: 5.",
+    "Karşılaştırırız: 15, 5'ten büyüktür."
+   ],
+   "sonuc": "Cümle doğrudur; grafik bunu açıkça gösterir."
+  },
+  {
+   "soru": "Bir resimde kapının önünde kardan adam, pencerede ise kırmızı kazaklı bir çocuk var. Resimde gördüklerinden hangi sonuca varırsın?",
+   "adimlar": [
+    "Gördüklerimizi sayarız: kardan adam, kazak.",
+    "Bildiklerimizle birleştiririz: Kardan adam karla yapılır.",
+    "Emin olabileceğimiz sonucu seçeriz: Kar yağmıştır."
+   ],
+   "sonuc": "Yakın zamanda kar yağdığı sonucuna varırız. Çocuğun kardan adamı tek başına yaptığını ise söyleyemeyiz; resimde bunun kanıtı yok."
+  },
+  {
+   "soru": "Bir metinde “Parkımıza en çok yazın gelinir.” yazıyor. Yanındaki grafikte ziyaretçi sayıları şöyle: ilkbahar 300, yaz 250, sonbahar 150, kış 50. Metin ile grafik uyuşuyor mu?",
+   "adimlar": [
+    "Metnin söylediğini buluruz: En kalabalık mevsim yaz.",
+    "Grafikte en büyük sayıyı ararız: 300, yani ilkbahar.",
+    "İkisini karşılaştırırız: Biri yaz, öteki ilkbahar diyor."
+   ],
+   "sonuc": "Uyuşmuyor. Grafiğe göre en çok ziyaretçi ilkbaharda gelmiştir; cümle ya da grafik düzeltilmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Grafikte en uzun sütunu görünce soruyu okumadan onu seçmek.",
+   "dogru": "Soru “en az”, “ikinci” ya da “kaç fazla” diye sorabilir. Önce soruda isteneni belirle, sonra grafiğe dön."
+  },
+  {
+   "yanlis": "Grafiğin söylemediği bir nedeni grafikten çıkmış gibi yazmak. Örneğin “Kasımda çok okundu çünkü hava yağmurluydu.”",
+   "dogru": "Grafik yalnız ne kadar okunduğunu gösterir. Neden, ayrıca yazmıyorsa bir tahmindir."
+  },
+  {
+   "yanlis": "Tabloda satırları karıştırıp komşu kutudaki bilgiyi almak.",
+   "dogru": "Parmağını ya da bir cetveli satırın altına koy. Böylece gözün başka satıra kaymaz."
+  },
+  {
+   "yanlis": "Resimdeki her şeyi kesin bilgi saymak: “Çocuk ağlıyor, demek ki düşmüş.”",
+   "dogru": "Resimde görülen yalnız ağlamadır. Düştüğünü gösteren bir ipucu yoksa bu ancak bir olasılıktır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir tabloda soldan sağa uzanan bilgi dizisine ne ad verilir?",
+   "sec": [
+    "Satır",
+    "Sütun",
+    "Başlık",
+    "Dilim"
+   ],
+   "a": "Satır soldan sağa, sütun yukarıdan aşağıya uzanır."
+  },
+  {
+   "s": "Bir grafiğin hangi konuyu anlattığını öğrenmek için önce neresine bakarız?",
+   "sec": [
+    "Başlığına",
+    "En uzun sütununa",
+    "Renklerine",
+    "En küçük sayısına"
+   ],
+   "a": "Başlık, grafiğin konusunu söyler. Sayılar ancak konu bilinince anlam kazanır."
+  },
+  {
+   "s": "Grafiğe göre en çok hangi meyve sevilmektedir?",
+   "sec": [
+    "Kiraz",
+    "Çilek",
+    "Muz",
+    "Elma"
+   ],
+   "a": "En uzun sütun 11 ile kirazındır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sınıfın sevdiği meyveler",
+    "veri": [
+     [
+      "Çilek",
+      9
+     ],
+     [
+      "Muz",
+      6
+     ],
+     [
+      "Kiraz",
+      11
+     ],
+     [
+      "Elma",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir kapıda çatal ve kaşık resmi olan bir levha var. Bu levha ne anlatır?",
+   "sec": [
+    "Burada yemek yenir.",
+    "Burada kitap okunur.",
+    "Burada bilet satılır.",
+    "Burada telefon edilir."
+   ],
+   "a": "Çatal ve kaşık yemekle ilgilidir; levha yazı olmadan yemek yerini gösterir."
+  },
+  {
+   "s": "Aşağıdaki tabloya göre Nehir'in nöbeti hangi gündür?\nAd: Umut — Gün: Pazartesi\nAd: Nehir — Gün: Perşembe\nAd: Azra — Gün: Salı",
+   "sec": [
+    "Perşembe",
+    "Pazartesi",
+    "Salı",
+    "Çarşamba"
+   ],
+   "a": "Nehir'in bulunduğu satırda gün olarak perşembe yazar."
+  },
+  {
+   "s": "Saatin gösterdiği zamana göre, bu saatte başlayan film için hangi bilgi doğrudur? Film öğleden sonra gösterilecektir.",
+   "sec": [
+    "Film 15.30'da başlar.",
+    "Film 15.06'da başlar.",
+    "Film 18.15'te başlar.",
+    "Film 16.30'da başlar."
+   ],
+   "a": "Saat üç buçuğu gösteriyor. Öğleden sonra üç buçuk 15.30 diye yazılır.",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "Bir sınıfın bütün öğrencilerinin hangi ulaşım aracıyla geldiğini **bir bütünün payları** olarak göstermek istiyoruz. En uygun görsel hangisidir?",
+   "sec": [
+    "Daire grafiği",
+    "Trafik levhası",
+    "Zaman çizelgesi",
+    "Aile fotoğrafı"
+   ],
+   "a": "Daire grafiği bir bütünün nasıl paylaşıldığını dilimlerle gösterir."
+  },
+  {
+   "s": "Bir afişte toprağa dikilen bir fidan ve “Bugün dik, yarın gölgesinde dinlen!” yazısı var. Afişin iletisi hangisidir?",
+   "sec": [
+    "Ağaç dikmek geleceğe yarar sağlar.",
+    "Gölgede uzun süre uyumak gerekir.",
+    "Fidanlar yalnız yaz aylarında büyür.",
+    "Ağaçların altında oyun oynanmaz."
+   ],
+   "a": "Resim ve yazı birlikte, bugün dikilen fidanın ileride işe yarayacağını anlatıyor."
+  },
+  {
+   "s": "Grafikte dört arkadaşın bir haftada okuduğu sayfa sayısı verilmiştir. Grafiğe göre hangisi söylenebilir?",
+   "sec": [
+    "Kerem ile Umut eşit sayıda sayfa okumuştur.",
+    "Azra okumayı arkadaşlarından çok sevmektedir.",
+    "Elif en az sayfa okuyan kişidir.",
+    "Umut geçen hafta 40 sayfa okumuştu."
+   ],
+   "a": "Kerem ve Umut'un sütunları 40'ta, yani eşittir. Sevgiyi ve geçen haftayı grafik göstermez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bir haftada okunan sayfa",
+    "veri": [
+     [
+      "Elif",
+      60
+     ],
+     [
+      "Kerem",
+      40
+     ],
+     [
+      "Azra",
+      80
+     ],
+     [
+      "Umut",
+      40
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Servis tablosu:\n1. servis: kalkış 07.40, varış 08.10\n2. servis: kalkış 07.50, varış 08.30\n3. servis: kalkış 08.00, varış 08.25\nDers 08.30'da başlıyor. Baran okula en az 10 dakika önce varmak istiyor. Hangi servise binmelidir?",
+   "sec": [
+    "Yalnız 1. servise",
+    "Yalnız 2. servise",
+    "Yalnız 3. servise",
+    "1 ya da 3. servise"
+   ],
+   "a": "En geç 08.20'de okulda olmalı. Yalnız 1. servis (08.10) bunu sağlar; 3. servis 08.25'te varır.",
+   "zor": true
+  },
+  {
+   "s": "Bir resimde masada yarım kalmış çay, açık bir kitap ve geriye itilmiş boş bir sandalye var. Resme göre hangisi en güçlü çıkarımdır?",
+   "sec": [
+    "Biri az önce masada oturuyormuş.",
+    "Masada oturan kişi doktormuş.",
+    "Kitabın sonunu beğenmemiş.",
+    "Çay çok şekerli olmuş."
+   ],
+   "a": "Yarım çay, açık kitap ve itilmiş sandalye birinin yakın zamanda kalktığını düşündürür. Ötekiler için ipucu yok.",
+   "zor": true
+  },
+  {
+   "s": "Daire grafiğinde bir okuldaki 100 öğrencinin kulüpleri gösterilmiştir. Buna göre hangisi **yanlıştır**?",
+   "sec": [
+    "Müzik kulübü, bilim ile satrancın toplamından küçüktür.",
+    "Öğrencilerin yarısı spor kulübündedir.",
+    "En az öğrenci satranç kulübündedir.",
+    "Müzik kulübü, spor kulübünün yarısı kadardır."
+   ],
+   "a": "Bilim ve satranç birlikte 15 + 10 = 25 eder. Müzik de 25'tir; küçük değil, eşittir.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Kulüplere katılan öğrenciler",
+    "veri": [
+     [
+      "Spor",
+      50
+     ],
+     [
+      "Müzik",
+      25
+     ],
+     [
+      "Bilim",
+      15
+     ],
+     [
+      "Satranç",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Görsel okuma” ne demektir?",
+   "sec": [
+    "Resim, işaret ve grafiklerin anlattığını anlamak",
+    "Kitaptaki resimleri sayıp renklerini yazmak",
+    "Yazıları yüksek sesle ve hızlı okumak",
+    "Görsellerin kimin çizdiğini ezberlemek"
+   ],
+   "a": "Görsel okuma, görselin verdiği anlamı bulmaktır."
+  },
+  {
+   "s": "Tabloda “Sütun” hangi yönde uzanır?",
+   "sec": [
+    "Yukarıdan aşağıya",
+    "Soldan sağa",
+    "Köşeden köşeye",
+    "Ortadan dışarıya"
+   ],
+   "a": "Sütun bir direk gibi yukarıdan aşağıya uzanır."
+  },
+  {
+   "s": "Resim dizisi hangi işi anlatıyor?",
+   "sec": [
+    "Sulanan filizin çiçek açmasını",
+    "Kuruyan bir çiçeğin atılmasını",
+    "Yağmurda şemsiye açılmasını",
+    "Çiçeklerin vazoya konmasını"
+   ],
+   "a": "Filiz, su damlası ve çiçek sırayla bitkinin büyümesini gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌱 ➡️ 💧 ➡️ 🌻"
+   }
+  },
+  {
+   "s": "Hava durumu tablosunda cumartesinin karşısında 🌧️ işareti var. Cumartesi gezisine giderken yanına ne alman en uygundur?",
+   "sec": [
+    "Yağmurluk",
+    "Güneş gözlüğü",
+    "Deniz yatağı",
+    "Yelpaze"
+   ],
+   "a": "Yağmurlu bulut işareti yağış beklendiğini gösterir."
+  },
+  {
+   "s": "Grafiğe göre hangi iki günde eşit sayıda bisiklet kiralanmıştır?",
+   "sec": [
+    "Cumartesi ve pazar",
+    "Cuma ve pazartesi",
+    "Cuma ve cumartesi",
+    "Pazar ve pazartesi"
+   ],
+   "a": "Cumartesi ve pazar sütunlarının ikisi de 14'tür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kiralanan bisiklet sayısı",
+    "veri": [
+     [
+      "Cuma",
+      8
+     ],
+     [
+      "Cumartesi",
+      14
+     ],
+     [
+      "Pazar",
+      14
+     ],
+     [
+      "Pazartesi",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Zaman çizelgesine göre Elif kitabını ne zaman bitirmiştir?",
+   "sec": [
+    "18 Mart'ta",
+    "3 Mart'ta",
+    "10 Mart'ta",
+    "20 Mart'ta"
+   ],
+   "a": "Son sayfayı okuduğu gün kitabı bitirdiği gündür: 18 Mart.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "3 Mart",
+      "Kitaba başladı"
+     ],
+     [
+      "10 Mart",
+      "Yarısına geldi"
+     ],
+     [
+      "18 Mart",
+      "Son sayfayı okudu"
+     ],
+     [
+      "20 Mart",
+      "Kitabı arkadaşına verdi"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir kutunun üzerinde kırık kadeh işareti var. Taşıyıcı bu kutuya nasıl davranmalıdır?",
+   "sec": [
+    "Kırılacak eşya gibi dikkatle taşımalıdır.",
+    "Su dolu olduğu için hemen boşaltmalıdır.",
+    "İçecek kutusu gibi buzdolabına koymalıdır.",
+    "Boş olduğu için katlayıp kaldırmalıdır."
+   ],
+   "a": "Kutulardaki kadeh işareti içindekinin kırılabilir olduğunu bildirir."
+  },
+  {
+   "s": "Bir metin “Kütüphanemiz hafta sonu da açık.” diyor. Hangi bilgi tablosu bu cümleyle **çelişir**?",
+   "sec": [
+    "Cumartesi: kapalı, pazar: kapalı",
+    "Cumartesi: 10.00-16.00, pazar: 10.00-14.00",
+    "Pazartesi: 09.00-17.00, pazar: 11.00-15.00",
+    "Cumartesi: 09.00-12.00, salı: 09.00-17.00"
+   ],
+   "a": "Cumartesi ve pazarın ikisinin de kapalı olması “hafta sonu da açık” sözüne ters düşer."
+  },
+  {
+   "s": "Bir grafikte dondurma satışları haziranda 30, temmuzda 50, ağustosta 45'tir. Dört öğrenci şunları söylüyor:\nNehir: Temmuz satışların en yüksek olduğu aydır.\nUmut: Ağustosta satış temmuzdan 5 az.\nAzra: Haziranda çilekli dondurma kalmamış.\nKerem: Haziran satışların en düşük olduğu aydır.\nKimin sözü grafikten **çıkarılamaz**?",
+   "sec": [
+    "Azra'nın",
+    "Nehir'in",
+    "Umut'un",
+    "Kerem'in"
+   ],
+   "a": "Grafik dondurma çeşitleriyle ilgili bilgi vermiyor. Ötekiler sayılardan anlaşılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Tarif şeması: “Meyveleri yıka → Dilimle → Tabağa diz → Üzerine yoğurt dök”. Defne şemaya bakıp dilimlediği meyvelerin üzerine yoğurt döktü, sonra tabağa dizdi. Defne nerede hata yaptı?",
+   "sec": [
+    "Son iki adımın sırasını değiştirdi.",
+    "Meyveleri yıkamayı en sona bıraktı.",
+    "Dilimleme adımını hiç uygulamadı.",
+    "İlk iki adımın sırasını değiştirdi."
+   ],
+   "a": "Şemada önce tabağa dizmek, sonra yoğurt dökmek var. Defne bu ikisini yer değiştirmiş.",
+   "zor": true
+  },
+  {
+   "s": "Pazar tablosu (kilogram fiyatı):\nElma: 1. tezgâh 40 lira, 2. tezgâh 35 lira\nArmut: 1. tezgâh 50 lira, 2. tezgâh 60 lira\n1 kg elma ve 1 kg armut alacak olan Kerem her meyveyi ucuz olduğu tezgâhtan alırsa kaç lira öder?",
+   "sec": [
+    "85 lira",
+    "90 lira",
+    "95 lira",
+    "100 lira"
+   ],
+   "a": "Elma 2. tezgâhta 35, armut 1. tezgâhta 50 liradır. 35 + 50 = 85.",
+   "zor": true
+  },
+  {
+   "s": "Bir reklamda iki marka suyun satışı iki sütunla gösterilmiş. Birinin sütunu ötekinin üç katı görünüyor ama sütunların üstünde 98 ve 100 yazıyor. En doğru yorum hangisidir?",
+   "sec": [
+    "Sayılar yakın; çizim farkı büyük göstermiş.",
+    "Uzun sütunlu su üç kat fazla satılmış.",
+    "Kısa sütunlu su hiç beğenilmemiş.",
+    "Sayılar yanlış, yalnız sütunlara bakılmalı."
+   ],
+   "a": "98 ile 100 arasında küçük bir fark var. Sütunların boyu bu farkı olduğundan büyük göstermiştir.",
+   "zor": true
+  },
+  {
+   "s": "Sütun grafiğinde kısa bir sütun ne anlatır?",
+   "sec": [
+    "Miktarın az olduğunu",
+    "Bilginin yanlış olduğunu",
+    "Konunun önemsiz olduğunu",
+    "Sayının bilinmediğini"
+   ],
+   "a": "Sütunun boyu miktarı gösterir; kısa sütun az miktar demektir."
+  },
+  {
+   "s": "Yaya geçidi levhasında yürüyen bir insan resmi vardır. Levhada yazı olmamasının yararı hangisidir?",
+   "sec": [
+    "Başka dil konuşanlar da onu anlayabilir.",
+    "Levha geceleri görünmez hâle gelir.",
+    "Sürücüler levhayı okumak için durur.",
+    "Levha yalnız yetişkinlere seslenir."
+   ],
+   "a": "Resimli işaretler okuma ve dil bilgisi gerektirmeden hızlıca anlaşılır."
+  },
+  {
+   "s": "Şemaya göre kitap ödünç alırken görevliye gitmeden hemen önce ne yapılır?",
+   "sec": [
+    "Üye kartı hazırlanır.",
+    "Kitap raftan alınır.",
+    "Kitap teslim alınır.",
+    "Kitap aranır."
+   ],
+   "a": "Oklarda “Görevliye git” adımından hemen önce “Üye kartını hazırla” var.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kitabı ara",
+     "Raftan al",
+     "Üye kartını hazırla",
+     "Görevliye git",
+     "Kitabı teslim al"
+    ]
+   }
+  },
+  {
+   "s": "Film tablosu:\nSalon 1: Deniz Altı, 13.00\nSalon 2: Küçük Kâşif, 13.00\nSalon 3: Deniz Altı, 15.30\nDeniz Altı filmini 14.00'ten sonra izlemek isteyen biri hangi salona gitmelidir?",
+   "sec": [
+    "Salon 3",
+    "Salon 1",
+    "Salon 2",
+    "Salon 1 ya da 2"
+   ],
+   "a": "Film 1 ve 3. salonlarda var. 14.00'ten sonra başlayan 3. salondaki gösterimdir."
+  },
+  {
+   "s": "Venn şemasında ortadaki bölümde ne yazılır?",
+   "sec": [
+    "İki türün ortak özelliği",
+    "Yalnız romanın özelliği",
+    "Yalnız masalın özelliği",
+    "İki türde de olmayan özellik"
+   ],
+   "a": "İki halkanın kesiştiği bölüme ikisi için de geçerli olan özellik yazılır.",
+   "r": {
+    "tur": "venn",
+    "a": "Roman",
+    "b": "Masal",
+    "ayriA": [
+     "uzundur"
+    ],
+    "ayriB": [
+     "tekerleme olabilir"
+    ],
+    "ortak": [
+     "olay anlatılır"
+    ]
+   }
+  },
+  {
+   "s": "Grafikte bir parktaki kuşların sayısı gösterilmiştir. “Serçeler güvercinlerden ... fazladır.” cümlesinde boşluğa hangi sayı gelir?",
+   "sec": [
+    "6",
+    "10",
+    "12",
+    "26"
+   ],
+   "a": "Serçe 16, güvercin 10'dur. 16 − 10 = 6.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Parkta sayılan kuşlar",
+    "veri": [
+     [
+      "Serçe",
+      16
+     ],
+     [
+      "Güvercin",
+      10
+     ],
+     [
+      "Saksağan",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir resimli kitapta yazı şöyle: “Can, dedesinin kapısını çaldı.” Resimde Can'ın elinde paketlenmiş bir hediye, kapıda balonlar var. Resim, yazıya hangi bilgiyi **eklemiştir**?",
+   "sec": [
+    "Bir kutlama olabileceğini",
+    "Can'ın kapıyı çaldığını",
+    "Kapının dedesine ait olduğunu",
+    "Gelenin Can olduğunu"
+   ],
+   "a": "Hediye ve balonlar yazıda yok; kutlamayı resim düşündürüyor. Öteki bilgiler zaten yazıda var."
+  },
+  {
+   "s": "Aşağıdaki bilgilerden hangisi sütun grafiğiyle göstermeye **en az** uygundur?",
+   "sec": [
+    "Masaldaki tilkinin neden üzüldüğü",
+    "Sınıfların topladığı atık pil sayısı",
+    "Dört şehre düşen yağış miktarı",
+    "Aylara göre kütüphane ziyaretçisi"
+   ],
+   "a": "Sütun grafiği miktar gösterir. Bir duygunun nedeni sayılamaz, cümleyle anlatılır."
+  },
+  {
+   "s": "Grafikte bir kütüphanenin dört günlük ziyaretçi sayısı verilmiştir.\nI. En çok ziyaretçi cumartesi gelmiştir.\nII. Perşembe gelenler, çarşamba gelenlerin iki katıdır.\nIII. Cuma gelenlerin çoğu öğrencidir.\nHangileri grafikten çıkarılabilir?",
+   "sec": [
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "a": "Cumartesi 60 ile en çok; perşembe 40, çarşamba 20'nin iki katı. Gelenlerin kim olduğu grafikte yok.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kütüphane ziyaretçileri",
+    "veri": [
+     [
+      "Çarşamba",
+      20
+     ],
+     [
+      "Perşembe",
+      40
+     ],
+     [
+      "Cuma",
+      35
+     ],
+     [
+      "Cumartesi",
+      60
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Tren tablosu:\nA treni: kalkış 10.00, varış 12.30, aktarma yok\nB treni: kalkış 10.30, varış 12.15, aktarma var\nC treni: kalkış 11.00, varış 13.00, aktarma yok\nNinesiyle yolculuk yapan Elif aktarma yapmak istemiyor ve 12.45'e kadar varmak istiyor. Hangi treni seçmelidir?",
+   "sec": [
+    "A trenini",
+    "B trenini",
+    "C trenini",
+    "A ya da C trenini"
+   ],
+   "a": "Aktarmasız olanlar A ve C. 12.45'e kadar varan A'dır; C 13.00'te varır.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf duvarına şu afiş asılacak: “Koridorda koşma, kaza olmasın!” Afişe hangi resim **en uygundur**?",
+   "sec": [
+    "Koridorda sakin yürüyen öğrenciler",
+    "Bahçede ip atlayan öğrenciler",
+    "Koridorda koşu yarışı yapan mutlu öğrenciler",
+    "Kantinde sıra bekleyen öğrenciler"
+   ],
+   "a": "Resim iletiyi desteklemeli. Mutlu koşan öğrenciler resmi, yazının tersini özendirir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki grafiğe bakan Umut, “Satışlar her gün artmış.” dedi. Umut'un sözü için ne söylenebilir?",
+   "sec": [
+    "Yanlıştır; çarşamba satış salıya göre azalmıştır.",
+    "Doğrudur; perşembe satış en yüksektir.",
+    "Yanlıştır; perşembe satış çarşambaya göre azalmıştır.",
+    "Doğrudur; salı satış pazartesiden çoktur."
+   ],
+   "a": "Salıdan çarşambaya 25'ten 22'ye düşmüş. Tek bir düşüş bile “her gün artmış” sözünü yanlış yapar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kantinde satılan simit",
+    "veri": [
+     [
+      "Pazartesi",
+      20
+     ],
+     [
+      "Salı",
+      25
+     ],
+     [
+      "Çarşamba",
+      22
+     ],
+     [
+      "Perşembe",
+      30
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Tabloda birimin yazılması neden önemlidir?",
+   "sec": [
+    "Sayının neyi ölçtüğünü gösterir.",
+    "Tablonun daha renkli olmasını sağlar.",
+    "Satırların sayısını azaltır.",
+    "Başlığı okumayı gereksiz kılar."
+   ],
+   "a": "12 sayısı tek başına belirsizdir; 12 kg, 12 °C ve 12 dakika başka anlamlar taşır."
+  },
+  {
+   "s": "Daire grafiğine göre Azra gününün en büyük bölümünü neye ayırmıştır?",
+   "sec": [
+    "Uykuya",
+    "Okula",
+    "Oyun ve aileye",
+    "Ödev ve okumaya"
+   ],
+   "a": "En büyük dilim 9 saatle uykunundur.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Azra'nın 24 saati",
+    "veri": [
+     [
+      "Uyku",
+      9
+     ],
+     [
+      "Okul",
+      7
+     ],
+     [
+      "Oyun ve aile",
+      5
+     ],
+     [
+      "Ödev ve okuma",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir resimde herkes şemsiye taşıyor ama şemsiyelerin altındaki çocuklar güneş gözlüğü ve mayo giymiş, yerde de kum var. Bu resim nerede geçiyor olabilir?",
+   "sec": [
+    "Plajda",
+    "Karlı bir dağda",
+    "Yağmurlu bir caddede",
+    "Okul kütüphanesinde"
+   ],
+   "a": "Mayo, kum ve güneş gözlüğü plajı gösterir. Buradaki şemsiye yağmur değil güneş içindir; ipuçlarını birlikte okumalıyız."
+  },
+  {
+   "s": "Bir tablonun başlığı silinmiş. Satırlarda “Kangal, Tekir, Saka”, sütunlarda “Yediği, Sesi, Yaşadığı yer” yazıyor. Hangi başlık bu tabloya uyar?",
+   "sec": [
+    "Hayvanların Özellikleri",
+    "Mevsimlerin Özellikleri",
+    "Okulumuzun Kuralları",
+    "Meyvelerin Faydaları"
+   ],
+   "a": "Kangal köpek, tekir kedi, saka kuştur; sütunlar da hayvanların özelliklerini sorar."
+  },
+  {
+   "s": "Grafikte bir sınıfın geri dönüşüm için topladığı kâğıtlar kilogram olarak gösterilmiştir. Kasım ayında kaç kilogram kâğıt toplanmıştır?",
+   "sec": [
+    "25 kg",
+    "15 kg",
+    "20 kg",
+    "60 kg"
+   ],
+   "a": "Kasım sütunu 25'i gösterir; birim başlıkta kilogram olarak verilmiştir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Toplanan kâğıt (kg)",
+    "veri": [
+     [
+      "Ekim",
+      15
+     ],
+     [
+      "Kasım",
+      25
+     ],
+     [
+      "Aralık",
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Pilin geri dönüşümü” adlı metnin yanına konacak bir görselden, pilin çöpten fabrikaya kadar geçtiği basamakları **sırayla** göstermesi isteniyor. Hangisi uygundur?",
+   "sec": [
+    "Oklarla ilerleyen bir akış şeması",
+    "Pil markalarının fiyat tablosu",
+    "Tek bir pilin büyük fotoğrafı",
+    "Pil kullanan kişilerin daire grafiği"
+   ],
+   "a": "Basamakları sırayla göstermek için oklu akış şeması en uygun görseldir."
+  },
+  {
+   "s": "Bir haber şöyle: “İlçemizde bisiklete binenlerin sayısı üç yıldır azalıyor.” Hangi sayılar (1, 2 ve 3. yıl) bu haberi destekler?",
+   "sec": [
+    "900, 700, 500",
+    "500, 700, 900",
+    "900, 500, 700",
+    "700, 700, 700"
+   ],
+   "a": "“Azalıyor” sözü her yıl düşen sayılar ister. Yalnız 900, 700, 500 sürekli düşer."
+  },
+  {
+   "s": "Zaman çizelgesine göre hangisi söylenir?",
+   "sec": [
+    "Atölye, rehberli geziden sonra yapılmıştır.",
+    "Müzeye varılınca hemen atölyeye girilmiştir.",
+    "Rehberli gezi atölyeden kısa sürmüştür.",
+    "Müzeden ayrılınca resim yapılmıştır."
+   ],
+   "a": "Gezi 09.30-11.00, yani 1 saat 30 dakika; atölye 11.00-12.00, yani 1 saattir. Atölye geziden sonradır.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "09.00",
+      "Müzeye varış"
+     ],
+     [
+      "09.30",
+      "Rehberli gezi"
+     ],
+     [
+      "11.00",
+      "Resim atölyesi"
+     ],
+     [
+      "12.00",
+      "Dönüş"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki not bir gezinin tablosuna aittir:\nDoğa yürüyüşü: 8 yaş ve üzeri, cumartesi\nKano: 12 yaş ve üzeri, pazar\nKuş gözlemi: her yaş, pazar\n11 yaşındaki Nehir ile 6 yaşındaki kardeşi aynı etkinliğe birlikte katılacak. Hangi sonuca varılır?",
+   "sec": [
+    "Pazar günü kuş gözlemine gidebilirler.",
+    "Cumartesi doğa yürüyüşüne gidebilirler.",
+    "Pazar günü kanoya gidebilirler.",
+    "Birlikte gidebilecekleri etkinlik yoktur."
+   ],
+   "a": "Kardeşi 8 yaşından küçük, Nehir de 12 yaşından küçüktür. Her yaşa açık olan kuş gözlemi pazar günüdür.",
+   "zor": true
+  },
+  {
+   "s": "Azra, sınıfındaki 20 kişiye en sevdiği mevsimi sordu: ilkbahar 5, yaz 9, sonbahar 2, kış 4. Sonra “Ülkemizdeki bütün çocuklar en çok yazı sever.” diye yazdı. Bu yorumdaki **asıl** sorun nedir?",
+   "sec": [
+    "Bir sınıfın cevabını bütün ülkeye genellemiştir.",
+    "Cevapların toplamını yanlış hesaplamıştır.",
+    "En az sevilen mevsimi en çok diye yazmıştır.",
+    "Mevsimlerin hepsini soruya almamıştır."
+   ],
+   "a": "Yaz gerçekten 9 ile ilk sırada ve toplam 20. Ama yalnız bir sınıfa sorulmuş; bu bilgi bütün ülkeyi anlatmaz.",
+   "zor": true
+  },
+  {
+   "s": "İki görsel veriliyor.\n1. görsel: Boş bir park, kapalı dükkânlar, kar yağışı.\n2. görsel: Aynı park, çiçekli ağaçlar, banklarda oturan insanlar.\nİki görseli birlikte okuyan biri hangi ortak konuya ulaşır?",
+   "sec": [
+    "Aynı yerin mevsime göre değişmesi",
+    "Parkların şehirden uzağa taşınması",
+    "Dükkânların parktan daha çok sevilmesi",
+    "Kış aylarında çiçeklerin bakımı"
+   ],
+   "a": "Yer aynı, kar ve çiçek mevsimi gösteriyor. Ortak konu mevsimle gelen değişimdir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte iki ayda sulanan bahçeler için harcanan su verilmiştir. Metinde ise şu cümle var: “Damla sulamaya mayısta geçtik, su kullanımımız yarıya indi.” Grafik ile metin için hangisi doğrudur?",
+   "sec": [
+    "Uyumludur; 20, 40'ın yarısıdır.",
+    "Uyumsuzdur; mayısta daha çok su kullanılmıştır.",
+    "Uyumludur; iki ayda eşit su kullanılmıştır.",
+    "Uyumsuzdur; su kullanımı dörtte bire inmiştir."
+   ],
+   "a": "Nisanda 40 ton olan kullanım mayısta 20 tona, yani yarısına inmiştir. Metin grafikle uyuşur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kullanılan su (ton)",
+    "veri": [
+     [
+      "Nisan",
+      40
+     ],
+     [
+      "Mayıs",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

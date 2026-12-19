@@ -1,0 +1,862 @@
+{
+ "id": "5tur-17",
+ "ad": "İsmin Özellikleri ve Yerini Tutan Sözcükler",
+ "simge": "🏷️",
+ "ozet": "İsimleri özelliklerine göre gruplar, tekrar etmemek için onların yerine hangi sözcüklerin geçtiğini öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir kutu dolusu düğmeyi rengine, boyuna ya da delik sayısına göre ayırabilirsin. İsimleri de böyle üç ayrı yönden gruplayabiliriz. Sonra da isimlerin yerine geçen küçük yardımcı sözcüklerle tanışacağız."
+  },
+  {
+   "t": "baslik",
+   "m": "1. Tek mi, türünün hepsi mi?"
+  },
+  {
+   "t": "p",
+   "m": "Tek bir varlığa verilen ada **özel isim** denir: **Toros Dağları**, **Elif**, **Türkiye**. Özel isimler büyük harfle başlar. Aynı türden varlıkların ortak adına ise **cins ismi** (tür adı) denir: **dağ**, **çocuk**, **ülke**."
+  },
+  {
+   "t": "baslik",
+   "m": "2. Kaç tane?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Grup",
+    "Özelliği",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Tekil",
+     "Tek varlığı karşılar.",
+     "kuş, asker, ağaç"
+    ],
+    [
+     "Çoğul",
+     "-ler/-lar eki alır, birden çok varlığı karşılar.",
+     "kuşlar, askerler, ağaçlar"
+    ],
+    [
+     "Topluluk",
+     "Ek almadan bir grubu karşılar.",
+     "sürü, ordu, orman"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🐑 ➡️ 🐑🐑🐑 ➡️ 🐑🐑🐑🐑🐑🐑"
+   },
+   "alt": "Bir koyun, birkaç koyun ve büyük bir koyun sürüsü"
+  },
+  {
+   "t": "baslik",
+   "m": "3. Duyularla algılanır mı?"
+  },
+  {
+   "t": "p",
+   "m": "Beş duyudan en az biriyle algılanan varlıkların adları **somut isimdir**: taş, ses, koku, rüzgâr. Yalnız düşünceyle ya da duyguyla kavradıklarımız **soyut isimdir**: özlem, umut, adalet. Rüzgârı göremezsin ama teninde hissedersin; o yüzden somuttur."
+  },
+  {
+   "t": "baslik",
+   "m": "İsmin yerini tutan sözcükler"
+  },
+  {
+   "t": "p",
+   "m": "“Nehir çantasını açtı. Nehir kitabını çıkardı. Nehir okudu.” Aynı adı tekrar etmek yorucudur. Bunun için ismin yerine **ben, sen, o, biz, siz, onlar, bu, şu, kendisi, herkes, kimse, bazıları** gibi sözcükler kullanırız: “Nehir çantasını açtı. **O**, kitabını çıkardı.”"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Nehir kitabını buldu.",
+     "O, kitabı çok seviyordu.",
+     "Onu yanından ayırmadı."
+    ]
+   },
+   "alt": "Nehir yerine o, kitap yerine onu sözcüklerinin geçtiği üç cümle"
+  },
+  {
+   "t": "ornek",
+   "m": "“**Bu** çok lezzetli.” cümlesinde “bu”, bir yiyeceğin adının yerini tutar. “**Bu elma** çok lezzetli.” cümlesinde ise isim yerinde duruyor; “bu” yalnız hangi elma olduğunu gösteriyor."
+  },
+  {
+   "t": "ipucu",
+   "m": "Yerini tutan sözcüğü bulunca hemen sor: “Kim?” ya da “Ne?” Cevabı metinde bulamıyorsan cümle belirsizdir, ismi açıkça yazmak gerekir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Ok çizerek izini sür",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir metindeki **o, onu, bu, onlar, kendisi** sözcüklerini yuvarlak içine al. Her yuvarlaktan, yerini tuttuğu isme doğru bir ok çiz. Ok boşta kalırsa metinde bir belirsizlik var demektir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "1. cümle",
+        "parca": [
+         {
+          "m": "Umut",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "kuşu",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "gördü",
+          "oran": 2
+         }
+        ]
+       },
+       {
+        "ad": "2. cümle",
+        "parca": [
+         {
+          "m": "O",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "onu",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "izledi",
+          "oran": 2
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Umut kuşu gördü cümlesinin altında O onu izledi cümlesi; o Umut'un, onu kuşun altında"
+    },
+    {
+     "t": "p",
+     "m": "Çizimde alt alta duran kutular birbirinin yerini tutuyor: **O** = Umut, **onu** = kuşu. Şimdi üç kart daha hazırla: **özel / cins**, **tekil / çoğul / topluluk**, **somut / soyut**. Odandaki bir eşyanın adını her kartta bir yere koy."
+    },
+    {
+     "t": "p",
+     "m": "Örneğin “kitaplar” sözcüğü cins ismidir, çoğuldur ve somuttur. Demek ki bir isim üç kartta **aynı anda** yer alır; biri ötekini engellemez."
+    }
+   ],
+   "soru": {
+    "s": "“Azra kediyi sevdi. O da mırladı.” cümlelerinde “o” sözcüğünden çizilen ok nereye gitmelidir?",
+    "sec": [
+     "kediye",
+     "Azra'ya",
+     "sevdi sözcüğüne"
+    ],
+    "a": "Mırlayan kedidir. Anlam bize okun yönünü gösterir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp eşya anonsu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul pikniğinde görevli öğretmen hoparlörden seslendi: “**O**, **onu** **orada** unutmuş. **Kendisi** gelip alsın!” Bütün çocuklar birbirine baktı. Kim, neyi, nerede unutmuştu?"
+    },
+    {
+     "t": "p",
+     "m": "Baran öğretmenin yanına koştu: “Öğretmenim, isimleri söylemediniz ki!” Öğretmen güldü ve yeniden anons yaptı: “Kerem, matarasını çeşmenin yanında unutmuş. **O**, gelip alabilir.” Bu kez Kerem hemen el kaldırdı."
+    },
+    {
+     "t": "p",
+     "m": "İlk anonsta yerini tutan sözcükler vardı ama **hangi isimlerin** yerini tuttukları belli değildi. İkincisinde önce isimler söylendi, sonra “o” kullanıldı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kural basit: Önce ismi söyle, sonra yerine geçen sözcüğü kullan."
+    }
+   ],
+   "soru": {
+    "s": "İlk anons neden anlaşılmadı?",
+    "sec": [
+     "Yerini tutan sözcüklerden önce isimler söylenmemişti",
+     "Anonsta çok fazla özel isim geçiyordu",
+     "Öğretmen soyut isimler kullanmıştı"
+    ],
+    "a": "“O, onu, orada” sözlerinin neyi karşıladığı bilinmiyordu. Önce isim verilince anlam açıldı."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'de 4. yılda da işlenen bir yol: Tekrarı temizle",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin dil programında 4. yıl öğrencileri, metinde aynı ismi tekrar tekrar söylememek için yerine geçen sözcükleri kullanmayı öğrenir. Gel, aynı düşünceyi Türkçe bir metinde uygulayalım."
+    },
+    {
+     "t": "ornek",
+     "m": "Tekrarlı metin: “Dedem marangozdur. Dedem bana bir kutu yaptı. Dedem kutuyu maviye boyadı. Kutu hâlâ masamda.”"
+    },
+    {
+     "t": "p",
+     "m": "Önce tekrar eden isimleri say: “dedem” 3, “kutu” 3 kez geçiyor. Şimdi bazılarını değiştir: “Dedem marangozdur. Bana bir kutu yaptı, **onu** maviye boyadı. Kutu hâlâ masamda.” Metin kısaldı ve akıcılaştı."
+    },
+    {
+     "t": "p",
+     "m": "Bak, bazı yerlerde “dedem” yerine hiçbir şey koymadık. Türkçede “yaptı” deyince yapanın “o” olduğu fiilin kendisinden anlaşılır. Bu, Türkçenin bize verdiği güzel bir kolaylıktır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bütün isimleri silme! Metinde en az bir kez ismin kendisi geçmeli; yoksa okuyucu ipucusuz kalır."
+    }
+   ],
+   "soru": {
+    "s": "“Ninem çiçekleri çok sever. Ninem çiçekleri her sabah sular.” cümlelerinin ikincisi, anlam kaybolmadan nasıl kısaltılır?",
+    "sec": [
+     "Onları her sabah sular.",
+     "O, onu her sabah sular.",
+     "Her sabah ninem ninemi sular."
+    ],
+    "a": "“Çiçekleri” çoğuldur, yerine “onları” gelir. Ninem ise “sular” fiilinden zaten anlaşılır."
+   }
+  }
+ ],
+ "derin": [
+  "İsimleri niçin gruplarız? Çünkü grup, yazımı ve anlamı etkiler. Bir adın özel isim olduğunu bilirsen onu büyük harfle başlatır, aldığı ekleri kesme işaretiyle ayırırsın: Ankara'ya. Tekil mi çoğul mu olduğunu bilirsen cümlenin geri kalanını ona göre kurarsın.",
+  "Aynı sözcük bazen özel, bazen cins ismi olabilir. “Yağmur yağıyor.” cümlesinde yağmur bir doğa olayının adıdır; “Yağmur kitap okuyor.” cümlesinde ise bir çocuğun adıdır. Sözcüğü tek başına değil, cümlede neyi karşıladığına göre değerlendirmek gerekir.",
+  "Topluluk isimleri ilginçtir: Biçimce tek görünürler ama içlerinde çok varlık taşırlar. “Takım sahaya çıktı.” derken tek bir takımdan söz ederiz, oysa sahada birçok oyuncu vardır. Bu isimler de çoğul olabilir: “Takımlar sahaya çıktı.” dersen birden çok gruptan söz edersin.",
+  "Yerini tutan sözcükleri konuşurken el ve bakışla destekleriz. “Şunu verir misin?” dediğinde parmağın eşyayı gösterir. Yazıda parmak yoktur; işi cümleler yapar. Bu yüzden yazarken “bu, şu, o” sözcüklerini konuşmadakinden daha dikkatli kullanmalısın. İleriki sınıflarda bu sözcükleri **zamir** adıyla göreceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Sürü” sözcüğü tekil mi, çoğul mu, topluluk ismi mi?",
+   "adimlar": [
+    "-ler/-lar eki var mı? Yok, o hâlde çoğul değil.",
+    "Tek hayvanı mı anlatıyor? Hayır, birçok hayvandan oluşan bir grubu anlatıyor."
+   ],
+   "sonuc": "Topluluk ismidir."
+  },
+  {
+   "soru": "“Gezegenimiz Dünya, Güneş'in çevresinde döner.” cümlesindeki özel isimleri bul.",
+   "adimlar": [
+    "Tek bir varlığa verilen adları ararız.",
+    "Gezegen, türün ortak adıdır; birçok gezegen vardır.",
+    "Dünya ve Güneş birer gök cisminin kendi adıdır."
+   ],
+   "sonuc": "Özel isimler: Dünya, Güneş. “Gezegen” ise cins ismidir."
+  },
+  {
+   "soru": "“Kerem ile Umut yarıştı. Kerem daha hızlıydı ama Umut onu son anda geçti.” cümlelerinde “onu” kimin yerini tutuyor?",
+   "adimlar": [
+    "Geçen kişiyi buluruz: Umut.",
+    "Geçilen kişiyi ararız: Geriye Kerem kalır.",
+    "Yerine koyup deneriz: “Umut, Kerem'i son anda geçti.”"
+   ],
+   "sonuc": "“Onu” sözcüğü Kerem'in yerini tutar."
+  },
+  {
+   "soru": "“Elif, Azra'ya kitabını verdi. O çok sevindi.” cümlelerindeki sorunu bul ve düzelt.",
+   "adimlar": [
+    "“O” kimin yerini tutuyor, diye sorarız.",
+    "Elif de Azra da sevinmiş olabilir; iki ok çizilebiliyor.",
+    "İsmi açıkça yazarak belirsizliği gideririz."
+   ],
+   "sonuc": "“O” belirsizdir. Sevinen Azra ise “Azra çok sevindi.” yazmak gerekir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Rüzgârı göremiyorum, o hâlde soyuttur.”",
+   "dogru": "Somut olmak için görmek şart değildir. Rüzgârı teninle, sesi kulağınla algılarsın; ikisi de somuttur."
+  },
+  {
+   "yanlis": "“Orman ve takım çok varlık anlatıyor, demek ki çoğul isimdir.”",
+   "dogru": "Çoğul isim -ler/-lar eki alır. Orman ve takım ek almadan bir grubu anlattığı için topluluk ismidir."
+  },
+  {
+   "yanlis": "“‘Bu’ gördüğüm her yerde bir ismin yerini tutar.”",
+   "dogru": "“Bu kalem” derken isim oradadır. Ancak isim söylenmediğinde, “Bu benim.” gibi bir cümlede yerini tutar."
+  },
+  {
+   "yanlis": "“Bir isim yalnız bir gruba girer.”",
+   "dogru": "“Öğrenciler” hem cins ismi, hem çoğul, hem somuttur. Her gruplama isme başka bir soruyla bakar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Aşağıdakilerden hangisi **özel isimdir**?",
+   "sec": [
+    "Kızılırmak",
+    "ırmak",
+    "köprü",
+    "balık"
+   ],
+   "a": "Kızılırmak tek bir ırmağın adıdır. Ötekiler türlerin ortak adıdır."
+  },
+  {
+   "s": "Hangi sözcük **çoğul** isimdir?",
+   "sec": [
+    "pencereler",
+    "pencere",
+    "orman",
+    "ordu"
+   ],
+   "a": "“Pencereler” -ler eki almıştır. Orman ve ordu topluluk ismidir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **soyut** isimdir?",
+   "sec": [
+    "merhamet",
+    "limon",
+    "gürültü",
+    "duman"
+   ],
+   "a": "Merhameti duyularımızla algılamayız. Limon, gürültü ve duman duyularla algılanır."
+  },
+  {
+   "s": "“Kerem geldi. O çok yorgundu.” cümlelerinde “o” hangi ismin yerini tutar?",
+   "sec": [
+    "Kerem",
+    "geldi",
+    "yorgun",
+    "çok"
+   ],
+   "a": "Yorgun olan Kerem'dir; “o” onun adını tekrar etmemek için kullanılmıştır."
+  },
+  {
+   "s": "Resimdeki varlıkların **hepsini birden, ek almadan** karşılayan isim hangisidir?",
+   "sec": [
+    "sürü",
+    "balık",
+    "balıklar",
+    "yüzgeç"
+   ],
+   "a": "Birlikte yüzen balık topluluğu bir sürüdür. “Balıklar” da çok balığı anlatır ama -lar eki almıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟🐟🐟🐟🐟🐟"
+   }
+  },
+  {
+   "s": "Hangi isim duyu organlarımızla algılanan bir varlığı karşılar?",
+   "sec": [
+    "koku",
+    "özgürlük",
+    "hayal",
+    "saygı"
+   ],
+   "a": "Kokuyu burnumuzla algılarız, somuttur. Ötekiler soyuttur."
+  },
+  {
+   "s": "“Bunu dün pazardan aldım.” cümlesinde bir ismin yerini tutan sözcük hangisidir?",
+   "sec": [
+    "bunu",
+    "dün",
+    "pazardan",
+    "aldım"
+   ],
+   "a": "“Bunu”, alınan şeyin adının yerine kullanılmıştır."
+  },
+  {
+   "s": "“Şehir” sözcüğünün özel isim karşılığı hangisi olabilir?",
+   "sec": [
+    "Trabzon",
+    "mahalle",
+    "şehirler",
+    "belediye"
+   ],
+   "a": "Şehir türün ortak adıdır. Trabzon ise tek bir şehrin adıdır."
+  },
+  {
+   "s": "Üç öğrenci “takım, oyuncular, cesaret” sözcüklerini konuşuyor.\nNehir: “Takım” topluluk ismidir.\nBaran: “Oyuncular” topluluk ismidir.\nElif: “Cesaret” soyut isimdir.\nKimler doğru söylemiştir?",
+   "sec": [
+    "Nehir ve Elif",
+    "Nehir ve Baran",
+    "Baran ve Elif",
+    "Yalnız Nehir"
+   ],
+   "a": "“Oyuncular” -lar eki aldığı için çoğul isimdir. Nehir ve Elif'in sözleri doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "“Umut, dedesine mektup yazdı. Dedesi onu okuyunca gülümsedi.” cümlelerinde “onu” neyin yerini tutar?",
+   "sec": [
+    "mektubun",
+    "Umut'un",
+    "dedesinin",
+    "gülümsemenin"
+   ],
+   "a": "Okunan şey mektuptur. Cümlede “onu” yerine “mektubu” yazınca anlam değişmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️ 👴 😊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde **belirsizlik** vardır?",
+   "sec": [
+    "Azra ile Defne konuştu; o çok heyecanlıydı.",
+    "Azra konuştu; o çok heyecanlıydı.",
+    "Azra ile Defne konuştu; ikisi de heyecanlıydı.",
+    "Azra, Defne ile konuştu; Defne çok heyecanlıydı."
+   ],
+   "a": "İki kişi varken “o” hangisini karşılıyor, anlaşılmıyor. Öteki cümlelerde heyecanlı olan bellidir.",
+   "zor": true
+  },
+  {
+   "s": "“Yağmur” sözcüğü hangi cümlede **özel isimdir**?",
+   "sec": [
+    "Sınıf başkanlığına Yağmur seçildi.",
+    "Dün gece yağmur hiç dinmedi.",
+    "Yağmur çatıdan içeri sızıyordu.",
+    "Toprak yağmur suyuyla beslendi."
+   ],
+   "a": "Seçilen bir kişidir, Yağmur onun adıdır. “Yağmur çatıdan içeri sızıyordu.” cümlesindeki büyük harf yalnız cümle başı olduğu içindir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı türden varlıkların ortak adına ne denir?",
+   "sec": [
+    "cins ismi",
+    "özel isim",
+    "soyut isim",
+    "topluluk ismi"
+   ],
+   "a": "Dağ, çocuk, şehir gibi ortak adlar cins ismidir."
+  },
+  {
+   "s": "Hangi sözcükteki “-ler / -lar” sesleri gerçekten **çoğul ekidir**?",
+   "sec": [
+    "bahçeler",
+    "kiler",
+    "dolar",
+    "pınar"
+   ],
+   "a": "“Bahçe” ismine -ler eklenmiştir. Kiler, dolar ve pınar sözcüklerinin kendisi böyledir; sonlarında çoğul eki yoktur."
+  },
+  {
+   "s": "Hangi ikilide iki isim de **topluluk** ismidir?",
+   "sec": [
+    "koro, ordu",
+    "koro, şarkı",
+    "asker, ordu",
+    "kuşlar, sürü"
+   ],
+   "a": "Koro şarkı söyleyenlerin, ordu askerlerin topluluğudur; ikisi de ek almamıştır."
+  },
+  {
+   "s": "“Kimse kapıyı duymadı.” cümlesinde ismin yerini tutan sözcük hangisidir?",
+   "sec": [
+    "kimse",
+    "kapıyı",
+    "duymadı",
+    "kapı"
+   ],
+   "a": "“Kimse”, kişilerin adı söylenmeden onların yerini tutar."
+  },
+  {
+   "s": "Şemada ortadaki bölüme hangi isim yazılabilir?",
+   "sec": [
+    "Ağrı Dağı",
+    "özlem",
+    "dağ",
+    "adalet"
+   ],
+   "a": "Ortaya hem özel hem somut olan yazılır. Ağrı Dağı tek bir dağın adıdır ve görülebilir.",
+   "r": {
+    "tur": "venn",
+    "a": "Özel isim",
+    "b": "Somut isim",
+    "ayriA": [],
+    "ayriB": [
+     "kavun",
+     "taş"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Öğrenciler bahçeye çıktı. ___ hemen oyuna başladı.” cümlesinde boşluğa hangisi gelmelidir?",
+   "sec": [
+    "Onlar",
+    "Ben",
+    "Sen",
+    "Şu"
+   ],
+   "a": "“Öğrenciler” çoğuldur ve söz edilen kişilerdir; yerini “onlar” tutar."
+  },
+  {
+   "s": "Hangi cümledeki kalın yazılan isim **soyuttur**?",
+   "sec": [
+    "Ninem **sabrıyla** herkese örnek oldu.",
+    "Ninem **ocağın** altını kıstı.",
+    "Ninem **hırkasını** omzuna aldı.",
+    "Ninem **radyonun** sesini açtı."
+   ],
+   "a": "Sabır duyularla algılanmaz. Ocak, hırka ve radyo görülüp dokunulabilir."
+  },
+  {
+   "s": "“Bu” sözcüğü hangi cümlede bir ismin **yerini tutar**?",
+   "sec": [
+    "Bu, kardeşimin ilk resmi.",
+    "Bu resim duvara asılacak.",
+    "Bu çocuk çok güzel çizer.",
+    "Bu akşam sergiye gidiyoruz."
+   ],
+   "a": "“Bu, kardeşimin ilk resmi.” cümlesinde isim söylenmeden gösterilmiş. Ötekilerde “bu”, yanındaki ismi (resim, çocuk, akşam) belirtir."
+  },
+  {
+   "s": "Aşağıdaki metinde kaç **farklı özel isim** vardır?\n“Geçen yaz Karadeniz'e gittik. Amcam bizi Rize'deki yaylaya çıkardı. Yaylada kuzenim Baran'la çilek topladık. Karadeniz bize çok yeşil göründü.”",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": "Karadeniz, Rize ve Baran. Karadeniz iki kez geçse de aynı isimdir; amca, kuzen ve yayla cins ismidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir yazıda “Ormanda kuşlar öter, derede balıklar yüzer, sürü ağır ağır ilerler.” cümlesi var. Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "sürü: çoğul isim",
+    "kuşlar: çoğul isim",
+    "derede: tekil isim",
+    "orman: topluluk ismi"
+   ],
+   "a": "Sürü -ler/-lar eki almadan grup anlatır; topluluk ismidir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir metnini düzeltiyor: “Kaplumbağa yavaşça yürüdü. Kaplumbağa marulu gördü. Kaplumbağa marulu yedi.” Tekrarı azaltan ve anlamı **koruyan** düzeltme hangisidir?",
+   "sec": [
+    "Kaplumbağa yavaşça yürüdü, marulu gördü ve onu yedi.",
+    "O yavaşça yürüdü, onu gördü ve onu yedi.",
+    "Kaplumbağa yavaşça yürüdü, marul onu gördü ve yedi.",
+    "Kaplumbağa yavaşça yürüdü, onu gördü ve marulu yedi."
+   ],
+   "a": "Önce isimler söylenmiş, sonra “marul” yerine “onu” gelmiş. Ötekilerde “o / onu” neyi karşıladığı belli olmadan kullanılmış ya da marul kaplumbağayı yemiş gibi anlaşılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf, şiirdeki isimleri sayıp grafiğe dökmüş. Grafiğe göre şiir için en uygun yorum hangisidir?",
+   "sec": [
+    "Duygu ve kavram adları çok kullanılmıştır.",
+    "Görülen varlıkların adları çoğunluktadır.",
+    "Şiirde hiç varlık adı geçmemektedir.",
+    "Somut isimler soyutların üç katıdır."
+   ],
+   "a": "Soyut isimler 12 ile çoğunlukta. Bunlar duygu ve kavramları adlandırır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Şiirdeki isimler",
+    "veri": [
+     [
+      "Somut",
+      4
+     ],
+     [
+      "Soyut",
+      12
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **kişi adının** yerini tutabilir?",
+   "sec": [
+    "o",
+    "ve",
+    "çok",
+    "gibi"
+   ],
+   "a": "“Elif geldi.” yerine “O geldi.” diyebiliriz."
+  },
+  {
+   "s": "Hangi isim **tekil** isimdir?",
+   "sec": [
+    "çekirge",
+    "çekirgeler",
+    "tugay",
+    "kafileler"
+   ],
+   "a": "Çekirge tek bir varlığı karşılar. Tugay bir asker topluluğudur; ötekiler çoğul eki almıştır."
+  },
+  {
+   "s": "“Ses” sözcüğü neden somut isimdir?",
+   "sec": [
+    "Kulağımızla algıladığımız için",
+    "Elimizle tutabildiğimiz için",
+    "Kısa bir sözcük olduğu için",
+    "Gözümüzle görebildiğimiz için"
+   ],
+   "a": "Duyulardan biriyle algılamak yeterlidir; sesi işitiriz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔔 ➡️ 👂"
+   }
+  },
+  {
+   "s": "“Bazıları denizi, bazıları dağı sever.” cümlesinde “bazıları” neyin yerini tutar?",
+   "sec": [
+    "adı söylenmeyen kişilerin",
+    "denizin ve dağın",
+    "sevme işinin",
+    "yaz mevsiminin"
+   ],
+   "a": "Seven kişilerin adları verilmemiş, yerlerine “bazıları” kullanılmıştır."
+  },
+  {
+   "s": "“Kendim yaptım!” diyen bir çocuk neyi vurgular?",
+   "sec": [
+    "İşi başkasının değil, onun yaptığını",
+    "İşi birkaç kişiyle birlikte yaptığını",
+    "İşi henüz bitiremediğini",
+    "İşi kimin yaptığını bilmediğini"
+   ],
+   "a": "“Kendim”, konuşan kişinin yerini tutar ve işi onun yaptığını güçlendirir."
+  },
+  {
+   "s": "Aşağıdaki isimlerden hangisi ötekilerden **farklı** bir gruptandır?",
+   "sec": [
+    "Marmara Denizi",
+    "deniz",
+    "göl",
+    "dere"
+   ],
+   "a": "Marmara Denizi özel isim, ötekiler cins ismidir."
+  },
+  {
+   "s": "Şemadaki ok “Onlar” sözcüğünden çıkıyor. Ok hangi isme gitmelidir?",
+   "sec": [
+    "komşular",
+    "ağaç",
+    "sokak",
+    "dikti"
+   ],
+   "a": "Sokağı süpürenler ağaç diken komşulardır; “onlar” onların yerini tutar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Komşular ağaç dikti.",
+     "Onlar sokağı da süpürdü."
+    ]
+   }
+  },
+  {
+   "s": "“Hangisi daha ağır?” sorusunda “hangisi” ne işe yarar?",
+   "sec": [
+    "Sorulan varlığın yerini tutar.",
+    "Varlığın ağırlığını kesin olarak bildirir.",
+    "Varlığın özel adını söyler.",
+    "Varlığın rengini sorar."
+   ],
+   "a": "Soruyu soran, varlığın adını bilmediği için yerine “hangisi” demiştir."
+  },
+  {
+   "s": "Bir isim için şu ipuçları veriliyor:\nI. Büyük harfle başlamaz.\nII. -ler/-lar eki yoktur.\nIII. Birçok oyuncudan oluşan grubu anlatır.\nBu isim hangisidir?",
+   "sec": [
+    "takım",
+    "oyuncular",
+    "oyuncu",
+    "Yıldızspor"
+   ],
+   "a": "Takım, ek almadan bir grubu anlatan cins ismidir. Oyuncular çoğul, oyuncu tekil, Yıldızspor özeldir.",
+   "zor": true
+  },
+  {
+   "s": "Kardeşine not yazan Umut: “Annem onu orada bıraktı, onlardan sonra al.” Kardeşi notu anlamadı. Hangi bilgiler eklenirse not **tam** anlaşılır?",
+   "sec": [
+    "Eşyanın adı, yeri ve “onlar”ın kimler olduğu",
+    "Eşyanın adı, rengi ve kaç liraya alındığı",
+    "Annelerinin adı ve işe gittiği saat",
+    "Umut'un notu yazdığı saat ve kalemin rengi"
+   ],
+   "a": "“Onu” eşyayı, “orada” yeri, “onlardan” kişileri karşılıyor. Üçü de açıklanmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "“Ordu” sözcüğüyle ilgili Elif iki cümle yazdı:\n1. Fındığıyla ünlü Ordu'ya gittik.\n2. Ordu, sınırda nöbet tutuyordu.\nHangi açıklama doğrudur?",
+   "sec": [
+    "1. cümlede özel isim, 2. cümlede topluluk ismidir.",
+    "İki cümlede de özel isimdir.",
+    "1. cümlede topluluk ismi, 2. cümlede özel isimdir.",
+    "İki cümlede de soyut isimdir."
+   ],
+   "a": "Birincisi bir ilin adı, ikincisi askerlerden oluşan gruptur. İkinci cümlede büyük harf cümle başından gelir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki konuşmada “bu” sözcüğü neyin yerini tutar?\n— Sınıfça köy okuluna kitap gönderelim mi?\n— Bu çok güzel bir fikir!",
+   "sec": [
+    "kitap gönderme önerisinin",
+    "köy okulunun adının",
+    "gönderilecek bir kitabın",
+    "sınıftaki öğrencilerin"
+   ],
+   "a": "“Bu” bazen tek bir varlığın değil, söylenen bir düşüncenin yerini tutar. Burada önerinin tamamını karşılıyor.",
+   "zor": true
+  },
+  {
+   "s": "“Çocuklar” sözcüğü için hangi üçlü doğrudur?",
+   "sec": [
+    "cins ismi, çoğul, somut",
+    "özel isim, çoğul, somut",
+    "cins ismi, topluluk, somut",
+    "cins ismi, tekil, soyut"
+   ],
+   "a": "Türün ortak adıdır, -lar eki almıştır ve görülebilen varlıkları anlatır."
+  },
+  {
+   "s": "Hangi cümlede topluluk ismi **çoğul eki de almıştır**?",
+   "sec": [
+    "Sürüler yayladan indi.",
+    "Sürü yayladan indi.",
+    "Koyunlar yayladan indi.",
+    "Çobanlar yayladan indi."
+   ],
+   "a": "“Sürü” topluluk ismidir; “sürüler” ise birden çok sürüyü anlatır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛰️ 🐑🐑🐑 🐐🐐🐐"
+   }
+  },
+  {
+   "s": "“Siz bu işi başarırsınız.” cümlesinde “siz” kimlerin yerini tutar?",
+   "sec": [
+    "kendisiyle konuşulan kişilerin",
+    "yalnız konuşan kişinin",
+    "orada olmayan bir kişinin",
+    "başarılacak işin"
+   ],
+   "a": "“Siz”, karşımızda konuştuğumuz kişileri karşılar."
+  },
+  {
+   "s": "Tablodaki gibi bir eşleştirmede hangi satır **yanlıştır**?\n1. korku → soyut\n2. ışık → soyut\n3. şeker → somut\n4. mutluluk → soyut",
+   "sec": [
+    "2. satır",
+    "1. satır",
+    "3. satır",
+    "4. satır"
+   ],
+   "a": "Işığı gözümüzle algılarız; ışık somut isimdir."
+  },
+  {
+   "s": "“Nehir ödevini bitirdi ve ___ kontrol etti.” Boşluğa “ödev” yerine hangi sözcük gelmelidir?",
+   "sec": [
+    "onu",
+    "ona",
+    "onlar",
+    "beni"
+   ],
+   "a": "“Ödevi kontrol etti.” anlamı “onu kontrol etti.” ile karşılanır."
+  },
+  {
+   "s": "Hangi cümlede konuşan kişi **kendini de katarak** birden çok kişiden söz eder?",
+   "sec": [
+    "Biz her sabah bu yoldan geçeriz.",
+    "Siz her sabah bu yoldan geçersiniz.",
+    "Onlar her sabah bu yoldan geçer.",
+    "Ben her sabah bu yoldan geçerim."
+   ],
+   "a": "“Biz”, konuşanı ve yanındakileri karşılar. “Ben” yalnız konuşan kişidir."
+  },
+  {
+   "s": "Grafikte bir metindeki “o” sözcüğünün yerini tuttuğu isimler sayılmıştır. Buna göre metnin **başkişisi** büyük olasılıkla kimdir?",
+   "sec": [
+    "Kerem",
+    "Amcası",
+    "Komşu",
+    "Yazarın kendisi"
+   ],
+   "a": "En çok Kerem'den söz edilmiş; adı sık sık “o” ile karşılanmış. Bu, olayın onun çevresinde geçtiğini düşündürür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "“O” kimin yerini tutuyor?",
+    "veri": [
+     [
+      "Kerem",
+      9
+     ],
+     [
+      "Amcası",
+      2
+     ],
+     [
+      "Komşu",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki metni oku:\n“Baran eski bir saat buldu. Tamirci onu inceledi. ‘Bu çalışır ama o biraz beklemeli.’ dedi ve Baran'ı gösterdi.”\nTamircinin sözündeki “o” kimin ya da neyin yerini tutar?",
+   "sec": [
+    "Baran'ın",
+    "saatin",
+    "tamircinin",
+    "dükkânın"
+   ],
+   "a": "Tamirci “o” derken Baran'ı göstermiş. “Bu” saatin, “o” Baran'ın yerini tutuyor."
+  },
+  {
+   "s": "Bir yarışmada kartlar şöyle puanlanıyor: özel isim 3, topluluk ismi 2, öteki isimler 1 puan. Azra'nın kartları: “Van Gölü, orman, sevgi, kaşıklar”. Azra kaç puan alır?",
+   "sec": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "a": "Van Gölü 3, orman 2, sevgi 1, kaşıklar 1 puan: 3 + 2 + 1 + 1 = 7.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yerini tutan sözcük **yanlış** seçilmiştir?",
+   "sec": [
+    "Kuşlar yem bekliyor, ona biraz buğday serp.",
+    "Kedi acıktı, ona biraz mama ver.",
+    "Çiçekler soldu, onları hemen sula.",
+    "Komşumuz geldi, onu içeri al."
+   ],
+   "a": "“Kuşlar” çoğuldur; “onlara” denmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir yazar hikâyesine şöyle başlıyor: “O, kapıyı açtığında herkes sustu.” “O”nun kim olduğunu üçüncü paragrafta açıklıyor. Yazar bunu **neden** yapmış olabilir?",
+   "sec": [
+    "Okurda merak uyandırmak için",
+    "Kişinin adını unuttuğu için",
+    "Cümleyi uzatmak için",
+    "Kişinin önemsiz olduğunu göstermek için"
+   ],
+   "a": "Gizlenen isim okuru “Kim bu?” diye düşündürür. Belirsizlik burada bir yanlış değil, bilinçli bir seçimdir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisi iki **soyut** ve bir **özel** isim içerir?",
+   "sec": [
+    "Umutla korku, Selin'in yüzünden okunuyordu.",
+    "Masayla sandalye, Selin'in odasındaydı.",
+    "Sevinçle heyecan, kardeşimi uyutmadı.",
+    "Selin'le Kerem, dostluğu resmetti."
+   ],
+   "a": "Umut ve korku soyut, Selin özeldir. “Sevinçle heyecan...” cümlesinde özel isim yoktur. Dostluktan söz eden cümlede ise iki özel, bir soyut isim vardır.",
+   "zor": true
+  }
+ ]
+}

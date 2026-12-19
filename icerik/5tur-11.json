@@ -1,0 +1,889 @@
+{
+ "id": "5tur-11",
+ "ad": "Metin Türleri",
+ "simge": "📚",
+ "ozet": "Masaldan habere, günlükten biyografiye; bir metnin amacına ve özelliklerine bakıp türünü tanımayı öğreniyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kitaplıkta masal, buzdolabında yemek tarifi, kapıda duyuru, telefonda mesaj... Hepsi metin ama hiçbiri öbürü gibi değil. Çünkü her yazan farklı bir şey ister: kimi eğlendirmek, kimi bilgi vermek, kimi içini dökmek. Metnin **amacı** değişince **türü** de değişir."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç büyük aile"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Aile",
+    "Amacı",
+    "Örnek türler"
+   ],
+   "sat": [
+    [
+     "**Öyküleyici metin**",
+     "Bir olay anlatmak, yaşatmak",
+     "hikâye, masal, fabl"
+    ],
+    [
+     "**Bilgilendirici metin**",
+     "Bilgi, görüş ya da yaşanmış bir şeyi aktarmak",
+     "haber, biyografi, anı, günlük, gezi yazısı, ansiklopedi yazısı"
+    ],
+    [
+     "**Şiir**",
+     "Duyguyu dizelerle hissettirmek",
+     "kahramanlık, doğa, sevgi şiirleri"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Hikâye** yaşanmış ya da yaşanabilecek bir olayı kişi, yer ve zamanla anlatır. **Masalda** olağanüstü varlıklar ve olaylar vardır; yer ve zaman belirsizdir, “Bir varmış, bir yokmuş” gibi kalıp sözlerle (**tekerlemelerle**) başlar. **Fablda** hayvanlar ya da bitkiler insan gibi konuşur ve sonunda bir **ders** verilir."
+  },
+  {
+   "t": "baslik",
+   "m": "Gerçek yaşamdan yazılanlar"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Günlük:** Yaşananlar o gün, sıcağı sıcağına, tarih atılarak yazılır.",
+    "**Anı:** Geçmişte yaşanan bir olay, üzerinden zaman geçtikten sonra yazılır.",
+    "**Biyografi:** Bir kişinin yaşamını **başkası** yazar: “1905'te doğdu.”",
+    "**Otobiyografi:** Kişi **kendi** yaşamını yazar: “Küçük bir kasabada doğdum.”",
+    "**Gezi yazısı:** Gezilen yerlerin özelliklerini ve izlenimleri anlatır.",
+    "**Haber:** Yeni bir olayı duyurur; ne, kim, nerede, ne zaman, nasıl, neden sorularını cevaplar.",
+    "**Mektup ve e-posta:** Uzaktaki birine yazılır; seslenme sözüyle başlar, imza ya da adla biter."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Günlük",
+    "b": "Anı",
+    "ayriA": [
+     "aynı gün yazılır",
+     "tarih atılır"
+    ],
+    "ayriB": [
+     "yıllar sonra",
+     "geriye bakar"
+    ],
+    "ortak": [
+     "yaşanmıştır",
+     "ben anlatımı"
+    ]
+   },
+   "alt": "Günlük ile anının farkları ve ortak yanları"
+  },
+  {
+   "t": "ornek",
+   "m": "Aynı olay üç türde:\n**Günlük:** “14 Mayıs. Bugün sahnede sözümü unuttum, hâlâ yüzüm kızarıyor.”\n**Anı:** “İlkokuldaydım. Sahnede sözümü unuttuğum o günü hâlâ gülerek hatırlarım.”\n**Haber:** “Yıl sonu gösterisi dün okul salonunda yapıldı. Gösteriyi iki yüz veli izledi.”"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Olay mı anlatıyor, bilgi mi veriyor?",
+     "Olaysa: olağanüstü mü, yaşanabilir mi?",
+     "Bilgiyse: kimin hakkında, ne zaman yazılmış?",
+     "Türün özelliklerini metinde bul, karar ver"
+    ]
+   },
+   "alt": "Metin türünü bulmak için sorulacak sorular"
+  },
+  {
+   "t": "p",
+   "m": "Afiş, duyuru, kullanım kılavuzu ve yemek tarifi de metindir. **Duyuru** kısa yazılır; ne, nerede, ne zaman bilgisini verir. **Tarif** ve **kılavuz** ise adım adım ilerler ve “ekleyin, basın, karıştırın” gibi yönlendirir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Yalnız konuya bakma. Arı hakkında masal da yazılır, ansiklopedi yazısı da, şiir de. Türü belirleyen konu değil, **amaç ve anlatım biçimidir**."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Tür pasaportu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıdı ikiye katla, küçük bir pasaport yap. Evde bulduğun her metne bir sayfa ayır ve dört damga bas: **amaç, anlatan, gerçek mi, işaret** (türü ele veren söz ya da biçim)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Damga",
+      "Masal sayfası",
+      "Haber sayfası"
+     ],
+     "sat": [
+      [
+       "Amaç",
+       "Eğlendirmek, öğüt vermek",
+       "Duyurmak"
+      ],
+      [
+       "Gerçek mi?",
+       "Hayal ürünü",
+       "Gerçek olay"
+      ],
+      [
+       "İşaret",
+       "“Evvel zaman içinde”",
+       "Başlık, tarih, yer"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🧞 ➡️ 📕   📰 ➡️ 🗞️   ✍️📅 ➡️ 📓"
+     },
+     "alt": "Masal, haber ve günlük için üç küçük pasaport simgesi"
+    },
+    {
+     "t": "p",
+     "m": "Damgalar çelişirse bir daha bak. “Gerçek mi?” damgasında “konuşan tilki”, “Amaç” damgasında “ders vermek” yazıyorsa, elindeki pasaport fabla aittir."
+    }
+   ],
+   "soru": {
+    "s": "Bir pasaportta şunlar yazıyor: Gerçek, “ben” anlatıyor, işaret: 3 Nisan Salı. Bu pasaport hangi türe aittir?",
+    "sec": [
+     "Günlük",
+     "Fabl",
+     "Biyografi"
+    ],
+    "a": "Tarih atılması ve yaşananın “ben” diye anlatılması günlüğü gösterir. Biyografide yaşamı başkası yazar."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Aynı fırtına, beş farklı kalem",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Dün gece kasabada fırtına çıktı, meydandaki yaşlı çınar devrildi. Sabah herkes aynı olayı yazdı ama kimse aynı şeyi yazmadı."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Gazeteci: “Şiddetli rüzgâr dün gece asırlık çınarı devirdi. Yaralanan olmadı.”",
+      "Elif: “8 Kasım. Pencereden baktım, çınarın yeri bomboş. İçim acıdı.”",
+      "Belediye: “Meydan, temizlik çalışması nedeniyle bugün 12.00'ye kadar kapalıdır.”",
+      "Dedesi torununa: “Evvel zaman içinde, rüzgârla güreşen bir çınar varmış...”",
+      "Öğretmen: “Çınar, geniş yapraklı ve uzun ömürlü bir ağaçtır.”"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Haber, günlük, duyuru, masal, bilgi yazısı. Olay tek, niyetler beş tane. Her biri kendi işini en iyi kendi biçimiyle görüyor. Belediye masal anlatsaydı, meydanın kapalı olduğunu kimse anlamazdı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir yazı yazmadan önce kendine sor: “Okuyan ne yapsın istiyorum?” Cevap türü de seçer."
+    }
+   ],
+   "soru": {
+    "s": "Kasabaya gelecek yolcuların meydanın kaçta açılacağını öğrenmesi için en uygun metin hangisidir?",
+    "sec": [
+     "Belediyenin duyurusu",
+     "Elif'in günlüğü",
+     "Dedenin masalı"
+    ],
+    "a": "Duyuru; yer, zaman ve durumu kısa ve açık bildirir. Öbürleri duygu ve hayal anlatır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'nin programından: türleri yan yana koymak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5-6. yıl öğrencileri farklı amaçlarla yazılmış metinler okur: öyküler, şiirler, bilgi kitapları, başvuru kaynakları. Her türün alışılmış özelliklerini tanıyıp metinleri birbiriyle karşılaştırırlar."
+    },
+    {
+     "t": "p",
+     "m": "Şöyle bir alıştırma deneyelim: Kısa bir bilgiyi al, üç başka türe çevir. Değişen şeyleri işaretle."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Aynı bilgi: “Kirpi kışın uyur.”"
+     ],
+     "sat": [
+      [
+       "Bilgi yazısı",
+       "Kirpiler soğuk aylarda kış uykusuna yatar."
+      ],
+      [
+       "Fabl",
+       "Kirpi sincaba, “Beni ilkbaharda uyandır!” demiş."
+      ],
+      [
+       "Mektup",
+       "Sevgili Duru, bahçedeki kirpiyi göremiyorum, sanırım uyudu."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bilgi kaybolmadı. Ama konuşan değişti, seslenme geldi, zaman eki “-miş” oldu. İşte türün alışılmış özellikleri bu değişen yerlerde saklıdır."
+    }
+   ],
+   "soru": {
+    "s": "“Kirpi kışın uyur.” bilgisini **şiire** çevirmek isteyen biri en çok neyi değiştirmelidir?",
+    "sec": [
+     "Cümleleri dizelere böler, duygu ve ahenk katar.",
+     "Altına tarih atar, o gün yaptıklarını sıralar.",
+     "Ne, kim, nerede, ne zaman sorularını cevaplar."
+    ],
+    "a": "Şiir dizelerle kurulur ve duygu uyandırır. Tarih günlüğün, sorular haberin özelliğidir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden türlere ihtiyacımız var? Tür, yazan ile okuyan arasında sessiz bir anlaşmadır. “Bir varmış, bir yokmuş” duyunca konuşan bir balığa şaşırmazsın. Aynı balık gazete haberinde konuşsa “Bu haber yanlış.” dersin. Türü bilmek, metne doğru gözle bakmanı sağlar.",
+  "Günlük ile anının farkı neden önemlidir? Günlükte duygu tazedir, ama yazan olayın sonunu henüz bilmez. Anıda ise yazan sonunu bilir, olayın değerini anlamıştır; buna karşılık küçük ayrıntıları unutmuş olabilir. Tarihi araştıranlar bu yüzden ikisini birlikte okur.",
+  "Biyografi yazan kişi mektupları, fotoğrafları, belgeleri ve tanıkları inceler, çünkü anlattığı yaşamı kendisi yaşamamıştır. Otobiyografi yazan kendi belleğine dayanır. Biri dışarıdan, öbürü içeriden bakar. Aynı insanı iki türde okumak, onu daha bütün görmeni sağlar.",
+  "Türler bazen birbirine karışır. Mektuplardan oluşan bir hikâye ya da içinde tarif bulunan bir anı yazılabilir. Böyle metinlerde “En çok ne yapmak istiyor?” diye sorar, ağır basan amaca bakarız. İleride deneme, makale ve söyleşi gibi türlerde de aynı soruyu kullanacaksın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Karga, gagasıyla camı tıklattı: ‘Yeter artık, herkesin cevizini saklamaktan vazgeç!’ Sincap utandı, sepetini paylaştı. O kış kimse aç kalmadı.” Bu metnin türü nedir?",
+   "adimlar": [
+    "Olay var, bilgi yazısı değil.",
+    "Karga ve sincap insan gibi konuşuyor ve utanıyor.",
+    "Sonunda bir ders veriliyor: Paylaşmak herkese iyi gelir."
+   ],
+   "sonuc": "Metin bir fabldır."
+  },
+  {
+   "soru": "A) “1890'da doğan ressam, ilk sergisini kırk yaşında açtı.” B) “İlk sergimi açtığımda kırk yaşındaydım.” Türleri bul.",
+   "adimlar": [
+    "İkisi de bir kişinin yaşamını anlatıyor.",
+    "A'da ressamdan “o” diye söz ediliyor, başkası yazmış.",
+    "B'de “sergimi, yaşındaydım” var, kişi kendini yazmış."
+   ],
+   "sonuc": "A biyografi, B otobiyografidir."
+  },
+  {
+   "soru": "“Havaalanından çıkınca beyaz evler karşıladı bizi. Sokaklar taş, kapılar maviydi. Öğleyin gölge bulmak zordu. Balıkçının önerdiği otlu böreği burada mutlaka tadın.” Türü nedir? Neden masal ya da haber değildir?",
+   "adimlar": [
+    "Yazar gittiği bir yeri ve izlenimlerini anlatıyor.",
+    "Olağanüstü varlık ya da belirsiz zaman yok, masal olamaz.",
+    "Yeni bir olayı duyurmuyor, haber de değil.",
+    "Okura o yerle ilgili öneri veriyor."
+   ],
+   "sonuc": "Metin bir gezi yazısıdır."
+  },
+  {
+   "soru": "Baran, okul gazetesine şunu yazdı: “Harika bir gün geçirdim! Takımımız kazandı, çok mutluyum.” Editör “Bu haber olmamış.” dedi. Baran metni nasıl habere çevirmeli?",
+   "adimlar": [
+    "Haberin sorularını sor: Ne, kim, nerede, ne zaman?",
+    "Eksikleri belirle: Hangi takım, hangi maç, hangi gün?",
+    "“Harika, çok mutluyum” gibi kişisel duyguları çıkar.",
+    "“Ben” yerine olayı dışarıdan anlat ve başlık ekle."
+   ],
+   "sonuc": "Örnek: “5-B Basketbolda Birinci. 5-B takımı, dün spor salonunda oynanan final maçını 24-20 kazandı.”"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "İçinde hayvan geçen her metni fabl sanmak.",
+   "dogru": "Fablda hayvan insan gibi konuşur, davranır ve ders verilir. “Leylekler göç eder.” diyen metin bilgilendiricidir."
+  },
+  {
+   "yanlis": "Anı ile günlüğü aynı tür saymak.",
+   "dogru": "Günlük aynı gün yazılır. Anı, olayın üzerinden zaman geçtikten sonra yazılır."
+  },
+  {
+   "yanlis": "Bir kişinin yaşamını anlatan her yazıya biyografi demek.",
+   "dogru": "Kişi kendi yaşamını yazıyorsa otobiyografidir. Biyografide yaşamı başkası yazar."
+  },
+  {
+   "yanlis": "Türü konusuna bakarak belirlemek: “Deniz anlatıyorsa gezi yazısıdır.”",
+   "dogru": "Deniz için şiir, haber, masal da yazılır. Amacına ve anlatım biçimine bakmalısın."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Evvel zaman içinde, kalbur saman içinde...” sözleriyle başlayan tür hangisidir?",
+   "sec": [
+    "Masal",
+    "Haber",
+    "Biyografi",
+    "Günlük"
+   ],
+   "a": "Bu kalıp söz bir masal tekerlemesidir."
+  },
+  {
+   "s": "Yaşananların o gün, tarih atılarak yazıldığı tür hangisidir?",
+   "sec": [
+    "Günlük",
+    "Anı",
+    "Fabl",
+    "Masal"
+   ],
+   "a": "Günlük sıcağı sıcağına ve tarihle yazılır."
+  },
+  {
+   "s": "Fablların en belirgin özelliği nedir?",
+   "sec": [
+    "Hayvanlar insan gibi konuşur ve ders verilir.",
+    "Her bölümün başına o günün tarihi yazılır.",
+    "Bir kişinin bütün yaşamı sırayla anlatılır.",
+    "Gezilen yerlerin yolları ve yemekleri tanıtılır."
+   ],
+   "a": "Fabl, insan gibi davranan varlıklarla bir ders verir."
+  },
+  {
+   "s": "Bir kişinin yaşamının **başkası tarafından** anlatıldığı tür hangisidir?",
+   "sec": [
+    "Biyografi",
+    "Otobiyografi",
+    "Günlük",
+    "Anı"
+   ],
+   "a": "Kişi kendi yaşamını yazsaydı otobiyografi olurdu."
+  },
+  {
+   "s": "“Dün akşam ilçe stadında çıkan elektrik kesintisi nedeniyle maç yarım saat geç başladı.” cümlesi hangi türden alınmıştır?",
+   "sec": [
+    "Haber",
+    "Masal",
+    "Fabl",
+    "Şiir"
+   ],
+   "a": "Cümle ne, nerede, ne zaman ve neden sorularını cevaplayarak bir olayı duyuruyor."
+  },
+  {
+   "s": "“Sevgili babaanneciğim, gönderdiğin atkı tam boynuma göre. Ellerinden öperim. Torunun Umut.” Bu metnin türü nedir?",
+   "sec": [
+    "Mektup",
+    "Anı",
+    "Gezi yazısı",
+    "Biyografi"
+   ],
+   "a": "Seslenme sözü, uzaktaki birine yazılması ve sondaki ad mektubu gösterir."
+  },
+  {
+   "s": "“Yıllar önce, henüz yedi yaşımdayken komşumuzun damından kar üstüne atlamıştım. Bugün bile dizim sızlayınca o günü hatırlarım.” Bu metnin türü nedir?",
+   "sec": [
+    "Anı",
+    "Günlük",
+    "Haber",
+    "Masal"
+   ],
+   "a": "Yazan, geçmişte yaşadığı olaya uzun zaman sonra dönüp bakıyor."
+  },
+  {
+   "s": "Şemada hangi iki türün özellikleri karşılaştırılmıştır?",
+   "sec": [
+    "Masal ve haber",
+    "Günlük ve anı",
+    "Mektup ve duyuru",
+    "Biyografi ve tarif"
+   ],
+   "a": "Olağanüstülük ve belirsiz zaman masalın; gerçek olay ve belli tarih haberin özelliğidir. İkisinde de bir olay vardır.",
+   "r": {
+    "tur": "venn",
+    "a": "1. tür",
+    "b": "2. tür",
+    "ayriA": [
+     "olağanüstü",
+     "zaman belirsiz"
+    ],
+    "ayriB": [
+     "gerçek olay",
+     "tarihi belli"
+    ],
+    "ortak": [
+     "olay vardır"
+    ]
+   }
+  },
+  {
+   "s": "“Minik karınca tepeye çıkıp bağırdı: ‘Küçüğüm diye beni küçümsemeyin!’ Fil, hortumundaki dikeni çıkaran karıncaya teşekkür etti ve bir daha kimseyle boyu yüzünden alay etmedi.”\nBu metin için hangisi doğrudur?",
+   "sec": [
+    "Fabldır; hayvanlar konuşur ve bir ders çıkarılır.",
+    "Bilgi yazısıdır; karıncaların yaşamı açıklanır.",
+    "Anıdır; yazar geçmişte gördüğü olayı anlatır.",
+    "Haberdir; ormandaki yeni bir olay duyurulur."
+   ],
+   "a": "Karınca konuşuyor, fil davranışını değiştiriyor ve kimseyi küçümsememek gerektiği anlaşılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Aynı konu iki metinde:\nI. “Deniz kabukluları, kabuklarını sudaki minerallerle yapar.”\nII. “Bir kabuk buldum kıyıda, / Denizi saklamış içine.”\nBu metinlerle ilgili hangisi doğrudur?",
+   "sec": [
+    "I bilgi vermek, II duygu uyandırmak ister.",
+    "I duygu uyandırmak, II bilgi vermek ister.",
+    "İkisi de okuru bilgilendirmek için yazılmıştır.",
+    "Konuları aynı olduğu için türleri de aynıdır."
+   ],
+   "a": "Konu aynı ama amaç farklı. I bilgilendirici bir metinden, II bir şiirden alınmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci kitaplığı düzenliyor. Raflar: Öyküleyici metinler, Bilgilendirici metinler, Şiirler. Hangi kitap **yanlış** rafa konmuştur?",
+   "sec": [
+    "Bir kadın kaptanın biyografisi → Öyküleyici metinler",
+    "Dere boyu masalları → Öyküleyici metinler",
+    "Böcekler ansiklopedisi → Bilgilendirici metinler",
+    "Dört mevsim dörtlükleri → Şiirler"
+   ],
+   "a": "Biyografi gerçek bir kişinin yaşamı hakkında bilgi verir, bilgilendirici rafına konmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "“5 Mart\nBugün kütüphanede yeni bir sıra arkadaşım oldu.\n6 Mart\nArkadaşım bugün gelmedi, merak ettim.”\nBu metnin günlük olduğunu en iyi hangi ikili kanıtlar?",
+   "sec": [
+    "Tarih atılması ve olayların günü gününe yazılması",
+    "Kütüphaneden söz edilmesi ve kısa cümleler kurulması",
+    "İki ayrı bölüm olması ve merak duygusunun bulunması",
+    "Arkadaşının adının yazılmaması ve mart ayında geçmesi"
+   ],
+   "a": "Tarih ve “bugün” sözüyle aynı gün yazılma, günlüğün ayırt edici özellikleridir. Öbürleri başka türlerde de olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Olay, kişi, yer ve zamanla yaşanmış ya da yaşanabilir bir olayı anlatan tür hangisidir?",
+   "sec": [
+    "Hikâye",
+    "Duyuru",
+    "Tarif",
+    "Biyografi"
+   ],
+   "a": "Hikâye olay, kişi, yer ve zamanla kurulur; anlattıkları yaşanabilecek şeylerdir."
+  },
+  {
+   "s": "“Yeni, gerçek bir olayı duyurmak” hangi metnin amacıdır?",
+   "sec": [
+    "Haber",
+    "Fabl",
+    "Masal",
+    "Anı"
+   ],
+   "a": "Haber, yeni olmuş ya da olacak gerçek bir olayı duyurur."
+  },
+  {
+   "s": "Kişinin kendi yaşamını yazdığı türe ne denir?",
+   "sec": [
+    "Otobiyografi",
+    "Biyografi",
+    "Haber",
+    "Fabl"
+   ],
+   "a": "“Oto” burada “kendi” anlamı katar. Otobiyografi, kişinin kendi yaşam öyküsüdür."
+  },
+  {
+   "s": "Emojiler bir metnin kişilerini ve biçimini gösteriyor. Tür hangisi olabilir?",
+   "sec": [
+    "Fabl",
+    "Haber",
+    "Biyografi",
+    "Tarif"
+   ],
+   "a": "Hayvanların konuşması fablın özelliğidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦁💬 🐭💬 ➡️ 💡"
+   }
+  },
+  {
+   "s": "“İki su bardağı unu eleyin, sütü azar azar ekleyin, topak kalmayana kadar çırpın.” metni için hangisi doğrudur?",
+   "sec": [
+    "Okuru adım adım yönlendiren bir tariftir.",
+    "Mutfakta yaşanan bir olayı anlatan hikâyedir.",
+    "Unun tarihini açıklayan bir bilgi yazısıdır.",
+    "Geçmişte yapılan bir yemeği anlatan anıdır."
+   ],
+   "a": "“Eleyin, ekleyin, çırpın” fiilleri sırayla ne yapılacağını söyler."
+  },
+  {
+   "s": "“Peri, asasını salladı; kurumuş nehir şarkı söyleyerek akmaya başladı.” cümlesini masala yaklaştıran nedir?",
+   "sec": [
+    "Olağanüstü varlık ve olay bulunması",
+    "Nehirden söz edilmesi",
+    "Geçmiş zamanla yazılması",
+    "Cümlenin virgül içermesi"
+   ],
+   "a": "Peri, asa ve şarkı söyleyen nehir gerçek yaşamda olmaz. Nehir ve geçmiş zaman her türde bulunabilir."
+  },
+  {
+   "s": "“Kadın astronom, küçük bir kasabada büyüdü. On iki yaşında kendi teleskobunu yaptı. Yıllar sonra yeni bir kuyruklu yıldız keşfetti.” Bu metin otobiyografi olsaydı ilk cümle nasıl olurdu?",
+   "sec": [
+    "Küçük bir kasabada büyüdüm.",
+    "Küçük bir kasabada büyümüş.",
+    "Küçük bir kasabada büyüyecek.",
+    "O küçük kasabada hep büyüdüler."
+   ],
+   "a": "Otobiyografide kişi kendini anlatır, fiil “ben” kişisini gösterir."
+  },
+  {
+   "s": "Aşağıdaki bilgilerden hangisinin bir konser **duyurusunda** bulunması en gereklidir?",
+   "sec": [
+    "Konserin yeri ve saati",
+    "Solistin çocukluk anıları",
+    "Kemanın nasıl yapıldığı",
+    "Salonun eski sahipleri"
+   ],
+   "a": "Duyuruyu okuyan kişi nereye, ne zaman gideceğini bilmelidir."
+  },
+  {
+   "s": "Tablo, dört metnin özelliklerini gösteriyor:\n1. Gezilen yer, izlenimler, öneriler\n2. Tarih, “bugün”, kişisel duygular\n3. Seslenme, haberleşme, imza\n4. Başka birinin doğumu, işleri, başarıları\nTürler sırasıyla hangisidir?",
+   "sec": [
+    "Gezi yazısı – günlük – mektup – biyografi",
+    "Anı – günlük – haber – otobiyografi",
+    "Gezi yazısı – mektup – günlük – biyografi",
+    "Haber – anı – mektup – fabl"
+   ],
+   "a": "Her ipucu bir türü ele verir: gezilen yer geziyi, bugün günlüğü, imza mektubu, başkasının yaşamı biyografiyi.",
+   "zor": true
+  },
+  {
+   "s": "Haber: “Belediye, sokak hayvanları için otuz kulübe yaptırdı. Kulübeler pazartesi günü parklara yerleştirildi.”\nBu haberde hangi sorunun cevabı **yoktur**?",
+   "sec": [
+    "Kulübelerin yapımı ne kadar sürdü?",
+    "Kim yaptırdı?",
+    "Ne zaman yerleştirildi?",
+    "Nereye yerleştirildi?"
+   ],
+   "a": "Belediye, pazartesi ve parklar verilmiş. Yapımın ne kadar sürdüğü ise söylenmemiş.",
+   "zor": true
+  },
+  {
+   "s": "Azra şöyle yazdı: “Bu bir masal, çünkü içinde padişah var.” Metin şuydu: “Padişahın saray mutfağında her gün yüzlerce kişi çalışırdı. Yemekler için geniş kazanlar kullanılırdı. Bu bilgiler eski kayıtlardan öğrenilmektedir.”\nAzra'ya hangi açıklama yapılmalıdır?",
+   "sec": [
+    "Metin kayıtlara dayanan bilgi veriyor, padişah sözü yetmez.",
+    "Metin masaldır, yalnız içinde bir de dev bulunması gerekirdi.",
+    "Metin fabldır, çünkü kazanlar insan gibi iş görmektedir.",
+    "Metin anıdır, çünkü yazar o mutfakta kendisi çalışmıştır."
+   ],
+   "a": "Olağanüstülük yok, gerçek bilgi ve kaynak var. Türü tek bir sözcük belirlemez.",
+   "zor": true
+  },
+  {
+   "s": "“O akşam gemimiz limana girerken bütün şehir ışıl ışıldı. Şimdi altmış yaşındayım, kaç şehir gördüm; hiçbiri o ilk gece kadar güzel gelmedi.” Bu metin hem gezi yazısına hem başka bir türe benziyor. Ağır basan tür hangisidir?",
+   "sec": [
+    "Anı, çünkü yıllar sonra eski bir yaşantı hatırlanıyor.",
+    "Haber, çünkü geminin limana geliş saati duyuruluyor.",
+    "Günlük, çünkü olay yaşandığı akşam yazılmıştır.",
+    "Biyografi, çünkü bir başkasının yaşamı anlatılıyor."
+   ],
+   "a": "“Şimdi altmış yaşındayım” sözü geçmişe bakıldığını gösterir. Şehrin özellikleri, yolu tanıtılmamış.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bilgilendirici bir metindir?",
+   "sec": [
+    "Ansiklopedi yazısı",
+    "Masal",
+    "Fabl",
+    "Hikâye"
+   ],
+   "a": "Ansiklopedi yazısı bir konuda bilgi verir. Öbürleri öyküleyicidir."
+  },
+  {
+   "s": "Gezi yazısı en çok neyi anlatır?",
+   "sec": [
+    "Görülen yerleri ve izlenimleri",
+    "Bir kişinin doğumundan sonrasını",
+    "Konuşan hayvanların serüvenini",
+    "Yemeklerin yapılış adımlarını"
+   ],
+   "a": "Gezi yazarı gittiği yerin özelliklerini ve kendi izlenimlerini paylaşır."
+  },
+  {
+   "s": "“Asansör bakımdadır. Lütfen merdiveni kullanınız.” metni nedir?",
+   "sec": [
+    "Duyuru",
+    "Anı",
+    "Fabl",
+    "Günlük"
+   ],
+   "a": "Kısa, açık ve bir durumu bildiren metin duyurudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🔧 🚫"
+   }
+  },
+  {
+   "s": "Hangi ikili aynı metin ailesindendir?",
+   "sec": [
+    "Masal – fabl",
+    "Masal – haber",
+    "Şiir – tarif",
+    "Fabl – biyografi"
+   ],
+   "a": "Masal ve fabl öyküleyicidir, ikisinde de kurgulanmış olaylar vardır."
+  },
+  {
+   "s": "Resimdeki metin planı hangi türe aittir?",
+   "sec": [
+    "Haber",
+    "Masal",
+    "Günlük",
+    "Mektup"
+   ],
+   "a": "Başlık, olayın kim, nerede, ne zaman bilgisi ve tanık sözü haberde bulunur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Başlık: Kayıp Yürüyüşçü Bulundu",
+     "Ne, kim, nerede, ne zaman?",
+     "Nasıl bulunduğu",
+     "Arama ekibinin açıklaması"
+    ]
+   }
+  },
+  {
+   "s": "Bir masalın gerçekçi bir hikâyeye dönüşmesi için hangisi değiştirilmelidir?",
+   "sec": [
+    "Uçan halı yerine otobüsle yolculuk edilmesi",
+    "Ana kişinin adının değiştirilmesi",
+    "Olayın sabah yerine akşam geçmesi",
+    "Masalın daha uzun yazılması"
+   ],
+   "a": "Uçan halı olağanüstüdür. Onun yerine yaşanabilecek bir yolculuk gelince hikâye gerçekçi olur."
+  },
+  {
+   "s": "“Kaptan Deniz Hanım kimdir, hangi okullarda okudu, hangi gemileri yönetti?” sorularını cevaplayacak metni Deniz Hanım'ın komşusu yazıyor. Metnin türü ne olur?",
+   "sec": [
+    "Biyografi",
+    "Otobiyografi",
+    "Günlük",
+    "Fabl"
+   ],
+   "a": "Deniz Hanım'ın yaşamını bir başkası yazıyor."
+  },
+  {
+   "s": "“Kedi damdan atladı, dört ayağının üstüne düştü.” cümlesinin yer aldığı metin neden hemen fabl sayılamaz?",
+   "sec": [
+    "Kedi insan gibi davranmıyor, sıradan bir kedi gibi atlıyor.",
+    "Fablda kedi değil, yalnız aslan ve tilki bulunabilir.",
+    "Cümlede kedinin adı ve rengi belirtilmemiştir.",
+    "Fablların şiir biçiminde yazılması zorunludur."
+   ],
+   "a": "Hayvanın geçmesi yetmez. Fablda varlıklar insan gibi konuşur ya da davranır."
+  },
+  {
+   "s": "Grafik, okulda bir ayda ödünç alınan kitapların türlerini gösteriyor. Hangisi **söylenemez**?",
+   "sec": [
+    "Öğrenciler en çok masal okumayı seviyor.",
+    "En az ödünç alınan tür biyografi olmuştur.",
+    "Masal ile fabl toplamı 30 kitaptır.",
+    "Öyküleyici türler, biyografiden çok alınmıştır."
+   ],
+   "a": "Grafikte en çok alınan hikâyedir: 24. Masal 18, fabl 12; toplamları 30'dur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ödünç alınan kitap",
+    "veri": [
+     [
+      "Hikâye",
+      24
+     ],
+     [
+      "Masal",
+      18
+     ],
+     [
+      "Fabl",
+      12
+     ],
+     [
+      "Biyografi",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem bir metni şöyle tanıttı: “Yazar ‘ben’ diyor, gerçekten yaşamış, bir gününü anlatıyor.” Arkadaşı “Günlük de olabilir, anı da.” dedi. Karar vermek için hangi soru sorulmalıdır?",
+   "sec": [
+    "Yaşadığı gün mü yazmış, yıllar sonra mı?",
+    "Metinde kaç tane kişi adı geçiyor?",
+    "Olay evde mi geçmiş, dışarıda mı?",
+    "Yazar mutlu mu olmuş, üzülmüş mü?"
+   ],
+   "a": "Günlük aynı gün, anı ise sonradan yazılır. İkisini ayıran en önemli nokta yazılma zamanıdır.",
+   "zor": true
+  },
+  {
+   "s": "“Tilki, kuyunun dibindeki ayı peynir sanıp atladı. Kova yükselince komşusu kurt seslendi: ‘Parlayan her şeyi yutmaya kalkma!’” Bu metin **bilgi yazısına** çevrilirse hangi cümle kurulabilir?",
+   "sec": [
+    "Tilkiler geceleri de avlanabilen hayvanlardır.",
+    "Tilki utandı, kurda teşekkür edip evine döndü.",
+    "Ah ay, sen ne güzel bir peynirsin gökyüzünde!",
+    "Sevgili kurt, kuyudan beni çıkardığın için sağ ol."
+   ],
+   "a": "Bilgi yazısında konuşma ve olay yerine gerçek bilgi verilir. Öbürleri fabl, şiir ve mektup gibi anlatıyor.",
+   "zor": true
+  },
+  {
+   "s": "Okul dergisi için dört iş var:\n• Yeni açılan laboratuvarı duyurmak\n• Emekli olan müdürün yaşamını tanıtmak\n• Geçen haftaki müze gezisini izlenimlerle anlatmak\n• Küçüklere ders veren hayvanlı bir olay yazmak\nHangi görevlendirme **yanlıştır**?",
+   "sec": [
+    "Müdürün yaşamı için otobiyografi yazan öğrenci",
+    "Laboratuvar için haber yazan öğrenci",
+    "Müze için gezi yazısı yazan öğrenci",
+    "Küçükler için fabl yazan öğrenci"
+   ],
+   "a": "Müdürün yaşamını bir öğrenci yazacağına göre tür biyografidir. Otobiyografiyi ancak müdürün kendisi yazabilir.",
+   "zor": true
+  },
+  {
+   "s": "Metnin türünü belirlerken en önemli iki şey hangisidir?",
+   "sec": [
+    "Amacı ve anlatım biçimi",
+    "Sayfa sayısı ve kapağı",
+    "Konusu ve yazarının yaşı",
+    "Yazı boyutu ve rengi"
+   ],
+   "a": "Aynı konu farklı türlerde yazılabilir. Türü, amaç ve anlatım biçimi belirler."
+  },
+  {
+   "s": "E-posta, günlük yaşamda hangi eski türün işini görür?",
+   "sec": [
+    "Mektup",
+    "Masal",
+    "Fabl",
+    "Biyografi"
+   ],
+   "a": "E-postada da uzaktaki birine seslenilir, haber verilir ve ad yazılır."
+  },
+  {
+   "s": "“Bir gün, uzak bir ülkede...” sözü neden masala uygundur?",
+   "sec": [
+    "Yer ve zaman belirsiz bırakılmıştır.",
+    "Olayın tam tarihi verilmiştir.",
+    "Yazarın kendi yaşamı anlatılmıştır.",
+    "Okura bir görev verilmiştir."
+   ],
+   "a": "Masallarda yer ve zaman kesin söylenmez."
+  },
+  {
+   "s": "Resimdeki sayfa hangi türe aittir?",
+   "sec": [
+    "Günlük",
+    "Haber",
+    "Tarif",
+    "Fabl"
+   ],
+   "a": "Tarih, “bugün” ve kişisel duygu günlüğün özellikleridir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "21 Haziran",
+     "Bugün karnemi aldım",
+     "İçim içime sığmıyor",
+     "Yarın dedemlere gidiyoruz"
+    ]
+   }
+  },
+  {
+   "s": "“Martılar vapurla yarışıyor, simidimi paylaşıyordum. Şehrin iki kıyısı arasında yirmi dakika sürüyor yolculuk. Vapurdan inince sola dönün, çarşı hemen orada.” Bu metinde gezi yazısını gösteren kanıt hangisidir?",
+   "sec": [
+    "İzlenimle birlikte yer hakkında yol gösterilmesi",
+    "Martıların insan gibi konuşup yarışması",
+    "Olayın yıllar sonra hatırlanarak yazılması",
+    "Yazarın doğumundan başlayıp anlatması"
+   ],
+   "a": "Yazar hem gördüklerini anlatıyor hem de gidecek olana yön veriyor. Martılar konuşmuyor."
+  },
+  {
+   "s": "Bir metin “Saygıdeğer velilerimiz,” diye başlıyor, toplantının gününü ve saatini bildiriyor, müdürün adıyla bitiyor. Amacı nedir?",
+   "sec": [
+    "Velilere bilgi verip onları çağırmak",
+    "Müdürün yaşamını velilere anlatmak",
+    "Okulda geçen bir masalı paylaşmak",
+    "Geçmişteki bir toplantıyı hatırlamak"
+   ],
+   "a": "Seslenme, gün ve saat, okuyanın toplantıya gelmesini sağlamak içindir."
+  },
+  {
+   "s": "“Anı” yazan birinin şu cümlelerden hangisini kurması **beklenmez**?",
+   "sec": [
+    "Yarın ne olacağını merakla bekliyorum.",
+    "O yıllarda sokaklar gaz lambasıyla aydınlanırdı.",
+    "Şimdi düşününce ne kadar çocukmuşum diyorum.",
+    "Öğretmenimin sesi hâlâ kulağımda çınlıyor."
+   ],
+   "a": "Anı geçmişe döner. Yarını merak eden cümle, olaylar sürerken yazılan günlüğe uygundur."
+  },
+  {
+   "s": "Elif, “Yıldız neden parlar?” sorusunun doğru cevabını arıyor. Hangi metin işine en çok yarar?",
+   "sec": [
+    "Gök bilimi ansiklopedisindeki madde",
+    "Yıldızlara uçan bir çocuğun masalı",
+    "Yıldızlı geceyi anlatan bir şiir",
+    "Yıldızla konuşan baykuşun fablı"
+   ],
+   "a": "Elif doğru bilgi arıyor. Bilgi vermek için yazılmış metin ansiklopedi maddesidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⭐ ❓ 📚"
+   }
+  },
+  {
+   "s": "Aynı kişi hakkında iki metin:\nA: “Okuma yazmayı kendi kendine öğrenen yazar, ilk kitabını otuz yaşında yayımladı.”\nB: “Harfleri gazete parçalarından söktüm. İlk kitabımı elime aldığımda otuzumdaydım.”\nBu metinlerle ilgili hangisi **yanlıştır**?",
+   "sec": [
+    "A'yı yazan, anlattığı yaşamı kendisi yaşamıştır.",
+    "B, kişinin kendi ağzından yazılmış bir metindir.",
+    "İki metin de gerçek bir yaşam hakkında bilgi verir.",
+    "B'deki duygular, ilk ağızdan aktarılmış olur."
+   ],
+   "a": "A'da kişi “yazar” diye anılıyor ve “yayımladı” deniyor. Bu biyografidir, anlatan başkasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir gazetedeki yazı: “Uzaylılar Dün Çarşıda Simit Aldı! Simitçi Nuri Usta: ‘Bozuk para yerine yıldız tozu verdiler.’” Sayfanın üstünde “Haftanın Uydurma Öyküsü” yazıyor. Okur ne düşünmelidir?",
+   "sec": [
+    "Haber biçiminde yazılmış, kurmaca bir metindir.",
+    "Gazetede çıktığına göre olay gerçekten yaşanmıştır.",
+    "Simitçi konuştuğuna göre metin bir biyografidir.",
+    "Uzaylı geçtiğine göre metin bir bilgi yazısıdır."
+   ],
+   "a": "Başlık ve tanık sözü haberi andırır. Ama sayfanın üstündeki not bunun uydurma bir öykü olduğunu söyler.",
+   "zor": true
+  },
+  {
+   "s": "Bir yazar dört aşamada çalışıyor (resim). Hangi türde yazıyor olabilir?",
+   "sec": [
+    "Biyografi",
+    "Masal",
+    "Günlük",
+    "Fabl"
+   ],
+   "a": "Başka birinin yaşamını anlatmak için mektup, belge ve tanık sözü toplanır. Masal ve fabl kurgudur, günlükte yazar kendini anlatır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Bestecinin mektuplarını okudu",
+     "Öğrencileriyle konuştu",
+     "Doğum ve konser tarihlerini doğruladı",
+     "Yaşamını sırasıyla yazdı"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf “su” konusunda dört metin yazdı:\nI. “Su, hidrojen ve oksijenden oluşur.”\nII. “Damla bulutuna küsmüş, ‘Ben artık yağmam!’ demiş.”\nIII. “Musluğu açtım, ses yok. 9 Ağustos, susuz üçüncü gün.”\nIV. “Şehrin kuzeyinde su kesintisi yarın sona erecek.”\nSırasıyla türler hangisi olabilir?",
+   "sec": [
+    "Bilgi yazısı – masal – günlük – haber",
+    "Bilgi yazısı – haber – anı – masal",
+    "Haber – fabl – mektup – günlük",
+    "Biyografi – masal – haber – günlük"
+   ],
+   "a": "I bilgi verir, II'de konuşan damla hayalidir, III'te tarih ve kişisel yaşantı vardır, IV bir gelişmeyi duyurur.",
+   "zor": true
+  }
+ ]
+}

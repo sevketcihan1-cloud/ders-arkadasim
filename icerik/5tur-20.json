@@ -1,0 +1,853 @@
+{
+ "id": "5tur-20",
+ "ad": "Büyük Harflerin Yazımı",
+ "simge": "🔠",
+ "ozet": "Büyük harfi nerede kullanacağımızı ve nerede kullanmayacağımızı nedenleriyle öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Büyük harf, okura “Dikkat, burada özel bir şey var!” diyen küçük bir işarettir. Ya **yeni bir cümlenin** başladığını ya da **tek bir varlığın adını** haber verir. Kuralların çoğu bu iki düşünceden doğar."
+  },
+  {
+   "t": "baslik",
+   "m": "1. Cümle ve dize başı"
+  },
+  {
+   "t": "p",
+   "m": "Her cümle büyük harfle başlar. Tırnak içinde aktarılan cümle de öyledir: Babam “**Hazır mısın?**” dedi. Şiirde dizeler de genellikle büyük harfle başlar."
+  },
+  {
+   "t": "baslik",
+   "m": "2. Kişiler ve hayvanlar"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Ad, soyadı ve takma adlar: **Nehir Aksoy**",
+    "Adla birlikte kullanılan ünvan ve saygı sözleri: **Doktor Kerem Bey**, **Ayşe Hanım**",
+    "Hayvanlara verilen adlar: kedimiz **Karamel**",
+    "**Akrabalık sözleri küçük** yazılır: Elif **teyze**, Ali **amcam**. (Nene Hatun gibi lakaba dönüşenler büyük kalır.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "3. Yerler, gök cisimleri, uluslar ve diller"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Büyük harfle",
+    "Küçük harfle"
+   ],
+   "sat": [
+    [
+     "Ağrı **Dağı**, Van **Gölü**, Marmara **Denizi**",
+     "yüksek bir dağ, küçük göl"
+    ],
+    [
+     "Atatürk **Caddesi**, Lale **Sokağı**",
+     "bizim cadde, dar sokak"
+    ],
+    [
+     "**Konya**, **Uzungöl**",
+     "Konya **ili**, Uzungöl **beldesi**"
+    ],
+    [
+     "**Doğu** Anadolu (bölge adı)",
+     "Bursa'nın **doğusu** (yön)"
+    ],
+    [
+     "Gezegenimiz **Dünya**, uydumuz **Ay**",
+     "**dünya** kadar işi olmak"
+    ],
+    [
+     "**Türk**, **Türkçe**, **İzmirli**",
+     "halk, dil, şehirli"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "4. Kurumlar, eserler, günler"
+  },
+  {
+   "t": "p",
+   "m": "Kurum adlarının her sözcüğü büyük başlar: **Türk Dil Kurumu**. Kitap, dergi ve gazete adlarında da böyledir ama aradaki **ve, ile, ki, de** küçük kalır: **Kuşlar ve Bulutlar**. Millî ve dinî bayramlar büyük yazılır: **Cumhuriyet Bayramı**, **Ramazan Bayramı**. Belirli bir tarih bildiren ay ve gün adları büyük başlar: **29 Ekim 1923 Pazartesi**. Tarih belli değilse küçük yazılır: **ekim ayında, pazartesi günleri**. Tabelalarda da sözcükler büyük başlar: **Danışma**, **Otobüs Durağı**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🚏 🏥 🏫 🗻"
+   },
+   "alt": "Durak tabelası, hastane, okul ve dağ; adları büyük harfle yazılan yerlere örnekler"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Cümlenin ilk sözcüğü mü?",
+     "Tek bir varlığın adı mı?",
+     "Ünvan ya da yer sözü ada dâhil mi?",
+     "Evetse büyük, değilse küçük başla"
+    ]
+   },
+   "alt": "Büyük harf kararının adımları"
+  },
+  {
+   "t": "ornek",
+   "m": "“**Yağmur**, **Van**'da **kasım** ayında tanıştığı **Zeynep Hanım**'a mektup yazdı.” Yağmur ve Zeynep kişi adı, Van yer adı, Hanım saygı sözüdür. Kasım ise belirli bir tarih bildirmediği için küçüktür."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kararsız kalınca sor: “Bu sözcük **türü** mü söylüyor, yoksa **tek bir varlığın adını** mı?” Tür küçük, ad büyük yazılır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sözcüklere şapka giydir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda sözcükleri küçük harfle yaz: nehir, ağrı dağı, bizim dağ, pamuk, teyze. Kurallara göre büyük yazılması gerekenlerin ilk harfine küçük bir **şapka** çiz. Yanlış yere şapka takarsan anlam da değişir!"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "Küçük yazılır",
+      "b": "Büyük yazılır",
+      "ayriA": [
+       "yüksek dağ",
+       "teyze"
+      ],
+      "ayriB": [
+       "Ağrı Dağı",
+       "Türkçe"
+      ],
+      "ortak": [
+       "nehir / Nehir"
+      ]
+     },
+     "alt": "Küçük yazılanlar, büyük yazılanlar ve duruma göre değişen nehir sözcüğü"
+    },
+    {
+     "t": "p",
+     "m": "Ortadaki bölüm en ilginç olanı: **nehir** akarsu demektir, **Nehir** ise bir kişi. Aynı sözcük şapkayı takınca başka bir kimlik kazanır. **pamuk** (bitki) ile **Pamuk** (kedinin adı) da böyledir."
+    },
+    {
+     "t": "p",
+     "m": "Ortaya yazılabilecek üç sözcük daha bul. İpucu: Çiçek, doğa olayı ve mevsim adlarından pek çoğu insanlara da ad olur."
+    }
+   ],
+   "soru": {
+    "s": "Hangi sözcük şemanın ortasına, yani iki duruma da yazılabilir?",
+    "sec": [
+     "yağmur / Yağmur",
+     "merdiven / Merdiven",
+     "ankara / Ankara"
+    ],
+    "a": "Yağmur hem doğa olayının hem kişinin adı olabilir. Ankara ise bir şehrin adıdır, hep büyük yazılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Yanlış kapıya giden davetiye",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut, kardeşinin doğum günü için aceleyle bir davetiye yazdı: “**cumartesi lale'nin evindeyiz. çiçek sokağı, gül apartmanı.**” Arkadaşları şaşırdı: Lale bir çiçek mi, yoksa biri mi? Çiçek satılan bir sokak mı aranacak?"
+    },
+    {
+     "t": "p",
+     "m": "Azra davetiyeyi düzeltti: “**Cumartesi Lale'nin evindeyiz. Çiçek Sokağı, Gül Apartmanı.**” Artık Lale'nin bir kişi, Çiçek Sokağı ile Gül Apartmanı'nın da belli yerler olduğu görülüyordu."
+    },
+    {
+     "t": "p",
+     "m": "Umut yalnız bir şeye takıldı: “Cumartesi neden büyük?” Azra açıkladı: “Cümlenin ilk sözcüğü olduğu için. ‘Her cumartesi yüzerim.’ deseydin küçük yazardın.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Adreslerde mahalle, cadde, sokak ve apartman sözleri yerin adına dâhildir; büyük harfle başlar."
+    }
+   ],
+   "soru": {
+    "s": "Davetiyede “Gül Apartmanı” neden büyük harfle yazıldı?",
+    "sec": [
+     "Belli bir yapının adı olduğu için",
+     "Gül bir çiçek türü olduğu için",
+     "Cümlenin ilk sözcüğü olduğu için"
+    ],
+    "a": "Gül Apartmanı tek bir binanın adıdır; adına dâhil olan “Apartmanı” da büyük başlar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir düşünce: Ezberleme, nedenini bul",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin dil programı, 5-6. yılda doğru yazımı yalnız ezberle değil, sözcüğün **kökü ve ekleriyle** düşünmeyi, sözlükten yararlanmayı ve öğrencinin kendi yazısını düzeltmesini ister. Bu düşünceyi Türkçenin büyük harflerine uyarlayalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sözcük",
+      "Kökü",
+      "Karar ve neden"
+     ],
+     "sat": [
+      [
+       "Türkçe",
+       "Türk",
+       "Büyük: kök bir ulusun adı"
+      ],
+      [
+       "Antalyalı",
+       "Antalya",
+       "Büyük: kök bir yer adı"
+      ],
+      [
+       "şehirli",
+       "şehir",
+       "Küçük: kök tür adı"
+      ],
+      [
+       "denizci",
+       "deniz",
+       "Küçük: kök tür adı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Gördün mü? Kökü özel ad olan sözcük ek alsa da büyük başlar. Böylece yüzlerce sözcüğü tek tek ezberlemene gerek kalmaz."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi kendi yazılarından birini al ve üç tur oku. 1. tur: cümle başları. 2. tur: adlar. 3. tur: gereksiz büyük harfler. Emin olamadığın sözcüğü yazım kılavuzunda ara."
+    }
+   ],
+   "soru": {
+    "s": "“Ankaralı” sözcüğü neden büyük harfle başlar?",
+    "sec": [
+     "Kökü bir yer adı olduğu için",
+     "Sonunda -lı eki olduğu için",
+     "Uzun bir sözcük olduğu için"
+    ],
+    "a": "Kök “Ankara” özel addır. Özel adlardan türeyen sözcükler de büyük başlar."
+   }
+  }
+ ],
+ "derin": [
+  "Neden her ismi büyük yazmıyoruz? Her şey vurgulu olursa hiçbir şey göze çarpmaz. Büyük harf az kullanıldığı için işe yarar: Okur, satırda gezinirken özel adları hemen seçer. “Dün Nehir nehri geçti.” cümlesini karıştırmadan anlamamızı sağlayan önemli bir ipucu da odur.",
+  "Dağ, göl, deniz gibi sözler neden bazen büyük olur? “Van” tek başına söylenince akla şehir gelir. Göl ancak “Van Gölü” diye anılınca belli olur. Yani “Gölü” sözü adın bir parçasıdır. “Konya ili” derken ise “Konya” zaten yeterlidir; “ili” yalnız açıklama yapar, bu yüzden küçüktür.",
+  "Ay ve gün adlarında da aynı mantık işler. “23 Nisan 1920” tarihte yalnız bir kez yaşanmış bir gündür, özel bir ad gibidir. “Nisan ayında yağmur yağar.” cümlesindeki nisan ise her yıl gelir; cümle başında değilse küçük yazılır.",
+  "Türkçede büyük harf yazarken iki harfe dikkat etmelisin: Küçük **i**'nin büyüğü noktalı **İ**, küçük **ı**'nın büyüğü noktasız **I**'dır. “İzmir” ile “Isparta” bu yüzden farklı harflerle başlar. Yabancı klavyelerde bu fark kaybolabildiği için yazını mutlaka kontrol et."
+ ],
+ "ornekler": [
+  {
+   "soru": "“dün elif teyzemle eğirdir gölü'ne gittik.” cümlesini düzelt.",
+   "adimlar": [
+    "Cümle başı: Dün.",
+    "Kişi adı: Elif; “teyzemle” akrabalık bildirir, küçük kalır.",
+    "Göl adı: Eğirdir Gölü; “Gölü” ada dâhildir."
+   ],
+   "sonuc": "“Dün Elif teyzemle Eğirdir Gölü'ne gittik.”"
+  },
+  {
+   "soru": "“Her Pazartesi Türkçe kursuna giderim.” cümlesinde gereksiz büyük harf var mı?",
+   "adimlar": [
+    "“Pazartesi” belirli bir tarih mi? Hayır, her hafta yinelenen gün.",
+    "“Türkçe” bir dilin adı mı? Evet, büyük kalır."
+   ],
+   "sonuc": "“pazartesi” küçük yazılmalıdır: “Her pazartesi Türkçe kursuna giderim.”"
+  },
+  {
+   "soru": "“kerem, ‘tilki ile ayna’ adlı kitabı zeynep hanım'dan aldı.” cümlesinde kaç harf büyütülmelidir?",
+   "adimlar": [
+    "Cümle başı ve kişi: Kerem (1).",
+    "Kitap adı: Tilki ile Ayna; “ile” küçük kalır (2 harf daha).",
+    "Kişi ve saygı sözü: Zeynep Hanım (2 harf daha)."
+   ],
+   "sonuc": "1 + 2 + 2 = 5 harf: “Kerem, ‘Tilki ile Ayna’ adlı kitabı Zeynep Hanım'dan aldı.”"
+  },
+  {
+   "soru": "“Anadolu'nun Batısı” ve “batı Anadolu Bölgesi” yazımlarını değerlendir.",
+   "adimlar": [
+    "“Anadolu'nun batısı” bir yön anlatır: küçük olmalı.",
+    "“Batı Anadolu Bölgesi” bir bölgeyi adlandırır: büyük olmalı.",
+    "İki yazımda da harfler ters seçilmiş."
+   ],
+   "sonuc": "Doğruları: “Anadolu'nun batısı” ve “Batı Anadolu Bölgesi”."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Akrabalık sözlerini saygı için büyük yazmak: Ayşe Teyze, Ali Amca.",
+   "dogru": "Akrabalık sözleri küçük başlar: Ayşe teyze, Ali amca. “Bey, Hanım” gibi saygı sözleri büyük yazılır."
+  },
+  {
+   "yanlis": "Ay ve gün adlarını her yerde büyük yazmak: “Haziran ayında, her Salı”",
+   "dogru": "Belirli bir tarih yoksa küçük yazılır: haziran ayında, her salı."
+  },
+  {
+   "yanlis": "Coğrafi adın ikinci sözcüğünü küçük bırakmak: Erciyes dağı.",
+   "dogru": "“Dağı” adın parçasıdır: Erciyes Dağı. Ama “Kayseri ili” derken “ili” küçüktür."
+  },
+  {
+   "yanlis": "Önemli bulunan sözcükleri büyük yazmak: “Sevgi ve Dostluk çok değerlidir.”",
+   "dogru": "Önem, büyük harf nedeni değildir. Dostluk bir kavramın adıdır, küçük yazılır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Her cümlenin ilk harfi nasıl yazılır?",
+   "sec": [
+    "büyük",
+    "küçük",
+    "eğik",
+    "altı çizili"
+   ],
+   "a": "Cümleler büyük harfle başlar; okur yeni cümleyi böyle fark eder."
+  },
+  {
+   "s": "Hangi sözcük her zaman büyük harfle başlar?",
+   "sec": [
+    "Trabzon",
+    "Şehir",
+    "Mahalle",
+    "Komşu"
+   ],
+   "a": "Trabzon tek bir şehrin adıdır. Ötekiler cins ismidir, cümle başında değilse küçük yazılır."
+  },
+  {
+   "s": "Hangi yer adının yazımı doğrudur?",
+   "sec": [
+    "Van Gölü",
+    "Erciyes dağı",
+    "ege Denizi",
+    "kızılırmak"
+   ],
+   "a": "“Gölü” sözü gölün adına dâhildir; iki sözcük de büyük başlar. Ötekiler Erciyes Dağı, Ege Denizi ve Kızılırmak olmalıydı."
+  },
+  {
+   "s": "Elif'in kedisinin adı Boncuk. Bu ad neden büyük harfle yazılır?",
+   "sec": [
+    "Tek bir kedinin özel adı olduğu için",
+    "Bütün kedilerin ortak adı olduğu için",
+    "Boncuk parlak bir süs olduğu için",
+    "Kediler evcil hayvan olduğu için"
+   ],
+   "a": "Hayvanlara verilen adlar özel addır. Takı anlamındaki boncuk ise küçük yazılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈"
+   }
+  },
+  {
+   "s": "Hangi cümlede akrabalık sözü doğru yazılmıştır?",
+   "sec": [
+    "Bugün Nehir halam geldi.",
+    "Bugün Umut Dayım geldi.",
+    "Bugün Elif Teyzem geldi.",
+    "Bugün Baran Amcam geldi."
+   ],
+   "a": "Kişi adı büyük, akrabalık bildiren söz küçük yazılır: halam, dayım, teyzem, amcam."
+  },
+  {
+   "s": "“Cumhuriyet Bayramı” sözünün iki sözcüğü de neden büyük yazılır?",
+   "sec": [
+    "Bir bayramın özel adı olduğu için",
+    "İki sözcükten oluştuğu için",
+    "Yılda bir kez kutlandığı için",
+    "İlkbaharda kutlandığı için"
+   ],
+   "a": "Millî ve dinî bayram adlarının her sözcüğü büyük harfle başlar."
+  },
+  {
+   "s": "Hangi cümlede dil adı doğru yazılmıştır?",
+   "sec": [
+    "Komşumuz Arapça biliyor.",
+    "Kuzenim almanca öğreniyor.",
+    "Turist ingilizce konuştu.",
+    "Bu kitap fransızca yazılmış."
+   ],
+   "a": "Dil adları büyük harfle başlar: Arapça, Almanca, İngilizce, Fransızca."
+  },
+  {
+   "s": "Küçük “i” harfinin büyüğü hangisidir?",
+   "sec": [
+    "İ",
+    "I",
+    "Î",
+    "Y"
+   ],
+   "a": "i-İ ve ı-I eşleşir: İzmir, Isparta."
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde büyük harf yanlışı **yoktur**?",
+   "sec": [
+    "Okullar eylül ayında açılır.",
+    "Kirazlar Haziran ayında olgunlaşır.",
+    "Her Salı satranç oynarız.",
+    "Komşumuz ayşe her gün yürür."
+   ],
+   "a": "Belirli bir tarih yokken “eylül, haziran, salı” küçük yazılır. Ayşe ise kişi adıdır, büyük yazılmalıydı.",
+   "zor": true
+  },
+  {
+   "s": "“umut, pazar günü ankara'dan gelen dayısını karşıladı.” cümlesinde kaç sözcük büyük harfle başlamalıdır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Umut (cümle başı ve kişi adı) ve Ankara. “Pazar günü” belirli bir tarih bildirmez, “dayısını” akrabalık sözüdür.",
+   "zor": true
+  },
+  {
+   "s": "Baran'ın yazısı: “Yazın Ege Denizi'nde yüzdük. Deniz çok berraktı.” Arkadaşı, ilk cümledeki “Denizi” sözünün küçük olması gerektiğini söylüyor. Doğru değerlendirme hangisidir?",
+   "sec": [
+    "Arkadaşı yanılıyor; “Denizi” adın parçasıdır.",
+    "Arkadaşı haklı; deniz her yerde küçük yazılır.",
+    "Arkadaşı yanılıyor; deniz her yerde büyük yazılır.",
+    "Arkadaşı haklı; yalnız “Ege” özel addır."
+   ],
+   "a": "Ege Denizi bir denizin adıdır. “Deniz çok berraktı.” cümlesindeki büyük harf ise cümle başı olduğu içindir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki kitap adlarından hangisi kurala uygun yazılmıştır?",
+   "sec": [
+    "Rüzgâr ile Değirmen",
+    "Yıldız Ve Deniz Kızı",
+    "Kayıp şemsiye",
+    "sessiz Orman"
+   ],
+   "a": "Kitap adında sözcükler büyük başlar ama “ve, ile” küçük kalır. Ötekiler Yıldız ve Deniz Kızı, Kayıp Şemsiye, Sessiz Orman olmalıydı.",
+   "r": {
+    "tur": "emoji",
+    "m": "📕 📗 📘"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangisi büyük harfle başlatılmalıdır?",
+   "sec": [
+    "türk",
+    "ülke",
+    "halk",
+    "insan"
+   ],
+   "a": "Ulus adları özel addır: Türk. Ötekiler cins ismidir."
+  },
+  {
+   "s": "Bir zarfın üstüne yazılan adreslerden hangisi doğrudur?",
+   "sec": [
+    "Menekşe Sokağı, No.: 8",
+    "Atatürk caddesi, No.: 8",
+    "Barış mahallesi, No.: 8",
+    "çınar Sokağı, No.: 8"
+   ],
+   "a": "Mahalle, cadde ve sokak sözleri yerin adına dâhildir; adın bütün sözcükleri büyük başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️ 🏠"
+   }
+  },
+  {
+   "s": "“Üzerinde yaşadığımız gezegen dünyadır.” cümlesinde hangi düzeltme yapılmalıdır?",
+   "sec": [
+    "dünyadır → Dünya'dır",
+    "gezegen → Gezegen",
+    "yaşadığımız → Yaşadığımız",
+    "dünyadır → dünyamızdır"
+   ],
+   "a": "Gök cismi anlamındaki Dünya özel addır; büyük başlar ve eki kesmeyle ayrılır. Gezegen ise cins ismidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌍"
+   }
+  },
+  {
+   "s": "Hangi cümledeki “bey” sözü büyük yazılmalıdır?",
+   "sec": [
+    "Müdürümüz Kerem bey konuştu.",
+    "Kapıda bir bey bekliyor.",
+    "Şapkalı bey kim?",
+    "Yaşlı bir bey yol sordu."
+   ],
+   "a": "Kişi adıyla kullanılan saygı sözü büyük başlar: Kerem Bey. Ötekilerde “adam” anlamında bir cins ismidir."
+  },
+  {
+   "s": "Hangi tarih yazımı doğrudur?",
+   "sec": [
+    "23 Nisan 1920 Cuma",
+    "19 mayıs 1919",
+    "29 Ekim 1923 pazartesi",
+    "30 ağustos 1922"
+   ],
+   "a": "Belirli bir tarih bildiren ay ve gün adları büyük harfle başlar: 19 Mayıs, Pazartesi, 30 Ağustos."
+  },
+  {
+   "s": "Bir hastanenin tabelaları yenileniyor. Hangi tabela yazım kuralına uygundur?",
+   "sec": [
+    "Danışma",
+    "bekleme Salonu",
+    "çıkış",
+    "Kan alma"
+   ],
+   "a": "Tabelalardaki sözcüklerin hepsi büyük başlar: Bekleme Salonu, Çıkış, Kan Alma.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 🚪"
+   }
+  },
+  {
+   "s": "“İli, ilçesi, köyü” sözleri özel ada dâhil değildir. Buna göre hangisi doğru yazılmıştır?",
+   "sec": [
+    "Konya ili",
+    "Taflan Köyü",
+    "Etimesgut İlçesi",
+    "bursa ili"
+   ],
+   "a": "“Konya ili” derken “ili” yalnız açıklama yapar, küçük kalır. Yer adının kendisi ise hep büyük yazılır."
+  },
+  {
+   "s": "Aktarılan söz de bir cümledir. Buna göre hangi cümlede yazım **doğrudur**?",
+   "sec": [
+    "Azra “Ben hazırım.” dedi.",
+    "Umut “hemen geliyorum.” dedi.",
+    "kerem “Kapı açık.” dedi.",
+    "Nehir “yağmur dindi.” dedi."
+   ],
+   "a": "Hem cümlenin başı hem tırnak içinde aktarılan cümlenin başı büyük yazılır."
+  },
+  {
+   "s": "Öğrenciler “pamuk” sözcüğünü kullandı.\nI. Yastığın içi pamuk dolu.\nII. Tavşanım pamuk havuç yedi.\nIII. Tarlada pamuk toplandı.\nIV. Yaraya pamuk bastırdı.\nHangisinde “pamuk” büyük yazılmalıdır?",
+   "sec": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "a": "II'de Pamuk bir tavşanın adıdır. Ötekilerde bitkiden elde edilen maddeyi ya da bitkiyi anlatır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in günlüğünden: “Her Cuma akşamı ninemle Türkçe şarkılar dinleriz.” Hangi düzeltme yapılmalıdır?",
+   "sec": [
+    "“Cuma” küçük harfle yazılmalıdır.",
+    "“Türkçe” küçük harfle yazılmalıdır.",
+    "“ninemle” büyük harfle yazılmalıdır.",
+    "“akşamı” büyük harfle yazılmalıdır."
+   ],
+   "a": "“Her cuma” belirli bir tarih bildirmez. Dil adı büyük, akrabalık sözü küçük kalır.",
+   "zor": true
+  },
+  {
+   "s": "Bir haritadaki yazılar: “Kaz Dağı, Sakarya Nehri, Tuz gölü, Karadeniz”. Hangisinin yazımı düzeltilmelidir?",
+   "sec": [
+    "Tuz gölü",
+    "Kaz Dağı",
+    "Sakarya Nehri",
+    "Karadeniz"
+   ],
+   "a": "“Gölü” adın parçasıdır: Tuz Gölü.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️ 🏔️ 🌊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümledeki “doğu” sözcüğü büyük harfle başlamalıdır?",
+   "sec": [
+    "Kış, doğu Anadolu'da uzun sürer.",
+    "Köy, gölün doğu kıyısında.",
+    "Evimizin penceresi doğuya bakar.",
+    "Güneş her sabah doğudan yükselir."
+   ],
+   "a": "Doğu Anadolu bir bölgenin adıdır. Ötekilerde yalnız yön anlatılır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi **cins ismi** olduğu için cümle ortasında küçük yazılır?",
+   "sec": [
+    "kütüphane",
+    "Asya",
+    "Azerbaycan",
+    "Almanca"
+   ],
+   "a": "Kütüphane yerlerin ortak adıdır. Ötekiler kıta, devlet ve dil adıdır."
+  },
+  {
+   "s": "“Tarih öğretmenimiz Selin Hanım bugün gelmedi.” cümlesinde “Hanım” neden büyük yazılmıştır?",
+   "sec": [
+    "Kişi adıyla kullanılan saygı sözü olduğu için",
+    "Akrabalık bildirdiği için",
+    "Cümlenin ortasında bulunduğu için",
+    "Öğretmenlik bir meslek olduğu için"
+   ],
+   "a": "Adla birlikte kullanılan saygı sözleri büyük harfle başlar."
+  },
+  {
+   "s": "Hangi sözcük çiftinde iki yazım da cümle ortası için doğrudur?",
+   "sec": [
+    "Bursalı, köylü",
+    "İzmirli, Şehirli",
+    "adanalı, kasabalı",
+    "ispanyolca, sözlük"
+   ],
+   "a": "Bursalı'nın kökü özel ad (Bursa), köylünün kökü cins ismidir (köy). Adanalı ve İspanyolca büyük, şehirli küçük yazılmalıydı."
+  },
+  {
+   "s": "Hangi kurum adı doğru yazılmıştır?",
+   "sec": [
+    "Türk Dil Kurumu",
+    "Devlet su İşleri",
+    "Barış ilkokulu",
+    "ankara Üniversitesi"
+   ],
+   "a": "Kurum adlarının her sözcüğü büyük başlar: Devlet Su İşleri, Barış İlkokulu, Ankara Üniversitesi."
+  },
+  {
+   "s": "“Van'da oturan Yunus amcam balıkçıdır.” cümlesindeki büyük harflerin nedenleri sırasıyla hangileridir?",
+   "sec": [
+    "cümle başı ve şehir adı, kişi adı",
+    "kişi adı, akrabalık sözü",
+    "meslek adı, kişi adı",
+    "şehir adı, hayvan adı"
+   ],
+   "a": "Van hem cümle başı hem şehir adıdır. Yunus burada amcanın adıdır, yunus balığı değil."
+  },
+  {
+   "s": "Şiir yazan Kerem, dizelerinin başını nasıl yazmalıdır?",
+   "sec": [
+    "Her dizeye büyük harfle başlamalıdır.",
+    "Yalnız son dizeye büyük harfle başlamalıdır.",
+    "Bütün sözcükleri büyük harfle başlatmalıdır.",
+    "Dizelerde hiç büyük harf kullanmamalıdır."
+   ],
+   "a": "Şiirde dizeler genellikle büyük harfle başlar."
+  },
+  {
+   "s": "Hangi cümlede gereksiz büyük harf vardır?",
+   "sec": [
+    "En sevdiğim Meyve kirazdır.",
+    "Kardeşim Çince öğreniyor.",
+    "Yarın Topkapı Sarayı'na gideceğiz.",
+    "Okulumuzda Anneler Günü kutlandı."
+   ],
+   "a": "Meyve cins ismidir. Çince dil adı, Topkapı Sarayı yapı adı, Anneler Günü ise özel bir günün adıdır."
+  },
+  {
+   "s": "Gezi planında şunlar yazıyor: “Pazartesi müze, salı kale, çarşamba göl.” Planda “Pazartesi” neden büyük, ötekiler küçüktür?",
+   "sec": [
+    "Pazartesi cümlenin başında bulunduğu için",
+    "Pazartesi haftanın ilk günü olduğu için",
+    "Müze gezisi daha önemli olduğu için",
+    "Salı ve çarşamba gün adı olmadığı için"
+   ],
+   "a": "Belirli tarih yok; gün adları küçüktür. Yalnız cümle başındaki sözcük büyük yazılmıştır."
+  },
+  {
+   "s": "Grafik, bir sınıfın yazılarındaki büyük harf yanlışlarını gösteriyor. Öğretmen en çok yapılan yanlış için bir örnek yazacak. Hangisi uygundur?",
+   "sec": [
+    "“Can Dayı” değil, “Can dayı”",
+    "“ege Denizi” değil, “Ege Denizi”",
+    "“Kurban bayramı” değil, “Kurban Bayramı”",
+    "“bugün geldi.” değil, “Bugün geldi.”"
+   ],
+   "a": "En uzun sütun akrabalık sözlerinindir. “Dayı” akrabalık bildirir, küçük yazılır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Büyük harf yanlışları",
+    "veri": [
+     [
+      "Cümle başı",
+      3
+     ],
+     [
+      "Akrabalık sözü",
+      12
+     ],
+     [
+      "Yer adı",
+      6
+     ],
+     [
+      "Bayram adı",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“dr. azra demir, sivas'ın divriği ilçesinde çalışıyor.” cümlesi düzeltilince kaç sözcük büyük harfle başlar?",
+   "sec": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "a": "Dr., Azra, Demir, Sivas'ın, Divriği. “İlçesinde” ada dâhil değildir, küçük kalır.",
+   "zor": true
+  },
+  {
+   "s": "Elif: “Dayımın kızı Deniz, denizi çok sever.”\nBu cümledeki iki “deniz” için hangisi doğrudur?",
+   "sec": [
+    "İlki kişi adı, ikincisi cins ismidir.",
+    "İlki cins ismi, ikincisi kişi adıdır.",
+    "İkisi de kişi adıdır, ikisi de büyük olmalıdır.",
+    "İkisi de cins ismidir, ikisi de küçük olmalıdır."
+   ],
+   "a": "Deniz kuzenin adı olduğu için büyük, sevdiği deniz ise tür adı olduğu için küçüktür.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki duyuruda **kaç** büyük harf yanlışı vardır?\n“Çocuk Şenliği 10 mayıs Pazar günü Barış parkı'nda yapılacaktır.”",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "“10 Mayıs Pazar” belirli bir tarihtir, “Mayıs” büyük olmalı. “Barış Parkı” bir yer adıdır, “Parkı” büyük olmalı. Öteki yazımlar doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlenin yazımı tamamen doğrudur?",
+   "sec": [
+    "Ninem Kars'ta büyümüş bir öğretmendir.",
+    "Dedem bolu'da yaşayan bir aşçıdır.",
+    "Teyzem Rize'de çalışan bir Hemşiredir.",
+    "amcam Muğla'da arıcılık yapar."
+   ],
+   "a": "Şehir adları ve cümle başları büyük yazılır. Meslek adları ise (öğretmen, hemşire) cümle ortasında küçük kalır."
+  },
+  {
+   "s": "Hangi sözcüğün büyük ya da küçük yazılması **anlamını değiştirir**?",
+   "sec": [
+    "gül / Gül",
+    "sandık / Sandık",
+    "çatal / Çatal",
+    "halı / Halı"
+   ],
+   "a": "Gül küçükken bir çiçek, büyükken bir kişi adı olabilir. Ötekiler kişi adı olarak kullanılmaz."
+  },
+  {
+   "s": "“Ramazan Bayramı'nda Hatice ___ ziyaret ettik.” Boşluğa hangi söz gelirse o sözün **küçük** harfle başlaması gerekir?",
+   "sec": [
+    "teyzemizi",
+    "Hanım'ı",
+    "Öğretmen'i",
+    "Hemşire'yi"
+   ],
+   "a": "Teyze akrabalık sözüdür, küçük yazılır. Adla birlikte kullanılan ünvan ve saygı sözleri ise büyük başlar."
+  },
+  {
+   "s": "Bir gazetenin adı yalnız “Sabah Yıldızı”dır. “Gazetesi” sözü ada dâhil değildir. Hangi cümle doğru yazılmıştır?",
+   "sec": [
+    "Dedem Sabah Yıldızı gazetesini okur.",
+    "Ninem Sabah Yıldızı Gazetesi'ni okur.",
+    "Babam Sabah yıldızı gazetesini okur.",
+    "Annem sabah yıldızı gazetesini okur."
+   ],
+   "a": "Adın iki sözcüğü büyük, ada dâhil olmayan “gazetesi” küçük yazılır."
+  },
+  {
+   "s": "Hangi cümlede “ay” sözcüğü büyük yazılmalıdır?",
+   "sec": [
+    "Dünya'nın uydusu olan ay'a araç indirildi.",
+    "Üç ay sonra yedinci sınıfa geçeceğim.",
+    "Bu ay dört kitap okudum.",
+    "Geçen ay bisikletim onarıldı."
+   ],
+   "a": "Gök cismi olan Ay özel addır: Ay'a. Ötekilerde 30 günlük süre anlatılır.",
+   "r": {
+    "tur": "ay",
+    "evre": "dolunay"
+   }
+  },
+  {
+   "s": "“İstanbul Boğazı, türkiye'nin en önemli su yollarındandır.” cümlesindeki yanlış hangisidir?",
+   "sec": [
+    "“türkiye'nin” büyük harfle başlamalıdır.",
+    "“Boğazı” küçük harfle başlamalıdır.",
+    "“su yolları” büyük harfle başlamalıdır.",
+    "“İstanbul” küçük harfle başlamalıdır."
+   ],
+   "a": "Ülke adları özel addır: Türkiye'nin. Boğazı, adın bir parçasıdır."
+  },
+  {
+   "s": "Bir oyunda her doğru büyük harf 2 puan getiriyor, her **gereksiz** büyük harf 1 puan götürüyor. Umut şunu yazdı: “Yarın Nehir ile Sinemaya gideceğiz.” Umut kaç puan alır?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": "Yarın (cümle başı) ve Nehir (kişi adı) doğru: 4 puan. “Sinemaya” gereksiz büyük: 1 puan gider. 4 − 1 = 3."
+  },
+  {
+   "s": "Aşağıdaki paragraftan **hangi iki** sözcük küçük harfle yazılmalıdır?\n“Yazın Rize'ye gittik. Rüştü Dedem bizi Yaylaya götürdü. Orada Karadeniz göründü.”",
+   "sec": [
+    "Dedem, Yaylaya",
+    "Rize'ye, Dedem",
+    "Yaylaya, Karadeniz",
+    "Orada, Yazın"
+   ],
+   "a": "“Dedem” akrabalık sözü, “yayla” cins ismidir. Yazın ve Orada cümle başıdır; Rize ve Karadeniz özel addır."
+  },
+  {
+   "s": "Nehir, kılavuza bakmadan şu kuralı yazdı: “Dağ sözcüğü her zaman büyük yazılır çünkü Ağrı Dağı'nda büyüktür.” Hangi cümle Nehir'in kuralının **yanlış** olduğunu gösterir?",
+   "sec": [
+    "Köyümüz karlı bir dağın eteğindedir.",
+    "Uludağ'da kayak yaptık.",
+    "Süphan Dağı uzaktan göründü.",
+    "Erciyes Dağı'nın fotoğrafını çektim."
+   ],
+   "a": "“Karlı bir dağ” belli bir dağın adı değildir, küçük yazılır. Demek ki “dağ” yalnız özel adın parçasıyken büyüktür.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci, öğretmenleri için not yazdı. Hangi notta büyük harflerin **tamamı** doğrudur?",
+   "sec": [
+    "Filiz Hanım, 5 Mart Perşembe günü İngilizce sınavım var.",
+    "Filiz hanım, 6 Mart Cuma günü Almanca sınavım var.",
+    "Filiz Hanım, 7 mart cumartesi günü satranç turnuvam var.",
+    "Filiz Hanım, 9 Mart Pazartesi günü türkçe sınavım var."
+   ],
+   "a": "Saygı sözü (Hanım), belirli tarih (5 Mart Perşembe) ve dil adı (İngilizce) büyük yazılır. Öteki notların her birinde bunlardan biri yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlede her sözcüğün durumunu inceleyen Azra bir yorum yapıyor: “Ay Hanım, ay sonunda Ay tutulmasını izleyecek.” Hangi yorum doğrudur?",
+   "sec": [
+    "Üç “ay” da farklı anlamda ve doğru yazılmıştır.",
+    "Ortadaki “ay” da büyük yazılmalıydı.",
+    "Son “Ay” küçük yazılmalıydı çünkü süre bildirir.",
+    "“Hanım” küçük yazılmalıydı çünkü akrabalık bildirir."
+   ],
+   "a": "İlk Ay bir kişinin adı, ortadaki ay takvimdeki süre, son Ay gök cismidir.",
+   "zor": true
+  },
+  {
+   "s": "Dört arkadaş dergilerine ad buldu. Eser adlarının yazım kuralına uyan ad hangisidir?",
+   "sec": [
+    "Gezgin ve Pusula",
+    "Kalem İle Silgi",
+    "Uçan bisiklet",
+    "bulut Ve Güneş"
+   ],
+   "a": "Eser adlarında sözcükler büyük başlar; arada kalan “ve, ile” küçük yazılır.",
+   "zor": true
+  }
+ ]
+}

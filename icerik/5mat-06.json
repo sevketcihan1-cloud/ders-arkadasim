@@ -1,0 +1,108 @@
+{
+"id":"5mat-06","ad":"Bileşik ve Tam Sayılı Kesirler","simge":"🥧","ozet":"Bir bütünden fazlasını bileşik ve tam sayılı kesirle yazıyor, birini diğerine çeviriyoruz.",
+"anlatim":[
+{"t":"p","m":"Her biri 4 eş dilime kesilmiş böreklerden 7 dilim yediniz. Bir börekte yalnız 4 dilim var. Demek ki bir bütünden fazlasını yediniz: **7/4** börek. Kesirler 1'den büyük de olabilir."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"1. börek","parca":[{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1,"dolu":true}]},{"ad":"2. börek","parca":[{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1}]}]},"alt":"Dörde bölünmüş iki börek: birincinin tamamı, ikincinin üç dilimi boyalı"},
+{"t":"baslik","m":"Üç kesir türü"},
+{"t":"tablo","bas":["Tür","Nasıl tanınır?","Örnek"],"sat":[["**Basit kesir**","Payı paydasından küçük, 1'den küçük","3/4"],["**Bileşik kesir**","Payı paydasına eşit ya da paydasından büyük","4/4, 7/4"],["**Tam sayılı kesir**","Bir sayma sayısı ile basit kesir yan yana","1 tam 3/4"]]},
+{"t":"p","m":"1 tam 3/4, “bir bütün ve dörtte üç daha” demektir. 7/4 ile 1 tam 3/4 aynı miktarın iki yazılışıdır."},
+{"t":"baslik","m":"Bileşik kesirden tam sayılı kesre"},
+{"t":"p","m":"Payı paydaya böl. **Bölüm** kaç bütün çıktığını, **kalan** kaç parça arttığını söyler. Payda değişmez, çünkü parçaların büyüklüğü aynıdır."},
+{"t":"ornek","m":"17/5: 17 ÷ 5 işleminde bölüm 3, kalan 2. Öyleyse 17/5 = **3 tam 2/5**."},
+{"t":"baslik","m":"Tam sayılı kesirden bileşik kesre"},
+{"t":"p","m":"Bütünleri parçalara ayır. 2 tam 3/4 kesrinde her bütün 4 çeyrektir: 2 × 4 = 8 çeyrek. 3 çeyrek daha ekle: 11 çeyrek, yani **11/4**. Kısaca: tam kısım × payda + pay."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"1. bütün","parca":[{"m":"1/3","oran":1,"dolu":true},{"m":"1/3","oran":1,"dolu":true},{"m":"1/3","oran":1,"dolu":true}]},{"ad":"2. bütün","parca":[{"m":"1/3","oran":1,"dolu":true},{"m":"1/3","oran":1,"dolu":true},{"m":"1/3","oran":1,"dolu":true}]},{"ad":"3. bütün","parca":[{"m":"1/3","oran":1,"dolu":true},{"m":"1/3","oran":1},{"m":"1/3","oran":1}]}]},"alt":"Üçe bölünmüş üç bütün: ilk ikisi tamamen, üçüncünün bir parçası boyalı; 2 tam 1/3 = 7/3"},
+{"t":"ipucu","m":"Bir bileşik kesrin yaklaşık büyüklüğünü anlamak için onu tam sayılı kesre çevir. 29/6 sana pek bir şey anlatmayabilir ama 4 tam 5/6 hemen söyler: “5'e çok yakınım!”"}
+],
+"yollar":[
+{"tur":"model","ad":"Sayı doğrusunda birim birim zıplama","bloklar":[
+{"t":"p","m":"Defterine 0'dan 3'e bir sayı doğrusu çiz. Her iki tam sayının arasını 4 eş aralığa böl. Her aralık **1/4** boyunda."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"0'dan 3'e","parca":[{"m":"0 ile 1 arası","oran":4,"dolu":true},{"m":"1 ile 2 arası","oran":4,"dolu":true},{"m":"1/4","oran":1,"dolu":true},{"m":"1/4","oran":1},{"m":"1/4","oran":1},{"m":"1/4","oran":1}]}]},"alt":"0'dan 3'e uzanan şerit; ilk iki bütün ve üçüncü bütünün bir çeyreği boyalı"},
+{"t":"liste","m":["Bir kurbağa her zıplayışta 1/4 ilerlesin.","4 zıplayışta 1'e, 8 zıplayışta 2'ye gelir.","9. zıplayışta 2'yi bir aralık geçer."]},
+{"t":"p","m":"Zıplayış sayısını söylersen **9/4**, konduğu yeri söylersen **2 tam 1/4** dersin. Nokta tek, adı iki."}
+],"soru":{"s":"Kurbağa 1/4'lük zıplayışlarla 2 tam 3/4 noktasına gelmek için kaç kez zıplamalıdır?","sec":["11","9","5"],"a":"2'ye gelmek için 8 zıplayış, sonra 3 zıplayış daha gerekir: 11."}},
+{"tur":"gunluk","ad":"Portakal suyu ekibi","bloklar":[
+{"t":"p","m":"Azra ve Baran okul koşusu için portakal suyu hazırlıyor. Ellerinde yalnız yarım litrelik bir ölçü kabı var. Büyük kabı doldurmak için ölçüyü **9 kez** boşalttılar."},
+{"t":"p","m":"Azra deftere 9/2 litre yazdı. Öğretmen sordu: “Kaç tane 1 litrelik şişe hazırlayalım?” Baran ikişer ikişer eşledi: iki yarım 1 litre, dört yarım 2 litre, altı yarım 3 litre, sekiz yarım 4 litre. Bir yarım artıyor."},
+{"t":"ornek","m":"9/2 litre = 4 tam 1/2 litre. Demek ki 4 şişe tam dolacak, yarım litre artacak. 5 şişe hazırlarlarsa hepsi sığar."},
+{"t":"p","m":"Ölçerken bileşik kesir (9 kez yarım) kullanışlıydı. Şişeleri planlarken tam sayılı kesir işe yaradı."}
+],"soru":{"s":"Ekip çeyrek litrelik kabı 13 kez boşaltsaydı kaç litre portakal suyu olurdu?","sec":["3 tam 1/4","4 tam 1/3","3 tam 3/4"],"a":"4 çeyrek 1 litredir. 13 ÷ 4: bölüm 3, kalan 1. Sonuç 3 tam 1/4 litre."}},
+{"tur":"ulke","ad":"Japonya'dan: birim kesirleri say","bloklar":[
+{"t":"p","m":"Japonya'nın programında 4. sınıfta kesir, **birim kesirlerin toplamı** olarak sayılır. Önce hangi birimi saydığını söylersin: “Benim birimim 1/5.” Sonra normal sayılar gibi sayarsın."},
+{"t":"tablo","bas":["Kaç tane 1/5?","Kesir","Bütünler ayrılınca"],"sat":[["4 tane","4/5","henüz 1 bütün yok"],["5 tane","5/5","1"],["8 tane","8/5","1 tam 3/5"],["12 tane","12/5","2 tam 2/5"]]},
+{"t":"p","m":"Her 5 tane 1/5 bir bütünü doldurur. Dolan bütünleri kenara ayırınca tam sayılı kesir kendiliğinden ortaya çıkar ve miktarın büyüklüğünü anlamak kolaylaşır."},
+{"t":"ipucu","m":"Saymayı sesli yap: “Bir tane 1/5, iki tane 1/5...” 5'e gelince “bir bütün!” de. Bileşik kesrin gizemli bir tarafı kalmaz."}
+],"soru":{"s":"Birimin 1/6 ve elinde 15 tane var. Dolan bütünleri ayırınca ne elde edersin?","sec":["2 tam 3/6","3 tam 2/6","1 tam 5/6"],"a":"Her 6 tane 1/6 bir bütündür. 15'in içinde 2 tane altı var, 3 parça artar: 2 tam 3/6."}}
+],
+"derin":[
+"7/4 neden “yanlış” bir kesir gibi görünür? Çünkü kesri hep bir pastanın parçası olarak düşünmeye alışığız ve 4 dilimlik pastadan 7 dilim alınamaz. Oysa kesir aynı zamanda bir **sayıdır**. Tıpkı 3 gibi, 7/4'ün de sayı doğrusunda kendi yeri vardır: 1 ile 2 arasında.",
+"Payı paydaya bölmek neden işe yarıyor? 23/6 demek, altıda birlerden 23 tane demektir. “Bunlardan kaç bütün yapabilirim?” sorusu, “23'ün içinde kaç tane 6 var?” sorusuyla aynıdır. Bölüm bütünleri sayar, kalan ise yeni bir bütüne yetmeyen parçaları.",
+"Aslında kesir çizgisi bir **bölme işareti** gibi de okunabilir. 5 ekmeği 4 kişiye eşit paylaştırırsan kişi başına 5/4, yani 1 tam 1/4 ekmek düşer. Bölmede “kalan 1” deyip bıraktığın ekmeği artık sen de dörde bölüp paylaştırabilirsin.",
+"Her sayma sayısı bileşik kesir gibi yazılabilir: 3 = 3/1 = 6/2 = 12/4. Bu bilgi ileride kesirlerle işlem yaparken çok işine yarayacak, çünkü tam sayılarla kesirleri aynı dilde konuşturmuş olacaksın."
+],
+"ornekler":[
+{"soru":"26/7 kesrini tam sayılı kesre çevirelim.","adimlar":["26 ÷ 7 işlemini yap: bölüm 3, çünkü 7 × 3 = 21.","Kalan: 26 − 21 = 5.","Payda 7 olarak kalır."],"sonuc":"26/7 = 3 tam 5/7"},
+{"soru":"5 tam 2/3 kesrini bileşik kesre çevirelim.","adimlar":["5 bütün, 5 × 3 = 15 tane 1/3 eder.","2 tane 1/3 daha var: 15 + 2 = 17."],"sonuc":"5 tam 2/3 = 17/3"},
+{"soru":"38/9 kesri hangi iki ardışık doğal sayının arasındadır?","adimlar":["38 ÷ 9: bölüm 4, kalan 2.","38/9 = 4 tam 2/9.","4'ten biraz fazla, 5'ten az."],"sonuc":"4 ile 5 arasındadır."},
+{"soru":"Bir okul şenliğinde her tepsi 12 eş dilime kesildi. 5/A sınıfı 20, 5/B sınıfı 23 dilim börek yedi. İki sınıf toplam kaç tepsi börek yemiştir? En az kaç tepsi pişirilmiştir?","adimlar":["Toplam dilim: 20 + 23 = 43.","Bir dilim 1/12 tepsi, toplam 43/12 tepsi.","43 ÷ 12: bölüm 3, kalan 7. Yani 3 tam 7/12 tepsi.","3 tepsi yetmez, dördüncüden de yenmiştir."],"sonuc":"3 tam 7/12 tepsi yenmiş, en az 4 tepsi pişirilmiştir."}
+],
+"hatalar":[
+{"yanlis":"Çevirirken paydayı değiştirmek: 17/5 = 3 tam 2/3.","dogru":"Parçaların büyüklüğü değişmez, payda aynı kalır: 17/5 = 3 tam 2/5."},
+{"yanlis":"Tam kısmı pay ile çarpmak: 4 tam 2/5 için 4 × 2 + 5 = 13, yani 13/5.","dogru":"Tam kısım **payda** ile çarpılır, pay eklenir: 4 × 5 + 2 = 22, yani 22/5."},
+{"yanlis":"2 tam 1/3 yazılışını 21/3 sanmak.","dogru":"2 tam 1/3, iki bütün ve üçte birdir: 7/3. 21/3 ise 7 bütün eder."},
+{"yanlis":"6/6 gibi kesirleri basit kesir saymak.","dogru":"Payı paydasına eşit olan kesir 1'e eşittir ve bileşik kesirdir. Basit kesirler 1'den küçüktür."}
+],
+"sorular":[
+{"s":"Hangisi bileşik kesirdir?","sec":["9/5","4/5","5/9","1/9"],"a":"9/5 kesrinin payı paydasından büyüktür, bu yüzden 1'den büyük bir bileşik kesirdir."},
+{"s":"Her satır bir bütünü gösteriyor. Boyalı parçaların tamamı hangi sayıyı gösterir?","r":{"tur":"cubukmodel","satir":[{"ad":"1. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true}]},{"ad":"2. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1}]}]},"sec":["1 tam 2/5","1 tam 3/5","7/10","2/5"],"a":"Her bütün 5 parçadır. 1 bütün ve 2 parça boyalı: 1 tam 2/5, yani 7/5.","h":"7/5"},
+{"s":"2 tam 1/3 kesrinin bileşik kesir olarak yazılışı hangisidir?","sec":["7/3","5/3","6/3","21/3"],"a":"2 × 3 + 1 = 7. Payda değişmez: 7/3.","h":"2+1/3"},
+{"s":"11/4 kesrinin tam sayılı kesir olarak yazılışı hangisidir?","sec":["2 tam 3/4","2 tam 1/4","3 tam 2/4","1 tam 3/4"],"a":"11 ÷ 4 işleminde bölüm 2, kalan 3'tür: 2 tam 3/4.","h":"11/4"},
+{"s":"17/5 kesri hangi iki doğal sayının arasındadır?","sec":["3 ile 4","2 ile 3","4 ile 5","5 ile 17"],"a":"17/5 = 3 tam 2/5. Bu sayı 3'ten büyük, 4'ten küçüktür."},
+{"s":"9/9 kesri için hangisi doğrudur?","sec":["1'e eşit bir bileşik kesirdir.","1'den küçük bir basit kesirdir.","9'a eşit bir doğal sayıdır.","Payı 1 olan bir birim kesirdir."],"a":"9 eş parçanın 9'u bir bütündür. Payı paydasına eşit kesirler bileşik kesirdir."},
+{"s":"Aynı boyda iki pizza var. Birinin tamamı yendi, diğerinden yenen kısım ise resimde boyalı gösteriliyor. Toplam kaç pizza yenmiştir?","r":{"tur":"kesir","pay":5,"payda":8,"sekil":"daire"},"sec":["1 tam 5/8","1 tam 3/8","5/8","5 tam 1/8"],"a":"1 bütün ve 8 eş dilimin 5'i: 1 tam 5/8 pizza.","h":"1+5/8"},
+{"s":"3 bütünde kaç tane 1/6 vardır?","sec":["18","9","3","2"],"a":"Her bütünde 6 tane 1/6 var: 3 × 6 = 18.","h":"3*6"},
+{"s":"Bir sürahide 2 tam 3/4 litre limonata var. Limonata, çeyrek litrelik bardaklara tam dolu olarak paylaştırılıyor. Kaç bardak dolar?","sec":["11","5","8","9"],"a":"2 tam 3/4 = 11/4. Bu, 11 tane 1/4 litre demektir.","h":"2*4+3","zor":true},
+{"s":"Umut 4 tam 2/5 kesrini çevirirken 4 × 2 + 5 = 13 yapıp 13/5 buldu. Doğru bileşik kesrin payı, Umut'un bulduğu paydan kaç fazladır?","sec":["9","22","13","7"],"a":"Doğru hesap 4 × 5 + 2 = 22, kesir 22/5'tir. 22 − 13 = 9.","h":"(4*5+2)-(4*2+5)","zor":true},
+{"s":"Dört kurdelenin uzunluğu (metre):\nKırmızı: 19/6\nMavi: 3 tam 5/6\nYeşil: 23/6\nSarı: 2 tam 5/6\nUzunlukları eşit olan kurdeleler hangileridir?","sec":["Mavi ve yeşil","Kırmızı ve mavi","Yeşil ve sarı","Kırmızı ve sarı"],"a":"23/6 = 3 tam 5/6 olduğundan mavi ile yeşil eşittir. Kırmızı 3 tam 1/6, sarı 17/6'dır.","zor":true},
+{"s":"I. Her bileşik kesir 1'den büyüktür.\nII. 8/3 kesri 2'den büyüktür.\nIII. 5 sayısı 10/2 biçiminde yazılabilir.\nHangileri doğrudur?","sec":["II ve III","I ve II","I ve III","I, II ve III"],"a":"4/4 gibi bileşik kesirler 1'e eşittir, I yanlış. 8/3 = 2 tam 2/3 ve 10/2 = 5 olduğundan II ve III doğrudur.","zor":true},
+
+{"s":"5 tam 2/7 kesrinin tam kısmı kaçtır?","sec":["5","2","7","37"],"a":"Tam kısım, “tam” sözünden önceki sayıdır: 5 bütün.","h":"5"},
+{"s":"Hangisi basit kesirdir?","sec":["6/7","7/7","7/6","1 tam 1/7"],"a":"6/7'nin payı paydasından küçüktür. 7/7 ve 7/6 bileşik, 1 tam 1/7 tam sayılı kesirdir."},
+{"s":"15/3 kesri hangi doğal sayıya eşittir?","sec":["5","3","12","45"],"a":"15 ÷ 3 = 5 ve kalan yok. 15 tane 1/3, tam 5 bütün eder.","h":"15/3"},
+{"s":"1 tam 1/2 kesrinin bileşik kesir olarak yazılışı hangisidir?","sec":["3/2","2/2","1/2","11/2"],"a":"1 × 2 + 1 = 3. Bir bütün ile bir yarım, üç yarım eder: 3/2.","h":"1+1/2"},
+{"s":"Bir sayı doğrusunda ardışık doğal sayıların arası 4 eş aralığa bölünmüştür. 2'den sağa doğru 3 aralık ilerleyince hangi kesre gelinir?","sec":["11/4","9/4","5/4","8/3"],"a":"Her aralık 1/4'tür. 2 bütün ve 3 çeyrek: 2 tam 3/4 = 11/4.","h":"2+3/4"},
+{"s":"Her satır bir bütün olduğuna göre boyalı parçaların tamamı hangi bileşik kesirle gösterilir?","r":{"tur":"cubukmodel","satir":[{"ad":"1. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true}]},{"ad":"2. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true}]},{"ad":"3. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1}]}]},"sec":["8/3","8/9","2/3","9/8"],"a":"Bir bütün 3 parça olduğu için payda 3'tür. 8 parça boyalı: 8/3.","h":"8/3"},
+{"s":"25/6 = ☐ tam 1/6 eşitliğinde ☐ kaçtır?","sec":["4","5","24","3"],"a":"25 ÷ 6 işleminde bölüm 4, kalan 1'dir: 4 tam 1/6.","h":"(25-1)/6"},
+{"s":"Paydası 5, payı sayma sayısı olan kaç tane basit kesir yazılabilir?","sec":["4","5","6","3"],"a":"Pay 5'ten küçük olmalıdır: 1/5, 2/5, 3/5, 4/5. 5/5 bileşik kesirdir.","h":"5-1"},
+{"s":"Bir parkur 4 eş bölüme ayrılmış. Nehir her gün parkurun 3 bölümünü koşuyor. 5 gün sonunda toplam kaç tur atmış olur?","sec":["3 tam 3/4","3 tam 1/4","5 tam 3/4","2 tam 3/4"],"a":"5 günde 15 bölüm koşar. Her 4 bölüm bir tur: 15/4 = 3 tam 3/4 tur.","h":"5*3/4","zor":true},
+{"s":"☐/7 bileşik kesri 2'den büyük, 3'ten küçüktür. ☐ yerine yazılabilecek **en büyük** doğal sayı kaçtır?","sec":["20","21","15","13"],"a":"3 = 21/7 olduğu için pay 21'den küçük olmalı. En büyük 20 yazılır: 20/7 = 2 tam 6/7.","h":"3*7-1","zor":true},
+{"s":"2, 5 ve 9 rakamları “☐ tam ☐/☐” kutularına birer kez yazılacak. Kesir kısmı basit kesir olmak koşuluyla en büyük sayı hangisidir?","sec":["9 tam 2/5","5 tam 2/9","2 tam 5/9","9 tam 1/5"],"a":"Tam kısma en büyük rakam 9 yazılır. Kalan 2 ve 5 ile basit kesir 2/5 olur: 9 tam 2/5.","h":"9+2/5","zor":true},
+{"s":"Masada 5/2 ekmek var.\nElif: “İki buçuk ekmek var.”\nKerem: “2 tam 1/5 ekmek var.”\nBaran: “Yarım ekmeklerden 5 tane var.”\nKimlerin sözü doğrudur?","sec":["Elif ve Baran","Elif ve Kerem","Kerem ve Baran","Yalnız Baran"],"a":"5/2 = 2 tam 1/2, yani 5 tane yarım ya da iki buçuktur. Kerem paydayı 5 yaparak yanılmış.","zor":true},
+
+{"s":"3 tam 4/5 hangi bileşik kesre eşittir?","sec":["19/5","12/5","17/5","34/5"],"a":"3 × 5 + 4 = 19. Payda 5 kalır: 19/5.","h":"3+4/5"},
+{"s":"30/7 kesrinin tam sayılı kesir olarak yazılışı hangisidir?","sec":["4 tam 2/7","4 tam 5/7","3 tam 2/7","2 tam 4/7"],"a":"7 × 4 = 28, kalan 2: 4 tam 2/7.","h":"30/7"},
+{"s":"Yedi elmanın her birinden yarım alınıp tabağa konuyor. Tabakta kaç elmaya eşit miktar vardır?","r":{"tur":"emoji","m":"🍎 🍎 🍎 🍎 🍎 🍎 🍎"},"sec":["3 tam 1/2","7 tam 1/2","2 tam 1/2","4 tam 1/2"],"a":"7 tane yarım 7/2 eder. İki yarım bir elmadır: 3 elma ve bir yarım.","h":"7/2"},
+{"s":"Hangi kesir 1'e eşittir?","sec":["12/12","12/1","1/12","11/12"],"a":"Payı paydasına eşit olan kesir 1 bütündür.","h":"1"},
+{"s":"Hangi kesir 1'den büyük, 2'den küçüktür?","sec":["10/7","14/7","6/7","15/7"],"a":"1 = 7/7, 2 = 14/7'dir. 10/7 bu ikisinin arasındadır; 14/7 tam 2'ye eşittir."},
+{"s":"Bir tiyatro oyunu 105 dakika sürüyor. Bu süre kaç saattir?","sec":["1 tam 3/4","1 tam 1/4","1 tam 1/2","1 tam 5/100"],"a":"105 dakika, 1 saat 45 dakikadır. 45 dakika saatin 3/4'üdür.","h":"105/60"},
+{"s":"Bir tepsi baklava 6 eş dilime kesiliyor. 22 dilim baklava kaç tepsi eder?","sec":["3 tam 4/6","4 tam 3/6","2 tam 4/6","3 tam 2/6"],"a":"22/6 için 22 ÷ 6: bölüm 3, kalan 4. Sonuç 3 tam 4/6 tepsi.","h":"22/6"},
+{"s":"4 sayısının paydası 5 olan kesir olarak yazılışı hangisidir?","sec":["20/5","4/5","9/5","5/20"],"a":"Her bütünde 5 tane 1/5 var: 4 × 5 = 20, yani 20/5.","h":"4"},
+{"s":"Resimdeki 11 sandviç, 4 çocuğa artan kalmayacak biçimde eşit paylaştırılıyor. Her çocuğa kaç sandviç düşer?","r":{"tur":"emoji","m":"🥪🥪🥪🥪🥪🥪🥪🥪🥪🥪🥪"},"sec":["2 tam 3/4","2 tam 1/4","3 tam 1/4","2 tam 3/11"],"a":"Önce 2'şer bütün verilir, 3 sandviç kalır. Her biri dörde bölünür, herkes 3 çeyrek daha alır: 2 tam 3/4.","h":"11/4","zor":true},
+{"s":"Aynı pistte atılan tur sayıları:\nElif: 13/4\nKerem: 3 tam 1/2\nAzra: 27/8\nUmut: 3 tam 1/8\nEn çok koşan kimdir?","sec":["Kerem","Elif","Azra","Umut"],"a":"Paydaları 8 yap: Elif 26/8, Kerem 28/8, Azra 27/8, Umut 25/8. En büyüğü 28/8.","zor":true},
+{"s":"Nehir şemadaki adımları uyguluyor ve sonucu tam sayılı kesir olarak yazıyor. Hangi sonucu bulur?","r":{"tur":"akis","adim":["2 tam 5/6 sayısını al","Üzerine 4 tane 1/6 daha koy"]},"sec":["3 tam 3/6","3 tam 1/6","3 tam 5/6","6 tam 5/6"],"a":"2 tam 5/6, 17 tane 1/6'dır. 4 tane daha gelince 21/6 olur: 3 tam 3/6.","h":"(2*6+5+4)/6","zor":true},
+{"s":"△ tam 3/7 = 38/7 ve ☐/4 = 2 tam 3/4 olduğuna göre △ + ☐ kaçtır?","sec":["16","14","13","8"],"a":"38 ÷ 7: bölüm 5, kalan 3; △ = 5. 2 × 4 + 3 = 11; ☐ = 11. Toplam 16.","h":"(38-3)/7+2*4+3","zor":true},
+
+{"s":"6 tam 1/2 kesri hangi bileşik kesre eşittir?","sec":["13/2","7/2","12/2","61/2"],"a":"6 × 2 + 1 = 13, payda 2: 13/2.","h":"6+1/2"},
+{"s":"Hangi kesir 1'den büyüktür?","sec":["8/7","7/8","8/8","1/8"],"a":"8/7'nin payı paydasından büyüktür: 1 tam 1/7. 8/8 ise tam 1'dir."},
+{"s":"Her satır 10 eş parçalı bir bütündür. Boyalı kısmın tamamı hangi sayıdır?","r":{"tur":"cubukmodel","satir":[{"ad":"1. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true}]},{"ad":"2. bütün","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1},{"m":"","oran":1}]}]},"sec":["13/10","13/20","3/10","10/13"],"a":"Payda, bir bütündeki parça sayısı olan 10'dur. 10 + 3 = 13 parça boyalı: 13/10.","h":"(10+3)/10"},
+{"s":"Bir marangoz 23 tane 1/9 metrelik çıtayı uç uca ekledi. Toplam uzunluk kaç metredir?","sec":["2 tam 5/9","5 tam 2/9","2 tam 4/9","3 tam 5/9"],"a":"23/9 için 23 ÷ 9: bölüm 2, kalan 5. Uzunluk 2 tam 5/9 metre.","h":"23/9"},
+{"s":"Hangi sayı 4'e en yakındır?","sec":["4 tam 1/9","3 tam 1/2","4 tam 1/2","3 tam 1/9"],"a":"4 tam 1/9, 4'ten yalnız 1/9 uzaktadır. 3 tam 1/2 ve 4 tam 1/2 yarım, 3 tam 1/9 ise 8/9 uzaktadır."},
+{"s":"Hangi eşitlik **yanlıştır**?","sec":["31/8 = 3 tam 5/8","14/5 = 2 tam 4/5","22/7 = 3 tam 1/7","17/2 = 8 tam 1/2"],"a":"31 ÷ 8 işleminde bölüm 3, kalan 7'dir. Doğrusu 3 tam 7/8'dir."},
+{"s":"Paydası 4 olan ve 3'ten küçük olan en büyük bileşik kesir hangisidir?","sec":["11/4","12/4","9/4","13/4"],"a":"3 = 12/4'tür. Ondan bir parça eksik olan 11/4, 3'ten küçük en büyük kesirdir.","h":"(3*4-1)/4"},
+{"s":"Bir düzine 12 tanedir. Çiftlikten toplanan 40 yumurta kaç düzine eder?","sec":["3 tam 1/3","3 tam 1/4","4 tam 1/3","3 tam 2/3"],"a":"40 ÷ 12: bölüm 3, kalan 4. 3 tam 4/12 sadeleşince 3 tam 1/3 düzine olur.","h":"40/12"},
+{"s":"Kerem bir tarifte her malzemeyi 1/3 su bardaklık ölçekle ölçtü:\nUn: 10 ölçek\nŞeker: 4 ölçek\nSüt: 6 ölçek\nYağ: 2 ölçek\nBuna göre hangisi **söylenemez**?","sec":["Şeker 1 su bardağından azdır.","Un 3 tam 1/3 su bardağıdır.","Süt tam 2 su bardağıdır.","Yağ 1 su bardağından azdır."],"a":"Şeker 4/3 = 1 tam 1/3 su bardağıdır, yani 1 bardaktan fazladır.","zor":true},
+{"s":"Elif keman çalışma süresini 15 dakikalık bölümlerle tutuyor. Grafikte günlere göre bölüm sayıları var. Elif dört günde toplam kaç saat çalışmıştır?","r":{"tur":"grafik","baslik":"15 dakikalık bölüm sayısı","veri":[["Pazartesi",3],["Salı",5],["Çarşamba",2],["Perşembe",7]]},"sec":["4 tam 1/4","4 tam 3/4","3 tam 3/4","5 tam 1/4"],"a":"Toplam 3 + 5 + 2 + 7 = 17 bölüm. 15 dakika 1/4 saattir: 17/4 = 4 tam 1/4 saat.","h":"(3+5+2+7)/4","zor":true},
+{"s":"☐/6 kesri 4'ten büyük, 5'ten küçüktür. ☐ yerine kaç farklı doğal sayı yazılabilir?","sec":["5","6","4","1"],"a":"4 = 24/6 ve 5 = 30/6. Pay 25, 26, 27, 28 ya da 29 olabilir: 5 sayı.","h":"5*6-4*6-1","zor":true},
+{"s":"Bir bileşik kesrin paydası 9'dur. Payı paydasına bölününce bölüm 5, kalan 2 oluyor. Bu kesrin payı 3 artırılırsa hangi sayı elde edilir?","sec":["5 tam 5/9","5 tam 3/9","8 tam 2/9","5 tam 2/9"],"a":"Pay 9 × 5 + 2 = 47'dir. 3 artınca 50/9 olur. 50 ÷ 9: bölüm 5, kalan 5.","h":"(9*5+2+3)/9","zor":true}
+]
+}

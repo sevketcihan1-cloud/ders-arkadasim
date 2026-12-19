@@ -1,0 +1,905 @@
+{
+ "id": "5tur-21",
+ "ad": "Noktalama İşaretleri",
+ "simge": "❗",
+ "ozet": "Noktadan tırnağa dokuz işaretin görevini öğrenir, yazımızın doğru anlaşılmasını sağlarız.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Konuşurken sesimizi yükseltir, durur, sorar, şaşırırız. Yazıda ses yoktur; bu işi **noktalama işaretleri** üstlenir. Onlar okura nerede duracağını, nerede soracağını, kimin konuştuğunu söyleyen küçük trafik levhalarıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "Cümleyi bitiren işaretler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İşaret",
+    "Ne zaman?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Nokta (.)",
+     "Cümle tamamlandığında",
+     "Gemi limana girdi."
+    ],
+    [
+     "Soru işareti (?)",
+     "Cümle soru bildirdiğinde",
+     "Gemi ne zaman kalkacak?"
+    ],
+    [
+     "Ünlem (!)",
+     "Duygu, seslenme ya da uyarı olduğunda",
+     "Yaşasın! Dikkat!"
+    ],
+    [
+     "Üç nokta (…)",
+     "Söz tamamlanmadan bırakıldığında",
+     "Kapıyı bir açtım ki…"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Nokta**nın başka işleri de var: kısaltma (**Dr.**), sıra (**5. kat**), tarih (**29.10.1923**), saat (**09.15**), büyük sayılar (**12.450**), genel ağ adresleri ve matematikte çarpma (4.5 = 20). Ay adı yazıyla yazılırsa nokta konmaz: 29 Ekim 1923. Soru sözü olmadan da soru sorulabilir: “**Adınız?**”"
+  },
+  {
+   "t": "baslik",
+   "m": "Virgül (,)"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Sıralanan eş görevli sözleri ayırır: Çantama **kitap, kalem, su** koydum.",
+    "Anlamı güçlendirmek için tekrarlanan sözleri ayırır: **Deniz, yine deniz** gördüm.",
+    "Seslenme sözlerinden sonra gelir: **Elif, buraya bakar mısın?**",
+    "Ondalık sayılarda kullanılır: **3,5**",
+    "“Ve, veya, ya da” sözlerinin önüne ve arkasına **konmaz**."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kesme işareti (') ve tırnak (“ ”)"
+  },
+  {
+   "t": "p",
+   "m": "**Kesme**, özel adlara (**Van'da, Ayşe Hanım'ı**), sayılara (**1923'te**) ve belirli tarihlere (**23 Nisan'da**) gelen ekleri ayırır. Tek bir harfe ya da eke gelen eki de ayırır: **a'dan z'ye**. Ama yeni sözcük yapan eklerle çoğul eki ayrılmaz: **Türkçe, Vanlı, Ahmetler**. **Tırnak**, başkasından olduğu gibi aktarılan sözü ya da özellikle vurgulanan sözcüğü gösterir: Ninem “**Acele etme.**” dedi."
+  },
+  {
+   "t": "baslik",
+   "m": "Çizgiler"
+  },
+  {
+   "t": "p",
+   "m": "**Kısa çizgi (-)** satır sonunda bölünen sözcüğü ve heceleri gösterir: ka-lem. **Uzun çizgi (—)** satır başında konuşmaları gösterir. Konuşma tırnak içine alındıysa ayrıca uzun çizgi konmaz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "— Baran, yağmur dindi mi?",
+     "— Dindi! Gökkuşağı bile var.",
+     "— Öyleyse hemen çıkalım, yoksa…"
+    ]
+   },
+   "alt": "Uzun çizgiyle başlayan üç konuşma cümlesi; soru, ünlem ve üç nokta kullanılmış"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🛑 . ❓ ❗ ✋ ,"
+   },
+   "alt": "Nokta, soru, ünlem ve virgülün trafik levhalarına benzetilmesi"
+  },
+  {
+   "t": "ipucu",
+   "m": "Emin olamadığında cümleyi sesli oku. Ses bitiyorsa nokta, soruyorsa soru işareti, coşuyorsa ünlem, havada kalıyorsa üç nokta ara."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cümle tamir masası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Küçük kâğıtlara işaretleri tek tek yaz: **. , ? ! … ' “ ” —**. Bir cümleyi işaretsiz olarak sözcük sözcük kes ve masaya diz. Sonra eksik parçaları yerine tak."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "İşaretsiz",
+        "parca": [
+         {
+          "m": "Nehir",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "Van'a",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "gittin mi",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Tamirli",
+        "parca": [
+         {
+          "m": "Nehir",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": ",",
+          "oran": 1
+         },
+         {
+          "m": "Van'a",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "gittin mi",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "?",
+          "oran": 1
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Nehir Van'a gittin mi cümlesine virgül ve soru işareti eklenmesi"
+    },
+    {
+     "t": "p",
+     "m": "Çizimde üst satır işaretsiz, alt satır tamirlidir. Virgül “Nehir” seslenmesini ayırdı, soru işareti sorunun bittiğini gösterdi."
+    },
+    {
+     "t": "p",
+     "m": "Bir işareti değiştirip cümleyi yeniden oku: “Geldin.” “Geldin?” “Geldin!” Sözcük aynı, anlam üç ayrı: bildirme, sorma, sevinme."
+    }
+   ],
+   "soru": {
+    "s": "“Umut kapıyı açar mısın” dizisini tamir ederken hangi iki parçayı takarsın?",
+    "sec": [
+     "virgül ve soru işareti",
+     "kesme ve üç nokta",
+     "uzun çizgi ve nokta"
+    ],
+    "a": "“Umut, kapıyı açar mısın?” Seslenmeden sonra virgül, sorunun sonuna soru işareti gelir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Yanlış anlaşılan mesaj",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem, arkadaşı Azra'ya mesaj attı: “Bugün geliyorum”. Azra düşündü: Haber mi veriyor, bana mı soruyor? “Geliyor musun” diye yazdı, sonuna işaret koymadı. Kerem ne demek istediğini anlamadı ve evde bekledi. İkisi de birbirini bekleyip durdu."
+    },
+    {
+     "t": "p",
+     "m": "Akşam telefonda konuştular. Kerem güldü: “Ben ‘Bugün gelebilir miyim?’ demek istemiştim.” Azra da “Ben de ‘Gel!’ diye sevinmiştim.” dedi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İşaretli hâli",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "Geliyorum.",
+       "Haber verir."
+      ],
+      [
+       "Geliyorum!",
+       "Sevinç ya da seslenme taşır."
+      ],
+      [
+       "Geliyorum…",
+       "Sözün devamı var gibidir."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "O günden sonra ikisi de mesajlarını göndermeden önce son kez bakıyor: Sorduysam soru işareti var mı? Cümle bitti mi? Bir saniyelik kontrol, bir akşamlık beklemeden iyidir."
+    }
+   ],
+   "soru": {
+    "s": "Kerem ilk mesajını nasıl yazsaydı Azra onu doğru anlardı?",
+    "sec": [
+     "Bugün gelebilir miyim?",
+     "Bugün gelebilirim.",
+     "Bugün, geldim!"
+    ],
+    "a": "Kerem izin istiyordu. Soru anlamı, soru eki ve soru işaretiyle açıkça belli olur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir yol: Virgül anlamı değiştirir mi?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin dil programında 5. yıl öğrencileri virgülü, anlamı açık kılan ve **karışıklığı önleyen** bir araç olarak öğrenir. Aynı cümleyi virgüllü ve virgülsüz okuyup farkı ararlar. Bunu Türkçe cümlelerle deneyelim."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Cümle",
+      "Ne anlarız?"
+     ],
+     "sat": [
+      [
+       "Genç doktora gülümsedi.",
+       "Doktor gençtir; ona biri gülümsemiştir."
+      ],
+      [
+       "Genç, doktora gülümsedi.",
+       "Gülümseyen bir gençtir."
+      ],
+      [
+       "Küçük ağacın altında uyudu.",
+       "Ağaç küçüktür."
+      ],
+      [
+       "Küçük, ağacın altında uyudu.",
+       "Uyuyan küçük bir çocuktur."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sözcüklerin hiçbiri değişmedi. Tek bir virgül “genç” sözcüğünü “doktor”dan ayırdı ve onu cümlenin kahramanı yaptı."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sen çiz: “Yaşlı, bahçıvana su verdi.” ve “Yaşlı bahçıvana su verdi.” cümleleri için iki ayrı resim yap. Hangi resimde kim yaşlı?"
+    }
+   ],
+   "soru": {
+    "s": "“Hasta, adama teşekkür etti.” cümlesinde teşekkür eden kimdir?",
+    "sec": [
+     "hasta olan kişi",
+     "adam",
+     "hastanın doktoru"
+    ],
+    "a": "Virgül “hasta” sözünü “adam”dan ayırır; teşekkür eden hastadır. Virgül olmasa hasta olan adam olurdu."
+   }
+  }
+ ],
+ "derin": [
+  "İşaretler niçin doğdu? Çok eski yazılarda çoğu zaman sözcükler birbirine bitişik yazılır, okur nerede duracağını kendisi bulmaya çalışırdı. Duraklar ve bitişler işaretlenince okumak kolaylaştı. Bugün sessiz okurken bile içimizdeki ses bu işaretlere uyar.",
+  "Virgülü her durakladığımız yere koyamayız. “Hem koştuk hem güldük.” gibi yinelenen bağlaçlarda, “ve” sözünün iki yanında, “gelirse” gibi koşul bildiren sözlerden sonra virgül kullanılmaz. Çünkü bu sözler zaten bağlama ya da ayırma işini yapmaktadır.",
+  "Soru eki her zaman soru sormaz. “Yağmur dindi mi dışarı çıkarız.” cümlesinde “dindi mi” sözü “dinince” anlamına gelir; biz bir şey sormuyoruz, zaman bildiriyoruz. Bu yüzden sona nokta konur. Demek ki işareti sözcük değil, cümlenin anlamı belirler.",
+  "Kesme işareti, özel adın aslını korur. “Baran'ın” yazımını gören kişi adın “Baran” olduğunu hemen anlar; “Baranın” yazılsa ad karışabilirdi. “Vanlı” ya da “Türkçe” gibi sözcüklerde ise ek yeni bir sözcük yaptığı için araya kesme girmez. Kurum adlarına gelen ekler de ayrılmaz: Türk Dil Kurumunda."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Azra kuşları gördün mü” cümlesinin eksik işaretlerini koy.",
+   "adimlar": [
+    "Azra'ya sesleniliyor: Adından sonra virgül gelir.",
+    "“mü” soru ekidir ve cümle gerçekten soru sorar.",
+    "Sona soru işareti koyarız."
+   ],
+   "sonuc": "“Azra, kuşları gördün mü?”"
+  },
+  {
+   "soru": "“Ankarada 29.Ekim.1923te Cumhuriyet ilan edildi” cümlesini düzelt.",
+   "adimlar": [
+    "Yer adına gelen ek ayrılır: Ankara'da.",
+    "Ay adı yazıyla yazılınca nokta konmaz: 29 Ekim 1923.",
+    "Sayıya gelen ek ayrılır: 1923'te.",
+    "Cümle biter: nokta."
+   ],
+   "sonuc": "“Ankara'da 29 Ekim 1923'te Cumhuriyet ilan edildi.”"
+  },
+  {
+   "soru": "“Dedem, sabret ve bekle, dedi.” cümlesinde sözü tırnak kullanarak yaz.",
+   "adimlar": [
+    "Dedenin ağzından çıkan sözü buluruz: Sabret ve bekle.",
+    "Sözü tırnağa alır, ilk harfini büyütürüz.",
+    "Sözün sonundaki nokta tırnağın içinde kalır."
+   ],
+   "sonuc": "Dedem “Sabret ve bekle.” dedi."
+  },
+  {
+   "soru": "Şu konuşmadaki yanlış işareti bul: “— Eyvah, süt taştı! — Ocağı kapattın mı! — Evet, kapattım.”",
+   "adimlar": [
+    "Birinci söz telaş bildirir; ünlem uygundur.",
+    "İkinci söz “kapattın mı” diye sorar; cevap da verilmiştir.",
+    "Üçüncü söz biten bir cümledir; nokta uygundur."
+   ],
+   "sonuc": "İkinci sözün sonuna soru işareti konmalıdır: “— Ocağı kapattın mı?”"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Ve” sözünden önce virgül koymak: “Elma, armut, ve üzüm aldık.”",
+   "dogru": "“Ve” zaten bağlar; önüne de arkasına da virgül konmaz: “Elma, armut ve üzüm aldık.”"
+  },
+  {
+   "yanlis": "Özel ada gelen her eki kesmeyle ayırmak: Türk'çe, Ankara'lı.",
+   "dogru": "Yeni sözcük yapan ekler ayrılmaz: Türkçe, Ankaralı. Ayrılanlar “-da, -nın, -a” gibi eklerdir: Ankara'da."
+  },
+  {
+   "yanlis": "Heyecanı göstermek için arka arkaya çok ünlem koymak: “Harika!!!!!”",
+   "dogru": "Tek ünlem yeter. Gücü işaretin sayısından değil, sözcüklerden gelir."
+  },
+  {
+   "yanlis": "“mı, mi” görülen her cümleye soru işareti koymak.",
+   "dogru": "Cümle gerçekten soruyor mu, bak. “Güneş battı mı eve döneriz.” cümlesi soru değildir, noktayla biter."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Tamamlanan ve bir şey bildiren cümlenin sonuna hangi işaret konur?",
+   "sec": [
+    "nokta",
+    "virgül",
+    "kısa çizgi",
+    "kesme işareti"
+   ],
+   "a": "Bitmiş bildirme cümleleri noktayla sonlanır."
+  },
+  {
+   "s": "“Saat kaçta buluşalım” cümlesinin sonuna hangi işaret gelmelidir?",
+   "sec": [
+    "?",
+    ".",
+    "!",
+    "…"
+   ],
+   "a": "“Kaçta” sözü soru bildirir; soru işareti gerekir."
+  },
+  {
+   "s": "“Pazardan kiraz, limon, erik aldık.” cümlesinde virgüller ne yapmıştır?",
+   "sec": [
+    "Sıralanan sözleri ayırmıştır.",
+    "Seslenmeyi göstermiştir.",
+    "Cümlenin bittiğini göstermiştir.",
+    "Sayının kesrini ayırmıştır."
+   ],
+   "a": "Kiraz, limon ve erik cümlede aynı görevdedir; virgül onları birbirinden ayırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍒 🍋 🧺"
+   }
+  },
+  {
+   "s": "Hangi sözde kesme işareti doğru yere konmuştur?",
+   "sec": [
+    "İzmir'den",
+    "İz'mirden",
+    "İzmird'en",
+    "İzmirden'"
+   ],
+   "a": "Özel ad İzmir, gelen ek “-den”dir; kesme ikisinin arasına girer."
+  },
+  {
+   "s": "Resimdeki çocuğun sözünün sonuna hangi işaret en uygundur? “Yaşasın, kazandık”",
+   "sec": [
+    "!",
+    "?",
+    ",",
+    "-"
+   ],
+   "a": "Sevinç bildiren sözlerin sonuna ünlem konur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏆 🎉 🧒"
+   }
+  },
+  {
+   "s": "Satır başında kişinin konuştuğunu hangi işaret gösterir?",
+   "sec": [
+    "uzun çizgi",
+    "kısa çizgi",
+    "üç nokta",
+    "virgül"
+   ],
+   "a": "Konuşmalar satır başında uzun çizgiyle (—) gösterilir."
+  },
+  {
+   "s": "“Dr. Selin Aydın” yazımındaki nokta ne için kullanılmıştır?",
+   "sec": [
+    "kısaltmayı göstermek için",
+    "cümleyi bitirmek için",
+    "sıra bildirmek için",
+    "saati yazmak için"
+   ],
+   "a": "“Dr.”, “doktor” sözünün kısaltmasıdır."
+  },
+  {
+   "s": "Hangisi noktayla yazılmış doğru bir tarihtir?",
+   "sec": [
+    "23.04.1920",
+    "23,04,1920",
+    "23…04…1920",
+    "23'04'1920"
+   ],
+   "a": "Tarihte gün, ay ve yılı gösteren sayılar noktayla ayrılır."
+  },
+  {
+   "s": "“Baran yarın bize gelir misin” sözünde Baran'a seslenilmektedir. Doğru yazım hangisidir?",
+   "sec": [
+    "Baran, yarın bize gelir misin?",
+    "Baran yarın bize gelir misin.",
+    "Baran yarın, bize gelir misin!",
+    "Baran, yarın bize gelir misin."
+   ],
+   "a": "Seslenme sözünden sonra virgül, sorunun sonuna soru işareti gelir.",
+   "zor": true
+  },
+  {
+   "s": "Üç cümlenin sonundaki işaretler silinmiş:\nI. Eyvah, anahtarı unuttum\nII. Anahtar sende mi\nIII. Anahtar çekmecede duruyor\nSırasıyla hangileri gelmelidir?",
+   "sec": [
+    "!  ?  .",
+    ".  ?  !",
+    "?  !  .",
+    "!  .  ?"
+   ],
+   "a": "I telaş bildirir (ünlem), II sorar (soru işareti), III bilgi verir (nokta).",
+   "zor": true
+  },
+  {
+   "s": "Elif'in cümlesi: “Müzede, taşlar, ve paralar gördük.” Hangi düzeltme doğrudur?",
+   "sec": [
+    "Müzede taşlar ve paralar gördük.",
+    "Müzede taşlar, ve paralar gördük.",
+    "Müzede taşlar ve, paralar gördük.",
+    "Müzede, taşlar ve, paralar gördük."
+   ],
+   "a": "“Ve”nin önüne ve arkasına virgül konmaz. “Müzede” de sıralanan sözlerden değildir.",
+   "zor": true
+  },
+  {
+   "s": "“Biraz daha bekleseydik var ya…” cümlesini okuyan biri ne anlamalıdır?",
+   "sec": [
+    "Sözün tamamlanmadan bırakıldığını",
+    "Cümlenin bir soru olduğunu",
+    "Sözün başkasından aktarıldığını",
+    "Bir sözcüğün hecelendiğini"
+   ],
+   "a": "Üç nokta, anlatımın bitmediğini; gerisinin okura bırakıldığını gösterir.",
+   "zor": true
+  },
+  {
+   "s": "“3,5 kilometre” yazımında virgülün görevi nedir?",
+   "sec": [
+    "tam kısım ile kesri ayırmak",
+    "iki ayrı sayıyı sıralamak",
+    "sayının sırasını bildirmek",
+    "saat ile dakikayı ayırmak"
+   ],
+   "a": "3,5 üç buçuktur; virgül ondalık kısmı ayırır."
+  },
+  {
+   "s": "Hangi sözcük **hecelerine** ayrılarak gösterilmiştir?",
+   "sec": [
+    "çi-lek",
+    "çilek…",
+    "“çilek”",
+    "çilek!"
+   ],
+   "a": "Heceler arasına kısa çizgi konur."
+  },
+  {
+   "s": "“Ninem ‘Damlaya damlaya göl olur.’ derdi.” cümlesinde tırnak neyi gösterir?",
+   "sec": [
+    "ninenin sözünün aynen aktarıldığını",
+    "sözün yanlış olduğunu",
+    "sözün bir soru olduğunu",
+    "sözün yarım kaldığını"
+   ],
+   "a": "Başkasından olduğu gibi aktarılan söz tırnak içine alınır."
+  },
+  {
+   "s": "“7. gün” yazımı nasıl okunur?",
+   "sec": [
+    "yedinci gün",
+    "yedi gün",
+    "yedişer gün",
+    "yedide bir gün"
+   ],
+   "a": "Sayıdan sonra gelen nokta sıra bildirir."
+  },
+  {
+   "s": "Saati gösteren yazım hangisidir? Öğleden sonradır.",
+   "sec": [
+    "14.45",
+    "14,45",
+    "14'45",
+    "14-45"
+   ],
+   "a": "Saat ve dakika arasına nokta konur; öğleden sonra 2, 14 diye yazılır.",
+   "r": {
+    "tur": "saat",
+    "saat": 2,
+    "dakika": 45
+   }
+  },
+  {
+   "s": "Hangi cümle ünlemle bitmelidir?",
+   "sec": [
+    "Sakın o tele dokunma",
+    "Tel bakırdan yapılır",
+    "Telin boyu iki metre",
+    "Bu tel ne işe yarar"
+   ],
+   "a": "Uyarı sözleri ünlem ister. “Bu tel ne işe yarar” ise soru cümlesidir."
+  },
+  {
+   "s": "“1923” sayısına “-te” eki gelince doğru yazım hangisidir?",
+   "sec": [
+    "1923'te",
+    "1923te",
+    "1923.te",
+    "1923-te"
+   ],
+   "a": "Sayılara getirilen ekler kesmeyle ayrılır."
+  },
+  {
+   "s": "Hangi sözcükte kesme işareti **gereksizdir**?",
+   "sec": [
+    "İngiliz'ce",
+    "Asya'nın",
+    "Rize'ye",
+    "Umut'u"
+   ],
+   "a": "“-ce” yeni bir sözcük, bir dil adı yapar: İngilizce. Ötekilerde ad aynı kalır, ek kesmeyle ayrılır."
+  },
+  {
+   "s": "“Yağmur dindi mi parka gideriz” cümlesinin sonuna hangi işaret konmalıdır? İpucu: Kimseye bir şey sorulmuyor.",
+   "sec": [
+    ".",
+    "?",
+    "…",
+    ","
+   ],
+   "a": "“Dindi mi” burada “dinince” anlamındadır. Cümle bilgi verir, noktayla biter.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ ➡️ ⛅ ➡️ 🎠"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenciler “Yoruldun” sözcüğünü farklı işaretlerle yazdı:\nNehir: Yoruldun.\nKerem: Yoruldun?\nHangi yorum doğrudur?",
+   "sec": [
+    "Nehir bildiriyor, Kerem soruyor.",
+    "Nehir soruyor, Kerem bildiriyor.",
+    "İkisi de soruyor.",
+    "İkisi de sözünü yarım bırakıyor."
+   ],
+   "a": "Soru eki olmasa da soru işareti cümleye soru anlamı verir. Nokta ise bildirir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki konuşmada hangi sözün sonundaki işaret yanlıştır?\n1. — Alo, Defne evde mi?\n2. — Hayır, çarşıya çıktı.\n3. — Ne zaman döner.\n4. — Bir saate gelir.",
+   "sec": [
+    "3. sözün",
+    "1. sözün",
+    "2. sözün",
+    "4. sözün"
+   ],
+   "a": "“Ne zaman döner” bir sorudur; soru işaretiyle bitmelidir.",
+   "zor": true
+  },
+  {
+   "s": "“Yaşlı, adama yol verdi.” cümlesiyle “Yaşlı adama yol verdi.” cümlesi arasındaki fark nedir?",
+   "sec": [
+    "İlkinde yol veren yaşlıdır, ikincisinde yol verilen adam yaşlıdır.",
+    "İlkinde adam yaşlıdır, ikincisinde yol veren yaşlıdır.",
+    "İki cümlede de yol veren adam yaşlıdır.",
+    "İlki soru, ikincisi bildirme cümlesidir."
+   ],
+   "a": "Virgül “yaşlı” sözünü “adam”dan ayırır ve onu yol veren kişi yapar. Virgül yokken “yaşlı” adamı niteler.",
+   "zor": true
+  },
+  {
+   "s": "“Deniz, yine deniz, hep deniz…” sözünde virgül ne için kullanılmıştır?",
+   "sec": [
+    "tekrarlanan sözleri ayırmak için",
+    "tarih yazmak için",
+    "kısaltma yapmak için",
+    "sayıları ayırmak için"
+   ],
+   "a": "Anlamı güçlendirmek için tekrarlanan sözlerin arasına virgül konur."
+  },
+  {
+   "s": "Hangi cümledeki nokta **sıra** bildirir?",
+   "sec": [
+    "Dairemiz 2. katta.",
+    "Uçak 06.20'de indi.",
+    "Sergiye 1.500 kişi geldi.",
+    "Toplantı 12.05.2026 günü yapılacak."
+   ],
+   "a": "“2. kat” ikinci kat diye okunur. Ötekilerde nokta saati, büyük sayıyı ve tarihi ayırır."
+  },
+  {
+   "s": "Hangi cümlede virgül **seslenmeyi** ayırmıştır?",
+   "sec": [
+    "Çocuklar, zil çaldı.",
+    "Simit, peynir, çay aldık.",
+    "Geldi, oturdu, sustu.",
+    "Boyu 1,5 metreymiş."
+   ],
+   "a": "“Çocuklar” kendilerine seslenilen kişilerdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔔 🏫 👧👦"
+   }
+  },
+  {
+   "s": "Hangi özel ad, gelen ekiyle doğru yazılmıştır?",
+   "sec": [
+    "Ayşe Hanım'a",
+    "Ayşe'Hanıma",
+    "Ayşe Hanıma'",
+    "Ayşe Hanı'ma"
+   ],
+   "a": "Kişi adından sonra gelen saygı sözüne eklenen ek de kesmeyle ayrılır."
+  },
+  {
+   "s": "Grafikte bir sınıfın unuttuğu işaretler var. Öğretmen önce en çok unutulan işareti çalıştıracak. Hangi cümleyi örnek seçmelidir?",
+   "sec": [
+    "Yarın Samsun'a gideceğiz.",
+    "Kitap, defter, silgi aldım.",
+    "Kuşlar göç ediyor.",
+    "Kim zili çaldı?"
+   ],
+   "a": "En uzun sütun kesmenindir. Kesme işareti bulunan örnek “Samsun'a” sözünün geçtiği cümledir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Unutulan işaretler",
+    "veri": [
+     [
+      "Nokta",
+      4
+     ],
+     [
+      "Virgül",
+      7
+     ],
+     [
+      "Kesme",
+      13
+     ],
+     [
+      "Soru",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Uzun çizgi ile kısa çizgi arasındaki fark hangisidir?",
+   "sec": [
+    "Uzun çizgi konuşmayı, kısa çizgi heceleri gösterir.",
+    "Uzun çizgi heceleri, kısa çizgi konuşmayı gösterir.",
+    "Uzun çizgi soruyu, kısa çizgi ünlemi gösterir.",
+    "İkisi de cümlenin bittiğini gösterir."
+   ],
+   "a": "Uzun çizgi satır başında konuşmalarda, kısa çizgi hecelerde ve satır sonunda kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗣️ — 💬"
+   }
+  },
+  {
+   "s": "Hangi cümlede tırnak, bir sözcüğü **vurgulamak** için kullanılmıştır?",
+   "sec": [
+    "Yazısında “emek” sözcüğünü beş kez kullanmış.",
+    "Öğretmen “Sıraya geçin.” dedi.",
+    "Kapıcı “Posta geldi.” diye seslendi.",
+    "Baran “Ben de varım!” dedi."
+   ],
+   "a": "Birinin sözü aktarılmıyor; özellikle belirtilen sözcük tırnağa alınıyor."
+  },
+  {
+   "s": "Hangi cümlede işaret **eksiği** vardır?",
+   "sec": [
+    "Van'ın kahvaltısı çok ünlü, değil mi",
+    "Van'ın kahvaltısı çok ünlüdür.",
+    "Van'ın nesi çok ünlüdür?",
+    "Van'ın kahvaltısı ne kadar güzelmiş!"
+   ],
+   "a": "“Değil mi” soru bildirir ama cümlenin sonunda hiçbir işaret yoktur."
+  },
+  {
+   "s": "Azra, masalını şöyle yazdı:\n— “Kim var orada?”\nÖğretmeni “Aynı iş için iki işaret kullanmışsın.” dedi. Azra ne yapmalıdır?",
+   "sec": [
+    "Uzun çizgiyi ya da tırnağı kaldırmalıdır.",
+    "Soru işaretini kaldırmalıdır.",
+    "Uzun çizgiyi iki tane yapmalıdır.",
+    "Soru işaretini ünlemle değiştirmelidir."
+   ],
+   "a": "Konuşmayı hem uzun çizgi hem tırnak gösterir. Biri kullanılınca öteki gerekmez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlede **eksik kesme işareti** sayısı kaçtır?\n“Kerem, 20 Temmuzda Tokattan Antalyaya taşındı.”",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "20 Temmuz'da, Tokat'tan, Antalya'ya. Belirli tarih ve özel adlara gelen ekler ayrılır.",
+   "zor": true
+  },
+  {
+   "s": "“Sınava çalıştım ama…” diyen Umut sözünü bitirmemiştir. Cümlenin devamı büyük olasılıkla nasıldır?",
+   "sec": [
+    "beklediğim gibi geçmedi.",
+    "istediğim notu aldım.",
+    "bütün konuları öğrendim.",
+    "kolayca başardım."
+   ],
+   "a": "“Ama” sözü, öncekine ters bir düşünce bekletir. Üç nokta bu kısmı okura bırakır.",
+   "zor": true
+  },
+  {
+   "s": "Bir duyuru yazılacak: Tarih 14 Mart, saat dokuz buçuk, yer Sinop. Hangi yazım **tamamen** doğrudur?",
+   "sec": [
+    "Yarış 14 Mart'ta, saat 09.30'da Sinop'ta başlayacak.",
+    "Yarış 14 Martta, saat 09.30'da Sinop'ta başlayacak.",
+    "Yarış 14 Mart'ta, saat 09,30'da Sinop'ta başlayacak.",
+    "Yarış 14 Mart'ta, saat 09.30'da Sinopta başlayacak!"
+   ],
+   "a": "Belirli tarih, saat ve yer adına gelen ekler kesmeyle; saat ve dakika noktayla ayrılır.",
+   "zor": true
+  },
+  {
+   "s": "Hangi işaret cümlenin sonunda **kullanılmaz**?",
+   "sec": [
+    ",",
+    ".",
+    "?",
+    "!"
+   ],
+   "a": "Virgül cümlenin içinde ayırma yapar; cümleyi bitirmez."
+  },
+  {
+   "s": "“4.5 = 20” işleminde nokta ne anlama gelir?",
+   "sec": [
+    "çarpma",
+    "toplama",
+    "sıra bildirme",
+    "ondalık sayı"
+   ],
+   "a": "4 çarpı 5, 20 eder. Matematikte nokta çarpma işareti olarak da kullanılır."
+  },
+  {
+   "s": "“Adınız?” sözünün sonundaki işaret neden doğrudur?",
+   "sec": [
+    "Soru sözü olmadan da soru bildirdiği için",
+    "Tek sözcükten oluştuğu için",
+    "İçinde özel ad bulunduğu için",
+    "Bir uyarı bildirdiği için"
+   ],
+   "a": "“Adınız nedir?” anlamındadır; soru anlamı varsa soru işareti konur."
+  },
+  {
+   "s": "Hangi genel ağ adresi örneğinde nokta doğru kullanılmıştır?",
+   "sec": [
+    "okulumuz.gov.tr",
+    "okulumuz,gov,tr",
+    "okulumuz gov. tr.",
+    "okulumuz…gov…tr"
+   ],
+   "a": "Genel ağ adreslerinde bölümler boşluksuz noktayla ayrılır."
+  },
+  {
+   "s": "“Kitabın a'dan z'ye her sayfasını okudum.” cümlesindeki kesme işareti neyi ayırır?",
+   "sec": [
+    "harflere gelen ekleri",
+    "özel adlara gelen ekleri",
+    "sayılara gelen ekleri",
+    "tarihlere gelen ekleri"
+   ],
+   "a": "“a” ve “z” birer harftir; onlara gelen ekler de kesmeyle ayrılır."
+  },
+  {
+   "s": "Oklardaki konuşmada ikinci kişinin duygusu nedir?",
+   "sec": [
+    "şaşkınlık ve sevinç",
+    "sıkıntı ve öfke",
+    "korku ve telaş",
+    "kararsızlık ve kuşku"
+   ],
+   "a": "“İnanmıyorum” sözü, ünlem ve kaybolan topun bulunması şaşkın bir sevinç gösterir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "— Bak, sana ne getirdim!",
+     "— İnanmıyorum, bu benim kayıp topum!"
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki cümleyi okuyan Nehir, “Kaç kişi gelmiş?” diye soruyor: “Törene Deniz, Yağmur, Elif ve Can geldi.” Doğru cevap ve nedeni hangisidir?",
+   "sec": [
+    "4 kişi; virgüller ve “ve” adları ayırır.",
+    "3 kişi; “ve” iki adı tek kişi yapar.",
+    "2 kişi; yalnız “ve”den sonrakiler sayılır.",
+    "5 kişi; “tören” de sıraya girer."
+   ],
+   "a": "Deniz, Yağmur, Elif, Can: dört ad sıralanmıştır. Virgül olmasaydı “Deniz Yağmur” tek bir kişinin adı sanılabilirdi."
+  },
+  {
+   "s": "Bir metinde işaretler silinmiş:\n“Ormanda bir ses duyuldu ( ) Tavşan ‘Kim var orada ( )’ diye sordu. Kirpi şaşırdı, yalnız ‘Ben şey ( )’ diyebildi.”\nYay ayraçların yerine sırasıyla hangi işaretler gelmelidir?",
+   "sec": [
+    ".  ?  …",
+    ".  …  ?",
+    "?  .  …",
+    "…  ?  ,"
+   ],
+   "a": "Birinci cümle bitmiştir (nokta), tavşan sorar (soru işareti), kirpi sözünü tamamlayamaz (üç nokta)."
+  },
+  {
+   "s": "Aşağıdaki iki paragraf aynı sözcüklerden oluşuyor.\n1. “Top. Bizim bahçede. Alabilir misin?”\n2. “Top bizim bahçede. Alabilir misin?”\n2. paragraf neden daha iyi anlaşılır?",
+   "sec": [
+    "Anlamı tamamlanmamış söz noktayla bölünmediği için",
+    "Soru cümlesi ünlemle bitirildiği için",
+    "Cümlelerin sayısı daha çok olduğu için",
+    "Özel ad kesmeyle ayrıldığı için"
+   ],
+   "a": "“Top bizim bahçede” tek bir düşüncedir. Nokta onu ikiye bölünce anlatım kesik kesik olur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi cümledeki virgül silinirse **işi yapan kişi** değişir?",
+   "sec": [
+    "Hasta, çocuğa el salladı.",
+    "Elma, armut, ayva topladık.",
+    "Kerem, buraya gel.",
+    "Yolun uzunluğu 2,5 kilometre."
+   ],
+   "a": "Virgülle el sallayan hastadır. Virgül silinirse “hasta çocuğa” el sallayan başka biri olur.",
+   "zor": true
+  },
+  {
+   "s": "Baran bir röportaj hazırladı:\n— Kaç yıldır arıcılık yapıyorsunuz?\n— 1998'den beri.\n— En zor yanı ne.\n— Sabretmek!\nRöportajda hangi düzeltme **zorunludur**?",
+   "sec": [
+    "“En zor yanı ne” sözü soru işaretiyle bitmelidir.",
+    "“1998'den” sözündeki kesme kaldırılmalıdır.",
+    "Uzun çizgiler kısa çizgi yapılmalıdır.",
+    "İlk sorunun sonuna nokta konmalıdır."
+   ],
+   "a": "“Ne” soru sözüdür. Sayıya gelen ek ayrılmış, konuşmalar uzun çizgiyle doğru gösterilmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Umut soruyor, ninesi cevap veriyor. Konuşmanın işaretleri hangisinde tamamen **doğrudur**?",
+   "sec": [
+    "— Nine, çorba pişti mi? — Pişti, yavrum.",
+    "— Nine, çorba pişti mi. — Pişti, yavrum?",
+    "— Nine çorba, pişti mi! — Pişti, yavrum.",
+    "— Nine, çorba pişti mi? — Pişti, yavrum,"
+   ],
+   "a": "Seslenmeden sonra virgül, sorunun sonunda soru işareti, cevabın sonunda nokta olmalıdır.",
+   "zor": true
+  }
+ ]
+}

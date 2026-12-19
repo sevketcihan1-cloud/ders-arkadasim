@@ -1,0 +1,1005 @@
+{
+ "id": "5tur-19",
+ "ad": "Hece Yapısı, Satır Sonu ve Sayıların Yazımı",
+ "simge": "✂️",
+ "ozet": "Sözcükleri hecelerine ayırır, satır sonunda doğru yerden böler ve sayıları kurallara uygun yazarız.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "“Kelebek” derken ağzın üç kez açılır: **ke-le-bek**. Bir solukta çıkan her ses grubuna **hece** denir. Türkçede her hecede **tam bir ünlü** vardır. O hâlde ünlüleri (a, e, ı, i, o, ö, u, ü) sayan, heceleri de saymış olur."
+  },
+  {
+   "t": "baslik",
+   "m": "Sözcük hecelere nasıl ayrılır?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ünlüler arasında",
+    "Kural",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "1 ünsüz varsa",
+     "Sonraki heceye geçer.",
+     "a-ra-ba, ka-le-mi"
+    ],
+    [
+     "2 ünsüz varsa",
+     "Biri önceki, biri sonraki hecede kalır.",
+     "al-dı, per-de"
+    ],
+    [
+     "3 ünsüz varsa",
+     "İlk ikisi önceki, sonuncusu sonraki hecede kalır.",
+     "Türk-çe, kork-tu"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "kelebek",
+      "parca": [
+       {
+        "m": "ke",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "le",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "bek",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "perde",
+      "parca": [
+       {
+        "m": "per",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "de",
+        "oran": 1,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Türkçe",
+      "parca": [
+       {
+        "m": "Türk",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "çe",
+        "oran": 1,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Kelebek, perde ve Türkçe sözcüklerinin hecelerine ayrılışı"
+  },
+  {
+   "t": "baslik",
+   "m": "Satır sonunda bölme"
+  },
+  {
+   "t": "p",
+   "m": "Defterde satır biterse sözcüğü **yalnız hece sınırından** böleriz ve satır sonuna **kısa çizgi (-)** koyarız. İki kuralı unutma: Satır sonunda ve satır başında **tek harf bırakılmaz**. Bitişik yazılan sözcükler de sıradan sözcükler gibi hecelenir: **il-ko-kul**, **ba-şöğ-ret-men**."
+  },
+  {
+   "t": "ornek",
+   "m": "“Uçurtma” sözcüğünün heceleri u-çurt-ma'dır. Satır sonunda “uçurt-/ma” yazabilirsin ama “u-/çurtma” yazamazsın çünkü “u” tek başına kalır. “Okul” (o-kul) ise hiç bölünmez, olduğu gibi alt satıra geçer."
+  },
+  {
+   "t": "baslik",
+   "m": "Sayıların yazımı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durum",
+    "Doğru yazım"
+   ],
+   "sat": [
+    [
+     "Birden çok sözcükten oluşan sayılar ayrı yazılır.",
+     "on beş, yüz yirmi üç"
+    ],
+    [
+     "Saat, para, ölçü gibi bilgilerde rakam kullanılır.",
+     "09.30'da, 25 lira, 8 kilometre"
+    ],
+    [
+     "Büyük sayılar sondan üçerli ayrılır, araya nokta konur.",
+     "1.250, 48.306.125"
+    ],
+    [
+     "Ondalık sayıda virgül kullanılır.",
+     "3,75"
+    ],
+    [
+     "Sıra sayısında nokta ya da ek kullanılır.",
+     "5. kat, 5'inci kat"
+    ],
+    [
+     "Paylaştırma bildiren sayılar yazıyla yazılır.",
+     "ikişer, üçer"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Ünlüleri işaretle",
+     "Hecelere ayır",
+     "Tek harf kalıyor mu, bak",
+     "Hece sınırından böl, kısa çizgi koy"
+    ]
+   },
+   "alt": "Sözcüğü satır sonunda bölmenin dört adımı"
+  },
+  {
+   "t": "p",
+   "m": "Yüzde işareti sayının önüne, boşluksuz yazılır: **%40**. Sayıya gelen ek kesme işaretiyle ayrılır ve sayının **okunuşuna** uyar: 3'**e** (üçe), 6'**ya** (altıya), 1923'**te** (üçte). Zorunlu olmadıkça cümleye rakamla başlanmaz: “**Yirmi** öğrenci geldi.”"
+  },
+  {
+   "t": "ipucu",
+   "m": "5. ile 5'inci aynı şeydir. İkisini birleştirip “5.'inci” yazma; nokta zaten “-inci” demektir. Matematik kitaplarında büyük sayıların arasında nokta yerine boşluk da görebilirsin; yazılarında nokta kullan."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Çene altı ve kutu yöntemi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elini çenenin altına koy ve “por-ta-kal” de. Çenen eline üç kez değdi, demek ki üç hece var. Çünkü her ünlüde ağız açılır. Şimdi her hece için bir kutu çiz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "portakal",
+        "parca": [
+         {
+          "m": "por",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "ta",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "kal",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "ilkokul",
+        "parca": [
+         {
+          "m": "il",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "ko",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "kul",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "aile",
+        "parca": [
+         {
+          "m": "a",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "i",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "le",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Portakal, ilkokul ve aile sözcüklerinin hece kutuları"
+    },
+    {
+     "t": "p",
+     "m": "Kutuların arasındaki çizgiler senin **makas yerlerindir**. Satır sonunda sözcüğü yalnız buralardan kesebilirsin. Kestikten sonra iki yana bak: Bir yanda tek harf kaldıysa o makas yeri yasaktır."
+    },
+    {
+     "t": "p",
+     "m": "“Aile” sözcüğünde ilk makas yeri “a” harfini yalnız bırakır. Geriye tek seçenek kalır: **ai-/le**. Kutuları çizen kişi ezberlemeden doğruyu bulur."
+    }
+   ],
+   "soru": {
+    "s": "“Yumurta” sözcüğünün kutularında makas yerleri nerededir?",
+    "sec": [
+     "yu / mur / ta",
+     "yum / ur / ta",
+     "yu / mu / rta"
+    ],
+    "a": "“U” ile “u” arasındaki tek ünsüz (m) sonraki heceye geçer. “r” ile “t” ayrılır: yu-mur-ta."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in sığmayan afişi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir, sınıf gezisi için afiş hazırlıyordu. İlk satıra “Cumartesi günü müzeye gidiyoruz” yazacaktı ama kâğıt bitti. “Gidi” yazdı, gerisi sığmadı. “-yoruz”u alta yazmalı mıydı?"
+    },
+    {
+     "t": "p",
+     "m": "Heceledi: gi-di-yo-ruz. “Gidi-” bir hece sınırında bitiyordu, çizgiyi koydu. Sonra fiyatı yazdı: “Ücret: 50 lira.” Saati yazarken önce “9,30” demişti. Arkadaşı Kerem uyardı: “Saatte virgül değil nokta kullanılır. Üstelik ek gelirse kesme işareti ister: 09.30'da.”"
+    },
+    {
+     "t": "p",
+     "m": "Son satır şuydu: “Herkes ikişer sandviç getirsin.” Nehir önce “2'şer” yazmış, sonra silmişti. Paylaştırma bildiren sayılar yazıyla yazılır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Afiş, ilan ve mektupta yazım hatası bilgiyi de bozabilir: 9,30 bir ondalık sayı, 09.30 ise bir saattir."
+    }
+   ],
+   "soru": {
+    "s": "Nehir “gidiyoruz” sözcüğünü satır sonunda başka nasıl bölebilirdi?",
+    "sec": [
+     "gidiyo-/ruz",
+     "gidiy-/oruz",
+     "gid-/iyoruz"
+    ],
+    "a": "Heceler gi-di-yo-ruz'dur. “Gidiyo-/ruz” hece sınırına uyar, ötekiler heceyi parçalar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "El çırp, ünlüyü boya, sınırdan böl",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir de kulağınla ve renklerle çalış. Sözcüğü söylerken her hecede bir kez **el çırp**. Sonra sözcüğü yaz ve bütün **ünlüleri kırmızıya** boya. Çırpma sayın ile kırmızı harf sayın aynı çıkmalı."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sözcük",
+      "Ünlüler",
+      "Çırpma",
+      "Heceler"
+     ],
+     "sat": [
+      [
+       "pencere",
+       "e, e, e",
+       "3",
+       "pen-ce-re"
+      ],
+      [
+       "saat",
+       "a, a",
+       "2",
+       "sa-at"
+      ],
+      [
+       "sevinçli",
+       "e, i, i",
+       "3",
+       "se-vinç-li"
+      ],
+      [
+       "denizaltı",
+       "e, i, a, ı",
+       "4",
+       "de-ni-zal-tı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Denizaltı” sözcüğüne dikkat et. İçinde “deniz” ve “altı” var ama hecelerken bunu düşünmeyiz. “z” iki ünlünün arasında kalır ve sonraki heceye geçer: de-ni-**zal**-tı."
+    },
+    {
+     "t": "p",
+     "m": "Aynı yolu sayılarda da kullanabilirsin. “1923'te” yazmadan önce sayıyı yüksek sesle oku: “... yirmi üç**te**”. Kulağın duyduğu ek, yazacağın ektir."
+    }
+   ],
+   "soru": {
+    "s": "“Karabiber” sözcüğünde kaç kez el çırparsın?",
+    "sec": [
+     "4",
+     "3",
+     "5"
+    ],
+    "a": "Ünlüler a, a, i, e'dir. Dört ünlü, dört hece: ka-ra-bi-ber."
+   }
+  }
+ ],
+ "derin": [
+  "Neden sözcükleri canımızın istediği yerden bölmüyoruz? Çünkü okurken gözümüz heceleri birlikte tanır. Satır sonunda “kel-” görüp altta “ebek” okuyan kişi bir an duraksar. Hece sınırından bölünen sözcükte ise ses akışı bozulmaz; göz alt satıra geçerken okuma sürer.",
+  "Kesme işareti satır sonuna denk gelirse ilginç bir kural işler. “Edirne'nin” sözcüğü kesmeden bölünecekse satır sonunda yalnız kesme işareti kalır, ayrıca kısa çizgi konmaz: Edirne'/nin. Sözcüğün bölündüğünü kesme işareti zaten gösterir.",
+  "Büyük sayıları üçerli gruplamak bize okumayı kolaylaştırır: 48306125 sayısında göz kaybolur, 48.306.125 ise “milyon, bin, birlik” bölükleri gibi sıralanır. Yıllar bu kuralın dışında görünür: 1923 yılını noktasız yazarız çünkü yıl bir miktar değil, bir tarihin adıdır.",
+  "Sıra bildirmenin bir yolu daha var: Romen rakamları. Yüzyılları ve aynı adı taşıyan hükümdarları gösterirken sık kullanılır: XX. yüzyıl, IV. Murat. Burada da sondaki nokta “-inci” diye okunur: yirminci yüzyıl, dördüncü Murat."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Öğretmen” sözcüğünü hecelerine ayır. Satır sonunda nerelerden bölünebilir?",
+   "adimlar": [
+    "Ünlüleri buluruz: ö, e, e. Üç hece olacak.",
+    "“ğ, r” ve “t, m” ünsüzlerini paylaştırırız: öğ-ret-men.",
+    "Makas yerlerinde tek harf kalıyor mu? Hayır."
+   ],
+   "sonuc": "öğ-/retmen ya da öğret-/men biçiminde bölünebilir."
+  },
+  {
+   "soru": "“Umut sınavda 8.'inci oldu.” cümlesindeki yazım yanlışını düzelt.",
+   "adimlar": [
+    "Nokta sıra bildirir: 8. = sekizinci.",
+    "“-inci” eki de sıra bildirir: 8'inci.",
+    "İkisi birlikte kullanılmaz."
+   ],
+   "sonuc": "“Umut sınavda 8. oldu.” ya da “Umut sınavda 8'inci oldu.”"
+  },
+  {
+   "soru": "“Otuziki öğrenci 3'er kişilik masalara saat 13,15'de oturdu.” cümlesini düzelt.",
+   "adimlar": [
+    "Birden çok sözcüklü sayı ayrı yazılır: otuz iki.",
+    "Paylaştırma yazıyla gösterilir: üçer.",
+    "Saatte nokta kullanılır: 13.15.",
+    "Ek okunuşa uyar: on beş-te, yani 13.15'te."
+   ],
+   "sonuc": "“Otuz iki öğrenci üçer kişilik masalara saat 13.15'te oturdu.”"
+  },
+  {
+   "soru": "Satırda yalnız 5 harf ve bir çizgilik yer var. “Anaokulu” sözcüğünün ne kadarı bu satıra yazılabilir?",
+   "adimlar": [
+    "Hecele: a-na-o-ku-lu.",
+    "Makas yerlerini dene: “a-” yasak (tek harf), “ana-” 3 harf, “anao-” 4 harf, “anaoku-” 6 harf.",
+    "5 harfe sığan en uzun parçayı seç."
+   ],
+   "sonuc": "“anao-” yazılır, alt satıra “kulu” geçer."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Bitişik sözcükleri anlamına göre bölmek: ilk-okul, baş-öğretmen.",
+   "dogru": "Hecelemede sese bakılır: il-ko-kul, ba-şöğ-ret-men."
+  },
+  {
+   "yanlis": "Satır sonunda tek harf bırakmak: a-raba, u-çurtma.",
+   "dogru": "Tek harf yalnız kalamaz. ara-ba, uçurt-ma diye bölünür."
+  },
+  {
+   "yanlis": "Sayıları bitişik yazmak: onbeş, yirmiüç.",
+   "dogru": "Birden çok sözcükten oluşan sayılar ayrı yazılır: on beş, yirmi üç."
+  },
+  {
+   "yanlis": "Sayıya gelen eki rakama bakıp tahmin etmek: 1923'de, 6'a.",
+   "dogru": "Sayıyı oku, duyduğun eki yaz: üçte → 1923'te, altıya → 6'ya."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Pencere” sözcüğü kaç hecelidir?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "a": "Üç ünlü var: e, e, e. Heceler pen-ce-re'dir."
+  },
+  {
+   "s": "Türkçede her hecede mutlaka ne bulunur?",
+   "sec": [
+    "bir ünlü harf",
+    "iki ünsüz harf",
+    "bir büyük harf",
+    "iki ünlü harf"
+   ],
+   "a": "Her hecede tam bir ünlü vardır; ünsüz olmayabilir: “a-ra-ba”daki “a” gibi."
+  },
+  {
+   "s": "Hangi sayının yazımı doğrudur?",
+   "sec": [
+    "kırk beş",
+    "kırkbeş",
+    "kırk-beş",
+    "kırk.beş"
+   ],
+   "a": "Birden çok sözcükten oluşan sayılar ayrı yazılır."
+  },
+  {
+   "s": "Satır sonunda bölünen sözcüğün sonuna hangi işaret konur?",
+   "sec": [
+    "kısa çizgi",
+    "nokta",
+    "virgül",
+    "iki nokta"
+   ],
+   "a": "Sözcüğün alt satırda sürdüğünü kısa çizgi gösterir."
+  },
+  {
+   "s": "“Bahçıvan” sözcüğü hecelerine nasıl ayrılır?",
+   "sec": [
+    "bah-çı-van",
+    "ba-hçı-van",
+    "bahç-ı-van",
+    "bah-çıv-an"
+   ],
+   "a": "“h” ile “ç” ayrılır; “ı” ile “a” arasındaki tek ünsüz “v” sonraki heceye geçer."
+  },
+  {
+   "s": "Resimdeki saatin yazıyla gösterimi hangisidir? Sabah saatidir.",
+   "sec": [
+    "08.15",
+    "08,15",
+    "08-15",
+    "08/15"
+   ],
+   "a": "Saat ile dakika arasına nokta konur.",
+   "r": {
+    "tur": "saat",
+    "saat": 8,
+    "dakika": 15
+   }
+  },
+  {
+   "s": "“4. sınıf” sözü nasıl okunur?",
+   "sec": [
+    "dördüncü sınıf",
+    "dört sınıf",
+    "dörder sınıf",
+    "dörtte bir sınıf"
+   ],
+   "a": "Sayıdan sonra gelen nokta sıra bildirir."
+  },
+  {
+   "s": "Hangi sözcük satır sonunda **doğru** bölünmüştür?",
+   "sec": [
+    "defter-/ler",
+    "deft-/erler",
+    "defte-/rler",
+    "d-/efterler"
+   ],
+   "a": "Heceler def-ter-ler'dir; “defter-/ler” hece sınırına uyar."
+  },
+  {
+   "s": "“Araba” sözcüğü satır sonuna sığmıyor. Nasıl bölünebilir?",
+   "sec": [
+    "ara-/ba",
+    "a-/raba",
+    "ar-/aba",
+    "arab-/a"
+   ],
+   "a": "Heceler a-ra-ba'dır. “a-/raba” tek harf bırakır; “ar-/aba” ve “arab-/a” hece sınırına uymaz.",
+   "zor": true
+  },
+  {
+   "s": "Hece kutularına bakan Elif, satır sonunda bu sözcüğü kaç farklı yerden bölebilir?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": "Dört sınır var ama ilkinde “ö” tek harf kalır. Geriye ödev-/lerimiz, ödevle-/rimiz, ödevleri-/miz kalır.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "ödevlerimiz",
+      "parca": [
+       {
+        "m": "ö",
+        "oran": 1
+       },
+       {
+        "m": "dev",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "le",
+        "oran": 1
+       },
+       {
+        "m": "ri",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "miz",
+        "oran": 2
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisinde sayıların yazımı tamamen **doğrudur**?",
+   "sec": [
+    "On iki fidanı dörder dörder diktik.",
+    "Oniki fidanı dörder dörder diktik.",
+    "On iki fidanı 4'er 4'er diktik.",
+    "12 fidanı 4'er 4'er diktik."
+   ],
+   "a": "“On iki” ayrı, paylaştırma sayısı yazıyla: dörder. Cümleye de rakamla başlanmaz.",
+   "zor": true
+  },
+  {
+   "s": "Baran, dedesinin yaşını ve doğum yılını yazıyor: “Dedem 1.953 yılında doğdu, 73 yaşında.” Hangi düzeltme yapılmalıdır?",
+   "sec": [
+    "1.953 yerine 1953 yazılmalıdır.",
+    "73 yerine 7.3 yazılmalıdır.",
+    "1.953 yerine 1,953 yazılmalıdır.",
+    "73 yerine 73. yazılmalıdır."
+   ],
+   "a": "Yıl bildiren sayılar noktayla ayrılmaz. “73.” ise yetmiş üçüncü demek olur.",
+   "zor": true
+  },
+  {
+   "s": "“Yağmur” sözcüğünün ikinci hecesi hangisidir?",
+   "sec": [
+    "mur",
+    "ğmur",
+    "yağ",
+    "ur"
+   ],
+   "a": "yağ-mur: İki ünsüzden “ğ” öncekinde, “m” sonrakinde kalır."
+  },
+  {
+   "s": "Hangi sözcük **tek** hecelidir?",
+   "sec": [
+    "dört",
+    "altı",
+    "saat",
+    "iki"
+   ],
+   "a": "“Dört”te yalnız bir ünlü (ö) var. “Saat” sa-at diye iki hecelidir."
+  },
+  {
+   "s": "“Üç buçuk” sayısının rakamla yazımı hangisidir?",
+   "sec": [
+    "3,5",
+    "3.5",
+    "3-5",
+    "35"
+   ],
+   "a": "Ondalık sayılarda tam kısım virgülle ayrılır."
+  },
+  {
+   "s": "Basamak tablosundaki sayı, bir yazının içinde nasıl gösterilmelidir?",
+   "sec": [
+    "12.450",
+    "124.50",
+    "1.2450",
+    "12.45.0"
+   ],
+   "a": "Rakamlar sondan başlanarak üçerli gruplanır: 450, sonra 12.",
+   "r": {
+    "tur": "basamak",
+    "sayi": 12450
+   }
+  },
+  {
+   "s": "“Türkçe” sözcüğü hecelerine nasıl ayrılır?",
+   "sec": [
+    "Türk-çe",
+    "Tür-kçe",
+    "Tü-rkçe",
+    "Türkç-e"
+   ],
+   "a": "Ünlüler arasında üç ünsüz (r, k, ç) var. İlk ikisi öncekinde, sonuncusu sonrakinde kalır."
+  },
+  {
+   "s": "“6” sayısına “-e / -a” eki gelince doğru yazım hangisidir?",
+   "sec": [
+    "6'ya",
+    "6'e",
+    "6a",
+    "6'a"
+   ],
+   "a": "Sayıyı okuruz: altı-ya. Duyduğumuz ek kesme işaretiyle ayrılır."
+  },
+  {
+   "s": "Nehir satır sonunda “ilkokul” sözcüğünü bölecek. Hangisi doğrudur?",
+   "sec": [
+    "ilko-/kul",
+    "ilk-/okul",
+    "i-/lkokul",
+    "ilkok-/ul"
+   ],
+   "a": "Heceler il-ko-kul'dur. Bitişik sözcüklerde anlama değil, hecelere bakılır."
+  },
+  {
+   "s": "Hangi cümlede yüzde işareti doğru kullanılmıştır?",
+   "sec": [
+    "Sınıfın %60'ı kitap okuyor.",
+    "Sınıfın 60%'ı kitap okuyor.",
+    "Sınıfın % 60 ı kitap okuyor.",
+    "Sınıfın 60 %ı kitap okuyor."
+   ],
+   "a": "İşaret sayının önüne boşluksuz yazılır, gelen ek kesmeyle ayrılır."
+  },
+  {
+   "s": "Hangi sözcük satır sonunda **hiç bölünemez**?",
+   "sec": [
+    "okul",
+    "sıra",
+    "tahta",
+    "kalem"
+   ],
+   "a": "O-kul diye hecelenir; bölersek “o” tek harf kalır. Sı-ra, tah-ta, ka-lem bölünebilir.",
+   "zor": true
+  },
+  {
+   "s": "Defne'nin not defterinde satır sonları şöyle:\nI. mer-/diven\nII. karan-/lık\nIII. gök-/yüzü\nIV. sevgi-/li\nV. yüks-/ek\nHangisi yanlıştır?",
+   "sec": [
+    "V",
+    "I",
+    "III",
+    "IV"
+   ],
+   "a": "Heceler yük-sek'tir; “yüks-/ek” heceyi parçalar. Ötekiler mer-di-ven, ka-ran-lık, gök-yü-zü, sev-gi-li hecelerine uyar.",
+   "zor": true
+  },
+  {
+   "s": "Bir duyuru: “Yarış, saat 10'da başlayacak. 3.'üncü olan yarışmacıya da ödül verilecek. İkişer kişilik takımlar kurulacak.” Duyurudaki yazım yanlışı hangisidir?",
+   "sec": [
+    "3.'üncü",
+    "10'da",
+    "İkişer",
+    "saat"
+   ],
+   "a": "Nokta ile “-üncü” birlikte kullanılmaz: 3. ya da 3'üncü yazılmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Kerem harf kartlarıyla sözcük kuruyor. Kural: Sözcük üç heceli olacak ve satır sonunda **yalnız bir yerden** bölünebilecek. Hangisi uygundur?",
+   "sec": [
+    "araba",
+    "kelebek",
+    "pencere",
+    "portakal"
+   ],
+   "a": "A-ra-ba'da ilk sınır tek harf bırakır, yalnız ara-/ba kalır. Öteki sözcüklerde iki yer de uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi sözcük hecelerine **yanlış** ayrılmıştır?",
+   "sec": [
+    "bal-ı-kçı",
+    "çi-çek",
+    "top-lan-tı",
+    "oy-na-dı"
+   ],
+   "a": "Doğrusu ba-lık-çı'dır. Üç ünsüz (l, k, ç) yan yana gelince ilk ikisi önceki hecede kalır."
+  },
+  {
+   "s": "“XX. yüzyıl” sözü nasıl okunur?",
+   "sec": [
+    "yirminci yüzyıl",
+    "on ikinci yüzyıl",
+    "yirmi yüzyıl",
+    "onuncu yüzyıl"
+   ],
+   "a": "Romen rakamında X on, XX yirmidir. Nokta “-inci” diye okunur."
+  },
+  {
+   "s": "Grafikte bir metindeki sözcüklerin hece sayıları var. En çok hangi sözcükler kullanılmıştır?",
+   "sec": [
+    "iki heceli olanlar",
+    "bir heceli olanlar",
+    "üç heceli olanlar",
+    "dört heceli olanlar"
+   ],
+   "a": "En uzun sütun 21 ile iki heceli sözcüklerindir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sözcüklerin hece sayısı",
+    "veri": [
+     [
+      "1 heceli",
+      9
+     ],
+     [
+      "2 heceli",
+      21
+     ],
+     [
+      "3 heceli",
+      14
+     ],
+     [
+      "4 heceli",
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hangi cümlede sayıya gelen ek doğru yazılmıştır?",
+   "sec": [
+    "Film saat 19.00'da başlıyor.",
+    "Dükkân 9'de açılıyor.",
+    "Ablam 2005'de doğdu.",
+    "Kursa 13'te kişi geldi."
+   ],
+   "a": "“On dokuzda” diye okunur: 19.00'da. Ötekilerin doğrusu 9'da, 2005'te ve 13 kişi olmalıydı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🕖"
+   }
+  },
+  {
+   "s": "“Kahramanlarımız” sözcüğünü bölen Umut satır sonuna “kahramanla-” yazdı. Alt satıra ne yazmalıdır?",
+   "sec": [
+    "rımız",
+    "larımız",
+    "rımıs",
+    "ımız"
+   ],
+   "a": "Heceler kah-ra-man-la-rı-mız'dır. “Kahramanla-”dan sonra “rımız” kalır."
+  },
+  {
+   "s": "Hangi cümlede paylaştırma anlamı veren sayı **doğru** yazılmıştır?",
+   "sec": [
+    "Herkese beşer ceviz düştü.",
+    "Herkese 5'er ceviz düştü.",
+    "Herkese 5. ceviz düştü.",
+    "Herkese beş'er ceviz düştü."
+   ],
+   "a": "Paylaştırma sayıları yazıyla ve kesmesiz yazılır: beşer.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌰🌰🌰🌰🌰 👧 🌰🌰🌰🌰🌰 👦"
+   }
+  },
+  {
+   "s": "“Saat” ve “şiir” sözcükleri için hangisi doğrudur?",
+   "sec": [
+    "İkisi de iki hecelidir.",
+    "İkisi de tek hecelidir.",
+    "Yalnız “saat” iki hecelidir.",
+    "Yalnız “şiir” iki hecelidir."
+   ],
+   "a": "Sa-at, şi-ir. Yan yana gelen iki ünlü ayrı hecelerdedir."
+  },
+  {
+   "s": "“Yüz elli üç bin dört yüz” sayısının rakamla yazımı hangisidir?",
+   "sec": [
+    "153.400",
+    "153.004",
+    "15.340",
+    "1.534.00"
+   ],
+   "a": "153 bin ve 400: sondan üçerli gruplayınca 153.400 olur."
+  },
+  {
+   "s": "Azra satır sonuna “ak-” yazmış, alt satıra geçmiş. Hangi sözcüğü yazıyor **olamaz**?",
+   "sec": [
+    "akıllı",
+    "akşam",
+    "aktarma",
+    "akraba"
+   ],
+   "a": "“Akıllı” a-kıl-lı diye hecelenir; “ak-” bu sözcükte hece sınırı değildir. Ak-şam, ak-tar-ma, ak-ra-ba uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Bir haber cümlesi: “İlçemizde 2.350 fidan dikildi, bunların %80'i tuttu.” Bu cümle için hangisi söylenebilir?",
+   "sec": [
+    "Sayıların yazımında yanlış yoktur.",
+    "2.350 yerine 23.50 yazılmalıydı.",
+    "%80'i yerine 80%'i yazılmalıydı.",
+    "2.350 yerine 2,350 yazılmalıydı."
+   ],
+   "a": "Dört basamaklı sayı noktayla ayrılmış, yüzde işareti önde ve ek kesmeyle ayrılmıştır. 2,350 ise ondalık bir sayı olurdu.",
+   "zor": true
+  },
+  {
+   "s": "Satırın sonunda 6 harf ve bir çizgilik yer kaldı. “Hanımeli” sözcüğünden bu satıra **en çok** kaç harf yazılabilir?",
+   "sec": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "a": "Heceler ha-nı-me-li'dir. “Hanıme-” tam 6 harftir ve hece sınırında biter; alta “li” geçer.",
+   "zor": true
+  },
+  {
+   "s": "Baran, Umut ve Elif “5'inci” yazımını tartışıyor.\nBaran: “5.” yazarsak aynı anlama gelir.\nUmut: “5.'inci” yazmak en doğrusudur.\nElif: “beşinci” diye de yazılabilir.\nKimler haklıdır?",
+   "sec": [
+    "Baran ve Elif",
+    "Baran ve Umut",
+    "Umut ve Elif",
+    "Yalnız Baran"
+   ],
+   "a": "5., 5'inci ve beşinci aynı sırayı bildirir. Nokta ile ek bir arada kullanılmaz.",
+   "zor": true
+  },
+  {
+   "s": "“Kaplumbağa” sözcüğü satır sonunda nereden **bölünemez**?",
+   "sec": [
+    "kaplu-/mbağa",
+    "kap-/lumbağa",
+    "kaplum-/bağa",
+    "kaplumba-/ğa"
+   ],
+   "a": "Heceler kap-lum-ba-ğa'dır. “mb” ünsüzleriyle hece başlamaz."
+  },
+  {
+   "s": "Hangi sayı sözcükle yanlış yazılmıştır?",
+   "sec": [
+    "106: yüz on altı",
+    "90: doksan",
+    "340: üç yüz kırk",
+    "1.005: bin beş"
+   ],
+   "a": "106 “yüz altı” diye yazılır; “yüz on altı” 116'dır."
+  },
+  {
+   "s": "Hangi sözcüklerin hece sayısı **eşittir**?",
+   "sec": [
+    "kitaplık, merdiven",
+    "deniz, kelebek",
+    "göl, dere",
+    "çanta, öğrenci"
+   ],
+   "a": "Ki-tap-lık ve mer-di-ven üçer hecelidir."
+  },
+  {
+   "s": "Kural: “Sayıdan sonra nokta varsa sıra bildirir.” Hangi cümlede nokta **sıra bildirmez**?",
+   "sec": [
+    "Otobüs 07.45 için hazırlandı.",
+    "Dairemiz 3. kattadır.",
+    "Bu, kitabın 2. baskısıdır.",
+    "Okulumuz 100. yılını kutluyor."
+   ],
+   "a": "07.45'teki nokta saat ile dakikayı ayırır. Ötekiler üçüncü, ikinci, yüzüncü diye okunur."
+  },
+  {
+   "s": "Bir satır “İstanbul'” diye kesme işaretiyle bitiyor, alt satır “dan” diye başlıyor. Bu bölünme için hangisi doğrudur?",
+   "sec": [
+    "Doğrudur; kesme işareti varken ayrıca çizgi konmaz.",
+    "Yanlıştır; kesmeden sonra kısa çizgi de konmalıydı.",
+    "Yanlıştır; kesme işareti alt satıra geçmeliydi.",
+    "Doğrudur; özel adlarda hiçbir zaman çizgi kullanılmaz."
+   ],
+   "a": "Kesme işareti satır sonuna gelince yalnız o yazılır. Özel ad hece sınırından bölünürse çizgi kullanılır: İstan-/bul."
+  },
+  {
+   "s": "“2 saat 30 dakika, 4 kilo, 75 lira” yazımlarında neden rakam seçilmiştir?",
+   "sec": [
+    "Saat, ölçü ve para bilgileri rakamla yazılır.",
+    "Küçük sayılar yazıyla yazılamaz.",
+    "Cümleler her zaman rakamla başlamalıdır.",
+    "Rakamlar yazıdan daha süslü görünür."
+   ],
+   "a": "Saat, para tutarı ve ölçülerde rakam kullanmak okumayı kolaylaştırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏱️ ⚖️ 💰"
+   }
+  },
+  {
+   "s": "Öğrencilerin satır sonu bölmeleri: Elif “ba-/şöğretmen”, Kerem “başöğ-/retmen”, Nehir “baş-/öğretmen”, Umut “başöğret-/men”. Kim yanlış bölmüştür?",
+   "sec": [
+    "Nehir",
+    "Elif",
+    "Kerem",
+    "Umut"
+   ],
+   "a": "Heceler ba-şöğ-ret-men'dir. Nehir sözcüğü hecesine göre değil, anlamına göre bölmüştür."
+  },
+  {
+   "s": "Aşağıdaki not düzeltilecek:\n“29 ekim 1923'de cumhuriyet ilan edildi.”\nNotta yalnız **sayıya gelen ek** düzeltilirse hangisi olur?",
+   "sec": [
+    "1923'te",
+    "1923'da",
+    "1923te",
+    "1.923'te"
+   ],
+   "a": "Yıl “... yirmi üç” diye biter; ek “-te” olur ve kesmeyle ayrılır. Yıllar noktayla bölünmez."
+  },
+  {
+   "s": "Bir şiir dizesinde hece sayısı önemlidir. Umut 7 heceli dizeler yazmak istiyor. Hangisi uygundur?",
+   "sec": [
+    "Dağlara bahar geldi",
+    "Bahar geldi dağlara yine",
+    "Geldi bahar",
+    "Dağlar yeşil"
+   ],
+   "a": "Dağ-la-ra-ba-har-gel-di: 7 hece. Ötekiler 9, 4 ve 4 hecedir.",
+   "zor": true
+  },
+  {
+   "s": "Şemadaki yanlış adım hangisidir? Sözcük: “ödev”",
+   "sec": [
+    "Satır sonuna “ö-” yazmak",
+    "Sözcüğü ö-dev diye hecelemek",
+    "Sözcükte iki hece bulmak",
+    "Heceleri soldan sağa sıralamak"
+   ],
+   "a": "Heceleme doğrudur ama satır sonunda tek harf bırakılamaz. “Ödev” bütünüyle alt satıra yazılmalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Hecele: ö-dev",
+     "Satır sonuna “ö-” yaz",
+     "Alt satıra “dev” yaz"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Pazarda Kerem'in yazdığı etiketler: “Elma 35,50 lira”, “Armut 4.25 lira”, “Kavun 60 lira”. 1 kilogram armut dört lira yirmi beş kuruşsa hangi etiket yanlış yazılmıştır?",
+   "sec": [
+    "Armut etiketi; 4,25 yazılmalıdır.",
+    "Elma etiketi; 35.50 yazılmalıdır.",
+    "Kavun etiketi; 6,0 yazılmalıdır.",
+    "Armut etiketi; 425 yazılmalıdır."
+   ],
+   "a": "Lira ile kuruşu ayıran işaret ondalık virgüldür: 4,25. Elma ve kavun etiketleri doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in bilmecesi:\nI. Üç heceliyim.\nII. İçimde iki ünlü yan yanadır.\nIII. Satır sonunda yalnız bir yerden bölünebilirim.\nHangi sözcük üç ipucuna da uyar?",
+   "sec": [
+    "aile",
+    "saatler",
+    "şiir",
+    "araba"
+   ],
+   "a": "A-i-le üç hecelidir, yalnız ai-/le diye bölünür. Sa-at-ler iki yerden bölünebilir, şi-ir iki hecelidir, “araba”da ise iki ünlü yan yana değildir.",
+   "zor": true
+  }
+ ]
+}

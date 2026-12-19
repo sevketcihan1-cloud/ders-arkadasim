@@ -1,0 +1,896 @@
+{
+ "id": "5sos-13",
+ "ad": "Etkin Vatandaş",
+ "simge": "🤝",
+ "ozet": "Etkin vatandaşın özelliklerini, etkin olmayan davranıştan farkını ve toplum düzenine katkısını öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Parkta musluk bozulmuş, su boşa akıyor. On kişi yanından geçiyor, “Biri haber vermiştir,” diyor. On birinci kişi durup haber veriyor. Musluk bir saat sonra onarılıyor. Aradaki fark nedir?"
+  },
+  {
+   "t": "p",
+   "m": "Bir devlete vatandaşlık bağıyla bağlı olan kişiye **vatandaş** denir. **Etkin vatandaş** ise haklarını ve sorumluluklarını bilen, toplumun sorunlarıyla ilgilenen ve çözüme katkı veren kişidir. “Etkin” sözcüğü burada **harekete geçen, katılan** demektir."
+  },
+  {
+   "t": "baslik",
+   "m": "Etkin vatandaşın özellikleri"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Sorumludur:** Vergisini öder, oyunu kullanır, kurallara uyar.",
+    "**Duyarlıdır:** Çevresindeki sorunu fark eder, “Bana ne?” demez.",
+    "**Araştırır:** Bir habere hemen inanmaz, doğruluğunu kontrol eder.",
+    "**Katılır:** Toplantıya gider, öneri sunar, gönüllü çalışmalara destek verir.",
+    "**Saygılıdır:** Farklı düşünenleri dinler, hakkını ararken başkasının hakkını çiğnemez.",
+    "**Ortak malı korur:** Parkı, otobüsü, okul sırasını kendi eşyası gibi kullanır."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Vergi**, devletin ortak hizmetler için kanunla topladığı paradır. Okul, hastane, yol gibi hizmetlerin parası büyük ölçüde vergiden gelir. Alışverişte **fiş** istemek satışın kayda geçmesine, verginin toplanmasına yardım eder. 18 yaşını dolduran vatandaşların **oy kullanması** da önemli bir görevdir."
+  },
+  {
+   "t": "baslik",
+   "m": "Etkin olan ve olmayan davranış"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durum",
+    "Etkin vatandaş",
+    "Etkin olmayan kişi"
+   ],
+   "sat": [
+    [
+     "Sokak lambası yanmıyor",
+     "Büyüğüyle belediyeye bildirir",
+     "“Başkası söylesin” der"
+    ],
+    [
+     "Şüpheli bir haber geldi",
+     "Kaynağını araştırır",
+     "Okumadan herkese yollar"
+    ],
+    [
+     "Seçim günü",
+     "Oyunu kullanır",
+     "“Bir oydan ne olur” der"
+    ],
+    [
+     "Sırada bekleniyor",
+     "Sırasını bekler",
+     "Öne geçmeye çalışır"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Etkin vatandaş",
+    "b": "Etkin olmayan",
+    "ayriA": [
+     "sorunu bildirir",
+     "oy kullanır"
+    ],
+    "ayriB": [
+     "“Bana ne?” der",
+     "kuralı önemsemez"
+    ],
+    "ortak": [
+     "hakları vardır",
+     "toplumda yaşar"
+    ]
+   },
+   "alt": "Etkin olan ve olmayan vatandaşın farkları ve ortak yönleri"
+  },
+  {
+   "t": "baslik",
+   "m": "Toplum düzenine etkisi"
+  },
+  {
+   "t": "p",
+   "m": "**Toplum düzeni**, insanların güven içinde, kurallara uyarak birlikte yaşamasıdır. Bir kişinin yere attığı çöp küçüktür. Bin kişi aynısını yaparsa sokak kirlenir. İyi davranış da böyle çoğalır. Etkin vatandaşlar çoksa sorunlar erken görülür, çözümler kolaylaşır, insanlar birbirine ve kurumlara daha çok güvenir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorunu fark et",
+     "Doğru bilgiyi topla",
+     "Çözüm düşün, danış",
+     "Kurallara uygun harekete geç",
+     "Sonucu izle"
+    ]
+   },
+   "alt": "Etkin vatandaşın izlediği beş adım"
+  },
+  {
+   "t": "ipucu",
+   "m": "Çocuk olduğun için oy kullanamazsın ama **etkin olabilirsin**. Sınırı da unutma: Tehlikeli bir durumda kendin müdahale etme. Güvenli yerden bir büyüğe haber ver, acil durumda **112** aranır. Her sorunu sen çözmek zorunda değilsin; fark edip haber vermek de katkıdır."
+  },
+  {
+   "t": "ornek",
+   "m": "Elif okulda suyun boşa aktığını fark etti. Üç gün not tuttu: hep aynı musluk damlıyordu. Notunu nöbetçi öğretmene verdi, sınıf için “Musluğu sıkı kapat” afişi hazırladı. Ertesi hafta musluğun onarıldığını kontrol etti. **Fark etti, bilgi topladı, harekete geçti, sonucu izledi.**"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Dalga Çizimi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıdın ortasına bir nokta koy, içine bir davranış yaz: “Yaşlı komşuma yardım ettim.” Noktanın çevresine, göle atılan taşın dalgaları gibi üç halka çiz."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**1. halka, ben:** Kendimi işe yarar hissettim.",
+      "**2. halka, yakın çevrem:** Komşum rahatladı, kardeşim beni örnek aldı.",
+      "**3. halka, toplum:** Mahallede insanlar birbirine daha çok güveniyor."
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Bir davranış",
+       "Beni etkiler",
+       "Yakın çevremi etkiler",
+       "Toplumu etkiler"
+      ]
+     },
+     "alt": "Bir davranışın içten dışa yayılan etkisi"
+    },
+    {
+     "t": "p",
+     "m": "Bir de ters dalga çiz: “Kırmızı ışıkta geçtim.” İlk halkada tehlike, ikinci halkada korkan sürücü, üçüncü halkada kurala uymayan çok sayıda insan var. Çizim, küçük davranışın nereye ulaşabildiğini gösterir."
+    }
+   ],
+   "soru": {
+    "s": "“Sırada öne geçmek” davranışının dalga çiziminde en dış halkasına ne yazılır?",
+    "sec": [
+     "İnsanların kurallara güveni azalır.",
+     "Ben işimi birkaç dakika önce bitiririm.",
+     "Arkamdaki kişi bana kızar."
+    ],
+    "a": "En dış halka bütün toplumu anlatır. Herkes öne geçerse düzen ve güven bozulur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Karanlık Sokak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem’in sokağında lamba sönmüştü. Akşam kurstan dönen çocuklar korkuyordu. Herkes söyleniyor, kimse bir şey yapmıyordu. Apartman yöneticisi, “Belediye kendi görür,” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Kerem annesiyle konuştu. Önce lamba direğinin numarasını yazdılar. Sonra bunun hangi kurumun işi olduğunu öğrendiler. Annesi telefonla bildirim yaptı, verilen başvuru numarasını buzdolabına astı."
+    },
+    {
+     "t": "p",
+     "m": "Bir hafta geçti, lamba hâlâ sönüktü. Kerem “Boşuna uğraştık,” dedi. Annesi gülümsedi: “Takip etmek de işin parçası.” Yeniden aradılar, numarayı söylediler. Ertesi akşam sokak aydınlandı."
+    },
+    {
+     "t": "p",
+     "m": "O akşam apartman yöneticisi çocuklara bir liste uzattı: “Siz bu işi biliyorsunuz. Parkın kırık bankı için de birlikte yazalım mı?” Bir kişinin adımı başkasını da harekete geçirmişti."
+    }
+   ],
+   "soru": {
+    "s": "Kerem ile annesi ilk aramada sonuç alamayınca hangi özelliği gösterdi?",
+    "sec": [
+     "Kararlılıkla takip etme",
+     "Sorunu görmezden gelme",
+     "Lambayı kendileri onarma"
+    ],
+    "a": "Etkin vatandaş sonucu izler, gerekirse yeniden ve kurala uygun biçimde başvurur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ontario Yolu: Eylem Planı Yaz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada’nın Ontario eyaletinde 5. sınıf öğrencileri çevrelerindeki gerçek bir sorunu seçer, farklı görüşleri araştırır ve bir eylem planı yazar. Biz de aynı yolu deneyelim. Sorunumuz: Okul çıkışında kaldırıma park eden arabalar."
+    },
+    {
+     "t": "p",
+     "m": "**Farklı görüşler:** Öğrenci “Yola inmek zorunda kalıyorum,” diyor. Veli “Çocuğumu bekleyecek yer yok,” diyor. Görevli “Kaldırım yayalar içindir,” diyor."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Plan sorusu",
+      "Cevabımız"
+     ],
+     "sat": [
+      [
+       "Ne değişsin?",
+       "Kaldırım yayalara açık kalsın"
+      ],
+      [
+       "Kim ne yapacak?",
+       "Sınıf gözlem yapar, öğretmen yazıyı okula iletir"
+      ],
+      [
+       "Ne zaman?",
+       "Bir hafta gözlem, sonra başvuru"
+      ],
+      [
+       "İşe yaradığını nasıl anlarız?",
+       "Kaldırımdaki arabaları yeniden sayarız"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Velinin görüşünü dinlememiz planı güçlendirdi. Yalnız “Park etme!” demek yerine, yakındaki boş alanda kısa süreli bekleme yeri önerebiliriz. İyi plan, sorunu yaşayan herkesi düşünür."
+    }
+   ],
+   "soru": {
+    "s": "Eylem planında “arabaları yeniden saymak” hangi işe yarar?",
+    "sec": [
+     "Çözümün işe yarayıp yaramadığını görmeye",
+     "Sorunun sahibini cezalandırmaya",
+     "Planı hiç uygulamadan bitirmeye"
+    ],
+    "a": "Önceki ve sonraki sayı karşılaştırılınca planın sonucu anlaşılır."
+   }
+  }
+ ],
+ "derin": [
+  "Neden on kişi musluğun önünden geçip gitti? Kalabalıkta insanlar çoğu zaman “Başkası ilgilenmiştir” diye düşünür. Herkes böyle düşününce kimse harekete geçmez. Bunu bilmek bile işe yarar: Bir sorun gördüğünde “Gerçekten haber verildi mi?” diye sormak, sessizliği bozan ilk adımdır.",
+  "Etkin olmak, her istediğini yüksek sesle yaptırmak değildir. Hakkını ararken kurallara uyar, sözünü kanıtla desteklersin. “Park berbat!” demek yerine “Üç banktan ikisi kırık, çocuklar düşebilir” demek daha etkilidir. Açık bilgi, sorunu çözecek kişiye ne yapacağını gösterir.",
+  "Vergi neden gönüllü bağış değil, görevdir? Yolu, okulu ve hastaneyi hepimiz kullanırız. Yalnız isteyen ödeseydi hizmet yarıda kalabilirdi. Kanun, herkesin gücüne göre katkı vermesini ister. Vatandaş da toplanan paranın doğru yere harcanmasını izler, sorar. Görev ile hak böylece birlikte yürür.",
+  "Etkin vatandaşlık internette de sürer. Bir haberi paylaşmadan önce üç soru sor: Bunu kim söylüyor? Ne zaman söylemiş? Başka güvenilir kaynak da aynı şeyi yazıyor mu? Yanlış bir afet haberi insanları paniğe sürükleyebilir. Paylaşmamak da bazen topluma yapılmış bir iyiliktir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Azra otobüste yırtık bir koltuk gördü. Umut “Nasılsa yırtık,” deyip yırtığı büyüttü. Kim etkin vatandaş gibi davranabilir, nasıl?",
+   "adimlar": [
+    "Otobüs ortak maldır; onarımı herkesin katkısıyla yapılır.",
+    "Umut’un davranışı zararı büyütüyor.",
+    "Azra şoföre ya da bir büyüğe koltuğu bildirebilir."
+   ],
+   "sonuc": "Azra durumu bildirerek etkin davranır. Umut ortak mala zarar vermiştir."
+  },
+  {
+   "soru": "“Bir oydan ne olur?” diyen 3 kişi oy vermedi. A önerisi 50, B önerisi 48 oy aldı; seçimi A kazandı. Üçü de B’yi istiyordu. Ne olabilirdi?",
+   "adimlar": [
+    "Üç kişi oy verseydi B’nin oyu 48 + 3 = 51 olurdu.",
+    "A 50 oyda kalırdı.",
+    "51, 50’den büyüktür; sonuç değişirdi."
+   ],
+   "sonuc": "B kazanırdı. Tek tek küçük görünen oylar birlikte sonucu değiştirebilir."
+  },
+  {
+   "soru": "Telefona “Yarın okullar tatil, herkese gönder!” mesajı geldi. Etkin vatandaş ne yapar?",
+   "adimlar": [
+    "Kaynağa bakar: Mesajda kimin duyurduğu yazmıyor.",
+    "Doğrular: Okulun ya da valiliğin resmî duyurusuna büyükleriyle bakar.",
+    "Duyuru yoksa mesajı paylaşmaz.",
+    "Gönderen kişiye bilginin doğrulanmadığını nazikçe söyler."
+   ],
+   "sonuc": "Doğrulamadan paylaşmaz, resmî kaynağa bakar."
+  },
+  {
+   "soru": "Mahallede başıboş çöp yığını var. Kerem “Gidip hepsini kendimiz taşıyalım,” diyor. Yığında kırık cam ve kimyasal kutular görünüyor. En doğru plan nedir?",
+   "adimlar": [
+    "Sorun gerçek ve duyarlı olmak güzel.",
+    "Cam ve kimyasal tehlikelidir; çocuklar dokunmamalıdır.",
+    "Güvenli uzaklıktan yer not edilir, bir büyüğe söylenir.",
+    "Büyüklerle belediyeye bildirilir, sonra sonuç izlenir.",
+    "Çocuklar atık konusunda afiş hazırlayarak da katkı verebilir."
+   ],
+   "sonuc": "Dokunmadan bildirmek, izlemek ve afişle bilgilendirmek hem etkin hem güvenlidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Etkin vatandaş olmak için 18 yaşında olmak gerekir.",
+   "dogru": "Oy kullanmak için 18 yaş gerekir. Kurala uymak, sorunu bildirmek, öneri sunmak ve gönüllü olmak çocukken de olur."
+  },
+  {
+   "yanlis": "Ben tek başıma hiçbir şeyi değiştiremem.",
+   "dogru": "Bir bildirim, bir oy, bir örnek davranış başkalarını da harekete geçirebilir. Küçük katkılar birleşince sonuç doğar."
+  },
+  {
+   "yanlis": "Etkin vatandaş her sorunu kendi eliyle çözer.",
+   "dogru": "Tehlikeli ya da uzmanlık isteyen işler yetkililere bırakılır. Fark etmek, bildirmek ve sonucu izlemek de etkin olmaktır."
+  },
+  {
+   "yanlis": "Hakkımı arıyorsam kurallara uymak zorunda değilim.",
+   "dogru": "Hak, başkalarının hakkına saygı göstererek ve kurallara uygun yollarla aranır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Haklarını ve sorumluluklarını bilen, toplumun sorunlarına çözüm arayan kişiye ne denir?",
+   "sec": [
+    "Etkin vatandaş",
+    "Turist",
+    "Seyirci",
+    "Müşteri"
+   ],
+   "a": "Etkin vatandaş ilgilenir, katılır ve çözüme katkı verir."
+  },
+  {
+   "s": "Devletin ortak hizmetler için kanunla topladığı paraya ne ad verilir?",
+   "sec": [
+    "Vergi",
+    "Harçlık",
+    "Hediye",
+    "İkramiye"
+   ],
+   "a": "Okul, yol, hastane gibi hizmetlerin parası büyük ölçüde vergilerden gelir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi etkin vatandaş davranışıdır?",
+   "sec": [
+    "Bozuk musluğu bildirmek",
+    "Sırada öne geçmek",
+    "Parktaki bankı çizmek",
+    "Çöpü yere bırakmak"
+   ],
+   "a": "Musluğu bildiren kişi suyun boşa akmasını önler. Ötekiler ortak yaşama zarar verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚰 💧 📞"
+   }
+  },
+  {
+   "s": "Etkin vatandaş kendisi gibi düşünmeyen biriyle konuşurken nasıl davranır?",
+   "sec": [
+    "Saygıyla dinler",
+    "Sözünü keser",
+    "Sesini yükseltir",
+    "Oradan uzaklaştırır"
+   ],
+   "a": "Farklı düşünceye saygı, birlikte yaşamanın temelidir."
+  },
+  {
+   "s": "Alışverişte fiş istemek en çok neye yardım eder?",
+   "sec": [
+    "Verginin toplanmasına",
+    "Ürünün daha taze olmasına",
+    "Dükkânın büyümesine",
+    "Paranın ağırlaşmasına"
+   ],
+   "a": "Fiş, satışı kayda geçirir. Böylece ödenmesi gereken vergi belli olur."
+  },
+  {
+   "s": "“Bana ne, başkası ilgilensin.” diyen kişide hangi özellik eksiktir?",
+   "sec": [
+    "Duyarlılık",
+    "Uzun boy",
+    "Güçlü hafıza",
+    "El becerisi"
+   ],
+   "a": "Duyarlı kişi çevresindeki sorunu fark eder ve önemser."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **ortak mal**dır?",
+   "sec": [
+    "Parktaki salıncak",
+    "Elif’in çantası",
+    "Baran’ın bisikleti",
+    "Azra’nın defteri"
+   ],
+   "a": "Parktaki salıncağı herkes kullanır ve herkes korur."
+  },
+  {
+   "s": "Acil bir durumda hangi numara aranır?",
+   "sec": [
+    "112",
+    "100",
+    "911",
+    "444"
+   ],
+   "a": "Türkiye’de ambulans, itfaiye, polis gibi acil yardımlar için 112 aranır."
+  },
+  {
+   "s": "Nehir, “Arkadaşım gönderdi, demek ki doğru,” diyerek bir haberi 40 kişiye yolladı. Haber yanlış çıktı. Nehir hangi adımı atladı?",
+   "sec": [
+    "Haberin kaynağını araştırmak",
+    "Haberi daha hızlı göndermek",
+    "Haberi büyük harfle yazmak",
+    "Haberi daha çok kişiye yollamak"
+   ],
+   "a": "Haberi bir arkadaşın göndermesi onu doğru yapmaz. Önce kaynağa bakılır.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf oylamasında A önerisi 13, B önerisi 12 oy aldı. B’yi isteyen Umut ve Elif “Nasılsa değişmez,” diye oy vermemişti. Bu olay neyi gösterir?",
+   "sec": [
+    "Tek tek oyların sonucu etkileyebildiğini",
+    "Oy vermenin sonucu hiç etkilemediğini",
+    "A’yı isteyenlerin sayılmadığını",
+    "İki kişinin iki kez oy vermesi gerektiğini"
+   ],
+   "a": "İkisi oy verseydi B 14 oy alır ve kazanırdı.",
+   "zor": true
+  },
+  {
+   "s": "Kerem parkta kopmuş bir elektrik kablosu gördü. **En doğru** davranışı hangisidir?",
+   "sec": [
+    "Uzak durup bir büyüğe haber vermek",
+    "Kabloyu sopayla kenara itmek",
+    "Kimseye söylemeden eve dönmek",
+    "Kabloyu kendi başına bağlamak"
+   ],
+   "a": "Elektrik çok tehlikelidir. Güvenli uzaklıktan haber vermek hem Kerem’i hem başkalarını korur.",
+   "zor": true
+  },
+  {
+   "s": "Azra sınıfta plastik atıkların çok olduğunu söylüyor. Öğretmeni “Bunu bilgiyle destekle,” diyor. Azra ne yapmalıdır?",
+   "sec": [
+    "Bir hafta atıkları sayıp yazmalı",
+    "Düşüncesini daha yüksek sesle söylemeli",
+    "Suçlu bulduğu arkadaşını göstermeli",
+    "Konuyu hemen kapatıp unutmalı"
+   ],
+   "a": "Sayım yapmak, sorunun büyüklüğünü kanıtla gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Bir devlete vatandaşlık bağıyla bağlı olan kişiye ne denir?",
+   "sec": [
+    "Vatandaş",
+    "Komşu",
+    "Yolcu",
+    "Misafir"
+   ],
+   "a": "Vatandaş, devletine karşı hakları ve görevleri olan kişidir."
+  },
+  {
+   "s": "Ülkemizde 18 yaşını dolduran vatandaşların seçimlerde yerine getirdiği görev hangisidir?",
+   "sec": [
+    "Oy kullanmak",
+    "Ders anlatmak",
+    "Yol yapmak",
+    "Maç yönetmek"
+   ],
+   "a": "Oy kullanmak vatandaşın yönetime katılmasını sağlar."
+  },
+  {
+   "s": "Oyun parkını kullandıktan sonra çöpünü toplayan bir çocuk neyi korumuş olur?",
+   "sec": [
+    "Ortak malı ve çevreyi",
+    "Yalnız kendi oyuncağını",
+    "Okulun ders programını",
+    "Evin aylık bütçesini"
+   ],
+   "a": "Park herkesindir. Temiz bırakmak, sonra gelenleri de düşünmektir."
+  },
+  {
+   "s": "Gönüllü çalışma için hangisi söylenebilir?",
+   "sec": [
+    "Karşılık beklemeden katılmaktır.",
+    "Zorla yaptırılan bir iştir.",
+    "Yalnız yetişkinlere açıktır.",
+    "Para kazanmak için yapılır."
+   ],
+   "a": "Gönüllü kişi, isteyerek ve karşılık beklemeden topluma katkı verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧤 🌳 🤝"
+   }
+  },
+  {
+   "s": "Toplum düzeni ne demektir?",
+   "sec": [
+    "Güven ve kurallar içinde birlikte yaşama",
+    "Herkesin aynı renk giysi giymesi",
+    "Sokaklarda hiç kimsenin bulunmaması",
+    "Herkesin aynı işi yapması"
+   ],
+   "a": "Düzen, insanların kurallara uyarak güven içinde yaşamasıdır; herkesin aynı olması değildir."
+  },
+  {
+   "s": "Etkin vatandaş hakkını ararken hangi yolu seçer?",
+   "sec": [
+    "Kurallara uygun başvuru yapar",
+    "Başkasının malına zarar verir",
+    "Herkese bağırıp tehdit eder",
+    "Yalan bilgi yayarak ses getirir"
+   ],
+   "a": "Hak, başkalarının hakkını çiğnemeden ve doğru bilgiyle aranır."
+  },
+  {
+   "s": "“Okul bahçesi berbat.” cümlesini etkin bir bildirime dönüştüren ifade hangisidir?",
+   "sec": [
+    "“Bahçedeki üç banktan ikisi kırık.”",
+    "“Bahçe çok çok kötü durumda.”",
+    "“Bu bahçeyi kimse sevmiyor.”",
+    "“Bahçenin hâli beni kızdırıyor.”"
+   ],
+   "a": "Yer, sayı ve sorun açıkça söylenirse yetkili ne yapacağını bilir. Ötekiler yalnız duygu belirtir."
+  },
+  {
+   "s": "Bir öğrenci elektrik tasarrufu için en etkin hangi işi yapabilir?",
+   "sec": [
+    "Boş sınıfın ışığını kapatmak",
+    "Işığı açık bırakıp not almak",
+    "Lambaları yerinden sökmek",
+    "Elektrik sayacını karıştırmak"
+   ],
+   "a": "Boş yerde yanan ışık kaynak israfıdır. Lamba sökmek ve sayaca dokunmak tehlikelidir."
+  },
+  {
+   "s": "Akışta “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Doğru bilgi topla",
+    "Sorunu unut",
+    "Suçluyu cezalandır",
+    "Sonucu kutla"
+   ],
+   "a": "Çözüm düşünmeden önce sorunun ne olduğu doğru bilgiyle öğrenilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorunu fark et",
+     "?",
+     "Çözüm düşün, danış",
+     "Harekete geç",
+     "Sonucu izle"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir mahallede dört haftada toplanan geri dönüşüm atığı var. 2. haftanın sonunda çocuklar apartmanlara bilgilendirme afişi astı. Grafiğe göre hangisi söylenebilir?",
+   "sec": [
+    "Afişten sonra toplanan miktar arttı.",
+    "Afişten sonra toplanan miktar azaldı.",
+    "Afiş asılınca atık hiç toplanmadı.",
+    "Miktar dört hafta boyunca aynı kaldı."
+   ],
+   "a": "İlk iki hafta 20 ve 22 kg, sonraki haftalar 35 ve 41 kg. Afişten sonra artış görülüyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Geri dönüşüm atığı (kg)",
+    "veri": [
+     [
+      "1. hafta",
+      20
+     ],
+     [
+      "2. hafta",
+      22
+     ],
+     [
+      "3. hafta",
+      35
+     ],
+     [
+      "4. hafta",
+      41
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir sitede 4 komşu konuşuyor:\nK: “Toplantıya gitmem ama karara kızarım.”\nL: “Toplantıya gidip önerimi söylerim.”\nM: “Toplantıda kimse konuşmasın, ben karar vereyim.”\nN: “Toplantı ne demek, umurumda değil.”\nEtkin vatandaş gibi düşünen kimdir?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "L katılıyor ve öneri sunuyor. K katılmadan şikâyet ediyor, M başkalarını susturuyor, N ilgilenmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir dükkâncı, “Fiş vermezsem sana 10 lira indirim yaparım,” diyor. Müşteri fişini istiyor. Müşterinin bu davranışının topluma yararı nedir?",
+   "sec": [
+    "Ortak hizmetler için gereken vergiye katkı",
+    "Dükkâncının gün boyunca hiç satış yapamaması",
+    "Ürünün bir başka dükkânda üretilmesi",
+    "Müşterinin aynı ürünü iki kez alması"
+   ],
+   "a": "Fiş verilmezse satış kayda geçmeyebilir, vergi eksik kalır. Vergi ise okul, yol, hastane gibi hizmetlere gider.",
+   "zor": true
+  },
+  {
+   "s": "Etkin vatandaş olan ile olmayan kişinin **ortak** yönü hangisidir?",
+   "sec": [
+    "İkisinin de hakları olması",
+    "İkisinin de sorunları bildirmesi",
+    "İkisinin de kurallara uymaması",
+    "İkisinin de toplantılara katılması"
+   ],
+   "a": "Haklar herkese aittir. Fark, hakların ve sorumlulukların nasıl kullanıldığındadır."
+  },
+  {
+   "s": "Hangisi etkin **olmayan** vatandaş davranışıdır?",
+   "sec": [
+    "Oy gününü önemsememek",
+    "Sıraya girip beklemek",
+    "Kan bağışını araştırmak",
+    "Toplantıda öneri sunmak"
+   ],
+   "a": "Oy, yönetime katılmanın önemli bir yoludur. Onu önemsememek katılmamaktır."
+  },
+  {
+   "s": "Trafik kurallarına herkesin uyması en çok neyi sağlar?",
+   "sec": [
+    "Can güvenliğini",
+    "Arabaların renklenmesini",
+    "Yolların kısalmasını",
+    "Havanın ısınmasını"
+   ],
+   "a": "Kurala uyan yaya ve sürücüler kaza tehlikesini azaltır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚦 🚶 🚗"
+   }
+  },
+  {
+   "s": "Bir çocuk aşağıdakilerden hangisini **yapamaz**?",
+   "sec": [
+    "Milletvekili seçiminde oy vermek",
+    "Sınıf toplantısında öneri sunmak",
+    "Yaşlı komşusuna yardım etmek",
+    "Çevre afişi hazırlamak"
+   ],
+   "a": "Oy kullanmak için 18 yaşını doldurmak gerekir. Ötekiler çocukken de yapılır."
+  },
+  {
+   "s": "Etkin vatandaşların çok olduğu bir mahallede aşağıdakilerden hangisi beklenir?",
+   "sec": [
+    "Sorunlar erken fark edilir.",
+    "Hiçbir zaman sorun çıkmaz.",
+    "Kurallara gerek duyulmaz.",
+    "Herkes aynı şeyi düşünür."
+   ],
+   "a": "Sorun her yerde çıkabilir. İlgilenen insan çoksa erken görülür ve kolay çözülür."
+  },
+  {
+   "s": "“Küçük bir çöpten ne olur?” diyene en uygun cevap hangisidir?",
+   "sec": [
+    "Herkes atarsa küçük çöpler yığın olur.",
+    "Küçük çöp atmak, büyük çöpten daha kötüdür.",
+    "Çöp yalnız yazın atılırsa zararlıdır.",
+    "Küçük çöpler yerde hemen yok olur."
+   ],
+   "a": "Bir davranışın topluma etkisini görmek için “Herkes yapsa ne olur?” diye düşünürüz."
+  },
+  {
+   "s": "Baran okul panosuna öneri yazacak. Hangi öneri hem **sorunu** hem **çözümü** içerir?",
+   "sec": [
+    "“Yemek sırası karışıyor, çizgi çekelim.”",
+    "“Yemek sırası her gün çok karışıyor.”",
+    "“Yemekhanede gürültü beni yoruyor.”",
+    "“Yemekhaneyle biri artık ilgilensin.”"
+   ],
+   "a": "Karışıklık sorun, çizgi çekmek çözümdür. Ötekilerde somut bir çözüm yok."
+  },
+  {
+   "s": "Bir olay için güvenilir bilgi ararken ilk bakılacak yer hangisidir?",
+   "sec": [
+    "İlgili kurumun resmî duyurusu",
+    "İmzasız bir telefon mesajı",
+    "Yoldan geçen birinin tahmini",
+    "Tarihi belli olmayan bir fotoğraf"
+   ],
+   "a": "Resmî duyuruda bilgiyi kimin, ne zaman verdiği bellidir."
+  },
+  {
+   "s": "Sokakta bir köpek yaralı. Dört çocuk ne yapacağını söylüyor. Hangisi hem **duyarlı** hem **güvenli** davranıyor?",
+   "sec": [
+    "Uzaktan izleyip büyüğüyle yetkiliye bildiren",
+    "Yarasına bakmak için köpeği kucaklayan",
+    "Videoya çekip internette paylaşan",
+    "Korkup kimseye söylemeden giden"
+   ],
+   "a": "Yaralı hayvan ısırabilir. Uzak durup haber vermek hem çocuğu korur hem hayvana yardım ulaştırır.",
+   "zor": true
+  },
+  {
+   "s": "Okula giden yolda çukur var. Sınıf belediyeye yazdı, iki hafta geçti, cevap gelmedi. Etkin vatandaşa uygun **sonraki** adım hangisidir?",
+   "sec": [
+    "Başvurunun durumunu yeniden sormak",
+    "Çukuru çocukların taşla doldurması",
+    "“Yazmak boşunaymış” deyip bırakmak",
+    "Çukurun yanına kırıcı yazılar yazmak"
+   ],
+   "a": "Sonucu izlemek etkin vatandaşın adımlarından biridir. Yolda çalışmak çocuklar için tehlikelidir.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya göre hangi sınıfta katılım **oranı** en yüksektir?\n5-A: 20 öğrenciden 15’i gönüllü\n5-B: 30 öğrenciden 15’i gönüllü\n5-C: 25 öğrenciden 10’u gönüllü\n5-D: 40 öğrenciden 20’si gönüllü",
+   "sec": [
+    "5-A",
+    "5-B",
+    "5-C",
+    "5-D"
+   ],
+   "a": "5-A’da dört öğrenciden üçü gönüllü. 5-B ve 5-D’de yarısı, 5-C’de yarısından azı gönüllü. Yalnız kişi sayısına bakmak yanıltır.",
+   "zor": true
+  },
+  {
+   "s": "Yaşlılar parkta sessizlik, çocuklar top oynamak istiyor. Etkin vatandaş yaklaşımıyla hangi çözüm önerilir?",
+   "sec": [
+    "Oyun ve dinlenme için ayrı köşeler belirlemek",
+    "Çocukların parka girmesini tümden yasaklamak",
+    "Yaşlılara başka bir parka gitmelerini söylemek",
+    "Önce gelenin parkta istediğini yapması"
+   ],
+   "a": "Ayrı köşeler iki tarafın da ihtiyacını gözetir. Ötekilerde bir tarafın hakkı yok sayılır.",
+   "zor": true
+  },
+  {
+   "s": "Etkin vatandaşın izlediği adımlardan **sonuncusu** hangisidir?",
+   "sec": [
+    "Sonucu izlemek",
+    "Sorunu fark etmek",
+    "Çözüm düşünmek",
+    "Bilgi toplamak"
+   ],
+   "a": "Harekete geçtikten sonra çözümün işe yarayıp yaramadığı izlenir."
+  },
+  {
+   "s": "Hangi davranış yanlış bilginin yayılmasını önler?",
+   "sec": [
+    "Paylaşmadan önce doğrulamak",
+    "En çok beğenilene inanmak",
+    "Yalnız başlığı okumak",
+    "Mesajı hızlıca yönlendirmek"
+   ],
+   "a": "Beğeni sayısı doğruluk göstermez. Kaynak, tarih ve başka kaynaklar kontrol edilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 ❓ 🔍"
+   }
+  },
+  {
+   "s": "Vergi ile ilgili hangi bilgi **yanlıştır**?",
+   "sec": [
+    "Yalnız isteyenin verdiği bir bağıştır.",
+    "Kanunlara göre toplanır.",
+    "Ortak hizmetlerde kullanılır.",
+    "Ödenmesi vatandaşlık görevidir."
+   ],
+   "a": "Vergi bağış değildir, kanunla belirlenmiş bir görevdir."
+  },
+  {
+   "s": "Otobüste yaşlı bir yolcuya yer vermek dalga çiziminde önce kimi, sonra kimi etkiler?",
+   "sec": [
+    "Önce yolcuyu, sonra örnek alanları",
+    "Önce bütün ülkeyi, sonra yolcuyu",
+    "Önce şoförü, sonra hava durumunu",
+    "Yalnız otobüsün koltuğunu"
+   ],
+   "a": "Davranış önce yakındaki kişiye yardım eder. Görenler de örnek alırsa etkisi yayılır."
+  },
+  {
+   "s": "Aşağıdaki davranışlardan hangisi ötekilerden **farklı** bir gruba girer?",
+   "sec": [
+    "Banklara isim kazımak",
+    "Fidan dikimine katılmak",
+    "Derslikte ışığı kapatmak",
+    "Kaldırım sorununu bildirmek"
+   ],
+   "a": "Bank kazımak ortak mala zarar verir. Ötekiler topluma katkı sağlar."
+  },
+  {
+   "s": "Umut, “Etkin vatandaş hep itiraz eden kişidir,” diyor. Onu düzelten en uygun cümle hangisidir?",
+   "sec": [
+    "Etkin vatandaş çözüm de önerir, kurala da uyar.",
+    "Etkin vatandaş hiçbir konuda itiraz edemez.",
+    "Etkin vatandaş yalnız kendi işine bakar.",
+    "Etkin vatandaş kararlara uymak zorunda değildir."
+   ],
+   "a": "Gerektiğinde itiraz edilebilir. Ama asıl amaç doğru bilgiyle, kurallara uygun biçimde çözüme katkı vermektir."
+  },
+  {
+   "s": "Diyagramda “?” yerine hangisi yazılabilir?",
+   "sec": [
+    "Kurala uymaları gerekir",
+    "Sorunu hemen bildirirler",
+    "“Bana ne?” derler",
+    "Toplantıya katılırlar"
+   ],
+   "a": "Kurallar herkes içindir. Öteki ifadeler yalnız bir gruba uyar.",
+   "r": {
+    "tur": "venn",
+    "a": "Etkin vatandaş",
+    "b": "Etkin olmayan",
+    "ayriA": [
+     "öneri sunar"
+    ],
+    "ayriB": [
+     "ilgilenmez"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Okul kütüphanesindeki kitapları zamanında geri getirmek” toplum düzenine nasıl katkı verir?",
+   "sec": [
+    "Başkalarının da yararlanmasını sağlar",
+    "Kitapların sayısını ikiye katlar",
+    "Kütüphane kuralını gereksiz kılar",
+    "Okumayı zorunlu hâle getirir"
+   ],
+   "a": "Kitap ortak maldır. Zamanında gelirse sırada bekleyen de okuyabilir."
+  },
+  {
+   "s": "Bir sokakta üç kişi aynı sorunu gördü: Trafik levhası devrilmiş.\n1. kişi fotoğraf çekip “Rezalet!” yazarak paylaştı.\n2. kişi yerini belirtip yetkiliye bildirdi, ertesi gün kontrol etti.\n3. kişi “Görmüşlerdir,” deyip geçti.\nSorunun çözümüne **en çok** katkı veren kimdir, neden?",
+   "sec": [
+    "2. kişi; yeri bildirdi ve sonucu izledi.",
+    "1. kişi; tepkisini çok kişiye duyurdu.",
+    "3. kişi; ortalığı telaşlandırmadı.",
+    "1. ve 3. kişi; ikisi de levhayı gördü."
+   ],
+   "a": "Görmek ya da kızmak levhayı kaldırmaz. Açık bilgi vermek ve izlemek çözümü getirir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir köyde toplantıya katılan kişi sayısını ve o ay çözülen sorun sayısını gösteriyor. Grafiğe **dayanmayan** yorum hangisidir?",
+   "sec": [
+    "Köyde sorunların nedeni yalnız yağmurdur.",
+    "Mart ayında ocak ayından çok sorun çözülmüş.",
+    "Mart toplantısına ocaktan çok kişi katılmış.",
+    "Katılımın çok olduğu ay çözülen sorun da çok."
+   ],
+   "a": "Grafikte katılım ve çözülen sorun sayısı var; yağmur ya da sorunların nedeni hakkında bilgi yok.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Köy toplantıları",
+    "veri": [
+     [
+      "Ocak: katılan",
+      12
+     ],
+     [
+      "Ocak: çözülen",
+      2
+     ],
+     [
+      "Mart: katılan",
+      40
+     ],
+     [
+      "Mart: çözülen",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci eylem planı yazdı:\n• Sorun: Kantin önünde yığılma\n• Amaç: Düzenli sıra\n• Yapılacak: Yere çizgi çekmek\nPlanda hangi soru cevapsız kalmıştır?",
+   "sec": [
+    "İşe yaradığını nasıl anlayacağız?",
+    "Hangi sorunu çözmek istiyoruz?",
+    "Neyi değiştirmek istiyoruz?",
+    "Nasıl bir çözüm uygulayacağız?"
+   ],
+   "a": "Sorun, amaç ve yapılacak iş yazılmış. Sonucun nasıl izleneceği yazılmamış.",
+   "zor": true
+  },
+  {
+   "s": "Şu iki cümleyi oku: “Kurallara uymazsam yalnız ben etkilenirim.” “Kurallara uymak başkalarını da korur.” Hangi örnek ikinci cümlenin doğru olduğunu **en iyi** gösterir?",
+   "sec": [
+    "Kırmızıda duran sürücü, geçen yayaları korur.",
+    "Defterini düzenli tutan öğrenci kolay çalışır.",
+    "Erken yatan çocuk sabah dinç uyanır.",
+    "Harçlığını biriktiren çocuk kitap alır."
+   ],
+   "a": "Kırmızıda durmak başka insanların güvenliğini sağlar. Öteki örneklerde yarar daha çok kişinin kendisinedir.",
+   "zor": true
+  }
+ ]
+}

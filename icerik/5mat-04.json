@@ -1,0 +1,110 @@
+{
+"id":"5mat-04","ad":"Çarpma ve Bölme Problemleri","simge":"✖️","ozet":"Eşit grupları, paylaştırmayı, birim fiyatı ve kalanı yorumlamayı gerçek durumlarla öğreniyoruz.",
+"anlatim":[
+{"t":"p","m":"Bir sinemada her sırada 12 koltuk, toplam 7 sıra var. Koltukları tek tek saymak yerine **çarparsın**: 7 × 12 = 84. Çarpma, eşit grupları hızlı toplamanın yoludur."},
+{"t":"resim","r":{"tur":"kareli","en":12,"boy":7},"alt":"Her sırasında 12 kare olan 7 sıralı koltuk düzeni"},
+{"t":"p","m":"Aynı salona tersinden bak: 84 koltuk, 12'şerli sıralara dizilirse kaç sıra olur? 84 ÷ 12 = 7. **Bölme, çarpmanın tersidir.**"},
+{"t":"tablo","bas":["Verilen","İstenen","İşlem"],"sat":[["Grup sayısı ve bir gruptaki miktar","Toplam","Çarpma"],["Toplam ve grup sayısı","Bir gruba düşen","Bölme"],["Toplam ve bir gruptaki miktar","Grup sayısı","Bölme"]]},
+{"t":"baslik","m":"Büyük sayılarla çarpma"},
+{"t":"p","m":"İki basamaklı bir sayıyla çarparken sayıyı parçalarsın. 135 × 24 için önce 135 × 4 = 540, sonra 135 × **20** = 2 700 bulunur. Toplamı 3 240'tır. Onlar basamağındaki 2'nin 20 demek olduğunu unutma."},
+{"t":"baslik","m":"Bölmede kalan"},
+{"t":"p","m":"Bölme eşit çıkmazsa geriye **kalan** olur. Kalan, bölenden her zaman küçüktür. Denetlemek için: **bölen × bölüm + kalan = bölünen**."},
+{"t":"ornek","m":"130 öğrenci 24 kişilik araçlarla geziye gidecek. 130 ÷ 24 işleminde bölüm 5, kalan 10'dur. Kalan 10 öğrenci okulda bırakılmaz, bir araç daha gerekir: **6 araç**. Ama soru “Kaç araç tam dolar?” olsaydı cevap 5 olurdu."},
+{"t":"baslik","m":"Birim fiyat"},
+{"t":"p","m":"**Birim fiyat**, bir tanenin ya da 1 kilogramın fiyatıdır. Paketleri karşılaştırmak için toplam fiyatı miktara bölersin. 4'lü paket 96 TL ise tanesi 24 TL, 6'lı paket 132 TL ise tanesi 22 TL'dir. 6'lı pakette bir tane daha ucuzdur."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"4'lü","parca":[{"m":"24","oran":1,"dolu":true},{"m":"24","oran":1,"dolu":true},{"m":"24","oran":1,"dolu":true},{"m":"24","oran":1,"dolu":true}]}],"toplam":"96 TL"},"alt":"96 TL'lik paketin dört eş parçaya bölünmesi, her parça 24 TL"},
+{"t":"ipucu","m":"İşlemden önce tahmin et. 198 × 52 için 200 × 50 = 10 000 de. Sonucun 1 000 ya da 100 000 civarında çıkıyorsa bir basamak kaymış demektir."}
+],
+"yollar":[
+{"tur":"model","ad":"Dikdörtgeni parçalayarak çarpma","bloklar":[
+{"t":"p","m":"23 × 14 işlemini bir dikdörtgen gibi çiz: eni 23, boyu 14. Sonra eni 20 ve 3'e, boyu 10 ve 4'e ayır. Dört küçük dikdörtgen oluşur."},
+{"t":"resim","r":{"tur":"olculu","ad":"dikdortgen","en":"20 + 3","boy":"10 + 4"},"alt":"Eni 20 artı 3, boyu 10 artı 4 olan dikdörtgen"},
+{"t":"tablo","bas":["","20","3"],"sat":[["10","200","30"],["4","80","12"]]},
+{"t":"p","m":"Dört parçayı topla: 200 + 30 + 80 + 12 = **322**. Hiçbir parçayı unutmadığını çizimden görürsün."},
+{"t":"ipucu","m":"Kareli kâğıda 13 × 12 dikdörtgeni çizip aynı yere 10'lu çizgiler çekerek kendin dene: 100 + 30 + 20 + 6 = 156."}
+],"soru":{"s":"32 × 15 işlemi 30 + 2 ve 10 + 5 biçiminde parçalanıyor. Dört parçanın toplamı hangisidir?","sec":["300 + 150 + 20 + 10","300 + 10 + 45 + 5","300 + 15 + 20 + 10"],"a":"30×10=300, 30×5=150, 2×10=20, 2×5=10. Toplam 480."}},
+{"tur":"gunluk","ad":"Markette akıllı seçim","bloklar":[
+{"t":"p","m":"Azra ve babası pirinç alacak. Rafta üç paket var: 1 kg 62 TL, 2 kg 118 TL, 5 kg 285 TL. Babası “En ucuzu 62 TL.” diyor. Azra itiraz ediyor: “En ucuz **paket** o. Peki en ucuz **pirinç** hangisi?”"},
+{"t":"tablo","bas":["Paket","Fiyat","1 kg'ın fiyatı"],"sat":[["1 kg","62 TL","62 TL"],["2 kg","118 TL","118 ÷ 2 = 59 TL"],["5 kg","285 TL","285 ÷ 5 = 57 TL"]]},
+{"t":"p","m":"1 kilogramı en uygun olan 5 kg'lık paket. Ama Azra bir soru daha soruyor: “5 kg pirinci bozulmadan tüketebilir miyiz?”"},
+{"t":"ipucu","m":"Birim fiyat iyi bir ölçüdür ama tek ölçü değildir. Kullanamayacağın kadar almak ucuz sayılmaz."}
+],"soru":{"s":"10 kg pirinç 5 kg'lık paketlerle alınırsa 1 kg'lık paketlerle almaya göre kaç TL az ödenir?","sec":["50 TL","5 TL","335 TL"],"a":"1 kg'lıklarla 620 TL, 5 kg'lıklarla 285 × 2 = 570 TL ödenir. Fark 50 TL."}},
+{"tur":"ulke","ad":"Finlandiya'dan: iki soruluk bölme","bloklar":[
+{"t":"p","m":"Finlandiya'da 3-6. sınıflarda bölme iki ayrı soruyla düşünülür: “Kişi başına **kaç düşer**?” ve “**Kaç grup** çıkar?” İşlem aynıdır ama hikâye farklıdır."},
+{"t":"tablo","bas":["","Kaç düşer?","Kaç grup çıkar?"],"sat":[["Hikâye","72 ceviz 6 kişiye eşit paylaştırılıyor.","72 ceviz 6'şarlı torbalara konuyor."],["72 ÷ 6 = 12","Kişi başına 12 **ceviz**","12 **torba**"]]},
+{"t":"p","m":"Bölmenin sağlaması da çarpmayla yapılır: 12 × 6 = 72. Sonuç başladığın sayıya dönüyorsa doğrudur."},
+{"t":"ipucu","m":"Sonucu yazarken birimini mutlaka söyle: ceviz mi, torba mı? Birimi söyleyebilmek, soruyu anladığını gösterir."}
+],"soru":{"s":"Hangisi “Kaç grup çıkar?” sorusudur?","sec":["96 kalem 8'erli kutulara konuyor, kaç kutu gerekir?","96 kalem 8 sınıfa eşit dağıtılıyor, bir sınıfa kaç kalem düşer?","8 kutunun her birinde 96 kalem var, toplam kaç kalem eder?"],"a":"Bir gruptaki sayı (8) belli, grup sayısı aranıyor: 96 ÷ 8 = 12 kutu."}}
+],
+"derin":[
+"Çarpmayı parçalara ayırmak neden doğru sonuç verir? 24 tane 135'lik grubu, 20 grup ve 4 grup diye iki yığına ayırdığını düşün. Yığınları ayrı ayrı sayıp topladığında hiçbir grup kaybolmaz. Alt alta çarpmada ikinci satırı bir basamak sola yazmamızın sebebi de budur: o satır 2'nin değil, 20'nin çarpımıdır.",
+"Kalanın ne anlama geldiğine işlem değil, **hayat** karar verir. Asansöre sığmayan son birkaç kişi için bir sefer daha yapılır. Kurdeleden artan kısa parçayla yeni bir fiyonk çıkmaz, o parça sayılmaz. 10 gün bir hafta 3 gündür; burada kalan, cevabın kendi parçasıdır.",
+"Kalan neden bölenden küçük olmak zorunda? 6'şarlı paketler yapıyorsan ve elinde 8 tane kaldıysa işin bitmemiştir: bir paket daha çıkarabilirsin. Kalan ancak yeni bir grup yapmaya yetmediğinde gerçekten kalandır.",
+"Bölünen ile bölen aynı sayıyla çarpılırsa bölüm değişmez: 60 ÷ 12 de 600 ÷ 120 de 5'tir. İki kat fazla cevizi iki kat fazla kişiye dağıtırsan kişi başına düşen aynı kalır. Kesirlerde bu fikrin çok benzerini, denk kesirleri bulurken kullanacaksın."
+],
+"ornekler":[
+{"soru":"Bir kolide 36 paket, her pakette 125 peçete var. Bir kolide kaç peçete bulunur?","adimlar":["Eşit gruplar var: 125 × 36.","125 × 30 = 3 750 ve 125 × 6 = 750.","3 750 + 750 = 4 500"],"sonuc":"4 500 peçete"},
+{"soru":"1 850 gram çekirdek 45 gramlık paketlere konuyor. En çok kaç paket dolar, kaç gram artar?","adimlar":["1 850 ÷ 45 işlemini yap.","45 × 41 = 1 845, bu yüzden bölüm 41.","Kalan: 1 850 − 1 845 = 5."],"sonuc":"41 paket dolar, 5 gram artar."},
+{"soru":"Bugün günlerden cuma. 60 gün sonra hangi gün olur?","adimlar":["Bir hafta 7 gün, günler 7'de bir tekrar eder.","60 ÷ 7: bölüm 8, kalan 4.","8 hafta sonra yine cuma olur. 4 gün daha say: cumartesi, pazar, pazartesi, salı."],"sonuc":"Salı"},
+{"soru":"Bir okul 15 kutu kalem aldı, her kutuda 48 kalem var. Kalemler 24 sınıfa eşit dağıtılacak, ama önce 60 kalem yedek ayrılacak. Her sınıfa kaç kalem verilir, kaç kalem artar?","adimlar":["Toplam kalem: 15 × 48 = 720.","Yedekler ayrılınca: 720 − 60 = 660.","660 ÷ 24: bölüm 27, çünkü 24 × 27 = 648.","Kalan: 660 − 648 = 12."],"sonuc":"Her sınıfa 27 kalem verilir, 12 kalem artar."}
+],
+"hatalar":[
+{"yanlis":"Onlar basamağıyla çarparken sıfırı unutmak: 42 × 13 için 126 + 42 = 168.","dogru":"13'teki 1, 10 demektir: 42 × 10 = 420. Doğru sonuç 126 + 420 = 546."},
+{"yanlis":"Bölümdeki sıfırı atlamak: 618 ÷ 6 = 13.","dogru":"Onlar basamağındaki 1, 6'ya bölünemez; bölüme 0 yazılır. 618 ÷ 6 = 103. Sağlama: 103 × 6 = 618."},
+{"yanlis":"Kalanı hiç düşünmeden atmak ya da her seferinde bir fazla söylemek.","dogru":"Sorunun ne istediğine bak. Herkesi taşıyacak araç sayısında bir artırılır; tam dolu kutu sayısında artırılmaz."},
+{"yanlis":"Küçük paketin her zaman ucuz olduğunu sanmak.","dogru":"Ucuzluğu anlamak için birim fiyat hesaplanır: toplam fiyat ÷ miktar."}
+],
+"sorular":[
+{"s":"Bir kırtasiyeye her birinde 36 kalem bulunan 24 kutu geldi. Toplam kaç kalem gelmiştir?","sec":["864","854","216","60"],"a":"36 × 24 = 36 × 20 + 36 × 4 = 720 + 144 = 864.","h":"36*24"},
+{"s":"936 yumurta 12'li kutulara yerleştiriliyor. Kaç kutu dolar?","sec":["78","87","68","708"],"a":"936 ÷ 12 = 78. Sağlama: 78 × 12 = 936.","h":"936/12"},
+{"s":"Kareli çizim, bir sinema salonunun koltuklarını gösteriyor. Her kare bir koltuk olduğuna göre salonda kaç koltuk vardır?","r":{"tur":"kareli","en":12,"boy":8},"sec":["96","86","40","20"],"a":"Her sırada 12 koltuk, toplam 8 sıra var: 12 × 8 = 96.","h":"12*8"},
+{"s":"1 440 ceviz 45 pakete eşit sayıda konacak. Bir paketteki ceviz sayısını hangi işlem verir?","sec":["1 440 ÷ 45","1 440 × 45","1 440 − 45","45 ÷ 1 440"],"a":"Toplam ve grup sayısı belli. Bir gruba düşen miktar bölmeyle bulunur."},
+{"s":"250 öğrenci, her biri 45 öğrenci taşıyan otobüslerle geziye gidecek. En az kaç otobüs gerekir?","sec":["6","5","7","25"],"a":"250 ÷ 45 işleminde bölüm 5, kalan 25'tir. Kalan öğrenciler için bir otobüs daha gerekir: 6.","h":"(250-25)/45+1"},
+{"s":"125 × 48 işleminin sonucunu hangi işlem de verir?","sec":["125 × 8 × 6","125 × 40 × 8","125 × 4 × 8","125 × 50 − 2"],"a":"48 = 8 × 6 olduğu için 125 × 8 × 6 = 1 000 × 6 = 6 000 bulunur."},
+{"s":"Bir pompa dakikada 24 litre su basıyor. 1 saat 15 dakikada kaç litre su basar?","sec":["1 800","2 760","1 440","360"],"a":"1 saat 15 dakika 75 dakikadır. 75 × 24 = 1 800 litre.","h":"(60+15)*24"},
+{"s":"Aynı defterin 3'lü paketi 135 TL, 5'li paketi 210 TL'dir. Hangi pakette bir defter daha ucuza gelir ve ne kadar?","sec":["5'li pakette 3 TL daha ucuz","3'lü pakette 3 TL daha ucuz","3'lü pakette 75 TL daha ucuz","5'li pakette 75 TL daha ucuz"],"a":"135 ÷ 3 = 45 TL, 210 ÷ 5 = 42 TL. 5'li pakette bir defter 3 TL ucuzdur."},
+{"s":"Elif'in doğum gününe 100 gün var. Bugün günlerden salı olduğuna göre Elif'in doğum günü hangi güne gelir?","sec":["Perşembe","Çarşamba","Salı","Cuma"],"a":"100 ÷ 7 işleminde bölüm 14, kalan 2'dir. Salıdan 2 gün sonrası perşembedir.","zor":true},
+{"s":"Grafikte bir okul şenliğinde satılan ürünlerin sayıları var. Ayran 15 TL, simit 20 TL, meyve tabağı 25 TL'dir. Hazırlık için 4 150 TL harcandığına göre şenlikten geriye kaç TL kalmıştır?","r":{"tur":"grafik","baslik":"Satılan ürün sayısı","veri":[["Ayran",120],["Simit",145],["Meyve tabağı",64]]},"sec":["2 150","6 300","2 250","1 150"],"a":"120×15 = 1 800, 145×20 = 2 900, 64×25 = 1 600; toplam 6 300 TL. 6 300 − 4 150 = 2 150 TL.","h":"120*15+145*20+64*25-4150","zor":true},
+{"s":"Bir bölme işleminde bölen 24, bölüm 36'dır. Kalan, olabilecek **en büyük** sayı olduğuna göre bölünen kaçtır?","sec":["887","864","888","900"],"a":"Kalan bölenden küçük olmalı, en çok 23 olur. 24 × 36 + 23 = 864 + 23 = 887.","h":"24*36+23","zor":true},
+{"s":"Kerem 306 × 24 işlemini şöyle yaptı:\n306 × 4 = 1 224\n306 × 2 = 612\n1 224 + 612 = 1 836\nKerem'in bulduğu sonuç, doğru sonuçtan ne kadar küçüktür?","sec":["5 508","7 344","5 408","6 120"],"a":"24'teki 2, 20 demektir: 306 × 20 = 6 120. Doğru sonuç 7 344; fark 7 344 − 1 836 = 5 508.","h":"306*24-(306*4+306*2)","zor":true},
+
+{"s":"Bir trende 135 yolcunun her biri bilet için 206 TL ödedi. Toplam kaç TL ödenmiştir?","sec":["27 810","3 510","27 710","28 110"],"a":"135 × 200 = 27 000 ve 135 × 6 = 810. Toplam 27 810.","h":"135*206"},
+{"s":"Bir deney 7 200 saniye sürdü. Deney kaç dakika sürmüştür?","sec":["120","12","1 200","102"],"a":"60 saniye 1 dakikadır: 7 200 ÷ 60 = 120 dakika.","h":"7200/60"},
+{"s":"Nehir 500 boncuğu, her birinde 23 boncuk olan bileklikler yapmak için kullanıyor. Yapabildiği kadar bileklik yapınca kaç boncuk artar?","sec":["17","21","7","40"],"a":"500 ÷ 23 işleminde bölüm 21'dir. 23 × 21 = 483, kalan 500 − 483 = 17.","h":"500-23*21"},
+{"s":"Bir bitki deneyi 18 hafta sürüyor. Deney kaç gün sürer?","sec":["126","108","116","180"],"a":"Bir hafta 7 gündür: 18 × 7 = 126.","h":"18*7"},
+{"s":"Modelde 1 260 metrelik bir yol dört eş parçaya ayrılmıştır. Boyalı bölümün uzunluğu kaç metredir?","r":{"tur":"cubukmodel","satir":[{"ad":"Yol","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1}]}],"toplam":"1 260 m"},"sec":["945","315","420","1 257"],"a":"Bir parça 1 260 ÷ 4 = 315 m'dir. Üç parça 315 × 3 = 945 m eder.","h":"1260/4*3"},
+{"s":"☐ × 34 = 2 312 eşitliğinde ☐ yerine hangi sayı gelir?","sec":["68","78","58","2 278"],"a":"Bilinmeyen çarpan bölmeyle bulunur: 2 312 ÷ 34 = 68.","h":"2312/34"},
+{"s":"198 × 52 işleminin sonucuna en yakın tahmin hangisidir?","sec":["10 000","1 000","5 000","100 000"],"a":"200 × 50 = 10 000. Gerçek sonuç 10 296'dır.","h":"200*50"},
+{"s":"1 000 cm uzunluğundaki kurdeleden 45 cm'lik parçalar kesiliyor. En çok kaç **tam** parça elde edilir?","sec":["22","23","10","45"],"a":"45 × 22 = 990 cm kullanılır. Artan 10 cm yeni bir parçaya yetmez.","h":"(1000-10)/45"},
+{"s":"Damlatan bir musluk saatte 250 mililitre su boşa akıtıyor. Musluk onarılmazsa 30 günde kaç litre su boşa akar? (1 litre = 1 000 mililitre)","sec":["180","6","18","75"],"a":"Bir günde 250 × 24 = 6 000 mL, yani 6 litre akar. 30 günde 6 × 30 = 180 litre.","h":"250*24/1000*30","zor":true},
+{"s":"Bir pazarda aynı cins zeytinin paket fiyatları:\n2 kg: 380 TL\n3 kg: 555 TL\n4 kg: 752 TL\n5 kg: 900 TL\n1 kilogramı en ucuz olan paket ile en pahalı olan paket arasında **kilogram başına** kaç TL fark vardır?","sec":["10","5","520","8"],"a":"Kilogram fiyatları 190, 185, 188 ve 180 TL'dir. En pahalı 190, en ucuz 180: fark 10 TL.","h":"380/2-900/5","zor":true},
+{"s":"Grafikte üç sınıfın diktiği fidan **sırası** sayıları var. Her sırada 35 fidan bulunuyor. Fidanların bakımını 15 aile eşit olarak paylaşırsa bir aileye kaç fidan düşer?","r":{"tur":"grafik","baslik":"Fidan sırası","veri":[["5/A",18],["5/B",24],["5/C",21]]},"sec":["147","157","2 205","63"],"a":"Toplam sıra 18 + 24 + 21 = 63, fidan 63 × 35 = 2 205. 2 205 ÷ 15 = 147.","h":"(18+24+21)*35/15","zor":true},
+{"s":"2 520 ÷ 35 = 72 olduğuna göre:\nI. Yalnız bölen 2 katına çıkarsa bölüm de 2 katına çıkar.\nII. Yalnız bölünen 2 katına çıkarsa bölüm 144 olur.\nIII. Bölünen ve bölen 10 katına çıkarsa bölüm 72 kalır.\nHangileri doğrudur?","sec":["II ve III","I ve II","I ve III","Yalnız II"],"a":"2 520 ÷ 70 = 36 olur, I yanlış. 5 040 ÷ 35 = 144 ve 25 200 ÷ 350 = 72 doğrudur.","zor":true},
+
+{"s":"416 koltuklu bir tiyatroda 25 gösterinin tüm biletleri satıldı. Toplam kaç bilet satılmıştır?","sec":["10 400","10 300","2 912","1 040"],"a":"416 × 25 = 416 × 100 ÷ 4 = 41 600 ÷ 4 = 10 400.","h":"416*25"},
+{"s":"4 590 kitap 15 okula eşit olarak dağıtılıyor. Her okula kaç kitap verilir?","sec":["306","36","360","316"],"a":"4 590 ÷ 15 = 306. Bölümün onlar basamağındaki 0'ı unutma: 306 × 15 = 4 590.","h":"4590/15"},
+{"s":"Bir koşucu 400 metrelik pistte 15 tur attı. Toplam kaç metre koşmuştur?","sec":["6 000","600","5 500","415"],"a":"4 × 15 = 60 olduğundan 400 × 15 = 6 000 m.","h":"400*15"},
+{"s":"863 ÷ 27 işleminde bölüm 31, kalan 26 bulunuyor. Sonucun sağlaması hangi işlemle yapılır?","sec":["27 × 31 + 26","27 × 26 + 31","27 × 31 − 26","27 + 31 + 26"],"a":"Bölen × bölüm + kalan = bölünen. 27 × 31 + 26 = 837 + 26 = 863."},
+{"s":"Akış şemasında bir elma deposunda yapılan iş gösteriliyor. Kaç torba elma elde edilir?","r":{"tur":"akis","adim":["24 kasa elma geldi","Her kasada 15 kg elma var","Elmalar 12 kg'lık torbalara dolduruldu"]},"sec":["30","32","27","360"],"a":"24 × 15 = 360 kg elma var. 360 ÷ 12 = 30 torba.","h":"24*15/12"},
+{"s":"Bir uzay aracının yolculuğu 200 saat sürdü. Bu süre kaç gün kaç saattir?","sec":["8 gün 8 saat","8 gün 20 saat","7 gün 8 saat","20 gün 8 saat"],"a":"200 ÷ 24 işleminde bölüm 8, kalan 8'dir. Kalan, saat olarak söylenir."},
+{"s":"Baran, ölçüleri verilen dikdörtgeni parçalayarak 23 × 14 işlemini “200 + 80 + 12” diye topladı. Unuttuğu parçanın değeri kaçtır?","r":{"tur":"olculu","ad":"dikdortgen","en":"20 + 3","boy":"10 + 4"},"sec":["30","3","42","60"],"a":"Parçalar 20×10, 20×4, 3×10 ve 3×4'tür. 3 × 10 = 30 unutulmuş.","h":"23*14-(200+80+12)"},
+{"s":"Hangi problemde “kaç grup olacağı” sorulmaktadır?","sec":["180 bilye 12'şerli torbalara konursa kaç torba gerekir?","180 bilye 12 çocuğa eşit paylaştırılırsa bir çocuk kaç bilye alır?","12 torbanın her birinde 180 bilye varsa toplam kaç bilye vardır?","180 bilyenin 12'si kaybolursa geriye kaç bilye kalır?"],"a":"Bir gruptaki bilye sayısı (12) belli, torba yani grup sayısı aranıyor."},
+{"s":"Bir matbaa 72 sayfalık bir kitaptan 125 adet basacak. Makine dakikada 60 sayfa basıyor. Baskı hiç durmadan ne kadar sürer?","sec":["2 saat 30 dakika","2 saat 50 dakika","1 saat 50 dakika","15 dakika"],"a":"72 × 125 = 9 000 sayfa. 9 000 ÷ 60 = 150 dakika. 150 = 2 × 60 + 30, yani 2 saat 30 dakika.","zor":true},
+{"s":"Modelde iki köyün fidan sayıları gösteriliyor. İki köyde toplam 1 125 fidan olduğuna göre Yeşilköy'ün kaç fidanı vardır?","r":{"tur":"cubukmodel","satir":[{"ad":"Taşköy","parca":[{"m":"","oran":1}]},{"ad":"Yeşilköy","parca":[{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true},{"m":"","oran":1,"dolu":true}]}],"toplam":"1 125"},"sec":["900","225","844","1 121"],"a":"Toplam 5 eş parça var: 1 125 ÷ 5 = 225. Yeşilköy'ün 4 parçası 225 × 4 = 900 eder.","h":"1125/5*4","zor":true},
+{"s":"Bir göl gezisinde tekne en çok 14 yolcu alıyor ve her gezi 25 dakika sürüyor. 100 turistin tamamı bu tek tekneyle gezecek. Geziler art arda yapılırsa toplam en az kaç dakika sürer?","sec":["200","175","350","250"],"a":"100 ÷ 14 işleminde bölüm 7, kalan 2. Kalan 2 kişi için 8. gezi yapılır: 8 × 25 = 200 dakika.","h":"((100-2)/14+1)*25","zor":true},
+{"s":"Üç basamaklı 6☐4 sayısı 12'ye kalansız bölünebiliyor. ☐ yerine yazılabilecek rakamların **toplamı** kaçtır?","sec":["10","2","8","15"],"a":"12 × 52 = 624 ve 12 × 57 = 684'tür. 604 ile 694 arasında sonu 4 olan başka 12 katı yoktur. 2 + 8 = 10.","h":"2+8","zor":true},
+
+{"s":"Bir stadyumun her tribününde 508 koltuk var. Böyle 37 tribün bölümü bulunuyor. Toplam koltuk sayısı kaçtır?","sec":["18 796","18 696","17 796","5 080"],"a":"508 × 30 = 15 240 ve 508 × 7 = 3 556. Toplam 18 796.","h":"508*37"},
+{"s":"5 040 TL'lik bağış 24 aileye eşit paylaştırılıyor. Her aileye kaç TL düşer?","sec":["210","21","201","220"],"a":"5 040 ÷ 24 = 210. Sağlama: 210 × 24 = 5 040.","h":"5040/24"},
+{"s":"Bir günde kaç dakika vardır?","sec":["1 440","1 240","2 400","3 600"],"a":"Bir gün 24 saat, bir saat 60 dakikadır: 24 × 60 = 1 440.","h":"24*60"},
+{"s":"60 kişi 8 kişilik masalara oturuyor ve masalar sırayla tam dolduruluyor. Tam dolan masalara oturamayan kaç kişi kalır?","sec":["4","7","8","6"],"a":"60 ÷ 8 işleminde 7 masa dolar (56 kişi), geriye 60 − 56 = 4 kişi kalır.","h":"60-8*7"},
+{"s":"Umut 46 × 99 işlemini zihinden yapmak istiyor. Hangi yol doğru sonucu verir?","sec":["46 × 100 − 46","46 × 100 − 99","46 × 100 + 46","46 × 100 − 1"],"a":"99 tane 46, 100 tane 46'dan bir tane 46 eksiktir: 4 600 − 46 = 4 554."},
+{"s":"Modelde eş kütleli 5 koli gösteriliyor. Aynı kolilerden 8 tanesinin toplam kütlesi kaç kilogramdır?","r":{"tur":"cubukmodel","satir":[{"ad":"Koliler","parca":[{"m":"?","oran":1,"dolu":true},{"m":"?","oran":1,"dolu":true},{"m":"?","oran":1,"dolu":true},{"m":"?","oran":1,"dolu":true},{"m":"?","oran":1,"dolu":true}]}],"toplam":"1 750 kg"},"sec":["2 800","1 758","2 450","350"],"a":"Bir koli 1 750 ÷ 5 = 350 kg'dır. 8 koli 350 × 8 = 2 800 kg eder.","h":"1750/5*8"},
+{"s":"8 640 TL'lik bir dolap için 1 440 TL peşin ödendi. Kalan tutar 12 eşit taksite bölündü. Bir taksit kaç TL'dir?","sec":["600","720","840","120"],"a":"Kalan 8 640 − 1 440 = 7 200 TL. 7 200 ÷ 12 = 600 TL.","h":"(8640-1440)/12"},
+{"s":"Dakikada 75 tur dönen bir çark, 1 125 turu kaç dakikada tamamlar?","sec":["15","25","1 050","14"],"a":"1 125 ÷ 75 = 15 dakika. Sağlama: 75 × 15 = 1 125.","h":"1125/75"},
+{"s":"Şubat ayının 28 gün olduğu bir yılda 1 Ocak pazartesi gününe geliyor. Aynı yıl 1 Nisan hangi güne gelir? (Ocak ve mart 31 gündür.)","sec":["Pazar","Pazartesi","Cumartesi","Salı"],"a":"1 Ocak'tan 1 Nisan'a 31 + 28 + 31 = 90 gün geçer. 90 ÷ 7'de kalan 6'dır. Pazartesiden 6 gün sonrası pazardır.","zor":true},
+{"s":"137 kişilik bir grup geziye gidecek.\n• Otobüs: en çok 32 yolcu, 3 200 TL\n• Minibüs: en çok 17 yolcu, 1 500 TL\nGrup tek tür araç kiralayacaksa hangisi daha ucuza gelir ve aradaki fark kaç TL'dir?","sec":["Minibüs, 2 500 TL","Otobüs, 2 500 TL","Minibüs, 4 000 TL","Otobüs, 800 TL"],"a":"Otobüsten 5 tane: 16 000 TL. Minibüsten 9 tane (8 tanesi 136 kişi alır): 13 500 TL. Fark 2 500 TL.","zor":true},
+{"s":"Bir makineye atılan sayı, şemadaki adımlardan geçince 65 çıkıyor. Makineye atılan sayı kaçtır?","r":{"tur":"akis","adim":["15 ile çarp","120 çıkar","12'ye böl"]},"sec":["60","65","75","44"],"a":"Sondan başa git: 65 × 12 = 780, 780 + 120 = 900, 900 ÷ 15 = 60.","h":"(65*12+120)/15","zor":true},
+{"s":"Bir üretici 360 kg zeytini iki yoldan biriyle satabilir:\n• 15 kg'lık teneke: 900 TL\n• 4 kg'lık kavanoz: 260 TL\nBu bilgilere göre hangisi **söylenemez**?","sec":["Tümü tenekeyle satılırsa daha çok para kazanılır.","Tümünü tenekelere koymak için 24 teneke gerekir.","Tümünü kavanozlara koymak için 90 kavanoz gerekir.","Kavanozda 1 kg zeytin 5 TL daha pahalıdır."],"a":"Teneke: 24 × 900 = 21 600 TL. Kavanoz: 90 × 260 = 23 400 TL. Kavanozla daha çok para alınır.","zor":true}
+]
+}

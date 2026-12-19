@@ -1,0 +1,109 @@
+/* 5-8. sınıf konu dosyalarını (icerik/<konu>.json) denetler.
+   Kullanım: bun kurulum/konu_denetle.js icerik/5mat-01.json [...]   */
+const fs = require("fs"), path = require("path");
+const BLOK = ["p", "baslik", "liste", "ornek", "ipucu", "tablo", "resim"];
+const SEKIL = ["kare", "dikdortgen", "ucgen", "daire", "besgen", "altigen", "kup", "dikdortgenprizma", "silindir", "koni", "kure"];
+const AY = ["yeniay", "hilal-buyuyen", "ilkdordun", "siskin-buyuyen", "dolunay", "siskin-kuculen", "sondordun", "hilal-kuculen"];
+const TEST = { 5: 4, 6: 4, 7: 4, 8: 5 };
+const yazi = (x, en) => typeof x === "string" && x.trim().length > 0 && x.length <= en;
+const say = (x) => typeof x === "number" && isFinite(x);
+const RESIM = {
+  emoji: (r) => yazi(r.m, 80),
+  kesir: (r) => r.pay >= 0 && r.payda >= 1 && r.pay <= r.payda && r.payda <= 12 && ["daire", "cubuk"].includes(r.sekil),
+  saat: (r) => r.saat >= 0 && r.saat <= 23 && r.dakika >= 0 && r.dakika < 60,
+  dogru: (r) => r.son > r.bas && r.adim > 0 && Math.round((r.son - r.bas) / r.adim) <= 12 && (r.isaret || []).every((v) => Math.abs((v - r.bas) / r.adim - Math.round((v - r.bas) / r.adim)) < 1e-6 && v >= r.bas && v <= r.son),
+  sekil: (r) => SEKIL.includes(r.ad),
+  grafik: (r) => Array.isArray(r.veri) && r.veri.length >= 2 && r.veri.length <= 6 && r.veri.every((v) => yazi(v[0], 20) && say(v[1]) && v[1] >= 0),
+  pasta: (r) => Array.isArray(r.veri) && r.veri.length >= 2 && r.veri.length <= 6 && r.veri.every((v) => yazi(v[0], 24) && v[1] > 0),
+  basamak: (r) => Number.isInteger(r.sayi) && r.sayi >= 0 && r.sayi < 1e9,
+  aci: (r) => r.derece >= 10 && r.derece <= 170,
+  kareli: (r) => r.en >= 1 && r.en <= 12 && r.boy >= 1 && r.boy <= 10 && (r.boyali === undefined || (r.boyali >= 0 && r.boyali <= r.en * r.boy)),
+  yuzluk: (r) => Number.isInteger(r.n) && r.n >= 0 && r.n <= 100,
+  olculu: (r) => ["dikdortgen", "kare"].includes(r.ad) && yazi(r.en, 12) && yazi(r.boy, 12),
+  cubukmodel: (r) => Array.isArray(r.satir) && r.satir.length >= 1 && r.satir.length <= 3 && r.satir.every((s) => Array.isArray(s.parca) && s.parca.length >= 1 && s.parca.length <= 10 && s.parca.every((p) => p.oran > 0 && typeof p.m === "string" && p.m.length <= 14)),
+  dogrular: (r) => ["paralel", "dik", "kesisen"].includes(r.durum) && (r.durum !== "kesisen" || (r.derece >= 20 && r.derece <= 160)),
+  cember: (r) => ["yaricap", "cap", "kiris", "merkez"].includes(r.goster) && (r.m === undefined || yazi(r.m, 12)),
+  akis: (r) => Array.isArray(r.adim) && r.adim.length >= 2 && r.adim.length <= 6 && r.adim.every((a) => yazi(a, 60)),
+  zaman: (r) => Array.isArray(r.olay) && r.olay.length >= 2 && r.olay.length <= 6 && r.olay.every((o) => yazi(o[0], 16) && yazi(o[1], 44)),
+  devre: (r) => r.pil >= 1 && r.pil <= 3 && r.ampul >= 1 && r.ampul <= 3 && typeof r.anahtar === "boolean",
+  ay: (r) => AY.includes(r.evre),
+  olasilik: (r) => r.yer >= 0 && r.yer <= 1,
+  dinamometre: (r) => r.son > 0 && r.deger >= 0 && r.deger <= r.son,
+  hucre: (r) => ["bitki", "hayvan"].includes(r.ad),
+  venn: (r) => yazi(r.a, 18) && yazi(r.b, 18) && [r.ayriA, r.ayriB, r.ortak].every((l) => Array.isArray(l) && l.length <= 3 && l.every((x) => yazi(x, 20)))
+};
+const kucuk = (s) => String(s).replace(/\*\*/g, "").replace(/\s+/g, " ").trim().toLocaleLowerCase("tr");
+
+/* Şıktaki sayıyı okur: "48 306", "2,5 kg", "3/4", "2 tam 3/4", "%35" */
+function sayiOku(s) {
+  let t = String(s).replace(/\*\*/g, "").replace(/−/g, "-").replace(/(\d)[ .\u00a0](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2"), m;
+  if ((m = /(\d+) tam (\d+)\/(\d+)/.exec(t))) return +m[1] + m[2] / m[3];
+  if ((m = /(-?\d+)\/(\d+)/.exec(t))) return m[1] / m[2];
+  if ((m = /-?\d+(?:\.\d+)?/.exec(t))) return +m[0];
+  return null;
+}
+function denetle(dosya) {
+  const h = [], hata = (m) => h.push(m), ad = path.basename(dosya, ".json");
+  let k;
+  try { k = JSON.parse(fs.readFileSync(dosya, "utf8")); } catch (e) { console.log("HATA " + ad + ": JSON bozuk: " + e.message); return 1; }
+  const ham = JSON.stringify(k), sinif = +ad[0], adet = (TEST[sinif] || 4) * 12, mat = /^\dmat-/.test(ad);
+  if (!/^[5-8][a-z]{3}-\d\d$/.test(ad) || k.id !== ad) hata("id dosya adıyla aynı ve 5mat-01 biçiminde olmalı");
+  if (/<\/?[a-z]/i.test(ham)) hata("metinde HTML var");
+  if (/[A-Za-zÇĞİÖŞÜçğıöşü]"[^,:\]}]/.test("")) hata("");
+  for (const [a, en] of [["ad", 60], ["simge", 8], ["ozet", 200]]) if (!yazi(k[a], en)) hata(a + " eksik ya da uzun");
+  const metin = (m, yer) => { if (typeof m !== "string" || !m.trim()) return hata(yer + ": boş metin"); if ((m.match(/\*\*/g) || []).length % 2) hata(yer + ": kapanmamış **"); };
+  const resim = (r, yer) => { if (!r || !RESIM[r.tur]) return hata(yer + ": bilinmeyen resim türü " + (r && r.tur)); let ok = false; try { ok = RESIM[r.tur](r); } catch (e) {} if (!ok) hata(yer + ": resim hatalı " + JSON.stringify(r)); };
+  const bloklar = (l, yer, az, cok) => {
+    if (!Array.isArray(l) || l.length < az || l.length > cok) return hata(yer + ": " + az + "-" + cok + " blok olmalı (" + (l || []).length + ")");
+    l.forEach((b, i) => {
+      const y = yer + " blok " + (i + 1);
+      if (!BLOK.includes(b.t)) return hata(y + ": bilinmeyen tür " + b.t);
+      if (b.t === "resim") { resim(b.r, y); if (!yazi(b.alt, 200)) hata(y + ": alt yazısı yok"); }
+      else if (b.t === "liste") { if (!Array.isArray(b.m) || b.m.length < 2) hata(y + ": liste kısa"); else b.m.forEach((x) => metin(x, y)); }
+      else if (b.t === "tablo") { if (!Array.isArray(b.bas) || !Array.isArray(b.sat) || b.bas.length > 4 || b.sat.length < 2 || b.sat.some((s) => s.length !== b.bas.length)) hata(y + ": tablo hatalı"); }
+      else metin(b.m, y);
+    });
+  };
+  bloklar(k.anlatim, "anlatim", 8, 14);
+  if ((k.anlatim || []).filter((b) => b.t === "resim").length < 2) hata("anlatim: en az 2 resim");
+  if (!Array.isArray(k.yollar) || k.yollar.length !== 3) hata("yollar: 3 yol olmalı");
+  else k.yollar.forEach((y, i) => {
+    const yr = "yol " + (i + 1);
+    if (y.tur !== ["model", "gunluk", "ulke"][i]) hata(yr + ": tur sırası model, gunluk, ulke olmalı");
+    if (!yazi(y.ad, 70)) hata(yr + ": ad yok"); bloklar(y.bloklar, yr, 3, 6);
+    const s = y.soru; if (!s || !yazi(s.s, 300) || !Array.isArray(s.sec) || s.sec.length !== 3 || new Set(s.sec.map(kucuk)).size !== 3 || !yazi(s.a, 300)) hata(yr + ": soru {s, sec[3], a} olmalı (doğru şık ilk sırada)");
+  });
+  const D = k.derin, O = k.ornekler, H = k.hatalar;
+  if (!Array.isArray(D) || D.length < 3 || D.length > 5 || D.some((p) => typeof p !== "string" || p.length < 120 || p.length > 600)) hata("derin: 120-600 harflik 3-5 paragraf");
+  if (!Array.isArray(O) || O.length < 3 || O.length > 5 || O.some((o) => !yazi(o.soru, 500) || !Array.isArray(o.adimlar) || o.adimlar.length < 2 || o.adimlar.length > 6 || !yazi(o.sonuc, 250))) hata("ornekler: {soru, adimlar[2-6], sonuc} 3-5 tane");
+  if (!Array.isArray(H) || H.length < 3 || H.length > 4 || H.some((x) => !yazi(x.yanlis, 300) || !yazi(x.dogru, 400))) hata("hatalar: {yanlis, dogru} 3-4 tane");
+  (D || []).forEach((p, i) => metin(p, "derin " + (i + 1)));
+  const S = k.sorular || [], gor = new Set(); let uzun = 0, resimli = 0, hesapli = 0;
+  if (S.length !== adet) hata("sorular: " + adet + " olmalı (" + S.length + ")");
+  S.forEach((q, i) => {
+    const y = "soru " + (i + 1);
+    metin(q.s, y); if (!yazi(q.a, 500)) hata(y + ": açıklama yok");
+    if (gor.has(kucuk(q.s) + JSON.stringify(q.r || 0))) hata(y + ": aynı soru var"); gor.add(kucuk(q.s) + JSON.stringify(q.r || 0));
+    if (!Array.isArray(q.sec) || q.sec.length !== 4 || q.sec.some((x) => !yazi(x, 220))) return hata(y + ": 4 şık olmalı");
+    if (new Set(q.sec.map(kucuk)).size !== 4) hata(y + ": aynı şık iki kez");
+    if (q.sec.some((x) => /^[A-D]\)/.test(x) || /\b(hepsi|hiçbiri)\b/i.test(x))) hata(y + ": harfli şık ya da hepsi/hiçbiri");
+    if ("d" in q) hata(y + ": d yazma; doğru şık hep ilk sırada, program karıştırır");
+    const b = q.sec.map((x) => x.length); if (b[0] > Math.max(b[1], b[2], b[3]) * 1.15 && b[0] > 12) uzun++;
+    if (/\b(ilk|birinci|ikinci|üçüncü|son) (şık|seçenek)|\b[ABCD] şıkk/i.test(q.a + q.s)) hata(y + ": şık sırasından söz ediyor");
+    if (q.r) { resimli++; resim(q.r, y); }
+    if (q.h !== undefined) {
+      hesapli++;
+      if (!/^[\d\s+\-*/().]+$/.test(q.h)) hata(y + ": h yalnız sayı ve + - * / ( ) içerir");
+      else { let v = null; try { v = Function("return (" + q.h + ")")(); } catch (e) {} const c = sayiOku(q.sec[0]); if (v === null || c === null || Math.abs(v - c) > 1e-6) hata(y + ": hesap " + q.h + " = " + v + ", doğru şık " + q.sec[0]); q.sec.slice(1).forEach((x) => { const z = sayiOku(x); if (z !== null && v !== null && Math.abs(z - v) < 1e-9) hata(y + ": yanlış şık da aynı değerde: " + x); }); }
+    }
+    const t = Math.floor(i / 12), z = i % 12 >= 8; if (!!q.zor !== z) hata(y + ": her testte ilk 8 soru zor değil, son 4 soru zor:true olmalı (test " + (t + 1) + ")");
+  });
+  if (resimli < 8) hata("en az 8 resimli soru (" + resimli + ")");
+  if (uzun > S.length * 0.3) hata("doğru şık " + uzun + " soruda belirgin biçimde en uzun; en çok " + Math.floor(S.length * 0.3));
+  if (mat && hesapli < 16) console.log("  not " + ad + ": yalnız " + hesapli + " soruda h var");
+  console.log((h.length ? "HATA " : "TAMAM ") + ad + ": " + S.length + " soru, " + resimli + " resimli, " + hesapli + " hesaplı, " + ham.length + " harf");
+  h.slice(0, 40).forEach((x) => console.log("  - " + x));
+  return h.length;
+}
+module.exports = { sayiOku };
+if (require.main === module) { let n = 0; process.argv.slice(2).forEach((f) => { n += denetle(f); }); process.exit(n ? 1 : 0); }

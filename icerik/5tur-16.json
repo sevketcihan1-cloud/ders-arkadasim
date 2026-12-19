@@ -1,0 +1,899 @@
+{
+ "id": "5tur-16",
+ "ad": "İsim ve Fiil",
+ "simge": "🏃",
+ "ozet": "Varlıkları ve kavramları adlandıran isimlerle iş, oluş ve durum anlatan fiilleri birbirinden ayırırız.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Konuşurken iki şeyi çok sık yaparız: Varlıkları **adlandırırız** ve onların **ne yaptığını** söyleriz. “Kedi uyudu.” cümlesinde “kedi” bir addır, “uyudu” ise ne olduğunu anlatır. Bu iki görevi iki sözcük türü üstlenir: isim ve fiil."
+  },
+  {
+   "t": "baslik",
+   "m": "İsim nedir?"
+  },
+  {
+   "t": "p",
+   "m": "Varlıkları, kavramları, duyguları ve yerleri karşılayan sözcüklere **isim** (ad) denir. Elle tutulması gerekmez: **kalem**, **Ankara**, **bulut**, **sevinç** ve **dostluk** birer isimdir."
+  },
+  {
+   "t": "baslik",
+   "m": "Fiil nedir?"
+  },
+  {
+   "t": "p",
+   "m": "İş, oluş ya da durum bildiren sözcüklere **fiil** (eylem) denir. “Ne yapıyor? Ne oldu?” gibi sorulara cevap verir: **koştu**, **yazıyor**, **büyüdü**, **uyuyor**. Cümledeki fiil çoğu zaman işin zamanını ve kimin yaptığını da sezdirir: “geldim” (ben, geçmişte), “geleceksin” (sen, ileride)."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ne bildirir?",
+    "Açıklaması",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "İş",
+     "Biri bir şey yapar, çoğu zaman bir şeyi etkiler.",
+     "kesti, taşıdı, yazdı"
+    ],
+    [
+     "Oluş",
+     "Kendiliğinden gerçekleşen değişimdir.",
+     "büyüdü, sarardı, paslandı"
+    ],
+    [
+     "Durum",
+     "İçinde bulunulan hâl anlatılır.",
+     "uyudu, oturdu, sustu"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "İsim",
+    "b": "Fiil",
+    "ayriA": [
+     "adlandırır",
+     "“Kim? Ne?” cevabı"
+    ],
+    "ayriB": [
+     "ne yaptığını söyler",
+     "-me/-ma ile olumsuz"
+    ],
+    "ortak": [
+     "cümle kurar"
+    ]
+   },
+   "alt": "İsim ve fiilin farklarını ve ortak yönünü gösteren şema"
+  },
+  {
+   "t": "baslik",
+   "m": "Ayırmanın pratik yolu"
+  },
+  {
+   "t": "p",
+   "m": "Sözcüğün köküne **-mek/-mak** getir. Anlamlı bir iş çıkıyorsa kök fiildir: **gel-mek**, **oku-mak**. “Masa-mak”, “defter-mek” olmaz; onlar isimdir. Fiiller **-me/-ma** ile olumsuz olur: geldi, gel**me**di. İsimler böyle olumsuz yapılamaz; “değil” sözünü isterler: “Bu defter **değil**.”"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sözcüğü cümlede oku",
+     "Adlandırıyor mu, ne yaptığını mı anlatıyor?",
+     "-mek/-mak ve olumsuzluk ile dene",
+     "İsim ya da fiil de"
+    ]
+   },
+   "alt": "Bir sözcüğün isim mi fiil mi olduğunu bulma adımları"
+  },
+  {
+   "t": "ornek",
+   "m": "“Bahçedeki **gül** soldu.” cümlesinde “gül” bir çiçeğin adıdır, isimdir. “Bana bak ve **gül**!” cümlesinde ise ne yapılacağını söyler, fiildir. Yazılış aynı, görev başkadır."
+  },
+  {
+   "t": "ipucu",
+   "m": "Emin olamadığında sözcüğe tek başına değil, **cümle içinde** bak. Cümle sana sözcüğün görevini fısıldar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki kutulu ayıklama oyunu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda iki kutu çiz. Birinin üstüne “**AD KUTUSU**”, ötekine “**İŞ KUTUSU**” yaz. Evdeki bir kitaptan bir cümle seç, sözcüklerini küçük kâğıtlara yaz ve uygun kutuya at."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Cümle 1",
+        "parca": [
+         {
+          "m": "Arı",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "çiçeğe",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "kondu",
+          "oran": 2
+         }
+        ]
+       },
+       {
+        "ad": "Cümle 2",
+        "parca": [
+         {
+          "m": "Yapraklar",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "sarardı",
+          "oran": 2
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Arı çiçeğe kondu ve Yapraklar sarardı cümlelerinde isimler dolu, fiiller boş kutuda"
+    },
+    {
+     "t": "p",
+     "m": "Çizimde dolu kutular isim, boş kutular fiildir. Kutular sana bir şey daha gösterir: Bu cümlelerde fiil **sondadır**. Türkçede fiil çoğu zaman cümlenin sonunda bulunur ama her zaman değil: “**Geldi** bahar!”"
+    },
+    {
+     "t": "p",
+     "m": "Bir sözcük hangi kutuya gideceğini bilemezse ona iki kapı göster: “Ad” kapısı (Kim? Ne? sorusuna cevap verir: arı, çiçek) ve “-medi/-madı” kapısı (konmadı, sararmadı). Hangi kapıdan anlamlı geçiyorsa o kutuya aittir. Dikkat: -ler/-lar ekine güvenme; “geldiler” gibi fiiller de bu eki alır."
+    }
+   ],
+   "soru": {
+    "s": "“Tren istasyona yaklaştı.” cümlesini kutulara ayırırsan iş kutusuna hangisi girer?",
+    "sec": [
+     "yaklaştı",
+     "tren",
+     "istasyona"
+    ],
+    "a": "“Yaklaştı” ne olduğunu söyler ve “yaklaşmadı” diye olumsuz olur. Tren ve istasyon birer addır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Maç anlatan Kerem",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem, mahalle maçını telefonda ninesine anlatıyordu. Heyecandan yalnız adları söyledi: “Nine! Top… Umut… kale… direk!” Ninesi güldü: “Adları duydum yavrum ama ne **olduğunu** anlamadım.”"
+    },
+    {
+     "t": "p",
+     "m": "Kerem bu kez yalnız eylemleri söyledi: “**Vurdu**, **çarptı**, **döndü**, **girdi**!” Ninesi yine güldü: “Bir şeyler olmuş ama **kim**, **neye** vurmuş?”"
+    },
+    {
+     "t": "p",
+     "m": "Sonunda Kerem ikisini birleştirdi: “Umut topa vurdu. Top direğe çarptı, geri döndü ve kaleye girdi!” Ninesi telefonun ucunda alkışladı."
+    },
+    {
+     "t": "ipucu",
+     "m": "İsimler sahnedeki oyuncular ve eşyalar, fiiller ise onların hareketleridir. İkisi buluşunca olay gözümüzde canlanır."
+    }
+   ],
+   "soru": {
+    "s": "Kerem'in ilk anlatışında ninesi olayı neden anlayamadı?",
+    "sec": [
+     "Cümlelerde ne yapıldığını bildiren fiil yoktu",
+     "Kerem hiçbir varlığın adını söylemedi",
+     "Kerem fiilleri olumsuz yaptı"
+    ],
+    "a": "İlk anlatışta yalnız top, Umut, kale, direk gibi isimler vardı; ne olduğunu söyleyen fiiller eksikti."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir fikir: Sözcüğün cümledeki işine bak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin ilkokul dil programındaki sözlükçe, sözcüğün türünü yalnız anlamına bakarak değil, cümlede **nasıl kullanıldığına** bakarak bulmayı öğütler. Aynı fikri Türkçeye uyarlayalım."
+    },
+    {
+     "t": "p",
+     "m": "Dedektif gibi düşün: Şüpheli sözcüğü “hareket anlatıyor gibi” diye hemen fiil sayma. **Yarış** sözcüğünde hareket vardır ama “Yarış başladı.” cümlesinde bir etkinliğin adıdır. Bak: “Yarış**lar** başladı.” diyebiliyoruz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Cümle",
+      "Deneme",
+      "Karar"
+     ],
+     "sat": [
+      [
+       "**Yarış** başladı.",
+       "Yarış**lar** başladı. ✔",
+       "isim"
+      ],
+      [
+       "Haydi, benimle **yarış**!",
+       "Benimle yarış**ma**! ✔",
+       "fiil"
+      ],
+      [
+       "**Boya** kurudu.",
+       "Boya**lar** kurudu. ✔",
+       "isim"
+      ],
+      [
+       "Duvarı **boya**!",
+       "Duvarı boya**ma**! ✔",
+       "fiil"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kendi cümlelerini kur: **kazı**, **ekşi**, **tat** sözcüklerinden birini seç. Onu bir cümlede isim, bir cümlede fiil yap. Sonra aynı iki denemeyle kararını sına."
+    }
+   ],
+   "soru": {
+    "s": "“Koşu yarın sabah yapılacak.” cümlesindeki “koşu” sözcüğü için hangisi doğrudur?",
+    "sec": [
+     "Bir etkinliğin adıdır, isimdir",
+     "Hareket anlattığı için fiildir",
+     "Olumsuzu “koşuma”dır, fiildir"
+    ],
+    "a": "“Koşular yarın yapılacak.” denebilir. Koşu burada yapılan etkinliğin adıdır. Yapılma işini “yapılacak” sözcüğü bildirir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden dilde iki ayrı tür var? Dünyada hem varlıklar hem de değişimler var. Taş durur, su akar, çocuk büyür. İsimler dünyadaki “şeyleri”, fiiller ise “olanları” söyler. Yalnız isimlerle bir fotoğraf çekersin, fiiller o fotoğrafı filme dönüştürür.",
+  "Fiiller zamanı da taşır. “Yazdı” dediğinde iş bitmiştir, “yazıyor” dediğinde sürmektedir, “yazacak” dediğinde daha başlamamıştır. “Kalem” sözcüğü ise dün de bugün de kalemdir. Bir sözcüğün zamanı değiştirilebiliyorsa büyük olasılıkla bir fiille karşı karşıyasın.",
+  "Türkçe, fiillerden yeni isimler üretebilen bir dildir. “Sev-” fiilinden sevgi, “bil-” fiilinden bilgi, “kaz-” fiilinden kazma doğar. Bu yüzden içinde hareket hissettiren her sözcük fiil değildir. Sevgi bir duygunun, bilgi bir birikimin, kazma ise bir aletin adıdır.",
+  "Cümle yalnız isimle de kurulabilir: “Bu ev büyük.” ya da “Annem öğretmen.” cümlelerinde fiil yoktur ama bir düşünce tamamlanmıştır. İleriki sınıflarda bu tür cümleleri daha yakından tanıyacaksın. Şimdilik şunu bil: Cümlenin son sözcüğü her zaman fiil olmak zorunda değildir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Nehir pencereyi açtı.” cümlesindeki isimleri ve fiili bul.",
+   "adimlar": [
+    "“Ne oldu?” diye sorarız: açtı. Olumsuzu “açmadı” olur; fiildir.",
+    "Geriye kalan sözcüklere bakarız: Nehir bir kişinin, pencere bir eşyanın adıdır."
+   ],
+   "sonuc": "İsimler: Nehir, pencere. Fiil: açtı."
+  },
+  {
+   "soru": "“Yaz geldi.” ve “Adını buraya yaz.” cümlelerindeki “yaz” sözcüklerini karşılaştır.",
+   "adimlar": [
+    "Birinci cümlede “yaz” bir mevsimin adıdır; “yazlar” diyebiliriz.",
+    "İkinci cümlede “yaz” yapılacak işi söyler; “yazma” diye olumsuz olur."
+   ],
+   "sonuc": "Birincisi isim, ikincisi fiildir."
+  },
+  {
+   "soru": "“Sararan yaprakları süpürdük, bahçe temizlendi.” cümlesinde “süpürdük” ve “temizlendi” fiillerinden hangisinde işi yapanlar konuşanların kendisidir?",
+   "adimlar": [
+    "“Süpürdük” fiilini kim yapmış? Biz.",
+    "“Temizlendi” fiilinde ne olmuş? Bahçe temiz hâle gelmiş.",
+    "İşi yapanı söyleyen ek “-k”dir: süpürdü-k."
+   ],
+   "sonuc": "“Süpürdük” fiilinde işi yapan “biz”dir."
+  },
+  {
+   "soru": "Umut şöyle diyor: “‘Uçuş iptal edildi.’ cümlesinde uçuş sözcüğü fiildir çünkü uçmayı anlatıyor.” Umut'un düşüncesini değerlendir.",
+   "adimlar": [
+    "Sözcüğe çoğul ekini getiririz: “Uçuşlar iptal edildi.” Uygundur.",
+    "Olumsuzluk ekini deneriz: “uçuşma” bu cümlede anlamsız kalır.",
+    "Cümlede ne olduğunu bildiren söze bakarız: iptal edildi."
+   ],
+   "sonuc": "Umut yanılıyor. “Uçuş” burada bir yolculuğun adıdır, isimdir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Sevgi, mutluluk, korku elle tutulmaz, o hâlde isim değildir.”",
+   "dogru": "İsim olmak için elle tutulmak gerekmez. Duygu ve düşüncelerin adları da isimdir."
+  },
+  {
+   "yanlis": "“Hareket anlatan her sözcük fiildir; yarış ve koşu da öyle.”",
+   "dogru": "Koşu ve yarış çoğu cümlede bir etkinliğin adıdır. Sözcüğün cümledeki görevine bakmalısın."
+  },
+  {
+   "yanlis": "“Uyumak, susmak iş sayılmaz; bunlar fiil değildir.”",
+   "dogru": "“Uyudu, sustu” durum bildirir. Fiiller yalnız hareketi değil, oluş ve durumu da anlatır."
+  },
+  {
+   "yanlis": "“Sonunda -ma olan her sözcük olumsuz fiildir.”",
+   "dogru": "“Dondurma yedik.” cümlesinde dondurma bir yiyeceğin adıdır. “Suyu dondurma!” dersen o zaman olumsuz fiil olur."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Aşağıdakilerden hangisi bir isimdir?",
+   "sec": [
+    "kavanoz",
+    "geliyor",
+    "taşıdı",
+    "güldüm"
+   ],
+   "a": "Kavanoz bir eşyanın adıdır. Ötekiler ne yapıldığını bildiren fiillerdir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir fiildir?",
+   "sec": [
+    "yüzüyor",
+    "deniz",
+    "havlu",
+    "kıyı"
+   ],
+   "a": "“Yüzüyor” ne yapıldığını söyler ve “yüzmüyor” diye olumsuz yapılır."
+  },
+  {
+   "s": "“Martılar denize daldı.” cümlesindeki fiil hangisidir?",
+   "sec": [
+    "daldı",
+    "martılar",
+    "denize",
+    "deniz"
+   ],
+   "a": "Cümlede ne olduğunu bildiren sözcük “daldı”dır."
+  },
+  {
+   "s": "Resimdeki eylemi en iyi hangi fiil anlatır?",
+   "sec": [
+    "sürüyor",
+    "bisiklet",
+    "çocuk",
+    "rüzgâr"
+   ],
+   "a": "Yalnız “sürüyor” bir eylem bildirir. Bisiklet, çocuk ve rüzgâr birer isimdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚲 💨 🧒"
+   }
+  },
+  {
+   "s": "“Dostluk” sözcüğü için hangisi doğrudur?",
+   "sec": [
+    "Bir kavramın adı olduğu için isimdir.",
+    "Elle tutulmadığı için isim değildir.",
+    "Bir hareket anlattığı için fiildir.",
+    "“-mak” alabildiği için fiildir."
+   ],
+   "a": "Kavramların adları da isimdir. “Dostlukmak” diye bir sözcük yoktur."
+  },
+  {
+   "s": "Aşağıdaki köklerden hangisine “-mek / -mak” getirilince anlamlı bir fiil oluşur?",
+   "sec": [
+    "öğren-",
+    "bardak-",
+    "sokak-",
+    "defter-"
+   ],
+   "a": "“Öğrenmek” anlamlıdır. Bardak, sokak ve defter birer isimdir."
+  },
+  {
+   "s": "“Kardeşim bu sabah erkenden uyandı.” cümlesinde hangi sözcük **oluş ya da durum** anlatır?",
+   "sec": [
+    "uyandı",
+    "kardeşim",
+    "sabah",
+    "bu"
+   ],
+   "a": "“Uyandı” kişide gerçekleşen değişimi bildirir, fiildir."
+  },
+  {
+   "s": "Hangi cümlede fiil **yoktur**?",
+   "sec": [
+    "Dedem çok neşeli bir balıkçı.",
+    "Dedem sabah balığa çıktı.",
+    "Dedem ağlarını onarıyor.",
+    "Dedem bize balık pişirecek."
+   ],
+   "a": "“Dedem çok neşeli bir balıkçı.” cümlesinde ne yapıldığı söylenmez. Öteki cümlelerde çıktı, onarıyor ve pişirecek fiilleri var."
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde “kır” sözcüğü **isim** olarak kullanılmıştır?",
+   "sec": [
+    "Baharda kır çiçekleri açar.",
+    "Cevizi taşla kır.",
+    "Sakın o dalı kırma.",
+    "Yumurtayı kâseye kır."
+   ],
+   "a": "“Kır çiçekleri” derken kır, şehir dışındaki açık alanın adıdır. Ötekilerde yapılan iş anlatılıyor.",
+   "zor": true
+  },
+  {
+   "s": "Elif, sözcükleri iki kutuya ayırmış:\n1. kutu: umut, gölge, kitaplık, sarardı\n2. kutu: koştu, dinliyor, büyüdü, bekleyecek\nKutulardan birinde yanlış bir sözcük var. Hangisi öteki kutuya geçmelidir?",
+   "sec": [
+    "sarardı",
+    "umut",
+    "kitaplık",
+    "büyüdü"
+   ],
+   "a": "1. kutu isimler kutusudur ama “sarardı” bir oluş bildirir, fiildir.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen tahtaya şunu yazdı: “Bir sözcük -lar/-ler alıyor ve bir varlığı adlandırıyorsa isimdir.” Buna göre hangi cümlede **kalın** yazılan sözcük isimdir?",
+   "sec": [
+    "Bugün bize bir **bilmece** sordu.",
+    "Kardeşim hemen **cevapladı**.",
+    "Ninem buna çok **güldü**.",
+    "Biz de bir tane **uydurduk**."
+   ],
+   "a": "“Bilmeceler” denebilir ve bilmece bir şeyin adıdır. Ötekiler fiildir.",
+   "zor": true
+  },
+  {
+   "s": "“Rüzgâr esti, kapı çarptı, kedi irkildi.” cümlesi için hangisi doğrudur?",
+   "sec": [
+    "Üç isim, üç fiil vardır.",
+    "Dört isim, iki fiil vardır.",
+    "İki isim, dört fiil vardır.",
+    "Altı fiil vardır, isim yoktur."
+   ],
+   "a": "İsimler: rüzgâr, kapı, kedi. Fiiller: esti, çarptı, irkildi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌬️ 🚪 🐈"
+   },
+   "zor": true
+  },
+  {
+   "s": "Fiiller cümleye hangi bilgiyi katar?",
+   "sec": [
+    "Ne yapıldığını ya da ne olduğunu",
+    "Varlığın hangi renkte olduğunu",
+    "Varlığın adının ne olduğunu",
+    "Varlığın kaç tane olduğunu"
+   ],
+   "a": "Fiil iş, oluş ya da durum bildirir."
+  },
+  {
+   "s": "Aşağıdakilerin hangisinde iki sözcük de **isimdir**?",
+   "sec": [
+    "merdiven, sevinç",
+    "merdiven, çıktı",
+    "sevindi, sevinç",
+    "zıpladı, koştu"
+   ],
+   "a": "Merdiven bir eşyanın, sevinç bir duygunun adıdır. Çıktı, sevindi, zıpladı ve koştu fiildir."
+  },
+  {
+   "s": "“Taşıdı” fiilinin olumsuzu hangisidir?",
+   "sec": [
+    "taşımadı",
+    "taşısız",
+    "taşı değil",
+    "taşıyor"
+   ],
+   "a": "Fiiller -ma/-me ekiyle olumsuz olur: taşı-ma-dı."
+  },
+  {
+   "s": "Hangi cümlenin fiili işin **daha sonra** yapılacağını bildirir?",
+   "sec": [
+    "Yarın fidan dikeceğiz.",
+    "Dün fidan diktik.",
+    "Şu anda fidan dikiyoruz.",
+    "Geçen yıl fidan dikmiştik."
+   ],
+   "a": "“Dikeceğiz” işin gelecekte olacağını gösterir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "Dün",
+      "Toprak hazırlandı"
+     ],
+     [
+      "Bugün",
+      "Fidanlar geldi"
+     ],
+     [
+      "Yarın",
+      "Dikim günü"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Şemadaki dolu ve boş kutulara göre hangi açıklama doğrudur?",
+   "sec": [
+    "Dolu kutularda isimler, boş kutuda fiil vardır.",
+    "Dolu kutularda fiiller, boş kutuda isim vardır.",
+    "Bütün kutularda isim vardır.",
+    "Bütün kutularda fiil vardır."
+   ],
+   "a": "Kaplumbağa ve marul varlık adıdır; kemirdi yapılan işi bildirir.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Cümle",
+      "parca": [
+       {
+        "m": "Kaplumbağa",
+        "oran": 3,
+        "dolu": true
+       },
+       {
+        "m": "marulu",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "kemirdi",
+        "oran": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "“Buz eridi.” cümlesindeki fiil hangi gruba girer?",
+   "sec": [
+    "Kendiliğinden gerçekleşen oluş",
+    "Birinin bir eşyaya yaptığı iş",
+    "Bir varlığın adı",
+    "Bir varlığın rengi"
+   ],
+   "a": "Buz ısınınca kendiliğinden değişir. Bu bir oluştur; “eridi” de oluş bildiren fiildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧊 ➡️ 💧"
+   }
+  },
+  {
+   "s": "Hangi ikilide birinci sözcük isim, ikinci sözcük fiildir?",
+   "sec": [
+    "şarkı, söyledi",
+    "söyledi, şarkı",
+    "şarkı, beste",
+    "dinledi, söyledi"
+   ],
+   "a": "Şarkı bir eserin adı, söyledi ise yapılan iştir."
+  },
+  {
+   "s": "“Geldik” fiilinde işi yapan kimdir?",
+   "sec": [
+    "biz",
+    "ben",
+    "siz",
+    "onlar"
+   ],
+   "a": "“Geldik” fiilinin sonundaki -k, işi “biz”in yaptığını gösterir."
+  },
+  {
+   "s": "“Dolu” sözcüğü hangi cümlede gökten yağan buz tanelerinin **adıdır**?",
+   "sec": [
+    "Dolu, çilek tarlasına zarar verdi.",
+    "Dolu bardağı masaya bıraktı.",
+    "Otobüs dolu olduğu için bekledik.",
+    "Elinde dolu bir sepet vardı."
+   ],
+   "a": "“Dolu, çilek tarlasına zarar verdi.” cümlesinde dolu bir yağış türünün adıdır. Ötekilerde “boş olmayan” demektir.",
+   "zor": true
+  },
+  {
+   "s": "Bir sözcük hakkında üç ipucu veriliyor:\nI. “-mek/-mak” alabiliyor.\nII. Olumsuzu “-me/-ma” ile yapılıyor.\nIII. “Dün” sözüyle de “yarın” sözüyle de farklı biçimlerde kullanılıyor.\nBu sözcük hangisi olabilir?",
+   "sec": [
+    "çizmek",
+    "çizgi",
+    "çizgili",
+    "çizelge"
+   ],
+   "a": "Çiz-mek, çizmedi, dün çizdi, yarın çizecek. Üç ipucu da fiile uyar.",
+   "zor": true
+  },
+  {
+   "s": "Baran cümlesini şöyle yazdı: “Ninem bana masal.” Arkadaşı “Cümlen eksik.” dedi. Baran cümleyi nasıl tamamlamalıdır?",
+   "sec": [
+    "Sonuna “anlattı” gibi bir fiil eklemelidir.",
+    "Başına “dün” gibi bir zaman sözü eklemelidir.",
+    "“Masal” yerine “hikâye” yazmalıdır.",
+    "“Ninem” sözcüğünü cümleden çıkarmalıdır."
+   ],
+   "a": "Ne yapıldığı söylenmemiş. “Ninem bana masal anlattı.” deyince düşünce tamamlanır.",
+   "zor": true
+  },
+  {
+   "s": "“Tat” sözcüğünü Azra iki cümlede kullanıyor:\n1. Bu çorbanın **tadı** güzel.\n2. Çorbayı **tat**, tuzu az mı?\nHangisi doğrudur?",
+   "sec": [
+    "1. cümlede isim, 2. cümlede fiildir.",
+    "1. cümlede fiil, 2. cümlede isimdir.",
+    "İki cümlede de isimdir.",
+    "İki cümlede de fiildir."
+   ],
+   "a": "Birincisinde bir özelliğin adı, ikincisinde yapılması istenen iştir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **duygunun adıdır**?",
+   "sec": [
+    "heyecan",
+    "üzüldü",
+    "sevindik",
+    "kızıyor"
+   ],
+   "a": "Heyecan bir duygunun adıdır. Ötekiler duyguyla ilgili olsa da fiildir."
+  },
+  {
+   "s": "“Çiçekler açtı, arılar ...” cümlesini **fiille** tamamlayan sözcük hangisidir?",
+   "sec": [
+    "vızıldadı",
+    "kovan",
+    "petek",
+    "bal"
+   ],
+   "a": "“Vızıldadı” ne yaptıklarını bildirir. Kovan, petek ve bal isimdir."
+  },
+  {
+   "s": "Hangi cümlenin fiili **olumsuzdur**?",
+   "sec": [
+    "Kedi bütün gün koltuktan inmedi.",
+    "Kedi bir sıçrayışta koltuğa atladı.",
+    "Kedi kâsesindeki sütü içiyor.",
+    "Kedi akşama kadar uyuyacak."
+   ],
+   "a": "“İnmedi” fiilinde -me eki var; iş yapılmamıştır."
+  },
+  {
+   "s": "“Öğretmen” sözcüğünü olumsuz bir cümlede kullanmak istiyoruz. Hangisi doğrudur?",
+   "sec": [
+    "Annem öğretmen değil.",
+    "Annem öğretmenmedi.",
+    "Annem öğretmenmez.",
+    "Annem öğretmenmiyor."
+   ],
+   "a": "İsimler -me/-ma ekiyle olumsuz yapılamaz; “değil” sözü kullanılır."
+  },
+  {
+   "s": "Hangi cümlede fiil cümlenin **sonunda değildir**?",
+   "sec": [
+    "Başladı yine yağmur.",
+    "Yağmur yine başladı.",
+    "Bugün yağmur yağdı.",
+    "Yağmur akşam dindi."
+   ],
+   "a": "“Başladı” fiili cümlenin başındadır. Türkçede fiil çoğunlukla sonda olsa da yer değiştirebilir."
+  },
+  {
+   "s": "Bir sınıf, bir paragraftaki sözcükleri sayıp grafiğe dökmüş. Grafiğe göre hangisi söylenebilir?",
+   "sec": [
+    "İsimler, fiillerin iki katıdır.",
+    "Fiiller, isimlerin iki katıdır.",
+    "Paragrafta yalnız isim vardır.",
+    "İsim ve fiil sayıları eşittir."
+   ],
+   "a": "14, 7'nin iki katıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Paragraftaki sözcükler",
+    "veri": [
+     [
+      "İsim",
+      14
+     ],
+     [
+      "Fiil",
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Kum, kova, kürek, kazdı” sözcüklerinden hangisi farklı türdendir?",
+   "sec": [
+    "kazdı",
+    "kum",
+    "kova",
+    "kürek"
+   ],
+   "a": "Kum, kova ve kürek isimdir. Kazdı ise iş bildiren fiildir."
+  },
+  {
+   "s": "Hangi fiil bir **iş** bildirir; yani yapan kişi başka bir varlığı etkiler?",
+   "sec": [
+    "Umut tahtayı kesti.",
+    "Yapraklar sarardı.",
+    "Bebek uyudu.",
+    "Demir paslandı."
+   ],
+   "a": "Umut'un işinden tahta etkilenir. Sarardı ve paslandı oluş, uyudu durum bildirir."
+  },
+  {
+   "s": "“Yüz” sözcüğünün kullanıldığı cümleler:\nI. Yüzünü soğuk suyla yıka.\nII. Kıyıdan uzaklaşma, burada yüz.\nIII. Bu tarla yüz adımdır.\nIV. Küçükken gölde yüzdüm.\nHangilerinde “yüz” **fiil** olarak kullanılmıştır?",
+   "sec": [
+    "II ve IV",
+    "I ve II",
+    "I ve III",
+    "III ve IV"
+   ],
+   "a": "II ve IV'te suda ilerleme işi anlatılır. I'de bedenin bir bölümü, III'te bir sayı vardır.",
+   "zor": true
+  },
+  {
+   "s": "Bir telgrafta her sözcük paralıymış. Kerem, dedesine en az sözcükle ama **ne yapacağını** belli ederek haber vermek istiyor. Hangisini seçmelidir?",
+   "sec": [
+    "Yarın geliyorum.",
+    "Yarın, çanta, otobüs.",
+    "Otobüs ve yol.",
+    "Güzel bir yarın."
+   ],
+   "a": "Yalnız “Yarın geliyorum.” içinde eylemi ve yapanı bildiren bir fiil var. Ötekiler Kerem'in ne yapacağını söylemez.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️ 👴 🚌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir, “Dondurma” sözcüğü için “Sonunda -ma var, olumsuz fiildir.” diyor. Hangi cümle Nehir'in **yanıldığını** gösterir?",
+   "sec": [
+    "Yazın en çok limonlu dondurma yeriz.",
+    "Meyve suyunu buzlukta dondurma.",
+    "Sütü dondurma, ekşiyebilir.",
+    "Balığı yeniden dondurma, pişirelim."
+   ],
+   "a": "“Limonlu dondurma yeriz.” derken dondurma bir yiyeceğin adıdır. Ötekilerde gerçekten “donmasına yol açma” anlamında olumsuz fiildir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki kısa metni oku: “Sis kalktı. Köy göründü. Çocuklar tepeye tırmandı. Uzakta bir kaval sesi vardı.”\nMetinle ilgili hangisi **yanlıştır**?",
+   "sec": [
+    "“Tepeye” sözcüğü bir iş bildirir.",
+    "“Kalktı” sözcüğü bir fiildir.",
+    "“Sis” sözcüğü bir isimdir.",
+    "“Tırmandı” çocukların yaptığını anlatır."
+   ],
+   "a": "Tepe bir yerin adıdır; “tepeye” de bu ismin ek almış hâlidir, iş bildirmez.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki sözcüklerden hangisi **hem isim hem fiil** olarak kullanılabilir?",
+   "sec": [
+    "boya",
+    "pencere",
+    "geldi",
+    "orman"
+   ],
+   "a": "“Boya bitti.” cümlesinde isim, “Duvarı boya!” cümlesinde fiildir."
+  },
+  {
+   "s": "“Fırıncı ekmekleri tezgâha dizdi.” cümlesinde kaç isim vardır?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "İsimler: fırıncı, ekmekler, tezgâh. “Dizdi” fiildir."
+  },
+  {
+   "s": "Hangi seçenekteki fiil **durum** bildirir?",
+   "sec": [
+    "Yolcular koltuklarda oturuyor.",
+    "Yolcular valizleri taşıyor.",
+    "Yolcular biletleri gösteriyor.",
+    "Yolcular kapıyı açıyor."
+   ],
+   "a": "Oturmak, içinde bulunulan hâli anlatır. Öteki fiillerde yolcular bir eşyayı etkileyen bir iş yapıyor."
+  },
+  {
+   "s": "“Kazı” sözcüğü hangi cümlede **isimdir**?",
+   "sec": [
+    "Kazıda eski bir testi bulundu.",
+    "Tahtaya adını sakın kazıma.",
+    "Tencerenin dibini hafifçe kazı.",
+    "Etiketi bıçakla değil, tırnağınla kazı."
+   ],
+   "a": "Testinin bulunduğu kazı, arkeologların yaptığı çalışmanın adıdır; “kazılar” denebilir."
+  },
+  {
+   "s": "Şemadaki adımları “akış” sözcüğüne uygulayan Defne hangi sonuca varmalıdır? Cümle: “Nehrin **akışı** yavaşladı.”",
+   "sec": [
+    "İsimdir; suyun hareketini adlandırır.",
+    "Fiildir; suyun hareket ettiğini söyler.",
+    "Fiildir; olumsuzu “akışmadı”dır.",
+    "İsimdir; çünkü cümlenin başındadır."
+   ],
+   "a": "Akış burada hareketin adıdır. Ne olduğunu bildiren fiil “yavaşladı”dır. Cümledeki yer tek başına türü belirlemez.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Cümlede oku",
+     "Adlandırıyor mu, yapılanı mı söylüyor?",
+     "Olumsuzluk ekiyle dene",
+     "Karar ver"
+    ]
+   }
+  },
+  {
+   "s": "Hangi cümlede isimden sonra gelen fiil, cümleyi **anlamca bozmuştur**?",
+   "sec": [
+    "Saksıdaki çiçek hızla okudu.",
+    "Çaydanlıktaki su kaynadı.",
+    "Dalda iki serçe öttü.",
+    "Kardeşim yatağında uyudu."
+   ],
+   "a": "Çiçek okuyamaz. İsim ve fiil anlamca birbirine uymalıdır; örneğin “çiçek hızla büyüdü”."
+  },
+  {
+   "s": "Bir oyunda kural şöyle: İsim söyleyen 1 adım, fiil söyleyen 2 adım ilerler. Umut sırayla “köprü, atladı, cesaret, düştü” dedi. Umut kaç adım ilerledi?",
+   "sec": [
+    "6",
+    "4",
+    "5",
+    "7"
+   ],
+   "a": "Köprü ve cesaret isim: 1 + 1 = 2. Atladı ve düştü fiil: 2 + 2 = 4. Toplam 6."
+  },
+  {
+   "s": "Azra, şiirinde şu dizeyi yazdı: “Gece, yıldız, deniz, sessizlik…” Arkadaşı dizenin fotoğraf gibi durduğunu söyledi. Azra dizeye **hareket** katmak için ne yapmalıdır?",
+   "sec": [
+    "“Yıldızlar denize düştü” gibi bir fiil kullanmalıdır.",
+    "“Ay, bulut, kumsal” gibi isimler eklemelidir.",
+    "“Yıldız” yerine “yıldızlar” demelidir.",
+    "“Sessizlik” sözünü dizenin başına almalıdır."
+   ],
+   "a": "Dizede yalnız isim var. Hareketi ve olayı fiil getirir."
+  },
+  {
+   "s": "“Sınıfımız yarın müzeyi gezecek. Gezi iki saat sürecek.” cümleleriyle ilgili öğrenciler şunları söylüyor:\nElif: “Gezecek” fiildir.\nBaran: “Gezi” de fiildir çünkü gezmekle ilgilidir.\nNehir: “Sürecek” fiildir.\nKerem: “Müze” isimdir.\nKim yanılmıştır?",
+   "sec": [
+    "Baran",
+    "Elif",
+    "Nehir",
+    "Kerem"
+   ],
+   "a": "“Gezi” bir etkinliğin adıdır: “Geziler iki saat sürecek.” denebilir. Anlamca gezmekle ilgili olması onu fiil yapmaz.",
+   "zor": true
+  },
+  {
+   "s": "Cümlelerdeki fiiller çıkarılmış:\n“Güneş _____. Çiçekler _____. Bahçıvan fidanları _____.”\nBoşluklara sırasıyla hangileri gelmelidir?",
+   "sec": [
+    "doğdu, açtı, suladı",
+    "sıcak, kırmızı, küçük",
+    "suladı, doğdu, açtı",
+    "ışık, yaprak, kova"
+   ],
+   "a": "Güneş doğar, çiçek açar, bahçıvan fidanları sular. “Suladı, doğdu, açtı” fiildir ama sırası anlamca uymaz.",
+   "zor": true
+  },
+  {
+   "s": "Bir bilmece: “Cümlede ‘-lar’ alırsam mevsimler olurum, ‘-ma’ alırsam ‘kalemi bırak’ demek olurum.” Bu sözcük hangisidir?",
+   "sec": [
+    "yaz",
+    "kış",
+    "sil",
+    "çiz"
+   ],
+   "a": "“Yazlar” mevsimdir, “yazma!” ise yazı yazmamayı ister. Kış “-ma” almaz, çiz ve sil ise mevsim adı değildir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki iki notu karşılaştır.\n1. not: “Süt, yumurta, ekmek.”\n2. not: “Sütü kaynat, yumurtayı haşla, ekmeği dilimle.”\nBu notlar için hangisi söylenebilir?",
+   "sec": [
+    "1. not alışveriş listesine, 2. not yapılacak işlere benzer.",
+    "1. not yapılacak işlere, 2. not alışveriş listesine benzer.",
+    "1. notta yalnız fiil, 2. notta yalnız isim vardır.",
+    "İki notta da eşit sayıda fiil vardır."
+   ],
+   "a": "Birinci notta yalnız isimler var; ikinci notta kaynat, haşla ve dilimle fiilleri ne yapılacağını söyler.",
+   "zor": true
+  }
+ ]
+}

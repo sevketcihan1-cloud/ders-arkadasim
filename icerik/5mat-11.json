@@ -1,0 +1,108 @@
+{
+"id":"5mat-11","ad":"İşlem Önceliği","simge":"🧮","ozet":"Birden çok işlem yan yana gelince hangisinin önce yapılacağını, karesi ve küpü de katarak öğrenirsin.",
+"anlatim":[
+{"t":"p","m":"Cebinde 20 TL var. Tanesi 30 TL olan 2 bileti satıp parayı cebine koydun. Kaç liran oldu? İfadesi 20 + 2 × 30. Soldan sağa gidersen 22 × 30 = 660 çıkar, zengin oldun! Doğrusu 20 + 60 = **80**. Herkesin aynı sonucu bulması için bir sıra kuralı vardır: **işlem önceliği**."},
+{"t":"resim","r":{"tur":"akis","adim":["Parantez içi","Üslü ifadeler (kare, küp)","Çarpma ve bölme (soldan sağa)","Toplama ve çıkarma (soldan sağa)"]},"alt":"İşlem önceliği sırası: parantez, üslü ifade, çarpma-bölme, toplama-çıkarma"},
+{"t":"baslik","m":"Kare ve küp"},
+{"t":"p","m":"Bir sayının kendisiyle çarpımını kısaca yazarız: 5 × 5 = **5²**. “Beşin **karesi**” diye okunur, değeri 25’tir. Üç tane 5’in çarpımı 5 × 5 × 5 = **5³**’tür; “beşin **küpü**” diye okunur, değeri 125’tir. Böyle yazılışlara **üslü ifade** denir. Sağ üstteki küçük sayı kaç tane çarpıldığını söyler; 5², 5 × 2 değildir."},
+{"t":"resim","r":{"tur":"kareli","en":5,"boy":5},"alt":"5 satır ve 5 sütundan oluşan 25 karelik kare"},
+{"t":"baslik","m":"Kuralı uygulayalım"},
+{"t":"ornek","m":"50 − 2 × (1 + 3)² işlemi: Önce parantez: 1 + 3 = 4. Sonra kare: 4² = 16. Sonra çarpma: 2 × 16 = 32. En son çıkarma: 50 − 32 = **18**."},
+{"t":"p","m":"**Çarpma ile bölme aynı sıradadır.** İkisi yan yanaysa soldan sağa gidilir: 24 ÷ 4 × 2 = 6 × 2 = 12. **Toplama ile çıkarma da aynı sıradadır:** 18 − 4 + 6 = 14 + 6 = 20. “Önce toplama, sonra çıkarma” diye bir kural yoktur."},
+{"t":"p","m":"**Parantez** “önce beni yap” der. (4 + 3) × 5 = 35 iken 4 + 3 × 5 = 19’dur. Bazen parantez gereksizdir: 4 + (3 × 5) zaten 4 + 3 × 5 ile aynıdır."},
+{"t":"baslik","m":"Problemden ifadeye"},
+{"t":"p","m":"3 kalem (tanesi 15 TL) ve bir silgi (10 TL) alıp 100 TL verdin. Para üstü: 100 − (3 × 15 + 10) = 100 − 55 = 45 TL. Harcadığın paranın **tamamı** çıkarılacağı için onu paranteze aldık. Parantezi unutursan 100 − 45 + 10 = 65 bulursun; silgiyi ödemek yerine üstüne para almış olursun!"},
+{"t":"ipucu","m":"İşleme başlamadan önce yapacağın ilk işlemin altını çiz. Sonucu bulunca ifadeyi bir alt satıra yeniden yaz. Her satırda tek işlem yaparsan hata yapmak zorlaşır."}
+],
+"yollar":[
+{"tur":"model","ad":"Çubukları dizerek gör","bloklar":[
+{"t":"p","m":"4 + 3 × 5 ifadesini çubuklarla kuralım. 3 × 5, “üç tane beşlik çubuk” demektir. 4 ise ayrı bir dörtlük çubuktur."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"4 + 3 × 5","parca":[{"m":"4","oran":4},{"m":"5","oran":5,"dolu":true},{"m":"5","oran":5,"dolu":true},{"m":"5","oran":5,"dolu":true}]}],"toplam":"19"},"alt":"Bir dörtlük ve üç beşlik çubuk, toplam 19"},
+{"t":"p","m":"Şimdi (4 + 3) × 5 ya da aynı değerdeki 5 × (4 + 3): “dört ve üçten oluşan paketten beş tane”. Çizim bambaşka görünür."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"5 paket","parca":[{"m":"4+3","oran":7,"dolu":true},{"m":"4+3","oran":7,"dolu":true},{"m":"4+3","oran":7,"dolu":true},{"m":"4+3","oran":7,"dolu":true},{"m":"4+3","oran":7,"dolu":true}]}],"toplam":"35"},"alt":"Her biri 4 artı 3 olan beş paket, toplam 35"},
+{"t":"ipucu","m":"Karar veremediğinde ifadenin çubuklarını çiz. Çarpma kaç eş çubuk olduğunu, toplama yana yeni çubuk eklendiğini anlatır."}],
+"soru":{"s":"Bir altılık çubuk ve dört tane üçlük çubuk çizildi. Hangi ifade bunu anlatır?","sec":["6 + 4 × 3","(6 + 4) × 3","6 × 4 + 3"],"a":"Dört tane üçlük 4 × 3’tür, altılık yanına eklenir: 6 + 12 = 18."}},
+{"tur":"gunluk","ad":"Kermes kasası","bloklar":[
+{"t":"p","m":"Okul kermesinde Kerem kasada. Nehir 2 limonata (tanesi 20 TL) ve 3 kurabiye (tanesi 15 TL) alıyor. Kerem fişe 2 × 20 + 3 × 15 yazıyor."},
+{"t":"p","m":"Arkadaşı Umut hesabı soldan sağa yapıyor: 40, 43, 645! “Nehir 645 lira ödeyecek” diyor. İkisi de gülüyor, çünkü tezgâhtaki hiçbir şey o kadar pahalı değil."},
+{"t":"p","m":"Kerem düzeltiyor: “Limonatalar ayrı bir tutar, kurabiyeler ayrı bir tutar. Önce tutarları bulurum: 40 ve 45. Sonra toplarım: 85 lira.” Gerçek durumda çarpma neden önce geliyor, işte burada görünüyor."},
+{"t":"p","m":"Nehir 100 lira uzatınca Kerem 100 − (2 × 20 + 3 × 15) diye düşünüp 15 lira geri veriyor."}],
+"soru":{"s":"Baran 4 kurabiye (15 TL) ve 1 limonata (20 TL) aldı. Kaç TL öder?","sec":["80","140","95"],"a":"4 × 15 + 20 = 60 + 20 = 80."}},
+{"tur":"ulke","ad":"Japonya’dan: Paket düşüncesi","bloklar":[
+{"t":"p","m":"Japonya’nın programında bu konu 4. sınıftadır. Parantez ve çarpım, **tek bir miktarı anlatan paket** gibi düşünülür. Bir durum tek ifadeyle yazılır, sonra ifade yeniden hikâyeye çevrilir."},
+{"t":"p","m":"500 − (180 + 120) ifadesine bak. (180 + 120) bir pakettir: alışverişin tutarı. Hikâyesi: “500 liram vardı, 180 liralık kitap ve 120 liralık oyun hamuru aldım. Kaç liram kaldı?”"},
+{"t":"tablo","bas":["İfade","Paket","Kısa hikâye"],"sat":[["50 + 4 × 10","4 × 10: dört onluk","50 liram vardı, 4 tane 10 lira daha aldım"],["(50 + 4) × 10","50 + 4: bir kutudaki bilye","54 bilyelik kutudan 10 tane"],["60 ÷ (2 + 4)","2 + 4: çocuk sayısı","60 cevizi 2 kız, 4 erkek paylaştı"]]},
+{"t":"ipucu","m":"Sen de dene: 100 − 3 × 20 için bir hikâye uydur. Hikâyendeki paket ne?"}],
+"soru":{"s":"“40 kişilik gezi. Her araca 3 öğretmen ve 5 öğrenci biniyor. Kaç araç gerekir?” Hangi ifade uyar?","sec":["40 ÷ (3 + 5)","40 ÷ 3 + 5","40 − (3 + 5)"],"a":"Bir araçtaki kişi paketi 3 + 5 = 8’dir. 40 ÷ 8 = 5 araç."}}
+],
+"derin":[
+"Çarpma neden toplamadan önce? Çünkü çarpma, sıkıştırılmış bir toplamadır. 20 + 2 × 30’u açarsan 20 + 30 + 30 olur. Önce toplamayı yapsaydın 2’yi otuzların sayısı olmaktan çıkarıp liraya eklerdin. Öncelik sırası, ifadenin anlattığı şeyi bozmadan hesaplamanı sağlar.",
+"Aynı düşünce üslü ifade için de geçerlidir. 2 × 5² ifadesini açarsak 2 × 5 × 5 = 50 olur. Önce 2 × 5 yapıp karesini alsaydık 10² = 100 bulurduk; bu başka bir ifadedir: (2 × 5)². Üs, yalnız hemen yanında durduğu sayıya ya da paranteze aittir.",
+"Bu sıra, insanların üzerinde anlaştığı bir yazım kuralıdır; trafikte herkesin aynı şeritten gitmesi gibi. Kural olmasa 4 + 3 × 5 bir kişi için 35, öteki için 19 olurdu. Ortak kural sayesinde yazdığın ifadeyi dünyanın başka ucundaki biri de aynı biçimde okur.",
+"Bazı basit hesap makineleri tuşlara bastığın sırayla işlem yapar; 4 + 3 × 5 yazınca 35 gösterebilir. Başka makineler öncelik kuralını bilir ve 19 gösterir. Bu yüzden elindeki makineyi önce sonucunu bildiğin küçük bir işlemle denemek iyi bir alışkanlıktır."
+],
+"ornekler":[
+{"soru":"28 − 12 ÷ 4 işleminin sonucu kaçtır?","adimlar":["Önce bölme: 12 ÷ 4 = 3.","Sonra çıkarma: 28 − 3 = 25."],"sonuc":"25"},
+{"soru":"3 × (2 + 4)² işleminin sonucu kaçtır?","adimlar":["Parantez: 2 + 4 = 6.","Kare: 6² = 36.","Çarpma: 3 × 36 = 108."],"sonuc":"108"},
+{"soru":"2³ + 40 ÷ 5 × 2 işleminin sonucu kaçtır?","adimlar":["Küp: 2³ = 2 × 2 × 2 = 8.","Soldan ilk olan bölme: 40 ÷ 5 = 8.","Çarpma: 8 × 2 = 16.","Toplama: 8 + 16 = 24."],"sonuc":"24"},
+{"soru":"Elif 200 TL ile 4 paket bisküvi (tanesi 25 TL) ve 2 süt (tanesi 35 TL) aldı. Kalan parasını 3 kardeşe eşit paylaştırdı. Her birine kaç TL düştü? Tek ifadeyle yaz.","adimlar":["Harcama paketi: 4 × 25 + 2 × 35 = 100 + 70 = 170.","Kalan: 200 − 170 = 30.","Paylaşma: 30 ÷ 3 = 10.","Tek ifade: (200 − (4 × 25 + 2 × 35)) ÷ 3."],"sonuc":"Her birine 10 TL"}
+],
+"hatalar":[
+{"yanlis":"6 + 4 × 2 = 10 × 2 = 20","dogru":"Çarpma toplamadan öncedir: 6 + 8 = 14."},
+{"yanlis":"20 − 8 + 5 işleminde önce 8 + 5’i yapıp 7 bulmak.","dogru":"Toplama ve çıkarma aynı sıradadır, soldan sağa gidilir: 12 + 5 = 17."},
+{"yanlis":"7² = 14 demek.","dogru":"7², 7 × 7’dir: 49. Küçük 2 “iki katı” değil, “iki tane 7’nin çarpımı” demektir."},
+{"yanlis":"36 ÷ 6 × 2 için “çarpma bölmeden önce gelir” deyip 36 ÷ 12 = 3 bulmak.","dogru":"Çarpma ile bölme aynı sıradadır. Soldan sağa: 6 × 2 = 12."}
+],
+"sorular":[
+{"s":"4 + 3 × 5 işleminin sonucu kaçtır?","sec":["19","35","12","60"],"a":"Önce çarpma: 15. Sonra 4 + 15 = 19.","h":"4+3*5"},
+{"s":"5² ifadesinin değeri kaçtır?","sec":["25","10","7","52"],"a":"5² = 5 × 5 = 25.","h":"5*5"},
+{"s":"(8 − 3) × 2 işleminin sonucu kaçtır?","sec":["10","2","13","22"],"a":"Önce parantez: 5. Sonra 5 × 2 = 10.","h":"(8-3)*2"},
+{"s":"20 − 6 ÷ 2 işleminde önce hangi işlem yapılır?","sec":["Bölme","Çıkarma","Toplama","Çarpma"],"a":"Bölme, çıkarmadan önce gelir: 20 − 3 = 17."},
+{"s":"24 ÷ 4 × 2 işleminin sonucu kaçtır?","sec":["12","3","48","8"],"a":"Bölme ve çarpma aynı sırada, soldan sağa: 6 × 2 = 12.","h":"24/4*2"},
+{"s":"2³ ifadesinin değeri kaçtır?","sec":["8","6","5","9"],"a":"2³ = 2 × 2 × 2 = 8.","h":"2*2*2"},
+{"s":"18 − 4 + 6 işleminin sonucu kaçtır?","sec":["20","8","28","16"],"a":"Soldan sağa: 14 + 6 = 20.","h":"18-4+6"},
+{"s":"İçinde parantez, kare, çarpma ve toplama bulunan bir ifadede işlem sırası hangisidir?","sec":["Parantez, kare, çarpma, toplama","Kare, parantez, toplama, çarpma","Parantez, toplama, kare, çarpma","Çarpma, kare, parantez, toplama"],"a":"Önce parantez, ardından üslü ifade, sonra çarpma, en son toplama yapılır."},
+{"s":"Azra tanesi 40 TL’den 3 defter ve 250 TL’ye bir çanta aldı, 500 TL verdi. Para üstünü hangi ifade gösterir?","sec":["500 − (3 × 40 + 250)","500 − 3 × 40 + 250","(500 − 3) × 40 + 250","500 − 3 × (40 + 250)"],"a":"Harcamanın tamamı çıkarılır: 500 − (120 + 250) = 130 TL.","zor":true},
+{"s":"Umut, 30 − 10 ÷ 5 işlemini 4 buldu. Hatası nedir?","sec":["Önce çıkarma yapmış, sonuç 28 olmalı","Önce bölme yapmış, sonuç 8 olmalı","Bölme yerine çarpma yapmış, sonuç 20 olmalı","Parantez eklemeyi unutmuş, sonuç 15 olmalı"],"a":"20 ÷ 5 = 4 bulmuş. Doğrusu önce 10 ÷ 5 = 2, sonra 30 − 2 = 28.","zor":true},
+{"s":"6 + 6 × 6 − 6 işleminin sonucu kaçtır?","sec":["36","66","6","42"],"a":"Çarpma: 36. Soldan sağa: 6 + 36 = 42, 42 − 6 = 36.","h":"6+6*6-6","zor":true},
+{"s":"4, 2, 7 ve 1 ile kurulan ifadelerden hangisinin sonucu 16’dır?","sec":["4 + 2 × (7 − 1)","(4 + 2) × 7 − 1","(4 + 2) × (7 − 1)","4 + (2 × 7) − 1"],"a":"4 + 2 × 6 = 16. Ötekiler 41, 36 ve 17’dir.","zor":true},
+
+{"s":"Yüzlük kartta 10 satır, 10 sütun vardır. 10² kaçtır?","r":{"tur":"yuzluk","n":100},"sec":["100","20","1000","102"],"a":"10² = 10 × 10 = 100.","h":"10*10"},
+{"s":"15 − 2 × 4 işleminin sonucu kaçtır?","sec":["7","52","9","23"],"a":"Önce 2 × 4 = 8, sonra 15 − 8 = 7.","h":"15-2*4"},
+{"s":"7 × (2 + 6) işleminin sonucu kaçtır?","sec":["56","20","15","84"],"a":"Parantez 8, 7 × 8 = 56.","h":"7*(2+6)"},
+{"s":"Şekildeki kare sayısı hangi üslü ifadeyle gösterilir?","r":{"tur":"kareli","en":4,"boy":4},"sec":["4²","4³","8²","2²"],"a":"4 satırda 4’er kare var: 4 × 4 = 4² = 16."},
+{"s":"40 ÷ (5 + 3) işleminin sonucu kaçtır?","sec":["5","11","8","32"],"a":"Parantez 8, 40 ÷ 8 = 5.","h":"40/(5+3)"},
+{"s":"3² + 4² işleminin sonucu kaçtır?","sec":["25","14","49","12"],"a":"9 + 16 = 25. Önce toplayıp karesini almak (49) yanlıştır.","h":"3*3+4*4"},
+{"s":"48 ÷ 8 ÷ 2 işleminin sonucu kaçtır?","sec":["3","12","4","6"],"a":"Soldan sağa: 48 ÷ 8 = 6, 6 ÷ 2 = 3.","h":"48/8/2"},
+{"s":"2 × 5² işleminin sonucu kaçtır?","sec":["50","100","20","45"],"a":"Önce kare: 25. Sonra 2 × 25 = 50.","h":"2*5*5"},
+{"s":"5 × (12 + 8) ifadesine hangi hikâye uyar?","sec":["5 çocuğun her birine 12 ceviz ve 8 fındık verildi","5 çocuğa 12’şer ceviz, yalnız birine 8 fındık verildi","5 cevize 12 ceviz katılıp 8 çocuğa paylaştırıldı","Bir çocuğa 5 ceviz, 12 fındık ve 8 badem verildi"],"a":"Parantez bir çocuğun paketidir: 12 + 8. Bu paketten 5 tane vardır.","zor":true},
+{"s":"Grafik müze bilet fiyatlarını gösteriyor. 2 yetişkin ve 3 öğrenci giriyor, toplamdan 50 TL indirim yapılıyor. Kaç TL ödenir?","r":{"tur":"grafik","baslik":"Bilet fiyatı (TL)","veri":[["Yetişkin",120],["Öğrenci",80]]},"sec":["430","480","950","530"],"a":"2 × 120 + 3 × 80 − 50 = 240 + 240 − 50 = 430.","h":"2*120+3*80-50","zor":true},
+{"s":"I. 8 + 2 × 3 = 14\nII. (8 + 2) × 3 = 30\nIII. 8 − (2 + 3) = 9\nHangileri doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız II"],"a":"III’te parantez 5’tir ve 8 − 5 = 3 olmalıdır.","zor":true},
+{"s":"Kerem, bir kenarında 3 küçük küp bulunan büyük küplerden 2 tane yapmak istiyor ama 4 küçük küpü eksik. Elinde kaç küçük küp var?","r":{"tur":"sekil","ad":"kup"},"sec":["50","14","46","23"],"a":"Bir büyük küp 3³ = 27 küçük küptür. 2 × 27 − 4 = 50.","h":"2*3*3*3-4","zor":true},
+
+{"s":"9 + 12 ÷ 3 işleminin sonucu kaçtır?","sec":["13","7","4","24"],"a":"12 ÷ 3 = 4, 9 + 4 = 13.","h":"9+12/3"},
+{"s":"6 × 3 − 10 işleminin sonucu kaçtır?","sec":["8","28","18","42"],"a":"18 − 10 = 8.","h":"6*3-10"},
+{"s":"(9 + 6) ÷ (8 − 3) işleminin sonucu kaçtır?","sec":["3","5","10","15"],"a":"Parantezler 15 ve 5. 15 ÷ 5 = 3.","h":"(9+6)/(8-3)"},
+{"s":"Hangi ifadede parantez silinirse sonuç **değişmez**?","sec":["5 + (3 × 4)","(5 + 3) × 4","5 × (3 + 4)","20 − (5 + 3)"],"a":"Çarpma zaten önce yapılır; 5 + 3 × 4 de 17’dir. Ötekilerde parantez sırayı değiştiriyor."},
+{"s":"50 − 3 × (4 + 8) işleminin sonucu kaçtır?","sec":["14","564","46","26"],"a":"Parantez 12, çarpma 36, 50 − 36 = 14.","h":"50-3*(4+8)"},
+{"s":"100 − 8² işleminin sonucu kaçtır?","sec":["36","84","92","64"],"a":"8² = 64, 100 − 64 = 36.","h":"100-8*8"},
+{"s":"5 × 4² ÷ 10 işleminin sonucu kaçtır?","sec":["8","40","4","80"],"a":"4² = 16, 5 × 16 = 80, 80 ÷ 10 = 8.","h":"5*4*4/10"},
+{"s":"Hangi ifadenin sonucu 24 **değildir**?","sec":["2 + 4 × 4","30 − 2 × 3","(4 + 2) × 4","5² − 1"],"a":"2 + 16 = 18’dir. 24 bulan, toplamayı önce yapmıştır."},
+{"s":"Nehir’in basit hesap makinesi işlemleri yazılış sırasıyla yapıyor. Nehir 5 + 4 × 3 yazıyor. Makinenin gösterdiği sayı doğru sonuçtan kaç fazladır?","sec":["10","27","17","9"],"a":"Makine (5 + 4) × 3 = 27 bulur. Doğrusu 5 + 12 = 17. Fark 10’dur.","h":"(5+4)*3-(5+4*3)","zor":true},
+{"s":"Grafik üç arkadaşın bir günde okuduğu sayfaları gösteriyor. 4 gün boyunca aynı hızla okudular, ama Elif bir gün hiç okumadı. Toplam kaç sayfa okudular?","r":{"tur":"grafik","baslik":"Bir günde okunan sayfa","veri":[["Elif",20],["Kerem",15],["Azra",25]]},"sec":["220","240","160","180"],"a":"4 × (20 + 15 + 25) − 20 = 240 − 20 = 220.","h":"4*(20+15+25)-20","zor":true},
+{"s":"12 ▲ 3 × 2 = 6 eşitliğinin doğru olması için ▲ yerine hangi işlem gelmelidir?","sec":["Çıkarma","Bölme","Toplama","Çarpma"],"a":"12 − 3 × 2 = 12 − 6 = 6. Bölme konursa 8, toplama konursa 18, çarpma konursa 72 çıkar.","zor":true},
+{"s":"60 bilyeden 3 çocuğun her birine 8 mavi ve 4 kırmızı bilye verildi. Kalanlar 4 torbaya eşit konuldu. Bir torbada kaç bilye var?","r":{"tur":"cubukmodel","satir":[{"ad":"1 çocuk","parca":[{"m":"8 mavi","oran":8,"dolu":true},{"m":"4 kırmızı","oran":4}]}]},"sec":["6","24","12","51"],"a":"(60 − 3 × (8 + 4)) ÷ 4 = (60 − 36) ÷ 4 = 24 ÷ 4 = 6.","h":"(60-3*(8+4))/4","zor":true},
+
+{"s":"14 − 9 + 5 işleminin sonucu kaçtır?","sec":["10","0","28","5"],"a":"Soldan sağa: 5 + 5 = 10.","h":"14-9+5"},
+{"s":"6’nın karesi kaçtır?","sec":["36","12","62","18"],"a":"6² = 6 × 6 = 36.","h":"6*6"},
+{"s":"8 + 8 ÷ 8 işleminin sonucu kaçtır?","sec":["9","2","1","16"],"a":"8 ÷ 8 = 1, 8 + 1 = 9.","h":"8+8/8"},
+{"s":"Modeldeki çubukların toplamını hangi ifade gösterir?","r":{"tur":"cubukmodel","satir":[{"ad":"Yumurta","parca":[{"m":"6","oran":6,"dolu":true},{"m":"6","oran":6,"dolu":true},{"m":"6","oran":6,"dolu":true},{"m":"2","oran":2}]}]},"sec":["3 × 6 + 2","3 + 6 × 2","3 × (6 + 2)","6 + 3 × 2"],"a":"Üç tane altılık (3 × 6) ve bir ikilik var: 18 + 2 = 20."},
+{"s":"2³ + 3² işleminin sonucu kaçtır?","sec":["17","12","25","15"],"a":"8 + 9 = 17.","h":"2*2*2+3*3"},
+{"s":"7 + 3 × (10 − 6) işleminin sonucu kaçtır?","sec":["19","40","31","28"],"a":"Parantez 4, çarpma 12, 7 + 12 = 19.","h":"7+3*(10-6)"},
+{"s":"36 ÷ 6 × 3 − 8 işleminin sonucu kaçtır?","sec":["10","2","18","26"],"a":"36 ÷ 6 = 6, 6 × 3 = 18, 18 − 8 = 10.","h":"36/6*3-8"},
+{"s":"Hangi eşitlik doğrudur?","sec":["3² + 1 = 2 × 5","3² = 2 × 3","4² = 4 + 4","2³ = 2 × 3"],"a":"9 + 1 = 10 ve 2 × 5 = 10. Ötekilerde kare ya da küp, kat sanılmıştır."},
+{"s":"3 + 4 × 5 ifadesine bir çift parantez eklenebiliyor. Elde edilebilecek en büyük sonuç kaçtır?","sec":["35","23","60","27"],"a":"(3 + 4) × 5 = 35; 3 + (4 × 5) = 23. Büyük olan 35’tir.","h":"(3+4)*5","zor":true},
+{"s":"Geziye 14 kişilik 4 minibüs ve 45 kişilik 2 otobüs gidiyor. Geziye 130 kişi katılırsa kaç yer boş kalır?","sec":["16","146","56","36"],"a":"4 × 14 + 2 × 45 − 130 = 56 + 90 − 130 = 16.","h":"4*14+2*45-130","zor":true},
+{"s":"Baran, 5 + 2 × (9 − 4)² işlemini şemadaki gibi yaptı. Hata hangi adımdadır?","r":{"tur":"akis","adim":["1. adım: 9 − 4 = 5","2. adım: 5² = 10","3. adım: 2 × 10 = 20","4. adım: 5 + 20 = 25"]},"sec":["2. adım, 25 bulmalıydı","1. adım, 7 bulmalıydı","3. adım, 12 bulmalıydı","4. adım, 100 bulmalıydı"],"a":"5² = 5 × 5 = 25’tir. Doğru sonuç 5 + 2 × 25 = 55 olur.","zor":true},
+{"s":"Bir pano 5 satır ve 5 sütun fotoğrafla doluyor. 2 pano hazırlanacak ama 8 fotoğraf hazır. Kalan her fotoğrafın baskısı 3 TL. Kaç TL gerekir?","sec":["126","142","150","36"],"a":"3 × (2 × 5² − 8) = 3 × (50 − 8) = 3 × 42 = 126.","h":"3*(2*5*5-8)","zor":true}
+]}

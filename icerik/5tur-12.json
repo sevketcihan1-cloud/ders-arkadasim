@@ -1,0 +1,853 @@
+{
+ "id": "5tur-12",
+ "ad": "Şiirin Özellikleri",
+ "simge": "🎶",
+ "ozet": "Dize, dörtlük, kafiye, redif ve hece sayısıyla bir şiirin nasıl kurulduğunu ve ana duygusunu keşfediyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Şiir, duyguyu ve düşünceyi az sözle, sesi güzel gelecek biçimde anlatır. Düzyazı yürüyorsa şiir dans eder: adımlarını sayar, aynı seslere geri döner, yer yer durur. Şimdi bir şiire bakalım."
+  },
+  {
+   "t": "ornek",
+   "m": "**Serçe**\nPenceremde bir serçe,\nKanadında kar vardı.\nAvucumu açınca\nKırıntımı kopardı.\n\nUçup gitti erkenden,\nCamda izi kaldı bak.\nYarın yine gelirse\nSofram onun olacak."
+  },
+  {
+   "t": "baslik",
+   "m": "Şiirin yapı taşları"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Terim",
+    "Anlamı"
+   ],
+   "sat": [
+    [
+     "**Dize (mısra)**",
+     "Şiirin her bir satırı"
+    ],
+    [
+     "**Beyit**",
+     "Birbirine anlamca bağlı iki dize"
+    ],
+    [
+     "**Dörtlük (kıta)**",
+     "Dört dizeden oluşan bölüm"
+    ],
+    [
+     "**Bent**",
+     "Şiirde dize kümelerinden her biri; dize sayısı üç, beş, altı da olabilir"
+    ],
+    [
+     "**Nakarat**",
+     "Belli aralıklarla aynen tekrarlanan dize ya da dizeler"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "“Serçe” şiirinde 8 dize, 2 dörtlük var. Şimdi sesine kulak ver. **Kafiye (uyak)**, dize sonlarındaki ses benzerliğidir: “kaldı b**ak**” ile “olac**ak**” gibi. Kafiyeli dizelerin arka arkaya gelmesi gerekmez; burada 2. ve 4. dizeler kafiyelidir."
+  },
+  {
+   "t": "p",
+   "m": "Bazen kafiyenin ardından aynı sözcük ya da aynı görevdeki ek tekrar eder. Buna **redif** denir. “Bahçede bir kuş güler, / Kapıdaki taş güler” dizelerinde “güler” rediftir, ondan önceki ortak **ş** sesi ise kafiyedir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Bahçede bir kuş güler",
+     "Kapıdaki taş güler",
+     "Redif: güler (aynen tekrar)",
+     "Kafiye: ş (kuş, taş)"
+    ]
+   },
+   "alt": "İki dizede redif ve kafiyenin bulunması"
+  },
+  {
+   "t": "baslik",
+   "m": "Hece sayısı"
+  },
+  {
+   "t": "p",
+   "m": "Birçok şiirde dizelerin **hece sayısı** eşittir. Buna **hece ölçüsü** denir. Saymak kolaydır: Türkçede her hecede bir ünlü vardır, ünlüleri say. Pen-ce-rem-de bir ser-çe: 7. Ka-na-dın-da kar var-dı: 7. Hece sayısına ve kafiyeye bağlı kalmayan şiirlere **serbest şiir** denir. Onlar da şiirdir; ahengi söz tekrarıyla, duraklarla, seçilen kelimelerle kurarlar."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "“Serçe” ilk dörtlük: hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      7
+     ],
+     [
+      "2. dize",
+      7
+     ],
+     [
+      "3. dize",
+      7
+     ],
+     [
+      "4. dize",
+      7
+     ]
+    ]
+   },
+   "alt": "Dört dizenin de yedi heceli olduğunu gösteren sütun grafiği"
+  },
+  {
+   "t": "p",
+   "m": "Şiirin okurda en çok uyandırdığı duygu onun **ana duygusudur**: sevgi, özlem, coşku, hüzün... **Konu** “pencereye konan serçe”dir; **ana duygu** ise şairin serçeye duyduğu sevgidir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kafiye ararken dizelerin yalnız **son sözcüklerini** alt alta yaz: serçe, vardı, açınca, kopardı. Ortak sesler gözüne hemen çarpar."
+  },
+  {
+   "t": "p",
+   "m": "**Biraz ileri:** Ölçü, kafiye ve redif 6 ve 7. sınıfta ayrıntılı işlenir. Burada tanışman yeter."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Renkli kalem ve nokta tablosu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir şiiri deftere geçir ve üç renkle incele. **Mavi:** her hecenin altına nokta koy. **Kırmızı:** dize sonlarındaki benzer sesleri yuvarlak içine al. **Yeşil:** aynen tekrar eden sözlerin altını çiz."
+    },
+    {
+     "t": "p",
+     "m": "Sonra dize sonlarına harf ver. Aynı sesle bitenler aynı harfi alır. “Serçe” şiirinin ilk dörtlüğünde serçe A, vardı B, açınca C, kopardı B olur. Harfleri yan yana yazınca şiirin ses haritası çıkar: A-B-C-B."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "serçe → A",
+       "vardı → B",
+       "açınca → C",
+       "kopardı → B"
+      ]
+     },
+     "alt": "Dize sonlarına harf verilerek çıkarılan kafiye haritası"
+    },
+    {
+     "t": "ipucu",
+     "m": "Nokta sayıları eşitse hece ölçüsü, harflerden en az ikisi aynıysa kafiye vardır. Noktalar dağınık, harfler hep farklıysa şiir büyük olasılıkla serbesttir."
+    }
+   ],
+   "soru": {
+    "s": "Bir dörtlüğün son sözcükleri sırasıyla “deniz, bulut, temiz, umut”. Ses haritası nasıl olur?",
+    "sec": [
+     "A-B-A-B",
+     "A-A-B-B",
+     "A-B-C-B"
+    ],
+    "a": "Deniz ile temiz “iz” sesiyle A, bulut ile umut “ut” sesiyle B olur. Sıraya yazınca A-B-A-B çıkar."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Tribünde doğan şiir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul takımının maçında Kerem bir tezahürat yazmak istedi. İlk denemesi: “Takımımız bugün burada çok iyi oynayacak, haydi bastır!” Kimse birlikte söyleyemedi. Söz uzundu, herkes başka yerde nefes aldı."
+    },
+    {
+     "t": "p",
+     "m": "Azra eline davulu aldı, yedi kez vurdu: “Yedi vuruşa sığdır.” Kerem düşündü: “Top ayakta, göz kalede, / Coşku bitmez bu ekipte!” Saydılar, ikisi de sekiz çıktı. Davul yedi vuruyordu, söz vuruşa sığmadı."
+    },
+    {
+     "t": "p",
+     "m": "“Bir de sonları benzesin.” dedi Azra. Yeni dizeler geldi: “Yürü aslan, kaleye, / Gol sığmaz bu çantaya!” Olmadı. “Yürü aslan, haydi koş, / Kalmasın bu file boş!” Bu kez bütün tribün aynı anda söyledi. Eşit hece ve kafiye, yüz kişiyi tek ses yapmıştı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Yü-rü as-lan hay-di koş: 7. Kal-ma-sın bu fi-le boş: 7. Kafiye: “oş”. Bir dizeyi el çırparak söyleyince hecesi kendiliğinden sayılır."
+    }
+   ],
+   "soru": {
+    "s": "Tribünün aynı anda söyleyebilmesini en çok ne sağladı?",
+    "sec": [
+     "Eşit hece sayısı ve benzer dize sonları",
+     "Sözün uzun ve ayrıntılı bir cümle olması",
+     "Her söyleyenin farklı yerde nefes alması"
+    ],
+    "a": "Eşit hece ritmi, kafiye ise akılda kalmayı sağlar. Uzun cümle ilk denemede işe yaramamıştı."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'nin programından: şiiri sesinle kur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5-6. yıl öğrencileri şiirleri yüksek sesle okuyup canlandırmaya hazırlanır. Anlamın dinleyiciye geçmesi için **vurguya**, **tonlamaya** ve **sesin yüksekliğine** dikkat ederler. Şiir yalnız gözle değil, sesle de anlaşılır."
+    },
+    {
+     "t": "p",
+     "m": "Sen de bu dizeleri üç farklı biçimde oku: “Gitti tren, kaldı gar, / Elimde bir mendil var.” Önce neşeli, sonra üzgün, sonra hiç duygu katmadan. Hangisi dizelere oturdu?"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Virgülde kısa, noktada uzun dur.",
+      "Önemli sözcüğü biraz yavaş söyle: “kaldı gar”.",
+      "Kafiyeli sözcüğü bağırma; kulak onu zaten duyar.",
+      "Sesini kaydet, dinle, bir yerini değiştirip yeniden oku."
+     ]
+    },
+    {
+     "t": "ornek",
+     "m": "Üzgün okuyunca “mendil” sözü vedayı anlattı. Demek ki tonlama, ana duyguyu bulmanın da bir yoludur: Dizelere yakışan ses, şiirin duygusunu ele verir."
+    }
+   ],
+   "soru": {
+    "s": "“Zil çaldı, kapılar açıldı, / Bahçeye güneş saçıldı!” dizelerine en uygun okuyuş hangisidir?",
+    "sec": [
+     "Canlı ve neşeli bir sesle",
+     "Ağır ve üzgün bir sesle",
+     "Fısıltılı ve korkulu bir sesle"
+    ],
+    "a": "Zilin çalması, bahçeye çıkış ve güneş sevinç taşır. Ünlem işareti de coşkuyu gösterir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden insanlar yüzyıllar boyunca şiiri ezberlemiş de uzun açıklamaları ezberlememiş? Çünkü ritim ve kafiye belleğe tutamak olur. Bir dizeyi unutsan bile sonunun hangi sesle biteceğini bilirsin, o ses seni kelimeye götürür. Ninniler, maniler ve türküler yazılmadan önce böylece dilden dile taşınmıştır.",
+  "Şiirde sözcüklerin sırası neden değişir? “Bahar sonunda geldi.” yerine “Geldi sonunda bahar” denince ilk duyduğun şey geliş olur, son duyduğun da bahar. Şair hem önemli sözcüğü parlatır hem de kafiyeye uygun sesi dize sonuna getirir. Bu bir yanlışlık değil, bir seçimdir.",
+  "Serbest şiir kuralsız şiir demek değildir. Şair dizeyi nerede böleceğini özenle seçer. “Sokak lambası / bütün gece / yalnız” diye bölünce “yalnız” tek başına kalır ve biçim de yalnızlığı anlatır. Yani dize sonu, şairin elindeki görünmez bir noktalama işareti gibidir.",
+  "Aynı konudan çok farklı şiirler doğar, çünkü şiirin kalbi konu değil duygudur. Kar, bir çocuğa sevinç, yolda kalana kaygı verir. İleride **ölçü çeşitlerini** ve kafiye düzenlerinin adlarını da öğreneceksin. Şimdilik sayabiliyor, duyabiliyor ve hissedebiliyorsan şiirin kapısı sana açıktır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Dalga vurur kumsala” dizesi kaç hecelidir?",
+   "adimlar": [
+    "Her hecede bir ünlü olduğunu hatırla.",
+    "Hecele: dal-ga vu-rur kum-sa-la.",
+    "Ünlüleri say: a, a, u, u, u, a, a."
+   ],
+   "sonuc": "7 hecelidir."
+  },
+  {
+   "soru": "“Ninem örer bir kazak, / Yumağı yerde durur. / Kedimiz kurmuş tuzak, / İpe bir pati vurur.” dörtlüğünde hangi dizeler kafiyelidir?",
+   "adimlar": [
+    "Son sözcükleri alt alta yaz: kazak, durur, tuzak, vurur.",
+    "Ortak sesleri ara: kazak ile tuzak “zak” diye biter.",
+    "Durur ile vurur “urur” diye biter."
+   ],
+   "sonuc": "1. ile 3. dize ve 2. ile 4. dize kendi aralarında kafiyelidir."
+  },
+  {
+   "soru": "“Ay doğdu köyümüze, / Işık vurdu yüzümüze” dizelerinde hece sayıları eşit mi?",
+   "adimlar": [
+    "1. dize: ay doğ-du kö-yü-mü-ze = 7.",
+    "2. dize: ı-şık vur-du yü-zü-mü-ze = 8.",
+    "Karşılaştır: 7 ve 8."
+   ],
+   "sonuc": "Eşit değildir. “Nur vurdu yüzümüze” denirse ikisi de 7 heceli olur."
+  },
+  {
+   "soru": "“Serçe” şiiri için Umut “Konusu sevgi, ana duygusu serçe.” dedi. Yanılgısını düzelt.",
+   "adimlar": [
+    "Konu için “Neyden söz ediyor?” diye sor: pencereye konan serçeden.",
+    "Ana duygu için “Ne hissettiriyor?” diye sor.",
+    "Kanıt bul: Şair avucunu açıyor, “Sofram onun olacak.” diyor."
+   ],
+   "sonuc": "Umut ikisini yer değiştirmiş. Konu serçe, ana duygu ona duyulan sevgidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Dize ile cümleyi aynı şey sanmak.",
+   "dogru": "Bir cümle iki, hatta dört dizeye yayılabilir: “Avucumu açınca / Kırıntımı kopardı.” tek cümle, iki dizedir."
+  },
+  {
+   "yanlis": "Bütün şiirlerin kafiyeli ve dörtlüklü olması gerektiğini düşünmek.",
+   "dogru": "Serbest şiirde kafiye ve eşit hece olmayabilir. Şiir beyitlerle ya da farklı uzunlukta bentlerle de yazılabilir."
+  },
+  {
+   "yanlis": "Hece sayarken harfleri ya da sözcükleri saymak.",
+   "dogru": "Ünlüleri say. “Kar yağdı” iki sözcük, sekiz harf ama üç hecedir."
+  },
+  {
+   "yanlis": "Dize sonunda tekrar eden aynı sözcüğe kafiye demek.",
+   "dogru": "Aynı anlamda, aynen tekrar eden sözcük rediftir. Kafiye, ondan önceki ses benzerliğidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Şiirin her bir satırına ne denir?",
+   "sec": [
+    "Dize",
+    "Paragraf",
+    "Kafiye",
+    "Hece"
+   ],
+   "a": "Şiirin satırlarına dize ya da mısra denir."
+  },
+  {
+   "s": "Dört dizeden oluşan şiir bölümünün adı nedir?",
+   "sec": [
+    "Dörtlük",
+    "Beyit",
+    "Redif",
+    "Dize"
+   ],
+   "a": "Dört dizelik bölüme dörtlük ya da kıta denir. Beyit iki dizedir."
+  },
+  {
+   "s": "Dize sonlarındaki ses benzerliğine ne ad verilir?",
+   "sec": [
+    "Kafiye",
+    "Hece",
+    "Nakarat",
+    "Başlık"
+   ],
+   "a": "Dize sonlarındaki benzer sesler kafiyeyi, yani uyağı oluşturur."
+  },
+  {
+   "s": "Resimde yalnız iki dizesi olan bir şiir bölümü var. Bu bölümün adı nedir?",
+   "sec": [
+    "Beyit",
+    "Dörtlük",
+    "Bent",
+    "Paragraf"
+   ],
+   "a": "Anlamca bağlı iki dizeye beyit denir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yağmur camda iz bırakır,",
+     "Toprak susar, ona bakar."
+    ]
+   }
+  },
+  {
+   "s": "“Ay denize uzandı, / Bir kayıkçı uyandı, / Küreğinin sesiyle / Bütün koy ışıklandı.”\nHangi dize öbürleriyle kafiyeli **değildir**?",
+   "sec": [
+    "Küreğinin sesiyle",
+    "Ay denize uzandı",
+    "Bir kayıkçı uyandı",
+    "Bütün koy ışıklandı"
+   ],
+   "a": "Uzandı, uyandı, ışıklandı “andı” seslerinde birleşir. “Sesiyle” bu sesle bitmez."
+  },
+  {
+   "s": "“Elma dalda kızardı” dizesi kaç hecelidir?",
+   "sec": [
+    "7",
+    "6",
+    "8",
+    "5"
+   ],
+   "a": "El-ma dal-da kı-zar-dı: yedi hece. Dizede yedi ünlü vardır."
+  },
+  {
+   "s": "“Valizimde annemin / Ördüğü mavi hırka, / Her ilmekte ev kokar, / Uzaklarda, yollarda.” dizelerinde ağır basan duygu hangisidir?",
+   "sec": [
+    "Özlem",
+    "Öfke",
+    "Korku",
+    "Şaşkınlık"
+   ],
+   "a": "Uzaktaki kişi hırkada evinin kokusunu arıyor. Bu, evine duyduğu özlemdir."
+  },
+  {
+   "s": "“Kapımızda yel ağlar, / Bahçemizde sel ağlar” dizelerinde aynen tekrar eden “ağlar” sözcüğü nedir?",
+   "sec": [
+    "Redif",
+    "Kafiye",
+    "Beyit",
+    "Ölçü"
+   ],
+   "a": "Aynı anlamda, aynen tekrar eden sözcük rediftir. Kafiye, yel ile sel sözcüklerindeki “el” sesidir."
+  },
+  {
+   "s": "“Sabah çiyi yaprakta, / Salyangoz ağır ağır, / Evini taşır sırtta, / Otların sesi sağır.”\nUmut “Bu dörtlükte yalnız 1. ve 2. dizeler kafiyeli.” dedi. Doğrusu nedir?",
+   "sec": [
+    "2. ve 4. dizeler “ağır” sesiyle kafiyelidir.",
+    "1. ve 2. dizeler “ta” sesiyle kafiyelidir.",
+    "3. ve 4. dizeler “ır” sesiyle kafiyelidir.",
+    "Dört dizenin sonu da aynı sesle bitmektedir."
+   ],
+   "a": "2. dize “ağır ağır”, 4. dize “sağır” ile biter. Umut'un söylediği 1. ve 2. dizelerin sonunda (yaprakta, ağır) böyle bir benzerlik yoktur.",
+   "zor": true
+  },
+  {
+   "s": "“Ocakta çay demlenir, / Odada söz ______.”\nİki dize de yedi heceli ve kafiyeli olsun isteniyor. Boşluğa hangisi gelmelidir?",
+   "sec": [
+    "beslenir",
+    "konuşulur",
+    "başladı",
+    "uzar"
+   ],
+   "a": "Bes-le-nir üç hecedir ve “demlenir” gibi “lenir” ile biter. “Konuşulur” dizeyi sekiz heceye çıkarır, “başladı” kafiyeyi, “uzar” heceyi bozar.",
+   "zor": true
+  },
+  {
+   "s": "Aynı düşünce iki biçimde yazılmış:\nI. Sonbaharda yapraklar sararır ve rüzgârla yere dökülür.\nII. Sarı mektuplar yollar / Toprağa yaşlı dallar.\nHangisi doğrudur?",
+   "sec": [
+    "II şiirdir; dizelere bölünmüş ve ses uyumu kurulmuştur.",
+    "I şiirdir; çünkü içinde sonbahar ve yaprak geçmektedir.",
+    "İkisi de şiirdir; çünkü aynı konuyu anlatmaktadırlar.",
+    "II düzyazıdır; çünkü yaprak sözcüğü kullanılmamıştır."
+   ],
+   "a": "Yollar ile dallar sonunda ses benzerliği, yapraklar yerine “sarı mektuplar” var. Konu tek başına şiir yapmaz.",
+   "zor": true
+  },
+  {
+   "s": "“(1) Rüzgâr değdi yaprağa, / (2) Yaprak düştü toprağa, / (3) Karıncalar hemen koştu, / (4) Çatı yaptı yuvaya.”\nHangi dize hece sayısı bakımından öbürlerinden farklıdır?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "3. dize: ka-rın-ca-lar he-men koş-tu, 8 hece. Öbür dizelerin hepsi 7 hecelidir.",
+   "zor": true
+  },
+  {
+   "s": "Birbirine anlamca bağlı iki dizeye ne denir?",
+   "sec": [
+    "Beyit",
+    "Dörtlük",
+    "Kafiye",
+    "Nakarat"
+   ],
+   "a": "İki dizelik birimin adı beyittir."
+  },
+  {
+   "s": "Bir şiirde belli aralıklarla aynen tekrarlanan dizeye ne ad verilir?",
+   "sec": [
+    "Nakarat",
+    "Başlık",
+    "Beyit",
+    "Hece"
+   ],
+   "a": "Şarkı ve türkülerde de sıkça duyduğumuz bu tekrar nakarattır."
+  },
+  {
+   "s": "Emojiler bir şiirde anlatılanları gösteriyor. Şiirin konusu hangisi olabilir?",
+   "sec": [
+    "Sonbahar",
+    "Deniz tatili",
+    "Uzay yolculuğu",
+    "Doğum günü"
+   ],
+   "a": "Dökülen yapraklar, yağmur ve göç eden kuş sonbaharı anlatır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍂 🌧️ 🐦➡️"
+   }
+  },
+  {
+   "s": "Hangi iki sözcük kafiyeli sayılabilir?",
+   "sec": [
+    "bulut – umut",
+    "deniz – balık",
+    "ağaç – kuş",
+    "yağmur – güneş"
+   ],
+   "a": "Bulut ve umut “ut” sesleriyle biter."
+  },
+  {
+   "s": "Dörtlüklerle yazılmış bir şiirde 12 dize vardır. Şiir kaç dörtlükten oluşur?",
+   "sec": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "a": "Her dörtlükte 4 dize bulunur. 12 dize 3 dörtlük eder."
+  },
+  {
+   "s": "“Çatladı tohumun kabuğu, / Uyandı bahçenin çocuğu! / Haydi, güneş, uzat elini, / Boyayalım dünyanın yelini!” dizelerine hangi duygu hâkimdir?",
+   "sec": [
+    "Coşku",
+    "Hüzün",
+    "Korku",
+    "Pişmanlık"
+   ],
+   "a": "Uyanış, güneşe sesleniş ve ünlemler coşkulu, umutlu bir hava yaratır."
+  },
+  {
+   "s": "“Sokak lambası / bütün gece / üşüyen bir kediye / arkadaşlık etti.” dizeleri için hangisi söylenebilir?",
+   "sec": [
+    "Serbest şiirdir; hece sayıları eşit değildir.",
+    "Hece ölçülü şiirdir; her dizesi yedi hecedir.",
+    "Beyitlerle yazılmıştır; ilk iki dize kafiyelidir.",
+    "Şiir değildir; çünkü dize sonları benzemiyor."
+   ],
+   "a": "Dizelerin hece sayıları 5, 4, 7 ve 5. Kafiye de yok. Serbest şiir de şiirdir."
+  },
+  {
+   "s": "“Fırından çıkan ekmek, / Ne güzeldir bölüşmek.” dizelerinde kafiyeyi oluşturan ortak sesler hangisidir?",
+   "sec": [
+    "-mek",
+    "-güz",
+    "-kan",
+    "-fır"
+   ],
+   "a": "Ekmek ve bölüşmek sözcüklerinin sonu “mek” sesleriyle biter."
+  },
+  {
+   "s": "“Küçük kaplumbağa yolda, / Evi sırtında, aheste. / Sorsan ona, ‘Nereye?’ diye, / Der ki: ‘Varırım elbet de.’” (Aheste: ağır ağır.)\nI. Dört dizeden oluşur.\nII. Kaplumbağa insan gibi konuşur.\nIII. Ana duygu öfkedir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "Dört dize var ve kaplumbağa cevap veriyor. Şiirde öfke değil, sakinlik ve sabır seziliyor.",
+   "zor": true
+  },
+  {
+   "s": "Hangi dörtlükte **yalnız 2. ve 4. dizeler** kafiyelidir?",
+   "sec": [
+    "Yayla yoluna çıktım, / Çamlar dizilmiş sıra. / Bir pınar gördüm derin, / Bıraktım testi kıra.",
+    "Saat çaldı, kalktım hemen, / Yola çıktı eski tren, / Cam kenarı benim yerim, / Uçuşuyor düşüncelerim.",
+    "Kedim minderde uyur, / Mırıltısı duyulur, / Rüyasında fare var, / Kuyruğuyla yer okur.",
+    "Gökyüzünde bir dilim ay, / Masada bir bardak çay, / Şu karşıki tepede / Koşuyor bir küçük tay."
+   ],
+   "a": "Sıra ile kıra “ıra” sesleriyle uyumludur; çıktım ve derin bu sesi taşımaz. Diğer dörtlüklerde 1. ve 2. dizeler de kendi arasında kafiyelidir.",
+   "zor": true
+  },
+  {
+   "s": "İki şiirden dizeler:\n1. “Yağmur yağdı, oh, ne güzel, / Tarlamızda güldü tohum!”\n2. “Yağmur yağdı, bitti maçım, / Topum kaldı kapı önünde.”\nBu dizelerle ilgili hangisi doğrudur?",
+   "sec": [
+    "Konuları aynı, duyguları farklıdır.",
+    "Duyguları aynı, konuları farklıdır.",
+    "Konuları da duyguları da aynıdır.",
+    "İkisinde de duygu bulunmamaktadır."
+   ],
+   "a": "İkisi de yağmurdan söz eder. Birincide sevinç, ikincide üzüntü vardır.",
+   "zor": true
+  },
+  {
+   "s": "“Uçurtmam bulutu geçti, / Kuyruğu maviye değdi, / İpim elimde kaldı, / Gözlerim göklerde gezdi.”\nGrafik dizelerin hece sayılarını gösteriyor. Şair 3. dizeyi nasıl yazarsa hece sayıları eşitlenir?",
+   "sec": [
+    "İpim avucumda kaldı",
+    "İpim elde kaldı",
+    "İp benim elimde kalmıştı",
+    "İp elde kaldı"
+   ],
+   "a": "İ-pim a-vu-cum-da kal-dı 8 hecedir. Diğerleri 6, 9 ve 5 hecelidir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hece sayısı",
+    "veri": [
+     [
+      "1. dize",
+      8
+     ],
+     [
+      "2. dize",
+      8
+     ],
+     [
+      "3. dize",
+      7
+     ],
+     [
+      "4. dize",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Mısra” sözcüğünün eş anlamlısı hangisidir?",
+   "sec": [
+    "Dize",
+    "Kıta",
+    "Uyak",
+    "Beyit"
+   ],
+   "a": "Mısra ve dize, şiirin bir satırı demektir."
+  },
+  {
+   "s": "Bir dizenin hece sayısını bulmanın en kolay yolu nedir?",
+   "sec": [
+    "Dizedeki ünlü harfleri saymak",
+    "Dizedeki sözcükleri saymak",
+    "Dizedeki ünsüz harfleri saymak",
+    "Dizedeki virgülleri saymak"
+   ],
+   "a": "Türkçede her hecede bir ünlü vardır."
+  },
+  {
+   "s": "Şiirin okurda en çok uyandırdığı duyguya ne denir?",
+   "sec": [
+    "Ana duygu",
+    "Yardımcı fikir",
+    "Kafiye",
+    "Başlık"
+   ],
+   "a": "Şiirde ağır basan duygu onun ana duygusudur."
+  },
+  {
+   "s": "Resimdeki dört dizenin **birbiriyle kafiyeli** son sözcükleri hangileridir?",
+   "sec": [
+    "dün, bugün, gün",
+    "dün, bugün, unutma",
+    "bugün, unutma, gün",
+    "tohum, filiz, gün"
+   ],
+   "a": "Dün, bugün ve gün “ün” sesleriyle biter. “Unutma” bu sesle bitmez.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Bir tohum ekmiştim dün,",
+     "Filizi çıktı bugün.",
+     "Sulamayı unutma,",
+     "Boy atsın her geçen gün."
+    ]
+   }
+  },
+  {
+   "s": "Bir şiirin her dörtlüğü “Çal davulum, çal bu gece” dizesiyle bitiyor. Bu tekrar şiire en çok ne katar?",
+   "sec": [
+    "Ahenk ve akılda kalıcılık",
+    "Yeni bir kişi ve yeni bir yer",
+    "Daha fazla sayısal bilgi",
+    "Olayların oluş sırası"
+   ],
+   "a": "Tekrarlanan dize, yani nakarat, kulağa müzik gibi gelir ve kolay hatırlanır."
+  },
+  {
+   "s": "Hangi iki dize kafiyeli **değildir**?",
+   "sec": [
+    "Bisikletim yokuşta / Elimde bir çiçek var",
+    "Denizde bir gemi var / Direğinde beyaz kar",
+    "Martı konar direğe / Kaptan koşar küreğe",
+    "Sordum, çoban nerede? / Dedi, çoban derede"
+   ],
+   "a": "Yokuşta ve var sözcüklerinin sonunda benzer ses yoktur. Öbürlerinde var-kar, direğe-küreğe, nerede-derede uyumludur."
+  },
+  {
+   "s": "“Yavaşla ey akşam, / Dedemin bastonu köşede / Hâlâ onu bekliyor.” dizeleri nasıl okunmalıdır?",
+   "sec": [
+    "Yavaş ve duygulu bir sesle",
+    "Hızlı ve neşeli bir sesle",
+    "Kızgın ve yüksek bir sesle",
+    "Şakacı ve oyunlu bir sesle"
+   ],
+   "a": "Dizelerde özlem ve bekleyiş var. Okuyuş da bu duyguya uymalıdır."
+  },
+  {
+   "s": "“Geldi sonunda bahar” dizesini düzyazı cümlesi olarak yazarsak hangisi uygun olur?",
+   "sec": [
+    "Bahar sonunda geldi.",
+    "Geldi bahar sonunda.",
+    "Sonunda geldi bahar.",
+    "Geldi işte sonunda bahar."
+   ],
+   "a": "Düzyazıda yüklem genellikle sona gelir. Öbür cümlelerde yüklem yine başta ya da ortadadır."
+  },
+  {
+   "s": "“Dedemin saati kapının yanında asılı. Her çaldığında dedemi özlüyorum.” Bu düşüncenin **duygusunu koruyan** iki dize hangisidir?",
+   "sec": [
+    "Her çalışında saat / Sesini getirir dedemin",
+    "Saat tam on ikide / Kapıyı açtı dedem",
+    "Bozuldu eski saat / Yenisini aldık çarşıdan",
+    "Saatin kaçı gösterdiğini / Dedem bana öğretti"
+   ],
+   "a": "Asıl düşüncede saatin sesi dedeyi hatırlatıyor ve özletiyor. Öbür dizelerde olay var ama bu özlem yok.",
+   "zor": true
+  },
+  {
+   "s": "Nehir, iki dörtlükten oluşan ve her dizesi 8 heceli bir şiir için not aldı. Hangi notu **yanlıştır**?",
+   "sec": [
+    "Şiir 4 dizedir.",
+    "Şiirde 2 kıta vardır.",
+    "Dizelerin hece sayısı eşittir.",
+    "Bir dörtlükte toplam 32 hece vardır."
+   ],
+   "a": "İki dörtlük 8 dize eder. Bir dörtlükte 4 dize × 8 hece = 32 hece bulunur, bu not doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "“Sandalım suya indi, / Rüzgâr bir ara dindi, / Martılardan birisi / ______”\nSon dizenin hem 7 heceli hem de ilk iki dizeyle kafiyeli olması isteniyor. Hangisi uygundur?",
+   "sec": [
+    "Gelip omzuma bindi",
+    "Omzuma kondu",
+    "Gökyüzünde kayboldu",
+    "Kanat çırparak yanımıza indi"
+   ],
+   "a": "Ge-lip om-zu-ma bin-di 7 hecedir ve “indi” sesiyle biter. “Gökyüzünde kayboldu” 7 hecedir ama kafiyeli değil; yanımıza inilen dize kafiyeli ama 11 hecedir.",
+   "zor": true
+  },
+  {
+   "s": "Ada ve Can birer şiir yazdı.\nAda: “Bütün dizelerim 7 hece, ikişer ikişer kafiyeli.”\nCan: “Dizelerimin kimi üç, kimi dokuz hece; kafiye aramadım.”\nHangi yorum doğrudur?",
+   "sec": [
+    "Ada ölçülü, Can serbest şiir yazmıştır.",
+    "Can ölçülü, Ada serbest şiir yazmıştır.",
+    "Can'ın yazdığı şiir değil, haberdir.",
+    "İkisi de hece ölçüsüyle yazmıştır."
+   ],
+   "a": "Eşit hece ve kafiye ölçülü şiirin, bunlara bağlı kalmamak serbest şiirin özelliğidir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi şiirin biçim özelliği **değildir**?",
+   "sec": [
+    "Şairin yaşadığı şehir",
+    "Dizelerin sayısı",
+    "Dize sonundaki sesler",
+    "Dizelerin hece sayısı"
+   ],
+   "a": "Biçim; dize, kafiye, hece gibi şiirin kuruluşuyla ilgilidir. Şairin şehri bunun parçası değildir."
+  },
+  {
+   "s": "Dize sonlarında aynı anlamda, aynen tekrar eden sözcük ya da eke ne denir?",
+   "sec": [
+    "Redif",
+    "Kafiye",
+    "Bent",
+    "Mısra"
+   ],
+   "a": "Aynen tekrar eden söz ya da ek rediftir. Kafiye ise ses benzerliğidir."
+  },
+  {
+   "s": "Resim hangi dizeyi canlandırıyor olabilir?",
+   "sec": [
+    "Ay ışığında süzülür beyaz yelken",
+    "Öğle güneşinde kavrulur başaklar",
+    "Kar altında uyur dağ köyleri",
+    "Yağmurda koşar kırmızı şemsiye"
+   ],
+   "a": "Resimde ay, deniz ve yelkenli var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 🌊 ⛵"
+   }
+  },
+  {
+   "s": "Hangi sözcük “kanat” ve “sanat” ile kafiyeli olur?",
+   "sec": [
+    "inat",
+    "kuş",
+    "resim",
+    "tüy"
+   ],
+   "a": "Kanat, sanat ve inat “nat” sesleriyle biter."
+  },
+  {
+   "s": "“Çekilince göndere / Dikleşir küçük başım, / Al rengine bakınca / Büyüyor sanki yaşım.” dizelerinde bayrağı gören çocuğun duygusu hangisidir?",
+   "sec": [
+    "Gurur",
+    "Kıskançlık",
+    "Can sıkıntısı",
+    "Pişmanlık"
+   ],
+   "a": "Başının dikleşmesi ve kendini büyümüş hissetmesi gururu gösterir."
+  },
+  {
+   "s": "Bir şiir beşer dizelik üç bölümden oluşuyor. Bu bölümler için hangisi doğrudur?",
+   "sec": [
+    "Her bölüm bir benttir, şiir 15 dizedir.",
+    "Her bölüm bir beyittir, şiir 15 dizedir.",
+    "Her bölüm bir dörtlüktür, şiir 12 dizedir.",
+    "Her bölüm bir dizedir, şiir 3 dizedir."
+   ],
+   "a": "Beş dizelik küme dörtlük ya da beyit olamaz; benttir. 3 × 5 = 15 dize eder."
+  },
+  {
+   "s": "“Kirazlar dalda kırmızı, / Sepette de kırmızı” dizelerinde hangi söz aynen tekrar etmiştir?",
+   "sec": [
+    "kırmızı",
+    "kirazlar",
+    "sepette",
+    "dalda"
+   ],
+   "a": "“Kırmızı” iki dizenin sonunda da aynen vardır; bu tekrar rediftir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍒 🧺"
+   }
+  },
+  {
+   "s": "“Karıncaya sordum yolu, / Dedi: ‘Çalışkanlık dolu.’ / Ağustos böceği güldü, / Kışın kapısı kapalı.” Bu dizeleri **şiir** yapan nedir?",
+   "sec": [
+    "Dizelerle kurulup ses ve duygu taşıması",
+    "İçinde iki farklı böceğin adının geçmesi",
+    "Karıncanın yolunu doğru bilmesi",
+    "Kış mevsiminden söz edilmesi"
+   ],
+   "a": "Böcek ve kış her metinde geçebilir. Dize düzeni, yolu-dolu uyumu ve canlandırma ise şiire özgü bir anlatım kurar."
+  },
+  {
+   "s": "**Liman**\n“Halatlar çözüldü bir bir, / Babam el salladı bize. / Üç ay sonra bahar gelir, / O da döner evimize.”\nBu dörtlük için hangisi **söylenemez**?",
+   "sec": [
+    "Dizelerin hece sayıları birbirinden farklıdır.",
+    "Üzüntünün yanında umut da vardır.",
+    "1. ile 3. dizenin sonunda ses benzerliği vardır.",
+    "2. ile 4. dizenin sonunda ses benzerliği vardır."
+   ],
+   "a": "Bütün dizeler 8 hecelidir. Bir-gelir “ir”, bize-evimize “ize” sesleriyle uyumludur. Babanın baharda dönecek olması umut verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚓ 🚢 👋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir dörtlüğün son sözcükleri sırasıyla: **çınar, masal, pınar, hayal**. Dize sonlarına aynı sese aynı harf verilirse hangi harita çıkar?",
+   "sec": [
+    "A-B-A-B",
+    "A-A-B-B",
+    "A-B-B-A",
+    "A-A-A-B"
+   ],
+   "a": "Çınar-pınar “ınar” ile A, masal-hayal “al” ile B olur.",
+   "zor": true
+  },
+  {
+   "s": "Şemada şiir ile düzyazı karşılaştırılmış. Soru işareti yerine hangisi yazılabilir?",
+   "sec": [
+    "duygu anlatabilir",
+    "dizelerden oluşur",
+    "paragraflardan oluşur",
+    "her zaman kafiyelidir"
+   ],
+   "a": "Ortak bölüme ikisine de uyan özellik yazılır. Düzyazı da şiir de duygu anlatabilir. Kafiye ise her şiirde bulunmaz.",
+   "r": {
+    "tur": "venn",
+    "a": "Şiir",
+    "b": "Düzyazı",
+    "ayriA": [
+     "dize"
+    ],
+    "ayriB": [
+     "paragraf"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Bir fincan su verdim güle, / Gül bana bir koku verdi. / Bir söz ettim güle güle, / Komşum bana kapı verdi.”\nŞair “Komşum bana kapı verdi” yerine “Komşum kapısını açtı” yazsaydı şiirde en çok ne değişirdi?",
+   "sec": [
+    "2. ve 4. dize arasındaki redif kaybolurdu.",
+    "Şiirin dize sayısı dörtten üçe inerdi.",
+    "Dizenin hece sayısı sekizden ona çıkardı.",
+    "1. ve 3. dizenin sonundaki sesler değişirdi."
+   ],
+   "a": "2. ve 4. dize “verdi” ile bitiyor. “Kom-şum ka-pı-sı-nı aç-tı” yine 8 hecedir; dize sayısı ve öbür dizeler aynı kalır.",
+   "zor": true
+  }
+ ]
+}

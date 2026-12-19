@@ -1,0 +1,889 @@
+{
+ "id": "5din-07",
+ "ad": "Kur'an-ı Kerim'i Tanıyalım",
+ "simge": "📗",
+ "ozet": "Kur'an'ın ayet, sure ve cüzlerden oluşan iç düzenini ve temel özelliklerini öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yeni bir kitap aldığında kapağına, içindekilere, bölümlerine bakarsın. Kur'an-ı Kerim'in de kendine özgü bir düzeni vardır. **Kur'an-ı Kerim**, Allah'ın Cebrail adlı melek aracılığıyla Peygamberimiz Hz. Muhammed'e gönderdiği son ilahi kitaptır. Dili Arapçadır. 610 yılında Mekke'de, Hira Mağarası'nda indirilmeye başlanmış; yaklaşık 23 yılda tamamlanmıştır."
+  },
+  {
+   "t": "baslik",
+   "m": "İç düzeni: ayet, sure, cüz"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kavram",
+    "Anlamı",
+    "Bilgi"
+   ],
+   "sat": [
+    [
+     "**Ayet**",
+     "Surelerin içindeki cümle ya da bölümler",
+     "6000'den fazladır; kimi bir sözcük, kimi bir sayfa kadardır"
+    ],
+    [
+     "**Sure**",
+     "Ayetlerden oluşan, kendi adı olan bölüm",
+     "114 sure vardır"
+    ],
+    [
+     "**Cüz**",
+     "Yaklaşık yirmişer sayfalık bölüm",
+     "30 cüz vardır"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Ayetler birleşir, sure oluşur",
+     "114 sure, Kur'an'ı oluşturur",
+     "Okumayı kolaylaştırmak için",
+     "Kur'an 30 cüze ayrılmıştır"
+    ]
+   },
+   "alt": "Ayet, sure ve cüz arasındaki ilişki"
+  },
+  {
+   "t": "p",
+   "m": "Kur'an'ın ilk suresi **Fâtiha**, son suresi **Nâs**tır. En uzun sure Bakara, en kısa sure Kevser'dir. Surelerin uzunlukları çok farklıdır; cüzler ise birbirine yakın uzunluktadır. Bu yüzden Bakara suresi tek cüze sığmaz, üçüncü cüze kadar uzanır. Otuzuncu cüzde ise çok sayıda kısa sure vardır."
+  },
+  {
+   "t": "p",
+   "m": "Kur'an'ın yazılı olduğu kitaba **mushaf** denir. Mushafta sure adları süslü başlıklarda yazar, ayet sonlarında içinde numara bulunan işaretler vardır. Surelerin başında besmele bulunur; yalnız Tevbe suresi besmeleyle başlamaz. Kur'an'ı baştan sona okumaya **hatim** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Temel özellikleri"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Yol gösterir.** İsrâ suresinde anlamca “Bu Kur'an, insanları en doğru yola iletir.” buyrulur.",
+    "**İyiye, doğruya, güzele yöneltir.** Adaleti, iyiliği, yardımlaşmayı öğütler.",
+    "**Kötülükten sakındırır.** Yalandan, haksızlıktan, başkasına zarar vermekten uzak durmayı ister.",
+    "**Açıklayıcıdır.** İnsanın Allah'a, insanlara ve doğaya karşı görevlerini açıklar.",
+    "**Düşünmeye ve aklı kullanmaya çağırır.** Sâd suresinde, ayetleri üzerinde düşünülsün diye indirildiği bildirilir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🧭 📗 💡 🤝"
+   },
+   "alt": "Pusula, kitap, ışık ve el sıkışma: yol gösterme, düşünme ve iyilik"
+  },
+  {
+   "t": "p",
+   "m": "Kur'an dürüstlüğü ve merhameti önemser. Tevbe suresinde anlamca “Doğrularla beraber olun.” buyrulur. Beled suresinde birbirine sabrı ve merhameti öğütleyenler övülür."
+  },
+  {
+   "t": "p",
+   "m": "Kur'an'ın Türkçe anlamına **meal** denir. Arapça aslını okuyamayan biri de meal okuyarak mesajını öğrenebilir. Peygamberimiz bir hadisinde anlamca “Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.” demiştir."
+  },
+  {
+   "t": "ornek",
+   "m": "Elif sınıfta “Yâsîn 40” yazısını gördü. İlk sözcük **surenin** adı, sayı ise **ayetin** numarasıdır: Yâsîn suresinin 40. ayeti."
+  },
+  {
+   "t": "ipucu",
+   "m": "Küçükten büyüğe düşün: **ayet → sure → Kur'an**. Cüz ise ayrı bir bölmedir; okumayı kolaylaştırır. Sayıları eşleştir: 114 sure, 30 cüz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kitaplıktan kâğıt modele",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir deftere 30 eş kutu çiz: cüzler. Şimdi farklı renklerle sureleri göster. Uzun bir sure birkaç kutuya yayılır, kısa sureler aynı kutuya sığar."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Cüzler",
+        "parca": [
+         {
+          "m": "1. cüz",
+          "oran": 3
+         },
+         {
+          "m": "2. cüz",
+          "oran": 3
+         },
+         {
+          "m": "3. cüz",
+          "oran": 3
+         }
+        ]
+       },
+       {
+        "ad": "Sureler",
+        "parca": [
+         {
+          "m": "Fâtiha",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Bakara",
+          "oran": 6
+         },
+         {
+          "m": "Âl-i İmrân...",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "İlk üç cüz ile bu cüzlerdeki sureler; çizim yaklaşıktır"
+    },
+    {
+     "t": "p",
+     "m": "Çizimde bir şey dikkatini çekecek: Cüz çizgileri ile sure çizgileri aynı yere gelmiyor. Yani “her cüz bir suredir” demek yanlıştır. Cüz sayfa uzunluğuna göre, sure ise kendi bütünlüğüne göre ayrılmıştır."
+    }
+   ],
+   "soru": {
+    "s": "Çizime göre Bakara suresi için hangisi söylenir?",
+    "sec": [
+     "Birden çok cüze yayılır.",
+     "Tek bir cüzden kısadır.",
+     "Fâtiha'dan önce gelir."
+    ],
+    "a": "Bakara, birinci cüzden üçüncü cüze kadar uzanır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Anneannenin kitaplığı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut, anneannesinin temiz bir örtüyle koruduğu mushafı gördü. “Bakabilir miyiz?” dedi. Anneannesi besmele çekti ve bir sayfa açtı."
+    },
+    {
+     "t": "p",
+     "m": "“Şu süslü çerçevede surenin adı yazar. Küçük yuvarlaklar ayetlerin bittiği yerdir. Ben her gün bir cüz okuyorum.” Umut hesapladı: “30 cüz varsa 30 günde bitirirsin!” “Evet, buna **hatim** denir.”"
+    },
+    {
+     "t": "p",
+     "m": "Sonra meali açtılar. Umut “Doğrularla beraber olun” anlamını okuyunca sustu; sabah kırdığı bardak için kardeşini suçlamıştı. Gidip gerçeği söyledi. Anneannesi “Kur'an'ı tanımak işte böyle tamamlanır.” dedi."
+    }
+   ],
+   "soru": {
+    "s": "Umut'un gerçeği söylemesi Kur'an'ın hangi özelliğini gösterir?",
+    "sec": [
+     "Doğruya yönlendirmesini",
+     "Otuz cüze ayrılmasını",
+     "Arapça indirilmesini"
+    ],
+    "a": "Meali okuyup dürüst davranması, Kur'an'ın iyiye ve doğruya yöneltmesini gösterir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İç içe kutular ve bir sayfa",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kavramların ilişkisini görmek için kutuları iç içe çizelim. En dışa “Kur'an”, içine “sure”, onun içine “ayet” yaz. Bu bir **parça-bütün** ilişkisidir."
+    },
+    {
+     "t": "p",
+     "m": "Cüzü bu kutuların içine koyma. Yanına ayrı bir şerit çiz, 30'a böl. Çünkü cüz, aynı bütünü başka biçimde bölmektir: Bir kitabın hem bölümlerinin hem de günlük okuma paylarının olması gibi."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi bir mushaf sayfasında ya da Diyanet'in Kur'an sayfasında ara: Sure adı nerede? Ayet numarası nerede? Cüz numarası nerede? Bulduklarını çiziminle eşleştir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Önce bütünü gör, sonra parçayı bul. “Hangi sure, kaçıncı ayet?” sorusu bir ayeti bulmanın adresidir."
+    }
+   ],
+   "soru": {
+    "s": "İç içe kutularda en içteki kutuya hangisi yazılır?",
+    "sec": [
+     "Ayet",
+     "Sure",
+     "Kur'an"
+    ],
+    "a": "Ayetler sureleri, sureler Kur'an'ı oluşturur; en küçük parça ayettir."
+   }
+  }
+ ],
+ "derin": [
+  "Kur'an neden bir günde değil de yaklaşık 23 yılda indi? Ayetler, insanların soruları ve yaşadıkları olaylar üzerine de geliyordu. Böylece ilk Müslümanlar öğrendiklerini sindirerek, uygulayarak ilerledi. Yeni bir alışkanlığı da birden değil adım adım kazandığımızı düşünürsen bunun değerini anlarsın.",
+  "Kur'an indirildikçe hem ezberlendi hem yazıldı. Peygamberimizin vefatından sonra Hz. Ebu Bekir zamanında yazılı ayetler bir araya getirilip kitap hâline konuldu. Hz. Osman zamanında ise çoğaltılarak farklı şehirlere gönderildi. Hicr suresinde Kur'an'ın Allah tarafından korunacağı bildirilir.",
+  "Meal ile Kur'an'ın Arapça aslı aynı şey değildir. Çevirmen anlamı kendi diline aktarır; bu yüzden iki mealde farklı sözcükler görebilirsin ama ana düşünce ortaktır. Daha geniş açıklamaya **tefsir** denir. Zor gelen bir ayeti tek başına yorumlamak yerine güvenilir bir kaynağa ya da öğretmenine sorabilirsin.",
+  "Kur'an'ın aklı kullanmaya çağırması önemlidir. Pek çok ayet “düşünmez misiniz?” anlamında sorularla insanı uyarır. Kur'an okuyan kişi yalnız sözcükleri seslendirmez; “Bu bana ne söylüyor, hayatımda neyi değiştirmeliyim?” diye sorar. Bilgi böylece davranışa dönüşür."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Fil suresi 1” ne anlatır?",
+   "adimlar": [
+    "İlk bölüme bak: Surenin adı Fil.",
+    "Sayıya bak: 1, ayetin numarası.",
+    "Birleştir."
+   ],
+   "sonuc": "Fil suresinin birinci ayetini gösterir."
+  },
+  {
+   "soru": "Bir kişi her gün bir cüz okursa 12 gün sonra geriye kaç cüz kalır?",
+   "adimlar": [
+    "Toplamı hatırla: 30 cüz.",
+    "Okunanı bul: 12 × 1 = 12 cüz.",
+    "Çıkar: 30 − 12 = 18."
+   ],
+   "sonuc": "18 cüz kalır."
+  },
+  {
+   "soru": "Kerem “Her cüz bir suredir.” dedi. Sayıları kullanarak yanlışını göster.",
+   "adimlar": [
+    "Sure sayısını yaz: 114.",
+    "Cüz sayısını yaz: 30.",
+    "Karşılaştır: Sayılar eşit değil.",
+    "Örnek ver: Bakara üç cüze uzanır, otuzuncu cüzde ise çok sayıda sure vardır."
+   ],
+   "sonuc": "Cüz ile sure farklı bölmelerdir; 114 sure, 30 cüz vardır."
+  },
+  {
+   "soru": "Nehir bir mealde “Ölçtüğünüzde tam ölçün” anlamını okudu ve limonata satarken bardakları eşit doldurdu. Bu hangi özelliği gösterir?",
+   "adimlar": [
+    "Ayetin isteğini bul: Dürüst ölçmek.",
+    "Nehir'in yaptığına bak: Bardakları eşit doldurdu.",
+    "Özellikle eşleştir: Doğru olana yöneltme."
+   ],
+   "sonuc": "Kur'an'ın iyiye ve doğruya yöneltme özelliğini gösterir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kur'an'da 30 sure, 114 cüz vardır.",
+   "dogru": "Tam tersi: Kur'an'da **114 sure** ve **30 cüz** vardır."
+  },
+  {
+   "yanlis": "Her cüz yeni bir sureyle başlar.",
+   "dogru": "Cüzler sayfa uzunluğuna göre ayrılmıştır. Bir cüz, surenin ortasından da başlayabilir."
+  },
+  {
+   "yanlis": "Ayet, surelerden oluşur.",
+   "dogru": "Sureler ayetlerden oluşur. Ayet parça, sure bütündür."
+  },
+  {
+   "yanlis": "Kur'an yalnız ezbere okunmak için gönderilmiştir.",
+   "dogru": "Okumak değerlidir; ama Kur'an anlaşılmak, üzerinde düşünülmek ve insana yol göstermek için de gönderilmiştir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Kur'an-ı Kerim kaç sureden oluşur?",
+   "sec": [
+    "114",
+    "30",
+    "23",
+    "610"
+   ],
+   "a": "Kur'an'da 114 sure vardır; 30 ise cüz sayısıdır."
+  },
+  {
+   "s": "Surelerin içindeki cümle ya da bölümlere ne denir?",
+   "sec": [
+    "Ayet",
+    "Cüz",
+    "Hatim",
+    "Meal"
+   ],
+   "a": "Ayetler birleşerek sureleri oluşturur."
+  },
+  {
+   "s": "Kur'an-ı Kerim hangi peygambere gönderilmiştir?",
+   "sec": [
+    "Hz. Muhammed",
+    "Hz. Musa",
+    "Hz. İsa",
+    "Hz. Davut"
+   ],
+   "a": "Kur'an, son peygamber Hz. Muhammed'e gönderilmiştir."
+  },
+  {
+   "s": "Kur'an-ı Kerim'in ilk suresi hangisidir?",
+   "sec": [
+    "Fâtiha",
+    "Bakara",
+    "Nâs",
+    "Kevser"
+   ],
+   "a": "Mushaf Fâtiha suresiyle başlar, Nâs suresiyle biter."
+  },
+  {
+   "s": "“Hatim” ne demektir?",
+   "sec": [
+    "Kur'an'ı baştan sona okumak",
+    "Kur'an'ı başka dile çevirmek",
+    "Kur'an'ı güzel yazıyla yazmak",
+    "Kur'an'dan bir ayet seçmek"
+   ],
+   "a": "Baştan sona okumaya hatim denir."
+  },
+  {
+   "s": "Küçükten büyüğe doğru sıralamada soru işaretli yere ne gelir?",
+   "sec": [
+    "Sure",
+    "Cüz",
+    "Meal",
+    "Sayfa"
+   ],
+   "a": "Ayetler sureyi, sureler Kur'an'ı oluşturur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Ayet",
+     "?",
+     "Kur'an-ı Kerim"
+    ]
+   }
+  },
+  {
+   "s": "Kur'an'ın yazılı olduğu kitaba ne ad verilir?",
+   "sec": [
+    "Mushaf",
+    "Meal",
+    "Tefsir",
+    "Cüz"
+   ],
+   "a": "Kur'an'ın yazılı hâline mushaf denir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi Kur'an'ın temel özelliklerinden **değildir**?",
+   "sec": [
+    "Düşünmeyi gereksiz sayması",
+    "İnsanlara yol göstermesi",
+    "Kötülükten sakındırması",
+    "İyiye yönlendirmesi"
+   ],
+   "a": "Kur'an, düşünmeye ve aklı kullanmaya çağırır."
+  },
+  {
+   "s": "Her gün 2 cüz okuyan biri Kur'an'ı kaç günde bitirir?",
+   "sec": [
+    "15",
+    "30",
+    "57",
+    "60"
+   ],
+   "a": "30 cüz ÷ 2 = 15 gün.",
+   "h": "30/2",
+   "zor": true
+  },
+  {
+   "s": "Baran'ın notları:\n1. Sureler ayetlerden oluşur.\n2. Cüzler birbirine yakın uzunluktadır.\n3. Bütün sureler aynı uzunluktadır.\n4. Kur'an'ın dili Arapçadır.\nHangi not yanlıştır?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Sure uzunlukları çok farklıdır: Bakara çok uzun, Kevser çok kısadır.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen tahtaya “Beled 17” yazdı ve “Bu bir adres.” dedi. Adres doğru okunursa nereye gidilir?",
+   "sec": [
+    "Beled suresinin 17. ayetine",
+    "Beled suresinin 17. sayfasına",
+    "Kur'an'ın 17. suresi olan Beled'e",
+    "17. cüzdeki ilk sureye"
+   ],
+   "a": "Sözcük surenin adını, sayı ayetin numarasını gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Selin, marketten fazla para üstü aldığını fark etti. Meal okurken gördüğü “Doğrularla beraber olun.” sözünü hatırlayıp parayı geri verdi.\nBu olayda Kur'an'ın en belirgin özelliği hangisidir?",
+   "sec": [
+    "Doğru davranışa yöneltmesi",
+    "Yıllar içinde indirilmesi",
+    "Arapça olarak gönderilmesi",
+    "Surelere ayrılmış olması"
+   ],
+   "a": "Ayetin anlamı Selin'i dürüst davranmaya yöneltmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛒 💰 ↩️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kur'an-ı Kerim kaç cüzdür?",
+   "sec": [
+    "30",
+    "20",
+    "114",
+    "23"
+   ],
+   "a": "Kur'an, yaklaşık yirmişer sayfalık 30 cüze ayrılır."
+  },
+  {
+   "s": "Kur'an-ı Kerim'in son suresi hangisidir?",
+   "sec": [
+    "Nâs",
+    "Fâtiha",
+    "İhlas",
+    "Yâsîn"
+   ],
+   "a": "Mushaf Nâs suresiyle tamamlanır."
+  },
+  {
+   "s": "Kur'an'ın Türkçe anlamını okumak isteyen hangisine başvurur?",
+   "sec": [
+    "Meale",
+    "Cüze",
+    "Hatime",
+    "Ezana"
+   ],
+   "a": "Meal, Kur'an'ın başka bir dildeki anlamıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 🔍 💬"
+   }
+  },
+  {
+   "s": "Kur'an'ı Hz. Muhammed'e getiren melek hangisidir?",
+   "sec": [
+    "Cebrail",
+    "Mikail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "a": "Allah'ın sözlerini peygamberlere getiren melek Cebrail'dir."
+  },
+  {
+   "s": "Kur'an'daki en uzun sure hangisidir?",
+   "sec": [
+    "Bakara",
+    "Kevser",
+    "Fâtiha",
+    "Nâs"
+   ],
+   "a": "Bakara en uzun suredir ve üçüncü cüze kadar uzanır."
+  },
+  {
+   "s": "Resimdeki nesne gibi Kur'an da insana ne yapar?",
+   "sec": [
+    "Doğru yolu gösterir",
+    "Geleceği haber verir",
+    "Havanın durumunu bildirir",
+    "Zamanı ölçer"
+   ],
+   "a": "Pusula yön gösterir; İsrâ suresinde Kur'an'ın en doğru yola ilettiği bildirilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧭"
+   }
+  },
+  {
+   "s": "Sure ile cüz arasındaki fark hangisidir?",
+   "sec": [
+    "Surelerin kendi adı vardır, cüzler numarayla anılır.",
+    "Sureler yirmişer sayfadır, cüzler farklı uzunluktadır.",
+    "Cüzler ayetlerden oluşur, surelerde ayet bulunmaz.",
+    "Surelerin sayısı otuzdur, cüzlerin sayısı yüz on dörttür."
+   ],
+   "a": "Her surenin adı vardır; cüzler 1. cüz, 2. cüz diye söylenir ve uzunlukları birbirine yakındır."
+  },
+  {
+   "s": "Kur'an'ın indirilmeye başlandığı yer hangisidir?",
+   "sec": [
+    "Mekke yakınındaki Hira Mağarası",
+    "Medine'deki Mescidinebi",
+    "Kudüs'teki Mescidiaksa",
+    "Mekke'deki Safa Tepesi"
+   ],
+   "a": "İlk ayetler 610 yılında Hira Mağarası'nda indirilmiştir."
+  },
+  {
+   "s": "Her cüzü 20 sayfa kabul edersek 5. cüzü bitiren Nehir kaç sayfa okumuştur?",
+   "sec": [
+    "100",
+    "25",
+    "80",
+    "120"
+   ],
+   "a": "5 cüz × 20 sayfa = 100 sayfa.",
+   "h": "5*20",
+   "zor": true
+  },
+  {
+   "s": "Aynı sayfaya bakan üç kişi konuşuyor:\nEla: “Süslü çerçevede bir ad var.”\nArda: “Yuvarlakların içinde sayılar var.”\nMina: “Kenarda ‘30. cüz’ yazıyor.”\nEla, Arda ve Mina sırasıyla neyi görmüştür?",
+   "sec": [
+    "Sure adı, ayet numarası, cüz numarası",
+    "Ayet numarası, sure adı, cüz numarası",
+    "Cüz numarası, ayet numarası, sure adı",
+    "Sure adı, cüz numarası, ayet numarası"
+   ],
+   "a": "Süslü başlık surenin adını, yuvarlak işaret ayet numarasını gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Bir öğrenci: “Kur'an Arapça olduğu için Arapça bilmeyen onun mesajını asla öğrenemez.”\nBu görüşe en uygun itiraz hangisidir?",
+   "sec": [
+    "Meal ve tefsirlerden anlamını öğrenebilir.",
+    "Mesajını öğrenmeye gerek duymayabilir.",
+    "Harflerin şekline bakıp anlamı tahmin edebilir.",
+    "Yalnız sayfa numaralarını ezberleyebilir."
+   ],
+   "a": "Meal anlamı aktarır, tefsir açıklar; isteyen herkes mesajını bu yolla öğrenebilir.",
+   "zor": true
+  },
+  {
+   "s": "Zaman çizelgesine göre Kur'an'ın indirilişi yaklaşık kaç yıl sürmüştür?",
+   "sec": [
+    "22-23 yıl",
+    "10-11 yıl",
+    "40-42 yıl",
+    "60-63 yıl"
+   ],
+   "a": "610'da başlamış, 632'de tamamlanmıştır; hicri takvimle bu süre yaklaşık 23 yıldır.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "610",
+      "İlk ayetlerin indirilmesi"
+     ],
+     [
+      "622",
+      "Mekke'den Medine'ye hicret"
+     ],
+     [
+      "632",
+      "İndirilişin tamamlanması"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "sec": [
+    "Sure - 114",
+    "Cüz - 114",
+    "Sure - 30",
+    "Cüz - 23"
+   ],
+   "a": "114 sure, 30 cüz vardır; indiriliş yaklaşık 23 yıl sürmüştür."
+  },
+  {
+   "s": "Besmeleyle başlamayan sure hangisidir?",
+   "sec": [
+    "Tevbe",
+    "Fâtiha",
+    "İhlas",
+    "Bakara"
+   ],
+   "a": "Tevbe suresinin başında besmele yoktur."
+  },
+  {
+   "s": "Peygamberimiz “Sizin en hayırlınız...” hadisinde Kur'an'la ilgili hangi davranışı övmüştür?",
+   "sec": [
+    "Öğrenmeyi ve öğretmeyi",
+    "Satmayı ve almayı",
+    "Saklamayı ve örtmeyi",
+    "Taşımayı ve süslemeyi"
+   ],
+   "a": "Hadis anlamca, Kur'an'ı öğrenen ve öğretenin en hayırlı kişi olduğunu bildirir."
+  },
+  {
+   "s": "Sâd suresinde ayetlerin üzerinde düşünülmesi istenir. Bu hangi özelliğin göstergesidir?",
+   "sec": [
+    "Aklı kullanmaya yöneltmesinin",
+    "Cüzlere ayrılmasının",
+    "Kısa surelerden oluşmasının",
+    "Arapça indirilmesinin"
+   ],
+   "a": "Kur'an insanları düşünmeye ve akıllarını kullanmaya çağırır."
+  },
+  {
+   "s": "Bir surenin iki cüze yayılması neyi gösterir?",
+   "sec": [
+    "Cüzlerin surelere göre ayrılmadığını",
+    "Surenin yanlış yazıldığını",
+    "O surede hiç ayet olmadığını",
+    "Her cüzde tek sure olduğunu"
+   ],
+   "a": "Cüzler yaklaşık eşit sayfa uzunluğuna göre belirlenmiştir."
+  },
+  {
+   "s": "Kur'an dürüstlüğü öğütler. Hangisi bu öğüde uyar?",
+   "sec": [
+    "Ödevde yardım aldığını söylemek",
+    "Arkadaşının yazısını kendi yazın diye göstermek",
+    "Kırdığın camı başkasının kırdığını söylemek",
+    "Tartıda eksik tartmak"
+   ],
+   "a": "Yardım aldığını söylemek doğruluktur; ötekiler aldatmadır."
+  },
+  {
+   "s": "Azra okumaya 28. cüzde başladı, bugün 30. cüzü bitirdi. Başladığı cüzü de okuduğuna göre kaç cüz okumuştur?",
+   "sec": [
+    "3",
+    "2",
+    "30",
+    "58"
+   ],
+   "a": "28, 29 ve 30. cüzleri okudu: 30 − 28 + 1 = 3.",
+   "h": "30-28+1"
+  },
+  {
+   "s": "Bir kavram haritasında “Kur'an” merkezdeyken “6000'den fazla” bilgisi hangi kavramın altına yazılır?",
+   "sec": [
+    "Ayet",
+    "Sure",
+    "Cüz",
+    "Hatim"
+   ],
+   "a": "Kur'an'da 6000'den fazla ayet vardır."
+  },
+  {
+   "s": "Dört kişilik bir aile ramazanda 30 cüzü paylaşıyor. Grafik ilk hafta okunan cüzleri gösteriyor. Geriye kaç cüz kalmıştır?",
+   "sec": [
+    "14",
+    "16",
+    "30",
+    "12"
+   ],
+   "a": "Okunan: 5 + 4 + 4 + 3 = 16. Kalan: 30 − 16 = 14.",
+   "h": "30-(5+4+4+3)",
+   "r": {
+    "tur": "grafik",
+    "baslik": "İlk hafta okunan cüz",
+    "veri": [
+     [
+      "Anne",
+      5
+     ],
+     [
+      "Baba",
+      4
+     ],
+     [
+      "Dede",
+      4
+     ],
+     [
+      "Abla",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Broşürdeki cümleler:\n(1) Kur'an son ilahi kitaptır. (2) Surelerin uzunlukları farklıdır. (3) En kısa sure Bakara'dır. (4) Kur'an'ı baştan sona okumaya hatim denir.\nBroşürde hangi düzeltme yapılmalıdır?",
+   "sec": [
+    "(3) numarada “Bakara” yerine “Kevser” yazılmalı.",
+    "(1) numarada “son” yerine “ilk” yazılmalı.",
+    "(4) numarada “hatim” yerine “meal” yazılmalı.",
+    "(2) numarada “farklıdır” yerine “aynıdır” yazılmalı."
+   ],
+   "a": "En kısa sure Kevser, en uzun sure Bakara'dır.",
+   "zor": true
+  },
+  {
+   "s": "Mert: “Her ayet bir cümledir, öyleyse hepsi aynı uzunluktadır.”\nMert'in düşüncesi neden yanlıştır?",
+   "sec": [
+    "Ayetler bir sözcük de bir sayfa da olabildiği için.",
+    "Ayetler yalnız kısa surelerde yer aldığı için.",
+    "Her ayet tam yirmi sayfadan oluştuğu için.",
+    "Ayetler surelerden daha uzun olduğu için."
+   ],
+   "a": "Ayetlerin uzunluğu çok değişir; kimi tek sözcük, kimi bir sayfaya yakındır.",
+   "zor": true
+  },
+  {
+   "s": "Kur'an'ın iki özelliği şöyle örneklendi:\nA) Ege, meal okuyunca arkadaşına lakap takmayı bıraktı.\nB) Zehra, ayetten etkilenip “Gece ve gündüz nasıl oluşuyor?” diye araştırdı.\nA ve B sırasıyla hangi özelliklerle eşleşir?",
+   "sec": [
+    "Kötülükten sakındırma - Düşünmeye yöneltme",
+    "Düşünmeye yöneltme - Kötülükten sakındırma",
+    "Açıklayıcı olma - Kötülükten sakındırma",
+    "Düşünmeye yöneltme - Açıklayıcı olma"
+   ],
+   "a": "Ege yanlış bir davranışı bıraktı; Zehra ise düşünmeye ve araştırmaya yöneldi.",
+   "zor": true
+  },
+  {
+   "s": "Kur'an-ı Kerim'in dili hangisidir?",
+   "sec": [
+    "Arapça",
+    "Farsça",
+    "Türkçe",
+    "İbranice"
+   ],
+   "a": "Kur'an Arapça indirilmiştir."
+  },
+  {
+   "s": "Bir cüz yaklaşık kaç sayfadır?",
+   "sec": [
+    "20",
+    "2",
+    "30",
+    "114"
+   ],
+   "a": "Cüzler yaklaşık yirmişer sayfalık bölümlerdir."
+  },
+  {
+   "s": "“Ayet, sure ve Kur'an” ilişkisine en çok hangi örnek benzer?",
+   "sec": [
+    "Cümle, bölüm, kitap",
+    "Kalem, silgi, çanta",
+    "Masa, sandalye, sıra",
+    "Elma, armut, kiraz"
+   ],
+   "a": "İkisinde de küçük parçalar birleşip daha büyük bütünü oluşturur."
+  },
+  {
+   "s": "Hangisi Kur'an'ın merhamet öğüdüne uygun bir davranıştır?",
+   "sec": [
+    "Yeni gelen öğrenciye okulu gezdirmek",
+    "Düşen arkadaşının resmini çekip paylaşmak",
+    "Yaşlı komşunun ricasını duymazdan gelmek",
+    "Sokak köpeğine taş atanı izlemek"
+   ],
+   "a": "Beled suresinde merhameti birbirine öğütleyenler övülür; yardım etmek merhamettir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤝 🏫"
+   }
+  },
+  {
+   "s": "Çubuk modelinde 1. ve 2. cüzün bölümleri gösteriliyor. Modele göre hangisi doğrudur?",
+   "sec": [
+    "Bir cüzde birden çok sure yer alabilir.",
+    "Her cüz tek bir sureden oluşur.",
+    "Bakara 1. cüzün içinde biter.",
+    "Fâtiha Bakara'dan uzundur."
+   ],
+   "a": "Birinci cüzde Fâtiha ile Bakara'nın bir bölümü vardır; Bakara ikinci cüzde de sürer.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Cüzler",
+      "parca": [
+       {
+        "m": "1. cüz",
+        "oran": 5
+       },
+       {
+        "m": "2. cüz",
+        "oran": 5
+       }
+      ]
+     },
+     {
+      "ad": "Sureler",
+      "parca": [
+       {
+        "m": "Fâtiha",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "Bakara →",
+        "oran": 8
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Kur'an'ın “açıklayıcı” olması ne demektir?",
+   "sec": [
+    "İnsanın görevlerini ve sorumluluklarını bildirmesi",
+    "Her sözcüğünün resimle gösterilmesi",
+    "Yalnız bilginlerin okuyabilmesi",
+    "Bütün surelerinin aynı uzunlukta olması"
+   ],
+   "a": "Kur'an insanın Allah'a, insanlara ve çevreye karşı görevlerini açıklar."
+  },
+  {
+   "s": "Meal ile tefsir arasındaki fark hangisidir?",
+   "sec": [
+    "Meal anlamı verir, tefsir daha geniş açıklar.",
+    "Meal sure sayısını, tefsir cüz sayısını verir.",
+    "Meal Arapça yazılır, tefsir yalnız ezberlenir.",
+    "Meal bir surenin, tefsir bir ayetin adıdır."
+   ],
+   "a": "Meal Kur'an'ın anlamının aktarılması, tefsir ise ayrıntılı açıklanmasıdır."
+  },
+  {
+   "s": "Güvenilir bilgi arayan Can, Kur'an'la ilgili bir ödev hazırlıyor. İlk olarak hangi kaynağa başvurması uygundur?",
+   "sec": [
+    "Diyanet'in Kur'an ve meal sayfasına",
+    "Kimin yazdığı belli olmayan bir yoruma",
+    "Reklamla açılan bir oyun sayfasına",
+    "Sınıf grubundaki kaynaksız bir mesaja"
+   ],
+   "a": "Dinî bilgi için yazarı ve kurumu belli, güvenilir kaynak seçilir."
+  },
+  {
+   "s": "Okuma planı yapan Deniz'in tablosu:\n1. hafta 7 cüz, 2. hafta 8 cüz, 3. hafta 9 cüz\nDeniz dördüncü haftada hatmi tamamlamak istiyor. O hafta kaç cüz okumalıdır?",
+   "sec": [
+    "6",
+    "10",
+    "7",
+    "24"
+   ],
+   "a": "7 + 8 + 9 = 24 cüz okunmuş; 30 − 24 = 6 cüz kalmıştır.",
+   "h": "30-(7+8+9)",
+   "zor": true
+  },
+  {
+   "s": "I. Her sure yeni bir cüzle başlar.\nII. Otuzuncu cüzde birden çok sure vardır.\nIII. Bir sure birkaç cüze yayılabilir.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Sure sayısı 114, cüz sayısı 30 olduğuna göre her sure yeni cüzle başlayamaz. Bakara ise birkaç cüze yayılır.",
+   "zor": true
+  },
+  {
+   "s": "Yağmur: “Kur'an'ı yalnız rafta saklarsam saygımı göstermiş olurum.”\nİpek: “Saygıyla koruyalım ama okuyup anlamaya da çalışalım.”\nKur'an'ın özelliklerine göre İpek'in sözü neden daha uygundur?",
+   "sec": [
+    "Yol göstermesi için okunup anlaşılması gerekir.",
+    "Rafta duran kitapların sayfaları kaybolur.",
+    "Kur'an'ı saygıyla korumak yanlış bir davranıştır.",
+    "Her evde yalnız bir kitap bulunması gerekir."
+   ],
+   "a": "Saygıyla korumak güzeldir; fakat yol gösterici olan Kur'an okunur, düşünülür ve hayata yansıtılır.",
+   "zor": true
+  },
+  {
+   "s": "Bilgi yarışmasında ipuçları sırayla veriliyor:\n1. ipucu: Kur'an'la ilgili bir kavramım.\n2. ipucu: Kendi adım var.\n3. ipucu: Benden 114 tane var.\n2. ipucundan sonra “ayet” diyen yarışmacıya 3. ipucu ne gösterir?",
+   "sec": [
+    "Yanıldığını, çünkü ayetler 6000'den fazladır.",
+    "Haklı olduğunu, çünkü ayet sayısı 114'tür.",
+    "Yanıldığını, çünkü cüzlerin sayısı 114'tür.",
+    "Haklı olduğunu, çünkü her ayet bir suredir."
+   ],
+   "a": "114 tane olan ve kendi adı bulunan kavram suredir.",
+   "zor": true
+  }
+ ]
+}

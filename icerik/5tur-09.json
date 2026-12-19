@@ -1,0 +1,849 @@
+{
+ "id": "5tur-09",
+ "ad": "Metnin Bölümleri ve Özetleme",
+ "simge": "✂️",
+ "ozet": "Metnin giriş, gelişme ve sonuç bölümlerini ayırmayı, sonra da onu kendi cümlelerinle kısaltmayı öğreniyorsun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir eve kapıdan girersin, odalarda dolaşırsın, sonra çıkarsın. Metin de böyledir. Seni içeri alan bir **girişi**, asıl gezdiğin bir **gelişmesi** ve uğurlayan bir **sonucu** vardır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Bölüm",
+    "Ne yapar?",
+    "İpucu"
+   ],
+   "sat": [
+    [
+     "**Giriş**",
+     "Konuyu tanıtır, merak uyandırır.",
+     "Kısadır, ayrıntı vermez."
+    ],
+    [
+     "**Gelişme**",
+     "Konuyu açar; örnek, neden, bilgi verir.",
+     "En uzun bölümdür, birkaç paragraf olabilir."
+    ],
+    [
+     "**Sonuç**",
+     "Söylenenleri toparlar, son düşünceyi verir.",
+     "“Kısacası, sonuç olarak, demek ki” ile başlayabilir."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Hikâyede de aynı üç bölüm vardır, ama adları değişir. **Serim** bölümünde kişiler ve yer tanıtılır. **Düğüm** bölümünde bir sorun çıkar, merak artar. **Çözüm** bölümünde sorun bir sonuca bağlanır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Serim: Elif ve dedesi uçurtma yapar",
+     "Düğüm: Uçurtma ağaca takılır",
+     "Çözüm: Komşunun merdiveniyle kurtarırlar"
+    ]
+   },
+   "alt": "Uçurtma hikâyesinin serim, düğüm ve çözüm bölümleri"
+  },
+  {
+   "t": "baslik",
+   "m": "Paragraf: metnin odaları"
+  },
+  {
+   "t": "p",
+   "m": "**Paragraf**, aynı düşünce çevresinde toplanan cümlelerdir. Yeni bir düşünceye geçerken yeni paragraf açılır. Paragrafın içindeki cümleler birbirine bağlıdır: “bu yüzden, ayrıca, sonra, örneğin, böylece” gibi sözler bu bağı gösterir. Paragraf çoğunlukla “ama, böylece, bu yüzden” gibi bir bağlantı sözüyle başlamaz; çünkü öncesinde bağlanacak cümle yoktur."
+  },
+  {
+   "t": "ornek",
+   "m": "(1) Kar leoparı karlı, kayalık dağlarda yaşar. (2) Geniş patileri onu kara batmaktan korur. (3) Ayrıca uzun kuyruğuyla dengesini sağlar. (4) Kısacası bedeni dağ yaşamına uygundur.\nCümle 1 **giriş**, 2 ve 3 **gelişme**, 4 **sonuç**tur. Metinde yediği yiyecekler anlatılsaydı yeni bir paragraf gerekirdi."
+  },
+  {
+   "t": "baslik",
+   "m": "Özet nasıl çıkarılır?"
+  },
+  {
+   "t": "p",
+   "m": "**Özet**, bir metnin önemli bilgilerini kendi cümlelerinle kısaca anlatmaktır. Metni küçültürsün ama anlamını değiştirmezsin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Metni baştan sona oku",
+     "Her bölümün en önemli bilgisini işaretle",
+     "Örnekleri, tekrarları, süsleri çıkar",
+     "Kalanları sırasıyla kendi cümlenle yaz",
+     "Aslıyla karşılaştır: Anlam aynı mı?"
+    ]
+   },
+   "alt": "Özet çıkarmanın beş adımı"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Özette olur:** konu, ana fikir, önemli olaylar, doğru sıra.",
+    "**Özette olmaz:** kendi yorumun, metinde olmayan bilgi, aynen kopyalanmış uzun cümleler, küçük ayrıntılar."
+   ]
+  },
+  {
+   "t": "ipucu",
+   "m": "Hikâye özetlerken şu kalıbı doldur: “**Kim**, **ne istiyordu**, **ama** hangi sorun çıktı, **sonunda** ne oldu?” Elif uçurtmasını uçurmak istiyordu, ama uçurtma ağaca takıldı, sonunda komşunun merdiveniyle onu kurtardılar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Parmaklarınla metin eli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Avucunu kâğıda koy ve çevresini çiz. Bu senin **metin elin**. Başparmağa girişi, ortadaki üç parmağa gelişmenin üç önemli bilgisini, serçe parmağa sonucu yaz. Avucun ortasına da tek cümlelik özeti yazacaksın."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "👍 Giriş: Kompost nedir?",
+       "☝️ Sebze kabukları kovaya konur",
+       "✌️ Üstü kuru yaprakla örtülür",
+       "🖐️ Karışım ara sıra havalandırılır",
+       "🤙 Sonuç: Çöp azalır, toprak beslenir"
+      ]
+     },
+     "alt": "Beş parmağa yazılmış giriş, üç gelişme bilgisi ve sonuç"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi avuca bak. Beş parmağı tek tek okumadan ne yazarsın? “Mutfak atıklarını yaprakla örtüp havalandırarak toprağı besleyen kompost yapabiliriz.” Parmaklar ayrıntı, avuç özettir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir bilgi hiçbir parmağa sığmıyorsa büyük olasılıkla özete girmeyecek bir ayrıntıdır."
+    }
+   ],
+   "soru": {
+    "s": "Metin elinde başparmağa hangisi yazılmalıdır?",
+    "sec": [
+     "Konuyu tanıtan giriş cümlesi",
+     "Metni toparlayan son cümle",
+     "Gelişmedeki ikinci örnek"
+    ],
+    "a": "Başparmak girişin yeridir. Sonuç serçe parmağa, gelişmedeki bilgiler ortadaki parmaklara yazılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Maçı kaçıran arkadaşa anlatmak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut hastalandığı için okullar arası futbol maçını kaçırdı. Nehir onu aradı ve anlatmaya başladı: “Formalar maviydi, yanımda Selin oturuyordu, ayranım döküldü...” Umut dayanamadı: “Nehir, maç ne oldu?”"
+    },
+    {
+     "t": "p",
+     "m": "Nehir güldü, yeniden başladı: “İlk yarıda 3-0 geriye düştük. İkinci yarıda kaleci değişti, hiç gol yemedik. Son dakikada attığımız golle 4-3 kazandık.” Üç cümlede baş, orta ve son vardı."
+    },
+    {
+     "t": "p",
+     "m": "Ayran gerçekten dökülmüştü. Ama maçın sonucunu değiştirmediği için özete girmedi. Kalecinin değişmesi ise girdi, çünkü o olmasaydı maçın nasıl döndüğü anlaşılmazdı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir ayrıntıyı özete almadan önce sor: “Bunu söylemezsem sonuç anlaşılır mı?”"
+    }
+   ],
+   "soru": {
+    "s": "Nehir'in ikinci anlatışına hangi bilgi eklenmelidir ki özet daha eksiksiz olsun?",
+    "sec": [
+     "Maçın okullar arası futbol maçı olduğu",
+     "Selin'in tribünde nerede oturduğu",
+     "Ayranın kimin elinden döküldüğü"
+    ],
+    "a": "Hangi maçtan söz edildiği, özetin konusudur. Oturulan yer ve ayran sonucu etkilemeyen ayrıntılardır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'nin programından: aynı temada toplanan cümleler",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında paragraf, aynı tema çevresinde toplanan cümleler olarak ele alınır. 3-5. yıllarda öğrenciler bilgilerini böyle gruplar ve bir paragrafın içindeki cümleleri birbirine bağlayan sözcükleri kullanmayı öğrenir."
+    },
+    {
+     "t": "p",
+     "m": "Buradan yola çıkarak bir oyun kuralım. Bir paragrafın cümlelerini ayrı kâğıtlara yaz ve karıştır. Sonra bağlayan sözcüklere bakarak sırala. Aynı temaya girmeyen kâğıdı da dışarıda bırak."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "“**Bu yüzden** saksıyı gölgeye taşıdık.”",
+      "“Balkondaki fesleğenin yaprakları solmuştu.”",
+      "“**İki gün sonra** yaprakları yeniden dikleşti.”",
+      "“Dedem **toprağına** dokundu, öğle güneşinin onu kuruttuğunu söyledi.”"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sıra şöyle: fesleğen solmuştu, dedem toprağına dokundu, bu yüzden saksıyı taşıdık, iki gün sonra dikleşti. “Toprağına” sözü fesleğeni, “bu yüzden” sözü güneşi gösterir. Bağlayan sözcükler cümlelerin el ele tutuştuğu yerdir."
+    }
+   ],
+   "soru": {
+    "s": "“Böylece köprünün altından geçen herkes kuşları görebildi.” cümlesinden **önce** hangisi gelmelidir?",
+    "sec": [
+     "Belediye köprünün yanına bir seyir yeri yaptı.",
+     "Kuşlar akşam olunca yuvalarına geri döndü.",
+     "Herkes gördüğü kuşun adını deftere yazdı."
+    ],
+    "a": "“Böylece” bir sonucun geldiğini gösterir. İnsanların kuşları görebilmesinin nedeni seyir yerinin yapılmasıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Neden metinlerin bölümleri var? Çünkü insan zihni yeni bilgiyi bir çerçeveye asmak ister. Giriş sana çerçeveyi verir: “Şimdi bundan söz edeceğim.” Gelişme çerçevenin içini doldurur. Sonuç da “Bunların hepsi şu demekti.” diyerek resmi tamamlar. Giriş olmadan gelişmeye atlayan metin, ortasından açılmış bir film gibi gelir.",
+  "Her metnin bölüm sayısı aynı değildir. Üç paragraflık metinde her bölüm bir paragraf olabilir. Uzun bir yazıda ise giriş iki, gelişme on paragraf sürebilir. Bu yüzden bölümleri paragraf sayısına göre değil, **yaptıkları işe** göre ayırırız: tanıtan, açan ve toparlayan.",
+  "Özetlemek neden öğrenmeyi güçlendirir? Çünkü kopyalarken yalnız elin çalışır, özetlerken ise zihnin seçim yapar: “Bu gerekli, bu değil, şu ikisi aslında aynı şey.” Bir bilgiyi kendi cümlenle söyleyebiliyorsan onu anlamışsın demektir. Söyleyemiyorsan hangi bölümü yeniden okuyacağını da bulmuş olursun.",
+  "İyi özetleyen kişi bilgiyi küçültürken onu bozmaz. Haber başlıkları, film tanıtımları ve deney raporları da birer kısaltmadır. Kısa bir haberi okurken “Neyi dışarıda bırakmış olabilirler?” diye sormak, ileride bilgiyi dikkatle değerlendirmene yardım eder."
+ ],
+ "ornekler": [
+  {
+   "soru": "“(1) Semaver, suyu kaynatıp sıcak tutan bir kaptır. (2) Ortasındaki borunun içine kor konur. (3) Korun ısısı çevresindeki suya geçer. (4) Sonuç olarak semaver, çayı uzun süre sıcak sunmanın akıllıca bir yoludur.” Metnin bölümlerini ayır.",
+   "adimlar": [
+    "Konuyu tanıtan cümleyi bul: 1.",
+    "Nasıl çalıştığını açıklayan cümleleri bul: 2 ve 3.",
+    "Toparlayan cümleyi bul: “Sonuç olarak” diyen 4."
+   ],
+   "sonuc": "Giriş: 1, gelişme: 2 ve 3, sonuç: 4."
+  },
+  {
+   "soru": "“Kardeşim bisiklete binmeyi öğrenmek istiyordu. Kırmızı bir kaskı vardı. İlk gün üç kez düştü, dizindeki yarayı annem temizledi. Bir hafta her akşam denedi. Pazar günü sokağın sonuna kadar tek başına gitti.” Metni tek cümleyle özetle.",
+   "adimlar": [
+    "Kim ne istiyor? Kardeşim bisiklete binmek istiyor.",
+    "Sorun ne? İlk gün düşüyor.",
+    "Sonunda ne oluyor? Bir hafta çalışıp başarıyor.",
+    "Kaskın rengini ve yarayı çıkar, kalanı birleştir."
+   ],
+   "sonuc": "Kardeşim ilk gün düşse de bir hafta çalışarak bisiklete binmeyi öğrendi."
+  },
+  {
+   "soru": "Cümleleri sırala: I. Böylece masamız hiç dağılmıyor. II. Kardeşimle aynı masada çalışıyoruz. III. Ortaya renkli bir bant yapıştırıp masayı ikiye böldük. IV. Ama eşyalarımız hep birbirine karışıyordu.",
+   "adimlar": [
+    "Bağlantı sözüyle başlamayan ve tanıtan cümle: II.",
+    "“Ama” bir sorunu getiriyor: IV.",
+    "Soruna bulunan çare: III.",
+    "“Böylece” sonucu bildiriyor: I."
+   ],
+   "sonuc": "Doğru sıra: II, IV, III, I."
+  },
+  {
+   "soru": "Baran, kar leoparı paragrafını şöyle özetledi: “Kar leoparı çok sevimlidir, karlı dağlarda yaşar ve günde on saat uyur.” Özetteki iki hatayı bul ve özeti düzelt.",
+   "adimlar": [
+    "Her bilgiyi metinde ara: “sevimlidir” metinde yok, Baran'ın yorumu.",
+    "“Günde on saat uyur” da metinde yok, eklenmiş bilgi.",
+    "Metnin asıl düşüncesini bul: bedeni dağa uygun.",
+    "Önemli bilgileri kendi cümlenle birleştir."
+   ],
+   "sonuc": "Hatalar: yorum katmak ve metinde olmayan bilgi eklemek. Doğru özet: Kar leoparının geniş patileri ve uzun kuyruğu, karlı dağlarda yaşamasını kolaylaştırır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Özet yazarken metnin ilk iki cümlesini aynen kopyalamak.",
+   "dogru": "İlk cümleler yalnız girişi verir. Özet, metnin bütününü kendi cümlelerinle anlatır."
+  },
+  {
+   "yanlis": "“Bence bu hikâye çok güzeldi.” cümlesini özete yazmak.",
+   "dogru": "Bu senin yorumun. Özette yalnız metinde olan önemli bilgiler bulunur; yorumunu ayrıca yazabilirsin."
+  },
+  {
+   "yanlis": "Her paragrafın ayrı bir bölüm olduğunu sanmak.",
+   "dogru": "Gelişme bölümü birkaç paragraf sürebilir. Bölümü paragraf sayısı değil, yaptığı iş belirler."
+  },
+  {
+   "yanlis": "Kısa olsun diye olayların sırasını değiştirmek ya da sonucu atlamak.",
+   "dogru": "Özet kısalır ama akış korunur. Sonucu bilinmeyen bir hikâye özetlenmiş sayılmaz."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bilgilendirici bir metinde konunun tanıtıldığı bölüm hangisidir?",
+   "sec": [
+    "Giriş",
+    "Gelişme",
+    "Sonuç",
+    "Düğüm"
+   ],
+   "a": "Giriş bölümü konuyu tanıtır ve okuru metne hazırlar."
+  },
+  {
+   "s": "Bir metnin genellikle **en uzun** bölümü hangisidir?",
+   "sec": [
+    "Gelişme",
+    "Giriş",
+    "Sonuç",
+    "Başlık"
+   ],
+   "a": "Bilgiler, örnekler ve nedenler gelişmede anlatılır. Bu yüzden en uzun bölüm odur."
+  },
+  {
+   "s": "Özet nasıl yazılır?",
+   "sec": [
+    "Önemli bilgiler kendi cümlelerimizle anlatılır.",
+    "Metnin ilk paragrafı olduğu gibi deftere geçirilir.",
+    "Metindeki bütün örnekler tek tek sıralanır.",
+    "Metne yeni bilgiler ve kişiler eklenir."
+   ],
+   "a": "Özette önemli bilgiler kalır, ayrıntılar çıkar ve cümleler bize aittir."
+  },
+  {
+   "s": "Hikâyede sorunun ortaya çıktığı ve merakın arttığı bölüm hangisidir?",
+   "sec": [
+    "Düğüm",
+    "Serim",
+    "Çözüm",
+    "Başlık"
+   ],
+   "a": "Serimde tanıtım yapılır, düğümde sorun çıkar, çözümde sonuca ulaşılır."
+  },
+  {
+   "s": "“Kısacası, suyu doğru zamanda vermek, çok vermekten daha önemlidir.” cümlesi metnin hangi bölümünde yer alır?",
+   "sec": [
+    "Sonuç",
+    "Giriş",
+    "Gelişme",
+    "Serim"
+   ],
+   "a": "“Kısacası” sözü önceki bilgilerin toparlandığını gösterir."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi bir metnin **ilk cümlesi** olmaya en uygundur?",
+   "sec": [
+    "Kirpiler geceleri dolaşan küçük hayvanlardır.",
+    "Bu yüzden kışın yuvasından hiç çıkmaz.",
+    "Ayrıca böcek ve salyangoz da yerler.",
+    "Böylece düşmanları onlara yaklaşamaz."
+   ],
+   "a": "Diğer cümleler “bu yüzden, ayrıca, böylece” sözleriyle önceki bir cümleye bağlanıyor."
+  },
+  {
+   "s": "Resimdeki hikâyede hangi bölüm eksiktir?",
+   "sec": [
+    "Çözüm",
+    "Serim",
+    "Düğüm",
+    "Giriş"
+   ],
+   "a": "Kişi tanıtılmış, sorun çıkmış; ama anahtarın bulunup bulunmadığı söylenmemiş. Yani çözüm yok.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Azra, yazlık evin kapısına vardı",
+     "Çantasına baktı, anahtar yoktu",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Sabah erkenden kalktım. Mavi terliğimi giydim. Fırından ekmek aldım. Yolda cüzdan bulup sahibine verdim.” Bu metnin özetinde hangi bilgi **gereksizdir**?",
+   "sec": [
+    "Terliğin mavi olması",
+    "Cüzdanın bulunması",
+    "Cüzdanın sahibine verilmesi",
+    "Fırına gidilmiş olması"
+   ],
+   "a": "Terliğin rengi olayların hiçbirini etkilemez. Bu bir ayrıntıdır."
+  },
+  {
+   "s": "I. Önce hamuru dinlendirdik.\nII. Dedem bugün bana erişte kesmeyi öğretti.\nIII. Son olarak şeritleri bezin üstünde kuruttuk.\nIV. Sonra açtığımız yufkayı ince şeritler hâlinde kestik.\nBu cümlelerin doğru sırası hangisidir?",
+   "sec": [
+    "II – I – IV – III",
+    "I – II – IV – III",
+    "II – IV – I – III",
+    "I – IV – III – II"
+   ],
+   "a": "II konuyu tanıtır. Önce, sonra ve son olarak sözleri de yapılış sırasını verir.",
+   "zor": true
+  },
+  {
+   "s": "“Dağ köyüne giden yol kışın kapanırdı. Köylüler her yıl aylarca ilaçsız kalırdı. Öğretmen Selma Hanım telsiz kurmayı öğrendi, kasabayla bağlantı sağladı. O kıştan sonra ilaçlar kızakla zamanında geldi.” Bu metnin en iyi özeti hangisidir?",
+   "sec": [
+    "Selma Öğretmen'in kurduğu telsiz, kışın yolu kapanan köye ilaç ulaşmasını sağladı.",
+    "Dağ köyüne giden yol kışın kapanırdı, köylüler aylarca ilaçsız kalırdı.",
+    "Selma Hanım çok çalışkandı, bence her köye onun gibi bir öğretmen gerekir.",
+    "Köylüler kasabaya taşındı ve ilaçlarını artık kendileri almaya başladı."
+   ],
+   "a": "Doğru özet sorunu, çareyi ve sonucu içerir. Diğerlerinde eksik bilgi, yorum ya da metinde olmayan bilgi var.",
+   "zor": true
+  },
+  {
+   "s": "“(1) Ahşap oyuncaklar yüzyıllardır yapılır. (2) Parçaları kolay onarılır. (3) Çam ağacı dağlarda yetişir. (4) Elde tutulduğunda sıcak gelir. (5) Bu yüzden birçok aile onları saklar.” Paragrafın akışını bozan cümle hangisidir?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": "Paragraf ahşap oyuncakları anlatıyor. Çamın nerede yetiştiği bu düşünceye bağlı değildir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in özeti: “Bir tilki kuyuya düşmüş. Çok üzüldüm. Tilkiyi çobanlar çıkarmış. Çobanın köpeğinin adı Duman'mış.”\nÖzeti düzeltmek için hangi iki cümle çıkarılmalıdır?",
+   "sec": [
+    "“Çok üzüldüm.” ve “Çobanın köpeğinin adı Duman'mış.”",
+    "“Bir tilki kuyuya düşmüş.” ve “Çok üzüldüm.”",
+    "“Tilkiyi çobanlar çıkarmış.” ve “Çok üzüldüm.”",
+    "“Bir tilki kuyuya düşmüş.” ve “Tilkiyi çobanlar çıkarmış.”"
+   ],
+   "a": "İlki Kerem'in duygusu, ikincisi önemsiz bir ayrıntıdır. Olay ve sonucu özette kalmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Aynı düşünce çevresinde toplanan cümlelere ne ad verilir?",
+   "sec": [
+    "Paragraf",
+    "Başlık",
+    "Hece",
+    "Sözcük"
+   ],
+   "a": "Paragraf, tek bir düşünceyi anlatan cümle grubudur."
+  },
+  {
+   "s": "Hikâyede kişilerin ve yerin tanıtıldığı bölüme ne denir?",
+   "sec": [
+    "Serim",
+    "Düğüm",
+    "Çözüm",
+    "Özet"
+   ],
+   "a": "Serim, hikâyenin giriş bölümüdür."
+  },
+  {
+   "s": "Özetleme yaparken aşağıdakilerden hangisi **yapılmaz**?",
+   "sec": [
+    "Metinde olmayan bilgi eklenir.",
+    "Tekrar eden bilgiler çıkarılır.",
+    "Olayların sırası korunur.",
+    "Önemli bilgiler seçilir."
+   ],
+   "a": "Özet metne bağlı kalır. Yeni bilgi eklemek anlamı değiştirir."
+  },
+  {
+   "s": "Aşağıdaki sözlerden hangisi özet yapılacağını haber verir?",
+   "sec": [
+    "Uzun lafın kısası",
+    "Bir zamanlar",
+    "Örnek olarak",
+    "Bunun tersine"
+   ],
+   "a": "“Uzun lafın kısası, kısacası, özetle” sözleri toparlama bildirir."
+  },
+  {
+   "s": "“Örneğin Japon balıkları sahibinin yemek saatini zamanla tanıyabilir.” cümlesi metnin hangi bölümünde bulunabilir?",
+   "sec": [
+    "Gelişme",
+    "Giriş",
+    "Sonuç",
+    "Çözüm"
+   ],
+   "a": "“Örneğin” ile başlayan cümle anlatılan bir düşünceyi açar. Örnekler gelişmede verilir."
+  },
+  {
+   "s": "Resimde özet çıkarma adımları karışmış. İlk sırada hangisi olmalıdır?",
+   "sec": [
+    "Metnin tamamını okumak",
+    "Kendi cümleleriyle yazmak",
+    "Aslıyla karşılaştırmak",
+    "Ayrıntıları çıkarmak"
+   ],
+   "a": "Metnin bütününü okumadan neyin önemli olduğu bilinemez.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kendi cümlenle yaz",
+     "Aslıyla karşılaştır",
+     "Metnin tamamını oku",
+     "Ayrıntıları çıkar"
+    ]
+   }
+  },
+  {
+   "s": "“Kütüphaneye gittim. ______ aradığım kitap başkasındaydı. Adımı bekleme listesine yazdırdım.” Boşluğa hangisi gelirse cümleler doğru bağlanır?",
+   "sec": [
+    "Ama",
+    "Böylece",
+    "Örneğin",
+    "Kısacası"
+   ],
+   "a": "Beklenenin tersi bir durum var: gitti ama kitabı bulamadı."
+  },
+  {
+   "s": "Bir metnin ilk paragrafı arıların dansını, ikinci paragrafı kovandaki görev dağılımını anlatıyor. Yazar neden yeni paragraf açmıştır?",
+   "sec": [
+    "Yeni bir düşünceye geçtiği için",
+    "İlk paragrafta yeri kalmadığı için",
+    "Konunun tamamen değiştiğini göstermek için",
+    "Birinci paragrafı özetlemek istediği için"
+   ],
+   "a": "Konu hâlâ arılar, ama anlatılan düşünce değişti. Yeni düşünce yeni paragraf ister."
+  },
+  {
+   "s": "Grafik, bir metnin bölümlerindeki cümle sayılarını gösteriyor. Öğretmen bu metin için hangi uyarıyı yapar?",
+   "sec": [
+    "Gelişme bölümü, girişten kısa kalmış.",
+    "Giriş bölümü, sonuçtan kısa kalmış.",
+    "Sonuç bölümü, girişten uzun olmuş.",
+    "Metinde hiç gelişme bölümü yok."
+   ],
+   "a": "Konu gelişmede açıklanır, bu yüzden en uzun bölüm genellikle odur. Burada 2 cümleyle geçilmiş, giriş ise 9 cümle sürmüş.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Cümle sayısı",
+    "veri": [
+     [
+      "Giriş",
+      9
+     ],
+     [
+      "Gelişme",
+      2
+     ],
+     [
+      "Sonuç",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Köyün değirmeni yıllarca sustu. Bir gün Nehir, dişlilerin arasında bir kuş yuvası gördü. Yavrular uçana kadar kimse çarkı döndürmedi. Güz gelince değirmen yeniden un öğüttü, çatısında da kuşlar öttü.” Düğüm bölümündeki merak hangi sorudan doğar?",
+   "sec": [
+    "Değirmen yavrulara zarar vermeden çalışacak mı?",
+    "Değirmeni köye ilk kuran kişi kimdir?",
+    "Unun fiyatı güz gelince artacak mı?",
+    "Nehir büyüyünce değirmenci olacak mı?"
+   ],
+   "a": "Yuva bulununca bir sorun doğar: Çark dönerse yavrular zarar görür. Son cümle bu sorunu çözer.",
+   "zor": true
+  },
+  {
+   "s": "Bir metnin giriş cümlesi: “Bisiklet yolları şehirleri nasıl değiştiriyor?”\nSonuç cümlesi: “Demek ki birkaç metre boya, bir şehrin havasını bile değiştirebiliyor.”\nGelişme bölümünde hangisinin bulunması **beklenmez**?",
+   "sec": [
+    "Bisikletin kaç yılında icat edildiği",
+    "Araç yerine bisikleti seçenlerin artması",
+    "Egzoz dumanının azalması",
+    "Yol boyunca yapılan ölçümler"
+   ],
+   "a": "Giriş ve sonuç, yolların şehre etkisini anlatıyor. Bisikletin icadı bu düşünceyi açmaz.",
+   "zor": true
+  },
+  {
+   "s": "Bir metnin özetini dört öğrenci yazdı. Metinde şunlar var: Ağaçkakan kuyruğuna dayanarak gövdede durur; güçlü gagasıyla kabuğu deler; uzun diliyle böcek toplar.\nHangisi en iyi özettir?",
+   "sec": [
+    "Ağaçkakanın kuyruğu, gagası ve dili ağaçtan beslenmesini kolaylaştırır.",
+    "Ağaçkakan çok gürültücüdür, sabahları insanları uyandırması hiç hoş değildir.",
+    "Ağaçkakan gagasıyla kabuğu deler, deldiği kabuğu gagasıyla delmeyi sürdürür.",
+    "Ağaçkakan bir kuştur, bütün kuşlar gibi yumurtlar ve yuvasını ağaçlara yapar."
+   ],
+   "a": "Doğru özet üç bilgiyi tek düşüncede toplar. Diğerlerinde yorum, tekrar ya da metinde olmayan bilgi var.",
+   "zor": true
+  },
+  {
+   "s": "Hikâyede sorunun sonuca bağlandığı bölüm hangisidir?",
+   "sec": [
+    "Çözüm",
+    "Serim",
+    "Düğüm",
+    "Giriş"
+   ],
+   "a": "Çözüm bölümünde merak giderilir ve olay sona erer."
+  },
+  {
+   "s": "İyi bir özet için hangisi doğrudur?",
+   "sec": [
+    "Aslından kısa olur.",
+    "Aslından uzun olur.",
+    "Yalnız başlığı tekrar eder.",
+    "Yalnız son cümleyi verir."
+   ],
+   "a": "Özet, metnin önemli bilgilerini daha az sözle anlatır."
+  },
+  {
+   "s": "“Ayrıca, bunun yanında, üstelik” sözleri bir paragrafta ne işe yarar?",
+   "sec": [
+    "Yeni bir bilgi ekler.",
+    "Metni bitirir.",
+    "Konuyu ilk kez tanıtır.",
+    "Zıt bir durum bildirir."
+   ],
+   "a": "Bu sözler, söylenene bir bilgi daha ekleneceğini gösterir."
+  },
+  {
+   "s": "Emojilerle anlatılan olayda **düğüm** hangisidir?",
+   "sec": [
+    "Yağmurun başlaması",
+    "Piknik sepetinin hazırlanması",
+    "Çadırın altında oturulması",
+    "Parka gidilmesi"
+   ],
+   "a": "Piknik planını bozan sorun yağmurdur. Çadır ise çözümdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 ➡️ 🌳 ➡️ 🌧️ ➡️ ⛺😊"
+   }
+  },
+  {
+   "s": "“Mimar kuş yuvasına benzeyen bir çatı çizdi. Mühendis rüzgârı hesapladı. Ustalar çeliği büktü. Sonunda çatı, kalabalık bir ekibin ortak eseri oldu.” Son cümlenin görevi nedir?",
+   "sec": [
+    "Anlatılanları toparlamak",
+    "Konuyu ilk kez tanıtmak",
+    "Yeni bir örnek vermek",
+    "Önceki cümlelere karşı çıkmak"
+   ],
+   "a": "Son cümle üç kişinin işini “ortak eser” düşüncesinde birleştirir."
+  },
+  {
+   "s": "“Sahilde kaybolan çocuk önce ağladı, sonra annesinin öğrettiğini hatırlayıp cankurtaranın yanına gitti. Cankurtaran anons yaptı, anne beş dakikada geldi.” Tek cümlelik en uygun özet hangisidir?",
+   "sec": [
+    "Kaybolan çocuk, cankurtarandan yardım isteyerek annesine kavuştu.",
+    "Çocuk sahilde kayboldu, önce çok ağladı, sonra bir şey hatırladı.",
+    "Cankurtaranlar denizde yüzenleri korumak için görev yapar.",
+    "Anneler çocuklarına her yerde dikkat etmelidir."
+   ],
+   "a": "Özet hem sorunu hem yardımı hem sonucu içerir. İkinci cümle yarım kalır, öbürleri olayı anlatmaz."
+  },
+  {
+   "s": "Bir yazının gelişme bölümünde “Kaplumbağanın kabuğu sırt omurlarıyla birleşiktir.” bilgisi var. Giriş cümlesi hangisi olabilir?",
+   "sec": [
+    "Kaplumbağanın kabuğu yalnızca bir örtü müdür?",
+    "Sonuç olarak kaplumbağa kabuğundan çıkamaz.",
+    "Bu nedenle kabuğu kırılırsa kaplumbağa acı duyar.",
+    "Görüldüğü gibi kabuk iskeletin parçasıdır."
+   ],
+   "a": "Giriş cümlesi konuyu tanıtır ve merak uyandırır. “Sonuç olarak, bu nedenle, görüldüğü gibi” önce söylenenlere bağlanır."
+  },
+  {
+   "s": "Aşağıdaki ikililerden hangisi **yanlış** eşleştirilmiştir?",
+   "sec": [
+    "Serim – sonuç",
+    "Giriş – tanıtma",
+    "Çözüm – sona erme",
+    "Gelişme – açıklama"
+   ],
+   "a": "Serim, hikâyenin başlangıcıdır ve girişe karşılık gelir. Sonuca karşılık gelen bölüm çözümdür."
+  },
+  {
+   "s": "“(1) Yaşlı feneri artık kimse yakmıyordu. (2) Fenerin çevresini otlar bürümüştü. (3) Derken gençler bir araya gelip feneri onarmaya karar verdi. (4) Camlarını sildiler, kapısını boyadılar.” Bu metin iki paragrafa ayrılsa ikinci paragraf hangi cümleyle başlar?",
+   "sec": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "a": "İlk iki cümle fenerin terk edilmiş hâlini, sonraki ikisi onarımını anlatır. Düşünce 3. cümlede değişir.",
+   "zor": true
+  },
+  {
+   "s": "Zeynep bir masalı şöyle özetledi: “Küçük balıkçı denizin sesini duyabiliyordu. Bir gün deniz ona fırtınayı haber verdi.” Öğretmeni “Özetin yarım.” dedi. Zeynep hangi sorunun cevabını eklemelidir?",
+   "sec": [
+    "Haberi alınca balıkçı ne yaptı, sonunda ne oldu?",
+    "Balıkçının teknesi hangi renkteydi, adı neydi?",
+    "Masalı anlatan kişi denizi daha önce görmüş mü?",
+    "Okuyanlar bu masalın en çok neresini beğendi?"
+   ],
+   "a": "Özette olayın sonucu yok. Renk gibi ayrıntılar ve beğeniler ise özete girmez.",
+   "zor": true
+  },
+  {
+   "s": "I. Örneğin gitar telini gerince ses incelir.\nII. Kısacası telin gerginliği sesin inceliğini değiştirir.\nIII. Telli çalgılar nasıl farklı sesler çıkarır?\nIV. Bunun bir yolu telin gerginliğini değiştirmektir.\nBu cümlelerle kurulan paragrafta **giriş** ve **sonuç** cümleleri sırasıyla hangileridir?",
+   "sec": [
+    "III ve II",
+    "IV ve II",
+    "III ve I",
+    "I ve IV"
+   ],
+   "a": "Soru soran III konuyu açar, “kısacası” diyen II toparlar. Doğru sıra III, IV, I, II'dir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı metnin iki özeti var:\nA: “Deve, hörgücünde yağ depolar; bu sayede uzun süre aç kalabilir.”\nB: “Deve hörgücünde su taşır; çok sabırlı, en sevdiğim hayvandır.”\nMetinde “Hörgüçte su değil, yağ bulunur.” yazıyor. B özeti için hangisi **söylenemez**?",
+   "sec": [
+    "Gereğinden fazla örnek verilmiştir.",
+    "Metindeki bilgi yanlış aktarılmıştır.",
+    "Yazan kişi kendi duygusunu katmıştır.",
+    "Metinde bulunan bilgi bozulmuştur."
+   ],
+   "a": "B özetinde hiç örnek yok. Asıl sorunlar su bilgisinin yanlış olması ve “en sevdiğim” yorumudur.",
+   "zor": true
+  },
+  {
+   "s": "Bir metinde bölümleri ayırırken neye bakarız?",
+   "sec": [
+    "Bölümün yaptığı işe",
+    "Satırların uzunluğuna",
+    "Yazının rengine",
+    "Kelimelerin harf sayısına"
+   ],
+   "a": "Tanıtıyorsa giriş, açıklıyorsa gelişme, toparlıyorsa sonuçtur."
+  },
+  {
+   "s": "“Görüldüğü gibi” sözüyle başlayan bir paragraf çoğunlukla nerede bulunur?",
+   "sec": [
+    "Metnin sonunda",
+    "Metnin başlığında",
+    "Metnin en başında",
+    "Metinden önceki sayfada"
+   ],
+   "a": "Bu söz, anlatılanlardan bir sonuç çıkarılacağını gösterir."
+  },
+  {
+   "s": "Özet için kullanılan “Kim, ne istiyordu, ama ne oldu, sonunda ne oldu?” kalıbı en çok hangi metne uyar?",
+   "sec": [
+    "Hikâyeye",
+    "Yemek tarifine",
+    "Sözlük maddesine",
+    "Ders programına"
+   ],
+   "a": "Kalıpta kişi, istek, sorun ve sonuç var. Bunlar olay anlatan metinlerde bulunur."
+  },
+  {
+   "s": "Resimdeki akışta gelişme bölümüne yazılacak bilgi hangisi olabilir?",
+   "sec": [
+    "Uyurken kaslar dinlenir, beden kendini onarır.",
+    "Öyleyse bu gece yatağına zamanında git.",
+    "Neden her gece uyumak zorundayız?",
+    "Özetle uyku boşa giden zaman değildir."
+   ],
+   "a": "Giriş soruyu sormuş, sonuç toparlamış. Aradaki bölüm uykunun ne işe yaradığını açıklamalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Giriş: Uyku neden gereklidir?",
+     "Gelişme: ?",
+     "Sonuç: Kısacası uyku bedenin bakım zamanıdır"
+    ]
+   }
+  },
+  {
+   "s": "“Bakkal Hasan amca veresiye defterini yaktı.” cümlesi bir hikâyenin çözüm bölümünde geçiyor. Düğümde hangi olay anlatılmış olabilir?",
+   "sec": [
+    "Borcunu ödeyemeyen komşuların dükkâna gelemez olması",
+    "Hasan amcanın dükkânını ilk kez açtığı günkü sevinci",
+    "Mahalledeki çocukların top oynarken eğlenmesi",
+    "Dükkânın raflarında hangi malların durduğu"
+   ],
+   "a": "Defterin yakılması borç sorununu çözer. Düğüm, bu borçların yarattığı sıkıntı olmalıdır."
+  },
+  {
+   "s": "“Mercan resiflerinde binlerce canlı barınır. Balıklar, yengeçler, deniz yıldızları, süngerler, deniz kestaneleri ve daha niceleri burada yaşar.” İkinci cümle özetlenirken nasıl kısaltılabilir?",
+   "sec": [
+    "Burada çok çeşitli deniz canlıları yaşar.",
+    "Burada yengeçler ve kestaneler yaşar.",
+    "Burada yalnızca renkli balıklar yaşar.",
+    "Burada binlerce insan yaşamaktadır."
+   ],
+   "a": "Tek tek sayılan canlılar bir genel adla toplanır: çeşitli deniz canlıları."
+  },
+  {
+   "s": "Dört başlık bir metnin paragraflarını gösteriyor: “Sesi Nasıl Duyarız?”, “Kulağın Bölümleri”, “Çok Yüksek Sesin Zararı”, “Kulağımıza İyi Bakalım”. Sonuç paragrafının başlığı büyük olasılıkla hangisidir?",
+   "sec": [
+    "Kulağımıza İyi Bakalım",
+    "Çok Yüksek Sesin Zararı",
+    "Sesi Nasıl Duyarız?",
+    "Kulağın Bölümleri"
+   ],
+   "a": "Soru konuyu açar, iki başlık bilgi verir, son başlık ise bilgilerden çıkan öneriyi söyler."
+  },
+  {
+   "s": "“Pirinç tarlaları su altında kalır. Bu sayede yabani otların çoğu büyüyemez. Su, gece soğuğuna karşı da bitkiyi korur.” Bu paragrafa hangi cümle **eklenirse** düşünce bütünlüğü bozulmaz?",
+   "sec": [
+    "Üstelik su, toprağın kurumasını da önler.",
+    "Pilav, tereyağıyla daha lezzetli olur.",
+    "Buğday ise bambaşka tarlalarda yetişir.",
+    "Pirinci çarşıdan aldık ve eve götürdük."
+   ],
+   "a": "Paragraf tarladaki suyun yararlarını anlatıyor. “Üstelik” ile başlayan cümle bir yarar daha ekler."
+  },
+  {
+   "s": "Resim, bir hikâyenin olaylarını gösteriyor. Hikâyenin en iyi özeti hangisidir?",
+   "sec": [
+    "Tufan, sesi kısılan sunucunun yerine geçip gösteriyi kurtardı.",
+    "Tufan sahne arkasında perde çekiyordu, perdeler ise kırmızıydı.",
+    "Sunucunun sesi kısıldı ve gösteri o akşam iptal edildi.",
+    "Tufan sunucu olmayı çok istiyordu, her gün çalışıyordu."
+   ],
+   "a": "Doğru özet sorunu, yapılanı ve sonucu verir. Gösteri iptal edilmemiş, Tufan'ın isteği de söylenmemiştir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tufan sahne arkasında perde çekiyor",
+     "Sunucunun sesi kısılıyor",
+     "Tufan mikrofonu alıp gösteriyi sunuyor",
+     "Seyirciler ayakta alkışlıyor"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir metnin her paragrafından alınan not:\n1. paragraf: Plastik poşet yüzyıllarca doğada kalabilir.\n2. paragraf: Bez çanta defalarca kullanılır.\n3. paragraf: File ve sepet de iyi seçeneklerdir.\n4. paragraf: ?\n4. paragraf sonuç bölümü olduğuna göre notu hangisi olmalıdır?",
+   "sec": [
+    "Tekrar kullanılan çanta seçmek doğayı korur.",
+    "Bez çantalar pamuktan ya da ketenden yapılır.",
+    "Plastik poşet neden bu kadar yaygınlaştı?",
+    "Sepetler eskiden sazdan ve kamıştan örülürdü."
+   ],
+   "a": "Sonuç, üç paragrafı birleştiren düşünceyi vermelidir. Öbürleri yeni bir ayrıntı ya da soru açar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛍️ ➡️ 👜 🧺"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Dedemin radyosu bozulunca onu çöpe atmaya kıyamadık. Baran içini açtı, kopan teli buldu. Lehim yapmayı bilen komşumuz teli birleştirdi. Radyo cızırdadı, sonra dedemin gençliğinden bir türkü odaya doldu.”\nBu metnin serim, düğüm ve çözüm bölümleriyle ilgili hangisi doğrudur?",
+   "sec": [
+    "Türkünün duyulması çözümdür, çünkü sorun ortadan kalkmıştır.",
+    "Telin bulunması serimdir, çünkü kişiler ilk kez tanıtılmıştır.",
+    "Radyonun bozulması çözümdür, çünkü olay sona ermiştir.",
+    "Komşunun gelmesi serimdir, çünkü olayın yeri anlatılmıştır."
+   ],
+   "a": "Sorun radyonun bozulmasıdır. Radyo yeniden çalınca sorun çözülür.",
+   "zor": true
+  },
+  {
+   "s": "Duru, 200 kelimelik bir metni önce 190, sonra 45 kelimeyle yazdı. İlk yazısında örnekler ve tekrarlar duruyordu. İkincisinde konu, üç önemli bilgi ve sonuç kalmıştı. Hangi yorum doğrudur?",
+   "sec": [
+    "İkinci yazı daha iyi özettir, çünkü önemli bilgiyi kısa anlatır.",
+    "İlk yazı daha iyi özettir, çünkü hiçbir örneği çıkarmamıştır.",
+    "İkisi de eşit derecede iyidir, çünkü aynı metni anlatıyorlar.",
+    "İkinci yazı özet sayılmaz, çünkü metnin yarısından kısadır."
+   ],
+   "a": "Özetin amacı önemli olanı kısaca vermektir. 190 kelimelik yazı neredeyse metnin aynısıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kelime sayısı",
+    "veri": [
+     [
+      "Metin",
+      200
+     ],
+     [
+      "1. yazı",
+      190
+     ],
+     [
+      "2. yazı",
+      45
+     ]
+    ]
+   },
+   "zor": true
+  }
+ ]
+}
