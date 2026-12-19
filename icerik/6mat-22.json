@@ -1,0 +1,916 @@
+{
+ "id": "6mat-22",
+ "ad": "Paralelkenar ve Üçgenin Alanı",
+ "simge": "📐",
+ "ozet": "Paralelkenarı kesip dikdörtgene, üçgeni de paralelkenara dönüştürerek alanlarını bul.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dikdörtgenin alanını biliyorsun: uzun kenar ile kısa kenarı çarparız. Paralelkenarın kenarları ise yatıktır. Yine de alanını bulmak için yeni bir şey ezberlemen gerekmez; şekli kesip **dikdörtgene çevirirsin**."
+  },
+  {
+   "t": "baslik",
+   "m": "Taban ve yükseklik"
+  },
+  {
+   "t": "p",
+   "m": "Bir kenarı seçip ona **taban** diyelim. Karşı kenardan tabana (ya da tabanın uzantısına) **dik** inen doğru parçası, o tabana ait **yüksekliktir**. Yükseklik yatık kenarın boyu değildir; iki paralel kenar arasındaki dik uzaklıktır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      8,
+      0
+     ],
+     [
+      "C",
+      11,
+      5
+     ],
+     [
+      "D",
+      3,
+      5
+     ]
+    ],
+    "kenar": [
+     "taban",
+     "",
+     "",
+     ""
+    ],
+    "yuk": [
+     3,
+     3,
+     "5 cm"
+    ]
+   },
+   "alt": "Kesikli çizgi tabana dik iner: yükseklik budur, yatık kenar değil"
+  },
+  {
+   "t": "p",
+   "m": "Paralelkenarın bir ucundan yükseklik boyunca bir dik üçgen kes ve öbür uca taşı. Boşluk tam dolar, ortaya bir dikdörtgen çıkar. Hiçbir parça atılmadığı için alan aynıdır: **Paralelkenarın alanı = taban × o tabana ait yükseklik**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Paralelkenar: taban 8, yükseklik 5",
+     "Uçtan dik üçgen kes",
+     "Öbür uca taşı",
+     "Dikdörtgen: 8 × 5 = 40"
+    ]
+   },
+   "alt": "Paralelkenarı kesip dikdörtgene çevirme adımları"
+  },
+  {
+   "t": "p",
+   "m": "Şimdi bir üçgen al. Aynısından bir tane daha kes, ters çevir ve ilkinin yanına koy: Bir paralelkenar oluşur. Üçgen onun **yarısıdır**. Öyleyse **üçgenin alanı = taban × o tabana ait yükseklik ÷ 2**."
+  },
+  {
+   "t": "ornek",
+   "m": "Tabanı 10 cm, yüksekliği 6 cm olan paralelkenarın alanı 10 × 6 = 60 cm²dir. Aynı taban ve yüksekliğe sahip üçgenin alanı 60 ÷ 2 = 30 cm² olur."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Üçgen",
+    "Yükseklik nerede?"
+   ],
+   "sat": [
+    [
+     "Dar açılı",
+     "Üç yükseklik de üçgenin içinde"
+    ],
+    [
+     "Dik açılı",
+     "İki yükseklik, dik kenarların kendisi"
+    ],
+    [
+     "Geniş açılı",
+     "İki yükseklik üçgenin dışında, tabanın uzantısında"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Yükseklik şeklin dışına düşse de kural değişmez. Tabanı çizgiyle uzat, tepeden bu çizgiye dik in. Hesapta yalnız **gerçek tabanın** uzunluğunu kullan, uzantıyı ekleme. Yatık paralelkenarda da aynısı olabilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      6,
+      0
+     ],
+     [
+      "C",
+      8,
+      5
+     ]
+    ],
+    "kenar": [
+     "6 cm",
+     "",
+     ""
+    ],
+    "yuk": [
+     2,
+     8,
+     "5 cm"
+    ]
+   },
+   "alt": "Geniş açılı üçgende yükseklik, tabanın uzantısına iner"
+  },
+  {
+   "t": "p",
+   "m": "İki paralel doğru arasındaki dik uzaklık her yerde aynıdır. Bu yüzden tabanları eşit olan ve aynı iki paralel doğrunun arasında duran üçgenlerin **alanları da eşittir**; biri dik, öbürü çok yatık görünse bile."
+  },
+  {
+   "t": "p",
+   "m": "Tersine de gidebilirsin. Paralelkenarda yükseklik = alan ÷ taban. Üçgende ise önce alanı 2 ile çarp, sonra tabana böl. Alanı 24 cm², tabanı 8 cm olan üçgende 24 × 2 = 48, 48 ÷ 8 = 6 cm."
+  },
+  {
+   "t": "ipucu",
+   "m": "Üç soru sor: Taban hangisi? O tabana **dik** olan ölçü hangisi? Şekil üçgense yarısını aldım mı? Fazladan verilen yatık kenar seni şaşırtmasın."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kartondan kes ve taşı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kareli kâğıda tabanı 9 kare, yüksekliği 4 kare olan yatık bir paralelkenar çiz ve kes. Sol ucundan, kareli çizgi boyunca dik bir üçgen ayır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kareli",
+      "en": 9,
+      "boy": 4
+     },
+     "alt": "Kesilen parça sağ uca taşınınca oluşan 9'a 4'lük dikdörtgen"
+    },
+    {
+     "t": "p",
+     "m": "Üçgeni sağ uca kaydır. Elinde 9'a 4'lük bir dikdörtgen var: 36 kare. Parçaların hiçbirini atmadın, demek ki paralelkenar da 36 kareydi."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi dikdörtgeni köşeden köşeye kes. Üst üste tam oturan iki üçgen çıkar; her biri 18 kare. İşte üçgendeki “÷ 2” buradan gelir."
+    }
+   ],
+   "soru": {
+    "s": "Kareli kâğıtta tabanı 7, yüksekliği 3 kare olan paralelkenar kaç karedir?",
+    "sec": [
+     "21",
+     "10",
+     "42"
+    ],
+    "a": "Dikdörtgene çevrilince 7 × 3 = 21 kare olur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayan raf ve eğilen tabela",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut, kitaplarını dik ve düzgün üst üste koydu. Yandan bakınca bir dikdörtgen görünüyordu: 20 cm genişlik, 12 cm yükseklik. Sonra yığını yana doğru düzgünce kaydırdı."
+    },
+    {
+     "t": "p",
+     "m": "Yandan görünüş paralelkenara benzedi. Kardeşi “Yığın büyüdü,” dedi; çünkü yan kenarlar uzamıştı. Umut sayfaları gösterdi: “Ne kitap ekledim ne çıkardım. Genişlik yine 20, yükseklik yine 12.”"
+    },
+    {
+     "t": "p",
+     "m": "İki durumda da yandan görünen alan 20 × 12 = 240 cm². Yan kenarın uzaması alanı değiştirmedi; alanı **taban ile yükseklik** belirledi."
+    },
+    {
+     "t": "p",
+     "m": "Bu düşünce üçgende de işler: Tepe noktasını tabana paralel kaydırırsan üçgen yatıklaşır ama alanı aynı kalır."
+    }
+   ],
+   "soru": {
+    "s": "Yığın daha da eğildi; taban 20 cm, yükseklik 12 cm kaldı. Alan ne oldu?",
+    "sec": [
+     "Değişmedi",
+     "Arttı",
+     "Azaldı"
+    ],
+    "a": "Taban ve yükseklik aynıysa alan da aynıdır: 240 cm²."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Japonya'dan: kendi yolunu çiz ve anlat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Japonya'nın 2008 tarihli programında 5. sınıfta paralelkenar kesilip dikdörtgene çevrilir; üçgen de **bilinen bir şekle dönüştürülür**. Çocuk bulduğu yolu çizimle ve sözle anlatır."
+    },
+    {
+     "t": "p",
+     "m": "Sen de tabanı 8 cm, yüksekliği 6 cm olan bir üçgen çiz. Birinci yol: Aynısından bir tane daha ekle, paralelkenar yap. 8 × 6 = 48, yarısı 24."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "olculu",
+      "ad": "dikdortgen",
+      "en": "8 cm",
+      "boy": "3 cm"
+     },
+     "alt": "Üçgen yükseklik ortasından kesilip parçalanınca oluşan 8'e 3 dikdörtgen"
+    },
+    {
+     "t": "p",
+     "m": "İkinci yol: Üçgeni yüksekliğinin tam ortasından, tabana paralel kes. Üstteki küçük üçgeni tepeden inen dikme boyunca ikiye ayır, parçaları yanlara çevir. 8 cm'ye 3 cm'lik dikdörtgen oluşur: 8 × 3 = 24. İki yol da aynı sonucu verdi. Hangisini daha kolay anlatırsın?"
+    }
+   ],
+   "soru": {
+    "s": "Tabanı 10 cm, yüksekliği 4 cm olan üçgen, aynı tabanlı dikdörtgene çevrildi. Dikdörtgenin yüksekliği kaç cm?",
+    "sec": [
+     "2",
+     "4",
+     "8"
+    ],
+    "a": "Üçgenin alanı 20 cm²; tabanı 10 cm olan dikdörtgenin yüksekliği 20 ÷ 10 = 2 cm."
+   }
+  }
+ ],
+ "derin": [
+  "**Neden yatık kenarla çarpmıyoruz?** Dört çubuktan bir dikdörtgen yap: 10 cm ve 6 cm. Yana yatırdıkça kenarlar hiç değişmez, ama içerideki alan azalır. Neredeyse yere yapıştığında alan sıfıra yaklaşır. Demek ki 10 × 6 her durumda doğru olamaz. Değişen şey yüksekliktir, alanı da o belirler.",
+  "**Bir şeklin birden çok tabanı var.** Paralelkenarda uzun kenarı da kısa kenarı da taban seçebilirsin. Uzun tabana kısa yükseklik, kısa tabana uzun yükseklik düşer; çarpım hep aynıdır. Alanı bir yoldan bulup öbür yükseklik için geriye gidebilmenin sırrı budur.",
+  "**İki paralel ray üstünde kayan tepe.** Üçgenin tabanını bir rayda sabit tut, tepesini öbür rayda kaydır. Üçgen dar açılı, dik açılı, geniş açılı olur; çevresi değişir. Ama taban ile raylar arası uzaklık aynı kaldığından alan hiç değişmez. Çevre ile alanın farklı şeyler olduğunu gösteren güzel bir örnektir.",
+  "**Parçalayarak ilerlemek.** Üçgenin alanını bilen biri, köşeli her şekli üçgenlere ayırıp alanını bulabilir. Eğri büğrü bir tarla bile üçgenlere bölünerek ölçülebilir. Başka dörtgenlerin alan kurallarını sonraki sınıfta göreceksin; onların arkasında da bu üçgenler var."
+ ],
+ "ornekler": [
+  {
+   "soru": "Tabanı 14 cm, bu tabana ait yüksekliği 5 cm olan paralelkenarın alanı kaç cm²dir?",
+   "adimlar": [
+    "Taban × yükseklik",
+    "14 × 5 = 70"
+   ],
+   "sonuc": "70 cm²"
+  },
+  {
+   "soru": "Kenarları 13 cm, 14 cm ve 15 cm olan üçgende 14 cm'lik kenara ait yükseklik 12 cm'dir. Alanı bul.",
+   "adimlar": [
+    "Yüksekliğin ait olduğu taban 14 cm'dir; 13 ve 15 bu hesapta gerekmez.",
+    "14 × 12 = 168",
+    "168 ÷ 2 = 84"
+   ],
+   "sonuc": "84 cm²"
+  },
+  {
+   "soru": "Bir paralelkenarın 12 cm'lik kenarına ait yükseklik 6 cm'dir. 8 cm'lik kenarına ait yükseklik kaç cm'dir?",
+   "adimlar": [
+    "Alan: 12 × 6 = 72 cm²",
+    "Aynı alan, öbür tabanla: 8 × yükseklik = 72",
+    "72 ÷ 8 = 9"
+   ],
+   "sonuc": "9 cm"
+  },
+  {
+   "soru": "Eni 10 m, boyu 16 m olan dikdörtgen bahçenin bir köşesine, dik kenarları 4 m ve 5 m olan dik üçgen biçiminde kum havuzu yapılıyor. Kalan alan kaç m²dir?",
+   "adimlar": [
+    "Bahçe: 10 × 16 = 160 m²",
+    "Kum havuzu: 4 × 5 ÷ 2 = 10 m²",
+    "Kalan: 160 − 10 = 150"
+   ],
+   "sonuc": "150 m²"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Paralelkenarda iki komşu kenarı çarpmak: 10 × 6 = 60.",
+   "dogru": "Tabanla ona dik olan yüksekliği çarp. 10 cm'lik tabana ait yükseklik 5 cm ise alan 50 cm²dir."
+  },
+  {
+   "yanlis": "Üçgenin alanında 2'ye bölmeyi unutmak.",
+   "dogru": "Taban × yükseklik, üçgenin iki katı olan paralelkenarı verir. Üçgen için yarısını al."
+  },
+  {
+   "yanlis": "Yüksekliği başka bir tabanla eşleştirmek.",
+   "dogru": "Her tabanın kendi yüksekliği vardır. 12 cm'lik tabanla, 12 cm'ye dik inen yüksekliği çarp."
+  },
+  {
+   "yanlis": "“Yükseklik üçgenin dışındaysa alan hesaplanamaz.”",
+   "dogru": "Hesaplanır. Dıştaki yükseklik de tabanın uzantısına diktir; gerçek tabanla çarpıp 2'ye bölersin."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Tabanı 8 cm, bu tabana ait yüksekliği 5 cm olan paralelkenarın alanı kaç cm²dir?",
+   "sec": [
+    "40",
+    "20",
+    "13",
+    "26"
+   ],
+   "a": "Taban × yükseklik: 8 × 5 = 40.",
+   "h": "8*5"
+  },
+  {
+   "s": "Tabanı 10 cm, bu tabana ait yüksekliği 6 cm olan üçgenin alanı kaç cm²dir?",
+   "sec": [
+    "30",
+    "60",
+    "16",
+    "32"
+   ],
+   "a": "10 × 6 = 60, yarısı 30.",
+   "h": "10*6/2"
+  },
+  {
+   "s": "Üçgende bir tabana ait yükseklik nedir?",
+   "sec": [
+    "Karşı köşeden tabana dik inen uzunluk",
+    "Tabana komşu olan en uzun kenar",
+    "Tabanın orta noktasından geçen kenar",
+    "Üçgenin üç kenarının toplamı"
+   ],
+   "a": "Yükseklik her zaman tabana ya da tabanın uzantısına diktir."
+  },
+  {
+   "s": "Şekildeki dikdörtgen, köşeden karşı köşeye kesilip iki eş üçgene ayrılıyor. Bir üçgenin alanı kaç cm²dir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "9 cm",
+    "boy": "4 cm"
+   },
+   "sec": [
+    "18",
+    "36",
+    "13",
+    "26"
+   ],
+   "a": "Dikdörtgen 9 × 4 = 36 cm², yarısı 18 cm².",
+   "h": "9*4/2"
+  },
+  {
+   "s": "Alanı 72 cm² olan bir paralelkenarın tabanı 9 cm'dir. Bu tabana ait yükseklik kaç cm'dir?",
+   "sec": [
+    "8",
+    "16",
+    "63",
+    "4"
+   ],
+   "a": "Yükseklik = alan ÷ taban: 72 ÷ 9 = 8.",
+   "h": "72/9"
+  },
+  {
+   "s": "Alanı 24 cm² olan bir üçgenin tabanı 8 cm'dir. Bu tabana ait yükseklik kaç cm'dir?",
+   "sec": [
+    "6",
+    "3",
+    "12",
+    "16"
+   ],
+   "a": "Önce 2 ile çarp: 48. Sonra 48 ÷ 8 = 6. Kontrol: 8 × 6 ÷ 2 = 24.",
+   "h": "24*2/8"
+  },
+  {
+   "s": "Bir paralelkenarın komşu kenarları 10 cm ve 6 cm'dir. 10 cm'lik kenara ait yükseklik 5 cm olduğuna göre alanı kaç cm²dir?",
+   "sec": [
+    "50",
+    "60",
+    "30",
+    "32"
+   ],
+   "a": "10 cm'lik tabanla ona ait yükseklik çarpılır: 10 × 5 = 50. 6 cm bu hesapta kullanılmaz.",
+   "h": "10*5"
+  },
+  {
+   "s": "Dik kenarları 7 cm ve 12 cm olan bir dik üçgenin alanı kaç cm²dir?",
+   "sec": [
+    "42",
+    "84",
+    "19",
+    "38"
+   ],
+   "a": "Dik kenarlardan biri taban, öbürü yüksekliktir: 7 × 12 ÷ 2 = 42.",
+   "h": "7*12/2"
+  },
+  {
+   "s": "Bir paralelkenarda 12 cm'lik kenara ait yükseklik 5 cm'dir. 10 cm'lik kenara ait yükseklik kaç cm'dir?",
+   "sec": [
+    "6",
+    "5",
+    "7",
+    "24"
+   ],
+   "a": "Alan 12 × 5 = 60 cm². Öbür tabanla da aynı alan bulunur: 60 ÷ 10 = 6.",
+   "h": "12*5/10",
+   "zor": true
+  },
+  {
+   "s": "Şekildeki d ve k doğruları paraleldir, aralarındaki uzaklık 4 cm'dir. [AB] kenarı k üzerindedir ve 6 cm'dir. C köşesi d üzerinde sağa doğru kaydırılıyor. ABC üçgeninin alanı için hangisi doğrudur?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "paralel"
+   },
+   "sec": [
+    "Hep 12 cm² kalır",
+    "C kaydıkça büyür",
+    "C kaydıkça küçülür",
+    "Hep 24 cm² kalır"
+   ],
+   "a": "Taban 6 cm, yükseklik 4 cm olarak kalır: 6 × 4 ÷ 2 = 12.",
+   "zor": true
+  },
+  {
+   "s": "Umut, tabanı 8 cm ve yüksekliği 5 cm olan üçgenin alanını 40 cm² buldu. Umut'un bulduğu 40 cm² aslında neyin alanıdır?",
+   "sec": [
+    "Aynı taban ve yükseklikteki paralelkenarın",
+    "Aynı üçgenin ikiye bölünmüş parçasının",
+    "Kenarı 8 cm olan bir karenin",
+    "Tabanı 4 cm, yüksekliği 5 cm olan dikdörtgenin"
+   ],
+   "a": "8 × 5 çarpımı paralelkenarın alanıdır. Üçgen bunun yarısı, yani 20 cm²dir.",
+   "zor": true
+  },
+  {
+   "s": "Geniş açılı bir üçgenin tabanı 6 cm'dir. Tepeden tabanın uzantısına inen dikme 5 cm, dikmenin ayağı tabanın ucundan 2 cm uzaktadır. Üçgenin alanı kaç cm²dir?",
+   "sec": [
+    "15",
+    "20",
+    "30",
+    "40"
+   ],
+   "a": "Yalnız gerçek taban kullanılır, 2 cm'lik uzantı eklenmez: 6 × 5 ÷ 2 = 15.",
+   "h": "6*5/2",
+   "zor": true
+  },
+  {
+   "s": "Tabanı 15 m, bu tabana ait yüksekliği 4 m olan paralelkenar biçimindeki çimenlik kaç m²dir?",
+   "sec": [
+    "60",
+    "30",
+    "19",
+    "38"
+   ],
+   "a": "15 × 4 = 60.",
+   "h": "15*4"
+  },
+  {
+   "s": "Bir üçgenin 9 cm'lik kenarına ait yükseklik 8 cm'dir. Alanı kaç cm²dir?",
+   "sec": [
+    "36",
+    "72",
+    "17",
+    "18"
+   ],
+   "a": "9 × 8 = 72, yarısı 36.",
+   "h": "9*8/2"
+  },
+  {
+   "s": "Şemadaki işlem sonunda alan için hangisi doğrudur?",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Paralelkenarın ucundan dik üçgen kes",
+     "Üçgeni öbür uca taşı",
+     "Dikdörtgen oluştu"
+    ]
+   },
+   "sec": [
+    "Alan değişmez",
+    "Alan iki katına çıkar",
+    "Alan yarıya iner",
+    "Alan üçgen kadar azalır"
+   ],
+   "a": "Parça yalnız yer değiştirdi; hiçbir şey eklenmedi, çıkarılmadı."
+  },
+  {
+   "s": "Bir paralelkenarın tabanı ve yüksekliği, şekildeki dikdörtgenin kenarlarıyla aynıdır. Paralelkenarın alanı kaç cm²dir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "7 cm",
+    "boy": "6 cm"
+   },
+   "sec": [
+    "42",
+    "21",
+    "26",
+    "13"
+   ],
+   "a": "Paralelkenar, aynı taban ve yükseklikteki dikdörtgene dönüştürülebilir: 7 × 6 = 42.",
+   "h": "7*6"
+  },
+  {
+   "s": "Bir üçgen ile bir paralelkenarın tabanları eşit, yükseklikleri de eşittir. Paralelkenarın alanı 56 cm² ise üçgenin alanı kaç cm²dir?",
+   "sec": [
+    "28",
+    "56",
+    "112",
+    "14"
+   ],
+   "a": "Üçgen, bu paralelkenarın yarısıdır: 56 ÷ 2 = 28.",
+   "h": "56/2"
+  },
+  {
+   "s": "Üçgen biçimindeki bir yelkenin tabanı 3 m, yüksekliği 4 m'dir. Bu yelken için kaç m² kumaş gerekir?",
+   "r": {
+    "tur": "emoji",
+    "m": "⛵"
+   },
+   "sec": [
+    "6",
+    "12",
+    "7",
+    "24"
+   ],
+   "a": "3 × 4 ÷ 2 = 6.",
+   "h": "3*4/2"
+  },
+  {
+   "s": "Şekildeki dikdörtgenin alt kenarı bir üçgenin tabanı, üst kenarın üzerindeki bir nokta ise tepesi oluyor. Üçgenin alanı kaç birimkaredir?",
+   "r": {
+    "tur": "kareli",
+    "en": 8,
+    "boy": 5,
+    "boyali": 0
+   },
+   "sec": [
+    "20",
+    "40",
+    "13",
+    "26"
+   ],
+   "a": "Taban 8, yükseklik 5 birimdir: 8 × 5 ÷ 2 = 20. Tepenin üst kenarın neresinde olduğu önemli değildir.",
+   "h": "8*5/2"
+  },
+  {
+   "s": "Tabanı 40 cm, yüksekliği 2 dm olan bir paralelkenarın alanı kaç dm²dir?",
+   "sec": [
+    "8",
+    "80",
+    "4",
+    "800"
+   ],
+   "a": "40 cm = 4 dm. 4 × 2 = 8 dm².",
+   "h": "40/10*2"
+  },
+  {
+   "s": "Tabanı 18 m, yüksekliği 10 m olan paralelkenar biçimindeki bahçenin içine, tabanı 8 m ve yüksekliği 6 m olan üçgen biçiminde çiçeklik yapılıyor. Çiçeklik dışında kaç m² kalır?",
+   "sec": [
+    "156",
+    "132",
+    "180",
+    "204"
+   ],
+   "a": "Bahçe 180 m², çiçeklik 8 × 6 ÷ 2 = 24 m². 180 − 24 = 156.",
+   "h": "18*10-8*6/2",
+   "zor": true
+  },
+  {
+   "s": "Üç karton parça var.\nA: tabanı 10 cm, yüksekliği 8 cm olan üçgen\nB: tabanı 6 cm, yüksekliği 7 cm olan paralelkenar\nC: kenarları 8 cm ve 5 cm olan dikdörtgen\nHangisi doğrudur?",
+   "sec": [
+    "B en büyük, A ile C eşittir",
+    "A en büyük, B ile C eşittir",
+    "C en büyük, A ile B eşittir",
+    "Üçünün de alanı eşittir"
+   ],
+   "a": "A: 10 × 8 ÷ 2 = 40, B: 6 × 7 = 42, C: 8 × 5 = 40.",
+   "zor": true
+  },
+  {
+   "s": "Bir üçgenin tabanı 2 katına çıkarılıyor, yüksekliği ise yarıya indiriliyor. Alanı nasıl değişir?",
+   "sec": [
+    "Aynı kalır",
+    "2 katına çıkar",
+    "Yarıya iner",
+    "4 katına çıkar"
+   ],
+   "a": "Çarpım bir yandan 2 katına çıkar, öbür yandan yarıya iner. Örneğin 6 × 8 = 48 ve 12 × 4 = 48.",
+   "zor": true
+  },
+  {
+   "s": "Bir dik üçgenin dik kenarları 6 cm ve 8 cm, en uzun kenarı 10 cm'dir. 10 cm'lik kenara ait yükseklik kaç cm'dir?",
+   "sec": [
+    "4,8",
+    "2,4",
+    "7",
+    "9,6"
+   ],
+   "a": "Alan 6 × 8 ÷ 2 = 24 cm². Yükseklik 24 × 2 ÷ 10 = 4,8.",
+   "h": "6*8/2*2/10",
+   "zor": true
+  },
+  {
+   "s": "Paralelkenarın alanını veren işlem hangisidir?",
+   "sec": [
+    "Taban × o tabana ait yükseklik",
+    "Taban × yanındaki kenar",
+    "Taban + o tabana ait yükseklik",
+    "Taban × yükseklik ÷ 2"
+   ],
+   "a": "Paralelkenar, aynı taban ve yükseklikte bir dikdörtgene çevrilir. ÷ 2 üçgende kullanılır."
+  },
+  {
+   "s": "Tabanı 2,5 cm, bu tabana ait yüksekliği 4 cm olan paralelkenarın alanı kaç cm²dir?",
+   "sec": [
+    "10",
+    "5",
+    "6,5",
+    "13"
+   ],
+   "a": "2,5 × 4 = 10.",
+   "h": "2.5*4"
+  },
+  {
+   "s": "Bir trafik uyarı levhası, tabanı 14 dm ve yüksekliği 12 dm olan üçgen biçimindedir. Levhanın alanı kaç dm²dir?",
+   "r": {
+    "tur": "sekil",
+    "ad": "ucgen"
+   },
+   "sec": [
+    "84",
+    "168",
+    "26",
+    "52"
+   ],
+   "a": "14 × 12 = 168, yarısı 84.",
+   "h": "14*12/2"
+  },
+  {
+   "s": "Alanı 18 cm² olan iki eş üçgen birleştirilip bir paralelkenar yapılıyor. Paralelkenarın alanı kaç cm²dir?",
+   "r": {
+    "tur": "emoji",
+    "m": "🔺🔻"
+   },
+   "sec": [
+    "36",
+    "18",
+    "9",
+    "324"
+   ],
+   "a": "İki üçgen üst üste gelmeden birleşiyor: 18 + 18 = 36.",
+   "h": "2*18"
+  },
+  {
+   "s": "Çevresi 30 cm olan bir paralelkenarın uzun kenarı 9 cm'dir. Kısa kenarına ait yükseklik 6 cm ise alanı kaç cm²dir?",
+   "sec": [
+    "36",
+    "54",
+    "90",
+    "45"
+   ],
+   "a": "Kısa kenar: 30 ÷ 2 − 9 = 6 cm. Alan 6 × 6 = 36.",
+   "h": "(30/2-9)*6"
+  },
+  {
+   "s": "Bayram süsü için tabanı 20 cm, yüksekliği 30 cm olan 5 üçgen flama kesilecek. Flamaların toplam alanı kaç cm²dir?",
+   "sec": [
+    "1500",
+    "3000",
+    "300",
+    "750"
+   ],
+   "a": "Bir flama 20 × 30 ÷ 2 = 300 cm². Beşi 1500 cm².",
+   "h": "5*(20*30/2)"
+  },
+  {
+   "s": "Bir üçgenin tepesi, tabanının tam orta noktasıyla birleştiriliyor ve iki küçük üçgen oluşuyor. Bu iki üçgen için kesin olan hangisidir?",
+   "sec": [
+    "Alanları eşittir",
+    "Çevreleri eşittir",
+    "İkisi de dik üçgendir",
+    "İkisi de eşkenardır"
+   ],
+   "a": "Tabanları eşit, yükseklikleri aynıdır; alanları da eşit olur. Çevreleri eşit olmak zorunda değildir."
+  },
+  {
+   "s": "Kenarları 10 cm, 10 cm ve 12 cm olan ikizkenar üçgende 12 cm'lik kenara ait yükseklik 8 cm'dir. Üçgenin alanı kaç cm²dir?",
+   "sec": [
+    "48",
+    "40",
+    "96",
+    "60"
+   ],
+   "a": "Yükseklik 12 cm'lik tabana aittir: 12 × 8 ÷ 2 = 48.",
+   "h": "12*8/2"
+  },
+  {
+   "s": "Şekildeki dikdörtgen kartonun üst kenarı üzerindeki bir nokta, alt kenarın iki ucuyla birleştirilip ortadaki üçgen kesiliyor. Geriye kalan parçaların toplam alanı kaç cm²dir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "10 cm",
+    "boy": "6 cm"
+   },
+   "sec": [
+    "30",
+    "60",
+    "15",
+    "20"
+   ],
+   "a": "Dikdörtgen 60 cm². Kesilen üçgen 10 × 6 ÷ 2 = 30 cm². Kalan 60 − 30 = 30.",
+   "h": "10*6-10*6/2",
+   "zor": true
+  },
+  {
+   "s": "Paralelkenar biçimindeki bir camın tabanı 120 cm, yüksekliği 50 cm'dir. Camın metrekaresi 400 TL ise bu cam kaç TL'dir?",
+   "sec": [
+    "240",
+    "120",
+    "2400",
+    "480"
+   ],
+   "a": "120 × 50 = 6000 cm² = 0,6 m². 0,6 × 400 = 240.",
+   "h": "120*50/10000*400",
+   "zor": true
+  },
+  {
+   "s": "20 m'ye 12 m'lik dikdörtgen bir parkı, üst kenardan alt kenara eğik bir yol geçiyor. Yol, parkın uzun kenarları üzerinde 2 m'lik tabanları olan bir paralelkenardır. Yol dışında kaç m² çimen kalır?",
+   "sec": [
+    "216",
+    "228",
+    "240",
+    "192"
+   ],
+   "a": "Yolun tabanı 2 m, yüksekliği parkın eni olan 12 m: 24 m². 20 × 12 − 24 = 216.",
+   "h": "20*12-2*12",
+   "zor": true
+  },
+  {
+   "s": "Kareli kâğıtta bir üçgenin iki köşesi yatay bir çizgide, aralarında 6 birim var. Üçgenin alanı 12 birimkaredir ve tepesi çizginin üst tarafındadır. Tepe noktası için hangisi doğrudur?",
+   "sec": [
+    "Çizginin 4 birim üstünde herhangi bir yerde olabilir",
+    "Çizginin 2 birim üstünde herhangi bir yerde olabilir",
+    "Yalnız tabanın ortasının 4 birim üstünde olabilir",
+    "Yalnız tabanın bir ucunun 2 birim üstünde olabilir"
+   ],
+   "a": "Yükseklik 12 × 2 ÷ 6 = 4 birimdir. Tepe sağa sola kaysa da yükseklik ve alan değişmez.",
+   "zor": true
+  },
+  {
+   "s": "Şekildeki kare, köşegeninden kesiliyor. Oluşan üçgenlerden birinin alanı kaç cm²dir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "kare",
+    "en": "6 cm",
+    "boy": "6 cm"
+   },
+   "sec": [
+    "18",
+    "36",
+    "12",
+    "24"
+   ],
+   "a": "Kare 36 cm². İki eş üçgenden biri 36 ÷ 2 = 18.",
+   "h": "6*6/2"
+  },
+  {
+   "s": "Hangi paralelkenarın alanı 24 cm²dir?",
+   "sec": [
+    "Tabanı 8 cm, yüksekliği 3 cm",
+    "Tabanı 12 cm, yüksekliği 12 cm",
+    "Tabanı 8 cm, yüksekliği 6 cm",
+    "Tabanı 10 cm, yüksekliği 4 cm"
+   ],
+   "a": "8 × 3 = 24. Öbürleri sırasıyla 144, 48 ve 40 cm² eder."
+  },
+  {
+   "s": "Bir üçgende kaç farklı kenar taban olarak seçilebilir?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "a": "Her kenar taban olabilir ve her birinin kendi yüksekliği vardır.",
+   "h": "3"
+  },
+  {
+   "s": "Hangi üçgende yüksekliklerden bazıları üçgenin dışına düşer?",
+   "sec": [
+    "Geniş açılı üçgende",
+    "Eşkenar üçgende",
+    "Dik açılı üçgende",
+    "Dar açılı üçgende"
+   ],
+   "a": "Geniş açının iki yanındaki kenarlara inen dikmeler, kenarların uzantısına düşer. Dik üçgende ikisi dik kenarın kendisidir."
+  },
+  {
+   "s": "Tabanı 10 cm olan bir üçgenin alanı, şekildeki dikdörtgenin alanına eşittir. Üçgenin bu tabana ait yüksekliği kaç cm'dir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "6 cm",
+    "boy": "5 cm"
+   },
+   "sec": [
+    "6",
+    "3",
+    "5",
+    "12"
+   ],
+   "a": "Alan 30 cm². 30 × 2 ÷ 10 = 6.",
+   "h": "6*5*2/10"
+  },
+  {
+   "s": "Tabanı 15 cm, yüksekliği 8 cm olan paralelkenarın tabanı 3 eş parçaya ayrılıyor ve yan kenarlara paralel kesiliyor. Her parçanın alanı kaç cm²dir?",
+   "sec": [
+    "40",
+    "120",
+    "24",
+    "20"
+   ],
+   "a": "Her parçanın tabanı 5 cm, yüksekliği yine 8 cm'dir: 5 × 8 = 40.",
+   "h": "15/3*8"
+  },
+  {
+   "s": "Dik kenarları 50 cm ve 40 cm olan dik üçgen bir kumaşın alanı kaç dm²dir?",
+   "sec": [
+    "10",
+    "20",
+    "100",
+    "1000"
+   ],
+   "a": "5 dm × 4 dm ÷ 2 = 10 dm².",
+   "h": "5*4/2"
+  },
+  {
+   "s": "Alanı 35 cm² olan bir paralelkenarın tabanı aynı kalıp yüksekliği 2 katına çıkarsa yeni alan kaç cm² olur?",
+   "sec": [
+    "70",
+    "35",
+    "37",
+    "140"
+   ],
+   "a": "Yükseklik 2 katına çıkınca çarpım da 2 katına çıkar: 35 × 2 = 70.",
+   "h": "35*2"
+  },
+  {
+   "s": "60 cm'ye 40 cm'lik bir kilimde, her birinin tabanı 10 cm ve yüksekliği 12 cm olan 8 üçgen desen vardır. Desenler kilimin kaçta kaçını kaplar?",
+   "sec": [
+    "1/5",
+    "2/5",
+    "1/4",
+    "1/8"
+   ],
+   "a": "Desenler 8 × 60 = 480 cm², kilim 2400 cm². 480/2400 = 1/5.",
+   "h": "8*(10*12/2)/(60*40)",
+   "zor": true
+  },
+  {
+   "s": "Çubuklardan yapılmış 10 cm'ye 8 cm'lik dikdörtgen yana yatırılıyor. 10 cm'lik tabana ait yükseklik 6 cm oluyor. Hangisi doğrudur?",
+   "sec": [
+    "Alan 20 cm² azalır, çevre aynı kalır",
+    "Alan aynı kalır, çevre 4 cm azalır",
+    "Alan ve çevre birlikte azalır",
+    "Alan 20 cm² artar, çevre aynı kalır"
+   ],
+   "a": "Alan 80'den 10 × 6 = 60'a iner. Çubukların boyu değişmediği için çevre hep 36 cm'dir.",
+   "zor": true
+  },
+  {
+   "s": "ABC üçgeninde D noktası [BC] üzerindedir; |BD| = 4 cm, |DC| = 6 cm. ABD üçgeninin alanı 14 cm² ise ABC üçgeninin alanı kaç cm²dir?",
+   "sec": [
+    "35",
+    "21",
+    "28",
+    "70"
+   ],
+   "a": "ABD'de yükseklik 14 × 2 ÷ 4 = 7 cm. ABC'nin yüksekliği de 7'dir: 10 × 7 ÷ 2 = 35.",
+   "h": "(4+6)*(14*2/4)/2",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen “Alanı 36 cm² olan bir şekil söyleyin” diyor.\nElif: Tabanı 9 cm, yüksekliği 4 cm olan paralelkenar.\nBaran: Tabanı 9 cm, yüksekliği 4 cm olan üçgen.\nAzra: Tabanı 12 cm, yüksekliği 6 cm olan üçgen.\nKimler doğru söylemiştir?",
+   "sec": [
+    "Elif ve Azra",
+    "Elif ve Baran",
+    "Baran ve Azra",
+    "Yalnız Elif"
+   ],
+   "a": "Elif 9 × 4 = 36. Baran 36 ÷ 2 = 18. Azra 12 × 6 ÷ 2 = 36.",
+   "zor": true
+  }
+ ]
+}

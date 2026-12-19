@@ -96,8 +96,8 @@
       if (r.kos) { ic += C(P[0][0], P[0][1], P[2][0], P[2][1], 2.5, D) + C(P[1][0], P[1][1], P[3][0], P[3][1], 2.5, D); }
       if (r.yuk) {
         var T = P[r.yuk[0]], fx = 50 + (r.yuk[1] - x0) * b, fy = 32 + (y1 - y0) * b, alt = P.filter(function (p) { return Math.abs(p[1] - fy) < 1; }).map(function (p) { return p[0]; }), a0 = Math.min.apply(null, alt), a1 = Math.max.apply(null, alt), yon = fx > (a0 + a1) / 2 ? -1 : 1;
-        if (fx < a0 - 1) ic += C(fx, fy, a0, fy, 2, M, 1); if (fx > a1 + 1) ic += C(a1, fy, fx, fy, 2, M, 1);
-        ic += C(T[0], T[1], fx, fy, 2.5, "#c2410c", 1) + '<path d="M' + (fx + yon * 11) + " " + fy + "v-11h" + -yon * 11 + '" fill="none" stroke="#c2410c" stroke-width="2"/>';
+        if (fx < a0 - 1) ic += C(fx, fy, a0, fy, 2, M, "6 6"); if (fx > a1 + 1) ic += C(a1, fy, fx, fy, 2, M, "6 6");
+        ic += C(T[0], T[1], fx, fy, 2.5, "#c2410c", "6 6") + '<path d="M' + (fx + yon * 11) + " " + fy + "v-11h" + -yon * 11 + '" fill="none" stroke="#c2410c" stroke-width="2"/>';
         if (fx < a0 - 1 || fx > a1 + 1) yon = -yon;
         if (r.yuk[2]) ic += '<text x="' + (fx + yon * 8) + '" y="' + ((T[1] + fy) / 2 + 5) + '" text-anchor="' + (yon > 0 ? "start" : "end") + '" font-size="14" font-weight="800" fill="#c2410c">' + e(r.yuk[2]) + "</text>";
       }

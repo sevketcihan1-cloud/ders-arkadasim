@@ -1,0 +1,108 @@
+{
+"id":"6mat-16","ad":"Cebirsel İfadeler ve Algoritma","simge":"🤖","ozet":"İçinde değişken olan algoritmaları okur, cebirsel ifadeye çevirir ve hatalı adımı bulup düzeltirsin.",
+"anlatim":[
+{"t":"p","m":"“8 sayısını gir, 5 ile çarp, 4 ekle” algoritması hep 44 verir. Peki ilk adıma “**n** sayısını gir” yazsak? Artık her sayı için çalışan bir algoritmamız olur. 5. sınıfta tanıdığın algoritmalara bu yıl **değişken** katıyoruz."},
+{"t":"resim","r":{"tur":"akis","adim":["Başla","n sayısını gir","5 ile çarp","4 ekle","Sonucu yazdır","Bitir"]},"alt":"n girilen, 5 ile çarpıp 4 ekleyen akış şeması"},
+{"t":"p","m":"Girilen sayıya **girdi**, yazdırılan sayıya **çıktı** denir. Adımları n üzerinde izle: 5 ile çarpınca 5n, 4 ekleyince **5n + 4**. Bu algoritmanın yaptığı iş, tek bir cebirsel ifadeye sığdı."},
+{"t":"tablo","bas":["Girdi (n)","5 ile çarp","4 ekle (çıktı)"],"sat":[["1","5","9"],["3","15","19"],["10","50","54"],["n","5n","5n + 4"]]},
+{"t":"baslik","m":"Sıra değişirse ifade de değişir"},
+{"t":"p","m":"“n gir, 4 ekle, 5 ile çarp” algoritmasında önce toplama var. 4 eklenince n + 4 olur; sonra bu toplamın **tamamı** 5 ile çarpılır: **5(n + 4)**. Girdi 1 ise ilk algoritma 9, bu algoritma 25 verir."},
+{"t":"tablo","bas":["Nasıl yazılır?","Aynı algoritma"],"sat":[["Doğal dil","Bir sayı al, 4 ekle, çıkan toplamı 5 ile çarp, söyle."],["Sözde kod","Başla. n gir. 4 ekle. 5 ile çarp. Yazdır. Bitir."],["Cebirsel ifade","5(n + 4)"]]},
+{"t":"baslik","m":"Örüntü yazdıran algoritma"},
+{"t":"p","m":"5, 8, 11, 14... örüntüsünü iki yolla yazdırabilirsin. **Kuralla:** n gir, 3 ile çarp, 2 ekle, yazdır. Bu, istediğin adıma hemen gider. **Döngüyle:** 5 ile başla, yazdır, 3 ekle, istenen adıma gelene kadar tekrarla. Bu da bütün terimleri sırayla yazar."},
+{"t":"resim","r":{"tur":"akis","adim":["Sayı 5, sayaç 1 olsun","Sayıyı yazdır","Sayaç n’ye eşitse bitir","Sayıya 3, sayaca 1 ekle","“Sayıyı yazdır” adımına dön"]},"alt":"5’ten başlayıp 3’er artırarak n tane terim yazdıran döngü"},
+{"t":"p","m":"Algoritmada **karar** da olabilir: “n 10’dan küçük mü? Evetse 2n yazdır, hayırsa n + 15 yazdır.” 7 girersen 14, 12 girersen 27 çıkar. Tam 10 girersen “küçük mü?” sorusunun cevabı hayırdır; 25 çıkar."},
+{"t":"ornek","m":"Hata avı: 4n − 1 hesaplaması istenen bir algoritma “n gir, 1 çıkar, 4 ile çarp, yazdır” diye yazılmış. n = 3 ile dene: olması gereken 11, çıkan 8. Yazılan 4(n − 1) hesaplıyor. Çarpma ile çıkarmanın **yeri değişmeli**."},
+{"t":"ipucu","m":"Bir algoritmayı sınarken küçük ve kolay bir girdi seç, her adımdan sonra elindeki sayıyı yaz. Tek deneme yetmeyebilir; en az iki farklı girdi dene."}
+],
+"yollar":[
+{"tur":"model","ad":"Sayı makinesi çiz","bloklar":[
+{"t":"p","m":"Kâğıda yan yana iki kutu çiz. Soldan bir ok girsin, sağdan bir ok çıksın. İlk kutuya “× 3”, ikinciye “+ 6” yaz. İşte bir sayı makinesi. İçeri x atarsan 3x, sonra 3x + 6 olur."},
+{"t":"resim","r":{"tur":"akis","adim":["x girer","× 3 kutusu: 3x","+ 6 kutusu: 3x + 6","3x + 6 çıkar"]},"alt":"x’in iki kutudan geçip 3x + 6 olarak çıktığı makine"},
+{"t":"p","m":"Şimdi makineyi **tersine** çalıştır. Çıkıştan 36 sokuyorsun. Son kutu 6 eklemişti, sen 6 çıkar: 30. Önceki kutu 3 ile çarpmıştı, sen 3’e böl: 10. Girdi 10’muş."},
+{"t":"ipucu","m":"Geri dönerken hem kutuların **sırası** hem de işlemler tersine döner: + yerine −, × yerine ÷."}],
+"soru":{"s":"Makinenin kutuları sırayla “+ 2” ve “× 4”. Çıkan sayı 28 ise giren kaçtır?","sec":["5","9","26"],"a":"Geri git: 28 ÷ 4 = 7, 7 − 2 = 5. Sınama: (5 + 2) × 4 = 28."}},
+{"tur":"gunluk","ad":"Kantinin sipariş ekranı","bloklar":[
+{"t":"p","m":"Baran okul kantini için bir sipariş ekranı tasarlıyor. Tost 60 TL, ayran 20 TL. Ekran iki sayı soruyor: t (tost sayısı) ve a (ayran sayısı)."},
+{"t":"p","m":"Sözde kodu: “Başla. t gir. a gir. t’yi 60 ile, a’yı 20 ile çarp. İkisini topla. Yazdır. Bitir.” İfadesi **60t + 20a**. 2 tost ve 3 ayran için 120 + 60 = 180 TL."},
+{"t":"p","m":"Müdür yardımcısı bir karar eklemesini istedi: “Tutar 200 TL’den fazlaysa 25 TL indir.” Nehir ekranı denedi: 3 tost, 2 ayran. Tutar 220, ekranda 195 yazdı. Doğru!"},
+{"t":"p","m":"Sonra tam 200 TL’lik sipariş girdi: 3 tost, 1 ayran. İndirim yapılmadı; çünkü 200, 200’den **fazla değil**. Sınır değerini denemek, gizli hataları yakalamanın en iyi yoludur."}],
+"soru":{"s":"Bu ekranda 4 tost ve 1 ayran girilirse ne yazar?","sec":["235","260","285"],"a":"60 × 4 + 20 × 1 = 260. 200’den fazla olduğu için 25 iner: 235 TL."}},
+{"tur":"ulke","ad":"Algoritmanın doktoru ol","bloklar":[
+{"t":"p","m":"İngiltere’de 7-11 yaş bilgisayar dersinde öğrenciler basit bir algoritmanın nasıl çalıştığını **akıl yürüterek açıklar**, hatasını bulur ve değişken kullanır. Biz de bir hastayı muayene edelim."},
+{"t":"p","m":"Hasta: “n gir, 6 ekle, 2 ile çarp, yazdır.” Şikâyet: 2n + 6 vermesi gerekirken yanlış sonuç veriyor. Önce belirtileri toplayalım:"},
+{"t":"tablo","bas":["n","Beklenen 2n + 6","Çıkan"],"sat":[["1","8","14"],["2","10","16"],["5","16","22"]]},
+{"t":"p","m":"Çıkan sayı hep 6 fazla. Neden? Çünkü eklenen 6 da 2 ile çarpılıyor; 12 eklenmiş oluyor. Tedavi: ya “2 ile çarp”ı öne al ya da “6 ekle” yerine “3 ekle” yaz. İkisi de iyileştirir!"}],
+"soru":{"s":"“n gir, 3 ekle, 2 ile çarp, yazdır” algoritması hangi ifadeye denktir?","sec":["2n + 6","2n + 3","3n + 2"],"a":"2(n + 3): hem n hem 3 ikiyle çarpılır, 2n + 6 olur. n = 1 ile dene: 8 ve 8."}}
+],
+"derin":[
+"Bir algoritmada değişken, üstünde etiket olan bir **kutu** gibidir. “n gir” dediğinde kutuya bir sayı koyarsın. “Sayıya 3 ekle” dediğinde kutudaki eski sayı gider, yerine 3 fazlası gelir. Bu yüzden döngülerde aynı ad her turda başka bir değer taşır: sayı önce 5, sonra 8, sonra 11 olur.",
+"Aynı işi yapan iki algoritmadan hangisi daha iyidir? 100. terimi istiyorsan “n gir, 3 ile çarp, 2 ekle” yolu iki hesapla biter; döngü ise 99 kez toplama yapar. Ama 100 terimin hepsini listelemek istiyorsan döngü tam senin aradığındır. İyi algoritma, **amaca** uyan algoritmadır.",
+"Bazı algoritmalar sihir gibi görünür: “Bir sayı tut, 2 ile çarp, 8 ekle, 2’ye böl, tuttuğun sayıyı çıkar. Sonuç 4!” Cebirle bakınca sır çözülür: n, 2n, 2n + 8, n + 4, 4. n yolun sonunda yok oldu; bu yüzden hangi sayıyı tutarsan tut 4 çıkar.",
+"“Algoritma” sözcüğü, 9. yüzyılda yaşamış bilgin Harizmi’nin adının Latince yazılışından gelir. Aynı bilginin bir kitabının adındaki “el-cebr” de cebir sözcüğüne dönüşmüştür. Yani bu konunun başlığındaki iki kelime de aynı kişinin izini taşıyor."
+],
+"ornekler":[
+{"soru":"“x gir, 2’ye böl, 5 ekle, yazdır” algoritması hangi ifadeyi hesaplar? x = 24 için çıktı kaçtır?","adimlar":["2’ye bölünce x/2.","5 eklenince x/2 + 5.","x = 24: 12 + 5 = 17."],"sonuc":"x/2 + 5; çıktı 17."},
+{"soru":"“n gir, 7 ile çarp, 4 ekle, yazdır” algoritmasının çıktısı 60. Girdi kaçtı?","adimlar":["Son işlem geri alınır: 60 − 4 = 56.","Önceki işlem geri alınır: 56 ÷ 7 = 8.","Sınama: 8 × 7 + 4 = 60."],"sonuc":"Girdi 8’dir."},
+{"soru":"“n gir, 8 ile çarp, ■, yazdır” algoritması n = 2 için 11, n = 4 için 27 veriyor. ■ adımı nedir?","adimlar":["n = 2: 8 × 2 = 16, çıktı 11. 5 azalmış.","n = 4: 8 × 4 = 32, çıktı 27. Yine 5 azalmış.","Her ikisinde de 5 çıkarılıyor."],"sonuc":"■ adımı “5 çıkar”; ifade 8n − 5."},
+{"soru":"Sayaç 0, para 40 olsun. “Para 150’ye ulaşmadıysa 30 ekle, sayacı 1 artır, tekrarla. Ulaştıysa sayacı yazdır.” Ne yazılır?","adimlar":["1. tur: 70. 2. tur: 100.","3. tur: 130. Hâlâ 150’ye ulaşmadı.","4. tur: 160. Ulaştı ve geçti.","Sayaç 4 olmuştur."],"sonuc":"4"}
+],
+"hatalar":[
+{"yanlis":"“4 ekle, 5 ile çarp” için n + 4 × 5 ya da 5n + 4 yazmak.","dogru":"Çarpma, o ana kadar bulunan sonucun **tamamına** uygulanır: 5(n + 4)."},
+{"yanlis":"Ters çalıştırırken işlemleri aynı sırayla geri almak.","dogru":"**Son** yapılan ilk geri alınır. “3 ile çarp, 6 ekle” için önce 6 çıkarılır, sonra 3’e bölünür."},
+{"yanlis":"“10’dan küçük mü?” kararında 10’u “evet” yoluna göndermek.","dogru":"10, 10’dan küçük değildir. Sınır değerleri ayrıca düşün."},
+{"yanlis":"Bir girdide doğru çıkan algoritmanın hep doğru olduğunu sanmak.","dogru":"n = 2 için 2n de n + 2 de 4 verir. Başka bir girdi dene: n = 5’te 10 ve 7."}
+],
+"sorular":[
+{"s":"Şemadaki algoritmanın hesapladığı ifade hangisidir?","r":{"tur":"akis","adim":["n gir","6 ile çarp","2 ekle","Yazdır"]},"sec":["6n + 2","6(n + 2)","2n + 6","8n"],"a":"6 ile çarpınca 6n, 2 ekleyince 6n + 2."},
+{"s":"“Başla. x gir. 3 ile çarp. 1 çıkar. Yazdır. Bitir.” x = 4 girilirse ne yazılır?","sec":["11","9","6","13"],"a":"4 × 3 = 12, 12 − 1 = 11.","h":"4*3-1"},
+{"s":"Bir algoritmada “n gir” adımı neden 8 yerine n ile yazılır?","sec":["Her çalışmada başka bir sayı girilebilsin diye","Algoritma hep aynı sonucu versin diye","n, alfabede 8’den önce geldiği için","Bilgisayar sayıları okuyamadığı için"],"a":"n bir değişkendir: farklı değerler alabilir ve algoritma hepsi için çalışır."},
+{"s":"a + 6 ifadesini hesaplayan algoritma hangisidir?","sec":["a gir. 6 ekle. Yazdır.","a gir. 6 ile çarp. Yazdır.","6 gir. a ile çarp. Yazdır.","a gir. 6 çıkar. Yazdır."],"a":"a’nın 6 fazlası isteniyor: a girilir, 6 eklenir."},
+{"s":"Şemadaki algoritmanın hesapladığı ifade hangisidir?","r":{"tur":"akis","adim":["k gir","4 ekle","3 ile çarp","Yazdır"]},"sec":["3(k + 4)","3k + 4","4k + 3","k + 12"],"a":"Önce k + 4 bulunur, sonra toplamın tamamı 3 ile çarpılır."},
+{"s":"Girdi 1, 2, 3 iken çıktı sırasıyla 6, 10, 14 oluyor. Algoritmanın “n gir” ile “yazdır” arasındaki adımları hangisidir?","sec":["4 ile çarp, 2 ekle","2 ile çarp, 4 ekle","5 ekle","6 ile çarp"],"a":"4n + 2: 6, 10, 14. “2 ile çarp, 4 ekle” ise 6, 8, 10 verir."},
+{"s":"“x gir. 2’ye böl. 5 ekle. Yazdır.” x = 18 için çıktı kaçtır?","sec":["14","11,5","41","25"],"a":"18 ÷ 2 = 9, 9 + 5 = 14.","h":"18/2+5"},
+{"s":"A: “x gir, 2 ile çarp, 6 ekle.” B: “x gir, 6 ekle, 2 ile çarp.” x = 5 için çıktıları arasındaki fark kaçtır?","sec":["6","0","12","5"],"a":"A: 10 + 6 = 16. B: 11 × 2 = 22. Fark 6.","h":"(5+6)*2-(5*2+6)"},
+{"s":"Elif, 5n − 2 hesaplayan bir algoritma istiyor ama şunu yazmış:\n1. n gir\n2. 2 çıkar\n3. 5 ile çarp\n4. Yazdır\nNasıl düzeltmeli?","sec":["2. ile 3. adımın yerini değiştirmeli","2. adımda çıkarma yerine 2 eklemeli","3. adımda çarpma yerine 5’e bölmeli","1. ile 2. adımın yerini değiştirmeli"],"a":"Yazılan 5(n − 2) hesaplar. Önce 5 ile çarpılmalı, sonra 2 çıkarılmalı.","zor":true},
+{"s":"Şemadaki algoritmanın çıktısı 48 oldu. Girdi kaçtı?","r":{"tur":"akis","adim":["n gir","5 ile çarp","3 ekle","Yazdır"]},"sec":["9","243","13","10"],"a":"Geri git: 48 − 3 = 45, 45 ÷ 5 = 9.","h":"(48-3)/5","zor":true},
+{"s":"“n gir. n 10’dan küçük mü? Evetse 3n yazdır. Hayırsa n + 20 yazdır.” Sırayla 6 ve 10 girilirse çıktılar ne olur?","sec":["18 ve 30","18 ve 26","26 ve 30","26 ve 18"],"a":"6 < 10 evet: 18. 10, 10’dan küçük değildir: 10 + 20 = 30.","zor":true},
+{"s":"“Sayı 4 olsun. Sayıyı yazdır, sonra sayıya 6 ekle. Bunu toplam 5 kez yap.” Yazılan **son** sayı kaçtır?","sec":["28","34","30","24"],"a":"Yazılanlar: 4, 10, 16, 22, 28. Son ekleme de yapılır (34) ama o yazdırılmaz.","h":"4+6*4","zor":true},
+
+{"s":"“m gir. 7 çıkar. Yazdır.” algoritmasının ifadesi hangisidir?","sec":["m − 7","7 − m","7m","m + 7"],"a":"Girilen sayıdan 7 çıkarılıyor: m − 7."},
+{"s":"“b gir. 4’e böl. Yazdır.” b = 12 için çıktı kaçtır?","sec":["3","8","48","16"],"a":"12 ÷ 4 = 3.","h":"12/4"},
+{"s":"7n ifadesini hesaplayan algoritma hangisidir?","sec":["n gir. 7 ile çarp. Yazdır.","n gir. 7 ekle. Yazdır.","n gir. 7’ye böl. Yazdır.","7 gir. n ekle. Yazdır."],"a":"7n, 7 × n demektir."},
+{"s":"“n gir. 2 ekle. Yazdır.” algoritmasında n = 9 iken **çıktı** hangisidir?","sec":["11","9","2","18"],"a":"Girdi 9, çıktı yazdırılan sayıdır: 9 + 2 = 11.","h":"9+2"},
+{"s":"“a gir. b gir. İkisini topla. 2 ile çarp. Yazdır.” a ve b bir dikdörtgenin kenarlarıysa algoritma neyi hesaplar?","r":{"tur":"olculu","ad":"dikdortgen","en":"a","boy":"b"},"sec":["Çevresini: 2(a + b)","Alanını: a × b","Çevresini: 2a + b","Yarı çevresini: a + b"],"a":"Çevre, iki kenar toplamının 2 katıdır: 2(a + b)."},
+{"s":"“Aklından bir sayı tut, 3 katını al, 4 çıkar, söyle.” Baran 14 dedi. Hangi sayıyı tutmuştur?","sec":["6","38","10","8"],"a":"14 + 4 = 18, 18 ÷ 3 = 6.","h":"(14+4)/3"},
+{"s":"3(n − 2) ifadesini hesaplayan sözde kod hangisidir?","sec":["n gir. 2 çıkar. 3 ile çarp. Yazdır.","n gir. 3 ile çarp. 2 çıkar. Yazdır.","n gir. 3 çıkar. 2 ile çarp. Yazdır.","n gir. 2 ile çarp. 3 çıkar. Yazdır."],"a":"Parantez önce yapılır: 2 çıkarılır, sonra 3 ile çarpılır."},
+{"s":"Kargo ücreti şemadaki gibi hesaplanıyor. 5 kg’lık paket için kaç TL yazılır?","r":{"tur":"akis","adim":["Ağırlığı (g kg) gir","12 ile çarp","35 ekle","Ücreti yazdır"]},"sec":["95","480","52","187"],"a":"12g + 35: 12 × 5 + 35 = 60 + 35 = 95.","h":"12*5+35"},
+{"s":"A: “x gir, 2 ekle, 5 ile çarp, yazdır.” B: “x gir, 5 ile çarp, 10 ekle, yazdır.” Hangisi doğrudur?","sec":["Her x için aynı çıktıyı verirler","Yalnız x = 0 için aynı çıktıyı verirler","A’nın çıktısı hep 8 eksiktir","B’nin çıktısı hep 2 fazladır"],"a":"5(x + 2)’de 2 de 5 ile çarpılır: 5x + 10. x = 3 için ikisi de 25, x = 1 için ikisi de 15.","zor":true},
+{"s":"Algoritma n = 2 için 9, n = 5 için 27 yazıyor. ■ adımı hangisidir?","r":{"tur":"akis","adim":["n gir","6 ile çarp","■","Yazdır"]},"sec":["3 çıkar","3 ekle","2’ye böl","5 çıkar"],"a":"6 × 2 = 12 → 9 ve 6 × 5 = 30 → 27. İkisinde de 3 azalmış.","zor":true},
+{"s":"“n gir. Toplam 0, sayı 1 olsun. Toplama sayıyı ekle, sayıyı 1 artır. Sayı n’yi geçene kadar tekrarla. Toplamı yazdır.” n = 5 için çıktı kaçtır?","sec":["15","5","10","21"],"a":"1 + 2 + 3 + 4 + 5 = 15. Sayı 6 olunca n’yi geçer ve döngü biter.","h":"1+2+3+4+5","zor":true},
+{"s":"“n gir. 2 ile çarp. 10 ekle. 2’ye böl. n’yi çıkar. Yazdır.” Çıktı için hangisi doğrudur?","sec":["n ne olursa olsun 5’tir","n ne olursa olsun 10’dur","n büyüdükçe büyür","n çift ise 5, tek ise 10’dur"],"a":"2n, 2n + 10, n + 5, sonra n çıkınca 5. Dene: n = 3 için 6, 16, 8, 5.","zor":true},
+
+{"s":"“y gir. 10 ekle. Yazdır.” y = 0 için çıktı kaçtır?","sec":["10","0","1","100"],"a":"0 + 10 = 10.","h":"0+10"},
+{"s":"“n gir. 9 ile çarp. Yazdır.” algoritmasına sırayla 1, 2, 3 giriliyor. Çıktılar hangisidir?","sec":["9, 18, 27","9, 10, 11","10, 11, 12","1, 2, 3"],"a":"9n: 9, 18, 27."},
+{"s":"Şemaya p = 20 giriliyor. Çıktı kaçtır?","r":{"tur":"akis","adim":["p gir","4’e böl","1 ekle","Yazdır"]},"sec":["6","5","81","25"],"a":"20 ÷ 4 = 5, 5 + 1 = 6.","h":"20/4+1"},
+{"s":"3x + 5 hesaplayacak algoritma şöyle yazılmış: “Başla. 3 ile çarp. 5 ekle. Yazdır. Bitir.” Eksik olan nedir?","sec":["x sayısının girilmesi","Sonucun yazdırılması","Çarpma işleminin yapılması","Algoritmanın bitirilmesi"],"a":"Neyin 3 ile çarpılacağı belli değil. “Başla”dan sonra “x gir” olmalı."},
+{"s":"“n gir. 3 ekle. 2 ile çarp. Yazdır.” algoritmasını hangi cümle anlatır?","sec":["Bir sayının 3 fazlasının 2 katı","Bir sayının 2 katının 3 fazlası","Bir sayının 3 katının 2 fazlası","Bir sayının 2 fazlasının 3 katı"],"a":"Önce 3 eklenir (3 fazlası), sonra 2 ile çarpılır (2 katı)."},
+{"s":"“n gir. 2 ile çarp. 7 ekle. Yazdır.” için hazırlanan listede (girdi → çıktı) hangisi yanlıştır?","sec":["6 → 20","1 → 9","3 → 13","5 → 17"],"a":"2 × 6 + 7 = 19 olmalı."},
+{"s":"“n gir. 4 ile çarp. 3 ekle. Yazdır.” algoritmasında “3 ekle” yerine “10 ekle” yazılırsa çıktı nasıl değişir?","sec":["Her girdi için 7 artar","Her girdi için 10 artar","Her girdi için 28 artar","Girdi büyüdükçe daha çok artar"],"a":"4n + 3 yerine 4n + 10 olur; fark hep 7’dir."},
+{"s":"“C gir. 1,8 ile çarp. 32 ekle. Yazdır.” algoritması Celsius derecesini Fahrenheit’a çevirir. 20 °C kaç °F’tır?","r":{"tur":"emoji","m":"🌡️"},"sec":["68","52","93,6","36"],"a":"20 × 1,8 = 36, 36 + 32 = 68.","h":"20*1.8+32"},
+{"s":"“Tutar f’yi gir. f 200’den büyük mü? Evetse f − 30, hayırsa f yazdır.” Sırayla 200 ve 240 girilirse çıktılar ne olur?","sec":["200 ve 210","170 ve 210","200 ve 240","170 ve 240"],"a":"200, 200’den büyük değildir; aynen yazılır. 240 büyüktür: 240 − 30 = 210.","zor":true},
+{"s":"50, 46, 42, 38... yazdırması beklenen algoritma:\n1. Sayı 50 olsun\n2. Sayıyı yazdır\n3. Sayıya 4 ekle\n4. 2. adıma dön; 4 sayı yazılınca bitir\nHatalı adım ve doğrusu hangisidir?","sec":["3. adım; “Sayıdan 4 çıkar” olmalı","1. adım; “Sayı 46 olsun” olmalı","2. adım; “4’ü yazdır” olmalı","3. adım; “Sayıyı 4’e böl” olmalı"],"a":"Örüntü her adımda 4 azalıyor, algoritma ise artırıyor.","zor":true},
+{"s":"“Para 60, sayaç 0 olsun. Para 200’den azsa 25 ekle, sayacı 1 artır ve soruyu yeniden sor. Değilse sayacı yazdır.” Çıktı kaçtır?","sec":["6","5","8","7"],"a":"60, 85, 110, 135, 160, 185, 210: altı ekleme gerekir. 5 eklemede 185 olur, 200’den azdır.","h":"(210-60)/25","zor":true},
+{"s":"Şemaya x = 4 ve y = 5 giriliyor. Çıktı kaçtır?","r":{"tur":"akis","adim":["x ve y’yi gir","x’i 3 ile çarp: A","y’yi 2 ile çarp: B","A ile B’yi topla","2 çıkar","Yazdır"]},"sec":["20","22","21","18"],"a":"3x + 2y − 2 = 12 + 10 − 2 = 20.","h":"3*4+2*5-2","zor":true},
+
+{"s":"“z gir. 5’e böl. Yazdır.” algoritmasının ifadesi hangisidir?","sec":["z/5","5z","z − 5","5/z"],"a":"Girilen sayı 5’e bölünüyor: z/5."},
+{"s":"Şemaya x = 7 giriliyor. Çıktı kaçtır?","r":{"tur":"akis","adim":["x gir","4 çıkar","2 ile çarp","Yazdır"]},"sec":["6","10","18","22"],"a":"7 − 4 = 3, 3 × 2 = 6.","h":"(7-4)*2"},
+{"s":"“n gir. 2 ile çarp. 1 çıkar. Yazdır.” algoritmasına 1, 2, 3, 4 girilince hangi örüntü çıkar?","sec":["1, 3, 5, 7","2, 4, 6, 8","3, 5, 7, 9","0, 2, 4, 6"],"a":"2n − 1: 1, 3, 5, 7. Tek sayılar."},
+{"s":"“Toplam 0 olsun. Toplama 4 kez n ekle. Yazdır.” algoritmasının ifadesi hangisidir?","sec":["4n","n + 4","4","n/4"],"a":"n + n + n + n = 4n."},
+{"s":"“x gir. 1 ekle. 3 ile çarp. 3 çıkar. Yazdır.” algoritması hangi ifadeye denktir?","sec":["3x","3x − 2","x + 1","3x + 3"],"a":"3(x + 1) = 3x + 3, 3 çıkınca 3x. Dene: x = 10 için 11, 33, 30."},
+{"s":"“n gir. 2’ye böl. 3 ekle. Yazdır.” çıktısı 20 ise girdi kaçtır?","sec":["34","13","46","17"],"a":"20 − 3 = 17, 17 × 2 = 34.","h":"(20-3)*2"},
+{"s":"(m + 5)/2 ifadesini hesaplayan algoritma hangisidir?","sec":["m gir. 5 ekle. 2’ye böl. Yazdır.","m gir. 2’ye böl. 5 ekle. Yazdır.","m gir. 5 ile çarp. 2 ekle. Yazdır.","m gir. 2 ekle. 5’e böl. Yazdır."],"a":"Parantez önce: 5 eklenir, sonra toplam 2’ye bölünür."},
+{"s":"Hangi algoritma 7, 12, 17, 22... örüntüsünün n. terimini yazdırır?","sec":["n gir. 5 ile çarp. 2 ekle. Yazdır.","n gir. 7 ile çarp. Yazdır.","n gir. 5 ile çarp. 7 ekle. Yazdır.","n gir. 2 ile çarp. 5 ekle. Yazdır."],"a":"Artış 5; n = 1 için 5 + 2 = 7. Kural 5n + 2."},
+{"s":"A: “x gir, 3 ile çarp, 2 ekle.” B: “x gir, 5 ile çarp, 8 çıkar.” Hangi x için ikisi **aynı** çıktıyı verir?","sec":["5","4","3","10"],"a":"x = 5: A 17, B 17. x = 4’te 14-12, x = 3’te 11-7, x = 10’da 32-42 çıkar.","h":"5","zor":true},
+{"s":"“Sayı 1 değilse: çiftse 2’ye böl, tekse 3 ile çarpıp 1 ekle. Yeni sayıyla tekrarla. Sayı 1 olunca bitir.” 5 ile başlanırsa sayı kaç kez değişir?","sec":["5","6","4","8"],"a":"5 → 16 → 8 → 4 → 2 → 1. Beş değişiklik olur.","h":"5","zor":true},
+{"s":"8, 11, 14... örüntüsünün 100. terimi isteniyor. Nehir: “8’den başla, 99 kez 3 ekle.” Umut: “100’ü 3 ile çarp, 5 ekle.” Hangisi doğrudur?","sec":["Aynı sonucu bulurlar, Umut daha az işlem yapar","Aynı sonucu bulurlar, Nehir daha az işlem yapar","Yalnız Nehir doğru sonucu bulur","Yalnız Umut doğru sonucu bulur"],"a":"8 + 99 × 3 = 305 ve 3 × 100 + 5 = 305. Umut kuralı kullandığı için yalnız iki işlem yapar.","zor":true},
+{"s":"Bir otoparkın algoritması: “s saati gir. s 3’ten büyük mü? Hayırsa 50 yazdır. Evetse (s − 3) ile 20’yi çarp, 50 ekle, yazdır.” Araba 7 saat kalırsa kaç TL yazılır?","r":{"tur":"emoji","m":"🚗 🅿️"},"sec":["130","190","140","50"],"a":"7 > 3: 20 × (7 − 3) + 50 = 80 + 50 = 130.","h":"20*(7-3)+50","zor":true}
+]}

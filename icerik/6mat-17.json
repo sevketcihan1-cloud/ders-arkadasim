@@ -1,0 +1,924 @@
+{
+ "id": "6mat-17",
+ "ad": "Paralel Doğrular ve Kesen",
+ "simge": "🛤️",
+ "ozet": "İki paralel doğruyu bir kesenle kesince oluşan yöndeş, iç ters ve dış ters açıları tanır, bilinmeyen açıları bulursun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Çizgili defterine cetveli eğik koyup bir çizgi çek. Her satırla aynı eğimde kesişir. Bu konu, tek bir açıyı ölçüp **öbür yedisini** ölçmeden bulmanı sağlayacak."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kesen",
+    "derece": 65,
+    "ust": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "alt": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   "alt": "Paralel d ve k doğrularını kesen m: sekiz açı. 1 sağ üst, 2 sol üst, 3 sol alt, 4 sağ alt."
+  },
+  {
+   "t": "p",
+   "m": "Bu konuda **d üstteki, k alttaki** doğru olsun ve **d // k** olsun; // işareti “paralel” demektir. İkisini farklı noktalarda kesen eğik doğruya **m keseni** diyelim. Üstte ve altta birer kesişim oluşur. Her birinde 4, toplam **8 açı** vardır."
+  },
+  {
+   "t": "p",
+   "m": "Açıları yerleriyle adlandıralım: Her kesişimde **sol üst, sağ üst, sol alt, sağ alt** açı var. d ile k’nin arası **iç bölge**, öteki yerler **dış bölgedir**. Üst kesişimin alt açıları ile alt kesişimin üst açıları iç bölgededir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kesen",
+    "derece": 70,
+    "ust": [
+     "70°",
+     "110°",
+     "70°",
+     "110°"
+    ],
+    "alt": [
+     "70°",
+     "110°",
+     "70°",
+     "110°"
+    ]
+   },
+   "alt": "Üstteki dört açı, altta aynı yerlerde aynen tekrar eder"
+  },
+  {
+   "t": "p",
+   "m": "Üst kesişimde sağ üst açı 70° olsun. Ters açısı (sol alt) da 70°, komşuları 110°dir. Bunu 5. sınıftan biliyorsun. Doğrular paralel olduğu için **alt kesişimde de aynı tablo** oluşur: 70°, 110°, 70°, 110°."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ad",
+    "Nerede dururlar?",
+    "Örnek çift (üst – alt)"
+   ],
+   "sat": [
+    [
+     "Yöndeş",
+     "İki kesişimde aynı konumda",
+     "sağ üst – sağ üst"
+    ],
+    [
+     "İç ters",
+     "İç bölgede, kesenin farklı yanlarında",
+     "sol alt – sağ üst"
+    ],
+    [
+     "Dış ters",
+     "Dış bölgede, kesenin farklı yanlarında",
+     "sağ üst – sol alt"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Doğrular **paralelse** yöndeş açılar eştir, iç ters açılar eştir, dış ters açılar eştir. Tabloda her ad için bir örnek var; sen öteki çiftleri de bulabilirsin. Toplam 4 yöndeş, 2 iç ters, 2 dış ters çift vardır."
+  },
+  {
+   "t": "p",
+   "m": "Kesenin **aynı yanındaki iki iç açı** ise eş değil, **bütünlerdir**: toplamları 180°dir. Örneğin üst kesişimin sağ alt açısı 110°, alt kesişimin sağ üst açısı 70°dir. (Kesen dikse ikisi de 90° olur; hem eş hem bütünler.)"
+  },
+  {
+   "t": "ornek",
+   "m": "d // k ve üst kesişimin sol üst açısı 128°. Alt kesişimin sol alt açısı kaç derecedir? Önce yöndeş: alt kesişimin sol üst açısı da 128°. Sol alt onun komşu bütünleri: 180° − 128° = 52°."
+  },
+  {
+   "t": "p",
+   "m": "Tersi de işe yarar. Yöndeş açılar eşse (ya da iç ters açılar eşse) doğrular **paraleldir**. Eş değilse paralel değildir. Yani iki açı ölçerek iki çizginin paralel olup olmadığını anlarsın. Doğrular paralel değilse de bu açıların **adları** aynı kalır, ama ölçüleri eşit olmaz."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kesen dik değilse 8 açının yalnız iki ölçüsü vardır: bir dar, bir geniş. Aradığın açı dar mı geniş mi, önce ona bak. İkisi de darsa ya da ikisi de genişse eşittir; biri dar biri genişse toplamları 180°dir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Harflerin içinde ara",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Defterinin iki satır çizgisini kalınlaştır, eğik bir kesen çiz. Şimdi renkli kalemle şeklin içinde harf ara. **F** harfini bulursan F’nin iki kolunun altındaki açılar **yöndeştir**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "F biçimi: yöndeş açılar, eş",
+       "Z biçimi: iç ters açılar, eş",
+       "C biçimi: aynı yandaki iç açılar, toplam 180°"
+      ]
+     },
+     "alt": "Üç harf biçimi ve gösterdikleri açı çiftleri"
+    },
+    {
+     "t": "p",
+     "m": "**Z** harfinin üst ve alt çizgileri paraleldir; iki köşesindeki açılar iç terstir. Z’yi yarım tur döndür: kendi üstüne oturur, iki köşe yer değiştirir. Eş olduklarını gözünle görürsün."
+    },
+    {
+     "t": "p",
+     "m": "Köşeli bir **C** çizersen iki iç açı kesenin aynı yanında kalır. Biri açıldıkça öteki kapanır, toplamları 180° kalır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Harf ters ya da yan dönmüş olabilir. Yatık Z de ters F de aynı işi görür."
+    }
+   ],
+   "soru": {
+    "s": "Üst ve alt çizgileri paralel olan bir Z harfinde üst köşedeki açı 42° ise alt köşedeki kaç derecedir?",
+    "sec": [
+     "42°",
+     "138°",
+     "48°"
+    ],
+    "a": "Z’nin köşelerindeki açılar iç terstir; çizgiler paralel olduğu için eştirler."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Otoparkın eğik çizgileri",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut’un teyzesi bir otoparkın çizgilerini boyuyor. Düz bir kaldırım var; araçların rahat girmesi için park çizgileri kaldırıma 60° eğik çizilecek ve hepsi **birbirine paralel** olacak."
+    },
+    {
+     "t": "p",
+     "m": "İlk çizgiyi açıölçerle çizdi: 60°. İkinciyi göz kararı çizdi. Umut ölçtü: 64°. “Bu ikisi paralel değil” dedi. Çünkü kaldırım kesen, iki açı da yöndeş; yöndeşler eş değilse çizgiler paralel olamaz."
+    },
+    {
+     "t": "p",
+     "m": "Çizgi silinip yeniden çizildi: 60°. Öteki yandaki açıyı ölçmeye gerek kalmadı: 180° − 60° = 120°. Bütün çizgilerde aynı iki sayı tekrar ediyor."
+    },
+    {
+     "t": "p",
+     "m": "Böylece 20 park yeri için tek kural yetti: her çizginin kaldırımla yaptığı **aynı konumdaki** açı 60° olsun."
+    }
+   ],
+   "soru": {
+    "s": "Başka bir otoparkta iki çizginin kaldırımla yaptığı yöndeş açılar 75° ve 75°. Ne söylenir?",
+    "sec": [
+     "Çizgiler paraleldir",
+     "Çizgiler birbirine diktir",
+     "Çizgiler uzatılınca kesişir"
+    ],
+    "a": "Yöndeş açılar eşse doğrular paraleldir, uzatılsalar da kesişmezler."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Saydam kâğıdı kaydır",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere’de de paralel doğrularda yöndeş ve ters açıların ilişkisi 7-9. yıllarda işlenir. Biz de şöyle bir yol deneyelim: açıyı ölçmek yerine **taşıyalım**."
+    },
+    {
+     "t": "p",
+     "m": "Kâğıda d // k ve m kesenini çiz. Üstüne saydam bir kâğıt koy, üst kesişimi ve dört açısını üzerine geçir. Saydam kâğıdı **kesen boyunca**, hiç döndürmeden aşağı kaydır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Üst kesişimi saydam kâğıda çiz",
+       "Kesen boyunca kaydır, döndürme",
+       "Alt kesişimin üstüne oturdu: yöndeşler eş",
+       "Kâğıdı yarım tur çevir: iç tersler de eş"
+      ]
+     },
+     "alt": "Saydam kâğıtla eşliği görme adımları"
+    },
+    {
+     "t": "p",
+     "m": "Çizgiler tam üst üste gelir. Aynı deneyi paralel olmayan iki doğruyla yap: kesen oturur ama öteki çizgi kaçar. Eşliğin sırrı **paralellikte**dir."
+    }
+   ],
+   "soru": {
+    "s": "Saydam kâğıt döndürülmeden kaydırılınca üst üste gelen açılar hangileridir?",
+    "sec": [
+     "Yöndeş açılar",
+     "İç ters açılar",
+     "Komşu bütünler açılar"
+    ],
+    "a": "Kaydırma konumu değiştirmez: sağ üst açı, sağ üst açının üstüne gelir."
+   }
+  }
+ ],
+ "derin": [
+  "İç ters açıların eşliği ayrı bir bilgi gibi görünür ama yöndeşlerden çıkar. Üst kesişimin sol alt açısını al. Ters açısı sağ üsttür, ona eşittir. Sağ üst açının yöndeşi de alt kesişimin sağ üst açısıdır, o da eşittir. İki adımda iç ters çifte ulaştın. Matematikte bir bilgi sağlamsa, ondan yenileri zincir gibi üretilir.",
+  "Eşlik neden paralelliğe bağlı? İki doğru paralel değilse keseni biri daha dik, öteki daha yatık keser. O zaman alt kesişim, üst kesişimin kaydırılmış hâli olmaz. Fark küçük bile olsa, örneğin 2°, doğrular yeterince uzatılınca bir yerde mutlaka buluşur.",
+  "Eski çağda Eratosthenes, Dünya’nın çevresini iç ters açılarla hesapladı. Güneş ışınlarını paralel kabul etti. İki uzak şehirde ışınların düşey doğrultuyla yaptığı açıların farkını ölçtü. Bu fark, Dünya’nın merkezindeki açıya eşti. Tam çember içindeki payından koca gezegenin çevresini buldu.",
+  "Bir sonraki konuda bu bilgiyle üçgenin iç açıları toplamının neden 180° olduğunu göreceksin. Üçgenin bir köşesinden karşı kenara paralel bir doğru çizmek yetecek. Dörtgenlerde, çatılarda, köprülerde ve haritalarda da aynı açı çiftleri hep karşına çıkacak."
+ ],
+ "ornekler": [
+  {
+   "soru": "d // k. Üst kesişimin sağ üst açısı 47°. Alt kesişimin sağ alt açısı kaç derecedir?",
+   "adimlar": [
+    "Alt kesişimin sağ üst açısı yöndeştir: 47°.",
+    "Sağ alt açı onun komşu bütünleridir.",
+    "180 − 47 = 133."
+   ],
+   "sonuc": "133°"
+  },
+  {
+   "soru": "d // k. Kesenin aynı yanındaki iki iç açıdan biri ötekinin 4 katıdır. Küçük açı kaç derecedir?",
+   "adimlar": [
+    "Bu iki açı bütünlerdir: toplam 180°.",
+    "Küçük 1 parça, büyük 4 parça: 5 parça 180°.",
+    "180 ÷ 5 = 36."
+   ],
+   "sonuc": "36°"
+  },
+  {
+   "soru": "İki doğruyu bir kesen kesiyor. İç ters açılar 81° ve 83°. Doğrular paralel midir?",
+   "adimlar": [
+    "Paralel olsalardı iç ters açılar eş olurdu.",
+    "81 ile 83 eşit değil."
+   ],
+   "sonuc": "Paralel değildir."
+  },
+  {
+   "soru": "d // k. Sekiz açıdan dar olanların toplamı 176°. Geniş açılardan biri kaç derecedir?",
+   "adimlar": [
+    "Sekiz açının 4’ü dardır ve eştir.",
+    "Bir dar açı: 176 ÷ 4 = 44.",
+    "Geniş açı: 180 − 44 = 136.",
+    "Sınama: 4 × 44 + 4 × 136 = 720, yani iki tam açı."
+   ],
+   "sonuc": "136°"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kesenin geçtiği her iki doğruda yöndeş açıları eş saymak.",
+   "dogru": "Eşlik yalnız doğrular **paralelse** vardır. Önce d // k bilgisini ara."
+  },
+  {
+   "yanlis": "Kesenin aynı yanındaki iki iç açıyı eş sanmak.",
+   "dogru": "Onlar bütünlerdir: biri 110° ise öteki 70°. İç ters açılar kesenin **farklı** yanlarında durur."
+  },
+  {
+   "yanlis": "Ters açı ile iç ters açıyı karıştırmak.",
+   "dogru": "Ters açılar **aynı** kesişimdedir. İç ters açıların biri üst, öteki alt kesişimdedir."
+  },
+  {
+   "yanlis": "Resimde paralel görünüyor diye doğruları paralel saymak.",
+   "dogru": "Göz yanılabilir. Soruda d // k yazmalı ya da eş yöndeş açılar ölçülmüş olmalı."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir kesen iki paralel doğruyu kesince toplam kaç açı oluşur?",
+   "sec": [
+    "8",
+    "4",
+    "6",
+    "2"
+   ],
+   "a": "İki kesişimin her birinde 4 açı: 2 × 4 = 8.",
+   "h": "2*4"
+  },
+  {
+   "s": "d // k. Alt kesişimin **sağ üst** açısı kaç derecedir?",
+   "r": {
+    "tur": "kesen",
+    "derece": 65,
+    "ust": [
+     "65°",
+     "",
+     "",
+     ""
+    ],
+    "alt": [
+     "?",
+     "",
+     "",
+     ""
+    ]
+   },
+   "sec": [
+    "65",
+    "115",
+    "25",
+    "130"
+   ],
+   "a": "İki açı aynı konumdadır, yöndeştir. Doğrular paralel olduğu için eştirler.",
+   "h": "65"
+  },
+  {
+   "s": "Yöndeş açılar hangileridir?",
+   "sec": [
+    "İki kesişimde aynı konumda duran açılar",
+    "Bir kesişimde karşılıklı duran açılar",
+    "Bir kesişimde yan yana duran açılar",
+    "İç bölgede, aynı yanda duran açılar"
+   ],
+   "a": "Örneğin sağ üst ile sağ üst yöndeştir. Karşılıklı duranlar ters açılardır."
+  },
+  {
+   "s": "d // k ise iç bölge neresidir?",
+   "sec": [
+    "d ile k’nin arası",
+    "d’nin üst tarafı",
+    "k’nin alt tarafı",
+    "Kesenin sağ tarafı"
+   ],
+   "a": "İki paralel doğrunun arasında kalan yer iç bölgedir."
+  },
+  {
+   "s": "d // k. İç ters açılardan biri 48° ise öteki kaç derecedir?",
+   "sec": [
+    "48",
+    "132",
+    "42",
+    "96"
+   ],
+   "a": "Doğrular paralel olduğu için iç ters açılar eştir.",
+   "h": "48"
+  },
+  {
+   "s": "d // k ve m keseni d’ye dik. Oluşan sekiz açının kaçı 90°dir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "dik"
+   },
+   "sec": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "a": "Üst kesişimde dört açı 90°dir. Yöndeşleri de 90° olduğundan sekizi de diktir.",
+   "h": "4+4"
+  },
+  {
+   "s": "d // k. Üst kesişimin **sağ üst** açısı 70°. Alt kesişimin **sol üst** açısı kaç derecedir?",
+   "r": {
+    "tur": "kesen",
+    "derece": 70,
+    "ust": [
+     "70°",
+     "",
+     "",
+     ""
+    ],
+    "alt": [
+     "",
+     "?",
+     "",
+     ""
+    ]
+   },
+   "sec": [
+    "110",
+    "70",
+    "20",
+    "100"
+   ],
+   "a": "Alt kesişimin sağ üst açısı 70° (yöndeş). Sol üst onun komşu bütünleri: 180 − 70 = 110.",
+   "h": "180-70"
+  },
+  {
+   "s": "Üst kesişimin **sol alt** açısının iç tersi hangisidir?",
+   "sec": [
+    "Alt kesişimin sağ üst açısı",
+    "Alt kesişimin sol üst açısı",
+    "Alt kesişimin sol alt açısı",
+    "Üst kesişimin sağ üst açısı"
+   ],
+   "a": "İç ters çift iç bölgede ve kesenin farklı yanlarındadır. Üst kesişimin sağ üst açısı ise onun ters açısıdır."
+  },
+  {
+   "s": "d // k. Sekiz açıdan dar olanların her biri 35°. Geniş açıların **toplamı** kaç derecedir?",
+   "sec": [
+    "580",
+    "145",
+    "140",
+    "290"
+   ],
+   "a": "Bir geniş açı 180 − 35 = 145. Dört tane var: 4 × 145 = 580.",
+   "h": "4*(180-35)",
+   "zor": true
+  },
+  {
+   "s": "Bir kesen iki doğruyu kesiyor. Hangi ölçüm doğruların **paralel olduğunu** gösterir?",
+   "sec": [
+    "İç ters açılar 63° ve 63°",
+    "Yöndeş açılar 72° ve 74°",
+    "Dış ters açılar 88° ve 92°",
+    "Aynı yandaki iç açılar 70° ve 70°"
+   ],
+   "a": "İç tersler eşse doğrular paraleldir. Aynı yandaki iç açıların ise toplamı 180° olmalıydı; 70 + 70 = 140.",
+   "zor": true
+  },
+  {
+   "s": "d // k. Kesenin aynı yanındaki iki iç açıdan biri ötekinin 3 katıdır. Küçük açı kaç derecedir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "",
+      "parca": [
+       {
+        "m": "küçük",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "büyük",
+        "oran": 3
+       }
+      ]
+     }
+    ],
+    "toplam": "180°"
+   },
+   "sec": [
+    "45",
+    "60",
+    "135",
+    "30"
+   ],
+   "a": "Toplam 180°, 4 eş parça: 180 ÷ 4 = 45.",
+   "h": "180/4",
+   "zor": true
+  },
+  {
+   "s": "Çınar ve Papatya sokakları paralel. Lale Sokağı ikisini de kesiyor. Lale ile Çınar arasındaki açılardan biri 118°. Lale ile Papatya arasındaki **dar** açı kaç derecedir?",
+   "sec": [
+    "62",
+    "118",
+    "72",
+    "28"
+   ],
+   "a": "Papatya’da da açılar 118° ve 180 − 118 = 62°dir. Dar olan 62°.",
+   "h": "180-118",
+   "zor": true
+  },
+  {
+   "s": "İç ters açılar kesene göre nasıl durur?",
+   "sec": [
+    "İç bölgede, kesenin farklı yanlarında",
+    "İç bölgede, kesenin aynı yanında",
+    "Dış bölgede, kesenin farklı yanlarında",
+    "Aynı kesişimde, karşı karşıya"
+   ],
+   "a": "“İç” iç bölgeyi, “ters” kesenin farklı yanlarını anlatır."
+  },
+  {
+   "s": "d // k. Dış ters açılardan biri 125° ise öteki kaç derecedir?",
+   "sec": [
+    "125",
+    "55",
+    "65",
+    "235"
+   ],
+   "a": "Doğrular paralel olduğunda dış ters açılar eştir.",
+   "h": "125"
+  },
+  {
+   "s": "Yöndeş açıların eş olması için ne gerekir?",
+   "sec": [
+    "Kesilen doğruların paralel olması",
+    "Kesenin doğrulara dik olması",
+    "Kesilen doğruların eşit uzunlukta çizilmesi",
+    "Açıların hepsinin dar olması"
+   ],
+   "a": "Eşlik paralellikten gelir. Kesen eğik de olsa yöndeşler eştir."
+  },
+  {
+   "s": "Bir kesişimde **sağ üst** açının ters açısı hangisidir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "kesisen",
+    "derece": 55
+   },
+   "sec": [
+    "Aynı kesişimin sol alt açısı",
+    "Aynı kesişimin sol üst açısı",
+    "Aynı kesişimin sağ alt açısı",
+    "Öteki kesişimin sağ üst açısı"
+   ],
+   "a": "Ters açılar aynı kesişimde karşılıklı durur. Öteki kesişimin sağ üst açısı yöndeşidir."
+  },
+  {
+   "s": "d // k. Üst kesişimin **sol üst** açısı 130°. Alt kesişimin **sol alt** açısı kaç derecedir?",
+   "sec": [
+    "50",
+    "130",
+    "40",
+    "60"
+   ],
+   "a": "Alt kesişimin sol üst açısı 130° (yöndeş). Sol alt onun bütünleri: 180 − 130 = 50.",
+   "h": "180-130"
+  },
+  {
+   "s": "Üst kesişimin sağ üst açısı ile alt kesişimin sol alt açısına ne ad verilir?",
+   "sec": [
+    "Dış ters açılar",
+    "İç ters açılar",
+    "Yöndeş açılar",
+    "Komşu açılar"
+   ],
+   "a": "İkisi de dış bölgede ve kesenin farklı yanlarındadır."
+  },
+  {
+   "s": "d // k ve kesen eğik. Hangi açı çifti eş **değildir**?",
+   "sec": [
+    "Üst sağ alt – alt sağ üst",
+    "Üst sağ üst – alt sağ üst",
+    "Üst sol alt – alt sağ üst",
+    "Üst sol üst – alt sağ alt"
+   ],
+   "a": "Üst kesişimin sağ altı ile alt kesişimin sağ üstü, aynı yandaki iç açılardır; toplamları 180°dir. Ötekiler yöndeş, iç ters ve dış terstir."
+  },
+  {
+   "s": "Bir otoparkta park çizgileri birbirine paralel. İlk çizginin kaldırımla yaptığı açı 55°. Sonraki çizginin kaldırımla aynı konumda yaptığı açı kaç derecedir?",
+   "r": {
+    "tur": "emoji",
+    "m": "🅿️ 🚗 🚙"
+   },
+   "sec": [
+    "55",
+    "125",
+    "35",
+    "110"
+   ],
+   "a": "Kaldırım kesendir; açılar yöndeştir ve çizgiler paralel olduğu için eştir.",
+   "h": "55"
+  },
+  {
+   "s": "d // k ve m eğik bir kesen.\nI. Yöndeş açılar eştir.\nII. Kesenin aynı yanındaki iç açılar eştir.\nIII. İç ters açılar eştir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız I"
+   ],
+   "a": "Aynı yandaki iç açılar eş değil, bütünlerdir; kesen dik olmadığı için biri dar, öteki geniştir.",
+   "zor": true
+  },
+  {
+   "s": "Baran şöyle dedi: “d ile k’yi m kesiyor. Bir iç ters açı 80°, öyleyse öteki de 80°.” Soruda başka bilgi yok. Baran’ın hatası nedir?",
+   "sec": [
+    "d ile k’nin paralel olduğu verilmemiş",
+    "İç ters açılar hiçbir zaman eş olmaz",
+    "Öteki açı 100° olmalıydı",
+    "İç ters açıların toplamı 90° olmalıydı"
+   ],
+   "a": "Eşlik için d // k bilgisi gerekir. O bilgi olmadan öteki açı söylenemez.",
+   "zor": true
+  },
+  {
+   "s": "Birbirine paralel **üç** doğruyu eğik bir kesen kesiyor. Açılardan biri 40°. Şekilde toplam kaç tane 40°lik açı vardır?",
+   "sec": [
+    "6",
+    "3",
+    "4",
+    "12"
+   ],
+   "a": "Her kesişimde bir çift ters açı 40°dir: 3 × 2 = 6.",
+   "h": "3*2",
+   "zor": true
+  },
+  {
+   "s": "d // k. Kesen, üst kesişimdeki 60°lik sağ üst açı 75° olana kadar döndürülüyor. Alt kesişimin sağ üst açısı nasıl değişir?",
+   "sec": [
+    "15° artar",
+    "15° azalır",
+    "Değişmez",
+    "75° artar"
+   ],
+   "a": "İki açı yöndeştir ve hep eş kalır: 60°den 75°ye çıkar.",
+   "zor": true
+  },
+  {
+   "s": "İki paralel doğru ve bir kesende kaç **çift** yöndeş açı vardır?",
+   "sec": [
+    "4",
+    "2",
+    "8",
+    "1"
+   ],
+   "a": "Her konum için bir çift: sol üst, sağ üst, sol alt, sağ alt.",
+   "h": "8/2"
+  },
+  {
+   "s": "İki paralel doğru ve bir kesende kaç çift **iç ters** açı vardır?",
+   "sec": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "a": "İç bölgede 4 açı vardır; bunlar 2 iç ters çift oluşturur.",
+   "h": "4/2"
+  },
+  {
+   "s": "d // k. Şekilde üst kesişimde yazılı açının alt kesişimdeki **dış tersi** kaç derecedir?",
+   "r": {
+    "tur": "kesen",
+    "derece": 50,
+    "ust": [
+     "50°",
+     "",
+     "",
+     ""
+    ],
+    "alt": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "sec": [
+    "50",
+    "130",
+    "40",
+    "100"
+   ],
+   "a": "Sağ üst açının dış tersi, alt kesişimin sol alt açısıdır; eştirler.",
+   "h": "50"
+  },
+  {
+   "s": "d // k. Kesenin aynı yanındaki iki iç açının toplamı kaç derecedir?",
+   "sec": [
+    "180",
+    "90",
+    "360",
+    "120"
+   ],
+   "a": "Bu iki açı bütünlerdir.",
+   "h": "180"
+  },
+  {
+   "s": "d // k. Üst kesişimin sağ alt açısı 112°. Alt kesişimin **sağ üst** açısı kaç derecedir?",
+   "sec": [
+    "68",
+    "112",
+    "78",
+    "22"
+   ],
+   "a": "İkisi kesenin aynı yanındaki iç açılardır: 180 − 112 = 68.",
+   "h": "180-112"
+  },
+  {
+   "s": "d // k. Üst kesişimin sağ alt açısı 105°. Alt kesişimin **sol üst** açısı kaç derecedir?",
+   "sec": [
+    "105",
+    "75",
+    "85",
+    "15"
+   ],
+   "a": "İkisi iç terstir: iç bölgede ve kesenin farklı yanlarında. Paralellikten eştirler.",
+   "h": "105"
+  },
+  {
+   "s": "Üst ve alt çizgileri paralel olan bir Z harfinin iki köşesindeki açılar hangi çifte örnektir?",
+   "sec": [
+    "İç ters açılar",
+    "Yöndeş açılar",
+    "Dış ters açılar",
+    "Komşu bütünler açılar"
+   ],
+   "a": "İki açı da paralel çizgilerin arasında ve eğik çizginin farklı yanlarındadır."
+  },
+  {
+   "s": "d // k. Üst kesişim, saydam kâğıtla kesen boyunca döndürülmeden kaydırılıp alt kesişimin üstüne getiriliyor. Üst kesişimin sol alt açısı hangi açının üstüne gelir?",
+   "sec": [
+    "Alt kesişimin sol alt açısının",
+    "Alt kesişimin sağ üst açısının",
+    "Alt kesişimin sol üst açısının",
+    "Alt kesişimin sağ alt açısının"
+   ],
+   "a": "Kaydırma konumu değiştirmez; açı, yöndeşinin üstüne oturur."
+  },
+  {
+   "s": "d // k. İki iç ters açının toplamı 136°dir. Sekiz açıdan geniş olanların her biri kaç derecedir?",
+   "sec": [
+    "112",
+    "68",
+    "44",
+    "136"
+   ],
+   "a": "İç tersler eştir: 136 ÷ 2 = 68. Geniş açı 180 − 68 = 112.",
+   "h": "180-136/2",
+   "zor": true
+  },
+  {
+   "s": "Üç ayrı çizimde iki doğru ve bir kesenin açıları ölçülüyor:\nA: yöndeş açılar 58° ve 58°\nB: iç ters açılar 91° ve 89°\nC: kesenin aynı yanındaki iç açılar 95° ve 85°\nHangi çizimlerde doğrular paraleldir?",
+   "sec": [
+    "A ve C",
+    "A ve B",
+    "B ve C",
+    "Yalnız A"
+   ],
+   "a": "A’da yöndeşler eş. C’de toplam 95 + 85 = 180. B’de iç tersler eş değil.",
+   "zor": true
+  },
+  {
+   "s": "Güneş ışınlarını paralel sayalım. Bir ışın düz yerle 38° açı yapıyor. Yanındaki ikinci ışının yerle yaptığı **geniş** açı kaç derecedir?",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🌳 🌳"
+   },
+   "sec": [
+    "142",
+    "38",
+    "52",
+    "152"
+   ],
+   "a": "Yer, iki ışının kesenidir. İkinci ışında da açılar 38° ve 180 − 38 = 142°.",
+   "h": "180-38",
+   "zor": true
+  },
+  {
+   "s": "d // k ve m bir kesen. Sekiz açının tamamını bilmek için **en az** kaç açıyı ölçmek gerekir?",
+   "sec": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": "Bir açı ölçülünce komşuları 180’den çıkarılarak, ötekiler ters ve yöndeş açılarla bulunur.",
+   "h": "1",
+   "zor": true
+  },
+  {
+   "s": "İki doğruyu farklı iki noktada kesen doğruya ne denir?",
+   "sec": [
+    "Kesen",
+    "Dikme",
+    "Köşegen",
+    "Işın"
+   ],
+   "a": "Kesen, iki doğrunun her biriyle ayrı bir noktada kesişir."
+  },
+  {
+   "s": "Üst kesişimin sol alt açısının **yöndeşi** hangisidir?",
+   "sec": [
+    "Alt kesişimin sol alt açısı",
+    "Alt kesişimin sağ üst açısı",
+    "Alt kesişimin sol üst açısı",
+    "Üst kesişimin sağ üst açısı"
+   ],
+   "a": "Yöndeşler aynı konumdadır: sol alt – sol alt."
+  },
+  {
+   "s": "İki paralel doğru ve bir kesenin oluşturduğu sekiz açının kaçı **dış** bölgededir?",
+   "sec": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "a": "Üst kesişimin iki üst açısı ile alt kesişimin iki alt açısı: 4.",
+   "h": "2+2"
+  },
+  {
+   "s": "d // k ve m, d’ye diktir. m ile k’nin durumu nedir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "paralel"
+   },
+   "sec": [
+    "Birbirine diktirler",
+    "Birbirine paraleldirler",
+    "Dar açıyla kesişirler",
+    "Hiç kesişmezler"
+   ],
+   "a": "90°nin yöndeşi de 90°dir; m, k’ye de diktir."
+  },
+  {
+   "s": "d // k. Açılardan biri 52°. Sekiz açıdan bir geniş açı ile bir dar açı arasındaki **fark** kaç derecedir?",
+   "r": {
+    "tur": "aci",
+    "derece": 52
+   },
+   "sec": [
+    "76",
+    "128",
+    "38",
+    "52"
+   ],
+   "a": "Geniş açı 128°. 128 − 52 = 76.",
+   "h": "180-52-52"
+  },
+  {
+   "s": "Hangisi bir **dış ters** açı çiftidir?",
+   "sec": [
+    "Üst sol üst – alt sağ alt",
+    "Üst sol alt – alt sağ üst",
+    "Üst sol üst – alt sol üst",
+    "Üst sağ alt – alt sağ üst"
+   ],
+   "a": "İki açı da dış bölgede ve kesenin farklı yanlarında olmalı."
+  },
+  {
+   "s": "d // k. Üst kesişimin sağ üst açısı 70°. Alt kesişimin hangi **iki** açısı 110°dir?",
+   "sec": [
+    "Sol üst ve sağ alt",
+    "Sağ üst ve sol alt",
+    "Sağ üst ve sağ alt",
+    "Sol üst ve sol alt"
+   ],
+   "a": "Sağ üst yöndeş, sol alt dış ters olduğu için 70°dir. Sol üst ile sağ alt onların bütünleridir: 110°."
+  },
+  {
+   "s": "Kerem iki çizginin paralel olup olmadığını denetliyor. Yöndeş açıları 64° ve 67° ölçtü. Hangisi doğrudur?",
+   "sec": [
+    "Çizgiler paralel değildir",
+    "Çizgiler paraleldir",
+    "Çizgiler birbirine diktir",
+    "Açıların toplamı 180° olmalıydı"
+   ],
+   "a": "Paralel olsalardı yöndeşler eş olurdu."
+  },
+  {
+   "s": "d // k. Sekiz açıdan dar olanların toplamı 232°. Bir geniş açı kaç derecedir?",
+   "sec": [
+    "122",
+    "58",
+    "128",
+    "116"
+   ],
+   "a": "4 eş dar açı: 232 ÷ 4 = 58. Geniş açı 180 − 58 = 122.",
+   "h": "180-232/4",
+   "zor": true
+  },
+  {
+   "s": "d // k. Kesenin aynı yanındaki iki iç açı çizimdeki gibi 5 eş parçaya bölünmüş. **Büyük** iç açı kaç derecedir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "",
+      "parca": [
+       {
+        "m": "küçük",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "büyük",
+        "oran": 3
+       }
+      ]
+     }
+    ],
+    "toplam": "5 eş parça"
+   },
+   "sec": [
+    "108",
+    "72",
+    "36",
+    "120"
+   ],
+   "a": "İki açı bütünlerdir: 180 ÷ 5 = 36. Büyük açı 3 parça: 3 × 36 = 108.",
+   "h": "180/5*3",
+   "zor": true
+  },
+  {
+   "s": "Hangi bilgi, m keseninin kestiği d ve k doğrularının paralel olduğunu anlamaya **yeter**?",
+   "sec": [
+    "İç ters açıların eş olması",
+    "Üst kesişimde ters açıların eş olması",
+    "Alt kesişimde komşu açıların toplamının 180° olması",
+    "m’nin her iki doğruyu da kesmesi"
+   ],
+   "a": "Ters açılar her kesişimde eştir, komşu bütünler hep 180° eder; bunlar paralellik hakkında bilgi vermez.",
+   "zor": true
+  },
+  {
+   "s": "d // k doğruları, birbirine paralel iki eğik doğruyla kesiliyor ve ortada bir dörtgen oluşuyor. Dörtgenin bir iç açısı 75°. Onunla **aynı kenardaki** komşu iç açı kaç derecedir?",
+   "sec": [
+    "105",
+    "75",
+    "15",
+    "90"
+   ],
+   "a": "O kenar, iki ucundaki paralel kenarları keser. Kesenin aynı yanındaki iç açıların toplamı 180°: 180 − 75 = 105.",
+   "h": "180-75",
+   "zor": true
+  }
+ ]
+}

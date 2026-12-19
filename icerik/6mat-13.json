@@ -1,0 +1,108 @@
+{
+"id":"6mat-13","ad":"Bilinmeyen Nicelikler ve Cebirsel İfadeler","simge":"🔤","ozet":"Bilmediğin ya da değişebilen bir sayıyı harfle gösterir, sözle anlatılan ilişkileri cebirsel ifadeye çevirirsin.",
+"anlatim":[
+{"t":"p","m":"Kerem’in cebinde kaç TL olduğunu bilmiyorsun. Ama Elif’in ondan 8 TL fazla parası olduğunu biliyorsun. Kerem’in parasına **x** dersen Elif’in parası **x + 8** olur. Sayıyı bilmeden ilişkiyi yazdın! Geçen yıl kutu ya da ▲ ile gösterdiğin bilinmeyen, artık bir harf."},
+{"t":"p","m":"Farklı değerler alabilen harfe **değişken** denir. En az bir değişken ve işlem içeren x + 8, 3n, 2a + 5 gibi yazılara **cebirsel ifade** denir. Harfin hangisi olduğu önemli değildir; n + 8 de aynı ilişkiyi anlatır."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Kerem","parca":[{"m":"x","oran":4,"dolu":true}]},{"ad":"Elif","parca":[{"m":"x","oran":4,"dolu":true},{"m":"8","oran":2}]}]},"alt":"Kerem’in çubuğu x, Elif’in çubuğu x ve 8 parçalarından oluşuyor"},
+{"t":"baslik","m":"İfadenin parçaları"},
+{"t":"p","m":"Çarpı işaretini yazmayız: 3 × x yerine **3x**. 3x + 5 ifadesinde artı ile ayrılan 3x ve 5 birer **terimdir**. x’in önündeki 3, o terimin **katsayısıdır**. Yanında harf olmayan 5 ise **sabit terimdir**; x ne olursa olsun değişmez. x yazınca katsayı 1’dir, çünkü x = 1 × x."},
+{"t":"baslik","m":"Sözden ifadeye"},
+{"t":"tablo","bas":["Söz","İfade"],"sat":[["Bir sayının 5 fazlası","n + 5"],["Bir sayının 4 eksiği","n − 4"],["Bir sayının 3 katının 2 eksiği","3n − 2"],["Bir sayının 2 eksiğinin 3 katı","3(n − 2)"],["Bir sayının yarısı","n/2"],["Bir sayının 2 eksiğinin üçte biri","(n − 2)/3"]]},
+{"t":"p","m":"Üçüncü ve dördüncü satıra dikkat et. “3 katının 2 eksiği”nde önce çarpılır, sonra çıkarılır. “2 eksiğinin 3 katı”nda önce çıkarma yapılır; bunu **parantez** gösterir. 3(n − 2), 3 × (n − 2) demektir."},
+{"t":"baslik","m":"Değişkene değer vermek"},
+{"t":"ornek","m":"Bir taksi açılışta 40 TL, her kilometrede 30 TL yazsın. k kilometre için ücret 30k + 40’tır. k = 7 ise harfin yerine 7 koy: 30 × 7 + 40 = 210 + 40 = 250 TL. k = 2 olsaydı 100 TL olurdu."},
+{"t":"p","m":"Değişkene hangi değeri verirsen ver hep aynı sonucu veren ifadelere **denk ifadeler** denir. 4a = a + 3a = a + a + 2a, çünkü hepsinde toplam 4 tane a var. Ama 4a ile 4 + a denk değildir: a = 5 için biri 20, öteki 9."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"4a","parca":[{"m":"a","oran":1,"dolu":true},{"m":"a","oran":1,"dolu":true},{"m":"a","oran":1,"dolu":true},{"m":"a","oran":1,"dolu":true}]},{"ad":"a + 3a","parca":[{"m":"a","oran":1,"dolu":true},{"m":"3a","oran":3}]}]},"alt":"Dört a’lık çubuk ile a ve 3a’dan oluşan çubuk aynı boyda"},
+{"t":"ipucu","m":"Yazdığın ifadeden emin değilsen harfe kolay bir sayı ver ve cümleyle karşılaştır. 10’un 2 eksiğinin 3 katı 24’tür; 3(n − 2) de 24 verir, 3n − 2 ise 28."}
+],
+"yollar":[
+{"tur":"model","ad":"Kapalı zarf ve düğmeler","bloklar":[
+{"t":"p","m":"Üç zarfın her birine, saymadan **aynı sayıda** düğme koy ve kapat. Masaya ayrıca 2 düğme bırak. Zarfın içindeki sayıya z de. Masada kaç düğme var? 3z + 2."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Masa","parca":[{"m":"z","oran":3,"dolu":true},{"m":"z","oran":3,"dolu":true},{"m":"z","oran":3,"dolu":true},{"m":"2","oran":1}]}],"toplam":"3z + 2"},"alt":"Üç z parçası ve 2’lik bir parça"},
+{"t":"p","m":"Çizimde katsayı, kaç zarf olduğunu; sabit terim, açıkta duran düğmeleri söyler. Zarflarda 5’er düğme varsa 3 × 5 + 2 = 17, 10’ar düğme varsa 32 düğmen olur."},
+{"t":"p","m":"Şimdi her zarfın üstüne bir düğme ekle. Artık üç takımın her biri z + 1’dir: 3(z + 1). Parantez, “bu takımdan üç tane” demenin yoludur."}],
+"soru":{"s":"Masada içinde z düğme olan 4 zarf ve açıkta 3 düğme var. Toplam nasıl yazılır?","sec":["4z + 3","3z + 4","7z"],"a":"4 zarf 4z eder, açıktaki 3 düğme sabit terimdir: 4z + 3."}},
+{"tur":"gunluk","ad":"Barınağa mama kampanyası","bloklar":[
+{"t":"p","m":"Nehir ile Baran’ın okulu hayvan barınağı için mama parası topluyor. Her katılan 20 TL veriyor, okul aile birliği de 300 TL koydu. Kaç kişinin katılacağı belli değil: buna k diyorlar."},
+{"t":"p","m":"Toplanan para **20k + 300**. 50 kişi katılırsa 1300 TL, 80 kişi katılırsa 1900 TL. Tek bir ifade, bütün olasılıkları içinde taşıyor."},
+{"t":"p","m":"Bir çuval mama 400 TL. Baran “1900 TL ile kaç çuval alırız?” diye sorar: 4 çuval 1600 TL, 300 TL artar. Nehir duvara şöyle yazar: “k büyüdükçe mama da büyür.”"},
+{"t":"ipucu","m":"Harfin **neyin sayısı** olduğunu mutlaka yaz. k kişi sayısıdır; kişi ya da para değildir."}],
+"soru":{"s":"20k + 300 ifadesinde 300 neyi anlatır?","sec":["Katılan sayısından bağımsız parayı","Bir kişinin verdiği parayı","Kampanyaya katılanların sayısını"],"a":"300 sabit terimdir: k kaç olursa olsun okul aile birliğinin koyduğu para değişmez."}},
+{"tur":"ulke","ad":"Kutudan harfe geçiş","bloklar":[
+{"t":"p","m":"Japonya’nın 2008 tarihli programında, 6. sınıfta, o güne kadar kutu ve üçgenle gösterilen bilinmeyenin yerini a, x gibi harfler alır. Öğrenci harfe sayılar koyup ilişkiyi dener."},
+{"t":"p","m":"Biz de yapalım. Boyu 6 cm olan bir kâğıdın eni □ cm, alanı 6 × □ cm². Şimdi □ yerine x yaz: 6x. Sonra x’e değer ver:"},
+{"t":"tablo","bas":["x (en)","6x (alan)"],"sat":[["1","6"],["2,5","15"],["4","24"],["10","60"]]},
+{"t":"p","m":"Harf yalnız bir “boş yer” değildir. x artınca 6x de artar; x 2 katına çıkınca 6x de 2 katına çıkar. Tabloya bakınca harfin **değiştiğini** gözünle görürsün. Adı da bu yüzden değişken."}],
+"soru":{"s":"6x ifadesinde x = 3,5 yazılırsa sonuç kaçtır?","sec":["21","63,5","9,5"],"a":"6x, 6 × x demektir: 6 × 3,5 = 21."}}
+],
+"derin":[
+"Sayılarla yazılan 12 + 8 = 20 yalnız bir durumu anlatır. x + 8 ise sonsuz durumu bir kerede anlatır: Kerem’in kaç lirası olursa olsun Elif’inki budur. Cebirin gücü burada: Tek tek hesaplamak yerine **ilişkinin kendisini** yazarsın. Cebir sözcüğü de Arapça “el-cebr”den gelir; Harizmi’nin 9. yüzyılda yazdığı kitabın adında geçer.",
+"Neden 3 × x yerine 3x yazılır? Bir sebebi, çarpı işaretinin x harfine çok benzemesidir. Çarpma işareti kalkınca yazı kısalır ve karışıklık biter. Ama bu yalnız harf varken geçerlidir: 3 × 5 yerine 35 yazamazsın! x = 5 verdiğinde 3x’i yeniden 3 × 5 diye açman gerekir.",
+"İlişkiyi iki yönden de yazabilirsin. Ahmet’in yaşına x dersen, ondan 4 yaş büyük ablası x + 4 olur. Bu kez ablasının yaşına y de: Ahmet y − 4 olur. Harfi kime verdiğin ifadenin görünüşünü değiştirir, ama aralarındaki 4 yaş değişmez.",
+"Şimdilik ifadeleri yazıyor, okuyor ve değer vererek hesaplıyorsun. 7. sınıfta ifadeleri toplayıp çıkaracak, “Elif’in parası 50 TL ise Kerem’inki kaç?” gibi soruları **denklem** kurarak çözeceksin. Bugünkü cümle-ifade çevirileri, o gün denklemin yarısını hazır bulmanı sağlayacak."
+],
+"ornekler":[
+{"soru":"“Bir sayının üçte birinin 2 fazlası” nasıl yazılır? Sayı 12 ise sonuç kaçtır?","adimlar":["Sayıya n diyelim. Üçte biri n/3.","2 fazlası: n/3 + 2.","n = 12: 12 ÷ 3 + 2 = 4 + 2 = 6."],"sonuc":"n/3 + 2; değeri 6."},
+{"soru":"a = 4 ve b = 7 için 3a + 2b kaçtır?","adimlar":["3a = 3 × 4 = 12.","2b = 2 × 7 = 14.","12 + 14 = 26."],"sonuc":"26"},
+{"soru":"Azra’nın x çıkartması var. Baran’ınki onun 3 katı, Nehir’inki Baran’ınkinden 4 eksik. x = 11 ise Nehir’in kaç çıkartması vardır?","adimlar":["Baran: 3x.","Nehir: 3x − 4.","x = 11: 3 × 11 − 4 = 33 − 4 = 29."],"sonuc":"Nehir’in 29 çıkartması vardır."},
+{"soru":"A paketi: ayda 50 TL, ayrıca gigabaytı 3 TL. B paketi: sabit ücret yok, gigabaytı 6 TL. 20 gigabayt için hangisi ucuzdur?","adimlar":["Gigabayt sayısı g olsun. A: 3g + 50, B: 6g.","g = 20 için A: 60 + 50 = 110 TL.","B: 6 × 20 = 120 TL.","120 − 110 = 10."],"sonuc":"A, 10 TL daha ucuzdur."}
+],
+"hatalar":[
+{"yanlis":"x = 3 iken 2x = 23 demek.","dogru":"2x, 2 ile x’in yan yana yazılışı değil, çarpımıdır: 2 × 3 = 6."},
+{"yanlis":"“7 fazlasının 4 katı” için 4n + 7 yazmak.","dogru":"Önce 7 eklenir, sonra çarpılır: 4(n + 7). n = 1 ile dene: 8’in 4 katı 32; 4n + 7 ise 11 verir."},
+{"yanlis":"4a ile 4 + a’yı aynı sanmak.","dogru":"4a dört tane a’dır; 4 + a, a’nın 4 fazlasıdır. a = 5 için 20 ve 9."},
+{"yanlis":"Harfin bir nesnenin kısaltması olduğunu düşünmek: “3e, 3 elma demek.”","dogru":"Harf bir **sayı** yerine geçer. e elmanın fiyatıysa 3e, 3 elmanın tutarıdır."}
+],
+"sorular":[
+{"s":"“Bir sayının 5 fazlası” hangisidir?","sec":["n + 5","5n","n − 5","5 − n"],"a":"Fazlası toplama demektir: n + 5."},
+{"s":"3x + 7 ifadesinde değişken hangisidir?","sec":["x","3","7","3x + 7"],"a":"Farklı değerler alabilen harf değişkendir: x."},
+{"s":"4a + 9 ifadesinin sabit terimi kaçtır?","sec":["9","4","13","1"],"a":"Yanında harf olmayan terim 9’dur; a değişse de aynı kalır.","h":"9"},
+{"s":"x = 6 için x + 8 kaçtır?","sec":["14","48","68","2"],"a":"x yerine 6 yazılır: 6 + 8 = 14.","h":"6+8"},
+{"s":"“Bir sayının 4 katının 3 eksiği” hangisidir?","sec":["4n − 3","4(n − 3)","3n − 4","4n + 3"],"a":"Önce 4 ile çarpılır, sonra 3 çıkarılır: 4n − 3."},
+{"s":"m = 5 için 4m + 3 kaçtır?","sec":["23","48","32","12"],"a":"4 × 5 + 3 = 20 + 3 = 23.","h":"4*5+3"},
+{"s":"Çizime göre Azra’nın parası hangi ifadeyle gösterilir?","r":{"tur":"cubukmodel","satir":[{"ad":"Baran","parca":[{"m":"a","oran":4,"dolu":true}]},{"ad":"Azra","parca":[{"m":"a","oran":4,"dolu":true},{"m":"12","oran":2}]}]},"sec":["a + 12","12a","a − 12","12 − a"],"a":"Azra’nın çubuğu, Baran’ınki kadar a ve 12’lik bir parçadan oluşuyor."},
+{"s":"5b ifadesine denk olan hangisidir?","sec":["b + 4b","5 + b","3b + 2","b + b + 3"],"a":"b + 4b’de toplam 5 tane b vardır. b = 4 ile dene: 5b = 20; ötekiler 9, 14 ve 11 verir."},
+{"s":"Bir kalem k TL, bir defter d TL. **6k + 4d** ifadesi hangisini anlatır?","sec":["6 kalem ile 4 defterin tutarını","4 kalem ile 6 defterin tutarını","10 kalemin ve defterin sayısını","6 TL’lik kalem ile 4 TL’lik defteri"],"a":"6k, fiyatı k olan 6 kalemin; 4d, fiyatı d olan 4 defterin tutarıdır.","zor":true},
+{"s":"Bir taksi açılışta 50 TL, her kilometrede 25 TL yazıyor. k kilometrelik yolun ücret ifadesi ve 8 kilometrenin ücreti hangisidir?","r":{"tur":"emoji","m":"🚕"},"sec":["25k + 50 ve 250 TL","50k + 25 ve 425 TL","75k ve 600 TL","25k + 50 ve 300 TL"],"a":"Yol ücreti 25k, açılış 50 sabittir. 25 × 8 + 50 = 250.","zor":true},
+{"s":"x = 1, 2, 3, 5 için bir ifadenin değerleri sırasıyla 5, 8, 11, 17’dir. Bu ifade hangisidir?","sec":["3x + 2","5x","x + 4","2x + 3"],"a":"3 × 1 + 2 = 5, 3 × 2 + 2 = 8, 3 × 3 + 2 = 11, 3 × 5 + 2 = 17. Ötekiler x = 2’de tutmaz: 10, 6, 7.","zor":true},
+{"s":"Baran, Azra’dan 4 yaş büyüktür. **Baran’ın** yaşı y ile gösterilirse Azra’nın yaşı hangisidir?","sec":["y − 4","y + 4","4y","4 − y"],"a":"Azra 4 yaş küçüktür: y − 4. Azra’nın yaşına harf verseydik Baran için 4 ekleyecektik.","zor":true},
+
+{"s":"7b yazısı ne demektir?","sec":["7 ile b’nin çarpımı","7 ile b’nin toplamı","Onlar basamağı 7 olan sayı","b’den 7 çıkarılması"],"a":"Sayı ile harf yan yana yazılınca aralarında çarpma vardır."},
+{"s":"“Bir sayının yarısı” hangisidir?","sec":["n/2","2n","n − 2","2/n"],"a":"Yarısını bulmak için 2’ye böleriz: n/2."},
+{"s":"5x + 2y + 8 ifadesinde kaç terim vardır?","sec":["3","2","8","5"],"a":"Terimler: 5x, 2y ve 8.","h":"3"},
+{"s":"k = 12 için k/4 kaçtır?","sec":["3","48","8","16"],"a":"k/4, k’nin 4’e bölümüdür: 12 ÷ 4 = 3.","h":"12/4"},
+{"s":"x = 4 için 2(x + 3) kaçtır?","sec":["14","11","27","9"],"a":"Önce parantez: 4 + 3 = 7. Sonra 2 × 7 = 14.","h":"2*(4+3)"},
+{"s":"Dikdörtgenin çevresini gösteren ifade hangisidir?","r":{"tur":"olculu","ad":"dikdortgen","en":"a cm","boy":"b cm"},"sec":["2a + 2b","a + b","2a + b","4a"],"a":"Çevrede iki tane a, iki tane b kenarı vardır: 2a + 2b."},
+{"s":"5n − 4 ifadesinin sözle anlatımı hangisidir?","sec":["Bir sayının 5 katının 4 eksiği","Bir sayının 4 eksiğinin 5 katı","Bir sayının 4 katının 5 eksiği","Bir sayının 5 fazlasının 4 eksiği"],"a":"Önce çarpma (5n), sonra çıkarma (− 4) yapılır."},
+{"s":"Elif, x = 4 için 3x’in 34 olduğunu söyledi. Doğru değerlendirme hangisidir?","sec":["Yanlış; 3 × 4 = 12 olmalı","Doğru; 3 ile 4 yan yana gelir","Yanlış; 3 + 4 = 7 olmalı","Yanlış; 4 − 3 = 1 olmalı"],"a":"3x, 3 × x demektir. x = 4 için 12 bulunur."},
+{"s":"Umut aklından n sayısını tutup şemadaki işlemleri yapıyor. Sonuç hangi ifadedir?","r":{"tur":"akis","adim":["n sayısını al","10 ekle","2 ile çarp","Sonucu söyle"]},"sec":["2(n + 10)","2n + 10","n + 20","10n + 2"],"a":"Önce 10 eklenir, çıkan toplamın tamamı 2 ile çarpılır: 2(n + 10). n = 1 ile denersen 22 çıkar.","zor":true},
+{"s":"I. 3m ile m + m + m denktir.\nII. m = 2 için 3m = 32 olur.\nIII. 3m’nin katsayısı 3’tür.\nHangileri doğrudur?","sec":["I ve III","I ve II","II ve III","Yalnız I"],"a":"m = 2 için 3m = 3 × 2 = 6’dır; II yanlıştır.","zor":true},
+{"s":"Bir çikolata a TL, bir meyve suyu b TL’dir. a = 14 ve b = 17 iken 3 çikolata ile 2 meyve suyunun tutarı kaç TL’dir?","r":{"tur":"emoji","m":"🍫🍫🍫 ➕ 🧃🧃"},"sec":["76","79","31","155"],"a":"3a + 2b = 3 × 14 + 2 × 17 = 42 + 34 = 76.","h":"3*14+2*17","zor":true},
+{"s":"45 kişilik otobüse c kişi bindi. Boş koltuk sayısı 45 − c’dir. Ayakta yolcu alınmadığına göre c **hangi değeri alamaz**?","sec":["52","45","0","31"],"a":"Koltuk sayısından fazla yolcu binemez. c = 45 ise boş yer kalmaz, c = 0 ise otobüs boştur; ikisi de olabilir.","zor":true},
+
+{"s":"y − 9 ifadesini hangi cümle anlatır?","sec":["Bir sayının 9 eksiği","Bir sayının 9 katı","9’un bir sayı eksiği","Bir sayının 9 fazlası"],"a":"y’den 9 çıkarılıyor: sayının 9 eksiği. “9’un bir sayı eksiği” 9 − y olurdu."},
+{"s":"x + 6 ifadesinde x’in katsayısı kaçtır?","sec":["1","0","6","7"],"a":"x = 1 × x olduğundan katsayı 1’dir; yazılmaz ama vardır.","h":"1"},
+{"s":"Her birinde p kalem olan 5 kutuda toplam kaç kalem vardır?","r":{"tur":"emoji","m":"📦📦📦📦📦"},"sec":["5p","5 + p","p/5","p − 5"],"a":"5 tane p: 5 × p = 5p."},
+{"s":"t = 10 için 100 − 3t kaçtır?","sec":["70","970","87","130"],"a":"3 × 10 = 30, 100 − 30 = 70. Önce çarpma yapılır.","h":"100-3*10"},
+{"s":"y = 20 için (y − 2)/3 kaçtır?","sec":["6","18","54","7"],"a":"Önce parantez: 18. Sonra 18 ÷ 3 = 6.","h":"(20-2)/3"},
+{"s":"“Bir sayının 9 fazlasının 2 katı” hangisidir?","sec":["2(n + 9)","2n + 9","9n + 2","9(n + 2)"],"a":"Önce 9 eklenir, toplamın tamamı 2 ile çarpılır."},
+{"s":"a + b = b + a yazısı ne anlatır?","sec":["Toplamada sıra sonucu değiştirmez","a ile b her zaman aynı sayıdır","a + b toplamı her zaman çifttir","Toplama ile çarpma aynı işlemdir"],"a":"a ve b yerine hangi sayılar gelirse gelsin iki yan eşittir: 3 + 8 = 8 + 3."},
+{"s":"Çizimin toplam uzunluğunu hangi ifade gösterir?","r":{"tur":"cubukmodel","satir":[{"ad":"","parca":[{"m":"x","oran":3,"dolu":true},{"m":"x","oran":3,"dolu":true},{"m":"x","oran":3,"dolu":true},{"m":"5","oran":2}]}],"toplam":"?"},"sec":["3x + 5","5x + 3","8x","x + 8"],"a":"Üç tane x ve 5’lik bir parça var: 3x + 5."},
+{"s":"n’nin hangi değerinde 2n ile n + 4 ifadeleri **eşit** olur?","sec":["4","2","3","8"],"a":"n = 4: 2 × 4 = 8 ve 4 + 4 = 8. n = 2 için 4-6, n = 3 için 6-7, n = 8 için 16-12 çıkar.","h":"4","zor":true},
+{"s":"A paketi: ayda 60 TL ve gigabaytı 2 TL. B paketi: yalnız gigabaytı 5 TL. Ayda 15 gigabayt kullanan Nehir için hangisi doğrudur?","sec":["B, 15 TL ucuzdur","A, 15 TL ucuzdur","B, 45 TL ucuzdur","İkisi aynı tutar"],"a":"A: 2 × 15 + 60 = 90. B: 5 × 15 = 75. B 15 TL daha ucuz.","zor":true},
+{"s":"Kermeste tanesi 8 TL’den k kurabiye satılıyor. Malzeme gideri 120 TL. 40 kurabiye satılırsa **kâr** kaç TL olur?","r":{"tur":"emoji","m":"🍪"},"sec":["200","320","440","80"],"a":"Kâr 8k − 120’dir. 8 × 40 − 120 = 320 − 120 = 200.","h":"8*40-120","zor":true},
+{"s":"Kenarı s cm olan 2 eşkenar üçgen ve kenarı s cm olan 1 kare, telden ayrı ayrı yapılıyor. Kaç cm tel gerekir?","sec":["10s","7s","9s","s + 10"],"a":"Üçgenler 2 × 3s = 6s, kare 4s; toplam 10 tane s kenarı vardır.","zor":true},
+
+{"s":"Hangisi cebirsel ifadedir?","sec":["3k + 1","12 + 5","40 ÷ 8","7 × 6"],"a":"İçinde değişken (k) olan yalnız 3k + 1’dir."},
+{"s":"6n + 5 ifadesinde n’nin katsayısı kaçtır?","sec":["6","5","11","1"],"a":"n’nin önündeki çarpan 6’dır. 5 ise sabit terimdir.","h":"6"},
+{"s":"m = 4 için 9 − m kaçtır?","sec":["5","13","36","94"],"a":"9 − 4 = 5.","h":"9-4"},
+{"s":"x TL’si olan Nehir 25 TL harcadı. Kalan parası hangisidir?","sec":["x − 25","25 − x","x + 25","25x"],"a":"Elindeki paradan harcanan çıkarılır: x − 25."},
+{"s":"“Bir sayının yarısının 3 fazlası” hangisidir?","sec":["n/2 + 3","(n + 3)/2","2n + 3","n/3 + 2"],"a":"Önce yarısı alınır, sonra 3 eklenir. (n + 3)/2 ise 3 fazlasının yarısıdır."},
+{"s":"6c ifadesine denk olan hangisidir?","sec":["2c + 4c","6 + c","3c + 3","c + 6c"],"a":"2 tane c ile 4 tane c, 6 tane c eder. c = 2 ile dene: 6c = 12; ötekiler 8, 9 ve 14."},
+{"s":"m = 35 için m/5 + 1 kaçtır?","sec":["8","7","6","36"],"a":"35 ÷ 5 = 7, 7 + 1 = 8.","h":"35/5+1"},
+{"s":"Sulama robotu çalıştığı gün sayısı g’ye göre toplam ne kadar su kullanır?","r":{"tur":"grafik","baslik":"Toplam su (litre)","veri":[["1 gün",12],["2 gün",24],["3 gün",36]]},"sec":["12g","g + 12","24g","12 + 12g"],"a":"Toplam, gün sayısının 12 katı: 12 × 1, 12 × 2, 12 × 3. İfade 12g’dir."},
+{"s":"Umut’un x bilyesi var. Elif’inki onun 2 katı, Kerem’inki Elif’inkinden 5 eksik. x = 9 ise Kerem’in kaç bilyesi vardır?","sec":["13","18","23","8"],"a":"Kerem: 2x − 5 = 2 × 9 − 5 = 13.","h":"2*9-5","zor":true},
+{"s":"n bir doğal sayı ise 2n + 1 ifadesinin değeri hangisi **olamaz**?","sec":["18","1","7","25"],"a":"2n çifttir, 1 fazlası hep tektir. 18 çift olduğundan elde edilemez. (n = 0, 3, 12 için 1, 7, 25 bulunur.)","zor":true},
+{"s":"k = 5 için 3(k + 2) ile 3k + 2 ifadelerinin değerleri arasındaki fark kaçtır?","sec":["4","0","2","6"],"a":"3 × 7 = 21 ve 15 + 2 = 17. Fark 4’tür; bu iki ifade denk değildir.","h":"3*(5+2)-(3*5+2)","zor":true},
+{"s":"Kumbarada n tane 10 TL’lik, n + 2 tane 5 TL’lik var. n = 6 ise kumbarada kaç TL vardır?","sec":["100","90","70","120"],"a":"6 × 10 = 60 TL; 8 × 5 = 40 TL. Toplam 100 TL.","h":"6*10+(6+2)*5","zor":true}
+]}

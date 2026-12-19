@@ -1,0 +1,108 @@
+{
+"id":"6mat-11","ad":"Yüzde Problemleri","simge":"🏷️","ozet":"Bir çokluğun yüzdesini bulur; indirim, artış, kâr, zarar ve KDV problemlerini çözersin.",
+"anlatim":[
+{"t":"p","m":"“Sezon sonu %20 indirim!” Etikette 800 TL yazıyorsa kaç TL ödersin? Yüzdenin “100 eş parçadan kaçı” demek olduğunu biliyorsun. Şimdi bunu gerçek problemlerde kullanacağız."},
+{"t":"baslik","m":"Bir çokluğun yüzdesi"},
+{"t":"p","m":"**1. yol, %1’den gitmek:** Çokluğu 100’e böl, %1’ini bul; sonra istediğin yüzdeyle çarp. 800’ün %1’i 8, %20’si 20 × 8 = 160. **2. yol, kesir:** %20 = 20/100 = 1/5. 800’ün 1/5’i 160."},
+{"t":"tablo","bas":["Yüzde","Kesir","Kısa yol"],"sat":[["%50","1/2","2’ye böl"],["%25","1/4","4’e böl"],["%20","1/5","5’e böl"],["%10","1/10","10’a böl"]]},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Fiyat","parca":[{"m":"%20","oran":1,"dolu":true},{"m":"%20","oran":1},{"m":"%20","oran":1},{"m":"%20","oran":1},{"m":"%20","oran":1}]}],"toplam":"800 TL"},"alt":"800 TL’yi gösteren şerit beş eş parçaya ayrılmış, her parça %20"},
+{"t":"p","m":"**İndirim** (iskonto) fiyatı azaltır, **artış** ya da zam çoğaltır. 800 TL’de %20 indirim 160 TL’dir; ödenecek para 800 − 160 = 640 TL. Kısa yol: %20’si gidince **%80’i kalır**; 800’ün %80’i 640."},
+{"t":"baslik","m":"Alışverişin sözlüğü"},
+{"t":"liste","m":["**Gelir**, elimize geçen; **gider**, elimizden çıkan paradır.","**Kâr:** Satış, alıştan (ya da maliyetten) fazlaysa aradaki fark.","**Zarar:** Satış, alıştan azsa aradaki fark. Bu sayfada kâr ve zarar yüzdesi hep **alış fiyatı** üzerinden hesaplanır.","**KDV:** Katma değer vergisi. Ürünün vergisiz fiyatına belli bir yüzde olarak eklenir. Oranı ürüne göre değişir; soruda hep verilir."]},
+{"t":"baslik","m":"Parçadan bütüne"},
+{"t":"p","m":"Bazen yüzdenin karşılığını bilir, bütünü ararız. Bir sayının %30’u 45 ise %1’i 45 ÷ 30 = 1,5’tir. Bütün %100 olduğundan 1,5 × 100 = 150. Yüzdenin kendisini ararken de kesir yazarız: 80 TL’ye alınıp 100 TL’ye satılan üründe kâr 20 TL’dir; 20/80 = 1/4 = %25."},
+{"t":"resim","r":{"tur":"yuzluk","n":30},"alt":"100 karenin 30’u boyalı; boyalı kısım 45 ise her kare 1,5, tamamı 150 eder"},
+{"t":"ornek","m":"%25 indirimle 90 TL ödedin. Ödediğin, eski fiyatın %75’idir. %1’i 90 ÷ 75 = 1,2 TL; eski fiyat 1,2 × 100 = 120 TL. Sınama: 120’nin %25’i 30, 120 − 30 = 90."},
+{"t":"ipucu","m":"Her yüzde problemine “**Neyin** yüzdesi?” diye başla. O şeyi %100 say ve şeridin altına yaz. Hataların çoğu yanlış bütünü seçmekten gelir."}
+],
+"yollar":[
+{"tur":"model","ad":"Çift etiketli şerit","bloklar":[
+{"t":"p","m":"Bir kâğıt şerit kes ve 10 eş parçaya katla. Üst kenara yüzdeleri, alt kenara gerçek miktarları yazacaksın. Şeridin tamamı 360 sayfalık bir kitap olsun."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Yüzde","parca":[{"m":"%10","oran":1,"dolu":true},{"m":"%10","oran":1,"dolu":true},{"m":"%10","oran":1,"dolu":true},{"m":"%70","oran":7}]},{"ad":"Sayfa","parca":[{"m":"36","oran":1,"dolu":true},{"m":"36","oran":1,"dolu":true},{"m":"36","oran":1,"dolu":true},{"m":"252","oran":7}]}],"toplam":"360"},"alt":"Üstte yüzde, altta sayfa yazan iki şerit: her %10, 36 sayfaya denk"},
+{"t":"p","m":"Bir kat %10’dur ve 36 sayfadır. Kitabın %30’u üç kat, yani 108 sayfa. Kalan %70, 252 sayfa. %5 istersen bir katı ikiye böl: 18 sayfa. %35 için 108 + 18 = 126."},
+{"t":"ipucu","m":"Aynı şeridi tersinden de okuyabilirsin: Üç kat 108 sayfaysa bir kat 36, on kat 360 sayfadır."}],
+"soru":{"s":"Şeridin tamamı 240 sayfa. %15’i kaç sayfadır?","sec":["36","24","15"],"a":"%10’u 24, %5’i 12 sayfadır. 24 + 12 = 36."}},
+{"tur":"gunluk","ad":"Azra’nın bileklik işi","bloklar":[
+{"t":"p","m":"Azra ile dedesi kermes için bileklik yapıyor. 20 bilekliğin ipi ve boncuğu 400 TL tuttu: bu onların **gideri**. Tanesinin maliyeti 400 ÷ 20 = 20 TL."},
+{"t":"p","m":"Dedesi “Maliyetin %50’si kadar kâr koyalım” dedi. 20’nin %50’si 10, satış fiyatı 30 TL oldu. İlk gün 14 bileklik satıldı: 14 × 30 = 420 TL gelir. Gider çıktı bile!"},
+{"t":"p","m":"İkinci gün kalan 6 bileklikte %20 indirim yaptılar. 30’un %20’si 6, yeni fiyat 24 TL. 6 × 24 = 144 TL daha geldi."},
+{"t":"p","m":"Toplam gelir 420 + 144 = 564 TL, kâr 564 − 400 = 164 TL. Fark ettin mi? Kâr 20 TL’nin, indirim 30 TL’nin yüzdesi olarak hesaplandı. Bütün değişti."}],
+"soru":{"s":"Maliyeti 50 TL olan oyuncağa %40 kâr konuyor. Satış fiyatı kaç TL olur?","sec":["70","90","54"],"a":"50’nin %40’ı 20 TL’dir. 50 + 20 = 70 TL."}},
+{"tur":"ulke","ad":"Önce yüzde biri yakala","bloklar":[
+{"t":"p","m":"Finlandiya’da da yüzde kavramı ve kolay yüzde hesapları 3-6. sınıflarda işlenir. Biz de şöyle bir yol deneyelim: Her soruda ilk durağımız **%1** olsun."},
+{"t":"p","m":"Bir kasabada 4500 kişi yaşıyor, %18’i öğrenci. %1’i 45 kişi. %18 tuhaf bir sayı ama artık korkutmuyor: 18 × 45 = 810 öğrenci."},
+{"t":"tablo","bas":["Yüzde","Nasıl?","Kişi"],"sat":[["%1","4500 ÷ 100","45"],["%18","18 × 45","810"],["%100","100 × 45","4500"]]},
+{"t":"p","m":"Tersine de işler. “Kasabanın %6’sı, yani 270 kişi balıkçı” denseydi: %1’i 270 ÷ 6 = 45, tamamı 4500. %1, yüzde problemlerinin orta durağıdır; her iki yöne de oradan gidilir."}],
+"soru":{"s":"Bir bahçenin %7’si 28 m²dir. Tamamı kaç m²dir?","sec":["400","196","35"],"a":"%1’i 28 ÷ 7 = 4 m². Tamamı 4 × 100 = 400 m²."}}
+],
+"derin":[
+"Aynı yüzde neden her zaman aynı miktar değildir? Çünkü yüzde bir orandır, tek başına miktar söylemez. 1000 TL’nin %10’u 100 TL, 50 TL’nin %10’u 5 TL’dir. “%10 indirim” ile “%10 indirim” arasında 95 TL fark olabilir. Bu yüzden “Hangi bütünün yüzdesi?” sorusu her hesaptan önce gelir.",
+"500 TL’lik ürüne önce %20 zam, sonra %20 indirim yapılsın. Zam 500’ün %20’si, yani 100 TL: fiyat 600. İndirim ise 600’ün %20’si, yani 120 TL: fiyat 480. Başa dönmedik! Yüzdeler aynı görünse de ikincisinin bütünü büyümüştü. Arka arkaya gelen yüzdeler bu yüzden toplanıp çıkarılmaz, **sırayla** uygulanır.",
+"36’nın %25’i ile 25’in %36’sı aynıdır: ikisi de 9. Çünkü ikisi de 36 × 25 ÷ 100 demektir ve çarpmada sıra sonucu değiştirmez. Bu küçük sır işini kolaylaştırır: 50’nin %18’i zor geliyorsa 18’in %50’sini bul, 9.",
+"İndirim etiketi büyük yazılır ama cebinden çıkan para önemlidir. “%30 indirimli 900 TL” ile “%5 indirimli 600 TL” yan yana gelince ilki 630, ikincisi 570 TL tutar. Bilinçli alışverişte önce ihtiyacın olup olmadığını sorar, sonra yüzdeleri değil **ödenecek tutarları** karşılaştırırsın."
+],
+"ornekler":[
+{"soru":"360 sayfalık kitabın %25’i okundu. Kaç sayfa kaldı?","adimlar":["%25 = 1/4. 360 ÷ 4 = 90 sayfa okundu.","360 − 90 = 270.","Kontrol: Kalan %75’tir, 3 × 90 = 270."],"sonuc":"270 sayfa kaldı."},
+{"soru":"Vergisiz fiyatı 650 TL olan lambaya %10 KDV eklenirse fiyat kaç TL olur?","adimlar":["650’nin %10’u 65 TL: bu KDV’dir.","KDV eklenir: 650 + 65 = 715."],"sonuc":"715 TL"},
+{"soru":"800 TL’ye alınan bisiklet %15 zararla satıldı. Satış fiyatı kaç TL’dir?","adimlar":["800’ün %1’i 8 TL.","%15’i 15 × 8 = 120 TL: bu zarardır.","Zarar, alıştan düşülür: 800 − 120 = 680."],"sonuc":"680 TL"},
+{"soru":"Manav, kilosu 30 TL’den 200 kg elma aldı. %5’i çürüdü. Kalanını kilosu 40 TL’den sattı. Kârı kaç TL’dir?","adimlar":["Gider: 200 × 30 = 6000 TL.","Çürüyen: 200’ün %5’i 10 kg. Satılan: 190 kg.","Gelir: 190 × 40 = 7600 TL.","Kâr: 7600 − 6000 = 1600 TL."],"sonuc":"1600 TL kâr eder."}
+],
+"hatalar":[
+{"yanlis":"400’ün %5’i için 400 ÷ 5 = 80 demek.","dogru":"5’e bölmek %20’yi verir. %5 için %1’i bul: 4; sonra 5 × 4 = 20."},
+{"yanlis":"900 TL’de %15 indirimi 900 − 15 = 885 diye hesaplamak.","dogru":"%15, 15 TL değildir. 900’ün %15’i 135 TL; yeni fiyat 765 TL."},
+{"yanlis":"%20 zam ile ardından %20 indirim birbirini götürür sanmak.","dogru":"İndirim, zamlı ve büyümüş fiyattan hesaplanır. 500 TL önce 600, sonra 480 TL olur."},
+{"yanlis":"%25 indirimle 90 TL’ye alınan ürünün eski fiyatı için 90’ın %25’ini 90’a eklemek: 112,5.","dogru":"90 TL, eski fiyatın %75’idir. 90 ÷ 75 × 100 = 120 TL."}
+],
+"sorular":[
+{"s":"200’ün %1’i kaçtır?","sec":["2","20","0,2","100"],"a":"%1, yüzde bir demektir: 200 ÷ 100 = 2.","h":"200/100"},
+{"s":"300 fidanın %20’si çam. Kaç çam fidanı vardır?","sec":["60","15","20","280"],"a":"%1’i 3, %20’si 20 × 3 = 60.","h":"300*20/100"},
+{"s":"90 sorunun %50’sini çözen Umut kaç soru çözmüştür?","sec":["45","50","40","85"],"a":"%50 yarım demektir: 90 ÷ 2 = 45.","h":"90*50/100"},
+{"s":"500 TL’lik çantada %10 indirim var. İndirim kaç TL’dir?","r":{"tur":"emoji","m":"🎒 🏷️"},"sec":["50","10","5","450"],"a":"500’ün %10’u 500 ÷ 10 = 50 TL. Ödenecek para ise 450 TL’dir.","h":"500*10/100"},
+{"s":"240 sayfalık kitabın %25’ini okuyan Nehir’in okuyacağı kaç sayfa kaldı?","sec":["180","60","215","120"],"a":"240 ÷ 4 = 60 sayfa okudu. 240 − 60 = 180.","h":"240-240*25/100"},
+{"s":"800 TL’lik ayakkabıya %15 indirim yapılıyor. Kaç TL ödenir?","sec":["680","785","120","640"],"a":"%1’i 8, %15’i 120 TL. 800 − 120 = 680.","h":"800-800*15/100"},
+{"s":"Kartın tamamı 600 TL’yi gösteriyor. Boyalı kısım kaç TL’dir?","r":{"tur":"yuzluk","n":35},"sec":["210","35","350","390"],"a":"Her kare 600 ÷ 100 = 6 TL. 35 kare: 35 × 6 = 210 TL.","h":"600/100*35"},
+{"s":"Bir satıcı 120 TL’ye aldığı vazoyu 150 TL’ye sattı. Bu alışverişin sonucu nedir?","sec":["30 TL kâr","30 TL zarar","150 TL kâr","270 TL kâr"],"a":"Satış alıştan fazla: 150 − 120 = 30 TL kâr."},
+{"s":"Bir sayının %40’ı 56’dır. Bu sayı kaçtır?","sec":["140","22,4","96","84"],"a":"%1’i 56 ÷ 40 = 1,4. Tamamı 1,4 × 100 = 140.","h":"56/40*100","zor":true},
+{"s":"400 TL’lik bir ürüne önce %25 zam, sonra yeni fiyat üzerinden %25 indirim yapılıyor. Son fiyat kaç TL’dir?","sec":["375","400","300","425"],"a":"Zamdan sonra 400 + 100 = 500. 500’ün %25’i 125; 500 − 125 = 375.","h":"(400+400*25/100)*75/100","zor":true},
+{"s":"Aynı mont üç mağazada satılıyor:\nA: 750 TL, %20 indirim\nB: 680 TL, %15 indirim\nC: 640 TL, %5 indirim\nEn ucuz alışveriş nerede, kaç TL’dir?","sec":["B’de, 578 TL","A’da, 600 TL","C’de, 608 TL","B’de, 665 TL"],"a":"A: 750 − 150 = 600. B: 680 − 102 = 578. C: 640 − 32 = 608. En ucuzu B’dir.","zor":true},
+{"s":"Grafik, aylık geliri 30 000 TL olan bir ailenin giderlerini yüzde olarak gösteriyor. Gıda gideri, ulaşım giderinden kaç TL fazladır?","r":{"tur":"pasta","baslik":"Giderler (%)","veri":[["Gıda",40],["Kira",30],["Ulaşım",10],["Öteki",20]]},"sec":["9000","12 000","3000","30"],"a":"Fark %40 − %10 = %30’dur. 30 000’in %30’u 30 × 300 = 9000 TL.","h":"30000*(40-10)/100","zor":true},
+
+{"s":"700’ün %3’ü kaçtır?","sec":["21","210","3","697"],"a":"%1’i 7’dir. 3 × 7 = 21.","h":"700*3/100"},
+{"s":"Bir çokluğun %100’ü ne demektir?","sec":["Çokluğun tamamı","Çokluğun yarısı","Çokluğun 100 katı","Çokluğun yüzde biri"],"a":"100 eş parçanın 100’ü alınırsa tamamı alınmış olur."},
+{"s":"80 öğrencinin %75’i geziye katıldı. Kaç öğrenci katıldı?","sec":["60","20","75","55"],"a":"%75 = 3/4. 80 ÷ 4 = 20, 3 × 20 = 60.","h":"80*75/100"},
+{"s":"%1’i 6 olan sayı kaçtır?","sec":["600","60","0,06","106"],"a":"Tamamı %100’dür: 6 × 100 = 600.","h":"6*100"},
+{"s":"Vergisiz fiyatı 450 TL olan ürüne %10 KDV ekleniyor. Vergili fiyat kaç TL’dir?","sec":["495","460","405","45"],"a":"450’nin %10’u 45 TL. 450 + 45 = 495.","h":"450+450*10/100"},
+{"s":"Kerem, 500’ün %4’ünü 500 ÷ 4 = 125 diye buldu. Doğru değerlendirme hangisidir?","sec":["Yanlış; 500’ün %4’ü 20’dir","Doğru; %4 için 4’e bölünür","Yanlış; 500’ün %4’ü 496’dır","Yanlış; 500’ün %4’ü 2000’dir"],"a":"4’e bölmek %25’i verir. %1’i 5 olduğundan %4’ü 4 × 5 = 20."},
+{"s":"350 TL beş eş parçaya bölünmüş. Koyu parçalar kaç TL eder?","r":{"tur":"cubukmodel","satir":[{"ad":"","parca":[{"m":"%20","oran":1,"dolu":true},{"m":"%20","oran":1,"dolu":true},{"m":"%20","oran":1},{"m":"%20","oran":1},{"m":"%20","oran":1}]}],"toplam":"350 TL"},"sec":["140","70","40","210"],"a":"Bir parça 350 ÷ 5 = 70 TL. İki parça 140 TL, yani %40’tır.","h":"350*40/100"},
+{"s":"Maliyeti 250 TL olan oyuncak %40 kârla satılıyor. Satış fiyatı kaç TL’dir?","sec":["350","290","100","150"],"a":"250’nin %40’ı 100 TL. 250 + 100 = 350.","h":"250+250*40/100"},
+{"s":"%20 indirimli bir tişörte 96 TL ödendi. İndirimden önceki fiyat kaç TL’dir?","r":{"tur":"cubukmodel","satir":[{"ad":"Eski fiyat","parca":[{"m":"Ödenen: 96","oran":4,"dolu":true},{"m":"İndirim","oran":1}]}],"toplam":"?"},"sec":["120","115,2","116","76,8"],"a":"96 TL, eski fiyatın %80’i, yani 5 eş parçanın 4’ü. Bir parça 24, beş parça 120 TL.","h":"96/80*100","zor":true},
+{"s":"Aylık geliri 12 000 TL olan Baran’ın ağabeyi, %35’ini kiraya, %25’ini mutfağa ayırıyor. Kalanın **yarısını** biriktiriyor. Ayda kaç TL biriktirir?","sec":["2400","4800","7200","1200"],"a":"Kalan %100 − %60 = %40: 4800 TL. Yarısı 2400 TL.","h":"12000*(100-35-25)/100/2","zor":true},
+{"s":"I. %50’yi bulmak için 2’ye bölerim.\nII. %25’i bulmak için 4’e bölerim.\nIII. %20’yi bulmak için 20’ye bölerim.\nHangileri doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız I"],"a":"%20 = 1/5 olduğundan 5’e bölünür. 20’ye bölmek %5’i verir.","zor":true},
+{"s":"60 TL’ye alınan kitap 75 TL’ye satılıyor. Kâr, **alış fiyatının** yüzde kaçıdır?","sec":["%25","%20","%15","%80"],"a":"Kâr 15 TL. 15/60 = 1/4 = %25. 15’i 75’e oranlamak, satış fiyatını bütün saymak olurdu.","h":"(75-60)/60*100","zor":true},
+
+{"s":"1500 TL’nin %2’si kaç TL’dir?","sec":["30","300","3","750"],"a":"%1’i 15 TL, %2’si 30 TL.","h":"1500*2/100"},
+{"s":"40 soruluk yarışmada soruların %90’ını doğru yapan Elif’in kaç doğrusu vardır?","sec":["36","4","30","39"],"a":"%10’u 4’tür. %90’ı 9 × 4 = 36.","h":"40*90/100"},
+{"s":"%30 indirim yapılan bir üründe etiket fiyatının yüzde kaçı ödenir?","sec":["%70","%30","%130","%60"],"a":"Fiyatın tamamı %100. %100 − %30 = %70.","h":"100-30"},
+{"s":"1000 gram peynirin %12’si yağdır. Peynirde kaç gram yağ vardır?","r":{"tur":"emoji","m":"🧀"},"sec":["120","12","880","1200"],"a":"%1’i 10 g, %12’si 120 g.","h":"1000*12/100"},
+{"s":"600 TL’ye alınan bisiklet %15 zararla satıldı. Satış fiyatı kaç TL’dir?","r":{"tur":"emoji","m":"🚲"},"sec":["510","585","690","90"],"a":"Zarar 600’ün %15’i, yani 90 TL. 600 − 90 = 510.","h":"600-600*15/100"},
+{"s":"▲ = 200’ün %30’u, ■ = 300’ün %25’i, ★ = 500’ün %10’u. Büyükten küçüğe sıralama hangisidir?","sec":["■ > ▲ > ★","▲ > ■ > ★","★ > ■ > ▲","■ > ★ > ▲"],"a":"▲ = 60, ■ = 75, ★ = 50."},
+{"s":"8000 nüfuslu bir ilçenin nüfusu bir yılda %5 arttı. Yeni nüfus kaçtır?","sec":["8400","8005","12 000","7600"],"a":"%1’i 80, %5’i 400. 8000 + 400 = 8400.","h":"8000+8000*5/100"},
+{"s":"44’ün %25’i ile 25’in %44’ü için hangisi doğrudur?","sec":["İkisi de 11’dir","İkisi de 19’dur","Birincisi 4 fazladır","İkincisi 19 fazladır"],"a":"44 × 25 ÷ 100 = 11 ve 25 × 44 ÷ 100 = 11."},
+{"s":"Grafik okulda toplanan geri dönüşüm kutularındaki atıkları gösteriyor. Plastik, toplam atığın yüzde kaçıdır?","r":{"tur":"grafik","baslik":"Toplanan atık (kg)","veri":[["Kâğıt",120],["Plastik",60],["Cam",20]]},"sec":["%30","%60","%50","%20"],"a":"Toplam 120 + 60 + 20 = 200 kg. 60/200 = 30/100 = %30.","h":"60/(120+60+20)*100","zor":true},
+{"s":"1000 TL’lik bir çadıra önce %20, kasada da kalan tutar üzerinden %10 indirim yapılıyor. **Toplam** indirim, ilk fiyatın yüzde kaçıdır?","sec":["%28","%30","%72","%10"],"a":"1000 − 200 = 800; 800’ün %10’u 80. Toplam indirim 280 TL, 1000’in %28’i.","h":"(200+800*10/100)/1000*100","zor":true},
+{"s":"120 litrelik su deposunun %65’i doluydu. 18 litre su kullanıldı. Şimdi deponun yüzde kaçı doludur?","sec":["%50","%47","%60","%15"],"a":"120’nin %65’i 78 litre. 78 − 18 = 60 litre, 120’nin yarısıdır: %50.","h":"(120*65/100-18)/120*100","zor":true},
+{"s":"40 kişilik sınıfın %60’ı kız, **kızların** %25’i satranç kulübünde. Sınıfta satranç kulübüne giden kaç kız vardır?","sec":["6","10","24","15"],"a":"40’ın %60’ı 24 kız. 24’ün %25’i 24 ÷ 4 = 6.","h":"40*60/100*25/100","zor":true},
+
+{"s":"90’ın %30’u kaçtır?","sec":["27","30","3","60"],"a":"%10’u 9, %30’u 3 × 9 = 27.","h":"90*30/100"},
+{"s":"Bir büfenin günlük geliri 5000 TL, gideri 4200 TL’dir. Gün sonunda sonuç nedir?","sec":["800 TL kâr","800 TL zarar","9200 TL kâr","4200 TL zarar"],"a":"Gelir giderden fazla: 5000 − 4200 = 800 TL kâr."},
+{"s":"Basketbolda 20 atış yapan Umut, atışlarının %45’ini basket yaptı. Kaç basket attı?","r":{"tur":"emoji","m":"🏀"},"sec":["9","11","45","5"],"a":"%1’i 0,2’dir. 45 × 0,2 = 9.","h":"20*45/100"},
+{"s":"1200 TL’lik faturada geciken ödeme için %5 ek ücret isteniyor. Ek ücret kaç TL’dir?","sec":["60","5","240","600"],"a":"%1’i 12, %5’i 60 TL.","h":"1200*5/100"},
+{"s":"Vergisiz fiyatı 350 TL olan üründe KDV oranı %20’dir. Yalnız KDV kaç TL’dir?","sec":["70","420","20","280"],"a":"350 ÷ 5 = 70 TL. 420 TL ise KDV’li fiyattır.","h":"350*20/100"},
+{"s":"300 TL’sinin %40’ını harcayan Azra’nın kaç TL’si kalır?","sec":["180","120","260","60"],"a":"%60’ı kalır. 300’ün %60’ı 60 × 3 = 180 TL.","h":"300-300*40/100"},
+{"s":"Şemaya göre sonuç kaçtır?","r":{"tur":"akis","adim":["900 ile başla","100’e böl","35 ile çarp","Bulduğunu 900’den çıkar","Sonucu yaz"]},"sec":["585","315","865","612"],"a":"900 ÷ 100 = 9; 9 × 35 = 315; 900 − 315 = 585. Bu, %35 indirimli fiyattır.","h":"900-900/100*35"},
+{"s":"398 TL’nin %26’sı için **en iyi** tahmin hangisidir?","sec":["100 TL","26 TL","200 TL","10 TL"],"a":"398’i 400, %26’yı %25 düşün: 400 ÷ 4 = 100. Gerçek değer 103,48 TL’dir."},
+{"s":"%60’ı dolu olan salonda 150 **boş** koltuk var. Salonda toplam kaç koltuk vardır?","r":{"tur":"cubukmodel","satir":[{"ad":"Salon","parca":[{"m":"Dolu %60","oran":6,"dolu":true},{"m":"150 boş","oran":4}]}],"toplam":"?"},"sec":["375","250","240","210"],"a":"Boşlar %40’tır. %1’i 150 ÷ 40 = 3,75; tamamı 375.","h":"150/40*100","zor":true},
+{"s":"Manav, kilosu 40 TL’den 100 kg patates aldı. %10’u çürüdü, kalanını kilosu 50 TL’den sattı. Kârı kaç TL’dir?","sec":["500","1000","4500","900"],"a":"Gider 4000 TL. 90 kg satıldı: 90 × 50 = 4500 TL. Kâr 500 TL.","h":"(100-100*10/100)*50-100*40","zor":true},
+{"s":"Nehir, %30 indirimli bir kazağa kaç TL ödeyeceğini bulmak istiyor. Hangi bilgi ona **yeter**?","sec":["Kazağın indirimsiz fiyatı","Mağazanın günlük geliri","Mağazadaki kazak sayısı","Geçen yılki indirim oranı"],"a":"%30’un bütünü, kazağın indirimsiz fiyatıdır. Bu bilinirse %70’i hesaplanır.","zor":true},
+{"s":"Bir defterin fiyatı %25 artarak 50 TL oldu. Artış kaç TL’dir?","sec":["10","12,5","25","40"],"a":"50 TL, eski fiyatın %125’idir: 5 eş parça. Bir parça 50 ÷ 5 = 10 TL. Eski fiyat 40 TL, %25’i 10 TL.","h":"50-50/125*100","zor":true}
+]}

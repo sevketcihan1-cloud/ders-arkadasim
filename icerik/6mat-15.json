@@ -1,0 +1,108 @@
+{
+"id":"6mat-15","ad":"Çokgenlerin İç ve Dış Açıları","simge":"🐝","ozet":"Çokgenlerin iç açıları toplamının kuralını örüntüyle kurar, düzgün çokgenlerin iç ve dış açılarını hesaplarsın.",
+"anlatim":[
+{"t":"p","m":"Arı peteğindeki altıgenlerin her açısı 120°dir. Bunu ölçmeden nasıl bilebiliriz? Çokgenin iç ve dış açısını, köşegeni ve düzgün çokgeni 5. sınıfta tanıdın. Şimdi bütün çokgenlerde işe yarayan bir **kural** kuracağız."},
+{"t":"p","m":"Hazır bilgimiz şu: Üçgenin iç açıları toplamı 180°dir. (Nedenini “Üçgenin Açıları” konusunda göreceksin.) Öyleyse çokgeni **üçgenlere ayıralım**. Bir köşeyi seç ve o köşeden çizilebilecek bütün köşegenleri çiz."},
+{"t":"resim","r":{"tur":"sekil","ad":"besgen"},"alt":"Düzgün beşgen; bir köşesinden çizilen iki köşegen onu üç üçgene ayırır"},
+{"t":"tablo","bas":["Çokgen","Kenar (n)","Üçgen","İç açılar toplamı"],"sat":[["Üçgen","3","1","180°"],["Dörtgen","4","2","360°"],["Beşgen","5","3","540°"],["Altıgen","6","4","720°"]]},
+{"t":"p","m":"Örüntüyü gördün mü? Üçgen sayısı hep kenar sayısının **2 eksiği**. Toplam da her adımda 180° artıyor. Kural: n kenarlı çokgenin iç açıları toplamı **(n − 2) × 180°**."},
+{"t":"resim","r":{"tur":"grafik","baslik":"İç açılar toplamı (derece)","veri":[["n = 3",180],["n = 4",360],["n = 5",540],["n = 6",720]]},"alt":"Her kenar eklendiğinde 180 derece yükselen sütunlar"},
+{"t":"baslik","m":"Düzgün çokgende bir iç açı"},
+{"t":"p","m":"Düzgün çokgenin bütün iç açıları eşittir. Toplamı kenar sayısına bölersin. Altıgende 720° ÷ 6 = 120°. Petek tamam! Düzgün olmayan altıgende toplam yine 720°dir, ama açılar farklı olabilir; bölemezsin."},
+{"t":"baslik","m":"Dış açılar"},
+{"t":"p","m":"Çokgenin çevresinde yürüdüğünü düşün. Her köşede **dış açı** kadar dönersin. Başladığın yere, başladığın yöne dönünce tam bir tur atmış olursun. Bu yüzden her köşeden bir dış açı alınca toplam, kenar sayısı kaç olursa olsun **360°**dir. Düzgün çokgende bir dış açı 360° ÷ n olur."},
+{"t":"ornek","m":"Düzgün sekizgende bir dış açı 360° ÷ 8 = 45°. İç açı ile dış açı bütünler olduğundan iç açı 180° − 45° = 135°. Öteki yoldan sına: 6 × 180° = 1080°, 1080° ÷ 8 = 135°."},
+{"t":"ipucu","m":"Düzgün çokgende kenar sayısı soruluyorsa önce **dış açıya** geç. İç açı 150° ise dış açı 30°, kenar sayısı 360 ÷ 30 = 12. Bu yol çoğu zaman daha kısadır."}
+],
+"yollar":[
+{"tur":"model","ad":"Bir köşeden ip ger","bloklar":[
+{"t":"p","m":"Bir kartona altıgen çiz, köşelerine raptiye tak. İpi **bir** raptiyeye bağla ve komşusu olmayan raptiyelere ger. Kaç ip gerdin, kaç üçgen oluştu?"},
+{"t":"resim","r":{"tur":"sekil","ad":"altigen"},"alt":"Altı raptiyenin takılacağı düzgün altıgen"},
+{"t":"p","m":"Seçtiğin raptiyenin iki komşusu var; onlara ip gerilmez, çünkü orada zaten kenar var. Kendisi de çıkınca 6 − 3 = 3 ip kalır. 3 ip, altıgeni **4 üçgene** böler."},
+{"t":"p","m":"Üçgenlerin bütün köşeleri altıgenin köşelerindedir. Demek ki üçgenlerin açıları tam olarak altıgenin iç açılarını doldurur: 4 × 180° = 720°. Ne eksik ne fazla."},
+{"t":"ipucu","m":"Aynı işi 8 raptiyeyle dene: 5 ip, 6 üçgen, 1080°."}],
+"soru":{"s":"Yedigende bir köşeden bütün köşegenler çizilirse kaç üçgen oluşur?","sec":["5","4","7"],"a":"Üçgen sayısı kenar sayısının 2 eksiğidir: 7 − 2 = 5."}},
+{"tur":"gunluk","ad":"Azra’nın robotu tur atıyor","bloklar":[
+{"t":"p","m":"Azra’nın robotu iki komut biliyor: “ileri git” ve “sağa dön”. Azra ona bir kenarı 1 metre olan düzgün beşgen çizdirmek istiyor. Her köşede kaç derece dönmeli?"},
+{"t":"p","m":"İlk denemede beşgenin iç açısını, 108°yi yazdı. Robot çok keskin döndü; beşgen yerine bir yıldız çizdi! Çünkü robot köşede **iç açı kadar değil, dış açı kadar** döner."},
+{"t":"p","m":"Robot turu bitirince toplam 360° dönmüş olur. 5 köşede eşit dönerse her birinde 360° ÷ 5 = **72°**. Bu kez şekil kapandı: 5 metre yol, bir düzgün beşgen."},
+{"t":"p","m":"Azra dönüşü 60° yapınca altıgen, 120° yapınca üçgen çıktı. Dönüş küçüldükçe köşe sayısı arttı; şekil yuvarlaklaştı."}],
+"soru":{"s":"Robot düzgün dokuzgen çizecek. Her köşede kaç derece dönmeli?","sec":["40°","140°","20°"],"a":"Dönüş dış açıdır: 360° ÷ 9 = 40°. 140° ise iç açıdır."}},
+{"tur":"ulke","ad":"İkiye ayır, sonra sürdür","bloklar":[
+{"t":"p","m":"Japonya’nın 2008 tarihli programında, 5. sınıfta, dörtgenin iç açıları toplamının 360° olduğu onu **iki üçgene ayırarak** açıklanır. İngiltere’de ise 6. yılda düzgün çokgenlerde bilinmeyen açı bulunur. Biz dörtgendeki yolu öbür çokgenlere sürdürelim."},
+{"t":"p","m":"Bir dörtgene bir üçgen yapıştır: beşgen olur. Beşgene bir üçgen daha: altıgen. Her yapıştırmada kenar sayısı 1, toplam 180° artar."},
+{"t":"resim","r":{"tur":"akis","adim":["Dörtgen: 2 üçgen, 360°","Beşgen: 3 üçgen, 540°","Altıgen: 4 üçgen, 720°","Yedigen: 5 üçgen, 900°"]},"alt":"Her adımda bir üçgen eklenerek büyüyen çokgenler"},
+{"t":"p","m":"Adım adım gitmeden 20 kenarlıyı da söyleyebilirsin: 18 üçgen, 18 × 180° = 3240°. Örüntünün kuralı seni uzaktaki adıma götürür."}],
+"soru":{"s":"Bir çokgen 8 üçgene ayrılacak biçimde bir köşesinden köşegenlerle bölündü. Kaç kenarlıdır?","sec":["10","8","6"],"a":"Kenar sayısı üçgen sayısının 2 fazlasıdır: 8 + 2 = 10."}}
+],
+"derin":[
+"Altıgenin içine bir nokta koyup onu altı köşeye birleştirsen 6 üçgen çıkar. 6 × 180° = 1080°, oysa toplam 720° demiştik. Fazlalık nereden geldi? Ortadaki noktanın çevresinde altı açı daha oluştu ve onlar altıgenin iç açısı değil. Toplamları bir tam açı: 1080° − 360° = 720°. İki yol aynı yere çıktı.",
+"Dış açılar toplamının hep 360° olmasını hesapla da görebilirsin. Her köşede iç açı + dış açı = 180°. n köşede toplam n × 180°. Bunun (n − 2) × 180°si iç açılara aittir. Geriye 2 × 180° = 360° kalır. n’nin kaç olduğu hiç fark etmedi; çünkü her yeni köşe toplamı 180° artırır, iç açılar da tam o kadarını alır.",
+"Yerleri tek tür düzgün çokgenle boşluksuz döşemek ister misin? Bir noktada buluşan açıların toplamı 360° olmalı. Üçgende 6 × 60°, karede 4 × 90°, altıgende 3 × 120° tutar. Beşgende 3 × 108° = 324° az, 4 × 108° = 432° çoktur. Bu yüzden düzgün beşgen karolarla boşluksuz zemin yapılamaz.",
+"L biçimli bir odanın tabanı da altıgendir: 6 kenarı, 6 köşesi vardır. Beş köşesi 90°, içeri doğru giren köşesinin iç açısı ise 270°dir. Toplam 450° + 270° = 720°. Demek ki iç açılar toplamı kuralı, içeri girintili çokgenlerde de geçerlidir. Dış açı ve dönüş düşüncesini ise bu konuda girintisi olmayan çokgenlerde kullanıyoruz."
+],
+"ornekler":[
+{"soru":"Dört iç açısı 105°, 98°, 112° ve 120° olan beşgenin beşinci iç açısı kaç derecedir?","adimlar":["Toplam: (5 − 2) × 180 = 540.","Bilinenler: 105 + 98 + 112 + 120 = 435.","540 − 435 = 105."],"sonuc":"105°"},
+{"soru":"Düzgün on beşgenin bir iç açısı kaç derecedir?","adimlar":["Bir dış açı: 360 ÷ 15 = 24.","İç açı: 180 − 24 = 156.","Sınama: 13 × 180 = 2340, 2340 ÷ 15 = 156."],"sonuc":"156°"},
+{"soru":"İç açıları toplamı 1620° olan çokgen kaç kenarlıdır?","adimlar":["Üçgen sayısı: 1620 ÷ 180 = 9.","Kenar sayısı 2 fazlası: 9 + 2 = 11."],"sonuc":"11 kenarlı"},
+{"soru":"Düzgün bir çokgende bir iç açı, bir dış açının 8 katıdır. Kaç kenarlıdır?","adimlar":["İç + dış = 180. Dış 1 parça, iç 8 parça: toplam 9 parça.","Bir parça 180 ÷ 9 = 20; dış açı 20°.","360 ÷ 20 = 18."],"sonuc":"18 kenarlı"}
+],
+"hatalar":[
+{"yanlis":"Beşgenin iç açıları toplamını 5 × 180 = 900 diye hesaplamak.","dogru":"Bir köşeden çizilen köşegenlerle 5 değil **3** üçgen oluşur: 3 × 180 = 540."},
+{"yanlis":"Kenar sayısı arttıkça dış açıların toplamının da arttığını sanmak.","dogru":"Dış açılar toplamı hep 360°dir. Artan, iç açıların toplamıdır. Düzgün çokgende tek bir dış açı ise küçülür."},
+{"yanlis":"Her altıgenin her iç açısı 120°dir demek.","dogru":"Bu yalnız **düzgün** altıgende kesindir. Öbür altıgenlerde yalnız toplamın 720° olduğunu biliriz."},
+{"yanlis":"Bir iç açıyı bulmak için 360’ı kenar sayısına bölmek.","dogru":"360 ÷ n **dış** açıyı verir. İç açı için onu 180’den çıkar."}
+],
+"sorular":[
+{"s":"Beşgenin bir köşesinden çizilebilen bütün köşegenler çizilirse kaç üçgen oluşur?","r":{"tur":"sekil","ad":"besgen"},"sec":["3","5","2","4"],"a":"Bir köşeden 2 köşegen çizilir ve beşgen 5 − 2 = 3 üçgene ayrılır.","h":"5-2"},
+{"s":"Altıgenin iç açıları toplamı kaç derecedir?","sec":["720","1080","540","360"],"a":"(6 − 2) × 180 = 4 × 180 = 720.","h":"(6-2)*180"},
+{"s":"Her köşesinden bir dış açı alınan bir yedigende dış açıların toplamı kaç derecedir?","sec":["360","900","1260","180"],"a":"Dış açılar toplamı kenar sayısına bağlı değildir, hep 360°dir.","h":"7*180-(7-2)*180"},
+{"s":"Bir çokgenin bir köşesinde iç açı 130°dir. Aynı köşedeki dış açı kaç derecedir?","r":{"tur":"aci","derece":130},"sec":["50","130","230","40"],"a":"İç açı ile dış açı bütünlerdir: 180 − 130 = 50.","h":"180-130"},
+{"s":"Üç iç açısı 80°, 95° ve 110° olan dörtgenin dördüncü iç açısı kaç derecedir?","sec":["75","105","85","65"],"a":"80 + 95 + 110 = 285. 360 − 285 = 75.","h":"360-80-95-110"},
+{"s":"Düzgün beşgenin bir iç açısı kaç derecedir?","r":{"tur":"sekil","ad":"besgen"},"sec":["108","72","120","90"],"a":"540 ÷ 5 = 108.","h":"(5-2)*180/5"},
+{"s":"Düzgün onikigenin bir dış açısı kaç derecedir?","sec":["30","150","36","15"],"a":"360 ÷ 12 = 30.","h":"360/12"},
+{"s":"n kenarlı bir çokgenin iç açıları toplamını veren kural hangisidir?","sec":["(n − 2) × 180°","(n + 2) × 180°","n × 180° − 2°","n × 180°"],"a":"Bir köşeden köşegenlerle n − 2 üçgen oluşur, her biri 180°dir."},
+{"s":"İç açıları toplamı 1260° olan çokgen kaç kenarlıdır?","sec":["9","7","5","11"],"a":"1260 ÷ 180 = 7 üçgen. Kenar sayısı 7 + 2 = 9.","h":"1260/180+2","zor":true},
+{"s":"Bir iç açısı 162° olan düzgün çokgen kaç kenarlıdır?","sec":["20","18","10","22"],"a":"Dış açı 180 − 162 = 18. 360 ÷ 18 = 20 kenar.","h":"360/(180-162)","zor":true},
+{"s":"Umut altıgenin içine bir nokta koyup köşelere birleştirdi, 6 üçgen gördü. “Toplam 6 × 180 = 1080°” dedi. Hatası nedir?","r":{"tur":"sekil","ad":"altigen"},"sec":["Ortadaki noktanın çevresindeki 360°yi de saymış","Üçgen sayısını olduğundan az saymış","Bir üçgenin iç açılarını 180° almış","Altıgenin dış açılarını toplamdan çıkarmış"],"a":"İçteki noktanın çevresindeki açılar altıgenin iç açısı değildir. 1080 − 360 = 720 olur.","zor":true},
+{"s":"I. Kenar sayısı 1 artınca iç açılar toplamı 180° artar.\nII. Kenar sayısı artınca dış açılar toplamı artar.\nIII. Düzgün çokgenlerde kenar sayısı artınca bir iç açı büyür.\nHangileri doğrudur?","sec":["I ve III","I ve II","II ve III","Yalnız I"],"a":"Dış açılar toplamı hep 360°dir; II yanlış. Kenar arttıkça bir dış açı küçüldüğü için iç açı büyür: 60°, 90°, 108°...","zor":true},
+
+{"s":"Karenin bir dış açısı kaç derecedir?","r":{"tur":"sekil","ad":"kare"},"sec":["90","45","180","360"],"a":"360 ÷ 4 = 90. İç açı da 90°dir.","h":"360/4"},
+{"s":"Sekizgenin bir köşesinden bütün köşegenler çizilirse kaç üçgen oluşur?","sec":["6","8","5","7"],"a":"8 − 2 = 6 üçgen oluşur.","h":"8-2"},
+{"s":"Düzgün altıgenin bir dış açısı kaç derecedir?","r":{"tur":"sekil","ad":"altigen"},"sec":["60","120","72","45"],"a":"360 ÷ 6 = 60. 120° ise iç açıdır.","h":"360/6"},
+{"s":"Girintisiz bir çokgende aynı köşedeki iç açı ile dış açı için hangisi doğrudur?","sec":["Toplamları 180°dir","Toplamları 360°dir","Toplamları 90°dir","Ölçüleri hep eşittir"],"a":"Kenarın uzantısıyla birlikte bir doğru açı oluştururlar. Yalnız ikisi de 90° ise eşit olurlar."},
+{"s":"Yedigenin iç açıları toplamı kaç derecedir?","sec":["900","1260","720","1080"],"a":"(7 − 2) × 180 = 5 × 180 = 900.","h":"(7-2)*180"},
+{"s":"Dört iç açısı 100°, 110°, 120° ve 95° olan beşgenin beşinci iç açısı kaç derecedir?","sec":["115","105","125","65"],"a":"Toplam 540. 100 + 110 + 120 + 95 = 425. 540 − 425 = 115.","h":"540-(100+110+120+95)"},
+{"s":"Bir dış açısı 40° olan düzgün çokgen kaç kenarlıdır?","r":{"tur":"aci","derece":40},"sec":["9","14","8","40"],"a":"360 ÷ 40 = 9.","h":"360/40"},
+{"s":"Düzgün beşgende bir iç açı, bir dış açıdan kaç derece büyüktür?","sec":["36","72","108","180"],"a":"İç açı 108°, dış açı 72°. Fark 36°.","h":"540/5-360/5"},
+{"s":"Yalnız **tek tür** düzgün çokgen karoyla, boşluk bırakmadan bir noktanın çevresi doldurulacak. Hangi karo bu iş için uygun **değildir**?","sec":["Düzgün beşgen","Eşkenar üçgen","Kare","Düzgün altıgen"],"a":"İç açı 360’ı tam bölmeli. 60, 90 ve 120 böler; 108 bölmez (3 × 108 = 324, 4 × 108 = 432).","zor":true},
+{"s":"Bir robot “2 m ilerle, 30° sağa dön” komutunu tekrarlıyor. Başladığı noktaya ilk kez dönüp aynı yöne baktığında kaç metre yol almış olur?","r":{"tur":"akis","adim":["2 m ilerle","30° sağa dön","Başa dönmediysen tekrarla"]},"sec":["24","12","60","20"],"a":"Toplam 360° döner: 360 ÷ 30 = 12 kenar. 12 × 2 = 24 m.","h":"360/30*2","zor":true},
+{"s":"Bir dörtgenin üç dış açısı 75°, 90° ve 80°dir. Dördüncü köşedeki **iç** açı kaç derecedir?","sec":["65","115","75","105"],"a":"Dördüncü dış açı 360 − 245 = 115. İç açı 180 − 115 = 65.","h":"180-(360-75-90-80)","zor":true},
+{"s":"Bir düzgün beşgen ile bir kare, birer kenarları çakışacak biçimde yan yana duruyor. Ortak köşede ikisinin de **dışında** kalan açı kaç derecedir?","sec":["162","198","108","144"],"a":"Noktanın çevresi 360°. Beşgen 108°, kare 90° kaplar: 360 − 108 − 90 = 162.","h":"360-108-90","zor":true},
+
+{"s":"İç açıları toplamı 360° olan çokgen hangisidir?","sec":["Dörtgen","Üçgen","Beşgen","Altıgen"],"a":"(4 − 2) × 180 = 360."},
+{"s":"Bir köşesinden köşegenlerle 10 üçgene ayrılan çokgen kaç kenarlıdır?","sec":["12","8","10","20"],"a":"Kenar sayısı, üçgen sayısının 2 fazlasıdır: 12.","h":"10+2"},
+{"s":"Beşgenden altıgene geçince iç açılar toplamı kaç derece artar?","sec":["180","360","60","120"],"a":"Bir üçgen daha eklenir: 720 − 540 = 180.","h":"720-540"},
+{"s":"Eşkenar üçgenin bir dış açısı kaç derecedir?","r":{"tur":"sekil","ad":"ucgen"},"sec":["120","60","90","180"],"a":"360 ÷ 3 = 120. İç açı 60° ile toplamı 180°dir.","h":"360/3"},
+{"s":"Düzgün ongenin bir iç açısı kaç derecedir?","sec":["144","36","140","108"],"a":"Dış açı 360 ÷ 10 = 36. 180 − 36 = 144.","h":"180-360/10"},
+{"s":"Bir iç açısı resimdeki kadar, yani 135° olan düzgün çokgen kaç kenarlıdır?","r":{"tur":"aci","derece":135},"sec":["8","6","9","10"],"a":"Dış açı 45°. 360 ÷ 45 = 8.","h":"360/(180-135)"},
+{"s":"Nehir’in tablosunda (kenar sayısı → iç açılar toplamı) hangi satır yanlıştır?","sec":["8 → 1060°","5 → 540°","6 → 720°","7 → 900°"],"a":"8 kenar için 6 × 180 = 1080° olmalı. Her adımda 180° artış, hatayı ele verir."},
+{"s":"Bir altıgenin beş dış açısı 60°, 50°, 70°, 65° ve 55°dir. Altıncı dış açı kaç derecedir?","sec":["60","420","120","50"],"a":"Beşinin toplamı 300. 360 − 300 = 60.","h":"360-(60+50+70+65+55)"},
+{"s":"Bir altıgenin dört iç açısı 130°, kalan iki iç açısı birbirine eşittir. Eşit açılardan biri kaç derecedir?","sec":["100","200","120","115"],"a":"720 − 4 × 130 = 200. 200 ÷ 2 = 100.","h":"(720-4*130)/2","zor":true},
+{"s":"Düzgün bir çokgende bir iç açı, bir dış açının 4 katıdır. Çokgen kaç kenarlıdır?","r":{"tur":"cubukmodel","satir":[{"ad":"","parca":[{"m":"dış","oran":1,"dolu":true},{"m":"iç","oran":4}]}],"toplam":"180°"},"sec":["10","5","8","36"],"a":"5 eş parça 180° eder; dış açı 36°. 360 ÷ 36 = 10.","h":"360/(180/5)","zor":true},
+{"s":"Hangisi düzgün bir çokgenin bir dış açısı **olamaz**?","sec":["50°","24°","45°","30°"],"a":"Kenar sayısı tam çıkmalı: 360 ÷ 50 tam değildir. Ötekiler 15, 8 ve 12 kenar verir.","zor":true},
+{"s":"Elif beşgen bir kartonun bir köşesini düz bir çizgiyle kesip attı; kesik, komşu köşelere değmiyor. Kalan şeklin iç açıları toplamı nasıl değişir?","sec":["180° artar","180° azalır","360° azalır","Değişmez"],"a":"Bir köşe gider, iki yeni köşe oluşur: altıgen kalır. 540°den 720°ye çıkar.","zor":true},
+
+{"s":"Düzgün bir çokgenin bir dış açısı 90° ise bu çokgen hangisidir?","sec":["Kare","Eşkenar üçgen","Düzgün beşgen","Düzgün altıgen"],"a":"360 ÷ 90 = 4 kenar: kare."},
+{"s":"On kenarlı bir çokgenin iç açıları toplamı kaç derecedir?","sec":["1440","1800","1620","360"],"a":"(10 − 2) × 180 = 8 × 180 = 1440.","h":"(10-2)*180"},
+{"s":"Dörtgenin iç açıları toplamı ile dış açıları toplamı karşılaştırılırsa ne bulunur?","sec":["İkisi eşittir","İç açılar toplamı 180° fazladır","Dış açılar toplamı 180° fazladır","İç açılar toplamı 2 katıdır"],"a":"İkisi de 360°dir. Bu yalnız dörtgende olur."},
+{"s":"Bir çokgenin düzgün olduğunu bilmek hangisini sağlar?","sec":["Toplamı kenar sayısına bölüp bir iç açıyı bulmayı","Dış açılar toplamını 360° kabul edebilmeyi","Bir köşeden köşegen çizebilmeyi","Çokgeni üçgenlere ayırabilmeyi"],"a":"Açılar eşit olduğu için bölme anlamlıdır. Öteki üçü düzgün olmayan çokgenlerde de yapılabilir."},
+{"s":"Düzgün dokuzgenin bir iç açısı kaç derecedir?","sec":["140","40","144","135"],"a":"Dış açı 360 ÷ 9 = 40. 180 − 40 = 140.","h":"180-360/9"},
+{"s":"Şemaya n = 12 giriliyor. Sonuç kaçtır?","r":{"tur":"akis","adim":["Kenar sayısı n’yi gir","2 çıkar","180 ile çarp","İç açılar toplamını yaz"]},"sec":["1800","2160","2158","1980"],"a":"12 − 2 = 10, 10 × 180 = 1800.","h":"(12-2)*180"},
+{"s":"Bir dörtgenin bir iç açısı 120°, öteki üçü birbirine eşittir. Eşit açılardan biri kaç derecedir?","sec":["80","60","240","90"],"a":"360 − 120 = 240. 240 ÷ 3 = 80.","h":"(360-120)/3"},
+{"s":"Düzgün bir çokgenin kenar sayısı artarsa **bir** dış açısı nasıl değişir?","sec":["Küçülür","Büyür","Aynı kalır","Önce büyür, sonra küçülür"],"a":"360° daha çok köşeye paylaşılır: 120°, 90°, 72°, 60°..."},
+{"s":"İç açıları toplamı, dış açıları toplamının 3 katı olan çokgen kaç kenarlıdır?","sec":["8","6","5","10"],"a":"3 × 360 = 1080. 1080 ÷ 180 = 6 üçgen, 6 + 2 = 8 kenar.","h":"3*360/180+2","zor":true},
+{"s":"L biçimli bir odanın tabanı 6 köşeli bir çokgendir. Köşelerden beşinin iç açısı 90°dir. Altıncı iç açı kaç derecedir?","sec":["270","90","180","120"],"a":"Toplam 720. 5 × 90 = 450. 720 − 450 = 270: içeri giren köşe.","h":"(6-2)*180-5*90","zor":true},
+{"s":"Bir noktanın çevresi bir kare, bir düzgün altıgen ve üçüncü bir düzgün çokgenle boşluksuz doluyor. Üçüncü çokgen kaç kenarlıdır?","sec":["12","8","10","5"],"a":"360 − 90 − 120 = 150: iç açı. Dış açı 30°, kenar sayısı 360 ÷ 30 = 12.","h":"360/(180-(360-90-120))","zor":true},
+{"s":"Kerem, girintisiz (her iç açısı 180°den küçük) bir çokgenin iç açılarını toplarken **birini unuttu** ve 1000° buldu. Unuttuğu açı kaç derecedir?","sec":["80","100","260","180"],"a":"Toplam 180’in katı olmalı ve 1000’den büyük olmalı: 1080. 1080 − 1000 = 80. Sonraki kat 1260 olsaydı unutulan açı 260° çıkardı; bu olamaz.","h":"1080-1000","zor":true}
+]}
