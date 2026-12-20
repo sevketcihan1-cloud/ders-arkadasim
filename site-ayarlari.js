@@ -33,7 +33,7 @@ window.SITE_AYARLARI = {
   hakkimizda: {
     baslik: "Hikâyemiz",
     paragraflar: [
-      "Ders Arkadaşım, 3, 4 ve 5. sınıf öğrencileri için hazırlanmış ücretsiz bir çalışma sitesidir. Konu anlatımı, testler, çözümlü örnekler ve İngilizce tek yerde.",
+      "Ders Arkadaşım, okul derslerine çalışan çocuklar ve İngilizce öğrenmek isteyen herkes için hazırlanmış ücretsiz bir çalışma sitesidir. Konu anlatımı, testler ve çözümlü örnekler tek yerde.",
       "Her şey, bir babanın kızının eğitim hayatına destek olmak için yola çıkmasıyla başladı. Ders kitaplarının yanında, çocuğun kendi hızında ilerleyebileceği bir yer aradı.",
       "Bugünün çocukları tablet ve telefonla büyüyor. Bu yatkınlığı bir yük değil, öğrenmenin kapısı yapmak istedik. Kısa anlatımlar, sesli okumalar ve adım adım sorularla her konu kendi hızında ilerler.",
       "Sitede reklam ve kişisel bilgi istenmez. Şimdilik tamamen ücretsizdir. İleride ücretli bir sürüm olursa bu sayfada ve fiyat bölümünde önceden açıkça duyurulacaktır."
