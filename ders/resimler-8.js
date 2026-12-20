@@ -13,7 +13,7 @@
 
   /* koordinat düzlemi ve sayı eksenli grafik: her adım eşit karedir */
   Z.koordinat = function (r) {
-    var ax = r.adimx || 1, ay = r.adimy || 1, nx = Math.round((r.x[1] - r.x[0]) / ax), ny = Math.round((r.y[1] - r.y[0]) / ay), b = Math.min(30, 300 / nx, 300 / ny), sol = 46, ust = 30;
+    var ax = r.adimx || 1, ay = r.adimy || 1, nx = Math.round((r.x[1] - r.x[0]) / ax), ny = Math.round((r.y[1] - r.y[0]) / ay), b = Math.min(30, 300 / nx, 300 / ny), sol = 46, ust = (r.ady || "").length > 2 ? 46 : 30;
     var X = function (v) { return sol + (v - r.x[0]) / ax * b; }, T = function (v) { return ust + (r.y[1] - v) / ay * b; }, ic = "", i, ox = r.x[0] <= 0 && r.x[1] >= 0 ? 0 : r.x[0], oy = r.y[0] <= 0 && r.y[1] >= 0 ? 0 : r.y[0], sag = X(r.x[1]), alt = T(r.y[0]);
     for (i = 0; i <= nx; i++) ic += C(X(r.x[0] + i * ax), ust, X(r.x[0] + i * ax), alt, 1, SOLUK);
     for (i = 0; i <= ny; i++) ic += C(sol, T(r.y[0] + i * ay), sag, T(r.y[0] + i * ay), 1, SOLUK);
@@ -25,8 +25,7 @@
     ic += Y(X(ox) - 6, T(oy) + 14, ox === oy ? sy(ox) : "", 11, { yer: "end" });
     var adx = r.adx === undefined ? "x" : r.adx, ady = r.ady === undefined ? "y" : r.ady;
     if (adx.length > 2) ic += Y(sag + 14, (T(oy) === alt ? alt + 34 : T(oy) - 8), adx, 12, { yer: "end" }); else ic += Y(sag + 24, T(oy) + 5, adx, 14);
-    ic += Y(X(ox) + (ady.length > 2 ? -30 : 12), ust - 12, ady, ady.length > 2 ? 12 : 14, { yer: ady.length > 2 ? "start" : "middle" });
-    if (ady.length > 2 && X(ox) === sol) ic = ic.replace(/$/, "");
+    ic += Y(X(ox) + (ady.length > 2 ? -30 : 12), ust - (ady.length > 2 ? 24 : 12), ady, ady.length > 2 ? 12 : 14, { yer: ady.length > 2 ? "start" : "middle" });
     [[r.sekil, A, D], [r.sekil2, "none", KIR]].forEach(function (q) {
       if (!q[0]) return; var n = q[0].length, cx = 0, cy = 0; q[0].forEach(function (p) { cx += X(p[1]) / n; cy += T(p[2]) / n; });
       ic += n > 2 ? cok(q[0].map(function (p) { return [X(p[1]), T(p[2])]; }), q[1] === "none" ? "none" : "color-mix(in srgb, var(--ders) 25%, transparent)", q[2], 3) : n === 2 ? C(X(q[0][0][1]), T(q[0][0][2]), X(q[0][1][1]), T(q[0][1][2]), 3.5, q[2]) : N(X(q[0][0][1]), T(q[0][0][2]), 4.5, q[2], 0);
