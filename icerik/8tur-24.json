@@ -18,7 +18,7 @@
 ],
 "yollar":[
 {"tur":"model","ad":"Dört bölmeli cümle kartı","bloklar":[
-{"t":"p","m":"Bir kâğıdı dörde katla. Bölmelere **Tür, Yer, Anlam, Yapı** yaz. Sonra bir cümle seçip her bölmeye tek sözcük koy. Hiçbir bölme boş kalmaz, hiçbirine iki ad girmez."},
+{"t":"p","m":"Bir kâğıdı dörde katla. Bölmelere **Tür, Yer, Anlam, Yapı** yaz. Sonra bir cümle seçip her bölmeye adını yaz. Hiçbir bölme boş kalmaz, çoğuna tek ad yeter. Yalnız Anlam bölmesine iki ad girebilir: “Gelmedin mi?” hem olumsuz hem sorudur."},
 {"t":"tablo","bas":["Cümle","Tür / Yer","Anlam / Yapı"],"sat":[["Söndü bir bir ışıklar.","fiil / devrik","olumlu / basit"],["Yolumuz uzun değil.","isim / kurallı","olumsuz / basit"],["Hava karardı, herkes evine döndü.","fiil / kurallı","olumlu / sıralı"]]},
 {"t":"resim","r":{"tur":"oge","parca":[["Söndü","yüklem: fiil"],["bir bir"],["ışıklar","özne"]]},"alt":"Söndü bir bir ışıklar cümlesinde yüklem başta"},
 {"t":"p","m":"Kartı doldururken önce yüklemin altını çiz. Dört bölmenin dördü de yüklemle ilgilidir: ne türden, nerede, ne bildiriyor, kaç tane?"}
@@ -40,7 +40,7 @@
 "Yüklem neden çoğunlukla sondadır? Türkçede önce ayrıntılar, sonra yargı söylenir; dinleyen, cümlenin sonunu bekler. Devrik cümle bu beklentiyi bozar ve yüklemi ya da sona kalan sözü öne çıkarır: “**Özledim** seni.” ile “Seni özledim.” aynı bilgiyi, farklı bir duyguyla verir.",
 "Eksiltili cümle de boşuna yarım bırakılmaz. “Önümüzde mavi bir deniz, arkamızda çamlar...” derken yazar, yüklemi söylemeden bir resim çizer. Okuyan boşluğu doldurunca metne katılmış olur. Başlıklarda ve kısa yanıtlarda da (“Nereye?” – “Eve.”) aynı tutumluluk vardır.",
 "Biçimce ve anlamca olumsuzluk ayrımı, matematikteki iki eksinin artı etmesine benzer: “Gitme**m** demi**yor**um.” diyen kişi gitmeyi reddetmemiştir. Yine de “gidebilirim” ile “kesinlikle gideceğim” aynı değildir; çift olumsuzluk çoğu kez **çekingen bir olumluluk** taşır.",
-"Bir cümlenin birkaç türü aynı anda taşıması çelişki değildir, çünkü her ad başka bir sorunun yanıtıdır. Çelişki ancak **aynı sorunun** iki yanıtı birden verilirse doğar: Bir cümle hem kurallı hem devrik olamaz ama hem devrik hem olumsuz olabilir."
+"Bir cümlenin birkaç türü aynı anda taşıması çelişki değildir, çünkü her ad başka bir sorunun yanıtıdır. Çelişki, birbirinin **karşıtı olan** iki ad birden verilirse doğar: Bir cümle hem kurallı hem devrik olamaz ama hem devrik hem olumsuz olabilir."
 ],
 "ornekler":[
 {"soru":"“Bitmez bu yolun tozu.” cümlesini tür, yer ve anlam yönünden incele.","adimlar":["Yüklem: bitmez. Çekimli fiil: fiil cümlesi.","Yüklem başta, sonda değil: devrik.","-mez eki var: olumsuz."],"sonuc":"Fiil cümlesi, devrik, olumsuz."},

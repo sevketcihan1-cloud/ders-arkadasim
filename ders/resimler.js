@@ -59,7 +59,7 @@
         var b = a + v[1] / top * 2 * Math.PI, o = (a + b) / 2;
         ic += '<path d="M90 110 L' + (90 + 76 * Math.cos(a)).toFixed(1) + " " + (110 + 76 * Math.sin(a)).toFixed(1) + " A76 76 0 " + (b - a > Math.PI ? 1 : 0) + " 1 " + (90 + 76 * Math.cos(b)).toFixed(1) + " " + (110 + 76 * Math.sin(b)).toFixed(1) + ' Z" fill="' + RENK[i] + '" stroke="var(--kagit)" stroke-width="3"/>';
         if (r.aci) ic += Y(90 + 50 * Math.cos(o), 115 + 50 * Math.sin(o), (r.gizli || []).indexOf(i) >= 0 ? "?" : Math.round(v[1] / top * 3600) / 10 + "°", 13, { renk: i === 1 ? "#1b2233" : "#fff" });
-        ic += R(184, 42 + i * 26, 16, 16, RENK[i], 0, 4) + Y(206, 55 + i * 26, r.aci ? v[0] : v[0] + ": " + String(v[1]).replace(".", ","), 13, { yer: "start" }); a = b;
+        ic += R(184, 42 + i * 26, 16, 16, RENK[i], 0, 4) ; var yz = r.aci ? v[0] : v[0] + ": " + String(v[1]).replace(".", ","); ic += Y(206, 55 + i * 26, yz, Math.min(13, 240 / yz.length), { yer: "start" }); a = b;
       });
       return S(340, 200, ic);
     },
@@ -317,7 +317,7 @@
     zaman: function (r) {
       var ic = "", y = 18; r.olay.forEach(function (o, i) {
         var l = bol(o[1], 24); if (i < r.olay.length - 1) ic += C(112, y, 112, y + Math.max(40, l.length * 18 + 14), 4, D);
-        ic += Y(96, y + 5, o[0], 13, { yer: "end" }) + N(112, y, 7, D, 2); l.forEach(function (s, j) { ic += Y(128, y + 5 + j * 18, s, 13, { yer: "start", kalin: false }); }); y += Math.max(40, l.length * 18 + 14);
+        ic += Y(96, y + 5, o[0], Math.min(13, 162 / o[0].length), { yer: "end" }) + N(112, y, 7, D, 2); l.forEach(function (s, j) { ic += Y(128, y + 5 + j * 18, s, 13, { yer: "start", kalin: false }); }); y += Math.max(40, l.length * 18 + 14);
       });
       return S(330, y - 10, ic);
     },
