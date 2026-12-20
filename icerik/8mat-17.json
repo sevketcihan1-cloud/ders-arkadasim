@@ -3,7 +3,6 @@
 "anlatim":[
 {"t":"p","m":"Nehir bir kitabın yarısını cumartesi, üçte birini pazar okudu; geriye 20 sayfa kaldı. Kitap kaç sayfa? Bilinmeyene x dersen karşına x/2 ve x/3 gibi **kesirli** terimler çıkar. Bu derste böyle denklemleri korkmadan çözeceksin."},
 {"t":"p","m":"Kısa bir hatırlatma: Bir eşitliğin iki tarafına aynı sayıyı ekler, çıkarır, iki tarafı aynı sayıyla çarpar ya da (sıfır olmayan) aynı sayıya bölersen eşitlik bozulmaz. Denklemi doğru yapan sayıya **çözüm** denir. x’in önündeki çarpana **katsayı** denir: (2/3)x teriminde katsayı 2/3, x/4 teriminde 1/4, −x/2 teriminde −1/2’dir."},
-{"t":"baslik","m":"Tek kesirli terim"},
 {"t":"ornek","m":"x/3 + 2 = 7\nİki taraftan 2 çıkar: x/3 = 5\nİki tarafı 3 ile çarp: x = 15\nKontrol: 15/3 + 2 = 5 + 2 = 7. Doğru."},
 {"t":"p","m":"(3/5)x = 18 gibi bir denklemde iki yol var. Ya “3 parçası 18 ise 1 parçası 6, 5 parçası 30” dersin ya da iki tarafı önce 5 ile çarpıp sonra 3’e bölersin: 18 × 5 ÷ 3 = 30."},
 {"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"x","parca":[{"m":"6","oran":1,"dolu":true},{"m":"6","oran":1,"dolu":true},{"m":"6","oran":1,"dolu":true},{"m":"6","oran":1},{"m":"6","oran":1}]}],"toplam":"30"},"alt":"Beş eş parçalı çubuk; boyalı üç parça 18, bir parça 6, bütün 30"},
@@ -77,7 +76,7 @@
 {"s":"Çözümde soru işaretinin yerine hangi sayı gelmelidir?","r":{"tur":"akis","adim":["x/6 + x/4 = 5","2x + 3x = ?","x = 12"]},"sec":["60","5","17","50"],"a":"Her terim 12 ile çarpılmıştır: 12 × 5 = 60. 5x = 60, x = 12.","h":"12*5"},
 {"s":"(x − 1)/3 = 4 ise x kaçtır?","sec":["13","12","11","5"],"a":"x − 1 = 12, x = 13.","h":"4*3+1"},
 {"s":"Bir sayıdan üçte biri çıkarılınca 8 kalıyor. Bu sayı kaçtır?","sec":["12","24","16","11"],"a":"x − x/3 = 2x/3 = 8, x = 12.","h":"8/(1-1/3)"},
-{"s":"Üçgende verilen açı ölçülerine göre x kaç derecedir?","r":{"tur":"geo","k":[["A",0,0],["B",6.428,0],["C",4.924,8.529]],"kenar":["","",""],"aci":["60°","x","x/2"]},"sec":["80","40","120","60"],"a":"İç açılar toplamı 180°: x + x/2 + 60 = 180; 3x/2 = 120; x = 80.","h":"(180-60)/1.5","zor":true},
+{"s":"Üçgende verilen açı ölçülerine göre x kaç derecedir?","r":{"tur":"geo","k":[["A",0,0],["B",9.848,0],["C",3.214,5.567]],"kenar":["","",""],"aci":["60°","x/2","x"]},"sec":["80","40","120","60"],"a":"İç açılar toplamı 180°: x + x/2 + 60 = 180; 3x/2 = 120; x = 80.","h":"(180-60)/1.5","zor":true},
 {"s":"I. x/2 = x/3 denkleminin çözümü 0’dır.\nII. (1/4)x = 2 denkleminin çözümü 8’dir.\nIII. 0,1x = 5 denkleminin çözümü 0,5’tir.\nHangileri doğrudur?","sec":["I ve II","Yalnız II","II ve III","I ve III"],"a":"I: 3x = 2x, x = 0. II: x = 8. III: onda biri 5 olan sayı 50’dir; yanlıştır.","zor":true},
 {"s":"Bir sınıfın 2/5’i kız öğrencidir. Erkeklerin sayısı kızlarınkinden 6 fazladır. Sınıfta kaç öğrenci vardır?","sec":["30","15","24","36"],"a":"(3/5)x − (2/5)x = 6; x/5 = 6; x = 30. Kontrol: 12 kız, 18 erkek.","h":"6*5","zor":true},
 {"s":"Bir tel üç parçaya ayrılıyor. Parçalar çubukta gösterilmiştir. Telin tamamı kaç santimetredir?","r":{"tur":"cubukmodel","satir":[{"ad":"Tel","parca":[{"m":"Yarısı","oran":3,"dolu":true},{"m":"Üçte biri","oran":2},{"m":"7 cm","oran":1}]}],"toplam":"?"},"sec":["42","21","35","84"],"a":"x/2 + x/3 + 7 = x; 6 ile çarp: 5x + 42 = 6x, x = 42.","h":"7/(1-1/2-1/3)","zor":true},
