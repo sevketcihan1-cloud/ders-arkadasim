@@ -1,0 +1,1168 @@
+{
+ "id": "7ing-16",
+ "ad": "Why Did You Go There? (Kamu Binaları ve Amaç)",
+ "simge": "🏛️",
+ "ozet": "Kamu binalarını tanır, birinin oraya neden gittiğini to ve because ile anlatır, kime nereye gideceğini önerirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dün postaneye gittin. Arkadaşın merak ediyor: **Why did you go there?** (Oraya neden gittin?) Cevabın iki yolu var: **To send** a parcel. (Paket göndermek için.) ya da **Because I wanted** to send a parcel. (Çünkü paket göndermek istedim.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 🚒 👮 🏤 🎬 🎡"
+   },
+   "alt": "Hastane, itfaiye, polis, postane, sinema ve lunapark"
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi bina ne işe yarar?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Yer",
+    "Ne yaparsın?"
+   ],
+   "sat": [
+    [
+     "post office (postane)",
+     "send a parcel (paket göndermek)"
+    ],
+    [
+     "hospital (hastane)",
+     "see a doctor (doktora görünmek)"
+    ],
+    [
+     "police station (karakol)",
+     "report a burglary (hırsızlığı bildirmek)"
+    ],
+    [
+     "art gallery (sanat galerisi)",
+     "see an exhibition (sergi gezmek)"
+    ],
+    [
+     "governorship (valilik)",
+     "ask about services in the province (ildeki hizmetleri sormak)"
+    ],
+    [
+     "city hall (belediye binası)",
+     "meet the mayor (belediye başkanıyla görüşmek)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Neden gittin? İki cevap kalıbı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "To + yalın fiil",
+    "Because + tam cümle"
+   ],
+   "sat": [
+    [
+     "Kısa",
+     "**To see** a film. (Film izlemek için.)",
+     "**Because I wanted** to see a film. (Çünkü film izlemek istedim.)"
+    ],
+    [
+     "Uzun",
+     "We went to the cinema **to see** a film. (Film izlemek için sinemaya gittik.)",
+     "We went to the cinema **because we wanted** to see a film. (Film izlemek istediğimiz için sinemaya gittik.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Cümle geçmişte olsa bile **to**’dan sonraki fiil değişmez: They **went** to the hospital to **visit** Grandpa. (Dedeyi ziyaret etmek için hastaneye gittiler.) Geçmişi yalnız **went** gösterir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Geçmiş",
+      "parca": [
+       {
+        "m": "They",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "went",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "to the cinema",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "to see",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "a film",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "Şimdi",
+      "parca": [
+       {
+        "m": "They",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "go",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "to the cinema",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "to see",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "a film",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "They went to the cinema to see a film. They go to the cinema to see a film. To see iki cümlede de aynı."
+  },
+  {
+   "t": "baslik",
+   "m": "Öneri ve izin"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**should:** You **should go** to the police station to report it. (Bunu bildirmek için karakola gitmelisin.)",
+    "**may:** You **may go** to the art gallery to see the exhibition. (Sergiyi görmek için sanat galerisine gidebilirsin.)"
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Mert: You weren't at home yesterday. Where did you go? (Dün evde değildin. Nereye gittin?)\nElif: I went to the hospital. (Hastaneye gittim.)\nMert: Oh! Why did you go there? Are you ill? (Ah! Oraya neden gittin? Hasta mısın?)\nElif: No, I'm fine. I went there to see my new baby cousin! (Hayır, iyiyim. Yeni doğan kuzenimi görmeye gittim!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**There**’in önüne to gelmez: I went **there**. (Oraya gittim.) Home da öyledir: I went **home**. (Eve gittim.)"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🎡",
+   "en": "amusement park",
+   "tr": "lunapark",
+   "c": "The amusement park is full of lights at night.",
+   "ct": "Lunapark geceleri ışıl ışıldır."
+  },
+  {
+   "s": "🖼️",
+   "en": "art gallery",
+   "tr": "sanat galerisi",
+   "c": "We saw a huge painting at the art gallery.",
+   "ct": "Sanat galerisinde kocaman bir tablo gördük."
+  },
+  {
+   "s": "🏛️",
+   "en": "city hall",
+   "tr": "belediye binası",
+   "c": "The mayor works at city hall.",
+   "ct": "Belediye başkanı belediye binasında çalışır."
+  },
+  {
+   "s": "🚒",
+   "en": "fire station",
+   "tr": "itfaiye istasyonu",
+   "c": "Our class visited the fire station.",
+   "ct": "Sınıfımız itfaiye istasyonunu ziyaret etti."
+  },
+  {
+   "s": "🏢",
+   "en": "governorship",
+   "tr": "valilik",
+   "c": "The governorship is on the main square.",
+   "ct": "Valilik ana meydandadır."
+  },
+  {
+   "s": "🎬",
+   "en": "cinema",
+   "tr": "sinema",
+   "c": "We went to the cinema on Saturday.",
+   "ct": "Cumartesi günü sinemaya gittik."
+  },
+  {
+   "s": "🌳",
+   "en": "municipality",
+   "tr": "belediye",
+   "c": "The municipality opened a new park.",
+   "ct": "Belediye yeni bir park açtı."
+  },
+  {
+   "s": "🗂️",
+   "en": "municipal office",
+   "tr": "belediye bürosu",
+   "c": "He went to the municipal office to pay the water bill.",
+   "ct": "Su faturasını ödemek için belediye bürosuna gitti."
+  },
+  {
+   "s": "👮",
+   "en": "police station",
+   "tr": "karakol",
+   "c": "There are two police cars in front of the police station.",
+   "ct": "Karakolun önünde iki polis arabası var."
+  },
+  {
+   "s": "🏥",
+   "en": "hospital",
+   "tr": "hastane",
+   "c": "My uncle is a nurse at this hospital.",
+   "ct": "Amcam bu hastanede hemşiredir."
+  },
+  {
+   "s": "🏤",
+   "en": "post office",
+   "tr": "postane",
+   "c": "The post office closes at five.",
+   "ct": "Postane beşte kapanır."
+  },
+  {
+   "s": "🔓",
+   "en": "burglary",
+   "tr": "hırsızlık, eve girip çalma",
+   "c": "There was a burglary in our street.",
+   "ct": "Sokağımızda bir hırsızlık oldu."
+  },
+  {
+   "s": "📢",
+   "en": "report",
+   "tr": "bildirmek, ihbar etmek",
+   "c": "You should report the accident.",
+   "ct": "Kazayı bildirmelisin."
+  },
+  {
+   "s": "🎨",
+   "en": "exhibition",
+   "tr": "sergi",
+   "c": "The photo exhibition starts on Monday.",
+   "ct": "Fotoğraf sergisi pazartesi başlıyor."
+  },
+  {
+   "s": "📦",
+   "en": "parcel",
+   "tr": "koli, paket",
+   "c": "I sent a parcel to my cousin.",
+   "ct": "Kuzenime bir koli gönderdim."
+  },
+  {
+   "s": "📅",
+   "en": "appointment",
+   "tr": "randevu",
+   "c": "I have an appointment at ten o'clock.",
+   "ct": "Saat onda randevum var."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki kapılı soru",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "**Why ...?** sorusunu bir oda gibi düşün. Odanın iki çıkış kapısı var. **To** kapısından yalnız yalın fiil geçer. **Because** kapısından ise kişisi ve fiili olan tam bir cümle geçer."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "to",
+      "b": "because",
+      "ayriA": [
+       "to see",
+       "to send",
+       "to ask"
+      ],
+      "ayriB": [
+       "because I was ill",
+       "because it rained",
+       "because we wanted"
+      ],
+      "ortak": [
+       "Why?"
+      ]
+     },
+     "alt": "To kapısı: to see, to send, to ask. Because kapısı: because I was ill, because it rained, because we wanted. Ortak: ikisi de Why? sorusuna cevap verir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "To kapısı",
+      "Because kapısı"
+     ],
+     "sat": [
+      [
+       "Why did he go to the post office?",
+       "**To send** a letter. (Mektup göndermek için.)",
+       "**Because he wanted** to send a letter. (Çünkü mektup göndermek istedi.)"
+      ],
+      [
+       "Why did she go to the hospital?",
+       "**To see** the doctor. (Doktora görünmek için.)",
+       "**Because she had** a fever. (Çünkü ateşi vardı.)"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "İki anahtarı aynı kapıya takma: “because to see” hiçbir kapıyı açmaz."
+    }
+   ],
+   "soru": {
+    "s": "“Why did they go to the fire station?” sorusuna hangisi doğru cevaptır?",
+    "sec": [
+     "To meet the firefighters.",
+     "Because to meet the firefighters.",
+     "To met the firefighters."
+    ],
+    "a": "To + yalın fiil: to meet."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kayıp bisiklet",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran okuldan dönünce bisikletini bahçede bulamadı. Garajın kapısı da açıktı. Ertesi gün olanları Derya’ya anlatıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Derya: Why did you go to the police station? (Karakola neden gittin?)\nBaran: To report a burglary. My bike wasn't in the garage. (Bir hırsızlığı bildirmek için. Bisikletim garajda yoktu.)\nDerya: Oh no! What did they say? (Olamaz! Ne dediler?)\nBaran: They found it in two hours! A neighbour saw it near the river. (İki saatte buldular! Bir komşu onu nehrin yanında görmüş.)\nDerya: That's great. Why did you go to the post office after that? (Harika. Ondan sonra neden postaneye gittin?)\nBaran: Because I wanted to send the neighbour a thank-you card! (Çünkü komşuya bir teşekkür kartı göndermek istedim!)"
+    },
+    {
+     "t": "p",
+     "m": "Baran aynı soruya iki ayrı kalıpla cevap verdi: önce **To report ...**, sonra **Because I wanted to ...** İkisi de doğru."
+    },
+    {
+     "t": "ipucu",
+     "m": "Günün sonunda kendine sor: Where did I go today? Why? Bir cevabı to ile, bir cevabı because ile yaz."
+    }
+   ],
+   "soru": {
+    "s": "Baran postaneye neden gitti?",
+    "sec": [
+     "to send a card",
+     "to report a burglary",
+     "to find his bike"
+    ],
+    "a": "Komşuya teşekkür kartı göndermek istedi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Çünkü” ve “için” ayrı yollardan gider",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede nedeni bir fiil ekiyle (“görmek **için**”) ya da ayrı bir cümleyle (“**çünkü** görmek istedim”) söyleriz. İngilizcede de bu iki yol vardır ve birbirine karışmaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Sergiyi görmek **için** gittim.",
+       "I went **to see** the exhibition."
+      ],
+      [
+       "Gittim, **çünkü** sergiyi görmek istedim.",
+       "I went **because I wanted** to see the exhibition."
+      ],
+      [
+       "Randevum **olduğu için** gittim.",
+       "I went **because I had** an appointment."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satıra dikkat: Türkçede “için” var ama İngilizcede to yok. Çünkü randevu bir **amaç** değil, zaten var olan bir **neden**dir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sına: İstediğin sonuç henüz gerçekleşmemişse amaçtır (**to**). Neden önceden varsa **because** kullan."
+    }
+   ],
+   "soru": {
+    "s": "“Hasta olduğu için gitti.” hangisidir?",
+    "sec": [
+     "He went because he was ill.",
+     "He went to was ill.",
+     "He went because to be ill."
+    ],
+    "a": "Hastalık önceden var olan bir neden: because + tam cümle."
+   }
+  }
+ ],
+ "derin": [
+  "Amaç ile neden aynı şey değildir. Amaç **ileriye** bakar: “I went to the post office to send a parcel.” Gittiğin anda paket henüz gönderilmemiştir. Neden ise çoğu kez **geriye** bakar: “I went to the hospital because I hurt my arm.” (Kolumu incittiğim için hastaneye gittim.) Kolun hastaneye gitmeden önce incinmiştir.",
+  "Peki neden “to visited” demiyoruz? Bir cümlede zamanı gösteren tek fiil yeter. **Went** sözcüğü okuyucuya “bu geçmişte oldu” der. To’dan sonrası zaman taşımaz; yalnız ne yapmak istediğini söyler. Bu yüzden aynı amaç her zamanda kullanılır: I go to visit her, I went to visit her, I should go to visit her.",
+  "City hall, municipality ve municipal office birbirine yakındır. **Municipality** kurumun kendisidir: belediye. **City hall** belediye başkanının çalıştığı ana binadır. **Municipal office** ise belediyenin fatura ya da kayıt işi yapılan bürosudur. Governorship ayrıdır; valilik demektir ve ilin yönetimiyle ilgilidir.",
+  "Acil bir durumda binaya gitmekle vakit kaybedilmez. Türkiye’de yangın, sağlık ve güvenlik için tek numara vardır: 112. Binaya sonradan bilgi vermek ya da bir şey sormak için gidersin. “You should call 112 first.” (Önce 112’yi aramalısın.) cümlesi bu yüzden her yerde işe yarar."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Sinemaya neden gittiniz?” sorusunu kuralım.",
+   "adimlar": [
+    "Soru sözcüğü: Why.",
+    "Geçmiş zaman sorusu: did you.",
+    "Did varsa fiil yalın: go (went değil)."
+   ],
+   "sonuc": "Why did you go to the cinema?"
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “We went to there because to see the exhibition.”",
+   "adimlar": [
+    "There’in önüne to gelmez: went there.",
+    "Because’tan sonra tam cümle gerekir; burada yalnız fiil var.",
+    "Amaç için because silinir, to see kalır."
+   ],
+   "sonuc": "We went there to see the exhibition. (Oraya sergiyi görmek için gittik.)"
+  },
+  {
+   "soru": "Komşun, evine hırsız girdiğini söylüyor. Ona öneride bulunalım.",
+   "adimlar": [
+    "Yer: the police station.",
+    "Öneri: You should go (should’dan sonra to yok).",
+    "Amaç: to report the burglary."
+   ],
+   "sonuc": "You should go to the police station to report the burglary. (Hırsızlığı bildirmek için karakola gitmelisin.)"
+  },
+  {
+   "soru": "Metni okuyalım: “Azra had two things to do after school. First, she went to the post office to send a parcel, but it was closed. Then she went to the hospital because her aunt works there. They had tea together.” Azra amaçlarından hangisine ulaştı?",
+   "adimlar": [
+    "Postane kapalıydı: koli gitmedi.",
+    "Hastaneye teyzesi için gitti.",
+    "Birlikte çay içtiler: teyzesini gördü."
+   ],
+   "sonuc": "She saw her aunt. (Teyzesini gördü; koliyi gönderemedi.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I went there because to see the exhibition.”",
+   "dogru": "Ya I went there **to see** the exhibition. ya da I went there **because I wanted to see** the exhibition."
+  },
+  {
+   "yanlis": "“I went to there.”",
+   "dogru": "There’in önüne to gelmez: I went **there**."
+  },
+  {
+   "yanlis": "“We went to the cinema to watched a film.”",
+   "dogru": "To’dan sonra yalın fiil: We went to the cinema to **watch** a film."
+  },
+  {
+   "yanlis": "“You may to go to the post office.”",
+   "dogru": "May ve should’dan sonra to gelmez: You **may go** to the post office."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Koli göndermek için nereye gidilir?",
+   "sec": [
+    "to the post office",
+    "to the hospital",
+    "to the cinema",
+    "to the fire station"
+   ],
+   "a": "Post office postanedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 ✉️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They went to the cinema to ____ a film.”",
+   "sec": [
+    "watch",
+    "watched",
+    "watching",
+    "watches"
+   ],
+   "a": "To’dan sonra yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬"
+   }
+  },
+  {
+   "s": "İtfaiyeciler nerede çalışır?",
+   "sec": [
+    "at the fire station",
+    "at the art gallery",
+    "at the post office",
+    "at the governorship"
+   ],
+   "a": "Fire station itfaiye istasyonudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🚒 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Why ____ you go to the hospital yesterday?”",
+   "sec": [
+    "did",
+    "were",
+    "are",
+    "was"
+   ],
+   "a": "Geçmiş zaman sorusu did ile kurulur; fiil yalın (go).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥"
+   }
+  },
+  {
+   "s": "“Exhibition” nedir?",
+   "sec": [
+    "sergi",
+    "randevu",
+    "hırsızlık",
+    "koli"
+   ],
+   "a": "Exhibition sergidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 👀"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Why did you go to the post office?\nB: ____ send a letter.",
+   "sec": [
+    "To",
+    "Because",
+    "For",
+    "And"
+   ],
+   "a": "Arkasında yalın fiil var: To send.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️"
+   }
+  },
+  {
+   "s": "Dönme dolaba binmek için nereye gidersin?",
+   "sec": [
+    "to the amusement park",
+    "to the police station",
+    "to the governorship",
+    "to the art gallery"
+   ],
+   "a": "Amusement park lunaparktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎡 🎢"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“You should ____ to the police station.”",
+   "sec": [
+    "go",
+    "to go",
+    "going",
+    "went"
+   ],
+   "a": "Should’dan sonra yalın fiil, to yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "👮"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Why did Can go to the hospital?\nB: ____\nA: I hope he's better now.",
+   "sec": [
+    "Because he had a bad cough.",
+    "To send a parcel to his aunt.",
+    "Because to see the doctor.",
+    "He went there by bus at ten."
+   ],
+   "a": "İyileşmesini umuyor; demek ki hastaydı. “Because to see” kurulmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "We went there to see the paintings.",
+    "We went to there to see the paintings.",
+    "We went there because to see the paintings.",
+    "We went there to saw the paintings."
+   ],
+   "a": "There’in önünde to yok; amaç to + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Nehir's window was broken and her laptop wasn't on her desk. She didn't touch anything. She went out to find a police officer.”\nNehir’in evinde ne oldu?",
+   "sec": [
+    "a burglary",
+    "an exhibition",
+    "an appointment",
+    "a birthday party"
+   ],
+   "a": "Kırık cam, kayıp bilgisayar: hırsızlık.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔓 💻"
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra’nın dünkü notları:\n10.00 – doctor\n13.00 – parcel\n16.00 – painting exhibition\nAzra sırayla nerelere gitti?",
+   "sec": [
+    "hospital, post office, art gallery",
+    "hospital, art gallery, post office",
+    "post office, hospital, cinema",
+    "art gallery, post office, hospital"
+   ],
+   "a": "Doktor hastanede, koli postanede, sergi sanat galerisinde.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🕙"
+   },
+   "zor": true
+  },
+  {
+   "s": "Belediye başkanının çalıştığı ana bina hangisidir?",
+   "sec": [
+    "city hall",
+    "hospital",
+    "post office",
+    "cinema"
+   ],
+   "a": "City hall belediye binasıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I went to the doctor ____ I had a fever.”",
+   "sec": [
+    "because",
+    "to",
+    "for",
+    "but"
+   ],
+   "a": "Arkasında tam cümle var ve neden anlatıyor: because.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌡️"
+   }
+  },
+  {
+   "s": "“Valilik” hangisidir?",
+   "sec": [
+    "governorship",
+    "art gallery",
+    "fire station",
+    "amusement park"
+   ],
+   "a": "Governorship valiliktir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My grandma has got an ____ with the dentist at 2.30.”",
+   "sec": [
+    "appointment",
+    "exhibition",
+    "amusement park",
+    "art gallery"
+   ],
+   "a": "Dişçiyle randevu olur: appointment.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦷 🕝"
+   }
+  },
+  {
+   "s": "“Report a burglary” ne demektir?",
+   "sec": [
+    "bir hırsızlığı bildirmek",
+    "bir kitabı geri vermek",
+    "bir yarışa katılmak",
+    "bir randevu almak"
+   ],
+   "a": "Report bildirmek, burglary hırsızlıktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📢"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: did / why / there / she / go / ?",
+   "sec": [
+    "Why did she go there?",
+    "Why she did go there?",
+    "Why did go she there?",
+    "Did why she go there?"
+   ],
+   "a": "Why + did + kişi + yalın fiil."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“You ____ go to the art gallery. The new exhibition is free and it's really good.”",
+   "sec": [
+    "may",
+    "are",
+    "did",
+    "have"
+   ],
+   "a": "May + yalın fiil: gidebilirsin. Ötekilerden sonra “go” böyle gelmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️"
+   }
+  },
+  {
+   "s": "Hangisi “Why did he go there?” sorusunun cevabı **olamaz**?",
+   "sec": [
+    "At five o'clock.",
+    "To meet a friend.",
+    "Because he was bored.",
+    "To buy a ticket."
+   ],
+   "a": "At five o'clock zamanı söyler; When sorusunun cevabıdır."
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. To get a book about volcanoes?\nII. I went to the library after school.\nIII. No, to return one. It was late!\nIV. Why did you go there?",
+   "sec": [
+    "II – IV – I – III",
+    "II – I – III – IV",
+    "IV – II – III – I",
+    "I – III – II – IV"
+   ],
+   "a": "Önce yer söylenir, neden sorulur, tahmin yapılır, gerçek neden söylenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, 7-A’nın “Where did you go last weekend?” cevaplarını gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "Nine students went somewhere to see a film.",
+    "Nine students went somewhere to see a doctor.",
+    "Six students went somewhere to see an exhibition.",
+    "Four students went somewhere to see a film."
+   ],
+   "a": "Cinema 9: film izlemeye. Amusement park 6, art gallery 4.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Last weekend",
+    "veri": [
+     [
+      "cinema",
+      9
+     ],
+     [
+      "amusement park",
+      6
+     ],
+     [
+      "art gallery",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Last Friday our class went to the fire station. There wasn't a fire. We went to learn about fire safety. A firefighter showed us a fire engine and we asked lots of questions.”\nSınıf itfaiyeye neden gitti?",
+   "sec": [
+    "to learn about fire safety",
+    "because there was a fire",
+    "to buy a fire engine",
+    "because a student was hurt"
+   ],
+   "a": "“We went to learn about fire safety.” Yangın yoktu.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚒 👩‍🚒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrencinin cümlesi: “I **went** to the post office **to sent** a parcel **because** it **was** my cousin's birthday.” Hangi düzeltme gerekir?",
+   "sec": [
+    "to sent → to send",
+    "went → go",
+    "because → to",
+    "was → were"
+   ],
+   "a": "To’dan sonra yalın fiil: to send.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 🎂"
+   },
+   "zor": true
+  },
+  {
+   "s": "Su faturasıyla ilgili soru sormak için **belediyenin bürosuna** gidiyorsun. Hangisi bu bürodur?",
+   "sec": [
+    "municipal office",
+    "fire station",
+    "art gallery",
+    "police station"
+   ],
+   "a": "Municipal office belediye bürosudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚰 🧾"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Umut went to the hospital ____ his grandfather.”",
+   "sec": [
+    "to visit",
+    "to visited",
+    "for visit",
+    "because visit"
+   ],
+   "a": "To + yalın fiil: to visit.",
+   "r": {
+    "tur": "emoji",
+    "m": "👴 💐"
+   }
+  },
+  {
+   "s": "“The municipality planted 500 trees.” cümlesinde ağaçları kim dikti?",
+   "sec": [
+    "belediye",
+    "valilik",
+    "itfaiye",
+    "hastane"
+   ],
+   "a": "Municipality belediyedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳 🌳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I went ____ to see my aunt.”",
+   "sec": [
+    "there",
+    "to there",
+    "at there",
+    "the there"
+   ],
+   "a": "There tek başına kullanılır."
+  },
+  {
+   "s": "“We went out because the weather was nice.” cümlesine göre hangisi doğrudur?",
+   "sec": [
+    "Hava güzel olduğu için çıktılar.",
+    "Havaya bakmak için çıktılar.",
+    "Hava güzel olsa da çıkmadılar.",
+    "Hava güzel olsun diye beklediler."
+   ],
+   "a": "Because + cümle nedeni söyler.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“She went to city hall ____ meet the mayor, but he wasn't there ____ it was a holiday.”",
+   "sec": [
+    "to / because",
+    "because / to",
+    "to / to",
+    "because / because"
+   ],
+   "a": "Meet yalın fiil: to. “it was a holiday” tam cümle: because.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️"
+   }
+  },
+  {
+   "s": "“Oraya neden gittiler?” hangisidir?",
+   "sec": [
+    "Why did they go there?",
+    "Why did they went there?",
+    "Why they went there?",
+    "Where did they go?"
+   ],
+   "a": "Did + yalın fiil; there “oraya”."
+  },
+  {
+   "s": "Hangi yer ile amaç uyuşmaz?",
+   "sec": [
+    "cinema – to report a burglary",
+    "post office – to send a letter",
+    "art gallery – to see an exhibition",
+    "hospital – to see a doctor"
+   ],
+   "a": "Hırsızlık karakola bildirilir."
+  },
+  {
+   "s": "Üç kişi konuşuyor:\nEla: “My leg hurts a lot.”\nKerem: “I found a wallet in the street.”\nNil: “I want to send this box to Van.”\nKim nereye gitmeli?",
+   "sec": [
+    "Ela: hospital, Kerem: police station, Nil: post office",
+    "Ela: hospital, Kerem: post office, Nil: police station",
+    "Ela: police station, Kerem: hospital, Nil: post office",
+    "Ela: cinema, Kerem: police station, Nil: art gallery"
+   ],
+   "a": "Ağrı için hastane, bulunan cüzdan için karakol, kutu için postane.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦵 👛 📦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Afişe bak:\n**Colours of Anatolia**\nCity Art Gallery – 3–20 May\nOpen: 10.00–18.00 (closed on Mondays)\nStudents: free\nMert 12 Mayıs Salı günü saat 17.00’de gitmek istiyor. Hangisi doğrudur?",
+   "sec": [
+    "He may go to see the exhibition without paying.",
+    "He may not go because the gallery is closed on Tuesdays.",
+    "He should go before 3 May to see the exhibition.",
+    "He should buy a student ticket to enter the gallery."
+   ],
+   "a": "Tarih aralıkta, salı açık, 17.00 uygun, öğrenciye ücretsiz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 🗓️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. He went home to rest.\nII. I went there because to rest.\nIII. She went home because she was tired.\nIV. We may to go home.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: because to kurulmaz. IV: may’den sonra to gelmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 😴"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Derin went to the cinema at 6 to see a space film. There were no tickets, so he went to the art gallery next door. He didn't know anything about art, but he stayed there for two hours and bought a poster.”\nMetinden hangisi çıkar?",
+   "sec": [
+    "Derin liked the exhibition.",
+    "Derin saw the space film.",
+    "Derin went out to see paintings.",
+    "Derin worked at the art gallery."
+   ],
+   "a": "İki saat kalıp poster alması sergiyi beğendiğini gösterir; amacı ise filmdi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🖼️"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Parcel” hangi cümleye uyar?",
+   "sec": [
+    "The postman has a ____ for you.",
+    "I see a doctor in this ____.",
+    "Turn off the ____ before you sleep.",
+    "We ate a ____ with cheese."
+   ],
+   "a": "Parcel kolidir; postacı getirir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 🚪"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ did you go to city hall?” “To ask about the new library.”",
+   "sec": [
+    "Why",
+    "When",
+    "Who",
+    "Where"
+   ],
+   "a": "Cevap amaç söylüyor: Why."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She may ____ to the post office after lunch.”",
+   "sec": [
+    "go",
+    "goes",
+    "to go",
+    "went"
+   ],
+   "a": "May + yalın fiil."
+  },
+  {
+   "s": "Polislerin çalıştığı yer hangisidir?",
+   "sec": [
+    "police station",
+    "fire station",
+    "post office",
+    "city hall"
+   ],
+   "a": "Police station karakoldur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We went to the amusement park because it ____ my birthday.”",
+   "sec": [
+    "was",
+    "were",
+    "is",
+    "did"
+   ],
+   "a": "Geçmişte bir gün; it ile was.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎢 🎂"
+   }
+  },
+  {
+   "s": "“Film izlemek için sinemaya gittik.” hangisidir?",
+   "sec": [
+    "We went to the cinema to watch a film.",
+    "We went to the cinema for watch a film.",
+    "We go to the cinema to watched a film.",
+    "We went to the cinema because a film."
+   ],
+   "a": "Went + to + yalın fiil."
+  },
+  {
+   "s": "Hangi cümle bir **öneri**dir?",
+   "sec": [
+    "You should go to the hospital.",
+    "You went to the hospital.",
+    "You are at the hospital now.",
+    "You work at the hospital."
+   ],
+   "a": "Should öneri bildirir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 💬"
+   }
+  },
+  {
+   "s": "“Why did you call the museum?” sorusuna hangi cevap doğrudur?",
+   "sec": [
+    "To ask about the tickets.",
+    "Because ask about the tickets.",
+    "To asking about the tickets.",
+    "For to ask about the tickets."
+   ],
+   "a": "To + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "☎️ 🎟️"
+   }
+  },
+  {
+   "s": "Tabloya bak:\nUmut – post office – send a card\nElif – city hall – ask a question\nBaran – post office – visit his dad at work\nHangisi doğrudur?",
+   "sec": [
+    "Umut and Baran went to the same place for different reasons.",
+    "Umut and Baran both went out to send a card.",
+    "Elif went to the post office to ask a question.",
+    "Baran went to city hall to visit his dad."
+   ],
+   "a": "İkisi de postaneye gitti ama amaçları farklıydı.",
+   "r": {
+    "tur": "emoji",
+    "m": "✉️ 👨"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmadaki iki boşluğa hangileri gelir?\nA: Why did you go to the governorship?\nB: ____ about the summer camp.\nA: And why did you come back so early?\nB: ____ closed.",
+   "sec": [
+    "To ask / Because it was",
+    "Because ask / To be",
+    "To asked / Because was it",
+    "For ask / Because it is being"
+   ],
+   "a": "Amaç: To ask. Neden: Because + it was.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Dear Grandpa, I went to the post office this morning to send your glasses. You left them on our sofa! The parcel may arrive on Thursday. You should stay at home that day because the postman comes only once.”\nDede perşembe günü neden evde kalmalı?",
+   "sec": [
+    "to get the parcel with his glasses",
+    "to send a parcel to the post office",
+    "because he is ill and can't see",
+    "because his sofa may arrive"
+   ],
+   "a": "Koli perşembe gelebilir; postacı bir kez gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👓 📦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Can’in yürüyüşü: okul → postane → karakol → ev. Can’in anlattıkları:\nI. I sent a letter.\nII. I reported a lost dog.\nIII. I finished my lessons.\nIV. I told Mum about my day.\nOlayların doğru sırası hangisidir?",
+   "sec": [
+    "III – I – II – IV",
+    "III – II – I – IV",
+    "I – III – II – IV",
+    "IV – I – II – III"
+   ],
+   "a": "Okulda dersler, postanede mektup, karakolda bildirim, evde anlatma.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "school",
+     "post office",
+     "police station",
+     "home"
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

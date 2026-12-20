@@ -1,0 +1,1121 @@
+{
+ "id": "7ing-15",
+ "ad": "At the Shops (Dükkânlar: Ne Almaya Gidersin?)",
+ "simge": "🛍️",
+ "ozet": "Neyin nereden alınacağını söyler, bir yere gitme amacını to + fiil ile anlatırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Ekmek bitti, defterin doldu, boğazın ağrıyor... Her biri için ayrı bir dükkâna gidersin. Bu konuda dükkânların adlarını ve **oraya neden gittiğini** tek cümlede söylemeyi öğreneceksin: I go to the bakery **to buy** bread. (Ekmek almaya fırına giderim.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖 💊 📚 🎮 ☕ 🛍️"
+   },
+   "alt": "Ekmek, ilaç, kitaplar, oyun kolu, kahve ve alışveriş torbaları"
+  },
+  {
+   "t": "baslik",
+   "m": "Nereden ne alınır?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Dükkân",
+    "Ne alırsın?"
+   ],
+   "sat": [
+    [
+     "bakery (fırın)",
+     "bread, cakes (ekmek, pasta)"
+    ],
+    [
+     "chemist's (eczane)",
+     "medicine (ilaç)"
+    ],
+    [
+     "grocer's (bakkal, market)",
+     "milk, rice, sugar (süt, pirinç, şeker)"
+    ],
+    [
+     "bookshop (kitapçı)",
+     "books, magazines (kitap, dergi)"
+    ],
+    [
+     "music shop (müzik dükkânı)",
+     "guitars, violins (gitar, keman)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Amaç söylemek: to + fiil"
+  },
+  {
+   "t": "p",
+   "m": "“Ne için?” sorusunun cevabı **to + yalın fiil** ile verilir. Fiile -ing, -s ya da geçmiş zaman eki gelmez: She goes to the music shop **to look** at guitars. (Gitarlara bakmak için müzik dükkânına gider.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Kalıp",
+      "parca": [
+       {
+        "m": "I go to",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "the bakery",
+        "oran": 3,
+        "dolu": false
+       },
+       {
+        "m": "to",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "buy",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "bread",
+        "oran": 1,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "I go to the bakery to buy bread."
+  },
+  {
+   "t": "baslik",
+   "m": "Sormak ve yol göstermek"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Where can I buy** a magazine? (Nereden dergi alabilirim?)",
+    "**You can go to** the bookshop **to buy** one. (Almak için kitapçıya gidebilirsin.)",
+    "**Is there** a chemist's near here? (Buralarda eczane var mı?)"
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Shop assistant: Hello! Can I help you? (Merhaba! Yardımcı olabilir miyim?)\nAzra: Yes, please. I'm looking for a chess magazine. (Evet, lütfen. Bir satranç dergisi arıyorum.)\nShop assistant: Sorry, we only sell games here. You can go to the bookshop to buy magazines. (Üzgünüm, burada yalnız oyun satıyoruz. Dergi almak için kitapçıya gidebilirsin.)\nAzra: Thank you! (Teşekkürler!)"
+  },
+  {
+   "t": "baslik",
+   "m": "Büyük yerler"
+  },
+  {
+   "t": "p",
+   "m": "**Department store** tek büyük mağazadır; kıyafet, ayakkabı, mutfak eşyası gibi ürünler ayrı bölümlerde satılır. **Shopping centre** ise içinde birçok ayrı dükkân, çoğu zaman sinema ve kafe bulunan bir yapıdır."
+  },
+  {
+   "t": "ipucu",
+   "m": "Chemist's ve grocer's sondaki ’s ile dükkânı anlatır: chemist (eczacı) kişidir, **chemist's** (eczane) onun dükkânıdır."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🥐",
+   "en": "bakery",
+   "tr": "fırın",
+   "c": "The bakery opens at six.",
+   "ct": "Fırın saat altıda açılır."
+  },
+  {
+   "s": "💊",
+   "en": "chemist's",
+   "tr": "eczane",
+   "c": "There is a chemist's next to the hospital.",
+   "ct": "Hastanenin yanında bir eczane var."
+  },
+  {
+   "s": "☕",
+   "en": "coffee shop",
+   "tr": "kahve dükkânı, kafe",
+   "c": "We meet at the coffee shop on Fridays.",
+   "ct": "Cumaları kahve dükkânında buluşuruz."
+  },
+  {
+   "s": "🏬",
+   "en": "department store",
+   "tr": "büyük mağaza",
+   "c": "You can buy shoes and plates in this department store.",
+   "ct": "Bu büyük mağazadan ayakkabı da tabak da alabilirsin."
+  },
+  {
+   "s": "🎮",
+   "en": "game shop",
+   "tr": "oyun dükkânı",
+   "c": "The game shop sells board games too.",
+   "ct": "Oyun dükkânı kutu oyunları da satar."
+  },
+  {
+   "s": "🎸",
+   "en": "music shop",
+   "tr": "müzik dükkânı",
+   "c": "My teacher buys strings at the music shop.",
+   "ct": "Öğretmenim telleri müzik dükkânından alır."
+  },
+  {
+   "s": "🥫",
+   "en": "grocer's",
+   "tr": "bakkal, market",
+   "c": "I go to the grocer's to buy milk.",
+   "ct": "Süt almaya bakkala giderim."
+  },
+  {
+   "s": "🛍️",
+   "en": "shopping centre",
+   "tr": "alışveriş merkezi",
+   "c": "There are sixty shops in the shopping centre.",
+   "ct": "Alışveriş merkezinde altmış dükkân var."
+  },
+  {
+   "s": "📚",
+   "en": "bookshop",
+   "tr": "kitapçı",
+   "c": "This bookshop has got a reading corner.",
+   "ct": "Bu kitapçının bir okuma köşesi var."
+  },
+  {
+   "s": "🍞",
+   "en": "bread",
+   "tr": "ekmek",
+   "c": "The bread is still warm.",
+   "ct": "Ekmek hâlâ sıcak."
+  },
+  {
+   "s": "🩺",
+   "en": "medicine",
+   "tr": "ilaç",
+   "c": "Take your medicine after dinner.",
+   "ct": "İlacını akşam yemeğinden sonra al."
+  },
+  {
+   "s": "📰",
+   "en": "magazine",
+   "tr": "dergi",
+   "c": "My brother reads a science magazine every month.",
+   "ct": "Kardeşim her ay bir bilim dergisi okur."
+  },
+  {
+   "s": "🧑",
+   "en": "customer",
+   "tr": "müşteri",
+   "c": "The customer wants a smaller size.",
+   "ct": "Müşteri daha küçük bir beden istiyor."
+  },
+  {
+   "s": "💳",
+   "en": "buy",
+   "tr": "satın almak",
+   "c": "They buy fruit every Saturday.",
+   "ct": "Her cumartesi meyve alırlar."
+  },
+  {
+   "s": "🏷️",
+   "en": "sell",
+   "tr": "satmak",
+   "c": "Do you sell birthday cards?",
+   "ct": "Doğum günü kartı satıyor musunuz?"
+  },
+  {
+   "s": "🙋",
+   "en": "shop assistant",
+   "tr": "tezgâhtar, mağaza görevlisi",
+   "c": "The shop assistant is very helpful.",
+   "ct": "Mağaza görevlisi çok yardımsever."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç halkalı zincir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her amaç cümlesi üç halkadan oluşur: **kim gider**, **nereye**, **ne yapmaya**. Üçüncü halka hep **to** ile bağlanır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "I go",
+       "to the chemist's",
+       "to buy medicine"
+      ]
+     },
+     "alt": "I go – to the chemist's – to buy medicine"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim gider?",
+      "Nereye?",
+      "Ne yapmaya?"
+     ],
+     "sat": [
+      [
+       "Kerem goes",
+       "to the bookshop",
+       "**to buy** a magazine."
+      ],
+      [
+       "We go",
+       "to the coffee shop",
+       "**to meet** friends."
+      ],
+      [
+       "My parents go",
+       "to the grocer's",
+       "**to get** some rice."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçeleri: Kerem dergi almaya kitapçıya gider. Arkadaşlarla buluşmaya kahve dükkânına gideriz. Annemle babam biraz pirinç almaya bakkala gider."
+    },
+    {
+     "t": "ipucu",
+     "m": "İlk **to** yerin, ikinci **to** fiilin önündedir. İkisi farklı iş yapar; ikisi de gerekli."
+    }
+   ],
+   "soru": {
+    "s": "“We go to the game shop ____ new games.” zincirinin eksik halkası hangisi?",
+    "sec": [
+     "to try",
+     "trying to",
+     "for try"
+    ],
+    "a": "Amaç halkası to + yalın fiildir: to try (denemek için)."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Cumartesi listesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir ile babası cumartesi sabahı evden çıkmadan listeye bakıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Dad: We need bread, some cough medicine and a present for your cousin. (Ekmek, öksürük ilacı ve kuzenin için bir hediye lazım.)\nNehir: We can go to the bakery to buy bread. It's in our street. (Ekmek almak için fırına gidebiliriz. Bizim sokakta.)\nDad: Good. And the medicine? (Güzel. Ya ilaç?)\nNehir: There's a chemist's next to the bakery. (Fırının yanında eczane var.)\nDad: Your cousin loves puzzles. (Kuzenin yapbozlara bayılır.)\nNehir: Then we can go to the game shop to find one! (O zaman bir tane bulmak için oyun dükkânına gidebiliriz!)"
+    },
+    {
+     "t": "p",
+     "m": "Üç ihtiyaç, üç dükkân, üç amaç: **to buy**, **to find**... Her gidişin bir nedeni var ve o neden **to** ile başlıyor."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sık gittiğin bir yeri düşün ve kendi cümleni kur: I go to ... to ..."
+    }
+   ],
+   "soru": {
+    "s": "Nehir kuzeninin hediyesini nerede arayacak?",
+    "sec": [
+     "at the game shop",
+     "at the bakery",
+     "at the chemist's"
+    ],
+    "a": "Kuzeni yapboz seviyor: “go to the game shop to find one”."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "-mek için, -maya: tek kalıp",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede amacı birkaç yolla söyleriz: “almak **için**”, “alma**ya**”, “almak **üzere**”. İngilizcede bu konuda hepsinin karşılığı aynıdır: **to + fiil**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Ekmek al**mak için** gider.",
+       "He goes **to buy** bread."
+      ],
+      [
+       "Ekmek al**maya** gider.",
+       "He goes **to buy** bread."
+      ],
+      [
+       "Kahve iç**meye** gideriz.",
+       "We go **to have** a coffee."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sıra da tersine döner. Türkçede amaç önce gelir, gitmek sonda kalır: “**Dergi almaya** kitapçıya giderim.” İngilizcede gitmek başta, amaç sondadır: “I go to the bookshop **to buy a magazine**.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "“İçin” görünce hemen **for** yazma. “İçin”den önce fiil varsa **to**, isim varsa **for** seç: to help you (sana yardım etmek için), a present for you (senin için bir hediye)."
+    }
+   ],
+   "soru": {
+    "s": "“Süt almak için” ifadesinin İngilizcesi hangisi?",
+    "sec": [
+     "to buy milk",
+     "for buy milk",
+     "to buying milk"
+    ],
+    "a": "Almak bir fiil: to + buy."
+   }
+  }
+ ],
+ "derin": [
+  "Cümlede iki **to** olması kafanı karıştırmasın. “I go **to** the bakery **to** buy bread.” İlk to yön gösterir ve arkasından bir **yer** gelir. İkinci to amaç gösterir ve arkasından bir **fiil** gelir. Bir to gördüğünde sonraki sözcüğe bak: the, a, my gibi bir sözcük ve yer adı mı var, yoksa fiil mi? Cevap işini söyler.",
+  "Neden fiil yalın kalır? Çünkü zamanı ve kişiyi baştaki fiil zaten taşır: “She **goes** to the grocer's to **buy** milk.” (Süt almaya bakkala gider.) -es eki goes sözcüğünde. Amaç bölümü yalnız “ne yapmak için?” sorusuna cevap verir; kişiye göre değişmez.",
+  "Chemist's sözcüğü aslında “chemist's shop”, yani eczacının dükkânı demektir. Zamanla “shop” söylenmez olmuş, ’s kalmıştır. Grocer's da aynıdır. Türkçede de “bakkala gidiyorum” deriz ve dükkânı kastederiz; dükkân sahibini değil.",
+  "Amaç her zaman alışveriş değildir. “I go to the bookshop **to read** in the quiet corner.” (Sessiz köşede okumak için kitapçıya giderim.) Aynı yere iki kişi iki ayrı amaçla gidebilir. Bu yüzden to’dan sonrası, cümlenin en çok bilgi veren bölümüdür."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Annem ilaç almak için eczaneye gider.” cümlesini kuralım.",
+   "adimlar": [
+    "Kim gider? My mum goes (geniş zaman, she: -es).",
+    "Nereye? to the chemist's.",
+    "Ne için? to buy medicine (fiil yalın)."
+   ],
+   "sonuc": "My mum goes to the chemist's to buy medicine."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “He goes to the music shop for to buys a guitar.”",
+   "adimlar": [
+    "Amaç için yalnız to gerekir: for silinir.",
+    "To’dan sonra fiil ek almaz: buys değil buy.",
+    "-es eki zaten goes’ta var."
+   ],
+   "sonuc": "He goes to the music shop to buy a guitar. (Gitar almaya müzik dükkânına gider.)"
+  },
+  {
+   "soru": "Arkadaşın “Where can I buy a comic book?” diye sordu. Yardımcı bir cevap kuralım.",
+   "adimlar": [
+    "Comic book (çizgi roman) kitapçıda satılır: bookshop.",
+    "Yol gösterme kalıbı: You can go to ...",
+    "Amaç: to buy one (bir tane almak için)."
+   ],
+   "sonuc": "You can go to the bookshop to buy one. (Bir tane almak için kitapçıya gidebilirsin.)"
+  },
+  {
+   "soru": "Metni okuyalım: “Baran has got 100 lira. Bread is 15 lira at the bakery. A magazine is 70 lira at the bookshop. He goes to the bakery first and buys two loaves.” Baran sonra dergiyi alabilir mi? (loaf / loaves: somun)",
+   "adimlar": [
+    "İki somun: 2 × 15 = 30 lira.",
+    "Kalan: 100 − 30 = 70 lira.",
+    "Dergi tam 70 lira."
+   ],
+   "sonuc": "Yes, he can. (Evet, alabilir; parası tam yeter.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I go to the bakery for buy bread.”",
+   "dogru": "Fiilin önüne for değil to gelir: I go to the bakery **to buy** bread."
+  },
+  {
+   "yanlis": "“She goes to the grocer's to buying milk.”",
+   "dogru": "To’dan sonra yalın fiil: She goes to the grocer's **to buy** milk."
+  },
+  {
+   "yanlis": "“I go to the library to buy a book.” (kitap satın alacakken)",
+   "dogru": "Library kütüphanedir, kitap ödünç verir. Satın almak için: I go to the **bookshop** to buy a book."
+  },
+  {
+   "yanlis": "“The chemist is closed on Sunday.” (dükkânı anlatırken)",
+   "dogru": "Dükkân için çoğunlukla ’s kullanırız: The **chemist's** is closed on Sunday. Chemist eczacının kendisidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Ekmek almak için nereye gidersin?",
+   "sec": [
+    "to the bakery",
+    "to the chemist's",
+    "to the bookshop",
+    "to the music shop"
+   ],
+   "a": "Bakery fırındır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I go to the grocer's ____ milk.”",
+   "sec": [
+    "to buy",
+    "for buy",
+    "to buying",
+    "buying to"
+   ],
+   "a": "Amaç: to + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛"
+   }
+  },
+  {
+   "s": "“Medicine” nerede satılır?",
+   "sec": [
+    "at the chemist's",
+    "at the game shop",
+    "at the bakery",
+    "at the music shop"
+   ],
+   "a": "Medicine ilaçtır, eczanede satılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💊 ❓"
+   }
+  },
+  {
+   "s": "“Customer” kimdir?",
+   "sec": [
+    "dükkândan bir şey alan kişi",
+    "dükkânda satış yapan kişi",
+    "dükkânı temizleyen kişi",
+    "dükkâna mal taşıyan kişi"
+   ],
+   "a": "Customer müşteridir."
+  },
+  {
+   "s": "Resimdeki ürünleri hangi dükkânda bulursun?",
+   "sec": [
+    "music shop",
+    "bookshop",
+    "bakery",
+    "grocer's"
+   ],
+   "a": "Gitar, keman ve davul müzik dükkânında satılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎸 🎻 🥁"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Where can I ____ a magazine?”",
+   "sec": [
+    "buy",
+    "buys",
+    "buying",
+    "bought"
+   ],
+   "a": "Can’den sonra yalın fiil gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📰"
+   }
+  },
+  {
+   "s": "Sevdiğin romanı **satın almak** istiyorsun. Nereye gidersin?",
+   "sec": [
+    "to the bookshop",
+    "to the library",
+    "to the chemist's",
+    "to the coffee shop"
+   ],
+   "a": "Library kitap ödünç verir; satın almak için bookshop.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 💳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We go to the coffee shop ____ our friends.”",
+   "sec": [
+    "to meet",
+    "to meets",
+    "for meet",
+    "to meeting"
+   ],
+   "a": "To + yalın fiil: to meet (buluşmak için).",
+   "r": {
+    "tur": "emoji",
+    "m": "☕ 👋"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Where can I buy cough medicine?\nB: ____",
+   "sec": [
+    "You can go to the chemist's.",
+    "You can go to the bakery.",
+    "I go there at five o'clock.",
+    "Yes, you can buy it."
+   ],
+   "a": "Where yer sorar; öksürük ilacı eczanede satılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤧 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Umut goes to the shopping centre on Sundays. He doesn't buy anything. He goes there to see a film with his cousins.”\nUmut alışveriş merkezine ne yapmaya gider?",
+   "sec": [
+    "to watch a film",
+    "to buy clothes",
+    "to visit his school",
+    "to sell old films"
+   ],
+   "a": "“To see a film with his cousins” diyor; hiçbir şey almıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍿 🎬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "She goes to the bakery to buy a cake.",
+    "She goes to the bakery to buys a cake.",
+    "She goes to the bakery for buy a cake.",
+    "She goes to the bakery to buying a cake."
+   ],
+   "a": "Amaç bölümünde fiil yalındır: to buy.",
+   "zor": true
+  },
+  {
+   "s": "Liste: **bread – cough medicine – a comic book**\nElif en az kaç dükkâna, hangilerine gitmeli?",
+   "sec": [
+    "three: bakery, chemist's, bookshop",
+    "three: bakery, music shop, bookshop",
+    "two: bakery, chemist's",
+    "two: bookshop, coffee shop"
+   ],
+   "a": "Ekmek fırından, ilaç eczaneden, çizgi roman kitapçıdan.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🛒"
+   },
+   "zor": true
+  },
+  {
+   "s": "İçinde birçok ayrı dükkân, kafe ve sinema olan yapı hangisidir?",
+   "sec": [
+    "shopping centre",
+    "grocer's",
+    "game shop",
+    "bakery"
+   ],
+   "a": "Shopping centre alışveriş merkezidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛍️ 🎬 ☕"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My dad ____ to the bakery to buy bread every morning.”",
+   "sec": [
+    "goes",
+    "go",
+    "going",
+    "to go"
+   ],
+   "a": "My dad (he) ile geniş zaman: goes.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🥖"
+   }
+  },
+  {
+   "s": "“Sell” fiilinin zıttı hangisidir?",
+   "sec": [
+    "buy",
+    "meet",
+    "find",
+    "look"
+   ],
+   "a": "Sell satmak, buy satın almaktır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Is there a ____ near here? I want to buy a board game.”",
+   "sec": [
+    "game shop",
+    "music shop",
+    "chemist's",
+    "bakery"
+   ],
+   "a": "Board game kutu oyunudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎲"
+   }
+  },
+  {
+   "s": "“Tezgâhtar, mağaza görevlisi” hangisidir?",
+   "sec": [
+    "shop assistant",
+    "customer",
+    "chemist's",
+    "neighbour"
+   ],
+   "a": "Shop assistant müşteriye yardım eder.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 🏷️"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“I go ____ the bookshop ____ find a map.”",
+   "sec": [
+    "to / to",
+    "to / for",
+    "for / to",
+    "at / for"
+   ],
+   "a": "İlk to yön, ikinci to amaç gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️"
+   }
+  },
+  {
+   "s": "“Müşteriler oyun denemek için bu dükkâna gelir.” hangisidir?",
+   "sec": [
+    "Customers come to this shop to try games.",
+    "Customers come to this shop for try games.",
+    "Customers come this shop to trying games.",
+    "Customers to try games come this shop to."
+   ],
+   "a": "Come to + yer + to + yalın fiil."
+  },
+  {
+   "s": "Hangi eşleşme **yanlıştır**?",
+   "sec": [
+    "music shop – bread",
+    "chemist's – medicine",
+    "bookshop – magazine",
+    "grocer's – rice"
+   ],
+   "a": "Müzik dükkânında ekmek satılmaz."
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Great! How much is it?\nII. Can I help you?\nIII. Yes, please. Do you sell chess sets?\nIV. Yes, we do. Look, this one is very nice.",
+   "sec": [
+    "II – III – IV – I",
+    "II – IV – III – I",
+    "III – II – I – IV",
+    "I – III – II – IV"
+   ],
+   "a": "Görevli yardım önerir, müşteri sorar, görevli gösterir, müşteri fiyatı sorar.",
+   "r": {
+    "tur": "emoji",
+    "m": "♟️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir günde dükkânlara gelen müşteri sayısını gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "Fifteen more customers go to the bakery than to the bookshop.",
+    "Fewer customers go to the bakery than to the bookshop.",
+    "Most customers go to the bookshop to buy magazines.",
+    "Thirty customers go to the chemist's to buy medicine."
+   ],
+   "a": "Bakery 40, bookshop 25: fark 15. Chemist's 35.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Customers in a day",
+    "veri": [
+     [
+      "bakery",
+      40
+     ],
+     [
+      "bookshop",
+      25
+     ],
+     [
+      "chemist's",
+      35
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Derya's violin has got four strings, but one is broken. Her concert is tomorrow. The shops close at seven and it's six o'clock now.”\nDerya şimdi ne yapmalı? (string: tel)",
+   "sec": [
+    "go to the music shop to buy a string",
+    "go to the bookshop to buy a ticket",
+    "wait until eight and go to the music shop",
+    "go to the department store to buy a dress"
+   ],
+   "a": "Tel müzik dükkânında satılır; kapanmadan gitmeli.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎻 🕕"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrencinin cümlesi: “My sister **goes** to the **library** to **buy** a new **magazine**.” Kız kardeşi dergiyi satın alıyor. Hangi düzeltme gerekir?",
+   "sec": [
+    "library → bookshop",
+    "goes → go",
+    "buy → buys",
+    "magazine → medicine"
+   ],
+   "a": "Library kütüphanedir; satın almak için bookshop.",
+   "r": {
+    "tur": "emoji",
+    "m": "📰 💳"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“You can ____ to the department store to buy a coat.”",
+   "sec": [
+    "go",
+    "goes",
+    "to go",
+    "going"
+   ],
+   "a": "Can’den sonra yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧥"
+   }
+  },
+  {
+   "s": "Tek bir büyük mağaza; kıyafet, ayakkabı, mutfak eşyası ayrı bölümlerde. Bu yer hangisidir?",
+   "sec": [
+    "department store",
+    "coffee shop",
+    "bookshop",
+    "bakery"
+   ],
+   "a": "Department store büyük mağazadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏬"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: to / goes / buy / Can / the grocer's / to / sugar",
+   "sec": [
+    "Can goes to the grocer's to buy sugar.",
+    "Can goes to buy the grocer's to sugar.",
+    "Can to goes the grocer's to buy sugar.",
+    "Can goes the grocer's to to buy sugar."
+   ],
+   "a": "Kişi + goes + to yer + to fiil + nesne."
+  },
+  {
+   "s": "“To have a hot drink” amacıyla nereye gidilir?",
+   "sec": [
+    "to a coffee shop",
+    "to a music shop",
+    "to a bookshop",
+    "to a game shop"
+   ],
+   "a": "Coffee shop’ta sıcak içecek içilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Azra and Kerem ____ to the game shop to look at new games.”",
+   "sec": [
+    "go",
+    "goes",
+    "to go",
+    "going"
+   ],
+   "a": "Azra and Kerem (they): go.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎮"
+   }
+  },
+  {
+   "s": "Hangisi bir **kişi** değil, bir **yer**dir?",
+   "sec": [
+    "chemist's",
+    "chemist",
+    "customer",
+    "shop assistant"
+   ],
+   "a": "’s dükkânı gösterir: chemist's eczane, chemist eczacı."
+  },
+  {
+   "s": "“Do you sell birthday cards?” sorusunu kim kime sorar?",
+   "sec": [
+    "müşteri, mağaza görevlisine",
+    "mağaza görevlisi, müşteriye",
+    "doktor, eczacıya",
+    "öğretmen, öğrenciye"
+   ],
+   "a": "Satıp satmadığını müşteri sorar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 💌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Why do you go to the bookshop?” “____ comics.”",
+   "sec": [
+    "To buy",
+    "For buy",
+    "To buying",
+    "To bought"
+   ],
+   "a": "Why sorusuna kısa cevap: To + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚"
+   }
+  },
+  {
+   "s": "İlan:\n**Green Street Bakery**\nMon–Sat: 06.00–19.00\nSunday: 07.00–12.00\nHangisi yapılabilir?",
+   "sec": [
+    "go there at 10 a.m. on Sunday to buy bread",
+    "go there at 2 p.m. on Sunday to buy bread",
+    "go there at 8 p.m. on Monday to buy cake",
+    "go there at 5 a.m. on Friday to buy cake"
+   ],
+   "a": "Pazar 07.00–12.00 arası açık; saat 10 uygundur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥐 🕙"
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç arkadaş konuşuyor:\nEla: “I need new drumsticks.”\nMert: “I've got a headache and there's no medicine at home.”\nNil: “I want to read about planets.”\nKim nereye gitmeli? (drumstick: baget)",
+   "sec": [
+    "Ela: music shop, Mert: chemist's, Nil: bookshop",
+    "Ela: game shop, Mert: bakery, Nil: bookshop",
+    "Ela: music shop, Mert: bookshop, Nil: chemist's",
+    "Ela: bakery, Mert: chemist's, Nil: music shop"
+   ],
+   "a": "Baget müzik dükkânında, ilaç eczanede, gezegen kitabı kitapçıda.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥁 🤕 🪐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. We go to the bakery to buy bread.\nII. He goes to the bookshop to buying a book.\nIII. Where can I buy a guitar?\nIV. You can to go to the chemist's.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: to buy olmalı. IV: can’den sonra to gelmez.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “The new game shop is always full, but not many people buy games there. Customers sit at long tables and play together. The owner sells tea and cakes, and he's very happy.”\nMüşterilerin çoğu oraya ne yapmaya gider?",
+   "sec": [
+    "to play games together",
+    "to buy new games",
+    "to sell tea and cakes",
+    "to clean the tables"
+   ],
+   "a": "Çok kişi oyun almıyor; oturup birlikte oynuyorlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎲 🍵"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grocer's için hangi alışveriş listesi uygundur?",
+   "sec": [
+    "rice, sugar, milk",
+    "guitar, drum, violin",
+    "novel, comic, magazine",
+    "chess set, puzzle, cards"
+   ],
+   "a": "Grocer's gıda satar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥫"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The bakery ____ fresh bread and cakes.”",
+   "sec": [
+    "sells",
+    "sell",
+    "selling",
+    "to sell"
+   ],
+   "a": "The bakery (it) ile geniş zaman: sells.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞 🍰"
+   }
+  },
+  {
+   "s": "“Nereden ekmek alabilirim?” hangisidir?",
+   "sec": [
+    "Where can I buy bread?",
+    "Where I can buy bread?",
+    "Where can I bread buy?",
+    "Where do I can buy bread?"
+   ],
+   "a": "Where + can + I + fiil."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Nehir is at the chemist's ____ medicine for her grandma.”",
+   "sec": [
+    "to get",
+    "for get",
+    "to getting",
+    "gets to"
+   ],
+   "a": "Amaç: to + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 💊"
+   }
+  },
+  {
+   "s": "Konuşma nerede geçiyor?\nA: Two lattes and a piece of cake, please.\nB: For here or to take away?",
+   "sec": [
+    "at a coffee shop",
+    "at a music shop",
+    "at a chemist's",
+    "at a bookshop"
+   ],
+   "a": "Kahve ve pasta isteniyor; burada mı içileceği soruluyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕ 🍰"
+   }
+  },
+  {
+   "s": "Hangi cümlede **to**’dan sonra bir **yer** gelir?",
+   "sec": [
+    "I walk to the bookshop.",
+    "I want to buy a map.",
+    "I need to find my bag.",
+    "I love to read comics."
+   ],
+   "a": "The bookshop yerdir; ötekilerde to’dan sonra fiil var."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The ____ pays and takes the bag. The shop assistant smiles.”",
+   "sec": [
+    "customer",
+    "chemist's",
+    "magazine",
+    "bakery"
+   ],
+   "a": "Parayı ödeyen müşteridir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💳 🛍️"
+   }
+  },
+  {
+   "s": "“She goes to the shopping centre to have lunch.” cümlesinin anlamı hangisidir?",
+   "sec": [
+    "Öğle yemeği yemek için alışveriş merkezine gider.",
+    "Öğle yemeğinden sonra alışveriş merkezine gider.",
+    "Alışveriş merkezinde öğle yemeği satar.",
+    "Öğle yemeği yerine alışveriş merkezine gider."
+   ],
+   "a": "To have lunch: öğle yemeği yemek için."
+  },
+  {
+   "s": "Baran’ın alışverişi:\nbread 15 lira – medicine 60 lira – magazine 45 lira\nBaran evden 120 lirayla çıktı, eczaneye ve kitapçıya gidip listedekileri aldı. Kalan parayla ne yapabilir?",
+   "sec": [
+    "go to the bakery to buy bread",
+    "go to the bookshop to buy another magazine",
+    "go to the chemist's to buy more medicine",
+    "go home with no money in his pocket"
+   ],
+   "a": "60 + 45 = 105; 15 lira kalır, tam ekmek parası.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖 💊 📰"
+   },
+   "zor": true
+  },
+  {
+   "s": "Yeni gelen bir komşuya yardım et:\nA: I need a birthday cake and some flowers.\nB: ____\nA: And the flowers?\nB: There's a flower shop next to it.",
+   "sec": [
+    "You can go to the bakery to buy the cake.",
+    "You can go to the flower shop to buy a cake.",
+    "I don't like cakes very much.",
+    "The bakery is closed on your birthday."
+   ],
+   "a": "İkinci soru yalnız çiçekleri soruyor; demek ki önce pasta için yer söylendi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 💐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Venn şemasına göre hangi cümle doğrudur?",
+   "sec": [
+    "You can go to both shops to buy milk.",
+    "You can only buy bread at the grocer's.",
+    "You can go to the bakery to buy rice.",
+    "You can't buy milk at the bakery."
+   ],
+   "a": "Milk ortak bölümde: iki dükkânda da var.",
+   "r": {
+    "tur": "venn",
+    "a": "Sun Bakery",
+    "b": "Ali's Grocer's",
+    "ayriA": [
+     "bread",
+     "cakes"
+    ],
+    "ayriB": [
+     "rice",
+     "sugar"
+    ],
+    "ortak": [
+     "milk"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “On Saturdays Azra's family goes to the shopping centre. Her mum goes to the bookshop, her dad goes to the coffee shop, and Azra and her brother go to the game shop. At one o'clock they all meet where Dad is, to have lunch.”\nSaat birde aile nerede ve ne yapıyor?",
+   "sec": [
+    "at the coffee shop, to eat lunch",
+    "at the bookshop, to buy novels",
+    "at the game shop, to play games",
+    "at home, to cook lunch"
+   ],
+   "a": "Babası kahve dükkânında; herkes orada öğle yemeği için buluşuyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕐 🥪"
+   },
+   "zor": true
+  }
+ ]
+}
