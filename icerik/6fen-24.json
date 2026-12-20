@@ -1,0 +1,919 @@
+{
+ "id": "6fen-24",
+ "ad": "Biyoçeşitlilik",
+ "simge": "🦋",
+ "ozet": "Canlı çeşitliliğinin neden önemli olduğunu, onu nelerin tehdit ettiğini ve nasıl koruyabileceğimizi öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir çayıra eğilip bak: otlar, papatyalar, karıncalar, arılar, toprağın altında solucanlar… Bir bölgedeki canlıların çeşitliliğine ve zenginliğine **biyoçeşitlilik** denir. Bitkiler, hayvanlar, mantarlar ve gözle göremediğimiz canlılar buna dâhildir."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç temel kavram"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Tür**: Ortak özellikler taşıyan, kendi aralarında çoğalıp soyunu sürdürebilen canlıların oluşturduğu grup. Örneğin leylek bir türdür.",
+    "**Habitat**: Bir canlının doğal olarak yaşadığı yer. İnci kefalinin habitatı Van Gölü ve çevresindeki akarsulardır.",
+    "**Ekosistem**: Bir yerdeki canlıların, birbirleriyle ve su, toprak, hava, ışık gibi cansız varlıklarla oluşturduğu bütün. Göl, orman ve çayır birer ekosistemdir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Habitat",
+    "b": "Ekosistem",
+    "ayriA": [
+     "bir canlının yeri",
+     "canlının adresi"
+    ],
+    "ayriB": [
+     "canlı ve cansız",
+     "etkileşim bütünü"
+    ],
+    "ortak": [
+     "doğada bulunur"
+    ]
+   },
+   "alt": "Habitat bir canlının yaşadığı yer, ekosistem canlı ve cansızların etkileşimli bütünü"
+  },
+  {
+   "t": "p",
+   "m": "Doğal olarak yalnız belli bir bölgede yaşayan türe **endemik tür** denir. Türkiye'de yaklaşık 12 bin bitki çeşidi vardır ve bunların üçte bire yakını endemiktir. Ankara çevresindeki **sevgi çiçeği**, Kaz Dağları'ndaki **Kazdağı göknarı** ve Van Gölü'ndeki **inci kefali** endemiktir."
+  },
+  {
+   "t": "baslik",
+   "m": "Çeşitlilik neden önemli?"
+  },
+  {
+   "t": "p",
+   "m": "Canlılar birbirine bağlıdır. Arılar çiçeklerin tozlaşmasına yardım eder, mantarlar ölü yaprakları çürütüp toprağa karıştırır, ağaçlar toprağı tutar. Besinlerimiz ve pek çok ilacın ham maddesi de canlılardan gelir. Çeşit çoksa ekosistem, hastalık ya da kuraklık gibi zorluklara karşı **daha dayanıklı** olur."
+  },
+  {
+   "t": "baslik",
+   "m": "Neler tehdit ediyor?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tehdit",
+    "Örnek",
+    "Sonuç"
+   ],
+   "sat": [
+    [
+     "Habitat kaybı",
+     "Sulak alanı kurutmak, ormanı yok etmek",
+     "Canlı yuvasız kalır"
+    ],
+    [
+     "Aşırı kullanım",
+     "Kaçak avlanma, aşırı otlatma",
+     "Birey sayısı azalır"
+    ],
+    [
+     "Kirlilik",
+     "Aşırı ilaç ve gübre, atıklar",
+     "Su ve toprak bozulur"
+    ],
+    [
+     "Yabancı tür",
+     "Göle başka yerden balık bırakmak",
+     "Yerli türler azalabilir"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Son bireyi de ölmüş türe **nesli tükenmiş** tür denir; dodo kuşu böyledir ve geri gelmez. Birey sayısı çok azalan tür ise **nesli tehlike altında** olan türdür; korunursa toparlanabilir. Şanlıurfa'nın Birecik ilçesinde kelaynaklar bu yüzden özel olarak korunur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Habitat daralır ya da bozulur",
+     "Birey sayısı azalır",
+     "Tür tehlike altına girer",
+     "Önlem alınmazsa tür yok olur"
+    ]
+   },
+   "alt": "Habitat bozulmasından türün yok olmasına giden dört adım"
+  },
+  {
+   "t": "ornek",
+   "m": "Bir köyde tek çeşit buğday, komşu köyde beş çeşit yerel buğday ekiliyor. Bir hastalık yalnız bir çeşidi etkiliyor. Tek çeşit eken köy bütün ürününü kaybedebilir, öbüründe dört çeşit sağlam kalır. **Çeşitlilik sigorta gibidir.**"
+  },
+  {
+   "t": "ipucu",
+   "m": "Doğada kural basit: **Koparma, taşıma, bırakma.** Yabani bitkiyi koparma, hayvanı evine taşıma, evdeki balığı ya da kaplumbağayı doğaya bırakma. 22 Mayıs Dünya Biyolojik Çeşitlilik Günü'dür."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İp ağı modeli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "On küçük kâğıda şunları yaz: güneş, su, toprak, ot, çiçek, arı, kuş, solucan, mantar, ağaç. Kâğıtları masaya çember biçiminde koy."
+    },
+    {
+     "t": "p",
+     "m": "Birbirini etkileyenleri iple bağla. Arı – çiçek, solucan – toprak, kuş – ağaç, su – ot… Kısa sürede masada bir **ağ** oluşur. İşte bu bir **ekosistem modelidir**; içinde cansız varlıklar da vardır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🌸 🐝 🌳 🐦 🍄 💧 ☀️"
+     },
+     "alt": "Çiçek, arı, ağaç, kuş, mantar, su damlası ve güneş"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi bir kâğıdı, örneğin arıyı kaldır. Ona bağlı ipler gevşer. Bir tane daha kaldır. Az kâğıtlı bir ağda tek kayıp bile büyük boşluk açar. Çok kâğıtlı ağda ise öbür bağlar ağı bir süre ayakta tutar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Modelin sınırı: Gerçek doğada ipler bizim çizdiğimizden çok daha fazladır ve bazılarını henüz bilmiyoruz."
+    }
+   ],
+   "soru": {
+    "s": "Modelden arı kâğıdını kaldırınca ilk gevşeyen bağ hangisidir?",
+    "sec": [
+     "Arı – çiçek",
+     "Solucan – toprak",
+     "Su – ot"
+    ],
+    "a": "Arıya doğrudan bağlı olan çiçektir; tozlaşma azalır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedemin domates tohumları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif'in dedesi her yaz sonunda en güzel domateslerin tohumunu kurutur, kâğıt zarflara koyardı. Zarflarda “pembe”, “sarı”, “köy tipi”, “uzun” yazıyordu. Elif, “Neden marketten tek çeşit almıyorsun?” diye sordu."
+    },
+    {
+     "t": "p",
+     "m": "Dedesi anlattı: “Geçen yıl yaprak hastalığı geldi. Pembeler kurudu, köy tipi ise dayandı. Hepsi aynı olsaydı o yaz domates yiyemezdik.” Elif anladı: Dört zarf, aynı **türün içindeki çeşitlilikti**."
+    },
+    {
+     "t": "p",
+     "m": "Dedesi ekledi: “Yerel tohumlar buranın toprağına, suyuna alışkındır. Kimse ekmezse unutulur gider.” Elif o yıl okulda bir **tohum takas köşesi** açtı. Ülkemizde tohumların saklandığı **tohum gen bankaları** da vardır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Çeşitlilik yalnız uzak ormanlarda değildir; tarlada, bahçede, hatta bir zarfın içinde de bulunur."
+    }
+   ],
+   "soru": {
+    "s": "Dedenin bahçesi hastalığa karşı neden bütünüyle boş kalmadı?",
+    "sec": [
+     "Çeşitlerin hastalığa dayanıklılığı farklı olduğu için",
+     "Tohumlar zarfta saklandığı için",
+     "Domatesler hiç hastalanmadığı için"
+    ],
+    "a": "Bir çeşit hastalanırken başka bir çeşit dayanmıştır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ontario'dan bir fikir: Çeşitliliğe üç pencereden bak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinde 2007 tarihli programın 6. sınıfında biyoçeşitlilik üç düzeyde incelenir: **tür içinde, türler arasında ve yaşama alanları arasında.** Biz de mahallemize bu üç pencereden bakalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Pencere",
+      "Soru",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Tür içinde",
+       "Aynı tür içinde farklar var mı?",
+       "Sarı, siyah, benekli kediler"
+      ],
+      [
+       "Türler arasında",
+       "Kaç farklı tür var?",
+       "Kedi, serçe, çınar, karınca"
+      ],
+      [
+       "Yaşama alanları arasında",
+       "Kaç farklı alan var?",
+       "Park, dere kıyısı, boş arsa"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Parktaki 10 adımlık bir alanda say: Gördüğün her farklı canlı için bir çizgi at. Sonra aynı işi dere kıyısında ve bir otoparkta yap. Sayılar neden farklı çıktı?"
+    },
+    {
+     "t": "p",
+     "m": "Estonya'da ise 4-6. sınıfta korunan bir tür için kaynaklardan **tanıtım** hazırlanır. Sen de bir tür seç: Nerede yaşar, neden azalıyor, nasıl korunur? Bilgiyi en az iki güvenilir kaynaktan kontrol et."
+    }
+   ],
+   "soru": {
+    "s": "Bir çiftlikteki koyunların tüy renklerinin farklı olması hangi pencereye örnektir?",
+    "sec": [
+     "Tür içindeki çeşitlilik",
+     "Türler arasındaki çeşitlilik",
+     "Yaşama alanları arasındaki çeşitlilik"
+    ],
+    "a": "Koyunların hepsi aynı türdür; fark türün içindedir."
+   }
+  }
+ ],
+ "derin": [
+  "Türkiye neden bu kadar zengin? Kısa mesafelerde deniz kıyısı, yüksek dağ, bozkır, sulak alan ve nemli orman bulunur. Her biri başka canlılara uygundur. Ülkemiz ayrıca Asya ile Avrupa'nın buluştuğu yerdedir ve göçmen kuşların önemli yolları üzerindedir. Farklı yaşama alanları, farklı türler demektir.",
+  "Yabancı tür neden sorun olabilir? Bir göle dışarıdan getirilen balık, orada kendisini sınırlayan canlılar yoksa hızla çoğalabilir. Yerli balıkların yumurtalarını ve besinini tüketir. Böyle yayılıp zarar veren türlere **istilacı tür** denir. İyi niyetle doğaya bırakılan bir akvaryum balığı bile buna yol açabilir.",
+  "Koruma nasıl yapılır? Bazen canlı kendi yerinde korunur: millî park, av yasağı, sulak alanın korunması. Bazen de yerinden alınıp güvenli yerde korunur: tohum gen bankası, üretme merkezi. En iyisi yaşama alanını da korumaktır; evi olmayan canlıyı çoğaltmak tek başına yetmez.",
+  "Doğayı koruma düşüncesi yeni değildir. Kanuni Sultan Süleyman döneminde, 1539'da Edirne için çevre temizliğiyle ilgili kurallar konduğu bilinir. Bugün ülkeler, türlerin durumunu izleyip ortak listeler hazırlar. Bu listeler yeni verilerle değişir; bu yüzden bir türün durumunu yazarken güncel kaynağa bakmalısın."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Gölün suyu, çamuru, sazları, balıkları ve aralarındaki etkileşim” ifadesi habitatı mı, ekosistemi mi anlatır?",
+   "adimlar": [
+    "İçinde canlılar var: saz, balık.",
+    "Cansız varlıklar da var: su, çamur.",
+    "Aralarındaki etkileşimden söz ediliyor."
+   ],
+   "sonuc": "Ekosistemi anlatır."
+  },
+  {
+   "soru": "Bir bitki doğal olarak yalnız bir dağımızda yetişiyor. Başka bir bitki Türkiye'de de İtalya'da da doğal olarak yetişiyor. Hangisi Türkiye'ye endemiktir?",
+   "adimlar": [
+    "Endemik tür, doğal olarak yalnız belli bir bölgede yaşar.",
+    "İkinci bitki başka bir ülkede de doğal olarak bulunuyor."
+   ],
+   "sonuc": "Yalnız birinci bitki Türkiye'ye endemiktir."
+  },
+  {
+   "soru": "Bir sulak alanda 2010'da 40, 2015'te 25, 2020'de 10 yuva sayılıyor. Aynı yıllarda alanın suyu azalıyor. Ne tahmin edilir?",
+   "adimlar": [
+    "Yuva sayısı her ölçümde 15 azalmış.",
+    "Aynı sürede habitat da küçülmüş.",
+    "Eğilim sürerse sayı daha da düşebilir.",
+    "Emin olmak için avlanma, kirlilik gibi başka nedenler de araştırılmalıdır."
+   ],
+   "sonuc": "Önlem alınmazsa yuva sayısının azalmaya devam etmesi beklenir; su kaybı güçlü bir aday nedendir."
+  },
+  {
+   "soru": "Bir köy aşınan yamaca ya tek çeşit ağaç ya da bölgenin altı yerli bitki türünü dikecek. Biyoçeşitlilik açısından hangisi daha iyidir?",
+   "adimlar": [
+    "Yerli türler bölgenin iklimine ve canlılarına uygundur.",
+    "Altı tür, farklı böcek ve kuşlara barınak olur.",
+    "Bir hastalık tek türü etkilerse öbürleri yaşar."
+   ],
+   "sonuc": "Altı yerli türün dikilmesi daha iyidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Biyoçeşitliliği “hayvan sayısının çokluğu” sanmak.",
+   "dogru": "Önemli olan **çeşit**tir. Bin koyun tek türdür. Bitkiler, mantarlar ve mikroskobik canlılar da sayılır."
+  },
+  {
+   "yanlis": "Endemik tür ile nesli tehlikede olan türü aynı sanmak.",
+   "dogru": "Endemik, yalnız belli bir bölgede yaşayan demektir. Her endemik tür tehlikede değildir; ama alanı dar olanlar daha kolay etkilenebilir."
+  },
+  {
+   "yanlis": "Evde bakılan kaplumbağayı ya da balığı doğaya bırakmak iyiliktir diye düşünmek.",
+   "dogru": "Hayvan yaşayamayabilir ya da yerli türlere zarar verebilir. Bunun yerine uzmana danışılmalıdır."
+  },
+  {
+   "yanlis": "Nesli tükenmiş türün korumayla geri geleceğini sanmak.",
+   "dogru": "Son birey ölünce tür yok olur. Koruma, tehlike altındayken işe yarar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir bölgedeki canlıların çeşitliliğine ve zenginliğine ne denir?",
+   "sec": [
+    "Biyoçeşitlilik",
+    "Habitat",
+    "Endemizm",
+    "Tozlaşma"
+   ],
+   "a": "Tanım biyoçeşitliliğin tanımıdır. Habitat ise bir canlının yaşadığı yerdir."
+  },
+  {
+   "s": "Bir canlının doğal olarak yaşadığı yere ne ad verilir?",
+   "sec": [
+    "Habitat",
+    "Tür",
+    "Biyoçeşitlilik",
+    "Nesil"
+   ],
+   "a": "Habitat, canlının doğadaki adresi gibidir."
+  },
+  {
+   "s": "Doğal olarak yalnız belli bir bölgede yaşayan türe ne denir?",
+   "sec": [
+    "Endemik tür",
+    "Göçmen tür",
+    "İstilacı tür",
+    "Evcil tür"
+   ],
+   "a": "Van Gölü havzasındaki inci kefali endemik türe örnektir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir ekosistem örneğidir?",
+   "sec": [
+    "İçindeki canlılarla birlikte bir göl",
+    "Tek başına bir kaya parçası",
+    "Kavanozdaki bir avuç boncuk",
+    "Vitrindeki oyuncak hayvanlar"
+   ],
+   "a": "Ekosistemde canlılar ile cansız varlıklar etkileşim hâlindedir."
+  },
+  {
+   "s": "“Orman ekosistemi” denince hangisi tam bir anlatımdır?",
+   "sec": [
+    "Ormandaki canlılar ve toprak, su, hava gibi cansız varlıklar",
+    "Ormandaki ağaçların toplam sayısı",
+    "Ormanda yaşayan hayvanların yuvaları",
+    "Ormanın haritadaki sınırları"
+   ],
+   "a": "Ekosistem yalnız canlıları değil, cansız varlıkları ve aradaki etkileşimi de kapsar."
+  },
+  {
+   "s": "Nesli tükenmiş tür ile nesli tehlike altında olan tür arasındaki fark nedir?",
+   "sec": [
+    "Tükenmiş türün yaşayan bireyi kalmamıştır",
+    "Tükenmiş tür yalnız bir ülkede yaşar",
+    "Tehlikedeki türün hiç bireyi yoktur",
+    "Tehlikedeki tür yalnız bitkilerden oluşur"
+   ],
+   "a": "Tehlike altındaki türün bireyleri vardır ve korunabilir; tükenmiş tür geri gelmez."
+  },
+  {
+   "s": "Sulak alanın kurutulması, orada yaşayan su kuşlarını hangi yolla tehdit eder?",
+   "sec": [
+    "Habitatlarını yok ederek",
+    "Tüylerinin rengini değiştirerek",
+    "Yumurtalarını büyüterek",
+    "Besinlerini çoğaltarak"
+   ],
+   "a": "Beslenme ve yuva yapma yerleri ortadan kalkar."
+  },
+  {
+   "s": "Biyoçeşitliliğin yüksek olması bir ekosisteme ne kazandırır?",
+   "sec": [
+    "Değişikliklere karşı dayanıklılık",
+    "Cansız varlıklara ihtiyaç duymama",
+    "Hiç değişmeden kalma",
+    "Yalnız tek bir türden oluşma"
+   ],
+   "a": "Bir tür zarar görürse benzer iş yapan başka türler ekosistemin sürmesine yardım edebilir."
+  },
+  {
+   "s": "Grafikte aynı büyüklükteki dört alanda sayılan **tür** sayıları var. Yalnız bu veriye göre hangisi söylenebilir?",
+   "sec": [
+    "Tür çeşitliliği en fazla olan alan çayırdır",
+    "En çok hayvan otoparkta yaşamaktadır",
+    "Tek ürün tarlasında hiç canlı yoktur",
+    "Bahçedeki tür sayısı çayırdakinden fazladır"
+   ],
+   "a": "Grafik tür sayısını gösterir; birey sayısını göstermez. En yüksek sütun çayıra aittir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Tür sayısı",
+    "veri": [
+     [
+      "Çayır",
+      32
+     ],
+     [
+      "Bahçe",
+      21
+     ],
+     [
+      "Tek ürün tarlası",
+      8
+     ],
+     [
+      "Otopark",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "K bölgesinde 1 türden 500 kuş, L bölgesinde 12 türden toplam 120 kuş yaşıyor. Kuş çeşitliliği için hangisi doğrudur?",
+   "sec": [
+    "L'de daha fazladır, çünkü tür sayısı çoktur",
+    "K'de daha fazladır, çünkü kuş sayısı çoktur",
+    "İkisinde eşittir, çünkü ikisinde de kuş vardır",
+    "Karşılaştırılamaz, çünkü kuşların kütlesi bilinmiyor"
+   ],
+   "a": "Çeşitlilik için farklı tür sayısına bakılır: 12, 1'den büyüktür.",
+   "zor": true
+  },
+  {
+   "s": "Bir göle başka yerden getirilen bir balık bırakılıyor. Birkaç yıl sonra bu balık çok artıyor, yerli balıklar azalıyor. En uygun açıklama hangisidir?",
+   "sec": [
+    "Yabancı balık yerli balıkların besinini ve yumurtalarını tüketmiş olabilir",
+    "Yabancı balık gölün habitat sayısını artırmıştır",
+    "Yerli balıklar yabancı balığın türüne dönüşmüştür",
+    "Yerli balıklar azaldığı için gölün suyu artmıştır"
+   ],
+   "a": "Yayılıp zarar veren yabancı türlere istilacı tür denir. Canlılar başka türe dönüşmez.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın notları:\nI. Sevgi çiçeği doğal olarak Ankara çevresinde yetişir.\nII. Dodo kuşunun yaşayan bireyi yoktur.\nIII. Leylek hem Türkiye'de hem başka ülkelerde yaşar.\nHangi eşleştirme doğrudur?",
+   "sec": [
+    "I endemik, II nesli tükenmiş, III endemik değil",
+    "I nesli tükenmiş, II endemik değil, III endemik",
+    "I endemik değil, II endemik, III nesli tükenmiş",
+    "I nesli tükenmiş, II endemik, III endemik değil"
+   ],
+   "a": "Yalnız belli bölgede yetişen endemik, bireyi kalmayan tükenmiştir. Leylek geniş alanda yaşadığı için Türkiye'ye endemik değildir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi biyoçeşitliliği **azaltır**?",
+   "sec": [
+    "Ormanların yok edilmesi",
+    "Sulak alanların korunması",
+    "Yerel tohumların saklanması",
+    "Kaçak avın önlenmesi"
+   ],
+   "a": "Orman yok olunca pek çok canlının habitatı da yok olur."
+  },
+  {
+   "s": "Arılar biyoçeşitlilik ve besinlerimiz için neden önemlidir?",
+   "sec": [
+    "Birçok bitkinin tozlaşmasına yardım ettikleri için",
+    "Toprağı kazıp su çıkardıkları için",
+    "Bitkilerin köklerini besin olarak yedikleri için",
+    "Havadaki tozu temizledikleri için"
+   ],
+   "a": "Tozlaşma, meyve ve tohum oluşumunu sağlar."
+  },
+  {
+   "s": "Piknikte gördüğün ilginç bir yabani çiçek için en doğru davranış hangisidir?",
+   "sec": [
+    "Koparmadan fotoğrafını çekmek",
+    "Köküyle söküp saksıya dikmek",
+    "Kurutmak için birkaç tane toplamak",
+    "Tohumlarının tümünü eve götürmek"
+   ],
+   "a": "Çiçek yerinde kalırsa tohum verir ve böceklere besin olur. Tür korunuyor da olabilir."
+  },
+  {
+   "s": "Dünya Biyolojik Çeşitlilik Günü hangi tarihte kutlanır?",
+   "sec": [
+    "22 Mayıs",
+    "23 Nisan",
+    "29 Ekim",
+    "1 Ocak"
+   ],
+   "a": "22 Mayıs'ta canlı çeşitliliğinin önemi hatırlatılır."
+  },
+  {
+   "s": "Resimdeki canlıların bulunduğu çayıra güneş, su ve toprağı da katarsak bu bütüne ne deriz?",
+   "sec": [
+    "Ekosistem",
+    "Tür",
+    "Endemik",
+    "Nesil"
+   ],
+   "a": "Canlı ve cansız varlıklar etkileşim içinde bir bütün oluşturur: ekosistem.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌼 🐝 🐇 🦋 🌾"
+   }
+  },
+  {
+   "s": "Anız, biçilen tahıldan tarlada kalan saplardır. Anız yakmak biyoçeşitliliğe nasıl zarar verir?",
+   "sec": [
+    "Topraktaki ve tarladaki canlıları öldürür",
+    "Toprağın canlı sayısını hızla artırır",
+    "Yerel tohumların daha hızlı çimlenmesini sağlar",
+    "Tarlayı sulak alana dönüştürür"
+   ],
+   "a": "Ateş böcekleri, yuvaları ve üst topraktaki yararlı canlıları yok eder; yangına da yol açabilir."
+  },
+  {
+   "s": "Aynı otlakta çok fazla hayvanın uzun süre otlatılmasının beklenen sonucu hangisidir?",
+   "sec": [
+    "Bitkiler yenilenemez, toprak çıplak kalır",
+    "Bitki çeşitleri hızla artar, toprak kalınlaşır",
+    "Otlaktaki su kaynakları kendiliğinden çoğalır",
+    "Bütün bitkiler endemik türe dönüşür"
+   ],
+   "a": "Sürekli yenen bitki tohum veremez, azalır. Çıplak toprak da kolayca taşınır."
+  },
+  {
+   "s": "Hangisi **tür içindeki** çeşitliliğe örnektir?",
+   "sec": [
+    "Farklı renk ve biçimde domatesler",
+    "Bir ormandaki geyik, sincap ve çam",
+    "Göl, çayır ve dağ gibi alanlar",
+    "Bir bahçedeki elma ve ceviz ağaçları"
+   ],
+   "a": "Domateslerin hepsi aynı türdür; farklar türün içindedir."
+  },
+  {
+   "s": "Yuva sayıları grafikteki gibidir. Azalma aynı hızda sürerse 2025 için beklenen yuva sayısı kaçtır?",
+   "sec": [
+    "10",
+    "20",
+    "15",
+    "5"
+   ],
+   "a": "Her beş yılda 20 yuva azalmış: 70, 50, 30. Aynı hızla 30 − 20 = 10 beklenir. Bu bir tahmindir, önlem alınırsa değişebilir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kuş yuvası sayısı",
+    "veri": [
+     [
+      "2010",
+      70
+     ],
+     [
+      "2015",
+      50
+     ],
+     [
+      "2020",
+      30
+     ]
+    ]
+   },
+   "h": "30-(50-30)",
+   "zor": true
+  },
+  {
+   "s": "Dört öneri:\nK: Göle çok üreyen yabancı balık atalım.\nL: Dere kıyısındaki yerli bitkileri koruyalım.\nM: Yol kenarındaki bütün otları ilaçla yok edelim.\nN: Ormanı kesip yerine tek çeşit ağaç dikelim.\nBiyoçeşitliliği koruyan öneri hangisidir?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Yerli bitkiler kuş ve böceklere yuva olur. Öbür öneriler türleri ya da habitatı azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Baran: “Kelaynaklar üretme merkezinde çoğaltılıyorsa beslendikleri tarlaları ve yuva yaptıkları kayalıkları korumaya gerek yok.”\nBu düşünceye en iyi karşılık hangisidir?",
+   "sec": [
+    "Çoğalan kuşların yaşayacağı habitat da gerekir",
+    "Kuşlar çoğalınca habitatlarını kendileri üretir",
+    "Üretme merkezleri türleri endemik yapmak içindir",
+    "Kuşların yaşaması için yalnız suya ihtiyacı vardır"
+   ],
+   "a": "Birey sayısını artırmak tek başına yetmez; beslenme ve yuva alanı olmadan tür doğada yaşayamaz.",
+   "zor": true
+  },
+  {
+   "s": "Aynı büyüklükteki iki tarladan birinde tek çeşit, öbüründe beş çeşit buğday var. Yalnız bir çeşidi etkileyen bir hastalık geliyor. Beş çeşitli tarlada her çeşit eşit alan kaplıyor ve hastalık bu çeşitlerden birini vuruyor. Bu tarlanın yüzde kaçı sağlam kalır?",
+   "sec": [
+    "%80",
+    "%20",
+    "%50",
+    "%100"
+   ],
+   "a": "Beş eşit bölümden biri, yani %20'si etkilenir; %80'i kalır. Tek çeşitli tarlada bu çeşit ekiliyse ürünün tümü tehlikeye girer.",
+   "h": "100-100/5",
+   "zor": true
+  },
+  {
+   "s": "Yaşayan hiçbir bireyi kalmamış türe ne denir?",
+   "sec": [
+    "Nesli tükenmiş tür",
+    "Endemik tür",
+    "Yerli tür",
+    "Nesli çoğalan tür"
+   ],
+   "a": "Dodo kuşu nesli tükenmiş türlerdendir."
+  },
+  {
+   "s": "Hangisi biyoçeşitliliğe dâhildir?",
+   "sec": [
+    "Bitki, hayvan ve mantarların çeşitleri",
+    "Yalnız büyük hayvanların çeşitleri",
+    "Yalnız evcil hayvanların çeşitleri",
+    "Taş ve madenlerin çeşitleri"
+   ],
+   "a": "Mikroskobik canlılar da içinde olmak üzere bütün canlılar biyoçeşitliliğin parçasıdır."
+  },
+  {
+   "s": "Millî parkların biyoçeşitlilik için en önemli yararı nedir?",
+   "sec": [
+    "Canlıları habitatlarıyla birlikte korumak",
+    "Yabani hayvanları evcilleştirmek",
+    "Yabancı türleri çoğaltıp yaymak",
+    "Ormanları tarlaya çevirmek"
+   ],
+   "a": "Bu alanlarda canlılar kendi yaşama yerlerinde korunur."
+  },
+  {
+   "s": "Evde bakılan bir akvaryum balığına artık bakamayan kişi ne yapmalıdır?",
+   "sec": [
+    "Bakabilecek birine ya da uzmana vermeli",
+    "Yakındaki göle bırakmalı",
+    "Dereye götürüp serbest bırakmalı",
+    "Denize salıp izlemeli"
+   ],
+   "a": "Doğaya bırakılan yabancı balık ölebilir ya da yerli türlere zarar verebilir."
+  },
+  {
+   "s": "Şemaya göre soru işaretinin yerine hangisi gelir?",
+   "sec": [
+    "Birey sayısı azalır",
+    "Birey sayısı hızla artar",
+    "Yeni habitatlar oluşur",
+    "Tür başka türe dönüşür"
+   ],
+   "a": "Yuva ve besin alanı daralınca canlılar azalır, tür tehlikeye girer.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Orman parçalanıp daralır",
+     "Besin ve yuva yeri azalır",
+     "?",
+     "Tür tehlike altına girer"
+    ]
+   }
+  },
+  {
+   "s": "Hangisi habitat ile ekosistem arasındaki farkı doğru anlatır?",
+   "sec": [
+    "Habitat bir canlının yeri, ekosistem canlı ve cansızların etkileşimli bütünüdür",
+    "Habitat yalnız suda, ekosistem yalnız karada bulunan yaşama alanıdır",
+    "Habitat canlıların sayısı, ekosistem canlıların çeşitlerinin adıdır",
+    "Habitat cansız varlıkların, ekosistem yalnız bitkilerin bütünüdür"
+   ],
+   "a": "Kurbağanın habitatı göl kıyısıdır; göl ise suyu, çamuru ve bütün canlılarıyla bir ekosistemdir."
+  },
+  {
+   "s": "Tarlada gereğinden çok böcek ilacı kullanılması hangi beklenmedik sonucu doğurabilir?",
+   "sec": [
+    "Arı gibi yararlı böcekler de azalabilir",
+    "Yalnız zararlı böcekler etkilenir",
+    "Topraktaki canlı çeşidi hızla artar",
+    "Yakındaki derenin suyu daha temiz olur"
+   ],
+   "a": "İlaçlar zararlıyla yararlıyı her zaman ayırmaz; yağmurla suya da karışabilir."
+  },
+  {
+   "s": "Yerel ürün çeşitlerinin korunması için hangisi yapılabilir?",
+   "sec": [
+    "Tohumlarını saklayıp ekmeye devam etmek",
+    "Bütün tarlalara tek çeşit ekmek",
+    "Yerel tohumları kullanmadan unutmak",
+    "Yalnız uzaktan gelen tohumu ekmek"
+   ],
+   "a": "Ekilen ve saklanan tohum çeşidi gelecek yıllara ulaşır."
+  },
+  {
+   "s": "Bir derede dört yılda sayılan balık **türü** sayıları grafiktedir. Dereye 2022'de atık karışmaya başlamış, 2024'te atık durdurulmuştur. Veriye en uygun yorum hangisidir?",
+   "sec": [
+    "Atık döneminde tür azalmış, durdurulunca yeniden artmaya başlamıştır",
+    "Atık döneminde tür artmış, durdurulunca azalmaya başlamıştır",
+    "Atık balık türlerinin sayısını hiç etkilememiş görünmektedir",
+    "2025'te tür sayısı 2021'deki değeri aşmıştır"
+   ],
+   "a": "14'ten 6'ya düşüş atık dönemindedir; 2025'te 9'a çıkmış ama eski değerine ulaşmamıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Balık türü sayısı",
+    "veri": [
+     [
+      "2021",
+      14
+     ],
+     [
+      "2023",
+      6
+     ],
+     [
+      "2025",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir iki cümleyi karşılaştırıyor:\n1: “Bence bu dere eskisi kadar güzel değil.”\n2: “Aynı yerde 2015'te 9, 2025'te 4 kurbağa türü sayıldı.”\nHangisi **veriye dayalı** bir önermedir?",
+   "sec": [
+    "Yalnız 2, çünkü sayıma dayanır",
+    "Yalnız 1, çünkü kişisel görüştür",
+    "İkisi de, çünkü ikisi de dereyi anlatır",
+    "İkisi de değil, çünkü ikisi de tahmindir"
+   ],
+   "a": "Birinci cümle beğeni bildirir. İkincisi ölçülmüş ve başkalarınca kontrol edilebilecek bilgidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir endemik bitki yalnız tek bir yamaçta yetişiyor. Bu yamaçta çıkan bir yangın neden o tür için çok daha büyük tehlikedir?",
+   "sec": [
+    "Başka yerde doğal bireyi olmadığı için tür tümüyle yok olabilir",
+    "Endemik bitkiler öbür bitkilerden daha kolay tutuştuğu için",
+    "Endemik bitkiler yangından sonra başka ülkeye göç ettiği için",
+    "Yangın endemik bitkileri istilacı türe dönüştürdüğü için"
+   ],
+   "a": "Geniş alana yayılmış bir tür başka yerlerde yaşamayı sürdürür. Dar alandaki türün ise yedeği yoktur.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye boş bir arsayı düzenleyecek. Amaç kuş ve böcek çeşitliliğini artırmaktır. En uygun plan hangisidir?",
+   "sec": [
+    "Farklı yerli ağaç, çalı ve çiçekler dikmek",
+    "Bütün alanı tek çeşit kısa çimle kaplamak",
+    "Alanı betonlayıp birkaç saksı koymak",
+    "Yabancı, hızla yayılan bir sarmaşık ekmek"
+   ],
+   "a": "Farklı yerli bitkiler değişik canlılara besin ve barınak sağlar.",
+   "zor": true
+  },
+  {
+   "s": "Bir göl ekosistemindeki su, çamur, ışık ve hava hangi gruba girer?",
+   "sec": [
+    "Cansız varlıklar",
+    "Endemik türler",
+    "Göçmen canlılar",
+    "Tehlikedeki türler"
+   ],
+   "a": "Ekosistem canlılarla birlikte su, toprak, hava ve ışık gibi cansız varlıkları da kapsar."
+  },
+  {
+   "s": "Kaçak avlanma bir türü en çok nasıl etkiler?",
+   "sec": [
+    "Birey sayısını azaltarak",
+    "Habitatını genişleterek",
+    "Besinini artırarak",
+    "Yavru sayısını çoğaltarak"
+   ],
+   "a": "Doğanın yerine koyabileceğinden fazla birey avlanırsa tür tehlikeye girer."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi endemik türlerimizden biridir?",
+   "sec": [
+    "İnci kefali",
+    "Serçe",
+    "Leylek",
+    "Karga"
+   ],
+   "a": "İnci kefali doğal olarak Van Gölü havzasında yaşar. Öbürleri dünyada geniş alanlara yayılmıştır."
+  },
+  {
+   "s": "Mantarların ekosistemdeki önemli görevlerinden biri hangisidir?",
+   "sec": [
+    "Ölü yaprak ve dalların çürümesini sağlamak",
+    "Çiçeklerin tozlarını rüzgâra taşımak",
+    "Güneş ışığını üretmek",
+    "Kuşlara yön göstermek"
+   ],
+   "a": "Çürüme ile ölü kalıntılardaki maddeler toprağa döner, bitkiler yeniden kullanır."
+  },
+  {
+   "s": "I. Habitat kaybı\nII. Yerel tohumların saklanması\nIII. Aşırı avlanma\nIV. Su kirliliği\nHangileri biyoçeşitliliği tehdit eder?",
+   "sec": [
+    "I, III ve IV",
+    "I, II ve III",
+    "II, III ve IV",
+    "Yalnız I ve II"
+   ],
+   "a": "Yerel tohumların saklanması çeşitliliği korur; öbür üçü tehdittir."
+  },
+  {
+   "s": "Daire grafiğinde bir bölgedeki 40 bitki türünün durumu var. Bu bölgedeki bitki türlerinin kaçta kaçı tehlike altındadır?",
+   "sec": [
+    "1/4",
+    "1/10",
+    "3/4",
+    "1/3"
+   ],
+   "a": "40 türden 10'u tehlike altında: 10/40 = 1/4.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Bitki türleri",
+    "veri": [
+     [
+      "Yaygın",
+      30
+     ],
+     [
+      "Tehlike altında",
+      10
+     ]
+    ]
+   },
+   "h": "10/40"
+  },
+  {
+   "s": "“Her endemik türün nesli tehlikededir.” cümlesi neden yanlıştır?",
+   "sec": [
+    "Endemiklik nerede yaşadığını, tehlike ise yok olma riskini anlatır",
+    "Endemiklik birey sayısını, tehlike ise yaşadığı yeri anlatır",
+    "Endemik türler her zaman çok geniş alanlarda yaşar",
+    "Endemik türler hiçbir zaman tehlike altına girmez"
+   ],
+   "a": "İki kavram farklıdır. Bir endemik türün birey sayısı yeterli de olabilir, tehlikede de olabilir."
+  },
+  {
+   "s": "Göçmen bir kuş kışı bir ülkede, yazı başka ülkede geçiriyor ve yol üstündeki sulak alanda dinleniyor. Bu kuşu korumak için ne gerekir?",
+   "sec": [
+    "Üç alanın da korunması",
+    "Yalnız yazın kaldığı alanın korunması",
+    "Yalnız dinlendiği alanın korunması",
+    "Kuşun kafeste tutulması"
+   ],
+   "a": "Yolun bir halkası koparsa kuş zarar görür. Bu yüzden ülkeler iş birliği yapar."
+  },
+  {
+   "s": "Bir ormanda sayımlar:\n2018: 20 kuş türü, 200 kuş\n2024: 11 kuş türü, 210 kuş\nHangi yorum doğrudur?",
+   "sec": [
+    "Kuş sayısı artsa da tür çeşitliliği azalmıştır",
+    "Kuş sayısı arttığı için tür çeşitliliği de artmıştır",
+    "Hem kuş sayısı hem tür çeşitliliği azalmıştır",
+    "Tür çeşitliliği değişmemiş, yalnız kuşlar büyümüştür"
+   ],
+   "a": "Birey 200'den 210'a çıkmış ama tür 20'den 11'e inmiştir. Bazı türler kaybolurken bir iki tür çoğalmış olabilir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kuş türü sayısı",
+    "veri": [
+     [
+      "2018",
+      20
+     ],
+     [
+      "2024",
+      11
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut internette “Bu böcek dün yok oldu!” başlıklı, yazarı ve kaynağı belli olmayan bir yazı gördü. Biyoçeşitlilik ödevi için ne yapmalıdır?",
+   "sec": [
+    "Bilgiyi resmî kurum ya da üniversite kaynaklarından kontrol etmeli",
+    "Başlık ilgi çekici olduğu için olduğu gibi yazmalı",
+    "En çok beğeni alan yorumu kaynak olarak göstermeli",
+    "Bilgiyi biraz değiştirip kendi bulgusu gibi yazmalı"
+   ],
+   "a": "Bilimsel bilgi, kaynağı belli ve kontrol edilebilir olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir vadideki yuvalar sayılıyor:\nOrman içi: 24 yuva\nOrman kenarı: 10 yuva\nYeni yol çevresi: 2 yuva\nYol yapılmadan önce o bölgede 20 yuva vardı. Araştırmacı hangi önlemi önermelidir?",
+   "sec": [
+    "Kalan ormanı bölmeyecek bir güzergâh seçmek",
+    "Orman içine ikinci bir yol daha açmak",
+    "Yuvaları sökerek yol kenarına taşımak",
+    "Orman kenarındaki ağaçları da kesmek"
+   ],
+   "a": "Yol çevresinde yuva 20'den 2'ye düşmüş. Habitatın bölünmesini önlemek kuşları korur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bugünkü yuva sayısı",
+    "veri": [
+     [
+      "Orman içi",
+      24
+     ],
+     [
+      "Orman kenarı",
+      10
+     ],
+     [
+      "Yol çevresi",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört öğrencinin sonucu:\nElif: Tür çeşitliliği yüksekse ekosistem zorluklara daha dayanıklı olabilir.\nKerem: Tehlikedeki tür korunursa toparlanabilir.\nNehir: Nesli tükenen tür, habitatı temizlenince geri gelir.\nBaran: Yabancı balık göle zarar verebilir.\nHangisi **hatalıdır**?",
+   "sec": [
+    "Nehir",
+    "Elif",
+    "Kerem",
+    "Baran"
+   ],
+   "a": "Nesli tükenen türün yaşayan bireyi yoktur; habitat temizlense de geri dönmez.",
+   "zor": true
+  }
+ ]
+}

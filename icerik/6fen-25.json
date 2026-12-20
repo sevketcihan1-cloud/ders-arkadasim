@@ -1,0 +1,936 @@
+{
+ "id": "6fen-25",
+ "ad": "Yakıtlar, İnsan ve Çevre",
+ "simge": "🔥",
+ "ozet": "Isınmada kullanılan katı, sıvı ve gaz yakıtları, insana ve çevreye etkilerini, zehirlenmeye karşı önlemleri öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kışın evler sobayla, kaloriferle ya da kombiyle ısınır. Yandığında ısı veren ve bu amaçla kullanılan maddelere **yakıt** denir. Isınmada kullanılan yakıtları hâllerine göre üçe ayırırız."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Katı yakıtlar",
+    "Sıvı yakıtlar",
+    "Gaz yakıtlar"
+   ],
+   "sat": [
+    [
+     "Odun",
+     "Fuel oil (kalorifer yakıtı)",
+     "Doğal gaz"
+    ],
+    [
+     "Kömür",
+     "Gaz yağı",
+     "LPG (tüp gaz)"
+    ],
+    [
+     "Tezek, odun peleti",
+     "Motorin",
+     "Biyogaz"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Ufak bir tuzak: **Gaz yağının** adında “gaz” geçer ama kendisi sıvıdır. Tüp gaz (LPG) ise tüpün içinde sıkıştırılıp sıvılaştırılmıştır; ocağa **gaz** olarak gelir ve gaz yakıt sayılır. Kömür, petrol ve doğal gaz çok uzun zamanda oluşur. Tükettiğimiz hızla yenilenmez."
+  },
+  {
+   "t": "baslik",
+   "m": "Yanınca çevreye ne olur?"
+  },
+  {
+   "t": "p",
+   "m": "Yakıtlar yanarken ısıyla birlikte **gazlar, duman ve kül** çıkabilir. Duman ve kurum havayı kirletir, öksürüğe ve solunum hastalıklarına yol açabilir. Kömürden çıkabilen bazı gazlar yağmurla birleşip **asit yağmuru** oluşturur; ormanlara ve yapılara zarar verir. Fosil yakıtlardan çıkan **karbondioksit** ise havada birikerek Dünya'nın ısınmasını artırır."
+  },
+  {
+   "t": "p",
+   "m": "Doğal gaz, kömüre göre çok daha az duman, kurum ve kül çıkarır. Ama **zararsız değildir**: O da karbondioksit çıkarır; kaçak olursa patlama tehlikesi doğar."
+  },
+  {
+   "t": "baslik",
+   "m": "Görünmeyen tehlike: karbonmonoksit"
+  },
+  {
+   "t": "p",
+   "m": "Yakıt yeterince hava bulamadan yanarsa ya da baca çekmezse **karbonmonoksit** gazı odaya dolabilir. Bu gaz **renksiz ve kokusuzdur**, fark edilmez. Baş ağrısı, baş dönmesi, halsizlik ve mide bulantısı yapar; bayılmaya ve ölüme yol açabilir. Soba, şofben, kombi ve mangalın hepsi bu gazı çıkarabilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Baş ağrısı, baş dönmesi, bulantı başladı",
+     "Hemen temiz havaya çık, herkesi uyar",
+     "112'yi ara",
+     "Sağlık ekibini bekle, içeri dönme"
+    ]
+   },
+   "alt": "Karbonmonoksit zehirlenmesinden kuşkulanınca yapılacak dört iş"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Baca her yıl uzmana temizletilir ve kontrol ettirilir.",
+    "Yatmadan önce sobaya kömür atılmaz; lodoslu havada soba yakılmaz.",
+    "Şofben ve kombi uzmana kurdurulur, havalandırma deliği kapatılmaz.",
+    "Kapalı yerde mangal yakılmaz.",
+    "Uygun yere **karbonmonoksit alarmı** takılır."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Doğal gaz kokusu** alırsan durum farklıdır: Doğal gaz aslında kokusuzdur, kaçak anlaşılsın diye içine koku katılır. Işık düğmesine dokunma, zil çalma, çakmak yakma; kıvılcım patlamaya yol açabilir. Yetişkini uyar, kapı ve pencere açılsın, vana kapatılsın. Dışarı çıkıp oradan **187 Doğal Gaz Acil** hattını arayın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Karbonmonoksit",
+    "b": "Doğal gaz",
+    "ayriA": [
+     "zehirler",
+     "koku katılmaz"
+    ],
+    "ayriB": [
+     "yakıttır",
+     "koku katılır"
+    ],
+    "ortak": [
+     "renksiz gaz",
+     "tehlikeli olabilir"
+    ]
+   },
+   "alt": "Karbonmonoksit ile doğal gazın farklı ve ortak yönleri"
+  },
+  {
+   "t": "ornek",
+   "m": "Yakıtı az tüketmek hem keseye hem havaya iyi gelir. Ayda 100 birim yakıt harcayan bir ev, duvar ve çatı yalıtımından sonra 70 birim harcıyorsa 30 birim yakıtın **parası da dumanı da** azalmış olur."
+  },
+  {
+   "t": "ipucu",
+   "m": "İki durumu karıştırma: **Koku varsa** doğal gaz kaçağı olabilir, kıvılcım çıkarma. **Koku yok ama baş ağrısı varsa** karbonmonoksit olabilir, temiz havaya çık. Alarm, koku olmasa da seni uyarır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Yakıtın yol haritası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıdın ortasına bir soba çiz. Soldan sobaya **girenleri**, sağdan **çıkanları** oklarla göster. Giren iki şey var: yakıt ve havadaki oksijen. Çıkanlar: ısı, gazlar, duman ve kül."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Giren: yakıt ve temiz hava",
+       "Soba içinde yanma",
+       "İşimize yarayan: ısı",
+       "Bacadan çıkan: gazlar ve duman",
+       "Geride kalan: kül"
+      ]
+     },
+     "alt": "Sobaya giren ve sobadan çıkan maddelerin sırası"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi iki yere kırmızı çarpı koy. Birincisi hava girişi: **Hava azalırsa** karbonmonoksit oluşumu artar. İkincisi baca: **Baca tıkanırsa** gazlar dışarı değil odaya gider."
+    },
+    {
+     "t": "p",
+     "m": "Aynı çizimi kombi için yap. Kül oku kaybolur, duman oku incelir; ama gaz çıkış oku yerinde kalır. Demek ki dumanı görmemek, çıkan gaz yok demek değildir."
+    }
+   ],
+   "soru": {
+    "s": "Çizimde bacayı tıkarsak ne olur?",
+    "sec": [
+     "Yanma gazları odaya dolabilir",
+     "Yakıt daha çok temiz ısı verir",
+     "Soba oksijen üretmeye başlar"
+    ],
+    "a": "Bacanın görevi gazları dışarı atmaktır; tıkanırsa gazlar içeride kalır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Lodoslu bir akşam",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem ile ablası Nehir, anneannelerinde kalıyordu. Hava durumunda “kuvvetli **lodos**” denmişti. Anneanne sobayı yakmadı: “Lodosta baca ters teper, duman içeri döner. Bu akşam elektrikli ısıtıcı ve battaniye var.”"
+    },
+    {
+     "t": "p",
+     "m": "Kerem, “Biraz yaksak? Duman gelirse görürüz.” dedi. Nehir başını salladı: “Asıl tehlikeli olan **karbonmonoksit görünmez**, kokmaz. Uykudayken hiç fark etmeyiz.”"
+    },
+    {
+     "t": "p",
+     "m": "Kapının üstündeki küçük alarmın düğmesine basıp denediler, “bip” sesi çalıştığını gösterdi. Anneanne buzdolabına üç satır yazdı: Alarm çalarsa dışarı çık. 112'yi ara. Eşya almak için dönme."
+    },
+    {
+     "t": "ipucu",
+     "m": "Ertesi gün baca temizlikçisi geldi ve bir kova kurum çıkardı. Temiz baca, güvenli kışın ilk adımıdır."
+    }
+   ],
+   "soru": {
+    "s": "Anneanne o akşam sobayı neden yakmadı?",
+    "sec": [
+     "Lodos baca gazlarını içeri itebileceği için",
+     "Lodosta kömür hiç tutuşmadığı için",
+     "Lodos evi yeterince ısıttığı için"
+    ],
+    "a": "Kuvvetli lodosta baca iyi çekmeyebilir, gazlar eve geri dönebilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere ve Finlandiya'da da işlenen konu: Yakıt jürisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 7-9. yılda yakıtlar ve enerji kaynakları işlenir. Finlandiya'da 3-6. sınıfta zehirlenmelere karşı güvenlik de konular arasındadır. Biz ikisini birleştirip bir **yakıt jürisi** kuralım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Odun / kömür",
+      "Fuel oil",
+      "Doğal gaz"
+     ],
+     "sat": [
+      [
+       "Hâli",
+       "katı",
+       "sıvı",
+       "gaz"
+      ],
+      [
+       "Duman, kurum",
+       "çok",
+       "orta",
+       "az"
+      ],
+      [
+       "Kül",
+       "bırakır",
+       "çok az",
+       "bırakmaz"
+      ],
+      [
+       "Başlıca tehlike",
+       "karbonmonoksit",
+       "karbonmonoksit, yangın, sızıntı",
+       "kaçak, karbonmonoksit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Arkadaşlarınla her yakıt için bir savunucu seç. Savunucu bir üstün yan söyler, jüri bir sakınca sorar: “Az duman çıkıyor, peki karbondioksit?” Cevaplar **bilgiye** dayanmalı, kişiye değil fikre itiraz edilmelidir."
+    },
+    {
+     "t": "p",
+     "m": "Sonunda jüri bir gerçeği fark eder: Kusursuz yakıt yoktur. En temiz enerji, **hiç harcamadığımız** enerjidir. Bu yüzden yalıtım her yakıtın en iyi arkadaşıdır."
+    }
+   ],
+   "soru": {
+    "s": "Tabloya göre doğal gaz için hangisi söylenebilir?",
+    "sec": [
+     "Kül bırakmaz ama tehlikesiz değildir",
+     "Çok duman çıkarır ve kül bırakır",
+     "Sıvıdır ve karbonmonoksit tehlikesi yoktur"
+    ],
+    "a": "Kül satırında “bırakmaz”, tehlike satırında “kaçak, karbonmonoksit” yazıyor."
+   }
+  }
+ ],
+ "derin": [
+  "Karbonmonoksit neden bu kadar tehlikelidir? Kanımız oksijeni vücuda taşır. Karbonmonoksit, kanda oksijenin yerini kolayca kapar. Kişi nefes almaya devam eder ama beyin ve kalp yeterli oksijen alamaz. Uyuyan insan belirtileri fark edemez; bu yüzden alarm ve temiz baca hayat kurtarır.",
+  "Odun da kömür gibi katıdır ama aralarında önemli bir fark vardır. Ağaç onlarca yılda yeniden yetişebilir; kömürün oluşması ise milyonlarca yıl sürer. Kömür, petrol ve doğal gaz eski canlı kalıntılarından oluştuğu için **fosil yakıt** adını alır. Odun da ormanların yenilenebileceğinden hızlı kesilirse tükenir.",
+  "Büyük kentlerde kışın hava neden daha kirli olabilir? Isınma için çok yakıt yakılır, araç dumanı da eklenir. Rüzgârsız günlerde kirli hava kentin üstünde birikir. Çukurda kurulu yerleşimlerde bu birikme daha kolaydır. Çok kirli günlerde hasta, yaşlı ve çocukların dışarıda uzun süre kalmaması önerilir.",
+  "Yakıt seçimi yalnız çevre bilgisiyle yapılmaz. Bazı köylere doğal gaz hattı ulaşmaz, bazı ailelerin bütçesi yeni sistem kurmaya yetmez. İyi çözüm, koşulları da düşünür: yalıtım desteği, temiz baca, kaliteli yakıt, güneş ve yer ısısından yararlanma. Tartışırken karşı tarafın koşulunu dinlemek bilimsel düşünmenin parçasıdır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Odun, gaz yağı, doğal gaz ve kömürü hâllerine göre ayır.",
+   "adimlar": [
+    "Odun ve kömür katıdır.",
+    "Gaz yağı adına rağmen sıvıdır.",
+    "Doğal gaz gazdır."
+   ],
+   "sonuc": "Katı: odun, kömür. Sıvı: gaz yağı. Gaz: doğal gaz."
+  },
+  {
+   "soru": "Evde soba yanarken iki kişinin birden başı ağrıyor, midesi bulanıyor. Hiç koku yok. Ne düşünülür, ne yapılır?",
+   "adimlar": [
+    "Aynı anda birkaç kişide belirti olması ortamda bir sorun olduğunu düşündürür.",
+    "Karbonmonoksit kokusuzdur; koku olmaması güvende olduklarını göstermez.",
+    "Hemen temiz havaya çıkılır, 112 aranır, içeri dönülmez."
+   ],
+   "sonuc": "Karbonmonoksit zehirlenmesinden kuşkulanılır; dışarı çıkıp 112 aranır."
+  },
+  {
+   "soru": "Bir apartman kışın 6000 birim yakıt harcıyor. Yalıtımdan sonra tüketim %25 azalıyor. Yeni tüketim kaç birimdir?",
+   "adimlar": [
+    "6000'in %25'i, yani dörtte biri 1500'dür.",
+    "6000 − 1500 = 4500"
+   ],
+   "sonuc": "4500 birim. Yakıt parası ve yanma gazları da azalır."
+  },
+  {
+   "soru": "Azra, “Doğal gaz yakan evden duman çıkmıyor, demek ki havaya hiçbir şey vermiyor.” diyor. Bu düşünceyi değerlendir.",
+   "adimlar": [
+    "Doğru yanı: Doğal gaz kömürden çok daha az duman ve kurum çıkarır.",
+    "Atladığı nokta: Yanınca karbondioksit oluşur ve bu gaz gözle görünmez.",
+    "Görünmemek, yok olmak demek değildir."
+   ],
+   "sonuc": "Düşünce eksiktir. Doğal gaz daha az kirletir ama çevreye etkisi sıfır değildir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Karbonmonoksidi kokusundan anlarız sanmak.",
+   "dogru": "Bu gaz renksiz ve kokusuzdur. Alarm, temiz baca ve havalandırma gerekir."
+  },
+  {
+   "yanlis": "Gaz yağını gaz yakıt saymak.",
+   "dogru": "Gaz yağı sıvıdır. Yakıtı adına göre değil, hâline göre ayır."
+  },
+  {
+   "yanlis": "Doğal gazın çevreye hiç etkisi yok demek.",
+   "dogru": "Dumanı ve kurumu azdır ama yanınca karbondioksit çıkarır."
+  },
+  {
+   "yanlis": "Gaz kokusu alınca ışığı açıp çevreye bakmak.",
+   "dogru": "Düğmeden çıkan kıvılcım gazı tutuşturabilir. Hiçbir düğmeye dokunmadan havalandırılır, dışarı çıkılır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yandığında ısı veren ve bu amaçla kullanılan maddelere ne denir?",
+   "sec": [
+    "Yakıt",
+    "Yalıtkan",
+    "Çözücü",
+    "Alarm"
+   ],
+   "a": "Odun, kömür ve doğal gaz yakıttır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi katı yakıttır?",
+   "sec": [
+    "Kömür",
+    "Doğal gaz",
+    "Fuel oil",
+    "Gaz yağı"
+   ],
+   "a": "Kömür katı, fuel oil ve gaz yağı sıvı, doğal gaz ise gazdır."
+  },
+  {
+   "s": "Karbonmonoksit gazı için hangisi doğrudur?",
+   "sec": [
+    "Renksiz ve kokusuzdur",
+    "Sarı renkli ve keskin kokuludur",
+    "Siyah dumanlıdır, hemen görülür",
+    "Çiçek gibi kokar, kolay fark edilir"
+   ],
+   "a": "Bu yüzden insanlar fark etmeden zehirlenebilir."
+  },
+  {
+   "s": "Soba zehirlenmesinden kuşkulanan kişi temiz havaya çıktıktan sonra hangi numarayı aramalıdır?",
+   "sec": [
+    "112",
+    "187",
+    "153",
+    "171"
+   ],
+   "a": "112 Acil Çağrı Merkezidir. 187 doğal gaz kaçağı içindir."
+  },
+  {
+   "s": "Gaz yağı hangi yakıt grubundadır?",
+   "sec": [
+    "Sıvı yakıtlar",
+    "Gaz yakıtlar",
+    "Katı yakıtlar",
+    "Hem katı hem gaz yakıtlar"
+   ],
+   "a": "Adında “gaz” geçse de oda koşullarında sıvıdır."
+  },
+  {
+   "s": "Sobanın bacası neden her yıl temizletilmelidir?",
+   "sec": [
+    "Biriken kurum gazların çıkışını engellemesin diye",
+    "Baca daha parlak görünsün diye",
+    "Soba daha çok kül üretsin diye",
+    "Bacadan içeri soğuk hava dolsun diye"
+   ],
+   "a": "Tıkanan bacada yanma gazları odaya geri döner."
+  },
+  {
+   "s": "Evde doğal gaz kokusu alan bir çocuk hangisini **yapmamalıdır**?",
+   "sec": [
+    "Işığın düğmesine basmak",
+    "Evdeki yetişkini uyarmak",
+    "Dışarı çıkmak",
+    "Kapının açılmasını istemek"
+   ],
+   "a": "Düğmeden çıkabilecek kıvılcım gazı tutuşturabilir."
+  },
+  {
+   "s": "Kömürün yanmasıyla çıkan duman ve kurumun insanlara doğrudan etkisi hangisidir?",
+   "sec": [
+    "Solunum hastalıklarını artırabilir",
+    "Kemikleri güçlendirir",
+    "Görme gücünü artırır",
+    "Oksijen miktarını çoğaltır"
+   ],
+   "a": "Kirli hava akciğerlere zarar verir; öksürük ve nefes darlığına yol açabilir."
+  },
+  {
+   "s": "Grafikte, eşit ısı elde etmek için yakılan üç yakıtın çıkardığı duman ve kurum puanları var. Veriden hangi sonuç çıkar?",
+   "sec": [
+    "En az duman ve kurumu doğal gaz çıkarmıştır",
+    "Doğal gaz hiçbir gaz çıkarmamıştır",
+    "Kömür en temiz yakıt olarak ölçülmüştür",
+    "Fuel oil kömürden daha çok kirletmiştir"
+   ],
+   "a": "Grafik yalnız duman ve kurumu ölçer; doğal gazın karbondioksit çıkarmadığını göstermez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Duman ve kurum (puan)",
+    "veri": [
+     [
+      "Kömür",
+      10
+     ],
+     [
+      "Fuel oil",
+      6
+     ],
+     [
+      "Doğal gaz",
+      1
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir evde soba yanıyor. Önce anne, sonra iki çocuk baş ağrısı ve mide bulantısı hissediyor. Hiç koku yok. İlk yapılması gereken hangisidir?",
+   "sec": [
+    "Herkesin temiz havaya çıkması",
+    "Herkesin uyuyup dinlenmesi",
+    "Kokunun gelmesini beklemek",
+    "Sobaya biraz daha kömür atmak"
+   ],
+   "a": "Belirtiler karbonmonoksidi düşündürür. Gaz kokusuz olduğu için beklemek çok tehlikelidir.",
+   "zor": true
+  },
+  {
+   "s": "I. Yatmadan önce sobaya kömür doldurmak\nII. Karbonmonoksit alarmı takmak\nIII. Şofbenin havalandırma deliğini kapatmak\nIV. Bacayı yılda bir temizletmek\nHangileri güvenli davranıştır?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "I ve II",
+    "III ve IV"
+   ],
+   "a": "Kömür doldurup uyumak ve havalandırmayı kapatmak karbonmonoksit tehlikesini artırır.",
+   "zor": true
+  },
+  {
+   "s": "Bir ev ayda 80 birim doğal gaz harcıyor. Çatı ve duvar yalıtımından sonra tüketim 60 birime iniyor. Tüketim yüzde kaç azalmıştır?",
+   "sec": [
+    "%25",
+    "%20",
+    "%75",
+    "%60"
+   ],
+   "a": "Azalma 20 birimdir. 20, 80'in dörtte biri, yani %25'idir.",
+   "h": "(80-60)/80*100",
+   "zor": true
+  },
+  {
+   "s": "Doğal gaz, ısınmada kullanılan yakıtların hangi grubundadır?",
+   "sec": [
+    "Gaz yakıtlar",
+    "Katı yakıtlar",
+    "Sıvı yakıtlar",
+    "Küllü yakıtlar"
+   ],
+   "a": "Doğal gaz borularla evlere gaz hâlinde gelir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi karbonmonoksit zehirlenmesinin belirtilerinden biridir?",
+   "sec": [
+    "Baş ağrısı ve baş dönmesi",
+    "Saçların hızlı uzaması",
+    "Gözlerin renk değiştirmesi",
+    "Daha hızlı koşabilme"
+   ],
+   "a": "Halsizlik ve mide bulantısı da sık görülen belirtilerdendir."
+  },
+  {
+   "s": "Fosil yakıtlar yanınca havaya karışan ve Dünya'nın ısınmasını artıran gaz hangisidir?",
+   "sec": [
+    "Karbondioksit",
+    "Oksijen",
+    "Helyum",
+    "Azot"
+   ],
+   "a": "Fosil yakıt kullanımı havadaki karbondioksidi artırır."
+  },
+  {
+   "s": "Doğal gaza sonradan koku katılmasının nedeni nedir?",
+   "sec": [
+    "Kaçağın fark edilmesini sağlamak",
+    "Daha sıcak yanmasını sağlamak",
+    "Dumanını görünür yapmak",
+    "Fiyatını düşürmek"
+   ],
+   "a": "Doğal gaz aslında kokusuzdur. Koku, kaçağı haber verir."
+  },
+  {
+   "s": "Lodoslu havada soba yakmak neden tehlikelidir?",
+   "sec": [
+    "Baca iyi çekmez, gazlar odaya dönebilir",
+    "Kömür ısı vermeden soğur",
+    "Soba oksijen üretip odaya verir",
+    "Bacadan yağmur girip sobayı söndürür"
+   ],
+   "a": "Geri dönen gazların içinde karbonmonoksit bulunabilir."
+  },
+  {
+   "s": "Kapalı bir odada mangal yakılmasının en büyük tehlikesi hangisidir?",
+   "sec": [
+    "Karbonmonoksidin odada birikmesi",
+    "Odanın rengini değiştirmesi",
+    "Yemeğin geç pişmesi",
+    "Odadaki seslerin artması"
+   ],
+   "a": "Kor hâlindeki kömür bile karbonmonoksit çıkarır. Mangal yalnız açık havada, yetişkinle yakılır."
+  },
+  {
+   "s": "Akışta bir karbonmonoksit alarmı çaldığında yapılacaklar var. Soru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "112'yi ara",
+    "Eşyaları almak için içeri dön",
+    "Alarmın pilini çıkar",
+    "Pencereleri kapatıp yat"
+   ],
+   "a": "Dışarı çıktıktan sonra yardım çağrılır. İçeri dönmek çok tehlikelidir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Alarm çaldı",
+     "Herkesi uyarıp dışarı çık",
+     "?",
+     "Ekip izin verene kadar dışarıda bekle"
+    ]
+   }
+  },
+  {
+   "s": "Hangi yakıt **geride kül bırakmasıyla** öbürlerinden ayrılır?",
+   "sec": [
+    "Odun",
+    "Doğal gaz",
+    "LPG",
+    "Biyogaz"
+   ],
+   "a": "Katı yakıtlar yanınca kül kalır. Öbür üçü gaz yakıttır."
+  },
+  {
+   "s": "Baran: “Evimizde doğal gaz var, karbonmonoksit tehlikesi yalnız sobalı evlerde olur.”\nBu düşünce için hangisi doğrudur?",
+   "sec": [
+    "Yanlış, kombi ve şofben de iyi yanmazsa bu gazı çıkarabilir",
+    "Doğru, gaz yakıtlardan karbonmonoksit hiç oluşmaz",
+    "Doğru, doğal gaz yanarken hiçbir gaz çıkarmaz",
+    "Yanlış, doğal gazın kendisi zaten karbonmonoksittir"
+   ],
+   "a": "Hava yetersizse ya da baca bozuksa gaz yakıtlarda da karbonmonoksit oluşur. Cihaz bakımı bu yüzden önemlidir.",
+   "zor": true
+  },
+  {
+   "s": "Dört evin bir kışta kullandığı yakıt ve kaldırdığı kül:\nK: 2 ton odun-kömür, 200 kg kül\nL: doğal gaz, 0 kg kül\nM: 1 ton odun-kömür, 100 kg kül\nN: 3 ton odun-kömür, 300 kg kül\nBu eğilime göre 4 ton aynı karışımı yakan bir evde kaç kg kül beklenir?",
+   "sec": [
+    "400",
+    "500",
+    "600",
+    "40"
+   ],
+   "a": "Her tonda 100 kg kül çıkmış: 4 × 100 = 400.",
+   "h": "4*(200/2)",
+   "zor": true
+  },
+  {
+   "s": "Bir köy toplantısında konuşulanlar:\nElif: “Yalıtım yakıt tüketimini azaltır.”\nUmut: “En iyi yakıt benim yakıtım, çünkü öyle.”\nAzra: “Kömür kullanan evlerde bacalar denetlensin, çünkü tıkalı baca zehirlenmeye yol açar.”\nHangi cümle **gerekçesiz** bir görüştür?",
+   "sec": [
+    "Yalnız Umut'unki",
+    "Yalnız Elif'inki",
+    "Elif ve Azra'nınki",
+    "Umut ve Azra'nınki"
+   ],
+   "a": "Umut'un sözünde bilgi ya da neden yoktur. Tartışmada görüş, gerekçeyle desteklenir.",
+   "zor": true
+  },
+  {
+   "s": "Bir kentte aynı yıl ölçülen hava kirliliği puanları grafiktedir. Trafik yıl boyunca yaklaşık aynıdır. Kış ile yaz arasındaki fark için en uygun açıklama hangisidir?",
+   "sec": [
+    "Kışın ısınmak için daha çok yakıt yakılmaktadır",
+    "Kışın bitkiler havayı kirletmektedir",
+    "Yazın güneş kömürü daha temiz yapmaktadır",
+    "Yazın insanlar nefes almayı azaltmaktadır"
+   ],
+   "a": "Trafik değişmediğine göre kışın eklenen en önemli kaynak ısınma yakıtlarıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hava kirliliği (puan)",
+    "veri": [
+     [
+      "Kış",
+      90
+     ],
+     [
+      "İlkbahar",
+      50
+     ],
+     [
+      "Yaz",
+      30
+     ],
+     [
+      "Sonbahar",
+      55
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi seçenekte katı, sıvı ve gaz yakıt **bu sırayla** verilmiştir?",
+   "sec": [
+    "Odun, fuel oil, doğal gaz",
+    "Doğal gaz, kömür, gaz yağı",
+    "Gaz yağı, odun, LPG",
+    "Kömür, doğal gaz, fuel oil"
+   ],
+   "a": "Odun katı, fuel oil sıvı, doğal gaz gazdır."
+  },
+  {
+   "s": "Asit yağmurlarının çevreye etkisi hangisidir?",
+   "sec": [
+    "Ormanlara ve yapılara zarar verir",
+    "Göllerdeki balıkları çoğaltır",
+    "Toprağı gübreleyip verimi hep artırır",
+    "Havayı bütünüyle temizler"
+   ],
+   "a": "Kömür gibi yakıtlardan çıkan bazı gazlar yağışla birleşince asit yağmuru oluşur."
+  },
+  {
+   "s": "Evde yakıt tüketimini azaltmanın uygun yolu hangisidir?",
+   "sec": [
+    "Çatı ve duvarlara yalıtım yapmak",
+    "Kalorifer açıkken pencereleri açık tutmak",
+    "Odayı gereğinden çok ısıtmak",
+    "Radyatörün önünü eşyayla kapatmak"
+   ],
+   "a": "Yalıtım ısının dışarı kaçmasını azaltır; daha az yakıt yeter."
+  },
+  {
+   "s": "Doğal gaz kaçağında dışarı çıkınca aranacak özel acil hat hangisidir?",
+   "sec": [
+    "187",
+    "114",
+    "171",
+    "153"
+   ],
+   "a": "187 Doğal Gaz Acil hattıdır. Yangın ya da yaralanma varsa 112 aranır."
+  },
+  {
+   "s": "Şemada soru işaretinin yerine hangisi yazılmalıdır?",
+   "sec": [
+    "kül bırakır",
+    "borudan gelir",
+    "gaz hâlindedir",
+    "kokusu katılır"
+   ],
+   "a": "Kömür katıdır ve yanınca kül bırakır. Öbürleri doğal gaza özgüdür.",
+   "r": {
+    "tur": "venn",
+    "a": "Kömür",
+    "b": "Doğal gaz",
+    "ayriA": [
+     "katı",
+     "?"
+    ],
+    "ayriB": [
+     "gaz",
+     "az duman"
+    ],
+    "ortak": [
+     "yakıttır",
+     "yanınca gaz çıkarır"
+    ]
+   }
+  },
+  {
+   "s": "LPG tüpün içinde sıvı, ocağa geldiğinde gazdır. Bu yakıtın gaz yakıtlar arasında sayılmasının nedeni nedir?",
+   "sec": [
+    "Gaz hâlinde kullanılıp yakılması",
+    "Tüpün metalden yapılması",
+    "Adının kısaltma olması",
+    "Suda çözünmesi"
+   ],
+   "a": "LPG tüpte sıkıştırıldığı için sıvıdır; kullanılırken gaz olarak çıkar."
+  },
+  {
+   "s": "Kombinin bulunduğu odadaki havalandırma deliğini “soğuk geliyor” diye kapatmak neden yanlıştır?",
+   "sec": [
+    "Yanma için hava azalır, zehirli gaz birikebilir",
+    "Kombi çok sessiz çalışmaya başlar",
+    "Evin duvarları daha kalın hâle gelir",
+    "Doğal gazın kokusu kaybolur"
+   ],
+   "a": "Hava girişi hem iyi yanma hem güvenlik için gereklidir."
+  },
+  {
+   "s": "Bir ailenin kışlık yakıt bütçesini azaltması ve havayı daha az kirletmesi için **ikisine birden** yarayan davranış hangisidir?",
+   "sec": [
+    "Oda sıcaklığını gereğinden yüksek tutmamak",
+    "Daha çok yakıt alıp depolamak",
+    "Pencere açıkken kaloriferi yakmak",
+    "Boş odaları da en yüksek derecede ısıtmak"
+   ],
+   "a": "Az yakıt yakmak hem faturayı hem çıkan gazları azaltır."
+  },
+  {
+   "s": "Nehir'in araştırması:\n– Doğal gaz kömürden az duman çıkarır.\n– Doğal gaz yanınca karbondioksit oluşur.\n– Doğal gaz kaçağı patlamaya yol açabilir.\nBu üç bilgiyle **çelişen** cümle hangisidir?",
+   "sec": [
+    "Doğal gazın çevreye ve insana hiçbir zararı olamaz",
+    "Doğal gaz kömüre göre havayı daha az kurumla kirletir",
+    "Doğal gaz kullanan evlerde de önlem almak gerekir",
+    "Doğal gazın hem üstün hem sakıncalı yanları vardır"
+   ],
+   "a": "İkinci ve üçüncü bilgi zarar olabileceğini gösterir; “hiçbir zararı olamaz” bunlarla çelişir.",
+   "zor": true
+  },
+  {
+   "s": "Daire grafiği bir ilçedeki 200 evin yakıtını gösteriyor. Kömür kullanan evlerin yarısı doğal gaza geçerse kaç ev doğal gaz kullanır?",
+   "sec": [
+    "130",
+    "160",
+    "100",
+    "110"
+   ],
+   "a": "Kömürlü 60 evin yarısı 30'dur: 100 + 30 = 130.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Isınma yakıtı (ev)",
+    "veri": [
+     [
+      "Doğal gaz",
+      100
+     ],
+     [
+      "Kömür",
+      60
+     ],
+     [
+      "Odun",
+      40
+     ]
+    ]
+   },
+   "h": "100+60/2",
+   "zor": true
+  },
+  {
+   "s": "Bir apartmanda iki olay yaşanıyor:\n1. dairede keskin gaz kokusu var, kimse hasta değil.\n2. dairede koku yok ama üç kişinin başı dönüyor, midesi bulanıyor.\nOlası nedenler sırasıyla hangileridir?",
+   "sec": [
+    "Doğal gaz kaçağı – karbonmonoksit",
+    "Karbonmonoksit – doğal gaz kaçağı",
+    "Doğal gaz kaçağı – asit yağmuru",
+    "Karbonmonoksit – karbonmonoksit"
+   ],
+   "a": "Doğal gaza koku katılır; karbonmonoksit ise kokusuzdur ve belirtileriyle ortaya çıkar.",
+   "zor": true
+  },
+  {
+   "s": "Doğal gaz hattı ulaşmayan bir dağ köyünde kömür sobaları kullanılıyor. Hem uygulanabilir hem de **hemen** can güvenliğini artıran öneri hangisidir?",
+   "sec": [
+    "Bacaları temizletip her eve alarm takmak",
+    "Bütün evleri bir günde doğal gaza geçirmek",
+    "Kış boyunca evleri hiç ısıtmamak",
+    "Sobaların havalandırma kapaklarını kapatmak"
+   ],
+   "a": "Alarm ve temiz baca bugünkü koşullarda uygulanabilir. Havalandırmayı kapatmak tehlikeyi artırır.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki yakıt hangi gruptadır?",
+   "sec": [
+    "Katı yakıt",
+    "Sıvı yakıt",
+    "Gaz yakıt",
+    "Sıvılaştırılmış yakıt"
+   ],
+   "a": "Resimde ateş için hazırlanmış ağaç, yani odun var. Odun katı yakıttır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳 🪓 🔥"
+   }
+  },
+  {
+   "s": "Karbonmonoksit alarmı ne işe yarar?",
+   "sec": [
+    "Göremediğimiz ve koklayamadığımız gazı haber verir",
+    "Sobayı kendiliğinden temizler",
+    "Odadaki karbonmonoksidi oksijene çevirir",
+    "Yakıtın bittiğini bildirir"
+   ],
+   "a": "Alarm yalnız uyarır; duyunca dışarı çıkmak gerekir."
+  },
+  {
+   "s": "Kömür, petrol ve doğal gaz hangi ortak özelliğe sahiptir?",
+   "sec": [
+    "Oluşmaları çok uzun zaman alır",
+    "Üçü de katı hâldedir",
+    "Yanınca hiç gaz çıkarmazlar",
+    "Ağaçlardan her yıl toplanırlar"
+   ],
+   "a": "Milyonlarca yılda oluştukları için tükettiğimiz hızla yenilenmezler."
+  },
+  {
+   "s": "Zehirlenme belirtileri gösteren kişi temiz havaya çıkarılınca kendini iyi hissetse bile ne yapılmalıdır?",
+   "sec": [
+    "112 aranmalı, sağlık kontrolü yapılmalı",
+    "Hemen aynı odaya geri dönmeli",
+    "Sobanın yanında uyumaya bırakılmalı",
+    "Olay kimseye söylenmemeli"
+   ],
+   "a": "Gazın etkisi sürebilir; değerlendirmeyi sağlık çalışanları yapar."
+  },
+  {
+   "s": "Aşağıdaki etki – alan eşleştirmelerinden hangisi **yanlıştır**?",
+   "sec": [
+    "Kül: yalnız gaz yakıtların bıraktığı atık",
+    "Duman: hava kirliliği",
+    "Karbonmonoksit: insan sağlığı",
+    "Asit yağmuru: orman ve yapılar"
+   ],
+   "a": "Kül katı yakıtlardan kalır; gaz yakıtlar kül bırakmaz."
+  },
+  {
+   "s": "Isınmada yakıt kullanımını azaltabilecek, **yakıt yakmayan** kaynak hangisidir?",
+   "sec": [
+    "Güneş enerjisi",
+    "Gaz yağı",
+    "Odun peleti",
+    "Fuel oil"
+   ],
+   "a": "Güneşten ısı almak için bir madde yakılmaz. Öbürleri yakılarak kullanılır."
+  },
+  {
+   "s": "Sobadan çıkan karbonmonoksidi artıran iki durum hangisidir?",
+   "sec": [
+    "Hava girişinin az, bacanın tıkalı olması",
+    "Hava girişinin yeterli, bacanın temiz olması",
+    "Odanın büyük, pencerenin açık olması",
+    "Alarmın takılı, sobanın sönük olması"
+   ],
+   "a": "Az havayla yanma bu gazı oluşturur, tıkalı baca içeride kalmasına yol açar."
+  },
+  {
+   "s": "Bir okulda yakıtlar konulu münazara yapılıyor. Hangi davranış tartışmanın amacına uygundur?",
+   "sec": [
+    "Karşı görüşü dinleyip bilgiyle yanıtlamak",
+    "En yüksek sesle konuşup sözü kesmek",
+    "Karşı gruptaki kişilerle alay etmek",
+    "Yanlış çıkan bilgiyi saklamak"
+   ],
+   "a": "Geçerli fikirlere, gerekçeleri saygıyla karşılaştırarak ulaşılır."
+  },
+  {
+   "s": "Yalıtımı olan ve olmayan, öbür özellikleri aynı iki evin aylık yakıtı grafiktedir. Birim yakıt 10 lira ise yalıtım ocak ayında kaç lira kazandırır?",
+   "sec": [
+    "500",
+    "1200",
+    "700",
+    "50"
+   ],
+   "a": "Fark 120 − 70 = 50 birim; 50 × 10 = 500 lira.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ocak ayı yakıtı (birim)",
+    "veri": [
+     [
+      "Yalıtımsız",
+      120
+     ],
+     [
+      "Yalıtımlı",
+      70
+     ]
+    ]
+   },
+   "h": "(120-70)*10",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in güvenlik afişinde dört madde var:\n1. Gaz kokusunda ışığı aç, kaçağı ara.\n2. Baş dönmesinde temiz havaya çık, 112'yi ara.\n3. Bacayı her yıl temizlet.\n4. Çadırda ısınmak için mangal yakma.\nHangi madde düzeltilmelidir?",
+   "sec": [
+    "1. madde",
+    "2. madde",
+    "3. madde",
+    "4. madde"
+   ],
+   "a": "Gaz kokusunda düğmeye dokunulmaz, kıvılcım patlamaya yol açabilir. Öbür maddeler doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Üç mahallede kış ölçümleri:\nK: kömür yaygın, rüzgârsız – kirlilik 95\nL: kömür yaygın, rüzgârlı – kirlilik 60\nM: doğal gaz yaygın, rüzgârsız – kirlilik 40\n**Yakıt türünün** etkisini görmek için hangi iki mahalle karşılaştırılmalıdır?",
+   "sec": [
+    "K ve M",
+    "K ve L",
+    "L ve M",
+    "Yalnız M"
+   ],
+   "a": "K ve M'de rüzgâr durumu aynı, yakıt farklıdır. K ve L ise rüzgârın etkisini gösterir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kirlilik (puan)",
+    "veri": [
+     [
+      "K",
+      95
+     ],
+     [
+      "L",
+      60
+     ],
+     [
+      "M",
+      40
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir ailenin soba kuralları:\nI. Yatarken sobaya kömür atarız, sabaha kadar yansın.\nII. Alarmımız var, bu yüzden bacayı temizletmeyiz.\nIII. Lodos uyarısı varsa sobayı yakmayız.\nAileye hangi öneri verilmelidir?",
+   "sec": [
+    "I ve II değişmeli, III sürdürülmeli",
+    "I ve III değişmeli, II sürdürülmeli",
+    "II ve III değişmeli, I sürdürülmeli",
+    "Yalnız III değişmeli, I ve II sürdürülmeli"
+   ],
+   "a": "Alarm baca temizliğinin yerini tutmaz, uyurken dolu soba ise tehlikelidir. Lodos kuralı doğrudur.",
+   "zor": true
+  }
+ ]
+}
