@@ -1,0 +1,1173 @@
+{
+ "id": "7fen-22",
+ "ad": "Bileşikler ve Formülleri",
+ "simge": "💧",
+ "ozet": "Bir formüldeki harflerin ve küçük sayıların ne söylediğini okuyacak, on yaygın bileşiği formülüyle tanıyacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "“Bir molekülünde iki hidrojen ve bir oksijen atomu bulunan bileşik” demek uzun sürer. Bilim insanları bunun yerine üç karakter yazar: **H₂O**. Elementlerin sembolü varsa bileşiklerin de **formülü** vardır."
+  },
+  {
+   "t": "p",
+   "m": "**Formül**, bir maddede hangi elementlerin bulunduğunu ve atomlarının sayısını ya da oranını gösteren kısa yazılıştır. Semboller gibi formüller de bütün dünyada aynıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "Formül nasıl okunur?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Semboller**, hangi elementlerin bulunduğunu söyler. Her büyük harf yeni bir elementi başlatır.",
+    "Sembolün sağ altındaki küçük sayı (**alt sayı**), o elementin atom sayısını söyler.",
+    "**1 yazılmaz.** Sembolün yanında sayı yoksa o atomdan bir tane vardır."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "S",
+      1.5,
+      0
+     ],
+     [
+      "O",
+      0,
+      1
+     ],
+     [
+      "O",
+      3,
+      1
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alt": "Kükürt dioksit molekülü: bir kükürt ve iki oksijen atomu, formülü SO₂"
+  },
+  {
+   "t": "ornek",
+   "m": "Resimdeki molekülü formüle çevirelim. Sarı **S**: 1 tane, sayı yazılmaz. Kırmızı **O**: 2 tane, sağ alta 2 yazılır. Formül: **SO₂**. Alt sayı yalnız kendi solundaki sembole aittir; buradaki 2, kükürdün değil oksijenin sayısıdır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Bileşik",
+    "Formül",
+    "Bileşik",
+    "Formül"
+   ],
+   "sat": [
+    [
+     "Su",
+     "H₂O",
+     "Kükürt dioksit",
+     "SO₂"
+    ],
+    [
+     "Karbondioksit",
+     "CO₂",
+     "Hidrojen klorür",
+     "HCl"
+    ],
+    [
+     "Karbonmonoksit",
+     "CO",
+     "Sülfürik asit",
+     "H₂SO₄"
+    ],
+    [
+     "Amonyak",
+     "NH₃",
+     "Sodyum hidroksit",
+     "NaOH"
+    ],
+    [
+     "Sodyum klorür",
+     "NaCl",
+     "Glikoz",
+     "C₆H₁₂O₆"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**NaCl** sofra tuzunun formülüdür. Tuz moleküllerden oluşmaz; formül, sodyum ile klorun **1:1 oranında** bulunduğunu gösterir."
+  },
+  {
+   "t": "baslik",
+   "m": "Elementin de formülü olur"
+  },
+  {
+   "t": "p",
+   "m": "Molekül yapılı elementler de formülle yazılır: oksijen **O₂**, hidrojen **H₂**, azot **N₂**. Bunlarda tek çeşit sembol var, yani hepsi **element**. Bileşik formülünde ise en az **iki farklı** sembol bulunur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0.6
+     ],
+     [
+      "O",
+      1.4,
+      0.6
+     ],
+     [
+      "C",
+      4.4,
+      0.6
+     ],
+     [
+      "O",
+      5.9,
+      0.6
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "alt": "Solda O₂ molekülü (element), sağda CO molekülü (bileşik)"
+  },
+  {
+   "t": "ipucu",
+   "m": "CO ile CO₂ arasında yalnız bir oksijen atomu fark vardır ama maddeler çok farklıdır. **Karbonmonoksit (CO) renksiz, kokusuz ve zehirlidir**; sobalı evde baca ve havalandırma bu yüzden önemlidir. Evdeki temizlik maddelerini de **asla birbirine karıştırma**: Yeni ve zehirli maddeler oluşabilir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Toptan formüle, formülden topa",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her bileşik için bir **sayım tablosu** kullan: Önce modelde aynı renkteki topları say, sonra sembolleri yaz, en son sayıları sağ alta koy."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "molekul",
+      "at": [
+       [
+        "N",
+        1.5,
+        0
+       ],
+       [
+        "H",
+        0.2,
+        1
+       ],
+       [
+        "H",
+        2.8,
+        1
+       ],
+       [
+        "H",
+        1.5,
+        1.6
+       ]
+      ],
+      "bag": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     },
+     "alt": "Amonyak molekülü: bir azot ve üç hidrojen atomu"
+    },
+    {
+     "t": "p",
+     "m": "1 azot, 3 hidrojen: N, sonra H, hidrojenin altına 3 → **NH₃**. Şimdi tersini yap: **H₂SO₄** yaz ve top topla: 2 hidrojen, 1 kükürt, 4 oksijen. Toplam 7 top gerekir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Topladığın topları saydığında alt sayıların toplamını (yazılmayan 1'lerle birlikte) bulmalısın. Uymuyorsa bir yerde 1'i unutmuşsundur."
+    }
+   ],
+   "soru": {
+    "s": "Karbondioksit modeli için hangi toplar gerekir?",
+    "sec": [
+     "1 karbon, 2 oksijen",
+     "2 karbon, 1 oksijen",
+     "2 karbon, 2 oksijen"
+    ],
+    "a": "CO₂'de C'nin yanında sayı yoktur: 1 karbon. O'nun altında 2 vardır: 2 oksijen."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Formül mutfağı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran'ın teyzesi köfte tarifini hep kısaltarak yazar: “K₂ S₁ E₁”: 2 ölçü kıyma, 1 soğan, 1 ölçü ekmek içi. Baran “1'leri neden yazıyorsun? Yazmasan da bir tane olduğunu anlarım.” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Teyzesi güldü: “İşte kimyacılar da 1 yazmaz!” Sonra deftere H₂O yazdı. Baran okudu: “İki hidrojen, bir oksijen. Bu suyun tarifi!”"
+    },
+    {
+     "t": "p",
+     "m": "Baran denedi: “Suya bir oksijen atomu daha eklense yine su olur mu?” “Olmaz.” dedi teyzesi. “O artık **başka bir bileşiktir**. Köftede ölçü biraz şaşar, formülde şaşmaz.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Tarif benzetmesi atom sayısını anlatır. Ama atomları mutfakta karıştırarak bileşik yapamazsın, yapmaya da çalışma."
+    }
+   ],
+   "soru": {
+    "s": "Glikozun ‘tarifi’ C₆H₁₂O₆ ise içinde en çok hangi atomdan vardır?",
+    "sec": [
+     "Hidrojen",
+     "Karbon",
+     "Oksijen"
+    ],
+    "a": "Alt sayılar 6, 12, 6. En büyüğü hidrojenin 12'sidir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Formülü modele bağla",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da 7-9. sınıflarda formüldeki semboller doğru okunur ve formül **molekül modeliyle** ilişkilendirilir. Biz buna bir oyun ekleyelim: formülü **malzeme listesi** gibi okumak."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Formül",
+      "Malzeme listesi",
+      "Toplam atom"
+     ],
+     "sat": [
+      [
+       "H₂O",
+       "2 hidrojen, 1 oksijen",
+       "3"
+      ],
+      [
+       "HCl",
+       "1 hidrojen, 1 klor",
+       "2"
+      ],
+      [
+       "H₂SO₄",
+       "2 hidrojen, 1 kükürt, 4 oksijen",
+       "7"
+      ],
+      [
+       "C₆H₁₂O₆",
+       "6 karbon, 12 hidrojen, 6 oksijen",
+       "24"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "İki kişi oynayın: Biri yalnız malzeme listesini okusun, öteki formülü yazsın. Sonra rolleri değiştirin."
+    },
+    {
+     "t": "ipucu",
+     "m": "Listeyi okurken **Cl, Na, Si** gibi iki harfli sembolleri tek malzeme say. HCl'de üç harf var ama yalnız iki element var."
+    }
+   ],
+   "soru": {
+    "s": "Listede ‘1 sodyum, 1 oksijen, 1 hidrojen’ yazıyor. Formül hangisidir?",
+    "sec": [
+     "NaOH",
+     "NaO₂H",
+     "NO₂H"
+    ],
+    "a": "Her birinden bir tane olduğu için alt sayı yazılmaz: NaOH, sodyum hidroksit."
+   }
+  }
+ ],
+ "derin": [
+  "Adlarda da ipucu var. Karbon**di**oksit ve kükürt **di**oksit içindeki ‘di’ iki oksijeni, karbon**mono**ksit içindeki ‘mono’ bir oksijeni anlatır. Ama su, amonyak gibi bileşiklerin yerleşmiş özel adları vardır. Adlandırma kurallarını ileriki sınıflarda öğreneceksin.",
+  "Bir formül neyi söylemez? Atomların **hangi sırayla bağlandığını** çoğu zaman göstermez. H₂O yazısına bakınca iki hidrojenin oksijene ayrı ayrı bağlı olduğunu anlayamazsın; bunun için modele bakman gerekir. Formül kimlik kartı, model ise bir portre gibidir.",
+  "NaCl'de ‘bir sodyum, bir klor’ ikilisi ayrı bir parça değildir. Küçücük bir tuz tanesinde sayılamayacak kadar çok sodyum ve klor taneciği düzenli biçimde sıralanır. Her ikisinden **eşit sayıda** vardır; formül bu oranı en küçük sayılarla, yani 1:1 diye yazar.",
+  "Alt sayı çok şey değiştirir. CO₂ her nefes verişinde çıkan bir gazdır; CO ise küçük miktarda bile kanın oksijen taşımasını engeller. Aynı iki element, farklı oran, bambaşka bir madde. Bu yüzden bir formülde tek sayıyı yanlış yazmak, başka bir maddeden söz etmek demektir."
+ ],
+ "ornekler": [
+  {
+   "soru": "H₂SO₄ formülünde kaç çeşit ve toplam kaç atom vardır?",
+   "adimlar": [
+    "Çeşit: H, S, O → 3",
+    "Sayı: 2 + 1 + 4 = 7"
+   ],
+   "sonuc": "3 çeşit, toplam 7 atom"
+  },
+  {
+   "soru": "Bir molekülünde 1 karbon ve 1 oksijen atomu olan bileşiğin formülü ve adı nedir?",
+   "adimlar": [
+    "Semboller: C ve O",
+    "İkisi de 1 tane, sayı yazılmaz."
+   ],
+   "sonuc": "CO, karbonmonoksit"
+  },
+  {
+   "soru": "5 amonyak molekülünde (NH₃) kaç hidrojen atomu vardır?",
+   "adimlar": [
+    "Bir molekülde 3 hidrojen var.",
+    "5 × 3 = 15"
+   ],
+   "sonuc": "15 hidrojen atomu"
+  },
+  {
+   "soru": "Bir öğrenci listesine ‘O₂, CO, N₂, NaCl, H₂’ yazıp “Hepsi bileşik.” diyor. Düzelt.",
+   "adimlar": [
+    "Tek çeşit sembolü olanlar: O₂, N₂, H₂ → element",
+    "İki çeşit sembolü olanlar: CO, NaCl → bileşik",
+    "CO'nun sembolleri C ve O'dur; tek element olan Co ile karıştırılmaz."
+   ],
+   "sonuc": "Element: O₂, N₂, H₂. Bileşik: CO, NaCl."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Alt sayıyı sağındaki elemente ait sanmak: ‘H₂O'da 2 oksijen var.’",
+   "dogru": "Alt sayı **solundaki** sembole aittir. H₂O'da 2 hidrojen, 1 oksijen vardır."
+  },
+  {
+   "yanlis": "Sayı yazmıyorsa o atomdan yok demek.",
+   "dogru": "Sembol yazılmışsa atom vardır. Sayı yoksa **bir tane** demektir."
+  },
+  {
+   "yanlis": "CO ile CO₂'yi aynı madde sanmak.",
+   "dogru": "Atom sayıları farklıdır; biri karbonmonoksit, öteki karbondioksittir. CO zehirlidir."
+  },
+  {
+   "yanlis": "Sofra tuzu için ‘NaCl molekülü’ demek.",
+   "dogru": "Tuz molekül yapılı değildir. NaCl, sodyum ile klorun **1:1 oranını** gösterir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Suyun formülü hangisidir?",
+   "sec": [
+    "H₂O",
+    "HO₂",
+    "CO₂",
+    "O₂"
+   ],
+   "a": "Suda 2 hidrojene 1 oksijen düşer: H₂O."
+  },
+  {
+   "s": "Formüldeki alt sayı neyi gösterir?",
+   "sec": [
+    "Solundaki elementin atom sayısını",
+    "Sağındaki elementin atom sayısını",
+    "Maddenin kütlesini",
+    "Elementin proton sayısını"
+   ],
+   "a": "H₂O'daki 2, kendi solundaki hidrojene aittir."
+  },
+  {
+   "s": "NaCl hangi bileşiğin formülüdür?",
+   "sec": [
+    "Sodyum klorür",
+    "Sodyum hidroksit",
+    "Hidrojen klorür",
+    "Sülfürik asit"
+   ],
+   "a": "Na sodyum, Cl klordur. Sofra tuzunun kimyadaki adı sodyum klorürdür."
+  },
+  {
+   "s": "Resimdeki molekülün formülü hangisidir?",
+   "sec": [
+    "CO₂",
+    "CO",
+    "C₂O",
+    "O₂"
+   ],
+   "a": "1 karbon ve 2 oksijen atomu var: CO₂.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      0
+     ],
+     [
+      "O",
+      3,
+      0
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Amonyağın formülü hangisidir?",
+   "sec": [
+    "NH₃",
+    "N₂",
+    "HCl",
+    "NaOH"
+   ],
+   "a": "Amonyakta 1 azot, 3 hidrojen vardır: NH₃."
+  },
+  {
+   "s": "HCl formülünde kaç farklı element vardır?",
+   "sec": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "a": "H hidrojen, Cl klordur. Cl iki harfli tek bir semboldür."
+  },
+  {
+   "s": "Formülde bir sembolün yanında sayı yoksa ne anlaşılır?",
+   "sec": [
+    "O atomdan bir tane vardır",
+    "O atomdan hiç yoktur",
+    "Sayısı bilinmiyordur",
+    "O atomdan iki tane vardır"
+   ],
+   "a": "1 yazılmaz. CO₂'de karbonun yanında sayı yoktur; bir karbon atomu vardır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **elementin** formülüdür?",
+   "sec": [
+    "N₂",
+    "CO",
+    "H₂O",
+    "SO₂"
+   ],
+   "a": "N₂'de yalnız azot vardır. Ötekilerde iki çeşit sembol bulunur."
+  },
+  {
+   "s": "Bir glikoz molekülünde (C₆H₁₂O₆) toplam kaç atom vardır?",
+   "sec": [
+    "24",
+    "12",
+    "18",
+    "3"
+   ],
+   "zor": true,
+   "a": "6 + 12 + 6 = 24. Üç ise çeşit sayısıdır.",
+   "h": "6+12+6"
+  },
+  {
+   "s": "Umut su molekülünü formüle çevirirken şöyle düşündü: “2 hidrojen var, sayı oksijenden önce geliyor, demek ki HO₂.” Hatası nedir?",
+   "sec": [
+    "Sayıyı ait olduğu sembolün sağına yazmamıştır",
+    "Sayıyı gereksiz yere yazmıştır",
+    "Hidrojen yerine helyum yazmıştır",
+    "Oksijeni iki harfle yazmalıydı"
+   ],
+   "zor": true,
+   "a": "2, hidrojenin sayısıdır ve H'nin sağ altına yazılır: H₂O."
+  },
+  {
+   "s": "Öncülleri incele.\nI. CO ve CO₂ aynı iki elementi içerir.\nII. CO ve CO₂ aynı bileşiktir.\nIII. Bir CO₂ molekülünde bir CO molekülünden bir oksijen fazladır.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "zor": true,
+   "a": "İkisi de karbon ve oksijenden oluşur ama oranları farklıdır; bu yüzden farklı bileşiklerdir."
+  },
+  {
+   "s": "Grafik, bir molekülün içindeki atom sayılarını gösteriyor. Bu molekülün formülü hangisidir?",
+   "sec": [
+    "H₂SO₄",
+    "H₂SO",
+    "HSO₄",
+    "H₄SO₂"
+   ],
+   "zor": true,
+   "a": "2 hidrojen, 1 kükürt, 4 oksijen: H₂SO₄, sülfürik asit.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Atom sayısı",
+    "veri": [
+     [
+      "Hidrojen",
+      2
+     ],
+     [
+      "Kükürt",
+      1
+     ],
+     [
+      "Oksijen",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Karbonmonoksitin formülü hangisidir?",
+   "sec": [
+    "CO",
+    "CO₂",
+    "C",
+    "C₂O"
+   ],
+   "a": "1 karbon ve 1 oksijen: CO. Co ise kobalt elementinin sembolüdür."
+  },
+  {
+   "s": "SO₂'nin adı nedir?",
+   "sec": [
+    "Kükürt dioksit",
+    "Sodyum oksit",
+    "Sülfürik asit",
+    "Karbondioksit"
+   ],
+   "a": "S kükürttür; ‘dioksit’ iki oksijeni anlatır."
+  },
+  {
+   "s": "Resimdeki molekül hangi maddeye aittir?",
+   "sec": [
+    "Amonyak",
+    "Su",
+    "Glikoz",
+    "Karbonmonoksit"
+   ],
+   "a": "1 azot, 3 hidrojen: NH₃, amonyak.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "N",
+      1.5,
+      0
+     ],
+     [
+      "H",
+      0.2,
+      1
+     ],
+     [
+      "H",
+      2.8,
+      1
+     ],
+     [
+      "H",
+      1.5,
+      1.6
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "NaOH hangi elementlerden oluşur?",
+   "sec": [
+    "Sodyum, oksijen, hidrojen",
+    "Azot, oksijen, hidrojen",
+    "Sodyum, oksijen, helyum",
+    "Neon, oksijen, hidrojen"
+   ],
+   "a": "Na sodyum, O oksijen, H hidrojendir. Bileşiğin adı sodyum hidroksittir."
+  },
+  {
+   "s": "Bir sülfürik asit molekülünde (H₂SO₄) kaç oksijen atomu vardır?",
+   "sec": [
+    "4",
+    "2",
+    "1",
+    "7"
+   ],
+   "a": "4, oksijenin alt sayısıdır. 7 ise bütün atomların toplamıdır."
+  },
+  {
+   "s": "O₂ ile H₂O arasındaki fark hangisidir?",
+   "sec": [
+    "O₂ element, H₂O bileşiktir",
+    "O₂ bileşik, H₂O elementtir",
+    "İkisi de elementtir, hâlleri farklıdır",
+    "İkisi de bileşiktir, atom sayıları farklıdır"
+   ],
+   "a": "O₂'de tek çeşit, H₂O'da iki çeşit atom vardır."
+  },
+  {
+   "s": "Bir molekülünde 1 hidrojen ve 1 klor atomu bulunan bileşik hangisidir?",
+   "sec": [
+    "Hidrojen klorür",
+    "Sodyum klorür",
+    "Amonyak",
+    "Su"
+   ],
+   "a": "Formülü HCl'dir."
+  },
+  {
+   "s": "Sofra tuzunun formülü NaCl için hangisi doğrudur?",
+   "sec": [
+    "Sodyum ve klorun 1:1 oranını gösterir",
+    "Bir tuz molekülündeki üç atomu gösterir",
+    "Tuzun element olduğunu gösterir",
+    "Azot ve karbonun oranını gösterir"
+   ],
+   "a": "Tuz molekül yapılı değildir. Formül iki elementin bire bir oranda bulunduğunu söyler."
+  },
+  {
+   "s": "4 su molekülünde toplam kaç atom vardır?",
+   "sec": [
+    "12",
+    "8",
+    "4",
+    "7"
+   ],
+   "zor": true,
+   "a": "Bir molekülde 2 + 1 = 3 atom var: 4 × 3 = 12.",
+   "h": "4*(2+1)"
+  },
+  {
+   "s": "Resimde üç molekül var. Formülleri hangisinde doğru verilmiştir?",
+   "sec": [
+    "2 tane O₂, 1 tane CO₂",
+    "4 tane O, 1 tane CO",
+    "1 tane O₄, 1 tane CO₂",
+    "2 tane O₂, 1 tane C₂O"
+   ],
+   "zor": true,
+   "a": "İki oksijen çifti O₂'dir. Bir karbon ile iki oksijen CO₂ oluşturur.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "O",
+      1.4,
+      0
+     ],
+     [
+      "O",
+      0,
+      2
+     ],
+     [
+      "O",
+      1.4,
+      2
+     ],
+     [
+      "O",
+      4,
+      1
+     ],
+     [
+      "C",
+      5.5,
+      1
+     ],
+     [
+      "O",
+      7,
+      1
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Dört kart var: H₂O, SO₂, CO, NH₃. Bir molekülündeki atom sayısı **en az** olan kart hangisidir?",
+   "sec": [
+    "CO",
+    "H₂O",
+    "SO₂",
+    "NH₃"
+   ],
+   "zor": true,
+   "a": "CO'da 2, H₂O ve SO₂'de 3, NH₃'te 4 atom vardır."
+  },
+  {
+   "s": "Azra formülleri eşleştirip hata yaptı: “Amonyak NH₃, glikoz C₆H₁₂O₆, hidrojen klorür NaCl, sodyum hidroksit NaOH.” Hangi eşleştirme düzeltilmelidir?",
+   "sec": [
+    "Hidrojen klorür",
+    "Amonyak",
+    "Glikoz",
+    "Sodyum hidroksit"
+   ],
+   "zor": true,
+   "a": "Hidrojen klorür HCl'dir. NaCl sodyum klorürdür."
+  },
+  {
+   "s": "C₆H₁₂O₆ formülü hangi bileşiğe aittir?",
+   "sec": [
+    "Glikoz",
+    "Amonyak",
+    "Sülfürik asit",
+    "Karbondioksit"
+   ],
+   "a": "Glikoz 6 karbon, 12 hidrojen ve 6 oksijen atomundan oluşur."
+  },
+  {
+   "s": "Hangisinin formülünde oksijen **yoktur**?",
+   "sec": [
+    "Amonyak",
+    "Su",
+    "Glikoz",
+    "Kükürt dioksit"
+   ],
+   "a": "Amonyak NH₃ yalnız azot ve hidrojen içerir."
+  },
+  {
+   "s": "Resimdeki molekülün formülü hangisidir?",
+   "sec": [
+    "H₂",
+    "H",
+    "He",
+    "H₂O"
+   ],
+   "a": "İki hidrojen atomu birleşmiş tek bir molekül: H₂.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "H",
+      0,
+      0
+     ],
+     [
+      "H",
+      1.3,
+      0
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Formüllerin bütün dünyada aynı olması en çok neyi kolaylaştırır?",
+   "sec": [
+    "Farklı ülkelerin aynı maddeyi tanımasını",
+    "Maddelerin daha hızlı donmasını",
+    "Elementlerin birleşmesini",
+    "Bileşiklerin saf olmasını"
+   ],
+   "a": "Formül ortak bir dildir. Yazılışı maddenin davranışını değiştirmez."
+  },
+  {
+   "s": "Bir formülde 3 farklı büyük harfle başlayan sembol varsa ne söylenebilir?",
+   "sec": [
+    "Madde üç çeşit element içerir",
+    "Madde üç atomludur",
+    "Madde elementtir",
+    "Madde üç moleküldür"
+   ],
+   "a": "Her büyük harf yeni bir sembolü başlatır. Atom sayısı için alt sayılara da bakılır."
+  },
+  {
+   "s": "2 karbon atomu ve 4 oksijen atomu eksiksiz kullanılarak kaç CO₂ molekülü modeli yapılır?",
+   "sec": [
+    "2",
+    "4",
+    "6",
+    "1"
+   ],
+   "a": "Her molekül 1 karbon, 2 oksijen ister: 2 molekül 2 karbon ve 4 oksijen kullanır."
+  },
+  {
+   "s": "Hangi formülde hidrojen atomu sayısı en fazladır?",
+   "sec": [
+    "NH₃",
+    "H₂SO₄",
+    "HCl",
+    "H₂O"
+   ],
+   "a": "NH₃'te 3; H₂SO₄ ve H₂O'da 2; HCl'de 1 hidrojen vardır."
+  },
+  {
+   "s": "Evde dolapta iki farklı temizlik maddesi duruyor. Hangisi güvenli davranıştır?",
+   "sec": [
+    "İkisini hiç karıştırmamak",
+    "Daha iyi temizlesin diye karıştırmak",
+    "Karıştırıp kokusuna bakmak",
+    "Etiketi sökülmüş olanı denemek"
+   ],
+   "a": "Karışınca zehirli maddeler oluşabilir. Etiketsiz madde de kullanılmaz; yetişkine haber verilir."
+  },
+  {
+   "s": "Ela'nın sayım tablosu: C 1, O 2. Can'ınki: S 1, O 2. Nehir'inki: N 2. Ege'ninki: C 1, O 1. Kimin maddesi **bileşik değildir**?",
+   "sec": [
+    "Nehir'in",
+    "Ela'nın",
+    "Can'ın",
+    "Ege'nin"
+   ],
+   "zor": true,
+   "a": "N₂'de tek çeşit atom vardır: element. Ötekiler CO₂, SO₂ ve CO'dur."
+  },
+  {
+   "s": "Yapılacak modeller: 2 su ve 1 amonyak molekülü. Toplam kaç hidrojen topu gerekir?",
+   "sec": [
+    "7",
+    "5",
+    "4",
+    "10"
+   ],
+   "zor": true,
+   "a": "İki suda 2 × 2 = 4, amonyakta 3 hidrojen: 4 + 3 = 7.",
+   "h": "2*2+3"
+  },
+  {
+   "s": "Resimdeki yapı sofra tuzunun küçük bir bölümünü gösteriyor. Neden NaCl yazılır da Na₄Cl₄ yazılmaz?",
+   "sec": [
+    "Formül en küçük oranı, 1:1'i gösterdiği için",
+    "Resimde yalnız bir sodyum ve bir klor olduğu için",
+    "Klorun sayısı sodyumunkinden az olduğu için",
+    "Alt sayı yalnız oksijene yazılabildiği için"
+   ],
+   "zor": true,
+   "a": "Resimde 4 sodyum, 4 klor var; oran 1:1'dir. Yapı moleküllerden oluşmadığı için formül bu oranla yazılır.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "Na",
+      0,
+      0
+     ],
+     [
+      "Cl",
+      1.5,
+      0
+     ],
+     [
+      "Na",
+      3,
+      0
+     ],
+     [
+      "Cl",
+      4.5,
+      0
+     ],
+     [
+      "Cl",
+      0,
+      1.5
+     ],
+     [
+      "Na",
+      1.5,
+      1.5
+     ],
+     [
+      "Cl",
+      3,
+      1.5
+     ],
+     [
+      "Na",
+      4.5,
+      1.5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir dedektör “CO var” uyarısı veriyor. Ailenin ilk yapması gereken hangisidir?",
+   "sec": [
+    "Evden temiz havaya çıkıp yardım istemek",
+    "Gazın kokusunu duymayı beklemek",
+    "Uyarıyı önemsemeyip uyumayı sürdürmek",
+    "Pencereleri kapatıp uyarıyı susturmak"
+   ],
+   "zor": true,
+   "a": "CO kokusuz ve zehirli bir gazdır. Beklemeden dışarı çıkılır ve acil yardım (112) aranır."
+  },
+  {
+   "s": "Sülfürik asidin formülü hangisidir?",
+   "sec": [
+    "H₂SO₄",
+    "SO₂",
+    "HCl",
+    "NaOH"
+   ],
+   "a": "Sülfürik asit 2 hidrojen, 1 kükürt, 4 oksijen içerir."
+  },
+  {
+   "s": "CO₂ formülünden hangisi **anlaşılamaz**?",
+   "sec": [
+    "Maddenin kokusu",
+    "İçindeki elementler",
+    "Karbon atomu sayısı",
+    "Oksijen atomu sayısı"
+   ],
+   "a": "Formül atomların çeşidini ve sayısını verir; koku gibi özellikleri yazmaz."
+  },
+  {
+   "s": "H₂, O₂ ve N₂ için ortak olan hangisidir?",
+   "sec": [
+    "İki atomlu element molekülleridir",
+    "İki elementli bileşiklerdir",
+    "Aynı elementin üç yazılışıdır",
+    "Proton sayıları eşittir"
+   ],
+   "a": "Hepsinde iki atom vardır ve atomlar aynı cinstir."
+  },
+  {
+   "s": "Resimdeki molekülde hangi formül yazılmalıdır?",
+   "sec": [
+    "HCl",
+    "HCl₂",
+    "H₂Cl",
+    "HC"
+   ],
+   "a": "Bir hidrojen ve bir klor atomu var. Cl tek bir semboldür.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "H",
+      0,
+      0
+     ],
+     [
+      "Cl",
+      1.5,
+      0
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "s": "‘3 atomlu, 2 çeşit element içeren bileşik’ tanımına hangisi **uymaz**?",
+   "sec": [
+    "NaOH",
+    "H₂O",
+    "CO₂",
+    "SO₂"
+   ],
+   "a": "NaOH formülünde 3 atom vardır ama 3 çeşit element bulunur."
+  },
+  {
+   "s": "Hangi sıralamada formüller, toplam atom sayısına göre azdan çoğa dizilmiştir?",
+   "sec": [
+    "CO, H₂O, NH₃",
+    "NH₃, H₂O, CO",
+    "H₂O, CO, NH₃",
+    "CO, NH₃, H₂O"
+   ],
+   "a": "CO 2, H₂O 3, NH₃ 4 atomludur."
+  },
+  {
+   "s": "Bir bileşiğin molekülünde kükürt ve oksijen var, oksijen sayısı kükürdün iki katı ve molekül 3 atomlu. Formül hangisidir?",
+   "sec": [
+    "SO₂",
+    "S₂O",
+    "H₂SO₄",
+    "CO₂"
+   ],
+   "a": "1 kükürt, 2 oksijen: toplam 3 atom."
+  },
+  {
+   "s": "Deniz ‘Na’ yerine yanlışlıkla ‘N’ yazarsa NaOH nasıl okunur?",
+   "sec": [
+    "Sodyum yerine azot varmış gibi",
+    "Sodyum yerine neon varmış gibi",
+    "Oksijen iki taneymiş gibi",
+    "Okunuşu ve anlamı değişmez"
+   ],
+   "a": "N azotun sembolüdür. Bir küçük harf formülün anlamını değiştirir."
+  },
+  {
+   "s": "Bir oyunda kartların puanı, formüldeki atom sayısıdır. Baran H₂SO₄ ve CO kartlarını, Elif C₆H₁₂O₆ kartını aldı. Aradaki puan farkı kaçtır?",
+   "sec": [
+    "15",
+    "24",
+    "17",
+    "9"
+   ],
+   "zor": true,
+   "a": "Baran 7 + 2 = 9, Elif 6 + 12 + 6 = 24 puan. Fark 24 − 9 = 15.",
+   "h": "(6+12+6)-(7+2)"
+  },
+  {
+   "s": "Tabloda dört madde için iki soru yanıtlanmış (element çeşidi – bir molekülündeki atom sayısı):\nK: 1 – 2\nL: 2 – 2\nM: 2 – 4\nN: 3 – 7\nHangi eşleştirme uygundur?",
+   "sec": [
+    "K: N₂, L: CO, M: NH₃, N: H₂SO₄",
+    "K: CO, L: N₂, M: NH₃, N: H₂SO₄",
+    "K: N₂, L: CO, M: H₂SO₄, N: NH₃",
+    "K: H₂O, L: CO, M: NH₃, N: C₆H₁₂O₆"
+   ],
+   "zor": true,
+   "a": "N₂ 1 çeşit 2 atom, CO 2 çeşit 2 atom, NH₃ 2 çeşit 4 atom, H₂SO₄ 3 çeşit 7 atomdur."
+  },
+  {
+   "s": "Resimdeki tanecikler bir kapta bulunuyor. Kaptaki maddelerden kaçı bileşiktir?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "zor": true,
+   "a": "H₂O ve CO bileşik, N₂ elementtir. Üç çeşit maddeden ikisi bileşiktir.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      1.3,
+      0
+     ],
+     [
+      "H",
+      0.1,
+      1
+     ],
+     [
+      "H",
+      2.5,
+      1
+     ],
+     [
+      "N",
+      5,
+      0.2
+     ],
+     [
+      "N",
+      6.4,
+      0.2
+     ],
+     [
+      "C",
+      4.8,
+      2.4
+     ],
+     [
+      "O",
+      6.3,
+      2.4
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir gazete “H₂O içinde yanıcı hidrojen var, o hâlde su tehlikeli bir yakıttır.” diye yazıyor. En iyi bilimsel itiraz hangisidir?",
+   "sec": [
+    "Bileşik, içindeki elementlerin özelliğini göstermez",
+    "Suyun formülünde hidrojen bulunmaz",
+    "Hidrojen aslında yanıcı bir gaz değildir",
+    "Formüller yalnız katı maddeler için geçerlidir"
+   ],
+   "zor": true,
+   "a": "Su hidrojen içerir ama yeni özellikleri olan bir bileşiktir; yanmaz."
+  }
+ ]
+}

@@ -1,0 +1,847 @@
+{
+ "id": "7fen-15",
+ "ad": "İnce ve Kalın Kenarlı Mercekler",
+ "simge": "🔍",
+ "ozet": "Merceğin çeşidini biçiminden ve ışığa yaptığından tanıyacak, odak noktasını ve su damlasının neden mercek gibi davrandığını öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yağmurdan sonra bir yaprağa yakından bak. Damlanın altındaki damarlar, öteki damarlardan daha iri görünür. Yaprak orada büyümedi. Damla, altından gelen ışığı kırarak küçük bir **mercek** gibi davrandı."
+  },
+  {
+   "t": "p",
+   "m": "En az bir yüzü **küresel (tümsek ya da çukur)** olan saydam cisme **mercek** denir. Cam ya da saydam plastikten yapılır. Aynadan farkı şudur: Ayna ışığı **yansıtır**, mercek ışığı **geçirir ve kırar**."
+  },
+  {
+   "t": "baslik",
+   "m": "İki çeşit mercek"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "İnce kenarlı",
+    "Kalın kenarlı"
+   ],
+   "sat": [
+    [
+     "Biçimi",
+     "Ortası kalın, kenarı ince",
+     "Ortası ince, kenarı kalın"
+    ],
+    [
+     "Paralel ışınlara etkisi",
+     "Bir noktada **toplar**",
+     "Birbirinden uzaklaştırır, **dağıtır**"
+    ],
+    [
+     "Öteki adı",
+     "Yakınsak mercek",
+     "Iraksak mercek"
+    ],
+    [
+     "Yakındaki cisme bakınca",
+     "Büyük gösterir",
+     "Küçük gösterir"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Adı veren yer **kenarıdır**, ortası değil. ‘İnce kenarlı’ merceğin ortası kalındır. Yakınsak ‘birbirine yaklaşan’, ıraksak ‘birbirinden uzaklaşan’ demektir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "mercek",
+    "ad": "ince"
+   },
+   "alt": "İnce kenarlı mercekten geçen paralel ışınlar odak noktasında kesişiyor"
+  },
+  {
+   "t": "p",
+   "m": "Merceğin tam ortasından ve iki yanına dik geçen düz çizgiye **asal eksen** diyelim (resimde kesikli). İnce kenarlı mercek, asal eksene paralel gelen ışınları bu eksenin üstünde bir noktada toplar. Bu noktaya **odak noktası** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "mercek",
+    "ad": "kalin"
+   },
+   "alt": "Kalın kenarlı mercekten geçen paralel ışınlar birbirinden uzaklaşarak dağılıyor"
+  },
+  {
+   "t": "p",
+   "m": "Kalın kenarlı mercekte ışınlar toplanmaz, açılarak gider. Dağılan ışınları **geriye doğru** cetvelle uzatırsan çizgiler, ışığın geldiği tarafta bir noktada buluşur. Kalın kenarlı merceğin odak noktası orasıdır; ışınlar gerçekten oradan geçmez."
+  },
+  {
+   "t": "baslik",
+   "m": "Büyütmek için uzaklık önemli"
+  },
+  {
+   "t": "p",
+   "m": "İnce kenarlı mercek **yakındaki** cismi, örneğin defterindeki yazıyı, büyük ve düz gösterir. Kolunu uzatıp aynı mercekle **uzaktaki** ağaca bakarsan ağacı küçük ve **ters** görebilirsin. Kalın kenarlı mercek ise cisimleri küçük ve düz gösterir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Merceği eline almadan önce biçimine bak: Parmaklarınla **ortasını ve kenarını** karşılaştır. Ortası şişkinse toplar, ortası çökükse dağıtır. Mercekle ya da dürbünle **asla Güneş'e bakma**; gözüne kalıcı zarar verir."
+  },
+  {
+   "t": "ornek",
+   "m": "Ormanda bırakılan **su dolu şişe** ya da bazı **cam kırıkları**, ince kenarlı mercek gibi davranıp güneş ışığını bir yere toplayabilir. Kuru otların üstünde bu, yangına yol açabilir. Çöpünü geri götürmek ormanı korur. Işığı toplayarak bir şey yakmayı hiçbir yerde deneme."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Merceği prizmalara bölelim",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda iki üçgen prizma çiz. **Tabanlarını** birbirine yapıştır: Ortası kalın, uçları ince bir şekil çıkar. Köşelerini yuvarlarsan ince kenarlı mercek olur."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi iki prizmayı **sivri uçlarından** birleştir: Ortası ince, uçları kalın bir şekil. Bu da kalın kenarlı merceğe benzer."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Işın camın içine girer",
+       "Kalın tarafa doğru kırılır",
+       "Çıkarken yine kalın tarafa kırılır",
+       "Kalın yer ortadaysa toplanır, kenardaysa dağılır"
+      ]
+     },
+     "alt": "Işının camdan geçerken hep kalın tarafa doğru kırılmasını anlatan dört adım"
+    },
+    {
+     "t": "ipucu",
+     "m": "Aklında tek cümle kalsın: Havadaki cam mercekte **ışın, merceğin kalın yerine doğru kırılır**. Kalın yer ortadaysa ışınlar ortada buluşur, kenardaysa açılır."
+    }
+   ],
+   "soru": {
+    "s": "Ortası ince, kenarı kalın bir cam mercekte üst kenara yakın gelen ışın nereye kırılır?",
+    "sec": [
+     "Kenara doğru, yani dışarıya",
+     "Ortaya doğru, yani içeriye",
+     "Geldiği yöne doğru geriye"
+    ],
+    "a": "Işın kalın yere doğru kırılır; bu mercekte kalın yer kenardır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedenin mektubu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra, dedesinden kalan bir mektubu okumaya çalışıyordu ama yazılar minicikti. Masadaki kavanozdan bir çay kaşığı su alıp mektubun üstündeki **şeffaf dosyaya** bir damla damlattı."
+    },
+    {
+     "t": "p",
+     "m": "Damlanın altındaki ‘e’ harfi birden irileşti. Damlanın ortası şişkin, kenarı inceydi; yani küçük bir **ince kenarlı mercekti**. Azra damlayı yayınca damla düzleşti ve harf eski boyuna döndü."
+    },
+    {
+     "t": "p",
+     "m": "Sonra kardeşinin gözlüğünü istedi. Yazıya tuttu: Harfler bu kez **küçüldü**. Camın kenarı ortasından kalındı. “Demek seninki kalın kenarlı.” dedi Azra."
+    },
+    {
+     "t": "ipucu",
+     "m": "Merceğin gücü camından değil, **biçiminden** gelir. Su bile doğru biçimi alınca mercek olur."
+    }
+   ],
+   "soru": {
+    "s": "Azra damlayı yayınca harf neden eski boyuna döndü?",
+    "sec": [
+     "Damla şişkin biçimini kaybettiği için",
+     "Su saydamlığını kaybettiği için",
+     "Harf suyun içinde küçüldüğü için"
+    ],
+    "a": "Ortası şişkin olmayan, düz su tabakası mercek gibi davranmaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Büyük mü, küçük mü?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da 7-9. sınıf programında merceklerin görevi anlatılır; mercekle oluşan büyük ve küçük görüntüler deneyle incelenir. Biz de merceği tanımak için **görüntüyü** kanıt olarak kullanalım."
+    },
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Bir kareli kâğıda 1 cm'lik kare çiz, üstüne saydam bir dosya koy. Sırayla elindeki merceği, gözlüğü, bir su damlasını yazıya **yakın** tut. Gördüğün karenin boyunu tahmin edip yaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Baktığım şey",
+      "Kare nasıl göründü?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Büyüteç",
+       "1 cm'den büyük",
+       "İnce kenarlı"
+      ],
+      [
+       "Su damlası",
+       "1 cm'den büyük",
+       "İnce kenarlı gibi"
+      ],
+      [
+       "Düz pencere camı",
+       "Değişmedi",
+       "Mercek değil"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Deneyi masada, güneş ışığından uzakta yap. Merceği işi bitince kılıfına koy; açıkta, pencere önünde bırakma."
+    }
+   ],
+   "soru": {
+    "s": "Kare, yakından bakılan camın arkasında 1 cm'den küçük göründü. Cam hangisidir?",
+    "sec": [
+     "Kalın kenarlı mercek",
+     "İnce kenarlı mercek",
+     "Düz pencere camı"
+    ],
+    "a": "Yakındaki cismi küçük gösteren mercek kalın kenarlıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Düz pencere camı neden mercek değildir? Işık ona girerken de çıkarken de kırılır ama iki yüzü **birbirine paralel** olduğu için bu iki kırılma birbirini dengeler ve ışık eski doğrultusunda çıkar. Mercekte yüzler eğridir; ışın her noktada farklı açıyla karşılaşır. Toplama ve dağıtma işini yapan bu eğriliktir.",
+  "Merceğin **tam ortasına**, asal eksen boyunca gelen ışın doğrultusunu değiştirmez. Çünkü orada yüzeye dik gelir. Kenarlara doğru gidildikçe yüzey daha eğimlidir, ışın daha çok kırılır. İnce kenarlı mercekte dıştaki ve içteki ışınların aynı noktada buluşabilmesi bu sayede olur.",
+  "Aynı camdan iki ince kenarlı mercek düşün: biri çok şişkin, öteki az şişkin. Şişkin olan ışığı daha güçlü kırar ve ışınları **kendine daha yakın** bir noktada toplar. Bu yüzden yakındaki yazıyı da daha çok büyütür. Uzaklığın hesabını daha ileriki sınıflarda öğreneceksin.",
+  "Bir mercek suya girince ne olur? Su ile camın ışık için yoğunlukları, hava ile camınkinden birbirine daha yakındır. Bu yüzden ışık daha az kırılır ve mercek **zayıflar**. Yüzerken gözünü suda açınca her şeyi bulanık görmenin nedeni de benzerdir: Göz, havadan gelen ışığı kırmaya uygundur."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir camın ortası 6 mm, kenarı 2 mm kalınlıkta. Bu mercek ışığı toplar mı, dağıtır mı?",
+   "adimlar": [
+    "Adı kenarına göre konur: Kenarı (2 mm) ortasından ince.",
+    "İnce kenarlı mercek ışığı toplar."
+   ],
+   "sonuc": "Toplar; ince kenarlı (yakınsak) mercektir."
+  },
+  {
+   "soru": "Baran bir merceği kitaba yaklaştırıyor, harfler küçülüyor. Merceğin ortası 1,5 mm ise kenarı 1 mm mi, 4 mm mi olabilir?",
+   "adimlar": [
+    "Yakındaki harfi küçük gösteren mercek kalın kenarlıdır.",
+    "Kalın kenarlıda kenar, ortadan kalın olmalı.",
+    "4 mm, 1,5 mm'den büyüktür."
+   ],
+   "sonuc": "4 mm"
+  },
+  {
+   "soru": "Bir kutunun soluna üç paralel ışın giriyor, sağından birbirine yaklaşarak üç ışın çıkıyor. Kutuda düz cam, ince kenarlı mercek ya da kalın kenarlı mercekten biri var. Hangisi?",
+   "adimlar": [
+    "Düz cam paralel ışınları paralel bırakır.",
+    "Kalın kenarlı mercek onları birbirinden uzaklaştırır.",
+    "Yaklaşan ışınlar toplanmayı gösterir."
+   ],
+   "sonuc": "İnce kenarlı mercek"
+  },
+  {
+   "soru": "Orman görevlisi piknik alanında dört çöp buluyor: ezilmiş teneke kutu, su dolu saydam şişe, karton bardak, siyah poşet. Güneşli günde ışığı toplama tehlikesi en büyük olan hangisidir?",
+   "adimlar": [
+    "Işığın içinden geçip kırılması için cisim saydam olmalı. Teneke, karton ve siyah poşet elenir.",
+    "Su dolu şişenin gövdesi ortada şişkin, kenarda incedir.",
+    "Bu biçim, ince kenarlı mercek gibi ışığı toplayabilir."
+   ],
+   "sonuc": "Su dolu saydam şişe. Yine de hepsi doğaya zarar verir; hepsi toplanmalıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "‘İnce kenarlı mercek baştan sona incedir’ sanmak.",
+   "dogru": "Ad yalnız **kenarı** anlatır. İnce kenarlı merceğin ortası kalındır."
+  },
+  {
+   "yanlis": "İnce kenarlı mercek her zaman büyük gösterir demek.",
+   "dogru": "**Yakındaki** cisme bakınca büyük gösterir. Uzaktaki cisim aynı mercekle küçük ve ters görünebilir."
+  },
+  {
+   "yanlis": "Merceğin ışığı yansıttığını düşünmek.",
+   "dogru": "Işığı yansıtan aynadır. Mercek ışığı içinden geçirir ve **kırarak** yönünü değiştirir."
+  },
+  {
+   "yanlis": "Kalın kenarlı mercekte ışınların odak noktasından geçtiğini düşünmek.",
+   "dogru": "Işınlar dağılır. Odak, dağılan ışınların **geriye doğru uzantılarının** buluştuğu noktadır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "İnce kenarlı merceğin biçimi nasıldır?",
+   "sec": [
+    "Ortası kalın, kenarı ince",
+    "Ortası ince, kenarı kalın",
+    "Ortası ve kenarı eşit",
+    "Ortası delik, kenarı ince"
+   ],
+   "a": "Ad kenara göre verilir. Kenarı ince olduğuna göre ortası daha kalındır."
+  },
+  {
+   "s": "Mercekler ışığa ne yapar?",
+   "sec": [
+    "Geçirir ve kırar",
+    "Geri yansıtır",
+    "Tümüyle soğurur",
+    "Işık üretir"
+   ],
+   "a": "Mercekler saydamdır. Işık içlerinden geçerken kırılır."
+  },
+  {
+   "s": "Resimdeki mercek hangisidir?",
+   "sec": [
+    "Kalın kenarlı mercek",
+    "İnce kenarlı mercek",
+    "Düz ayna",
+    "Prizma"
+   ],
+   "a": "Ortası ince, kenarı kalındır. Paralel ışınları da birbirinden uzaklaştırmıştır.",
+   "r": {
+    "tur": "mercek",
+    "ad": "kalin"
+   }
+  },
+  {
+   "s": "‘Yakınsak mercek’ hangi merceğin öteki adıdır?",
+   "sec": [
+    "İnce kenarlı merceğin",
+    "Kalın kenarlı merceğin",
+    "Çukur aynanın",
+    "Cam prizmanın"
+   ],
+   "a": "Yakınsak, ışınları birbirine yaklaştıran demektir. Bunu ince kenarlı mercek yapar."
+  },
+  {
+   "s": "İnce kenarlı merceğin asal eksene paralel gelen ışınları topladığı noktaya ne denir?",
+   "sec": [
+    "Odak noktası",
+    "Kenar noktası",
+    "Kırılma açısı",
+    "Kaynama noktası"
+   ],
+   "a": "Işınların asal eksen üzerinde buluştuğu nokta odak noktasıdır."
+  },
+  {
+   "s": "Yapraktaki su damlasının altındaki damarlar neden iri görünür?",
+   "sec": [
+    "Damla ince kenarlı mercek gibi davrandığı için",
+    "Damla kalın kenarlı mercek gibi davrandığı için",
+    "Su, yaprağın damarlarını şişirdiği için",
+    "Damla, ışığı düz ayna gibi yansıttığı için"
+   ],
+   "a": "Damlanın ortası şişkin, kenarı incedir. Çok yakındaki damarları büyük gösterir."
+  },
+  {
+   "s": "Bir camın ortası 2 mm, kenarı 5 mm kalınlıktadır. Bu mercek paralel ışınları ne yapar?",
+   "sec": [
+    "Dağıtır",
+    "Bir noktada toplar",
+    "Paralel bırakır",
+    "Geri gönderir"
+   ],
+   "a": "Kenarı ortasından kalın: kalın kenarlı mercek. Işınları dağıtır."
+  },
+  {
+   "s": "Resimde soru işaretiyle gösterilen yerin adı nedir?",
+   "sec": [
+    "Odak noktası",
+    "Merceğin kenarı",
+    "Gelme açısı",
+    "Işık kaynağı"
+   ],
+   "a": "Paralel gelen ışınlar ince kenarlı mercekten geçip odak noktasında buluşmuştur.",
+   "r": {
+    "tur": "mercek",
+    "ad": "ince",
+    "adsiz": true
+   }
+  },
+  {
+   "s": "Kerem dört saydam cismin kalınlığını ölçtü (orta – kenar):\nK: 7 mm – 2 mm\nL: 3 mm – 3 mm\nM: 1 mm – 4 mm\nN: 5 mm – 4 mm\nL'nin yüzleri düz, ötekilerin yüzleri küreseldir. Hangileri paralel ışınları toplar?",
+   "sec": [
+    "K ve N",
+    "K ve M",
+    "L ve N",
+    "Yalnız K"
+   ],
+   "zor": true,
+   "a": "Toplayan mercek ince kenarlıdır: ortası kenarından kalın olan K ve N. Farkın az olması türünü değiştirmez."
+  },
+  {
+   "s": "Defne bir merceği defterine yaklaştırınca harfler büyüyor. Aynı merceği kol boyu uzakta tutup karşı apartmana bakınca apartmanı ters ve küçük görüyor. Buna göre hangisi doğrudur?",
+   "sec": [
+    "Mercek ince kenarlıdır; görüntü uzaklığa göre değişmiştir",
+    "Mercek kalın kenarlıdır; yakını büyük göstermiştir",
+    "Defne iki bakışta iki ayrı mercek kullanmıştır",
+    "Mercek bozuktur; görüntü hep büyük olmalıydı"
+   ],
+   "zor": true,
+   "a": "Yakını büyük gösteren mercek ince kenarlıdır. Uzaktaki cisim ise aynı mercekle küçük ve ters görünebilir."
+  },
+  {
+   "s": "Ormanda piknikten sonra dört çocuk konuşuyor. Kimin sözü **yanlıştır**?",
+   "sec": [
+    "Can: “Su dolu şişe saydam olduğu için zararsızdır.”",
+    "Ece: “Cam kırığı güneş ışığını toplayabilir.”",
+    "Ali: “Kuru otların üstü daha tehlikelidir.”",
+    "Su: “Çöpümüzü yanımızda götürelim.”"
+   ],
+   "zor": true,
+   "a": "Tam tersine, su dolu saydam şişe mercek gibi davranıp ışığı toplayabilir."
+  },
+  {
+   "s": "Şemada bir ışının camdan geçişi anlatılıyor. Merceğin kalın yeri **kenarlarda** ise son kutuya ne yazılır?",
+   "sec": [
+    "Işınlar birbirinden uzaklaşır",
+    "Işınlar odakta buluşur",
+    "Işınlar paralel kalır",
+    "Işınlar geri yansır"
+   ],
+   "zor": true,
+   "a": "Işın kalın yere doğru kırılır. Kalın yer kenarlardaysa ışınlar dışarıya açılır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Paralel ışınlar camdan girer",
+     "Merceğin kalın yerine doğru kırılır",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Kalın kenarlı merceğin öteki adı nedir?",
+   "sec": [
+    "Iraksak mercek",
+    "Yakınsak mercek",
+    "Tümsek ayna",
+    "Düz mercek"
+   ],
+   "a": "Iraksak, birbirinden uzaklaşan demektir. Bu mercek ışınları dağıtır."
+  },
+  {
+   "s": "Hangisi mercek **değildir**?",
+   "sec": [
+    "Düz pencere camı",
+    "Büyüteç camı",
+    "Ortası şişkin su damlası",
+    "Kenarı kalın gözlük camı"
+   ],
+   "a": "Pencere camının iki yüzü düz ve paraleldir. Merceğin en az bir yüzü küresel olur."
+  },
+  {
+   "s": "Kalın kenarlı mercekle bir yazıya yakından bakılırsa yazı nasıl görünür?",
+   "sec": [
+    "Küçük",
+    "Büyük",
+    "Aynı boyda",
+    "Ters ve büyük"
+   ],
+   "a": "Kalın kenarlı mercek cisimleri küçük gösterir."
+  },
+  {
+   "s": "Mercek ile ayna arasındaki temel fark hangisidir?",
+   "sec": [
+    "Mercek ışığı kırar, ayna yansıtır",
+    "Mercek ışığı yansıtır, ayna kırar",
+    "Mercek renklidir, ayna renksizdir",
+    "Mercek düzdür, ayna küreseldir"
+   ],
+   "a": "Işık mercekten geçerken kırılır, aynadan ise geri döner."
+  },
+  {
+   "s": "Resimde ışınlar iki yerde yön değiştirir gibi düşünülür: cama girerken ve camdan çıkarken. Ortadaki ışın neden düz gitmiştir?",
+   "sec": [
+    "Yüzeylere dik geldiği için",
+    "Öteki ışınlardan daha hızlı olduğu için",
+    "Mercek ortada ışığı yansıttığı için",
+    "Ortadaki cam, hava gibi davrandığı için"
+   ],
+   "a": "Asal eksen boyunca gelen ışın yüzeye diktir. Gelme açısı 0° olan ışın doğrultusunu değiştirmez.",
+   "r": {
+    "tur": "mercek",
+    "ad": "ince"
+   }
+  },
+  {
+   "s": "Mercekle Güneş'e bakmak neden çok tehlikelidir?",
+   "sec": [
+    "Yoğunlaşan ışık gözü yaralayabilir",
+    "Mercek güneş ışığını söndürür",
+    "Güneş mercekle küçücük görünür",
+    "Mercekten yalnız mor ışık geçer"
+   ],
+   "a": "Güneş ışığı bir noktada toplanınca göze kalıcı zarar verebilir. Mercekle ya da dürbünle Güneş'e bakılmaz."
+  },
+  {
+   "s": "Kalın kenarlı merceğin odak noktası nasıl bulunur?",
+   "sec": [
+    "Dağılan ışınlar geriye doğru uzatılır",
+    "Toplanan ışınlar ileriye doğru uzatılır",
+    "Merceğin en kalın kenarı işaretlenir",
+    "Işınların cama girdiği yer işaretlenir"
+   ],
+   "a": "Işınlar dağıldığı için buluşmaz. Geriye doğru uzantıları, ışığın geldiği tarafta bir noktada kesişir."
+  },
+  {
+   "s": "Çukur ayna ile ince kenarlı merceğin ortak yanı hangisidir?",
+   "sec": [
+    "Paralel ışınları bir noktada toplarlar",
+    "Işığı içlerinden geçirirler",
+    "Işığı yansıtarak geri gönderirler",
+    "Cisimleri her uzaklıkta küçük gösterirler"
+   ],
+   "a": "İkisi de paralel ışınları toplar. Ayna bunu yansıtarak, mercek ise kırarak yapar."
+  },
+  {
+   "s": "Elif, kapalı kutuların içine ne konduğunu bulmaya çalışıyor. Hepsine soldan üç paralel ışın gönderiyor:\n1. kutu: ışınlar paralel çıkıyor\n2. kutu: ışınlar birbirine yaklaşıyor\n3. kutu: ışınlar birbirinden uzaklaşıyor\nKutularda sırasıyla neler olabilir?",
+   "sec": [
+    "Düz cam, ince kenarlı, kalın kenarlı mercek",
+    "Düz cam, kalın kenarlı, ince kenarlı mercek",
+    "İnce kenarlı, düz cam, kalın kenarlı mercek",
+    "Kalın kenarlı, ince kenarlı mercek, düz cam"
+   ],
+   "zor": true,
+   "a": "Düz cam paralelliği bozmaz, ince kenarlı mercek yaklaştırır, kalın kenarlı uzaklaştırır."
+  },
+  {
+   "s": "Aynı camdan yapılmış iki ince kenarlı mercekten A çok şişkin, B az şişkindir. Paralel ışınlar için hangisi beklenir?",
+   "sec": [
+    "A, ışınları kendine daha yakın bir noktada toplar",
+    "B, ışınları kendine daha yakın bir noktada toplar",
+    "A ışınları toplar, B ışınları dağıtır",
+    "İkisi de ışınları tam aynı uzaklıkta toplar"
+   ],
+   "zor": true,
+   "a": "Daha şişkin mercek ışığı daha güçlü kırar; ışınlar merceğe daha yakın buluşur."
+  },
+  {
+   "s": "Bir yüzü düz, öteki yüzü dışa doğru şişkin bir cam mercek var. Paralel ışınlar bu mercekten geçince ne olur?",
+   "sec": [
+    "Toplanır, çünkü ortası kenarından kalındır",
+    "Dağılır, çünkü bir yüzü düzdür",
+    "Paralel kalır, çünkü bir yüzü düzdür",
+    "Yansır, çünkü bir yüzü şişkindir"
+   ],
+   "zor": true,
+   "a": "Türünü belirleyen orta ile kenarın kalınlığıdır. Tek yüz şişkin olsa da ortası kalın olur."
+  },
+  {
+   "s": "Şemada boş kalan ortak bölüme hangisi yazılabilir?",
+   "sec": [
+    "Işığı kırar",
+    "Işığı toplar",
+    "Yazıyı küçültür",
+    "Işığı geri yansıtır"
+   ],
+   "zor": true,
+   "a": "İki mercek de saydamdır ve ışığı kırar. Toplamak yalnız ince kenarlıya, yakından küçük göstermek kalın kenarlıya aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "İnce kenarlı",
+    "b": "Kalın kenarlı",
+    "ayriA": [
+     "ortası kalın"
+    ],
+    "ayriB": [
+     "ortası ince"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Hangisi paralel ışınları birbirinden uzaklaştırır?",
+   "sec": [
+    "Kalın kenarlı mercek",
+    "İnce kenarlı mercek",
+    "Düz pencere camı",
+    "Yapraktaki su damlası"
+   ],
+   "a": "Işığı dağıtan mercek kalın kenarlıdır."
+  },
+  {
+   "s": "Bir merceğin türünü anlamak için neresine bakmak **yeterlidir**?",
+   "sec": [
+    "Ortası ile kenarının kalınlığına",
+    "Çerçevesinin rengine",
+    "Camının ne kadar geniş olduğuna",
+    "Kutusunun üzerindeki resme"
+   ],
+   "a": "Orta kalınsa ince kenarlı, kenar kalınsa kalın kenarlıdır."
+  },
+  {
+   "s": "Resimde paralel ışınlar mercekten geçtikten sonra ne olmuştur?",
+   "sec": [
+    "Önce buluşmuş, sonra ilerlemeyi sürdürmüştür",
+    "Buluştukları noktada durmuştur",
+    "Hiç buluşmadan açılmıştır",
+    "Merceğe geri dönmüştür"
+   ],
+   "a": "Işınlar odakta kesişir ama orada yok olmaz; yollarına devam ederler.",
+   "r": {
+    "tur": "mercek",
+    "ad": "ince"
+   }
+  },
+  {
+   "s": "‘Mercek’ olabilmesi için bir cismin hangi özelliği taşıması gerekir?",
+   "sec": [
+    "Saydam olması",
+    "Camdan yapılması",
+    "Yuvarlak çerçevesinin olması",
+    "Renksiz kutuda durması"
+   ],
+   "a": "Işık içinden geçmelidir. Cam şart değildir; plastik ve su da mercek gibi davranabilir."
+  },
+  {
+   "s": "Nehir gözlüğünü yazıya yaklaştırınca harfler küçülüyor. Gözlüğünün camı için hangisi doğrudur?",
+   "sec": [
+    "Kenarı ortasından kalındır",
+    "Ortası kenarından kalındır",
+    "Her yeri eşit kalınlıktadır",
+    "Paralel ışınları toplar"
+   ],
+   "a": "Yakındaki yazıyı küçük gösteren mercek kalın kenarlıdır."
+  },
+  {
+   "s": "Su damlası elle yayılıp düz bir tabaka olunca altındaki yazıyı artık büyütmüyor. Bundan hangi sonuç çıkar?",
+   "sec": [
+    "Mercek etkisi cismin biçimine bağlıdır",
+    "Mercek etkisi suyun rengine bağlıdır",
+    "Su hiçbir zaman ışığı kırmaz",
+    "Yalnız cam cisimler büyütebilir"
+   ],
+   "a": "Su aynı sudur, değişen biçimidir. Şişkinlik kaybolunca mercek etkisi de kaybolur."
+  },
+  {
+   "s": "Işığın toplanma tehlikesini azaltmak için hangisi en uygundur?",
+   "sec": [
+    "Büyüteci kullandıktan sonra kılıfına koymak",
+    "Büyüteci pencere önünde bırakmak",
+    "Cam şişeyi kuru otların üstüne koymak",
+    "Su dolu şişeyi güneşte unutmak"
+   ],
+   "a": "Kılıftaki büyütece ışık ulaşmaz. Öteki durumlarda güneş ışığı toplanabilir."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Kalın kenarlı – ışığı toplar",
+    "İnce kenarlı – yakınsak",
+    "Kalın kenarlı – ıraksak",
+    "İnce kenarlı – ortası kalın"
+   ],
+   "a": "Kalın kenarlı mercek ışığı toplamaz, dağıtır."
+  },
+  {
+   "s": "İki mercek yan yana konmuş. Işınlar birinci mercekten yaklaşarak, ikinci mercekten ise birbirinden uzaklaşarak çıkıyor. İkinci mercek, yaklaşan ışınları açabildiğine göre hangisidir?",
+   "sec": [
+    "Kalın kenarlı mercek",
+    "İnce kenarlı mercek",
+    "Düz pencere camı",
+    "Daha şişkin bir büyüteç"
+   ],
+   "zor": true,
+   "a": "Yaklaşan ışınları birbirinden uzaklaştırabilen, dağıtıcı olan kalın kenarlı mercektir. İkinci bir ince kenarlı mercek onları daha da yaklaştırırdı."
+  },
+  {
+   "s": "Tabloda dört bakışın sonucu var. Cisimler merceğe çok yakındır.\nK merceği: harf 4 mm iken 8 mm göründü\nL merceği: harf 4 mm iken 3 mm göründü\nM merceği: harf 4 mm iken 5 mm göründü\nHangisi doğrudur?",
+   "sec": [
+    "K ve M ince, L kalın kenarlıdır",
+    "K ince, L ve M kalın kenarlıdır",
+    "L ince, K ve M kalın kenarlıdır",
+    "K, L ve M ince kenarlıdır"
+   ],
+   "zor": true,
+   "a": "Yakındaki harfi büyüten K ve M ince kenarlı, küçülten L kalın kenarlıdır."
+  },
+  {
+   "s": "Grafikte aynı camdan yapılmış dört ince kenarlı merceğin ışınları topladığı noktanın merceğe uzaklığı var. Merceklerden en şişkin olan hangisidir?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "zor": true,
+   "a": "Daha şişkin mercek ışığı daha güçlü kırar ve daha yakında toplar. En küçük uzaklık L'nindir: 5 cm.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Odağın merceğe uzaklığı (cm)",
+    "veri": [
+     [
+      "K",
+      20
+     ],
+     [
+      "L",
+      5
+     ],
+     [
+      "M",
+      12
+     ],
+     [
+      "N",
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Umut şu deneyi planlıyor: “Büyütecin ve kalın kenarlı merceğin yazıyı nasıl gösterdiğini karşılaştıracağım.” Adil bir karşılaştırma için hangisini aynı tutmalıdır?",
+   "sec": [
+    "Merceklerin yazıya uzaklığını",
+    "Merceklerin türünü",
+    "Bulduğu sonuçları",
+    "Yazının nasıl göründüğünü"
+   ],
+   "zor": true,
+   "a": "Değiştirdiği şey mercek türüdür. Uzaklık ve yazı aynı kalmalı ki sonuç yalnız mercekten kaynaklansın."
+  },
+  {
+   "s": "Bir noktaya güneş ışığını toplayabilecek cisim hangisidir?",
+   "sec": [
+    "İnce kenarlı mercek",
+    "Kalın kenarlı mercek",
+    "Düz pencere camı",
+    "Siyah karton"
+   ],
+   "a": "Paralel gelen güneş ışınlarını ince kenarlı mercek toplar. Bu yüzden büyüteçler güneşte bırakılmamalıdır."
+  },
+  {
+   "s": "Asal eksene paralel gelen ışınlar kalın kenarlı mercekten geçince hangi resim gibi olur?",
+   "sec": [
+    "Açılan bir yelpaze gibi",
+    "Bir noktada biten koni gibi",
+    "Yan yana düz raylar gibi",
+    "Geri dönen bir top gibi"
+   ],
+   "a": "Işınlar dağıldığı için aralıkları gittikçe açılır, yelpazeye benzer."
+  },
+  {
+   "s": "Resimdeki nesnede büyütme işini yapan bölüm hangisidir?",
+   "sec": [
+    "Ortası kalın camı",
+    "Tutma yeri",
+    "Metal çerçevesi",
+    "Camın üstündeki gölge"
+   ],
+   "a": "Büyütecin camı ince kenarlı mercektir; ışığı kırarak yakındaki cismi büyük gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔍"
+   }
+  },
+  {
+   "s": "‘Kalın kenarlı merceğin tamamı kalındır.’ diyen birine ne söylersin?",
+   "sec": [
+    "Yalnız kenarı kalındır, ortası daha incedir",
+    "Haklısın, her yeri aynı kalınlıktadır",
+    "Tersine, ortası kalın, kenarı incedir",
+    "Kalınlık yalnız camın rengini anlatır"
+   ],
+   "a": "Ad kenarla ilgilidir. Kalın kenarlı merceğin en ince yeri ortasıdır."
+  },
+  {
+   "s": "Bir mercek düz duran yazıyı yakından büyük gösteriyor. Aynı mercek asal eksene paralel ışınları ne yapar?",
+   "sec": [
+    "Odak noktasında toplar",
+    "Birbirinden uzaklaştırır",
+    "Paralel olarak bırakır",
+    "Geldiği yöne yansıtır"
+   ],
+   "a": "Yakını büyük gösteren mercek ince kenarlıdır; paralel ışınları odakta toplar."
+  },
+  {
+   "s": "Kırılma açısı bilgisiyle düşün: Işık camdan havaya çıkarken yine kırılır. Öyleyse bir mercekte ışın genellikle kaç yüzeyde kırılır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Cama girerken bir, camdan çıkarken bir kez: iki yüzey."
+  },
+  {
+   "s": "Mercekler konusunda hangisi doğrudur?",
+   "sec": [
+    "Kalın kenarlı mercekte ışınlar odaktan geçmez, uzantıları geçer",
+    "Kalın kenarlı mercekte ışınlar odakta buluşup durur",
+    "İnce kenarlı merceğin odak noktası yoktur",
+    "İnce kenarlı mercekte ışınlar odağa varmadan yok olur"
+   ],
+   "a": "Dağılan ışınların yalnız geriye doğru uzantıları odakta buluşur."
+  },
+  {
+   "s": "Bir gözlükçü, elindeki camın türünü karton kutunun altındaki yazıya bakarak değil, kendisi bularak anlamak istiyor. Hangi yol işe **yaramaz**?",
+   "sec": [
+    "Camın çerçevesini tartmak",
+    "Camı bir yazıya yaklaştırmak",
+    "Ortası ile kenarını yoklamak",
+    "Camdan paralel ışın geçirmek"
+   ],
+   "a": "Çerçevenin kütlesi merceğin türünü göstermez. Öteki üç yol biçimi ya da ışığa etkiyi ortaya çıkarır."
+  },
+  {
+   "s": "Can'ın raporunda dört cümle var:\nI. Mercek saydamdır.\nII. İnce kenarlı mercek uzaktaki cismi de mutlaka büyük gösterir.\nIII. Kalın kenarlı mercek ışığı dağıtır.\nIV. Odak noktası mercekten geçen ışığın rengidir.\nÖğretmen hangi cümleleri düzeltmelidir?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "II ve III",
+    "I ve IV"
+   ],
+   "zor": true,
+   "a": "İnce kenarlı mercek yakındaki cismi büyük gösterir; uzaktaki küçük ve ters görünebilir. Odak ise bir noktadır, renk değildir."
+  },
+  {
+   "s": "Saydam bir kutunun içinde su, suyun içinde de mercek biçiminde bir **hava boşluğu** var. Boşluğun ortası kalın, kenarı ince. Öğretmen paralel ışınların bu kez toplanmadığını gösteriyor. Nedeni hangisi olabilir?",
+   "sec": [
+    "Boşluğun içi, çevresinden daha az yoğun ortam olduğu için",
+    "Boşluğun ortası kalın olduğu için",
+    "Su ışığı hiç kırmadığı için",
+    "Hava ışığı hiç geçirmediği için"
+   ],
+   "zor": true,
+   "a": "Cam mercek havadan daha yoğundur. Burada tersine, merceğin içi (hava) çevresinden az yoğundur; kırılma da ters yöne olur."
+  },
+  {
+   "s": "Bir kurtarma ekibi gündüz, parlak güneşte orman yolunda şu nesneleri gördü. Işığı toplama tehlikesi en az olan hangisidir?",
+   "sec": [
+    "Paslanmış teneke kutu",
+    "Su dolu saydam şişe",
+    "Kalın, kavisli cam kırığı",
+    "Çimde unutulmuş büyüteç"
+   ],
+   "zor": true,
+   "a": "Teneke saydam değildir, ışık içinden geçip kırılmaz. Ötekiler ince kenarlı mercek gibi davranabilir."
+  },
+  {
+   "s": "Resimdeki mercek için üç öğrenci konuşuyor.\nAli: “Adı ıraksak mercektir.”\nEce: “Yazıya yakın tutulursa harfleri küçük gösterir.”\nMert: “Kenarı ortasından incedir.”\nKim ya da kimler haklıdır?",
+   "sec": [
+    "Ali ve Ece",
+    "Ali ve Mert",
+    "Ece ve Mert",
+    "Yalnız Mert"
+   ],
+   "zor": true,
+   "a": "Resimde ışınlar dağılıyor: kalın kenarlı, yani ıraksak mercek. Kenarı ortasından kalındır, Mert yanılıyor.",
+   "r": {
+    "tur": "mercek",
+    "ad": "kalin"
+   }
+  }
+ ]
+}

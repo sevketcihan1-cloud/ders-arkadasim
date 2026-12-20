@@ -1,0 +1,938 @@
+{
+ "id": "7fen-20",
+ "ad": "Elementlerin Adları ve Sembolleri",
+ "simge": "🔤",
+ "ozet": "İlk 18 elementi ve dokuz tanıdık elementi sembolleriyle tanıyacak, sembol yazma kuralını öğrenip şifre bile kuracaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Türkçede ‘demir’ dediğimize İngilizcede ‘iron’, Almancada ‘Eisen’ denir. Peki farklı ülkelerden üç bilim insanı aynı deneyi nasıl anlar? Hepsi deftere aynı iki harfi yazar: **Fe**."
+  },
+  {
+   "t": "p",
+   "m": "Her elementin bütün dünyada aynı olan kısa yazılışına **element sembolü** denir. Ad dilden dile değişir, **sembol değişmez**. Böylece bir etiket ya da makale her ülkede aynı biçimde okunur."
+  },
+  {
+   "t": "baslik",
+   "m": "Yazma kuralı"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Sembol **tek harfliyse** büyük yazılır: H, C, O.",
+    "Sembol **iki harfliyse** ilk harf büyük, ikinci harf küçük yazılır: He, Na, Cl.",
+    "Harfler yalnızca bir süs değildir: **Co** kobalt adlı tek bir elementtir, **CO** ise karbon ile oksijenin yan yana yazılışıdır."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İlk 18 element"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Proton 1-6",
+    "Proton 7-12",
+    "Proton 13-18"
+   ],
+   "sat": [
+    [
+     "**1 H** hidrojen",
+     "**7 N** azot",
+     "**13 Al** alüminyum"
+    ],
+    [
+     "**2 He** helyum",
+     "**8 O** oksijen",
+     "**14 Si** silisyum"
+    ],
+    [
+     "**3 Li** lityum",
+     "**9 F** flor",
+     "**15 P** fosfor"
+    ],
+    [
+     "**4 Be** berilyum",
+     "**10 Ne** neon",
+     "**16 S** kükürt"
+    ],
+    [
+     "**5 B** bor",
+     "**11 Na** sodyum",
+     "**17 Cl** klor"
+    ],
+    [
+     "**6 C** karbon",
+     "**12 Mg** magnezyum",
+     "**18 Ar** argon"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Sembolün yanındaki sayı, o elementin **proton sayısıdır**. Kimliği protonun belirlediğini biliyorsun: 8 protonlu atom oksijendir, sembolü de O'dur. Yani ad, sembol ve proton sayısı aynı elementin **üç etiketidir**. Elementler aşağıdaki tabloda proton sayısına göre sıralanır; bu tabloyu bir sonraki konuda inceleyeceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "O",
+     "Na",
+     "Cl"
+    ]
+   },
+   "alt": "İlk 18 elementin sembolleri ve proton sayıları; oksijen, sodyum ve klor işaretli"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "atom",
+    "p": 8,
+    "n": 8,
+    "kat": [
+     2,
+     6
+    ]
+   },
+   "alt": "8 protonlu atom modeli: adı oksijen, sembolü O, proton sayısı 8"
+  },
+  {
+   "t": "baslik",
+   "m": "Tanıdık dokuz element daha"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Element",
+    "Sembol",
+    "Element",
+    "Sembol"
+   ],
+   "sat": [
+    [
+     "Altın",
+     "Au",
+     "Gümüş",
+     "Ag"
+    ],
+    [
+     "Bakır",
+     "Cu",
+     "Çinko",
+     "Zn"
+    ],
+    [
+     "Kurşun",
+     "Pb",
+     "Cıva",
+     "Hg"
+    ],
+    [
+     "Platin",
+     "Pt",
+     "Demir",
+     "Fe"
+    ],
+    [
+     "İyot",
+     "I",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Sembol neden bazen ada benzemez? Çünkü çoğu Latince addan gelir: Sodyum ‘natrium’ → **Na**, altın ‘aurum’ → **Au**, gümüş ‘argentum’ → **Ag**. Azotun N'si de uluslararası adından (nitrojen) gelir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Hepsini bir günde ezberleme. Önce adına benzeyenleri ayır (He, Li, Al, Ne...), sonra **benzemeyenlere** kart yap: N azot, Na sodyum, S kükürt, Fe demir, Au altın, Ag gümüş, Pb kurşun, Hg cıva."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç yüzlü element kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Küçük kâğıtlar kes. Her kartın ön yüzüne **sembolü** büyükçe yaz. Arkaya adını ve (ilk 18 içindeyse) proton sayısını yaz. Kartları sembol yukarıda kalacak biçimde diz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "periyodik",
+      "gizli": {
+       "Be": "?",
+       "N": "?",
+       "Al": "?",
+       "S": "?"
+      }
+     },
+     "alt": "İlk 18 elementin tablosu; 4, 7, 13 ve 16 proton sayılı elementlerin sembolleri gizli"
+    },
+    {
+     "t": "p",
+     "m": "Resimdeki dört soru işaretini kartlarından bul: 4 **Be**, 7 **N**, 13 **Al**, 16 **S**. Sonra sen kartları kapat, arkadaşın başka dört kutuyu sorsun."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kart üç yönde çalışır: sembolden ada, addan sembole, protondan sembole. Yalnız bir yönü çalışırsan ötekinde takılırsın."
+    }
+   ],
+   "soru": {
+    "s": "Kartın önünde ‘P’ yazıyor. Arkasında ne yazmalıdır?",
+    "sec": [
+     "Fosfor, 15",
+     "Platin, 15",
+     "Kurşun, 15"
+    ],
+    "a": "P fosforun sembolüdür ve proton sayısı 15'tir. Platinin sembolü Pt'dir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Şifreli not",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem dolabında bir kâğıt buldu: **B – Al – O – N**. “Balon mu?” dedi. Altında sayılar vardı: 5 – 13 – 8 – 7. Bor, alüminyum, oksijen, azot: sayılar bu elementlerin protonlarıydı!"
+    },
+    {
+     "t": "p",
+     "m": "Notu Azra yazmıştı. Kerem de ona bir şifre hazırladı: 5 – 13. Azra tabloya baktı: B – Al. “**Bal**! Kahvaltıda bal var.”"
+    },
+    {
+     "t": "p",
+     "m": "Baran “Nane yazacağım.” deyip **NANE** yazdı. Azra güldü: “Böyle yazınca neresi bir element, belli değil. Küçük harfleri unutma: **Na – Ne**.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Şifrede büyük harf, ‘yeni bir element başladı’ demektir. Kuralı bozarsan mesaj okunmaz."
+    }
+   ],
+   "soru": {
+    "s": "Kerem'e gelen yeni şifre 7 – 18. Hangi sözcüktür?",
+    "sec": [
+     "NAr",
+     "BAl",
+     "NaNe"
+    ],
+    "a": "7 azot (N), 18 argon (Ar): N – Ar, yani nar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Az ama sağlam",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da 7-9. sınıflarda en çok **25 kadar** önemli elementin adı ve sembolü öğrenilir, çevredeki elementler araştırılır. Biz de listemizi küçük parçalara ayırıp sağlamlaştıralım."
+    },
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Elementleri sembolün **nereden geldiğine** göre üç kutuya koy."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kutu",
+      "Örnekler",
+      "Çalışma süresi"
+     ],
+     "sat": [
+      [
+       "Türkçe adının başıyla aynı",
+       "H, He, Li, Be, B, Ne, Si",
+       "Kısa"
+      ],
+      [
+       "Adını andırır ama dikkat ister",
+       "Mg, Cl, C, Pt",
+       "Orta"
+      ],
+      [
+       "Adına hiç benzemez",
+       "Na, N, S, Fe, Au, Ag, Hg, Pb, Zn",
+       "Uzun"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Üçüncü kutudaki her element için bir hatırlatıcı cümle uydur. Komik olan daha kolay kalır: ‘**S**usamış **kükürt**’ gibi."
+    }
+   ],
+   "soru": {
+    "s": "Hangi element üçüncü kutuya konmalıdır?",
+    "sec": [
+     "Cıva",
+     "Lityum",
+     "Neon"
+    ],
+    "a": "Cıvanın sembolü Hg'dir ve Türkçe adına hiç benzemez."
+   }
+  }
+ ],
+ "derin": [
+  "Semboller harflerden önce resimdi. Eski simyacılar altını Güneş'e, gümüşü Ay'a benzeten işaretlerle gösterirdi. Her ustanın işareti farklı olabiliyordu. 1800'lerin başında İsveçli kimyacı **Berzelius**, elementlerin Latince adlarından alınan harfleri önerdi. Harfler hem yazması hem basması kolay olduğu için yayıldı.",
+  "Neden bazı semboller iki harfli? Çünkü 100'den fazla element var ama alfabede o kadar harf yok. C karbona verilince klor **Cl**, bakır **Cu** oldu. S kükürde verilince silisyum **Si** oldu. İkinci harf, elementleri birbirinden ayıran bir ek gibidir.",
+  "Hg'nin öyküsü ilginçtir: Cıva oda sıcaklığında sıvı ve gümüş gibi parlak bir metaldir. Eski adı ‘hydrargyrum’, ‘sıvı gümüş’ anlamına gelir; sembolü de oradan alınmıştır. Cıva zehirlidir. Kırılan bir termometreden dökülürse dokunma, bir yetişkine haber ver.",
+  "Yeni bir element bulunduğunda adını ve sembolünü keşfedenler önerir, uluslararası bir kimya birliği de karar verir. Böylece dünyada **iki farklı element aynı sembolü taşımaz**. Ortak dil, herkesin aynı kurala uymasıyla yaşar."
+ ],
+ "ornekler": [
+  {
+   "soru": "‘MG’, ‘mg’, ‘mG’ ve ‘Mg’ yazılışlarından hangisi magnezyumun sembolüdür?",
+   "adimlar": [
+    "İki harfli sembolde ilk harf büyük olur.",
+    "İkinci harf küçük yazılır."
+   ],
+   "sonuc": "Mg"
+  },
+  {
+   "soru": "Proton sayısı 17 olan elementin adı ve sembolü nedir?",
+   "adimlar": [
+    "Üçüncü sütunda 17'yi bul.",
+    "17 → Cl → klor"
+   ],
+   "sonuc": "Klor, Cl"
+  },
+  {
+   "soru": "H – Al – I harfleriyle yazılan şifredeki elementler hangileridir ve hangi sözcük çıkar?",
+   "adimlar": [
+    "H: hidrojen",
+    "Al: alüminyum",
+    "I: iyot"
+   ],
+   "sonuc": "Hidrojen, alüminyum, iyot: HAlI, yani halı."
+  },
+  {
+   "soru": "Bir öğrenci ‘N sodyum, Na azot’ yazmış ve proton sayılarını 7 ve 11 diye eklemiş. Yanlışı bul.",
+   "adimlar": [
+    "N'nin proton sayısı 7'dir; 7 protonlu element azottur.",
+    "Na'nın proton sayısı 11'dir; 11 protonlu element sodyumdur.",
+    "Sayılar doğru, adlar yer değiştirmiş."
+   ],
+   "sonuc": "N azot (7), Na sodyum (11)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "İki harfli sembolün iki harfini de büyük yazmak: NA, CL, HE.",
+   "dogru": "Yalnız **ilk harf** büyüktür: Na, Cl, He. CO ile Co'nun farklı olduğunu hatırla."
+  },
+  {
+   "yanlis": "Sembolü Türkçe adın ilk harfi sanmak: azot A, kükürt K, demir D.",
+   "dogru": "Semboller uluslararasıdır. Azot **N**, kükürt **S**, demir **Fe** ile gösterilir."
+  },
+  {
+   "yanlis": "Altın ile gümüşün sembollerini karıştırmak.",
+   "dogru": "Altın **Au**, gümüş **Ag**. ‘Gümüşte g var’ diye hatırlayabilirsin: A**g**."
+  },
+  {
+   "yanlis": "P'yi platin ya da kurşun sanmak.",
+   "dogru": "P **fosfor**, Pt **platin**, Pb **kurşun**. İkinci harf elementi değiştirir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Oksijenin sembolü hangisidir?",
+   "sec": [
+    "O",
+    "Os",
+    "Ok",
+    "K"
+   ],
+   "a": "Oksijen tek harfle, büyük O ile gösterilir."
+  },
+  {
+   "s": "‘He’ hangi elementin sembolüdür?",
+   "sec": [
+    "Helyum",
+    "Hidrojen",
+    "Cıva",
+    "Neon"
+   ],
+   "a": "He helyumdur. Hidrojen H, cıva Hg, neon Ne ile gösterilir."
+  },
+  {
+   "s": "İki harfli bir element sembolü nasıl yazılır?",
+   "sec": [
+    "İlk harf büyük, ikinci harf küçük",
+    "İlk harf küçük, ikinci harf büyük",
+    "İki harf de büyük",
+    "İki harf de küçük"
+   ],
+   "a": "Na, Cl ve Mg bu kurala uyar."
+  },
+  {
+   "s": "Tabloda soru işareti olan yere hangi sembol yazılmalıdır?",
+   "sec": [
+    "C",
+    "K",
+    "Ca",
+    "B"
+   ],
+   "a": "Proton sayısı 6 olan element karbondur, sembolü C'dir.",
+   "r": {
+    "tur": "periyodik",
+    "gizli": {
+     "C": "?"
+    }
+   }
+  },
+  {
+   "s": "Azotun sembolü hangisidir?",
+   "sec": [
+    "N",
+    "A",
+    "Az",
+    "Na"
+   ],
+   "a": "Azot N ile gösterilir. Na ise sodyumun sembolüdür."
+  },
+  {
+   "s": "Bütün ülkelerin aynı element sembollerini kullanması en çok ne sağlar?",
+   "sec": [
+    "Ortak bir bilim dili",
+    "Elementlerin çoğalması",
+    "Ülkelerin aynı dili konuşması",
+    "Proton sayılarının eşitlenmesi"
+   ],
+   "a": "Adlar dillere göre değişse de sembol herkesçe aynı biçimde anlaşılır."
+  },
+  {
+   "s": "Proton sayısı 1 olan element hangisidir?",
+   "sec": [
+    "Hidrojen",
+    "Helyum",
+    "Oksijen",
+    "Karbon"
+   ],
+   "a": "1 protonlu atom hidrojendir, sembolü H'dir."
+  },
+  {
+   "s": "Altının sembolü hangisidir?",
+   "sec": [
+    "Au",
+    "Al",
+    "Ag",
+    "At"
+   ],
+   "a": "Au altındır. Al alüminyumu, Ag gümüşü gösterir."
+  },
+  {
+   "s": "Nehir elementleri şöyle yazdı: I. CL, II. Mg, III. Si, IV. nE\nHangilerinin yazılışı yanlıştır?",
+   "sec": [
+    "I ve IV",
+    "I ve II",
+    "II ve III",
+    "III ve IV"
+   ],
+   "zor": true,
+   "a": "Doğruları Cl ve Ne'dir. İlk harf büyük, ikinci harf küçük olmalıdır."
+  },
+  {
+   "s": "Şifre: 16 – 8 – 7. Her sayı bir elementin proton sayısıdır. Semboller yan yana yazılınca hangi sözcük çıkar?",
+   "sec": [
+    "SON",
+    "BAL",
+    "NAR",
+    "BEN"
+   ],
+   "zor": true,
+   "a": "16 kükürt S, 8 oksijen O, 7 azot N: SON."
+  },
+  {
+   "s": "İki öğrenci tartışıyor.\nAli: “Co ile CO aynı şeydir.”\nEce: “Birinde tek element, ötekinde iki element sembolü var.”\nHangisi doğrudur?",
+   "sec": [
+    "Yalnız Ece haklıdır",
+    "Yalnız Ali haklıdır",
+    "İkisi de haklıdır",
+    "İkisi de yanılıyor"
+   ],
+   "zor": true,
+   "a": "Co tek elementin (kobalt) sembolüdür. CO'da C karbonu, O oksijeni gösterir."
+  },
+  {
+   "s": "Bir etikette adlar silinmiş, yalnız şunlar kalmış: “Na ve Cl içerir.” Japonya'dan gelen bu etiketi Türkiye'deki bir öğrenci nasıl anlar?",
+   "sec": [
+    "Sodyum ve klor içerdiğini söyler",
+    "Azot ve karbon içerdiğini söyler",
+    "Japonca bilmeden hiçbir şey anlamaz",
+    "Neon ve karbon içerdiğini söyler"
+   ],
+   "zor": true,
+   "a": "Semboller uluslararasıdır: Na sodyum, Cl klordur."
+  },
+  {
+   "s": "Demirin sembolü hangisidir?",
+   "sec": [
+    "Fe",
+    "De",
+    "D",
+    "F"
+   ],
+   "a": "Fe, demirin Latince adından gelir. F ise flordur."
+  },
+  {
+   "s": "‘S’ sembolü hangi elemente aittir?",
+   "sec": [
+    "Kükürt",
+    "Sodyum",
+    "Silisyum",
+    "Gümüş"
+   ],
+   "a": "S kükürttür. Sodyum Na, silisyum Si, gümüş Ag ile gösterilir."
+  },
+  {
+   "s": "Tabloda işaretli üç elementin adları proton sayısına göre hangi sıradadır?",
+   "sec": [
+    "Lityum, azot, neon",
+    "Lityum, sodyum, neon",
+    "Helyum, azot, neon",
+    "Lityum, neon, azot"
+   ],
+   "a": "Li (3) lityum, N (7) azot, Ne (10) neondur.",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "Li",
+     "N",
+     "Ne"
+    ]
+   }
+  },
+  {
+   "s": "Hangi sembol–ad eşleşmesi doğrudur?",
+   "sec": [
+    "Pb – kurşun",
+    "Pt – fosfor",
+    "P – platin",
+    "Hg – helyum"
+   ],
+   "a": "Pb kurşun, Pt platin, P fosfor, Hg cıvadır."
+  },
+  {
+   "s": "Proton sayıları 12 ve 13 olan elementler sırasıyla hangileridir?",
+   "sec": [
+    "Magnezyum ve alüminyum",
+    "Alüminyum ve magnezyum",
+    "Sodyum ve magnezyum",
+    "Alüminyum ve silisyum"
+   ],
+   "a": "12 Mg magnezyum, 13 Al alüminyumdur.",
+   "r": {
+    "tur": "periyodik",
+    "gizli": {
+     "Mg": "?",
+     "Al": "?"
+    }
+   }
+  },
+  {
+   "s": "Hangi elementin sembolü Türkçe adının ilk harfiyle aynıdır?",
+   "sec": [
+    "Bor",
+    "Kükürt",
+    "Demir",
+    "Azot"
+   ],
+   "a": "Bor B ile gösterilir. Kükürt S, demir Fe, azot N'dir."
+  },
+  {
+   "s": "Zn, Cu ve Ag sırasıyla hangi elementlerdir?",
+   "sec": [
+    "Çinko, bakır, gümüş",
+    "Çinko, gümüş, bakır",
+    "Bakır, çinko, altın",
+    "Cıva, bakır, gümüş"
+   ],
+   "a": "Zn çinko, Cu bakır, Ag gümüştür."
+  },
+  {
+   "s": "Nötr bir atomun 9 elektronu var. Bu elementin sembolü nedir?",
+   "sec": [
+    "F",
+    "O",
+    "Ne",
+    "Fe"
+   ],
+   "a": "Nötr atomda proton sayısı da 9'dur. 9 protonlu element flordur, sembolü F'dir."
+  },
+  {
+   "s": "‘BAlON’ şifresindeki elementlerin proton sayıları toplamı kaçtır? (B, Al, O, N)",
+   "sec": [
+    "33",
+    "20",
+    "31",
+    "35"
+   ],
+   "zor": true,
+   "a": "5 + 13 + 8 + 7 = 33.",
+   "h": "5+13+8+7"
+  },
+  {
+   "s": "Resimde bazı semboller gizlenmiş. Umut gizlenenleri soldan sağa, yukarıdan aşağıya şöyle okudu: “Berilyum, flor, silisyum.” Yanlışı var mı?",
+   "sec": [
+    "Yok, üçü de doğru",
+    "Var, birincisi bor olmalı",
+    "Var, ikincisi fosfor olmalı",
+    "Var, üçüncüsü kükürt olmalı"
+   ],
+   "zor": true,
+   "a": "Gizli kutuların numaraları 4, 9 ve 14'tür: Be, F ve Si.",
+   "r": {
+    "tur": "periyodik",
+    "gizli": {
+     "Be": "?",
+     "F": "?",
+     "Si": "?"
+    }
+   }
+  },
+  {
+   "s": "Bir kart oyununda ‘sembol + ad + proton sayısı’ üçlüsü doğruysa puan alınıyor. Hangi kart puan **almaz**?",
+   "sec": [
+    "P – fosfor – 16",
+    "Na – sodyum – 11",
+    "C – karbon – 6",
+    "Ar – argon – 18"
+   ],
+   "zor": true,
+   "a": "Fosforun proton sayısı 15'tir. 16 kükürdün proton sayısıdır."
+  },
+  {
+   "s": "Yeni bulunan bir elemente ‘H’ sembolü verilmek isteniyor. Uluslararası kurum neden kabul etmez?",
+   "sec": [
+    "H zaten hidrojenin sembolü olduğu için",
+    "Tek harfli sembol yasak olduğu için",
+    "H sesli harf olmadığı için",
+    "Yeni elementlere sembol verilmediği için"
+   ],
+   "zor": true,
+   "a": "Aynı sembol iki elemente verilirse ortak dil bozulur. Tek harfli semboller vardır: H, C, O..."
+  },
+  {
+   "s": "Cıvanın sembolü hangisidir?",
+   "sec": [
+    "Hg",
+    "Cı",
+    "Cv",
+    "C"
+   ],
+   "a": "Hg, cıvanın ‘sıvı gümüş’ anlamına gelen eski adından gelir."
+  },
+  {
+   "s": "‘Cl’ ile ‘C’ arasındaki fark nedir?",
+   "sec": [
+    "Biri klor, öteki karbondur",
+    "İkisi de klordur, yalnız yazısı farklıdır",
+    "İkisi de karbondur, yalnız yazısı farklıdır",
+    "Biri klor, öteki bakırdır"
+   ],
+   "a": "İkinci harf elementi değiştirir: Cl klor, C karbon, Cu bakırdır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir element sembolü olarak **yanlış** yazılmıştır?",
+   "sec": [
+    "AR",
+    "Ne",
+    "B",
+    "Si"
+   ],
+   "a": "Argonun sembolü Ar'dır; ikinci harf küçük olmalıdır."
+  },
+  {
+   "s": "Resimdeki atom modelinin ait olduğu elementin sembolü nedir?",
+   "sec": [
+    "Na",
+    "N",
+    "Ne",
+    "Mg"
+   ],
+   "a": "Çekirdekte 11 proton var. 11 protonlu element sodyumdur: Na.",
+   "r": {
+    "tur": "atom",
+    "p": 11,
+    "n": 12,
+    "kat": [
+     2,
+     8,
+     1
+    ]
+   }
+  },
+  {
+   "s": "Aynı atomdan söz eden üç etiket hangisinde doğru verilmiştir?",
+   "sec": [
+    "Azot – N – 7",
+    "Neon – N – 10",
+    "Sodyum – S – 11",
+    "Kükürt – K – 16"
+   ],
+   "a": "Neon Ne, sodyum Na, kükürt S ile gösterilir."
+  },
+  {
+   "s": "‘Platin, iyot, kurşun’ elementlerinin sembolleri hangi sırayla yazılır?",
+   "sec": [
+    "Pt, I, Pb",
+    "Pb, I, Pt",
+    "P, Io, K",
+    "Pt, It, Pb"
+   ],
+   "a": "Platin Pt, iyot I, kurşun Pb'dir."
+  },
+  {
+   "s": "Deniz, proton sayılarına göre küçükten büyüğe sıralıyor: He, C, F, Al. Sıralama doğru mudur?",
+   "sec": [
+    "Doğru: 2, 6, 9, 13",
+    "Yanlış: C, He'den önce gelir",
+    "Yanlış: F, C'den önce gelir",
+    "Yanlış: Al, F'den önce gelir"
+   ],
+   "a": "Helyum 2, karbon 6, flor 9, alüminyum 13 protonludur."
+  },
+  {
+   "s": "İlk 18 element içinde sembolü ‘B’ harfiyle başlayan kaç element vardır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Berilyum (Be) ve bor (B)."
+  },
+  {
+   "s": "Ela, sembolleri gizli kutulardan bir şifre kuruyor: Önce 16 numaralı, sonra 13, sonra 8, en son 7 numaralı kutuyu yazıyor. Hangi sözcük çıkar?",
+   "sec": [
+    "SAlON",
+    "BAlON",
+    "SAlOH",
+    "PAlON"
+   ],
+   "zor": true,
+   "a": "16 kükürt S, 13 alüminyum Al, 8 oksijen O, 7 azot N: salon.",
+   "r": {
+    "tur": "periyodik",
+    "gizli": {
+     "N": "?",
+     "O": "?",
+     "Al": "?",
+     "S": "?"
+    }
+   }
+  },
+  {
+   "s": "Bir öğrenci kartları iki kutuya ayırıyor. 1. kutu: C, Cl, Cu. 2. kutu: N, Na, Ne. Kutuları neye göre oluşturmuştur?",
+   "sec": [
+    "Sembollerinin ilk harfine göre",
+    "Proton sayılarının eşitliğine göre",
+    "Adlarının ilk harfine göre",
+    "Sembollerindeki harf sayısına göre"
+   ],
+   "zor": true,
+   "a": "1. kutudakiler C ile, 2. kutudakiler N ile başlar. Adları (karbon, klor, bakır) aynı harfle başlamaz."
+  },
+  {
+   "s": "Dört ipucu bir elementi anlatıyor: “Sembolüm tek harfli. Türkçe adımın ilk harfi değil. Proton sayım 10'dan büyük. İlk 18 içindeyim.” Bu element hangisidir?",
+   "sec": [
+    "Kükürt",
+    "Azot",
+    "Alüminyum",
+    "Bor"
+   ],
+   "zor": true,
+   "a": "Tek harfli ve 10'dan büyük protonlu ilk 18 üyeleri P (fosfor, 15) ve S (kükürt, 16). Seçeneklerde yalnız kükürt vardır."
+  },
+  {
+   "s": "Eski bir defterde altın bir daireyle, gümüş bir hilalle gösterilmiş. Başka bir ustanın defterinde ise farklı işaretler var. Bu durumun ortaya çıkardığı sorun hangisidir?",
+   "sec": [
+    "Bir ustanın notunu başkası doğru okuyamaz",
+    "Altın zamanla gümüşe dönüşür",
+    "İşaretler elementlerin proton sayısını artırır",
+    "Elementlerin adları bütün dillerde aynı olur"
+   ],
+   "zor": true,
+   "a": "Herkes farklı işaret kullanırsa bilgi paylaşılamaz. Ortak semboller bu sorunu çözer."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi magnezyumun sembolüdür?",
+   "sec": [
+    "Mg",
+    "Mn",
+    "Ma",
+    "M"
+   ],
+   "a": "Magnezyum Mg ile gösterilir; ikinci harf küçüktür."
+  },
+  {
+   "s": "Bir elementin adı, sembolü ve proton sayısından hangisi ülkeye göre değişebilir?",
+   "sec": [
+    "Yalnız adı",
+    "Yalnız sembolü",
+    "Yalnız proton sayısı",
+    "Adı ve proton sayısı"
+   ],
+   "a": "Sembol uluslararasıdır, proton sayısı elementin kimliğidir. Ad ise dile göre değişir."
+  },
+  {
+   "s": "Resimdeki su molekülünde hangi elementlerin sembolleri vardır?",
+   "sec": [
+    "Oksijen ve hidrojen",
+    "Oksijen ve helyum",
+    "Azot ve hidrojen",
+    "Karbon ve oksijen"
+   ],
+   "a": "O oksijeni, H hidrojeni gösterir.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      1.3,
+      0
+     ],
+     [
+      "H",
+      0.1,
+      1
+     ],
+     [
+      "H",
+      2.5,
+      1
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hangisinin sembolü **iki** harflidir?",
+   "sec": [
+    "Lityum",
+    "Flor",
+    "Fosfor",
+    "Bor"
+   ],
+   "a": "Lityum Li'dir. Flor F, fosfor P, bor B ile gösterilir."
+  },
+  {
+   "s": "14, 15 ve 16 protonlu elementlerin sembolleri sırasıyla hangileridir?",
+   "sec": [
+    "Si, P, S",
+    "S, P, Si",
+    "Si, S, P",
+    "Al, Si, P"
+   ],
+   "a": "14 silisyum Si, 15 fosfor P, 16 kükürt S."
+  },
+  {
+   "s": "‘Sembolü Ag olan element altındır.’ cümlesi nasıl düzeltilir?",
+   "sec": [
+    "Altın yerine gümüş yazılır",
+    "Altın yerine alüminyum yazılır",
+    "Ag yerine Al yazılır",
+    "Cümlede yanlış yoktur"
+   ],
+   "a": "Ag gümüştür. Cümlenin altın için doğru olması istenseydi sembol Au olmalıydı."
+  },
+  {
+   "s": "Ar, Al ve Au sembollerinden hangisi **ilk 18 element** içinde değildir?",
+   "sec": [
+    "Au",
+    "Al",
+    "Ar",
+    "Al ve Ar"
+   ],
+   "a": "Alüminyum 13, argon 18 protonludur. Altın ilk 18'in dışındadır."
+  },
+  {
+   "s": "Grafikte dört elementin proton sayıları var. Sembolleri K, L, M, N kutuları için sırayla hangisidir?",
+   "sec": [
+    "O, Na, Si, Ne",
+    "N, Na, Si, Ar",
+    "O, Mg, S, Ne",
+    "O, Na, P, N"
+   ],
+   "a": "8 oksijen O, 11 sodyum Na, 14 silisyum Si, 10 neon Ne'dir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Proton sayısı",
+    "veri": [
+     [
+      "K",
+      8
+     ],
+     [
+      "L",
+      11
+     ],
+     [
+      "M",
+      14
+     ],
+     [
+      "N",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Baran şifre yazıyor: “NAr”. Kardeşi “NaR” diye kopyalıyor ve anlam bozuluyor. Kardeşinin yazısında ne değişmiştir?",
+   "sec": [
+    "Azot ile argon yerine sodyum diye başlayan bir yazı olmuştur",
+    "Azot ile argon yerine neon ve argon yazılmıştır",
+    "Yalnız harflerin boyu değişmiş, elementler aynı kalmıştır",
+    "Elementlerin yalnız proton sayıları toplanmıştır"
+   ],
+   "zor": true,
+   "a": "N – Ar azot ve argondur. Na yan yana, ikinci harf küçük yazılınca sodyum okunur."
+  },
+  {
+   "s": "Nötr atomların elektron sayıları: K 3, L 5, M 17. Bu atomların sembollerini doğru veren seçenek hangisidir?",
+   "sec": [
+    "Li, B, Cl",
+    "Li, Be, Cl",
+    "B, Li, Ar",
+    "He, B, S"
+   ],
+   "zor": true,
+   "a": "Nötr atomda proton = elektron. 3 lityum Li, 5 bor B, 17 klor Cl."
+  },
+  {
+   "s": "Bir element avında ipuçları: “Proton sayım, karbonunkinin iki katı. Sembolüm iki harfli.” Aranan element hangisidir?",
+   "sec": [
+    "Mg",
+    "Al",
+    "Na",
+    "N"
+   ],
+   "zor": true,
+   "a": "Karbonun protonu 6, iki katı 12'dir. 12 protonlu element magnezyumdur: Mg."
+  },
+  {
+   "s": "Uluslararası bir yarışmada üç takım aynı maddeyi bildiriyor: “Kupfer”, “copper”, “bakır”. Hakem hepsinin aynı element olduğunu tek bakışta anlamak istiyor. Takımlar kâğıda ne yazmalıydı?",
+   "sec": [
+    "Cu",
+    "Ba",
+    "Co",
+    "Ku"
+   ],
+   "zor": true,
+   "a": "Bakırın uluslararası sembolü Cu'dur. Ad değişse de sembol aynıdır."
+  }
+ ]
+}

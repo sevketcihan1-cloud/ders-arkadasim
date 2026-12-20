@@ -1,0 +1,888 @@
+{
+ "id": "7fen-17",
+ "ad": "Atomun Yapısı",
+ "simge": "⚛️",
+ "ozet": "Atomun içine girip protonu, nötronu ve elektronu yerleriyle, yükleriyle ve görevleriyle tanıyacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir alüminyum folyoyu ikiye böl. Yarısını yine böl. Bir daha, bir daha... Elin ve makasın çoktan yetersiz kalır ama düşünmeyi sürdürebilirsin. Alüminyumun özelliğini taşıyan en küçük parçaya gelince adı **atom** olur."
+  },
+  {
+   "t": "p",
+   "m": "5. sınıfta maddenin taneciklerden oluştuğunu öğrenmiştin. Atom da maddenin **yapı taşıdır**. O kadar küçüktür ki yan yana dizilmiş yaklaşık **yüz milyon** atom ancak 1 cm eder. Okuldaki mikroskopla atom görülmez."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç temel parçacık"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Parçacık",
+    "Yeri",
+    "Yükü",
+    "Kütlesi"
+   ],
+   "sat": [
+    [
+     "**Proton**",
+     "Çekirdek",
+     "Pozitif (+)",
+     "Nötronunkine çok yakın"
+    ],
+    [
+     "**Nötron**",
+     "Çekirdek",
+     "Yüksüz (0)",
+     "Protonunkine çok yakın"
+    ],
+    [
+     "**Elektron**",
+     "Çekirdeğin çevresi",
+     "Negatif (−)",
+     "Protondan yaklaşık 2000 kat küçük"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Atomun ortasındaki küçük ve yoğun bölüme **çekirdek** denir. Proton ve nötronlar oradadır. Elektronlar çekirdeğin çevresindeki boşlukta, **katman** denen bölgelerde bulunur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "atom",
+    "p": 6,
+    "n": 6,
+    "kat": [
+     2,
+     4
+    ]
+   },
+   "alt": "Karbon atomu modeli: çekirdekte 6 proton ve 6 nötron, çevredeki iki katmanda toplam 6 elektron"
+  },
+  {
+   "t": "ipucu",
+   "m": "Resim bir **modeldir**, atomun fotoğrafı değildir. Gerçekte çekirdek atomun yanında çok daha küçüktür. Elektronlar da çizgi üstünde gezegen gibi dolanmaz; çok hızlıdırlar, yerleri kesin bilinmez. Katman, bulunma olasılıklarının yüksek olduğu bölgeyi gösterir."
+  },
+  {
+   "t": "p",
+   "m": "Elektronun kütlesi çok küçük olduğu için atomun **kütlesinin hemen hemen tamamı çekirdektedir**. Atomun kapladığı yerin hemen hepsi ise elektronların bulunduğu bölgedir ve bu bölge büyük ölçüde **boşluktur**. Atomun yarıçapını da elektronların bulunabildiği en dış sınır belirler."
+  },
+  {
+   "t": "baslik",
+   "m": "Kimlik numarası: proton"
+  },
+  {
+   "t": "p",
+   "m": "Bir atomun hangi elemente ait olduğunu **proton sayısı** belirler. 1 protonlu atom hidrojendir, 6 protonlu atom karbondur, 8 protonlu atom oksijendir. Nötron ya da elektron sayısı atomun kimliğini söylemez."
+  },
+  {
+   "t": "p",
+   "m": "Zıt yükler birbirini **çeker**: Pozitif çekirdek, negatif elektronları çevresinde tutar. Proton sayısı elektron sayısına eşitse artılar ve eksiler birbirini dengeler. Böyle atoma **nötr atom** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "atom",
+    "p": 11,
+    "n": 12,
+    "kat": [
+     2,
+     8,
+     1
+    ]
+   },
+   "alt": "Sodyum atomu modeli: 11 proton, 12 nötron, üç katmanda toplam 11 elektron"
+  },
+  {
+   "t": "ornek",
+   "m": "Yukarıdaki atomda çekirdekte 11 proton var. Çevrede 2 + 8 + 1 = **11 elektron** sayılıyor. Artı 11, eksi 11: atom **nötrdür**. Proton sayısı 11 olan element sodyumdur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Aklında tut: **p**roton **p**ozitif, **n**ötron **n**ötr (yüksüz), elektron eksi. Kimliği sorarlarsa **protona**, kütleyi sorarlarsa **çekirdeğe**, hacmi sorarlarsa **elektron bölgesine** bak."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Oyun hamuruyla atom",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Üç renk oyun hamuru al. Kırmızıdan 3, sarıdan 4 büyük top yap; ortada birbirine yapıştır. Bu senin **çekirdeğin**: 3 proton, 4 nötron. Mavi hamurdan 3 minicik top yap: **elektronlar**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "atom",
+      "p": 3,
+      "n": 4,
+      "kat": [
+       2,
+       1
+      ]
+     },
+     "alt": "Lityum atomu modeli: 3 proton, 4 nötron ve iki katmanda toplam 3 elektron"
+    },
+    {
+     "t": "p",
+     "m": "Kâğıda iki kesikli çember çiz. Birinci çembere 2, ikinciye 1 mavi top koy. Her kırmızıyı bir maviyle eşleştir: Eşi olmayan kalmadı. Demek ki atomun **nötr**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Modelin neyi yanlış gösterdiğini de yaz: Çekirdek çok büyük, elektronlar hareketsiz, boşluk çok az. İyi bir model, eksikleri bilinen modeldir."
+    }
+   ],
+   "soru": {
+    "s": "Modeline bir kırmızı top (proton) daha eklersen ne değişir?",
+    "sec": [
+     "Atom artık başka bir elemente ait olur",
+     "Atomun yalnız rengi değişir",
+     "Atom aynı elementin daha ağırı olur"
+    ],
+    "a": "Elementin kimliğini proton sayısı belirler. 3 protondan 4 protona geçince element değişir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Stadyumun ortasındaki nohut",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut maç bitince boş stadyumda kaldı. Babası cebinden bir nohut çıkardı, sahanın tam ortasına koydu. “Bu bir atomun çekirdeği olsun.” dedi. “Sence elektronlar nerede?”"
+    },
+    {
+     "t": "p",
+     "m": "Umut nohutun yanını gösterdi. Babası gülümsedi, en üst sıradaki koltukları işaret etti: “Oralarda. Üstelik her biri bir toz tanesinden de hafif.”"
+    },
+    {
+     "t": "p",
+     "m": "Umut şaşırdı: “Arada ne var?” “**Boşluk.** Ama stadyumun neredeyse bütün kütlesi o nohutta.” Umut turnikeden çıkarken duvara dokundu: Duvar sertti ama onu oluşturan atomların içi büyük ölçüde boştu."
+    },
+    {
+     "t": "ipucu",
+     "m": "Benzetme ölçüyü anlatmak içindir. Atomun içinde nohut da koltuk da yoktur; elektronların yerini de tek tek gösteremezsin."
+    }
+   ],
+   "soru": {
+    "s": "Hikâyede nohut atomun hangi özelliğini anlatıyor?",
+    "sec": [
+     "Küçücük çekirdekte kütlenin toplandığını",
+     "Elektronların çekirdekten ağır olduğunu",
+     "Atomun içinin tamamen dolu olduğunu"
+    ],
+    "a": "Çekirdek çok küçüktür ama atomun kütlesinin hemen hepsini taşır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Atomun kimlik kartı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da da atom, çekirdek ve elektron katmanı 7. sınıf fen dersinde tanıtılır. Biz bu bilgiyi bir **kimlik kartı** oyununa çevirelim."
+    },
+    {
+     "t": "p",
+     "m": "Karta yalnız ipuçlarını yaz, elementin adını arkaya sakla. Arkadaşın hangi ipucunun kimliği **kesin** belirlediğini bulsun."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kart",
+      "Proton",
+      "Nötron",
+      "Nötr atomdaki elektron"
+     ],
+     "sat": [
+      [
+       "A",
+       "7 (azot)",
+       "7",
+       "7"
+      ],
+      [
+       "B",
+       "8 (oksijen)",
+       "8",
+       "8"
+      ],
+      [
+       "C",
+       "13 (alüminyum)",
+       "14",
+       "13"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Nötron satırını kapat: Yine de elementi bulursun. Proton satırını ve elektron satırını kapat: Yalnız ‘14 nötron’ bilgisiyle elementten emin olamazsın."
+    }
+   ],
+   "soru": {
+    "s": "Kartta yalnız “nötr atom, 8 elektron” yazıyor. Elementi bulabilir misin?",
+    "sec": [
+     "Evet, nötrse proton da 8'dir",
+     "Hayır, elektron hiçbir bilgi vermez",
+     "Evet, çünkü nötron da kesin 8'dir"
+    ],
+    "a": "Nötr atomda proton ve elektron sayısı eşittir. 8 proton oksijendir."
+   }
+  }
+ ],
+ "derin": [
+  "Atomun içi büyük ölçüde boşsa neden duvarın içinden geçemiyoruz? Çünkü elini duvara yaklaştırdığında iki yüzeydeki atomların **elektronları birbirini iter**. Aynı tür yükler birbirini ittiği için atomlar iç içe girmez. Sertlik, dolulukla değil bu itmeyle ilgilidir.",
+  "Çekirdekteki protonların hepsi artı yüklüyse neden birbirini itip dağılmıyorlar? Çünkü çekirdekte parçacıkları çok kısa uzaklıkta **bir arada tutan ayrı bir kuvvet** daha vardır. Nötronlar da bu dengeye yardım eder. Bu kuvveti ileriki sınıflarda öğreneceksin.",
+  "Bilim insanları atomu gözle görmeden nasıl tanıdı? Atoma küçük parçacıklar gönderip nasıl saptıklarını ölçtüler, sonra gözlemlere uyan modeller kurdular. Bugün özel aygıtlar, yüzeydeki atomların **yerini bilgisayar ekranında kabartı olarak** gösterebiliyor. Bu görüntüler bile çıplak gözle bakmak gibi değildir.",
+  "Elektronun kütlesi küçük ama işi büyüktür. İki atom yan yana geldiğinde önce dıştaki elektronlar karşılaşır. Bu yüzden bir atomun başka atomlarla nasıl birleşeceğini **elektronlar** belirler. Kimliği proton verir, ilişkileri elektron kurar; birkaç konu sonra bunu göreceksin."
+ ],
+ "ornekler": [
+  {
+   "soru": "Nötr bir atomun 9 protonu var. Kaç elektronu vardır?",
+   "adimlar": [
+    "Nötr atomda artı ve eksi yükler eşittir.",
+    "9 proton = 9 elektron"
+   ],
+   "sonuc": "9 elektron"
+  },
+  {
+   "soru": "Bir çekirdekte 12 proton ve 12 nötron var. Çekirdeğin yükü kaçtır?",
+   "adimlar": [
+    "Nötronlar yüksüzdür, yükü etkilemez.",
+    "Her proton +1 sayılır: 12 × (+1) = +12"
+   ],
+   "sonuc": "+12"
+  },
+  {
+   "soru": "K atomu: 6 proton, 6 nötron. L atomu: 6 proton, 8 nötron. M atomu: 8 proton, 8 nötron. Hangileri aynı elementtir?",
+   "adimlar": [
+    "Kimliği proton sayısı belirler.",
+    "K ve L'nin protonu 6, M'nin 8.",
+    "Nötron sayılarının farklı olması elementi değiştirmez."
+   ],
+   "sonuc": "K ve L (ikisi de karbon)"
+  },
+  {
+   "soru": "Bir öğrenci nötr atomu için şunu yazdı: 10 proton, 10 nötron, 9 elektron. Hatayı bul ve düzelt.",
+   "adimlar": [
+    "Nötr atomda proton = elektron olmalı.",
+    "10 ≠ 9, yani yazılanlar nötr değil.",
+    "Elementi değiştirmeden düzeltmek için protona dokunulmaz.",
+    "Elektron sayısı 10 yapılır."
+   ],
+   "sonuc": "10 proton, 10 nötron, 10 elektron"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Elektronların çekirdeğin içinde olduğunu sanmak.",
+   "dogru": "Çekirdekte proton ve nötron vardır. Elektronlar çekirdeğin **çevresinde** bulunur."
+  },
+  {
+   "yanlis": "‘Nötron negatiftir’ demek.",
+   "dogru": "Nötron **yüksüzdür**. Negatif olan elektrondur. Adındaki ‘nötr’ sana bunu hatırlatır."
+  },
+  {
+   "yanlis": "Çekirdek ağırsa atomun çoğu yerini kaplar diye düşünmek.",
+   "dogru": "Kütle çekirdekte toplanmıştır ama çekirdek çok küçüktür. Hacmi elektronların bulunduğu bölge belirler."
+  },
+  {
+   "yanlis": "Elektronların, gezegenler gibi çizilmiş yollarda dolandığını düşünmek.",
+   "dogru": "Çizgiler modelin parçasıdır. Elektronların yeri kesin bilinmez; katman, bulunma olasılığının yüksek olduğu bölgedir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Atomun ortasındaki küçük ve yoğun bölüme ne denir?",
+   "sec": [
+    "Çekirdek",
+    "Katman",
+    "Elektron",
+    "Molekül"
+   ],
+   "a": "Proton ve nötronların bulunduğu merkezdeki bölüm çekirdektir."
+  },
+  {
+   "s": "Hangi parçacık pozitif yüklüdür?",
+   "sec": [
+    "Proton",
+    "Nötron",
+    "Elektron",
+    "Nötr atom"
+   ],
+   "a": "Proton artı, elektron eksi yüklüdür. Nötronun yükü yoktur."
+  },
+  {
+   "s": "Elektronlar atomun neresinde bulunur?",
+   "sec": [
+    "Çekirdeğin çevresindeki katmanlarda",
+    "Çekirdeğin tam ortasında",
+    "Protonların içinde",
+    "Atomun dışındaki havada"
+   ],
+   "a": "Elektronlar çekirdeğin çevresinde, katman denen bölgelerde bulunur."
+  },
+  {
+   "s": "Resimdeki atomun kaç protonu vardır?",
+   "sec": [
+    "8",
+    "6",
+    "2",
+    "16"
+   ],
+   "a": "Çekirdekte 8 p⁺ yazıyor. Yani 8 proton var.",
+   "r": {
+    "tur": "atom",
+    "p": 8,
+    "n": 8,
+    "kat": [
+     2,
+     6
+    ]
+   }
+  },
+  {
+   "s": "Bir atomun hangi elemente ait olduğunu ne belirler?",
+   "sec": [
+    "Proton sayısı",
+    "Nötron sayısı",
+    "Katmanların rengi",
+    "Atomun sıcaklığı"
+   ],
+   "a": "Her elementin proton sayısı kendine özgüdür."
+  },
+  {
+   "s": "Nötr bir atomda hangi iki sayı eşittir?",
+   "sec": [
+    "Proton ve elektron",
+    "Proton ve nötron",
+    "Nötron ve elektron",
+    "Katman ve nötron"
+   ],
+   "a": "Artı ve eksi yüklerin sayısı eşit olunca atom nötr olur. Nötron sayısı farklı olabilir."
+  },
+  {
+   "s": "Atomun kütlesinin hemen hemen tamamı nerededir?",
+   "sec": [
+    "Çekirdekte",
+    "En dış katmanda",
+    "Elektronlarda",
+    "Boşlukta"
+   ],
+   "a": "Proton ve nötronların kütlesi elektronunkinden çok büyüktür ve ikisi de çekirdektedir."
+  },
+  {
+   "s": "Nötr bir atomun 12 elektronu varsa kaç protonu vardır?",
+   "sec": [
+    "12",
+    "6",
+    "24",
+    "2"
+   ],
+   "a": "Nötr atomda proton ve elektron sayısı eşittir."
+  },
+  {
+   "s": "Tabloda dört atom var (proton – nötron – elektron):\nK: 6 – 6 – 6\nL: 7 – 7 – 7\nM: 6 – 8 – 6\nN: 8 – 8 – 8\nHangi ikisi aynı elementin atomudur?",
+   "sec": [
+    "K ve M",
+    "L ve M",
+    "M ve N",
+    "K ve N"
+   ],
+   "zor": true,
+   "a": "Kimliği proton sayısı belirler. K ve M'nin ikisinde de 6 proton var. Nötron sayılarının farklı olması önemli değil."
+  },
+  {
+   "s": "Kerem'in çizdiği atom için öğretmeni “Bu atom nötr değil.” dedi. Resme göre neden?",
+   "sec": [
+    "9 protona karşılık 8 elektron çizildiği için",
+    "9 protona karşılık 9 elektron çizildiği için",
+    "Nötronlar çekirdeğe konduğu için",
+    "İki katman çizildiği için"
+   ],
+   "zor": true,
+   "a": "Katmanlarda 2 + 6 = 8 elektron var, proton ise 9. Sayılar eşit değil.",
+   "r": {
+    "tur": "atom",
+    "p": 9,
+    "n": 10,
+    "kat": [
+     2,
+     6
+    ]
+   }
+  },
+  {
+   "s": "Üç öğrenci atomu anlatıyor.\nAda: “Atomun içi büyük ölçüde boşluktur.”\nCan: “Elektronlar çekirdekten ağırdır.”\nEge: “Atomun yarıçapını elektronların bulunduğu bölge belirler.”\nKimler haklıdır?",
+   "sec": [
+    "Ada ve Ege",
+    "Ada ve Can",
+    "Can ve Ege",
+    "Yalnız Can"
+   ],
+   "zor": true,
+   "a": "Elektronun kütlesi protondan yaklaşık 2000 kat küçüktür; Can yanılıyor."
+  },
+  {
+   "s": "Bir model yarışmasında çekirdek için kum tanesi, elektronların bölgesi için geniş bir spor salonu seçiliyor. Bu seçim atomun hangi yönünü iyi anlatır?",
+   "sec": [
+    "Çekirdeğin atomun yanında çok küçük olduğunu",
+    "Elektronların kum gibi ağır olduğunu",
+    "Çekirdeğin atomun her yerini doldurduğunu",
+    "Elektronların çekirdeğin içinde durduğunu"
+   ],
+   "zor": true,
+   "a": "Çekirdek atomun çok küçük bir bölümüdür; geriye kalan bölge büyük ölçüde boştur."
+  },
+  {
+   "s": "Yüksüz parçacık hangisidir?",
+   "sec": [
+    "Nötron",
+    "Proton",
+    "Elektron",
+    "Çekirdek"
+   ],
+   "a": "Nötronun yükü sıfırdır. Çekirdekte protonlar olduğu için çekirdek pozitiftir."
+  },
+  {
+   "s": "Atomların gerçek büyüklüğü için hangisi doğrudur?",
+   "sec": [
+    "Okul mikroskobuyla görülemeyecek kadar küçüktür",
+    "Büyüteçle rahatça görülebilir",
+    "Kum tanesiyle yaklaşık aynı boydadır",
+    "Hücreden biraz daha büyüktür"
+   ],
+   "a": "Yaklaşık yüz milyon atom yan yana gelince ancak 1 cm eder."
+  },
+  {
+   "s": "Çekirdek ile elektronları bir arada tutan etki hangisidir?",
+   "sec": [
+    "Zıt yüklerin birbirini çekmesi",
+    "Aynı yüklerin birbirini çekmesi",
+    "Nötronların elektronları itmesi",
+    "Atomun çevresindeki hava basıncı"
+   ],
+   "a": "Çekirdek artı, elektronlar eksi yüklüdür. Zıt yükler birbirini çeker."
+  },
+  {
+   "s": "Resimdeki atom kaç katmanlıdır?",
+   "sec": [
+    "3",
+    "2",
+    "12",
+    "10"
+   ],
+   "a": "Çekirdeğin çevresinde üç kesikli çember var; her biri bir katmanı gösterir.",
+   "r": {
+    "tur": "atom",
+    "p": 12,
+    "n": 12,
+    "kat": [
+     2,
+     8,
+     2
+    ]
+   }
+  },
+  {
+   "s": "Çekirdeğinde 5 proton ve 6 nötron bulunan nötr atomun kaç elektronu vardır?",
+   "sec": [
+    "5",
+    "6",
+    "11",
+    "1"
+   ],
+   "a": "Elektron sayısı proton sayısına eşittir. Nötron sayısı bu hesaba girmez."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi çekirdekte **bulunmaz**?",
+   "sec": [
+    "Elektron",
+    "Proton",
+    "Nötron",
+    "Pozitif yük"
+   ],
+   "a": "Çekirdekte proton ve nötron vardır. Elektronlar çekirdeğin çevresindedir."
+  },
+  {
+   "s": "Parçacıkların kütleleri için hangisi doğrudur?",
+   "sec": [
+    "Proton ile nötronunki birbirine çok yakındır",
+    "Elektronunki protonunkinden büyüktür",
+    "Nötronun kütlesi yoktur",
+    "Üçünün kütlesi birbirine eşittir"
+   ],
+   "a": "Proton ve nötronun kütleleri çok yakındır, elektronunki ise çok daha küçüktür."
+  },
+  {
+   "s": "Atom resimlerindeki kesikli çemberler neyi gösterir?",
+   "sec": [
+    "Elektronların bulunabileceği bölgeleri",
+    "Atomun sert kabuğunu",
+    "Protonların dolaştığı yolu",
+    "Gerçekte var olan telleri"
+   ],
+   "a": "Çemberler bir gösterimdir. Katman, elektronların bulunma olasılığının yüksek olduğu bölgedir."
+  },
+  {
+   "s": "Resimdeki nötr atomda soru işaretinin yerine kaç proton yazılmalıdır?",
+   "sec": [
+    "7",
+    "5",
+    "2",
+    "14"
+   ],
+   "zor": true,
+   "a": "Elektronlar 2 + 5 = 7. Atom nötr olduğundan proton da 7 olmalıdır.",
+   "h": "2+5",
+   "r": {
+    "tur": "atom",
+    "p": 7,
+    "kat": [
+     2,
+     5
+    ],
+    "gizli": true
+   }
+  },
+  {
+   "s": "Bir çekirdekte 3 proton ve 4 nötron, çevresinde 3 elektron var. Çekirdeğin yükü ile atomun toplam yükü sırasıyla nedir?",
+   "sec": [
+    "+3 ve 0",
+    "0 ve +3",
+    "+7 ve +4",
+    "−3 ve 0"
+   ],
+   "zor": true,
+   "a": "Çekirdekte yüklü olan yalnız 3 protondur: +3. Elektronlar −3 getirir; toplam 0 olur."
+  },
+  {
+   "s": "Elif bir atomun kütlesinin çoğunu nasıl olup da küçücük çekirdeğin taşıdığını merak ediyor. En iyi açıklama hangisidir?",
+   "sec": [
+    "Kütlesi büyük parçacıklar çekirdekte toplanmıştır",
+    "Çekirdek atomun en geniş bölümüdür",
+    "Elektronlar çekirdeğe kütlelerini vermiştir",
+    "Boşluğun kütlesi çekirdeğe eklenmiştir"
+   ],
+   "zor": true,
+   "a": "Proton ve nötronların kütlesi elektronların yaklaşık 2000 katıdır ve ikisi de çekirdektedir."
+  },
+  {
+   "s": "Bir bilgisayar oyununda 6 protonlu bir atomla başlıyorsun. Aşağıdaki hamlelerden hangisi atomu **başka bir elemente** dönüştürür?",
+   "sec": [
+    "Çekirdeğe bir proton eklemek",
+    "Çekirdeğe bir nötron eklemek",
+    "Dıştan bir elektron almak",
+    "Dışa bir elektron eklemek"
+   ],
+   "zor": true,
+   "a": "Element kimliği proton sayısıdır. Proton 7 olursa atom artık karbon değildir."
+  },
+  {
+   "s": "Atom için en uygun tanım hangisidir?",
+   "sec": [
+    "Maddenin yapı taşı olan tanecik",
+    "Gözle görülen en küçük kum tanesi",
+    "Canlıların en küçük yapı birimi",
+    "Yalnız metallerde bulunan parça"
+   ],
+   "a": "Canlının yapı birimi hücredir; hücre de çok sayıda atomdan oluşur."
+  },
+  {
+   "s": "Hangi parçacığın kütlesi en küçüktür?",
+   "sec": [
+    "Elektron",
+    "Proton",
+    "Nötron",
+    "Çekirdek"
+   ],
+   "a": "Elektronun kütlesi protonunkinin yaklaşık 2000'de biridir."
+  },
+  {
+   "s": "Atomun yarıçapını ne belirler?",
+   "sec": [
+    "Elektronların bulunabildiği en dış sınır",
+    "Çekirdekteki nötronların sayısı",
+    "Protonların renk ve biçimi",
+    "Çekirdeğin tam ortasındaki nokta"
+   ],
+   "a": "Atomun kapladığı yer, elektronların bulunduğu bölgenin dış sınırına kadar uzanır."
+  },
+  {
+   "s": "Resimdeki atomda çekirdeğin içinde toplam kaç parçacık vardır?",
+   "sec": [
+    "9",
+    "4",
+    "5",
+    "13"
+   ],
+   "a": "Çekirdekte 4 proton ve 5 nötron var: 4 + 5 = 9. Elektronlar çekirdekte değildir.",
+   "h": "4+5",
+   "r": {
+    "tur": "atom",
+    "p": 4,
+    "n": 5,
+    "kat": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "s": "Proton sayısı 8 olan atom oksijendir. 8 protonlu, 10 nötronlu bir atom için ne söylenir?",
+   "sec": [
+    "Yine oksijendir",
+    "Nötron fazla olduğu için başka elementtir",
+    "10 nötronlu olduğu için neondur",
+    "Hiçbir elemente ait değildir"
+   ],
+   "a": "Nötron sayısı kimliği değiştirmez. 8 proton varsa atom oksijendir."
+  },
+  {
+   "s": "Elektronun yeri için hangi söz **doğrudur**?",
+   "sec": [
+    "Yeri kesin belirlenemez, bulunabileceği bölge söylenebilir",
+    "Hep aynı noktada hareketsiz durur",
+    "Gezegen gibi çizilmiş tek bir yolda dolanır",
+    "Protonla yapışık olarak çekirdekte durur"
+   ],
+   "a": "Elektronlar çok hızlıdır. Katman, bulunma olasılıklarının yüksek olduğu bölgeyi gösterir."
+  },
+  {
+   "s": "Nötr bir atomdaki yükler +1 ve −1 diye sayılırsa 13 protonlu atomun toplam yükü kaç olur?",
+   "sec": [
+    "0",
+    "+13",
+    "−13",
+    "+26"
+   ],
+   "a": "13 proton +13, 13 elektron −13 eder. Toplam sıfırdır.",
+   "h": "13-13"
+  },
+  {
+   "s": "Bir atomun çizimi için verilenler: 1 proton, 1 elektron, çekirdekte nötron yok. Bu atom için hangisi söylenir?",
+   "sec": [
+    "Nötr bir hidrojen atomudur",
+    "Nötron olmadığı için atom sayılmaz",
+    "Elektronu olduğu için negatiftir",
+    "Protonu olduğu için helyumdur"
+   ],
+   "a": "Yaygın hidrojen atomunun nötronu yoktur. 1 proton ile 1 elektron birbirini dengeler."
+  },
+  {
+   "s": "Üç kutuda kırmızı (proton), sarı (nötron) ve mavi (elektron) toplar var: 10 kırmızı, 12 sarı, 8 mavi. Nehir bu toplarla tek bir **nötr** atom modeli yapacak. En çok kaç protonlu olabilir?",
+   "sec": [
+    "8",
+    "10",
+    "12",
+    "18"
+   ],
+   "zor": true,
+   "a": "Nötr atomda proton ve elektron eşit olmalı. En çok 8 mavi top var, bu yüzden en çok 8 proton kullanabilir."
+  },
+  {
+   "s": "Grafik bir atomdaki parçacık sayılarını gösteriyor. Buna göre hangisi **söylenemez**?",
+   "sec": [
+    "Atom negatif yüklüdür",
+    "Atom nötrdür",
+    "Çekirdekte 23 parçacık vardır",
+    "Atomun proton sayısı 11'dir"
+   ],
+   "zor": true,
+   "a": "Proton ve elektron 11'er tane: atom nötrdür. Çekirdekte 11 + 12 = 23 parçacık var.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Parçacık sayısı",
+    "veri": [
+     [
+      "Proton",
+      11
+     ],
+     [
+      "Nötron",
+      12
+     ],
+     [
+      "Elektron",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki öncülleri incele.\nI. Elektronlar katmanlarda bulunur.\nII. Çekirdek negatif yüklüdür.\nIII. Nötron, çekirdeğin kütlesine katkı yapar.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "zor": true,
+   "a": "Çekirdekte pozitif protonlar ve yüksüz nötronlar vardır; çekirdek pozitiftir."
+  },
+  {
+   "s": "Deniz, arkadaşının modelini eleştirecek: Model 2 proton, 2 nötron ve 2 elektronu doğru gösteriyor; ama hepsi ortada yapışık duruyor. En yerinde eleştiri hangisidir?",
+   "sec": [
+    "“Elektronları çekirdeğin çevresine yerleştirmelisin.”",
+    "“Nötronları çekirdeğin çevresine yerleştirmelisin.”",
+    "“Proton sayısını nötrondan fazla yapmalısın.”",
+    "“Elektron sayısını artırıp atomu nötr yapmalısın.”"
+   ],
+   "zor": true,
+   "a": "Sayılar doğru, yer yanlıştır. Çekirdekte yalnız proton ve nötron bulunur."
+  },
+  {
+   "s": "Hangi eşleştirme doğrudur?",
+   "sec": [
+    "Nötron – çekirdek – yüksüz",
+    "Proton – katman – pozitif",
+    "Elektron – çekirdek – negatif",
+    "Nötron – katman – negatif"
+   ],
+   "a": "Nötron çekirdektedir ve yükü yoktur. Proton çekirdekte, elektron katmanlardadır."
+  },
+  {
+   "s": "Proton sayısı 10 olan nötr atomda 10 nötron varsa toplam kaç parçacık bulunur?",
+   "sec": [
+    "30",
+    "20",
+    "10",
+    "40"
+   ],
+   "a": "10 proton, 10 nötron, 10 elektron: 10 + 10 + 10 = 30.",
+   "h": "10+10+10"
+  },
+  {
+   "s": "‘Atomun içi büyük ölçüde boştur’ cümlesi ne anlama gelir?",
+   "sec": [
+    "Çekirdek ile elektronlar arasında geniş boşluk vardır",
+    "Atomun hiçbir kütlesi ve parçacığı yoktur",
+    "Atomun içi gözle görülür bir deliktir",
+    "Atomun çekirdeği hava ile doludur"
+   ],
+   "a": "Parçacıklar, atomun kapladığı yerin yanında çok küçüktür; kalan bölge boşluktur."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılmalıdır?",
+   "sec": [
+    "Çekirdekte bulunur",
+    "Elektronu çeker",
+    "Kimliği belirler",
+    "Katmanda bulunur"
+   ],
+   "a": "Proton da nötron da çekirdektedir. Elektronu çekmek ve kimliği belirlemek protona özgüdür.",
+   "r": {
+    "tur": "venn",
+    "a": "Proton",
+    "b": "Nötron",
+    "ayriA": [
+     "pozitif"
+    ],
+    "ayriB": [
+     "yüksüz"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Azra iki nötr atomu karşılaştırıyor: birinde 3, ötekinde 4 elektron var. Buna göre hangisi kesindir?",
+   "sec": [
+    "İkisi farklı elementtir",
+    "İkisinin nötron sayısı eşittir",
+    "İkisi aynı elementtir",
+    "İkisinin çekirdeği yüksüzdür"
+   ],
+   "a": "Nötr oldukları için proton sayıları da 3 ve 4'tür. Proton sayısı farklıysa element farklıdır."
+  },
+  {
+   "s": "Hangi özellik atom resmine bakarak anlaşılabilir, ama gerçek atom için **yanıltıcıdır**?",
+   "sec": [
+    "Çekirdeğin atomun yanındaki büyüklüğü",
+    "Çekirdekteki proton sayısı",
+    "Katmanların sayısı",
+    "Elektronların sayısı"
+   ],
+   "a": "Resimde çekirdek görünsün diye büyük çizilir. Gerçekte atomun yanında çok daha küçüktür."
+  },
+  {
+   "s": "Bir atomun proton sayısı nötronundan bir eksik, nötron sayısı 10'dur. Atom nötr ise elektron sayısı kaçtır?",
+   "sec": [
+    "9",
+    "10",
+    "11",
+    "19"
+   ],
+   "a": "Proton 10 − 1 = 9. Nötr atomda elektron da 9 olur.",
+   "h": "10-1"
+  },
+  {
+   "s": "Atomun parçalarını bir okula benzeten Mert: “Çekirdek müdür odası, elektronlar bahçedeki öğrenciler.” diyor. Bu benzetmenin **zayıf** yanı hangisidir?",
+   "sec": [
+    "Bahçedeki öğrencinin yeri kesin gösterilebilir, elektronunki gösterilemez",
+    "Müdür odası okulun yanında küçüktür, çekirdek de atomun yanında küçüktür",
+    "Öğrenciler odanın dışındadır, elektronlar da çekirdeğin dışındadır",
+    "Öğrenciler hareketlidir, elektronlar da hareketlidir"
+   ],
+   "a": "Öteki üçü benzerliktir. Elektronun yeri kesin belirlenemediği için benzetme burada işlemez."
+  },
+  {
+   "s": "Resimdeki atom, nötr bir atomun bir elektron kaybetmiş hâlidir. Kaybetmeden önce kaç elektronu vardı ve hangi elementti?",
+   "sec": [
+    "11 elektron, proton sayısı 11 olan element",
+    "10 elektron, proton sayısı 10 olan element",
+    "11 elektron, proton sayısı 10 olan element",
+    "12 elektron, proton sayısı 12 olan element"
+   ],
+   "zor": true,
+   "a": "Şimdi 2 + 8 = 10 elektron var; önce 11'di. Proton sayısı değişmediği için element hâlâ 11 protonludur.",
+   "r": {
+    "tur": "atom",
+    "p": 11,
+    "n": 12,
+    "kat": [
+     2,
+     8
+    ]
+   }
+  },
+  {
+   "s": "Bir dergide şu cümle geçiyor: “Yeni mikroskobumuzla elektronların çekirdek çevresinde izlediği çizgileri fotoğrafladık.” Bu haberden neden kuşkulanmalısın?",
+   "sec": [
+    "Elektronların izlediği belirli çizgiler yoktur",
+    "Elektronlar çekirdeğin içinde hareketsizdir",
+    "Atomlarda çekirdek bulunmaz",
+    "Mikroskopla yalnız hareketsiz cisimler incelenir"
+   ],
+   "zor": true,
+   "a": "Katman çizgileri yalnız çizimdedir. Elektronların yeri kesin belirlenemez, bulunabilecekleri bölge söylenir."
+  },
+  {
+   "s": "Öğrenciler terazi düşüncesiyle atomu tartışıyor: “Bir protonun kütlesi yaklaşık 2000 elektron eder.” Nötr bir karbon atomunda 6 elektron var. Elektronların hepsi birlikte bir protonla karşılaştırılırsa ne bulunur?",
+   "sec": [
+    "Yine bir protondan çok hafiftirler",
+    "Bir protonla eşit kütlededirler",
+    "Bir protondan 6 kat ağırdırlar",
+    "Çekirdeğin tamamından ağırdırlar"
+   ],
+   "zor": true,
+   "a": "Bir protona denk gelmek için yaklaşık 2000 elektron gerekir. 6 elektron çok azdır; kütle bu yüzden çekirdektedir."
+  },
+  {
+   "s": "Bir araştırmacı bilinmeyen bir atom için sırayla şu bilgileri alıyor: “7 nötronu var.” “İki katmanı var.” “Nötr.” “7 elektronu var.” Elementi hangi bilgiden sonra kesin olarak bulabilir?",
+   "sec": [
+    "Dördüncü bilgiden sonra",
+    "Birinci bilgiden sonra",
+    "İkinci bilgiden sonra",
+    "Üçüncü bilgiden sonra"
+   ],
+   "zor": true,
+   "a": "Nötr olduğunu ve 7 elektronu bulunduğunu bilince proton sayısının 7 olduğu anlaşılır. Önceki bilgiler kimliği vermez."
+  }
+ ]
+}
