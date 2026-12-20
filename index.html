@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#13142a" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
 <title>Ders Arkadaşım · Okul dersleri ve İngilizce</title>
 <meta property="og:type" content="website">
@@ -22,104 +21,205 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&display=swap">
 <style>
-:root{--zemin:#fff;--yazi:#1b1f3b;--soluk:#565b7a;--cizgi:#dcdeea;--sari:#ffd23f;--sari2:#ffe48a;--mor:#2b2a6b;--mor2:#3c3b8a;--mor-s:#cfcff0;--ton:#f3f3fa;--vurgu:#3a38a3;--kart:#fff}
-@media (prefers-color-scheme:dark){:root{--zemin:#13142a;--yazi:#f1f1fb;--soluk:#b4b6d3;--cizgi:#34365c;--ton:#1b1d3a;--vurgu:#b5b4ff;--kart:#1b1d3a}}
+:root{--zemin:#fbfaf7;--kart:#fff;--kagit:#fff;--yazi:#1b1f3b;--soluk:#5b6078;--cizgi:#e4e5ee;--ana:#3a38a3;--ana2:#2b2a6b;--sari:#ffd23f;--lac:#0b3b8c;--mavi:#1565d8;--yesil:#5fae2e;--kir:#d63a35;--koyu:#0f1d3a}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--zemin);color:var(--yazi);font:400 18px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
-h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
-h1,h2,h3{line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
-a{color:inherit}:focus-visible{outline:3px solid var(--vurgu);outline-offset:3px;border-radius:6px}
-.ic{max-width:1180px;margin:0 auto;padding-inline:24px}
-.ust .ic{display:flex;align-items:center;justify-content:space-between;min-height:72px;max-width:none}
-.marka{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none;white-space:nowrap}
-.marka img{display:block;width:38px;height:38px}
-.hes{display:flex;gap:6px}
-button{font:inherit;cursor:pointer}
-.hes button{min-height:44px;padding:0 16px;border-radius:22px;border:0;background:none;color:var(--yazi);font-weight:600;font-size:16px}
-.hes button:not(#u-giris){background:var(--yazi);color:var(--zemin)}
-.hes button{white-space:nowrap}@media (max-width:460px){#u-kayit{display:none}#u-giris{border:1.5px solid var(--cizgi)}.ust .ic{padding-inline:20px}}
-/* iki kapı */
-.kapi{display:grid}
-@media (min-width:860px){.kapi{grid-template-columns:1fr 1fr;min-height:min(720px,calc(100vh - 72px))}}
-.k{display:flex;flex-direction:column;padding:clamp(32px,5vw,72px) clamp(24px,5vw,72px)}
-.k1{background:var(--sari);color:#1b1f3b}.k2{background:var(--mor);color:#fff}
-.k .kim{font-weight:600;font-size:18px}
-.k h1,.k h2{font-size:clamp(42px,5.6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:.98;margin:10px 0 18px}
-.k>p{max-width:38ch;font-size:19px}.k2>p:not(.kim){color:var(--mor-s)}
-.sec{margin-top:auto;padding-top:36px}
-.sec>span{display:block;font-weight:600;margin-bottom:10px}
-.sira{display:grid;gap:8px;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);max-width:480px}
-.sira a{display:grid;place-items:center;height:76px;border-radius:14px;font-size:28px;font-weight:700;text-decoration:none;transition:transform .15s}
-.k1 .sira a{background:#1b1f3b;color:#fff}.k2 .sira a{background:#fff;color:var(--mor)}
-.sira a:hover{transform:translateY(-4px)}
-.k .alt{margin-top:18px;font-weight:600;font-size:17px}.k .alt a{display:inline-block;padding:6px 0;text-underline-offset:4px}
-.k1 :focus-visible{outline-color:#1b1f3b}.k2 :focus-visible{outline-color:#ffd23f}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sira a{transition:none}}
-section{padding-block:clamp(56px,8vw,104px)}
-/* gün */
-.kisi{display:grid;gap:56px}
-@media (min-width:860px){.kisi{grid-template-columns:1fr 1fr;gap:0}.kisi>div{padding-right:56px}.kisi>div+div{padding:0 0 0 56px;border-left:1px solid var(--cizgi)}}
-.kisi li{padding:20px 0;border-bottom:1px solid var(--cizgi)}.kisi ul{margin-top:20px;border-top:1px solid var(--cizgi)}
-.kisi h3{font-size:20px;font-weight:700}.kisi li p{color:var(--soluk);margin-top:6px}
-.ton{background:var(--ton)}
-.cumle{font-size:clamp(26px,3.6vw,44px);font-weight:600;line-height:1.22;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
-.cumle b{font-weight:800;color:var(--vurgu)}
-.alti{color:var(--soluk);margin-top:20px;max-width:58ch}
-.pay{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.pay-serit{border-bottom:1px solid var(--cizgi);padding-block:28px}.pay-serit .ic{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.pay-serit p{font-weight:600;font-size:20px}
-.pay button,.pay a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:26px;font-weight:600;font-size:18px;text-decoration:none;border:1.5px solid var(--cizgi);background:none;color:var(--yazi)}
-.pay #pay-ac{background:var(--yazi);color:var(--zemin);border-color:var(--yazi)}
-.bilgi{display:grid;gap:36px}@media (min-width:860px){.bilgi{grid-template-columns:.8fr 1.2fr;gap:72px}}
-.bilgi p{color:var(--soluk);margin-top:14px}
-details{border-bottom:1px solid var(--cizgi)}summary{padding:18px 0;font-weight:600;cursor:pointer}details p{margin:0 0 20px}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:400 17px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{line-height:1.1;text-wrap:balance;letter-spacing:-.02em}
+a{color:inherit}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ana);outline-offset:3px;border-radius:6px}
 [hidden]{display:none!important}
-.ust .marka{flex:none}.hes{min-width:0;margin-left:12px}#u-hesap{min-width:0;max-width:240px;overflow:hidden;text-overflow:ellipsis}
-.ust2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 32px;margin-bottom:28px}
-.ust2 p{color:var(--soluk);margin-top:8px}.ust2 a{font-weight:600;text-underline-offset:4px;padding:6px 0}
+.ic{max-width:1160px;margin:0 auto;padding-inline:20px}
+section{padding-block:clamp(48px,7vw,80px)}
+/* üst */
+.ust{background:#fff;border-bottom:1px solid var(--cizgi);position:sticky;top:0;z-index:20}
+.ust .ic{display:flex;align-items:center;gap:22px;min-height:66px}
+.marka{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap;flex:none}
+.marka img{display:block;width:36px;height:36px}
+.menu{display:flex;gap:20px;font-size:15px;color:var(--soluk)}.menu a{text-decoration:none;padding:6px 0}.menu a:hover{color:var(--yazi)}
+.hes{display:flex;gap:8px;margin-left:auto;min-width:0}
+.hes button{min-height:42px;padding:0 16px;border-radius:11px;font-weight:600;font-size:15px;white-space:nowrap;border:1.5px solid var(--ana);background:#fff;color:var(--ana)}
+.hes #u-kayit{background:var(--ana);color:#fff}
+#u-hesap{max-width:220px;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:900px){.menu{display:none}}
+@media (max-width:460px){#u-kayit{display:none}}
+/* giriş */
+.giris{padding:clamp(32px,5vw,52px) 0 34px}
+.giris h1{text-align:center;font-size:clamp(30px,4.4vw,48px);font-weight:800}
+.giris h1 span{color:var(--ana)}
+.giris .alt{text-align:center;color:var(--soluk);margin:10px auto 30px;max-width:52ch}
+.hgrid{display:grid;gap:30px;align-items:center}
+@media (min-width:900px){.hgrid{grid-template-columns:1fr 380px}}
+.sahne{position:relative;height:430px}
+.leke{position:absolute;inset:30px 70px;background:radial-gradient(circle at 40% 40%,#ffe58a,#ffd23f 55%,#f5a524);border-radius:46% 54% 40% 60%/55% 40% 60% 45%}
+.leke2{position:absolute;inset:100px 160px 40px 200px;background:var(--ana2);border-radius:60% 40% 55% 45%/45% 60% 40% 55%;opacity:.92}
+.tel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);width:210px;height:370px;background:#fff;border-radius:30px;border:8px solid var(--yazi);box-shadow:0 20px 40px rgba(0,0,0,.2);padding:16px 13px;font-size:13px}
+.tel .ust1{font-weight:700;color:var(--ana);font-size:11px;letter-spacing:.02em}
+.tel .soru{margin:8px 0 10px;font-weight:600}
+.tel .sik{border:1.5px solid var(--cizgi);border-radius:9px;padding:6px 9px;margin-bottom:6px}
+.tel .sik.dogru{border-color:#16a34a;background:#dcfce7}
+.tel .acik{font-size:11.5px;background:#eef0ff;border-radius:8px;padding:7px;color:#2e2c8a;margin-top:8px}
+.cip{position:absolute;background:#fff;border-radius:12px;padding:9px 13px;font-size:14px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.09)}
+.cip small{display:block;font-weight:400;color:var(--soluk);font-size:12px}
+@media (max-width:899px){.sahne{height:400px}.leke{inset:20px}.leke2{inset:90px 50px 30px 90px}.cip{display:none}}
+.kart{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(27,31,59,.09);padding:26px}
+.kart h2{text-align:center;font-size:21px;margin-bottom:6px}
+.kart .bas{font-size:14px;font-weight:600;color:var(--soluk);margin:16px 0 8px}
+.secim{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.secim a{display:grid;place-items:center;height:50px;border-radius:11px;border:1.5px solid var(--cizgi);font-weight:700;font-size:20px;text-decoration:none;transition:transform .12s,background .12s}
+.secim a:hover{background:var(--sari);border-color:var(--sari);transform:translateY(-2px)}
+.secim.ing{grid-template-columns:repeat(4,1fr)}.secim.ing a{font-size:17px;background:var(--ana2);border-color:var(--ana2);color:#fff}.secim.ing a:hover{background:var(--ana)}
+.kart .tamam{width:100%;margin-top:18px;background:var(--ana);color:#fff;border:0;min-height:50px;border-radius:12px;font-weight:700;font-size:17px}
+.kart .kucuk{font-size:13px;color:var(--soluk);margin-top:10px;text-align:center}
+.kart .kucuk a{font-weight:600}
+/* sayılar */
+.sayilar{background:#fff;border-block:1px solid var(--cizgi)}
+.sayilar .ic{display:flex;justify-content:center;flex-wrap:wrap;gap:16px 48px;padding-block:24px}
+.sayilar div{text-align:center}.sayilar b{font-size:28px;display:block;line-height:1.1}.sayilar span{font-size:14px;color:var(--soluk)}
+.pay-serit{padding-block:22px}.pay-serit .ic{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:center}.pay-serit p{font-weight:600}
+.pay{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pay button,.pay a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--cizgi);background:#fff;color:var(--yazi)}
+.pay #pay-ac{background:var(--yazi);color:#fff;border-color:var(--yazi)}
+/* başlık */
+.baslik{margin-bottom:24px}.baslik small{color:var(--kir);font-weight:700;font-size:15px}.baslik h2{font-size:clamp(28px,3.4vw,36px);color:var(--koyu)}
+.baslik p{color:var(--soluk);margin-top:6px}
+/* sınıf kartları */
+.paketler{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.paket{background:#fff;border-radius:16px;padding:22px;box-shadow:0 6px 20px rgba(15,29,58,.07);display:flex;flex-direction:column}
+.paket h3{font-size:23px;color:var(--lac)}
+.etiket{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.etiket span{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px}
+.e1{background:#fde2e1;color:#a8231c}.e2{background:#dcf5d0;color:#2f6b12}.e3{background:#fff3c4;color:#7a5600}
+.paket h4{color:var(--yesil);font-size:14px;margin-top:10px}
+.paket ul{font-size:15px}.paket li{padding:3px 0 3px 22px;position:relative}
+.paket li::before{content:"✓";position:absolute;left:2px;color:var(--yesil);font-weight:800}
+.paket .ucret{font-size:28px;font-weight:800;color:var(--lac);margin:16px 0 4px}
+.paket .ucret small{font-size:13px;color:#2e7d32;background:#e8f5e9;border-radius:6px;padding:3px 8px;vertical-align:middle;margin-left:6px;font-weight:600}
+.git{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:auto;padding-top:12px}
+.git a{text-align:center;padding:12px 6px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--mavi);color:#fff}
+.git a.cz{background:#fff;color:var(--lac);box-shadow:inset 0 0 0 2px var(--lac)}
+.paket.ing h3{color:var(--ana2)}.paket.ing .git a{background:var(--ana2)}
+/* fark */
+.beyaz{background:#fff}
+.fark{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.fk{border-radius:16px;padding:20px;min-height:132px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.fk .ik{font-size:28px;line-height:1}.fk b{font-size:17px;line-height:1.3}
+.fk.acik{background:#e6eefb;color:var(--koyu)}
+/* başarı ve video */
 #basari .sr-izgara{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 .sr-izgara .sr{border-width:1px;border-radius:14px}
-.vid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:var(--mor)}.vid p{margin-top:10px;font-weight:600}
+.mavi-kutu{background:linear-gradient(120deg,var(--lac),var(--mavi));border-radius:22px;color:#fff;padding:clamp(22px,4vw,36px)}
+.mavi-kutu .baslik h2{color:#fff}.mavi-kutu .baslik p{color:#d6e4ff}
+.mavi-kutu #kanal{display:inline-block;margin-top:14px;background:#fff;color:var(--lac);font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}
+.vid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#08214f}.vid p{margin-top:8px;font-weight:600}
+/* hikâye, sorular, iletişim */
+.bilgi{display:grid;gap:36px}@media (min-width:860px){.bilgi{grid-template-columns:.9fr 1.1fr;gap:64px}}
+.bilgi h2{font-size:clamp(26px,3vw,32px)}
+.bilgi p{color:var(--soluk);margin-top:14px}.bilgi .imza{font-weight:600;color:var(--yazi)}
+details{border-bottom:1px solid var(--cizgi)}summary{padding:16px 0;font-weight:600;cursor:pointer}details p{margin:0 0 18px}
 .ilet{display:grid;gap:20px 40px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.ilet b{display:block}.ilet span{color:var(--soluk)}
-.bilgi .imza{font-weight:600;color:var(--yazi)}
 body .ea-perde,body .ea-kutu h2,body .ea-ana{font-family:"Bricolage Grotesque",system-ui,sans-serif}
-footer{background:var(--mor);color:var(--mor-s);padding-block:40px;font-size:17px}
-footer .ic{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}footer .marka{color:#fff;margin-right:auto}
-footer a{text-decoration:none;padding:6px 0}footer a:hover{text-decoration:underline}
+/* alt */
+footer{background:var(--koyu);color:#c7d2e8;padding:40px 0 30px;font-size:15px}
+footer .ic{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+footer .marka{color:#fff;margin-bottom:10px}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-decoration:underline}
+#alt-baglanti a{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.secim a{transition:none}}
 </style></head><body>
-<header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a><div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
+<header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>
+<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a></nav>
+<div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
 <main>
-<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Ders Arkadaşım: okul dersleri ve İngilizce</h1>
-<div class="kapi">
-  <div class="k k1"><p class="kim">Öğrenciler için</p><h2>Okul dersleri</h2><p>Matematik, Türkçe, Fen, Sosyal ve diğerleri. Konuyu oku, çözümlü örneğe bak, testi çöz.</p>
-    <div class="sec"><span>Kaçıncı sınıftasın?</span><div class="sira" id="s1"></div><p class="alt"><a href="ders/">Bütün dersleri gör</a></p></div></div>
-  <div class="k k2"><p class="kim">Yetişkinler ve meraklılar için</p><h2>İngilizce kursu</h2><p>Sıfırdan B2’ye, Türkçe anlatımla. Okuma, dinleme, yazma ve konuşma her ünitede var.</p>
-    <div class="sec"><span>Seviyen hangisi?</span><div class="sira" id="s2"></div><p class="alt"><a href="ingilizce-kursu/#/seviye">Bilmiyorum, seviyemi bul</a></p></div></div>
-</div>
-<div class="pay-serit"><div class="ic"><p>İşine yarayacak birini tanıyor musun?</p><div class="pay"><button type="button" id="pay-ac">Arkadaşına gönder</button><a id="pay-wa" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a><button type="button" id="pay-kopya" hidden>Bağlantıyı kopyala</button><span id="pay-durum" role="status"></span></div></div></div>
-<section><div class="ic kisi">
-  <div><h2>Öğrenci ne bulur?</h2><ul>
-    <li><h3>Kısa ve resimli anlatım</h3><p>Her konu örneklerle başlar. İsteyen ayrıntılı anlatımı da açar.</p></li>
-    <li><h3>Adım adım çözümlü örnekler</h3><p>3.161 örnekte sorunun nasıl çözüldüğünü görür.</p></li>
-    <li><h3>Yanlışın nedeni</h3><p>Yanlış cevapta doğrusu açıklamasıyla birlikte çıkar.</p></li></ul></div>
-  <div><h2>İngilizce öğrenen ne bulur?</h2><ul>
-    <li><h3>Aynı konu, birkaç ayrı yoldan</h3><p>Düz anlatım, Türkçeden köprü, sahne, şema ve hazır kalıplar.</p></li>
-    <li><h3>Türklerin sık yaptığı hatalar</h3><p>Her ünitede hangi hataya dikkat edeceğin gösterilir.</p></li>
-    <li><h3>Zamanı gelince tekrar</h3><p>Kelimeler ve yanlışların günler sonra yeniden karşına çıkar.</p></li></ul></div>
+<div class="giris"><div class="ic">
+  <h1>Kendi hızında çalış, <span>konuyu gerçekten anla</span></h1>
+  <p class="alt">3–8. sınıf okul dersleri ve A1’den B2’ye İngilizce. Ücretsiz, reklamsız.</p>
+  <div class="hgrid">
+    <div class="sahne" aria-hidden="true">
+      <div class="leke"></div><div class="leke2"></div>
+      <div class="tel">
+        <div class="ust1">5. SINIF · MATEMATİK · KESİRLER</div>
+        <div class="soru">3/4 ile 2/4’ün toplamı kaçtır?</div>
+        <div class="sik">A) 5/8</div><div class="sik dogru">B) 5/4 ✓</div><div class="sik">C) 6/4</div>
+        <div class="acik">💡 Paydalar aynı: yalnız payları topla. 3 + 2 = 5, payda 4 kalır.</div>
+      </div>
+      <div class="cip" style="left:0;top:40px">📖 Kısa, resimli anlatım</div>
+      <div class="cip" style="right:-6px;top:22px">✍️ Adım adım çözüm<small>3.161 çözümlü örnek</small></div>
+      <div class="cip" style="left:16px;bottom:70px">💡 Yanlışın nedeni</div>
+      <div class="cip" style="right:0;bottom:30px">🏆 Başarı tablosu<small>Puan topla, sıranı yükselt</small></div>
+    </div>
+    <div class="kart">
+      <h2>Hemen başla</h2>
+      <p class="bas">Kaçıncı sınıftasın?</p><div class="secim" id="s1"></div>
+      <p class="bas">İngilizce seviyen hangisi?</p><div class="secim ing" id="s2"></div>
+      <button type="button" class="tamam" id="k-kayit">Takma adla kayıt ol</button>
+      <p class="kucuk" id="k-not">E-posta, telefon ve gerçek ad sorulmaz. Kayıt olmadan da çalışabilirsin.<br><a href="ingilizce-kursu/#/seviye">Seviyemi bilmiyorum</a> · <a href="ders/">Bütün dersler</a></p>
+    </div>
+  </div>
+</div></div>
+<div class="sayilar" id="sayilar"><div class="ic">
+  <div><b>910</b><span>konu ve ünite</span></div>
+  <div><b>42.949</b><span>soru</span></div>
+  <div><b>3.161</b><span>çözümlü örnek</span></div>
+  <div><b>0 ₺</b><span>ücret yok, reklam yok</span></div>
+</div></div>
+<section id="siniflar"><div class="ic">
+  <div class="baslik"><small>Sınıfını seç</small><h2>Sınıflarımız</h2></div>
+  <div class="paketler">
+    <div class="paket"><h3>3. ve 4. Sınıf</h3>
+      <div class="etiket"><span class="e1">Sesli anlatım</span><span class="e2">Resimli</span><span class="e3">Videolu</span></div>
+      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>3. sınıfta Hayat Bilgisi</li><li>4. sınıfta Sosyal, Din Kültürü, İnsan Hakları, Trafik</li><li>İngilizce ve kelime çalışması</li></ul>
+      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
+      <div class="git"><a href="ders/?sinif=3">3. sınıf</a><a href="ders/?sinif=4">4. sınıf</a></div></div>
+    <div class="paket"><h3>5. ve 6. Sınıf</h3>
+      <div class="etiket"><span class="e1">Çözümlü örnek</span><span class="e2">Bilişim</span><span class="e3">Başarı tablosu</span></div>
+      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>Sosyal Bilgiler, Din Kültürü</li><li>İngilizce, Bilişim Teknolojileri</li></ul>
+      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
+      <div class="git"><a href="ders/?sinif=5">5. sınıf</a><a href="ders/?sinif=6">6. sınıf</a></div></div>
+    <div class="paket"><h3>7. ve 8. Sınıf</h3>
+      <div class="etiket"><span class="e1">Bol test</span><span class="e2">İnkılap Tarihi</span><span class="e3">Güncel program</span></div>
+      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>7. sınıfta Sosyal Bilgiler</li><li>8. sınıfta T.C. İnkılap Tarihi</li><li>Din Kültürü, İngilizce</li></ul>
+      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
+      <div class="git"><a href="ders/?sinif=7">7. sınıf</a><a href="ders/?sinif=8">8. sınıf</a></div></div>
+    <div class="paket ing"><h3>İngilizce Kursu</h3>
+      <div class="etiket"><span class="e1">Yetişkinler için</span><span class="e2">Türkçe anlatım</span><span class="e3">A1 → B2</span></div>
+      <h4>Her ünitede</h4><ul><li>Okuma, dinleme, yazma, konuşma</li><li>Türklerin sık yaptığı hatalar</li><li>Kelimeler zamanı gelince tekrar</li></ul>
+      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
+      <div class="git"><a href="ingilizce-kursu/#/a1">A1</a><a href="ingilizce-kursu/#/a2">A2</a><a href="ingilizce-kursu/#/b1">B1</a><a href="ingilizce-kursu/#/b2">B2</a></div></div>
+  </div>
 </div></section>
-<section class="ton" id="basari" hidden><div class="ic"><div class="ust2"><div><h2>Başarı tablosu</h2><p>Test çöz, puan topla, sıranı yükselt.</p></div></div><div id="basari-kutu"></div></div></section>
-<section id="sayilar"><div class="ic"><p class="cumle"><b>910</b> konu ve ünite, <b>42.949</b> soru. Ücret yok, reklam yok.</p><p class="alti">Kayıt için yalnız bir takma ad ve kod yeter; e-posta, telefon ve gerçek ad sorulmaz. Derslerde ve İngilizcede kullanıcılar birbirine mesaj gönderemez.</p></div></section>
-<section class="ton" id="videolar" hidden><div class="ic"><div class="ust2"><h2>Videolu anlatımlar</h2><a id="kanal" target="_blank" rel="noopener" hidden>YouTube kanalımıza abone ol</a></div><div class="vid" id="video-kutu"></div></div></section>
-<section id="hikaye"><div class="ic bilgi"><div id="hikaye-kutu"></div>
+<section class="beyaz"><div class="ic">
+  <div class="baslik"><small>Ders Arkadaşım’ın</small><h2>Farkı ne?</h2></div>
+  <div class="fark">
+    <div class="fk" style="background:#1565d8"><span class="ik">📖</span><b>Kısa ve resimli konu anlatımı</b></div>
+    <div class="fk acik"><span class="ik">✍️</span><b>3.161 adım adım çözümlü örnek</b></div>
+    <div class="fk" style="background:#4f9a23"><span class="ik">💡</span><b>Yanlışın nedeni hemen açıklanır</b></div>
+    <div class="fk acik"><span class="ik">🏆</span><b>Sınıfına göre başarı tablosu</b></div>
+    <div class="fk acik"><span class="ik">🔒</span><b>E-posta, telefon, gerçek ad sorulmaz</b></div>
+    <div class="fk" style="background:#6a43c9"><span class="ik">🗣️</span><b>Sıfırdan B2’ye İngilizce kursu</b></div>
+    <div class="fk acik"><span class="ik">🚫</span><b>Kullanıcılar birbirine mesaj gönderemez</b></div>
+    <div class="fk" style="background:#0e8f8e"><span class="ik">📱</span><b>Telefonun ana ekranına eklenir</b></div>
+  </div>
+</div></section>
+<div class="pay-serit"><div class="ic"><p>İşine yarayacak birini tanıyor musun?</p><div class="pay"><button type="button" id="pay-ac">Arkadaşına gönder</button><a id="pay-wa" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a><button type="button" id="pay-kopya" hidden>Bağlantıyı kopyala</button><span id="pay-durum" role="status"></span></div></div></div>
+<section class="beyaz" id="basari" hidden><div class="ic"><div class="baslik"><small>Yarış</small><h2>Başarı tablosu</h2><p>Test çöz, puan topla, sıranı yükselt.</p></div><div id="basari-kutu"></div></div></section>
+<section id="videolar" hidden><div class="ic"><div class="mavi-kutu"><div class="baslik"><h2>Videolu anlatımlar</h2><p>Zor konular kısa videolarla.</p><a id="kanal" target="_blank" rel="noopener" hidden>YouTube kanalımıza abone ol ›</a></div><div class="vid" id="video-kutu"></div></div></div></section>
+<section class="beyaz" id="hikaye"><div class="ic bilgi"><div id="hikaye-kutu"></div>
 <div id="sorular"><h2>Sık sorulanlar</h2><details><summary>Kayıt olmak zorunda mıyım?</summary><p>Hayır. Kayıt olmadan da her şeyi kullanabilirsin. Kayıt olursan ilerlemen saklanır.</p></details><details><summary>Başka cihazdan devam edebilir miyim?</summary><p>Evet. Aynı takma ad ve kodla girince kaldığın yer karşına çıkar.</p></details><details><summary>Küçük çocuklar için İngilizce var mı?</summary><p>Var. Her sınıfın kendi İngilizce dersi ve ayrıca resimli kelime yolu bulunur.</p></details>
 <details><summary>Nasıl kayıt olurum?</summary><p>“Giriş yap” düğmesine basıp “Kayıt ol”u seç. Kendine bir takma ad ve bir kod belirle. Kodunu bir kâğıda yaz ya da velinle paylaş.</p></details>
 <details><summary>Kodumu unuttum, ne yapmalıyım?</summary><p>Seni siteye davet eden kişiye söyle; kodunu o yeniletebilir. İlerlemen silinmez.</p></details>
 <details><summary>Siteyi telefonun ana ekranına nasıl eklerim?</summary><p>Tarayıcının menüsünü aç, “Ana ekrana ekle” seçeneğine dokun. Artık uygulama gibi tek dokunuşla açılır.</p></details>
 <details><summary>Bizim Mahalle neden parola istiyor?</summary><p>Oyun yalnız arkadaş grubumuz içindir. Parolayı veli girer; parolası olmayan giremez.</p></details></div></div></section>
-<section class="ton" id="iletisim" hidden><div class="ic"><div class="ust2"><h2>İletişim</h2></div><div class="ilet" id="iletisim-kutu"></div></div></section>
+<section id="iletisim" hidden><div class="ic"><div class="baslik"><h2>İletişim</h2></div><div class="ilet" id="iletisim-kutu"></div></div></section>
 </main>
-<footer><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a><a href="ders/">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a><a href="carpim/">Çarpım tablosu</a><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div></footer>
+<footer><div class="ic">
+  <div><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>Okul dersleri ve İngilizce için ücretsiz, reklamsız çalışma sitesi.</div>
+  <div><b>Okul dersleri</b><a href="ders/">Bütün dersler</a><a href="carpim/">Çarpım tablosu</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a></div>
+  <div><b>İngilizce</b><a href="ingilizce-kursu/">İngilizce kursu</a><a href="ingilizce-kursu/#/seviye">Seviyemi bul</a></div>
+  <div><b>Diğer</b><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div>
+</div></footer>
 <script src="hesap.js?v=4"></script>
 <script src="siralama.js?v=1"></script>
 <script src="site-ayarlari.js?v=2"></script>
@@ -139,9 +239,11 @@ footer a{text-decoration:none;padding:6px 0}footer a:hover{text-decoration:under
   el("u-giris").onclick = function () { Hesap.ac("giris"); };
   el("u-kayit").onclick = function () { Hesap.ac("kayit"); };
   el("u-hesap").onclick = function () { Hesap.ac(); };
+  el("k-kayit").onclick = function () { Hesap.ac(el("u-hesap").hidden ? "kayit" : undefined); };
   Hesap.degisince(function (ad) {
     el("u-giris").hidden = el("u-kayit").hidden = !!ad; el("u-hesap").hidden = !ad;
     el("u-hesap").textContent = ad || ""; el("u-hesap").setAttribute("aria-label", "Hesabım: " + (ad || ""));
+    el("k-kayit").textContent = ad ? "Hesabım: " + ad : "Takma adla kayıt ol";
   });
 
   // Arkadaşına gönder: telefonda cihazın paylaşma penceresi, bilgisayarda WhatsApp ve kopyalama seçenekleri
