@@ -23,7 +23,7 @@
     yuzluk: function (r) { var ic = ""; for (var i = 0; i < 100; i++) ic += R(2 + (i % 10) * 17, 2 + Math.floor(i / 10) * 17, 17, 17, i < r.n ? D : K, 1); return S(174, 174, ic); },
     olculu: function (r) {
       var w = r.ad === "kare" ? 120 : 190, h = r.ad === "kare" ? 120 : 105;
-      return S(w + 110, h + 46, R(55, 30, w, h, A, 3) + Y(55 + w / 2, 21, r.en, 15) + '<text x="' + (55 + w + 10) + '" y="' + (35 + h / 2) + '" font-size="15" font-weight="800" fill="' + M + '">' + e(r.boy) + "</text>");
+      return S(w + Math.max(110, 70 + String(r.boy).length * 9), h + 46, R(55, 30, w, h, A, 3) + Y(55 + w / 2, 21, r.en, 15) + '<text x="' + (55 + w + 10) + '" y="' + (35 + h / 2) + '" font-size="15" font-weight="800" fill="' + M + '">' + e(r.boy) + "</text>");
     },
     cubukmodel: function (r) {
       var sol = r.satir.some(function (s) { return s.ad; }) ? 84 : 10, en = 0, ic = "", y = r.toplam ? 38 : 8;
