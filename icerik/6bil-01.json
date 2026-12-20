@@ -1,0 +1,936 @@
+{
+ "id": "6bil-01",
+ "ad": "Yenilikçi Teknolojiler ve Gelecek",
+ "simge": "🚀",
+ "ozet": "Artırılmış gerçeklikten akıllı eve yeni teknolojileri tanı, sınıflandır ve gelecek için kanıta dayalı çıkarım yap.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Telefonun kamerasını boş odana tutuyorsun. Ekranda, gerçekte olmayan bir masa duruyor. Masa sığıyor mu, rengi uyuyor mu, satın almadan görüyorsun. Daha önce zor olan ya da hiç yapılamayan bir işi yeni bir yolla yapan böyle teknolojilere **yenilikçi teknoloji** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Gerçeğe eklemek mi, yeni bir dünyaya girmek mi?"
+  },
+  {
+   "t": "p",
+   "m": "**Artırılmış gerçeklik**, gerçek görüntünün üstüne dijital yazı, resim ya da model ekler. Çevreni görmeye devam edersin. **Sanal gerçeklik** ise seni bilgisayarın ürettiği yapay bir ortama alır. Özel başlığı takınca odanı değil, o ortamı görürsün."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Artırılmış",
+    "b": "Sanal",
+    "ayriA": [
+     "çevreni görürsün",
+     "gerçeğe ekleme"
+    ],
+    "ayriB": [
+     "yapay ortam",
+     "başlık takılır"
+    ],
+    "ortak": [
+     "dijital görüntü"
+    ]
+   },
+   "alt": "Artırılmış gerçeklik ile sanal gerçekliğin farkları ve ortak yönü"
+  },
+  {
+   "t": "baslik",
+   "m": "Öteki yenilikler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Teknoloji",
+    "Ne yapar?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Giyilebilir teknoloji",
+     "Üstte taşınır, bedenden ya da hareketten veri toplar",
+     "Adım sayan bileklik"
+    ],
+    [
+     "Bulut bilişim",
+     "Saklama ve işlem gücünü internet üzerinden sunar",
+     "Her cihazdan açılan ortak belge"
+    ],
+    [
+     "Yapay zekâ",
+     "Verideki örüntülerden yararlanıp tahmin ya da öneri üretir",
+     "Konuşmayı yazıya çeviren program"
+    ],
+    [
+     "Akıllı ev",
+     "Algılayıcılı, birbirine bağlı eşyalarla çalışır",
+     "Hava kararınca yanan lamba"
+    ],
+    [
+     "3B yazıcı",
+     "Dijital modeli katman katman gerçek nesneye çevirir",
+     "Kırılan parçanın yenisi"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Akıllı eşyaların ortak düzeni şöyledir: **Algılayıcı** (sensör) ortamı ölçer, program ölçümü değerlendirir, cihaz da bir iş yapar. Eşyaların ağ üzerinden birbirine veri göndermesine **nesnelerin interneti** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Algılayıcı: toprak kuru",
+     "Program: kuruysa sula",
+     "Cihaz: vanayı açar",
+     "Toprak ıslanınca durur"
+    ]
+   },
+   "alt": "Akıllı sulamanın algıla, karar ver, uygula düzeni"
+  },
+  {
+   "t": "ornek",
+   "m": "Baran'ın dedesinin serasında akıllı sulama var. Bu bir akıllı tarım uygulaması. Aynı düzen **sağlıkta** nabız izler, **sanayide** robot kolu yönetir, **eğitimde** görme güçlüğü olan öğrenciye metni sesli okur. Teknoloji aynı olsa da kullanıldığı alan değişir."
+  },
+  {
+   "t": "baslik",
+   "m": "Geleceği tahmin etmek"
+  },
+  {
+   "t": "p",
+   "m": "Gelecek için söylediğimiz şey bir **çıkarımdır**: Geçmişteki değişime ve bugünkü kanıtlara bakarak vardığımız sonuç. “Cihazlar yıllar içinde küçüldü, küçülmeyi sürdürebilir” bir çıkarımdır. “2050'de herkes uçan arabaya binecek” ise kanıtı olmayan kesin bir sözdür."
+  },
+  {
+   "t": "ipucu",
+   "m": "Her yenilik için iki soru sor: **Kime ne yarar sağlar? Hangi riski getirir?** Adım sayan bileklik harekete yardım edebilir ama sağlık bilgisi toplar. Yararı ve riski birlikte görmek, teknolojiyi bilinçli kullanmaktır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cama çizilen gerçeklik",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Saydam bir poşet dosyayı gözünün önüne tut ve odana bak. Üstüne silinebilir kalemle bir kedi çizdiğini düşün. Kedi koltuğunda oturuyormuş gibi görünür. Oda gerçek, kedi eklenti. İşte **artırılmış gerçeklik**."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi bir ayakkabı kutusunun içine deniz altı resmi yapıştırdığını, küçük bir delikten yalnız içeriye baktığını düşün. Odayı hiç görmüyorsun. Bu da **sanal gerçeklik** modeli."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🛋️ ➕ 🐈 🔹 📦 👀 🐠"
+     },
+     "alt": "Koltuğa eklenen kedi ve kutunun içindeki deniz"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Model",
+      "Odayı görüyor musun?",
+      "Neye benziyor?"
+     ],
+     "sat": [
+      [
+       "Saydam dosya",
+       "Evet",
+       "Artırılmış gerçeklik"
+      ],
+      [
+       "Delikli kutu",
+       "Hayır",
+       "Sanal gerçeklik"
+      ]
+     ]
+    }
+   ],
+   "soru": {
+    "s": "Saydam dosyaya odanın üstüne gelecek biçimde bir ok çizdin. Bu model neyi anlatır?",
+    "sec": [
+     "Artırılmış gerçekliği",
+     "Sanal gerçekliği",
+     "Bulut bilişimi"
+    ],
+    "a": "Oda görünmeye devam ediyor, üstüne bir bilgi eklendi."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in müze gezisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir sınıfıyla müzeye gitti. Kırık bir testiye tableti tutunca ekranda testinin eksik parçaları tamamlandı. Testi hâlâ karşısındaydı, yalnız üstüne dijital parçalar eklenmişti."
+    },
+    {
+     "t": "p",
+     "m": "Yan salonda bir başlık taktı. Bir anda kendini iki bin yıl önceki çarşıda buldu. Sağına dönünce tezgâhlar, yukarı bakınca gökyüzü. Müze salonunu hiç görmüyordu; bu yüzden görevli yanında durdu."
+    },
+    {
+     "t": "p",
+     "m": "Bahçede ağaçların altında küçük kutular vardı. Toprağın nemini ölçüp sulamayı başlatıyorlardı. Çıkışta Nehir'in bilekliği 6 200 adım gösteriyordu."
+    },
+    {
+     "t": "p",
+     "m": "Nehir defterine dört satır yazdı: tablet, artırılmış; başlık, sanal; bahçe, nesnelerin interneti; bileklik, giyilebilir."
+    }
+   ],
+   "soru": {
+    "s": "Görevli, başlık takan öğrencinin yanında neden durdu?",
+    "sec": [
+     "Öğrenci çevresini göremediği için",
+     "Başlık internete bağlı olmadığı için",
+     "Öğrencinin adımlarını saymak için"
+    ],
+    "a": "Sanal gerçeklikte gerçek ortam görülmez, çarpma tehlikesi olabilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Gelecek hunisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Bugünü bir noktaya, geleceği o noktadan açılan bir huniye benzet. İleri gittikçe huni genişler, çünkü olabileceklerin sayısı artar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Bölge",
+      "Ne demek?",
+      "Örnek (kâğıt ders kitabı)"
+     ],
+     "sat": [
+      [
+       "Büyük olasılıkla",
+       "Bugünkü gidiş sürerse",
+       "Dijital kitapların yanında kullanılır"
+      ],
+      [
+       "Olabilir",
+       "Bir koşul değişirse",
+       "Kitaplar deneyleri üç boyutlu gösterir"
+      ],
+      [
+       "Bizim isteyeceğimiz",
+       "Emek verirsek",
+       "Her çocuk her kitaba ulaşır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her bölgeye bir cümle yazıp yanına kanıtını ekle. Kanıt bulamıyorsan cümleni hunide daha dışa, “olabilir” bölgesine taşı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Hunide tek bir çizgi yoktur. “Kesin böyle olacak” yerine “şu sürerse böyle olabilir” de."
+    }
+   ],
+   "soru": {
+    "s": "Huni ileri gittikçe neden genişler?",
+    "sec": [
+     "Uzak gelecekte olabilecek şeyler çoğaldığı için",
+     "Teknoloji her yıl daha büyük cihazlar ürettiği için",
+     "Uzak geleceği yakından daha kesin bildiğimiz için"
+    ],
+    "a": "Zaman uzadıkça değişebilecek koşul sayısı artar, belirsizlik büyür."
+   }
+  }
+ ],
+ "derin": [
+  "Sanal gerçeklik başlığı iki göze birbirinden biraz farklı iki görüntü verir. Gerçek hayatta da iki gözün aynı nesneyi biraz ayrı açılardan görür; beynin bunları birleştirip derinlik algılar. Başlık bu özellikten yararlanır. Başını çevirdiğinde algılayıcılar hareketi ölçer ve görüntü de seninle döner.",
+  "Bir buluş neden bir anda değil de zamanla yayılır? Önce pahalıdır ve az kişi kullanır. Üretim arttıkça ucuzlar, kullananlar eksiklerini bildirir, yeni sürümler çıkar. Ayrıca yeni teknoloji çoğu zaman başka buluşların birleşmesidir: akıllı saat; küçük pil, algılayıcı ve kablosuz ağ olmadan yapılamazdı.",
+  "Yeni bir teknoloji eskisini her zaman yok etmez. Televizyon yaygınlaşınca radyo bitmedi; arabada, mutfakta, iş yaparken dinlenir oldu. Bu yüzden iyi bir gelecek çıkarımı yalnız “ne gelecek?” diye sormaz. “Eskisi hangi işte daha iyi kalacak?” sorusunu da sorar.",
+  "Akıllı bir eşya ne kadar çok veri toplarsa o kadar iyi hizmet verebilir. Ama bu veri kimde duruyor, ne kadar saklanıyor, kim görebiliyor? Bir kapı zilinin kamerası evi korurken komşunun bahçesini de çekebilir. Teknoloji geliştirenler bu yüzden yalnız “yapabilir miyiz?” değil, “böyle yapmalı mıyız?” sorusunu da tartışır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir uygulama, kamerayı gökyüzüne tutunca yıldızların adlarını görüntünün üstüne yazıyor. Bu hangi teknolojidir?",
+   "adimlar": [
+    "Gerçek ortam görünüyor mu? Evet, gökyüzü görünüyor.",
+    "Üstüne dijital bilgi ekleniyor mu? Evet, yıldız adları.",
+    "Gerçek görüntü + dijital ekleme = artırılmış gerçeklik."
+   ],
+   "sonuc": "Artırılmış gerçeklik."
+  },
+  {
+   "soru": "Akıllı bir pencere, yağmur başlayınca kendiliğinden kapanıyor. Algılayıcı, karar ve uygulama adımlarını bul.",
+   "adimlar": [
+    "Algılayıcı: yağmur damlasını algılar.",
+    "Karar: program “yağmur varsa kapat” kuralını uygular.",
+    "Uygulama: motor pencereyi kapatır."
+   ],
+   "sonuc": "Algıla, karar ver, uygula düzeni yağmur algılayıcısı, program ve motorla kurulmuştur."
+  },
+  {
+   "soru": "Bir köyde yılda bir kez doktor geliyor. Görüntülü muayene ve evde tansiyon ölçen cihaz kullanılmaya başlanıyor. Yararını ve riskini yaz.",
+   "adimlar": [
+    "Yarar: hasta uzak yola gitmeden doktorla görüşür, ölçümler düzenli izlenir.",
+    "Risk: sağlık verisi korunmalıdır; internet kesilirse görüşme aksar.",
+    "Denge: yüz yüze muayene gereken durumlar için yol açık tutulur."
+   ],
+   "sonuc": "Uzaktan sağlık hizmeti ulaşımı kolaylaştırır ama verinin korunması ve yüz yüze hizmetin sürmesi gerekir."
+  },
+  {
+   "soru": "Bir kütüphanede sesli kitap ödünç alma sayısı dört yılda 100, 180, 260, 340 oldu. Gelecek yıl için nasıl bir çıkarım yaparsın?",
+   "adimlar": [
+    "Artışa bakarız: 180 − 100 = 80, 260 − 180 = 80, 340 − 260 = 80.",
+    "Her yıl 80 artmış.",
+    "Gidiş sürerse 340 + 80 = 420 beklenir.",
+    "Kesin değildir; yeni kitap gelmemesi ya da başka bir kütüphane açılması sonucu değiştirebilir."
+   ],
+   "sonuc": "Gidiş sürerse yaklaşık 420 ödünç alma beklenir; bu kesin bilgi değil, kanıta dayalı bir çıkarımdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Artırılmış gerçeklik ile sanal gerçeklik aynı şeydir.",
+   "dogru": "Artırılmış gerçeklikte çevreni görürsün, üstüne dijital öge eklenir. Sanal gerçeklikte yapay bir ortamın içindesindir."
+  },
+  {
+   "yanlis": "Yapay zekâ her zaman doğruyu söyler.",
+   "dogru": "Yapay zekâ verideki örüntülere göre tahmin üretir; yanılabilir. Önemli bilgiyi başka kaynaktan denetle."
+  },
+  {
+   "yanlis": "Uzmanlar söylüyorsa gelecek kesin bellidir.",
+   "dogru": "Uzman tahminleri kanıta dayanır ama yine de çıkarımdır. Koşullar değişince sonuç da değişebilir."
+  },
+  {
+   "yanlis": "Yeni teknoloji ya tamamen iyi ya tamamen kötüdür.",
+   "dogru": "Aynı teknolojinin yararı da riski de olabilir. Nasıl ve nerede kullanıldığı sonucu değiştirir."
+  }
+ ],
+ "etkinlik": {
+  "ad": "2050'de Bir Okul Günü",
+  "sure": "30 dakika",
+  "malzeme": [
+   "Boş kâğıt",
+   "Kurşun kalem",
+   "Renkli kalemler"
+  ],
+  "adimlar": [
+   "Kâğıdı dört kareye böl: okula gidiş, ders, öğle arası, eve dönüş.",
+   "Her kareye 2050'de olabileceğini düşündüğün bir sahne çiz. Her sahnede bir teknoloji olsun.",
+   "Her teknolojinin yanına bugünkü kanıtını yaz: “Bugün şu var, bu yüzden şu olabilir.”",
+   "Yeşil kalemle bir yararını, kırmızı kalemle bir riskini ekle.",
+   "Resmini ailene anlat. Onlara çocukken gelecek için ne hayal ettiklerini sor."
+  ],
+  "bak": [
+   "Hangi sahnemin kanıtı en güçlü?",
+   "Riskini azaltmak için ne yapılabilir?",
+   "2050'de değişmeden kalacağını düşündüğüm şey ne?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Gerçek görüntünün üstüne dijital yazı ya da model ekleyen teknoloji hangisidir?",
+   "sec": [
+    "Artırılmış gerçeklik",
+    "Sanal gerçeklik",
+    "Bulut bilişim",
+    "3B yazıcı"
+   ],
+   "a": "Artırılmış gerçeklikte çevreni görürsün; üstüne dijital ögeler eklenir."
+  },
+  {
+   "s": "Kullanıcıyı bilgisayarın ürettiği yapay bir ortama alan teknoloji hangisidir?",
+   "sec": [
+    "Sanal gerçeklik",
+    "Artırılmış gerçeklik",
+    "Giyilebilir teknoloji",
+    "Nesnelerin interneti"
+   ],
+   "a": "Sanal gerçeklikte gerçek çevre yerine yapay ortam görülür."
+  },
+  {
+   "s": "Adımları sayan bileklik hangi gruba girer?",
+   "sec": [
+    "Giyilebilir teknoloji",
+    "Bulut bilişim",
+    "Sanal gerçeklik",
+    "3B yazdırma"
+   ],
+   "a": "Üstte taşınan ve veri toplayan cihazlar giyilebilir teknolojidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⌚ 👟 ❤️"
+   }
+  },
+  {
+   "s": "Ortamdaki ışık, sıcaklık ya da nemi ölçen parçaya ne ad verilir?",
+   "sec": [
+    "Algılayıcı",
+    "Hoparlör",
+    "Yazıcı",
+    "Klasör"
+   ],
+   "a": "Algılayıcı (sensör) ortamı ölçer ve veriyi programa iletir."
+  },
+  {
+   "s": "3B yazıcı nasıl çalışır?",
+   "sec": [
+    "Dijital modeli katman katman nesneye çevirir",
+    "Kâğıttaki yazıyı tarayıp sese dönüştürür",
+    "Fotoğrafı büyüterek duvara yansıtır",
+    "Belgeyi internetteki bir sunucuda saklar"
+   ],
+   "a": "3B yazıcı, malzemeyi üst üste katmanlar hâlinde ekleyerek nesneyi oluşturur."
+  },
+  {
+   "s": "Gelecekle ilgili bir çıkarımın en güçlü dayanağı hangisidir?",
+   "sec": [
+    "Geçmişteki değişim ve bugünkü kanıtlar",
+    "Filmlerdeki en heyecanlı sahneler",
+    "En kalabalık arkadaş grubunun dileği",
+    "Bir reklamda geçen iddialı söz"
+   ],
+   "a": "Çıkarım kanıttan yola çıkar; film ya da reklam kanıt sayılmaz."
+  },
+  {
+   "s": "Hangisi bulut bilişime örnektir?",
+   "sec": [
+    "Üç kişinin aynı belgeyi kendi cihazından düzenlemesi",
+    "Bir defterin çantada okula götürülmesi",
+    "Fotoğrafın kâğıda bastırılıp albüme konması",
+    "Hesap makinesinin pille çalışması"
+   ],
+   "a": "Belge internetteki sunucularda durduğu için farklı cihazlardan açılabilir."
+  },
+  {
+   "s": "Bir telefon uygulaması, tuttuğun yaprağın hangi ağaca ait olduğunu binlerce fotoğraftan öğrendiği örüntülerle tahmin ediyor. Burada asıl kullanılan teknoloji nedir?",
+   "sec": [
+    "Yapay zekâ",
+    "3B yazıcı",
+    "Sanal gerçeklik",
+    "Giyilebilir teknoloji"
+   ],
+   "a": "Veriden örüntü öğrenip tahmin üretmek yapay zekânın işidir."
+  },
+  {
+   "s": "Bir deney uygulamasının iki sürümü var.\nSürüm 1: Masanın üstünde, kamera görüntüsünde dönen bir atom modeli beliriyor.\nSürüm 2: Başlığı takan öğrenci kendini dev bir atomun içinde buluyor, sınıfı görmüyor.\nHangi eşleştirme doğrudur?",
+   "sec": [
+    "1 artırılmış, 2 sanal gerçeklik",
+    "1 sanal, 2 artırılmış gerçeklik",
+    "İkisi de artırılmış gerçeklik",
+    "İkisi de sanal gerçeklik"
+   ],
+   "a": "İlkinde masa görünüyor ve üstüne model ekleniyor; ikincisinde yapay ortam var.",
+   "zor": true
+  },
+  {
+   "s": "Akışta akıllı bir lambanın çalışması var. “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Program: karanlıksa lambayı yak",
+    "Lamba: ampulün rengini değiştir",
+    "Kullanıcı: düğmeye elle bas",
+    "Pencere: perdeyi dışarı as"
+   ],
+   "a": "Algılayıcının ölçümünden sonra program kurala göre karar verir, sonra cihaz uygular.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Algılayıcı: ışık az",
+     "?",
+     "Lamba yanar"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir okulda çevrim içi kursa katılan öğrenci sayısını gösteriyor. Hangisi kanıta dayalı bir çıkarımdır?",
+   "sec": [
+    "Gidiş sürerse gelecek yıl sayı artabilir",
+    "Gelecek yıl sayı kesinlikle 200 olacak",
+    "Bütün okullarda sayı aynı biçimde arttı",
+    "Gelecek yıl yüz yüze ders kalkacak"
+   ],
+   "a": "Sayı her yıl artmış; ancak kesin bir değer ya da başka okullar için kanıt yok.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Katılan öğrenci",
+    "veri": [
+     [
+      "2023",
+      20
+     ],
+     [
+      "2024",
+      45
+     ],
+     [
+      "2025",
+      70
+     ],
+     [
+      "2026",
+      95
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "I. Yaşlı bir kişinin düştüğünü fark edip yakınına haber vermesi\nII. Kalp atışı bilgisinin izinsiz paylaşılması\nIII. Uyku süresini gösterip düzen kurmaya yardım etmesi\nAkıllı bir bileklik için hangileri **yarar** sayılır?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "Yalnız II",
+    "II ve III"
+   ],
+   "a": "II bir gizlilik riskidir; ötekiler kullanıcıya yardım eder.",
+   "zor": true
+  },
+  {
+   "s": "Eşyaların ağ üzerinden birbirine veri göndermesine ne denir?",
+   "sec": [
+    "Nesnelerin interneti",
+    "Sanal gerçeklik",
+    "Görsel düzenleme",
+    "Kelime işlem"
+   ],
+   "a": "Akıllı lamba, termostat ve priz gibi eşyaların bağlantılı çalışması buna örnektir."
+  },
+  {
+   "s": "Hangi teknolojiyi kullanırken gerçek odanı görmeye devam edersin?",
+   "sec": [
+    "Kamerada odaya sanal koltuk yerleştirirken",
+    "Başlıkla yapay bir uzay gemisinde gezerken",
+    "Başlıkla yapay bir denizin dibine dalarken",
+    "Başlıkla yapay bir dağa tırmanırken"
+   ],
+   "a": "Kamera görüntüsüne koltuk eklemek artırılmış gerçekliktir; ötekilerde yapay ortam görülür."
+  },
+  {
+   "s": "Resimdeki ikililerden hangisi akıllı evi en iyi anlatır?",
+   "sec": [
+    "Ev ile ağ bağlantısı",
+    "Araba ile benzin",
+    "Kitap ile kalem",
+    "Top ile kale"
+   ],
+   "a": "Akıllı evde eşyalar ağa bağlanır ve veri alıp verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 📶 💡 🌡️"
+   }
+  },
+  {
+   "s": "Sanal gerçeklik başlığı takarken çevrenin boş olması neden gerekir?",
+   "sec": [
+    "Çevreni görmediğin için çarpabilirsin",
+    "Başlık boş odada daha hafif olur",
+    "Eşyalar internet hızını düşürür",
+    "Yapay görüntü eşyaların rengini alır"
+   ],
+   "a": "Başlık gerçek ortamı kapattığı için çevredeki eşyalar tehlike oluşturabilir."
+  },
+  {
+   "s": "Fabrikada ağır kapıları takan robot kol, teknolojinin hangi alandaki kullanımıdır?",
+   "sec": [
+    "Sanayi",
+    "Sağlık",
+    "Eğitim",
+    "Haberleşme"
+   ],
+   "a": "Üretim işleri sanayi alanına girer."
+  },
+  {
+   "s": "Aşağıdaki sözlerden hangisi çıkarım **değildir**, ölçülmüş bir bilgidir?",
+   "sec": [
+    "Bu yıl kütüphanede 12 tablet var",
+    "Beş yıl sonra tablet sayısı artabilir",
+    "Kitaplar daha çok dijital olabilir",
+    "İleride robotlar rafları dizebilir"
+   ],
+   "a": "Sayılan tablet bugünün bilgisidir; ötekiler geleceğe ilişkin çıkarımdır."
+  },
+  {
+   "s": "Görme güçlüğü olan bir öğrencinin ders metnini telefonuna sesli okutması hangi yararı gösterir?",
+   "sec": [
+    "Bilgiye erişimde eşitliği artırmasını",
+    "Ekran süresini sıfıra indirmesini",
+    "Kâğıt kitapların yok olmasını",
+    "Metnin kendiliğinden kısalmasını"
+   ],
+   "a": "Teknoloji, farklı gereksinimi olan kişilerin aynı bilgiye ulaşmasını sağlayabilir."
+  },
+  {
+   "s": "Yeni bir teknolojinin yalnız yararını anlatan bir tanıtım için ne yapmak doğrudur?",
+   "sec": [
+    "Risklerini başka kaynaklardan da araştırmak",
+    "Tanıtımı tek kaynak olarak kullanmak",
+    "Teknolojiyi hiç araştırmadan reddetmek",
+    "En çok beğenilen yorumu doğru saymak"
+   ],
+   "a": "Dengeli karar için yarar ve risk birlikte incelenir."
+  },
+  {
+   "s": "Bir çiftçinin akıllı sulama düzeni gece yağmur yağarken de çalıştı. Nem algılayıcısının üstü naylonla kapalı kalmış. Sorunun kaynağı hangi adımdadır?",
+   "sec": [
+    "Algılama adımında",
+    "Karar kuralının yazımında",
+    "Vananın suyu açmasında",
+    "Suyun tarlaya ulaşmasında"
+   ],
+   "a": "Algılayıcı kapalı olduğu için toprağın ıslandığını ölçemedi; program da yanlış veriyle karar verdi.",
+   "zor": true
+  },
+  {
+   "s": "Zaman çizelgesine göre hangi yorum yapılabilir?",
+   "sec": [
+    "Yapay ortam fikri internet sitelerinden önce denenmiştir",
+    "Yapay ortam başlıkları son beş yılda icat edilmiştir",
+    "Web sayfaları ilk uydudan önce kullanılmıştır",
+    "İlk uydu yapay ortam başlığından sonra fırlatılmıştır"
+   ],
+   "a": "1968, 1991'den öncedir. Bugün yeni görünen fikirlerin kökü eski olabilir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1957",
+      "İlk yapay uydu"
+     ],
+     [
+      "1968",
+      "Başa takılan görüntü düzeneği denendi"
+     ],
+     [
+      "1991",
+      "Web herkese açıldı"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Robotlar geldi, bütün meslekler yok olacak.” Azra: “Bazı işler değişebilir, yeni işler de ortaya çıkabilir.” Umut: “Teknoloji meslekleri hiç etkilemez.” Hangi değerlendirme en uygundur?",
+   "sec": [
+    "Azra değişimi iki yönüyle düşünmüştür",
+    "Kerem kesin kanıt göstererek konuşmuştur",
+    "Umut geçmişteki değişimleri hesaba katmıştır",
+    "Kerem ile Umut aynı görüşü savunmuştur"
+   ],
+   "a": "Kerem ve Umut uç ve kesin konuşuyor. Azra olasılık diliyle iki yönü de anıyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye üç soruna çözüm arıyor:\n1. Boş otopark yeri bulunamıyor.\n2. Turistler yıkık kalenin eski hâlini merak ediyor.\n3. Müze deposundaki kırık vazonun dokunulabilir bir kopyası isteniyor.\nSırasıyla en uygun üçlü hangisidir?",
+   "sec": [
+    "Algılayıcı ağı, artırılmış gerçeklik, 3B yazıcı",
+    "3B yazıcı, algılayıcı ağı, sanal gerçeklik",
+    "Artırılmış gerçeklik, 3B yazıcı, algılayıcı ağı",
+    "Giyilebilir teknoloji, 3B yazıcı, bulut bilişim"
+   ],
+   "a": "Algılayıcı boş yeri bildirir, artırılmış gerçeklik kaleyi yerinde tamamlar, 3B yazıcı kopya üretir.",
+   "zor": true
+  },
+  {
+   "s": "Yapay zekâ bir öneriyi neye dayanarak üretir?",
+   "sec": [
+    "Verilerden öğrendiği örüntülere",
+    "Kendi çocukluk anılarına",
+    "Bilgisayarın rengine",
+    "Ekranın büyüklüğüne"
+   ],
+   "a": "Yapay zekâ verideki örüntüleri kullanır; insan gibi anısı yoktur."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi giyilebilir teknoloji **değildir**?",
+   "sec": [
+    "Masaüstü bilgisayar",
+    "Akıllı saat",
+    "Nabız ölçen göğüs bandı",
+    "Adım sayan bileklik"
+   ],
+   "a": "Masaüstü bilgisayar üstte taşınmaz."
+  },
+  {
+   "s": "“2050'de kesin herkes Mars'ta yaşayacak.” sözünün sorunu nedir?",
+   "sec": [
+    "Kanıt göstermeden kesin konuşması",
+    "Gelecekten söz etmesi",
+    "Bir gezegenin adını anması",
+    "Bir tarih belirtmesi"
+   ],
+   "a": "Gelecek için söylenenler çıkarımdır; kesin dil ve kanıtsızlık sözü zayıflatır."
+  },
+  {
+   "s": "Doktorun uzaktaki hastayla görüntülü görüşmesi hangi alanda yeniliktir?",
+   "sec": [
+    "Sağlık",
+    "Tarım",
+    "Sanayi",
+    "Turizm"
+   ],
+   "a": "Muayene ve hasta izleme sağlık alanındadır."
+  },
+  {
+   "s": "Venn şemasında “?” yerine hangisi yazılabilir?",
+   "sec": [
+    "Dijital görüntü",
+    "Yalnız gerçek görüntü",
+    "Kâğıda baskı",
+    "Topraktan ölçüm"
+   ],
+   "a": "Her ikisinde de bilgisayarın ürettiği dijital görüntü kullanılır.",
+   "r": {
+    "tur": "venn",
+    "a": "Artırılmış",
+    "b": "Sanal",
+    "ayriA": [
+     "çevre görünür"
+    ],
+    "ayriB": [
+     "çevre görünmez"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Akıllı süpürge, önüne çıkan sandalyeye çarpmadan dönüyor. Bunu sağlayan ilk adım hangisidir?",
+   "sec": [
+    "Engelin algılanması",
+    "Tozun torbada toplanması",
+    "Pilin şarj edilmesi",
+    "Tekerin yön değiştirmesi"
+   ],
+   "a": "Önce algılayıcı engeli fark eder, sonra program karar verir, tekerler de döner."
+  },
+  {
+   "s": "Dedesinden kalan bir oyuncağın kırılan tekerleğini yeniden yapmak isteyen Duru'ya en çok hangisi yardım eder?",
+   "sec": [
+    "3B yazıcı",
+    "Bulut bilişim",
+    "Sanal gerçeklik başlığı",
+    "Akıllı termostat"
+   ],
+   "a": "3B yazıcı dijital modelden gerçek bir parça üretebilir."
+  },
+  {
+   "s": "Bir sınıf “akıllı tahta, sesli çeviri, sera algılayıcısı” örneklerini **kullanıldığı alana** göre ayıracak. Uygun ayrım hangisidir?",
+   "sec": [
+    "Eğitim, iletişim, tarım",
+    "Büyük, orta, küçük",
+    "Pahalı, ucuz, orta",
+    "Siyah, beyaz, yeşil"
+   ],
+   "a": "Kullanım alanı, teknolojinin nerede işe yaradığını anlatır; ötekiler boyut, fiyat ve renktir."
+  },
+  {
+   "s": "Grafik, aynı dersi üç yolla işleyen sınıflarda konuyu hatırlayan öğrenci sayısını gösteriyor. Her sınıf 25 kişi. Hangi yorum **yapılamaz**?",
+   "sec": [
+    "Sanal gezi bütün derslerde en iyisidir",
+    "Bu derste sanal gezi sınıfı en çok hatırlamıştır",
+    "Maket sınıfı, düz anlatımdan çok hatırlamıştır",
+    "Hiçbir sınıfta herkes hatırlamamıştır"
+   ],
+   "a": "Veri yalnız tek dersten geliyor; bütün derslere genellenemez.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hatırlayan öğrenci",
+    "veri": [
+     [
+      "Düz anlatım",
+      11
+     ],
+     [
+      "Maket",
+      16
+     ],
+     [
+      "Sanal gezi",
+      19
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Can, akıllı bebek izleme kamerası alan teyzesine öneri hazırlıyor. Hangi öneri doğrudan **gizlilik** riskini azaltır?",
+   "sec": [
+    "Görüntüye kimlerin erişebildiğini sınırlamak",
+    "Kamerayı odanın rengine uygun seçmek",
+    "Kameranın kutusunu kardeşine vermek",
+    "Görüntünün parlaklığını artırmak"
+   ],
+   "a": "Gizlilik, veriyi kimin görebildiğiyle ilgilidir. Erişimi sınırlamak riski azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Bir okulda yıllara göre kullanılan kâğıt: 2024'te 90, 2025'te 75, 2026'da 60 paket. Bu azalma aynen sürerse 2027'de kaç paket beklenir?",
+   "sec": [
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "a": "Her yıl 15 paket azalıyor: 60 − 15 = 45. Bu bir çıkarımdır, koşullar değişirse sayı da değişir.",
+   "h": "60-(75-60)",
+   "zor": true
+  },
+  {
+   "s": "Elif'in raporundaki dört cümleden hangisi bir **kanıt** değil, **çıkarımdır**?",
+   "sec": [
+    "Okulda ileride daha çok robotik dersi olabilir",
+    "Geçen yıl robotik kursuna 14 kişi katıldı",
+    "Bu yıl kursa 22 kişi katıldı",
+    "Okul bu yıl iki robot seti aldı"
+   ],
+   "a": "Sayılar ve alınan setler bilinen olgulardır. İlerisi için söylenen söz, onlardan çıkarılan sonuçtur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi ikilide teknoloji ile yaptığı iş doğru eşleşmiştir?",
+   "sec": [
+    "Algılayıcı: ortamı ölçme",
+    "Bulut: nesne basma",
+    "3B yazıcı: nabız ölçme",
+    "Bileklik: sunucuda saklama"
+   ],
+   "a": "Algılayıcı ortamdan veri toplar; öteki eşleştirmeler birbirine karışmıştır."
+  },
+  {
+   "s": "Yeni bir teknoloji için “riskini de düşünmek” ne demektir?",
+   "sec": [
+    "Doğurabileceği sorunları önceden görmek",
+    "O teknolojiyi herkese yasaklamak",
+    "Yararlarını raporda saklamak",
+    "Yalnız fiyatını karşılaştırmak"
+   ],
+   "a": "Risk düşünmek, sorunları görüp önlem almayı sağlar."
+  },
+  {
+   "s": "Oyunda kamera görüntüsündeki parkın üstünde sanal balonlar beliriyor ve parkta yürüyerek topluyorsun. Bu oyun hangi teknolojiyi kullanır?",
+   "sec": [
+    "Artırılmış gerçeklik",
+    "Sanal gerçeklik",
+    "3B yazıcı",
+    "Bulut yedekleme"
+   ],
+   "a": "Park gerçek, balonlar sonradan eklenmiş dijital ögelerdir."
+  },
+  {
+   "s": "Akıllı termostat ne işe yarar?",
+   "sec": [
+    "Sıcaklığı ölçüp ısıtmayı ayarlamaya",
+    "Telefonun şarjını uzatmaya",
+    "Evin fotoğraflarını düzenlemeye",
+    "Kapının önündeki adımları saymaya"
+   ],
+   "a": "Termostat sıcaklığı ölçer ve belirlenen dereceye göre ısıtmayı açıp kapatır."
+  },
+  {
+   "s": "Aşağıdaki buluşlardan hangisi algılayıcı kullanmadan da işini yapabilir?",
+   "sec": [
+    "Kâğıda basılmış bir harita",
+    "Yağmurda kapanan pencere",
+    "Hareketle yanan lamba",
+    "Düşmeyi haber veren bileklik"
+   ],
+   "a": "Basılı harita ölçüm yapmaz. Ötekiler yağmuru, hareketi ya da düşmeyi algılar."
+  },
+  {
+   "s": "Televizyon yaygınlaştıktan sonra radyo kullanılmaya devam etti. Bu bilgi hangi düşünceyi destekler?",
+   "sec": [
+    "Yeni teknoloji eskisini her zaman yok etmez",
+    "Yeni teknoloji her zaman başarısız olur",
+    "Eski teknolojiler hiç değişmeden kalır",
+    "İnsanlar yeni teknolojiye hiç alışamaz"
+   ],
+   "a": "Radyo, başka iş yaparken dinlenebildiği için yerini korudu."
+  },
+  {
+   "s": "Sesli yardımcıya “Işığı aç” diyorsun ama o müzik açıyor. En olası neden hangisidir?",
+   "sec": [
+    "Yapay zekânın sözünü yanlış tahmin etmesi",
+    "Lambanın ampulünün çok parlak olması",
+    "Müziğin ışıktan daha yüksek sesli olması",
+    "Evin duvarlarının açık renk olması"
+   ],
+   "a": "Konuşmayı tanıyan program tahmin yapar; gürültü ya da söyleyiş onu yanıltabilir."
+  },
+  {
+   "s": "I. Küçük ve uzun ömürlü piller\nII. Hareket algılayıcıları\nIII. Kablosuz bağlantı\nAkıllı saatin ortaya çıkmasına hangileri katkı sağlamıştır?",
+   "sec": [
+    "I, II ve III",
+    "Yalnız I",
+    "I ve II",
+    "Yalnız III"
+   ],
+   "a": "Bir yenilik çoğu zaman birden çok buluşun birleşmesidir; saat üçünü de kullanır."
+  },
+  {
+   "s": "Pasta grafik 40 kişinin “Akıllı evde en çok ne sizi düşündürür?” yanıtını gösteriyor. Üretici, en çok kişinin kaygısını azaltmak istiyor. Ne yapmalıdır?",
+   "sec": [
+    "Verinin nerede saklandığını açıkça anlatmalı",
+    "Cihazların fiyatını yarıya indirmeli",
+    "Düğmelerin yazısını büyütmeli",
+    "Cihazlara yeni renkler eklemeli"
+   ],
+   "a": "En büyük dilim gizlilik. Kaygıyı gideren adım verinin korunmasıyla ilgilidir.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Kişi sayısı",
+    "veri": [
+     [
+      "Gizlilik",
+      20
+     ],
+     [
+      "Fiyat",
+      12
+     ],
+     [
+      "Zor kullanım",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir şirket şöyle diyor: “Gözlüğümüzle ders çalışan 5 öğrencinin notu yükseldi. Demek ki gözlük her öğrencinin notunu yükseltir.” Bu çıkarımın en büyük zayıflığı nedir?",
+   "sec": [
+    "Az kişiden herkese genelleme yapması",
+    "Öğrencilerden söz etmesi",
+    "Yeni bir ürünü anlatması",
+    "Notların sayıyla verilmesi"
+   ],
+   "a": "Beş kişi azdır; notlar başka nedenle de yükselmiş olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un tasarımı: “Uyuyan kardeşim uyanınca lamba hafifçe yansın.” Kardeşi uyanınca yatakta kıpırdıyor. Doğru düzen hangisidir?",
+   "sec": [
+    "Hareketi algıla, uyandıysa karar ver, ışığı yak",
+    "Işığı yak, hareketi algıla, uyandıysa karar ver",
+    "Uyandıysa karar ver, ışığı yak, hareketi algıla",
+    "Işığı yak, uyandıysa karar ver, hareketi algıla"
+   ],
+   "a": "Önce ölçüm, sonra karar, en son uygulama gelir.",
+   "zor": true
+  },
+  {
+   "s": "İki köy okulu var. Birinci okulda internet sık kesiliyor, ikinci okulda bağlantı iyi. Öğretmen Ay yüzeyini tanıtmak istiyor. Hangi plan iki okulun durumuna da uyar?",
+   "sec": [
+    "Birincide maket, ikincide çevrim içi sanal gezi",
+    "Birincide çevrim içi sanal gezi, ikincide maket yasağı",
+    "İkisinde de yalnız sürekli internet isteyen gezi",
+    "İkisinde de konuyu hiç işlememek"
+   ],
+   "a": "En yeni teknoloji her koşulda en uygun olan değildir; seçim koşullara göre yapılır.",
+   "zor": true
+  }
+ ]
+}

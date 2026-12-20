@@ -1,0 +1,918 @@
+{
+ "id": "6bil-11",
+ "ad": "Yapay Zekâda Verinin Rolü",
+ "simge": "🧺",
+ "ozet": "Yapay zekâya hangi tür verilerin verildiğini, iyi verinin özelliklerini ve eksik verinin neden yanlış sonuç doğurduğunu öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bayat unla iyi ekmek olur mu? En usta fırıncı bile zorlanır. Yapay zekâ için de durum böyledir: Un yerine **veri** vardır. Programın ne kadar iyi sonuç verdiği, büyük ölçüde ona verilen verinin niteliğine bağlıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "Girdi türleri"
+  },
+  {
+   "t": "p",
+   "m": "Yapay zekâya verilen veriye **girdi**, ondan çıkan sonuca **çıktı** denir. Girdi dört ana türde olabilir:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Örnek girdi",
+    "Olası çıktı"
+   ],
+   "sat": [
+    [
+     "Metin",
+     "Bir ürün yorumu",
+     "“Olumlu” ya da “olumsuz”"
+    ],
+    [
+     "Ses",
+     "Kuş ötüşü kaydı",
+     "Kuşun türü için tahmin"
+    ],
+    [
+     "Görüntü",
+     "Yaprak fotoğrafı",
+     "Hastalık var mı tahmini"
+    ],
+    [
+     "Sayı",
+     "Son on günün sıcaklıkları",
+     "Yarının sıcaklık tahmini"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İyi verinin dört özelliği"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Doğru etiketli:** Serçe fotoğrafının altında “serçe” yazmalı.",
+    "**Çeşitli:** Farklı ışık, açı, yer ve kişileri kapsamalı.",
+    "**Güncel:** Değişen bir konuda eski veri yanıltır. On yıl önceki otobüs saatleri bugünü anlatmaz.",
+    "**Yeterli:** Üç örnekle genelleme yapmak zordur."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Veri topla",
+     "Yanlışı, eksiği ayıkla",
+     "Etiketle",
+     "Eğitim ve test diye ayır",
+     "Eğit",
+     "Test verisiyle dene"
+    ]
+   },
+   "alt": "Verinin programa ulaşana kadar geçtiği yol"
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: Çok veri, her zaman iyi veri demek değildir. Aynı sokakta çekilmiş bin fotoğraf, başka yerleri öğretmez. Örnekler hep bir tarafı gösteriyorsa sonuç **yanlı** olur; program az gördüğü durumlarda daha çok yanılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Eğitim verisi ve test verisi"
+  },
+  {
+   "t": "p",
+   "m": "Öğretmen sınavda derste çözdüğü soruların aynısını sorsa, konuyu anlayanı mı ezberleyeni mi bulur? Bu yüzden veriler ikiye ayrılır: Program **eğitim verisiyle** öğrenir, hiç görmediği **test verisiyle** denenir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "pasta",
+    "baslik": "100 fotoğrafın ayrılması",
+    "veri": [
+     [
+      "Eğitim verisi",
+      80
+     ],
+     [
+      "Test verisi",
+      20
+     ]
+    ]
+   },
+   "alt": "Örnek bir paylaşım: 80 fotoğrafla eğitilir, ayrı tutulan 20 fotoğrafla denenir"
+  },
+  {
+   "t": "ornek",
+   "m": "Baran arkadaşlarının seslerini tanıyan bir program hayal etti. Bütün kayıtları sessiz odada yaptı. Program sınıfta hep yanıldı, çünkü hiç **gürültülü** örnek duymamıştı. Baran sınıfta yapılmış kayıtlar ekleyince sonuç düzeldi."
+  },
+  {
+   "t": "p",
+   "m": "Veri toplarken **mahremiyete** de uyulur: Gerekmeyen bilgi toplanmaz, insanlardan izin alınır, ad yerine kod yazılır. Verinin kimden, ne zaman alındığına da bakılır ve başka kaynakla karşılaştırılır."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir yapay zekâ sonucu garip geldiğinde önce şunu sor: “Bu program neleri **görmedi**?”"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Elma kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "On küçük kart hazırla. Sekizine kırmızı elma, ikisine yeşil elma çiz. Ayrıca birkaç domates ve armut kartı yap. Bir arkadaşın “makine” olsun; ona kuralı söyleme."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🍎 🍎 🍎 ➡️ “elma”\n🍐 🍐 ➡️ “elma değil”\n🍏 ➡️ ❓"
+     },
+     "alt": "Makine yalnız kırmızı elmalar gördü; şimdi yeşil elma soruluyor"
+    },
+    {
+     "t": "p",
+     "m": "**Birinci tur:** Yalnız kırmızı elmaları “elma”, armutları “elma değil” diye göster. Sonra yeşil elmayı sor. Arkadaşın büyük olasılıkla takılacak: Yeşil onun için armudun rengi!"
+    },
+    {
+     "t": "p",
+     "m": "**İkinci tur:** Örneklere yeşil elma ve kırmızı domates ekle. Arkadaşın artık renge değil **biçime ve sapa** bakmaya başlar. Değişen arkadaşının zekâsı değil, gördüğü veridir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kırmızı domates “elma değil” örneğidir. İyi veri, aradığın şeye **benzeyen ama o olmayan** örnekler de içerir."
+    }
+   ],
+   "soru": {
+    "s": "Makine kırmızı domatese “elma” dedi. En yararlı ek örnek hangisidir?",
+    "sec": [
+     "“Elma değil” etiketli domatesler",
+     "Birkaç kırmızı elma daha",
+     "Boş bırakılmış kartlar"
+    ],
+    "a": "Domatesi “elma değil” örneği olarak gören makine, yalnız renge bakmanın yetmediğini öğrenir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Köyün hava tahmincisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir'in dedesi, yazın bağda çalışırken “Bulut dağın ardından gelirse yağar” derdi ve çoğu kez bilirdi. Kırk yıldır **aynı köyde, yaz aylarında** gökyüzüne bakmıştı."
+    },
+    {
+     "t": "p",
+     "m": "Kışın teyzesinin deniz kıyısındaki evine gittiler. Dedesi yine buluta baktı, “Yağar” dedi. Yağmadı. Ertesi gün “Yağmaz” dedi, sırılsıklam oldular!"
+    },
+    {
+     "t": "p",
+     "m": "Dede bilgisiz değildi; verisi başka bir yere ve mevsime aitti. Kıyıda yaşayanlarla konuştu, üç hafta not tuttu. Tahminleri yavaş yavaş düzeldi. Çünkü artık **uygun ve güncel** örnekleri vardı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir program bir yerde iyi çalışıyor diye her yerde iyi çalışmaz. Verinin nereden geldiğine bak."
+    }
+   ],
+   "soru": {
+    "s": "Dedenin kıyıda yanılmasının nedeni hangisidir?",
+    "sec": [
+     "Örneklerinin başka yere ait olması",
+     "Hiç örnek görmemiş olması",
+     "Bulutların kıyıda bulunmaması"
+    ],
+    "a": "Dede yıllarca gözlem yapmıştı, ama kıyının havasını hiç gözlememişti."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Eksik sandalyeler",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Veriye bakarken içindekileri değil, **içinde olmayanları** say. Bir masa düşün; her sandalye bir durumu temsil etsin. Hangi sandalyeler boş?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Program",
+      "Masadakiler",
+      "Boş sandalyeler"
+     ],
+     "sat": [
+      [
+       "Yüz ifadesi tanıma",
+       "Gülen yetişkinler",
+       "Çocuklar, gözlüklüler"
+      ],
+      [
+       "Yaya sayma",
+       "Gündüz görüntüleri",
+       "Gece, yağmur, kar"
+      ],
+      [
+       "Konuşmayı yazıya dökme",
+       "Spiker sesleri",
+       "Yöresel söyleyişler, çocuk sesi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Boş sandalyeleri bulunca iki yol vardır: O örnekleri **toplamak** ya da programın sınırını açıkça yazmak: “Bu program yalnız gündüz denenmiştir.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Sınırını söyleyen program, her şeyi bildiğini söyleyen programdan daha güvenilirdir."
+    }
+   ],
+   "soru": {
+    "s": "Yalnız gündüz görüntüleriyle eğitilmiş yaya sayma programı için dürüst açıklama hangisidir?",
+    "sec": [
+     "“Gece sonuçları denenmedi.”",
+     "“Her koşulda doğru sayar.”",
+     "“Gece hiç yaya bulunmaz.”"
+    ],
+    "a": "Verinin kapsamadığı durum açıkça söylenmelidir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden yanlış etiket bu kadar zararlıdır? Program etiketin doğru olup olmadığını bilemez; onu cevap anahtarı sayar. Cevap anahtarı yanlış basılmış bir kitapla çalışan öğrenci gibi, yanlışı özenle öğrenir. Birkaç hatalı etiketin etkisi küçük kalabilir, ama oran büyüdükçe sonuç bozulur.",
+  "Programlar bazen bizim hiç düşünmediğimiz ipuçlarına tutunur. Bütün deve fotoğrafları çölde, bütün inek fotoğrafları çayırda çekilmişse program hayvanı değil **arka planı** öğrenebilir. Çayırdaki deveye “inek” der. Bu yüzden yalnız sonuca değil, sonuca nasıl varıldığına da bakmak gerekir.",
+  "Test verisini ayırmak bir dürüstlük kuralıdır. Program eğitimde gördüğü örnekleri çok iyi bilip yenilerinde başarısız olabilir. Buna **ezberleme** diyebiliriz; uzmanlar “aşırı öğrenme” der. Test verisi eğitime karışırsa başarı olduğundan yüksek görünür ve kendimizi kandırmış oluruz.",
+  "Veri çoğu zaman insanlardan gelir: yazılarımız, seslerimiz, fotoğraflarımız. Bu yüzden veri yalnız teknik değil, **hak** konusudur. Kişiler neyin, niçin toplandığını bilmeli ve izin vermelidir. Bir iş az bilgiyle yapılabiliyorsa fazlasını toplamamak en iyi korumadır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir program, yazılan mektubun hangi dilde olduğunu tahmin ediyor. Girdisi ve çıktısı nedir?",
+   "adimlar": [
+    "Programa verilen şey mektubun yazısıdır.",
+    "Yazı, metin türünde bir girdidir.",
+    "Programın verdiği dil adı sonuçtur."
+   ],
+   "sonuc": "Girdi metin, çıktı dil tahminidir."
+  },
+  {
+   "soru": "Elif 60 fotoğraf topladı. 45'ini eğitime ayırdı, kalanını teste bıraktı. Test için kaç fotoğraf var? Bunlar neden eğitimde kullanılmamalı?",
+   "adimlar": [
+    "60 − 45 = 15 fotoğraf kalır.",
+    "Test, programın görmediği örneklerle yapılır.",
+    "Eğitimde kullanılırsa program onları ezberleyebilir."
+   ],
+   "sonuc": "15 fotoğraf; yeni örnekteki başarıyı ölçmek için ayrı tutulur."
+  },
+  {
+   "soru": "Bir park, çiçek tanıyan bir program istiyor. Elde yalnız ilkbaharda çekilmiş 500 fotoğraf var. Sonbaharda sonuç nasıl olur, ne yapılmalı?",
+   "adimlar": [
+    "500 fotoğraf sayıca iyi görünüyor.",
+    "Ama hepsi aynı mevsimden; çeşitlilik eksik.",
+    "Sonbahar çiçekleri ve solmuş yapraklar görülmemiş.",
+    "Sonbahar, yaz ve kış fotoğrafları eklenmeli."
+   ],
+   "sonuc": "Sonbaharda daha çok yanılması beklenir; veriye öteki mevsimler eklenmelidir."
+  },
+  {
+   "soru": "Servis gecikmesini tahmin eden programın verisi: “Öğrenci adı, ev adresi, kalkış saati, yağış durumu, varış saati.” Hangileri gereksizdir?",
+   "adimlar": [
+    "Amaç: gecikmeyi tahmin etmek.",
+    "Kalkış saati, varış saati ve yağış gecikmeyle ilgili.",
+    "Öğrencinin adı gecikmeyi açıklamaz.",
+    "Ev adresi kişisel veridir; durak adı yeterli olabilir."
+   ],
+   "sonuc": "Öğrenci adı ve ev adresi toplanmamalıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Ne kadar çok veri varsa sonuç o kadar doğru olur.",
+   "dogru": "Veri hep aynı türdense ya da yanlış etiketliyse çokluk sorunu çözmez. Çeşit ve doğruluk da gerekir."
+  },
+  {
+   "yanlis": "Programı eğittiğim örneklerle denersem başarısını ölçmüş olurum.",
+   "dogru": "Görmüş olduğu örneği ezberlemiş olabilir. Ayrılmış test verisi kullanılır."
+  },
+  {
+   "yanlis": "Bilgisayar yanlış etiketi kendisi fark eder.",
+   "dogru": "Program etiketi doğru kabul eder. Etiketleri insan denetler."
+  },
+  {
+   "yanlis": "Yapay zekâ taraf tutmaz, çünkü makinedir.",
+   "dogru": "Veri bir tarafı fazla gösteriyorsa sonuç da yanlı olabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yapay zekâ programına verilen veriye ne denir?",
+   "sec": [
+    "Girdi",
+    "Çıktı",
+    "Lisans",
+    "Yedek"
+   ],
+   "a": "Programa verilen veri girdi, programın ürettiği sonuç çıktıdır."
+  },
+  {
+   "s": "Kuş ötüşü kaydı hangi tür girdidir?",
+   "sec": [
+    "Ses",
+    "Metin",
+    "Sayı",
+    "Görüntü"
+   ],
+   "a": "Ötüş kaydı ses verisidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 🎵"
+   }
+  },
+  {
+   "s": "Programın öğrenmek için kullandığı örneklere ne ad verilir?",
+   "sec": [
+    "Eğitim verisi",
+    "Test verisi",
+    "Çıktı verisi",
+    "Yedek verisi"
+   ],
+   "a": "Program eğitim verisiyle öğrenir, test verisiyle denenir."
+  },
+  {
+   "s": "Hangisi iyi verinin özelliklerinden biri **değildir**?",
+   "sec": [
+    "Hep aynı yerden toplanmış olması",
+    "Doğru etiketlenmiş olması",
+    "Güncel olması",
+    "Yeterli sayıda olması"
+   ],
+   "a": "İyi veri çeşitlidir; hep aynı yerden toplanan örnekler bunu sağlamaz."
+  },
+  {
+   "s": "Son bir ayın günlük yağış miktarları hangi tür girdidir?",
+   "sec": [
+    "Sayı",
+    "Ses",
+    "Görüntü",
+    "Video"
+   ],
+   "a": "Yağış miktarları sayılarla yazılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ 📅 🔢"
+   }
+  },
+  {
+   "s": "Test verisinin eğitimde kullanılmamasının nedeni nedir?",
+   "sec": [
+    "Yeni örnekteki başarıyı ölçebilmek",
+    "Fotoğrafların bozulmasını önlemek",
+    "Bilgisayarın daha az ısınmasını sağlamak",
+    "Etiket yazmaktan tümüyle kurtulmak"
+   ],
+   "a": "Görülmüş örnekle deneme yapılırsa ezber, başarı sanılabilir."
+  },
+  {
+   "s": "Bugünün otobüs yoğunluğunu tahmin edecek programda on yıl önceki veriler kullanılmış. Hangi özellik eksiktir?",
+   "sec": [
+    "Güncellik",
+    "Çokluk",
+    "Etiket",
+    "Renk"
+   ],
+   "a": "Kent ve hatlar değişir; tahmin için yakın tarihli veri gerekir."
+  },
+  {
+   "s": "“Serçe” fotoğraflarının yarısına yanlışlıkla “güvercin” yazılmış. Önce ne yapılmalıdır?",
+   "sec": [
+    "Etiketler düzeltilmeli",
+    "Fotoğraflar küçültülmeli",
+    "Test verisi silinmeli",
+    "Daha hızlı bilgisayar alınmalı"
+   ],
+   "a": "Program etiketi doğru kabul eder; yanlış etiket yanlış öğretir."
+  },
+  {
+   "s": "Bütün **deve** fotoğrafları çölde, bütün **inek** fotoğrafları çayırda çekilmiş. Program çayırdaki deveye “inek” dedi. En olası açıklama hangisidir?",
+   "sec": [
+    "Program arka planı ipucu olarak öğrenmiş",
+    "Develer çayırda ineğe dönüşmüş",
+    "Program deve sözcüğünü yazamıyor",
+    "Çayır fotoğrafları sayı türünde girdi"
+   ],
+   "a": "Hayvan ile zemin hep birlikte görülünce program zemine tutunmuş olabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐫🏜️  🐄🌿\n🐫🌿 ➡️ ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir ses tanıma programının eğitimindeki kayıt sayılarını gösteriyor. Program hangi gruptaki konuşmalarda **daha çok** yanılabilir?",
+   "sec": [
+    "Çocuklarda",
+    "Yetişkinlerde",
+    "Yaşlılarda",
+    "Üçünde de eşit"
+   ],
+   "a": "Çocuk sesi yalnız 10 kayıtla en az örneklenen gruptur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Eğitimdeki ses kaydı",
+    "veri": [
+     [
+      "Yetişkin",
+      180
+     ],
+     [
+      "Yaşlı",
+      60
+     ],
+     [
+      "Çocuk",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Programım 50 fotoğrafın 50'sini de bildi, kusursuz!”\nAzra: “Bu 50 fotoğrafla mı eğitmiştin?”\nKerem: “Evet.”\nAzra'nın önereceği en iyi adım hangisidir?",
+   "sec": [
+    "Programı hiç görmediği fotoğraflarla denemek",
+    "Aynı 50 fotoğrafla bir kez daha denemek",
+    "Fotoğrafların yerini değiştirip denemek",
+    "Denemeyi bırakıp programı kullanmak"
+   ],
+   "a": "Eğitimde görülen örneklerde yüksek başarı ezberden kaynaklanabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul, yemekhanede israfı azaltmak için tahmin programı istiyor. Toplanması düşünülenler:\nI. Her gün kalan yemek miktarı\nII. Günün yemeği\nIII. Öğrencilerin ev adresleri\nIV. O gün okula gelen öğrenci sayısı\nHangisi toplanmamalıdır?",
+   "sec": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "a": "Ev adresi amaçla ilgisizdir ve kişisel veridir. Ötekiler tahmine yardım eder.",
+   "zor": true
+  },
+  {
+   "s": "Yapay zekânın verdiği sonuca ne denir?",
+   "sec": [
+    "Çıktı",
+    "Girdi",
+    "Etiket",
+    "Kaynak"
+   ],
+   "a": "Programın ürettiği tahmin ya da metin çıktıdır."
+  },
+  {
+   "s": "“Çeşitli veri” ne demektir?",
+   "sec": [
+    "Farklı durumları kapsayan veri",
+    "Aynı örneğin çok sayıda kopyası",
+    "Yalnız renkli olan fotoğraflar",
+    "Tek kişiden toplanmış veri"
+   ],
+   "a": "Çeşitli veri farklı ışık, yer, kişi ve koşulları içerir."
+  },
+  {
+   "s": "Resimdeki program için **en eksik** örnek hangisidir? Eğitimde yalnız bunlar var.",
+   "sec": [
+    "Gece çekilmiş araçlar",
+    "Gündüz kırmızı araba",
+    "Gündüz mavi araba",
+    "Gündüz kamyon"
+   ],
+   "a": "Bütün örnekler gündüzdür; gece görüntüsü hiç yoktur.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️🚗 ☀️🚙 ☀️🚚"
+   }
+  },
+  {
+   "s": "Verinin kaynağını yazmak neden önemlidir?",
+   "sec": [
+    "Güvenilirliği denetlenebilsin diye",
+    "Veri daha renkli görünsün diye",
+    "Dosya daha az yer tutsun diye",
+    "Etikete gerek kalmasın diye"
+   ],
+   "a": "Kimden, ne zaman alındığı bilinen veri başka kaynakla karşılaştırılabilir."
+  },
+  {
+   "s": "Anketle veri toplarken katılanların **mahremiyetini** hangisi korur?",
+   "sec": [
+    "Ad yerine kod numarası yazmak",
+    "Cevapları panoya adlarıyla asmak",
+    "Telefon numaralarını da istemek",
+    "Gizlice ses kaydı almak"
+   ],
+   "a": "Kod kullanmak, cevabın kime ait olduğunu gizler."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Sıcaklık listesi – ses girdisi",
+    "Ürün yorumu – metin girdisi",
+    "Yaprak fotoğrafı – görüntü girdisi",
+    "Boy ölçüleri – sayı girdisi"
+   ],
+   "a": "Sıcaklık listesi sayılardan oluşur."
+  },
+  {
+   "s": "100 fotoğraflı bir veri kümesinin 80'i eğitime ayrıldı. Teste kaç fotoğraf kalır?",
+   "sec": [
+    "20",
+    "80",
+    "100",
+    "180"
+   ],
+   "a": "100 − 80 = 20.",
+   "h": "100-80"
+  },
+  {
+   "s": "İki veri kümesi var.\nA: Aynı kedinin aynı koltukta 1 000 fotoğrafı\nB: 200 farklı kedinin farklı yerlerde birer fotoğrafı\nKedileri tanıyacak program için hangisi daha uygundur?",
+   "sec": [
+    "B, çünkü daha çeşitli",
+    "A, çünkü sayısı daha çok",
+    "A, çünkü koltuk hiç değişmiyor",
+    "İkisi de eşit, çünkü konu kedi"
+   ],
+   "a": "Aynı kedinin kopyaları başka kedileri öğretmez; çeşit çokluktan önemli olabilir."
+  },
+  {
+   "s": "Bir program el yazısındaki rakamları tanıyor. Eğitimde her rakamdan 100 örnek var, ama “7” örneklerinin tümü **çizgisiz** yazılmış. Ortası çizgili 7'ye ne olması beklenir?",
+   "sec": [
+    "Başka rakamla karıştırılabilir",
+    "Mutlaka doğru tanınır",
+    "Kendiliğinden çizgisi silinir",
+    "Ses dosyasına dönüştürülür"
+   ],
+   "a": "Sayı yeterli görünse de çizgili yazım hiç görülmemiştir; çeşitlilik eksiktir.",
+   "zor": true
+  },
+  {
+   "s": "Çizgi grafiği, eğitim örneği arttıkça testte doğru bilinen görsel sayısını gösteriyor (test: 50 görsel). Hangi yorum doğrudur?",
+   "sec": [
+    "Örnek arttıkça kazanç giderek azalmıştır",
+    "Her eklemede başarı aynı miktarda artmıştır",
+    "Örnek sayısı başarıyı hiç etkilememiştir",
+    "400 örnekte bütün görseller bilinmiştir"
+   ],
+   "a": "Artışlar 15, 7 ve 3'tür. Aynı tür örneği çoğaltmanın yararı giderek küçülmüştür.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Testte doğru (50 görsel)",
+    "veri": [
+     [
+      "50",
+      20
+     ],
+     [
+      "100",
+      35
+     ],
+     [
+      "200",
+      42
+     ],
+     [
+      "400",
+      45
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir sınıfın **en sevdiği sporu** tahmin eden bir çalışma için yalnız okulun futbol takımına sordu. Sonuç: “Herkes futbol seviyor.” Bu sonucu düzeltmek için en uygun yol hangisidir?",
+   "sec": [
+    "Farklı öğrencilerden rastgele seçip sormak",
+    "Futbol takımına aynı soruyu yeniden sormak",
+    "Takımdaki cevapları iki kez saymak",
+    "Sonucu daha büyük harflerle yazmak"
+   ],
+   "a": "Seçilen grup bütün okulu temsil etmiyor. Farklı kişiler eklenmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir programın tanıtımında “Binlerce fotoğrafla eğitildi” yazıyor. Umut, programı kendi köyündeki ağaçlarda kullanacak. Hangi soru **en yararlıdır**?",
+   "sec": [
+    "Fotoğraflarda bu yörenin ağaçları var mı?",
+    "Programın simgesi hangi renkte?",
+    "Fotoğrafları çekenlerin saçı uzun mu?",
+    "Programın adı kaç harften oluşuyor?"
+   ],
+   "a": "Önemli olan yalnız sayı değil, verinin kullanılacak durumu kapsamasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Programı denemek için ayrılan, eğitimde gösterilmeyen örneklere ne denir?",
+   "sec": [
+    "Test verisi",
+    "Eğitim verisi",
+    "Yanlı veri",
+    "Yedek veri"
+   ],
+   "a": "Test verisi programın yeni örneklerdeki başarısını ölçer."
+  },
+  {
+   "s": "Bir ürün yorumunu “olumlu–olumsuz” diye ayıran programın girdisi hangisidir?",
+   "sec": [
+    "Yorumun metni",
+    "“Olumlu” sonucu",
+    "Ürünün kutusu",
+    "Alıcının evi"
+   ],
+   "a": "Program metni alır, duygu tahminini çıktı olarak verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💬 ➡️ 🤖 ➡️ 🙂 / 🙁"
+   }
+  },
+  {
+   "s": "Verinin hep bir tarafı fazla göstermesi neye yol açabilir?",
+   "sec": [
+    "Yanlı sonuca",
+    "Bedava lisansa",
+    "Daha parlak ekrana",
+    "Daha kısa dosya adına"
+   ],
+   "a": "Program çok gördüğünü daha iyi öğrenir, az gördüğünde daha çok yanılır."
+  },
+  {
+   "s": "Aynı bilgi üç kaynakta farklı yazıyorsa veriyi kullanmadan önce ne yapılmalıdır?",
+   "sec": [
+    "Kaynaklar karşılaştırılıp doğrusu araştırılmalı",
+    "Üçünün de aynı olduğu varsayılmalı",
+    "En kısa yazılmış olan seçilmeli",
+    "İlk bulunan doğru kabul edilmeli"
+   ],
+   "a": "Uyuşmayan veri denetlenmeden eğitime katılırsa yanlış öğrenmeye yol açabilir."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Etiketleri denetle",
+    "Fotoğrafları sil",
+    "Programı sat",
+    "Testi atla"
+   ],
+   "a": "Toplanan veri eğitimden önce denetlenir, yanlış etiketler düzeltilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Fotoğraf topla",
+     "Etiketle",
+     "?",
+     "Eğitim ve test diye ayır",
+     "Eğit"
+    ]
+   }
+  },
+  {
+   "s": "“Yalnız spiker sesleriyle eğitilmiş” bir konuşma tanıma programında hangi durum **sorun çıkarabilir**?",
+   "sec": [
+    "Yöresel söyleyişle konuşan biri",
+    "Haber okuyan başka bir spiker",
+    "Tane tane konuşan bir sunucu",
+    "Sessiz odada konuşan bir spiker"
+   ],
+   "a": "Program yöresel söyleyiş örneği görmemiştir."
+  },
+  {
+   "s": "Programa “elma değil” örneği olarak hangisini göstermek, onu kırmızı elmada **en çok** geliştirir?",
+   "sec": [
+    "Kırmızı domates",
+    "Mavi defter",
+    "Siyah ayakkabı",
+    "Beyaz duvar"
+   ],
+   "a": "Elmaya benzeyen ama elma olmayan örnek, ayırt edici özellikleri öğretir."
+  },
+  {
+   "s": "Hangi cümle “çok veri her zaman iyi veridir” düşüncesini **çürütür**?",
+   "sec": [
+    "Bin örneğin yarısı yanlış etiketliydi.",
+    "Bin örnek farklı yerlerden toplandı.",
+    "Bin örneğin etiketleri denetlendi.",
+    "Bin örnek bu yıl toplandı."
+   ],
+   "a": "Veri çok olsa da yanlış etiketliyse sonuç bozulur."
+  },
+  {
+   "s": "Üç kümenin özellikleri:\nK: 500 örnek, etiketler denetlenmiş, dört mevsim\nL: 2 000 örnek, etiketler denetlenmemiş, yalnız yaz\nM: 30 örnek, etiketler denetlenmiş, dört mevsim\nYıl boyunca kullanılacak bitki tanıma programı için hangisi en uygundur?",
+   "sec": [
+    "K",
+    "L",
+    "M",
+    "L ve M eşit uygundur"
+   ],
+   "a": "K hem yeterli hem doğru etiketli hem de çeşitlidir. L çeşitsiz, M çok azdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf 120 kuş fotoğrafı topladı. 12'si bulanık, 8'i yanlış etiketli çıktı; bunlar veriden çıkarıldı. Kalanların 20'si teste ayrılırsa eğitime kaç fotoğraf kalır?",
+   "sec": [
+    "80",
+    "100",
+    "88",
+    "92"
+   ],
+   "a": "120 − 12 − 8 = 100, 100 − 20 = 80.",
+   "h": "120-12-8-20",
+   "zor": true
+  },
+  {
+   "s": "Elif'in programı köpek havlamasını kedi miyavlamasından ayırıyor. Kedi kayıtlarının tümü **kuş cıvıltılı** bahçede alınmış, köpek kayıtları sessiz odada. Testte kuş cıvıltılı bahçede havlayan köpeğe “kedi” dedi. Hangi deneme nedeni **en iyi** sınar?",
+   "sec": [
+    "Sessiz odada miyavlayan kediyi denemek",
+    "Aynı köpek kaydını yeniden dinletmek",
+    "Kayıtların dosya adını değiştirmek",
+    "Programın rengini değiştirip denemek"
+   ],
+   "a": "Program sese değil ortama bakıyorsa sessiz odadaki kediye de “köpek” demesi beklenir. Bu, açıklamayı sınar.",
+   "zor": true
+  },
+  {
+   "s": "Bir bisiklet yolu programı, yalnız telefon uygulamasını kullananların yolculuklarını veri olarak almış. Sonuçta uygulaması olmayan yaşlıların çok kullandığı yollar “boş” görünüyor. Belediye ne yapmalıdır?",
+   "sec": [
+    "Uygulama dışı sayımlar da ekleyip karşılaştırmalı",
+    "Program “boş” dediği için yolları kapatmalı",
+    "Yaşlıların bisiklete binmediğini açıklamalı",
+    "Aynı veriyi iki kez sayıp sonucu büyütmeli"
+   ],
+   "a": "Veri bir grubu dışarıda bırakmıştır. Karar öncesi eksik grup da sayılmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Hangisi görüntü türünde bir girdidir?",
+   "sec": [
+    "Uzaydan çekilmiş bulut fotoğrafı",
+    "Yazılı hava raporu",
+    "Rüzgârın ses kaydı",
+    "Nem yüzdesi listesi"
+   ],
+   "a": "Fotoğraf görüntü verisidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛰️ ☁️ 📷"
+   }
+  },
+  {
+   "s": "Veriler toplanırken kişilere hangisi **söylenmelidir**?",
+   "sec": [
+    "Neyin, niçin toplandığı",
+    "Programın satış fiyatı",
+    "Başkalarının cevapları",
+    "Toplayanın hesap şifresi"
+   ],
+   "a": "Kişi, verisinin ne için kullanılacağını bilerek izin verir."
+  },
+  {
+   "s": "“Bu program yalnız gündüz denenmiştir” açıklaması neden yararlıdır?",
+   "sec": [
+    "Kullanıcı programın sınırını bilir",
+    "Program geceleri kendini geliştirir",
+    "Verinin etiketlenmesine gerek kalmaz",
+    "Programın hiç yanılmadığı anlaşılır"
+   ],
+   "a": "Sınırını bilen kullanıcı, gece sonucuna körü körüne güvenmez."
+  },
+  {
+   "s": "Bir program hep aynı açıdan çekilmiş bardaklarla eğitildi. Hangi örnek veriyi **çeşitlendirir**?",
+   "sec": [
+    "Yukarıdan çekilmiş bardak",
+    "Aynı fotoğrafın kopyası",
+    "Aynı açıdan aynı bardak",
+    "Aynı fotoğrafın yeni adı"
+   ],
+   "a": "Yeni açı yeni bilgi verir; kopya ya da ad değişikliği vermez."
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılmalıdır?",
+   "sec": [
+    "Etiketi denetlenir",
+    "Programı eğitir",
+    "Başarıyı ölçer",
+    "Eğitimde gizlenir"
+   ],
+   "a": "Hem eğitim hem test örneklerinin etiketi doğru olmalıdır.",
+   "r": {
+    "tur": "venn",
+    "a": "Eğitim verisi",
+    "b": "Test verisi",
+    "ayriA": [
+     "Öğrenmek için"
+    ],
+    "ayriB": [
+     "Denemek için"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir programın sonucu garip geldi. Veriyle ilgili sorulacak **en iyi** soru hangisidir?",
+   "sec": [
+    "Hangi durumlar örneklerde yoktu?",
+    "Örneklerin dosya adı uzun muydu?",
+    "Veriler hangi gün yazdırıldı?",
+    "Bilgisayarın faresi kablolu mu?"
+   ],
+   "a": "Eksik durumlar, yanılmanın sık görülen nedenidir."
+  },
+  {
+   "s": "Eğitim ve test verisi **karıştırılırsa** ne olur?",
+   "sec": [
+    "Başarı olduğundan yüksek görünebilir",
+    "Program hiç çalışmaz, ekran kapanır",
+    "Bütün etiketler kendiliğinden düzelir",
+    "Program daha önce hiç yanılmamış olur"
+   ],
+   "a": "Program testteki örnekleri önceden görmüşse ölçüm yanıltıcı olur."
+  },
+  {
+   "s": "Bir yaz gününün verileriyle eğitilen “parka kaç kişi gelir?” programı için hangi **iki** eksik en önemlidir?",
+   "sec": [
+    "Öteki mevsimler ve öteki günler",
+    "Parkın adı ve bankların rengi",
+    "Programın adı ve simgesi",
+    "Ziyaretçi adları ve adresleri"
+   ],
+   "a": "Tek gün hem yetersiz hem çeşitsizdir. Adlar ise gereksiz kişisel veridir."
+  },
+  {
+   "s": "İki program aynı 40 test görselinde denendi. Grafik doğru sayılarını gösteriyor. Programlar **gece** çalışan bir sokak kamerası için seçilecek. Hangi seçim daha uygundur?",
+   "sec": [
+    "B, çünkü gece daha çok doğru bilmiş",
+    "A, çünkü toplam doğrusu daha yüksek",
+    "A, çünkü gündüz hiç yanılmamış",
+    "İkisi de, çünkü toplamları eşit"
+   ],
+   "a": "A'nın toplamı 20 + 8 = 28, B'nin toplamı 17 + 15 = 32'dir. Gece işinde B 15 ile öndedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "20 gündüz, 20 gece görselinde doğru",
+    "veri": [
+     [
+      "A gündüz",
+      20
+     ],
+     [
+      "A gece",
+      8
+     ],
+     [
+      "B gündüz",
+      17
+     ],
+     [
+      "B gece",
+      15
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem hastalıklı yaprakları bulan bir program için 90 sağlıklı, 10 hastalıklı yaprak fotoğrafı topladı. Program **her yaprağa “sağlıklı”** diyor ve 100 fotoğrafta 90 doğru yapıyor. Hangisi doğrudur?",
+   "sec": [
+    "Yüksek doğru sayısına karşın işe yaramaz",
+    "90 doğru yaptığı için çok başarılıdır",
+    "Hastalıklı yaprakların tümünü bulmuştur",
+    "Sağlıklı örnek azaldığı için yanılmıştır"
+   ],
+   "a": "Amaç hastalığı bulmaktı, 10 hastalıklının hiçbiri bulunmadı. Hastalıklı örnek çoğaltılmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir hikâye yazma aracına hep “Kahraman prens kurtarır” kurgulu masallar verilmiş. Araç her öyküde kızları kurtarılan kişi yapıyor. Azra ne yapılmasını önermelidir?",
+   "sec": [
+    "Kahramanı farklı olan öyküler eklenmeli",
+    "Aynı masallar ikinci kez verilmeli",
+    "Öykülerden bütün kızlar çıkarılmalı",
+    "Araç doğal seçimini yaptığı için bırakılmalı"
+   ],
+   "a": "Sonuç verideki tek yönlülükten doğar; farklı kahramanlar eklenirse çeşitlenir.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un sınıfı “uyku ve yorgunluk” çalışması yapıyor. İki form taslağı var:\n1: Ad, soyad, uyku süresi, yorgunluk puanı, sağlık geçmişi\n2: Kod no, uyku süresi, yorgunluk puanı\nHangi form neden seçilmelidir?",
+   "sec": [
+    "2, amaca yeten en az bilgiyi istediği için",
+    "1, daha çok bilgi daha iyi olduğu için",
+    "1, kimin yorgun olduğu ilan edilebildiği için",
+    "2, uyku süresini hiç sormadığı için"
+   ],
+   "a": "İki form da gerekli iki bilgiyi alıyor; 1. form ad ve sağlık geçmişini gereksiz yere istiyor.",
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,834 @@
+{
+ "id": "6bil-13",
+ "ad": "Fonksiyonlar ve Koşullar",
+ "simge": "🧩",
+ "ozet": "Tekrar eden komutları fonksiyona dönüştürmeyi, koşulları fonksiyonla birleştirmeyi ve karakteri sahnede koordinatla hareket ettirmeyi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Arkadaşına her sabah “Yüzünü yıka, dişini fırçala, saçını tara” demek yerine yalnız “Hazırlan!” diyorsun. O, üç işi de yapıyor. Programlarda da uzun bir komut grubuna kısa bir ad verebiliriz."
+  },
+  {
+   "t": "baslik",
+   "m": "Fonksiyon"
+  },
+  {
+   "t": "p",
+   "m": "Bir kez tanımlanıp tekrar tekrar kullanılabilen, adı olan komut grubuna **fonksiyon** denir. İki ayrı iş vardır: Fonksiyonun içindekileri yazmak onu **tanımlamak**, adını yazıp çalıştırmak ise onu **çağırmaktır**. Tanımlanan ama hiç çağrılmayan fonksiyon çalışmaz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "SELAM çağrılır",
+     "el salla",
+     "gülümse",
+     "“Merhaba” de",
+     "Program kaldığı yerden sürer"
+    ]
+   },
+   "alt": "SELAM fonksiyonu çağrılınca içindeki üç adım yapılır, sonra ana programa dönülür"
+  },
+  {
+   "t": "p",
+   "m": "Fonksiyonun üç yararı vardır: Programı **kısaltır**, **okunur** kılar ve **düzeltmeyi kolaylaştırır**. Dans adımını değiştirmek istersen 10 yerde değil, yalnız tanımda değişiklik yaparsın."
+  },
+  {
+   "t": "ornek",
+   "m": "Program: DANS, yürü, DANS, yürü, DANS. DANS'ın tanımı: zıpla, dön, alkışla. Karakter 3 × 3 = 9 dans hareketi yapar, 2 kez de yürür. Program fonksiyonsuz yazılsaydı 11 komut gerekirdi."
+  },
+  {
+   "t": "baslik",
+   "m": "Olaylar ve koşullar"
+  },
+  {
+   "t": "p",
+   "m": "Programı başlatan ya da bir bölümünü çalıştıran duruma **olay** denir: bayrağa tıklanması, bir tuşa basılması, bir karakterin başka karaktere değmesi. **Koşul** bloğu ise “eğer ... ise, değilse ...” diyerek yolu seçer. Koşul fonksiyonun içinde de olabilir, fonksiyon koşulun içinden de çağrılabilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Boşluk tuşuna basıldı"
+     },
+     {
+      "s": "karar",
+      "m": "Yerde mi?",
+      "hayir": "Bir şey yapma"
+     },
+     {
+      "s": "islem",
+      "m": "ZIPLA fonksiyonunu çağır"
+     },
+     {
+      "s": "uc",
+      "m": "Bitir"
+     }
+    ]
+   },
+   "alt": "Olay programı başlatır, koşul karar verir, fonksiyon işi yapar"
+  },
+  {
+   "t": "baslik",
+   "m": "Sahnede yer: x ve y"
+  },
+  {
+   "t": "p",
+   "m": "Karakterin sahnedeki yeri iki sayıyla yazılır: **(x, y)**. İlk sayı x **sağ-sol**, ikinci sayı y **yukarı-aşağı** yerini gösterir. Sahnenin ortası çoğu blok ortamında (0, 0)'dır. x artınca karakter sağa, azalınca sola; y artınca yukarı, azalınca aşağı gider. Ortanın soluna ve altına eksi sayılar düşer."
+  },
+  {
+   "t": "ipucu",
+   "m": "Fonksiyona yaptığı işi anlatan bir ad ver: “yıldızÇiz” adı “f1”den çok daha iyidir. Altı ay sonra kendi programını okurken buna sevineceksin."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Dans kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Küçük kâğıtlara şu komutları yaz ve sırayla diz: **zıpla, dön, alkışla, yürü, zıpla, dön, alkışla, yürü, zıpla, dön, alkışla**. Masada 11 kart var. Aynı grubu bul ve altını çiz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🦘🔄👏 🚶 🦘🔄👏 🚶 🦘🔄👏\n⬇️\n💃 🚶 💃 🚶 💃\n💃 = 🦘🔄👏"
+     },
+     "alt": "On bir kartlık program, üç hareketli DANS kartıyla beş karta iner"
+    },
+    {
+     "t": "p",
+     "m": "Tekrar eden üç kartı bir zarfa koy, üstüne **DANS** yaz. Her grubun yerine bir DANS kartı koy. Masada 5 kart kaldı! Zarf tanımdır, DANS kartları çağrıdır."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi zarfın içindeki “alkışla” kartını “eğil” ile değiştir. Yalnız bir kartı değiştirdin, ama dansın üç yerde de değişti."
+    },
+    {
+     "t": "ipucu",
+     "m": "Her benzer kart grubu fonksiyona uymaz. Sırası ve komutları **aynı** olan grubu seç."
+    }
+   ],
+   "soru": {
+    "s": "Zarfa dördüncü bir hareket eklersen programdaki 3 DANS kartı ne yapar?",
+    "sec": [
+     "Üçü de dört hareket yapar",
+     "Yalnız ilki dört hareket yapar",
+     "Hiçbiri artık çalışmaz"
+    ],
+    "a": "Bütün çağrılar aynı tanımı kullanır; tanım değişince çağrıların tümü değişir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedenin tarif defteri",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut dedesinin yemek defterini okuyordu. Mantı sayfasında “**Hamur** yap” yazıyordu, gözleme sayfasında da “**Hamur** yap”. Ama hamurun nasıl yapılacağı bu sayfalarda yoktu."
+    },
+    {
+     "t": "p",
+     "m": "“İlk sayfaya bak” dedi dedesi. Orada tek bir başlık vardı: **HAMUR: un, su ve tuzu karıştır, yoğur, dinlendir.** “Her tarife yeniden yazsaydım defter biterdi. Ölçüyü değiştirince de on sayfayı düzeltirdim.”"
+    },
+    {
+     "t": "p",
+     "m": "Sonra bir not gösterdi: “HAMUR (2 kişi)”, “HAMUR (6 kişi)”. Aynı tarif, yanına yazılan **sayıya** göre büyüyordu. Programlarda da “KARE (50)” gibi bir çağrıyla fonksiyona bilgi verebilirsin."
+    },
+    {
+     "t": "ipucu",
+     "m": "Aynı şeyi üçüncü kez yazıyorsan dur: Belki de bir fonksiyon seni bekliyordur."
+    }
+   ],
+   "soru": {
+    "s": "Dedenin hamur tarifini tek sayfaya yazması programdaki hangi işe benzer?",
+    "sec": [
+     "Fonksiyon tanımlamaya",
+     "Programı silmeye",
+     "Karakteri gizlemeye"
+    ],
+    "a": "Tarif bir kez yazılır, gereken her yerde adıyla kullanılır; fonksiyon da böyledir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Büyük işi parçala",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Kod yazmaya küçük komutlardan değil, **büyük adlardan** başla. “Bir çocuk parkta oynasın” programını önce yalnız adlarla yaz: YÜRÜ, KAYDIRAKTAN KAY, SELAM VER."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Büyük ad",
+      "İçine sonra yazılacaklar"
+     ],
+     "sat": [
+      [
+       "YÜRÜ",
+       "x'i 10 artır, kısa bekle"
+      ],
+      [
+       "KAY",
+       "x'i 5 artır, y'yi 5 azalt (10 kez)"
+      ],
+      [
+       "SELAM VER",
+       "el salla, “Merhaba” de"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "İçlerini tek tek doldurur, her birini **ayrı ayrı** denersin. KAY çalışmıyorsa YÜRÜ'yü karıştırmana gerek kalmaz. Arkadaşınla da paylaşabilirsin: Biri KAY'ı, öteki SELAM VER'i yazar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Ana programı yüksek sesle oku. Kısa bir öykü gibi anlaşılıyorsa adları iyi seçmişsin demektir."
+    }
+   ],
+   "soru": {
+    "s": "Bu yolda ilk olarak ne yazılır?",
+    "sec": [
+     "Büyük işlerin adları",
+     "Her komutun ayrıntısı",
+     "Oyunun son puanı"
+    ],
+    "a": "Önce program büyük parçalara ayrılıp adlandırılır, ayrıntılar sonra doldurulur."
+   }
+  }
+ ],
+ "derin": [
+  "Fonksiyon çağrılınca program nereye gider? Bilgisayar bulunduğu yeri aklında tutar, tanıma gidip adımları yapar ve **kaldığı yere geri döner**. Kitap okurken dipnota bakıp aynı satıra dönmen gibi. Bu yüzden fonksiyondan sonraki komutlar atlanmaz.",
+  "Fonksiyon ile döngü karıştırılabilir. Döngü aynı adımları **art arda** tekrarlar. Fonksiyon ise aynı adımları programın **farklı yerlerinden** çağırmanı sağlar. İkisi birlikte de çalışır: “4 kez tekrarla: KENAR” yazınca KENAR dört kez çağrılır ve bir kare ortaya çıkar.",
+  "Bir fonksiyona bilgi vermek onu çok daha güçlü kılar. KARE fonksiyonu hep 50 adımlık kare çizsin; 80 adımlık kare için yenisini yazman gerekir. “KARE (kenar)” diye tanımlarsan KARE (50) ve KARE (80) aynı tanımla çalışır. İleride bu bilgiye **parametre** dendiğini öğreneceksin.",
+  "Koordinat düzlemi yalnız oyunlarda kullanılmaz. Haritalar, robot kolları, yazıcılar ve çizim programları da yeri iki sayıyla anlatır. Matematikte de aynı düzlemi göreceksin. Sayıların sırası önemlidir: (3, 5) ile (5, 3) **farklı** noktalardır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Program: ISIN, koş, ISIN. ISIN'ın tanımı: kolunu çevir, zıpla. Karakter sırayla ne yapar?",
+   "adimlar": [
+    "İlk ISIN: kolunu çevirir, zıplar.",
+    "Ana programa döner, koşar.",
+    "İkinci ISIN: yine kolunu çevirir, zıplar."
+   ],
+   "sonuc": "Kolunu çevir, zıpla, koş, kolunu çevir, zıpla."
+  },
+  {
+   "soru": "Karakter (2, 1) noktasında. Önce x 4 artıyor, sonra y 3 azalıyor. Yeni yeri neresidir?",
+   "adimlar": [
+    "x: 2 + 4 = 6.",
+    "y: 1 − 3 = −2.",
+    "Önce x, sonra y yazılır."
+   ],
+   "sonuc": "(6, −2)"
+  },
+  {
+   "soru": "“ileri, sağa dön, ileri, sağa dön, zıpla, ileri, sağa dön” programını KÖŞE fonksiyonuyla kısalt.",
+   "adimlar": [
+    "Tekrar eden grup: ileri, sağa dön.",
+    "KÖŞE: ileri, sağa dön diye tanımlanır.",
+    "Grup üç kez geçiyor, arada zıpla var.",
+    "Grubun yerine KÖŞE yazılır."
+   ],
+   "sonuc": "KÖŞE, KÖŞE, zıpla, KÖŞE"
+  },
+  {
+   "soru": "TOPLA fonksiyonu: “Eğer yıldıza değiyorsa puana 2 ekle, değilse puandan 1 çıkar.” Puan 5 iken TOPLA üç kez çağrılıyor; ilk ikisinde yıldıza değiyor, üçüncüde değmiyor. Puan kaç olur?",
+   "adimlar": [
+    "Birinci çağrı: 5 + 2 = 7.",
+    "İkinci çağrı: 7 + 2 = 9.",
+    "Üçüncü çağrı: koşul yanlış, 9 − 1 = 8."
+   ],
+   "sonuc": "8"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Fonksiyonu tanımlayınca içindekiler hemen yapılır.",
+   "dogru": "Tanım yalnız tariftir. Adımlar fonksiyon çağrılınca yapılır."
+  },
+  {
+   "yanlis": "Fonksiyon bitince program da biter.",
+   "dogru": "Program, çağrının yapıldığı yere döner ve sonraki komutla sürer."
+  },
+  {
+   "yanlis": "x yukarı-aşağı, y sağ-sol demektir.",
+   "dogru": "x sağ-sol, y yukarı-aşağı yerini gösterir. Yazarken önce x gelir."
+  },
+  {
+   "yanlis": "Her komut için ayrı fonksiyon yazmalıyım.",
+   "dogru": "Fonksiyon tekrar eden ya da tek bir işi anlatan gruplar içindir. Bir kez geçen tek komuta çoğu zaman gerekmez."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir kez tanımlanıp adıyla tekrar tekrar kullanılabilen komut grubuna ne denir?",
+   "sec": [
+    "Fonksiyon",
+    "Koordinat",
+    "Sahne",
+    "Olay"
+   ],
+   "a": "Komut grubuna ad verilir ve gerektikçe çağrılır."
+  },
+  {
+   "s": "Tanımlanmış bir fonksiyonu adıyla çalıştırmaya ne denir?",
+   "sec": [
+    "Çağırmak",
+    "Silmek",
+    "Yedeklemek",
+    "Boyamak"
+   ],
+   "a": "Fonksiyon çağrılınca içindeki adımlar yapılır."
+  },
+  {
+   "s": "Karakterin sahnede **sağa** gitmesi için hangi değer artırılır?",
+   "sec": [
+    "x",
+    "y",
+    "puan",
+    "can"
+   ],
+   "a": "x sağ-sol yerini gösterir, artınca sağa gidilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐱 ➡️"
+   }
+  },
+  {
+   "s": "Karakter **yukarı** çıkarken hangi değer artar?",
+   "sec": [
+    "y",
+    "x",
+    "hız",
+    "süre"
+   ],
+   "a": "y yukarı-aşağı yerini gösterir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚀 ⬆️"
+   }
+  },
+  {
+   "s": "ALKIŞ fonksiyonu: “ellerini çırp, gülümse”. Program ALKIŞ'ı 4 kez çağırıyor. Toplam kaç hareket yapılır?",
+   "sec": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "a": "Her çağrıda 2 hareket vardır: 4 × 2 = 8.",
+   "h": "4*2"
+  },
+  {
+   "s": "Hangisi bir **olaydır**?",
+   "sec": [
+    "Boşluk tuşuna basılması",
+    "Karakterin adının “Pati” olması",
+    "Sahnenin mavi olması",
+    "Fonksiyonun üç adımlı olması"
+   ],
+   "a": "Tuşa basılması bir program bölümünü başlatabilir."
+  },
+  {
+   "s": "Karakter (0, 0) noktasında. x 5 artırılıyor. Yeni yeri neresidir?",
+   "sec": [
+    "(5, 0)",
+    "(0, 5)",
+    "(5, 5)",
+    "(−5, 0)"
+   ],
+   "a": "Yalnız x değişir: 0 + 5 = 5; y 0 kalır."
+  },
+  {
+   "s": "Hangi fonksiyon adı, yaptığı işi **en iyi** anlatır?",
+   "sec": [
+    "topuZıplat",
+    "f2",
+    "aaa",
+    "deneme"
+   ],
+   "a": "Ad okununca ne yapacağı anlaşılmalıdır."
+  },
+  {
+   "s": "Program: zıpla, dön, yürü, zıpla, dön, otur, zıpla, dön.\nHangi grup fonksiyona dönüştürülürse program **en çok** kısalır?",
+   "sec": [
+    "zıpla, dön",
+    "dön, yürü",
+    "zıpla, dön, yürü",
+    "dön, otur, zıpla"
+   ],
+   "a": "“zıpla, dön” üç kez aynen geçer; ötekiler yalnız birer kez geçer.",
+   "zor": true
+  },
+  {
+   "s": "Ana program: SELAM, yürü, SELAM.\nSELAM: el salla, “Merhaba” de.\nBaran tanımdaki “Merhaba”yı “Günaydın” yaptı. Çalışınca ne olur?",
+   "sec": [
+    "İki selamda da “Günaydın” denir",
+    "Yalnız ilk selamda “Günaydın” denir",
+    "Yalnız son selamda “Günaydın” denir",
+    "Önce “Günaydın”, sonra “Merhaba” denir"
+   ],
+   "a": "Bütün çağrılar aynı tanımı kullanır.",
+   "zor": true
+  },
+  {
+   "s": "Kedi ortadaki karede, yeri (0, 0). Her kare 1 birim. Kedi balığa tek seferde gitmek isterse hangi noktaya gitmelidir?",
+   "sec": [
+    "(2, 1)",
+    "(1, 2)",
+    "(2, −1)",
+    "(−2, 1)"
+   ],
+   "a": "Balık kedinin 2 kare sağında ve 1 kare yukarısındadır: x = 2, y = 1.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬜🐟\n⬜⬜🐱⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜"
+   },
+   "zor": true
+  },
+  {
+   "s": "KAPI fonksiyonu: “Eğer anahtar varsa kapıyı aç, değilse ‘Anahtar bul’ yaz.”\nAna program: KAPI, anahtarı al, KAPI.\nOyun anahtarsız başlıyor. Sırayla ne olur?",
+   "sec": [
+    "“Anahtar bul” yazar, anahtar alınır, kapı açılır",
+    "Kapı açılır, anahtar alınır, kapı açılır",
+    "“Anahtar bul” yazar, anahtar alınır, yazı yinelenir",
+    "Kapı açılır, anahtar alınır, “Anahtar bul” yazar"
+   ],
+   "a": "Fonksiyon her çağrıda koşulu yeniden denetler; ikinci çağrıda anahtar vardır.",
+   "zor": true
+  },
+  {
+   "s": "Fonksiyonun içindeki adımları yazmaya ne denir?",
+   "sec": [
+    "Tanımlamak",
+    "Çağırmak",
+    "Durdurmak",
+    "Yazdırmak"
+   ],
+   "a": "Önce tanımlanır, sonra çağrılır."
+  },
+  {
+   "s": "Sahnenin ortası çoğu blok ortamında hangi noktadır?",
+   "sec": [
+    "(0, 0)",
+    "(1, 1)",
+    "(10, 0)",
+    "(0, 10)"
+   ],
+   "a": "Ortada hem x hem y sıfırdır."
+  },
+  {
+   "s": "(4, 7) yazımında 7 neyi gösterir?",
+   "sec": [
+    "Yukarı-aşağı yerini",
+    "Sağ-sol yerini",
+    "Karakterin hızını",
+    "Toplanan puanı"
+   ],
+   "a": "İkinci sayı y'dir; yukarı-aşağı yerini gösterir."
+  },
+  {
+   "s": "Resimdeki 💃 hangi programlama kavramına karşılık gelir?",
+   "sec": [
+    "Fonksiyon",
+    "Koordinat",
+    "Koşul",
+    "Değişken"
+   ],
+   "a": "Üç hareket tek ad altında toplanmıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💃 = 🦘 🔄 👏"
+   }
+  },
+  {
+   "s": "Hangisi fonksiyon kullanmanın yararlarından biri **değildir**?",
+   "sec": [
+    "Programın hiç hata yapmamasını sağlar",
+    "Programı kısaltabilir",
+    "Programı daha okunur yapar",
+    "Düzeltmeyi kolaylaştırır"
+   ],
+   "a": "Fonksiyonun içinde de hata olabilir; yararı hatayı tek yerde düzeltebilmektir."
+  },
+  {
+   "s": "Karakter (3, 2) noktasında. y 4 artırılırsa yeni yeri neresi olur?",
+   "sec": [
+    "(3, 6)",
+    "(7, 2)",
+    "(7, 6)",
+    "(3, −2)"
+   ],
+   "a": "x değişmez, y: 2 + 4 = 6."
+  },
+  {
+   "s": "Baran çarpınca ses çıksın istedi ve SES fonksiyonunu tanımladı. Oyun çalışırken ses duyulmadı, çünkü SES hiçbir yerde çağrılmıyor. Ne yapılmalıdır?",
+   "sec": [
+    "SES çağrısı çarpma bölümüne konmalı",
+    "SES'in adı daha uzun yazılmalı",
+    "SES'in tanımı bir kez daha yazılmalı",
+    "SES'in içindeki adımlar silinmeli"
+   ],
+   "a": "Tanım tek başına çalışmaz; fonksiyon çağrılmalıdır."
+  },
+  {
+   "s": "KARE (50) çağrısı 50 adım kenarlı kare çiziyor. 80 adım kenarlı kare için ne yazılmalıdır?",
+   "sec": [
+    "KARE (80)",
+    "KARE (50) (80)",
+    "80 kez KARE (50)",
+    "KARE (30)"
+   ],
+   "a": "Çağrıdaki sayı, kenar uzunluğu bilgisini verir."
+  },
+  {
+   "s": "ADIM fonksiyonu: “x'i 3 artır, y'yi 1 artır.” Karakter (0, 0)'dan başlıyor ve ADIM 4 kez çağrılıyor. Son yeri neresidir?",
+   "sec": [
+    "(12, 4)",
+    "(4, 12)",
+    "(3, 1)",
+    "(7, 5)"
+   ],
+   "a": "x: 4 × 3 = 12, y: 4 × 1 = 4.",
+   "zor": true
+  },
+  {
+   "s": "İki program aynı işi yapıyor.\nA: 24 komut, fonksiyonsuz.\nB: 6 komutluk ÇİÇEK tanımı ve 4 çağrı.\nÇiçeğin yaprak rengi her çiçekte bir kez yazılıyor. Rengi değiştirmek için kaç yerde değişiklik gerekir?",
+   "sec": [
+    "A'da 4, B'de 1",
+    "A'da 24, B'de 6",
+    "A'da 1, B'de 4",
+    "A'da 6, B'de 4"
+   ],
+   "a": "A'da dört çiçeğin her birinde, B'de yalnız tanımda değiştirilir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in programı:\n“Bayrağa tıklanınca: ISIN, koş.”\nISIN: “zıpla, zıpla, programın tümünü durdur.”\nKarakter ısınıyor ama hiç koşmuyor. En uygun düzeltme hangisidir?",
+   "sec": [
+    "ISIN'dan “programın tümünü durdur”u çıkarmak",
+    "ISIN'a bir “zıpla” daha eklemek",
+    "“koş”u ana programdan silmek",
+    "ISIN'ın adını KOŞ diye değiştirmek"
+   ],
+   "a": "Fonksiyon bitince ana programa dönülmelidir; durdurma komutu “koş”a sıra gelmesini engelliyor.",
+   "zor": true
+  },
+  {
+   "s": "DEĞER fonksiyonu: “Eğer puan > 10 ise altın madalya ver, değilse gümüş madalya ver.”\nElif puan 10 iken DEĞER'i çağırdı, sonra puana 1 ekleyip yeniden çağırdı. Sırayla hangi madalyalar verilir?",
+   "sec": [
+    "Gümüş, altın",
+    "Altın, altın",
+    "Altın, gümüş",
+    "Gümüş, gümüş"
+   ],
+   "a": "10 > 10 yanlıştır, gümüş verilir. 11 > 10 doğrudur, altın verilir.",
+   "zor": true
+  },
+  {
+   "s": "x değeri azalınca karakter hangi yöne gider?",
+   "sec": [
+    "Sola",
+    "Sağa",
+    "Yukarı",
+    "Aşağı"
+   ],
+   "a": "x artınca sağa, azalınca sola gidilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬅️ 🐢"
+   }
+  },
+  {
+   "s": "Hangisi fonksiyon **çağrısıdır**?",
+   "sec": [
+    "Ana programda “ÇİZ” yazmak",
+    "“ÇİZ”in içindeki adımları yazmak",
+    "Sahnenin rengini seçmek",
+    "Karaktere ad vermek"
+   ],
+   "a": "Adını yazmak onu çalıştırır; içini yazmak tanımlamaktır."
+  },
+  {
+   "s": "Koşul bloğu fonksiyonun içinde kullanılabilir mi?",
+   "sec": [
+    "Evet, her çağrıda koşul denetlenir",
+    "Hayır, program hemen silinir",
+    "Evet, ama fonksiyon artık çağrılamaz",
+    "Hayır, koşul yalnız sayılarla çalışır"
+   ],
+   "a": "Fonksiyonun içinde komut, döngü ve koşul bulunabilir."
+  },
+  {
+   "s": "Hangi nokta sahnenin ortasının **altındadır**?",
+   "sec": [
+    "(0, −5)",
+    "(0, 5)",
+    "(5, 0)",
+    "(−5, 0)"
+   ],
+   "a": "y eksi olunca ortanın altına inilir; x 0 olduğu için tam alttadır."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir? Oyuncu yalnız **yerdeyken** zıplayabilmeli.",
+   "sec": [
+    "Karakter yerde mi?",
+    "Karakter mavi mi?",
+    "Puan yazıldı mı?",
+    "Ses açık mı?"
+   ],
+   "a": "Zıplama izni karakterin yerde olmasına bağlıdır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Boşluk tuşuna basıldı"
+     },
+     {
+      "s": "karar",
+      "m": "?",
+      "hayir": "Bir şey yapma"
+     },
+     {
+      "s": "islem",
+      "m": "ZIPLA"
+     }
+    ]
+   }
+  },
+  {
+   "s": "“4 kez tekrarla: KENAR” programında KENAR: “30 adım git, sağa 90 derece dön.” Ne çizilir?",
+   "sec": [
+    "Kare",
+    "Üçgen",
+    "Düz çizgi",
+    "Daire"
+   ],
+   "a": "Dört eşit kenar ve dört dik dönüş kare oluşturur."
+  },
+  {
+   "s": "Fonksiyon bittikten sonra program ne yapar?",
+   "sec": [
+    "Çağrının ardındaki komutla sürer",
+    "Baştan yeniden başlar",
+    "Fonksiyonu sonsuza dek yineler",
+    "Bütün karakterleri siler"
+   ],
+   "a": "Program kaldığı yere döner."
+  },
+  {
+   "s": "Döngü ile fonksiyonu ayıran en uygun cümle hangisidir?",
+   "sec": [
+    "Döngü art arda yineler, fonksiyon istenen yerden çağrılır",
+    "Döngü yalnız sayı toplar, fonksiyon yalnız resim çizer",
+    "Fonksiyon bir kez kullanılır, döngü hiç kullanılmaz",
+    "Fonksiyonun adı olmaz, döngünün adı olmak zorundadır"
+   ],
+   "a": "Döngü adımları peş peşe tekrarlar; fonksiyon farklı yerlerde kullanılabilir."
+  },
+  {
+   "s": "Karakter (−2, 3)'ten başlıyor. SAĞA: “x'i 4 artır.” AŞAĞI: “y'yi 2 azalt.”\nProgram: SAĞA, AŞAĞI, SAĞA. Son yeri neresidir?",
+   "sec": [
+    "(6, 1)",
+    "(2, 1)",
+    "(6, −1)",
+    "(8, 5)"
+   ],
+   "a": "x: −2 + 4 + 4 = 6, y: 3 − 2 = 1.",
+   "zor": true
+  },
+  {
+   "s": "Tavuk ortadaki karede, yeri (0, 0). Her kare 1 birim. Program: “x'i 1 azalt, y'yi 2 azalt.” Tavuk hangisine ulaşır?",
+   "sec": [
+    "🌽",
+    "🍎",
+    "🍇",
+    "🥕"
+   ],
+   "a": "Bir kare sola ve iki kare aşağı gidince mısıra ulaşılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬜🍎⬜🍇⬜\n⬜⬜⬜⬜⬜\n⬜⬜🐔⬜⬜\n⬜⬜⬜⬜⬜\n⬜🌽⬜🥕⬜"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem oyununda üç ayrı yerde “eğer can = 0 ise ‘Bitti’ yaz, müziği kapat, oyunu durdur” yazdı. Birinde “müziği kapat”ı unuttu. Aynı unutkanlığı önlemenin en iyi yolu hangisidir?",
+   "sec": [
+    "BİTİR fonksiyonu tanımlayıp üç yerde çağırmak",
+    "Üç yerden ikisini silip birini bırakmak",
+    "Müzik komutunu bütün oyundan çıkarmak",
+    "Can değerini hiçbir zaman azaltmamak"
+   ],
+   "a": "Adımlar tek tanımda toplanınca her yerde aynı ve eksiksiz uygulanır.",
+   "zor": true
+  },
+  {
+   "s": "SAY fonksiyonu: “puana 3 ekle.” BONUS fonksiyonu: “SAY, SAY, puana 1 ekle.”\nPuan 0 iken program BONUS, SAY diye çalışıyor. Puan kaç olur?",
+   "sec": [
+    "10",
+    "7",
+    "13",
+    "4"
+   ],
+   "a": "BONUS: 3 + 3 + 1 = 7; ardından SAY: 7 + 3 = 10.",
+   "h": "3+3+1+3",
+   "zor": true
+  },
+  {
+   "s": "Programın kolay okunması için hangisi yapılır?",
+   "sec": [
+    "İşi anlatan fonksiyon adları seçmek",
+    "Bütün adları tek harf yapmak",
+    "Aynı komutları tekrar tekrar yazmak",
+    "Fonksiyon tanımlarını silmek"
+   ],
+   "a": "Anlamlı adlar programı öykü gibi okunur kılar."
+  },
+  {
+   "s": "(3, 5) ile (5, 3) için hangisi doğrudur?",
+   "sec": [
+    "İki ayrı noktadır",
+    "Aynı noktanın iki adıdır",
+    "İkisi de sahnenin ortasıdır",
+    "İkisi de ortanın solundadır"
+   ],
+   "a": "İlk sayı x, ikinci sayı y olduğu için sıra önemlidir."
+  },
+  {
+   "s": "Karakter (8, 4)'te, hedef (8, 1)'de. Hangi komut onu hedefe götürür?",
+   "sec": [
+    "y'yi 3 azalt",
+    "x'i 3 azalt",
+    "y'yi 3 artır",
+    "x'i 7 azalt"
+   ],
+   "a": "x aynı; y 4'ten 1'e inmeli: 3 azalır."
+  },
+  {
+   "s": "“Yeşil bayrağa tıklanınca” bloğu hangi gruba girer?",
+   "sec": [
+    "Olay",
+    "Hareket",
+    "Koordinat",
+    "Ses"
+   ],
+   "a": "Tıklanma, programı başlatan bir olaydır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚩 👆 ➡️ ▶️"
+   }
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılabilir?",
+   "sec": [
+    "Tekrarı azaltır",
+    "Adıyla çağrılır",
+    "Sayıyla yineler",
+    "Yeri gösterir"
+   ],
+   "a": "İkisi de aynı komutları tekrar tekrar yazmaktan kurtarır.",
+   "r": {
+    "tur": "venn",
+    "a": "Fonksiyon",
+    "b": "Döngü",
+    "ayriA": [
+     "Çağrılır"
+    ],
+    "ayriB": [
+     "Art arda yineler"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "TEKERLEK fonksiyonunda çember yanlış çiziliyor. Arabada TEKERLEK iki kez çağrılıyor. Sonuç ne olur, nerede düzeltilir?",
+   "sec": [
+    "İki tekerlek de yanlış çıkar, tanımda düzeltilir",
+    "Yalnız biri yanlış çıkar, çağrıda düzeltilir",
+    "İki tekerlek de doğru çıkar, düzeltme gerekmez",
+    "Araba hiç çizilmez, sahnede düzeltilir"
+   ],
+   "a": "Çağrılar aynı tanımı kullandığından hata ikisinde de görünür; tek düzeltme yeter."
+  },
+  {
+   "s": "ISIN 5 adımlı bir fonksiyon. Ana programda 3 kez çağrılıyor, başka komut yok. Toplam kaç adım yapılır?",
+   "sec": [
+    "15",
+    "8",
+    "5",
+    "3"
+   ],
+   "a": "3 × 5 = 15.",
+   "h": "3*5"
+  },
+  {
+   "s": "Bir fonksiyon yazmak için **en uygun** durum hangisidir?",
+   "sec": [
+    "Aynı beş komutun üç ayrı yerde geçmesi",
+    "Bir komutun yalnız bir kez geçmesi",
+    "Programın hiç komut içermemesi",
+    "Sahnenin renginin beğenilmemesi"
+   ],
+   "a": "Aynı grup farklı yerlerde yineleniyorsa fonksiyon programı kısaltır."
+  },
+  {
+   "s": "Bir oyunda TUR fonksiyonu: “x'i 5 artır. Eğer x > 12 ise x'i 0 yap.”\nKarakter x = 0'dan başlıyor, TUR 4 kez çağrılıyor. Son x değeri kaçtır?",
+   "sec": [
+    "5",
+    "20",
+    "0",
+    "10"
+   ],
+   "a": "5, 10, 15 → 0, sonra 5. Üçüncü çağrıda 15 > 12 olduğu için x sıfırlanır.",
+   "h": "5",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın programı: ÇİÇEK, sağa git, ÇİÇEK, sağa git, ÇİÇEK. ÇİÇEK'in içinde 7 komut var. Azra fonksiyon kullanmasaydı ana programda kaç komut olurdu?",
+   "sec": [
+    "23",
+    "21",
+    "5",
+    "12"
+   ],
+   "a": "3 çiçek: 3 × 7 = 21 komut, 2 kez “sağa git”: 21 + 2 = 23.",
+   "h": "3*7+2",
+   "zor": true
+  },
+  {
+   "s": "Robot (0, 0)'dan çıkıp (6, 4)'teki çiçeği sulayacak. Elindeki fonksiyonlar:\nA: “x'i 2 artır, y'yi 1 artır”\nB: “y'yi 1 artır”\nHangi program hedefe tam ulaşır?",
+   "sec": [
+    "A, A, A, B",
+    "A, A, B, B",
+    "A, A, A",
+    "A, B, B, B"
+   ],
+   "a": "A üç kez: (6, 3). B bir kez: (6, 4).",
+   "zor": true
+  },
+  {
+   "s": "Umut “en fazla 3 can” kuralı için fonksiyonu yazdı:\nCANVER: “cana 1 ekle.”\nOyunda kalp toplayınca can 4, 5, 6 oluyor. Kuralı sağlayan tanım hangisidir?",
+   "sec": [
+    "Eğer can < 3 ise cana 1 ekle",
+    "Eğer can > 3 ise cana 1 ekle",
+    "Eğer can = 3 ise cana 1 ekle",
+    "Cana 1 ekle, sonra cana 1 daha ekle"
+   ],
+   "a": "Can 3'e ulaşınca koşul yanlış olur ve artış durur; böylece can en çok 3 olur.",
+   "zor": true
+  }
+ ]
+}

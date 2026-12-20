@@ -1,0 +1,937 @@
+{
+ "id": "6bil-12",
+ "ad": "Yapay Zekâ Araçlarıyla Model Kurma",
+ "simge": "🧠",
+ "ozet": "Amaca uygun yapay zekâ aracını seçmeyi, bir sınıflandırma modelini adım adım kurmayı ve başarısını ölçmeyi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Geri dönüşüm kutusunun önünde duran bir yardımcı düşün: Elindekine bakıp “kâğıt”, “plastik” ya da “cam” diyor. Böyle bir yardımcıyı sen de tasarlayabilirsin. Önce doğru aracı seçmen, sonra ona örneklerle öğretmen gerekir."
+  },
+  {
+   "t": "baslik",
+   "m": "Amaca göre araç"
+  },
+  {
+   "t": "p",
+   "m": "Her yapay zekâ aracı aynı işi yapmaz. İş neyse araç ona göre seçilir:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Araç türü",
+    "Ne işe yarar?"
+   ],
+   "sat": [
+    [
+     "Metin aracı",
+     "Yazı özetler, taslak çıkarır"
+    ],
+    [
+     "Çeviri aracı",
+     "Bir dilden başka dile aktarır"
+    ],
+    [
+     "Görsel aracı",
+     "Tarife göre resim üretir"
+    ],
+    [
+     "Ses aracı",
+     "Konuşmayı yazıya, yazıyı sese çevirir"
+    ],
+    [
+     "Sınıflandırma aracı",
+     "Örnekleri gruplara ayırır"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Seçerken şunlara da bak: Yaş sınırı uygun mu? Hesap ya da kişisel bilgi istiyor mu? Verdiğin örnekler nerede saklanıyor? Aracı **yetişkinle birlikte** kullan."
+  },
+  {
+   "t": "baslik",
+   "m": "Model nedir, nasıl kurulur?"
+  },
+  {
+   "t": "p",
+   "m": "Örneklerden öğrenip yeni girdi için tahmin yapan yapıya **model** denir. Modelin ayırdığı gruplara da **sınıf** denir. Altı adımda kurulur:"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Problemi belirle",
+     "Örnek topla",
+     "Etiketle",
+     "Eğit",
+     "Yeni örnekle dene",
+     "Düzelt, yeniden eğit"
+    ]
+   },
+   "alt": "Model kurmanın altı adımı; düzeltmeden sonra yeniden denenir"
+  },
+  {
+   "t": "baslik",
+   "m": "Model ne kadar başarılı?"
+  },
+  {
+   "t": "p",
+   "m": "**Doğruluk oranı**, doğru tahminlerin bütün tahminlere oranıdır. Model 20 denemenin 15'ini bildiyse oran 15/20, yani 3/4'tür. Yüzdeyle söylersek **%75**. Oranın yanında **nerede** yanıldığına da bakılır: Hep camı mı plastik sanıyor?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "20 deneme\n✅ 15 doğru   ❌ 5 yanlış\n15/20 = %75"
+   },
+   "alt": "Doğruluk oranı doğru tahmin sayısının bütün tahmin sayısına bölünmesiyle bulunur"
+  },
+  {
+   "t": "ornek",
+   "m": "Azra taş, kâğıt ve makas çizimlerini ayıran bir model kurdu. 30 denemede 24 doğru çıktı: 24/30 = %80. Yanlışların 5'i makastı. Azra hemen başka adım atmadı; önce makas örneklerine baktı ve hepsinin aynı yöne çizildiğini gördü. Farklı yönlerde makas ekledi."
+  },
+  {
+   "t": "ipucu",
+   "m": "Model emin görünebilir: “%98 cam!” Bu, modelin kendi güvenidir, doğruluğun kanıtı değildir. Sonucu **insan denetler**."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıtta karar ağacı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bilgisayar olmadan da model kurabilirsin. **Karar ağacı**, sorularla ilerleyip sonunda bir sınıfa varan modeldir. Her soru “evet” ya da “hayır” diye dallanır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "Hayvan: kartal"
+       },
+       {
+        "s": "karar",
+        "m": "Kanadı var mı?",
+        "hayir": "Balık ya da memeli"
+       },
+       {
+        "s": "karar",
+        "m": "Uçabiliyor mu?",
+        "hayir": "Uçamayan kuş"
+       },
+       {
+        "s": "uc",
+        "m": "Uçan kuş"
+       }
+      ]
+     },
+     "alt": "Kartal iki soruda sınıfını bulur"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi ağacı dene: serçe, penguen, kedi doğru yere gider. Ya **yarasa**? Kanadı var, uçuyor: Ağaç ona “uçan kuş” der, ama yarasa memelidir! Demek ki bir soru eksik."
+    },
+    {
+     "t": "p",
+     "m": "Ağacın başına “Yavrusunu sütle besler mi?” sorusunu ekle. Modeli düzeltmek işte budur: Yanlış bulunan örnek, sana hangi sorunun eksik olduğunu söyler."
+    },
+    {
+     "t": "ipucu",
+     "m": "İyi soru, örnekleri iki dengeli gruba ayırır. Herkesin “evet” dediği soru bir şey öğretmez."
+    }
+   ],
+   "soru": {
+    "s": "Ağaçta yarasaya “kuş” denmesini hangi soru düzeltir?",
+    "sec": [
+     "Yavrusunu sütle besler mi?",
+     "Kanadı var mı?",
+     "Uçabiliyor mu?"
+    ],
+    "a": "Yarasa da kartal da kanatlıdır ve uçar; ikisini ayıran özellik sütle beslemedir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kütüphanenin yeni yardımcısı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem'in okul kütüphanesinde iade kutusu hep karışıyordu: roman, dergi, atlas bir arada. Kulüp, kapağa bakıp rafını söyleyen bir model kurmaya karar verdi. **Problem** belliydi."
+    },
+    {
+     "t": "p",
+     "m": "Her türden 20 kapak fotoğrafı çektiler, **etiketlediler**, öğretmenlerinin bilgisayarındaki araçla **eğittiler**. Sonra modelin görmediği 10 kitapla **denediler**: 6 doğru. “Bozuk bu!” dedi Umut."
+    },
+    {
+     "t": "p",
+     "m": "Nehir yanlışlara tek tek baktı. Dördü de **ince romandı**, model onlara dergi diyordu. Örneklerde hiç ince roman yoktu! Eklediler, yeniden eğittiler, yeni 10 kitapta 9 doğru aldılar. Yine de rafa koymadan önce kitaba bir insan bakıyor."
+    },
+    {
+     "t": "ipucu",
+     "m": "“Çalışmıyor” demek yerine “Nerede yanılıyor?” diye sor. Yanlışların ortak yanı çözümü gösterir."
+    }
+   ],
+   "soru": {
+    "s": "Kulüp modeli düzeltmek için ne yaptı?",
+    "sec": [
+     "Eksik türden örnek ekleyip yeniden eğitti",
+     "Yanlış tahminleri doğruymuş gibi saydı",
+     "Aynı kitapları modele tekrar tekrar gösterdi"
+    ],
+    "a": "Yanlışların ortak yanı ince romandı; bu türden örnek eklenince sonuç düzeldi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce hatayı seç",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Modeli kurmadan önce “En çok **hangi hatadan** kaçınmalıyım?” diye sor. Çünkü her model yanılır, ama her yanlışın bedeli aynı değildir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Model",
+      "Küçük hata",
+      "Büyük hata"
+     ],
+     "sat": [
+      [
+       "Duman uyarısı",
+       "Buhara “duman” demek",
+       "Dumana “buhar” demek"
+      ],
+      [
+       "Şarkı önerisi",
+       "Sevmediğin bir şarkı",
+       "Yaşına uygun olmayan şarkı"
+      ],
+      [
+       "Mantar tanıma",
+       "Yenilebilire “zehirli” demek",
+       "Zehirliye “yenilebilir” demek"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Büyük hatanın bedeli ağırsa model **tek başına** karar vermez. Ya bir uzman denetler ya da model hiç kullanılmaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "İki model aynı doğruluk oranına sahip olabilir. Hangisinin yanlışları daha az zararlıysa onu seç."
+    }
+   ],
+   "soru": {
+    "s": "Duman uyarı modelinde hangi hata daha tehlikelidir?",
+    "sec": [
+     "Gerçek dumanı fark etmemek",
+     "Çorba buharında uyarı vermek",
+     "Uyarıyı iki kez vermek"
+    ],
+    "a": "Gereksiz uyarı can sıkar; fark edilmeyen duman insanları tehlikeye atar."
+   }
+  }
+ ],
+ "derin": [
+  "Neden yüzde yüz doğru bir model beklemeyiz? Dünya karmaşıktır: Kırışmış bir şişe, yarısı görünen bir kutu, loş bir oda... Model böyle durumlarda en yakın bulduğu sınıfı seçer. Üstelik yalnız öğretilen sınıfları bilir. “Kâğıt, plastik, cam” öğrenen modele muz gösterirsen muza da bu üçünden birini söyler.",
+  "Bunun bir çözümü, modele **“hiçbiri”** gibi bir sınıf daha eklemektir. Bu sınıfa boş masa, el, muz gibi konu dışı örnekler konur. Böylece model her gördüğünü zorla bir gruba sokmaz. Arka planda duran eşyaların da karışıklık yaratmaması sağlanır.",
+  "Doğruluk oranı tek başına yetmeyebilir. Sınıflar eşit değilse oran yanıltır: 100 ürünün 95'i sağlamsa hep “sağlam” diyen model %95 alır, ama bozuk ürünlerin hiçbirini bulamaz. Bu yüzden her sınıfın başarısına **ayrı ayrı** bakmak gerekir.",
+  "Karar ağacının güzel bir yanı, nasıl karar verdiğini **görebilmemizdir**. Soruları izleyip yanlış dalı buluruz. Çok büyük modellerde ise nedenini açıklamak zordur. Bu yüzden sağlık ve güvenlik gibi alanlarda açıklanabilir olmak ve insan denetimi özellikle önem taşır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Elif İngilizce bir afişi anlamak istiyor, Baran ise kuruyemişleri türüne göre ayırmak. Hangi araç türleri uygundur?",
+   "adimlar": [
+    "Elif'in işi dili değiştirmek: çeviri.",
+    "Baran'ın işi örnekleri gruplara ayırmak: sınıflandırma.",
+    "İki iş için tek araç aranmaz."
+   ],
+   "sonuc": "Elif için çeviri aracı, Baran için sınıflandırma aracı."
+  },
+  {
+   "soru": "Bir model 25 denemenin 20'sini doğru bildi. Doğruluk oranı yüzde kaçtır?",
+   "adimlar": [
+    "Oran: 20/25.",
+    "Paydayı 100 yapmak için 4 ile genişletilir.",
+    "80/100 elde edilir."
+   ],
+   "sonuc": "%80"
+  },
+  {
+   "soru": "Yaprakları “meşe” ve “çınar” diye ayıran modele çam iğnesi gösterildi, “meşe” dedi. Neden, ne yapılmalı?",
+   "adimlar": [
+    "Model yalnız iki sınıf biliyor.",
+    "Çam için bir cevabı yok, en yakınını seçiyor.",
+    "“Öteki” adlı bir sınıf eklenir.",
+    "Bu sınıfa çam ve başka yaprak örnekleri konur."
+   ],
+   "sonuc": "Bilmediği sınıfla karşılaşmıştır; “öteki” sınıfı eklenip yeniden eğitilmelidir."
+  },
+  {
+   "soru": "Model A 40 denemede 30 doğru, Model B 50 denemede 35 doğru yaptı. Hangisinin doğruluk oranı yüksek?",
+   "adimlar": [
+    "A: 30/40 = 3/4 = %75.",
+    "B: 35/50 = 70/100 = %70.",
+    "B'nin doğru sayısı çok, ama deneme sayısı da çok.",
+    "Oranlar karşılaştırılır."
+   ],
+   "sonuc": "A'nın oranı yüksektir: %75, %70'ten büyüktür."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Model bir kez eğitilince iş biter.",
+   "dogru": "Denenir, yanlışları incelenir, örnekler düzeltilir ve yeniden eğitilir."
+  },
+  {
+   "yanlis": "Doğru sayısı çok olan model daha başarılıdır.",
+   "dogru": "Deneme sayıları farklıysa oran karşılaştırılır: 30/40, 35/50'den yüksektir."
+  },
+  {
+   "yanlis": "Model bilmediği bir şey görünce “Bilmiyorum” der.",
+   "dogru": "Çoğu sınıflandırma modeli bildiği sınıflardan birini seçer. Bu yüzden “hiçbiri” sınıfı eklenebilir."
+  },
+  {
+   "yanlis": "Yüz fotoğrafımı kullanmadan model kuramam.",
+   "dogru": "Oyuncak, yaprak, çizim, kapak gibi nesneler yeterlidir. Yüz kişisel veridir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Örneklerden öğrenip yeni girdi için tahmin yapan yapıya ne denir?",
+   "sec": [
+    "Model",
+    "Slayt",
+    "Yedek",
+    "Dizin"
+   ],
+   "a": "Model, eğitim örneklerinden öğrendiğiyle tahmin yapar."
+  },
+  {
+   "s": "Yazıyı başka bir dile aktarmak için hangi araç türü uygundur?",
+   "sec": [
+    "Çeviri aracı",
+    "Görsel aracı",
+    "Sınıflandırma aracı",
+    "Çizim aracı"
+   ],
+   "a": "Dil değiştirmek çeviri aracının işidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🇹🇷 💬 ➡️ 💬 🌍"
+   }
+  },
+  {
+   "s": "Modelin ayırdığı gruplara ne ad verilir?",
+   "sec": [
+    "Sınıf",
+    "Olta",
+    "Lisans",
+    "Sayfa"
+   ],
+   "a": "Örneğin “kâğıt”, “plastik” ve “cam” üç sınıftır."
+  },
+  {
+   "s": "Model kurarken **ilk** adım hangisidir?",
+   "sec": [
+    "Problemi belirlemek",
+    "Modeli denemek",
+    "Modeli eğitmek",
+    "Örnekleri etiketlemek"
+   ],
+   "a": "Neyin ayrılacağı belli olmadan örnek toplanamaz."
+  },
+  {
+   "s": "Doğruluk oranı nasıl bulunur?",
+   "sec": [
+    "Doğru tahmin, bütün tahmine bölünür",
+    "Yanlış tahmin, doğru tahmine bölünür",
+    "Bütün tahmin, yanlış tahmine bölünür",
+    "Doğru ile yanlış tahmin toplanır"
+   ],
+   "a": "Oran, doğru tahminlerin bütün tahminler içindeki payıdır."
+  },
+  {
+   "s": "Model 10 denemenin 7'sini doğru bildi. Doğruluk oranı kaçtır?",
+   "sec": [
+    "%70",
+    "%7",
+    "%30",
+    "%17"
+   ],
+   "a": "7/10 = 70/100 = %70.",
+   "r": {
+    "tur": "emoji",
+    "m": "✅✅✅✅✅✅✅❌❌❌"
+   },
+   "h": "7/10*100"
+  },
+  {
+   "s": "Hangi iş **sınıflandırma** aracına uygundur?",
+   "sec": [
+    "Düğmeleri biçimine göre ayırmak",
+    "Uzun bir metni özetlemek",
+    "Yazıyı sesli okutmak",
+    "Tarife göre resim çizdirmek"
+   ],
+   "a": "Sınıflandırma, örnekleri gruplara yerleştirir."
+  },
+  {
+   "s": "Model yanlış tahmin yaptı. En uygun adım hangisidir?",
+   "sec": [
+    "Yanlışın nedenini araştırıp örnek eklemek",
+    "Yanlışı doğru sayıp devam etmek",
+    "Deneme sonuçlarını silmek",
+    "Modelin adını değiştirmek"
+   ],
+   "a": "Yanlışlar hangi örneklerin eksik olduğunu gösterir."
+  },
+  {
+   "s": "Resimdeki karar ağacına göre **penguen** hangi sonuca ulaşır?",
+   "sec": [
+    "Uçamayan kuş",
+    "Uçan kuş",
+    "Balık ya da memeli",
+    "Sürüngen"
+   ],
+   "a": "Penguenin kanadı vardır (evet), ama uçamaz (hayır).",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Hayvan"
+     },
+     {
+      "s": "karar",
+      "m": "Kanadı var mı?",
+      "hayir": "Balık ya da memeli"
+     },
+     {
+      "s": "karar",
+      "m": "Uçabiliyor mu?",
+      "hayir": "Uçamayan kuş"
+     },
+     {
+      "s": "uc",
+      "m": "Uçan kuş"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç model denendi:\nP: 20 denemede 16 doğru\nR: 50 denemede 30 doğru\nS: 10 denemede 9 doğru\nDoğruluk oranı en yüksek ve en düşük olanlar sırayla hangileridir?",
+   "sec": [
+    "S ve R",
+    "R ve S",
+    "P ve R",
+    "S ve P"
+   ],
+   "a": "P = %80, R = %60, S = %90. En yüksek S, en düşük R'dir.",
+   "zor": true
+  },
+  {
+   "s": "“Kâğıt, plastik, cam” öğrenen modele kamera önünde bir **muz** gösterildi. Model “%91 kâğıt” dedi. En uygun açıklama hangisidir?",
+   "sec": [
+    "Yalnız bildiği sınıflardan birini seçebiliyor",
+    "Muz kabuğu gerçekten kâğıttan yapılmış",
+    "%91 yazdığı için sonuç kesin doğrudur",
+    "Model muzu tanıyıp şaka yapmış"
+   ],
+   "a": "Modelin “muz” ya da “hiçbiri” sınıfı yoktur; en yakın bulduğunu söyler.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in modeli denemede hep **bardakları** vazo sanıyor; öteki nesnelerde yanılmıyor. Zamanı az. Hangi adım en verimlidir?",
+   "sec": [
+    "Farklı bardak ve vazo örnekleri eklemek",
+    "Bütün sınıfların örneklerini silmek",
+    "Yanılmadığı nesnelere örnek eklemek",
+    "Bardakları denemekten vazgeçmek"
+   ],
+   "a": "Sorun iki sınıfın karışmasındadır; ayırt edici örnekler bu iki sınıfa eklenmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Tarife göre resim üreten araç hangi türdendir?",
+   "sec": [
+    "Görsel aracı",
+    "Çeviri aracı",
+    "Ses aracı",
+    "Hesaplama aracı"
+   ],
+   "a": "Yazılı tariften resim üretmek görsel aracının işidir."
+  },
+  {
+   "s": "Sorularla ilerleyip sonunda bir sınıfa ulaşan modele ne denir?",
+   "sec": [
+    "Karar ağacı",
+    "Sütun grafiği",
+    "Zaman çizelgesi",
+    "Veri yedeği"
+   ],
+   "a": "Karar ağacında her soru yeni bir dala götürür."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Yeni örnekle dene",
+    "Lisansı sil",
+    "Sunumu kapat",
+    "Etiketi gizle"
+   ],
+   "a": "Eğitilen model, görmediği örneklerle denenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Örnek topla",
+     "Etiketle",
+     "Eğit",
+     "?",
+     "Düzelt"
+    ]
+   }
+  },
+  {
+   "s": "Evde görsel sınıflandırma denemesi yapacaksın. Hangi örnekler **en uygundur**?",
+   "sec": [
+    "Oyuncak ve yaprak fotoğrafları",
+    "Kardeşinin yüz fotoğrafları",
+    "Komşuların kapı numaraları",
+    "Ailenin kimlik kartları"
+   ],
+   "a": "Nesneler kişisel veri içermez; yüz, adres ve kimlik bilgisi yüklenmez."
+  },
+  {
+   "s": "Modelin “%95 cam” demesi ne anlatır?",
+   "sec": [
+    "Modelin kendi tahminine güvenini",
+    "Nesnenin %95'inin cam olduğunu",
+    "Tahminin kesinlikle doğru olduğunu",
+    "Modelin 95 kez denendiğini"
+   ],
+   "a": "Bu, modelin güven değeridir; yine de yanılabilir."
+  },
+  {
+   "s": "Model 40 denemede 10 yanlış yaptı. Doğruluk oranı kaçtır?",
+   "sec": [
+    "%75",
+    "%25",
+    "%10",
+    "%30"
+   ],
+   "a": "Doğru sayısı 40 − 10 = 30; 30/40 = %75.",
+   "h": "(40-10)/40*100"
+  },
+  {
+   "s": "Karar ağacında hangi soru karışık bir sepetteki **elma, muz, limon, çilek** için iki dengeli grup oluşturur?",
+   "sec": [
+    "Rengi sarı mı?",
+    "Bu bir meyve mi?",
+    "Duvara asılır mı?",
+    "Gökyüzünde mi yaşar?"
+   ],
+   "a": "Sarı: muz ve limon; sarı değil: elma (kırmızı) ve çilek. “Meyve mi?” sorusuna hepsi evet der.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍎 🍌 🍋 🍓"
+   }
+  },
+  {
+   "s": "Araç seçerken hangi bilgi **en az** işe yarar?",
+   "sec": [
+    "Aracın açılış sayfasının rengi",
+    "Aracın yaş sınırı",
+    "Örneklerin nerede saklandığı",
+    "Aracın yaptığı iş"
+   ],
+   "a": "Renk, aracın amaca uygunluğunu ya da güvenliğini göstermez."
+  },
+  {
+   "s": "Tablo bir modelin 30 denemesini özetliyor.\nKâğıt: 10 denemede 9 doğru\nPlastik: 10 denemede 9 doğru\nCam: 10 denemede 3 doğru\nHangi yorum doğrudur?",
+   "sec": [
+    "Genel oran %70, asıl sorun camda",
+    "Genel oran %90, hiçbir sorun yok",
+    "Genel oran %30, sorun kâğıtta",
+    "Genel oran %70, sorun her sınıfta eşit"
+   ],
+   "a": "9 + 9 + 3 = 21; 21/30 = %70. Yanlışların 7'si cam denemelerindedir.",
+   "zor": true
+  },
+  {
+   "s": "İki duman uyarı modeli 100 kez denendi. İkisi de 94 doğru yaptı.\nA'nın 6 yanlışı: buhara “duman” dedi.\nB'nin 6 yanlışı: gerçek dumana “duman yok” dedi.\nHangi model neden seçilmelidir?",
+   "sec": [
+    "A, yanlışlarının sonucu daha az tehlikeli",
+    "B, gereksiz yere hiç ses çıkarmadığı için",
+    "Fark etmez, oranları eşit olduğu için",
+    "B, yanlış sayısı A'dan az olduğu için"
+   ],
+   "a": "Oranlar eşittir, ama dumanı kaçırmak can güvenliğini tehlikeye atar.",
+   "zor": true
+  },
+  {
+   "s": "Umut modeline sırayla şunları yaptı: örnek topladı, eğitti, denedi. Deneme sonuçlarında model sınıf adı yerine “1. grup, 2. grup” diyordu ve örnekler karışmıştı. Umut hangi adımı atlamış olabilir?",
+   "sec": [
+    "Örnekleri etiketlemeyi",
+    "Problemi düşünmeyi bırakmayı",
+    "Modeli yeniden adlandırmayı",
+    "Bilgisayarı kapatmayı"
+   ],
+   "a": "Örneklerin hangi sınıfa ait olduğu yazılmadığı için model ad ve ayrım öğrenememiştir.",
+   "zor": true
+  },
+  {
+   "s": "Karar ağacı: “Tekerleği var mı?” Evet → “Motoru var mı?” Evet → **motorlu taşıt**, hayır → **bisiklet**. “Tekerleği var mı?” hayır → **tekne**.\nHangi örnek bu ağaçta **yanlış** sınıflanır?",
+   "sec": [
+    "Kızak",
+    "Otobüs",
+    "Kürekli tekne",
+    "Çocuk bisikleti"
+   ],
+   "a": "Kızağın tekerleği yoktur, ağaç ona “tekne” der. Ötekiler doğru yere ulaşır.",
+   "zor": true
+  },
+  {
+   "s": "Modelin örneklerden öğrenmesi adımına ne denir?",
+   "sec": [
+    "Eğitme",
+    "Yazdırma",
+    "Yedekleme",
+    "Kırpma"
+   ],
+   "a": "Etiketli örneklerle öğrenme adımı eğitmedir."
+  },
+  {
+   "s": "Yapay zekâ modelinin sonucunu son olarak kim denetlemelidir?",
+   "sec": [
+    "İnsan",
+    "Klavye",
+    "Başka bir kopyası",
+    "Yazıcı"
+   ],
+   "a": "Karar ve sorumluluk insandadır."
+  },
+  {
+   "s": "Konuşmayı yazıya çevirmek isteyen biri hangi araç türünü seçer?",
+   "sec": [
+    "Ses aracı",
+    "Görsel aracı",
+    "Karar ağacı",
+    "Çizim aracı"
+   ],
+   "a": "Girdisi konuşma olduğu için ses aracı uygundur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 ➡️ 📝"
+   }
+  },
+  {
+   "s": "Model 50 denemede 45 doğru yaptı. Kaç deneme **yanlıştır**?",
+   "sec": [
+    "5",
+    "45",
+    "95",
+    "10"
+   ],
+   "a": "50 − 45 = 5.",
+   "h": "50-45"
+  },
+  {
+   "s": "Pasta grafiği bir modelin denemelerini gösteriyor. Doğruluk oranı kaçtır?",
+   "sec": [
+    "%60",
+    "%12",
+    "%40",
+    "%20"
+   ],
+   "a": "Toplam 12 + 8 = 20 deneme; 12/20 = %60.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Deneme sonuçları",
+    "veri": [
+     [
+      "Doğru",
+      12
+     ],
+     [
+      "Yanlış",
+      8
+     ]
+    ]
+   },
+   "h": "12/(12+8)*100"
+  },
+  {
+   "s": "Modele “hiçbiri” sınıfı eklemenin yararı nedir?",
+   "sec": [
+    "Konu dışı nesneyi zorla bir gruba sokmaz",
+    "Model artık hiçbir zaman yanılmaz",
+    "Örnek toplamaya hiç gerek kalmaz",
+    "Modelin bütün sınıfları silinir"
+   ],
+   "a": "Konu dışı örnekler bu sınıfta toplanır, yanlış etiketlenme azalır."
+  },
+  {
+   "s": "Karar ağacının görülebilen bir üstünlüğü hangisidir?",
+   "sec": [
+    "Kararın nasıl verildiği izlenebilir",
+    "Hiçbir örnekte yanılmaz",
+    "Soru sormadan çalışır",
+    "Yalnız sayılarla kurulabilir"
+   ],
+   "a": "Sorular tek tek izlenir, yanlış dal bulunabilir."
+  },
+  {
+   "s": "Azra modelini düzeltmek için hem yeni örnek ekledi hem sınıf adlarını değiştirdi hem de ışığı değiştirdi. Sonuç iyileşti. Eksik yanı nedir?",
+   "sec": [
+    "Neyin işe yaradığını bilemez",
+    "Sonuç iyileştiği için model bozuldu",
+    "Işık model için hiç önemli değildir",
+    "Yeni örnek eklemek yasaktır"
+   ],
+   "a": "Değişiklikler teker teker denenirse hangisinin yararlı olduğu anlaşılır."
+  },
+  {
+   "s": "Çizgi grafiği bir modelin dört denemede, her biri 20 görselle ölçülen doğru sayısını gösteriyor. 3. denemeden önce kulüp yalnız **bulanık** fotoğraflar eklemiş. En uygun yorum hangisidir?",
+   "sec": [
+    "Bulanık örnekler başarıyı düşürmüş olabilir",
+    "Model üçüncü denemede hiç doğru yapmamış",
+    "Her deneme bir öncekinden iyi geçmiştir",
+    "Dördüncü denemede oran %16 olmuştur"
+   ],
+   "a": "14'ten 9'a düşüş bu eklemeden sonradır. 4. denemedeki 16 doğru ise 16/20 = %80'dir.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "20 görselde doğru sayısı",
+    "veri": [
+     [
+      "1. deneme",
+      10
+     ],
+     [
+      "2. deneme",
+      14
+     ],
+     [
+      "3. deneme",
+      9
+     ],
+     [
+      "4. deneme",
+      16
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir fırın, ekmeği “pişmiş” ve “pişmemiş” diye ayıran model kuruyor. 60 denemede doğruluk %90. Kaç deneme yanlış sonuç vermiştir?",
+   "sec": [
+    "6",
+    "54",
+    "10",
+    "9"
+   ],
+   "a": "60'ın %90'ı 54 doğru demektir; 60 − 54 = 6 yanlış.",
+   "h": "60-60*90/100",
+   "zor": true
+  },
+  {
+   "s": "Kerem ile Elif aynı modeli tartışıyor.\nKerem: “Sınıfımızdaki oyuncaklarda 20'de 20 yaptı, her evde çalışır.”\nElif: “Önce başka evlerin oyuncaklarında deneyelim.”\nElif'in önerisinin gerekçesi hangisidir?",
+   "sec": [
+    "Yeni ortamda örnekler farklı olabilir",
+    "Yirmi denemenin tümü yanlış olmuştur",
+    "Oyuncaklar sınıflandırılamaz nesnelerdir",
+    "Oran %100 olunca model çalışmaz"
+   ],
+   "a": "Model bildiği ortamda başarılıdır; yeni oyuncak, ışık ve arka planlarda denenmelidir.",
+   "zor": true
+  },
+  {
+   "s": "Okul bahçesindeki çöpleri ayıran model için üç öneri var.\nI. Sonucu bir öğrenci denetlesin, yanlışları not edilsin.\nII. Not edilen yanlışlar örnek olarak eklensin.\nIII. Model bir kez eğitilsin, yıl boyu dokunulmasın.\nModelin zamanla gelişmesi için hangileri seçilmelidir?",
+   "sec": [
+    "I ve II",
+    "Yalnız III",
+    "I ve III",
+    "II ve III"
+   ],
+   "a": "Denetim yanlışları bulur, yanlışların eklenmesi modeli geliştirir. Dokunmamak gelişmeyi durdurur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi sıralama doğrudur?\nI. Eğit\nII. Örnek topla\nIII. Yeni örnekle dene\nIV. Etiketle",
+   "sec": [
+    "II, IV, I, III",
+    "II, I, IV, III",
+    "I, II, III, IV",
+    "IV, II, III, I"
+   ],
+   "a": "Örnek toplanır, etiketlenir, model eğitilir ve denenir."
+  },
+  {
+   "s": "Model 8 denemenin 4'ünü bildi. Doğruluk oranı kaçtır?",
+   "sec": [
+    "%50",
+    "%40",
+    "%80",
+    "%4"
+   ],
+   "a": "4/8 = 1/2 = %50.",
+   "h": "4/8*100"
+  },
+  {
+   "s": "Uzun bir masalın kısa bir özet taslağını çıkarmak için hangi araç türü uygundur?",
+   "sec": [
+    "Metin aracı",
+    "Görsel aracı",
+    "Sınıflandırma aracı",
+    "Ses kayıt aracı"
+   ],
+   "a": "Özetleme metin işidir. Çıkan taslak masalla karşılaştırılıp denetlenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 ➡️ 📄"
+   }
+  },
+  {
+   "s": "“Yeterli örnek” için hangisi daha iyi bir plandır?",
+   "sec": [
+    "Her sınıftan yakın sayıda örnek",
+    "Bir sınıftan çok, ötekinden tek örnek",
+    "Yalnız kolay sınıftan örnek",
+    "Aynı örneğin yirmi kopyası"
+   ],
+   "a": "Sınıflar dengeli olursa model birini ötekine göre daha zayıf öğrenmez."
+  },
+  {
+   "s": "Bir modelin yanlışları listelenince ilk ne aranır?",
+   "sec": [
+    "Yanlışların ortak yanı",
+    "Yanlışların yazı tipi",
+    "Modelin kaç harfli olduğu",
+    "Doğruların silinme yolu"
+   ],
+   "a": "Ortak yan (hep loş ışık, hep ince kitap gibi) eksik örneği gösterir."
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılmalıdır?",
+   "sec": [
+    "Sınıf tahmini yapar",
+    "Soruları izlenir",
+    "Fotoğrafla eğitilir",
+    "Resim üretir"
+   ],
+   "a": "İkisi de bir örneğin hangi sınıfa girdiğini söyler.",
+   "r": {
+    "tur": "venn",
+    "a": "Karar ağacı",
+    "b": "Görsel sınıflama",
+    "ayriA": [
+     "Evet-hayır sorar"
+    ],
+    "ayriB": [
+     "Görüntüye bakar"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Kedi-köpek modeli 30 kedi ve 30 köpekle denendi. Kedilerin 27'sini, köpeklerin 18'ini bildi. Hangi sınıf geliştirilmelidir?",
+   "sec": [
+    "Köpek, yanlışı daha çok",
+    "Kedi, yanlışı daha çok",
+    "İkisi de eşit yanılmış",
+    "Yanılma hiç olmamış"
+   ],
+   "a": "Kedide 3, köpekte 12 yanlış vardır."
+  },
+  {
+   "s": "Meyve tanıyan aracın kuralları: “13 yaş altı tek başına kullanamaz.” 11 yaşındaki Baran ne yapmalıdır?",
+   "sec": [
+    "Yetişkinle birlikte kullanmalı",
+    "Yaşını 13 yazıp girmeli",
+    "Ablasının hesabını gizlice açmalı",
+    "Kuralı okumamış gibi yapmalı"
+   ],
+   "a": "Yaş sınırı korumak içindir; araç ancak kuralına uygun biçimde, yetişkinle kullanılır."
+  },
+  {
+   "s": "100 oyuncağın 95'i sağlam, 5'i bozuk. Model hepsine “sağlam” diyor. Hangi iki cümle **birlikte** doğrudur?",
+   "sec": [
+    "Oranı %95'tir; bozukların hiçbirini bulamaz",
+    "Oranı %5'tir; bozukların tümünü bulur",
+    "Oranı %95'tir; bozukların tümünü bulur",
+    "Oranı %100'dür; hiç yanılmamıştır"
+   ],
+   "a": "95 sağlamda doğru, 5 bozukta yanlıştır. Her sınıfa ayrı bakılmazsa bu sorun görünmez.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte iki modelin her sınıfta 10 denemedeki doğru sayısı var. **Cam** kırığını doğru bulmanın en önemli olduğu bir tesis hangi modeli seçmelidir?",
+   "sec": [
+    "M2, cam denemelerinde 10 doğru yaptığı için",
+    "M1, kâğıtta daha başarılı olduğu için",
+    "M1, toplam doğrusu daha yüksek olduğu için",
+    "İkisinden biri, cam sonuçları eşit olduğu için"
+   ],
+   "a": "M1 camda 6, M2 camda 10 doğru yapmıştır. Toplamlar 16 ve 17'dir; öncelik de camdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Her sınıfta 10 denemede doğru",
+    "veri": [
+     [
+      "M1 kâğıt",
+      10
+     ],
+     [
+      "M1 cam",
+      6
+     ],
+     [
+      "M2 kâğıt",
+      7
+     ],
+     [
+      "M2 cam",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut karar ağacı kurdu: “Yaprağı iğne gibi mi?” Evet → çam. Hayır → “Yaprağı el biçiminde mi?” Evet → çınar. Hayır → zeytin.\nBahçede **gül** de var ve ağaç ona “zeytin” diyor. Zeytini bozmadan sorunu çözen ekleme hangisidir?",
+   "sec": [
+    "Son dala “Dalında diken var mı?” sorusu",
+    "Başa “Bu bir bitki mi?” sorusu",
+    "Çam dalına “Yeşil mi?” sorusu",
+    "Çınar dalına “Büyük mü?” sorusu"
+   ],
+   "a": "Gül ve zeytin son dalda birlikte kalır. Diken sorusu gülü zeytinden ayırır; ötekiler bu dala hiç dokunmaz.",
+   "zor": true
+  },
+  {
+   "s": "Kulübün modeli 25 denemede 15 doğru yaptı. Örnek eklenince **yeni** 25 denemede 21 doğru yaptı. Doğruluk oranı kaç yüzde puan artmıştır?",
+   "sec": [
+    "24",
+    "6",
+    "36",
+    "84"
+   ],
+   "a": "15/25 = %60, 21/25 = %84; 84 − 60 = 24 puan.",
+   "h": "21/25*100-15/25*100",
+   "zor": true
+  }
+ ]
+}

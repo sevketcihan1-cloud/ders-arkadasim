@@ -1,0 +1,932 @@
+{
+ "id": "6bil-06",
+ "ad": "Video Tasarlama ve Kurgu",
+ "simge": "🎬",
+ "ozet": "Hikâye panosu çiz, temiz çekim yap; görüntü, yazı ve sesi zaman çizelgesinde birleştirip videonu bitir.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir dakikalık güzel bir video izlediğinde, arkasında saatlerce düşünülmüş bir plan olabilir. Video üç dönemde doğar: çekimden önce **planlama**, sonra **çekim**, en son da parçaların bir araya getirildiği **kurgu**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Fikir ve hedef kitle",
+     "Hikâye panosu",
+     "Çekim",
+     "Kurgu",
+     "İzle ve düzelt",
+     "Dışa aktar"
+    ]
+   },
+   "alt": "Video hazırlamanın altı adımı"
+  },
+  {
+   "t": "baslik",
+   "m": "Hikâye panosu"
+  },
+  {
+   "t": "p",
+   "m": "**Hikâye panosu** (storyboard), videonun sahnelerini çekimden önce kare kare gösteren plandır. Her karede basit bir çizim, sahnede olanlar, söylenecek söz ve tahminî süre bulunur. Çöp adam yeter; amaç güzel resim değil, açık plandır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kare",
+    "Görüntü",
+    "Ses ya da yazı",
+    "Süre"
+   ],
+   "sat": [
+    [
+     "1",
+     "Solmuş çiçek, yakın",
+     "“Bu çiçek neden üzgün?”",
+     "5 sn"
+    ],
+    [
+     "2",
+     "Saksı ve pencere, genel",
+     "Su sesi",
+     "8 sn"
+    ],
+    [
+     "3",
+     "Dikleşen çiçek",
+     "“Suyunu unutma!”",
+     "5 sn"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İyi çekim"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Işık:** Pencere ya da lamba kişinin arkasında değil, önünde veya yanında olsun.",
+    "**Sabitlik:** Telefonu iki elle tut, dirseklerini gövdene yasla ya da telefonu sağlam bir yere daya.",
+    "**Yön:** Geniş ekran için telefonu yatay tut. Yönü çekim boyunca değiştirme.",
+    "**Pay:** Kaydı olaydan birkaç saniye önce başlat, bittikten birkaç saniye sonra durdur.",
+    "**İzin:** Görüntüye girecek kişiye önce sor. “Hayır” derse çekme."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Çekimin uzaklığı da anlam taşır. **Genel çekim** yeri gösterir, **orta çekim** kişinin ne yaptığını, **yakın çekim** ise yüzdeki ya da nesnedeki ayrıntıyı."
+  },
+  {
+   "t": "baslik",
+   "m": "Kurgu masası"
+  },
+  {
+   "t": "p",
+   "m": "Video programında **zaman çizelgesi** parçaların hangi sırayla, ne kadar süreyle görüneceğini gösterir. Görüntü, yazı, müzik ve konuşma ayrı izlerde durur. **Kesme** gereksiz bölümü çıkarır, **geçiş** bir görüntüden ötekine yumuşak geçirir, **metin** başlık ve alt yazı ekler. **Dışa aktarma** ise her şeyi tek video dosyasında, örneğin .mp4 olarak toplar."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🎥 ➡️ ✂️ ➡️ 🔤 🎵 ➡️ 🎞️"
+   },
+   "alt": "Çekilen görüntü kesilir, yazı ve müzik eklenir, video tamamlanır"
+  },
+  {
+   "t": "ornek",
+   "m": "Umut 40 saniyelik ham görüntü çekti. Baştan 6, sondan 4 saniye kesti: 30 saniye kaldı. Başa 5 saniyelik başlık ekledi. Video 35 saniye oldu."
+  },
+  {
+   "t": "ipucu",
+   "m": "Her sahneye ayrı bir geçiş süsü koyma. Düz kesme çoğu zaman en iyi geçiştir; izleyen süse değil hikâyeye bakar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Deftere canlı resim",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Küçük bir not defterinin köşesine top çiz. Sonraki yaprakta topu biraz daha sağa koy. On beş yaprak böyle devam et, sonra yaprakları hızla çevir. Top hareket ediyor gibi görünür."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "⚽▫️▫️ ➡️ ▫️⚽▫️ ➡️ ▫️▫️⚽"
+     },
+     "alt": "Her karede biraz yer değiştiren top"
+    },
+    {
+     "t": "p",
+     "m": "Video da böyledir: Hızla art arda gösterilen durağan görüntülerden oluşur. Bu görüntülerin her birine **kare** denir. Saniyedeki kare sayısı azsa hareket kesik kesik görünür."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi yaprakların ortasından üçünü atla ve yeniden çevir. Top birden ileri sıçrar. Kurguda bir bölümü kesmek de izleyende böyle bir zaman atlaması yaratır."
+    }
+   ],
+   "soru": {
+    "s": "Defterden ortadaki üç yaprağı atlayınca top neden sıçrıyor gibi görünür?",
+    "sec": [
+     "Aradaki hareket kareleri eksildiği için",
+     "Top daha büyük çizildiği için",
+     "Yapraklar daha yavaş çevrildiği için"
+    ],
+    "a": "Aradaki konumlar görülmeyince hareket bir anda ilerlemiş gibi olur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kurabiye videosu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ece ile kardeşi, ninesinin kurabiye tarifini videoya çekmek istedi. Ninesi “Ellerimi çekebilirsin, yüzümü çekme” dedi. Ece kamerayı tezgâha doğrulttu; yalnız eller ve hamur görünüyordu."
+    },
+    {
+     "t": "p",
+     "m": "İlk denemede pencere hamurun arkasındaydı, görüntü karanlık çıktı. Ece yer değiştirip pencereyi yanına aldı. Telefonu kitaplara dayadı, artık titremiyordu."
+    },
+    {
+     "t": "p",
+     "m": "Çekim sırası karışıktı: Önce pişmiş kurabiyeleri, sonra hamuru çekmişti. Kurguda parçaları doğru sıraya koydu. On beş dakikalık pişmeyi iki saniyelik saat görüntüsüyle anlattı."
+    },
+    {
+     "t": "p",
+     "m": "Dedesi izleyince sordu: “Kaç bardak un?” Ece ilk sahneye “2 bardak un” yazısı ekledi. Videoyu yalnız ailesine izletti."
+    }
+   ],
+   "soru": {
+    "s": "Ece on beş dakikalık pişme süresini nasıl kısalttı?",
+    "sec": [
+     "Kısa bir saat görüntüsüyle zamanın geçtiğini anlatarak",
+     "Pişme bölümünü videodan hiç söz etmeden atlayarak",
+     "Kurabiyeleri daha kısa sürede pişirerek"
+    ],
+    "a": "Kurguda uzun süreyi kısa bir görüntüyle anlatmak mümkündür."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce sesi kapat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Video planını iki kez sına. Birincisinde yalnız görüntüleri düşün, ikincisinde yalnız sesi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sınama",
+      "Sor",
+      "Eksikse"
+     ],
+     "sat": [
+      [
+       "Sessiz izle",
+       "Yalnız görüntüden konu anlaşılıyor mu?",
+       "Çekim ya da yazı ekle"
+      ],
+      [
+       "Bakmadan dinle",
+       "Yalnız sesten konu anlaşılıyor mu?",
+       "Konuşmayı düzelt"
+      ],
+      [
+       "Birlikte izle",
+       "Ses ile görüntü aynı şeyi mi anlatıyor?",
+       "Yerlerini eşitle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Sessiz sınamada takıldığın yere alt yazı koy. Bu yazılar işitme güçlüğü olanların, sesi açamayanların da videonu izlemesini sağlar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Görüntü “göster”, ses “tamamla” görevini yapsın. İkisi birebir aynı şeyi yineliyorsa birini azalt."
+    }
+   ],
+   "soru": {
+    "s": "Sessiz izleyen kardeşin videonun konusunu anlamadı. İlk neyi denersin?",
+    "sec": [
+     "Açıklayıcı görüntü ya da yazı eklemeyi",
+     "Müziğin sesini yükseltmeyi",
+     "Videonun dosya adını değiştirmeyi"
+    ],
+    "a": "Sessiz sınama, görüntü ve yazının eksiğini gösterir."
+   }
+  }
+ ],
+ "derin": [
+  "Saniyede 24-30 kare çoğu video için hareketi akıcı göstermeye yeter. Daha çok kare çekilirse hızlı olaylar ağır çekimde de akıcı görünür: saniyede 120 kare çekip 30 kare hızıyla oynatırsan bir saniyelik olay dört saniyeye yayılır. Ama daha çok kare, çoğu zaman daha büyük dosya demektir.",
+  "Art arda gelen iki görüntüyü beynimiz birbirine bağlar. Önce pencereye bakan bir çocuk, sonra yağmur gösterilirse “çocuk yağmura bakıyor” diye düşünürüz. Oysa iki görüntü başka günlerde çekilmiş olabilir. Kurgunun gücü de sorumluluğu da buradadır: Sıra değişince anlam değişebilir.",
+  "Bir sözün başı ya da sonu kesilirse kişi söylemediği bir şeyi söylemiş gibi görünebilir. “Kışın denize girmeyi sevmem, yazın severim” cümlesinden yalnız ilk bölümü alırsan anlam bozulur. Kurgu yaparken sözün özünü korumak, izlerken de “Önünde ve arkasında ne vardı?” diye sormak gerekir.",
+  "Videonun boyutu neye bağlıdır? Süre uzadıkça, görüntüdeki piksel ve saniyedeki kare sayısı arttıkça işlenecek veri çoğalır. Program dışa aktarırken benzer kareleri sıkıştırır: Değişmeyen duvarı her karede baştan saklamak yerine yalnız değişen yerleri anlatır. Bu yüzden durgun bir sahne, kalabalık bir maçtan küçük yer tutabilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Hikâye panosunda 6 kare var. Her kare 5 saniye. Başa 4 saniyelik başlık eklenecek. Video kaç saniye olur?",
+   "adimlar": [
+    "Kareler: 6 × 5 = 30 saniye.",
+    "Başlık eklenir: 30 + 4 = 34."
+   ],
+   "sonuc": "34 saniye."
+  },
+  {
+   "soru": "Arkadaşının yüzü videoda kapkara çıkmış, arkasındaki pencere parlak. Nasıl düzeltirsin?",
+   "adimlar": [
+    "Güçlü ışık kişinin arkasında kalmış.",
+    "Kişiyi pencereye dönük ya da yan duracak biçimde yerleştir.",
+    "Kısa bir deneme çek, yüzün aydınlığına bak."
+   ],
+   "sonuc": "Işık kaynağı kişinin önüne ya da yanına alınır."
+  },
+  {
+   "soru": "Parçalar şu sırayla çekilmiş: meyve salatası hazır, meyveler yıkanıyor, meyveler doğranıyor. Tarif videosu için nasıl dizersin?",
+   "adimlar": [
+    "Olayın oluş sırasını düşün.",
+    "Önce yıkama, sonra doğrama, en son hazır salata.",
+    "İstersen hazır salatayı başta iki saniye gösterip merak uyandırabilirsin."
+   ],
+   "sonuc": "Yıkama, doğrama, hazır salata. Çekim sırası ile kurgu sırası aynı olmak zorunda değildir."
+  },
+  {
+   "soru": "Duru 60 saniyelik geri dönüşüm videosu istiyor. Ham görüntüler: sınıf 25 sn, kutular 30 sn, röportaj 35 sn. Başlık 5 sn sürecek. En az kaç saniye kesmeli, neye dikkat etmeli?",
+   "adimlar": [
+    "Ham toplam: 25 + 30 + 35 = 90 saniye.",
+    "Başlıkla 90 + 5 = 95 saniye.",
+    "95 − 60 = 35 saniye fazla.",
+    "Önce tekrar eden ve titreyen yerler çıkarılır; röportajda sözün anlamını bozacak kesme yapılmaz."
+   ],
+   "sonuc": "En az 35 saniye kesmelidir. Kesimde ana mesaj ve konuşanın söylediği anlam korunur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Plan yapmaya gerek yok, çekerken bulurum.",
+   "dogru": "Plansız çekimde sahne eksik kalabilir. Hikâye panosu eksikleri çekimden önce gösterir."
+  },
+  {
+   "yanlis": "Ne kadar çok geçiş ve efekt koyarsam video o kadar iyi olur.",
+   "dogru": "Fazla süs dikkati dağıtır. Geçiş, zaman ya da yer değişimini anlatmak gibi bir işe yaramalıdır."
+  },
+  {
+   "yanlis": "Sahneler videodaki sırayla çekilmek zorundadır.",
+   "dogru": "Sahneler uygun sırada çekilebilir, kurguda doğru yerine konur."
+  },
+  {
+   "yanlis": "Arkadaşımı herkesin içinde çekersem izin gerekmez.",
+   "dogru": "Görüntü kişiye aittir. Çekmeden ve paylaşmadan önce izin istenir."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Altı Karede Bir Öykü",
+  "sure": "30 dakika",
+  "malzeme": [
+   "Boş kâğıt",
+   "Kalem ve cetvel",
+   "Bir iki oyuncak",
+   "Varsa ailenin izniyle kamera"
+  ],
+  "adimlar": [
+   "Kâğıdı altı eşit kareye böl.",
+   "Bir öykü seç: kaybolan düğmeyi arayan oyuncak gibi. Başı, sorunu, çözümü olsun.",
+   "Her kareye basit bir çizim yap; altına sözü, sesi ve süreyi yaz.",
+   "En az bir genel, bir orta, bir yakın çekim kullan. Süreleri topla.",
+   "Ailenden birine yalnız çizimleri göster ve öyküyü anlattır. Anlaşılmayan kareyi değiştir.",
+   "İstersen oyuncaklarla çek. Kameran yoksa kareleri kesip sırasını değiştirerek kâğıtta kurgu yap."
+  ],
+  "bak": [
+   "Yalnız çizimlere bakan öyküyü anladı mı?",
+   "Hangi kareyi çıkarsam öykü bozulmaz?",
+   "İki karenin yeri değişince anlam nasıl değişti?"
+  ],
+  "dikkat": "Videoda kendi yüzünü ve başkalarının yüzünü gösterme, videoyu internete koyma. Makas kullanırken yanında bir yetişkin olsun."
+ },
+ "sorular": [
+  {
+   "s": "Videonun sahnelerini çekimden önce kare kare gösteren plana ne denir?",
+   "sec": [
+    "Hikâye panosu",
+    "Zaman çizelgesi",
+    "Alt yazı",
+    "Dalga biçimi"
+   ],
+   "a": "Hikâye panosunda görüntü, söz ve süre planlanır."
+  },
+  {
+   "s": "Çekilen parçaların seçilip sıralanarak bir araya getirilmesine ne denir?",
+   "sec": [
+    "Kurgu",
+    "Çekim",
+    "Yazdırma",
+    "Anket"
+   ],
+   "a": "Kurguda görüntüler kesilir, sıralanır; ses ve yazı eklenir."
+  },
+  {
+   "s": "Geniş ekranda izlenecek bir video için telefon nasıl tutulur?",
+   "sec": [
+    "Yatay",
+    "Dikey",
+    "Baş aşağı",
+    "Sürekli döndürerek"
+   ],
+   "a": "Yatay çekim geniş ekranı doldurur."
+  },
+  {
+   "s": "Bir arkadaşını videoya çekmeden önce ne yapmalısın?",
+   "sec": [
+    "Ondan izin istemelisin",
+    "Gizlice denemelisin",
+    "Önce paylaşmalısın",
+    "Adını yazmalısın"
+   ],
+   "a": "Görüntüsü kullanılacak kişiden çekimden önce izin alınır."
+  },
+  {
+   "s": "Güneş alan pencere kişinin tam arkasındaysa görüntüde ne olabilir?",
+   "sec": [
+    "Kişinin yüzü karanlık çıkar",
+    "Ses daha yüksek çıkar",
+    "Video kendiliğinden uzar",
+    "Görüntü yatay döner"
+   ],
+   "a": "Arkadan gelen güçlü ışık, öndeki kişiyi karanlıkta bırakabilir."
+  },
+  {
+   "s": "Bir çiçeğin yaprağındaki damlayı göstermek için hangi çekim uygundur?",
+   "sec": [
+    "Yakın çekim",
+    "Genel çekim",
+    "Orta çekim",
+    "Uzak çekim"
+   ],
+   "a": "Yakın çekim ayrıntıyı öne çıkarır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌿 💧 🔍"
+   }
+  },
+  {
+   "s": "Videodaki ses ile konuşan kişinin ağzı uyuşmuyor. Ne yapılmalıdır?",
+   "sec": [
+    "Ses izi görüntüyle eşitlenmelidir",
+    "Videonun adı değiştirilmelidir",
+    "Görüntü daha parlak yapılmalıdır",
+    "Başlık yazısı büyütülmelidir"
+   ],
+   "a": "Ses izi zaman çizelgesinde doğru yere kaydırılır."
+  },
+  {
+   "s": "30 saniyelik görüntünün başından 5, sonundan 7 saniye kesildi. Kaç saniye kaldı?",
+   "sec": [
+    "18",
+    "12",
+    "25",
+    "23"
+   ],
+   "a": "30 − 5 − 7 = 18.",
+   "h": "30-5-7"
+  },
+  {
+   "s": "Balon şişirme deneyi şu sırayla çekildi:\n1. Balonun patlaması\n2. Malzemelerin gösterilmesi\n3. Balonun şişirilmesi\nOlayın oluş sırasına göre kurgu nasıl olmalıdır?",
+   "sec": [
+    "2, 3, 1",
+    "1, 2, 3",
+    "3, 1, 2",
+    "2, 1, 3"
+   ],
+   "a": "Önce malzeme, sonra şişirme, en son patlama. Çekim sırası kurgu sırasını bağlamaz.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, dört sahnenin sürelerini gösteriyor. Video tam 40 saniye olacak. Bunun için hangi sahnenin **tamamı** çıkarılmalıdır?",
+   "sec": [
+    "Yol",
+    "Giriş",
+    "Deney",
+    "Sonuç"
+   ],
+   "a": "Toplam 5 + 15 + 25 + 10 = 55. 55 − 15 = 40 saniye kalır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Süre (saniye)",
+    "veri": [
+     [
+      "Giriş",
+      5
+     ],
+     [
+      "Yol",
+      15
+     ],
+     [
+      "Deney",
+      25
+     ],
+     [
+      "Sonuç",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Elif, kütüphane tanıtımında önce binanın tamamını, sonra rafları düzenleyen görevliyi, en son bir kitaptaki eski imzayı gösterecek. Çekimler sırasıyla hangisi olmalıdır?",
+   "sec": [
+    "Genel, orta, yakın",
+    "Yakın, orta, genel",
+    "Orta, yakın, genel",
+    "Genel, yakın, orta"
+   ],
+   "a": "Bina yeri tanıtır (genel), görevlinin işi orta çekimle, imza ayrıntısı yakın çekimle gösterilir.",
+   "zor": true
+  },
+  {
+   "s": "Baran, arkadaşının “Maçı kaybettik ama çok eğlendik” sözünden yalnız “Maçı kaybettik” bölümünü videoya koydu ve üzgün müzik ekledi. Asıl sorun nedir?",
+   "sec": [
+    "Sözün anlamı değişmiştir",
+    "Video çok kısalmıştır",
+    "Videoya müzik konmuştur",
+    "Maç görüntüsü eksiktir"
+   ],
+   "a": "Kesme, kişinin anlatmak istediğini değiştirmiştir. Kurguda sözün özü korunmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Video programında parçaların sırasını ve süresini gösteren bölüm hangisidir?",
+   "sec": [
+    "Zaman çizelgesi",
+    "Ad kutusu",
+    "Çöp kutusu",
+    "Görev çubuğu"
+   ],
+   "a": "Zaman çizelgesinde görüntü ve sesler zaman sırasına göre dizilir."
+  },
+  {
+   "s": "Konuşmaları ekranda yazı olarak gösteren metne ne denir?",
+   "sec": [
+    "Alt yazı",
+    "Uzantı",
+    "Geçiş",
+    "Çekim payı"
+   ],
+   "a": "Alt yazı, sesi duyamayan ya da açamayan izleyiciye yardım eder."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi video dosyası uzantısıdır?",
+   "sec": [
+    ".mp4",
+    ".png",
+    ".mp3",
+    ".docx"
+   ],
+   "a": ".mp4 yaygın bir video dosyası türüdür."
+  },
+  {
+   "s": "Görüntünün titremesini hangisi azaltır?",
+   "sec": [
+    "Telefonu sağlam bir yere dayamak",
+    "Tek elle uzanarak çekmek",
+    "Yürürken hızlı adım atmak",
+    "Ekranın rengini değiştirmek"
+   ],
+   "a": "Dayanak ve iki elle tutuş görüntüyü sabitler."
+  },
+  {
+   "s": "Kaydı olay başlamadan birkaç saniye önce başlatmak neden iyidir?",
+   "sec": [
+    "Kurguda kesecek pay kalır",
+    "Dosya boyutu küçülür",
+    "Işık kendiliğinden artar",
+    "İzin almak gerekmez"
+   ],
+   "a": "Baştaki ve sondaki pay, önemli anın kaçmasını önler."
+  },
+  {
+   "s": "Bir görüntüden ötekine yumuşakça geçmeyi sağlayan ögeye ne denir?",
+   "sec": [
+    "Geçiş",
+    "Alt yazı",
+    "Kare hızı",
+    "Senaryo"
+   ],
+   "a": "Geçiş iki görüntü arasında yer alır."
+  },
+  {
+   "s": "Hikâye panosunda çizimlerin çok güzel olması neden şart değildir?",
+   "sec": [
+    "Amaç sahneyi açıkça planlamaktır",
+    "Pano yalnız yazıdan oluşur",
+    "Pano videodan sonra çizilir",
+    "Çizimleri kimse görmemelidir"
+   ],
+   "a": "Çöp adam bile kimin nerede ne yaptığını gösterebilir."
+  },
+  {
+   "s": "45 saniyelik video, her biri 5 saniye süren sahnelerden oluşuyor. Başka bölüm yok. Kaç sahne vardır?",
+   "sec": [
+    "9",
+    "8",
+    "40",
+    "5"
+   ],
+   "a": "45 ÷ 5 = 9 sahne.",
+   "h": "45/5"
+  },
+  {
+   "s": "Can'ın hikâye panosu:\nKare 1: Çocuk boş suluğuna bakıyor.\nKare 2: Çocuğun suluğu dolu, gülümsüyor.\nCan, suluğun **nerede** doldurulduğunu da anlatmak istiyor. Panoda ne eksiktir?",
+   "sec": [
+    "Çeşmenin göründüğü bir ara sahne",
+    "Çocuğun adını veren bir yazı",
+    "Boş suluğun ikinci bir yakın çekimi",
+    "İki kare arasına renkli bir geçiş"
+   ],
+   "a": "Yeri anlatan görüntü yok. Çeşmeli bir sahne iki kare arasındaki boşluğu doldurur.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafik 60 saniyelik videonun süre dağılımını gösteriyor. İzleyenler “Deney çok hızlı geçti” dedi. Toplam süre değişmeyecek. En uygun düzeltme hangisidir?",
+   "sec": [
+    "Başlık süresini azaltıp deneye vermek",
+    "Deney süresini azaltıp başlığa vermek",
+    "Her bölüme yeni bir geçiş eklemek",
+    "Kapanışı uzatıp deneyi kısaltmak"
+   ],
+   "a": "Başlık 25 saniyeyle çok uzun. Oradan alınan süre deneyi anlaşılır kılar.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Saniye",
+    "veri": [
+     [
+      "Başlık",
+      25
+     ],
+     [
+      "Deney",
+      20
+     ],
+     [
+      "Kapanış",
+      15
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın videosunda rüzgâr sesi konuşmayı bastırıyor ama görüntü çok güzel. Görüntüyü yitirmeden en iyi çözüm nedir?",
+   "sec": [
+    "Sözleri sessiz yerde kaydedip ses izine koymak",
+    "Videoyu silip bambaşka bir konu seçmek",
+    "Görüntünün parlaklığını biraz daha artırmak",
+    "Rüzgârlı sesin düzeyini iki katına çıkarmak"
+   ],
+   "a": "Ses ve görüntü ayrı izlerdedir; ses sonradan kaydedilip eşitlenebilir.",
+   "zor": true
+  },
+  {
+   "s": "Saniyede 30 kare gösteren bir videodan 4 saniyelik bölüm kesiliyor. Kaç kare çıkarılmış olur?",
+   "sec": [
+    "120",
+    "34",
+    "30",
+    "26"
+   ],
+   "a": "Her saniyede 30 kare var: 4 × 30 = 120.",
+   "h": "4*30",
+   "zor": true
+  },
+  {
+   "s": "Video, hızla art arda gösterilen neyden oluşur?",
+   "sec": [
+    "Durağan karelerden",
+    "Yazılı formüllerden",
+    "Ses izlerinden",
+    "Klasör adlarından"
+   ],
+   "a": "Kareler hızla değişince hareket algılarız.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃 ▫️ 🏃 ▫️ 🏃 ▫️ 🏃"
+   }
+  },
+  {
+   "s": "Genel çekim en çok neyi göstermeye yarar?",
+   "sec": [
+    "Olayın geçtiği yeri",
+    "Göz rengini",
+    "Parmak izini",
+    "Yazı tipini"
+   ],
+   "a": "Genel çekim mekânı ve çevreyi tanıtır."
+  },
+  {
+   "s": "Hangi bilgi hikâye panosunda **gerekmez**?",
+   "sec": [
+    "Telefonun kaça alındığı",
+    "Sahnenin kaç saniye süreceği",
+    "Sahnede ne görüneceği",
+    "Sahnede ne söyleneceği"
+   ],
+   "a": "Plan için görüntü, ses ve süre gerekir; cihazın fiyatı sahneyi anlatmaz."
+  },
+  {
+   "s": "Videoyu birine göstermeden önce yapılacak son iş hangisidir?",
+   "sec": [
+    "Baştan sona izleyip denetlemek",
+    "Fikri yeniden seçmek",
+    "Hikâye panosunu çizmek",
+    "Işığın yerini belirlemek"
+   ],
+   "a": "Son izlemede yazım, ses ve sıra hataları fark edilir."
+  },
+  {
+   "s": "Videoya konacak müzik için ilk soru hangisi olmalıdır?",
+   "sec": [
+    "Kullanma iznim var mı?",
+    "En gürültülü bölümü neresi?",
+    "Dosya adı kaç harf?",
+    "Kaç kişi ezbere biliyor?"
+   ],
+   "a": "Başkasının müziği izin ve kullanım koşuluna bağlıdır."
+  },
+  {
+   "s": "Her sahne arasında dönen, patlayan ve kıvrılan farklı geçişler kullanmanın en olası sonucu nedir?",
+   "sec": [
+    "İzleyicinin dikkati konudan uzaklaşır",
+    "Görüntüler daha aydınlık olur",
+    "Sözlerin anlamı kendiliğinden düzelir",
+    "Çekilen kişiden izin gerekmez"
+   ],
+   "a": "Geçiş süsü konunun önüne geçebilir."
+  },
+  {
+   "s": "Gün boyu yer değiştiren bir gölgeyi 10 saniyede göstermek için hangisi uygundur?",
+   "sec": [
+    "Aralıklı çekimleri art arda dizmek",
+    "Tek bir yakın çekimi dondurmak",
+    "Bütün günü hızını değiştirmeden göstermek",
+    "Yalnız müzik kaydı kullanmak"
+   ],
+   "a": "Belli aralıklarla çekilen görüntüler art arda gösterilince uzun değişim kısa sürede görülür."
+  },
+  {
+   "s": "Tarif videosunda konuşan kişi “2 bardak” diyor, ekranda “3 bardak” yazıyor. Ne yapılmalıdır?",
+   "sec": [
+    "Doğrusu bulunup biri düzeltilmeli",
+    "İkisi de bırakılıp geçilmeli",
+    "Yazının rengi değiştirilmeli",
+    "Müziğin sesi yükseltilmeli"
+   ],
+   "a": "Ses ile yazı çelişirse izleyen yanlış bilgi alabilir."
+  },
+  {
+   "s": "Şemadaki yolu izle. Nehir'in çekmek istediği kişi “Beni çekme” dedi. Nehir ne yapmalıdır?",
+   "sec": [
+    "Sahneyi o kişi olmadan planlamalı",
+    "Çekip ona sonra göstermeli",
+    "Çekimi gizlice sürdürmeli",
+    "Önce paylaşıp yeniden sormalı"
+   ],
+   "a": "İzin yoksa Hayır yolundaki kutu, sahnenin o kişi olmadan planlanmasını söyler.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Sahne hazır"
+     },
+     {
+      "s": "karar",
+      "m": "Kişi izin verdi mi?",
+      "hayir": "Sahneyi onsuz planla"
+     },
+     {
+      "s": "islem",
+      "m": "Çekimi yap"
+     },
+     {
+      "s": "uc",
+      "m": "Kurguya geç"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç görüntü var:\nA: Elinde dondurmayla gülümseyen çocuk\nB: Yere düşen dondurma\nC: Ağlayan çocuk\n“Çocuk dondurmasını düşürünce üzüldü” anlamını hangi sıra verir?",
+   "sec": [
+    "A, B, C",
+    "C, B, A",
+    "B, A, C",
+    "C, A, B"
+   ],
+   "a": "Önce mutlu, sonra olay, sonra üzüntü. Sıra değişince anlatılan öykü de değişir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, aynı videonun üç dışa aktarım boyutunu gösteriyor. Gönderilecek yerin sınırı 50 birim. Görüntü kalitesi de olabildiğince yüksek olsun isteniyor. Hangisi seçilmelidir?",
+   "sec": [
+    "Orta kalite",
+    "Düşük kalite",
+    "Yüksek kalite",
+    "Üçü birlikte"
+   ],
+   "a": "Yüksek kalite 90 birimle sınırı aşar. Sığanlar içinde en iyisi 40 birimlik orta kalitedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dosya boyutu",
+    "veri": [
+     [
+      "Düşük",
+      15
+     ],
+     [
+      "Orta",
+      40
+     ],
+     [
+      "Yüksek",
+      90
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir dakikalık videoda 12'şer saniyelik 3 röportaj, 6 saniyelik başlık ve 8 saniyelik kapanış var. Geri kalan süre okul görüntülerine ayrılacak. Okul görüntülerine kaç saniye kalır?",
+   "sec": [
+    "10",
+    "34",
+    "22",
+    "14"
+   ],
+   "a": "3 × 12 = 36. 60 − 36 − 6 − 8 = 10.",
+   "h": "60-3*12-6-8",
+   "zor": true
+  },
+  {
+   "s": "Kurguda gereksiz bölümü çıkarmaya ne denir?",
+   "sec": [
+    "Kesme",
+    "Çekme",
+    "Yazdırma",
+    "Geçiş"
+   ],
+   "a": "Kesme, seçilen bölümü zaman çizelgesinden çıkarır."
+  },
+  {
+   "s": "Kişinin belden yukarısını ve yaptığı işi gösteren çekim hangisidir?",
+   "sec": [
+    "Orta çekim",
+    "Genel çekim",
+    "Yakın çekim",
+    "Uzak çekim"
+   ],
+   "a": "Orta çekim, ayrıntı ile mekân arasında dengeli bir görünüm verir."
+  },
+  {
+   "s": "Videoya konan başlık yazısı için hangisi uygundur?",
+   "sec": [
+    "Kısa, büyük ve zemininden ayrılan",
+    "Uzun, küçük ve silik renkli",
+    "Zeminle aynı renkte olan",
+    "Yarım saniye görünüp kaybolan"
+   ],
+   "a": "Yazının okunabilmesi için boyut, karşıtlık ve yeterli süre gerekir."
+  },
+  {
+   "s": "Resimdeki sıraya göre hikâye panosu ne zaman hazırlanır?",
+   "sec": [
+    "Çekimden önce",
+    "Dışa aktarırken",
+    "Paylaştıktan sonra",
+    "Geçiş eklerken"
+   ],
+   "a": "Kalem (plan), kameradan (çekim) ve makastan (kurgu) önce gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✏️ ➡️ 🎥 ➡️ ✂️"
+   }
+  },
+  {
+   "s": "Kurgu bitmeden proje dosyasını kaydetmek neden önemlidir?",
+   "sec": [
+    "Kurguya kaldığın yerden devam edersin",
+    "Video kendiliğinden çekilir",
+    "İzleyici sayısı artar",
+    "Işık sorunu düzelir"
+   ],
+   "a": "Proje dosyası izleri ve yapılan düzenlemeleri saklar."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi planlama değil, **kurgu** işidir?",
+   "sec": [
+    "Müziği görüntünün altına yerleştirmek",
+    "Videonun hedef kitlesini belirlemek",
+    "Sahneleri panoya çizmek",
+    "Çekilecek yeri seçmek"
+   ],
+   "a": "Müzik yerleştirme, çekimden sonra zaman çizelgesinde yapılır."
+  },
+  {
+   "s": "Titreyen bir sahne çok önemli bir bilgiyi gösteriyor. Yeniden çekme olanağı var. En iyisi hangisidir?",
+   "sec": [
+    "Telefonu dayayıp yeniden çekmek",
+    "Sahneyi videodan çıkarıp geçmek",
+    "Titreyen yeri üç kez göstermek",
+    "Başlığı iki kat uzatmak"
+   ],
+   "a": "Önemli bilgi atılmaz; mümkünse sabit biçimde yeniden çekilir."
+  },
+  {
+   "s": "Bir videoda “duvar, kapı, duvar, kapı” görüntüleri yineleniyor ve izleyenler sıkılıyor. Hangi değişiklik anlatıma en çok katkı sağlar?",
+   "sec": [
+    "Yinelenenin yerine yeni bilgi veren sahne koymak",
+    "Duvar görüntülerini biraz daha uzun göstermek",
+    "Her duvar görüntüsüne ayrı bir geçiş eklemek",
+    "Aynı sırayı daha yüksek sesli müzikle yinelemek"
+   ],
+   "a": "Her sahne öyküye yeni bir şey katmalıdır."
+  },
+  {
+   "s": "Zaman çizelgesinde görüntü 0-20 saniye, konuşma 5-25 saniye arasında. Dışa aktarılan videonun son 5 saniyesinde ne olması beklenir?",
+   "sec": [
+    "Ses sürer ama görüntü boş kalır",
+    "Görüntü sürer ama ses biter",
+    "Ses ve görüntü birlikte sürer",
+    "Ses ve görüntü birlikte susar"
+   ],
+   "a": "Görüntü 20. saniyede biter, konuşma 25'e kadar sürer. Görüntü uzatılmalı ya da konuşma öne alınmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Video, oyun alanındaki çöpü azaltmak için küçük sınıflara hazırlanıyor. Üç taslak var:\nI. İki dakika boyunca akan uzun bir yazı\nII. Oyuncak ayının çöpünü kutuya atıp alanı temizlediği kısa öykü\nIII. Yalnız siyah ekran ve müzik\nHangisi en uygundur, neden?",
+   "sec": [
+    "II; mesajı basit bir olayla gösterir",
+    "I; bütün bilgiyi yazıyla verir",
+    "III; dikkati hiç dağıtmaz",
+    "I; küçükler uzun metni kolay okur"
+   ],
+   "a": "Hedef kitle küçük çocuklar; kısa ve görüntüyle anlatılan öykü mesajı kolay taşır.",
+   "zor": true
+  },
+  {
+   "s": "Çizgi grafiği, 100 kişiden kaçının videoyu hâlâ izlediğini gösteriyor. Duru, en çok izleyici kaybettiği bölümü düzeltecek. Hangi bölüme bakmalıdır?",
+   "sec": [
+    "10-20. saniyeler arasına",
+    "0-10. saniyeler arasına",
+    "20-30. saniyeler arasına",
+    "30-40. saniyeler arasına"
+   ],
+   "a": "Kayıplar sırasıyla 5, 45, 5 ve 5 kişidir. En büyük düşüş 10-20. saniyelerdedir.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "İzleyen kişi",
+    "veri": [
+     [
+      "0. sn",
+      100
+     ],
+     [
+      "10. sn",
+      95
+     ],
+     [
+      "20. sn",
+      50
+     ],
+     [
+      "30. sn",
+      45
+     ],
+     [
+      "40. sn",
+      40
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert: “Sahneleri videodaki sırayla çekmek zorundayız.” Okul bahçesi 1. ve 5. sahnede, sınıf 2, 3 ve 4. sahnede. Bahçeye yalnız bir kez çıkabiliyorlar. En iyi plan hangisidir?",
+   "sec": [
+    "1 ve 5'i bahçede çekip kurguda yerine koymak",
+    "5. sahneden vazgeçip videoyu yarım bırakmak",
+    "1'i bahçede, 5'i sınıfta bahçe diye çekmek",
+    "Önce kurgu yapıp sonra çekime başlamak"
+   ],
+   "a": "Aynı yerdeki sahneler birlikte çekilir; doğru sıra zaman çizelgesinde kurulur.",
+   "zor": true
+  }
+ ]
+}

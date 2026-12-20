@@ -1,0 +1,907 @@
+{
+ "id": "6bil-14",
+ "ad": "Proje: Oyun ve Yapay Zekâ Destekli Ürün",
+ "simge": "🎮",
+ "ozet": "Bir oyunu ya da yapay zekâ destekli ürünü planlamayı, tasarlamayı, denetmeyi ve geri bildirimle geliştirmeyi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sevdiğin bir oyunu düşün. Birileri önce onu hayal etti, kâğıda çizdi, kodladı, denetti, beğenilmeyen yerlerini değiştirdi. Bu derste aynı yolu sen yürüyeceksin: kendi oyununun ya da akıllı ürününün **proje yöneticisi** olacaksın."
+  },
+  {
+   "t": "baslik",
+   "m": "Projenin yolu"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Planla: amaç, karakter, kural",
+     "Tasarla: ekranları çiz",
+     "Kodla: parça parça yap",
+     "Test et: her kuralı dene",
+     "Geri bildirim al, geliştir",
+     "Sun"
+    ]
+   },
+   "alt": "Projenin altı durağı; testten sonra çoğu kez önceki duraklara geri dönülür"
+  },
+  {
+   "t": "p",
+   "m": "Planın ilk sorusu şudur: **Kimin için, hangi sorunu çözüyorum?** “Küçük kardeşime renkleri öğreten oyun” cümlesi “güzel bir oyun”dan çok daha yararlıdır. Sonra karakter, hedef, kurallar, kazanma ve kaybetme koşulu yazılır."
+  },
+  {
+   "t": "baslik",
+   "m": "Gereksinim listesi"
+  },
+  {
+   "t": "p",
+   "m": "Ürünün yapması gerekenlerin listesine **gereksinim listesi** denir. İyi bir gereksinim denenebilir olmalıdır: “Oyun hızlı olsun” belirsizdir; “Tuşa basınca karakter hemen zıplasın” denenebilir. Liste ikiye ayrılır:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Olmazsa olmaz",
+    "Zaman kalırsa"
+   ],
+   "sat": [
+    [
+     "Elma toplanınca puan 1 artar",
+     "Arka plan müziği"
+    ],
+    [
+     "Can bitince oyun biter",
+     "İkinci karakter"
+    ],
+    [
+     "Başla düğmesi çalışır",
+     "Renkli açılış ekranı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Kod yazmadan önce **kâğıt prototip** hazırlanır: Ekranlar kâğıda çizilir, karakter küçük bir kart olur. Deneyen kişi düğmeye parmağıyla basar, sen kartı oynatırsın. Hatalar daha kod yazılmadan görülür!"
+  },
+  {
+   "t": "baslik",
+   "m": "Yapay zekâ bileşeni eklemek"
+  },
+  {
+   "t": "p",
+   "m": "Ürüne bir model ekleyebilirsin: Kamera “el yukarıda” işaretini tanıyınca karakter zıplar ya da “dur” sözünü duyunca araba durur. Modelin çıktısı programda **koşula** dönüşür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Oyuncu “dur” dedi"
+     },
+     {
+      "s": "karar",
+      "m": "Model “dur” sesini tanıdı mı?",
+      "hayir": "Yürümeyi sürdür"
+     },
+     {
+      "s": "islem",
+      "m": "Karakter durur"
+     },
+     {
+      "s": "uc",
+      "m": "Yeni sesi bekle"
+     }
+    ]
+   },
+   "alt": "Modelin çıktısı, programdaki koşulun cevabı olur"
+  },
+  {
+   "t": "p",
+   "m": "Kamera ve mikrofon izni **yetişkinle birlikte** verilir. Yüz yerine oyuncak, kart ya da el işareti kullan. Model yanılabileceği için her zaman ikinci bir yol bırak: “Ses tanınmazsa boşluk tuşu da çalışsın.”"
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir, Kerem ve Azra üç kişilik bir takım. Nehir çizimleri, Kerem kodu, Azra testleri üstlendi. Her cuma 10 dakika buluşup üç soruya cevap veriyorlar: Ne bitti? Sırada ne var? Nerede takıldık?"
+  },
+  {
+   "t": "ipucu",
+   "m": "Küçük başla. Tek bölümlü, çalışan bir oyun; on bölümlü, yarım kalmış oyundan iyidir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıttan oyun",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Dört boş kâğıdı telefon ekranı gibi çiz: açılış, oyun, kazandın, kaybettin. Düğmeleri kutu olarak göster. Karakteri küçük bir karta çizip kes (makas için yetişkinden yardım al)."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Açılış ekranı",
+       "Oyun ekranı",
+       "Can bitti mi, hedef tamam mı?",
+       "Kazandın ya da kaybettin",
+       "Yeniden oyna"
+      ]
+     },
+     "alt": "Kâğıt ekranların birbirine bağlanışı"
+    },
+    {
+     "t": "p",
+     "m": "Ailenden biri oyuncu olsun. **Açıklama yapmadan** kâğıdı ver: “Nereye basardın?” Bastığı yere göre öteki kâğıdı koy. Sen bilgisayarsın!"
+    },
+    {
+     "t": "p",
+     "m": "Takıldığı yeri not et. “Geri dönemedim” derse geri düğmesi çiz. Silgiyle iki saniyede yaptığın bu düzeltme, kodda belki bir saat sürerdi."
+    },
+    {
+     "t": "ipucu",
+     "m": "Oyuncuya “Öyle değil, buraya bas” deme. Şaşırması sana tasarımın nerede anlaşılmadığını gösterir."
+    }
+   ],
+   "soru": {
+    "s": "Kâğıt prototipi deneyen kişi “Başla” düğmesini bulamadı. En yararlı tepki hangisidir?",
+    "sec": [
+     "Düğmeyi daha belirgin çizmek",
+     "Kişiye dikkatsiz olduğunu söylemek",
+     "Düğmeyi tümüyle kaldırmak"
+    ],
+    "a": "Deneme, tasarımın sorununu gösterdi. Değiştirilmesi gereken kişi değil, tasarımdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Susayan çiçek projesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran'ın sınıfındaki çiçekler hafta sonu susuz kalıyordu. Takımı önce sorunu yazdı: “Nöbetçi sulamayı unutuyor.” Ürün fikri: çiçek **solgun görünürse** ekranda üzülen bir saksı karakteri."
+    },
+    {
+     "t": "p",
+     "m": "Modeli “canlı” ve “solgun” çiçek fotoğraflarıyla eğittiler. Akşamüstü yapılan ilk sunumda karakter sağlıklı çiçekte bile üzgündü! Elif fark etti: Solgun fotoğrafların hepsi akşam çekilmişti; model **karanlığa** “solgun” diyordu. Gündüz ve akşam fotoğrafları ekleyip düzelttiler."
+    },
+    {
+     "t": "p",
+     "m": "Nöbetçiler denedi ve şunu söyledi: “Karakter üzülüyor ama ne yapacağımızı söylemiyor.” Takım “Bana bir bardak su ver” yazısını ekledi. En küçük değişiklik en çok işe yarayanı oldu."
+    },
+    {
+     "t": "ipucu",
+     "m": "Geri bildirim bir not değil, armağandır. “Neden beğenmedin?” yerine “Nerede zorlandın?” diye sor."
+    }
+   ],
+   "soru": {
+    "s": "Takım modeldeki sorunu nasıl düzeltti?",
+    "sec": [
+     "Her iki durumdan gündüz ve akşam örneği ekledi",
+     "Karakterin yüzünü daha mutlu çizdi",
+     "Bütün akşam nöbetlerini kaldırdı"
+    ],
+    "a": "Işık yanıltıcı ipucuydu. İki sınıfta da iki ışık durumu bulununca model çiçeğe bakmak zorunda kalır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Sondan başa planla",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Projeyi **sunum gününden geriye** doğru planla. Önce sonunu hayal et: Kim izliyor, ekranda ne görüyor, hangi cümleyi söylüyorsun? Sonra “Bunun için bir önceki gün ne hazır olmalı?” diye sor."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Gün",
+      "Hazır olması gereken"
+     ],
+     "sat": [
+      [
+       "Cuma",
+       "Sunum ve çalışan oyun"
+      ],
+      [
+       "Perşembe",
+       "Geri bildirim düzeltmeleri"
+      ],
+      [
+       "Çarşamba",
+       "Deneyen 3 kişinin notları"
+      ],
+      [
+       "Salı",
+       "Temel kuralların kodu"
+      ],
+      [
+       "Pazartesi",
+       "Plan ve kâğıt prototip"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Geriye doğru bakınca bir şey ortaya çıkar: Kodlama için az gün var! O hâlde “Zaman kalırsa” listesindekiler ertelenir. Plan, hayalini küçültmek değil, önemli olanı **korumaktır**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Planına yarım gün boşluk koy. Her projede beklenmedik bir şey çıkar."
+    }
+   ],
+   "soru": {
+    "s": "Sunuma iki gün kaldı, temel kurallar bitmedi. Hangisi ertelenmelidir?",
+    "sec": [
+     "Arka plan müziği",
+     "Can bitince oyunun bitmesi",
+     "Başla düğmesinin çalışması"
+    ],
+    "a": "Müzik “zaman kalırsa” işidir; ötekiler olmadan oyun oynanamaz."
+   }
+  }
+ ],
+ "derin": [
+  "Neden ilk sürüm küçük olmalı? Çünkü fikrinin işe yarayıp yaramadığını ancak biri kullanınca anlarsın. Haftalarca on bölüm yapıp sonra zıplamanın zevksiz olduğunu öğrenmek üzücüdür. Çalışan en küçük sürümü erken denetirsen yanlış yöne az yürümüş olursun.",
+  "İyi bir oyunun zorluğu **dengelidir**. Çok kolaysa sıkılır, çok zorsa bırakırsın. Tasarımcılar bu yüzden ilk bölümde kuralı öğretir, sonra zorluğu yavaş yavaş artırır. Denge tahminle değil, farklı yaştan ve deneyimden insanlara denetilerek bulunur.",
+  "Yapay zekâ her ürüne gerekmez. “Tuşa basınca zıpla” için model kurmak, ceviz kırmak için vinç çağırmaya benzer. Ama elini kullanmakta zorlanan bir oyuncu sesiyle oynayabilecekse model gerçekten değer katar. Soru şudur: Bu özellik kimin, hangi ihtiyacını karşılıyor?",
+  "Geri bildirimlerin tümü uygulanmak zorunda değildir; bazıları birbiriyle çelişir. Kaç kişinin aynı yerde zorlandığına ve isteğin **amaca** uyup uymadığına bakılır. Kararını ve nedenini not etmek, sonra “Bunu niye böyle yapmıştık?” sorusunu da yanıtlar."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Oyun güzel olsun” gereksinimini denenebilir hâle getir.",
+   "adimlar": [
+    "“Güzel” herkese göre değişir, ölçülemez.",
+    "Oyunda ne olması istendiği düşünülür.",
+    "Olay ve sonuç yazılır: ne yapınca ne olacak?"
+   ],
+   "sonuc": "Örneğin: “Oyuncu yıldıza değince puan 1 artsın ve ses çıksın.”"
+  },
+  {
+   "soru": "Umut'un planı: kahraman kirpi, 5 elma toplayınca kazanıyor. Hangi temel kural eksik?",
+   "adimlar": [
+    "Karakter var: kirpi.",
+    "Hedef ve kazanma koşulu var: 5 elma.",
+    "Oyunun nasıl kaybedildiği yazılmamış."
+   ],
+   "sonuc": "Kaybetme koşulu eksik; örneğin süre bitince ya da can 0 olunca."
+  },
+  {
+   "soru": "Oyunu 10 kişi denedi: 7 kişi “zıplama tuşunu bulamadım”, 1 kişi “renk mor olsun”, 2 kişi “çok güzel” dedi. Önce ne yapılmalı?",
+   "adimlar": [
+    "En çok yinelenen sorun bulunur: 7 kişi tuşu bulamamış.",
+    "Bu, oyunu oynamayı engelliyor.",
+    "Renk isteği tek kişiden ve oyunu engellemiyor."
+   ],
+   "sonuc": "Önce zıplama tuşu açıkça gösterilmelidir."
+  },
+  {
+   "soru": "“Dur” sözüyle duran bir araba oyunu yapılıyor. Model kalabalık sınıfta sık yanılıyor. Ürün nasıl kullanılır hâlde tutulur?",
+   "adimlar": [
+    "Sınıfta gürültü var, örnekler sessiz odada alınmış olabilir.",
+    "Gürültülü örnekler eklenip model yeniden eğitilir.",
+    "Model yine yanılabileceği için ikinci yol düşünülür.",
+    "Duran araba için bir tuş da eklenir."
+   ],
+   "sonuc": "Örnekler çeşitlendirilir ve “boşluk tuşu da durdurur” kuralı eklenir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Hemen kodlamaya başlamak en hızlı yoldur.",
+   "dogru": "Plansız kod çoğu kez baştan yazılır. Kısa bir plan ve kâğıt prototip zaman kazandırır."
+  },
+  {
+   "yanlis": "Oyunumu ben denedim, çalışıyor; teste gerek yok.",
+   "dogru": "Yapan kişi her şeyin yerini bilir. Oyunu ilk kez gören biri gerçek sorunları gösterir."
+  },
+  {
+   "yanlis": "Yapay zekâ eklersem ürünüm mutlaka daha iyi olur.",
+   "dogru": "Yalnız bir ihtiyacı karşılıyorsa değer katar. Basit bir tuş yetiyorsa model gereksizdir."
+  },
+  {
+   "yanlis": "Olumsuz geri bildirim projenin kötü olduğunu gösterir.",
+   "dogru": "Geliştirilecek yeri gösterir. Bütün iyi ürünler böyle düzeltilerek ortaya çıkar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Ürünün yapması gerekenlerin yazıldığı listeye ne denir?",
+   "sec": [
+    "Gereksinim listesi",
+    "Alışveriş listesi",
+    "Sınıf listesi",
+    "Şarkı listesi"
+   ],
+   "a": "Gereksinimler ürünün ne yapması gerektiğini anlatır."
+  },
+  {
+   "s": "Ekranların kâğıda çizilip denenmesiyle hazırlanan ilk örneğe ne denir?",
+   "sec": [
+    "Kâğıt prototip",
+    "Dosya yedeği",
+    "Deneme lisansı",
+    "Veri kümesi"
+   ],
+   "a": "Kâğıt prototip, kod yazmadan tasarımı denemeyi sağlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "📄 ✏️ 📱"
+   }
+  },
+  {
+   "s": "Projede **ilk** hangi soru sorulur?",
+   "sec": [
+    "Kimin için, hangi sorunu çözüyorum?",
+    "Sunumda hangi müzik çalacak?",
+    "Son bölümün rengi ne olacak?",
+    "Kaç kişi alkışlayacak?"
+   ],
+   "a": "Amaç ve kullanıcı belli olmadan kurallar seçilemez."
+  },
+  {
+   "s": "Oyunu deneyenlerin görüş ve önerilerine ne ad verilir?",
+   "sec": [
+    "Geri bildirim",
+    "Kaynak kodu",
+    "Anahtar kelime",
+    "Dijital iz"
+   ],
+   "a": "Geri bildirim ürünü geliştirmeye yarar."
+  },
+  {
+   "s": "Hangi gereksinim **denenebilir** biçimde yazılmıştır?",
+   "sec": [
+    "Elmaya değince puan 1 artsın",
+    "Oyun çok güzel olsun",
+    "Herkes oyunu sevsin",
+    "Karakter hoş görünsün"
+   ],
+   "a": "Değme olayı ve puan artışı denenip görülebilir."
+  },
+  {
+   "s": "Proje duraklarının doğru sırası hangisidir?",
+   "sec": [
+    "Planla, tasarla, kodla, test et",
+    "Kodla, planla, test et, tasarla",
+    "Test et, kodla, tasarla, planla",
+    "Tasarla, test et, planla, kodla"
+   ],
+   "a": "Önce ne yapılacağı belirlenir, çizilir, yapılır ve denenir."
+  },
+  {
+   "s": "Elini yukarı kaldırınca zıplayan karakterde yapay zekâ hangi işi yapar?",
+   "sec": [
+    "El işaretini tanır",
+    "Zıplama sesini besteler",
+    "Oyunun adını yazar",
+    "Ekranı parlatır"
+   ],
+   "a": "Model görüntüdeki işareti tanır, program da buna tepki verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "✋ 📷 ➡️ 🦘"
+   }
+  },
+  {
+   "s": "Hangisi “zaman kalırsa” listesine **en uygundur**?",
+   "sec": [
+    "Karaktere şapka seçeneği eklemek",
+    "Başla düğmesini çalıştırmak",
+    "Puanı doğru saymak",
+    "Can bitince oyunu bitirmek"
+   ],
+   "a": "Şapka süstür; ötekiler olmadan oyun düzgün oynanamaz."
+  },
+  {
+   "s": "Baran'ın oyun planı:\nAmaç: 3. sınıfların toplama çalışması\nKarakter: sincap\nKural: doğru cevap 1 fındık\nKazanma: 10 fındık\nArkadaşı “Yanlış cevapta ne oluyor, oyun nasıl kaybediliyor?” diye sordu. Plandaki eksik hangisidir?",
+   "sec": [
+    "Yanlış cevap kuralı ve kaybetme koşulu",
+    "Oyunun amacı ve oynayacak yaş grubu",
+    "Karakterin ne olduğu ve kazanma koşulu",
+    "Doğru cevabın kaç fındık ettiği"
+   ],
+   "a": "Amaç, karakter ve kazanma yazılmış; yanlış cevap ve kaybetme yazılmamış.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, oyunu deneyen 20 kişinin en çok zorlandığı yeri gösteriyor. Takım yalnız **bir** düzeltme yapabilecek. Hangisini seçmelidir?",
+   "sec": [
+    "Kuralları açıkça anlatmayı",
+    "Zıplamayı yavaşlatmayı",
+    "Küçük yazıları büyütmeyi",
+    "Müziğin sesini kısmayı"
+   ],
+   "a": "20 kişiden 11'i kuralları anlamamış; en çok kişiyi etkileyen sorun budur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "En çok zorlanılan yer",
+    "veri": [
+     [
+      "Kurallar",
+      11
+     ],
+     [
+      "Zıplama",
+      4
+     ],
+     [
+      "Küçük yazı",
+      3
+     ],
+     [
+      "Müzik",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın takımı, “zıpla” sesini tanıyan modeli üç öğrencinin sesiyle eğitti. Sunumda öğretmen “zıpla” deyince karakter kıpırdamadı. Sunum günü için en iyi önlem ne olurdu?",
+   "sec": [
+    "Farklı sesler eklemek ve yedek tuş koymak",
+    "Öğretmenden oyunu oynamamasını istemek",
+    "Sesin yanına daha büyük karakter çizmek",
+    "Modeli aynı üç sesle yeniden eğitmek"
+   ],
+   "a": "Farklı yaştan sesler modeli geliştirir; yedek tuş ise model yanılsa da oyunu sürdürür.",
+   "zor": true
+  },
+  {
+   "s": "Takımın çalışma çizelgesi:\nPazartesi plan, salı tasarım, çarşamba kod, perşembe kod, cuma 09.00 sunum.\nÇizelgede hangi durak **hiç yer almıyor**?",
+   "sec": [
+    "Test ve geri bildirim",
+    "Plan ve oyun amacı",
+    "Tasarım ve çizimler",
+    "Sunum ve hazırlığı"
+   ],
+   "a": "Oyunu biri denemeden sunuma gidiliyor; hatalar sunumda ortaya çıkar.",
+   "zor": true
+  },
+  {
+   "s": "Oyuncunun hedefe ulaşınca oyunu kazandığı kurala ne denir?",
+   "sec": [
+    "Kazanma koşulu",
+    "Giriş birimi",
+    "Arama işleci",
+    "Açılış müziği"
+   ],
+   "a": "Örneğin “10 yıldız toplayan kazanır” bir kazanma koşuludur."
+  },
+  {
+   "s": "Oyunu neden yapan kişi dışında biri de denemelidir?",
+   "sec": [
+    "Yapanın fark etmediği sorunu görebilir",
+    "Yapan kişi oyunu oynayamaz",
+    "Kodlar başkası bakınca değişir",
+    "Testi yalnız yabancılar yapabilir"
+   ],
+   "a": "Yapan kişi kuralları zaten bilir; ilk kez gören takıldığı yeri gösterir."
+  },
+  {
+   "s": "Takımda görev paylaşımının yararı hangisidir?",
+   "sec": [
+    "Herkesin sorumluluğu belli olur",
+    "Bütün işi yalnız bir kişi yapar",
+    "Planlama yapmaya gerek kalmaz",
+    "Oyunda hiç hata oluşmaz"
+   ],
+   "a": "Kimin neyi yapacağı bilinince iş unutulmaz ya da iki kez yapılmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧🎨 👦💻 👧🔍"
+   }
+  },
+  {
+   "s": "Oyunda kamera kullanılacaksa ilk ne yapılmalıdır?",
+   "sec": [
+    "Bir yetişkinle birlikte izin verilmeli",
+    "Kamera gizlice açık bırakılmalı",
+    "Herkesin yüzü kaydedilmeli",
+    "Görüntüler internete konmalı"
+   ],
+   "a": "Kamera izni yetişkinle verilir; yüz kaydedilmez, nesne ya da el işareti yeterlidir."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Karakter zıplar",
+    "Oyun silinir",
+    "Mikrofon bozulur",
+    "Puan gizlenir"
+   ],
+   "a": "Model “zıpla” sözünü tanıyınca beklenen tepki zıplamadır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Ses geldi"
+     },
+     {
+      "s": "karar",
+      "m": "Model “zıpla” sözünü tanıdı mı?",
+      "hayir": "Beklemeyi sürdür"
+     },
+     {
+      "s": "islem",
+      "m": "?"
+     }
+    ]
+   }
+  },
+  {
+   "s": "“Küçük kardeşim için renk öğreten oyun” yapan Umut'un yazı yerine sesli yönerge seçmesinin nedeni hangisidir?",
+   "sec": [
+    "Kardeşinin henüz okuyamaması",
+    "Yazının çok az yer kaplaması",
+    "Kardeşinin renkleri bilmesi",
+    "Sesin hiç hazırlık istememesi"
+   ],
+   "a": "Tasarım, kullanacak kişinin yaşına ve ihtiyacına göre yapılır."
+  },
+  {
+   "s": "Bir değerlendirme ölçütü olarak hangisi **en açıktır**?",
+   "sec": [
+    "Beş denemenin beşinde puan doğru arttı",
+    "Oyun bana göre fena değildi",
+    "Renkler bazen hoşuma gidiyor",
+    "Takım çok uğraştı"
+   ],
+   "a": "Ölçüt sayılabilir ve başkasınca da denenebilir olmalıdır."
+  },
+  {
+   "s": "Oyununda bulduğun hazır bir müziği kullanmak istiyorsun. Projede hangi adım gerekir?",
+   "sec": [
+    "Lisansına bakmak, gerekirse izin almak",
+    "Müziğin adını değiştirip eklemek",
+    "Müziği hızlandırıp kendim yaptım demek",
+    "Yalnız sunum günü çalmak"
+   ],
+   "a": "Projedeki başkasına ait müzik ve görsellerin kullanım koşulu denetlenir."
+  },
+  {
+   "s": "Bir projede işler ve süreleri: plan 1 gün, tasarım 2 gün, kod 5 gün, test 2 gün, düzeltme 2 gün. İşler sırayla yapılıyor ve sunum için 14 gün var. Kaç gün **boşluk** kalır?",
+   "sec": [
+    "2",
+    "12",
+    "4",
+    "0"
+   ],
+   "a": "1 + 2 + 5 + 2 + 2 = 12; 14 − 12 = 2 gün.",
+   "h": "14-(1+2+5+2+2)",
+   "zor": true
+  },
+  {
+   "s": "İki geri bildirim çelişiyor.\n3. sınıf öğrencileri: “Oyun çok zor.”\n8. sınıf öğrencileri: “Oyun çok kolay.”\nOyunun amacı 3. sınıflara çarpma çalıştırmak. Takım hangisini yapmalıdır?",
+   "sec": [
+    "Oyunu 3. sınıfların düzeyine göre kolaylaştırmalı",
+    "Oyunu 8. sınıfların isteğiyle zorlaştırmalı",
+    "Çelişki olduğu için bütün notları atmalı",
+    "Oyunu iki grubun da oynamasını yasaklamalı"
+   ],
+   "a": "Geri bildirim, ürünün amacı ve hedef kitlesine göre değerlendirilir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in test tablosu:\n1. Elmaya değince puan artsın → arttı\n2. Dikene değince can azalsın → azaldı\n3. Can 0 olunca oyun bitsin → can −1 oldu, oyun sürdü\nHangi sonuç çıkar?",
+   "sec": [
+    "Üçüncü kural düzeltilip yeniden denenmeli",
+    "Oyun üç kuralı da başarıyla sağlıyor",
+    "Elma kuralı silinip baştan yazılmalı",
+    "Can sayısı başlangıçta daha çok yapılmalı"
+   ],
+   "a": "Can 0 olduğu hâlde oyun bitmemiş. Başlangıç canını artırmak sorunu yalnız geciktirir.",
+   "zor": true
+  },
+  {
+   "s": "Bir takım dört fikir arasından seçim yapıyor. Ölçüt: 2 haftada bitmeli, okuldaki **gerçek bir sorunu** çözmeli.\nHangisi en uygundur?",
+   "sec": [
+    "Kayıp eşyayı türüne göre listeleyen program",
+    "Yüz bölümlü, çok oyunculu uzay oyunu",
+    "Hiçbir amacı olmayan renkli bir ekran",
+    "Bütün derslerin notunu kendisi veren robot"
+   ],
+   "a": "Küçük, yapılabilir ve okuldaki bir sorunu çözen fikir kayıp eşya programıdır.",
+   "zor": true
+  },
+  {
+   "s": "Oyunda karakter, hedef ve kuralları yazdığımız tek sayfalık belgeye ne denebilir?",
+   "sec": [
+    "Oyun tasarım belgesi",
+    "Ağ bağlantı belgesi",
+    "Kütüphane kartı",
+    "Yazılım lisansı"
+   ],
+   "a": "Tasarım belgesi oyunun planını bir arada tutar."
+  },
+  {
+   "s": "İlk sürümü küçük tutmanın yararı hangisidir?",
+   "sec": [
+    "Fikir erken denenip düzeltilebilir",
+    "Oyunda hiç kural gerekmez",
+    "Geri bildirime gerek kalmaz",
+    "Sunum yapılmasına gerek kalmaz"
+   ],
+   "a": "Küçük ve çalışan sürüm, yanlışı erken gösterir."
+  },
+  {
+   "s": "Resimdeki ürün hangi ihtiyaca yöneliktir?",
+   "sec": [
+    "Ellerini kullanamayanın oynamasına",
+    "Bilgisayarın daha az ısınmasına",
+    "Ekranın daha hızlı temizlenmesine",
+    "Oyunun hiç test edilmemesine"
+   ],
+   "a": "Sesle yönetim, tuş kullanmakta zorlanan kişiler için oyunu erişilebilir yapar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 “sağa” ➡️ 🚗 ➡️"
+   }
+  },
+  {
+   "s": "Kâğıt prototip denerken **yapılmaması** gereken nedir?",
+   "sec": [
+    "Oyuncuya her adımda nereye basacağını söylemek",
+    "Oyuncunun şaşırdığı yerleri not etmek",
+    "Düğmeleri kâğıtta kutu olarak göstermek",
+    "Basılan düğmeye göre kâğıt değiştirmek"
+   ],
+   "a": "Yardım edersen tasarımın anlaşılıp anlaşılmadığını göremezsin."
+  },
+  {
+   "s": "“Dur” diyen sesi model tanıyamazsa arabanın boşluk tuşuyla da durabilmesi neden konur?",
+   "sec": [
+    "Model yanılınca oyun sürsün diye",
+    "Model artık hiç çalışmasın diye",
+    "Tuşlar daha güzel ses çıkarsın diye",
+    "Mikrofon izni gizlensin diye"
+   ],
+   "a": "Yedek yol, modelin yanılmasına karşı ürünü kullanılabilir tutar."
+  },
+  {
+   "s": "Takım toplantısında hangi soru işin ilerlemesine **en çok** yardım eder?",
+   "sec": [
+    "Nerede takıldık, kim yardım edebilir?",
+    "En iyi kodu kim yazdı?",
+    "Kimin kalemi daha güzel?",
+    "Neden hep aynı kişi haklı?"
+   ],
+   "a": "Sorunu ve yardım edecek kişiyi bulmak işi ilerletir."
+  },
+  {
+   "s": "Elif'in oyunu çok zor bulundu. Hangi değişiklik zorluğu **doğrudan** azaltır?",
+   "sec": [
+    "Engeller arasındaki boşluğu artırmak",
+    "Oyunun adını biraz daha kısaltmak",
+    "Arka planı açık maviye boyamak",
+    "Sunum kartındaki yazıyı büyütmek"
+   ],
+   "a": "Boşluk artınca oyuncunun zamanı çoğalır; oyun kolaylaşır."
+  },
+  {
+   "s": "Hangi özellik için yapay zekâ modeli **gerekmez**?",
+   "sec": [
+    "Sağ ok tuşuna basınca sağa gitmek",
+    "El işaretini kameradan tanımak",
+    "Söylenen sözü anlayıp tepki vermek",
+    "Çizilen şeklin ne olduğunu tahmin etmek"
+   ],
+   "a": "Tuşa basılması kesin bir olaydır, tek bir kural yeter."
+  },
+  {
+   "s": "Geri bildirim notları ve sayıları:\n“Yazı küçük, okuyamadım”: 9\n“Arka plan mor olsun”: 1\n“Yeni bölüm ekleyin”: 4\nTakımın yalnız bir saati var; yeni bölüm iki gün, yazı büyütme 20 dakika sürüyor. En uygun karar hangisidir?",
+   "sec": [
+    "Yazıyı büyütmek",
+    "Yeni bölüm eklemek",
+    "Arka planı mor yapmak",
+    "Notların tümünü ertelemek"
+   ],
+   "a": "Yazı sorunu hem en çok kişiyi etkiliyor hem de eldeki sürede çözülebiliyor.",
+   "zor": true
+  },
+  {
+   "s": "Çizgi grafiği, oyunun dört sürümünü deneyen 10'ar kişiden kaçının oyunu **bitirebildiğini** gösteriyor. 3. sürümde takım hızı iki katına çıkarmış. En uygun yorum hangisidir?",
+   "sec": [
+    "Hız artışı oyunu zorlaştırmış, 4. sürümde düzeltilmiş olabilir",
+    "Hız artışı oyunu kolaylaştırmış, herkes bitirmiştir",
+    "Sürümler arasında hiçbir fark oluşmamıştır",
+    "Dördüncü sürüm en az bitirilen sürümdür"
+   ],
+   "a": "Bitirenler 6'dan 3'e düşmüş, sonra 8'e çıkmıştır.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "10 kişiden oyunu bitiren",
+    "veri": [
+     [
+      "1. sürüm",
+      4
+     ],
+     [
+      "2. sürüm",
+      6
+     ],
+     [
+      "3. sürüm",
+      3
+     ],
+     [
+      "4. sürüm",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem geri dönüşüm kutusu projesi yapıyor: Kamera atığı tanıyacak, ekrandaki karakter doğru kutuyu gösterecek.\nModel bir pil gösterilince “kâğıt” dedi. Proje için **en uygun** iki adım hangisidir?",
+   "sec": [
+    "Pil örneği eklemek, emin değilse “Yetişkine sor” demek",
+    "Pili kâğıt kutusuna atmak, sonucu kaydetmek",
+    "Karakteri büyütmek, kamerayı süslemek",
+    "Modeli hiç denememek, sunuma hemen çıkmak"
+   ],
+   "a": "Eksik sınıf öğretilir; modelin kararsız kaldığı durumda insan devreye girer.",
+   "zor": true
+  },
+  {
+   "s": "Takım üç gereksinim yazdı:\nI. “Süre 60 saniyeden geriye saysın.”\nII. “Oyun heyecan verici olsun.”\nIII. “Süre bitince ‘Bitti’ ekranı açılsın.”\nHangileri için doğrudan “oldu / olmadı” diye işaretlenebilen bir test yazılır?",
+   "sec": [
+    "I ve III",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "a": "Geri sayım ve ekranın açılması görülebilir. “Heyecan verici” kişiden kişiye değişir.",
+   "zor": true
+  },
+  {
+   "s": "Projenin sunumunda hangisi mutlaka anlatılmalıdır?",
+   "sec": [
+    "Ürünün hangi sorunu çözdüğü",
+    "Takımın ev adresleri",
+    "Kullanılan kalemin markası",
+    "Kimin kaç dakika geciktiği"
+   ],
+   "a": "Dinleyen önce ürünün amacını bilmek ister."
+  },
+  {
+   "s": "Hangisi bir **kaybetme koşuludur**?",
+   "sec": [
+    "Can 0 olunca oyun biter",
+    "Yıldıza değince puan artar",
+    "Başla'ya basınca müzik çalar",
+    "Üç anahtar bulan oyunu kazanır"
+   ],
+   "a": "Canın bitmesi oyunun kaybedildiğini belirler."
+  },
+  {
+   "s": "Testte bir kuralın çalışmadığı görüldü. Düzelttikten sonra ne yapılır?",
+   "sec": [
+    "Aynı kural yeniden denenir",
+    "Hemen sunuma geçilir",
+    "Kural listeden silinir",
+    "Deneyen kişi değiştirilir"
+   ],
+   "a": "Düzeltmenin işe yaradığı ancak yeniden deneyince anlaşılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔧 ➡️ ❓"
+   }
+  },
+  {
+   "s": "Yapay zekâ destekli ürün için hangi örnekler **yüz kullanmadan** yeterli olur?",
+   "sec": [
+    "Kırmızı ve yeşil kart görüntüleri",
+    "Sınıftakilerin gülen yüzleri",
+    "Öğretmenlerin portreleri",
+    "Velilerin kimlik fotoğrafları"
+   ],
+   "a": "Renkli kartlar modele verilebilir; yüz kişisel veridir."
+  },
+  {
+   "s": "Takım arkadaşının fikrini beğenmedin. Hangi cümle **yapıcıdır**?",
+   "sec": [
+    "“Şu kuralı sadeleştirsek daha anlaşılır olabilir.”",
+    "“Bu fikir çok kötü olmuş, hemen silip atalım.”",
+    "“Benim fikirlerim hep daha iyi oluyor.”",
+    "“İstersen sen hiç karışma.”"
+   ],
+   "a": "Yapıcı geri bildirim neyin, nasıl gelişebileceğini söyler."
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılmalıdır?",
+   "sec": [
+    "Denenip düzeltilir",
+    "Kodla çalışır",
+    "Silgiyle değişir",
+    "Yalnız süs içindir"
+   ],
+   "a": "İkisi de birine denetilir ve sonuca göre düzeltilir.",
+   "r": {
+    "tur": "venn",
+    "a": "Kâğıt prototip",
+    "b": "Kodlu sürüm",
+    "ayriA": [
+     "Çabuk hazırlanır"
+    ],
+    "ayriB": [
+     "Ekranda oynanır"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Hangi iş **kodla** durağında yapılır?",
+   "sec": [
+    "ZIPLA fonksiyonunun yazılması",
+    "Hedef kitlenin belirlenmesi",
+    "Ekranların kâğıda çizilmesi",
+    "Dinleyicilere ürünün anlatılması"
+   ],
+   "a": "Hedef kitle planlama, çizim tasarlama, anlatma sunma durağındadır."
+  },
+  {
+   "s": "Değerlendirme kartında ölçütler 4'er puan: amaç 4, kurallar 3, çalışma 2, sunum 4. Takım en çok hangi ölçütü geliştirmelidir ve toplam puanı kaçtır?",
+   "sec": [
+    "Çalışma, 13",
+    "Sunum, 13",
+    "Çalışma, 16",
+    "Kurallar, 12"
+   ],
+   "a": "4 + 3 + 2 + 4 = 13. En düşük puan 2 ile çalışmadadır."
+  },
+  {
+   "s": "Umut'un takımı kütüphane için “Sessiz Baykuş” ürününü tasarladı: Gürültü artınca ekrandaki baykuş “Şşşt” diyor. Deneyen öğrenciler **baykuşu konuşturmak için bilerek bağırdı**. En uygun tasarım değişikliği hangisidir?",
+   "sec": [
+    "Sessiz kalınca baykuşun ödül olarak dans etmesi",
+    "Bağırınca baykuşun daha komik ses çıkarması",
+    "Gürültü artınca baykuşa şarkı söyletilmesi",
+    "Baykuşun bağıranların adını ekrana yazması"
+   ],
+   "a": "Ürün istenmeyen davranışı ödüllendirmişti. Ödül sessizliğe bağlanmalı; ad göstermek mahremiyete aykırıdır.",
+   "zor": true
+  },
+  {
+   "s": "Takımın dört işi var:\nA: Karakter çizimi (2 gün)\nB: Karakterin kodu (3 gün, A bitmeden başlayamaz)\nC: Ses kaydı (2 gün, bağımsız)\nD: Test (1 gün, B ve C bitince)\nA ile C aynı gün başlarsa proje **en az** kaç günde biter?",
+   "sec": [
+    "6",
+    "8",
+    "5",
+    "4"
+   ],
+   "a": "A ve B sırayla 2 + 3 = 5 gün sürer. C bu sırada biter. Test 1 gün: 5 + 1 = 6.",
+   "h": "2+3+1",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın takımı görme engelli bir arkadaşları için oyun yapacak. İlk tasarım: “Ekranda kırmızı daire çıkınca tuşa bas.” Amaca uygun değişiklik hangisidir?",
+   "sec": [
+    "Daire çıkınca farklı bir ses çalmak",
+    "Daireyi kırmızıdan maviye çevirmek",
+    "Daireyi ekranın köşesine taşımak",
+    "Yazıyı daha süslü harflerle yazmak"
+   ],
+   "a": "Bilgi yalnız görüntüyle veriliyor. Aynı bilgi sesle verilirse oyuncu oynayabilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir takım sunumunda “Modelimiz %100 doğru, hiç yanılmaz” dedi. Testte yalnız kendi getirdikleri 5 kart denenmişti. Daha dürüst cümle hangisidir?",
+   "sec": [
+    "“5 kartla denedik, daha çok denememiz gerek.”",
+    "“5 kart yeterli, model her kartı tanır.”",
+    "“Model yanılırsa suç karttadır.”",
+    "“Kaç kart denediğimizi söylemeyelim.”"
+   ],
+   "a": "Az sayıda ve hep aynı kaynaktan örnekle yapılan test genel bir iddiaya yetmez. Ürünün sınırı açıkça söylenir.",
+   "zor": true
+  }
+ ]
+}

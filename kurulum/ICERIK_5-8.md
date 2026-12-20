@@ -51,6 +51,20 @@ Yalnız `**kalın**`; HTML yok. Metinde çift tırnak yerine “ ” ya da ‘ �
 - `{"tur":"kesen","derece":60,"ust":["60°","","",""],"alt":["?","","",""]}` paralel d ve k doğruları ile kesen (40-140). Açı yazıları sırası: sağ üst, sol üst, sol alt, sağ alt. Sağ üst açı `derece` kadardır.
 - `{"tur":"aci","derece":65}` (10-170), `{"tur":"dogrular","durum":"paralel"}` / `"dik"` / `"kesisen"` + `"derece":60` (dar açıyı yazar)
 - `{"tur":"cember","goster":"yaricap","m":"5 cm"}` yaricap, cap, kiris, merkez
+- `{"tur":"simetri","en":10,"boy":8,"k":[["A",1,2],["B",4,2],["C",3,6]],"k2":[["A'",9,2],["B'",6,2],["C'",7,6]],"eksen":[5,0,5,8]}` kareli kâğıtta şekil, simetri doğrusu (kesikli; isteğe bağlı) ve yansıması (`k2` isteğe bağlı). y yukarı. 1 köşe = nokta, 2 = doğru parçası. Yansımayı hesapla, göz kararı yazma.
+- `{"tur":"kupler","kat":[[2,1],[1,0]]}` eş küplerden yapı. İlk sıra ARKA sıra; sayılar soldan sağa üst üste küp sayısı (≤4). ÖN yönü okla gösterilir (öndeki yüz açık renk, sağ yüz koyu). Arkada kalan küp görünmeyebilir, soruda gizli küp bırakma ya da kat sayılarını yaz.
+- `{"tur":"izgara","satir":["010","111"]}` görünüm ya da açınım: 0 boş, başka karakter dolu kare; `"yazi":true` karakterleri de yazar (kat sayılı üst görünüm için)
+- `{"tur":"kutu","en":5,"boy":3,"yuk":4,"yazi":["5 cm","3 cm","4 cm"],"kup":true}` prizma (boy = derinlik); `kup` birim küpleri çizer (kenarlar ≤ 8). `{"tur":"acinim","en":5,"boy":3,"yuk":4,"yazi":["5 cm","3 cm","4 cm"]}` açınımı
+- `{"tur":"dilim","derece":90,"m":"6 cm","yazi":"90°"}` daire dilimi (360 = tam daire)
+- `{"tur":"esitsizlik","bas":-3,"son":5,"uc":2,"yon":"sag","dolu":false}` x > 2 gösterimi (`dolu` true: ≥ ya da ≤)
+- `{"tur":"terazi","sol":"2x + 3","sag":"11"}` dengede terazi
+- `geo` için ek çizgi: `"ek":[[0,0,5,3,"V"]]` [x1,y1,x2,y2,yazı] (kenarortay, açıortay). Eşit parça ve açı olduğunu metinde de yaz.
+- `{"tur":"kirilma","gel":50,"kir":35,"ust":"Hava","alt":"Su","yazi":["50°","?"]}` kırılma; açılar normalle ölçülür. Işın üstten alta gider.
+- `{"tur":"mercek","ad":"ince"}` / `"kalin"` merceğe gelen paralel ışınlar (`"adsiz":true` Odak yerine ?)
+- `{"tur":"atom","p":11,"n":12,"kat":[2,8,1]}` katmanlı atom (`n` isteğe bağlı, `"gizli":true` proton yerine ?)
+- `{"tur":"molekul","at":[["O",1,1],["H",0,0],["H",2,0]],"bag":[[0,1],[0,2]]}` tanecik modeli; birden çok molekül de çizilir (x 0-9, y 0-6, y aşağı; atomlar arası en az 1,3 birim). Semboller: H O C N S Cl Fe Cu Na He Ne. `"adsiz":true` sembolleri gizler.
+- `{"tur":"periyodik","isaret":["Na"],"gizli":{"O":"?"}}` ilk 18 element; işaretliler sarı, `gizli` sembolün yerine yazı koyar
+- `{"tur":"yukler","cisim":[["Balon",2,5],["Yün",5,2]]}` cisimlerin + ve − yükleri (en çok 3 cisim, yük ≤ 6)
 - `{"tur":"cizgi","baslik":"Sıcaklık (°C)","veri":[["09.00",8],["12.00",14],["15.00",15]]}` çizgi grafiği (3-8 nokta, zamanla değişim için)
 - `{"tur":"grafik","baslik":"","veri":[["Elma",5]]}` sütun grafiği, `{"tur":"pasta",...}` daire grafiği (2-6 dilim, değerleri yazar)
 - `{"tur":"kuvvet","cisim":"Kutu","sol":[["4 N",4]],"sag":[["6 N",6],["3 N",3]],"yukari":[["10 N",10]],"asagi":[["10 N",10]]}` cisimden çıkan, boyu büyüklüğüyle orantılı kuvvet okları (yönler isteğe bağlı; yanlarda en çok 3, dikeyde 1 ok). Emoji ok yerine bunu kullan.

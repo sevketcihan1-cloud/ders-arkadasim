@@ -1,0 +1,1037 @@
+{
+ "id": "6bil-03",
+ "ad": "Formüller ve Fonksiyonlar",
+ "simge": "🧮",
+ "ozet": "Tabloya hesap yaptırmayı öğren: formül yaz, TOPLA, ORTALAMA, MAK ve MİN fonksiyonlarını kullan, hatayı bul.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kantin listesinde otuz ürünün tutarını tek tek toplayabilirsin. Ama bir fiyat değişirse baştan başlarsın. Tablolama programında ise hesabı **formülle** anlatırsın; sayı değişince sonuç da kendiliğinden yenilenir."
+  },
+  {
+   "t": "baslik",
+   "m": "Formül yazmak"
+  },
+  {
+   "t": "p",
+   "m": "**Formül**, programa verilen hesap komutudur ve **=** işaretiyle başlar. =B2+B3 yazınca program “B2'deki sayı ile B3'teki sayıyı topla” diye anlar. Hücrede sonuç, formül çubuğunda formül görünür. İşareti unutursan B2+B3 düz yazı olarak kalır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İşlem",
+    "İşaret",
+    "Örnek (B2 = 12, B3 = 4)",
+    "Sonuç"
+   ],
+   "sat": [
+    [
+     "Toplama",
+     "+",
+     "=B2+B3",
+     "16"
+    ],
+    [
+     "Çıkarma",
+     "-",
+     "=B2-B3",
+     "8"
+    ],
+    [
+     "Çarpma",
+     "*",
+     "=B2*B3",
+     "48"
+    ],
+    [
+     "Bölme",
+     "/",
+     "=B2/B3",
+     "3"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Matematikteki **işlem önceliği** burada da geçerlidir. Önce parantez, sonra çarpma ve bölme, en son toplama ve çıkarma yapılır. Yukarıdaki değerlerle =B2+B3*2 sonucu 20'dir; =(B2+B3)*2 sonucu 32'dir."
+  },
+  {
+   "t": "baslik",
+   "m": "Hazır komutlar: fonksiyonlar"
+  },
+  {
+   "t": "p",
+   "m": "**Fonksiyon**, sık yapılan bir işin adı konmuş hazır hâlidir. Ad yazılır, ayraç içine hücre aralığı konur: =TOPLA(B2:B6)."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Fonksiyon",
+    "İngilizce sürümde",
+    "Ne bulur?"
+   ],
+   "sat": [
+    [
+     "TOPLA",
+     "SUM",
+     "Sayıların toplamını"
+    ],
+    [
+     "ORTALAMA",
+     "AVERAGE",
+     "Sayıların ortalamasını"
+    ],
+    [
+     "MAK",
+     "MAX",
+     "En büyük sayıyı"
+    ],
+    [
+     "MİN",
+     "MIN",
+     "En küçük sayıyı"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "B2, B3, B4 hücrelerinde 5, 8, 2 olsun. =TOPLA(B2:B4) 15, =ORTALAMA(B2:B4) 5, =MAK(B2:B4) 8, =MİN(B2:B4) 2 verir. B4'ü 11 yaparsan toplam hemen 24 olur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Hücreyi seç"
+     },
+     {
+      "s": "islem",
+      "m": "= yaz"
+     },
+     {
+      "s": "islem",
+      "m": "Fonksiyonun adını yaz"
+     },
+     {
+      "s": "veri",
+      "m": "Aralığı ekle: (B2:B4)"
+     },
+     {
+      "s": "uc",
+      "m": "Enter'a bas, sonucu gör"
+     }
+    ]
+   },
+   "alt": "Fonksiyon yazmanın adımları"
+  },
+  {
+   "t": "baslik",
+   "m": "Formülü doldurmak"
+  },
+  {
+   "t": "p",
+   "m": "D2'ye =B2*C2 yazdın. Alttaki otuz satır için yeniden yazman gerekmez. Hücrenin sağ alt köşesindeki küçük kareyi aşağı sürükle. Program satırı ilerletir: D3'te =B3*C3, D4'te =B4*C4 olur. Buna **formülü doldurma** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "D2: =B2*C2",
+     "D3: =B3*C3",
+     "D4: =B4*C4"
+    ]
+   },
+   "alt": "Formül aşağı doldurulunca satır numaraları birer artar"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sonuca hemen güvenme, önce **kafadan tahmin et**. 5, 8 ve 2'nin toplamı 15 dolayında olmalı. Hücrede 150 görürsen ya bir sayı ya da aralık yanlıştır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Formül makinesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kutu çiz. Soluna iki oklu giriş, sağına bir çıkış koy. Girişlere hücre adreslerini, kutunun içine işlemi yaz. Formül tam böyle bir makinedir: hücreden alır, işler, sonuç verir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Girdi: B2 = 6 ve C2 = 3",
+       "Makine: =B2*C2",
+       "Çıktı: 18"
+      ]
+     },
+     "alt": "B2 ve C2'yi alıp çarpan formül makinesi"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi B2'ye 10 koy. Makineyi değiştirmedin ama çıktı 30 oldu. Makinenin içine =6*3 yazsaydın girişler bağlı olmazdı; B2 ne olursa olsun çıktı 18'de kalırdı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Adres yazan formül canlıdır, sayı yazan formül donmuştur."
+    }
+   ],
+   "soru": {
+    "s": "Makinenin içinde =B2+C2 var. B2 = 7, C2 = 5. C2'yi 9 yapınca çıktı ne olur?",
+    "sec": [
+     "16",
+     "12",
+     "14"
+    ],
+    "a": "7 + 9 = 16. Adres kullanıldığı için sonuç yenilenir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kermes kasası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra ile Umut kermeste kek, börek ve limonata satıyor. Tabloda fiyat B, satılan adet C sütununda. Umut her tutarı kâğıtta çarpıp D'ye yazıyor."
+    },
+    {
+     "t": "p",
+     "m": "Satış başlamadan kekin fiyatını 20 liradan 25 liraya çıkarmaya karar veriyorlar. Umut silgiye sarılıyor. Azra ise D2'ye =B2*C2 yazıp aşağı dolduruyor, altına da =TOPLA(D2:D4) ekliyor."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ürün",
+      "Fiyat (B)",
+      "Adet (C)",
+      "Tutar (D)"
+     ],
+     "sat": [
+      [
+       "Kek",
+       "25",
+       "12",
+       "300"
+      ],
+      [
+       "Börek",
+       "30",
+       "8",
+       "240"
+      ],
+      [
+       "Limonata",
+       "10",
+       "20",
+       "200"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Toplam hücresi 740 gösteriyor. Kapanışa kadar 3 kek daha satılınca Azra yalnız C2'yi 15 yapıyor. Tutar 375, toplam 815 oluyor. Geri kalan işi tablo yapıyor."
+    }
+   ],
+   "soru": {
+    "s": "Azra kapanışta neden yalnız C2'yi değiştirdi?",
+    "sec": [
+     "Tutar ve toplam C2'ye bağlı formüllerdi",
+     "Öteki hücreler kilitli ve boştu",
+     "Program yalnız bir hücreye izin verir"
+    ],
+    "a": "D2 formülü C2'yi, toplam da D2'yi kullanıyor; zincir kendiliğinden yenilenir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce cümle kur, sonra formül yaz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Formülü yazmadan önce ne istediğini günlük dille söyle. Sonra cümledeki her parçanın altına karşılığını koy."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Cümle",
+      "Parçalar",
+      "Formül"
+     ],
+     "sat": [
+      [
+       "B2'den B8'e kadar en büyüğü bul",
+       "en büyük + aralık",
+       "=MAK(B2:B8)"
+      ],
+      [
+       "Fiyatı adetle çarp",
+       "B2, çarp, C2",
+       "=B2*C2"
+      ],
+      [
+       "Topla, sonra 10 çıkar",
+       "toplam + çıkar",
+       "=TOPLA(B2:B8)-10"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Cümleyi geriye doğru da okuyabilirsin. =MAK(B2:B8)-MİN(B2:B8) gördüğünde “en büyükten en küçüğü çıkar” de. Demek ki bu formül, aradaki farkı buluyor."
+    },
+    {
+     "t": "ipucu",
+     "m": "Cümlesini söyleyemediğin formülü yazma. Önce ne aradığını netleştir."
+    }
+   ],
+   "soru": {
+    "s": "“C2'den C6'ya kadar olan sayıların ortalamasını bul.” cümlesinin formülü hangisidir?",
+    "sec": [
+     "=ORTALAMA(C2:C6)",
+     "=TOPLA(C2:C6)",
+     "=ORTALAMA(C2+C6)"
+    ],
+    "a": "Aranan ortalama, aralık C2:C6. C2+C6 yalnız iki hücreyi toplar."
+   }
+  }
+ ],
+ "derin": [
+  "Program neden eşittir işaretini ister? Çünkü hücreye her şey yazılabilir. “B2” bir oyuncu kodu, “A-12” bir raf numarası olabilir. Baştaki = işareti “bundan sonrası yazı değil, hesap” demektir. Programlama dillerinde de bilgisayara neyin komut, neyin metin olduğu böyle işaretlerle anlatılır.",
+  "TOPLA varken neden =B2+B3+B4 yazmayalım? Üç hücrede fark etmez, üç yüz hücrede yazmak zor, unutmak kolaydır. Ayrıca aralığın ortasına yeni satır eklendiğinde aralık genişler; tek tek yazılan adreslere ise yeni hücre kendiliğinden katılmaz. Fonksiyon hem kısa hem güvenlidir.",
+  "Boş hücre ile sıfır aynı şey değildir. ORTALAMA boş hücreleri saymaz ama 0 yazan hücreyi sayar. Değerler 10, 20 ve boşsa ortalama 15'tir; 10, 20 ve 0 ise ortalama 10'dur. Sınava girmeyen öğrenciye 0 yazmak bu yüzden sınıf ortalamasını düşürür.",
+  "Program hata yaptığını bazen söyler. Sıfıra bölünce bir hata iletisi çıkar; fonksiyonun adını yanlış yazınca da. Ama aralığı eksik seçersen hiç uyarı gelmez, çünkü hesap kurala uygundur, yalnız senin istediğin hesap değildir. En tehlikeli yanlışlar sessiz olanlardır; tahmin etmek bu yüzden önemlidir."
+ ],
+ "ornekler": [
+  {
+   "soru": "B2 = 15, B3 = 6. =B2-B3 ne verir?",
+   "adimlar": [
+    "Adreslerin yerine değerleri koy: 15 − 6.",
+    "Hesapla: 9."
+   ],
+   "sonuc": "9"
+  },
+  {
+   "soru": "C2 = 4, C3 = 5, C4 = 3. =C2+C3*C4 ile =(C2+C3)*C4 sonuçlarını bul.",
+   "adimlar": [
+    "İlkinde önce çarpma: 5 × 3 = 15, sonra 4 + 15 = 19.",
+    "İkincisinde önce parantez: 4 + 5 = 9, sonra 9 × 3 = 27."
+   ],
+   "sonuc": "İlki 19, ikincisi 27. Parantez sonucu değiştirir."
+  },
+  {
+   "soru": "B2:B5 hücrelerinde 12, 20, 8, 16 var. Toplam, ortalama, en büyük ve en küçük değeri bul.",
+   "adimlar": [
+    "TOPLA: 12 + 20 + 8 + 16 = 56.",
+    "ORTALAMA: 56 ÷ 4 = 14.",
+    "MAK: 20, MİN: 8."
+   ],
+   "sonuc": "56, 14, 20 ve 8."
+  },
+  {
+   "soru": "Nehir haftalık harcamasını B2:B8'e yazdı. Toplam için =TOPLA(B2:B7) kullandı ve 70 buldu. B8'de 15 var. Hata nerede, doğru sonuç ne?",
+   "adimlar": [
+    "Aralık B7'de bitiyor, B8 dışarıda kalmış.",
+    "Doğru formül: =TOPLA(B2:B8).",
+    "Eksik değer eklenir: 70 + 15 = 85.",
+    "Program hata vermedi, çünkü formül yazım kuralına uygundu."
+   ],
+   "sonuc": "Aralık eksik seçilmiş; doğru toplam 85'tir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "B2+B3 yazarsam program toplar.",
+   "dogru": "Başında = yoksa hücrede yalnız yazı görünür. Doğrusu =B2+B3."
+  },
+  {
+   "yanlis": "=TOPLA(B2:B6) yalnız B2 ile B6'yı toplar.",
+   "dogru": "İki nokta aralığı anlatır; B2, B3, B4, B5 ve B6'nın toplamı bulunur."
+  },
+  {
+   "yanlis": "Formülü aşağı doldurunca her satırda aynı sonuç çıkar.",
+   "dogru": "Satır numaraları ilerler. =B2*C2 bir aşağıda =B3*C3 olur, her satır kendi değerleriyle hesaplanır."
+  },
+  {
+   "yanlis": "Hücrede sonuç göründüyse formül doğrudur.",
+   "dogru": "Yanlış aralık da bir sonuç verir. Sonucu tahminle ve elle hesapla karşılaştır."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Bir Haftalık Bütçe",
+  "sure": "30 dakika",
+  "malzeme": [
+   "Kareli kâğıt",
+   "Kalem",
+   "Varsa tablolama programı olan bir bilgisayar"
+  ],
+  "adimlar": [
+   "Kâğıda A: gün, B: gelen, C: harcanan, D: kalan sütunlarını çiz. Uydurma sayılarla beş günü doldur.",
+   "D sütununu elle hesapla: kalan = gelen − harcanan.",
+   "Her hesabın yanına formülünü yaz: =B2-C2, =B3-C3...",
+   "En alta toplam harcama için fonksiyon yaz ve sonucunu elle bul.",
+   "Bilgisayarın varsa aynı tabloyu kur, sonuçları karşılaştır. Yoksa ailenden biri “makine” olsun, formüllerini okuyup hesaplasın.",
+   "Bir günün harcamasını değiştir. Hangi sonuçların değiştiğini işaretle."
+  ],
+  "bak": [
+   "Elle bulduğum sonuçla formülünki aynı mı?",
+   "Tek bir sayı değişince kaç hücre yenilendi?",
+   "Hangi formülü doldurarak çoğaltabilirdim?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Bir formül hangi işaretle başlar?",
+   "sec": [
+    "=",
+    "?",
+    "#",
+    "!"
+   ],
+   "a": "Baştaki = işareti programa hesap yapılacağını bildirir."
+  },
+  {
+   "s": "Bir aralıktaki sayıların toplamını bulan fonksiyon hangisidir?",
+   "sec": [
+    "TOPLA",
+    "MAK",
+    "MİN",
+    "ORTALAMA"
+   ],
+   "a": "TOPLA (İngilizce sürümde SUM) toplamı bulur."
+  },
+  {
+   "s": "Formülde çarpma hangi işaretle yazılır?",
+   "sec": [
+    "*",
+    "x",
+    "/",
+    ":"
+   ],
+   "a": "Tablolama programında çarpma yıldızla, bölme eğik çizgiyle yazılır."
+  },
+  {
+   "s": "B2 = 9, B3 = 4 ise =B2+B3 sonucu nedir?",
+   "sec": [
+    "13",
+    "94",
+    "5",
+    "36"
+   ],
+   "a": "9 + 4 = 13.",
+   "h": "9+4"
+  },
+  {
+   "s": "=MAK(B2:B6) neyi bulur?",
+   "sec": [
+    "Aralıktaki en büyük sayıyı",
+    "Aralıktaki en küçük sayıyı",
+    "Aralıktaki hücre sayısını",
+    "Yalnız B6'daki sayıyı"
+   ],
+   "a": "MAK, en büyük değeri verir."
+  },
+  {
+   "s": "Elif hücreye B2+B3 yazdı, Enter'a basınca hücrede yine B2+B3 göründü. Neyi unuttu?",
+   "sec": [
+    "Baştaki = işaretini",
+    "Sondaki noktayı",
+    "Hücreyi boyamayı",
+    "Sayfaya ad vermeyi"
+   ],
+   "a": "= olmayınca içerik düz yazı sayılır."
+  },
+  {
+   "s": "B2 = 3, B3 = 5, B4 = 2 ise =B2+B3*B4 sonucu nedir?",
+   "sec": [
+    "13",
+    "16",
+    "10",
+    "30"
+   ],
+   "a": "Önce çarpma: 5 × 2 = 10. Sonra 3 + 10 = 13.",
+   "h": "3+5*2"
+  },
+  {
+   "s": "D2'deki =B2*C2 formülü bir aşağıya doldurulunca D3'te ne yazar?",
+   "sec": [
+    "=B3*C3",
+    "=B2*C2",
+    "=C2*D2",
+    "=B2*C3"
+   ],
+   "a": "Aşağı doldurunca satır numaraları birer artar, sütun harfleri aynı kalır."
+  },
+  {
+   "s": "Tablo:\nB2 = 6, B3 = 10, B4 = 2, B5 = 14\n=MAK(B2:B5)-MİN(B2:B5) sonucu kaçtır?",
+   "sec": [
+    "12",
+    "16",
+    "8",
+    "14"
+   ],
+   "a": "En büyük 14, en küçük 2. 14 − 2 = 12.",
+   "h": "14-2",
+   "zor": true
+  },
+  {
+   "s": "B2:B4'te 8, 12, 10 var. B5'te =TOPLA(B2:B4) yazıyor. B3'teki 12 yanlışmış, 21 yapılıyor. B5'te ne görünür?",
+   "sec": [
+    "39",
+    "30",
+    "51",
+    "21"
+   ],
+   "a": "8 + 21 + 10 = 39. Formül adreslere bağlı olduğu için yenilenir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Düzeltmeden önce",
+    "veri": [
+     [
+      "B2",
+      8
+     ],
+     [
+      "B3",
+      12
+     ],
+     [
+      "B4",
+      10
+     ]
+    ]
+   },
+   "h": "8+21+10",
+   "zor": true
+  },
+  {
+   "s": "Kerem, “Dört ürünün toplamının iki katını” istiyor. Ürünler B2:B5'te. Hangi formül uygundur?",
+   "sec": [
+    "=TOPLA(B2:B5)*2",
+    "=TOPLA(B2*2:B5)",
+    "=B2+B5*2",
+    "=TOPLA(B2:B5)+2"
+   ],
+   "a": "Önce aralık toplanır, sonra 2 ile çarpılır. =B2+B5*2 ise yalnız iki hücre kullanır.",
+   "zor": true
+  },
+  {
+   "s": "Grafikteki değerler B2, B3 ve B4 hücrelerinden alınmıştır. =ORTALAMA(B2:B4) sonucu kaçtır?",
+   "sec": [
+    "8",
+    "24",
+    "12",
+    "5"
+   ],
+   "a": "5 + 7 + 12 = 24, 24 ÷ 3 = 8.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Okunan kitap",
+    "veri": [
+     [
+      "B2",
+      5
+     ],
+     [
+      "B3",
+      7
+     ],
+     [
+      "B4",
+      12
+     ]
+    ]
+   },
+   "h": "(5+7+12)/3",
+   "zor": true
+  },
+  {
+   "s": "AVERAGE fonksiyonunun Türkçe sürümdeki adı hangisidir?",
+   "sec": [
+    "ORTALAMA",
+    "TOPLA",
+    "MAK",
+    "MİN"
+   ],
+   "a": "İngilizce sürümde AVERAGE, Türkçe sürümde ORTALAMA yazılır."
+  },
+  {
+   "s": "Formülün yazılı hâli hücre seçiliyken nerede görünür?",
+   "sec": [
+    "Formül çubuğunda",
+    "Sayfa sekmesinde",
+    "Satır numarasında",
+    "Dosya adında"
+   ],
+   "a": "Hücre sonucu gösterir, formül çubuğu ise formülü."
+  },
+  {
+   "s": "C2 = 20, C3 = 5 ise =C2/C3 sonucu nedir?",
+   "sec": [
+    "4",
+    "15",
+    "25",
+    "100"
+   ],
+   "a": "/ bölme işaretidir: 20 ÷ 5 = 4.",
+   "h": "20/5"
+  },
+  {
+   "s": "=MİN(D2:D9) neyi bulur?",
+   "sec": [
+    "Aralıktaki en küçük sayıyı",
+    "Aralıktaki en büyük sayıyı",
+    "Aralığın toplamını",
+    "Aralığın ilk hücresini"
+   ],
+   "a": "MİN en küçük değeri verir; bu değer ilk hücrede olmak zorunda değildir."
+  },
+  {
+   "s": "B2 = 7, B3 = 3, B4 = 2 ise =(B2+B3)*B4 sonucu nedir?",
+   "sec": [
+    "20",
+    "13",
+    "12",
+    "42"
+   ],
+   "a": "Önce parantez: 7 + 3 = 10. Sonra 10 × 2 = 20.",
+   "h": "(7+3)*2"
+  },
+  {
+   "s": "B sütununda fiyat, C sütununda adet var. 2. satırdaki ürünün tutarını bulan formül hangisidir?",
+   "sec": [
+    "=B2*C2",
+    "=B2+C2",
+    "=B2/C2",
+    "=C2-B2"
+   ],
+   "a": "Tutar, fiyat ile adedin çarpımıdır."
+  },
+  {
+   "s": "B2 = 10 iken C2'ye =B2*3 yerine =10*3 yazılmış. B2 sonradan 20 oluyor. C2'de ne görünür?",
+   "sec": [
+    "30",
+    "60",
+    "23",
+    "90"
+   ],
+   "a": "Formülde B2 adresi yok, yalnız sayılar var. Sonuç 30'da kalır.",
+   "h": "10*3"
+  },
+  {
+   "s": "Aşağıdaki işlerden hangisi için fonksiyon kullanmak en çok zaman kazandırır?",
+   "sec": [
+    "200 fiyatın toplamını bulmak",
+    "2 sayının farkını bulmak",
+    "Tek hücreye ad yazmak",
+    "Başlığı kalın yapmak"
+   ],
+   "a": "Aralık uzadıkça tek tek yazmak zorlaşır; fonksiyon bir satırla halleder."
+  },
+  {
+   "s": "Akıştaki formüller zincir oluşturuyor. B2 = 4 iken D2 kaçtır?",
+   "sec": [
+    "18",
+    "14",
+    "22",
+    "12"
+   ],
+   "a": "C2 = 4 × 2 = 8. D2 = 8 + 10 = 18.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "B2: 4",
+     "C2: =B2*2",
+     "D2: =C2+10"
+    ]
+   },
+   "h": "4*2+10",
+   "zor": true
+  },
+  {
+   "s": "Umut 6 öğrencinin puanını B2:B7'ye yazdı ama ortalamayı =ORTALAMA(B2:B6) ile hesapladı. B7'de 100 var, ötekiler 60-80 arası. Sonuç için ne söylenir?",
+   "sec": [
+    "Doğru ortalamadan küçük çıkar",
+    "Doğru ortalamadan büyük çıkar",
+    "Doğru ortalamaya eşit çıkar",
+    "Program hesaplamaz, boş kalır"
+   ],
+   "a": "En yüksek puan hesaba katılmamış; bu yüzden bulunan ortalama gerçeğinden düşüktür.",
+   "zor": true
+  },
+  {
+   "s": "B2:B4 hücrelerinde 12, 18 ve **boş** hücre var. =ORTALAMA(B2:B4) kaç verir?",
+   "sec": [
+    "15",
+    "10",
+    "30",
+    "6"
+   ],
+   "a": "Boş hücre sayılmaz: (12 + 18) ÷ 2 = 15. 0 yazılsaydı 10 olurdu.",
+   "h": "(12+18)/2",
+   "zor": true
+  },
+  {
+   "s": "Nehir bilet satışını tutuyor:\nB2 (fiyat) = 15, C2 (satılan) = 8, D2 (geri verilen) = 2\nEle geçen parayı bulan formül hangisidir?",
+   "sec": [
+    "=B2*(C2-D2)",
+    "=B2*C2-D2",
+    "=(B2-D2)*C2",
+    "=B2+C2-D2"
+   ],
+   "a": "Önce kalan bilet bulunur: 8 − 2 = 6, sonra fiyatla çarpılır: 90. Parantez olmazsa yalnız 2 lira düşülür.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir fonksiyon örneğidir?",
+   "sec": [
+    "=MİN(A1:A9)",
+    "A1:A9",
+    "=A1-A9",
+    "A1 MİN A9"
+   ],
+   "a": "Fonksiyonda ad ve ayraç içinde aralık bulunur. =A1-A9 formüldür ama fonksiyon kullanmaz."
+  },
+  {
+   "s": "Formülde parantez ne işe yarar?",
+   "sec": [
+    "Önce yapılacak işlemi gösterir",
+    "Sonucu metne çevirir",
+    "Hücreyi gizler",
+    "Sayıyı yuvarlar"
+   ],
+   "a": "Parantez içi önce hesaplanır."
+  },
+  {
+   "s": "=TOPLA(C3:C6) kaç hücreyi toplar?",
+   "sec": [
+    "4",
+    "2",
+    "3",
+    "9"
+   ],
+   "a": "C3, C4, C5 ve C6: 6 − 3 + 1 = 4 hücre.",
+   "h": "6-3+1"
+  },
+  {
+   "s": "Bir formülü alttaki hücrelere çoğaltmanın kısa yolu hangisidir?",
+   "sec": [
+    "Hücrenin köşesindeki küçük kareyi sürüklemek",
+    "Formülü silip dosyayı kapatmak",
+    "Sütunun rengini değiştirmek",
+    "Sayfaya yeni bir ad vermek"
+   ],
+   "a": "Doldurma, formülü satırları ilerleterek kopyalar."
+  },
+  {
+   "s": "Puanlar B2:B21'de. En yüksek puanı görmek için hangisi yazılır?",
+   "sec": [
+    "=MAK(B2:B21)",
+    "=TOPLA(B2:B21)",
+    "=B2-B21",
+    "=MİN(B2:B21)"
+   ],
+   "a": "En yüksek değer MAK ile bulunur."
+  },
+  {
+   "s": "Aşağıdaki formüllerden hangisi =TOPLA(B2:B4) ile aynı sonucu verir?",
+   "sec": [
+    "=B2+B3+B4",
+    "=B2+B4",
+    "=B2*B3*B4",
+    "=B2:B4"
+   ],
+   "a": "Aralık B2, B3 ve B4'ü içerir."
+  },
+  {
+   "s": "Bir hücredeki formülde bölen hücre 0 ise ne beklenir?",
+   "sec": [
+    "Program hata iletisi gösterir",
+    "Sonuç kendiliğinden 1 olur",
+    "Bölünen sayı silinir",
+    "Dosya kapanır"
+   ],
+   "a": "Sıfıra bölme yapılamaz, program bunu hata iletisiyle bildirir."
+  },
+  {
+   "s": "“Su = 3 şişe, fiyatı B2'de. Poşet parası C2'de, bir kez ödenir.” Toplamı bulan formül hangisidir?",
+   "sec": [
+    "=B2*3+C2",
+    "=(B2+C2)*3",
+    "=B2+3+C2",
+    "=B2*C2*3"
+   ],
+   "a": "Şişe fiyatı 3 ile çarpılır, poşet bir kez eklenir."
+  },
+  {
+   "s": "Ece'nin fişlerinde 20, 15, 30, 25 ve 10 lira yazıyor. Bu sayıları tabloya girdi, aralığı doğru seçti ama =TOPLA sonucu 280 çıktı. En olası hata hangisidir?",
+   "sec": [
+    "20 yerine 200 yazılmış",
+    "10 yerine 1 yazılmış",
+    "30 hücresi boş bırakılmış",
+    "25 yerine 250 yazılmış"
+   ],
+   "a": "Beklenen toplam 100, fazlalık 180. 20 yerine 200 yazılınca tam 180 artar. 25 yerine 250 yazılsaydı 325 çıkardı.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte B2, C2 ve D2 hücrelerinin değerleri var. =(B2+C2)/D2 sonucu kaçtır?",
+   "sec": [
+    "5",
+    "8",
+    "20",
+    "14"
+   ],
+   "a": "12 + 8 = 20, 20 ÷ 4 = 5.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hücre değeri",
+    "veri": [
+     [
+      "B2",
+      12
+     ],
+     [
+      "C2",
+      8
+     ],
+     [
+      "D2",
+      4
+     ]
+    ]
+   },
+   "h": "(12+8)/4",
+   "zor": true
+  },
+  {
+   "s": "Üç öğrenci B2:B5 ortalaması için formül yazdı:\nCan: =TOPLA(B2:B5)/4\nDuru: =ORTALAMA(B2:B5)\nMert: =B2+B3+B4+B5/4\nBütün hücreler dolu. Hangileri doğru sonuç verir?",
+   "sec": [
+    "Can ve Duru",
+    "Yalnız Duru",
+    "Duru ve Mert",
+    "Can, Duru ve Mert"
+   ],
+   "a": "Mert'in formülünde yalnız B5 dörde bölünür; parantez gerekirdi.",
+   "zor": true
+  },
+  {
+   "s": "Şemadaki yolu izle. Can'ın hücresinde =TOPLAA(B2:B6) yazıyor ve hata iletisi görünüyor. Aralık doğru. Hangi adıma gelir?",
+   "sec": [
+    "Fonksiyonun adını düzelt",
+    "Aralığı genişlet",
+    "= işaretini ekle",
+    "Sonucu kabul et"
+   ],
+   "a": "= var, ilk karara Evet. Ad yanlış olduğu için ikinci kararda Hayır yolu adı düzelttirir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Hata iletisi var"
+     },
+     {
+      "s": "karar",
+      "m": "Başta = var mı?",
+      "hayir": "= işaretini ekle"
+     },
+     {
+      "s": "karar",
+      "m": "Ad doğru yazılmış mı?",
+      "hayir": "Fonksiyonun adını düzelt"
+     },
+     {
+      "s": "islem",
+      "m": "Aralığı denetle"
+     },
+     {
+      "s": "uc",
+      "m": "Yeniden dene"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Formül kullanmanın en önemli üstünlüğü hangisidir?",
+   "sec": [
+    "Veri değişince sonucun yenilenmesi",
+    "Yazıların renkli görünmesi",
+    "Dosyanın adını kısaltması",
+    "Hücrelerin boş kalması"
+   ],
+   "a": "Formül adreslere bağlıdır; değer değişince sonuç da değişir."
+  },
+  {
+   "s": "Hangi yazımda bölme yapılır?",
+   "sec": [
+    "=A2/A3",
+    "=A2*A3",
+    "=A2:A3",
+    "=A2-A3"
+   ],
+   "a": "Bölme eğik çizgiyle gösterilir. İki nokta ise hücre aralığı içindir."
+  },
+  {
+   "s": "=TOPLA(B2:B5) formülünde B2:B5 bölümüne ne denir?",
+   "sec": [
+    "Hücre aralığı",
+    "Sayfa adı",
+    "İşlem işareti",
+    "Yazı tipi"
+   ],
+   "a": "Aralık, fonksiyonun hangi hücrelerle çalışacağını söyler."
+  },
+  {
+   "s": "B2 = 50 ve C2 = 18. Kalan parayı bulan =B2-C2 sonucu nedir?",
+   "sec": [
+    "32",
+    "68",
+    "38",
+    "28"
+   ],
+   "a": "50 − 18 = 32.",
+   "h": "50-18"
+  },
+  {
+   "s": "Şemada B2 = 5, C2 = 6. Makinenin çıktısı nedir?",
+   "sec": [
+    "31",
+    "66",
+    "16",
+    "41"
+   ],
+   "a": "Önce çarpma: 5 × 6 = 30, sonra 30 + 1 = 31.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Girdi: B2 ve C2",
+     "Makine: =B2*C2+1",
+     "Çıktı: ?"
+    ]
+   },
+   "h": "5*6+1"
+  },
+  {
+   "s": "Hangi durumda =MAK sonucu **değişmez**? Değerler: 4, 9, 6",
+   "sec": [
+    "6 yerine 8 yazılırsa",
+    "9 yerine 5 yazılırsa",
+    "4 yerine 12 yazılırsa",
+    "6 yerine 10 yazılırsa"
+   ],
+   "a": "6 yerine 8 gelince en büyük yine 9'dur. Ötekilerde en büyük sırasıyla 6, 12 ve 10 olur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hücre değeri",
+    "veri": [
+     [
+      "B2",
+      4
+     ],
+     [
+      "B3",
+      9
+     ],
+     [
+      "B4",
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "=B2*C2 formülü D2'den D6'ya kadar dolduruldu. D5'teki formül hangi hücreleri kullanır?",
+   "sec": [
+    "B5 ve C5",
+    "B2 ve C2",
+    "B5 ve C2",
+    "C5 ve D5"
+   ],
+   "a": "D5, kendi satırındaki B ve C hücrelerini çarpar."
+  },
+  {
+   "s": "Sınava girmeyen öğrencinin hücresi için hangisi sınıf ortalamasını yanıltmaz?",
+   "sec": [
+    "Hücreyi boş bırakmak",
+    "Hücreye 0 yazmak",
+    "Hücreye 100 yazmak",
+    "Komşu hücreyi kopyalamak"
+   ],
+   "a": "ORTALAMA boş hücreyi saymaz; uydurma sayı ise ortalamayı değiştirir."
+  },
+  {
+   "s": "Baran'ın okul gezisi tablosu:\nB2 = 400 (otobüs), B3 = 20 (bir kişinin bileti), B4 = 10 (kişi)\nKişi başına düşen toplam parayı bulan formül ve sonucu hangisidir?",
+   "sec": [
+    "=B2/B4+B3 → 60",
+    "=(B2+B3)/B4 → 42",
+    "=B2/B4+B3 → 40",
+    "=B2+B3*B4 → 600"
+   ],
+   "a": "Otobüs payı 400 ÷ 10 = 40, bilet 20. Toplam 60. Biletin kendisi bölünmez.",
+   "zor": true
+  },
+  {
+   "s": "Çizgi grafiği, B2:B5'teki dört haftalık tasarrufu gösteriyor. 5. hafta B6'ya 30 yazılıyor ve formül =TOPLA(B2:B6) yapılıyor. Sonuç kaçtır?",
+   "sec": [
+    "100",
+    "70",
+    "130",
+    "90"
+   ],
+   "a": "10 + 15 + 20 + 25 = 70, 70 + 30 = 100.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Tasarruf (lira)",
+    "veri": [
+     [
+      "1. hafta",
+      10
+     ],
+     [
+      "2. hafta",
+      15
+     ],
+     [
+      "3. hafta",
+      20
+     ],
+     [
+      "4. hafta",
+      25
+     ]
+    ]
+   },
+   "h": "10+15+20+25+30",
+   "zor": true
+  },
+  {
+   "s": "B2:B6'nın ortalaması 12'dir ve bütün hücreler doludur. =TOPLA(B2:B6) kaç verir?",
+   "sec": [
+    "60",
+    "12",
+    "48",
+    "17"
+   ],
+   "a": "Beş hücre var; toplam = ortalama × hücre sayısı = 12 × 5 = 60.",
+   "h": "12*(6-2+1)",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın tablosunda E2'de =TOPLA(B2:D2) var. Üç sınavın puanları 70, 80 ve 90. Azra dördüncü sınavı E2'ye yazmaya kalkıyor. Ne olur, ne yapmalıdır?",
+   "sec": [
+    "Formül silinir; önce araya yeni sütun eklemeli",
+    "Formül korunur; puanı E2'ye yazmalı",
+    "Toplam 240'ta kalır; puanı yazmamalı",
+    "Sınav B2'ye eklenir; başka iş gerekmez"
+   ],
+   "a": "E2'ye sayı yazmak formülün yerine geçer. Toplamdan önce bir sütun açılır, aralığın yeni puanı da içerdiği denetlenir (B2:E2).",
+   "zor": true
+  }
+ ]
+}
