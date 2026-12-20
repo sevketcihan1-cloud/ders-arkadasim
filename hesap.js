@@ -58,7 +58,7 @@
   function sayi(o) { return o && typeof o === "object" ? Object.keys(o).length : 0; }
   function bosMu(v) {
     if (!v || typeof v !== "object") return true;
-    return !(sayi(v.konu) || sayi(v.d) || sayi(v.k) || sayi(v.t));
+    return !(sayi(v.konu) || sayi(v.d) || sayi(v.k) || sayi(v.t) || (v.sv && (sayi(v.sv.t) || sayi(v.sv.w))));
   }
 
   function gonder(uyg, kalici) {
