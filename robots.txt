@@ -1,2 +1,9 @@
+# Bağlantı paylaşılınca resimli önizleme çıksın diye yalnız bu robotlara izin var; arama motorları kapalı.
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: Twitterbot
+User-agent: TelegramBot
+Allow: /
+
 User-agent: *
 Disallow: /

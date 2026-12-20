@@ -4,6 +4,18 @@
 <meta name="theme-color" content="#13142a" media="(prefers-color-scheme:dark)">
 <meta name="description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
 <title>Ders Arkadaşım · Okul dersleri ve İngilizce</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ders Arkadaşım">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://eysaneliz.com/">
+<meta property="og:title" content="Ders Arkadaşım · Okul dersleri ve İngilizce">
+<meta property="og:description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
+<meta property="og:image" content="https://eysaneliz.com/logo/onizleme.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ders Arkadaşım: okul dersleri ve İngilizce kursu">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="logo/logo.svg">
 <link rel="apple-touch-icon" href="logo/simge-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,6 +66,10 @@ section{padding-block:clamp(56px,8vw,104px)}
 .cumle{font-size:clamp(26px,3.6vw,44px);font-weight:600;line-height:1.22;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
 .cumle b{font-weight:800;color:var(--vurgu)}
 .alti{color:var(--soluk);margin-top:20px;max-width:58ch}
+.pay{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pay-serit{border-bottom:1px solid var(--cizgi);padding-block:28px}.pay-serit .ic{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.pay-serit p{font-weight:600;font-size:20px}
+.pay button,.pay a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:26px;font-weight:600;font-size:18px;text-decoration:none;border:1.5px solid var(--cizgi);background:none;color:var(--yazi)}
+.pay #pay-ac{background:var(--yazi);color:var(--zemin);border-color:var(--yazi)}
 .bilgi{display:grid;gap:36px}@media (min-width:860px){.bilgi{grid-template-columns:.8fr 1.2fr;gap:72px}}
 .bilgi p{color:var(--soluk);margin-top:14px}
 details{border-bottom:1px solid var(--cizgi)}summary{padding:18px 0;font-weight:600;cursor:pointer}details p{margin:0 0 20px}
@@ -81,6 +97,7 @@ footer a{text-decoration:none;padding:6px 0}footer a:hover{text-decoration:under
   <div class="k k2"><p class="kim">Yetişkinler ve meraklılar için</p><h2>İngilizce kursu</h2><p>Sıfırdan B2’ye, Türkçe anlatımla. Okuma, dinleme, yazma ve konuşma her ünitede var.</p>
     <div class="sec"><span>Seviyen hangisi?</span><div class="sira" id="s2"></div><p class="alt"><a href="ingilizce-kursu/#/seviye">Bilmiyorum, seviyemi bul</a></p></div></div>
 </div>
+<div class="pay-serit"><div class="ic"><p>İşine yarayacak birini tanıyor musun?</p><div class="pay"><button type="button" id="pay-ac">Arkadaşına gönder</button><a id="pay-wa" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a><button type="button" id="pay-kopya" hidden>Bağlantıyı kopyala</button><span id="pay-durum" role="status"></span></div></div></div>
 <section><div class="ic kisi">
   <div><h2>Öğrenci ne bulur?</h2><ul>
     <li><h3>Kısa ve resimli anlatım</h3><p>Her konu örneklerle başlar. İsteyen ayrıntılı anlatımı da açar.</p></li>
@@ -126,6 +143,19 @@ footer a{text-decoration:none;padding:6px 0}footer a:hover{text-decoration:under
     el("u-giris").hidden = el("u-kayit").hidden = !!ad; el("u-hesap").hidden = !ad;
     el("u-hesap").textContent = ad || ""; el("u-hesap").setAttribute("aria-label", "Hesabım: " + (ad || ""));
   });
+
+  // Arkadaşına gönder: telefonda cihazın paylaşma penceresi, bilgisayarda WhatsApp ve kopyalama seçenekleri
+  var PAY_ADRES = "https://eysaneliz.com/", PAY_YAZI = "Ders Arkadaşım: 3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce. Ücretsiz ve reklamsız.";
+  el("pay-wa").href = "https://wa.me/?text=" + encodeURIComponent(PAY_YAZI + "\n" + PAY_ADRES);
+  function paySecenek() { el("pay-ac").hidden = true; el("pay-wa").hidden = el("pay-kopya").hidden = false; el("pay-wa").focus(); }
+  el("pay-ac").onclick = function () {
+    if (!navigator.share || !window.matchMedia("(pointer:coarse)").matches) return paySecenek();
+    navigator.share({ title: "Ders Arkadaşım", text: PAY_YAZI, url: PAY_ADRES }).catch(function (h) { if (!h || h.name !== "AbortError") paySecenek(); });
+  };
+  el("pay-kopya").onclick = function () {
+    var tamam = function () { el("pay-durum").textContent = "Bağlantı kopyalandı"; }, olmadi = function () { el("pay-durum").textContent = "Kopyalanamadı. Adres: eysaneliz.com"; };
+    if (navigator.clipboard) navigator.clipboard.writeText(PAY_ADRES).then(tamam, olmadi); else olmadi();
+  };
 
   // Site ayarlarından gelen bölümler (site-ayarlari.js); boş olan gösterilmez
   var A = window.SITE_AYARLARI || {}, h = A.hakkimizda;
