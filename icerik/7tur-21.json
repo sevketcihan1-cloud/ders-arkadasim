@@ -1,0 +1,108 @@
+{
+"id":"7tur-21","ad":"Özne-Yüklem Uyumu ve Eylemi Kim Yapıyor?","simge":"🤝","ozet":"Sen ve ben gittik, kuşlar uçtu, cam silindi: Özneyle yüklemi uyumlu kurar, işi kimin yaptığını bulursun.",
+"anlatim":[
+{"t":"p","m":"Cümlede yargıyı bildiren söze **yüklem**, yüklemin anlattığı işi yapana ya da durumu taşıyana **özne** denir. “**Baran** balonu **şişirdi**.” cümlesinde yüklem “şişirdi”, özne Baran. Özne ile yüklem iki dansçı gibidir: adımları uymazsa cümle tökezler."},
+{"t":"baslik","m":"Kişi uyumu"},
+{"t":"tablo","bas":["Öznede kimler var?","Yüklem","Örnek"],"sat":[["İçinde “ben” varsa","biz","Sen ve ben git**tik**. Elif ve ben git**tik**."],["“Ben” yok, “sen” varsa","siz","Sen ve Kerem git**tiniz**."],["Yalnız başkaları varsa","onlar (-lar eki konabilir)","Elif ve Kerem git**ti** / git**tiler**."]]},
+{"t":"baslik","m":"Tekillik ve çoğulluk uyumu"},
+{"t":"liste","m":["**Çoğul özne insansa** iki biçim de doğrudur: Öğrenciler geldi. / Öğrenciler geldiler.","**Bitki, hayvan, eşya ve kavramlar** çoğul olsa da yüklem genellikle tekildir: Yapraklar sarardı. Kuşlar uçtu. Kitaplar düştü.","**Herkes, kimse** ile yüklem tekil olur: Herkes sustu. Kimse konuşmadı.","**Takım, sınıf, halk** gibi topluluk adları tekil sayılır: Takım kazandı.","**Sayı varsa** yüklem genellikle tekildir: Üç çocuk koştu."]},
+{"t":"resim","r":{"tur":"sema","adim":[{"s":"veri","m":"Çoğul özne: kuşlar, çocuklar, masalar"},{"s":"karar","m":"İnsan mı?","hayir":"Yüklem genellikle tekil: uçtu"},{"s":"uc","m":"İkisi de olur: geldi / geldiler"}]},"alt":"Çoğul öznede yüklemin tekil mi çoğul mu olacağını gösteren şema"},
+{"t":"baslik","m":"İşi kim yaptı?"},
+{"t":"tablo","bas":["Durum","Örnek","Yapan kim?"],"sat":[["Yapan belli","Elif camı **sildi**.","Elif"],["Yapan söylenmemiş","Cam **silindi**.","Bilinmiyor"],["Yapan “tarafından” ile verilmiş","Cam, Elif **tarafından silindi**.","Elif"],["İş başkasına yaptırılmış","Elif camı Kerem’e **sildirdi**.","Silen Kerem, sildiren Elif"]]},
+{"t":"p","m":"Bazı işler tek başına olmaz. **Karşılıklı** yapılır: İki arkadaş **kucaklaştı, mektuplaştı, selamlaştı**. Ya da pek çok varlık aynı işi **birlikte** yapar: Kuşlar **uçuştu**, çocuklar sağa sola **kaçıştı**."},
+{"t":"resim","r":{"tur":"akis","adim":["Dedem çatıyı onardı.","Çatı onarıldı.","Dedem çatıyı ustaya onarttı."]},"alt":"Aynı işin üç anlatımı: yapan belli, yapan söylenmemiş, başkasına yaptırılmış"},
+{"t":"ornek","m":"“Sen ve Azra dün çok güzel **çaldı**.” İçinde “sen” olan özneye “siz” yüklemi gerekir. Doğrusu: “Sen ve Azra dün çok güzel **çaldınız**.”"},
+{"t":"ipucu","m":"Kişi uyumundan emin değilsen öznenin yerine tek söz koy: Sen ve ben = **biz**. Sen ve o = **siz**. İşi yapanı ararken de yükleme sor: Silen **kim**? Sildiren **kim**?"}
+],
+"yollar":[
+{"tur":"model","ad":"Oklarla “kim, kime, ne?”","bloklar":[
+{"t":"p","m":"Cümleyi okla çiz. Ok, işi yapandan çıkar, işin yapıldığı şeye varır. “Elif camı sildi.” Elif → cam."},
+{"t":"resim","r":{"tur":"akis","adim":["Elif (isteyen)","Kerem (silen)","cam (silinen)"]},"alt":"Elif camı Kerem’e sildirdi cümlesinin okları"},
+{"t":"liste","m":["**Cam silindi:** Okun çıktığı yer boş. Oraya “?” koy.","**Elif camı Kerem’e sildirdi:** İki ok var. Bezi tutan el ikinci kişinindir.","**Elif ile Kerem selamlaştı:** Ok çift yönlü, ikisi de selam veriyor ve alıyor."]},
+{"t":"ipucu","m":"Okun başı boşsa cümle “Kim yaptı?” sorusunu cevapsız bırakıyor demektir."}
+],"soru":{"s":"“Nehir saçını ablasına ördürdü.” cümlesinde saçı ören kimdir?","sec":["Ablası","Nehir","Söylenmemiş"],"a":"Ördüren Nehir, ören ablasıdır."}},
+{"tur":"gunluk","ad":"Kim kırdı bu saksıyı?","bloklar":[
+{"t":"p","m":"Dede balkona çıktı: “Saksı kırılmış!” Umut hemen atıldı: “Evet dede, **kırıldı**.” Dede gülümsedi: “Kırıldığını görüyorum. Cümlende bir eksik var.” Umut yutkundu: “Top saksıya çarptı.” Dede: “Top kendiliğinden mi uçtu?”"},
+{"t":"p","m":"Umut derin bir nefes aldı: “Topu ben attım, saksıyı ben **kırdım**.” Dede sarıldı: “İşte şimdi cümlenin öznesi yerine geldi. Haydi toprağı birlikte toplayalım.”"},
+{"t":"p","m":"“Kırıldı” yalan değildi, ama **kimin yaptığını** saklıyordu. Haber, duyuru ya da özür okurken bu boşluğu görmek önemlidir."},
+{"t":"ipucu","m":"Özür dilerken “Hata yapıldı.” değil, “Hata **yaptım**.” de."}
+],"soru":{"s":"Umut’un “kırıldı” demesi neyi gizlemiştir?","sec":["Saksıyı kimin kırdığını","Neyin kırıldığını","Kırılmanın geçmişte olduğunu"],"a":"Yapan söylenmemiştir; kırılan şey ve zaman bellidir."}},
+{"tur":"ulke","ad":"Kim yaptı, kim yaptırdı?","bloklar":[
+{"t":"p","m":"İngiltere’de 5. ve 6. yıl öğrencileri de İngilizce derslerinde özne-yüklem uyumunu ve işi yapanın söylenmediği cümleleri çalışır. Biz Türkçe için şöyle bir oyun kuralım."},
+{"t":"p","m":"Üç kişi olun. Kartlarda bir iş yazsın: kapıyı açmak. Birinci oyuncu işi kendi yapar ve söyler: “Kapıyı **açtım**.” İkinci turda başkasına yaptırır: “Kapıyı Azra’ya **açtırdım**.” Üçüncü turda yapan gizlenir: “Kapı **açıldı**.”"},
+{"t":"tablo","bas":["İş","Yaptı","Yaptırdı","Yapan gizli"],"sat":[["kapıyı aç","açtı","açtırdı","açıldı"],["mektubu yaz","yazdı","yazdırdı","yazıldı"],["ağacı buda","budadı","budattı","budandı"]]},
+{"t":"p","m":"Seyreden oyuncu her turda tek soru sorar: “İşi kimin elleri yaptı?” Üçüncü turda cevap veremiyorsa oyun doğru oynanmıştır."}
+],"soru":{"s":"“Ağaç budandı.” cümlesinde budayan kimdir?","sec":["Cümlede söylenmemiştir.","Ağacın kendisidir.","Cümleyi söyleyendir."],"a":"Yapan gizlidir; ağaç, işin yapıldığı varlıktır."}}
+],
+"derin":[
+"Neden “Kuşlar uçtular.” demek çoğu yerde gereksiz gelir? Öznedeki -lar zaten birden çok kuş olduğunu söylemiştir. Türkçe, aynı bilgiyi iki kez vermeyi pek sevmez. Masallarda ve şiirlerde hayvanlar insan gibi konuşup davrandığında “Kuşlar toplanıp karar verdiler.” denebilir; çünkü orada kuşlar kişileştirilmiştir.",
+"Yapanın söylenmediği cümleler kötü değildir. “Kütüphane saat altıda kapanır.” derken kapıyı kimin kilitlediği önemli değildir. Bilim yazılarında “Su ısıtıldı.” denir, çünkü merak edilen kişi değil deneydir. Ama “Çevre kirletildi.” cümlesinde yapanı sormak hakkındır.",
+"“Siz” bazen tek kişiye söylenir: “Siz ne düşünüyorsunuz öğretmenim?” Burada özne tek kişidir, ama yüklem yine “siz” ile uyumludur. Uyum kişi sayısına değil kullanılan söze bakar. Saygı, dil bilgisinde çoğulla anlatılmıştır.",
+"Dil bilgisinde işi yapanla yüklem arasındaki bu ilişkinin özel adları vardır ve bunları 8. sınıfta göreceksin. Adlardan önce bilmen gereken soru şudur: İşi yapan var mı, varsa kim? Bu soruyu sorabilen, haberin ve duyurunun eksik bıraktığını da fark eder."
+],
+"ornekler":[
+{"soru":"“Ben, Nehir ve sen aynı gruptayız.” cümlesinde kişi uyumu doğru mu?","adimlar":["Öznede “ben” var.","“Ben” varsa yüklem “biz” ile kurulur.","“Gruptayız” biz kişisindedir."],"sonuc":"Evet, uyum doğrudur."},
+{"soru":"“Masalar salona taşındılar.” cümlesini düzeltelim.","adimlar":["Özne: masalar, çoğul ama eşya.","Eşyada yüklem genellikle tekil kullanılır.","-lar ekini yüklemden çıkar."],"sonuc":"Masalar salona taşındı."},
+{"soru":"“Teyzem bahçe duvarını ustaya ördürdü.” cümlesinde işi isteyen kim, yapan kim?","adimlar":["Yüklem: ördürdü, yani örme işini yaptırdı.","Yaptıran: teyzem.","Duvarı ören: usta."],"sonuc":"İsteyen teyze, yapan ustadır."},
+{"soru":"Okul panosu: “Bahçe temizlendi. Çöpler 7. sınıflar tarafından toplandı. Duvar, velilere boyatıldı.” Hangi işin yapanı yazılmamıştır?","adimlar":["Çöpler: “7. sınıflar tarafından” sözü yapanı veriyor.","Duvar: Boyayanlar veliler; yalnız boyatan kişi yazılmamış.","Bahçe temizlendi: Temizleyen hiç söylenmemiş."],"sonuc":"Bahçeyi kimin temizlediği yazılmamıştır."}
+],
+"hatalar":[
+{"yanlis":"“Öğrenciler geldi.” yanlıştır, “geldiler” olmalıdır.","dogru":"Çoğul özne insan olduğunda iki biçim de doğrudur."},
+{"yanlis":"“Sen ve Baran geldi.” denebilir, çünkü sonda Baran var.","dogru":"Özne “sen ve o” yani “siz”dir: Sen ve Baran geldiniz."},
+{"yanlis":"“Elif evi boyattı.” cümlesinde evi boyayan Elif’tir.","dogru":"Elif işi yaptırandır; boyayan başkasıdır."},
+{"yanlis":"Yapanı söylenmeyen cümle bozuktur.","dogru":"Yapan bilinmiyor ya da önemli değilse “Kapı açıldı.” demek doğaldır. Yapan önemliyse eklenmelidir."}
+],
+"sorular":[
+{"s":"“Sen ve ben yarın sergiye ... .” Boşluğa hangisi gelir?","sec":["gideceğiz","gideceksiniz","gideceksin","gidecekler"],"a":"Sen ve ben = biz: gideceğiz."},
+{"s":"“Kitaplar raftan birer birer ... .” Boşluğa en uygun olan hangisidir?","r":{"tur":"emoji","m":"📚 ⬇️"},"sec":["düştü","düştüler","düştük","düştünüz"],"a":"Çoğul özne eşya olduğunda yüklem genellikle tekildir."},
+{"s":"Hangi cümlede işi yapan **söylenmemiştir**?","sec":["Cam pırıl pırıl silindi.","Camı annem sildi.","Camı dün ben sildim.","Camı Kerem siliyor."],"a":"“Silindi” yüklemi yapanı bildirmez. Ötekilerde silen bellidir."},
+{"s":"“Babam saçını berbere kestirdi.” cümlesinde saçı kesen kimdir?","r":{"tur":"emoji","m":"💈 ✂️"},"sec":["Berber","Baba","Cümleyi söyleyen","Belli değil"],"a":"Baba kestiren, berber kesendir."},
+{"s":"“İki arkadaş kapıda kucaklaştı.” cümlesinde iş nasıl yapılmıştır?","sec":["Karşılıklı","Tek başına","Başkasına yaptırılarak","Yapan gizlenerek"],"a":"Kucaklaşmak için iki kişi birbirine sarılır; iş karşılıklıdır."},
+{"s":"“Sen ve Kerem dün hangi otobüse ...?” Boşluğa hangisi gelir?","sec":["bindiniz","bindi","bindin","bindik"],"a":"Sen ve o = siz: bindiniz."},
+{"s":"“Işıklar sönünce herkes yerine ... .” Boşluğa hangisi uygundur?","r":{"tur":"emoji","m":"🎬 💺"},"sec":["oturdu","oturdular","oturduk","oturdunuz"],"a":"“Herkes” birçok kişiyi anlatsa da yüklemi tekil olur."},
+{"s":"“Eski kitap, Nehir tarafından ciltlendi.” cümlesinde işi yapan kimdir?","sec":["Nehir","Eski kitap","Kitabın yazarı","Belli değil"],"a":"“Tarafından” sözü yapanı gösterir: ciltleyen Nehir’dir."},
+{"s":"Hangi cümlede özne ile yüklem kişi bakımından **uyuşmaz**?","sec":["Ben ve kardeşim dün balığa gittiler.","Sen ve Azra çok güzel söylediniz.","Annemle babam sabah yola çıktı.","Umut ve ben bu maketi yaptık."],"a":"Ben ve kardeşim = biz; doğrusu “gittik”tir.","zor":true},
+{"s":"I. Öğrenciler sıraya girdi.\nII. Öğrenciler sıraya girdiler.\nIII. Sıralar duvara dayandılar.\nHangileri tekillik-çoğulluk uyumuna **uygundur**?","sec":["I ve II","Yalnız I","II ve III","I ve III"],"a":"İnsanda iki biçim de doğrudur. III’te özne eşyadır; “dayandı” olmalıdır.","zor":true},
+{"s":"“Dün gece parktaki bank kırıldı. Bekçi kırılma sesini duydu. Sabah belediye ekibi bankı onardı.”\nBu habere göre hangisi **söylenemez**?","sec":["Bankı bekçi kırmıştır.","Bankı kıran kişi yazılmamıştır.","Bankı belediye ekibi onarmıştır.","Bekçi kırılma sesini duymuştur."],"a":"“Kırıldı” yapanı bildirmez; bekçinin yaptığı yalnız sesi duymaktır.","zor":true},
+{"s":"Vazoyu düşüren Baran, annesine yalnız “Vazo kırıldı.” diyor. Bu cümle annesinden neyi saklar?","r":{"tur":"emoji","m":"🏺 💥"},"sec":["Vazoyu kıran kişiyi","Kırılan eşyayı","Kırılmanın gerçekleştiğini","İşin geçmişte olduğunu"],"a":"Kırılan şey ve zaman cümlede vardır, yapan yoktur.","zor":true},
+
+{"s":"“... bu bulmacayı çok çabuk çözdünüz.” cümlesinin başına hangi özne gelebilir?","sec":["Sen ve Baran","Ben ve Baran","Baran ve Azra","Yalnız sen"],"a":"-nüz eki “siz”i gösterir: Sen ve Baran = siz."},
+{"s":"“Annem ekmekleri komşulara dağıttı.” cümlesinin öznesi hangisidir?","r":{"tur":"emoji","m":"🍞 👩 🏘️"},"sec":["annem","ekmekleri","komşulara","dağıttı"],"a":"Dağıtan kim? Annem. Yüklem “dağıttı”dır."},
+{"s":"Hangi cümlede iş **başkasına yaptırılmıştır**?","r":{"tur":"emoji","m":"🏠 🔨"},"sec":["Dedem çatıyı ustaya onarttı.","Dedem çatıyı kendisi onardı.","Çatı sonunda onarıldı.","Dedem çatıyı onarıyor."],"a":"“Onarttı”: onarma işini yaptırdı. Onaran ustadır."},
+{"s":"“Serçeler bahçede uçuştu.” cümlesi ne anlatır?","r":{"tur":"emoji","m":"🐦 🐦 🐦"},"sec":["Birçok serçenin hep birden uçtuğunu","Tek bir serçenin çok uçtuğunu","Serçelerin birine uçurulduğunu","Serçelerin uçmaktan vazgeçtiğini"],"a":"“Uçuşmak”, birçok varlığın birlikte, dağınık biçimde uçmasıdır."},
+{"s":"“Bizim takım bu yıl çok iyi ... .” Boşluğa en uygun olan hangisidir?","sec":["oynadı","oynadılar","oynadınız","oynadın"],"a":"“Takım” birçok kişiden oluşsa da tekil bir topluluk adıdır."},
+{"s":"“Ödevler Azra tarafından toplandı.” cümlesiyle aynı işi anlatan hangisidir?","sec":["Azra ödevleri topladı.","Azra ödevleri toplattı.","Ödevler Azra’ya verildi.","Azra’nın ödevleri toplandı."],"a":"Toplayan Azra’dır. “Toplattı” deseydik toplayan başkası olurdu."},
+{"s":"Hangi cümlede iş **karşılıklı** yapılmamıştır?","sec":["Kerem ile Umut yan yana oturdu.","Kerem ile Umut yıllarca mektuplaştı.","Kerem ile Umut tokalaştı.","Kerem ile Umut selamlaştı."],"a":"Oturmak birbirine yönelik değildir. Ötekilerde biri ötekine yazar, el uzatır, selam verir."},
+{"s":"“Kuşlar uçtu.” cümlesinde yüklemin tekil olmasının sebebi nedir?","sec":["Öznenin insan olmaması","Öznenin tek kuş olması","İşin gelecekte yapılacak olması","Yapanın söylenmemesi"],"a":"Hayvan, bitki ve eşya çoğul özne olduğunda yüklem genellikle tekil kalır."},
+{"s":"“Müdür Bey, yazıyı öğrencilere okutması için öğretmene verdi.” Yazıyı kim okuyacaktır?","r":{"tur":"akis","adim":["Müdür","Öğretmen","Öğrenciler"]},"sec":["Öğrenciler","Öğretmen","Müdür","Öğretmen ve müdür"],"a":"Öğretmen okutacak, öğrenciler okuyacaktır.","zor":true},
+{"s":"K. Kapıyı Baran boyadı.\nL. Baran kapıyı boyattı.\nM. Kapı, Baran tarafından boyandı.\nN. Kapı dün boyandı.\nHangilerinde boyayanın Baran olduğu **kesindir**?","sec":["K ve M","K ve L","L ve N","M ve N"],"a":"L’de boyayan başkasıdır, N’de yapan söylenmemiştir. K ve M’de Baran’dır.","zor":true},
+{"s":"“Salon, saat 17.00’de kapatılacaktır.” duyurusunda yapan neden yazılmamış olabilir?","r":{"tur":"saat","saat":17,"dakika":0},"sec":["Okuyan için önemli olan kapanış saatidir.","Salonu kapatacak biri yoktur.","Salon kendi kendini kapatacaktır.","Cümlede yüklem unutulmuştur."],"a":"Duyuruyu okuyan, kimin kilitleyeceğini değil saati bilmek ister.","zor":true},
+{"s":"Grafik, bir haftada tahtayı kimin kaç kez sildiğini gösteriyor. Hangisi doğrudur?","r":{"tur":"grafik","baslik":"Tahta silme","veri":[["Elif",3],["Kerem",0],["Nehir",5]]},"sec":["Tahta bu hafta en çok Nehir tarafından silindi.","Tahta bu hafta hiç silinmedi.","Tahtayı en çok Elif sildi.","Tahta bu hafta Kerem tarafından üç kez silindi."],"a":"Nehir 5, Elif 3, Kerem 0 kez silmiştir.","zor":true},
+
+{"s":"“Siz bu şiiri çok güzel ... .” Boşluğa hangisi gelir?","sec":["okudunuz","okudun","okuduk","okudular"],"a":"“Siz” öznesi -nuz ekini ister."},
+{"s":"“Gürültüden kimse zil sesini ... .” Boşluğa hangisi uygundur?","sec":["duymadı","duymadılar","duymadık","duymadınız"],"a":"“Kimse” ile yüklem tekil ve burada olumsuz kullanılır."},
+{"s":"“Teyzem bozulan arabasını ustaya ... .” Boşluğa hangisi gelir?","r":{"tur":"emoji","m":"🚗 🔧"},"sec":["onarttı","onardı","onarıldı","onardılar"],"a":"İş ustaya yaptırılmıştır: onarttı."},
+{"s":"“Gece yarısı kapı çalındı.” cümlesi hangi soruya cevap **vermez**?","r":{"tur":"emoji","m":"🚪 🌙"},"sec":["Kapıyı kim çaldı?","Ne çalındı?","Kapı ne zaman çalındı?","Ne oldu?"],"a":"Zaman (gece yarısı) ve kapı bellidir; çalan kişi söylenmemiştir."},
+{"s":"“Nehir ile Azra bakıştı.” cümlesinden ne anlaşılır?","r":{"tur":"emoji","m":"👧 👀 👧"},"sec":["Birbirlerine baktıkları","İkisinin de aynı resme baktığı","Yalnız Nehir’in Azra’ya baktığı","Başkalarına baktırdıkları"],"a":"“Bakışmak” karşılıklı bakmaktır."},
+{"s":"“Sen ile ben iyi anlaşıyorsunuz.” cümlesi nasıl düzeltilir?","sec":["Sen ile ben iyi anlaşıyoruz.","Sen ile ben iyi anlaşıyorlar.","Sen ile ben iyi anlaşıyorsun.","Sen ile ben iyi anlaşıyorum."],"a":"Öznede “ben” olduğu için yüklem “biz” kişisinde olur."},
+{"s":"Umut: “‘Çocuklar uyudular.’ cümlesi yanlış, -lar iki kez geçmiş.” Umut’a ne söylenmelidir?","sec":["Özne insan olduğu için iki biçim de doğrudur.","Haklısın, çoğul öznede yüklem hep tekildir.","Haklısın, “uyuduk” denmesi gerekir.","Yanlış olan özne; “çocuk” denmeliydi."],"a":"Çocuklar uyudu / uyudular: İnsan olan çoğul özne iki biçimi de alır."},
+{"s":"“Ninem bana kazak ördü.” ile “Ninem bana kazak ördürdü.” arasındaki fark nedir?","r":{"tur":"emoji","m":"🧶 👵"},"sec":["İkincisinde kazağı ören başkasıdır.","İkincisinde kazağı ören benim.","İlkinde kazağı ören belli değildir.","İlkinde kazak henüz örülmemiştir."],"a":"Ördürdü: örme işini başkasına yaptırdı."},
+{"s":"Azra: “Dün sen ve kardeşin nereye ...?”\nUmut: “Kardeşim ve ben dedeme ... .”\nBoşluklara sırasıyla hangileri gelir?","sec":["gittiniz – gittik","gitti – gittik","gittiniz – gittiler","gittin – gittim"],"a":"Sen ve kardeşin = siz; kardeşim ve ben = biz.","zor":true},
+{"s":"“Dolaptaki pasta yenmiş. Elif’in parmağında krema var. Kerem, mutfak kapısını ablasına kilitletmiş.”\nBu notlardan hangisi **kesin** çıkar?","r":{"tur":"emoji","m":"🍰 ❓ 🔐"},"sec":["Kapıyı kilitleyen, Kerem’in ablasıdır.","Pastanın tamamını Elif yemiştir.","Kapıyı Kerem kendi eliyle kilitlemiştir.","Pastayı Kerem’in ablası yemiştir."],"a":"“Kilitletmiş” işin ablaya yaptırıldığını gösterir. Pastayı yiyen ise söylenmemiştir; krema yalnız bir ipucudur.","zor":true},
+{"s":"“(1) Ben ve Nehir bahçeye fidan diktik. (2) Fidanlar hızla büyüdü. (3) Sen ve Baran da sulamaya yardım etti. (4) Herkes çok sevindi.”\nÖzne-yüklem uyumu hangi cümlede bozuktur?","sec":["3. cümle","1. cümle","2. cümle","4. cümle"],"a":"Sen ve Baran = siz; doğrusu “yardım ettiniz”dir.","zor":true},
+{"s":"“Öğretmen tahtayı Kerem’e sildirecekti. Kerem’in eli alçıdaydı, silgiyi Umut aldı ve tahtayı sildi.”\nTahtayı silen kimdir?","r":{"tur":"emoji","m":"🧽 ❓"},"sec":["Umut","Kerem","Öğretmen","Kerem ile Umut"],"a":"“Sildirecekti” gerçekleşmeyen plandır; silme işini Umut yapmıştır.","zor":true},
+
+{"s":"“Akşamki çorbayı Kerem pişirdi.” cümlesinde işi yapan kimdir?","r":{"tur":"emoji","m":"🍲"},"sec":["Kerem","Çorba","Akşam","Belli değil"],"a":"Pişiren kim? Kerem."},
+{"s":"“Dağların tepeleri karla ... .” Boşluğa hangisi gelir?","r":{"tur":"emoji","m":"🏔️ ❄️"},"sec":["örtüldü","örtüldük","örtüldün","örtüldünüz"],"a":"“Dağların tepeleri” üçüncü kişidir ve insan değildir: örtüldü."},
+{"s":"Tokalaşmak için en az kaç kişi gerekir?","r":{"tur":"emoji","m":"🤝"},"sec":["2","1","3","4"],"a":"Tokalaşmak karşılıklı bir iştir; birinin eli ötekinin elini tutar."},
+{"s":"“Çıkarken ışıkları söndürdüm.” cümlesinde özne yazılmamış. İşi yapan nereden anlaşılır?","sec":["Yüklemdeki -m ekinden","“Işıkları” sözünden","“Çıkarken” sözünden","Cümledeki noktadan"],"a":"Söndürdü**m**: ben. Türkçede özne söylenmese de yüklemdeki ek kişiyi gösterir."},
+{"s":"Hangi cümlede özne çoğul, yüklem tekildir?","r":{"tur":"emoji","m":"🍂 🍂"},"sec":["Yapraklar sarardı.","Yaprak sarardı.","Çocuklar koştular.","Kedi uyudu."],"a":"“Yapraklar” çoğul, “sarardı” tekildir; bitki olduğu için bu uygundur."},
+{"s":"Şemada “Hayır” yoluna hangi özne gider?","r":{"tur":"sema","adim":[{"s":"veri","m":"Çoğul özne"},{"s":"karar","m":"İnsan mı?","hayir":"Yüklem genellikle tekil"},{"s":"uc","m":"Tekil de çoğul da olur"}]},"sec":["kamyonlar","öğretmenler","komşular","bebekler"],"a":"Kamyon eşyadır: Kamyonlar geçti."},
+{"s":"Hangi fiil ötekilerden **farklı** bir anlam taşır?","sec":["yazdırdı","yazıldı","okundu","açıldı"],"a":"“Yazdırdı” işin başkasına yaptırıldığını, ötekiler işin yapıldığını ama yapanın söylenmediğini bildirir."},
+{"s":"Birden çok kişiden oluşan öznede “ben” de varsa yüklem hangi kişide olur?","sec":["Biz","Siz","Onlar","Ben"],"a":"Ben ve sen, ben ve o, ben ve siz: Hepsi “biz” eder."},
+{"s":"Okul gazetesinde işi **yapanları** da öğrenmek isteyen okur için en uygun başlık hangisidir?","r":{"tur":"emoji","m":"📰 🌳"},"sec":["7-B Sınıfı Bahçeye Kırk Fidan Dikti","Okul Bahçesine Kırk Fidan Dikildi","Bahçedeki Fidan Sayısı Artırıldı","Kırk Fidan Toprakla Buluşturuldu"],"a":"Yalnız ilk başlıkta dikenler bellidir: 7-B sınıfı.","zor":true},
+{"s":"I. Ceylanlar sesi duyunca kaçıştı.\nII. İki komşu her sabah selamlaşır.\nIII. Kuzenler bütün akşam mesajlaştı.\nHangilerinde iş **karşılıklı** yapılmıştır?","sec":["II ve III","Yalnız I","I ve II","I ve III"],"a":"Ceylanlar birlikte kaçmıştır, birbirlerine karşı bir iş yoktur. Selamlaşma ve mesajlaşma karşılıklıdır.","zor":true},
+{"s":"“Geri getirilen kitaplar görevliye teslim edilir. Görevli, kitapları gönüllülere dizdirir.”\nHangisi doğrudur?","r":{"tur":"emoji","m":"📚 ➡️ 👩‍💼 ➡️ 🗄️"},"sec":["Kitapları raflara gönüllüler dizer.","Kitapları raflara görevli dizer.","Kitapları dizenlerin kim olduğu yazılmamıştır.","Kitaplar gönüllülere teslim edilir."],"a":"“Dizdirir”: Görevli bu işi gönüllülere yaptırır.","zor":true},
+{"s":"“Sahne kuruldu, kostümler dikildi, biletler satıldı.” Elif, emek verenlerin de görünmesini istiyor. Cümleyi nasıl yazmalıdır?","r":{"tur":"emoji","m":"🎭 🎫 🧵"},"sec":["Kerem sahneyi kurdu, veliler kostümleri dikti, Azra biletleri sattı.","Sahne, kostümler ve biletler kısa sürede hazırlandı.","Sahne kurduruldu, kostümler diktirildi, biletler sattırıldı.","Sahnenin kurulduğu, kostümlerin dikildiği duyuruldu."],"a":"Yapanlar yalnız ilk cümlede adlarıyla yer alır.","zor":true}
+]
+}

@@ -13,6 +13,7 @@
   function bol(t, en) { var l = [], s = ""; String(t).split(" ").forEach(function (w) { if (s && (s + " " + w).length > en) { l.push(s); s = w; } else s = s ? s + " " + w : w; }); l.push(s); return l; }
   function ok(x1, y1, x2, y2) { var a = Math.atan2(y2 - y1, x2 - x1), p = function (d) { return (x2 - 10 * Math.cos(a + d)).toFixed(1) + "," + (y2 - 10 * Math.sin(a + d)).toFixed(1); }; return C(x1, y1, x2, y2, 3) + '<polygon points="' + x2 + "," + y2 + " " + p(0.5) + " " + p(-0.5) + '" fill="' + M + '"/>'; }
 
+  window.CIZIM = { S: S, e: e, Y: Y, C: C, R: R, N: N, bol: bol, ok: ok, M: M, D: D, K: K, A: A };
   window.RESIM58 = {
     kareli: function (r) {
       var b = Math.min(30, 320 / r.en), n = r.boyali === undefined ? r.en * r.boy : r.boyali, ic = "", i = 0;
@@ -57,7 +58,8 @@
       r.veri.forEach(function (v, i) {
         var b = a + v[1] / top * 2 * Math.PI, o = (a + b) / 2;
         ic += '<path d="M90 110 L' + (90 + 76 * Math.cos(a)).toFixed(1) + " " + (110 + 76 * Math.sin(a)).toFixed(1) + " A76 76 0 " + (b - a > Math.PI ? 1 : 0) + " 1 " + (90 + 76 * Math.cos(b)).toFixed(1) + " " + (110 + 76 * Math.sin(b)).toFixed(1) + ' Z" fill="' + RENK[i] + '" stroke="var(--kagit)" stroke-width="3"/>';
-        ic += R(184, 42 + i * 26, 16, 16, RENK[i], 0, 4) + Y(206, 55 + i * 26, v[0] + ": " + String(v[1]).replace(".", ","), 13, { yer: "start" }); a = b;
+        if (r.aci) ic += Y(90 + 50 * Math.cos(o), 115 + 50 * Math.sin(o), (r.gizli || []).indexOf(i) >= 0 ? "?" : Math.round(v[1] / top * 3600) / 10 + "°", 13, { renk: i === 1 ? "#1b2233" : "#fff" });
+        ic += R(184, 42 + i * 26, 16, 16, RENK[i], 0, 4) + Y(206, 55 + i * 26, r.aci ? v[0] : v[0] + ": " + String(v[1]).replace(".", ","), 13, { yer: "start" }); a = b;
       });
       return S(340, 200, ic);
     },
