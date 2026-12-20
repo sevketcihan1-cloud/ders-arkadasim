@@ -156,8 +156,8 @@ function denetle(dosya) {
     if (q.r) { resimli++; resim(q.r, y); }
     if (q.h !== undefined) {
       hesapli++;
-      if (!/^[\d\s+\-*/().]+$/.test(q.h)) hata(y + ": h yalnız sayı ve + - * / ( ) içerir");
-      else { let v = null; try { v = Function("return (" + q.h + ")")(); } catch (e) {} const c = sayiOku(q.sec[0]); if (v === null || c === null || Math.abs(v - c) > 1e-6) hata(y + ": hesap " + q.h + " = " + v + ", doğru şık " + q.sec[0]); q.sec.slice(1).forEach((x) => { const z = sayiOku(x); if (z !== null && v !== null && Math.abs(z - v) < 1e-9) hata(y + ": yanlış şık da aynı değerde: " + x); }); }
+      if (!/^[\d\s+\-*/().]+$/.test(String(q.h).replace(/kok(?=\()/g, ""))) hata(y + ": h yalnız sayı ve + - * / ( ) içerir");
+      else { let v = null; try { v = Function("kok", "return (" + q.h + ")")(Math.sqrt); } catch (e) {} const c = sayiOku(q.sec[0]); if (v === null || c === null || Math.abs(v - c) > 1e-6) hata(y + ": hesap " + q.h + " = " + v + ", doğru şık " + q.sec[0]); q.sec.slice(1).forEach((x) => { const z = sayiOku(x); if (z !== null && v !== null && Math.abs(z - v) < 1e-9) hata(y + ": yanlış şık da aynı değerde: " + x); }); }
     }
     const t = Math.floor(i / 12), z = i % 12 >= 8; if (!!q.zor !== z) hata(y + ": her testte ilk 8 soru zor değil, son 4 soru zor:true olmalı (test " + (t + 1) + ")");
   });
