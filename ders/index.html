@@ -395,7 +395,7 @@ function dogruSvg(r) {
     if (sec) ic += '<circle cx="' + x + '" cy="34" r="8" fill="' + DL + '"/>';
     // uzun sayılar sık aralıkta üst üste binmesin: işaretliler dışında birer atlayarak yaz
     if (!sec && dx < Math.max(String(r.son).length, String(v).length) * 7.5 && (i % 2 || is.some(function (q) { return Math.abs(q - v) < r.adim * 1.5; }))) continue;
-    ic += '<text x="' + x + '" y="62" text-anchor="middle" font-size="' + (String(v).length > 4 ? 10 : 13) + '" font-weight="' + (sec ? 800 : 600) + '" fill="' + CZ + '">' + String(v).replace(".", ",") + "</text>";
+    ic += '<text x="' + x + '" y="62" text-anchor="middle" font-size="' + (String(v).length > 4 ? 10 : 13) + '" font-weight="' + (sec ? 800 : 600) + '" fill="' + CZ + '">' + String(v).replace(".", ",").replace("-", "−") + "</text>";
   }
   return svg(W, 72, ic);
 }
