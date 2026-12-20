@@ -1,0 +1,900 @@
+{
+ "id": "6sos-15",
+ "ad": "Dijital Vatandaşlık",
+ "simge": "💻",
+ "ozet": "e-Devlet’ten e-Okul’a dijital hizmetler haklarımızı nasıl kolaylaştırır, kişisel verilerimizi ve birbirimizi nasıl koruruz?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Eskiden bir belge için bazen yarım gün sırada beklenirdi. Bugün aynı belge evden, birkaç dakikada alınabiliyor. Ama aynı ekran, adresini yabancılara da açabilir. Bu derste ekranın **iki yüzünü** de yönetmeyi öğreneceksin."
+  },
+  {
+   "t": "p",
+   "m": "**Dijital vatandaş**, teknolojiyi haklarını kullanmak, bilgi edinmek ve topluma katılmak için **güvenli, saygılı ve sorumlu** kullanan kişidir. Çok oyun oynamak ya da çok hesap açmak dijital vatandaşlık değildir. Önemli olan ne kadar değil, **nasıl** kullandığındır."
+  },
+  {
+   "t": "baslik",
+   "m": "Haklarımızı kolaylaştıran hizmetler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Hizmet",
+    "Ne işe yarar?",
+    "Hangi hakla ilgili?"
+   ],
+   "sat": [
+    [
+     "**e-Devlet Kapısı**",
+     "Birçok kurumun hizmetine ve belgesine tek yerden ulaştırır",
+     "Kamu hizmetinden yararlanma"
+    ],
+    [
+     "**e-Nabız**",
+     "Kişinin tahlil, reçete gibi sağlık kayıtlarını gösterir",
+     "Sağlık"
+    ],
+    [
+     "**e-Okul**",
+     "Not, devamsızlık ve ders programını gösterir",
+     "Eğitim"
+    ],
+    [
+     "**EBA**",
+     "Ders videosu, alıştırma gibi içerikler sunar",
+     "Eğitim"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**CİMER** de istek, şikâyet ve önerileri çevrim içi iletmeyi sağlar; **dilekçe ve bilgi edinme** haklarını kolaylaştırır. Bu hizmetlerin çoğu çocuk için **ailesiyle birlikte** kullanılır. Her hizmete resmî adresinden girilir; e-Devlet’in adresi **turkiye.gov.tr**’dir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️ 🏥 🏫 ➡️ 💻 ➡️ 🏠"
+   },
+   "alt": "Kamu, sağlık ve eğitim hizmetlerinin ekran yoluyla eve ulaşması"
+  },
+  {
+   "t": "baslik",
+   "m": "Olumsuz etkiler ve korunma"
+  },
+  {
+   "t": "p",
+   "m": "**Kişisel veri**, seni tanıtan her bilgidir: ad soyad, kimlik numarası, adres, fotoğraf, okul adı, sağlık bilgisi. Kanun kişisel verileri korur. Başkasının verisini izinsiz paylaşmak onun **özel hayatının gizliliğini** çiğner."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Güçlü şifre:** Uzun olsun; harf, rakam ve işaret içersin; doğum tarihin olmasın. Her hesapta ayrı şifre kullan, ailen dışında kimseye söyleme.",
+    "**İki adımlı doğrulama:** Şifreden sonra telefona gelen kod gibi ikinci bir kapı ekler. Bu kod kimseye verilmez.",
+    "**Gizlilik ayarı:** Fotoğrafını ve bilgilerini kimin göreceğini sınırlar.",
+    "**Sahte ileti:** “Ödül kazandın, şifreni yaz!” diyen bağlantıya basma."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Siber zorbalık**, dijital araçlarla birini bilerek ve çoğu zaman tekrar tekrar incitmektir: alay etmek, dışlamak, izinsiz fotoğraf yaymak, tehdit etmek gibi. Yaşarsan üç adım at."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Cevap verme, tartışmayı büyütme",
+     "Kanıtı sakla: ekran görüntüsü al",
+     "Güvendiğin yetişkine söyle",
+     "Birlikte engelle ve bildir"
+    ]
+   },
+   "alt": "Siber zorbalıkta izlenecek adımlar"
+  },
+  {
+   "t": "ornek",
+   "m": "Sınıf grubunda Baran’ın komik bir fotoğrafı dolaşıyor. Nehir fotoğrafı iletmiyor, Baran’a “Yanındayım” yazıyor, görüntüyü saklayıp öğretmenine anlatıyor. Sessiz kalmadı ama **yeni bir kavga da başlatmadı**."
+  },
+  {
+   "t": "ipucu",
+   "m": "Paylaşmadan önce üç kapıdan geç: **Doğru mu? İzinli mi? Nazik mi?** Biri kapalıysa gönderme. Ekran süreni de ailenle belirle; uyku, ders ve oyun dengede kalsın."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki kefeli ekran",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıdı ikiye böl. Sola **kolaylaştırıyor**, sağa **tehlikeye atabiliyor** yaz. Küçük kâğıtlara hizmet ve durumları yazıp yerleştir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kolaylaştırıyor",
+      "Tehlikeye atabiliyor"
+     ],
+     "sat": [
+      [
+       "Sağlık kaydına evden ulaşma",
+       "Açık bırakılan hesap"
+      ],
+      [
+       "Dileği çevrim içi iletme",
+       "Sahte siteye yazılan şifre"
+      ],
+      [
+       "Uzaktan ders izleme",
+       "Gece boyu ekran başında kalma"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi sağdaki her kâğıdın üstüne bir **koruma çıkartması** yapıştır: “çıkış yap”, “adresi kontrol et”, “süre koy”. Teknolojiden vazgeçmedin; riski küçülttün."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "Yararlar",
+      "b": "Riskler",
+      "ayriA": [
+       "hızlı başvuru",
+       "kolay belge"
+      ],
+      "ayriB": [
+       "veri çalınması",
+       "siber zorbalık"
+      ],
+      "ortak": [
+       "kullanıcıya bağlıdır"
+      ]
+     },
+     "alt": "Dijital araçların yararları, riskleri ve ortak yönü"
+    }
+   ],
+   "soru": {
+    "s": "“Ortak bilgisayarda hesabı açık bırakma” kâğıdına hangi çıkartma uygundur?",
+    "sec": [
+     "Çıkış yap",
+     "Daha uzun kal",
+     "Şifreni yaz"
+    ],
+    "a": "Hesabı kapatmak başkasının bilgilere ulaşmasını önler."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Defne’nin pazartesisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Sabah Defne annesiyle e-Okul’dan ders programına baktı. Dedesinin tahlil sonucunu dedesi kendi telefonunda e-Nabız’dan açtı. Annesi e-Devlet’ten bir belge alıp iş yerine gönderdi. Kimse evden çıkmadan üç iş bitmişti."
+    },
+    {
+     "t": "p",
+     "m": "Okulda arkadaşı Can, “Oyunda hediye kazanmak için şifreni bu siteye yaz,” dedi. Defne adrese baktı: oyunun adı bir harf eksikti. “Bu başka bir site,” dedi. Can’ın annesini aradılar; Can şifresini hemen değiştirdi."
+    },
+    {
+     "t": "p",
+     "m": "Akşam Defne doğum günü fotoğraflarını paylaşmak istedi. Bir karede Ela gözünü kapatmıştı, arkada da evin kapı numarası görünüyordu. Önce Ela’ya sordu, o kareyi sildi, kapı numarası olan kareyi de koymadı."
+    },
+    {
+     "t": "p",
+     "m": "Yatarken tableti salonda bıraktı. Bir günde hem hakkını kullanmış hem verisini korumuş hem arkadaşına saygı göstermişti."
+    }
+   ],
+   "soru": {
+    "s": "Defne sitenin sahte olabileceğini nereden anladı?",
+    "sec": [
+     "Adresteki harf eksikliğinden",
+     "Sitenin renkli olmasından",
+     "Can’ın acele etmesinden"
+    ],
+    "a": "Sahte siteler gerçek adı küçük bir farkla taklit edebilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Durum kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere’nin programında 7-14 yaş arasında teknolojiyi **güvenli, saygılı ve sorumlu** kullanma öğretilir; 11-14 yaşta çevrim içi kimliği koruma ve sorunu bildirme de vardır. Biz bunu durum kartlarıyla çalışalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Ne hissederim?",
+      "Ne yaparım?"
+     ],
+     "sat": [
+      [
+       "Yabancı biri okulumu soruyor",
+       "Kararsız",
+       "Yazmam, aileme söylerim"
+      ],
+      [
+       "Arkadaşım izinsiz fotoğrafımı koydu",
+       "Üzgün",
+       "Kaldırmasını isterim, gerekirse yetişkine anlatırım"
+      ],
+      [
+       "Grupta biriyle alay ediliyor",
+       "Rahatsız",
+       "Katılmam, kanıtı saklar, yetişkine bildiririm"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kartı bir kişiyle oyna: Biri durumu okusun, öbürü cevap versin. Sonra yer değiştirin. Önceden düşünülen cevap, gerçek anda daha kolay akla gelir."
+    },
+    {
+     "t": "p",
+     "m": "Her kartın arkasına **kime söyleyeceğini** yaz: annen, baban, öğretmenin ya da güvendiğin başka bir yetişkin. Yardım istemek şikâyetçilik değil, korunma hakkını kullanmaktır."
+    }
+   ],
+   "soru": {
+    "s": "Yabancı biri oyunda okulunun adını sorarsa en doğru davranış hangisidir?",
+    "sec": [
+     "Yazmamak ve aileye söylemek",
+     "Yalnız ilçenin adını yazmak",
+     "Önce onun okulunu öğrenmek"
+    ],
+    "a": "Okul adı kişisel veridir; durum bir yetişkine anlatılır."
+   }
+  }
+ ],
+ "derin": [
+  "Dijital hizmetler herkese eşit ulaşıyor mu? İnterneti olmayan, telefonu kullanmakta zorlanan ya da görme engeli bulunan kişiler zorluk yaşayabilir. Bu yüzden kurumlarda yüz yüze hizmet, sesli okuma ve kolay ekranlar da önemlidir. Dedesine başvuru yapmayı öğreten bir torun, bir hakkın kullanılmasına yardım etmiş olur.",
+  "Şifreni neden her yerde aynı yapmamalısın? Bir oyun sitesinden çalınan şifre, hırsızlar tarafından e-posta hesabında da denenebilir. Aynı anahtarla bütün kapıları açmak gibidir. Ayrı şifreler, bir kapı açılsa bile ötekileri kapalı tutar. Uzun ve sana özgü bir cümleden üretilen şifre hem güçlü hem hatırlanabilir olur.",
+  "Siber zorbalık ekrandan çıkar ama gerçek insanı incitir. Üstelik gece de sürebilir ve çok kişiye hızla yayılır. Gülerek ileten kişi “Ben başlatmadım,” diyebilir; yine de acıyı büyütür. Seyirci kalmayıp destek olan tek bir arkadaş bile, yaşayan kişinin yalnız olmadığını hissettirir.",
+  "Bir bilginin güvenilirliği iki soruyla sınanır: **Güncel mi? Kanıta dayanıyor mu?** Üç yıl önce yazılmış bir başvuru rehberi bugün yanlış olabilir. Bir yorum da binlerce beğeni almış olsa bile kanıt sayılmaz. Tarihe, yazana ve resmî kaynağa bakmak, haklarını doğru bilgiyle kullanmanı sağlar."
+ ],
+ "ornekler": [
+  {
+   "soru": "Kerem’in ailesi bir kuruma önerisini çevrim içi iletmek istiyor. Hangi hizmet uygundur ve hangi hak kullanılır?",
+   "adimlar": [
+    "İstek ve önerilerin iletildiği hizmeti ara.",
+    "e-Nabız sağlık, e-Okul eğitim kaydı içindir; uymaz.",
+    "CİMER öneri ve şikâyetleri alır."
+   ],
+   "sonuc": "CİMER kullanılır; dilekçe hakkı kolaylaşır."
+  },
+  {
+   "soru": "Hangi şifre daha güvenlidir: “elif2015” mi, “Mavi7Kedi!Uçar42” mi?",
+   "adimlar": [
+    "İlkinde ad ve doğum yılı var; tahmin edilebilir.",
+    "İkincisi uzun; büyük-küçük harf, rakam ve işaret içeriyor.",
+    "İkisi de burada yazıldığı için artık gerçek hesapta kullanılmamalı."
+   ],
+   "sonuc": "İkinci örnek daha güçlüdür."
+  },
+  {
+   "soru": "Gelen ileti: “Okul kaydın silinecek! 10 dakika içinde kimlik numaranı yaz.” Ne yapılmalı?",
+   "adimlar": [
+    "Acele ettirme ve korkutma, sahte iletinin belirtisidir.",
+    "Kimlik numarası kişisel veridir; yazılmaz.",
+    "Bağlantıya basmadan bir yetişkine gösterilir.",
+    "Gerekirse okul bilinen telefonundan aranır."
+   ],
+   "sonuc": "Bağlantıya basılmaz, bilgi verilmez, doğru kaynaktan kontrol edilir."
+  },
+  {
+   "soru": "Münazara: “Dijitalleşme haklarımızı yalnız güçlendirir.” Bu görüşü değerlendir.",
+   "adimlar": [
+    "Destek: Belge ve randevu hızlanır, öneri kolay iletilir.",
+    "Karşı kanıt: Kişisel veri çalınabilir, siber zorbalık görülebilir.",
+    "Ulaşamayanlar olabilir; herkesin olanağı aynı değildir.",
+    "“Yalnız” sözü bu yüzden doğru değildir."
+   ],
+   "sonuc": "Dijitalleşme haklara yardım eder, ama güvenli ve eşit kullanım koşuluyla."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Gizli hesapta paylaştığım şey kesinlikle gizli kalır.",
+   "dogru": "Gören biri ekran görüntüsü alıp yayabilir. Gizlilik ayarı yararlıdır ama tam güvence değildir."
+  },
+  {
+   "yanlis": "Siber zorbalığa aynı biçimde cevap vermek sorunu bitirir.",
+   "dogru": "Çoğu zaman büyütür. Cevap verme, kanıtı sakla, güvendiğin yetişkine söyle."
+  },
+  {
+   "yanlis": "En yakın arkadaşıma şifremi verebilirim.",
+   "dogru": "Şifre arkadaşla da paylaşılmaz. Çocukların şifresini yalnız ailesi bilebilir."
+  },
+  {
+   "yanlis": "Arkadaşımın fotoğrafını ben çektim, izin almadan paylaşabilirim.",
+   "dogru": "Fotoğraftaki kişi tanınıyorsa bu onun kişisel verisidir. Önce izin alınır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Teknolojiyi güvenli, saygılı ve sorumlu kullanan kişiye ne denir?",
+   "sec": [
+    "Dijital vatandaş",
+    "Dijital oyuncu",
+    "Siber zorba",
+    "Ağ yöneticisi"
+   ],
+   "a": "Dijital vatandaş haklarını kullanırken başkasına da saygı gösterir."
+  },
+  {
+   "s": "Tahlil ve reçete gibi sağlık kayıtları hangi hizmetten görülür?",
+   "sec": [
+    "e-Nabız",
+    "e-Okul",
+    "EBA",
+    "CİMER"
+   ],
+   "a": "e-Nabız kişisel sağlık kayıtları sistemidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 💻"
+   }
+  },
+  {
+   "s": "Öğrencinin not ve devamsızlık bilgisi hangi hizmette yer alır?",
+   "sec": [
+    "e-Okul",
+    "e-Nabız",
+    "CİMER",
+    "Harita uygulaması"
+   ],
+   "a": "Veliler ve öğrenciler bu bilgileri e-Okul’dan izleyebilir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **kişisel veridir**?",
+   "sec": [
+    "Ev adresi",
+    "Dünya haritası",
+    "Çarpım tablosu",
+    "Hava sıcaklığı"
+   ],
+   "a": "Ev adresi kişiyi ve yaşadığı yeri tanıtır."
+  },
+  {
+   "s": "Siber zorbalıkla karşılaşan birinin ilk davranışı hangisi olmalıdır?",
+   "sec": [
+    "Cevap vermeyip kanıtı saklamak",
+    "Aynı sözlerle karşılık vermek",
+    "İletileri silip herkesten gizlemek",
+    "Grubun şifresini herkese dağıtmak"
+   ],
+   "a": "Cevap tartışmayı büyütür; kanıt ise yetişkinin yardım etmesini kolaylaştırır."
+  },
+  {
+   "s": "CİMER en çok hangi hakların kullanılmasını kolaylaştırır?",
+   "sec": [
+    "Dilekçe ve bilgi edinme",
+    "Seçme ve seçilme",
+    "Seyahat ve yerleşme",
+    "Dinlenme ve oyun"
+   ],
+   "a": "İstek, şikâyet ve öneriler bu yolla kurumlara iletilir."
+  },
+  {
+   "s": "Aşağıdaki şifrelerden hangisi tahmin edilmesi **en zor** olandır?",
+   "sec": [
+    "7Martı?Gölge_Uçar",
+    "12345678",
+    "kerem2015",
+    "sifresifre"
+   ],
+   "a": "Uzun ve karışık olan daha güçlüdür; ad, doğum yılı ve sıralı sayılar kolay tahmin edilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔐"
+   }
+  },
+  {
+   "s": "Arkadaşınla çekildiğin fotoğrafı paylaşmadan önce ne yapmalısın?",
+   "sec": [
+    "Arkadaşından izin almalısın",
+    "Fotoğrafı büyütmelisin",
+    "Arkadaşını sonradan haberdar etmelisin",
+    "Fotoğrafa okulunun adını yazmalısın"
+   ],
+   "a": "Tanınabilen kişinin fotoğrafı onun kişisel verisidir; izin paylaşımdan önce alınır."
+  },
+  {
+   "s": "Nil’e şu ileti geliyor: “Tebrikler! Tablet kazandın. 5 dakika içinde annenin kart şifresini yaz.”\nİletinin sahte olduğunu düşündüren **iki** belirti hangisidir?",
+   "sec": [
+    "Acele ettirmesi ve şifre istemesi",
+    "Kısa olması ve tabletten söz etmesi",
+    "Türkçe olması ve rakam içermesi",
+    "Nil’e gelmesi ve ekranda görünmesi"
+   ],
+   "a": "Dolandırıcılar düşünmeye zaman bırakmaz ve gizli bilgi ister.",
+   "zor": true
+  },
+  {
+   "s": "Üç iş var:\n1. Dedenin tahlil sonucuna bakması\n2. Azra’nın ders videosu izlemesi\n3. Babanın kuruma öneri yazması\nHizmetlerle doğru eşleşme hangisidir?",
+   "sec": [
+    "1 e-Nabız, 2 EBA, 3 CİMER",
+    "1 EBA, 2 CİMER, 3 e-Nabız",
+    "1 CİMER, 2 e-Nabız, 3 EBA",
+    "1 e-Nabız, 2 CİMER, 3 EBA"
+   ],
+   "a": "Sağlık kaydı e-Nabız’da, ders içeriği EBA’da, öneri CİMER’dedir.",
+   "zor": true
+  },
+  {
+   "s": "Sınıf grubunda Umut’un izinsiz bir fotoğrafıyla alay ediliyor. Dört öğrenci dört şey yapıyor. Hangisi dijital vatandaşa yakışır?",
+   "sec": [
+    "Ela fotoğrafı iletmeyip durumu öğretmene anlatıyor.",
+    "Can bir şey yazmadan fotoğrafı kardeşine yolluyor.",
+    "Baran alay edenlere hakaret dolu iletiler yazıyor.",
+    "Ada gülen yüz koyup sohbeti izlemeye devam ediyor."
+   ],
+   "a": "İletmek, hakaret etmek ya da gülmek zararı büyütür; Ela hem yaymıyor hem yardım istiyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir ailenin e-Devlet girişinde şifreden sonra telefona kod geliyor. Biri arayıp “Görevliyim, kodu okuyun.” diyor. Kod verilirse ne olabilir?",
+   "sec": [
+    "Arayan kişi hesaba girebilir.",
+    "Hesabın güvenliği iki katına çıkar.",
+    "Şifre kendiliğinden unutulur.",
+    "Telefonun numarası değişir."
+   ],
+   "a": "Kod ikinci kapının anahtarıdır; görevliler bile bu kodu istemez.",
+   "zor": true
+  },
+  {
+   "s": "Birçok kurumun hizmetine tek yerden ulaşmayı sağlayan site hangisidir?",
+   "sec": [
+    "e-Devlet Kapısı",
+    "EBA",
+    "Bir arama motoru",
+    "Bir oyun sitesi"
+   ],
+   "a": "Adresi turkiye.gov.tr’dir."
+  },
+  {
+   "s": "Paylaşımlarını kimlerin görebileceğini sınırlayan ayara ne denir?",
+   "sec": [
+    "Gizlilik ayarı",
+    "Parlaklık ayarı",
+    "Ses ayarı",
+    "Saat ayarı"
+   ],
+   "a": "Bu ayar, fotoğraf ve yazıların yabancılara açılmasını önlemeye yardım eder."
+  },
+  {
+   "s": "Kütüphanedeki ortak bilgisayardan kalkarken ne yapılmalıdır?",
+   "sec": [
+    "Hesaptan çıkış yapılmalı",
+    "Şifre ekrana yazılmalı",
+    "Sayfa açık bırakılmalı",
+    "Yalnız ekran karartılmalı"
+   ],
+   "a": "Açık kalan hesaba sonraki kullanıcı girebilir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi siber zorbalıktır?",
+   "sec": [
+    "Birini grupta sürekli aşağılamak",
+    "Ödevi e-postayla göndermek",
+    "Arkadaşa kitap önermek",
+    "Bir habere kaynak sormak"
+   ],
+   "a": "Dijital araçla birini bilerek ve tekrar tekrar incitmek siber zorbalıktır."
+  },
+  {
+   "s": "EBA’dan ders izleyebilmek, hastalandığı için okula gidemeyen bir öğrenciye hangi hakta yardımcı olur?",
+   "sec": [
+    "Eğitim",
+    "Seçilme",
+    "Yerleşme",
+    "Mülkiyet"
+   ],
+   "a": "Ders içeriğine uzaktan ulaşmak eğitim hakkını destekler."
+  },
+  {
+   "s": "“Her hesaba ayrı şifre koy.” önerisinin nedeni hangisidir?",
+   "sec": [
+    "Biri çalınırsa öbür hesaplar korunur.",
+    "Hesaplar daha hızlı açılır.",
+    "Şifreleri herkes kolayca öğrenir.",
+    "Güncelleme yapmaya gerek kalmaz."
+   ],
+   "a": "Aynı şifre bütün kapıları açan tek anahtar gibidir."
+  },
+  {
+   "s": "Okul hakkında bilgi arayan biri için **en güvenilir** kaynak hangisidir?",
+   "sec": [
+    "Okulun resmî sitesi",
+    "Adsız bir yorum",
+    "Çok beğenilen bir espri",
+    "Üç yıl önceki bir tahmin"
+   ],
+   "a": "Resmî sitede bilginin sahibi bellidir ve güncellenmesi beklenir."
+  },
+  {
+   "s": "Akıştaki “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Yetişkine söyle",
+    "Herkese yay",
+    "Kendini suçla",
+    "Yeni kavga başlat"
+   ],
+   "a": "Kanıt saklandıktan sonra güvenilen bir yetişkinden yardım istenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Cevap verme",
+     "Kanıtı sakla",
+     "?",
+     "Engelle ve bildir"
+    ]
+   }
+  },
+  {
+   "s": "Grafik, hayalî bir okulda 80 öğrencinin şifre alışkanlıklarını gösteriyor. Güvenlik eğitimi **en çok** hangi gruba gerekir?",
+   "sec": [
+    "Aynı şifreyi her yerde kullananlara",
+    "Her hesapta ayrı şifre kullananlara",
+    "Şifresini yalnız ailesiyle paylaşanlara",
+    "Şifresini hemen değiştirenlere"
+   ],
+   "a": "45 kişiyle en büyük ve riskli grup aynı şifreyi kullananlardır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Öğrenci sayısı",
+    "veri": [
+     [
+      "Aynı şifre",
+      45
+     ],
+     [
+      "Ayrı şifre",
+      35
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Profilim gizli, adresimi yazmamda sakınca yok.”\nKerem’in **gözden kaçırdığı** nokta hangisidir?",
+   "sec": [
+    "Listesindeki biri bilgiyi başkasına aktarabilir.",
+    "Gizli profilde yazı yazmak hiç mümkün değildir.",
+    "Adres bilgisi kişisel veriden sayılmaz.",
+    "Gizli profilleri herkes hemen görebilir."
+   ],
+   "a": "Görenlerden biri ekran görüntüsü alabilir; ayar tam güvence sağlamaz.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye randevuları **yalnız** telefondaki uygulamadan vermeye başladı. Akıllı telefonu olmayan yaşlılar randevu alamadı. Hangi çözüm hem kolaylığı hem eşitliği korur?",
+   "sec": [
+    "Uygulamanın yanında telefon ve yüz yüze randevu vermek",
+    "Uygulamayı kullananlara da hizmet vermeyi durdurmak",
+    "Yaşlılardan randevu almamalarını rica etmek",
+    "Randevuları yalnız gece yarısı açmak"
+   ],
+   "a": "Farklı yollar sunulunca herkes hizmete ulaşır, dijital kolaylık da sürer.",
+   "zor": true
+  },
+  {
+   "s": "İki öğrenci aynı haberi konuşuyor:\nEla: “9 bin beğeni almış, doğrudur.”\nBaran: “Tarihi eski, kaynağı da yok. Resmî siteye bakalım.”\nBaran bilgiyi hangi ölçütlerle sınıyor?",
+   "sec": [
+    "Güncellik ve kanıt",
+    "Uzunluk ve renk",
+    "Beğeni ve yorum",
+    "Hız ve ses"
+   ],
+   "a": "Tarih güncelliği, kaynak ise kanıtı gösterir. Beğeni doğruluk ölçüsü değildir.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki davranış gece boyunca sürerse en çok hangisi zarar görür?",
+   "sec": [
+    "Uyku düzeni",
+    "Seçilme hakkı",
+    "Şifre uzunluğu",
+    "Kimlik numarası"
+   ],
+   "a": "Geç saate kadar ekrana bakmak uykuyu bozar; süre ailece belirlenmelidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 📱 😪"
+   }
+  },
+  {
+   "s": "Şifreni kim bilebilir?",
+   "sec": [
+    "Ailen",
+    "Oyun arkadaşın",
+    "Sınıf grubun",
+    "Sitedeki yabancı"
+   ],
+   "a": "Çocukların şifresi gerektiğinde yalnız ailesiyle paylaşılır."
+  },
+  {
+   "s": "e-Devlet’in resmî adresi hangisidir?",
+   "sec": [
+    "turkiye.gov.tr",
+    "turkiye-odul.com",
+    "e-devlet-hediye.net",
+    "turkiyegov.com"
+   ],
+   "a": "Devlet kurumlarının adresleri çoğunlukla gov.tr ile biter; e-Devlet’inki turkiye.gov.tr’dir."
+  },
+  {
+   "s": "Bir iletiyi paylaşmadan önce sorulacak sorulardan hangisi **gereksizdir**?",
+   "sec": [
+    "“Bana kaç beğeni getirir?”",
+    "“Bu bilgi doğru mu?”",
+    "“İlgili kişi izin verdi mi?”",
+    "“Sözlerim nazik mi?”"
+   ],
+   "a": "Doğruluk, izin ve nezaket önemlidir; beğeni sayısı ölçü değildir."
+  },
+  {
+   "s": "Kişisel verilerin gizliliği en çok hangi temel hakla bağlantılıdır?",
+   "sec": [
+    "Özel hayatın gizliliği",
+    "Seçme ve seçilme",
+    "Çalışma ve dinlenme",
+    "Toplantı yapma"
+   ],
+   "a": "Adres, fotoğraf ve sağlık bilgisi kişinin özel hayatına aittir."
+  },
+  {
+   "s": "Dijital hizmetlerin vatandaşa sağladığı yarar hangisidir?",
+   "sec": [
+    "Zamandan ve yoldan kazandırması",
+    "Haklarını tümüyle gereksiz kılması",
+    "Kişisel bilgilerini herkese açması",
+    "Kurumlara başvurmasını engellemesi"
+   ],
+   "a": "Belge ve başvuru işleri yerinden yapılabilir."
+  },
+  {
+   "s": "Sosyal medyada kendisini okul arkadaşı diye tanıtan biri, buluşmak istiyor. Ada onu tanımıyor. Ada ne yapmalıdır?",
+   "sec": [
+    "Gitmeyip ailesine anlatmalı",
+    "Yalnız gidip tanışmalı",
+    "Ev adresini göndermeli",
+    "Kalabalık bir yer önermeli"
+   ],
+   "a": "Çevrim içi kimlik gerçek olmayabilir; karar ve güvenlik için aileye söylenir."
+  },
+  {
+   "s": "Telefonda oyun “rehberine ulaşmak istiyorum” diye izin istiyor. Oyun için gerekmeyen bu izin hakkında ne yapılmalıdır?",
+   "sec": [
+    "Yetişkinle konuşup izin vermemek",
+    "Okumadan kabul etmek",
+    "Rehbere yeni kişiler eklemek",
+    "Bütün arkadaşlara kabul ettirmek"
+   ],
+   "a": "Rehberde başkalarının numaraları da vardır; gereksiz izin veri güvenliğini azaltır."
+  },
+  {
+   "s": "Bir dede e-Nabız şifresini herkesin gördüğü buzdolabına yapıştırmış. Torunu “Komşular da okuyabilir.” diyor. Torunun önerisi hangisi olmalıdır?",
+   "sec": [
+    "Şifreyi değiştirip kâğıdı güvenli yere kaldırmak",
+    "Kâğıdı daha büyük harflerle yeniden yazmak",
+    "Şifreyi komşulara anlatıp onlardan korumasını istemek",
+    "Sağlık kayıtlarına bir daha hiç bakmamak"
+   ],
+   "a": "Görülen şifre değiştirilmeli, yenisi gizli tutulmalıdır. Hizmetten vazgeçmek gerekmez.",
+   "zor": true
+  },
+  {
+   "s": "Bir siber zorbalık olayında:\nI. Azra ekran görüntüsü aldı.\nII. Azra zorbaya hakaret etti.\nIII. Azra annesine anlattı.\nHangileri doğru adımdır?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Kanıt saklamak ve yetişkine anlatmak doğrudur; hakaret sorunu büyütür.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği hayalî bir ilçede başvuru yollarını yüzde olarak gösteriyor. Hangi yorum **doğrudur**?",
+   "sec": [
+    "Çevrim içi başvuru, yüz yüzenin iki katıdır.",
+    "Telefonla başvuru en çok tercih edilendir.",
+    "Yüz yüze başvuru artık hiç yapılmamaktadır.",
+    "Çevrim içi başvuru toplamın tamamıdır."
+   ],
+   "a": "60, 30’un iki katıdır; yüz yüze başvuru da sürmektedir.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Başvuru yolu (%)",
+    "veri": [
+     [
+      "Çevrim içi",
+      60
+     ],
+     [
+      "Yüz yüze",
+      30
+     ],
+     [
+      "Telefon",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Münazarada bir grup “Dijitalleşme vatandaşlık haklarına zarar verir.” diyor. Bu görüşü **destekleyen** kanıt hangisidir?",
+   "sec": [
+    "Çalınan veriler yüzünden insanların zarar görmesi",
+    "Engelli bir vatandaşın evden belge alabilmesi",
+    "Önerilerin kuruma dakikalar içinde ulaşması",
+    "Uzak köydeki öğrencinin ders izleyebilmesi"
+   ],
+   "a": "Veri çalınması olumsuz etkidir; öbürleri yararlara örnektir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi dijital bir **sorumluluktur**?",
+   "sec": [
+    "Başkasının özel bilgisini yaymamak",
+    "Ders videosu izleyebilmek",
+    "Sağlık kaydına ulaşabilmek",
+    "Çevrim içi öneri verebilmek"
+   ],
+   "a": "Başkasının verisini korumak görevimizdir; diğerleri haklarımızı kullanmaktır."
+  },
+  {
+   "s": "Bir arkadaşın alaya uğradığında ona yazılacak en uygun ileti hangisidir?",
+   "sec": [
+    "“Yanındayım, birlikte öğretmene anlatalım.”",
+    "“Boş ver, abartıyorsun.”",
+    "“Sen de onun fotoğrafını yay.”",
+    "“Grupta herkes gülüyor, sen de gül.”"
+   ],
+   "a": "Destek olmak ve yetişkinden yardım istemek doğru yoldur."
+  },
+  {
+   "s": "e-Okul’daki notunu arkadaşlarına göstermek isteyen Can, yanlışlıkla Nil’in notunu da paylaşıyor. Ne yapmalıdır?",
+   "sec": [
+    "Paylaşımı silip Nil’den özür dilemeli",
+    "Nil’in notunun altına yorum yazmalı",
+    "Başka öğrencilerin notlarını da eklemeli",
+    "Paylaşımı görmezden gelmeli"
+   ],
+   "a": "Not da kişisel bilgidir; yanlış düzeltilmeli, kişiye haber verilmelidir."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılabilir?",
+   "sec": [
+    "Öğrenmeye yardım eder",
+    "Reçete gösterir",
+    "Vergi toplar",
+    "Seçim düzenler"
+   ],
+   "a": "Biri öğrenci kayıtlarını, öbürü ders içeriklerini sunar; ikisi de eğitimle ilgilidir.",
+   "r": {
+    "tur": "venn",
+    "a": "e-Okul",
+    "b": "EBA",
+    "ayriA": [
+     "not bilgisi"
+    ],
+    "ayriB": [
+     "ders videosu"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **doğrudur**?",
+   "sec": [
+    "Sahte site gerçek adı taklit edebilir.",
+    "Resmî siteler şifreni telefonla ister.",
+    "Uzun şifreler kısalardan zayıftır.",
+    "Silinen her paylaşım yok olur."
+   ],
+   "a": "Sahteciler adres ve logoyu benzetebilir; bu yüzden adres dikkatle okunur."
+  },
+  {
+   "s": "Ekran süresini yönetmek için en iyi plan hangisidir?",
+   "sec": [
+    "Ders, uyku ve oyun saatlerini ailece belirlemek",
+    "Tabletin şarjı bitene kadar oyun oynamak",
+    "Uyku saatini oyun bitişine göre kaydırmak",
+    "Bütün ekranları ömür boyu yasaklamak"
+   ],
+   "a": "Denge, teknolojiyi kontrollü kullanmayı sağlar."
+  },
+  {
+   "s": "Dijital dünyada tanınan güvenlik yollarından hangisi **ikinci bir kapı** gibidir?",
+   "sec": [
+    "İki adımlı doğrulama",
+    "Ekran parlaklığı",
+    "Profil fotoğrafı",
+    "Arama geçmişi"
+   ],
+   "a": "Şifreden sonra istenen kod, hesabın önüne ikinci bir engel koyar."
+  },
+  {
+   "s": "Üç öğrencinin davranışı:\nNehir: Fotoğraf için izin aldı, konumu kapattı.\nUmut: Haberi okumadan yaydı.\nElif: Ortak bilgisayarda hesabını açık bıraktı.\nUmut ve Elif’e sırayla hangi öneri verilmelidir?",
+   "sec": [
+    "Kaynağı kontrol et – çıkış yap",
+    "Çıkış yap – izin al",
+    "Konumu aç – kaynağı kontrol et",
+    "İzin al – haberi hızla yay"
+   ],
+   "a": "Umut doğruluğu sınamalı, Elif hesabını kapatmalıdır."
+  },
+  {
+   "s": "Bir fotoğrafta öğrenci okul formasıyla, arkasında sokak tabelasıyla görünüyor. Altında “Her gün 15.30’da buradayım.” yazıyor. Paylaşımın **asıl** riski nedir?",
+   "sec": [
+    "Öğrencinin yerini ve saatini yabancılara bildirmesi",
+    "Forma renginin ekranda farklı görünmesi",
+    "Fotoğrafın sokakta çekilmiş olması",
+    "Yazıda rakam ve nokta kullanılması"
+   ],
+   "a": "Okul, yer ve saat birleşince kişinin nerede bulunacağı anlaşılır.",
+   "zor": true
+  },
+  {
+   "s": "İki başvuru karşılaştırılıyor:\nA: Aile e-Devlet’ten belgeyi 5 dakikada aldı.\nB: Aile sahte siteye kimlik bilgisi yazdı, hesabı çalındı.\nBu iki olaydan hangi sonuca varılır?",
+   "sec": [
+    "Dijital hizmet yararlıdır, ama doğru adresten girilmelidir.",
+    "Dijital hizmetlerin tümü tehlikelidir ve kullanılmamalıdır.",
+    "Belge almak için kimlik bilgisi herkese verilmelidir.",
+    "Yüz yüze hizmet veren kurumlar artık kapatılmalıdır."
+   ],
+   "a": "A yararı, B ise güvensiz kullanımın riskini gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul, siber zorbalık için üç önlem aldı. Grafik bildirilen olay sayısını gösteriyor. Öğretmen: “Azalma iyi, ama çocuklar çekindiği için de az bildirilmiş olabilir.”\nÖğretmenin dediğini anlamak için en uygun adım hangisidir?",
+   "sec": [
+    "Adsız bir anketle öğrencilere sormak",
+    "Bildirim kutusunu okuldan kaldırmak",
+    "Olayların hiç yaşanmadığını duyurmak",
+    "Bildirenlerin adlarını panoya asmak"
+   ],
+   "a": "Adsız anket, çekinen öğrencilerin de durumu anlatmasını sağlar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bildirilen olay",
+    "veri": [
+     [
+      "Ekim",
+      12
+     ],
+     [
+      "Kasım",
+      8
+     ],
+     [
+      "Aralık",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört cümleden hangisi bu konunun **en dengeli** özetidir?",
+   "sec": [
+    "Dijital araçlar haklarımızı kolaylaştırır; veriyi ve saygıyı korumak bize düşer.",
+    "Dijital araçlar kusursuzdur; onları kullanırken düşünmeye gerek kalmamıştır.",
+    "Dijital araçlar yalnız zarar verir; hak arayanlar onlardan uzak durmalıdır.",
+    "Dijital araçlar eğlence içindir; vatandaşlıkla ve haklarla ilgileri yoktur."
+   ],
+   "a": "Hem yararı hem sorumluluğu anlatan cümle dengelidir.",
+   "zor": true
+  }
+ ]
+}

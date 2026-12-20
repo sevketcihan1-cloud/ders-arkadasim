@@ -1,0 +1,881 @@
+{
+ "id": "6sos-17",
+ "ad": "Ekonomik Faaliyetler ve Meslekler",
+ "simge": "👩‍🔧",
+ "ozet": "Ekonomik faaliyetler hangi mesleklere ihtiyaç duyar, meslekler neden değişir, gelecekte neler ortaya çıkabilir?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir kavanoz reçelin arkasında kaç kişi var? Meyveyi yetiştiren, tarifi deneyen, makineyi onaran, kavanozu taşıyan, etiketi tasarlayan, satan... Küçücük bir ürün, **mesleklerden kurulmuş bir takımdır**."
+  },
+  {
+   "t": "p",
+   "m": "**Meslek**, kişinin bilgi ve beceri kazanarak yaptığı, topluma yarar sağlayan ve karşılığında geçimini sağladığı iştir. **Ekonomik faaliyet** ise tarım, sanayi, ticaret, turizm gibi geniş iş alanıdır. Bir faaliyette birçok meslek birlikte çalışır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ekonomik faaliyet",
+    "Mesleklerden örnekler"
+   ],
+   "sat": [
+    [
+     "Tarım ve hayvancılık",
+     "Çiftçi, ziraat mühendisi, veteriner"
+    ],
+    [
+     "Madencilik",
+     "Maden işçisi, maden mühendisi, iş güvenliği uzmanı"
+    ],
+    [
+     "Sanayi",
+     "Makine teknisyeni, tasarımcı, kalite kontrol görevlisi"
+    ],
+    [
+     "Ticaret ve ulaşım",
+     "Mağaza görevlisi, muhasebeci, kaptan"
+    ],
+    [
+     "Turizm",
+     "Tur rehberi, aşçı, resepsiyon görevlisi"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Bir meslek birden çok faaliyette görülebilir. Muhasebeci otelde de çalışır, fabrikada da. Bu yüzden iki ayrı soru sor: “Kişi **ne yapıyor**?” ve “İş yeri **hangi alanda**?”"
+  },
+  {
+   "t": "baslik",
+   "m": "Bir mesleğin gerektirdikleri"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Bilgi:** Veterinerin hayvan hastalıklarını bilmesi gibi.",
+    "**Beceri:** Aşçının malzemeyi ustaca kullanması gibi; çalıştıkça gelişir.",
+    "**Kişisel özellik:** Sabır, dikkat, iletişim, sorumluluk gibi."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Meslekler kıza ya da erkeğe göre ayrılmaz. Kadın pilot da olur, erkek hemşire de. Hiçbir meslek öbüründen **üstün** değildir: çöp toplanmasa ya da ekmek pişmese şehir bir haftada zorlanır."
+  },
+  {
+   "t": "baslik",
+   "m": "Meslekler neden değişir?"
+  },
+  {
+   "t": "p",
+   "m": "İhtiyaçlar, teknoloji ve üretim biçimi değişince meslekler de değişir. Nalbantlık, kalaycılık, semercilik gibi işler çok **azaldı**; çünkü yük hayvanı ve bakır kap eskisi kadar kullanılmıyor. Yazılım geliştiriciliği, dron pilotluğu gibi işler ise **yeni** ortaya çıktı. Çiftçilik **sürüyor** ama uydu bilgisi ve sensör kullanarak dönüşüyor."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yeni ihtiyaç ya da teknoloji doğar",
+     "Ekonomik faaliyet değişir",
+     "Bazı işler azalır",
+     "Yeni meslekler ortaya çıkar"
+    ]
+   },
+   "alt": "Mesleklerin değişme süreci"
+  },
+  {
+   "t": "p",
+   "m": "Yapay zekâ, dijitalleşme ve temiz enerji gelecekte yeni meslekler doğurabilir: yapay zekâ eğitmenliği, robot bakım uzmanlığı gibi. Bunlar **öngörüdür**, yani kanıta dayanan tahmin. “Kesin olacak” değil, “**olabilir**” deriz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🐴 🔨 ➡️ 🚜 ➡️ 🤖"
+   },
+   "alt": "Araçlar değiştikçe değişen işler"
+  },
+  {
+   "t": "ornek",
+   "m": "“Güneş panelleri artıyor (kanıt) → panelleri kuran ve onaran kişiye ihtiyaç artıyor (ilişki) → güneş enerjisi teknisyenliği **yaygınlaşabilir** (öngörü).”"
+  },
+  {
+   "t": "ipucu",
+   "m": "Öngörünü üç parçayla kur: **Kanıt – ilişki – “olabilir” cümlesi.** Kanıt yoksa o bir öngörü değil, yalnız bir hayaldir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Meslek ağacı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Büyük bir ağaç çiz. Gövdeye bir **ekonomik faaliyet** yaz: turizm. Kalın dallara **işler**, yapraklara **meslekler** yaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dal: yapılan iş",
+      "Yaprak: meslek"
+     ],
+     "sat": [
+      [
+       "Konaklama",
+       "Resepsiyon görevlisi, temizlik görevlisi"
+      ],
+      [
+       "Yemek",
+       "Aşçı, garson"
+      ],
+      [
+       "Gezi",
+       "Tur rehberi, şoför"
+      ],
+      [
+       "Tanıtım",
+       "Fotoğrafçı, içerik tasarımcısı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi ağacı bir fırtına sarsın: “Turist sayısı çok azaldı.” Hangi yapraklar sallanır? Otelde çalışan da, otele sebze satan çiftçi de etkilenir. Yeni bir dal da çizebilirsin: “çevrim içi müze gezisi”."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Turizm (gövde)",
+       "Gezi işi (dal)",
+       "Tur rehberi (yaprak)"
+      ]
+     },
+     "alt": "Faaliyetten mesleğe uzanan dal"
+    }
+   ],
+   "soru": {
+    "s": "Ağaçta “aşçı” nereye yazılır?",
+    "sec": [
+     "Yaprağa",
+     "Gövdeye",
+     "Köke"
+    ],
+    "a": "Gövde faaliyeti, dal işi, yaprak mesleği gösterir. Aşçı bir meslektir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Pelin’in bisikleti",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Pelin’in bisikletinin zinciri koptu. Tamirci Hakan Usta zinciri söktü, “Bak, eskiden bu dükkânda dedem at arabası tekerleği onarırdı,” dedi. Duvardaki tahta tekerleği gösterdi. “Sonra arabalar azaldı, babam bisiklet öğrendi.”"
+    },
+    {
+     "t": "p",
+     "m": "O sırada Sude Teknisyen girdi. Tablete bağladığı elektrikli bir bisikletin arızasını ekrandan okudu. Hakan Usta gülümsedi: “Ben sesinden anlarım, Sude verisinden. İkimiz birlikte daha hızlıyız.”"
+    },
+    {
+     "t": "p",
+     "m": "Pelin sordu: “On yıl sonra bu dükkân ne olur?” Hakan Usta düşündü: “Mahallede elektrikli araç artıyor, batarya onarımı çoğalabilir.” Sude ekledi: “Ama dikkat, sabır ve müşteriye doğruyu söylemek hiç eskimez.”"
+    }
+   ],
+   "soru": {
+    "s": "Hakan Usta’nın on yıl sonrası için öngörüsünün kanıtı nedir?",
+    "sec": [
+     "Elektrikli araçların artması",
+     "Duvarda tahta tekerlek olması",
+     "Pelin’in zincirinin kopması"
+    ],
+    "a": "Öngörü, gözlenen bir değişime dayanır: mahallede elektrikli araç çoğalıyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Meslek kimlik kartı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya’nın 4-6. sınıflar için hazırlanan programında mesleklerin gerektirdiği **bilgi, beceri ve kişilik özellikleri** belirlenir; toplumun neden farklı mesleklere ihtiyaç duyduğu konuşulur. Sen de bir kimlik kartı hazırla."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Meslek",
+      "Bilgi",
+      "Beceri",
+      "Kişisel özellik"
+     ],
+     "sat": [
+      [
+       "Veteriner",
+       "Hayvan sağlığı",
+       "Muayene etme",
+       "Sakinlik"
+      ],
+      [
+       "Kaptan",
+       "Denizcilik kuralları",
+       "Gemiyi yönetme",
+       "Sorumluluk"
+      ],
+      [
+       "Tur rehberi",
+       "Tarih, yabancı dil",
+       "Anlatma",
+       "Güler yüz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kartın arkasına şu soruyu yaz: **“Bu meslek bir ay olmasa ne olurdu?”** Cevabı yazınca her işin topluma ne kattığını görürsün."
+    },
+    {
+     "t": "p",
+     "m": "Son olarak tanıdığın bir çalışana üç soru sor: İşini nasıl öğrendi? En zor yanı ne? Son yıllarda ne değişti? Duyduklarını kartına ekle."
+    }
+   ],
+   "soru": {
+    "s": "“Sabırlı olmak” kartın hangi sütununa yazılır?",
+    "sec": [
+     "Kişisel özellik",
+     "Bilgi",
+     "Meslek"
+    ],
+    "a": "Sabır, kişinin davranışıyla ilgili bir özelliktir."
+   }
+  }
+ ],
+ "derin": [
+  "Makineler işleri tümüyle elimizden mi alır? Tarihe bakınca iki yönlü bir hareket görülür. Dokuma makineleri el tezgâhlarını azalttı, ama makineyi yapan, onaran ve yöneten yeni işler doğdu. Bu geçiş bazı insanlar için zor olabilir. Yeni beceriler öğretmek ve çalışanlara destek olmak bu yüzden önemlidir.",
+  "Azalan meslekleri neden korumaya çalışırız? Bir bakır ustasının el bilgisi kitapta tam yazmaz; ustadan çırağa geçer. Usta kalmazsa motif, alet ve teknik de kaybolabilir. Kurslar, müzeler ve turizm bu bilgiye yeni bir yaşam verebilir. Yani eski bir iş, sanat olarak yeniden değer kazanabilir.",
+  "Bir mesleği seçerken yalnız gelirine ya da başkalarının ne dediğine bakmak yetmez. Neyi severek yapıyorsun, hangi konuda emek vermeye hazırsın, toplumun neye ihtiyacı var? Bu üç sorunun kesiştiği yer iyi bir başlangıçtır. Şimdi karar vermek zorunda değilsin; ilgilerin büyüdükçe değişebilir.",
+  "İyi bir öngörü yanılabilir mi? Evet. Öngörü, eldeki kanıta göre en uygun tahmindir. Yeni bir buluş, afet ya da değişen alışkanlıklar sonucu değiştirebilir. Bu yüzden öngörüyü zaman zaman yeni verilerle kontrol ederiz. Yanılmak kötü değildir; yeni kanıta rağmen fikrini hiç gözden geçirmemek hatadır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir balık konservesi fabrikasındaki aşçının iş yeri ve mesleği nedir?",
+   "adimlar": [
+    "İş yeri balığı işleyip konserve yapıyor: sanayi.",
+    "Kişi yemek pişiriyor.",
+    "Meslek ile iş yerinin alanı aynı olmak zorunda değildir."
+   ],
+   "sonuc": "Mesleği aşçılık, iş yeri sanayi alanındadır."
+  },
+  {
+   "soru": "Semerci sayısı neden azalmıştır?",
+   "adimlar": [
+    "Semer, yük hayvanının sırtına konur.",
+    "Yük artık çoğunlukla kamyon ve traktörle taşınır.",
+    "Semere ihtiyaç azalınca semercinin işi de azalır."
+   ],
+   "sonuc": "Ulaşım araçlarının değişmesi semerciliği azaltmıştır."
+  },
+  {
+   "soru": "“Gelecekte herkes uçan araba pilotu olacak.” sözü iyi bir öngörü müdür?",
+   "adimlar": [
+    "Kanıt var mı? Cümlede yok.",
+    "“Herkes” ve “olacak” sözleri kesinlik bildiriyor.",
+    "Kanıt ve “olabilir” dili gerekir."
+   ],
+   "sonuc": "Hayır. Örneğin “Dron kullanımı artıyor; dron bakım uzmanına ihtiyaç artabilir.” daha iyi bir öngörüdür."
+  },
+  {
+   "soru": "Bir ilçede yaşlı nüfus artıyor, sağlık merkezi evde bakım hizmeti başlatıyor, e-sağlık uygulaması kullanılıyor. Hangi mesleklere ihtiyaç artabilir?",
+   "adimlar": [
+    "Yaşlı nüfus ve evde hizmet: bakım görevlisi, hemşire, fizyoterapist.",
+    "Uygulama: yazılım ve teknik destek çalışanı.",
+    "Öngörü kanıtlara dayandığı için güçlüdür; yine de kesin değildir."
+   ],
+   "sonuc": "Evde bakım, sağlık ve sağlık teknolojisi mesleklerine ihtiyaç artabilir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Hastanede çalışan herkesin mesleği doktorluktur.",
+   "dogru": "Hastanede hemşire, aşçı, temizlik görevlisi, teknisyen, muhasebeci de çalışır."
+  },
+  {
+   "yanlis": "Teknoloji bütün eski meslekleri yok eder.",
+   "dogru": "Bazı meslekler azalır, bazıları dönüşerek sürer, yenileri de ortaya çıkar."
+  },
+  {
+   "yanlis": "Bazı meslekler kızlara, bazıları erkeklere uygundur.",
+   "dogru": "Mesleği bilgi, beceri ve ilgi belirler; cinsiyet belirlemez."
+  },
+  {
+   "yanlis": "Öngörü, aklıma gelen her tahmindir.",
+   "dogru": "Öngörü kanıta dayanır; kanıt ile sonuç arasında ilişki kurar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Kişinin bilgi ve beceriyle yaptığı, geçimini sağladığı işe ne denir?",
+   "sec": [
+    "Meslek",
+    "Tatil",
+    "Kaynak",
+    "Hobi"
+   ],
+   "a": "Meslek hem geçim sağlar hem topluma yarar üretir."
+  },
+  {
+   "s": "Hayvanların hastalıklarını tedavi eden meslek hangisidir?",
+   "sec": [
+    "Veteriner hekim",
+    "Ziraat mühendisi",
+    "Tur rehberi",
+    "Kaptan"
+   ],
+   "a": "Veterinerler hayvan sağlığıyla ilgilenir."
+  },
+  {
+   "s": "Aşağıdaki mesleklerden hangisi turizmle **doğrudan** ilgilidir?",
+   "sec": [
+    "Tur rehberi",
+    "Maden işçisi",
+    "Nalbant",
+    "Çoban"
+   ],
+   "a": "Rehber, turistlere yerleri tanıtır."
+  },
+  {
+   "s": "Resimdeki kişinin çalıştığı ekonomik faaliyet hangisidir?",
+   "sec": [
+    "Tarım",
+    "Madencilik",
+    "Turizm",
+    "Sanayi"
+   ],
+   "a": "Çiftçi tarım alanında çalışır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🌾 🌽"
+   }
+  },
+  {
+   "s": "Hayvanlara nal çakan nalbantların azalmasının başlıca nedeni hangisidir?",
+   "sec": [
+    "At ve yük hayvanlarının daha az kullanılması",
+    "Demirin doğada tümüyle tükenmiş olması",
+    "Çarşılarda dükkân açılmasının yasaklanması",
+    "Araba lastiğinin hayvan ayağına takılması"
+   ],
+   "a": "Nalbant hayvanların ayağına nal çakar; taşımada motorlu araç kullanılınca iş azaldı."
+  },
+  {
+   "s": "Fabrikada çalışan muhasebeci için hangisi doğrudur?",
+   "sec": [
+    "Mesleği muhasebecilik, iş yeri sanayidedir.",
+    "Mesleği sanayicilik, iş yeri tarımdadır.",
+    "Mesleği değişince iş yeri de madene döner.",
+    "Fabrikada çalıştığı için üretim işçisidir."
+   ],
+   "a": "Kişinin yaptığı iş ile iş yerinin alanı ayrı ayrı düşünülür."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir **öngörü** cümlesidir?",
+   "sec": [
+    "Elektrikli araçlar arttığı için batarya uzmanına ihtiyaç artabilir.",
+    "Dün ilçemizde yeni bir elektrikli araç servisi hizmete açıldı.",
+    "Benim en sevdiğim meslek, doğada yapılan bir meslektir.",
+    "Dedem gençliğinde kalaycılık yaparak geçimini sağlamış."
+   ],
+   "a": "Gözlenen bir değişimden geleceğe ilişkin “olabilir” sonucu çıkarıyor."
+  },
+  {
+   "s": "Akışta “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Yeni meslekler doğar",
+    "Bütün işler biter",
+    "Nüfus bir günde azalır",
+    "Toprak madene döner"
+   ],
+   "a": "Teknoloji ve faaliyet değişince yeni işlere ihtiyaç olur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yeni teknoloji yayılır",
+     "Üretim biçimi değişir",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir belediye ilçedeki araçları sayıyor. Grafik elektrikli araç sayısını gösteriyor. Bu veriye dayanan **en uygun** öngörü hangisidir?",
+   "sec": [
+    "Şarj istasyonu bakımı yapan kişilere ihtiyaç artabilir.",
+    "İlçedeki bütün tamirciler seneye kesinlikle işsiz kalacak.",
+    "Elektrikli araç sayısı gelecek yıl kesin 10 olacak.",
+    "İlçede artık hiç kimse bisiklete binmeyecek."
+   ],
+   "a": "Sayı her yıl artmış; şarj ve bakım işine ihtiyaç artabilir. Diğerleri kanıtsız ya da kesin konuşuyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Elektrikli araç",
+    "veri": [
+     [
+      "2023",
+      10
+     ],
+     [
+      "2024",
+      25
+     ],
+     [
+      "2025",
+      60
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra: “Berber dayım evlere hizmet vermek için telefon uygulaması kullanıyor.”\nUmut: “Demek ki berberlik yok oldu.”\nUmut’un çıkarımı neden yanlıştır?",
+   "sec": [
+    "Meslek sürüyor, çalışma biçimi değişiyor.",
+    "Berberlik yalnız dükkânda yapılabilir.",
+    "Telefon uygulamaları meslek sayılmaz.",
+    "Dayı artık yazılım geliştirici olmuştur."
+   ],
+   "a": "Uygulama randevu yolunu değiştirir; yapılan iş yine berberliktir.",
+   "zor": true
+  },
+  {
+   "s": "Üç çalışan:\nI. Madende gaz ölçümü yapan iş güvenliği uzmanı\nII. Otelde yemek pişiren aşçı\nIII. Seradaki bitki hastalığını inceleyen ziraat mühendisi\nFaaliyetlerle sıralı eşleştirme hangisidir?",
+   "sec": [
+    "Madencilik – turizm – tarım",
+    "Turizm – madencilik – tarım",
+    "Madencilik – tarım – turizm",
+    "Tarım – turizm – madencilik"
+   ],
+   "a": "İş yerleri sırasıyla maden, otel ve seradır.",
+   "zor": true
+  },
+  {
+   "s": "Bir köyde dokuma ustası azalıyor. Dernek kurs açıyor, dokumalar çevrim içi satılıyor, gençler öğrenmeye başlıyor. Bu olay neyi gösterir?",
+   "sec": [
+    "Azalan bir meslek yeni yollarla canlanabilir.",
+    "Azalan bir meslek hiçbir biçimde yeniden canlanamaz.",
+    "Teknoloji el sanatlarına yalnız zarar verir.",
+    "Kurslar meslek öğrenmeyi zorlaştırır."
+   ],
+   "a": "Kurs ve çevrim içi satış, geleneksel işe yeni bir alan açmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir mesleğin gerektirdiği **kişisel özelliktir**?",
+   "sec": [
+    "Sabırlı olma",
+    "İlaç adlarını bilme",
+    "Kaynak makinesi kullanma",
+    "Yabancı dil konuşma"
+   ],
+   "a": "Sabır kişilik özelliğidir; diğerleri bilgi ve becerilerdir."
+  },
+  {
+   "s": "Bakır kapların içini kaplayıp yenileyen ve bugün sayısı azalan usta kimdir?",
+   "sec": [
+    "Kalaycı",
+    "Semerci",
+    "Nalbant",
+    "Yazılımcı"
+   ],
+   "a": "Kalaycı, bakır kabı kalayla kaplar."
+  },
+  {
+   "s": "Aşağıdaki mesleklerden hangisi bilgisayar teknolojisiyle birlikte ortaya çıkmıştır?",
+   "sec": [
+    "Yazılım geliştirici",
+    "Çiftçi",
+    "Fırıncı",
+    "Demirci"
+   ],
+   "a": "Yazılım, bilgisayarlar için yazılan programlardır."
+  },
+  {
+   "s": "Madencilik yapılan bir yerde **en çok** hangi meslek aranır?",
+   "sec": [
+    "Maden mühendisi",
+    "Deniz kaptanı",
+    "Süt teknisyeni",
+    "Orman işçisi"
+   ],
+   "a": "Madenlerin güvenli ve doğru çıkarılmasını mühendisler planlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛏️ 👷"
+   }
+  },
+  {
+   "s": "Bir meslek ile faaliyeti ilişkilendirmek için sorulacak **en yararlı** soru hangisidir?",
+   "sec": [
+    "“Bu kişi hangi üretime ya da hizmete katkı veriyor?”",
+    "“Bu kişinin en sevdiği yemek ve renk hangisi?”",
+    "“Bu kişi işe hangi renk çantayla gidiyor?”",
+    "“Bu kişi kaç yaşında ve kaç kardeşi var?”"
+   ],
+   "a": "Katkı verilen üretim ya da hizmet, faaliyet alanını gösterir."
+  },
+  {
+   "s": "Çiftçinin toprak nemini telefondan izlemesi neye örnektir?",
+   "sec": [
+    "Bir mesleğin dönüşmesine",
+    "Bir mesleğin yok olmasına",
+    "Tarımın turizme çevrilmesine",
+    "Çiftçiliğin yasaklanmasına"
+   ],
+   "a": "Çiftçilik sürer, yöntemleri değişir."
+  },
+  {
+   "s": "“Hemşirelik kadın, pilotluk erkek işidir.” sözü için hangisi söylenir?",
+   "sec": [
+    "Yanlıştır; mesleği bilgi, beceri ve ilgi belirler.",
+    "Doğrudur; meslekleri insanların cinsiyeti belirler.",
+    "Yanlıştır; iki mesleği de yalnız erkekler yapar.",
+    "Doğrudur; pilotluk hiçbir bilgi gerektirmez."
+   ],
+   "a": "Her iki meslekte de kadınlar ve erkekler çalışır."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılabilir?",
+   "sec": [
+    "Tarıma katkı verir",
+    "Uçak kullanır",
+    "Maden çıkarır",
+    "Otel yönetir"
+   ],
+   "a": "Biri üretir, öbürü bilimsel destek verir; ikisi de tarıma katkı sağlar.",
+   "r": {
+    "tur": "venn",
+    "a": "Çiftçi",
+    "b": "Ziraat mühendisi",
+    "ayriA": [
+     "ürün yetiştirir"
+    ],
+    "ayriB": [
+     "üretimi inceler"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Dört öğrencinin gelecek tahmini:\nEla: “Robotlar artıyor, bakımını yapanlar çoğalabilir.”\nCan: “Gelecekte kesinlikle hiç öğretmen kalmayacak.”\nNil: “Rüyamda gördüm, kaptanlar azalacak.”\nBaran: “Bence herkes ressam olacak.”\nHangisi kanıta dayalıdır?",
+   "sec": [
+    "Ela’nınki",
+    "Can’ınki",
+    "Nil’inki",
+    "Baran’ınki"
+   ],
+   "a": "Ela gözlenen bir artışla ihtiyaç arasında ilişki kuruyor ve “olabilir” diyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir kasabada otel açılınca şunlar oldu: aşçı ve resepsiyon görevlisi işe alındı, manav daha çok sebze sattı, taksici daha çok yolcu taşıdı.\nBu durumdan hangisi çıkarılır?",
+   "sec": [
+    "Bir faaliyet başka alanlardaki işleri de etkiler.",
+    "Otel yalnız kendi çalışanlarını etkiler.",
+    "Otel açılınca tarım tümüyle biter.",
+    "Bütün kasaba artık aşçı olmak zorundadır."
+   ],
+   "a": "Manav ve taksici otelde çalışmıyor, ama işleri arttı.",
+   "zor": true
+  },
+  {
+   "s": "Aylin’in özellikleri: hayvanları seviyor, sakin, biyoloji okumaktan hoşlanıyor, kan görünce paniklemiyor. Bu bilgilere göre araştırması **en uygun** meslek hangisidir?",
+   "sec": [
+    "Veteriner hekimlik",
+    "Muhasebecilik",
+    "Harita mühendisliği",
+    "Gemi kaptanlığı"
+   ],
+   "a": "İlgi, bilgi alanı ve sakinlik hayvan tedavisiyle uyuşuyor. Karar yine Aylin’indir.",
+   "zor": true
+  },
+  {
+   "s": "Bir gazete: “Tarım dronu kullanan köy sayısı 5 yılda 4’ten 40’a çıktı.”\nBu kanıttan en güçlü sonuç hangisidir?",
+   "sec": [
+    "Dron kullanma ve onarma işine ihtiyaç artabilir.",
+    "Bütün çiftçiler gelecek ay işini bırakacak.",
+    "Köylerde artık tarla ekilmesine gerek kalmadı.",
+    "Dron yalnız oyun oynamak için üretilmiştir."
+   ],
+   "a": "Kullanımın artması, kullanan ve onaran uzmanlara ihtiyaç doğurabilir.",
+   "zor": true
+  },
+  {
+   "s": "Ürünün hatasız olup olmadığını denetleyen fabrika çalışanı kimdir?",
+   "sec": [
+    "Kalite kontrol görevlisi",
+    "Resepsiyon görevlisi",
+    "Tur rehberi",
+    "Balıkçı"
+   ],
+   "a": "Kalite kontrol, ürün satılmadan önce hataları bulur."
+  },
+  {
+   "s": "Semerciliğin azalmasına en çok hangi alandaki değişim yol açmıştır?",
+   "sec": [
+    "Ulaşım",
+    "Sağlık",
+    "Spor",
+    "Müzik"
+   ],
+   "a": "Yük taşımada hayvanların yerini motorlu araçlar aldı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐴 ➡️ 🚚"
+   }
+  },
+  {
+   "s": "Müzede ziyaretçilere eserleri anlatan rehber için **en gerekli** beceri hangisidir?",
+   "sec": [
+    "Açık ve anlaşılır konuşma",
+    "Ağır yük kaldırma",
+    "Balık ağı onarma",
+    "Uçak kullanma"
+   ],
+   "a": "Rehberlik anlatma ve iletişim işidir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi ekonomik faaliyet alanının **adıdır**?",
+   "sec": [
+    "Madencilik",
+    "Maden işçisi",
+    "Maden mühendisi",
+    "Kazı makinesi operatörü"
+   ],
+   "a": "Madencilik alanın adıdır; diğerleri bu alandaki mesleklerdir."
+  },
+  {
+   "s": "Toplumun farklı mesleklere ihtiyaç duymasının nedeni hangisidir?",
+   "sec": [
+    "İhtiyaçların çok çeşitli olması",
+    "Herkesin aynı işi bilmesi",
+    "Bir kişinin her işi yapabilmesi",
+    "Mesleklerin birbirini engellemesi"
+   ],
+   "a": "Beslenme, sağlık, eğitim, ulaşım gibi ihtiyaçlar değişik uzmanlıklar ister."
+  },
+  {
+   "s": "Deneyimli bir usta ile yeni teknolojiyi bilen bir gencin birlikte çalışmasının yararı nedir?",
+   "sec": [
+    "Eski ve yeni bilginin birleşmesi",
+    "Ustanın bilgisinin silinmesi",
+    "Teknolojinin kullanılmaması",
+    "Gencin hiçbir şey öğrenmemesi"
+   ],
+   "a": "Deneyim ile yeni bilgi birbirini tamamlar."
+  },
+  {
+   "s": "Yenilenebilir enerjinin yaygınlaşması hangi mesleğe ihtiyacı artırabilir?",
+   "sec": [
+    "Rüzgâr türbini teknisyeni",
+    "Semer ustası",
+    "Kömür arabası sürücüsü",
+    "Daktilo tamircisi"
+   ],
+   "a": "Türbin sayısı arttıkça kuran ve onaran kişiler gerekir."
+  },
+  {
+   "s": "Bir mesleği tanımak için **en güvenilir** yol hangisidir?",
+   "sec": [
+    "O işi yapanla görüşüp resmî kaynakları okumak",
+    "O mesleği anlatan bir şakayı dinlemek",
+    "Arkadaşların tahminlerinin çoğuna inanmak",
+    "Mesleğin yalnız giysisine bakarak karar vermek"
+   ],
+   "a": "Deneyim ile güvenilir yazılı kaynak birlikte daha doğru bilgi verir."
+  },
+  {
+   "s": "Dergideki başlık: “Yapay zekâ 5 yıl içinde bütün meslekleri bitirecek!” Yazıda kaynak, araştırma ya da örnek yok.\nBaşlığı değerlendiren en iyi cümle hangisidir?",
+   "sec": [
+    "Kanıtsızdır; kesin ve genelleyen bir dil kullanır.",
+    "Doğrudur; ünlem işareti güvenilirliği artırır.",
+    "Öngörüdür; içinde kanıt ve ihtimal dili vardır.",
+    "Bilgidir; gelecekte ne olacağı kesinlikle ölçülmüştür."
+   ],
+   "a": "“Bütün” ve “bitirecek” sözleri kanıt olmadan kesin konuşuyor.",
+   "zor": true
+  },
+  {
+   "s": "Meslek kartlarında bir hata var:\n1. Kaptan – denizcilik kuralları – sorumluluk\n2. Aşçı – besin hijyeni – temizlik\n3. Kalaycı – bilgisayar kodu – yüzme\n4. Muhasebeci – hesap bilgisi – dikkat\nHangi kart düzeltilmelidir?",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Kalaycılık bakır kapları kaplamayla ilgilidir; kod yazma ve yüzme bu işin gerekleri değildir.",
+   "zor": true
+  },
+  {
+   "s": "Hayalî bir ilçede faaliyetlere göre çalışan sayıları iki yıl için verilmiş. 2015: tarım 80, turizm 20. 2025: tarım 60, turizm 70.\nBu değişime bakınca hangi meslek için iş olanağı artmış olabilir?",
+   "sec": [
+    "Tur rehberi",
+    "Çoban",
+    "Biçerdöver operatörü",
+    "Tarım işçisi"
+   ],
+   "a": "Turizmde çalışan 20’den 70’e çıkmış; rehber turizm mesleğidir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "2025 yılı çalışan",
+    "veri": [
+     [
+      "Tarım",
+      60
+     ],
+     [
+      "Turizm",
+      70
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir işletmede paketlemeyi robot yapmaya başladı. 10 paketleme işçisinden 4’ü robot bakımı, 3’ü kalite kontrol eğitimi aldı; 3’ü başka bölüme geçti.\nBu işletmenin tutumunu en iyi hangisi anlatır?",
+   "sec": [
+    "Çalışanlara yeni beceri kazandırarak değişime uyum sağlamış.",
+    "Teknolojiyi kullanmayı tümüyle reddetmiş ve robotu geri vermiş.",
+    "Bütün çalışanlarını işten çıkarıp üretimi durdurmuş.",
+    "Robotu yalnız süs olarak bir köşeye koymuş."
+   ],
+   "a": "Toplam 4+3+3=10 işçi işletmede yeni görevlere geçmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi geleceğin mesleklerini etkileyebilecek bir gelişmedir?",
+   "sec": [
+    "Yapay zekânın yaygınlaşması",
+    "Geçen yılki takvimin bitmesi",
+    "Bir ağacın yaprak dökmesi",
+    "Dünkü maçın uzaması"
+   ],
+   "a": "Yapay zekâ üretimi ve hizmetleri değiştirerek yeni işler doğurabilir."
+  },
+  {
+   "s": "Aşçı hangi iki ayrı faaliyet alanındaki iş yerinde çalışabilir?",
+   "sec": [
+    "Otel ve fabrika",
+    "Yalnız okul kantini",
+    "Yalnız balık teknesi",
+    "Boş arsa ve depo"
+   ],
+   "a": "Aşçı otelde turizm, fabrikada sanayi iş yerinde çalışabilir; mesleği değişmez."
+  },
+  {
+   "s": "Hangi değişim bir mesleği **azaltan** türdendir?",
+   "sec": [
+    "Yaptığı ürüne ihtiyacın kalmaması",
+    "Ürününün çok kişi tarafından istenmesi",
+    "Yeni çırakların işi öğrenmesi",
+    "Ürünün başka illere de satılması"
+   ],
+   "a": "İhtiyaç bitince ürünü yapanların işi de azalır."
+  },
+  {
+   "s": "Ormancılık alanında ağaç sağlığını ve dikim planını hazırlayan kişi kim olabilir?",
+   "sec": [
+    "Orman mühendisi",
+    "Diş hekimi",
+    "Banka görevlisi",
+    "Deniz kaptanı"
+   ],
+   "a": "Orman mühendisi ormanların korunması ve işletilmesiyle ilgilenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌲 📋"
+   }
+  },
+  {
+   "s": "“Meslekler birbirine bağlıdır.” düşüncesini hangisi destekler?",
+   "sec": [
+    "Fırıncı un için değirmenciye ihtiyaç duyar.",
+    "Fırıncı her ürünü tek başına üretir.",
+    "Değirmenci buğdayını kimseden almaz.",
+    "Şoför hiçbir zaman ürün taşımaz."
+   ],
+   "a": "Bir işin ürünü başka bir işin ham maddesi olabilir."
+  },
+  {
+   "s": "Bir öngörüyü zamanla yeniden gözden geçirmek neden gerekir?",
+   "sec": [
+    "Yeni kanıtlar sonucu değiştirebilir",
+    "Öngörüler her zaman yanlış çıkar",
+    "Eski kanıtların tümü uydurmadır",
+    "Öngörü yalnız bir gün geçerlidir"
+   ],
+   "a": "Koşullar değişince tahminin de güncellenmesi gerekir."
+  },
+  {
+   "s": "Bir otelde müşteriye “Odamız denize çok yakın.” deniyor, oysa deniz 8 km uzakta. Çalışanın hangi meslek değerine aykırı davrandığı görülür?",
+   "sec": [
+    "Dürüstlük",
+    "Dakiklik",
+    "Yaratıcılık",
+    "Temizlik"
+   ],
+   "a": "Müşteriye doğru bilgi vermek her mesleğin ahlak kuralıdır."
+  },
+  {
+   "s": "Bir araştırma kâğıdı:\nKanıt: Çevrim içi alışveriş arttı.\nİlişki: Daha çok paket hazırlanıyor ve taşınıyor.\nÖngörü: ?\n“?” için en uygun cümle hangisidir?",
+   "sec": [
+    "Depo ve dağıtım işlerine ihtiyaç artabilir.",
+    "Paketler artık hiç kimseye ulaşmayacak.",
+    "Mağazaların tümü yarın kapanacak.",
+    "Kutular doğal kaynak sayılacak."
+   ],
+   "a": "Kanıttan ve ilişkiden çıkan, kesinlik bildirmeyen sonuç budur."
+  },
+  {
+   "s": "Dört mesleğin bugünkü durumu yorumlanıyor. Hangi yorum **hatalıdır**?",
+   "sec": [
+    "Öğretmenlik – çevrim içi ders başlayınca yok oldu",
+    "Çiftçilik – yeni araçlarla sürüyor",
+    "Semercilik – ihtiyaç azalınca azaldı",
+    "Yazılımcılık – bilgisayarla birlikte doğdu"
+   ],
+   "a": "Çevrim içi ders öğretmenin çalışma biçimini çeşitlendirdi; meslek sürüyor.",
+   "zor": true
+  },
+  {
+   "s": "Mektup (kurgu): “Sevgili 2026, ben 2050’den Azra. Görevim, denizden toplanan atıkları türüne göre ayıran robotları yönetmek. Sizin zamanınızda denizlerdeki atık sorunu konuşuluyordu, robotlar da yeni gelişiyordu.”\nBu hayalî mesleğin dayandığı **iki** kanıt hangisidir?",
+   "sec": [
+    "Deniz atığı sorunu ve robotların gelişmesi",
+    "Mektup yazılması ve adının Azra olması",
+    "Denizin tuzlu olması ve 2050 yılı",
+    "Azra’nın yaşı ve mektubun uzunluğu"
+   ],
+   "a": "Meslek, yaşanan bir ihtiyaç ile gelişen bir teknolojiyi birleştiriyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir yer için üç bilgi: “Yeni liman açıldı. Depolar yapılıyor. Gemi seferi arttı.”\nBuna göre ihtiyacı **en az** artması beklenen meslek hangisidir?",
+   "sec": [
+    "Semerci",
+    "Liman işçisi",
+    "Depo sorumlusu",
+    "Kaptan"
+   ],
+   "a": "Liman, depo ve gemi işleri bu yatırımla ilgilidir; semercinin ilgisi yoktur.",
+   "zor": true
+  },
+  {
+   "s": "Konuyu en iyi özetleyen cümle hangisidir?",
+   "sec": [
+    "Faaliyetler ve teknoloji değiştikçe meslekler de değişir.",
+    "Meslekler çok eskiden belirlenmiştir ve hiç değişmez.",
+    "Yeni bir meslek çıkınca eskilerin tamamı yok olur.",
+    "Meslek seçerken bilgi ve becerinin bir önemi yoktur."
+   ],
+   "a": "Bazıları azalır, bazıları dönüşür, yenileri doğar.",
+   "zor": true
+  }
+ ]
+}

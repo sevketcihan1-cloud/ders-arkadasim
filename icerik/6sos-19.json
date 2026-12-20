@@ -1,0 +1,899 @@
+{
+ "id": "6sos-19",
+ "ad": "Ulaşım, İletişim ve Kültürel Etkileşim",
+ "simge": "🚄",
+ "ozet": "Kervandan uçağa, mektuptan görüntülü aramaya gelişen teknolojiler kültürleri nasıl buluşturur, kendi kültürümüzü nasıl yaşatırız?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Dedenin gençliğinde uzak bir ülkedeki tanıdıktan haber almak haftalar sürebilirdi. Bugün sen o ülkedeki bir çocuğun yaptığı yemeği **aynı anda** izleyebiliyorsun. Yol ve ses hızlandı; peki kültürlere ne oldu?"
+  },
+  {
+   "t": "p",
+   "m": "**Kültürel etkileşim**, farklı kültürlerden insanların karşılaşıp birbirinden yemek, müzik, sözcük, oyun, düşünce gibi ögeler öğrenmesi ve birbirini etkilemesidir. Etkileşim tek yönlü değildir: biz de öğreniriz, başkaları da bizden öğrenir."
+  },
+  {
+   "t": "baslik",
+   "m": "Hızlanan dünya"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1844",
+      "ABD’de telgrafla iki kent haberleşti"
+     ],
+     [
+      "1876",
+      "Telefonun patenti alındı"
+     ],
+     [
+      "1927",
+      "Türkiye’de radyo yayını başladı"
+     ],
+     [
+      "1993",
+      "Türkiye internete bağlandı"
+     ],
+     [
+      "2009",
+      "Ankara-Eskişehir hızlı treni açıldı"
+     ]
+    ]
+   },
+   "alt": "İletişim ve ulaşımdan beş gelişme"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Alan",
+    "Eskiden",
+    "Sonra",
+    "Kültüre etkisi"
+   ],
+   "sat": [
+    [
+     "Ulaşım",
+     "Kervan, yelkenli",
+     "Tren, otomobil, uçak, hızlı tren",
+     "Daha çok gezi, göç, öğrenci değişimi ve ticaret"
+    ],
+    [
+     "İletişim",
+     "Ulak, mektup",
+     "Telgraf, telefon, radyo, televizyon",
+     "Haber, müzik ve diller uzaklara ulaşır"
+    ],
+    [
+     "Dijital",
+     "Basılı kaynak",
+     "Genel ağ, görüntülü arama, çevrim içi platform",
+     "Aynı anda konuşma, içerik üretme ve paylaşma"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Etkileşim teknolojiyle **başlamadı**. İpek Yolu’nda kervanlar ipeğin yanında kâğıt, masal ve yemek tarifi de taşıdı. Yeni teknolojiler bu eski alışverişi **hızlandırdı, ucuzlattı ve daha çok kişiye açtı**."
+  },
+  {
+   "t": "baslik",
+   "m": "Neden ve sonuç zinciri"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Ulaşım ve iletişim gelişir",
+     "İnsanlar daha sık karşılaşır",
+     "Bilgi, yemek, müzik paylaşılır",
+     "Kültürler birbirini etkiler"
+    ]
+   },
+   "alt": "Teknolojiden kültürel etkileşime uzanan zincir"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Olumlu yanlar:** Farklı kültürleri tanımak ön yargıyı azaltabilir, dil öğrenmeyi kolaylaştırır. Kendi türkümüzü, ebrumuzu, yemeğimizi dünyaya tanıtabiliriz.",
+    "**Olumsuz yanlar:** Her yerde aynı ürün ve eğlence yaygınlaşınca yerel ögeler unutulabilir. Yanlış bilgi hızla yayılabilir. Ekrana dalınca yüz yüze sohbet azalabilir."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kültürümüzü yaşatmak"
+  },
+  {
+   "t": "p",
+   "m": "Çözüm kapıları kapatmak değil, **kökünü bilerek açmaktır**. Büyüklerden masal, türkü ve oyun öğrenip kaydedebilir, müzeleri gezebilir, yerel ürünleri tanıtabilir, Türkçeyi özenli kullanabiliriz. Aynı teknoloji unutulmayı da önleyebilir: Eski bir ağıdın ses kaydı, onu gelecek kuşağa taşır."
+  },
+  {
+   "t": "ornek",
+   "m": "Türk kahvesi ve geleneği UNESCO’nun insanlığın somut olmayan kültürel mirası listesinde yer alır. Bir gezgin kahveyi İstanbul’da tadar, görüntüsünü paylaşır, başka bir ülkede biri pişirmeyi dener. **Uçak ve telefon**, bir geleneğin yolculuğuna yardım etmiştir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Etkiyi bulmak için üç soru sor: **Ne taşındı? Hangi araçla? Kültürde ne değişti?**"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İplik haritası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda beş nokta koy: köyün, bir liman kenti, başkent ve iki uzak ülke. Önce **kervan ipliği** çek: yalnız yakın noktaları bağla. Üstüne “3 ay” yaz."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi **tren**, **uçak** ve **genel ağ** için başka renkler kullan. Uçak uzakları birleştirir; genel ağ bütün noktaları aynı anda bağlar. İplik çoğaldıkça noktalar arasında taşınan öge de artar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İplik",
+      "Ne taşır?",
+      "Hızı"
+     ],
+     "sat": [
+      [
+       "Kervan",
+       "Mal, masal, haber",
+       "Haftalar, aylar"
+      ],
+      [
+       "Tren, uçak",
+       "İnsan, mal",
+       "Saatler, günler"
+      ],
+      [
+       "Genel ağ",
+       "Ses, görüntü, yazı",
+       "Saniyeler"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🐪 ➡️ 🚂 ➡️ ✈️ ➡️ 🌐"
+     },
+     "alt": "Bağlantı araçlarının zaman içindeki değişimi"
+    },
+    {
+     "t": "p",
+     "m": "Genel ağ ipliğini eline al: Sesini taşır ama sana o ülkedeki ekmeği tattıramaz. **Ulaşım** insanı ve eşyayı, **iletişim** bilgiyi taşır. İkisi birbirini tamamlar."
+    }
+   ],
+   "soru": {
+    "s": "Modelde ses ve görüntüyü saniyeler içinde taşıyan iplik hangisidir?",
+    "sec": [
+     "Genel ağ",
+     "Tren",
+     "Kervan"
+    ],
+    "a": "Tren insan ve eşya taşır; genel ağ bilgi taşır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Babaannemin tarhanası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ada, babaannesinin tarhana yapışını telefonla kaydetti. Yoğurt, un, domates... Babaannesi ölçü vermiyordu: “Hamuru elinle anlarsın, yeter!” Ada videoya Türkçe ve İngilizce kısa yazılar ekledi, ailesinin hesabından paylaştı."
+    },
+    {
+     "t": "p",
+     "m": "Bir hafta sonra Kore’de yaşayan Min-jun yazdı: “Bizde de fermente (mayalanarak bekletilen) yiyecek var: kimçi.” Aileleriyle birlikte bir görüntülü görüşme yaptılar. Biri çorbayı, öbürü lahanayı anlattı. Ada kimçiyi denedi; çok acı buldu ve gülüştüler."
+    },
+    {
+     "t": "p",
+     "m": "Babaannesi önce çekingendi: “Bizim tarhana unutulacak sanıyordum.” Oysa mahalledeki üç çocuk da videoyu görüp tarifi öğrenmek istedi. Pazar günü mutfak doldu. Telefon uzaktakini yakına, eskiyi de yeniye getirmişti."
+    }
+   ],
+   "soru": {
+    "s": "Bu hikâyede iletişim teknolojisi yerel kültüre ne yaptı?",
+    "sec": [
+     "Tanınmasını ve sürmesini sağladı",
+     "Tümüyle unutulmasına yol açtı",
+     "Başka kültürlerden uzaklaştırdı"
+    ],
+    "a": "Video hem uzak bir aileye tanıttı hem mahalledeki çocuklara öğretti."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Mektuptan ekrana zaman çizgisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya’da da 7-9. sınıflarda, dünyanın birbirine bağlanmasının (**küreselleşmenin**) kültüre ve ekonomiye etkisi konuşulur. Biz konuyu şöyle bir zaman çizgisiyle inceleyelim."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Mektup: günler, haftalar",
+       "Telgraf: kısa yazı, çok daha hızlı",
+       "Telefon: canlı ses",
+       "Görüntülü arama: canlı ses ve görüntü"
+      ]
+     },
+     "alt": "Haberleşmenin mektuptan görüntülü aramaya değişimi"
+    },
+    {
+     "t": "p",
+     "m": "Her basamağın altına iki satır yaz: **Ne kazandık? Ne değişti?** Telgrafta sözcükler az tutulurdu, mektupta uzun uzun anlatılırdı. Görüntülü aramada yüzü görürüz; ama mektup gibi saklanan bir kâğıt kalmaz."
+    },
+    {
+     "t": "p",
+     "m": "Bir büyüğüne sor: “Uzaktaki yakınlarınla nasıl haberleşirdin, ne hissederdin?” Cevabını çizginin uygun yerine ekle. Böylece tarih kitaptan çıkıp **ailenin hikâyesine** dönüşür."
+    }
+   ],
+   "soru": {
+    "s": "Telefonun telgrafa göre getirdiği yenilik hangisidir?",
+    "sec": [
+     "Canlı sesle konuşma",
+     "Mesajı kâğıda yazma",
+     "Haberi atlıyla taşıma"
+    ],
+    "a": "Telgraf kısa yazı iletir; telefonda karşılıklı konuşulur."
+   }
+  }
+ ],
+ "derin": [
+  "Bir kültür ögesi yeni bir yere gidince neden değişir? Çünkü insanlar onu kendi malzemelerine, damak zevkine ve alışkanlığına uydurur. Başka bir ülkeye giden yemek, orada farklı bir baharatla pişebilir. Bu her zaman bozulma değildir; bazen yeni bir yorum doğar. Yine de özgün biçimi bilmek ve kaynağını söylemek önemlidir.",
+  "Etkileşim her yerde aynı hızda mı yaşanır? Hayır. Hızlı internete, havaalanına ya da yabancı dil eğitimine ulaşamayan topluluklar sesini daha az duyurabilir. Ayrıca büyük yapımcıların içerikleri küçük kültürlerin ürünlerinden daha çok görünebilir. Bu yüzden yerel sanatçıların ve dillerin desteklenmesi çeşitliliği korur.",
+  "Ulaşım geliştikçe kentler de değişir. Bir yol ya da hızlı tren, müzeyi ziyaret edenlerin sayısını artırabilir, öğrencilere başka bir kentte okuma olanağı verebilir. Ama plansız kalabalık eski sokakları yıpratabilir. Koruma kuralı olmadan gelen turist, görmek için geldiği şeyi istemeden azaltabilir.",
+  "Dilimiz de etkileşimin aynasıdır. Türkçe başka dillerden sözcükler aldı; “yoğurt” gibi sözcükler de Türkçeden başka dillere geçti. Sözcük alışverişi olağandır. Yine de Türkçe karşılığı varken onu kullanmak, cümleyi herkesin anlamasını sağlar ve dilimizi canlı tutar."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Uçak yolculuğu kolaylaşınca kentteki halk oyunları festivaline on ülkeden ekip geldi.” Neden ve sonuç nedir?",
+   "adimlar": [
+    "Önce ne oldu? Ulaşım kolaylaştı: neden.",
+    "Ardından ne oldu? Farklı ülkelerden ekipler buluştu: sonuç.",
+    "Oyunlar ve giysiler tanındı."
+   ],
+   "sonuc": "Ulaşımın kolaylaşması kültürel etkileşimi artırdı."
+  },
+  {
+   "soru": "Genel ağda köyünün eski düğün türküsünü arayan Kerem hiçbir kayıt bulamıyor. Teknoloji bu durumda nasıl yararlı olabilir?",
+   "adimlar": [
+    "Türküyü bilen bir büyük bulunur ve izni alınır.",
+    "Ses ve görüntü kaydı yapılır; kimden, ne zaman, nerede alındığı yazılır.",
+    "Kayıt güvenilir bir arşive ya da kültür derneğine verilir."
+   ],
+   "sonuc": "Teknoloji, unutulma tehlikesindeki türkünün saklanmasına yardım eder."
+  },
+  {
+   "soru": "Bir kasabada hızlı tren açılıyor. Müze ziyaretçisi yılda 20 binden 50 bine çıkıyor, ama eski çarşıda el işi satan dükkânlar hızla hazır hediyelik satıcısına dönüyor. Etkiyi iki yönlü yorumla.",
+   "adimlar": [
+    "Olumlu: Daha çok kişi kenti ve müzeyi tanıyor, gelir artıyor.",
+    "Olumsuz: Yerel el sanatı geriye gidiyor.",
+    "Neden: Ulaşım artınca talep de değişiyor.",
+    "Öneri: El işi üretenlere ayrılmış yerler ve tanıtım."
+   ],
+   "sonuc": "Ulaşım etkileşimi artırmıştır; yerel üretim korunursa yarar daha kalıcı olur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kültürel etkileşim internetle başladı.",
+   "dogru": "Kervanlar, göçler ve deniz yolları da kültürleri buluşturdu. Yeni araçlar etkileşimi hızlandırdı."
+  },
+  {
+   "yanlis": "Başka kültürden bir şey öğrenmek kendi kültürünü bırakmaktır.",
+   "dogru": "Kendi kültürünü bilip yaşatarak başkalarını da tanıyabilirsin."
+  },
+  {
+   "yanlis": "Teknoloji yalnız kültürü bozar.",
+   "dogru": "Doğru kullanılırsa türküleri kaydeder, müzeleri açar, yerel ürünleri tanıtır."
+  },
+  {
+   "yanlis": "Ulaşım ile iletişim aynı şeydir.",
+   "dogru": "Ulaşım insan ve eşyayı, iletişim bilgi ve duyguyu taşır. Birbirlerini desteklerler."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Farklı kültürlerin karşılaşıp birbirini etkilemesine ne denir?",
+   "sec": [
+    "Kültürel etkileşim",
+    "Doğal kaynak",
+    "Seçim süreci",
+    "Yerel yönetim"
+   ],
+   "a": "Yemek, müzik, sözcük gibi ögelerin alışverişi kültürel etkileşimdir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **iletişim** aracıdır?",
+   "sec": [
+    "Telefon",
+    "Tren",
+    "Uçak",
+    "Gemi"
+   ],
+   "a": "Telefon bilgiyi, diğerleri insan ve eşyayı taşır."
+  },
+  {
+   "s": "Resimdeki araç en çok hangi işi kolaylaştırır?",
+   "sec": [
+    "Uzak ülkelere yolculuk",
+    "Mektubu elle yazma",
+    "Türküyü ses olarak kaydetme",
+    "Müzeyi evden gezme"
+   ],
+   "a": "Uçak, uzun yolu kısa sürede almayı sağlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "✈️"
+   }
+  },
+  {
+   "s": "Kervanların İpek Yolu’nda mallarla birlikte taşıdığı öge hangisidir?",
+   "sec": [
+    "Masal ve bilgi",
+    "Radyo yayını",
+    "Elektronik posta",
+    "Telefon konuşması"
+   ],
+   "a": "Tüccarlar mal kadar haber, masal ve bilgi de taşıdı."
+  },
+  {
+   "s": "Görüntülü aramanın telefona göre yeniliği nedir?",
+   "sec": [
+    "Yüzün canlı görülmesi",
+    "Sesin ilk kez duyulması",
+    "Haberin kâğıda basılması",
+    "İnsanın taşınması"
+   ],
+   "a": "Telefon canlı ses, görüntülü arama ses ve görüntü iletir."
+  },
+  {
+   "s": "Bir yerel yemeğin başka ülkelerde tanınmasını en çok ne hızlandırır?",
+   "sec": [
+    "Tarifinin çevrim içi paylaşılması",
+    "Yalnız evde sır olarak saklanması",
+    "Adının kimseye söylenmemesi",
+    "Yapan ustaların işi bırakması"
+   ],
+   "a": "Çevrim içi paylaşım tarifi kısa sürede uzak yerlere ulaştırır."
+  },
+  {
+   "s": "Zaman çizelgesine göre hangisi **doğrudur**?",
+   "sec": [
+    "Telefon, radyo yayınından önce ortaya çıktı.",
+    "İnternet, telefondan önce kullanıldı.",
+    "Hızlı tren, radyo yayınından öncedir.",
+    "Radyo yayını internetten sonradır."
+   ],
+   "a": "1876, 1927’den öncedir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1876",
+      "Telefonun patenti alındı"
+     ],
+     [
+      "1927",
+      "Türkiye’de radyo yayını"
+     ],
+     [
+      "1993",
+      "Türkiye internete bağlandı"
+     ],
+     [
+      "2009",
+      "Ankara-Eskişehir hızlı treni"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdakilerden hangisi teknolojinin kültüre **olumsuz** etkisine örnektir?",
+   "sec": [
+    "Yerel oyunların hızla unutulması",
+    "Eski türkülerin kaydedilmesi",
+    "Müzelerin sanal gezdirilmesi",
+    "Dil öğrenmenin kolaylaşması"
+   ],
+   "a": "Herkes aynı dijital oyunlara yönelince yerel oyunlar unutulabilir."
+  },
+  {
+   "s": "Bir köy okulu yurt dışındaki bir okulla görüntülü görüşüyor. Çocuklar oyunlarını anlatıyor; iki okul da birbirinin oyununu bahçede deniyor.\nBu olay etkileşimin hangi özelliğini gösterir?",
+   "sec": [
+    "Etkileşim karşılıklıdır.",
+    "Etkileşim tek yönlüdür.",
+    "Etkileşim yalnız yetişkinler arasındadır.",
+    "Etkileşim ancak yolculukla olur."
+   ],
+   "a": "İki taraf da hem öğretti hem öğrendi; üstelik kimse yolculuk yapmadı.",
+   "zor": true
+  },
+  {
+   "s": "Grafik hayalî bir kentin yabancı ziyaretçilerini gösteriyor. Havaalanı 2022 başında açıldı. Hangi yorum **en uygundur**?",
+   "sec": [
+    "Havaalanı ziyaretçi artışına katkı sağlamış olabilir.",
+    "Havaalanı yüzünden kente gelenler azalmıştır.",
+    "2021’de ziyaretçi sayısı en yüksek düzeydedir.",
+    "Artışın tek nedeninin havaalanı olduğu kesindir."
+   ],
+   "a": "Açılıştan sonra belirgin artış var; yine de başka nedenler araştırılmalıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ziyaretçi (bin kişi)",
+    "veri": [
+     [
+      "2020",
+      10
+     ],
+     [
+      "2021",
+      11
+     ],
+     [
+      "2022",
+      24
+     ],
+     [
+      "2023",
+      32
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir: “Başka ülkelerin müziğini dinleyen, kendi türküsünü unutur.”\nHangi örnek bu görüşün **her zaman** doğru olmadığını gösterir?",
+   "sec": [
+    "Yabancı müzik dinleyen Can, bağlama kursuna da gidiyor.",
+    "Ela, son bir yıldır hiç türkü dinlemediğini fark ediyor.",
+    "Bir mağaza bütün gün aynı yabancı şarkıyı çalıyor.",
+    "Bir çocuk yabancı bir şarkının sözlerini ezberliyor."
+   ],
+   "a": "Can iki kültürü birlikte yaşıyor; başka müzik kendi müziğini bıraktırmamış.",
+   "zor": true
+  },
+  {
+   "s": "Tablo:\nÖge: sabun yapımı\nEskiden: yalnız köyde, anneden kıza öğretiliyor\nŞimdi: video ile başka kentlerden de öğrenenler var\nBu değişimin **doğrudan** nedeni hangisidir?",
+   "sec": [
+    "İletişim olanaklarının gelişmesi",
+    "Sabuna ihtiyacın tümüyle bitmesi",
+    "Köye giden yolun kapanması",
+    "Ustaların bilgisini saklaması"
+   ],
+   "a": "Bilgi video sayesinde uzaktaki kişilere ulaşmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Türkiye internete hangi yıl bağlanmıştır?",
+   "sec": [
+    "1993",
+    "1876",
+    "1927",
+    "2009"
+   ],
+   "a": "1876 telefon, 1927 radyo, 2009 hızlı trenle ilgilidir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir kültür ögesidir?",
+   "sec": [
+    "Halk oyunu",
+    "Deniz tuzu",
+    "Yer çekimi",
+    "Hava sıcaklığı"
+   ],
+   "a": "Halk oyunlarını insanlar üretir ve kuşaktan kuşağa aktarır."
+  },
+  {
+   "s": "UNESCO listesindeki Türk kahvesi geleneği hangi gruba girer?",
+   "sec": [
+    "Somut olmayan kültürel miras",
+    "Yenilenemeyen enerji kaynağı",
+    "Ulaşım aracı",
+    "Doğal afet"
+   ],
+   "a": "Kahvenin pişirilişi, sunumu ve sohbeti yaşayan bir gelenektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕"
+   }
+  },
+  {
+   "s": "Ulaşım ile iletişim arasındaki fark hangisidir?",
+   "sec": [
+    "Ulaşım insanı ve eşyayı, iletişim bilgiyi taşır.",
+    "Ulaşım yalnız denizde, iletişim yalnız karadadır.",
+    "Ulaşım yeni, iletişim ise çok eski bir buluştur.",
+    "Ulaşım bilgiyi, iletişim ise yük ve yolcuyu taşır."
+   ],
+   "a": "Tren yolcu taşır, telefon ses iletir."
+  },
+  {
+   "s": "Eski bir ninninin ses kaydını almak hangi amaca hizmet eder?",
+   "sec": [
+    "Kültürün gelecek kuşağa kalmasına",
+    "Ninninin değiştirilip silinmesine",
+    "Kayıt aletinin unutulmasına",
+    "Büyüklerin söz söylememesine"
+   ],
+   "a": "Kayıt, söyleyen kişi olmadığında bile ninniyi yaşatır."
+  },
+  {
+   "s": "Yurt dışında okuyan bir öğrencinin arkadaşlarına aşure yapması neye örnektir?",
+   "sec": [
+    "Kültürümüzü tanıtmaya",
+    "Kültürümüzü gizlemeye",
+    "Yalnız para kazanmaya",
+    "Ulaşımı durdurmaya"
+   ],
+   "a": "Yemek paylaşımı kültürel etkileşimin sıcak bir yoludur."
+  },
+  {
+   "s": "Aşağıdakilerden hangisinde neden ile sonuç doğru kurulmuştur?",
+   "sec": [
+    "Yol yapıldı, köye daha çok gezgin geldi.",
+    "Köye gezgin geldi, bu yüzden telefon icat edildi.",
+    "Radyo bozuldu, bu yüzden İpek Yolu kuruldu.",
+    "Uçak havalandı, bu yüzden türkü yazıya geçti."
+   ],
+   "a": "Yolun açılması ulaşımı kolaylaştırır; gezgin sayısı artabilir."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılmalıdır?",
+   "sec": [
+    "Haber iletir",
+    "Canlı ses taşır",
+    "Kâğıda yazılır",
+    "Anında ulaşır"
+   ],
+   "a": "İkisi de haber iletir. Mektup yazılı ve yavaş, telefon sesli ve hızlıdır.",
+   "r": {
+    "tur": "venn",
+    "a": "Mektup",
+    "b": "Telefon",
+    "ayriA": [
+     "saklanan kâğıt"
+    ],
+    "ayriB": [
+     "canlı ses"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir dizi, yabancı bir ülkede çok izlendi. Sonra o ülkede Türkçe kurslarına katılım arttı ve bazı izleyiciler dizinin çekildiği kenti gezmeye geldi.\nZincirin doğru sırası hangisidir?",
+   "sec": [
+    "İletişim – merak – dil öğrenme ve gezi",
+    "Gezi – dizinin çekilmesi – iletişimin durması",
+    "Dil kursu – dizinin yasaklanması – gezi",
+    "Merakın bitmesi – iletişim – dil öğrenme"
+   ],
+   "a": "Dizi iletişim yoluyla yayıldı, merak oluşturdu, ardından kurs ve gezi geldi.",
+   "zor": true
+  },
+  {
+   "s": "Bir turistik köyde evlerin önü hediyelik eşya yığınlarıyla kapandı. Köylüler “Sokağımızın özgün görünüşü kayboluyor.” diyor. Hangi çözüm hem turizmi hem kültürü gözetir?",
+   "sec": [
+    "Satış için ayrı alan belirleyip sokakları korumak",
+    "Köye giden yolları herkese sonsuza dek kapatmak",
+    "Eski evleri yıkıp yerlerine mağaza yapmak",
+    "Köylülere sokaktan çıkmalarını söylemek"
+   ],
+   "a": "Düzenleme ile ziyaret sürer, özgün görünüş de korunur.",
+   "zor": true
+  },
+  {
+   "s": "Umut haberi okuyor: “Bu dans 3 bin yıldır hiç değişmedi.” Yazıda kaynak yok. Umut’un arkadaşlarıyla paylaşmadan önceki **en doğru** işi nedir?",
+   "sec": [
+    "Müze ya da üniversite kaynağından kontrol etmek",
+    "Beğeni sayısı yüksekse doğru kabul etmek",
+    "Başlığı büyütüp bütün gruplara yollamak",
+    "Dansı bilmeyenlere bilginin kesin olduğunu söylemek"
+   ],
+   "a": "İletişim hızlı olduğu için yanlış kültür bilgisi de hızla yayılabilir; güvenilir kaynak gerekir.",
+   "zor": true
+  },
+  {
+   "s": "İki ailenin akşamı:\nAile 1: Herkes ayrı ekranda, yemekte konuşma yok.\nAile 2: Uzaktaki dedeyle görüntülü konuşup onun öğrettiği oyunu oynuyorlar.\nBu karşılaştırmadan hangi sonuca varılır?",
+   "sec": [
+    "Aynı teknoloji, kullanımına göre farklı etki yapar.",
+    "Teknoloji her evde iletişimi azaltmak zorundadır.",
+    "Dedelerle yalnız mektupla iletişim kurulabilir.",
+    "Oyun oynamak için mutlaka ekran gerekir."
+   ],
+   "a": "İki evde de ekran var; kullanma biçimi sonucu değiştirmiş.",
+   "zor": true
+  },
+  {
+   "s": "Hızlı tren ve uçak kültürel etkileşimi nasıl artırır?",
+   "sec": [
+    "İnsanların daha kolay buluşmasını sağlayarak",
+    "Kentler arasındaki yolları ortadan kaldırarak",
+    "Bütün insanların aynı dili konuşmasını sağlayarak",
+    "Yemeklerin evde pişirilmesini önleyerek"
+   ],
+   "a": "Yolculuk kolaylaşınca insanlar daha çok yer ve insan tanır."
+  },
+  {
+   "s": "Telgraf mesajlarının genellikle kısa yazılması, mektuptan hangi yönüyle farklıdır?",
+   "sec": [
+    "Uzun uzun anlatma azalır",
+    "Haber hiç iletilmez",
+    "Canlı görüntü eklenir",
+    "Mesaj atlıyla götürülür"
+   ],
+   "a": "Telgrafta az sözcük kullanılırdı, mektupta duygu ve olaylar uzun anlatılabilirdi."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi kültürümüzü çevrim içi tanıtmanın **uygun** yoludur?",
+   "sec": [
+    "Kaynağını belirterek ebru videosu hazırlamak",
+    "Kim yaptığını gizleyip eseri kendinin göstermek",
+    "Doğrulanmamış bilgiyi kesinmiş gibi yazmak",
+    "Ustadan izinsiz kayıt alıp yaymak"
+   ],
+   "a": "Doğru bilgi, izin ve kaynak gösterme hem eseri hem sahibini korur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 📱"
+   }
+  },
+  {
+   "s": "Bir dilin yabancı dillerden sözcük alması için hangisi söylenir?",
+   "sec": [
+    "Diller arasında görülen olağan bir durumdur.",
+    "O dilin yok olduğunu kesin olarak gösterir.",
+    "Yalnız internet çıktıktan sonra görülmüştür.",
+    "Yalnız Türkçede görülen bir durumdur."
+   ],
+   "a": "Karşılaşan toplumların dilleri sözcük alışverişi yapar."
+  },
+  {
+   "s": "Sanal müze gezisi en çok kimin işini kolaylaştırır?",
+   "sec": [
+    "Müzeye gidemeyen öğrencinin",
+    "Müzenin kapısını boyayan ustanın",
+    "Müzenin yanında oturan bekçinin",
+    "Eserleri taşıyan kamyon şoförünün"
+   ],
+   "a": "Uzakta olan ya da yolculuk yapamayan kişi eserleri ekrandan görebilir."
+  },
+  {
+   "s": "Hangi davranış kültürel farklılığa **saygılıdır**?",
+   "sec": [
+    "Yeni bir âdetin anlamını merakla sormak",
+    "Farklı giyinen kişiyle alay etmek",
+    "Bilmediği yemeği hemen aşağılamak",
+    "Başka bir dili susturmaya çalışmak"
+   ],
+   "a": "Merak ve nezaket, etkileşimi olumlu duruma getirir."
+  },
+  {
+   "s": "Yöresel bir oyunun yalnız iki yaşlı tarafından bilinmesi neden önemli bir uyarıdır?",
+   "sec": [
+    "Aktarılmazsa unutulabileceği için",
+    "Oyunun yanlış olduğunu gösterdiği için",
+    "Gençlerin oynaması yasak olduğu için",
+    "Oyunun çok yeni bulunduğunu gösterdiği için"
+   ],
+   "a": "Bilenler öğretemeden kalırsa oyun kaybolabilir; öğrenmek ve kaydetmek gerekir."
+  },
+  {
+   "s": "Aşağıdaki araçlardan hangisi ses **ve** görüntüyü aynı anda uzaktaki kişiye ulaştırır?",
+   "sec": [
+    "Televizyon",
+    "Radyo",
+    "Telgraf",
+    "Mektup"
+   ],
+   "a": "Radyo yalnız ses, telgraf ve mektup yazı iletir."
+  },
+  {
+   "s": "Bir öğrenci grubu “Ulaşım kültürü nasıl etkiler?” sorusunu araştırıyor. Hangi veri çifti bu ilişkiyi **en iyi** gösterir?",
+   "sec": [
+    "Tren seferi sayısı ve festivale gelen kent sayısı",
+    "Trenin rengi ve makinistin ayakkabı numarası",
+    "Festival afişinin boyu ve istasyonun duvar rengi",
+    "Raylardaki taş sayısı ve günün saati"
+   ],
+   "a": "Biri ulaşımı, öbürü kültürel buluşmayı ölçer; birlikte incelenebilir.",
+   "zor": true
+  },
+  {
+   "s": "Balık kılçığı şemasında sonuç “Yerel çocuk oyunları azalıyor.” Nedenler kısmına hangisi **yazılamaz**?",
+   "sec": [
+    "Oyunların yeniden çok oynanması",
+    "Oyun alanlarının azalması",
+    "Ekranda geçen sürenin artması",
+    "Büyüklerin oyunları öğretmemesi"
+   ],
+   "a": "Yeniden çok oynanmak azalmanın nedeni olamaz, tersidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir şarkının yolculuğu: “Köyde söylendi – radyoda çalındı – başka bir ülkede farklı çalgıyla yorumlandı – köyün gençleri yeni yorumu da dinledi.”\nBu yolculuk neyi gösterir?",
+   "sec": [
+    "Ögenin yeni yerde değişip geri de dönebildiğini",
+    "Bir şarkının yalnız doğduğu yerde kaldığını",
+    "Radyonun müziğin yayılmasını önlediğini",
+    "Yeni yorumun ilk biçimi sildiğini"
+   ],
+   "a": "Öge taşınmış, yorumlanmış ve yeniden köye ulaşmıştır. İlk biçimin silindiği söylenmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Kültür derneği 100 kişiye “Yöremizin masalını nereden öğrendin?” diye soruyor. Sonuç pasta grafiğinde. Derneğin masalları gençlere ulaştırmak için yararlanabileceği **yeni** yol hangi veride görülür?",
+   "sec": [
+    "Çevrim içi videodan öğrenen 30 kişide",
+    "Aile büyüğünden öğrenen 50 kişide",
+    "Kitaptan öğrenen 20 kişide",
+    "Aile büyüğü ile kitabın toplamında"
+   ],
+   "a": "Büyükler ve kitap eski yollardır; video yeni iletişim yoludur.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Öğrenme yolu (kişi)",
+    "veri": [
+     [
+      "Aile büyüğü",
+      50
+     ],
+     [
+      "Çevrim içi video",
+      30
+     ],
+     [
+      "Kitap",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi etkileşimin **çok eski** olduğunu gösterir?",
+   "sec": [
+    "İpek Yolu’ndaki ticaret",
+    "Görüntülü sınıf dersi",
+    "Uydudan televizyon yayını",
+    "Telefon uygulaması"
+   ],
+   "a": "İpek Yolu, günümüz teknolojisinden yüzyıllar önce kültürleri buluşturdu."
+  },
+  {
+   "s": "Her kentte aynı dükkânların ve aynı ürünlerin çoğalması en çok neyi azaltabilir?",
+   "sec": [
+    "Yerel çeşitliliği",
+    "Yol uzunluğunu",
+    "Telefon sayısını",
+    "Hava kirliliğini"
+   ],
+   "a": "Yerel ürün ve ustalar görünmez duruma gelirse çeşitlilik azalır."
+  },
+  {
+   "s": "Bir ebru ustasının derslerini kaydetmeden önce yapılacak ilk iş nedir?",
+   "sec": [
+    "Ustadan izin almak",
+    "Videoyu yayımlamak",
+    "Ustanın adını silmek",
+    "Eserleri satmak"
+   ],
+   "a": "Usta hem emeğinin hem görüntüsünün sahibidir; önce izin istenir."
+  },
+  {
+   "s": "Bir sınıf ortak miras panosu hazırlıyor. Hangi başlık ulaşım ve iletişimi **birlikte** anlatır?",
+   "sec": [
+    "Masallar kervanla yola çıktı, videoyla dünyayı gezdi",
+    "Çay bahçesinde yağmurlu bir gün",
+    "Dağların yüksekliği ve ovaların genişliği",
+    "Sofradaki tabakların rengi"
+   ],
+   "a": "Kervan ulaşım, video iletişim aracıdır."
+  },
+  {
+   "s": "“Gittiği yerde farklı malzemeyle pişen yemek” için en uygun yorum hangisidir?",
+   "sec": [
+    "Öge, yeni kültürde yeni bir yorum kazanmıştır.",
+    "Yemek hiçbir zaman başka ülkeye gitmemiştir.",
+    "İlk tarif dünyanın her yerinde silinmiştir.",
+    "Yemek artık bir kültür ögesi sayılmaz."
+   ],
+   "a": "Kültür ögeleri gittikleri yerin koşullarına uyarlanabilir."
+  },
+  {
+   "s": "Şemada “?” yerine hangisi gelirse olumsuz etki **azaltılmış** olur?",
+   "sec": [
+    "Çocuklara kurs açılır",
+    "Ustalar kayda alınmaz",
+    "Motifler yasaklanır",
+    "Hazır ürün övülür"
+   ],
+   "a": "Kurs, bilginin yeni kuşağa aktarılmasını sağlar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Hazır halılar çoğalır",
+     "Dokumacı sayısı azalır",
+     "?",
+     "Yöresel motifler yaşar"
+    ]
+   }
+  },
+  {
+   "s": "Okulun radyo kulübü, komşu ülkenin çocuk şarkılarını tanıtan bir yayın yapıyor. Dinleyenler için **en doğrudan** kazanç hangisidir?",
+   "sec": [
+    "Başka bir kültürün müziğini tanımaları",
+    "Komşu ülkeye yolculuk etmiş olmaları",
+    "Komşu dili bir günde öğrenmeleri",
+    "Kendi şarkılarını unutmak zorunda kalmaları"
+   ],
+   "a": "Radyo müziği uzaktan getirir; dinleyen yolculuk yapmadan yeni bir kültür ögesiyle tanışır."
+  },
+  {
+   "s": "Yurt dışına taşınan bir aile, çocuklarının Türkçesini canlı tutmak istiyor. Teknolojiyle yapılabilecek **en uygun** iş hangisidir?",
+   "sec": [
+    "Türkiye’deki yakınlarla düzenli görüntülü konuşmak",
+    "Evde Türkçe konuşmayı tümüyle bırakmak",
+    "Yalnız sessiz oyunlar yükleyip oynamak",
+    "Türkçe kitap ve şarkılardan uzak durmak"
+   ],
+   "a": "Dil konuşuldukça yaşar; görüntülü görüşme buna düzenli fırsat verir."
+  },
+  {
+   "s": "Azra’nın günlüğü: “Hızlı trenle iki saatte başka kente gittik. Orada bir kukla ustasıyla tanıştım. Akşam öğrendiğim hikâyeyi yurt dışındaki kuzenime görüntülü anlattım.”\nGünlükte ulaşım ve iletişimin işi sırayla nedir?",
+   "sec": [
+    "Azra’yı ustaya götürmek – hikâyeyi kuzene ulaştırmak",
+    "Hikâyeyi kuzene ulaştırmak – Azra’yı ustaya götürmek",
+    "Kuklayı yapmak – treni hızlandırmak",
+    "Ustayı yurt dışına taşımak – kuzeni trene bindirmek"
+   ],
+   "a": "Tren insanı taşıdı, görüntülü görüşme bilgiyi iletti.",
+   "zor": true
+  },
+  {
+   "s": "İki görüş:\nKerem: “Kültürümüzü korumak için dış dünyaya kapanmalıyız.”\nDefne: “Kendi kültürümüzü öğrenip tanıtırken başkalarını da tanıyabiliriz.”\nDefne’nin görüşü hangi **iki** amacı birleştirir?",
+   "sec": [
+    "Koruma ve etkileşim",
+    "Unutma ve kapanma",
+    "Yasaklama ve saklama",
+    "Hız ve sessizlik"
+   ],
+   "a": "Defne hem yaşatmayı hem tanışmayı öneriyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir kasabada beş yıllık değişim:\nGenel ağ yaygınlaştı. Yerel dokuma için çevrim içi mağaza kuruldu. Usta sayısı 3’ten 11’e çıktı. Motiflerin anlamını anlatan sayfa açıldı.\nBu olay hangi genellemeyi **çürütür**?",
+   "sec": [
+    "“Teknoloji her zaman geleneksel sanatı yok eder.”",
+    "“Teknoloji geleneksel sanatın duyulmasını sağlayabilir.”",
+    "“Ustaların sayısı zamanla değişebilir.”",
+    "“Çevrim içi satış uzaktaki alıcıya ulaşır.”"
+   ],
+   "a": "Burada genel ağ dokumacılığı desteklemiş; “her zaman” sözü yanlışlanmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Konunun en dengeli özeti hangisidir?",
+   "sec": [
+    "Teknoloji kültürleri yaklaştırır; kendi kültürümüzü yaşatmak emek ister.",
+    "Teknoloji kültürleri ayırır; insanlar artık birbirinden haber alamaz.",
+    "Teknoloji kültürü korur; bunun için insanların bir şey yapması gerekmez.",
+    "Teknoloji yalnız ticareti etkiler; dil, yemek ve müzikle ilgisi yoktur."
+   ],
+   "a": "Hem etkileşimi hem kültürü sürdürme sorumluluğunu anlatır.",
+   "zor": true
+  }
+ ]
+}
