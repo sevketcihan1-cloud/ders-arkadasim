@@ -1,0 +1,1189 @@
+{
+ "id": "6ing-17",
+ "ad": "We Visited a Museum (Düzenli Geçmiş Zaman)",
+ "simge": "🏛️",
+ "ozet": "Fiile -ed ekleyerek dün, geçen hafta ya da iki yıl önce yaptıklarını anlatır, müze ve gezi sözcüklerini öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Okul gezisinden döndün, evde herkes soruyor: “Neler yaptınız?” Türkçede “gezdik, baktık” deriz. İngilizcede de bitmiş bir işi anlatan özel bir biçim vardır: **Simple Past Tense** (geçmiş zaman)."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🚌 ➡️ 🏛️ 🗿 📸"
+   },
+   "alt": "Otobüsle müzeye gidiş, heykel ve fotoğraf"
+  },
+  {
+   "t": "baslik",
+   "m": "Kural kısacık: fiil + -ed"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Özne",
+    "Bugün / her gün",
+    "Dün"
+   ],
+   "sat": [
+    [
+     "I, you, we, they",
+     "We visit. (Gezeriz.)",
+     "We visit**ed**. (Gezdik.)"
+    ],
+    [
+     "he, she, it",
+     "She visit**s**. (Gezer.)",
+     "She visit**ed**. (Gezdi.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Güzel haber: geçmiş zamanda **bütün öznelerde fiil aynıdır**. He, she, it için -s eklenmez: He **visited** the palace. (Sarayı gezdi.)"
+  },
+  {
+   "t": "baslik",
+   "m": "-ed nasıl yazılır?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Fiilin sonu",
+    "Ne yaparız?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "çoğu fiil",
+     "-ed",
+     "watch → watch**ed**"
+    ],
+    [
+     "-e",
+     "yalnız -d",
+     "arrive → arrive**d**"
+    ],
+    [
+     "ünsüz + y",
+     "y gider, -ied",
+     "carry → carr**ied**"
+    ],
+    [
+     "kısa fiilde kısa ünlü + tek ünsüz",
+     "son harf iki kez",
+     "stop → sto**pped**"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: play, enjoy, stay gibi fiillerde y’den önce ünlü vardır. Bunlarda y kalır: play**ed**, enjoy**ed**, stay**ed**."
+  },
+  {
+   "t": "baslik",
+   "m": "Ne zaman oldu?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "two years ago",
+      "We moved to Ankara."
+     ],
+     [
+      "last month",
+      "We visited a palace."
+     ],
+     [
+      "yesterday",
+      "We visited a museum."
+     ],
+     [
+      "today",
+      "We are at school."
+     ]
+    ]
+   },
+   "alt": "İki yıl önce taşındık, geçen ay saray gezdik, dün müze gezdik, bugün okuldayız"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**yesterday** (dün): I watched a film yesterday. (Dün bir film izledim.)",
+    "**last** week / month / year (geçen hafta / ay / yıl): She danced last week. (Geçen hafta dans etti.)",
+    "two days **ago** (iki gün önce): They arrived two days ago. (İki gün önce vardılar.)"
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Teacher: Tell us about your trip, Azra. (Bize gezini anlat, Azra.)\nAzra: We visited a museum yesterday. A guide showed us ancient statues. (Dün bir müze gezdik. Bir rehber bize çok eski heykeller gösterdi.)\nTeacher: Great! (Harika!)\nAzra: Then we walked in the garden and I counted twelve cats! (Sonra bahçede yürüdük ve on iki kedi saydım!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Cümlede yesterday, last ya da ago görürsen iş bitmiştir: fiile **-ed** gerekir. Bazı fiiller bu kurala uymaz (go → went gibi), onları 19. konuda öğreneceksin."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏛️",
+   "en": "museum",
+   "tr": "müze",
+   "c": "The museum opens at ten.",
+   "ct": "Müze saat onda açılır."
+  },
+  {
+   "s": "🗿",
+   "en": "statue",
+   "tr": "heykel",
+   "c": "There is a lion statue in the garden.",
+   "ct": "Bahçede bir aslan heykeli var."
+  },
+  {
+   "s": "🏰",
+   "en": "palace",
+   "tr": "saray",
+   "c": "The sultan lived in this palace.",
+   "ct": "Padişah bu sarayda yaşadı."
+  },
+  {
+   "s": "🗼",
+   "en": "tower",
+   "tr": "kule",
+   "c": "The tower is 60 metres high.",
+   "ct": "Kule 60 metre yüksekliğinde."
+  },
+  {
+   "s": "🏺",
+   "en": "ancient",
+   "tr": "çok eski, antik",
+   "c": "This ancient coin is from Ephesus.",
+   "ct": "Bu antik para Efes’ten."
+  },
+  {
+   "s": "🚶",
+   "en": "tour",
+   "tr": "rehberli gezi",
+   "c": "The tour started at the gate.",
+   "ct": "Rehberli gezi kapıda başladı."
+  },
+  {
+   "s": "🧍",
+   "en": "visitor",
+   "tr": "ziyaretçi",
+   "c": "Every visitor needs a ticket.",
+   "ct": "Her ziyaretçiye bir bilet gerekir."
+  },
+  {
+   "s": "🎨",
+   "en": "painting",
+   "tr": "tablo, resim",
+   "c": "This painting is 300 years old.",
+   "ct": "Bu tablo 300 yaşında."
+  },
+  {
+   "s": "🚌",
+   "en": "trip",
+   "tr": "gezi",
+   "c": "Our school trip was fun.",
+   "ct": "Okul gezimiz eğlenceliydi."
+  },
+  {
+   "s": "😍",
+   "en": "admire",
+   "tr": "hayranlıkla bakmak",
+   "c": "People admire the old paintings.",
+   "ct": "İnsanlar eski tablolara hayranlıkla bakar."
+  },
+  {
+   "s": "🧭",
+   "en": "explore",
+   "tr": "gezip keşfetmek",
+   "c": "I want to explore the castle.",
+   "ct": "Kaleyi gezip keşfetmek istiyorum."
+  },
+  {
+   "s": "💰",
+   "en": "coin",
+   "tr": "madeni para",
+   "c": "The coin is made of gold.",
+   "ct": "Bu para altından yapılmış."
+  },
+  {
+   "s": "✍️",
+   "en": "describe",
+   "tr": "betimlemek",
+   "c": "Describe the picture in three sentences.",
+   "ct": "Resmi üç cümleyle betimle."
+  },
+  {
+   "s": "🔎",
+   "en": "discover",
+   "tr": "bulmak, ortaya çıkarmak",
+   "c": "Scientists discover new things every year.",
+   "ct": "Bilim insanları her yıl yeni şeyler bulur."
+  },
+  {
+   "s": "🌟",
+   "en": "world famous",
+   "tr": "dünyaca ünlü",
+   "c": "Topkapı Palace is world famous.",
+   "ct": "Topkapı Sarayı dünyaca ünlüdür."
+  },
+  {
+   "s": "📜",
+   "en": "century",
+   "tr": "yüzyıl",
+   "c": "This bridge is from the 16th century.",
+   "ct": "Bu köprü 16. yüzyıldan kalma."
+  },
+  {
+   "s": "🧿",
+   "en": "object",
+   "tr": "nesne, eşya",
+   "c": "You can't touch the objects.",
+   "ct": "Eşyalara dokunamazsın."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "-ed makinesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir makine düşün: üstten fiilin yalın hâlini atıyorsun, alttan geçmiş zaman çıkıyor. Makine önce fiilin **son harflerine** bakıyor."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "veri",
+        "m": "Fiili yaz"
+       },
+       {
+        "s": "karar",
+        "m": "Sonu -e mi?",
+        "hayir": "Sonraki soruya geç"
+       },
+       {
+        "s": "uc",
+        "m": "-d ekle: danced"
+       }
+      ]
+     },
+     "alt": "Fiil -e ile bitiyorsa yalnız -d eklenir"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Makineye giren",
+      "Makinenin gördüğü",
+      "Çıkan"
+     ],
+     "sat": [
+      [
+       "live",
+       "sonu e",
+       "lived (yaşadı)"
+      ],
+      [
+       "study",
+       "ünsüz + y",
+       "studied (çalıştı)"
+      ],
+      [
+       "plan",
+       "kısa ünlü + n",
+       "planned (planladı)"
+      ],
+      [
+       "stay",
+       "ünlü + y",
+       "stayed (kaldı)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Cümlede ise parçalar hep aynı yerde durur: kişi, -ed’li fiil, kalanı, zaman."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Dün",
+        "parca": [
+         {
+          "m": "She",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "visited",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "a palace",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "yesterday",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Geçen yıl",
+        "parca": [
+         {
+          "m": "They",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "lived",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "in Izmir",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "last year",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "She visited a palace yesterday. They lived in Izmir last year."
+    }
+   ],
+   "soru": {
+    "s": "Makineye “carry” atarsan ne çıkar?",
+    "sec": [
+     "carried",
+     "carryed",
+     "carryied"
+    ],
+    "a": "Ünsüz + y ile bitiyor: y gider, -ied gelir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Umut’un gezi günlüğü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut dün sınıfıyla bir müzeye gitti. Akşam günlüğüne şunları yazdı."
+    },
+    {
+     "t": "ornek",
+     "m": "Dear Diary, (Sevgili günlük,)\nYesterday we visited the city museum. We arrived at ten o'clock and waited at the entrance. (Dün şehir müzesini gezdik. Saat onda vardık ve girişte bekledik.)\nThe tour started with ancient coins. Then we looked at an exhibition of old toys. (Rehberli gezi antik paralarla başladı. Sonra eski oyuncaklar sergisine baktık.)\nI liked a wooden horse best. A child played with it 200 years ago! (En çok tahta bir atı beğendim. 200 yıl önce bir çocuk onunla oynamış!)"
+    },
+    {
+     "t": "p",
+     "m": "Günlükteki fiillere bak: visited, arrived, waited, started, looked, liked, played. Hepsi olup bitmiş işler, hepsi -ed ile."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sen de bu akşam üç cümle yaz: Today I walked … I watched … I helped … (Bugün … yürüdüm, … izledim, … yardım ettim.)"
+    }
+   ],
+   "soru": {
+    "s": "Umut en çok neyi beğendi?",
+    "sec": [
+     "a wooden horse",
+     "an ancient coin",
+     "the city garden"
+    ],
+    "a": "“I liked a wooden horse best” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçenin -di’si, İngilizcenin -ed’i",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki dil de geçmişi fiilin **sonuna** bir ek takarak anlatır. Türkçede kişi de ekle söylenir, İngilizcede kişi ayrı sözcük olarak başta kalır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "gez-**di**-m",
+       "**I** visit**ed**"
+      ],
+      [
+       "gez-**di**-n",
+       "**You** visit**ed**"
+      ],
+      [
+       "gez-**di**-k",
+       "**We** visit**ed**"
+      ],
+      [
+       "gez-**di**-ler",
+       "**They** visit**ed**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Gördün mü? Türkçede ek kişiye göre değişir: -m, -n, -k, -ler. İngilizcede -ed hiç değişmez, yalnız baştaki I, you, we, they değişir. Bu yüzden özneyi yazmayı unutma."
+    },
+    {
+     "t": "ipucu",
+     "m": "Küçük hile: Türkçe cümlede **-di, -dı, -tı** duyarsan elin -ed’e gitsin. “Yürü**dü**k” → We walk**ed**."
+    }
+   ],
+   "soru": {
+    "s": "“Dün yürüdüm.” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "I walked yesterday.",
+     "Walked yesterday.",
+     "I walk yesterday."
+    ],
+    "a": "Özne ayrı yazılır (I), bitmiş iş için -ed gerekir."
+   }
+  }
+ ],
+ "derin": [
+  "İngilizcede **geniş zaman** düzenli tekrarlanan işleri, **geçmiş zaman** bitmiş işleri anlatır. “I visit my aunt every Sunday.” (Her pazar teyzemi ziyaret ederim.) bugün de süren bir alışkanlıktır. “I visited my aunt last Sunday.” (Geçen pazar teyzemi ziyaret ettim.) ise bir kez olmuş ve bitmiştir. Farkı yapan yalnızca iki harftir.",
+  "Neden stop**pp**ed ama wait**t**ed değil? Çünkü harf ikileme kısa, tek bir ünlüden sonra gelen tek ünsüz içindir: st**o**p, pl**a**n. Wait sözcüğünde yan yana iki ünlü var (a, i), bu yüzden t ikilenmez: waited. Aynı nedenle look → looked, rain → rained olur. Bu kural stop, plan, shop gibi kısa fiiller içindir; visit, listen, discover gibi uzun fiillerde harf ikilenmez: visited.",
+  "**Ago** Türkçedeki “önce” gibidir ve süreden **sonra** gelir: three weeks ago (üç hafta önce). **Last** ise süreden önce gelir: last week (geçen hafta). “Last” ya da “yesterday” varken başa in ya da on yazılmaz: “on last Monday” değil, “last Monday” denir.",
+  "Müzeler geçmiş zamanın evidir. Oradaki her etikette -ed’li fiiller bulursun: people **used** this pot (insanlar bu çömleği kullandı), a farmer **discovered** it (onu bir çiftçi buldu). Bir eşyanın hikâyesini anlatmak istediğinde bu zaman senin en iyi yardımcındır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Geçen hafta bir saray gezdik.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: biz → We.",
+    "“Gezdik” bitmiş bir iş: visit + ed → visited.",
+    "Ne gezdik: a palace. Ne zaman: last week, en sonda."
+   ],
+   "sonuc": "We visited a palace last week."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “My brother studys English yesterday.”",
+   "adimlar": [
+    "Yesterday var, iş bitmiş: -s değil, geçmiş zaman gerekir.",
+    "Study ünsüz + y ile biter: y gider, -ied gelir."
+   ],
+   "sonuc": "My brother studied English yesterday. (Erkek kardeşim dün İngilizce çalıştı.)"
+  },
+  {
+   "soru": "Metni okuyalım: “The visitors arrived at two. They explored the old castle for an hour. Then they rested in the café.” Ziyaretçiler kafeye yaklaşık ne zaman geçti?",
+   "adimlar": [
+    "Saat ikide vardılar: arrived at two.",
+    "Kaleyi bir saat gezdiler: for an hour.",
+    "2 + 1 saat: saat üçte kafeye geçtiler."
+   ],
+   "sonuc": "At about three o'clock. (Saat üç civarında.)"
+  },
+  {
+   "soru": "Cümleleri sıraya koyalım:\nI. Then the tour started.\nII. We arrived at the museum at nine.\nIII. After the tour, we walked back to the bus.",
+   "adimlar": [
+    "Önce müzeye varılır: II.",
+    "Then (sonra) gezi başlar: I.",
+    "After the tour (geziden sonra) en sondur: III."
+   ],
+   "sonuc": "II – I – III"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“We visit a museum yesterday.”",
+   "dogru": "Yesterday bitmiş bir günü anlatır: We visit**ed** a museum yesterday."
+  },
+  {
+   "yanlis": "“She visiteds the palace.”",
+   "dogru": "Geçmiş zamanda he, she, it için -s eklenmez: She **visited** the palace."
+  },
+  {
+   "yanlis": "“I studyed / I stoped.”",
+   "dogru": "Yazıma dikkat: stud**ied** (y gider), sto**pp**ed (p iki kez)."
+  },
+  {
+   "yanlis": "“They arrived ago two days.”",
+   "dogru": "Ago süreden sonra gelir: They arrived **two days ago**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Statue” hangisidir?",
+   "sec": [
+    "heykel",
+    "sergi",
+    "saray",
+    "giriş"
+   ],
+   "a": "Statue heykel demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗿 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ a museum yesterday.”",
+   "sec": [
+    "visited",
+    "visit",
+    "visits",
+    "visiting"
+   ],
+   "a": "Yesterday (dün) bitmiş işi gösterir: visited.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️"
+   }
+  },
+  {
+   "s": "Padişahların, kralların yaşadığı büyük yapı hangisidir?",
+   "sec": [
+    "palace",
+    "object",
+    "century",
+    "tour"
+   ],
+   "a": "Palace saraydır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👑 🏠"
+   }
+  },
+  {
+   "s": "“Dance” fiilinin geçmiş zamanı nasıl yazılır?",
+   "sec": [
+    "danced",
+    "danceed",
+    "dancied",
+    "danct"
+   ],
+   "a": "Sonu -e olan fiile yalnız -d eklenir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💃"
+   }
+  },
+  {
+   "s": "Hangisi geçmiş zamanı gösterir?",
+   "sec": [
+    "yesterday",
+    "tomorrow",
+    "now",
+    "every day"
+   ],
+   "a": "Yesterday “dün” demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ TV last night.”",
+   "sec": [
+    "watched",
+    "watches",
+    "watch",
+    "watching"
+   ],
+   "a": "Last night (dün gece) bitmiştir: watched.",
+   "r": {
+    "tur": "emoji",
+    "m": "📺 🌙"
+   }
+  },
+  {
+   "s": "Müzeye ya da sergiye gezmeye gelen kişiye ne denir?",
+   "sec": [
+    "visitor",
+    "statue",
+    "entrance",
+    "century"
+   ],
+   "a": "Visit gezmek, visitor ziyaretçi demektir."
+  },
+  {
+   "s": "“Play” fiilinin geçmiş zamanı hangisidir?",
+   "sec": [
+    "played",
+    "plaied",
+    "playd",
+    "playied"
+   ],
+   "a": "Y’den önce ünlü (a) var, y kalır: played.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽"
+   }
+  },
+  {
+   "s": "Metni oku: “Last Saturday Nehir and her dad visited a castle. They climbed 200 steps. At the top they looked at the sea and shared a sandwich.”\nTepede ne yaptılar?",
+   "sec": [
+    "They looked at the sea.",
+    "They climbed a tree.",
+    "They cooked fish.",
+    "They visited a museum."
+   ],
+   "a": "At the top (tepede) denize baktılar ve sandviç paylaştılar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏰 🌊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "He stopped at the entrance.",
+    "He stoped at the entrance.",
+    "He stoppeds at the entrance.",
+    "He was stop at the entrance."
+   ],
+   "a": "Stop kısa ünlü + tek ünsüzle biter, p iki kez yazılır.",
+   "zor": true
+  },
+  {
+   "s": "Cümleleri sıraya koy:\nI. Then we looked at the statues.\nII. We arrived at the museum at ten.\nIII. In the end, we walked back to the bus.\nIV. We waited at the entrance for five minutes.",
+   "sec": [
+    "II – IV – I – III",
+    "II – I – III – IV",
+    "IV – III – II – I",
+    "I – II – IV – III"
+   ],
+   "a": "Varış, girişte bekleme, heykeller, otobüse dönüş.",
+   "zor": true
+  },
+  {
+   "s": "Bugün çarşamba. Elif “I visited my aunt two days ago.” diyor. Teyzesini hangi gün ziyaret etti?",
+   "sec": [
+    "Monday",
+    "Tuesday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": "Two days ago iki gün önce demektir: çarşambadan iki gün önce pazartesi.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Exhibition” nedir?",
+   "sec": [
+    "sergi",
+    "heykel",
+    "yüzyıl",
+    "bilet"
+   ],
+   "a": "Müzede eşyaların gösterildiği sergi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Baran ____ his heavy bag to the bus.” (Dün)",
+   "sec": [
+    "carried",
+    "carryed",
+    "carrys",
+    "carrid"
+   ],
+   "a": "Carry ünsüz + y ile biter: carried.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 🚌"
+   }
+  },
+  {
+   "s": "“Ancient” sözcüğünün **zıt** anlamlısı hangisidir?",
+   "sec": [
+    "modern",
+    "old",
+    "famous",
+    "big"
+   ],
+   "a": "Ancient çok eski, modern yeni demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏺 ↔️ 🏢"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They arrived three hours ____.”",
+   "sec": [
+    "ago",
+    "last",
+    "yesterday",
+    "before ago"
+   ],
+   "a": "Süre + ago: three hours ago (üç saat önce)."
+  },
+  {
+   "s": "Hangisi -ed alırken son harfini iki kez yazar?",
+   "sec": [
+    "plan",
+    "wait",
+    "look",
+    "rain"
+   ],
+   "a": "Plan → planned. Ötekilerde yan yana iki ünlü var: waited, looked, rained."
+  },
+  {
+   "s": "“Biz müzeye saat onda vardık.” cümlesinin İngilizcesi hangisidir?",
+   "sec": [
+    "We arrived at the museum at ten.",
+    "We arrive at the museum at ten.",
+    "We arrived ten at the museum.",
+    "We are arrived at the museum at ten."
+   ],
+   "a": "Vardık: arrived. Yanında are gelmez, saat at ten ile sonda söylenir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Millions of people know this palace. It is ____.”",
+   "sec": [
+    "world famous",
+    "a visitor",
+    "a century",
+    "yesterday"
+   ],
+   "a": "Milyonlarca kişi biliyorsa dünyaca ünlüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌍 🌟"
+   }
+  },
+  {
+   "s": "Hangi fiil geçmiş zamanda **yanlış** yazılmıştır?",
+   "sec": [
+    "enjoied",
+    "lived",
+    "tried",
+    "stayed"
+   ],
+   "a": "Enjoy’da y’den önce ünlü var: enjoyed."
+  },
+  {
+   "s": "Tabloya bak:\n10.00 – tour of the palace\n11.30 – lunch in the garden\n13.00 – toy exhibition\nDün bu programa uyan Mert saat 13.00’te ne yaptı?",
+   "sec": [
+    "He looked at old toys.",
+    "He explored the palace.",
+    "He finished breakfast.",
+    "He played in the garden."
+   ],
+   "a": "13.00’te oyuncak sergisi var: eski oyuncaklara baktı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “A farmer worked in his field in 1950. He discovered an ancient gold cup there. Today, the cup is in a museum and visitors admire it.”\nHangisi **söylenemez**?",
+   "sec": [
+    "The farmer sold the cup in a shop.",
+    "The farmer found the cup in a field.",
+    "People can see the cup today.",
+    "The cup is very old."
+   ],
+   "a": "Metinde satmaktan söz edilmiyor. Bardak bugün müzede.",
+   "r": {
+    "tur": "emoji",
+    "m": "👨‍🌾 🏆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Derin’in yazısında hangi fiil düzeltilmelidir?\n“Yesterday we **arrived** early. The guide **talked** about the statues. We **listen** to her and **asked** questions.”",
+   "sec": [
+    "listen → listened",
+    "arrived → arrive",
+    "talked → talks",
+    "asked → askd"
+   ],
+   "a": "Bütün işler dün bitti: listen de -ed almalı.",
+   "zor": true
+  },
+  {
+   "s": "Grafik bir müzenin geçen haftaki ziyaretçilerini gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "The museum was busiest on Sunday.",
+    "The museum was busiest on Friday.",
+    "40 people visited on Sunday.",
+    "90 people visited on Friday."
+   ],
+   "a": "En uzun sütun pazar: 90 ziyaretçi.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Visitors last week",
+    "veri": [
+     [
+      "Friday",
+      40
+     ],
+     [
+      "Saturday",
+      70
+     ],
+     [
+      "Sunday",
+      90
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Biletini gösterip müzeye adım attığın yer neresidir?",
+   "sec": [
+    "the entrance",
+    "the statue",
+    "the century",
+    "the exhibition"
+   ],
+   "a": "Entrance giriş demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎫 🚪"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My grandparents ____ in a village in 1975.”",
+   "sec": [
+    "lived",
+    "live",
+    "lives",
+    "are living"
+   ],
+   "a": "1975 geçmişte kaldı: lived.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 👴 🏡"
+   }
+  },
+  {
+   "s": "“Describe your room.” diyen öğretmen senden ne istiyor?",
+   "sec": [
+    "odanı anlatmanı",
+    "odanı toplamanı",
+    "odanı boyamanı",
+    "odanı göstermemeni"
+   ],
+   "a": "Describe betimlemek, yani nasıl olduğunu anlatmak demektir."
+  },
+  {
+   "s": "“I ____ the trip. It was great!” boşluğuna hangisi uyar?",
+   "sec": [
+    "enjoyed",
+    "enjoying",
+    "enjoys",
+    "enjoyd"
+   ],
+   "a": "Gezi bitti: enjoy + ed.",
+   "r": {
+    "tur": "emoji",
+    "m": "😊 🚌"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Azra usually ____ to school, but yesterday she ____ a taxi with her mum.”",
+   "sec": [
+    "walks / shared",
+    "walked / shares",
+    "walks / shares",
+    "walk / shared"
+   ],
+   "a": "Usually alışkanlık: walks. Yesterday bitmiş iş: shared.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶‍♀️ 🚕"
+   }
+  },
+  {
+   "s": "100 yıllık süreye ne denir?",
+   "sec": [
+    "century",
+    "object",
+    "tour",
+    "week"
+   ],
+   "a": "Century yüzyıldır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💯"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: last / the / we / castle / explored / week",
+   "sec": [
+    "We explored the castle last week.",
+    "We last week explored castle the.",
+    "Last week the castle explored we.",
+    "We castle the explored last week."
+   ],
+   "a": "Kişi + fiil (-ed) + ne + ne zaman."
+  },
+  {
+   "s": "“Dün yağmur yağdı.” hangisidir?",
+   "sec": [
+    "It rained yesterday.",
+    "It rains yesterday.",
+    "It rainned yesterday.",
+    "Yesterday rained."
+   ],
+   "a": "Rain’de iki ünlü var, n ikilenmez. Cümlede özne (it) gerekir."
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Your photos are beautiful! Is this a real palace?\nB: Yes! ____\nA: Lucky you!",
+   "sec": [
+    "We visited it last summer.",
+    "We visit it tomorrow.",
+    "We are palace.",
+    "We visited it next summer."
+   ],
+   "a": "Fotoğraflar çekilmiş, gezi bitmiş: visited it last summer.",
+   "r": {
+    "tur": "emoji",
+    "m": "📸 🏰"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Kerem wanted to see the dinosaur exhibition. He arrived at 5.10 p.m., but the museum closed at 5 p.m. He visited it the next day.”\nKerem ilk gün neden sergiyi göremedi?",
+   "sec": [
+    "He arrived late.",
+    "He arrived early.",
+    "He hated dinosaurs.",
+    "He lost his ticket."
+   ],
+   "a": "Müze 5’te kapandı, Kerem 5.10’da vardı: geç kaldı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦕"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. She cooked dinner last night.\nII. They played football ago two days.\nIII. He studied in the library yesterday.\nIV. We tryed the soup.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: two days ago olmalı. IV: tried olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Zaman çizelgesine göre hangisi doğrudur?",
+   "sec": [
+    "The museum opened before the café.",
+    "The café opened before the museum.",
+    "The palace closed last year.",
+    "The museum closed in 1990."
+   ],
+   "a": "Müze 1990’da, kafe 2015’te açıldı.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1850",
+      "A rich man lived in the palace."
+     ],
+     [
+      "1990",
+      "The palace opened as a museum."
+     ],
+     [
+      "2015",
+      "The museum café opened."
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Müzede “Don't touch the objects.” yazıyor. Ne yapmamalısın?",
+   "sec": [
+    "eşyalara dokunmak",
+    "fotoğraf çekmek",
+    "yüksek sesle konuşmak",
+    "girişte beklemek"
+   ],
+   "a": "Touch dokunmak, object eşya demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏺 ✋"
+   }
+  },
+  {
+   "s": "Hangi üç fiilin geçmişi yalnızca -d eklenerek yazılır?",
+   "sec": [
+    "live, arrive, dance",
+    "visit, watch, help",
+    "carry, study, try",
+    "stop, plan, shop"
+   ],
+   "a": "Üçü de -e ile biter: lived, arrived, danced."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“People ____ this statue every day because it is beautiful.”",
+   "sec": [
+    "admire",
+    "admired",
+    "admires",
+    "admiring"
+   ],
+   "a": "Every day bir alışkanlık: geniş zaman. People çoğul olduğu için -s yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "😍 🗿"
+   }
+  },
+  {
+   "s": "“The tour ____ at nine and ____ at eleven yesterday.” boşluklarına hangileri gelir?",
+   "sec": [
+    "started / finished",
+    "starts / finishes",
+    "started / finish",
+    "start / finished"
+   ],
+   "a": "Yesterday: iki iş de bitti, ikisi de -ed alır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶 🕘"
+   }
+  },
+  {
+   "s": "Hangi cümlede iş **bitmiştir**?",
+   "sec": [
+    "Nehir painted a palace.",
+    "Nehir paints a palace every year.",
+    "Nehir is painting a palace now.",
+    "Nehir wants to paint a palace."
+   ],
+   "a": "Painted geçmiş zamandır. Ötekiler alışkanlık, şu an ve istek anlatır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨"
+   }
+  },
+  {
+   "s": "Bir kaşif yeni bir ada buluyor. Hangi fiil bu işi anlatır?",
+   "sec": [
+    "discover",
+    "wait",
+    "describe",
+    "close"
+   ],
+   "a": "Discover daha önce bilinmeyeni bulmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛵ 🏝️"
+   }
+  },
+  {
+   "s": "“On last Monday we helped our neighbour.” cümlesindeki hata nedir?",
+   "sec": [
+    "“On” yazılmamalı.",
+    "“Helped” yerine “help” olmalı.",
+    "“We” yazılmamalı.",
+    "“Monday” küçük harfle yazılmalı."
+   ],
+   "a": "Last ile on kullanılmaz: Last Monday we helped our neighbour."
+  },
+  {
+   "s": "“Geçen yıl” hangisidir?",
+   "sec": [
+    "last year",
+    "year ago",
+    "next year",
+    "every year"
+   ],
+   "a": "Last geçen demektir. “Bir yıl önce” demek için “a year ago” gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 ⬅️"
+   }
+  },
+  {
+   "s": "Metni oku: “Ela, Can and Derin visited three different places yesterday. Ela looked at paintings. Can wasn't at the castle. Derin climbed up a high tower in a castle.”\nYerler: art museum, castle, science centre. Can nereyi gezdi?",
+   "sec": [
+    "the science centre",
+    "the art museum",
+    "the castle",
+    "the tower"
+   ],
+   "a": "Ela tablolara baktı: sanat müzesi. Derin kalede. Can’a bilim merkezi kalır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 🏰 🔬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Müze etiketi: “People used this pot in the 5th century. They carried water in it. A student discovered it near a river in 1987.”\nEtikete göre hangisi doğrudur?",
+   "sec": [
+    "People carried water in the pot.",
+    "A student used the pot in the 5th century.",
+    "The pot is from 1987.",
+    "People cooked soup in the pot."
+   ],
+   "a": "“They carried water in it”: içinde su taşıdılar. 1987 bulunduğu yıldır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏺 💧"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert dün ne yaptıysa çizelgede ✔ var:\nwatch a film ✔ – study maths ✘ – help his mum ✔ – play chess ✘\nMert’in günlüğünde hangi cümle olabilir?",
+   "sec": [
+    "I watched a film and helped my mum.",
+    "I studied maths and played chess.",
+    "I watched a film and played chess.",
+    "I helped my mum and studied maths."
+   ],
+   "a": "✔ olanlar: film izledi, annesine yardım etti.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🧹"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Our tour started at 10.00. We explored the palace for two hours. After that, we rested in the garden for 30 minutes and then walked to the bus.”\nOtobüse ne zaman yürümeye başladılar?",
+   "sec": [
+    "at 12.30",
+    "at 12.00",
+    "at 10.30",
+    "at 2.30"
+   ],
+   "a": "10.00 + 2 saat = 12.00. 30 dakika dinlenince 12.30.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏰 ➡️ 🌳 ➡️ 🚌"
+   },
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,1009 @@
+{
+ "id": "6fen-20",
+ "ad": "Yoğunluğu Hesaplama",
+ "simge": "⚖️",
+ "ozet": "Kütleyi ve hacmi ölçecek, kütleyi hacme bölerek yoğunluğu bulacak, yoğunlukla maddeleri birbirinden ayıracaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Aynı boyda iki küp düşün: biri tahta, biri demir. Dışarıdan aynı yeri kaplarlar ama demiri kaldırmak çok daha zordur. Çünkü demir, **aynı yere daha çok madde** sığdırmıştır. İşte bu fikrin adı yoğunluktur."
+  },
+  {
+   "t": "p",
+   "m": "**Yoğunluk**, bir maddenin **1 cm³'ünün kütlesidir**. Kütleyi hacme bölerek bulunur:"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Yoğunluk = kütle ÷ hacim**. Kütle gram (g), hacim santimetreküp (cm³) ise yoğunluğun birimi **g/cm³** olur ve “gram bölü santimetreküp” diye okunur."
+  },
+  {
+   "t": "baslik",
+   "m": "Önce ölç: kütle ve hacim"
+  },
+  {
+   "t": "p",
+   "m": "**Kütle** eşit kollu teraziyle ölçülür. **Hacim**, maddenin kapladığı yerdir. Sıvının hacmi, üzerinde çizgiler olan **dereceli silindirle** ölçülür. Silindirde mL yazıyorsa şaşırma: 1 mL ile 1 cm³ aynı hacimdir."
+  },
+  {
+   "t": "p",
+   "m": "Taş gibi düzgün olmayan bir katının hacmini **suyla** bulursun. Silindirdeki suyun seviyesini oku, cismi yavaşça bırak, yeni seviyeyi oku. **Son hacim − ilk hacim = cismin hacmi**. Cisim suya tam batmalı, suda çözünmemeli ve su taşmamalıdır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kütleyi terazide ölç: 60 g",
+     "Silindirdeki suyu oku: 50 cm³",
+     "Taşı bırak, yeniden oku: 70 cm³",
+     "Hacim: 70 − 50 = 20 cm³",
+     "Yoğunluk: 60 ÷ 20 = 3 g/cm³"
+    ]
+   },
+   "alt": "Bir taşın yoğunluğunu bulmanın beş adımı"
+  },
+  {
+   "t": "p",
+   "m": "Cisim silindire sığmazsa **taşırma kabı** kullanılır. Kap, oluğundan su akacak düzeye kadar tam doldurulur. Cisim bırakılınca taşan su ayrı bir kapta toplanıp ölçülür. **Taşan suyun hacmi, tamamen batan cismin hacmine eşittir.**"
+  },
+  {
+   "t": "baslik",
+   "m": "Miktar artarsa yoğunluk artar mı?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Su",
+    "Kütle",
+    "Hacim",
+    "Yoğunluk"
+   ],
+   "sat": [
+    [
+     "Yarım bardak",
+     "100 g",
+     "100 cm³",
+     "1 g/cm³"
+    ],
+    [
+     "Bir bardak",
+     "200 g",
+     "200 cm³",
+     "1 g/cm³"
+    ],
+    [
+     "Bir şişe",
+     "1000 g",
+     "1000 cm³",
+     "1 g/cm³"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Aynı saf maddenin kütlesi iki katına çıkınca hacmi de iki katına çıkar. Bölüm **hep aynı** kalır. Bu yüzden yoğunluk, aynı koşullarda saf maddeler için **ayırt edici bir özelliktir**: Küçük altın küpe ile büyük altın külçenin yoğunluğu aynıdır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Su",
+      1
+     ],
+     [
+      "Alüminyum",
+      2.7
+     ],
+     [
+      "Demir",
+      7.9
+     ],
+     [
+      "Gümüş",
+      10.5
+     ],
+     [
+      "Altın",
+      19.3
+     ]
+    ]
+   },
+   "alt": "Su 1, alüminyum 2,7, demir 7,9, gümüş 10,5 ve altın 19,3 gram bölü santimetreküp olan sütun grafiği"
+  },
+  {
+   "t": "ornek",
+   "m": "Elif'in anahtarlığı 54 g. Silindirdeki su 40 cm³'ten 60 cm³'e çıktı. Hacim: 60 − 40 = 20 cm³. Yoğunluk: 54 ÷ 20 = **2,7 g/cm³**. Grafiğe bakılırsa anahtarlık alüminyumdan yapılmış olabilir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Bölmeler ve noktalar",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda aynı büyüklükte iki kutu çiz. Her kutu 4 bölmeli olsun ve her bölme 1 cm³'ü göstersin. Her **nokta 1 gram** olsun. Birinci kutuya 8, ikinci kutuya 20 nokta koy."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "1. kutu",
+        "parca": [
+         {
+          "m": "2 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "2 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "2 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "2 g",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "2. kutu",
+        "parca": [
+         {
+          "m": "5 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "5 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "5 g",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "5 g",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Dörder bölmeli iki kutu; birincide her bölme 2 gram, ikincide her bölme 5 gram"
+    },
+    {
+     "t": "p",
+     "m": "Noktaları bölmelere eşit dağıt. Birinci kutuda bölme başına 8 ÷ 4 = 2, ikincide 20 ÷ 4 = 5 nokta düşer. İşte yoğunluk budur: **bir bölmeye düşen gram**."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi ikinci kutunun yarısını kes. Geriye 2 bölme ve 10 nokta kalır: 10 ÷ 2 = 5. Bölme sayısı azaldı ama **bölme başına nokta değişmedi**."
+    }
+   ],
+   "soru": {
+    "s": "Modelde 3 bölmeye toplam 12 nokta eşit dağıtılıyor. Her bölme 1 cm³, her nokta 1 g ise yoğunluk kaçtır?",
+    "sec": [
+     "4 g/cm³",
+     "36 g/cm³",
+     "9 g/cm³"
+    ],
+    "a": "Bir bölmeye düşen gram: 12 ÷ 3 = 4."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Antikacıdaki kaşık",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut'un dedesi bitpazarından parlak bir kaşık almıştı. Satıcı “saf gümüş” demişti. Umut, “Rengine bakarak anlayamayız ama ölçebiliriz.” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Mutfak terazisi 72 g gösterdi. Sonra kaşığı dereceli silindirdeki suya tamamen batırdılar. Su 100 cm³'ten 109 cm³'e çıktı. Demek ki kaşığın hacmi 9 cm³'tü."
+    },
+    {
+     "t": "p",
+     "m": "Umut hesapladı: 72 ÷ 9 = **8 g/cm³**. Saf gümüşün yoğunluğu ise 10,5 g/cm³. Kaşık saf gümüş **olamazdı**. Dede güldü: “Olsun, çorba aynı çorba.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kaşığın biçimi ne kadar karışık olursa olsun su onun hacmini doğru söyler. Yeter ki kaşık tamamen batsın."
+    }
+   ],
+   "soru": {
+    "s": "Kaşık saf gümüş olsaydı 9 cm³'lük kaşığın kütlesi nasıl olurdu?",
+    "sec": [
+     "72 g'dan fazla olurdu",
+     "72 g'dan az olurdu",
+     "Yine 72 g olurdu"
+    ],
+    "a": "Saf gümüşün her cm³'ü 10,5 g'dır. 9 × 10,5 = 94,5 g eder, yani 72'den fazladır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ontario'dan bir konu: Sıvıları karşılaştır",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinde 2007 tarihli programın 8. sınıfında kütle, hacim ve yoğunluk ilişkisi kurulur, farklı sıvıların yoğunlukları karşılaştırılır. Haydi biz de sıvılarla deneyelim."
+    },
+    {
+     "t": "p",
+     "m": "Adil karşılaştırma için her sıvıdan **aynı hacimde**, 100 cm³ alalım. Önce boş kabı tartalım, sonra sıvıyla dolu kabı. Aradaki fark **yalnız sıvının** kütlesidir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sıvı (100 cm³)",
+      "Boş kap",
+      "Dolu kap",
+      "Sıvının kütlesi"
+     ],
+     "sat": [
+      [
+       "Zeytinyağı",
+       "50 g",
+       "142 g",
+       "92 g"
+      ],
+      [
+       "Su",
+       "50 g",
+       "150 g",
+       "100 g"
+      ],
+      [
+       "Bal",
+       "50 g",
+       "190 g",
+       "140 g"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her kütleyi 100'e böl: zeytinyağı **0,92**, su **1**, bal **1,4** g/cm³. Hacimler eşit olduğu için kütlesi en büyük olan, en yoğun olandır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Deneyden sonra yağı lavaboya dökme. Bir şişede biriktirip atık yağ kumbarasına ver."
+    }
+   ],
+   "soru": {
+    "s": "Boş kabın kütlesini çıkarmayı unutursak hesapladığımız yoğunluk nasıl olur?",
+    "sec": [
+     "Gerçek değerden büyük",
+     "Gerçek değerden küçük",
+     "Gerçek değere eşit"
+    ],
+    "a": "Kütle fazla yazılmış olur. Bölünen büyüyünce sonuç da büyür."
+   }
+  }
+ ],
+ "derin": [
+  "Yoğunluk neden maddeden maddeye değişir? İki neden vardır: Taneciklerin **kendi kütleleri** farklıdır ve tanecikler **farklı sıklıkta** dizilir. Altının taneciklerinin kütlesi büyüktür ve birbirlerine yakın dururlar. Gazlarda ise tanecikler birbirinden çok uzaktır; bu yüzden havanın yoğunluğu suyunkinden yüzlerce kat küçüktür.",
+  "Isınan madde çoğunlukla genleşir, yani hacmi büyür. Kütlesi ise değişmez. Aynı kütle daha büyük hacme bölününce **yoğunluk azalır**. Bu yüzden tablolarda yoğunluğun yanında sıcaklık da yazar ve karşılaştırmalar aynı koşullarda yapılır.",
+  "Eski bir hikâyeye göre Arşimet, kralın tacının saf altın olup olmadığını suyun yardımıyla çözmüştü. Hikâyenin ayrıntıları kesin bilinmez ama fikir sağlamdır: Taca zarar vermeden hacmini bul, kütlesiyle karşılaştır. Saf altının her cm³'ü 19,3 g'dır; taç daha az çıkıyorsa içine daha az yoğun bir metal karışmış olabilir.",
+  "Yoğunluk bilgisi mühendislerin de işine yarar. Uçak gövdesinde hem dayanıklı hem de yoğunluğu küçük malzeme seçilir; çünkü aynı büyüklükteki parça daha hafif olur ve daha az yakıt harcanır. Dalgıç kemerinde ise küçük yere çok kütle sığsın diye yoğun bir metal tercih edilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Kütlesi 80 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+   "adimlar": [
+    "Yoğunluk = kütle ÷ hacim",
+    "80 ÷ 20 = 4"
+   ],
+   "sonuc": "4 g/cm³"
+  },
+  {
+   "soru": "Dereceli silindirde 35 cm³ su var. 50 g'lık misket bırakılınca su 55 cm³'e çıkıyor. Misketin yoğunluğu kaçtır?",
+   "adimlar": [
+    "Hacim: 55 − 35 = 20 cm³",
+    "Kütle: 50 g",
+    "Yoğunluk: 50 ÷ 20 = 2,5"
+   ],
+   "sonuc": "2,5 g/cm³"
+  },
+  {
+   "soru": "Yoğunluğu 8 g/cm³ olan metalden 6 cm³'lük bir parça kesiliyor. Parçanın kütlesi kaç gramdır?",
+   "adimlar": [
+    "8 g/cm³, 1 cm³'ün 8 g olduğunu söyler.",
+    "6 cm³ için 6 × 8 = 48"
+   ],
+   "sonuc": "48 g"
+  },
+  {
+   "soru": "Boş sürahi 300 g. Suyla ağzına kadar dolunca 800 g, aynı sürahi bir şurupla dolunca 950 g geliyor. Şurubun yoğunluğu kaçtır? (Suyun yoğunluğu 1 g/cm³)",
+   "adimlar": [
+    "Suyun kütlesi: 800 − 300 = 500 g",
+    "Suyun 1 cm³'ü 1 g olduğundan sürahinin hacmi 500 cm³'tür.",
+    "Şurubun kütlesi: 950 − 300 = 650 g",
+    "Yoğunluk: 650 ÷ 500 = 1,3"
+   ],
+   "sonuc": "1,3 g/cm³. Su, sürahinin hacmini ölçmemize yaradı."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Büyük ya da ağır olan cisim daha yoğundur sanmak.",
+   "dogru": "Yoğunluk toplam kütle değil, 1 cm³'ün kütlesidir. Koca bir çam kütüğü, küçük bir çividen daha az yoğundur."
+  },
+  {
+   "yanlis": "Hacmi kütleye bölmek.",
+   "dogru": "Birimi oku: g/cm³, yani gram bölü santimetreküp. Üstte gram, altta santimetreküp vardır."
+  },
+  {
+   "yanlis": "Silindirdeki son seviyeyi cismin hacmi olarak yazmak.",
+   "dogru": "Son seviyede su da vardır. İlk seviyeyi çıkarmayı unutma."
+  },
+  {
+   "yanlis": "Madde ikiye bölününce yoğunluğunun da yarıya indiğini düşünmek.",
+   "dogru": "Kütle de hacim de yarıya iner, bölüm aynı kalır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yoğunluk aşağıdakilerden hangisidir?",
+   "sec": [
+    "Maddenin 1 cm³'ünün kütlesi",
+    "Maddenin toplam kütlesi",
+    "Maddenin kapladığı yer",
+    "Maddenin 1 g'ının sıcaklığı"
+   ],
+   "a": "Kütleyi hacme bölünce 1 cm³'e düşen kütleyi buluruz."
+  },
+  {
+   "s": "Kütlesi 30 g, hacmi 10 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "3",
+    "300",
+    "20",
+    "40"
+   ],
+   "a": "30 ÷ 10 = 3.",
+   "h": "30/10"
+  },
+  {
+   "s": "Kütle gram, hacim santimetreküp olarak ölçülürse yoğunluğun birimi ne olur?",
+   "sec": [
+    "g/cm³",
+    "cm³/g",
+    "g",
+    "cm³"
+   ],
+   "a": "Kütle hacme bölündüğü için birim gram bölü santimetreküp olur."
+  },
+  {
+   "s": "Bir bardak sütün hacmini ölçmek için hangi araç kullanılır?",
+   "sec": [
+    "Dereceli silindir",
+    "Eşit kollu terazi",
+    "Dinamometre",
+    "Termometre"
+   ],
+   "a": "Dereceli silindirin üzerindeki çizgiler sıvının hacmini gösterir."
+  },
+  {
+   "s": "Dereceli silindirde 40 cm³ su var. İçine bırakılan taş tamamen batınca su 55 cm³'e çıkıyor. Taşın hacmi kaç cm³'tür?",
+   "sec": [
+    "15",
+    "55",
+    "95",
+    "40"
+   ],
+   "a": "Son hacimden ilk hacim çıkarılır: 55 − 40 = 15.",
+   "h": "55-40"
+  },
+  {
+   "s": "Saf bir maddenin 20 g'lık parçasının hacmi 10 cm³'tür. Aynı maddeden 60 g'lık parçanın yoğunluğu kaç g/cm³ olur?",
+   "sec": [
+    "2",
+    "6",
+    "3",
+    "120"
+   ],
+   "a": "Aynı saf maddenin yoğunluğu miktarla değişmez: 20 ÷ 10 = 2. Büyük parçanın hacmi de 30 cm³'tür.",
+   "h": "20/10"
+  },
+  {
+   "s": "Grafikte, hacimleri 10'ar cm³ olan dört küpün kütleleri var. Yoğunluğu en büyük olan hangisidir?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Hacimler eşitse kütlesi en büyük olan en yoğundur. L'nin yoğunluğu 7,9 g/cm³'tür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kütle (g)",
+    "veri": [
+     [
+      "K",
+      27
+     ],
+     [
+      "L",
+      79
+     ],
+     [
+      "M",
+      9
+     ],
+     [
+      "N",
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Yoğunluğu 8 g/cm³ olan bir metalin 5 cm³'ünün kütlesi kaç gramdır?",
+   "sec": [
+    "40",
+    "13",
+    "1,6",
+    "3"
+   ],
+   "a": "Her cm³ 8 g ise 5 cm³ 5 × 8 = 40 g'dır.",
+   "h": "5*8"
+  },
+  {
+   "s": "Nehir bir taşı terazide 60 g ölçtü. Sonra taşı, içinde 50 cm³ su olan silindire bıraktı; taş tamamen battı ve su 70 cm³'e çıktı. Taşın yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "3",
+    "1,2",
+    "30",
+    "2"
+   ],
+   "a": "Hacim 70 − 50 = 20 cm³, yoğunluk 60 ÷ 20 = 3.",
+   "h": "60/(70-50)",
+   "zor": true
+  },
+  {
+   "s": "Dört saf madde parçasının ölçümleri:\nK: 20 g, 10 cm³\nL: 30 g, 10 cm³\nM: 60 g, 20 cm³\nN: 50 g, 20 cm³\nHangi ikisi aynı maddeden olabilir?",
+   "sec": [
+    "L ve M",
+    "K ve L",
+    "M ve N",
+    "K ve N"
+   ],
+   "a": "Yoğunluklar: K 2, L 3, M 3, N 2,5. Aynı olanlar L ve M'dir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem taşırma kabını oluğa kadar tam doldurmadığını sonradan fark ediyor. Taşan suyu ölçüp taşın hacmi olarak yazmıştı. Hesapladığı yoğunluk için ne söylenir?",
+   "sec": [
+    "Gerçek değerden büyüktür, hacim eksik ölçülmüştür",
+    "Gerçek değerden küçüktür, hacim fazla ölçülmüştür",
+    "Gerçek değere eşittir, su yalnız kütleyi etkiler",
+    "Gerçek değerden küçüktür, kütle eksik ölçülmüştür"
+   ],
+   "a": "Suyun bir kısmı önce boşluğu doldurduğu için az su taşar. Küçük hacme bölmek sonucu büyütür.",
+   "zor": true
+  },
+  {
+   "s": "Boş bir silindir 80 g'dır. İçine 50 cm³ sıvı konunca toplam 120 g oluyor. Sıvının yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "0,8",
+    "2,4",
+    "1,6",
+    "1,25"
+   ],
+   "a": "Sıvının kütlesi 120 − 80 = 40 g, yoğunluğu 40 ÷ 50 = 0,8.",
+   "h": "(120-80)/50",
+   "zor": true
+  },
+  {
+   "s": "Yoğunluk hesabında kütleyi bulmak için hangi araç kullanılır?",
+   "sec": [
+    "Eşit kollu terazi",
+    "Dereceli silindir",
+    "Taşırma kabı",
+    "Cetvel"
+   ],
+   "a": "Kütle teraziyle ölçülür. Dereceli silindir ve taşırma kabı hacim içindir."
+  },
+  {
+   "s": "Resimdeki gibi bir küp, 8 tane 1 cm³'lük küçük küpün birleşmesiyle yapılmıştır. Kütlesi 16 g ise yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "2",
+    "8",
+    "128",
+    "0,5"
+   ],
+   "a": "Hacim 8 cm³'tür. 16 ÷ 8 = 2.",
+   "r": {
+    "tur": "sekil",
+    "ad": "kup"
+   },
+   "h": "16/8"
+  },
+  {
+   "s": "Saf suyun 100 cm³'ü 100 g gelir. Suyun yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "1",
+    "100",
+    "10",
+    "0"
+   ],
+   "a": "100 ÷ 100 = 1.",
+   "h": "100/100"
+  },
+  {
+   "s": "Saf altın bir külçe iki eşit parçaya kesiliyor. Parçalardan birinin yoğunluğu külçenin yoğunluğuna göre nasıldır?",
+   "sec": [
+    "Aynıdır",
+    "Yarısı kadardır",
+    "İki katıdır",
+    "Dörtte biri kadardır"
+   ],
+   "a": "Kütle de hacim de yarıya iner, bölümleri değişmez."
+  },
+  {
+   "s": "Silindirdeki su 30 cm³. Birinci bilye atılınca 42 cm³, birinci çıkarılmadan ikinci bilye de atılınca 62 cm³ oluyor. İkinci bilyenin hacmi kaç cm³'tür?",
+   "sec": [
+    "20",
+    "32",
+    "62",
+    "12"
+   ],
+   "a": "İkinci bilye seviyeyi 42'den 62'ye çıkarmıştır: 62 − 42 = 20.",
+   "h": "62-42"
+  },
+  {
+   "s": "Kütlesi 20 g, hacmi 50 cm³ olan bir köpük parçası için Umut “Yoğunluğu 2,5 g/cm³.” diyor. Umut'un hatası nedir?",
+   "sec": [
+    "Hacmi kütleye bölmüştür",
+    "Kütle ile hacmi toplamıştır",
+    "Kütleyi hacimle çarpmıştır",
+    "Birimi yanlış seçmiştir"
+   ],
+   "a": "Doğrusu 20 ÷ 50 = 0,4 g/cm³'tür. Umut 50 ÷ 20 yapmıştır."
+  },
+  {
+   "s": "Kütleleri 100'er g olan dört cismin hacimleri grafiktedir. Yoğunluğu en büyük olan hangisidir?",
+   "sec": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "a": "Kütleler eşitse hacmi en küçük olan en yoğundur: K'de 100 ÷ 10 = 10 g/cm³.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Hacim (cm³)",
+    "veri": [
+     [
+      "K",
+      10
+     ],
+     [
+      "L",
+      20
+     ],
+     [
+      "M",
+      40
+     ],
+     [
+      "N",
+      50
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Aşağıdaki katılardan hangisinin hacmini, suya atarak ölçmek **uygun değildir**?",
+   "sec": [
+    "Küp şeker",
+    "Cam misket",
+    "Metal anahtar",
+    "Çakıl taşı"
+   ],
+   "a": "Küp şeker suda çözünür, bu yüzden hacmi böyle ölçülemez."
+  },
+  {
+   "s": "Azra aynı saf sıvının ölçümlerini yazıyor:\n10 cm³ → 8 g\n20 cm³ → 16 g\n30 cm³ → ? g\nSoru işaretinin yerine kaç gelmelidir?",
+   "sec": [
+    "24",
+    "18",
+    "22",
+    "38"
+   ],
+   "a": "Sıvının yoğunluğu 8 ÷ 10 = 0,8 g/cm³. 30 × 0,8 = 24 g.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kütle (g)",
+    "veri": [
+     [
+      "10 cm³",
+      8
+     ],
+     [
+      "20 cm³",
+      16
+     ]
+    ]
+   },
+   "h": "8*30/10",
+   "zor": true
+  },
+  {
+   "s": "Saf gümüşün yoğunluğu 10,5 g/cm³'tür. “Saf gümüş” denen bir bilekliğin kütlesi 84 g, hacmi 10 cm³ ölçülüyor. Hangi sonuç doğrudur?",
+   "sec": [
+    "Saf gümüş değildir, yoğunluğu 8,4 g/cm³'tür",
+    "Saf gümüştür, yoğunluğu 10,5 g/cm³'tür",
+    "Saf gümüş değildir, yoğunluğu 94 g/cm³'tür",
+    "Saf gümüştür, küçük olduğu için az yoğundur"
+   ],
+   "a": "84 ÷ 10 = 8,4. Saf gümüşün yoğunluğu parçanın boyuna göre değişmez, 10,5 olmalıydı.",
+   "zor": true
+  },
+  {
+   "s": "Birbirinin aynısı 5 bilye, 60 cm³ su bulunan silindire atılınca su 70 cm³'e çıkıyor. Bilyelerin toplam kütlesi 25 g'dır. Bir bilyenin yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "2,5",
+    "0,5",
+    "12,5",
+    "5"
+   ],
+   "a": "Toplam hacim 10 cm³, toplam kütle 25 g: 25 ÷ 10 = 2,5. Bir bilye de 5 g ve 2 cm³'tür, yoğunluk aynıdır.",
+   "h": "25/(70-60)",
+   "zor": true
+  },
+  {
+   "s": "Eşit kollu terazinin bir kefesine K, öbürüne L cismi konunca terazi dengede kalıyor. L'nin hacmi K'nin hacminin iki katıdır. Yoğunlukları için hangisi doğrudur?",
+   "sec": [
+    "K'nin yoğunluğu L'ninkinin iki katıdır",
+    "L'nin yoğunluğu K'ninkinin iki katıdır",
+    "İkisinin yoğunluğu birbirine eşittir",
+    "K'nin yoğunluğu L'ninkinin dört katıdır"
+   ],
+   "a": "Kütleler eşit. K aynı kütleyi yarı hacme sığdırmış, yani iki kat yoğundur.",
+   "zor": true
+  },
+  {
+   "s": "Tam dolu taşırma kabına bırakılan taş suya tamamen batıyor. Taşan suyun hacmi neye eşittir?",
+   "sec": [
+    "Taşın hacmine",
+    "Taşın kütlesine",
+    "Kabın hacmine",
+    "Kapta kalan suya"
+   ],
+   "a": "Taş, kendi hacmi kadar suyu yerinden eder."
+  },
+  {
+   "s": "45 g kütleli bir metal parçası 5 cm³ hacim kaplıyor. Yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "9",
+    "40",
+    "50",
+    "225"
+   ],
+   "a": "45 ÷ 5 = 9.",
+   "h": "45/5"
+  },
+  {
+   "s": "“Bu taşın yoğunluğu 3 g/cm³'tür.” cümlesi ne anlatır?",
+   "sec": [
+    "Taşın 1 cm³'ü 3 gramdır",
+    "Taşın 3 cm³'ü 1 gramdır",
+    "Taşın toplam kütlesi 3 gramdır",
+    "Taşın toplam hacmi 3 cm³'tür"
+   ],
+   "a": "Yoğunluk 1 cm³'e düşen kütleyi söyler, taşın bütününü anlatmaz."
+  },
+  {
+   "s": "Grafikteki metallerin her birinden aynı büyüklükte birer küp yapılıyor. Hangi küpün kütlesi en büyük olur?",
+   "sec": [
+    "Altın",
+    "Gümüş",
+    "Demir",
+    "Alüminyum"
+   ],
+   "a": "Hacimler eşitken yoğunluğu en büyük olanın kütlesi de en büyüktür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Alüminyum",
+      2.7
+     ],
+     [
+      "Demir",
+      7.9
+     ],
+     [
+      "Gümüş",
+      10.5
+     ],
+     [
+      "Altın",
+      19.3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "100 cm³ zeytinyağının kütlesi 92 g ölçülüyor. Zeytinyağının yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "0,92",
+    "9,2",
+    "1,92",
+    "8"
+   ],
+   "a": "92 ÷ 100 = 0,92.",
+   "h": "92/100"
+  },
+  {
+   "s": "Bir çakılın yoğunluğunu bulmak için işlemler karışık verilmiş:\n1. Kütleyi hacme böl.\n2. Çakılı suya bırak, yeni seviyeyi oku.\n3. Kuru çakılı terazide tart.\n4. İki seviyenin farkını bul.\n5. Silindirdeki suyun ilk seviyesini oku.\nHangi sıra uygundur?",
+   "sec": [
+    "3 – 5 – 2 – 4 – 1",
+    "5 – 2 – 1 – 4 – 3",
+    "3 – 2 – 5 – 4 – 1",
+    "1 – 3 – 5 – 2 – 4"
+   ],
+   "a": "Önce kuru çakıl tartılır, sonra su okunur, çakıl bırakılır, fark bulunur ve en son bölme yapılır."
+  },
+  {
+   "s": "Elif, 600 g suyun yarısını içiyor. Şişede kalan su için hangisi doğrudur?",
+   "sec": [
+    "Kütlesi ve hacmi yarıya iner, yoğunluğu aynı kalır",
+    "Kütlesi yarıya iner, hacmi ve yoğunluğu aynı kalır",
+    "Kütlesi, hacmi ve yoğunluğu yarıya iner",
+    "Kütlesi ve hacmi yarıya iner, yoğunluğu iki kat artar"
+   ],
+   "a": "300 g suyun hacmi 300 cm³'tür; 300 ÷ 300 yine 1 g/cm³ eder."
+  },
+  {
+   "s": "Yoğunluğu 3 g/cm³ olan bir taşın kütlesi 90 g'dır. Hacmi kaç cm³'tür?",
+   "sec": [
+    "30",
+    "270",
+    "87",
+    "93"
+   ],
+   "a": "Her cm³'e 3 g düşüyor; 90 gramda 90 ÷ 3 = 30 tane cm³ vardır.",
+   "h": "90/3"
+  },
+  {
+   "s": "Dört katının ölçümleri:\nK: 40 g, 20 cm³\nL: 40 g, 10 cm³\nM: 80 g, 20 cm³\nN: 20 g, 20 cm³\nI. L ile M aynı maddeden olabilir.\nII. K'nin yoğunluğu N'ninkinin iki katıdır.\nIII. Yoğunluğu en büyük olan N'dir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Yoğunluklar K 2, L 4, M 4, N 1'dir. L ve M eşit, K N'nin iki katı, N ise en küçüktür.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi **veriye dayalı** bir önermedir?",
+   "sec": [
+    "Bilye 24 g ve 3 cm³ ölçüldü, yoğunluğu 8 g/cm³'tür",
+    "Bilye koyu renkli olduğu için çok yoğun olmalıdır",
+    "Bilye parlak duruyor, parlak cisimler az yoğundur",
+    "Arkadaşım beğendiğine göre bilye altından yapılmıştır"
+   ],
+   "a": "Bu cümlede ölçüm ve hesap var: 24 ÷ 3 = 8. Renk, parlaklık ve beğeni yoğunluk için kanıt değildir.",
+   "zor": true
+  },
+  {
+   "s": "Bir kaba 20 cm³ sıvı konunca kap ile sıvı 50 g, boş kap ise 30 g geliyor. Aynı kapta aynı sıvıdan 40 cm³ bulunursa toplam kaç gram olur?",
+   "sec": [
+    "70",
+    "100",
+    "80",
+    "90"
+   ],
+   "a": "20 cm³ sıvı 20 g'dır. 40 cm³ sıvı 40 g eder, kapla birlikte 70 g olur. Kap iki katına çıkmaz.",
+   "h": "30+(50-30)/20*40",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen aynı oyun hamurundan dört top yapmış, yalnız birinin içine metal bilye saklamış.\nK: 30 g, 20 cm³\nL: 45 g, 30 cm³\nM: 60 g, 30 cm³\nN: 15 g, 10 cm³\nBilye hangi toptadır?",
+   "sec": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "a": "K, L ve N'nin yoğunluğu 1,5 g/cm³. M'ninki 2 g/cm³; farkı saklanan metal yaratır.",
+   "zor": true
+  },
+  {
+   "s": "Yoğunluk hangi işlemle bulunur?",
+   "sec": [
+    "Kütle ÷ hacim",
+    "Hacim ÷ kütle",
+    "Kütle × hacim",
+    "Kütle − hacim"
+   ],
+   "a": "Yoğunluk, kütlenin hacme bölümüdür."
+  },
+  {
+   "s": "Sayı doğrusu dereceli silindirin ölçeği olsun (cm³). Küçük işaret suyun ilk seviyesi, büyük işaret taş tamamen battıktan sonraki seviyedir. Taşın hacmi kaç cm³'tür?",
+   "sec": [
+    "30",
+    "70",
+    "40",
+    "110"
+   ],
+   "a": "İşaretler 40 ve 70'tedir: 70 − 40 = 30.",
+   "r": {
+    "tur": "dogru",
+    "bas": 0,
+    "son": 100,
+    "adim": 10,
+    "isaret": [
+     40,
+     70
+    ]
+   },
+   "h": "70-40"
+  },
+  {
+   "s": "Yoğunluğun ayırt edici bir özellik olması ne işimize yarar?",
+   "sec": [
+    "Saf maddeleri birbirinden ayırmaya",
+    "Maddelerin rengini değiştirmeye",
+    "Bir cismin kütlesini artırmaya",
+    "Maddeleri istediğimiz sıcaklıkta eritmeye"
+   ],
+   "a": "Saf maddelerin kendine özgü yoğunluğu vardır; ölçülen değer tabloyla karşılaştırılır."
+  },
+  {
+   "s": "Suyun yoğunluğu 1 g/cm³'tür. 250 g su kaç cm³ yer kaplar?",
+   "sec": [
+    "250",
+    "25",
+    "2500",
+    "125"
+   ],
+   "a": "Her gram su 1 cm³ yer kaplar: 250 ÷ 1 = 250.",
+   "h": "250/1"
+  },
+  {
+   "s": "Grafikte iki metalin yoğunluğu var. 10 cm³ L ile aynı kütlede olması için K'den kaç cm³ alınmalıdır?",
+   "sec": [
+    "20",
+    "10",
+    "5",
+    "40"
+   ],
+   "a": "10 cm³ L'nin kütlesi 40 g'dır. K'nin her cm³'ü 2 g olduğundan 40 ÷ 2 = 20 cm³ gerekir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "K",
+      2
+     ],
+     [
+      "L",
+      4
+     ]
+    ]
+   },
+   "h": "10*4/2"
+  },
+  {
+   "s": "Baran taşı silindire bırakınca suyun bir kısmı silindirden dışarı döküldü. Ölçümü düzeltmek için en uygun yol hangisidir?",
+   "sec": [
+    "Daha az suyla başlayıp yeniden ölçmek",
+    "Dökülen suya aldırmadan sonucu yazmak",
+    "Taşı sudan çıkarıp seviyeyi öyle okumak",
+    "Silindire daha çok su koyup yeniden denemek"
+   ],
+   "a": "Su dökülünce son seviye eksik okunur. Taş tamamen batacak ama su taşmayacak kadar suyla başlanmalıdır."
+  },
+  {
+   "s": "K ve L cisimlerinin yoğunluğu 2,7 g/cm³'tür. Yalnız bu bilgiyle hangisi **söylenemez**?",
+   "sec": [
+    "K ve L'nin kütleleri eşittir",
+    "K ve L aynı maddeden olabilir",
+    "1 cm³ K ile 1 cm³ L'nin kütlesi eşittir",
+    "Hacimleri eşitse kütleleri de eşittir"
+   ],
+   "a": "Yoğunluğu eşit iki cisimden biri küçük, biri çok büyük olabilir. Hacimlerini bilmeden kütleleri eşit diyemeyiz."
+  },
+  {
+   "s": "Kütlesi 0,5 kg, hacmi 250 cm³ olan bir taşın yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "2",
+    "0,002",
+    "500",
+    "0,5"
+   ],
+   "a": "Önce birimi çevir: 0,5 kg = 500 g. 500 ÷ 250 = 2.",
+   "h": "500/250"
+  },
+  {
+   "s": "Etiketsiz bir metal parça 135 g'dır. Silindirdeki suyu 30 cm³'ten 80 cm³'e çıkarıyor. Yoğunluklar: magnezyum 1,7; alüminyum 2,7; çinko 7,1; demir 7,9 g/cm³. Parça hangi metal olabilir?",
+   "sec": [
+    "Alüminyum",
+    "Magnezyum",
+    "Çinko",
+    "Demir"
+   ],
+   "a": "Hacim 80 − 30 = 50 cm³, yoğunluk 135 ÷ 50 = 2,7 g/cm³. Bu değer alüminyumundur.",
+   "zor": true
+  },
+  {
+   "s": "Boş kavanoz 200 g'dır. Suyla tam dolunca 500 g, balla tam dolunca 620 g geliyor. Suyun yoğunluğu 1 g/cm³ olduğuna göre balın yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "1,4",
+    "1,24",
+    "2,1",
+    "0,7"
+   ],
+   "a": "Kavanozun hacmi 500 − 200 = 300 cm³, balın kütlesi 620 − 200 = 420 g. 420 ÷ 300 = 1,4.",
+   "h": "(620-200)/(500-200)",
+   "zor": true
+  },
+  {
+   "s": "Aynı saf sıvının farklı hacimlerinin kütlesi ölçülüyor. Ölçümlerden birinde hata yapılmıştır. Hangisinde?",
+   "sec": [
+    "40 cm³ ölçümünde",
+    "10 cm³ ölçümünde",
+    "20 cm³ ölçümünde",
+    "30 cm³ ölçümünde"
+   ],
+   "a": "10, 20 ve 30 cm³ için yoğunluk 2 g/cm³ çıkıyor. 40 cm³ için 80 g beklenirken 70 g yazılmıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kütle (g)",
+    "veri": [
+     [
+      "10 cm³",
+      20
+     ],
+     [
+      "20 cm³",
+      40
+     ],
+     [
+      "30 cm³",
+      60
+     ],
+     [
+      "40 cm³",
+      70
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran: “Büyük taş her zaman daha yoğundur.”\nÖlçümler: Büyük taş 90 g ve 45 cm³, küçük taş 60 g ve 20 cm³.\nBu veriler için hangisi doğrudur?",
+   "sec": [
+    "Düşünceyi çürütür, küçük taş daha yoğundur",
+    "Düşünceyi destekler, büyük taş daha yoğundur",
+    "Düşünceyi çürütür, iki taşın yoğunluğu eşittir",
+    "Düşünceyi destekler, büyük taşın kütlesi fazladır"
+   ],
+   "a": "Büyük taş 90 ÷ 45 = 2, küçük taş 60 ÷ 20 = 3 g/cm³. Boyu ve kütlesi büyük olan daha az yoğun çıkmıştır.",
+   "zor": true
+  }
+ ]
+}

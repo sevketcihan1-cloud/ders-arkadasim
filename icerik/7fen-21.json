@@ -1,0 +1,886 @@
+{
+ "id": "7fen-21",
+ "ad": "Periyodik Tablo: Grup ve Periyot",
+ "simge": "🗂️",
+ "ozet": "Periyodik tablonun satır ve sütunlarını okuyacak, ilk 18 elementin elektron diziliminden tablodaki yerini bulacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kütüphanede kitaplar rastgele dursaydı aradığını bulman saatler sürerdi. Elementlerin de bir rafı var: **periyodik tablo**. Elementler bu tabloda **artan proton sayısına** göre, soldan sağa dizilir. Eskiden sıralama atom kütlesine göre yapılırdı; bazı elementler yanlış yere düşünce ölçüt değişti."
+  },
+  {
+   "t": "p",
+   "m": "Tablonun yatay satırlarına **periyot**, düşey sütunlarına **grup** denir. Tabloda **7 periyot**, **8 tane A grubu** ve **10 tane B grubu** vardır. İlk 18 element, ilk üç periyotta ve A gruplarında yer alır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "Mg"
+    ]
+   },
+   "alt": "İlk 18 elementlik periyodik tablo; 3. periyot 2A grubundaki magnezyum işaretli"
+  },
+  {
+   "t": "baslik",
+   "m": "Elektronlar katmanlara nasıl dizilir?"
+  },
+  {
+   "t": "p",
+   "m": "Elektronlar çekirdeğe en yakın katmandan başlayarak yerleşir. İlk 18 elementte 1. katman en çok **2**, 2. katman en çok **8**, 3. katman en çok **8** elektron alır. Katmanlardaki elektron sayılarını sırayla yazmaya **elektron dizilimi** denir. Nötr magnezyumun 12 elektronu vardır: **2, 8, 2**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "atom",
+    "p": 12,
+    "n": 12,
+    "kat": [
+     2,
+     8,
+     2
+    ]
+   },
+   "alt": "Magnezyum atomu: üç katmanda sırasıyla 2, 8 ve 2 elektron"
+  },
+  {
+   "t": "ipucu",
+   "m": "İki anahtar: **Katman sayısı = periyot numarası. Son katmandaki elektron sayısı = A grubu numarası.** Magnezyum: 3 katman, son katmanda 2 elektron → 3. periyot, 2A grubu. **Tek istisna helyumdur:** Son katmanında 2 elektron vardır ama **8A** grubundadır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Aynı periyot",
+    "Aynı A grubu"
+   ],
+   "sat": [
+    [
+     "Ortak olan",
+     "Katman sayısı",
+     "Son katmandaki elektron sayısı (helyum dışında)"
+    ],
+    [
+     "Örnek",
+     "Na, Mg, Al: 3 katman",
+     "Li, Na: son katmanda 1 elektron"
+    ],
+    [
+     "Değişen",
+     "Son katmandaki elektron sayısı",
+     "Katman sayısı"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kararlı olmak: dublet ve oktet"
+  },
+  {
+   "t": "p",
+   "m": "Son katmanı alabileceği en çok elektronla dolu olan atom **kararlıdır**. Tek katman 2 elektronla dolar; buna **dublet** denir (helyum). Son katmanda 8 elektron olmasına **oktet** denir (neon: 2, 8 ve argon: 2, 8, 8)."
+  },
+  {
+   "t": "p",
+   "m": "Son katmanında 1, 2, 3 elektron olan atomlar (helyum dışında) genellikle **elektron verir**; 5, 6, 7 elektron olanlar genellikle **elektron alır**. Böylece son katmanları dolar. Elektron almış ya da vermiş atoma **iyon** denir."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Elektron **verirse**: protonlar fazla kalır → **pozitif** yüklü iyon.",
+    "Elektron **alırsa**: elektronlar fazla olur → **negatif** yüklü iyon.",
+    "Proton sayısı **değişmez**; element yine aynı elementtir."
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Sodyum: 11 proton, dizilim 2, 8, 1. Son katmandaki **1 elektronu verir**, dizilim 2, 8 olur. Şimdi 11 artı, 10 eksi var: **+1** yüklü sodyum iyonu. Klor: 2, 8, 7. **1 elektron alır**, 2, 8, 8 olur; 17 artı, 18 eksi: **−1** yüklü klor iyonu."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Apartman çizimi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Her atomu bir apartman gibi çiz. Zemin katta **2 oda**, 1. ve 2. katlarda **8'er oda** olsun. Elektronlar kiracılardır: Alt kat dolmadan üst kata çıkılmaz."
+    },
+    {
+     "t": "p",
+     "m": "Kükürdün 16 elektronunu yerleştir: zemine 2, birinci kata 8, ikinci kata 6. Apartman **üç katlı**, en üstte **6 kiracı** var."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "3. katman",
+        "parca": [
+         {
+          "m": "6 dolu",
+          "oran": 6,
+          "dolu": true
+         },
+         {
+          "m": "2 boş",
+          "oran": 2
+         }
+        ]
+       },
+       {
+        "ad": "2. katman",
+        "parca": [
+         {
+          "m": "8 dolu",
+          "oran": 8,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "1. katman",
+        "parca": [
+         {
+          "m": "2 dolu",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Kükürdün katmanları: 1. katmanda 2, 2. katmanda 8, 3. katmanda 6 elektron ve 2 boş yer"
+    },
+    {
+     "t": "ipucu",
+     "m": "Kat sayısı periyodu, en üst kattaki kiracı sayısı A grubunu söyler: 3. periyot, 6A. En üst katta **2 boş oda** olduğundan kükürt 2 elektron almaya yatkındır."
+    }
+   ],
+   "soru": {
+    "s": "Bir apartmanda zemin dolu, birinci katta 5 kiracı var. Bu atomun yeri neresidir?",
+    "sec": [
+     "2. periyot, 5A",
+     "5. periyot, 2A",
+     "1. periyot, 7A"
+    ],
+    "a": "İki kat var: 2. periyot. Üst katta 5 elektron var: 5A."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Tiyatroda yer bulmak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif biletine baktı: **Sıra 3, koltuk 7A**. Yer gösterici “Önce sırayı bul, sonra koltuğu say.” dedi. Elif bir dakikada yerini buldu."
+    },
+    {
+     "t": "p",
+     "m": "Ertesi gün fen dersinde klorun dizilimini yazdı: 2, 8, 7. “Üç katman... sıra 3. Son katmanda yedi... koltuk 7A. Bu bir **bilet**!”"
+    },
+    {
+     "t": "p",
+     "m": "Arkadaşı helyumu sordu: 2. Elif “Sıra 1, koltuk 2A.” dedi ve tabloda orayı boş buldu. Helyum en sağda, **8A**'da oturuyordu; çünkü katmanı doluydu ve öteki dolu katmanlılarla aynı sütundaydı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bilet kuralı ilk 18 element için iyi çalışır. Daha büyük atomların dizilimi daha karışıktır; onu ileride öğreneceksin."
+    }
+   ],
+   "soru": {
+    "s": "‘Sıra 2, koltuk 4A’ biletinin dizilimi hangisidir?",
+    "sec": [
+     "2, 4",
+     "4, 2",
+     "2, 8, 4"
+    ],
+    "a": "İki katman, son katmanda 4 elektron: 2, 4. Bu element karbondur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Şemadan yere",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da 7-9. sınıflarda elementin tablodaki yeri; **proton sayısı, katman sayısı ve son katmandaki elektronla** ilişkilendirilir, elektron şeması çizilir. Biz de aynı zinciri adım adım kuralım."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Proton sayısı 13",
+       "Nötr: elektron 13",
+       "Dizilim 2, 8, 3",
+       "3 katman → 3. periyot",
+       "Son katman 3 → 3A grubu"
+      ]
+     },
+     "alt": "13 protonlu elementin tablodaki yerini bulmanın beş adımı"
+    },
+    {
+     "t": "p",
+     "m": "Zinciri tersten de yürü: 3. periyot, 3A → üç katman, sonda 3 → 2, 8, 3 → 13 elektron → 13 proton → **alüminyum**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Tersten giderken unutma: Son katmandan önceki katmanlar **dolu** olmalı, yani 2 ve 8."
+    }
+   ],
+   "soru": {
+    "s": "2. periyot 6A grubundaki elementin proton sayısı kaçtır?",
+    "sec": [
+     "8",
+     "6",
+     "16"
+    ],
+    "a": "İki katman: 2, 6. Toplam 8 elektron; nötr atomda 8 proton. Bu oksijendir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden aynı gruptaki elementler aynı sütunda? Çünkü bir atom başka bir atomla karşılaşınca önce **son katmanı** iş görür. Son katmanında aynı sayıda elektron olanlar çoğu zaman benzer biçimde elektron alır ya da verir. Li ile Na bu yüzden alt alta durur: İkisi de 1 elektron vermeye yatkındır.",
+  "1869'da Rus kimyacı **Mendeleyev**, bilinen elementleri atom kütlesine göre dizdi ve benzer özellikte olanları alt alta getirdi. Uymayan yerlerde **boşluk bıraktı**: Oraya henüz bulunmamış bir elementin geleceğini düşündü. Sonradan bulunan elementler o boşluklara oturdu. Tablo yalnız bir liste değil, tahmin aracıydı.",
+  "1913'te İngiliz bilim insanı **Moseley**'nin deneyleri, doğru sıranın atom kütlesine değil **proton sayısına** göre olduğunu gösterdi. Kütleyle dizilince yeri karışan birkaç element, proton sayısıyla dizilince doğru sütununa yerleşti.",
+  "Elindeki kalemden gökteki yıldızlara kadar gördüğün her madde bu tablodaki elementlerden oluşur. Bugün 118 element bilinir. Tablonun en sonundakiler doğada bulunmaz, laboratuvarda yapılır ve çoğu çok kısa sürede başka elementlere dönüşür."
+ ],
+ "ornekler": [
+  {
+   "soru": "Proton sayısı 7 olan nötr azotun dizilimini ve yerini bul.",
+   "adimlar": [
+    "7 elektron: önce 2, kalan 5",
+    "Dizilim 2, 5",
+    "İki katman → 2. periyot",
+    "Son katmanda 5 → 5A"
+   ],
+   "sonuc": "2, 5; 2. periyot 5A grubu"
+  },
+  {
+   "soru": "3. periyot 1A grubundaki elementin proton sayısı kaçtır?",
+   "adimlar": [
+    "3 katman var: ilk ikisi dolu, 2 ve 8.",
+    "Son katmanda 1 elektron.",
+    "2 + 8 + 1 = 11"
+   ],
+   "sonuc": "11 (sodyum)"
+  },
+  {
+   "soru": "Nötr alüminyum 3 elektron verirse iyonun yükü ve dizilimi ne olur?",
+   "adimlar": [
+    "Nötr: 13 proton, 13 elektron; 2, 8, 3",
+    "3 elektron verince 10 elektron kalır: 2, 8",
+    "13 − 10 = 3 proton fazla"
+   ],
+   "sonuc": "+3 yüklü iyon; dizilim 2, 8"
+  },
+  {
+   "soru": "Bir iyonun 8 protonu ve 10 elektronu var. Atom nötrken tabloda nerededir, iyon olurken ne yapmıştır?",
+   "adimlar": [
+    "Tablodaki yer nötr atomdan bulunur: 8 elektron → 2, 6",
+    "2 katman, sonda 6 → 2. periyot 6A",
+    "10 − 8 = 2 elektron almıştır.",
+    "Elektron fazlası 2 → yük −2"
+   ],
+   "sonuc": "Oksijen: 2. periyot 6A; 2 elektron alıp −2 yüklü iyon olmuştur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Satıra grup, sütuna periyot demek.",
+   "dogru": "Yatay satır **periyot**, düşey sütun **grup**tur. Periyot satırı, grup sütunu gösterir."
+  },
+  {
+   "yanlis": "Helyumu 2A grubuna koymak.",
+   "dogru": "Helyumun 2 elektronu vardır ama tek katmanı doludur; **8A** grubundadır. Kuralın tek istisnası odur."
+  },
+  {
+   "yanlis": "Elektron veren atom negatif olur sanmak.",
+   "dogru": "Elektron eksi yüklüdür. Eksisi azalan atomda artılar fazla kalır: **pozitif** iyon olur."
+  },
+  {
+   "yanlis": "İyon olunca elementin değiştiğini düşünmek.",
+   "dogru": "Değişen elektron sayısıdır. **Proton sayısı aynı** kaldığı için element de aynıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Periyodik tablonun yatay satırlarına ne ad verilir?",
+   "sec": [
+    "Periyot",
+    "Grup",
+    "Katman",
+    "Sembol"
+   ],
+   "a": "Yatay satırlar periyot, düşey sütunlar gruptur."
+  },
+  {
+   "s": "Günümüzde elementler periyodik tabloda neye göre dizilir?",
+   "sec": [
+    "Artan proton sayısına göre",
+    "Adlarının alfabe sırasına göre",
+    "Bulundukları yıla göre",
+    "Renklerine göre"
+   ],
+   "a": "Geçmişte atom kütlesi kullanıldı; bugün ölçüt proton sayısıdır."
+  },
+  {
+   "s": "Periyodik tabloda kaç periyot vardır?",
+   "sec": [
+    "7",
+    "8",
+    "10",
+    "18"
+   ],
+   "a": "7 periyot; 8 A ve 10 B grubu vardır."
+  },
+  {
+   "s": "Tabloda işaretli element hangi gruptadır?",
+   "sec": [
+    "5A",
+    "2A",
+    "7A",
+    "3A"
+   ],
+   "a": "Azotun (N) bulunduğu sütunun üstünde 5A yazıyor. 2 ise periyot numarasıdır.",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "N"
+    ]
+   }
+  },
+  {
+   "s": "İlk 18 elementte 1. katman en çok kaç elektron alır?",
+   "sec": [
+    "2",
+    "8",
+    "1",
+    "18"
+   ],
+   "a": "Çekirdeğe en yakın katman 2 elektronla dolar."
+  },
+  {
+   "s": "Nötr karbonun 6 elektronu vardır. Elektron dizilimi hangisidir?",
+   "sec": [
+    "2, 4",
+    "4, 2",
+    "6",
+    "2, 2, 2"
+   ],
+   "a": "Önce 1. katman 2 elektronla dolar, kalan 4 elektron 2. katmana yerleşir."
+  },
+  {
+   "s": "Elektron dizilimi 2, 8, 2 olan nötr atom hangi periyottadır?",
+   "sec": [
+    "3. periyot",
+    "2. periyot",
+    "8. periyot",
+    "1. periyot"
+   ],
+   "a": "Üç katmanı vardır. Katman sayısı periyot numarasını verir."
+  },
+  {
+   "s": "Son katmanında 8 elektron bulunması durumuna ne denir?",
+   "sec": [
+    "Oktet",
+    "Dublet",
+    "Periyot",
+    "Grup"
+   ],
+   "a": "8 elektronlu dolu son katmana oktet, tek katmanın 2 elektronla dolmasına dublet denir."
+  },
+  {
+   "s": "Dizilimi 2, 8, 5 olan nötr atom için hangisi doğrudur?",
+   "sec": [
+    "3. periyot, 5A grubu, 15 proton",
+    "5. periyot, 3A grubu, 15 proton",
+    "3. periyot, 5A grubu, 5 proton",
+    "2. periyot, 8A grubu, 13 proton"
+   ],
+   "zor": true,
+   "a": "3 katman → 3. periyot, son katmanda 5 → 5A. Toplam 2 + 8 + 5 = 15 elektron, yani 15 proton."
+  },
+  {
+   "s": "Helyum neden 2A değil, 8A grubundadır?",
+   "sec": [
+    "Tek katmanı dolu, kararlı bir atom olduğu için",
+    "Son katmanında 8 elektron bulunduğu için",
+    "Proton sayısı 8 olduğu için",
+    "Sekiz katmanlı olduğu için"
+   ],
+   "zor": true,
+   "a": "Helyumun 2 elektronu 1. katmanı doldurur. Öteki dolu katmanlı atomlarla aynı sütuna konur."
+  },
+  {
+   "s": "Resimdeki nötr atom tabloda hangi yerde bulunur?",
+   "sec": [
+    "2. periyot, 7A",
+    "7. periyot, 2A",
+    "2. periyot, 9A",
+    "3. periyot, 7A"
+   ],
+   "zor": true,
+   "a": "İki katmanı var, son katmanında 7 elektron var. Bu element flordur.",
+   "r": {
+    "tur": "atom",
+    "p": 9,
+    "n": 10,
+    "kat": [
+     2,
+     7
+    ]
+   }
+  },
+  {
+   "s": "Nötr sodyumun dizilimi 2, 8, 1'dir. Kararlı olmak için bir elektron verince hangisi gerçekleşir?",
+   "sec": [
+    "Dizilimi 2, 8 olur ve +1 yüklenir",
+    "Dizilimi 2, 8 olur ve −1 yüklenir",
+    "Dizilimi 2, 8, 2 olur ve −1 yüklenir",
+    "Proton sayısı 10 olur ve neona dönüşür"
+   ],
+   "zor": true,
+   "a": "11 proton, 10 elektron kalır: +1. Proton sayısı değişmediği için hâlâ sodyumdur."
+  },
+  {
+   "s": "Elektron almış ya da vermiş atoma ne denir?",
+   "sec": [
+    "İyon",
+    "Molekül",
+    "Nötron",
+    "Bileşik"
+   ],
+   "a": "Elektron sayısı proton sayısından farklı olunca atom yüklenir ve iyon adını alır."
+  },
+  {
+   "s": "Aynı A grubundaki Li ve Na atomlarının ortak yanı nedir?",
+   "sec": [
+    "Son katmanlarındaki elektron sayısı",
+    "Toplam elektron sayısı",
+    "Katman sayısı",
+    "Proton sayısı"
+   ],
+   "a": "Li 2, 1 ve Na 2, 8, 1. İkisinin de son katmanında 1 elektron var."
+  },
+  {
+   "s": "Tabloda işaretli üç elementin ortak özelliği nedir?",
+   "sec": [
+    "Katman sayıları aynıdır",
+    "Son katmanlarındaki elektron sayısı aynıdır",
+    "Proton sayıları aynıdır",
+    "Aynı gruptadırlar"
+   ],
+   "a": "Üçü de 3. periyottadır; hepsinin 3 katmanı vardır.",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "Na",
+     "Si",
+     "Cl"
+    ]
+   }
+  },
+  {
+   "s": "Elektron alan nötr atom nasıl yüklenir?",
+   "sec": [
+    "Negatif",
+    "Pozitif",
+    "Yüksüz kalır",
+    "Önce pozitif, sonra nötr"
+   ],
+   "a": "Elektron eksi yüklüdür; fazladan elektron atomu negatif yapar."
+  },
+  {
+   "s": "Proton sayısı 17 olan klorun nötr dizilimi hangisidir?",
+   "sec": [
+    "2, 8, 7",
+    "2, 7, 8",
+    "8, 8, 1",
+    "2, 15"
+   ],
+   "a": "2 + 8 = 10 elektron yerleşir, kalan 7 elektron 3. katmandadır."
+  },
+  {
+   "s": "Hangi element kararlıdır, yani elektron almaya ya da vermeye yatkın değildir?",
+   "sec": [
+    "Neon (2, 8)",
+    "Flor (2, 7)",
+    "Lityum (2, 1)",
+    "Oksijen (2, 6)"
+   ],
+   "a": "Neonun son katmanında 8 elektron vardır, oktetini tamamlamıştır."
+  },
+  {
+   "s": "Son katmanında 2 elektron bulunan magnezyum genellikle ne yapar?",
+   "sec": [
+    "2 elektron verir",
+    "2 elektron alır",
+    "6 proton alır",
+    "8 elektron verir"
+   ],
+   "a": "Son katmanında 1, 2 ya da 3 elektron olan atomlar genellikle elektron verir."
+  },
+  {
+   "s": "3. periyot 8A grubundaki element hangisidir?",
+   "sec": [
+    "Argon",
+    "Neon",
+    "Helyum",
+    "Klor"
+   ],
+   "a": "2, 8, 8 dizilimli 18 protonlu element argondur."
+  },
+  {
+   "s": "Dört nötr atomun dizilimi:\nK: 2, 1\nL: 2, 8, 1\nM: 2, 7\nN: 2, 8, 3\nHangi ikisi aynı gruptadır?",
+   "sec": [
+    "K ve L",
+    "K ve M",
+    "L ve N",
+    "M ve N"
+   ],
+   "zor": true,
+   "a": "K ve L'nin son katmanında 1'er elektron var: 1A. M 7A, N 3A grubundadır."
+  },
+  {
+   "s": "Bir iyonun 12 protonu ve 10 elektronu var. Hangisi doğrudur?",
+   "sec": [
+    "2 elektron vermiş magnezyumdur",
+    "2 elektron almış neondur",
+    "2 proton almış neondur",
+    "2 elektron almış magnezyumdur"
+   ],
+   "zor": true,
+   "a": "12 proton: magnezyum. Nötrken 12 elektronu vardı, 2'sini vermiş; yükü +2."
+  },
+  {
+   "s": "Soru işaretinin yerindeki elementin nötr atomu için hangisi **yanlıştır**?",
+   "sec": [
+    "Son katmanında 3 elektron vardır",
+    "3 katmanı vardır",
+    "Proton sayısı 16'dır",
+    "Kararlı olmak için elektron almaya yatkındır"
+   ],
+   "zor": true,
+   "a": "Gizli kutu 3. periyot 6A: kükürt. Dizilimi 2, 8, 6; son katmanında 6 elektron vardır.",
+   "r": {
+    "tur": "periyodik",
+    "gizli": {
+     "S": "?"
+    }
+   }
+  },
+  {
+   "s": "Nehir iki ipucu veriyor: “Elementimin 2 katmanı var. Kararlı olmak için 2 elektron alır.” Element hangisidir?",
+   "sec": [
+    "Oksijen",
+    "Berilyum",
+    "Kükürt",
+    "Karbon"
+   ],
+   "zor": true,
+   "a": "2 elektron alıp oktete ulaşan atomun son katmanında 6 elektron vardır: 2, 6 → 8 proton, oksijen."
+  },
+  {
+   "s": "Periyodik tabloda kaç tane A grubu vardır?",
+   "sec": [
+    "8",
+    "7",
+    "10",
+    "18"
+   ],
+   "a": "8 A ve 10 B grubu olmak üzere toplam 18 sütun vardır."
+  },
+  {
+   "s": "Elektron dizilimi yazılırken hangi kurala uyulur?",
+   "sec": [
+    "Çekirdeğe yakın katman önce dolar",
+    "En dış katman önce dolar",
+    "Her katmana eşit elektron konur",
+    "Her katmana bir elektron konur"
+   ],
+   "a": "Elektronlar 1. katmandan başlayarak yerleşir."
+  },
+  {
+   "s": "Resimdeki nötr atomun elementi hangisidir?",
+   "sec": [
+    "Silisyum",
+    "Karbon",
+    "Alüminyum",
+    "Argon"
+   ],
+   "a": "2 + 8 + 4 = 14 elektron, 14 proton: silisyum.",
+   "r": {
+    "tur": "atom",
+    "p": 14,
+    "kat": [
+     2,
+     8,
+     4
+    ],
+    "gizli": true
+   }
+  },
+  {
+   "s": "2. periyottaki nötr atomlarda soldan sağa gidildikçe hangisi **artar**?",
+   "sec": [
+    "Son katmandaki elektron sayısı",
+    "Katman sayısı",
+    "Periyot numarası",
+    "1. katmandaki elektron sayısı"
+   ],
+   "a": "Li'den Ne'ye son katmandaki elektron 1'den 8'e çıkar. Katman sayısı 2 kalır."
+  },
+  {
+   "s": "Dublet hangi atomda görülür?",
+   "sec": [
+    "Helyum",
+    "Neon",
+    "Argon",
+    "Sodyum"
+   ],
+   "a": "Helyumun tek katmanı 2 elektronla doludur. Neon ve argonda oktet vardır."
+  },
+  {
+   "s": "B grupları için hangisi doğrudur?",
+   "sec": [
+    "10 tanedir, ilk üç periyotta bulunmaz",
+    "8 tanedir, yalnız 1. periyottadır",
+    "10 tanedir, ilk 18 elementin çoğunu içerir",
+    "7 tanedir, satırlara verilen addır"
+   ],
+   "a": "İlk 18 element A gruplarındadır. B grupları tablonun daha aşağısındaki periyotlarda başlar."
+  },
+  {
+   "s": "Elementlerin eskiden dizildiği ölçüt ile bugünkü ölçüt sırasıyla hangisidir?",
+   "sec": [
+    "Atom kütlesi – proton sayısı",
+    "Proton sayısı – atom kütlesi",
+    "Nötron sayısı – elektron sayısı",
+    "Katman sayısı – sembol"
+   ],
+   "a": "Kütleye göre dizilince bazı elementler yanlış yere düşüyordu."
+  },
+  {
+   "s": "Klor atomu (2, 8, 7) 1 elektron alınca dizilimi ve yükü ne olur?",
+   "sec": [
+    "2, 8, 8 ve −1",
+    "2, 8, 8 ve +1",
+    "2, 8, 6 ve +1",
+    "2, 8, 6 ve −1"
+   ],
+   "a": "17 proton, 18 elektron olur. Eksi yük bir fazladır: −1."
+  },
+  {
+   "s": "Grafikte dört nötr atomun son katmanındaki elektron sayısı var; hiçbiri helyum değildir. Hangisi elektron vermeye en yatkındır?",
+   "sec": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "zor": true,
+   "a": "K'nin son katmanında 1 elektron var; bir elektron vererek kararlı olabilir. 6 ve 7 elektronlular almaya yatkındır, 8 elektronlu kararlıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Son katmandaki elektron",
+    "veri": [
+     [
+      "K",
+      1
+     ],
+     [
+      "L",
+      6
+     ],
+     [
+      "M",
+      7
+     ],
+     [
+      "N",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "s": "X ve Y nötr atomları aynı periyotta. X 1A, Y 7A grubunda. Karşılaşınca X bir elektronunu Y'ye veriyor. Sonuç hangisidir?",
+   "sec": [
+    "X pozitif, Y negatif iyon olur",
+    "X negatif, Y pozitif iyon olur",
+    "İkisi de pozitif iyon olur",
+    "İkisinin proton sayısı eşitlenir"
+   ],
+   "zor": true,
+   "a": "Elektron veren X artı yüklü, alan Y eksi yüklü olur. Protonlar yerinde kalır."
+  },
+  {
+   "s": "Üç atom için bilgiler:\nK: 10 proton, 10 elektron\nL: 11 proton, 10 elektron\nM: 9 proton, 10 elektron\nHangisi doğrudur?",
+   "sec": [
+    "Üçünün dizilimi aynı, elementleri farklıdır",
+    "Üçü de neon elementidir",
+    "Üçü de nötr atomdur",
+    "L negatif, M pozitif yüklüdür"
+   ],
+   "zor": true,
+   "a": "Hepsinde 2, 8 dizilimi var. Proton sayıları farklı olduğu için neon, sodyum ve flordur; L +1, M −1 yüklüdür."
+  },
+  {
+   "s": "Kerem bir elementi bulmaya çalışıyor: “Sembolü B ile başlıyor. 2. periyotta. Nötrken son katmanında 3 elektron var.” Hangisidir?",
+   "sec": [
+    "Bor",
+    "Berilyum",
+    "Alüminyum",
+    "Azot"
+   ],
+   "zor": true,
+   "a": "2, 3 dizilimi 5 elektron eder: bor (B). Berilyum da B ile başlar ama dizilimi 2, 2'dir."
+  },
+  {
+   "s": "Düşey sütunların adı ve aynı sütundakilerin ortak özelliği hangisidir? (Helyum dışında)",
+   "sec": [
+    "Grup – son katman elektronu aynı",
+    "Periyot – son katman elektronu aynı",
+    "Grup – katman sayısı aynı",
+    "Periyot – proton sayısı aynı"
+   ],
+   "a": "Aynı A grubundaki nötr atomların son katmanında eşit sayıda elektron vardır."
+  },
+  {
+   "s": "1. periyotta kaç element bulunur?",
+   "sec": [
+    "2",
+    "8",
+    "1",
+    "18"
+   ],
+   "a": "Hidrojen ve helyum. Tek katman en çok 2 elektron aldığı için bu satır kısadır."
+  },
+  {
+   "s": "Tabloda işaretlenen üç elementin ortak yanı hangisidir?",
+   "sec": [
+    "Son katmanlarında 2 elektron vardır",
+    "Aynı gruptadırlar",
+    "Aynı periyottadırlar",
+    "Üçü de kararlıdır"
+   ],
+   "a": "He 2; Be 2, 2; Mg 2, 8, 2. Üçünün son katmanında 2 elektron var ama helyum 8A'dadır.",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "He",
+     "Be",
+     "Mg"
+    ]
+   }
+  },
+  {
+   "s": "Nötr bir atom 3 elektron veriyor. İyonun yükü kaçtır?",
+   "sec": [
+    "+3",
+    "−3",
+    "0",
+    "+6"
+   ],
+   "a": "Üç eksi yük gidince üç artı yük fazla kalır."
+  },
+  {
+   "s": "Hangisi periyot numarası ile grup numarası **aynı** olan elementtir?",
+   "sec": [
+    "Berilyum (2, 2)",
+    "Lityum (2, 1)",
+    "Sodyum (2, 8, 1)",
+    "Flor (2, 7)"
+   ],
+   "a": "Berilyumda 2 katman ve son katmanda 2 elektron var: 2. periyot, 2A."
+  },
+  {
+   "s": "Dizilimi 2, 8, 6 olan nötr atom oktete nasıl ulaşır?",
+   "sec": [
+    "2 elektron alarak",
+    "6 elektron alarak",
+    "2 proton vererek",
+    "8 elektron vererek"
+   ],
+   "a": "Son katmanda 8 elektron için 2 eksik vardır: 8 − 6 = 2. Atomlar proton alıp vermez."
+  },
+  {
+   "s": "Aşağıdaki nötr atomlardan hangisi **kararlıdır**?",
+   "sec": [
+    "2, 8, 8",
+    "2, 8, 1",
+    "2, 5",
+    "2, 8, 4"
+   ],
+   "a": "Argonun son katmanı 8 elektronla doludur."
+  },
+  {
+   "s": "Kitapları her rafta soldan sağa kalınlaşacak, aynı konudakiler alt alta gelecek biçimde dizen bir kütüphaneci düşün. Bu düzende raf ve alt alta duran kitaplar tabloda nelere benzer?",
+   "sec": [
+    "Raf periyoda, alt alta olanlar gruba",
+    "Raf gruba, alt alta olanlar periyoda",
+    "İkisi de periyoda",
+    "İkisi de katmana"
+   ],
+   "a": "Yatay raf satırı, yani periyodu; alt alta gelen benzerler sütunu, yani grubu anlatır."
+  },
+  {
+   "s": "Bir element kartı yırtılmış; yalnız “…, 8, 3” bölümü okunuyor. Element nötr ve ilk 18 içinde. Kartın tamamı ve element hangisidir?",
+   "sec": [
+    "2, 8, 3 – alüminyum",
+    "8, 8, 3 – klor",
+    "2, 8, 3 – bor",
+    "1, 8, 3 – magnezyum"
+   ],
+   "zor": true,
+   "a": "İlk katman dolmadan ötekine geçilmez: 2. Toplam 13 elektron, 13 proton: alüminyum."
+  },
+  {
+   "s": "Ela, Mg ile O atomlarını karşılaştırıyor. Mg 2, 8, 2; O 2, 6. Mg'nin iki elektronu O'ya geçerse dizilimleri ne olur?",
+   "sec": [
+    "İkisi de 2, 8",
+    "Mg 2, 8 ve O 2, 4",
+    "İkisi de 2, 8, 2",
+    "Mg 2, 8, 4 ve O 2, 6"
+   ],
+   "zor": true,
+   "a": "Mg iki elektron verince 2, 8 kalır; O iki elektron alınca 2, 8 olur. İkisi de oktete ulaşır."
+  },
+  {
+   "s": "Dört öğrencinin element avı notlarından hangisi kendi içinde **çelişkilidir**?",
+   "sec": [
+    "3. periyot, 2 katmanlı, 7A",
+    "2. periyot, 2 katmanlı, 4A",
+    "3. periyot, 3 katmanlı, 6A",
+    "1. periyot, 1 katmanlı, 8A"
+   ],
+   "zor": true,
+   "a": "3. periyottaki atomun 3 katmanı olmalıdır. Sonuncusu ise helyumdur ve istisna olarak doğrudur."
+  },
+  {
+   "s": "T elementi tabloda sodyumun hemen üstünde, Z elementi sodyumun hemen sağındadır. T ve Z nötr atomlarının son katman elektronları sırasıyla kaçtır?",
+   "sec": [
+    "1 ve 2",
+    "2 ve 1",
+    "1 ve 1",
+    "8 ve 2"
+   ],
+   "zor": true,
+   "a": "T, sodyumla aynı grupta: lityum, 1 elektron. Z bir sağda: magnezyum, 2 elektron.",
+   "r": {
+    "tur": "periyodik",
+    "isaret": [
+     "Na"
+    ],
+    "gizli": {
+     "Li": "T",
+     "Mg": "Z"
+    }
+   }
+  }
+ ]
+}

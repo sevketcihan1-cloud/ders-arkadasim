@@ -1,0 +1,935 @@
+{
+ "id": "6sos-18",
+ "ad": "Yatırım ve Pazarlama",
+ "simge": "💡",
+ "ozet": "Bir ürün fikri nasıl tasarlanır, araştırılır, yatırım ve pazarlama planına dönüşür, riskleri nasıl değerlendirilir?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kışın bisiklete binerken ellerin üşüyor. “Gidona takılan bir eldiven olsa!” dedin. Güzel fikir. Peki kim alır, neyden yapılır, kaça mal olur, insanlar nasıl duyar? Bu derste bir **fikri ürüne** dönüştürmenin yolunu izleyeceğiz."
+  },
+  {
+   "t": "p",
+   "m": "Yol, bir **ihtiyaçla** başlar. Sonra **tasarım** gelir: ürünün biçimini ve nasıl çalışacağını planlamak. Yeni ürün bulmak ya da var olanı iyileştirmek için yapılan çalışmaya **AR-GE** (araştırma ve geliştirme) denir. Denemek için yapılan ilk örneğin adı **prototiptir**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İhtiyacı bul",
+     "Ürünü tasarla, prototip yap",
+     "Dene ve geliştir",
+     "Kaynak ve maliyeti planla",
+     "Tanıt ve sat",
+     "Görüş al, iyileştir"
+    ]
+   },
+   "alt": "Fikirden satışa altı adım"
+  },
+  {
+   "t": "baslik",
+   "m": "Yatırım ve risk"
+  },
+  {
+   "t": "p",
+   "m": "**Yatırım**, gelecekte üretim ya da gelir elde etmek için bugünden para, araç ve emek ayırmaktır. Üretim için gereken para ve araçlara **sermaye**, üretimde harcananların toplamına **maliyet** denir. Satış geliri maliyetten fazlaysa aradaki fark **kârdır**, azsa **zarar** edilir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Gereken kaynak",
+    "Gidon eldiveni örneği"
+   ],
+   "sat": [
+    [
+     "Malzeme",
+     "Su geçirmeyen kumaş, iplik"
+    ],
+    [
+     "Araç gereç",
+     "Dikiş makinesi, makas"
+    ],
+    [
+     "İş gücü",
+     "Diken, paketleyen, hesap tutan kişiler"
+    ],
+    [
+     "Sermaye",
+     "Malzeme ve makine için ayrılan para"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Risk**, işin beklendiği gibi gitmeme olasılığıdır: ürün satılmayabilir, kumaş pahalanabilir. Risk tümüyle yok edilemez ama **önceden düşünülür**. Bunun için **GZFT** tablosu kullanılır: **Güçlü** ve **zayıf** yönler ürünün içindendir; **fırsat** ve **tehditler** dışarıdan gelir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "GZFT",
+    "Gidon eldiveni için"
+   ],
+   "sat": [
+    [
+     "Güçlü yön",
+     "Takması kolay, su geçirmiyor"
+    ],
+    [
+     "Zayıf yön",
+     "Yalnız iki ölçüsü var"
+    ],
+    [
+     "Fırsat",
+     "İlçede bisiklet yolları çoğalıyor"
+    ],
+    [
+     "Tehdit",
+     "Ilık geçen kışta ilgi azalabilir"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Pazarlama"
+  },
+  {
+   "t": "p",
+   "m": "**Pazarlama** yalnız reklam değildir. Doğru ürünü, doğru kişiye, uygun fiyatla ulaştırmanın bütün planıdır. Ürünü almasını beklediğin gruba **hedef kitle** denir. Önce onu tanır, sonra fiyatı, satış yerini ve tanıtım yolunu seçersin."
+  },
+  {
+   "t": "p",
+   "m": "Tanıtım **dürüst** olmalıdır. “Hafif yağmurda su geçirmez” diye denediysen öyle yazarsın; “Dünyanın en iyisi, asla bozulmaz!” diyerek tüketiciyi yanıltmazsın. Yanıltan bir kez satar, **güveni** kaybeder."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "💡 ✂️ 🧤 📦 🚲"
+   },
+   "alt": "Bir fikrin ürüne ve kullanıcıya ulaşması"
+  },
+  {
+   "t": "ornek",
+   "m": "Bir gidon eldiveninin maliyeti 60 lira, satış fiyatı 85 lira olsun. Bir eldivenden 85 − 60 = **25 lira kâr** edilir. Fiyat 55 liraya inerse her satışta 5 lira **zarar** olur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Planını beş soruyla yokla: **Hangi ihtiyaç? Kim için? Neyle yapılır? Kaça mal olur? Nasıl duyurulur?** Cevabı olmayan soru, projendeki boşluktur."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Ürün panosu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Büyük bir kâğıdı altı kutuya böl. Her kutuya küçük kâğıtlar yapıştır; fikrin değişirse kâğıdı değiştir. Pano bitmiş bir karar değil, **deneme yeridir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kutu",
+      "Katlanan kitap standı için"
+     ],
+     "sat": [
+      [
+       "İhtiyaç",
+       "Okurken boyun ağrısı"
+      ],
+      [
+       "Hedef kitle",
+       "Öğrenciler"
+      ],
+      [
+       "Kaynak",
+       "Mukavva, yapıştırıcı, iki kişi"
+      ],
+      [
+       "Maliyet",
+       "Bir stant 12 lira"
+      ],
+      [
+       "Tanıtım",
+       "Okul panosunda kullanım gösterisi"
+      ],
+      [
+       "Risk",
+       "Islanınca yumuşaması"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "📦 ✂️ 📖"
+     },
+     "alt": "Mukavvadan yapılan kitap standı prototipi"
+    },
+    {
+     "t": "p",
+     "m": "Mukavvadan prototipi gerçekten yap. Üstüne önce ince, sonra kalın kitap koy. Çöktü mü? Harika, **AR-GE başladı**: ayağını genişlet, yeniden dene, sonucu panoya yaz."
+    }
+   ],
+   "soru": {
+    "s": "Kalın kitapta çöken prototip için yapılacak en doğru iş nedir?",
+    "sec": [
+     "Ayağını geliştirip yeniden denemek",
+     "Çöktüğünü gizleyip satmak",
+     "Kitap okumayı bırakmak"
+    ],
+    "a": "Deneme hatayı gösterir; tasarım geliştirilip yeniden sınanır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul şenliğindeki limonata",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "6-B şenlikte limonata satacaktı. Mert hemen yüz afiş basmak istedi. Derya durdurdu: “Önce kim, ne ister, öğrenelim.” Otuz kişiye sordular: çoğu az şekerli istiyordu."
+    },
+    {
+     "t": "p",
+     "m": "İki tarif denediler, birincisi ekşi bulundu. Görevleri paylaştılar: Derya bütçeyi, Kaan malzemeyi, Mert tanıtımı üstlendi. 50 bardak için malzeme 400 lira tuttu. Bardağını 12 liradan satmayı kararlaştırdılar. Yağmur riskine karşı tezgâhı sundurmanın altına kurdular."
+    },
+    {
+     "t": "p",
+     "m": "Mert afişe “Vitamin deposu, hastalıkları yok eder!” yazmıştı. Derya sildi: “Bunu kanıtlayamayız.” Yerine “Taze sıkılmış, az şekerli” yazdılar. 50 bardağın tamamı satıldı: 600 lira. Malzeme çıkınca 200 lira kaldı; sınıf kitaplığına harcadılar."
+    }
+   ],
+   "soru": {
+    "s": "Derya afişteki cümleyi neden sildi?",
+    "sec": [
+     "Kanıtı olmayan, yanıltıcı bir söz olduğu için",
+     "Yazının çok küçük harfli olduğu için",
+     "Limonatanın az şekerli olduğu için"
+    ],
+    "a": "Tanıtımda ancak doğru ve gösterilebilir özellikler söylenir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Reklam dedektifi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya’da da reklamın türleri ve işlevleri 7-9. sınıflarda işlenen konulardandır. Biz bugün şöyle bir yol deneyelim: Reklam dedektifi ol, sonra dürüst bir tanıtım yaz."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Kime sesleniyor?** Resim ve sözlerden hedef kitleyi bul.",
+      "**Ne söylüyor?** Kontrol edilebilir bilgiyi altını çizerek ayır.",
+      "**Ne söylemiyor?** Fiyat, ölçü, uyarı gibi eksikleri yaz."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Cümle",
+      "Bilgi mi, süs mü?"
+     ],
+     "sat": [
+      [
+       "“500 sayfalık kitabı taşır.”",
+       "Denenebilir bilgi"
+      ],
+      [
+       "“Hayatını değiştirecek!”",
+       "Süslü söz, kanıtı yok"
+      ],
+      [
+       "“Geri dönüştürülmüş mukavvadan”",
+       "Kontrol edilebilir bilgi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi kendi ürünün için üç cümle yaz: ne işe yarar, kimin içindir, sınırı nedir? “Suya dayanmaz” diye uyarı koymak zayıflık değil, **güven** kazandırır."
+    }
+   ],
+   "soru": {
+    "s": "Hangisi denenebilir bir tanıtım cümlesidir?",
+    "sec": [
+     "500 sayfalık kitabı taşır.",
+     "Hayatını değiştirecek!",
+     "Ondan güzeli yok!"
+    ],
+    "a": "Üstüne kitap konarak kontrol edilebilir."
+   }
+  }
+ ],
+ "derin": [
+  "Büyük bir yatırım yapmadan önce neden küçük deneme yapılır? Yüz ürün üretip satamamak, beş ürünle hatayı görmekten pahalıdır. Küçük deneme, kullananın gerçekten ne istediğini gösterir. Olumsuz görüş duymak hoş olmayabilir, ama para ve emek harcanmadan önce gelen bir eleştiri değerli bir hediyedir.",
+  "Ucuz olan her zaman çok satılır mı? Hayır. Alıcı kaliteye, güvene, ihtiyacına ve satış sonrasında destek bulup bulamayacağına da bakar. Fiyat maliyetin altında kalırsa satış arttıkça zarar da büyüyebilir. Bu yüzden fiyat hem maliyeti karşılamalı hem hedef kitleye uygun olmalıdır.",
+  "Bir ürünün topluma etkisi de hesaba katılır. Az atık çıkaran, onarılabilen, güvenli bir ürün tasarlamak hem doğayı hem kullananı korur. Ambalajı küçültmek bazen maliyeti de azaltır. İyi girişim yalnız kazandıran değil, sorunu çözerken yenisini çıkarmayan girişimdir.",
+  "Takım çalışması neden gerekir? Bir kişi güzel çizer, öteki hesap tutar, bir başkası insanlarla rahat konuşur. Herkes aynı işi yaparsa boşluk kalır. Görevleri baştan paylaşmak, verilen sözü tutmak ve kararları birlikte gözden geçirmek, iyi bir fikrin yarım kalmasını önler."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir çantanın maliyeti 80 lira, satış fiyatı 110 liradır. 5 çanta satılırsa kâr ne olur?",
+   "adimlar": [
+    "Bir çantada kâr: 110 − 80 = 30 lira.",
+    "5 çantada: 5 × 30 = 150 lira."
+   ],
+   "sonuc": "Kâr 150 liradır."
+  },
+  {
+   "soru": "“Yeni açılan spor sahası, matara satışımızı artırabilir.” cümlesi GZFT’de nereye yazılır?",
+   "adimlar": [
+    "Saha ürünün bir özelliği değildir; dışarıdan gelir.",
+    "Satışı olumlu etkileyebilir.",
+    "Dıştan gelen olumlu durum: fırsat."
+   ],
+   "sonuc": "Fırsat kutusuna"
+  },
+  {
+   "soru": "Işıklı okul çantası için hedef kitle ve tanıtım yeri nasıl seçilir?",
+   "adimlar": [
+    "Çantayı kullanacaklar öğrencilerdir.",
+    "Satın alma kararında aileler de etkilidir.",
+    "Bu iki grup okul çevresinde ve veli toplantısında bulunur."
+   ],
+   "sonuc": "Hedef kitle öğrenciler ve aileleri, tanıtım yeri okul çevresi olabilir."
+  },
+  {
+   "soru": "Sınıf tohumlu kalem yapacak. Malzeme 300 lira, 40 kalem çıkıyor, 10 tanesi satılmayabilir. Satılan kalemler maliyeti karşılasın isteniyor; en düşük fiyat kaç lira olmalı?",
+   "adimlar": [
+    "Olası satış: 40 − 10 = 30 kalem.",
+    "Maliyet 300 lira.",
+    "300 ÷ 30 = 10 lira.",
+    "Fiyat 10 liranın altına inerse bu durumda zarar edilir."
+   ],
+   "sonuc": "En az 10 lira"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Pazarlama yalnız reklam yapmaktır.",
+   "dogru": "Hedef kitleyi tanımak, ürün, fiyat, satış yeri ve tanıtım birlikte pazarlamadır."
+  },
+  {
+   "yanlis": "Satıştan gelen paranın tamamı kârdır.",
+   "dogru": "Önce maliyet çıkarılır. Gelirden maliyet düşünce kalan para kârdır."
+  },
+  {
+   "yanlis": "Risk varsa o işe hiç başlanmaz.",
+   "dogru": "Her işte risk vardır. Önemli olan onu görmek, ölçmek ve önlem almaktır."
+  },
+  {
+   "yanlis": "Zayıf yön ile tehdit aynı şeydir.",
+   "dogru": "Zayıf yön ürünün kendisindedir; tehdit dışarıdan gelir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yeni ürün geliştirmek için yapılan araştırma ve denemelere ne denir?",
+   "sec": [
+    "AR-GE",
+    "Vergi",
+    "Tüketim",
+    "Bütçe açığı"
+   ],
+   "a": "AR-GE, araştırma ve geliştirme demektir."
+  },
+  {
+   "s": "Bir ürünü almasını beklediğimiz gruba ne ad verilir?",
+   "sec": [
+    "Hedef kitle",
+    "İş gücü",
+    "Sermaye",
+    "Üretici"
+   ],
+   "a": "Pazarlama planı hedef kitleye göre yapılır."
+  },
+  {
+   "s": "Ürünü denemek için yapılan ilk örneğe ne denir?",
+   "sec": [
+    "Prototip",
+    "Reklam",
+    "Maliyet",
+    "Fırsat"
+   ],
+   "a": "Prototip üzerinde hatalar görülüp düzeltilir."
+  },
+  {
+   "s": "Gelecekte üretim ya da gelir için bugünden para ve emek ayırmaya ne denir?",
+   "sec": [
+    "Yatırım",
+    "İsraf",
+    "Takas",
+    "Zarar"
+   ],
+   "a": "Bir atölyeye makine almak yatırımdır."
+  },
+  {
+   "s": "GZFT’de “F” harfi neyi gösterir?",
+   "sec": [
+    "Fırsatlar",
+    "Fiyatlar",
+    "Fikirler",
+    "Faydalar"
+   ],
+   "a": "GZFT: güçlü yönler, zayıf yönler, fırsatlar, tehditler."
+  },
+  {
+   "s": "Bir ürünün maliyeti 25 lira, satış fiyatı 40 liradır. Bir üründen elde edilen kâr kaç liradır?",
+   "sec": [
+    "15 lira",
+    "25 lira",
+    "40 lira",
+    "65 lira"
+   ],
+   "a": "40−25=15 lira.",
+   "h": "40-25"
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **pazarlama** kararıdır?",
+   "sec": [
+    "Ürünün nerede satılacağını seçmek",
+    "Prototipin kırılan yerini onarmak",
+    "Makinenin yağını değiştirmek",
+    "Kumaşı çizgiye göre kesmek"
+   ],
+   "a": "Satış yeri, fiyat ve tanıtım pazarlamanın parçalarıdır."
+  },
+  {
+   "s": "Akıştaki “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Dene ve geliştir",
+    "Fikri unut",
+    "Hatayı gizle",
+    "Müşteriyi yanılt"
+   ],
+   "a": "Prototip denenir, eksikleri düzeltilir, ardından üretime geçilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İhtiyacı bul",
+     "Prototip yap",
+     "?",
+     "Üret ve tanıt"
+    ]
+   }
+  },
+  {
+   "s": "Kerem’in ürünü: görme engelliler için kabartma etiketli baharat kutusu. Kerem ürünü tanıtmak için **ilk** kimlerle görüşmelidir?",
+   "sec": [
+    "Görme engelli kullanıcılar ve aileleriyle",
+    "Baharat kullanmayan küçük çocuklarla",
+    "Yalnız en yakın sınıf arkadaşlarıyla",
+    "Araba satan mağaza sahipleriyle"
+   ],
+   "a": "Ürünü kullanacak kişiler, ihtiyaca uyup uymadığını en iyi söyler.",
+   "zor": true
+  },
+  {
+   "s": "Bir sabun projesinde şu notlar var:\nI. Kokusu çok beğenildi.\nII. Paketi suda dağılıyor.\nIII. İlçede yeni bir el işi pazarı açılıyor.\nIV. Zeytinyağı fiyatı artabilir.\nGZFT sırasıyla (G, Z, F, T) hangisidir?",
+   "sec": [
+    "I, II, III, IV",
+    "II, I, IV, III",
+    "I, III, II, IV",
+    "III, IV, I, II"
+   ],
+   "a": "Koku güçlü, paket zayıf yöndür; yeni pazar fırsat, fiyat artışı tehdittir.",
+   "zor": true
+  },
+  {
+   "s": "Sınıf 30 anahtarlık yapıyor, toplam maliyet 360 lira. Tanesini 20 liradan satıyorlar; 24 tanesi satılıyor. Kâr kaç liradır?",
+   "sec": [
+    "120 lira",
+    "240 lira",
+    "480 lira",
+    "60 lira"
+   ],
+   "a": "Gelir 24×20=480; 480−360=120 lira kâr.",
+   "h": "24*20-360",
+   "zor": true
+  },
+  {
+   "s": "Bir ürünün üç tanıtımı:\n1. “Dünyanın en iyisi!”\n2. “2 litre su alır, sıcak içecek konmamalıdır.”\n3. “Herkes bunu alıyor!”\n2. tanıtım neden daha **dürüsttür**?",
+   "sec": [
+    "Ölçülebilir bilgi ve uyarı verdiği için",
+    "En uzun cümleyle yazıldığı için",
+    "Herkesi almaya zorladığı için",
+    "Hiçbir sınırından söz etmediği için"
+   ],
+   "a": "Hacim ölçülebilir, uyarı ürünün sınırını söyler. Öbürleri kanıtsızdır.",
+   "zor": true
+  },
+  {
+   "s": "Üretimde harcananların toplamına ne denir?",
+   "sec": [
+    "Maliyet",
+    "Kâr",
+    "Gelir",
+    "Hedef"
+   ],
+   "a": "Malzeme, enerji, emek gibi giderler maliyeti oluşturur."
+  },
+  {
+   "s": "Satış gelirinin maliyetten az olmasına ne denir?",
+   "sec": [
+    "Zarar",
+    "Kâr",
+    "Sermaye",
+    "Tasarım"
+   ],
+   "a": "Harcanan para geri kazanılamazsa zarar edilir."
+  },
+  {
+   "s": "Resimdeki ürün için hedef kitle olarak **en uygun** grup hangisidir?",
+   "sec": [
+    "Kış sporcuları",
+    "Yüzücüler",
+    "Balık tutanlar",
+    "Çiçek yetiştirenler"
+   ],
+   "a": "Kar gözlüğü ve kayak kış sporlarında kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎿 ❄️"
+   }
+  },
+  {
+   "s": "Bir projede “bütçe sorumlusu” hangi işi yapar?",
+   "sec": [
+    "Gelir ve giderleri izler",
+    "Afiş için resim çizer",
+    "Kumaşı makineyle diker",
+    "Müşteriye ürünü taşır"
+   ],
+   "a": "Bütçe sorumlusu paranın plana uygun kullanılmasını sağlar."
+  },
+  {
+   "s": "Bir projede riski azaltan davranış hangisidir?",
+   "sec": [
+    "Önce az sayıda üretip görüş almak",
+    "Denemeden bin tane üretmek",
+    "Bütün parayı afişe harcamak",
+    "Olumsuz görüşleri yok saymak"
+   ],
+   "a": "Küçük deneme, hata ve zararın büyümesini önler."
+  },
+  {
+   "s": "“Ürünümüz çok hafif.” ve “Yağmur mevsimi uzun sürebilir.” cümlelerinin farkı nedir?",
+   "sec": [
+    "Birincisi üründen, ikincisi dışarıdan kaynaklanır.",
+    "Birincisi tehdittir, ikincisi ürünün zayıf yönüdür.",
+    "İkisi de ürünün kendi özelliğini anlatır.",
+    "İkisi de satış gelirinin miktarını gösterir."
+   ],
+   "a": "Hafiflik ürünün iç özelliğidir; hava koşulu dış etkendir."
+  },
+  {
+   "s": "Var olan bir şemsiyeye ters dönmeyi önleyen yeni bir tel eklemek neye örnektir?",
+   "sec": [
+    "Ürün geliştirme",
+    "Hedef kitle seçme",
+    "Satış yeri bulma",
+    "Vergi ödeme"
+   ],
+   "a": "Var olanı iyileştirmek de AR-GE çalışmasıdır."
+  },
+  {
+   "s": "Grafik, bir okul ürününün ankette istenen renklerini gösteriyor. İlk denemede yalnız iki renk üretilecekse hangileri seçilmelidir?",
+   "sec": [
+    "Mavi ve yeşil",
+    "Sarı ve siyah",
+    "Yeşil ve sarı",
+    "Mavi ve siyah"
+   ],
+   "a": "En çok istenen iki renk 18 ve 14 kişiyle mavi ve yeşildir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Tercih (kişi)",
+    "veri": [
+     [
+      "Mavi",
+      18
+     ],
+     [
+      "Yeşil",
+      14
+     ],
+     [
+      "Sarı",
+      5
+     ],
+     [
+      "Siyah",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "İki tedarikçi (malzeme satan) var:\nA: Metresi 50 lira, 10 gün sonra teslim.\nB: Metresi 60 lira, yarın teslim.\nÜrün 4 gün sonraki şenlikte satılacak. Hangi seçim daha uygundur, neden?",
+   "sec": [
+    "B; çünkü malzeme şenlikten önce gelir.",
+    "A; çünkü en ucuz olan her zaman doğrudur.",
+    "A; çünkü 10 gün şenlikten önceki süredir.",
+    "B; çünkü metresi A’dan daha ucuzdur."
+   ],
+   "a": "Ucuz malzeme geç gelirse ürün hiç yapılamaz; zaman da bir kaynaktır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir’in planı: “Ürün: kuş yemliği. Kaynak: tahta, çivi. Maliyet: 90 lira. Tanıtım: okul sergisi.”\nPlanda eksik olan ve **önce** düşünülmesi gereken soru hangisidir?",
+   "sec": [
+    "Kim, hangi ihtiyaç için alacak?",
+    "Kuşlar hangi ülkede yaşar?",
+    "Çivi ilk kez nerede yapılmış?",
+    "Sergi salonu kaç yılında boyanmış?"
+   ],
+   "a": "Hedef kitle ve ihtiyaç belirsizse ürün ve tanıtım doğru planlanamaz.",
+   "zor": true
+  },
+  {
+   "s": "Bir grup 20 bardak sabun yapıyor. Bardağı 15 liraya mal oluyor. Satıcı “Tanesini 12 liradan satın, çok satılır.” diyor. Bu önerinin sorunu nedir?",
+   "sec": [
+    "Her satışta zarar edilir.",
+    "Sabun sayısı satışta artar.",
+    "Maliyet kendiliğinden azalır.",
+    "Her satışta 12 lira kâr edilir."
+   ],
+   "a": "12 lira, 15 liralık maliyeti karşılamaz; her birinde 3 lira zarar olur.",
+   "zor": true
+  },
+  {
+   "s": "Sınıfın oyuncağındaki küçük bir parça kolay kopuyor. Takım ne yapmalıdır?\nCan: “Kimse fark etmez, satalım.”\nEla: “Parçayı sağlamlaştırıp yeniden deneyelim.”\nBaran: “Reklamda ‘çok sağlam’ yazalım.”",
+   "sec": [
+    "Ela’nın önerisini uygulamalı",
+    "Can’ın önerisini uygulamalı",
+    "Baran’ın önerisini uygulamalı",
+    "Can ve Baran’ı birlikte dinlemeli"
+   ],
+   "a": "Küçük parça tehlike yaratır; önce güvenlik sağlanmalı, tüketici yanıltılmamalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi GZFT’de **tehdit** olabilir?",
+   "sec": [
+    "Ham madde fiyatının artması",
+    "Ürünün çok renkli olması",
+    "Ekipte iyi bir ressam bulunması",
+    "Yeni bir mahallenin kurulması"
+   ],
+   "a": "Fiyat artışı dışarıdan gelen olumsuz bir durumdur."
+  },
+  {
+   "s": "Üretim, dağıtım ve tüketim sırasında **dağıtım** hangisidir?",
+   "sec": [
+    "Ürünün mağazalara taşınması",
+    "Ürünün fabrikada yapılması",
+    "Ürünün evde kullanılması",
+    "Ürünün kâğıda çizilmesi"
+   ],
+   "a": "Dağıtım, ürünün üretildiği yerden alıcıya ulaştırılmasıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏭 ➡️ 🚚 ➡️ 🏪"
+   }
+  },
+  {
+   "s": "İyi bir tanıtımda hangisi **bulunmamalıdır**?",
+   "sec": [
+    "Yanıltıcı söz",
+    "Kullanım bilgisi",
+    "Ürünün içeriği",
+    "Satış yeri"
+   ],
+   "a": "Dürüst tanıtım, tüketiciye doğru bilgi verir."
+  },
+  {
+   "s": "Bir dikiş atölyesinde makine, masa ve kumaş için ayrılan paraya ne denir?",
+   "sec": [
+    "Sermaye",
+    "Zarar",
+    "Tehdit",
+    "Reklam"
+   ],
+   "a": "Sermaye, üretime başlamak için kullanılan para ve araçlardır."
+  },
+  {
+   "s": "Anketi yalnız en yakın üç arkadaşına uygulayan Umut’un sonucu neden yanıltabilir?",
+   "sec": [
+    "Hedef kitlenin tümünü temsil etmeyebilir.",
+    "Üç kişi hiçbir konuda fikir söyleyemez.",
+    "Anketler yalnız yetişkinlere uygulanır.",
+    "Arkadaşlar hep olumsuz cevap verir."
+   ],
+   "a": "Daha çok ve farklı kişiye sorulursa ihtiyaç daha iyi anlaşılır."
+  },
+  {
+   "s": "Aynı ürün için bir çocuk dergisi ile bir bahçecilik dergisi var. Bahçe eldivenini tanıtmak için bahçecilik dergisini seçmek neden uygundur?",
+   "sec": [
+    "Hedef kitle orada bulunur.",
+    "Dergi daha çok sayfalıdır.",
+    "Çocuklar dergi okuyamaz.",
+    "Eldiven tanıtmak yasaktır."
+   ],
+   "a": "Tanıtım, ürünü kullanacak kişilerin görebileceği yerde yapılır."
+  },
+  {
+   "s": "Ambalajı küçültüp aynı koruma sağlanırsa hangi iki yarar elde edilebilir?",
+   "sec": [
+    "Daha az atık ve daha az maliyet",
+    "Daha çok atık ve daha çok zarar",
+    "Daha ağır paket ve uzun yol",
+    "Daha az ürün ve yanlış bilgi"
+   ],
+   "a": "Az malzeme hem çevreyi hem bütçeyi rahatlatır."
+  },
+  {
+   "s": "Satış bittikten sonra müşteri görüşü almak projede neyi başlatır?",
+   "sec": [
+    "Ürünün iyileştirilmesini",
+    "Maliyetin gizlenmesini",
+    "İhtiyacın unutulmasını",
+    "Prototipin yasaklanmasını"
+   ],
+   "a": "Görüşler, sonraki denemede neyin düzeltileceğini gösterir."
+  },
+  {
+   "s": "Grafik bir sınıfın beş günlük kurabiye satışını gösteriyor. Perşembe günü tattırma masası kurulmuş. Hangi yorum **dikkatli** bir çıkarımdır?",
+   "sec": [
+    "Tattırma satışı artırmış olabilir; yeniden denenmeli.",
+    "Tattırma her ürünün satışını kesinlikle iki kat yapar.",
+    "Tattırma yapıldığı gün satış en düşük olmuştur.",
+    "Cuma günü tattırma olmadan hiç satış olmamıştır."
+   ],
+   "a": "Perşembe satış 30’a çıkmış; başka nedenler de olabileceği için yeniden denemek gerekir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Satış (adet)",
+    "veri": [
+     [
+      "Pzt",
+      12
+     ],
+     [
+      "Salı",
+      14
+     ],
+     [
+      "Çar",
+      13
+     ],
+     [
+      "Per",
+      30
+     ],
+     [
+      "Cuma",
+      18
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir yatırım planında 1 000 lira var. Malzeme 450 lira, araç 300 lira, tanıtım 150 lira. Beklenmeyen giderler için kaç lira kalır?",
+   "sec": [
+    "100 lira",
+    "250 lira",
+    "400 lira",
+    "550 lira"
+   ],
+   "a": "450+300+150=900; 1 000−900=100 lira ayrılabilir.",
+   "h": "1000-(450+300+150)",
+   "zor": true
+  },
+  {
+   "s": "Üç ürün fikri:\nA: Kaldırımda zorlanan tekerlekli sandalye için katlanan rampa\nB: Kimsenin istemediği, üç bacaklı pantolon\nC: Zaten her evde bulunan düz bardak\nBir ihtiyacı **yeni** bir çözümle karşılayan fikir hangisidir?",
+   "sec": [
+    "A",
+    "B",
+    "C",
+    "B ve C"
+   ],
+   "a": "A gerçek bir soruna çözüm sunar; B ihtiyaca, C yeniliğe dayanmaz.",
+   "zor": true
+  },
+  {
+   "s": "Takım “Yağmur yağarsa kimse açık hava sergisine gelmez.” riskini yazmış. Bu riske **uygun** önlem hangisidir?",
+   "sec": [
+    "Yedek olarak kapalı bir salon ayarlamak",
+    "Afişe “Yağmur yağmayacak” yazmak",
+    "Sergiden kimseye söz etmemek",
+    "Ürün sayısını iki katına çıkarmak"
+   ],
+   "a": "Hava değiştirilemez, ama yedek yer bulunarak etkisi azaltılabilir.",
+   "zor": true
+  },
+  {
+   "s": "Girişimciyle röportaj yapacak öğrenci için projeye **en çok** yardım edecek soru hangisidir?",
+   "sec": [
+    "“İlk ürününüzde hangi hatayı düzelttiniz?”",
+    "“En sevdiğiniz renk ve yemek nedir?”",
+    "“Dün akşam saat kaçta uyudunuz?”",
+    "“Evinizde kaç tane pencere var?”"
+   ],
+   "a": "Deneyim ve hatadan çıkarılan ders projeye yol gösterir."
+  },
+  {
+   "s": "Aşağıdaki ürün-hedef kitle eşleştirmelerinden hangisi **uyumsuzdur**?",
+   "sec": [
+    "Emzik – lise öğrencileri",
+    "Baston – yürümekte zorlananlar",
+    "Sırt çantası – öğrenciler",
+    "Kask – bisiklet sürenler"
+   ],
+   "a": "Emziğin kullanıcısı bebeklerdir."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılabilir?",
+   "sec": [
+    "Satışı zorlaştırır",
+    "Üründen gelir",
+    "Dışarıdan gelir",
+    "Satışı kolaylaştırır"
+   ],
+   "a": "Zayıf yön içten, tehdit dıştan gelir; ikisi de olumsuzdur.",
+   "r": {
+    "tur": "venn",
+    "a": "Zayıf yön",
+    "b": "Tehdit",
+    "ayriA": [
+     "ürünün içinde"
+    ],
+    "ayriB": [
+     "ürünün dışında"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir projede malzeme yöneticisinin hatası yüzünden kumaş eksik kaldı. Takım için en yapıcı davranış hangisidir?",
+   "sec": [
+    "Sorunu konuşup birlikte çözüm bulmak",
+    "Arkadaşını gruptan hemen çıkarmak",
+    "Eksik kumaşı kimseye söylememek",
+    "Ürünü yarım dikip tam diye satmak"
+   ],
+   "a": "İş birliği, hatayı gizlemeden çözmeyi gerektirir."
+  },
+  {
+   "s": "Fiyat belirlerken hangi ikisi **birlikte** düşünülmelidir?",
+   "sec": [
+    "Maliyet ve hedef kitle",
+    "Afiş rengi ve hava",
+    "Ekip yaşı ve okul adı",
+    "Ürün adı ve alfabe"
+   ],
+   "a": "Fiyat maliyeti karşılamalı, alıcıya da uygun olmalıdır."
+  },
+  {
+   "s": "Aynı ürünü 5 kişi deniyor; 4’ü “kapağı zor açılıyor” diyor. AR-GE’nin bir sonraki adımı hangisidir?",
+   "sec": [
+    "Kapağı yeniden tasarlayıp denemek",
+    "Dört kişinin cevabını silmek",
+    "Kapağın rengini afişte övmek",
+    "Denemeyi yapan kişileri değiştirmek"
+   ],
+   "a": "Çoğunluğun söylediği sorun tasarımla çözülmelidir."
+  },
+  {
+   "s": "Resimdeki üründe hedef kitle köpek sahipleridir. Ürünü tanıtmak için **en uygun** yer hangisidir?",
+   "sec": [
+    "Veteriner kliniğinin panosu",
+    "Balık tutulan iskelenin girişi",
+    "Okuldaki matematik panosu",
+    "Araba yıkama dükkânının duvarı"
+   ],
+   "a": "Köpek sahipleri veterinere sık gider; tanıtım hedef kitlenin bulunduğu yerde yapılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐕 🎾"
+   }
+  },
+  {
+   "s": "Proje raporunun bölümleri karışmış:\nI. Tanıtım ve satış planı\nII. İhtiyaç ve hedef kitle\nIII. Prototip ve deneme sonuçları\nIV. Kaynak ve maliyet\nDersteki sıraya uygun düzen hangisidir?",
+   "sec": [
+    "II, III, IV, I",
+    "I, II, III, IV",
+    "III, I, II, IV",
+    "IV, I, III, II"
+   ],
+   "a": "Önce ihtiyaç bulunur, prototip denenir, kaynak planlanır, sonra ürün tanıtılır."
+  },
+  {
+   "s": "Elif’in kalem kutusunun maliyeti tanesi 30 liradır. 10 tane yaptı. 8’ini 45 liradan sattı, 2’sini okula bağışladı. Sonunda kaç lira kâr etti?",
+   "sec": [
+    "60 lira",
+    "120 lira",
+    "150 lira",
+    "360 lira"
+   ],
+   "a": "Gelir 8×45=360; maliyet 10×30=300; kâr 60 lira. Bağışlanan kutuların da maliyeti vardır.",
+   "h": "8*45-10*30",
+   "zor": true
+  },
+  {
+   "s": "İki plan karşılaştırılıyor:\nPlan A: 500 ürün, hiç deneme yok, tüm para üretime.\nPlan B: 20 ürün, 30 kişiden görüş, sonra üretim kararı.\nYeni bir ürün için B neden daha **güvenlidir**?",
+   "sec": [
+    "Hata az harcama yapılmışken görülür.",
+    "500 üründen daha çok gelir kesindir.",
+    "Kimseden görüş almaya gerek bırakmaz.",
+    "Ürünün satılacağını kesin olarak gösterir."
+   ],
+   "a": "Deneme riski azaltır; kesin başarı sözü vermez.",
+   "zor": true
+  },
+  {
+   "s": "Bir reklam: “Bu çanta sırt ağrısını tümüyle bitirir!” Küçük yazı: “Etkisi araştırılmamıştır.”\nBu reklamın sorununu en iyi hangisi anlatır?",
+   "sec": [
+    "Büyük söz, küçük yazıdaki gerçekle çelişiyor.",
+    "Reklamda ürünün bir çanta olduğu söyleniyor.",
+    "Küçük yazı hiçbir bilgi içermiyor.",
+    "Çantaların reklamını yapmak yasaktır."
+   ],
+   "a": "Araştırılmamış etkiyi kesinmiş gibi sunmak tüketiciyi yanıltır.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği bir şenlik projesinin bütçesini yüzde olarak gösteriyor. Takımın denemeye ayırdığı pay neredeyse yok. Riskleri azaltmak için hangi değişiklik uygundur?",
+   "sec": [
+    "Tanıtımdan bir bölümü denemeye aktarmak",
+    "Deneme payını tümüyle kaldırmak",
+    "Malzemeyi sıfıra indirip afişi çoğaltmak",
+    "Bütün bütçeyi tanıtıma ayırmak"
+   ],
+   "a": "Tanıtım payı 45’tir; bir bölümü denemeye giderse hatalar üretimden önce görülür.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Bütçe (%)",
+    "veri": [
+     [
+      "Malzeme",
+      40
+     ],
+     [
+      "Tanıtım",
+      45
+     ],
+     [
+      "Taşıma",
+      10
+     ],
+     [
+      "Deneme",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  }
+ ]
+}

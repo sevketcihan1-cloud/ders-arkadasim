@@ -1,0 +1,972 @@
+{
+ "id": "6bil-05",
+ "ad": "Ses Düzenleme ve Podcast",
+ "simge": "🎙️",
+ "ozet": "Podcast planla, metnini yaz, temiz kayıt al; kesme, birleştirme ve ses düzeyi ayarıyla dosyanı hazırla.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yolda yürürken birinin kuşları anlattığını, araya kuş sesi girdiğini düşün. Görüntü yok ama gözünde bir orman canlanıyor. İnternetten istendiğinde dinlenen, çoğu kez bölümler hâlinde yayımlanan ses programına **podcast** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Önce plan: senaryo"
+  },
+  {
+   "t": "p",
+   "m": "Kayda başlamadan üç karar verilir: **konu** (ne anlatacağım?), **hedef kitle** (kime?) ve **süre** (ne kadar?). Sonra söylenecekler, müzik ve efekt yerleriyle birlikte yazılır. Bu yazıya **senaryo** denir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Giriş: selam, konu, merak sorusu",
+     "Gelişme: bilgiler ve örnekler",
+     "Kapanış: özet ve veda"
+    ]
+   },
+   "alt": "Podcast senaryosunun üç bölümü"
+  },
+  {
+   "t": "baslik",
+   "m": "Temiz kayıt"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Sessiz bir yer seç. Boş oda yankı yapar; perde, halı ve yastık yankıyı azaltır.",
+    "Mikrofona çok yaklaşma, çok da uzaklaşma. Uzaklığını kayıt boyunca aynı tut.",
+    "Önce on saniyelik deneme kaydı al, sonra bütününü oku.",
+    "Yanılırsan durma. Kısa bir süre sus, cümleyi yeniden söyle; yanlış bölümü sonra kesersin."
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Ses düzenleme programı"
+  },
+  {
+   "t": "p",
+   "m": "Program sesi **dalga biçimi** olarak çizer. Soldan sağa zaman ilerler. Dalga yüksekse ses güçlü, alçaksa hafiftir; düz çizgiye yakın yer sessizliktir. Sesler alt alta **izlere** konur: bir izde konuşma, ötekinde müzik."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dalganın yüksekliği (ses gücü)",
+    "veri": [
+     [
+      "1. sn",
+      0
+     ],
+     [
+      "2. sn",
+      5
+     ],
+     [
+      "3. sn",
+      9
+     ],
+     [
+      "4. sn",
+      2
+     ]
+    ]
+   },
+   "alt": "Sessiz başlayan, üçüncü saniyede en güçlü olan bir kayıt"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Araç",
+    "Ne yapar?"
+   ],
+   "sat": [
+    [
+     "Kes",
+     "Seçilen bölümü çıkarır"
+    ],
+    [
+     "Birleştir",
+     "Parçaları art arda ekler"
+    ],
+    [
+     "Ses düzeyi",
+     "Sesi yükseltir ya da kısar"
+    ],
+    [
+     "Gürültü azaltma",
+     "Uğultu gibi sürekli arka sesi hafifletir"
+    ],
+    [
+     "Yavaşça aç / kıs",
+     "Müziği birden değil, azar azar başlatır ya da bitirir"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kaydetmek ve paylaşmak"
+  },
+  {
+   "t": "p",
+   "m": "**Proje dosyası** izleri ayrı ayrı saklar, sonra düzenlemeye devam edersin. **Dışa aktarma** ise herkesin dinleyebileceği tek bir ses dosyası üretir. **.wav** çoğunlukla sıkıştırılmamıştır, büyüktür. **.mp3** sıkıştırılmıştır, küçüktür; paylaşmaya uygundur."
+  },
+  {
+   "t": "ornek",
+   "m": "Azra'nın kaydında iki yanlış cümle ve bir kapı sesi vardı. Dalga biçiminde yerlerini buldu, üçünü de kesti. Giriş müziğini konuşma başlarken kıstı. Projeyi sakladı, paylaşmak için .mp3 olarak dışa aktardı."
+  },
+  {
+   "t": "ipucu",
+   "m": "Müzik ve efekt de birinin emeğidir. Kendi yaptığın ya da kullanımına **izin verilen** sesleri seç. Başkasının sesini kaydetmeden önce sor. Kaydını bir yetişkine danışmadan internete koyma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıttan ses şeridi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Uzun bir kâğıt şerit kes ve üzerine on eşit bölme çiz. Her bölme bir saniye olsun. Sessiz saniyeye düz çizgi, hafif sese alçak tepeler, güçlü sese yüksek tepeler çiz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Her saniyedeki ses gücü (örnek)",
+      "veri": [
+       [
+        "1. sn",
+        1
+       ],
+       [
+        "2. sn",
+        6
+       ],
+       [
+        "3. sn",
+        7
+       ],
+       [
+        "4. sn",
+        0
+       ],
+       [
+        "5. sn",
+        5
+       ]
+      ]
+     },
+     "alt": "Beş saniyelik kaydın ses gücünü gösteren sütunlar; dördüncü saniye sessiz"
+    },
+    {
+     "t": "p",
+     "m": "4. saniyede gereksiz bir sessizlik var. Şeridin o bölmesini makasla çıkar, kalan iki parçayı bantla yapıştır. **Kes** ve **birleştir** işlemini elinle yaptın. Şerit bir bölme kısaldı, yani kayıt bir saniye azaldı."
+    },
+    {
+     "t": "p",
+     "m": "İkinci bir şeride müzik çiz ve ilkinin altına koy. İki şerit yan yana değil alt alta durur; çünkü aynı anda duyulurlar. Bunlar iki ayrı **izdir**."
+    }
+   ],
+   "soru": {
+    "s": "On saniyelik şeritten iki bölme kesip kalanları birleştirdin. Kayıt kaç saniye olur?",
+    "sec": [
+     "8",
+     "12",
+     "10"
+    ],
+    "a": "10 − 2 = 8 saniye."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Köyün sesleri bölümü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem yazın köyde, dedesinin arıcılığını anlatan iki dakikalık bir program hazırladı. İlk denemede metinsiz konuştu; on dakika sürdü, en önemli bilgiyi de unuttu."
+    },
+    {
+     "t": "p",
+     "m": "İkinci denemede yarım sayfa senaryo yazdı. “Bir kaşık bal için kaç arı çalışır?” sorusuyla başladı. Dedesinden kayıt için izin aldı. Rüzgâr mikrofona vurunca kaydı evin sessiz bir odasına taşıdı."
+    },
+    {
+     "t": "p",
+     "m": "Müzik olarak sevdiği ünlü şarkıyı koymak istedi. Ablası sordu: “Kullanma iznin var mı?” Yoktu. Kerem tahta kaşıkla kendi ritmini çaldı."
+    },
+    {
+     "t": "p",
+     "m": "Dinlettiği ninesi “Müzik seni bastırıyor” dedi. Kerem müziği kıstı, konuşmayı öne çıkardı. Bitti sandığı iş, bir dinleyiciyle daha iyi oldu."
+    }
+   ],
+   "soru": {
+    "s": "Kerem ninesinin sözünden sonra neyi değiştirdi?",
+    "sec": [
+     "Müzik izinin ses düzeyini",
+     "Dosyanın adını",
+     "Senaryonun hedef kitlesini"
+    ],
+    "a": "Müzik konuşmayı bastırıyordu, müziğin düzeyini azalttı."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kulağınla resim çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Dinleyicin gözleri kapalı bir ressam olsun. Göremediği her şeyi ona sesle ya da sözle vermelisin."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Görüntüde olsaydı",
+      "Seste karşılığı"
+     ],
+     "sat": [
+      [
+       "Yağan yağmuru görürdük",
+       "Yağmur efekti"
+      ],
+      [
+       "“Şuna bak!” deyip gösterirdik",
+       "“Avuç içi kadar, mavi bir taş” diye anlatırız"
+      ],
+      [
+       "Yeni sahneye geçerdik",
+       "Kısa müzik ya da bir saniyelik susuş"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Metnini yüksek sesle oku. “Burada gördüğünüz gibi” yazan her yeri değiştir; dinleyici hiçbir şey görmüyor. Uzun cümleyi böl, çünkü dinleyici başa dönüp okuyamaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Dinleyen, anlattığını kâğıda çizebiliyorsa metnin başarılıdır."
+    }
+   ],
+   "soru": {
+    "s": "Hangi cümle podcast için en uygundur?",
+    "sec": [
+     "Kuş, başparmağım kadar küçük ve sarı gagalı.",
+     "Kuş, işte bu resimde gördüğünüz gibi.",
+     "Kuş, yandaki grafikte olduğu büyüklükte."
+    ],
+    "a": "Dinleyici resim ya da grafik göremez; özellik sözle anlatılmalıdır."
+   }
+  }
+ ],
+ "derin": [
+  "Ses aslında havadaki titreşimdir. Mikrofon bu titreşimi elektrik sinyaline çevirir. Bilgisayar da sinyali saniyede binlerce kez ölçüp sayı olarak saklar. Müzik disklerinde bu ölçüm saniyede 44 100 kez yapılır. Çok sık ölçüm sesi daha ayrıntılı anlatır ama dosyayı büyütür.",
+  ".mp3 nasıl küçülür? Sıkıştırma, insan kulağının zor fark edeceği bazı ayrıntıları çıkarır. Bu ayrıntılar sonradan geri gelmez. Bu yüzden düzenleme bitmeden dosyayı tekrar tekrar .mp3 yapmak sesi azar azar bozabilir. Çalışırken projeyi ya da .wav dosyasını saklamak, en son .mp3 almak daha iyidir.",
+  "Çok güçlü kaydedilen ses, mikrofonun ya da programın ölçebildiği sınırı aşar. Dalganın tepeleri düz kesilmiş gibi görünür, ses cızırtılı çıkar. Sonradan sesi kısmak bozulmayı gidermez, çünkü tepelerdeki bilgi hiç kaydedilmemiştir. Deneme kaydı almak bu sorunu baştan önler.",
+  "Gürültü azaltma sihirli değildir. Program, önce yalnız uğultunun duyulduğu kısa bir bölümü inceler, sonra benzer sesleri bütün kayıtta hafifletir. Fan uğultusu gibi değişmeyen seste iyi çalışır. Köpek havlaması gibi ani seslerde ise zorlanır. Fazla uygulanırsa konuşma da robot gibi çıkabilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "3 dakikalık kayıttan 20 saniyelik öksürük ve 15 saniyelik boşluk çıkarıldı. Kayıt ne kadar kaldı?",
+   "adimlar": [
+    "3 dakika = 180 saniye.",
+    "Çıkarılan: 20 + 15 = 35 saniye.",
+    "180 − 35 = 145 saniye."
+   ],
+   "sonuc": "145 saniye, yani 2 dakika 25 saniye."
+  },
+  {
+   "soru": "Dalga biçiminde başta düz çizgi, ortada yüksek tepeler, sonda alçak tepeler var. Kaydı anlat.",
+   "adimlar": [
+    "Düz çizgi sessizliktir.",
+    "Yüksek tepeler güçlü sestir.",
+    "Alçak tepeler hafif sestir."
+   ],
+   "sonuc": "Kayıt sessiz başlıyor, ortada güçleniyor, sonda hafif sesle bitiyor."
+  },
+  {
+   "soru": "Müzik konuşmayı bastırıyor. Konuşmayı bozmadan nasıl düzeltirsin?",
+   "adimlar": [
+    "Müzik ve konuşma ayrı izlerdeyse yalnız müzik izini seç.",
+    "Konuşma süresince müziğin düzeyini kıs.",
+    "Müziği bitişte yavaşça kıs, sonra baştan dinle."
+   ],
+   "sonuc": "Yalnız müzik izinin düzeyi azaltılır. Ayrı iz kullanmak bunu kolaylaştırır."
+  },
+  {
+   "soru": "Duru 2 dakikalık program planlıyor: giriş 20 saniye, kapanış 20 saniye. Dört bilgiye eşit süre verecek. Her bilgiye kaç saniye düşer? Plan ne işe yarar?",
+   "adimlar": [
+    "2 dakika = 120 saniye.",
+    "120 − 20 − 20 = 80 saniye gelişmeye kalır.",
+    "80 ÷ 4 = 20 saniye.",
+    "20 saniyeye 2-3 kısa cümle sığar; metin buna göre yazılır."
+   ],
+   "sonuc": "Her bilgiye 20 saniye. Plan, metnin uzun olup olmadığını kayıttan önce gösterir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Bir cümleyi yanlış söyleyince bütün kaydı baştan almak gerekir.",
+   "dogru": "Kısa bir süre sus, cümleyi yeniden söyle, kayda devam et. Yanlış bölüm sonradan kesilir."
+  },
+  {
+   "yanlis": "Proje dosyasını göndermek yeter, herkes dinler.",
+   "dogru": "Proje çoğu zaman yalnız düzenleme programında açılır. Dinlemek için dışa aktarılmış ses dosyası gönderilir."
+  },
+  {
+   "yanlis": ".wav ile .mp3 arasında yalnız ad farkı vardır.",
+   "dogru": ".wav çoğunlukla sıkıştırılmamış ve büyük, .mp3 sıkıştırılmış ve küçüktür. Uzantıyı elle değiştirmek dosyayı dönüştürmez."
+  },
+  {
+   "yanlis": "İnternette bulduğum her müziği kullanabilirim.",
+   "dogru": "İnternette bulunması izin verildiği anlamına gelmez. Kullanım koşuluna bakılır ya da kendi sesini yaparsın."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Canlı Radyo Programı",
+  "sure": "35 dakika",
+  "malzeme": [
+   "Kâğıt ve kalem",
+   "Saat",
+   "Efekt için kaşık, kâğıt, pirinç konmuş kapaklı kap"
+  ],
+  "adimlar": [
+   "Bir konu ve dinleyici seç: ailene mahallendeki ağaçlar gibi.",
+   "İki dakikalık metin yaz: merak sorusuyla giriş, üç bilgi, kısa kapanış.",
+   "Metnin kenarına efekt yerlerini işaretle: kâğıt hışırtısı rüzgâr, kap sallamak yağmur olabilir.",
+   "Sesli prova yap, süreni ölç. Uzunsa bir cümle çıkar.",
+   "Bir perdenin arkasına geç ve ailene canlı oku. Seni görmesinler, yalnız duysunlar.",
+   "Ne anladıklarını sor, metninde bir yeri düzelt."
+  ],
+  "bak": [
+   "Dinleyenler konuyu ilk cümlelerde anladı mı?",
+   "Hangi efekt işe yaradı?",
+   "Nerede çok hızlı okudum?"
+  ],
+  "dikkat": "Kayıt yapmak istersen ailenden izin al ve kaydı internete koyma. Pirinçli kabı küçük kardeşinin yanında bırakma."
+ },
+ "sorular": [
+  {
+   "s": "İnternetten istendiğinde dinlenen, bölümler hâlinde hazırlanan ses programına ne denir?",
+   "sec": [
+    "Podcast",
+    "Afiş",
+    "Slayt",
+    "Hesap tablosu"
+   ],
+   "a": "Podcast, sesle anlatılan ve istenen zamanda dinlenen programdır."
+  },
+  {
+   "s": "Ses kaydetmek için hangi donanım gerekir?",
+   "sec": [
+    "Mikrofon",
+    "Yazıcı",
+    "Hoparlör",
+    "Tarayıcı"
+   ],
+   "a": "Mikrofon sesi bilgisayarın işleyeceği sinyale çevirir. Hoparlör ise sesi verir."
+  },
+  {
+   "s": "Podcast'in söyleneceklerini ve ses yerlerini gösteren yazıya ne denir?",
+   "sec": [
+    "Senaryo",
+    "Uzantı",
+    "Formül",
+    "Klasör"
+   ],
+   "a": "Senaryoda sözler, müzik ve efekt yerleri planlanır."
+  },
+  {
+   "s": "Ses programında dalga biçiminin düz çizgiye yakın olduğu yer neyi gösterir?",
+   "sec": [
+    "Sessizliği",
+    "Güçlü müziği",
+    "Alkışı",
+    "Bağırmayı"
+   ],
+   "a": "Ses gücü azaldıkça dalga alçalır; sessizlikte düz çizgiye yaklaşır."
+  },
+  {
+   "s": "Deneme kaydı almak en çok ne işe yarar?",
+   "sec": [
+    "Sorunları asıl kayıttan önce görmeye",
+    "Dosyayı internete hızlı yüklemeye",
+    "Senaryoyu kendiliğinden yazmaya",
+    "Dinleyici sayısını ölçmeye"
+   ],
+   "a": "Uğultu, yankı ya da yüksek ses baştan fark edilir."
+  },
+  {
+   "s": "Konuşma ile müziğin ayrı izlerde durması neden yararlıdır?",
+   "sec": [
+    "Biri değişirken öteki etkilenmez",
+    "Kayıt süresi yarıya iner",
+    "Müzik için izin gerekmez",
+    "Konuşma metne dönüşür"
+   ],
+   "a": "Ayrı izlerde müziği kısarken konuşma aynı kalır."
+  },
+  {
+   "s": "Boş bir odada ses yankılanıyor. Hangisi yankıyı azaltabilir?",
+   "sec": [
+    "Perde, halı ve yastık bulunan oda",
+    "Duvarları çıplak ve büyük oda",
+    "Mikrofondan daha uzak durmak",
+    "Daha yüksek sesle konuşmak"
+   ],
+   "a": "Yumuşak yüzeyler sesi daha az yansıtır."
+  },
+  {
+   "s": "Müziğin azar azar hafifleyerek bitmesi için hangi araç kullanılır?",
+   "sec": [
+    "Yavaşça kısma",
+    "Kesme",
+    "Yeniden adlandırma",
+    "Birleştirme"
+   ],
+   "a": "Yavaşça kısma, ses düzeyini adım adım düşürür."
+  },
+  {
+   "s": "Grafik, bir kaydın saniyelerindeki ses gücünü gösteriyor. Kapı çarpması kaydın en güçlü sesiydi. Kapı hangi saniyede çarpmıştır?",
+   "sec": [
+    "3. saniyede",
+    "1. saniyede",
+    "2. saniyede",
+    "5. saniyede"
+   ],
+   "a": "En yüksek değer 3. saniyededir; güçlü ses yüksek dalga demektir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ses gücü",
+    "veri": [
+     [
+      "1. sn",
+      3
+     ],
+     [
+      "2. sn",
+      4
+     ],
+     [
+      "3. sn",
+      10
+     ],
+     [
+      "4. sn",
+      0
+     ],
+     [
+      "5. sn",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "4 dakikalık kayıttan 30 saniye ve 25 saniyelik iki bölüm kesildi. Sonra 15 saniyelik müzik **sona eklendi**. Kayıt kaç saniye oldu?",
+   "sec": [
+    "200",
+    "170",
+    "185",
+    "240"
+   ],
+   "a": "4 dakika 240 saniyedir. 240 − 30 − 25 + 15 = 200.",
+   "h": "4*60-30-25+15",
+   "zor": true
+  },
+  {
+   "s": "Elif'in kaydı:\n• Başta 8 saniye boşluk var.\n• Ortada klima uğultusu sürüyor.\n• Müzik sözleri bastırıyor.\nSırasıyla hangi araçlar kullanılmalıdır?",
+   "sec": [
+    "Kes, gürültü azalt, müziği kıs",
+    "Müziği kıs, kes, gürültü azalt",
+    "Birleştir, kes, müziği yükselt",
+    "Gürültü azalt, birleştir, kes"
+   ],
+   "a": "Boşluk kesilir, sürekli uğultu hafifletilir, müzik izinin düzeyi azaltılır.",
+   "zor": true
+  },
+  {
+   "s": "Kerem 1. sınıflara dişleri anlatan podcast hazırlıyor. Hangi giriş hedef kitleye en uygundur?",
+   "sec": [
+    "Dişlerin sabah sana teşekkür etse ne derdi?",
+    "Diş minesinin kimyasal yapısını inceleyelim.",
+    "Sayın hekimler, yeni bulguları sunuyorum.",
+    "Yandaki çizelgede diş sayıları görülüyor."
+   ],
+   "a": "Küçük dinleyiciye kısa, merak uyandıran ve görsele dayanmayan bir giriş uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Kayıttaki yanlış cümleyi çıkarmak için hangi araç kullanılır?",
+   "sec": [
+    "Kes",
+    "Ses yükselt",
+    "Birleştir",
+    "Yavaşça aç"
+   ],
+   "a": "Yanlış bölüm seçilip kesilir."
+  },
+  {
+   "s": "Ses dalgası programda soldan sağa ilerledikçe ne geçer?",
+   "sec": [
+    "Zaman",
+    "Dosya boyutu",
+    "İz sayısı",
+    "Mikrofon uzaklığı"
+   ],
+   "a": "Yatay yön zamanı, dikey yükseklik ses gücünü gösterir."
+  },
+  {
+   "s": "Dosyalardan hangisi sıkıştırılmış bir ses dosyasıdır?",
+   "sec": [
+    "program.mp3",
+    "program.docx",
+    "program.png",
+    "program.pdf"
+   ],
+   "a": ".mp3 sıkıştırılmış ses dosyasıdır."
+  },
+  {
+   "s": "Senaryonun kapanış bölümünde ne yapılır?",
+   "sec": [
+    "Kısaca özetlenip veda edilir",
+    "Konu ilk kez söylenir",
+    "Bütün bilgiler baştan okunur",
+    "Mikrofon denemesi yapılır"
+   ],
+   "a": "Kapanış toparlar ve programı bitirir."
+  },
+  {
+   "s": "Kayıt sırasında bir sözcüğü yanlış söyledin. En pratik davranış hangisidir?",
+   "sec": [
+    "Kısa susup cümleyi yeniden söylemek",
+    "Programı kapatıp konuyu değiştirmek",
+    "Yanlışı gülerek on kez yinelemek",
+    "Mikrofonu başka odaya taşımak"
+   ],
+   "a": "Kısa sessizlik, yanlış bölümü sonradan bulup kesmeyi kolaylaştırır."
+  },
+  {
+   "s": "Fan uğultusu için gürültü azaltma, köpek havlamasına göre neden daha iyi sonuç verir?",
+   "sec": [
+    "Uğultu sürekli ve değişmez olduğu için",
+    "Uğultu dalga biçiminde görünmediği için",
+    "Havlama her zaman sessiz olduğu için",
+    "Fan mikrofondan ses aldığı için"
+   ],
+   "a": "Program, sabit bir gürültünün örneğini tanıyıp kayıt boyunca hafifletebilir."
+  },
+  {
+   "s": "Kaydı sonra yeniden düzenlemek isteyen biri neyi saklamalıdır?",
+   "sec": [
+    "Proje dosyasını",
+    "Yalnız kapak resmini",
+    "Yalnız dinleyici listesini",
+    "Mikrofonun kutusunu"
+   ],
+   "a": "Proje izleri ayrı saklar; dışa aktarılan tek dosyada izler birleşmiştir."
+  },
+  {
+   "s": "Hangisini **izin almadan** kullanabilirsin?",
+   "sec": [
+    "Kendi çaldığın kaşık ritmini",
+    "Arkadaşının gizlice kaydettiğin sesini",
+    "Ünlü bir şarkının bir bölümünü",
+    "Bir sitedeki koşulu belirsiz müziği"
+   ],
+   "a": "Kendi yaptığın özgün ritim senindir. Ötekilerde başka birinin hakkı vardır."
+  },
+  {
+   "s": "Şemada kaydın düzenlenişi var. Müzik hâlâ konuşmayı bastırıyorsa hangi adıma gidilir?",
+   "sec": [
+    "Müzik izini kıs",
+    "Bütün dosyayı sil",
+    "Dışa aktar",
+    "Konuşma izini kes"
+   ],
+   "a": "Bastırmıyor mu? sorusunun yanıtı Hayır'dır; sağdaki kutu müziği kıstırır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Kaydı dinle"
+     },
+     {
+      "s": "karar",
+      "m": "Konuşma net duyuluyor mu?",
+      "hayir": "Müzik izini kıs"
+     },
+     {
+      "s": "islem",
+      "m": "Dışa aktar"
+     },
+     {
+      "s": "uc",
+      "m": "Ailene dinlet"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir kaydın iki türde kapladığı yeri gösteriyor. Boş yeri 100 birim olan belleğe bu uzunluktaki **.wav** kayıtlarından en çok kaç tane sığar?",
+   "sec": [
+    "1",
+    "10",
+    "16",
+    "2"
+   ],
+   "a": "İki .wav 120 birim eder, sığmaz. Bu yüzden yalnız 1 tane sığar; .mp3 olsaydı 16 sığardı.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Kapladığı yer (birim)",
+    "veri": [
+     [
+      ".wav",
+      60
+     ],
+     [
+      ".mp3",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut'un sesi bazı yerlerde cızırtılı; dalganın tepeleri düz kesilmiş görünüyor. Sesi sonradan kıstı, cızırtı geçmedi. Ne yapmalıdır?",
+   "sec": [
+    "Mikrofondan biraz uzaklaşıp yeniden kaydetmeli",
+    "Aynı kaydı bir kez daha kısmalı",
+    "Dosyanın uzantısını değiştirmeli",
+    "Üstüne daha güçlü müzik koymalı"
+   ],
+   "a": "Ses sınırı aştığında tepelerdeki bilgi kaydedilmez; çözüm uygun düzeyde yeni kayıttır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in metninden bir cümle: “Şimdi ekranda gördüğünüz bu dev yaprağa bakın.” Podcast için en iyi düzeltme hangisidir?",
+   "sec": [
+    "Bu yaprak bir şemsiye kadar geniş.",
+    "Ekrandaki yaprağa daha dikkatli bakın.",
+    "Yaprağı görmeyenler resmi büyütsün.",
+    "Yaprak burada, tam önünüzde duruyor."
+   ],
+   "a": "Dinleyici ekran görmez. Büyüklüğü bildik bir şeye benzetmek görüntü oluşturur.",
+   "zor": true
+  },
+  {
+   "s": "Podcast'in hedef kitlesi ne demektir?",
+   "sec": [
+    "Programın seslendiği kişiler",
+    "Programı kaydeden cihaz",
+    "Programdaki müzikler",
+    "Programın dosya türü"
+   ],
+   "a": "Dil, örnek ve süre hedef kitleye göre seçilir."
+  },
+  {
+   "s": "Konuşma ve müzik alt alta iki izdeyse dinleyici ne duyar?",
+   "sec": [
+    "İkisini aynı anda",
+    "Yalnız üstteki izi",
+    "Önce birini, sonra ötekini",
+    "Yalnız sessizliği"
+   ],
+   "a": "Aynı zaman noktasındaki izler birlikte çalar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 ➕ 🎵"
+   }
+  },
+  {
+   "s": "Hangisi kayıt için en uygun yerdir?",
+   "sec": [
+    "Halılı, penceresi kapalı oda",
+    "Teneffüste okul koridoru",
+    "Yol kenarındaki durak",
+    "Musluğu akan banyo"
+   ],
+   "a": "Sessiz ve yumuşak eşyalı oda gürültüyü ve yankıyı azaltır."
+  },
+  {
+   "s": "Dalga biçiminde yüksek tepeler neyi anlatır?",
+   "sec": [
+    "Sesin güçlü olduğunu",
+    "Kaydın uzun olduğunu",
+    "Dosyanın küçük olduğunu",
+    "Müziğin izinli olduğunu"
+   ],
+   "a": "Dalganın yüksekliği sesin gücünü gösterir."
+  },
+  {
+   "s": "Giriş bölümünde hangisi dinleyiciyi en iyi yakalar?",
+   "sec": [
+    "Konuyla ilgili merak uyandıran bir soru",
+    "Dosya boyutunu uzun uzun anlatmak",
+    "Bir dakika hiç konuşmamak",
+    "Bütün bilgileri hızla sıralamak"
+   ],
+   "a": "Merak sorusu dinleyicinin devam etmesini sağlar."
+  },
+  {
+   "s": "“Ses dosyamın adını .wav'dan .mp3'e çevirdim ama boyutu aynı kaldı.” Bunun nedeni nedir?",
+   "sec": [
+    "Ad değişince dosya dönüştürülmez",
+    "Sesin çok kısa olması",
+    "Mikrofonun uzak durması",
+    "Hoparlörün kapalı olması"
+   ],
+   "a": "Dönüştürme için programdan .mp3 olarak dışa aktarmak gerekir."
+  },
+  {
+   "s": "Arkadaşının sesini programına koymadan önce ne yapmalısın?",
+   "sec": [
+    "Nerede kullanacağını söyleyip izin almalısın",
+    "Önce yayımlayıp sonra haber vermelisin",
+    "Sesini tanınmaz sanıp söylememelisin",
+    "Yalnız adını değiştirip geçmelisin"
+   ],
+   "a": "İnsanın sesi kendisine aittir; kullanım için önceden izin alınır."
+  },
+  {
+   "s": "Programı bir arkadaşına dinlettikten sonra hangi soru en yararlı geri bildirimi getirir?",
+   "sec": [
+    "Anlamakta zorlandığın bir yer oldu mu?",
+    "Sence ben harika mıyım?",
+    "Bilgisayarım hangi renk?",
+    "Bunu beğendin, değil mi?"
+   ],
+   "a": "Belirli ve tarafsız soru, düzeltilecek yeri buldurur."
+  },
+  {
+   "s": "Akışta yanlış sırada duran bir adım var. Hangisi **en başa** alınmalıdır?",
+   "sec": [
+    "Senaryoyu yaz",
+    "Kaydı al",
+    "Yanlışları kes",
+    "Dışa aktar"
+   ],
+   "a": "Plan kayıttan önce yapılır; sonra kayıt, düzenleme ve dışa aktarma gelir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kaydı al",
+     "Yanlışları kes",
+     "Senaryoyu yaz",
+     "Dışa aktar"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "150 sözcüklük bir metni 1 dakikada okuyan Azra'nın programı 3 dakika. Giriş ve kapanış müziği konuşmasız toplam 1 dakika sürüyor. Metni kaç sözcük olmalıdır?",
+   "sec": [
+    "300",
+    "450",
+    "150",
+    "600"
+   ],
+   "a": "Konuşmaya 3 − 1 = 2 dakika kalır. 2 × 150 = 300.",
+   "h": "(3-1)*150",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafik 120 saniyelik bir programın planını gösteriyor. Dinleyiciler “Müzik çok, bilgi az” dedi. Süre aynı kalacak. En uygun değişiklik hangisidir?",
+   "sec": [
+    "Müzikten 30 saniye alıp bilgiye vermek",
+    "Bilgiden 30 saniye alıp müziğe vermek",
+    "Kapanışı silip müziği uzatmak",
+    "Müziğin ses düzeyini yükseltmek"
+   ],
+   "a": "Süre aynı kalırken bilgi artmalı; bu da müziğin kısalmasıyla olur.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Saniye",
+    "veri": [
+     [
+      "Müzik",
+      60
+     ],
+     [
+      "Bilgi",
+      40
+     ],
+     [
+      "Giriş ve kapanış",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç dosya var:\n1. Düzenlemeye açık izler\n2. Sıkıştırılmamış ses\n3. Küçük, paylaşmaya uygun ses\nSırasıyla hangileridir?",
+   "sec": [
+    "Proje, .wav, .mp3",
+    "Proje, .mp3, .wav",
+    ".wav, proje, .mp3",
+    ".mp3, .wav, proje"
+   ],
+   "a": "Proje izleri ayrı tutar, .wav çoğunlukla sıkıştırılmamış, .mp3 ise sıkıştırılmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Ses parçalarını art arda ekleyerek tek kayıt yapmaya ne denir?",
+   "sec": [
+    "Birleştirme",
+    "Kısma",
+    "Yeniden adlandırma",
+    "Gürültü azaltma"
+   ],
+   "a": "Parçalar sırayla eklenerek bütün kayıt oluşturulur."
+  },
+  {
+   "s": "Hangisi ses düzenlemede bir **efekt** örneğidir?",
+   "sec": [
+    "Yağmur sesi",
+    "Dosya adı",
+    "Konu başlığı",
+    "Süre planı"
+   ],
+   "a": "Efekt, anlatımı canlandırmak için eklenen sestir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ 🚪 🐓 🔊"
+   }
+  },
+  {
+   "s": "Dışa aktarma ne demektir?",
+   "sec": [
+    "Projeden dinlenebilir tek dosya üretmek",
+    "Mikrofonu bilgisayardan çıkarmak",
+    "Senaryoyu kâğıda yazmak",
+    "Kaydı çöp kutusuna göndermek"
+   ],
+   "a": "Dışa aktarılan dosya düzenleme programı olmadan da dinlenebilir."
+  },
+  {
+   "s": "Mikrofona olan uzaklık kayıt boyunca sürekli değişirse ne olur?",
+   "sec": [
+    "Sesin gücü dalgalanır",
+    "Dosya adı değişir",
+    "Senaryo kısalır",
+    "Kayıt görüntüye dönüşür"
+   ],
+   "a": "Yaklaşınca ses güçlenir, uzaklaşınca hafifler."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi senaryoda bulunmasa da program anlaşılır kalır?",
+   "sec": [
+    "Yazarın en sevdiği yemek",
+    "Konuyu söyleyen giriş",
+    "Anlatılacak bilgiler",
+    "Müzik ve efekt yerleri"
+   ],
+   "a": "Konuyla ilgisiz bilgi gerekmez; ötekiler planın parçasıdır."
+  },
+  {
+   "s": "Uzun cümleleri podcast metninde bölmek neden iyidir?",
+   "sec": [
+    "Dinleyen geri dönüp okumadan anlar",
+    "Dosya kendiliğinden sıkışır",
+    "Mikrofon daha az ses alır",
+    "Müzik için izin gerekmez"
+   ],
+   "a": "Kulakla izlenen metinde kısa cümle daha kolay anlaşılır."
+  },
+  {
+   "s": "Bir bölüm 90 saniye. Baştaki 10 saniyelik ve ortadaki 12 saniyelik boşluk kesilirse kaç saniye kalır?",
+   "sec": [
+    "68",
+    "78",
+    "80",
+    "112"
+   ],
+   "a": "90 − 10 − 12 = 68.",
+   "h": "90-10-12"
+  },
+  {
+   "s": "Aynı konuyu anlatan iki kayıt var. Birincide ses temiz ama bilgiler yanlış; ikincide bilgiler doğru, biraz uğultu var. Hangi değerlendirme doğrudur?",
+   "sec": [
+    "İçerik ve ses birlikte düzeltilmelidir",
+    "Ses temizse bilginin önemi yoktur",
+    "Uğultu varsa bilgi yanlış sayılır",
+    "İki kayıt da kusursuzdur"
+   ],
+   "a": "İyi podcast hem doğru bilgi hem anlaşılır ses ister."
+  },
+  {
+   "s": "Çizgi grafiği müzik izinin düzeyini gösteriyor. Konuşma 10. saniyede başlıyor, 40. saniyede bitiyor. Müzik için hangi yorum doğrudur?",
+   "sec": [
+    "Konuşma sırasında kısılmış, sonra yükselmiştir",
+    "Bütün program boyunca aynı kalmıştır",
+    "Konuşma başlayınca yükselmiştir",
+    "Konuşma bitince tamamen susmuştur"
+   ],
+   "a": "Düzey 8'den 2'ye inmiş, konuşma bitince 8'e çıkmıştır. Böylece sözler bastırılmamıştır.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Müzik düzeyi",
+    "veri": [
+     [
+      "0. sn",
+      8
+     ],
+     [
+      "10. sn",
+      2
+     ],
+     [
+      "25. sn",
+      2
+     ],
+     [
+      "40. sn",
+      2
+     ],
+     [
+      "50. sn",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert'in planı: “Önce kayıt alırım, sonra kime sesleneceğimi düşünürüm, en son konu seçerim.” Bu planın sonucu büyük olasılıkla ne olur?",
+   "sec": [
+    "Dağınık ve baştan yapılacak bir kayıt",
+    "Hedef kitleye tam uyan bir metin",
+    "Daha küçük boyutlu bir dosya",
+    "Gürültüsüz, yankısız bir ses"
+   ],
+   "a": "Konu ve dinleyici bilinmeden alınan kayıt dağılır. Doğru sıra: konu, hedef kitle, senaryo, kayıt.",
+   "zor": true
+  },
+  {
+   "s": "Baran: “Müziği konuşmanın izine yapıştırdım.” Ece: “Ben ayrı ize koydum.” Öğretmen müziğin yalnız sonunu kısmalarını, sözlere dokunmamalarını istedi. Kim daha kolay yapar, neden?",
+   "sec": [
+    "Ece; müziği tek başına seçebilir",
+    "Baran; iki ses tek parça olmuştur",
+    "Ece; müziği kendiliğinden kısılır",
+    "Baran; aynı izde sözler korunur"
+   ],
+   "a": "Ayrı izdeki müzik, konuşma etkilenmeden düzenlenir.",
+   "zor": true
+  },
+  {
+   "s": "I. Köpek havlaması sözün üstüne binmiş.\nII. Baştaki 5 saniye boş.\nIII. Cümle iki kez söylenmiş, ilki yanlış.\nHangileri **kesme** aracıyla söz kaybı olmadan düzeltilir?",
+   "sec": [
+    "II ve III",
+    "Yalnız I",
+    "I ve II",
+    "I, II ve III"
+   ],
+   "a": "Boşluk ve yinelenen yanlış cümle kesilebilir. Havlama sözle aynı anda; kesilirse söz de gider, o bölüm yeniden kaydedilir.",
+   "zor": true
+  }
+ ]
+}

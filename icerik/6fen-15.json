@@ -1,0 +1,894 @@
+{
+ "id": "6fen-15",
+ "ad": "Aynalar",
+ "simge": "🥄",
+ "ozet": "Düz, çukur ve tümsek aynayı görüntülerinden tanıyacak, hangisinin nerede ve neden kullanıldığını öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Banyo aynasında yüzün olduğu gibidir. Çaydanlığın karnında yüzün küçücük, kaşığın içinde ise başın aşağıda! Işık üçünde de aynı kuralla yansır. Farkı yaratan **aynanın biçimidir**. Aynalar üçe ayrılır: **düz**, **çukur** ve **tümsek**."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Düz ayna:** Yansıtan yüzü dümdüzdür.",
+    "**Çukur ayna:** Yansıtan yüzü içe doğru oyuktur; kaşığın içi gibi.",
+    "**Tümsek ayna:** Yansıtan yüzü dışa doğru bombelidir; kaşığın sırtı gibi."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪 düz   🥄 içi çukur\n🔔 dışı tümsek"
+   },
+   "alt": "Düz kapı aynası, içi çukur kaşık ve dışı tümsek parlak zil"
+  },
+  {
+   "t": "baslik",
+   "m": "Görüntüler nasıldır?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ayna",
+    "Görüntü",
+    "Kullanım yeri"
+   ],
+   "sat": [
+    [
+     "Düz",
+     "Her zaman düz, cisimle aynı boyda; sağ ile sol yer değiştirmiş gibi görünür",
+     "Boy aynası, banyo aynası, periskop"
+    ],
+    [
+     "Tümsek",
+     "Her zaman düz, cisimden küçük; geniş bir alanı gösterir",
+     "Araçların yan aynaları, mağaza güvenlik aynası, görüşü kapalı kavşaklar"
+    ],
+    [
+     "Çukur",
+     "Uzaklığa göre değişir: çok yakında düz ve büyük, uzakta ters",
+     "Makyaj ve tıraş aynası, araba farı, el feneri, aynalı teleskop, güneş ocağı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Düz aynada** görüntü, aynanın arkasında ve cisimle aynı uzaklıktaymış gibi görünür. Aynaya 2 metre uzaktaysan görüntün de aynanın 2 metre arkasındadır. Sağ elini kaldırınca görüntün sol elini kaldırmış gibi olur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Uzaklık",
+      "parca": [
+       {
+        "m": "Sen: 2 m",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "Görüntü: 2 m",
+        "oran": 1
+       }
+      ]
+     }
+    ],
+    "toplam": "ayna tam ortada"
+   },
+   "alt": "Sen aynanın 2 metre önündeyken görüntün 2 metre arkasında görünür; ayna ikisinin tam ortasındadır"
+  },
+  {
+   "t": "p",
+   "m": "**Çukur ayna** ışığı bir bölgede toplar. Bu yüzden güneş ocağında tencereyi ısıtır. Farda ve fenerde ise tersi yapılır: Lamba uygun yere konur, çukur ayna ışığı ileriye düzgün bir demet hâlinde gönderir. Çukur aynada görüntüyü söylerken **uzaklığı da söylemelisin**: Yüzünü iyice yaklaştırınca düz ve büyük, kolunu uzatıp uzaklaştırınca ters görürsün."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "ayna",
+    "ad": "cukur"
+   },
+   "alt": "Çukur aynaya paralel gelen ışınlar yansıyınca bir noktada toplanır"
+  },
+  {
+   "t": "p",
+   "m": "**Tümsek ayna** ışığı dağıtır. Cisimleri küçülttüğü için tek bir aynaya geniş bir alan sığar. Ama küçük görünen araç, olduğundan uzaktaymış gibi algılanır. Sürücüler bu yüzden dikkatli olur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "ayna",
+    "ad": "tumsek"
+   },
+   "alt": "Tümsek aynaya paralel gelen ışınlar dağılarak yansır"
+  },
+  {
+   "t": "p",
+   "m": "Yaklaşık bin yıl önce yaşayan bilim insanı **İbnülheysem**, ışığın düz ve küresel aynalarda nasıl yansıdığını deneylerle inceledi; yansıma kuralını geometri yardımıyla kanıtladı."
+  },
+  {
+   "t": "ornek",
+   "m": "Bakkalın köşesindeki yuvarlak aynada bütün raflar küçük ama düz görünüyor. Düz ve küçük görüntü, geniş alan: Bu ayna **tümsektir**."
+  },
+  {
+   "t": "ipucu",
+   "m": "Aynayı tanımak için yaklaş ve uzaklaş. Görüntü hep aynı boydaysa **düz**; hep düz ve küçükse **tümsek**; yakında büyük, uzakta ters ise **çukur**. Aynayla Güneş ışığını göze, kuru ota ya da kâğıda toplama: göz ve yangın tehlikesi vardır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Ayna dedektifi şeması",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Biri sana bir ayna veriyor ama türünü söylemiyor. Biçimine bakmadan, yalnız görüntüden bulabilir misin? Bunun için iki soruluk bir şema çizelim."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "Aynadan uzakta dur"
+       },
+       {
+        "s": "karar",
+        "m": "Görüntü düz mü?",
+        "hayir": "Çukur ayna"
+       },
+       {
+        "s": "karar",
+        "m": "Boyu cisimle aynı mı?",
+        "hayir": "Küçükse tümsek ayna"
+       },
+       {
+        "s": "uc",
+        "m": "Düz ayna"
+       }
+      ]
+     },
+     "alt": "Uzaktan bakıldığında görüntü ters ise çukur; düz ve küçükse tümsek; düz ve aynı boydaysa düz ayna olduğunu gösteren şema"
+    },
+    {
+     "t": "p",
+     "m": "Şema neden ‘uzakta dur’ diye başlıyor? Çünkü çukur ayna çok yakından düz görüntü verir ve seni yanıltabilir. Uzaktayken ise üç aynanın davranışı açıkça ayrılır."
+    },
+    {
+     "t": "p",
+     "m": "Kendi modelini yap: Parlak bir kaşık ve düz bir ayna bul. Kaşığın içi çukur, sırtı tümsek aynadır. Kaşığı kolunu uzatarak tut ve her birinde yüzünün görüntüsünü çiz, türünü altına yaz."
+    }
+   ],
+   "soru": {
+    "s": "Şemada uzaktan bakıldığında görüntü ters çıkarsa ayna hangisidir?",
+    "sec": [
+     "Çukur ayna",
+     "Düz ayna",
+     "Tümsek ayna"
+    ],
+    "a": "Düz ve tümsek aynada görüntü her zaman düzdür. Uzaktan ters gösteren çukur aynadır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Elif'in ayna dolu günü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Sabah boy aynası: Elif önlüğünü düzeltiyor. Görüntü kendisiyle aynı boyda. Okul servisinde şoför yan aynaya bakıyor; arkadaki yol, ağaçlar, otobüsün kocaman gövdesi küçücük aynaya sığmış. Şoför, ‘Araç küçük görünse de yakın olabilir’ diyor."
+    },
+    {
+     "t": "p",
+     "m": "Dönüşte markette bir bebek arabası köşeden çıkıyor. Elif tavandaki bombeli aynada onu önceden gördüğü için çarpmıyor."
+    },
+    {
+     "t": "p",
+     "m": "Yanlarından bir ambulans geçiyor. Önündeki yazı tersten yazılmış! Annesi gülümsüyor: ‘Öndeki sürücü onu aynasından okuyacak. Aynada düzelecek.’"
+    },
+    {
+     "t": "p",
+     "m": "Akşam ablası büyüten aynaya yaklaşıp kirpiğini arıyor. Elif uzaktan bakınca baş aşağı bir Elif görüyor ve kahkaha atıyor. Bir günde üç tür ayna: düz, tümsek, çukur."
+    }
+   ],
+   "soru": {
+    "s": "Ablasının kirpiğini büyük görmek için yaklaştığı ayna hangi türdür?",
+    "sec": [
+     "Çukur",
+     "Tümsek",
+     "Düz"
+    ],
+    "a": "Çok yakındaki cismi düz ve büyük gösteren ayna çukur aynadır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan: her aynaya bir iş bul",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'nın 7-9. sınıf programında öğrenciler düz, çukur ve tümsek aynaların kullanımına örnek verir. Biz buna bir oyun ekleyelim: Önce **kaşıkla gözlem** yap, sonra her aynaya uygun işi bul."
+    },
+    {
+     "t": "p",
+     "m": "Parlak bir kaşığın iç yüzüne kol boyu uzaktan bak: Başın aşağıda. Sırtına çevir: Küçük ama düzsün. Şimdi gözlemini tabloya dök."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İstenen",
+      "Gereken görüntü",
+      "Ayna"
+     ],
+     "sat": [
+      [
+       "Geniş koridoru görmek",
+       "Küçük ve düz",
+       "Tümsek"
+      ],
+      [
+       "Yüzdeki küçük lekeyi görmek",
+       "Büyük ve düz (yakından)",
+       "Çukur"
+      ],
+      [
+       "Kıyafeti olduğu gibi görmek",
+       "Aynı boyda ve düz",
+       "Düz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Soruyu tersinden de sor: ‘Yan aynaya çukur ayna takılsaydı ne olurdu?’ Uzaktaki araçlar ters görünürdü! Doğru ayna, **işe uygun** olandır."
+    }
+   ],
+   "soru": {
+    "s": "Dar bir garaj çıkışında yolun iki yanını tek aynada görmek istiyorsun. Hangisini seçersin?",
+    "sec": [
+     "Tümsek ayna",
+     "Çukur ayna",
+     "Düz ayna"
+    ],
+    "a": "Tümsek ayna görüntüyü küçültür ve geniş alanı gösterir."
+   }
+  }
+ ],
+ "derin": [
+  "Eğri aynalar yansıma kuralını bozar mı? Hayır. Eğri yüzeyi yan yana dizilmiş çok sayıda minik düz ayna gibi düşün. Her parçada gelme açısı yansıma açısına eşittir. Ama parçalar farklı yönlere baktığı için ışınlar çukur aynada birbirine yaklaşır, tümsek aynada birbirinden uzaklaşır.",
+  "Düz ayna sağ ile solu gerçekten değiştirir mi? Aynanın karşısında sağ elini kaldır: Görüntüde kalkan el yine senin sağ tarafındadır. Biz karşımızda bir insan varmış gibi düşündüğümüz için ‘sol elini kaldırdı’ deriz. Ayna aslında ön ile arkayı değiştirir.",
+  "Büyük teleskopların çoğunda dev çukur aynalar vardır. Uzak yıldızlardan gelen ışık çok zayıftır; çukur ayna geniş bir alana düşen ışığı küçük bir bölgede toplar ve yıldız görünür hâle gelir. Ayna büyüdükçe daha sönük gök cisimleri görülebilir.",
+  "Lunaparktaki güldüren aynalarda çukur ve tümsek bölümler birlikte kullanılır. Aynanın karnın hizasındaki yeri tümsekse o bölüm küçük, çukursa yakından büyük görünür. Yani komik görüntünün arkasında da bugün öğrendiğin iki ayna vardır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Umut 3 metre uzaktaki düz aynaya bakıyor. Görüntüsü aynanın ne kadar arkasında görünür?",
+   "adimlar": [
+    "Düz aynada cismin ve görüntünün aynaya uzaklığı eşittir.",
+    "Umut'un uzaklığı 3 metredir."
+   ],
+   "sonuc": "Görüntüsü aynanın 3 metre arkasında görünür."
+  },
+  {
+   "soru": "Bir aynada kalem, yaklaşınca da uzaklaşınca da düz ve küçük görünüyor. Aynanın türü nedir?",
+   "adimlar": [
+    "Görüntü küçük olduğuna göre düz ayna değildir.",
+    "Uzakta da ters dönmediğine göre çukur ayna değildir.",
+    "Her uzaklıkta düz ve küçük gösteren tümsek aynadır."
+   ],
+   "sonuc": "Tümsek ayna."
+  },
+  {
+   "soru": "Kerem düz aynaya 4 metre uzakta. Aynaya doğru 1 metre yürüyor. Kendisiyle görüntüsü arasındaki uzaklık kaç metre olur?",
+   "adimlar": [
+    "Yeni uzaklık: 4 − 1 = 3 metre.",
+    "Görüntü de aynanın 3 metre arkasındadır.",
+    "Aradaki uzaklık: 3 + 3 = 6 metre."
+   ],
+   "sonuc": "6 metre."
+  },
+  {
+   "soru": "Bir mühendis üç araç tasarlıyor: köşe güvenlik aynası, güneş ocağı, terzi aynası. Her birine hangi ayna uygundur?",
+   "adimlar": [
+    "Köşede geniş alan görülmeli: tümsek.",
+    "Ocakta ışık bir yerde toplanmalı: çukur.",
+    "Terzide kıyafet gerçek boyunda görünmeli: düz."
+   ],
+   "sonuc": "Sırasıyla tümsek, çukur, düz ayna."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Çukur ayna her zaman ters görüntü verir.",
+   "dogru": "Cisim aynaya çok yakınken görüntü düz ve büyüktür. Uzaklaşınca ters olur. Bu yüzden uzaklık söylenmelidir."
+  },
+  {
+   "yanlis": "Tümsek ayna cisimleri büyütür.",
+   "dogru": "Tümsek aynada görüntü her zaman cisimden küçüktür. Bu sayede aynaya geniş bir alan sığar."
+  },
+  {
+   "yanlis": "Düz aynadan uzaklaşınca görüntünün boyu cisimden küçük olur.",
+   "dogru": "Düz aynada görüntü hep cisimle aynı boydadır. Uzaklaşınca küçük görünmesi, uzaktaki her şeyin küçük görünmesiyle aynı nedendendir."
+  },
+  {
+   "yanlis": "Kaşığın iç yüzü tümsek aynadır.",
+   "dogru": "Kaşığın içi oyuktur: çukur ayna gibi davranır. Sırtı tümsek ayna gibidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Yansıtan yüzü dışa doğru bombeli olan ayna hangisidir?",
+   "sec": [
+    "Tümsek ayna",
+    "Çukur ayna",
+    "Düz ayna",
+    "Boy aynası"
+   ],
+   "a": "Dışa bombeli aynaya tümsek ayna denir."
+  },
+  {
+   "s": "Evdeki boy aynası hangi türdür?",
+   "sec": [
+    "Düz ayna",
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Küresel ayna"
+   ],
+   "a": "Boy aynasında kendimizi olduğu boyda görürüz; düz aynadır."
+  },
+  {
+   "s": "Parlak kaşığın iç yüzü hangi aynaya benzer?",
+   "r": {
+    "tur": "emoji",
+    "m": "🥄 👀"
+   },
+   "sec": [
+    "Çukur aynaya",
+    "Tümsek aynaya",
+    "Düz aynaya",
+    "Periskop aynasına"
+   ],
+   "a": "Kaşığın içi oyuktur; çukur ayna gibi davranır."
+  },
+  {
+   "s": "Düz aynada görüntünün boyu nasıldır?",
+   "sec": [
+    "Cisimle aynı",
+    "Cisimden büyük",
+    "Cisimden küçük",
+    "Cismin iki katı"
+   ],
+   "a": "Düz aynada görüntü cisimle aynı boydadır."
+  },
+  {
+   "s": "Mağaza köşelerinde neden tümsek ayna kullanılır?",
+   "sec": [
+    "Geniş bir alanı gösterdiği için",
+    "Cisimleri çok büyüttüğü için",
+    "Işığı tek noktada topladığı için",
+    "Görüntüyü ters çevirdiği için"
+   ],
+   "a": "Tümsek ayna görüntüyü küçültür; böylece geniş bir alan aynaya sığar."
+  },
+  {
+   "s": "Çok yakınındaki cismi düz ve büyük gösteren ayna hangisidir?",
+   "sec": [
+    "Çukur ayna",
+    "Düz ayna",
+    "Tümsek ayna",
+    "Kavşak aynası"
+   ],
+   "a": "Çukur ayna, cisim çok yakındayken düz ve büyük görüntü verir."
+  },
+  {
+   "s": "Düz aynanın karşısında sağ elini kaldıran Azra, görüntüsünün hangi elini kaldırdığını düşünür?",
+   "sec": [
+    "Sol elini",
+    "Sağ elini",
+    "İki elini",
+    "Hiç elini kaldırmadığını"
+   ],
+   "a": "Düz aynada sağ ile sol yer değiştirmiş gibi görünür."
+  },
+  {
+   "s": "Hangi araçta çukur ayna kullanılır?",
+   "sec": [
+    "Araba farında",
+    "Boy aynasında",
+    "Kavşak aynasında",
+    "Mağaza güvenlik aynasında"
+   ],
+   "a": "Farın içindeki çukur ayna ışığı ileriye düzgün bir demet hâlinde gönderir."
+  },
+  {
+   "s": "Nehir bir aynadan uzaklaşarak kendine bakıyor. Yakındayken yüzü büyük ve düz, uzaktayken baş aşağı. Ayna hangisidir?",
+   "sec": [
+    "Çukur ayna",
+    "Düz ayna",
+    "Tümsek ayna",
+    "Önce düz, sonra tümsek ayna"
+   ],
+   "a": "Görüntüsü uzaklığa göre büyükten terse dönen ayna çukur aynadır.",
+   "zor": true
+  },
+  {
+   "s": "Tabloda üç aynada uzaktaki bir kalemin görüntüsü var.\nK: düz, aynı boyda\nL: ters\nM: düz, küçük\nK, L, M sırasıyla hangi aynalardır?",
+   "sec": [
+    "Düz, çukur, tümsek",
+    "Tümsek, çukur, düz",
+    "Düz, tümsek, çukur",
+    "Çukur, düz, tümsek"
+   ],
+   "a": "Aynı boy düz aynayı, uzakta ters görüntü çukur aynayı, düz ve küçük görüntü tümsek aynayı gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Bir araçta yan aynanın üzerinde ‘Cisimler göründüğünden daha yakın olabilir’ yazıyor. Bu yazının nedeni hangisidir?",
+   "sec": [
+    "Tümsek ayna araçları küçülttüğü için uzakta sanılır",
+    "Düz ayna araçların hızını artırdığı için yanıltır",
+    "Çukur ayna araçları ters çevirdiği için okunmaz",
+    "Ayna gece çalışmadığı için uyarı gerekir"
+   ],
+   "a": "Küçük görünen cismi beynimiz uzak sanabilir. Yazı sürücüyü bu yanılgıya karşı uyarır.",
+   "zor": true
+  },
+  {
+   "s": "Baran düz aynanın 2 metre önünde duruyor. Bir arkadaşı ‘Görüntünle aranda kaç metre var?’ diye soruyor. Doğru yanıt hangisidir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Uzaklık",
+      "parca": [
+       {
+        "m": "2 m",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "?",
+        "oran": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sec": [
+    "4 metre",
+    "2 metre",
+    "1 metre",
+    "3 metre"
+   ],
+   "a": "Görüntü aynanın 2 metre arkasındadır: 2 + 2 = 4 metre.",
+   "h": "2+2",
+   "zor": true
+  },
+  {
+   "s": "Yansıtan yüzü içe doğru oyuk olan ayna hangisidir?",
+   "sec": [
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Düz ayna",
+    "Yan ayna"
+   ],
+   "a": "İçe oyuk aynaya çukur ayna denir."
+  },
+  {
+   "s": "Araçların yan aynalarında geniş alanı görmek için hangi ayna kullanılır?",
+   "sec": [
+    "Tümsek",
+    "Çukur",
+    "Makyaj aynası",
+    "Teleskop aynası"
+   ],
+   "a": "Tümsek ayna yolun daha geniş bölümünü gösterir."
+  },
+  {
+   "s": "Tümsek aynada görüntü nasıldır?",
+   "sec": [
+    "Düz ve cisimden küçük",
+    "Ters ve cisimden büyük",
+    "Düz ve cisimden büyük",
+    "Ters ve cisimle aynı boyda"
+   ],
+   "a": "Tümsek ayna her uzaklıkta düz ve küçük görüntü verir."
+  },
+  {
+   "s": "Hangi ayna ışığı bir bölgede toplar?",
+   "sec": [
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Düz ayna",
+    "Buğulu ayna"
+   ],
+   "a": "Çukur ayna gelen ışığı toplar; güneş ocağında bu özellikten yararlanılır."
+  },
+  {
+   "s": "Ambulansın önündeki yazı neden ters yazılır?",
+   "r": {
+    "tur": "emoji",
+    "m": "🚑 ➡️ 🚗"
+   },
+   "sec": [
+    "Öndeki sürücü aynasında düz okusun diye",
+    "Yazı gece kendiliğinden parlasın diye",
+    "Yazı uzaktan daha büyük görünsün diye",
+    "Yayalar yazıyı okuyamasın diye"
+   ],
+   "a": "Aynada sağ ve sol yer değiştirmiş gibi görünür. Ters yazı aynada düzgün okunur."
+  },
+  {
+   "s": "Şemada ‘ortak’ bölüme hangisi yazılabilir?",
+   "r": {
+    "tur": "venn",
+    "a": "Düz ayna",
+    "b": "Tümsek ayna",
+    "ayriA": [
+     "Aynı boy"
+    ],
+    "ayriB": [
+     "Küçültür"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "sec": [
+    "Görüntü hep düzdür",
+    "Görüntü hep büyüktür",
+    "Görüntü hep terstir",
+    "Işığı bir yerde toplar"
+   ],
+   "a": "Düz ve tümsek aynada görüntü hiçbir uzaklıkta ters dönmez."
+  },
+  {
+   "s": "Güneş ocağında tencere neden çukur aynanın önünde belirli bir yere konur?",
+   "sec": [
+    "Işık orada toplandığı için",
+    "Işık orada dağıldığı için",
+    "Orada gölge oluştuğu için",
+    "Orada görüntü küçüldüğü için"
+   ],
+   "a": "Çukur ayna Güneş ışığını bir bölgede toplar; tencere orada en çok ısınır."
+  },
+  {
+   "s": "Düz aynaya yaklaşan birinin görüntüsü için hangisi doğrudur?",
+   "sec": [
+    "Görüntü de aynaya yaklaşır",
+    "Görüntü aynadan uzaklaşır",
+    "Görüntü baş aşağı döner",
+    "Görüntünün yeri değişmez"
+   ],
+   "a": "Cismin ve görüntünün aynaya uzaklığı hep eşittir; biri yaklaşınca öbürü de yaklaşır."
+  },
+  {
+   "s": "Kerem bir spor salonunda duvara ayna seçecek. Sporcuların hareketlerini **gerçek boyutta** görmesi gerekiyor. Seçimi ve gerekçesi hangisi olmalıdır?",
+   "sec": [
+    "Düz ayna; görüntü cisimle aynı boydadır",
+    "Tümsek ayna; hareketleri büyük gösterir",
+    "Çukur ayna; her uzaklıkta düz gösterir",
+    "Tümsek ayna; görüntüyü aynı boyda verir"
+   ],
+   "a": "Gerçek boyda ve düz görüntü yalnız düz aynada her uzaklıkta elde edilir.",
+   "zor": true
+  },
+  {
+   "s": "Araçlara takılan geniş görüşlü aynaya yanlışlıkla çukur ayna takılsaydı, uzaktaki araçlar nasıl görünürdü?",
+   "sec": [
+    "Ters",
+    "Düz ve aynı boyda",
+    "Düz ve küçük",
+    "Yalnız sağ yarısı"
+   ],
+   "a": "Çukur aynada uzaktaki cisimlerin görüntüsü ters olur. Bu yüzden yan ayna için uygun değildir.",
+   "zor": true
+  },
+  {
+   "s": "Umut: Çukur aynada görüntü nasıldır?\nAzra: Bir şey daha bilmem gerek.\nAzra hangi bilgiyi istemelidir?",
+   "sec": [
+    "Cismin aynaya uzaklığını",
+    "Cismin hangi renkte olduğunu",
+    "Aynanın satın alındığı yeri",
+    "Cismin kütlesini"
+   ],
+   "a": "Çukur aynada görüntü, cismin uzaklığına göre düz ve büyük ya da ters olur.",
+   "zor": true
+  },
+  {
+   "s": "I. Tümsek ayna ışığı dağıtır.\nII. El fenerinin içindeki ayna çukurdur.\nIII. Düz aynada görüntü aynanın önünde oluşur gibi görünür.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "II ve III",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Düz aynada görüntü aynanın arkasındaymış gibi görünür; III yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "Düz, çukur ve tümsek aynaları birbirinden ayıran nedir?",
+   "sec": [
+    "Yansıtan yüzün biçimi",
+    "Çerçevenin rengi",
+    "Aynanın fiyatı",
+    "Aynanın asıldığı duvar"
+   ],
+   "a": "Aynalar yansıtan yüzlerinin düz, oyuk ya da bombeli olmasına göre adlandırılır."
+  },
+  {
+   "s": "Parlak bir kapı zilinin dış yüzü hangi ayna gibi davranır?",
+   "r": {
+    "tur": "emoji",
+    "m": "🛎️"
+   },
+   "sec": [
+    "Tümsek",
+    "Çukur",
+    "Düz",
+    "Periskop"
+   ],
+   "a": "Zilin dışı bombelidir; görüntü küçük ve düzdür."
+  },
+  {
+   "s": "Işığın düz ve küresel aynalarda yansımasını deneylerle inceleyen bilim insanı kimdir?",
+   "sec": [
+    "İbnülheysem",
+    "Piri Reis",
+    "Evliya Çelebi",
+    "Mimar Sinan"
+   ],
+   "a": "İbnülheysem yansıma üzerine deneyler yapmış, yansıma kuralını geometriyle kanıtlamıştır."
+  },
+  {
+   "s": "Yıldızları gözlemek için yapılan büyük aynalı teleskoplarda ışığı toplayan ana ayna hangi türdür?",
+   "sec": [
+    "Çukur",
+    "Tümsek",
+    "Düz",
+    "Yan ayna"
+   ],
+   "a": "Çukur ayna zayıf yıldız ışığını bir bölgede toplar."
+  },
+  {
+   "s": "Düz aynada görüntünün aynaya uzaklığı için hangisi doğrudur?",
+   "sec": [
+    "Cismin uzaklığına eşittir",
+    "Cismin uzaklığının yarısıdır",
+    "Cismin uzaklığının iki katıdır",
+    "Cismin uzaklığından bağımsızdır"
+   ],
+   "a": "Cisim ile görüntü aynaya eşit uzaklıktadır."
+  },
+  {
+   "s": "Bakkaldaki aynada bütün raflar küçük ve düz görünüyor. Aynanın türü hangisidir?",
+   "sec": [
+    "Tümsek",
+    "Çukur",
+    "Düz",
+    "Makyaj aynası"
+   ],
+   "a": "Düz ve küçük görüntü ile geniş alan tümsek aynanın özelliğidir."
+  },
+  {
+   "s": "Tıraş olurken yüzünü büyük görmek isteyen biri çukur aynaya nasıl bakmalıdır?",
+   "sec": [
+    "Çok yakından",
+    "Çok uzaktan",
+    "Arkasından",
+    "Yalnız karanlıkta"
+   ],
+   "a": "Çukur ayna yalnız yakındaki cismi düz ve büyük gösterir; uzaktan görüntü ters olur."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Kavşak aynası – çukur ayna",
+    "Periskop – düz ayna",
+    "Güneş ocağı – çukur ayna",
+    "Güvenlik aynası – tümsek ayna"
+   ],
+   "a": "Kavşakta geniş görüş gerekir; tümsek ayna kullanılır."
+  },
+  {
+   "s": "Bir öğrenci üç aynaya sırayla 5 cm ve 100 cm uzaktan baktı.\nAyna P: 5 cm'de büyük, 100 cm'de ters\nAyna R: 5 cm'de küçük, 100 cm'de küçük\nAyna S: ikisinde de aynı boyda\nEn geniş alanı gösterecek ayna hangisidir?",
+   "sec": [
+    "R",
+    "P",
+    "S",
+    "P ve S eşit gösterir"
+   ],
+   "a": "R her uzaklıkta küçük görüntü verir: tümsek aynadır ve aynı büyüklükteki aynalar arasında en geniş alanı gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Düz aynaya 5 metre uzakta duran Elif 2 metre yaklaşıyor. Görüntüsüyle arasındaki uzaklık kaç metre olur?",
+   "sec": [
+    "6",
+    "3",
+    "8",
+    "10"
+   ],
+   "a": "Yeni uzaklık 5 − 2 = 3 metre. Görüntü de 3 metre arkada: 3 + 3 = 6 metre.",
+   "h": "(5-2)*2",
+   "zor": true
+  },
+  {
+   "s": "Akış, güneş ocağının çalışmasını anlatıyor. Soru işaretinin yerine ne gelmelidir?",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Güneş ışığı ocağa gelir",
+     "? ışığı bir bölgede toplar",
+     "O bölgedeki tencere ısınır",
+     "Yemek pişer"
+    ]
+   },
+   "sec": [
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Siyah perde",
+    "Buzlu cam"
+   ],
+   "a": "Işığı toplayan ayna çukur aynadır. Tümsek ayna ışığı dağıtır.",
+   "zor": true
+  },
+  {
+   "s": "Defne düz aynada bir duvar saatinin yansımasına bakıyor. Saat gerçekte 3.00'ü gösteriyor. Rakamlara değil, yalnız akrep ile yelkovanın yönüne bakarsa görüntü hangi saate benzer?",
+   "r": {
+    "tur": "saat",
+    "saat": 3,
+    "dakika": 0
+   },
+   "sec": [
+    "9.00",
+    "3.00",
+    "6.00",
+    "12.00"
+   ],
+   "a": "Düz aynada sağ ve sol yer değiştirir. Sağı gösteren akrep solu gösterir, yelkovan yukarıda kalır: 9.00.",
+   "zor": true
+  },
+  {
+   "s": "Kaşığın sırtı hangi ayna gibidir?",
+   "sec": [
+    "Tümsek",
+    "Çukur",
+    "Düz",
+    "Boy aynası"
+   ],
+   "a": "Kaşığın sırtı dışa bombelidir."
+  },
+  {
+   "s": "Görüntüsü her uzaklıkta cisimle aynı boyda olan ayna hangisidir?",
+   "sec": [
+    "Düz ayna",
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Far aynası"
+   ],
+   "a": "Yalnız düz aynada görüntü hep cisimle aynı boydadır."
+  },
+  {
+   "s": "Aynayla Güneş ışığını kuru otların üstünde toplamak neden tehlikelidir?",
+   "sec": [
+    "Otlar ısınıp yanabilir",
+    "Ayna ışık üretip sönebilir",
+    "Otlar hemen donabilir",
+    "Güneş ışığı tükenebilir"
+   ],
+   "a": "Toplanan ışık küçük bir yeri çok ısıtır; yangın çıkabilir."
+  },
+  {
+   "s": "Periskopta hangi tür ayna kullanılır ve neden?",
+   "sec": [
+    "Düz; görüntü aynı boyda kalsın diye",
+    "Tümsek; görüntü çok küçülsün diye",
+    "Çukur; görüntü hep ters dönsün diye",
+    "Tümsek; ışık bir noktada toplansın diye"
+   ],
+   "a": "Basit periskopta iki düz ayna ışığı yönlendirir; görüntünün boyu değişmez."
+  },
+  {
+   "s": "Görüşü kapalı bir virajda karşıdan gelen aracı görmek için yol kenarına hangi ayna konur?",
+   "sec": [
+    "Tümsek",
+    "Çukur",
+    "Makyaj aynası",
+    "Teleskop aynası"
+   ],
+   "a": "Tümsek ayna virajın geniş bir bölümünü düz ve küçük gösterir."
+  },
+  {
+   "s": "Lunaparktaki aynada başın büyük, bacakların küçük görünüyor. Bu aynayla ilgili en olası açıklama hangisidir?",
+   "sec": [
+    "Aynada hem çukur hem tümsek bölüm vardır",
+    "Ayna tümüyle düz, ama çok büyüktür",
+    "Ayna kendi ışığını değiştirmektedir",
+    "Aynanın yalnız çerçevesi eğridir"
+   ],
+   "a": "Büyüten bölüm çukur, küçülten bölüm tümsek olabilir. Eğri biçim görüntüyü değiştirir."
+  },
+  {
+   "s": "Aynada cismin boyu ile görüntünün boyu ölçülüyor. Grafiğe göre ayna hangisi olabilir?",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Boy (cm)",
+    "veri": [
+     [
+      "Cisim",
+      10
+     ],
+     [
+      "Görüntü",
+      4
+     ]
+    ]
+   },
+   "sec": [
+    "Tümsek; görüntü düz ise",
+    "Düz; görüntü düz ise",
+    "Düz; görüntü ters ise",
+    "Tümsek; görüntü ters ise"
+   ],
+   "a": "Görüntü cisimden küçüktür, yani düz ayna olamaz. Düz ve küçük görüntüyü tümsek ayna verir; tümsek ayna ters göstermez."
+  },
+  {
+   "s": "Düz aynadaki görüntü için hangisi **söylenemez**?",
+   "sec": [
+    "Cisimden daha büyüktür",
+    "Cisimle aynı boydadır",
+    "Aynanın arkasındaymış gibidir",
+    "Sağı solu yer değiştirmiş gibidir"
+   ],
+   "a": "Düz ayna büyütmez; görüntü cisimle aynı boydadır."
+  },
+  {
+   "s": "Bir tasarımcı el fenerinin ışığını uzağa göndermek istiyor. Aynı ampulün arkasına üç farklı ayna koyup 5 metre uzaktaki duvarda oluşan lekenin parlaklığını ölçüyor. Hangi sonuç beklenir?",
+   "sec": [
+    "Uygun yerdeki çukur ayna en parlak lekeyi verir",
+    "Tümsek ayna ışığı toplayıp en parlak lekeyi verir",
+    "Düz ayna ışığı toplayıp en parlak lekeyi verir",
+    "Üç ayna da tam aynı parlaklıkta leke verir"
+   ],
+   "a": "Çukur ayna, ampul uygun yerdeyken ışığı düzgün bir demet yapar. Düz ayna ışığı toplamaz, tümsek ayna daha da dağıtır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in hipotezi: ‘Tümsek ayna, aynı büyüklükteki düz aynadan daha geniş alan gösterir.’ Bunu sınamak için hangi düzen uygundur?",
+   "sec": [
+    "Aynı boy iki aynaya aynı yerden bakıp görünen masaları saymak",
+    "Büyük düz ayna ile küçük tümsek aynayı farklı odalarda denemek",
+    "Yalnız tümsek aynaya bakıp görünen masaları saymak",
+    "İki aynaya farklı uzaklıklardan bakıp renklerini yazmak"
+   ],
+   "a": "Yalnız ayna türü değişmeli; aynanın boyu, bakılan yer ve oda aynı kalmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Elif kâğıda büyük harfler yazıp düz aynaya tutuyor. Hangi harf aynada **değişmemiş** gibi görünür?",
+   "sec": [
+    "A",
+    "R",
+    "F",
+    "S"
+   ],
+   "a": "A harfinin sağ ve sol yarısı birbirinin eşidir; yer değiştirince harf aynı kalır. Öbür harflerde iki yan farklıdır.",
+   "zor": true
+  },
+  {
+   "s": "Kerem iki cümle yazdı:\n1) Çukur ayna uzaktaki cismi ters gösterir.\n2) Çukur ayna yakındaki yüzü büyütür.\nUmut ‘Biri yanlış olmalı’ dedi. Kim haklıdır?",
+   "sec": [
+    "Kerem; görüntü uzaklığa göre değişir",
+    "Umut; çukur ayna yalnız ters gösterir",
+    "Umut; çukur ayna yalnız düz gösterir",
+    "İkisi de yanılıyor; çukur ayna küçültür"
+   ],
+   "a": "İki cümle de doğrudur, çünkü farklı uzaklıkları anlatır.",
+   "zor": true
+  }
+ ]
+}

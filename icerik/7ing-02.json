@@ -1,0 +1,1171 @@
+{
+ "id": "7ing-02",
+ "ad": "She Is More Outgoing Than Me (Kişilik ve Karşılaştırma)",
+ "simge": "🤝",
+ "ozet": "Birinin kişiliğini sormayı ve anlatmayı, iki kişiyi karşılaştırmayı ve gerekçe söylemeyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Aynaya bakınca görünüşünü görürsün, ama **kişiliğini** (personality) göremezsin. Onu davranışların gösterir. Birinin nasıl biri olduğunu sormak için: **What is she like?** (O nasıl biri?)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Soru",
+    "Ne sorar?",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "What is he **like**?",
+     "kişilik",
+     "He's honest. (Dürüsttür.)"
+    ],
+    [
+     "What does he **look like**?",
+     "dış görünüş",
+     "He's tall. (Uzun boylu.)"
+    ],
+    [
+     "What does he **like**?",
+     "neyi sevdiği",
+     "He likes chess. (Satranç sever.)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "İki kişiyi karşılaştır"
+  },
+  {
+   "t": "p",
+   "m": "Sıfatın uzunluğuna bak. **Kısa** sıfata **-er** eklenir, **uzun** sıfatın önüne **more** gelir. **-y** ile biten iki heceli sıfatta y, i olur: eas**y** → eas**ier**, funn**y** → funn**ier**. İkinci kişiden önce ikisinde de **than** vardır."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sıfat",
+    "Karşılaştırma",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "smart (kısa)",
+     "smart**er than**",
+     "Ali is smarter than me. (Ali benden daha zeki.)"
+    ],
+    [
+     "patient (uzun)",
+     "**more** patient **than**",
+     "She is more patient than me. (O benden daha sabırlı.)"
+    ],
+    [
+     "good",
+     "**better than**",
+     "You are better than me at maths. (Matematikte benden daha iyisin.)"
+    ],
+    [
+     "bad",
+     "**worse than**",
+     "My singing is worse than his. (Benim şarkı söyleyişim onunkinden daha kötü.)"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "kısa",
+      "parca": [
+       {
+        "m": "smart",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "-er",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "than me",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "uzun",
+      "parca": [
+       {
+        "m": "more",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "outgoing",
+        "oran": 2,
+        "dolu": false
+       },
+       {
+        "m": "than me",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "smarter than me; more outgoing than me"
+  },
+  {
+   "t": "baslik",
+   "m": "Neden? Because!"
+  },
+  {
+   "t": "p",
+   "m": "Bir kişilik özelliği söyleyince kanıtını da ver. **Because** (çünkü) sözcüğünden sonra tam bir cümle gelir: He is generous **because** he shares his lunch. (Cömerttir, çünkü öğle yemeğini paylaşır.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Derin: What's your new desk mate like? (Yeni sıra arkadaşın nasıl biri?)\nEfe: She's very easy-going and talkative. (Çok uyumlu ve konuşkan.)\nDerin: Is she more talkative than you? (Senden daha mı konuşkan?)\nEfe: Yes! I'm shy, but she talks to everyone. (Evet! Ben utangacım ama o herkesle konuşur.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🗣️ 😄 👉 🤫 😊"
+   },
+   "alt": "Konuşkan ve dışa dönük biri ile sessiz, utangaç biri"
+  },
+  {
+   "t": "ipucu",
+   "m": "**More** ve **-er** aynı sıfatta birlikte durmaz. Ya biri ya öteki: taller ✅, more tall**er** ❌"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🧩",
+   "en": "personality",
+   "tr": "kişilik",
+   "c": "She has got a strong personality.",
+   "ct": "Güçlü bir kişiliği var."
+  },
+  {
+   "s": "😎",
+   "en": "easy-going",
+   "tr": "uyumlu, rahat",
+   "c": "Our coach is easy-going; he never gets angry.",
+   "ct": "Koçumuz rahat biridir, hiç kızmaz."
+  },
+  {
+   "s": "🎁",
+   "en": "generous",
+   "tr": "cömert",
+   "c": "My generous aunt gives presents to everyone.",
+   "ct": "Cömert teyzem herkese hediye verir."
+  },
+  {
+   "s": "🤞",
+   "en": "honest",
+   "tr": "dürüst",
+   "c": "An honest person tells the truth.",
+   "ct": "Dürüst kişi doğruyu söyler."
+  },
+  {
+   "s": "🎉",
+   "en": "outgoing",
+   "tr": "dışa dönük",
+   "c": "Elif is outgoing and loves meeting new people.",
+   "ct": "Elif dışa dönüktür, yeni insanlarla tanışmayı çok sever."
+  },
+  {
+   "s": "⏰",
+   "en": "punctual",
+   "tr": "dakik",
+   "c": "Be punctual; the bus leaves at eight.",
+   "ct": "Dakik ol, otobüs sekizde kalkıyor."
+  },
+  {
+   "s": "🙅",
+   "en": "selfish",
+   "tr": "bencil",
+   "c": "Don't be selfish! Share the cake.",
+   "ct": "Bencil olma! Pastayı paylaş."
+  },
+  {
+   "s": "🧠",
+   "en": "smart",
+   "tr": "zeki",
+   "c": "The smart girl found the answer quickly.",
+   "ct": "Zeki kız cevabı çabucak buldu."
+  },
+  {
+   "s": "🐐",
+   "en": "stubborn",
+   "tr": "inatçı",
+   "c": "My stubborn brother never changes his mind.",
+   "ct": "İnatçı kardeşim fikrini hiç değiştirmez."
+  },
+  {
+   "s": "😊",
+   "en": "shy",
+   "tr": "utangaç",
+   "c": "I am shy in a new class.",
+   "ct": "Yeni bir sınıfta utangaç olurum."
+  },
+  {
+   "s": "🧘",
+   "en": "patient",
+   "tr": "sabırlı",
+   "c": "A good teacher is patient.",
+   "ct": "İyi bir öğretmen sabırlıdır."
+  },
+  {
+   "s": "💪",
+   "en": "hardworking",
+   "tr": "çalışkan",
+   "c": "Hardworking students finish their projects.",
+   "ct": "Çalışkan öğrenciler projelerini bitirir."
+  },
+  {
+   "s": "💌",
+   "en": "thoughtful",
+   "tr": "düşünceli",
+   "c": "It was thoughtful of you to call me.",
+   "ct": "Beni araman çok düşünceli bir davranıştı."
+  },
+  {
+   "s": "🗣️",
+   "en": "talkative",
+   "tr": "konuşkan",
+   "c": "My talkative friend tells a lot of stories.",
+   "ct": "Konuşkan arkadaşım bir sürü hikâye anlatır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kişilik merdiveni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki arkadaşını bir çizginin üstüne yerleştirdiğini düşün. Dolu çubuk ne kadar uzunsa o özellik o kadar çoktur. Uzun olanla cümleye **başla**, kısa olanı **than** sözcüğünden sonra söyle."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Nil",
+        "parca": [
+         {
+          "m": "patient",
+          "oran": 5,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Can",
+        "parca": [
+         {
+          "m": "patient",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Nil’in sabır çubuğu Can’ınkinden uzun"
+    },
+    {
+     "t": "p",
+     "m": "Nil is **more patient than** Can. (Nil, Can’dan daha sabırlı.) Aynı çizim iki cümleye daha izin verir: Nil is a patient girl. Can is patient, too."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Parça",
+      "Kısa sıfat",
+      "Uzun sıfat"
+     ],
+     "sat": [
+      [
+       "1",
+       "Mert is",
+       "Mert is"
+      ],
+      [
+       "2",
+       "tall**er**",
+       "**more** generous"
+      ],
+      [
+       "3",
+       "**than** Ali.",
+       "**than** Ali."
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Parmak sayısı hilesi: Sıfatı söylerken heceleri say. Bir hece: -er. Üç ya da daha çok hece: more. İki hecelilerin çoğunda (honest, patient, selfish, stubborn) yine more güvenlidir."
+    }
+   ],
+   "soru": {
+    "s": "Çizime göre hangisi doğrudur?",
+    "sec": [
+     "Nil is more patient than Can.",
+     "Can is more patient than Nil.",
+     "Nil is patienter than Can."
+    ],
+    "a": "Nil’in çubuğu daha uzun, patient ise more ister."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Takıma kaptan aranıyor",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "7-A’nın bilgi yarışması takımı bir kaptan seçecek. İki aday var: Azra ve Baran. Arkadaşları tartışıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: I think Baran is a good choice. He's smarter than all of us. (Bence Baran iyi bir seçim. Hepimizden zeki.)\nLale: Yes, but he's often late. Azra is more punctual. (Evet ama sık sık geç kalıyor. Azra daha dakik.)\nUmut: Is she a good listener? (İyi bir dinleyici mi?)\nLale: Yes. She's patient because she always waits for our ideas. (Evet. Sabırlıdır, çünkü hep fikirlerimizi bekler.)\nUmut: OK, Azra is the captain and Baran answers the hard questions! (Tamam, kaptan Azra, zor soruları Baran cevaplasın!)"
+    },
+    {
+     "t": "p",
+     "m": "Lale yalnız “Azra daha iyi” demedi; **hangi özellikte** olduğunu söyledi ve **because** ile kanıt gösterdi. İkna eden konuşma böyle kurulur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Sen de en yakın iki arkadaşın için birer övgü ve birer kanıt yaz: … is … because he/she …"
+    }
+   ],
+   "soru": {
+    "s": "Lale neden Azra’yı öneriyor?",
+    "sec": [
+     "She is punctual and patient.",
+     "She is smarter than Baran.",
+     "She answers hard questions."
+    ],
+    "a": "Lale dakikliği ve sabrı anlatıyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“-den daha” tersine çevrilir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede karşılaştırılan kişi **önce** gelir, sıfat sonda durur: Elif **benden daha** konuşkan. İngilizcede sıra ters döner: önce özellik, sonra kişi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe sıra",
+      "İngilizce sıra"
+     ],
+     "sat": [
+      [
+       "Elif / **benden** / **daha konuşkan**",
+       "Elif is / **more talkative** / **than me**"
+      ],
+      [
+       "Can / **Ece’den** / **daha uzun**",
+       "Can is / **taller** / **than Ece**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede “-den” eki İngilizcede çoğu zaman **from** olur: okuldan = from school. Karşılaştırmada ise **than** olur. Yani “taller from me” bir Türkçe alışkanlığıdır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Ezber tekerlemesi: **more … than, better than, worse than**. Üçünde de than var, hiçbirinde from yok."
+    }
+   ],
+   "soru": {
+    "s": "“Ağabeyim benden daha inatçı.” hangisidir?",
+    "sec": [
+     "My brother is more stubborn than me.",
+     "My brother is more stubborn from me.",
+     "My brother is than me more stubborn."
+    ],
+    "a": "Önce özellik (more stubborn), sonra than me."
+   }
+  }
+ ],
+ "derin": [
+  "“What is she **like**?” sorusundaki like “sevmek” değil, “gibi” anlamındadır. Sözcük sözcük “O ne gibidir?” demektir. Bu yüzden cevapta like kullanılmaz: “She is kind.” (Naziktir.) “She likes kind.” anlamlı bir cümle değildir. Küçük bir sözcüğün birden çok görevi olması İngilizcede çok yaygındır.",
+  "Kısa sıfatlar neden ek alır da uzunlar almaz? “Intelligent” sözcüğüne bir de -er eklersen söylemesi zorlaşır. Dil, uzun sözcüklerde yükü öndeki **more** sözcüğüne verir. **Good** ve **bad** çok sık kullanıldığı için eski biçimlerini korumuştur: better, worse. Her gün kullandığımız sözcükler kurala en geç uyanlardır.",
+  "Bir özellik duruma göre iyi ya da kötü görünebilir. **Stubborn** biri fikrini değiştirmediği için can sıkabilir, ama zor bir işte pes etmediği için başarabilir. **Shy** biri az konuşur, fakat çoğu kez çok iyi dinler. Kimse tek bir sıfattan oluşmaz; o yüzden birini anlatırken örnek bir davranış eklemek daha adildir.",
+  "**Punctual** ile **hardworking** karışır, çünkü ikisi de “iyi öğrenci”yi çağrıştırır. Oysa punctual yalnız **zamanla** ilgilidir: Söz verdiği saatte gelir. Hardworking ise **emekle** ilgilidir. Her sabah sekizde gelip hiç çalışmayan biri dakiktir ama çalışkan değildir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Ece, Mert’ten daha dışa dönük.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi: Ece is.",
+    "Outgoing uzun bir sıfat: more outgoing.",
+    "-ten eki karşılaştırmada than olur: than Mert."
+   ],
+   "sonuc": "Ece is more outgoing than Mert."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “My sister is more taller from me.”",
+   "adimlar": [
+    "Tall kısa bir sıfat: taller.",
+    "More ile -er birlikte olmaz, more silinir.",
+    "Karşılaştırmada from değil than gelir."
+   ],
+   "sonuc": "My sister is taller than me. (Kız kardeşim benden uzun.)"
+  },
+  {
+   "soru": "Doğru sıfatı bulalım: “Kerem always tells the truth. When he breaks something, he says ‘I did it.’”",
+   "adimlar": [
+    "Always tells the truth: hep doğruyu söyler.",
+    "Bir şeyi kırınca saklamıyor.",
+    "Bu davranış dürüstlüğü gösterir."
+   ],
+   "sonuc": "Kerem is honest. (Kerem dürüsttür.)"
+  },
+  {
+   "soru": "Metni okuyalım: “Ela is more hardworking than Nil. Nil is more hardworking than Can.” En çok ve en az çalışkan olan kim?",
+   "adimlar": [
+    "İlk cümle: Ela, Nil’in üstünde.",
+    "İkinci cümle: Nil, Can’ın üstünde.",
+    "Sıra: Ela – Nil – Can."
+   ],
+   "sonuc": "En çalışkan Ela, listenin sonundaki Can."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“He is more taller than me.”",
+   "dogru": "More ve -er birlikte kullanılmaz: He is **taller** than me. (Benden uzun.)"
+  },
+  {
+   "yanlis": "“She is smarter from me.”",
+   "dogru": "Karşılaştırmada **than** kullanılır: She is smarter **than** me. (Benden zeki.)"
+  },
+  {
+   "yanlis": "“What is she like?” sorusuna “She likes music.” demek.",
+   "dogru": "Bu soru kişiliği sorar: She is honest and patient. (Dürüst ve sabırlıdır.)"
+  },
+  {
+   "yanlis": "“He studies a lot. He is punctual.”",
+   "dogru": "Çok çalışan **hardworking** olur. **Punctual**, zamanında gelen kişidir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir arkadaşın kuzeninin kişiliğini merak ediyorsun. Ne sorarsın?",
+   "sec": [
+    "What is he like?",
+    "What does he like?",
+    "What is he doing?",
+    "Where is he?"
+   ],
+   "a": "What is he like? “Nasıl biri?” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤔 💬"
+   }
+  },
+  {
+   "s": "Hep zamanında gelen kişi nasıl biridir?",
+   "sec": [
+    "punctual",
+    "stubborn",
+    "talkative",
+    "selfish"
+   ],
+   "a": "Punctual dakik demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ ✅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm taller ____ my brother.”",
+   "sec": [
+    "than",
+    "from",
+    "then",
+    "of"
+   ],
+   "a": "Karşılaştırmada than kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📏 👦"
+   }
+  },
+  {
+   "s": "“Generous” sözcüğünün karşılığı hangisidir?",
+   "sec": [
+    "cömert",
+    "bencil",
+    "utangaç",
+    "inatçı"
+   ],
+   "a": "Generous cömert demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Azra is ____ patient than me.”",
+   "sec": [
+    "more",
+    "much",
+    "very",
+    "many"
+   ],
+   "a": "Patient uzun sıfattır: more patient than."
+  },
+  {
+   "s": "Hiç paylaşmayan, yalnız kendini düşünen kişi nasıl biridir?",
+   "sec": [
+    "selfish",
+    "honest",
+    "thoughtful",
+    "easy-going"
+   ],
+   "a": "Selfish bencil demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍰 🙅"
+   }
+  },
+  {
+   "s": "“Good” sıfatının karşılaştırma biçimi hangisidir?",
+   "sec": [
+    "better",
+    "gooder",
+    "worse",
+    "more good"
+   ],
+   "a": "Good düzensizdir: better."
+  },
+  {
+   "s": "“Shy” nasıl biridir?",
+   "sec": [
+    "utangaç",
+    "konuşkan",
+    "çalışkan",
+    "sabırsız"
+   ],
+   "a": "Shy utangaç demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "😊 🤫"
+   }
+  },
+  {
+   "s": "Metni oku: “My friend Derin talks to everyone on the bus. She joins every club and she loves parties. She isn't shy at all.”\nDerin nasıl biri?",
+   "sec": [
+    "outgoing",
+    "punctual",
+    "selfish",
+    "stubborn"
+   ],
+   "a": "Herkesle konuşuyor, kulüplere katılıyor: dışa dönük.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚌 🎉"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "Can is smarter than Umut.",
+    "Can is more smarter than Umut.",
+    "Can is smarter from Umut.",
+    "Can is smart than Umut."
+   ],
+   "a": "Smart kısa: smarter + than.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧠"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: What's your grandma like?\nB: ____\nA: That's great. I'd like to meet her.",
+   "sec": [
+    "She's generous and patient.",
+    "She likes green tea.",
+    "She's got grey hair.",
+    "She's in the garden."
+   ],
+   "a": "Soru kişiliği soruyor, cevap da kişilik sıfatı olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵"
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç kişi için bilgi:\nBaran is more talkative than Ece.\nEce is more talkative than Nil.\nHangisi doğrudur?",
+   "sec": [
+    "Nil is the quietest of the three.",
+    "Ece is more talkative than Baran.",
+    "Nil is more talkative than Ece.",
+    "Nil is more talkative than Baran."
+   ],
+   "a": "Sıra: Baran – Ece – Nil. En az konuşan Nil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗣️ 🤫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Doğruyu söyleyen, kimseyi kandırmayan kişi nasıl biridir?",
+   "sec": [
+    "honest",
+    "shy",
+    "talkative",
+    "selfish"
+   ],
+   "a": "Honest dürüst demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤞"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My handwriting is bad, but yours is ____ than mine!”",
+   "sec": [
+    "worse",
+    "bader",
+    "more bad",
+    "worst"
+   ],
+   "a": "Bad düzensizdir: worse than.",
+   "r": {
+    "tur": "emoji",
+    "m": "✍️ 😅"
+   }
+  },
+  {
+   "s": "“My goat is stubborn.” cümlesindeki **stubborn** ne demektir?",
+   "sec": [
+    "inatçı",
+    "hızlı",
+    "sevimli",
+    "aç"
+   ],
+   "a": "Stubborn inatçı demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐐"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Mert is generous ____ he shares everything.”",
+   "sec": [
+    "because",
+    "but",
+    "than",
+    "or"
+   ],
+   "a": "İkinci bölüm sebebi söylüyor: because.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤲"
+   }
+  },
+  {
+   "s": "Gece geç saate kadar çalışan, ödevini hiç aksatmayan öğrenci için en uygun sıfat hangisidir?",
+   "sec": [
+    "hardworking",
+    "talkative",
+    "easy-going",
+    "selfish"
+   ],
+   "a": "Hardworking çalışkan demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 💪"
+   }
+  },
+  {
+   "s": "“Ece benden daha sabırlı.” hangisidir?",
+   "sec": [
+    "Ece is more patient than me.",
+    "Ece is patient more than me.",
+    "Ece is more patient from me.",
+    "Ece is than me more patient."
+   ],
+   "a": "more + uzun sıfat + than + kişi."
+  },
+  {
+   "s": "“Talkative” kişi ne yapar?",
+   "sec": [
+    "çok konuşur",
+    "çok uyur",
+    "çok koşar",
+    "çok bekler"
+   ],
+   "a": "Talk konuşmak, talkative konuşkan demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗣️"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Ali is ____ than Can, but Can is ____ than Ali.”",
+   "sec": [
+    "taller / more outgoing",
+    "more tall / outgoinger",
+    "tall / outgoing",
+    "more taller / outgoing"
+   ],
+   "a": "Tall kısa: taller. Outgoing uzun: more outgoing."
+  },
+  {
+   "s": "Metni oku: “Kerem and Ela are twins, but they are different. Kerem always arrives early and never changes his mind. Ela is often late, but she listens to new ideas.”\nHangisi doğrudur?",
+   "sec": [
+    "Kerem is more punctual than Ela.",
+    "Ela is more punctual than Kerem.",
+    "Ela is more stubborn than Kerem.",
+    "Kerem is often late for school."
+   ],
+   "a": "Kerem erken geliyor, Ela sık sık geç kalıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 👧"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My sister is better than me at sport. She is more patient than me. She is more faster than me. She is smarter than me, too.”\nHangi bölüm yanlıştır?",
+   "sec": [
+    "more faster",
+    "better than me",
+    "more patient",
+    "smarter than me"
+   ],
+   "a": "Fast kısa sıfattır: faster than me. More fazladır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, sınıfın “Kim daha dakik?” anketini gösteriyor (puan 10 üzerinden). Hangisi doğrudur?",
+   "sec": [
+    "Azra is more punctual than Umut.",
+    "Umut is more punctual than Lale.",
+    "Lale is more punctual than Azra.",
+    "Umut is more punctual than Azra."
+   ],
+   "a": "Puanlar: Azra 9, Lale 7, Umut 4.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Punctual?",
+    "veri": [
+     [
+      "Azra",
+      9
+     ],
+     [
+      "Lale",
+      7
+     ],
+     [
+      "Umut",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Because she always remembers our birthdays.\nII. What's Nehir like?\nIII. Why do you think so?\nIV. She's very thoughtful.",
+   "sec": [
+    "II – IV – III – I",
+    "II – I – IV – III",
+    "IV – II – I – III",
+    "III – I – II – IV"
+   ],
+   "a": "Soru, özellik, “neden?” ve gerekçe.",
+   "r": {
+    "tur": "emoji",
+    "m": "💬 💌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Başkalarının ne hissettiğini düşünen, küçük güzel şeyler yapan kişi nasıl biridir?",
+   "sec": [
+    "thoughtful",
+    "stubborn",
+    "selfish",
+    "shy"
+   ],
+   "a": "Thoughtful düşünceli demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Are you ____ than your cousin?”",
+   "sec": [
+    "older",
+    "old",
+    "more old",
+    "the oldest"
+   ],
+   "a": "Old kısa sıfat: older than."
+  },
+  {
+   "s": "“Personality” hangisidir?",
+   "sec": [
+    "kişilik",
+    "kişi sayısı",
+    "doğum günü",
+    "meslek"
+   ],
+   "a": "Personality kişiliktir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧩"
+   }
+  },
+  {
+   "s": "Kolay kolay kızmayan, her duruma uyum sağlayan kişi nasıl biridir?",
+   "sec": [
+    "easy-going",
+    "stubborn",
+    "punctual",
+    "selfish"
+   ],
+   "a": "Easy-going uyumlu ve rahat demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "😎"
+   }
+  },
+  {
+   "s": "“What does your brother look like?” sorusuna hangi cevap **uymaz**?",
+   "sec": [
+    "He's very honest.",
+    "He's tall and slim.",
+    "He's got curly hair.",
+    "He's got dark eyes."
+   ],
+   "a": "Soru görünüşü soruyor; honest kişiliktir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👀 ❓"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: more / is / me / she / than / generous",
+   "sec": [
+    "She is more generous than me.",
+    "She is generous more than me.",
+    "She more is generous than me.",
+    "She is than me more generous."
+   ],
+   "a": "Kişi + is + more + sıfat + than + kişi."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Mum waited for an hour and she wasn't angry. She is very ____.”",
+   "sec": [
+    "patient",
+    "selfish",
+    "talkative",
+    "stubborn"
+   ],
+   "a": "Kızmadan bekleyen kişi sabırlıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏳ 🙂"
+   }
+  },
+  {
+   "s": "“Smart” sözcüğü hangi cümlede **zeki** anlamındadır?",
+   "sec": [
+    "She's smart; she solves hard puzzles in a minute.",
+    "He looks smart in his new suit and tie.",
+    "These are smart shoes for the wedding.",
+    "Wear smart clothes for the ceremony."
+   ],
+   "a": "Bilmece çözmek zekâyla ilgilidir. Ötekilerde “şık” anlamı var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧩 ⏱️"
+   }
+  },
+  {
+   "s": "Metni oku: “I have two cousins. Can is more hardworking than Mert, but Mert is more easy-going. When I have a difficult project, I call Can. When I want to laugh, I call Mert.”\nYazar fen projesi için kimi arar?",
+   "sec": [
+    "Can, because he is hardworking",
+    "Mert, because he is easy-going",
+    "Can, because he is funny",
+    "Mert, because he is hardworking"
+   ],
+   "a": "Zor projede Can’ı arıyor; Can daha çalışkan.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 🔬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. My dad is more patient than my uncle.\nII. Lale is more outgoing from me.\nIII. Your idea is better than mine.\nIV. He is more kinder than her.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: than me olmalı. IV: kinder than her olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu oku (✓ = var, ✗ = yok):\nEce: generous ✓, punctual ✓, shy ✗\nAli: generous ✓, punctual ✗, shy ✓\nNil: generous ✗, punctual ✓, shy ✓\n“This person gives presents to everyone, but is often late.” Kim?",
+   "sec": [
+    "Ali",
+    "Ece",
+    "Nil",
+    "Ece or Nil"
+   ],
+   "a": "Cömert ama dakik olmayan: Ali.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Is Umut a good partner for the project?\nB: Yes, but he's a bit stubborn.\nA: Why do you say that?\nB: ____",
+   "sec": [
+    "Because he never changes his plan.",
+    "Because he always arrives on time.",
+    "Because he gives me his pencils.",
+    "Because he is taller than me."
+   ],
+   "a": "İnatçılığın gerekçesi planını hiç değiştirmemesi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangisi “selfish” sözcüğünün karşıtıdır?",
+   "sec": [
+    "generous",
+    "talkative",
+    "punctual",
+    "shy"
+   ],
+   "a": "Bencilin karşıtı cömerttir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁 ↔️ 🙅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ are your new neighbours like?”",
+   "sec": [
+    "What",
+    "How",
+    "Who",
+    "Why"
+   ],
+   "a": "Kalıp: What + be + kişi + like?",
+   "r": {
+    "tur": "emoji",
+    "m": "🏘️"
+   }
+  },
+  {
+   "s": "“My sister is worse than me at cooking.” ne demektir?",
+   "sec": [
+    "Kardeşim yemekte benden kötüdür.",
+    "Kardeşim yemekte benden iyidir.",
+    "Kardeşim benden çok yemek yer.",
+    "Kardeşim yemek yapmayı sevmez."
+   ],
+   "a": "Worse than: -den daha kötü.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Baran is shy, ____ his twin sister is very outgoing.”",
+   "sec": [
+    "but",
+    "because",
+    "than",
+    "so"
+   ],
+   "a": "İki karşıt özellik but ile bağlanır.",
+   "r": {
+    "tur": "emoji",
+    "m": "😊 🎉"
+   }
+  },
+  {
+   "s": "“A hardworking and honest boy” kimi anlatır?",
+   "sec": [
+    "çalışkan ve dürüst bir çocuğu",
+    "utangaç ve zeki bir çocuğu",
+    "cömert ve sabırlı bir çocuğu",
+    "dakik ve inatçı bir çocuğu"
+   ],
+   "a": "Hardworking çalışkan, honest dürüst."
+  },
+  {
+   "s": "Hangi cümlede yazım ve yapı doğrudur?",
+   "sec": [
+    "This test is easier than the last one.",
+    "This test is easyer than the last one.",
+    "This test is more easier than the last one.",
+    "This test is easier then the last one."
+   ],
+   "a": "Easy → easier; sonra than (then değil).",
+   "r": {
+    "tur": "emoji",
+    "m": "📄"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: I think Lale is more stubborn than Ece.\nB: I don't agree. Ece is ____ than Lale!",
+   "sec": [
+    "more stubborn",
+    "stubborn",
+    "most stubborn",
+    "more punctual"
+   ],
+   "a": "B karşı çıkıyor ve than var: more stubborn than.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙅‍♀️ 💬"
+   }
+  },
+  {
+   "s": "Grup arkadaşı geç kaldığında ne dersin? “Please be more ____. We start at nine.”",
+   "sec": [
+    "punctual",
+    "generous",
+    "talkative",
+    "honest"
+   ],
+   "a": "Zamanında gelmek punctual ile ilgilidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕘"
+   }
+  },
+  {
+   "s": "Metni oku: “Captain wanted! Our team needs a captain. The captain must talk to new people easily, come on time and listen to everyone calmly.”\nHangi aday en uygundur?",
+   "sec": [
+    "Derya: outgoing, punctual, patient",
+    "Efe: shy, punctual, patient",
+    "Lale: outgoing, smart, stubborn",
+    "Can: talkative, selfish, honest"
+   ],
+   "a": "Kolay konuşma outgoing, zaman punctual, sakin dinleme patient.",
+   "r": {
+    "tur": "emoji",
+    "m": "📢 🏅"
+   },
+   "zor": true
+  },
+  {
+   "s": "Derya’nın çubukları: **uzun çubuk = daha çok**. Çizime göre hangisi doğrudur?",
+   "sec": [
+    "Ela is more generous than Can.",
+    "Can is more generous than Ela.",
+    "Mert is more generous than Can.",
+    "Mert is more generous than Ela."
+   ],
+   "a": "Çubuk uzunlukları: Ela 6, Can 4, Mert 2.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Ela",
+      "parca": [
+       {
+        "m": "generous",
+        "oran": 6,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Can",
+      "parca": [
+       {
+        "m": "generous",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Mert",
+      "parca": [
+       {
+        "m": "generous",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “People say Azra is shy because she doesn't talk much in class. But at home she tells long stories to her little brothers and sings all day. ‘I'm only quiet with new people,’ she says.”\nMetne göre Azra için hangisi doğrudur?",
+   "sec": [
+    "She is talkative at home.",
+    "She is shy with her brothers.",
+    "She talks a lot in class.",
+    "She doesn't like her home."
+   ],
+   "a": "Evde uzun hikâyeler anlatıyor, şarkı söylüyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🎶"
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un paragrafı:\n“My best friend **is** Ali. He is **funnier** than me, but I am more hardworking **than** him. He is **gooder** than me at chess.”\nKesinlikle düzeltilmesi gereken sözcük hangisidir?",
+   "sec": [
+    "gooder → better",
+    "than → from",
+    "hardworking → hardworker",
+    "is → has"
+   ],
+   "a": "Good sıfatının karşılaştırma biçimi better’dır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📔 ♟️"
+   },
+   "zor": true
+  }
+ ]
+}

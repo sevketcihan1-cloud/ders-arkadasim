@@ -1,0 +1,958 @@
+{
+ "id": "6fen-21",
+ "ad": "Yoğunluk: Yüzme, Batma ve Buz",
+ "simge": "🧊",
+ "ozet": "Cisimlerin neden yüzdüğünü ya da battığını yoğunlukla açıklayacak, buzun suda yüzmesinin canlılar için önemini öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Zeytinyağını suya dökersen üstte toplanır. Çakıl dibe iner, çam tahtası yüzer, buz da içeceğinin üstünde durur. Bunların hepsini tek bir bilgiyle açıklayabiliriz: **yoğunluk**. Hatırla: Yoğunluk, 1 cm³'ün kütlesidir ve suyun yoğunluğu 1 g/cm³'tür."
+  },
+  {
+   "t": "baslik",
+   "m": "Karışmayan sıvılar sıraya girer"
+  },
+  {
+   "t": "p",
+   "m": "Birbirine karışmayan sıvılar aynı kaba konunca katman katman ayrılır. **Yoğunluğu büyük olan altta, küçük olan üstte** kalır. Hangisini önce döktüğün ya da hangisinden çok koyduğun sırayı değiştirmez."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Alkol",
+      0.79
+     ],
+     [
+      "Zeytinyağı",
+      0.92
+     ],
+     [
+      "Su",
+      1
+     ],
+     [
+      "Bal",
+      1.4
+     ]
+    ]
+   },
+   "alt": "Alkol 0,79, zeytinyağı 0,92, su 1, bal 1,4 gram bölü santimetreküp. Alkol suyla karışır; burada yalnız yoğunluklar karşılaştırılıyor."
+  },
+  {
+   "t": "baslik",
+   "m": "Katılar: yüzer, askıda kalır, batar"
+  },
+  {
+   "t": "p",
+   "m": "İçi dolu, tek maddeden yapılmış ve sıvıda çözünmeyen bir cismi sıvıya bıraktığında üç durum olabilir:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Cismin yoğunluğu",
+    "Ne olur?",
+    "Suda örnek"
+   ],
+   "sat": [
+    [
+     "Sıvınınkinden küçük",
+     "Yüzer",
+     "Çam tahtası (yaklaşık 0,5)"
+    ],
+    [
+     "Sıvınınkine eşit",
+     "Askıda kalır",
+     "Yoğunluğu tam 1 olan cisim"
+    ],
+    [
+     "Sıvınınkinden büyük",
+     "Batar",
+     "Cam misket (yaklaşık 2,5)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Askıda kalma**, cismin sıvının içinde, dibe inmeden ve yüzeye çıkmadan durmasıdır. Dikkat: Belirleyici olan kütle değil yoğunluktur. Koca bir çam kütüğü yüzer, minik bir çivi batar."
+  },
+  {
+   "t": "baslik",
+   "m": "Buzun sırrı"
+  },
+  {
+   "t": "p",
+   "m": "Maddelerin çoğu donunca büzülür; katı hâli sıvı hâlinden daha yoğundur. Su **farklı davranır**. Donarken **kütlesi değişmez ama hacmi artar**. Bu yüzden buzun yoğunluğu (yaklaşık 0,92 g/cm³) suyunkinden küçüktür ve **buz suda yüzer**. Ağzına kadar dolu cam şişe bu yüzden buzlukta çatlar."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Göl soğur, yüzeyde buz oluşur",
+     "Buz daha az yoğundur, üstte kalır",
+     "Buz tabakası alttaki suyu soğuktan korur",
+     "Dipte su sıvı kalır, canlılar yaşar"
+    ]
+   },
+   "alt": "Buzun yüzmesinin göldeki canlılara yararını anlatan dört adım"
+  },
+  {
+   "t": "p",
+   "m": "Göl ve denizler bu yüzden **yüzeyden** donmaya başlar. Üstteki buz bir yorgan gibidir: Alttaki suyun soğumasını yavaşlatır. Balıklar ve su bitkileri sıvı kalan suda kışı geçirir."
+  },
+  {
+   "t": "ornek",
+   "m": "50 g kütleli, 40 cm³ hacimli, içi dolu bir cisim suda ne yapar? Yoğunluğu 50 ÷ 40 = 1,25 g/cm³. 1,25, 1'den büyük olduğu için cisim **batar**."
+  },
+  {
+   "t": "ipucu",
+   "m": "Tek soru yeter: **Cismin yoğunluğu mu büyük, sıvınınki mi?** Cisminki büyükse batar, küçükse yüzer, eşitse askıda kalır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Yoğunluk merdiveni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda bir bardak çiz ve yanına yoğunluk çizgisi koy. En yoğun olan en altta durur. Maddeleri merdivenin basamaklarına yerleştirelim."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "En üst: çam tahtası (0,5)",
+       "Zeytinyağı (0,92)",
+       "Plastik kapak (0,95)",
+       "Su (1)",
+       "En alt: cam misket (2,5)"
+      ]
+     },
+     "alt": "Üstten alta doğru yoğunluğu artan beş madde: çam, zeytinyağı, plastik kapak, su, cam misket"
+    },
+    {
+     "t": "p",
+     "m": "Plastik kapağa bak: Zeytinyağından daha yoğun, sudan daha az yoğun. Bu yüzden yağın içinden **aşağı iner**, suya gelince **durur**. İki sıvının sınırında kalır."
+    },
+    {
+     "t": "p",
+     "m": "Kendi merdivenini yap: Her madde için bir kâğıt şerit kes, üstüne yoğunluğunu yaz, küçükten büyüğe yukarıdan aşağı diz. Araya yeni bir şerit koyduğunda o maddenin nerede duracağını deney yapmadan bilirsin."
+    }
+   ],
+   "soru": {
+    "s": "Yoğunluğu 0,7 g/cm³ olan bir cisim, üstte zeytinyağı altta su bulunan bardakta nerede durur?",
+    "sec": [
+     "Zeytinyağının üstünde yüzerek",
+     "Yağ ile suyun sınırında",
+     "Bardağın dibinde"
+    ],
+    "a": "0,7, zeytinyağının 0,92'sinden küçüktür. Cisim en üstteki sıvıda bile yüzer."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Yayladaki donmuş göl",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra, ocak ayında dedesinin köyündeki göle baktı. Göl bembeyazdı. “Balıklar dondu mu?” diye kaygılandı. Dedesi onu kıyıda durdurdu: “Önce kural: Buzun üstüne çıkmıyoruz, ince yeri kırılabilir.”"
+    },
+    {
+     "t": "p",
+     "m": "Sonra anlattı: “Göl üstten donar. Buz sudan az yoğun olduğu için dibe çökmez, çatı gibi üstte kalır. Havanın soğuğu aşağıya zor geçer. Balıklar dipteki sıvı suda, yavaş yavaş yüzerek baharı bekler.”"
+    },
+    {
+     "t": "p",
+     "m": "Azra düşündü: “Ya buz daha yoğun olsaydı?” Dedesi, “O zaman oluşan buz dibe çökerdi. Yüzeyde yeni buz oluşur, o da çökerdi. Göl **dipten yukarı** buzla dolardı, balıklara yer kalmazdı.” dedi."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bahçedeki su borusu da aynı bilgiden etkilenir: İçindeki su donunca genişler ve boruyu çatlatabilir. Boş bırakılan evlerde kışın su bu yüzden boşaltılır."
+    }
+   ],
+   "soru": {
+    "s": "Göldeki buz tabakasının alttaki canlılara asıl yararı nedir?",
+    "sec": [
+     "Alttaki suyun soğumasını yavaşlatması",
+     "Alttaki suyu kaynatacak kadar ısıtması",
+     "Göldeki suyun kütlesini artırması"
+    ],
+    "a": "Buz yorgan gibi davranır; dipteki su sıvı kalır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ontario'dan bir konu: Renkli sıvı kulesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinde 2007 tarihli programın 8. sınıfında su, tuzlu su, şurup gibi sıvıların yoğunlukları karşılaştırılır. Biz bunu mutfakta bir kuleye çevirelim. Bir yetişkinle birlikte yap."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Uzun bir bardağa önce biraz **bal** koy.",
+      "Kaşığın arkasından yavaşça **renkli su** akıt.",
+      "En üste yine yavaşça **zeytinyağı** ekle.",
+      "Bir küp buzu yavaşça bırak ve izle."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Üstten alta sıra **yağ, su, bal** olur. Buzun yoğunluğu 0,92 dolayında, yani zeytinyağınınkine çok yakındır; bu yüzden yağın içinde yavaşça salınabilir. Eriyince oluşan su damlaları ise yağdan **daha yoğundur** ve aşağı iner."
+    },
+    {
+     "t": "p",
+     "m": "Bal ile su uzun süre beklerse birbirine karışabilir. Yağ ile su ise karışmaz; çalkalasan bile yağ yeniden yukarı çıkar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Deney bitince bardaktakini içme, yağı lavaboya dökme. Yağı atık yağ şişesinde biriktir."
+    }
+   ],
+   "soru": {
+    "s": "Kulede eriyen buzdan oluşan damlalar neden yağın içinde aşağı iner?",
+    "sec": [
+     "Su, yağdan daha yoğun olduğu için",
+     "Damlalar yağdan daha sıcak olduğu için",
+     "Damlalar yağda çözündüğü için"
+    ],
+    "a": "Suyun yoğunluğu 1, zeytinyağınınki 0,92 g/cm³'tür."
+   }
+  }
+ ],
+ "derin": [
+  "Su donarken neden genişler? Su tanecikleri buzda düzenli bir yapı kurar ve bu yapının içinde **boşluklar** kalır. Sıvı suda tanecikler daha sık durabilir. Aynı sayıda tanecik buzda daha çok yer kaplar. 100 cm³ su donunca yaklaşık 109 cm³ buz olur.",
+  "Göl dibinde su neden çoğu zaman 4 °C dolayında kalır? Suyun bir özelliği daha var: En yoğun olduğu sıcaklık yaklaşık 4 °C'dir. Bu sıcaklıktaki su dibe iner, daha soğuk su ve buz üstte kalır. Yeterince derin göllerin dibinde kış boyunca canlıların yaşayabileceği sıvı su bulunur.",
+  "Demir çivi batarken demirden gemi nasıl yüzer? Geminin içi dolu değildir, büyük bölümü **havayla** kaplıdır. Demiri ve içindeki havayı birlikte düşünürsen toplam kütle çok büyük bir hacme bölünür; bu ortalama yoğunluk suyunkinden küçük çıkar. İçine çok su dolarsa ortalama yoğunluk artar ve gemi batar.",
+  "Tuzlu su tatlı sudan daha yoğundur. Bu yüzden denizde tatlı sudakinden daha kolay yüzersin. Bir nehir denize döküldüğünde tatlı su bir süre tuzlu suyun üstünde yayılır. Denizleri inceleyen bilim insanları bu yoğunluk farkını ölçerek suların nasıl hareket ettiğini anlamaya çalışır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Yoğunluğu 0,6 g/cm³ olan içi dolu bir cisim suda (1 g/cm³) ve alkolde (0,79 g/cm³) ne yapar?",
+   "adimlar": [
+    "Suda: 0,6, 1'den küçüktür, yüzer.",
+    "Alkolde: 0,6, 0,79'dan küçüktür, yüzer."
+   ],
+   "sonuc": "İkisinde de yüzer."
+  },
+  {
+   "soru": "Birbirine karışmayan K, L ve M sıvılarından 50'şer cm³ alınıyor. Kütleleri K 40 g, L 65 g, M 50 g. Aynı kapta alttan üste nasıl sıralanırlar?",
+   "adimlar": [
+    "K: 40 ÷ 50 = 0,8",
+    "L: 65 ÷ 50 = 1,3",
+    "M: 50 ÷ 50 = 1",
+    "En yoğun en altta olur."
+   ],
+   "sonuc": "Alttan üste L, M, K."
+  },
+  {
+   "soru": "Bir cisim zeytinyağında (0,92) batıyor, suda (1) yüzüyor. Cismin kütlesi 19 g, hacmi 20 cm³ olabilir mi?",
+   "adimlar": [
+    "Yağda battığına göre yoğunluğu 0,92'den büyüktür.",
+    "Suda yüzdüğüne göre yoğunluğu 1'den küçüktür.",
+    "19 ÷ 20 = 0,95"
+   ],
+   "sonuc": "Olabilir; 0,95 bu iki değerin arasındadır."
+  },
+  {
+   "soru": "Buzlukta 460 g suyun tamamı donuyor. Buzun yoğunluğu 0,92 g/cm³ alınırsa 480 cm³'lük sert, kapalı bir kap bu iş için uygun mudur?",
+   "adimlar": [
+    "Donarken kütle değişmez: buz da 460 g'dır.",
+    "Buzun hacmi: 460 ÷ 0,92 = 500 cm³",
+    "Kabın hacmi 480 cm³, yani 500'den küçüktür."
+   ],
+   "sonuc": "Uygun değildir. Su sıvıyken sığar (460 cm³) ama donunca genişler ve kabı çatlatabilir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Ağır cisimler batar, hafif cisimler yüzer sanmak.",
+   "dogru": "Kütlesi bir tonu bulan çam kütüğü yüzer, birkaç gramlık çivi batar. Karar veren yoğunluktur."
+  },
+  {
+   "yanlis": "Her maddenin katısı kendi sıvısında yüzer diye düşünmek.",
+   "dogru": "Bu, suyun özel durumudur. Maddelerin çoğunda katı dibe iner; örneğin katı mum, erimiş mumda batar."
+  },
+  {
+   "yanlis": "Su donunca kütlesinin arttığını sanmak.",
+   "dogru": "Artan hacimdir. Kütle aynı kalır, bu yüzden yoğunluk azalır."
+  },
+  {
+   "yanlis": "Batan bir taş ikiye kırılırsa yüzer sanmak.",
+   "dogru": "Parçanın yoğunluğu taşınkiyle aynıdır, o da batar."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Birbirine karışmayan iki sıvı aynı kaba konuyor. Yoğunluğu büyük olan nerede bulunur?",
+   "sec": [
+    "Altta",
+    "Üstte",
+    "Kabın her yerinde",
+    "Yalnız kabın kenarında"
+   ],
+   "a": "Yoğun olan sıvı dibe yerleşir, az yoğun olan üstte kalır."
+  },
+  {
+   "s": "Yoğunluğu 0,6 g/cm³ olan, suda çözünmeyen bir cisim suya bırakılıyor. Ne olur?",
+   "sec": [
+    "Yüzer",
+    "Batar",
+    "Askıda kalır",
+    "Buz gibi erir"
+   ],
+   "a": "0,6, suyun yoğunluğu olan 1'den küçüktür."
+  },
+  {
+   "s": "Buz küpü suda neden yüzer?",
+   "sec": [
+    "Yoğunluğu suyunkinden küçüktür",
+    "Kütlesi suyunkinden küçüktür",
+    "Sıcaklığı suyunkinden düşüktür",
+    "Rengi suyunkinden açıktır"
+   ],
+   "a": "Buzun yoğunluğu yaklaşık 0,92, suyunki 1 g/cm³'tür. Buz dağının kütlesi çok büyüktür ama o da yüzer."
+  },
+  {
+   "s": "Su donup buz olurken hacmine ne olur?",
+   "sec": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Sıfır olur"
+   ],
+   "a": "Su donarken genişler, aynı kütle daha çok yer kaplar."
+  },
+  {
+   "s": "Grafikteki sıvılar aynı bardağa yavaşça konuyor ve katmanlar oluşuyor. Katmanlar **alttan üste** nasıl sıralanır?",
+   "sec": [
+    "Bal, su, zeytinyağı",
+    "Zeytinyağı, su, bal",
+    "Su, bal, zeytinyağı",
+    "Bal, zeytinyağı, su"
+   ],
+   "a": "En yoğun olan bal altta, en az yoğun olan zeytinyağı üstte kalır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Zeytinyağı",
+      0.92
+     ],
+     [
+      "Su",
+      1
+     ],
+     [
+      "Bal",
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Suya bırakılan bir cisim ne dibe iniyor ne yüzeye çıkıyor, suyun ortasında duruyor. Cismin yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "1",
+    "0,5",
+    "1,5",
+    "0"
+   ],
+   "a": "Askıda kalan cismin yoğunluğu sıvınınkine eşittir. Suyun yoğunluğu 1'dir."
+  },
+  {
+   "s": "Kütlesi 50 g, hacmi 25 cm³ olan içi dolu cisim suya bırakılınca ne olur?",
+   "sec": [
+    "Batar, yoğunluğu 2 g/cm³'tür",
+    "Yüzer, yoğunluğu 0,5 g/cm³'tür",
+    "Yüzer, yoğunluğu 2 g/cm³'tür",
+    "Askıda kalır, yoğunluğu 1 g/cm³'tür"
+   ],
+   "a": "50 ÷ 25 = 2. Suyun yoğunluğundan büyük olduğu için batar."
+  },
+  {
+   "s": "Ağzına kadar su dolu, kapağı kapalı cam şişe buzlukta çatlıyor. Nedeni nedir?",
+   "sec": [
+    "Su donarken hacminin artması",
+    "Su donarken kütlesinin artması",
+    "Camın soğukta erimesi",
+    "Suyun buharlaşıp gaz olması"
+   ],
+   "a": "Genişleyen buz şişeye sığmaz ve camı zorlar."
+  },
+  {
+   "s": "Bardakta altta su (1 g/cm³), üstte zeytinyağı (0,92 g/cm³) var. Yoğunluğu 0,95 g/cm³ olan içi dolu bir plastik parça bırakılıyor. Parça nerede durur?",
+   "sec": [
+    "Yağ ile suyun sınırında",
+    "Zeytinyağının üst yüzeyinde",
+    "Bardağın dibinde",
+    "Suyun ortasında askıda"
+   ],
+   "a": "Parça yağdan yoğun olduğu için yağda iner, sudan az yoğun olduğu için suda batmaz.",
+   "zor": true
+  },
+  {
+   "s": "Buz sudan daha yoğun olsaydı soğuk kış günlerinde bir gölde ne beklenirdi?",
+   "sec": [
+    "Buz dibe çöker, göl dipten yukarı buzla dolardı",
+    "Buz yüzeyde kalır, dipteki su sıvı kalırdı",
+    "Göl hiç donmaz, hep sıvı kalırdı",
+    "Buz suyun ortasında askıda kalırdı"
+   ],
+   "a": "Daha yoğun olan dibe iner. Yüzeyde sürekli yeni buz oluşup çökeceği için canlılara yer kalmazdı.",
+   "zor": true
+  },
+  {
+   "s": "İçi dolu bir cisim üç sıvıya sırayla bırakılıyor:\nAlkol (0,79 g/cm³): battı\nSu (1 g/cm³): battı\nÇok tuzlu su (1,2 g/cm³): yüzdü\nCismin yoğunluğu hangisi olabilir?",
+   "sec": [
+    "1,1 g/cm³",
+    "0,9 g/cm³",
+    "1,3 g/cm³",
+    "0,7 g/cm³"
+   ],
+   "a": "Suda battığı için 1'den büyük, tuzlu suda yüzdüğü için 1,2'den küçüktür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sıvının yoğunluğu (g/cm³)",
+    "veri": [
+     [
+      "Alkol",
+      0.79
+     ],
+     [
+      "Su",
+      1
+     ],
+     [
+      "Çok tuzlu su",
+      1.2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kaptaki 92 g su (92 cm³) donunca hacmi 100 cm³ oluyor. Buzun yoğunluğu kaç g/cm³'tür?",
+   "sec": [
+    "0,92",
+    "1,08",
+    "1",
+    "9,2"
+   ],
+   "a": "Donarken kütle değişmez, 92 g kalır. 92 ÷ 100 = 0,92.",
+   "h": "92/100",
+   "zor": true
+  },
+  {
+   "s": "Suya atılan bir çakıl taşı dibe iniyor. Taşın yoğunluğu için ne söylenir?",
+   "sec": [
+    "1 g/cm³'ten büyüktür",
+    "1 g/cm³'e eşittir",
+    "1 g/cm³'ten küçüktür",
+    "0 g/cm³'tür"
+   ],
+   "a": "Batan cismin yoğunluğu sıvınınkinden büyüktür."
+  },
+  {
+   "s": "Kapalı kaptaki 200 g su tamamen donuyor. Oluşan buzun kütlesi kaç gramdır?",
+   "sec": [
+    "200 g",
+    "218 g",
+    "184 g",
+    "100 g"
+   ],
+   "a": "Hâl değişirken madde eksilmez ve eklenmez; kütle aynı kalır. Değişen hacimdir."
+  },
+  {
+   "s": "Çorbanın üstünde toplanan yağ damlacıkları neyi gösterir?",
+   "sec": [
+    "Yağ, çorbanın suyundan az yoğundur",
+    "Yağ, çorbanın suyundan çok yoğundur",
+    "Yağın yoğunluğu ile suyunki eşittir",
+    "Yağ, çorbanın suyunda çözünmüştür"
+   ],
+   "a": "Üstte kalan ve karışmayan sıvı, daha az yoğun olandır."
+  },
+  {
+   "s": "Kışın bir göl donmaya nereden başlar?",
+   "sec": [
+    "Yüzeyinden",
+    "Dibinden",
+    "Tam ortasından",
+    "Her yerinden aynı anda"
+   ],
+   "a": "Yüzey soğuk havayla temas eder, oluşan buz da az yoğun olduğu için üstte kalır."
+  },
+  {
+   "s": "Birbirine karışmayan üç sıvının kaptaki yerleri: üstte L, ortada K, altta M. Yoğunlukları büyükten küçüğe nasıl sıralanır?",
+   "sec": [
+    "M, K, L",
+    "L, K, M",
+    "K, M, L",
+    "M, L, K"
+   ],
+   "a": "Altta olan en yoğundur. Alttan üste M, K, L'dir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Üst katman: L",
+     "Orta katman: K",
+     "Alt katman: M"
+    ]
+   }
+  },
+  {
+   "s": "Elif'in deneyinde 3 kg'lık çam kütük suda yüzdü, 3 g'lık çivi battı. Bunun açıklaması hangisidir?",
+   "sec": [
+    "Çivinin yoğunluğu sudan büyük, kütüğünki küçüktür",
+    "Çivinin kütlesi sudan büyük, kütüğünki küçüktür",
+    "Küçük cisimler her zaman batar, büyükler yüzer",
+    "Çivi soğuk, kütük sıcak olduğu için böyle olur"
+   ],
+   "a": "Kütük çok daha ağırdır ama yüzer. Belirleyici olan 1 cm³'e düşen kütledir."
+  },
+  {
+   "s": "İçi dolu dört cismin yoğunlukları grafiktedir. Suya bırakılırlarsa hangileri batar?",
+   "sec": [
+    "M ve N",
+    "K ve L",
+    "L ve M",
+    "Yalnız N"
+   ],
+   "a": "Yoğunluğu 1'den büyük olanlar batar: M (1,5) ve N (2,7).",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "K",
+      0.4
+     ],
+     [
+      "L",
+      0.9
+     ],
+     [
+      "M",
+      1.5
+     ],
+     [
+      "N",
+      2.7
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Musluk suyunda batan çiğ yumurta, suya bolca tuz karıştırılınca yüzmeye başlıyor. Değişen nedir?",
+   "sec": [
+    "Suyun yoğunluğu artmıştır",
+    "Suyun yoğunluğu azalmıştır",
+    "Yumurtanın kütlesi artmıştır",
+    "Yumurtanın kabuğu erimiştir"
+   ],
+   "a": "Tuzlu su daha yoğundur. Yoğunluğu yumurtanınkini geçince yumurta yüzer."
+  },
+  {
+   "s": "Cıvanın yoğunluğu 13,6; demirin 7,9; altının 19,3 g/cm³'tür. Bir laboratuvar gösterisinde, cıva dolu kaba içi dolu bir demir bilye ve bir altın bilye bırakılıyor. Ne gözlenir?",
+   "sec": [
+    "Demir yüzer, altın batar",
+    "Demir batar, altın yüzer",
+    "İkisi de batar",
+    "İkisi de yüzer"
+   ],
+   "a": "7,9, 13,6'dan küçük olduğu için demir cıvada yüzer. 19,3 daha büyük olduğu için altın batar. (Cıva zehirlidir; bu deney evde yapılmaz.)",
+   "zor": true
+  },
+  {
+   "s": "Suda batan, içi dolu bir taş dört parçaya ayrılıyor. En küçük parça suya atılırsa ne beklenir?",
+   "sec": [
+    "Batar, çünkü yoğunluğu değişmemiştir",
+    "Yüzer, çünkü kütlesi azalmıştır",
+    "Yüzer, çünkü hacmi azalmıştır",
+    "Askıda kalır, çünkü yoğunluğu 1 olmuştur"
+   ],
+   "a": "Kütle ve hacim birlikte azalır, yoğunluk aynı kalır.",
+   "zor": true
+  },
+  {
+   "s": "Birbirine karışmayan sıvılardan 40'ar cm³ ölçülüyor. Kütleler: K 32 g, L 40 g, M 56 g. Aynı kaba konurlarsa **en üstte** hangisi bulunur ve yoğunluğu kaçtır?",
+   "sec": [
+    "K, 0,8 g/cm³",
+    "M, 1,4 g/cm³",
+    "L, 1 g/cm³",
+    "K, 1,25 g/cm³"
+   ],
+   "a": "Yoğunluklar K 0,8; L 1; M 1,4'tür. En az yoğun olan K üstte kalır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "40 cm³ sıvının kütlesi (g)",
+    "veri": [
+     [
+      "K",
+      32
+     ],
+     [
+      "L",
+      40
+     ],
+     [
+      "M",
+      56
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Yaylada kışın boş kalan bir evin su boruları sonbaharda boşaltılıyor. Yapılmazsa hangi sırayla sorun çıkar?",
+   "sec": [
+    "Su donar → hacmi artar → boru çatlar",
+    "Su donar → hacmi azalır → boru ezilir",
+    "Su buharlaşır → kütlesi artar → boru çatlar",
+    "Su donar → kütlesi artar → boru kopar"
+   ],
+   "a": "Borudaki su donunca genişler ve boruyu içeriden zorlar. Kütle değişmez.",
+   "zor": true
+  },
+  {
+   "s": "İçi dolu bir cismin sıvıda askıda kalması için yoğunluğu nasıl olmalıdır?",
+   "sec": [
+    "Sıvınınkine eşit",
+    "Sıvınınkinin iki katı",
+    "Sıvınınkinden küçük",
+    "Sıvınınkinden büyük"
+   ],
+   "a": "Eşitse ne batar ne yüzeye çıkar."
+  },
+  {
+   "s": "Buz ve su için hangi ifade **yanlıştır**?",
+   "sec": [
+    "Buz, sudan daha yoğundur",
+    "Su donunca genişler",
+    "Buz suda yüzer",
+    "Su donunca kütlesi değişmez"
+   ],
+   "a": "Buzun yoğunluğu daha küçüktür; bu yüzden yüzer."
+  },
+  {
+   "s": "Şemada soru işaretinin yerine hangisi gelir?",
+   "sec": [
+    "0,92 g/cm³",
+    "1 g/cm³",
+    "1,92 g/cm³",
+    "2,7 g/cm³"
+   ],
+   "a": "Buzun yoğunluğu suyunkinden küçüktür, yaklaşık 0,92 g/cm³'tür.",
+   "r": {
+    "tur": "venn",
+    "a": "Su",
+    "b": "Buz",
+    "ayriA": [
+     "sıvı",
+     "1 g/cm³"
+    ],
+    "ayriB": [
+     "katı",
+     "?"
+    ],
+    "ortak": [
+     "aynı madde"
+    ]
+   }
+  },
+  {
+   "s": "Yüzeyi donmuş derin bir gölde balıklar kışı nasıl geçirebilir?",
+   "sec": [
+    "Buzun altında su sıvı kaldığı için",
+    "Buz balıkları ısıtıp beslediği için",
+    "Gölün suyu tamamen boşaldığı için",
+    "Balıklar buzun içinde yaşadığı için"
+   ],
+   "a": "Buz üstte yorgan gibi durur, dipteki su donmadan kalır."
+  },
+  {
+   "s": "Baran plastik şişeye su doldurup donduracak. Şişenin zarar görmemesi için ne yapmalıdır?",
+   "sec": [
+    "Şişenin üst kısmında boşluk bırakmalı",
+    "Şişeyi ağzına kadar doldurmalı",
+    "Kapağı olabildiğince sıkı kapatmalı",
+    "Suyu doldurmadan önce tartmalı"
+   ],
+   "a": "Su donarken genişler; boşluk, genişleyen buza yer açar."
+  },
+  {
+   "s": "Denize dökülen petrol neden çoğunlukla suyun yüzeyinde ince bir tabaka hâlinde yayılır?",
+   "sec": [
+    "Sudan az yoğundur ve suyla karışmaz",
+    "Sudan çok yoğundur ve suyla karışmaz",
+    "Suyla tamamen karışıp onun gibi akar",
+    "Kütlesi denizin kütlesinden büyüktür"
+   ],
+   "a": "Yoğunluğu küçük olan ve karışmayan sıvı üstte kalır."
+  },
+  {
+   "s": "İçi dolu üç cisim suya bırakılıyor: K yüzüyor, L askıda kalıyor, M batıyor. Yoğunlukları hangisi olabilir?",
+   "sec": [
+    "K 0,8 – L 1 – M 1,3",
+    "K 1,3 – L 1 – M 0,8",
+    "K 1 – L 0,8 – M 1,3",
+    "K 0,8 – L 1,3 – M 1"
+   ],
+   "a": "Yüzen 1'den küçük, askıda kalan 1, batan 1'den büyük yoğunluktadır."
+  },
+  {
+   "s": "100 cm³ su tamamen donuyor. Buzun hacmi yaklaşık kaç cm³ olur?",
+   "sec": [
+    "109 cm³",
+    "100 cm³",
+    "92 cm³",
+    "50 cm³"
+   ],
+   "a": "Su donarken genişler, hacmi 100'den büyük olmalıdır. Kütle 100 g, yoğunluk 0,92: 100 ÷ 0,92 yaklaşık 109 eder."
+  },
+  {
+   "s": "Bir kapta alttan üste cıva (13,6), su (1) ve zeytinyağı (0,92) var. İçi dolu bir demir bilye (7,9) ve bir çam küp (0,5) bırakılıyor. Nerede dururlar?",
+   "sec": [
+    "Demir su ile cıva arasında, çam en üstte",
+    "Demir kabın dibinde, çam en üstte",
+    "Demir su ile cıva arasında, çam yağ ile su arasında",
+    "Demir yağ ile su arasında, çam kabın dibinde"
+   ],
+   "a": "Demir yağdan ve sudan yoğun, cıvadan az yoğundur. Çam bütün sıvılardan az yoğundur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Çam",
+      0.5
+     ],
+     [
+      "Zeytinyağı",
+      0.92
+     ],
+     [
+      "Su",
+      1
+     ],
+     [
+      "Demir",
+      7.9
+     ],
+     [
+      "Cıva",
+      13.6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut “Ağır cisimler batar, hafif cisimler yüzer.” diyor. Hangi gözlem bu düşünceyi **çürütür**?",
+   "sec": [
+    "5 kg'lık kütük yüzüyor, 5 g'lık para batıyor",
+    "5 kg'lık taş batıyor, 5 g'lık mantar yüzüyor",
+    "5 kg'lık demir batıyor, 5 g'lık saman yüzüyor",
+    "5 kg'lık mermer batıyor, 5 g'lık tüy yüzüyor"
+   ],
+   "a": "Düşünceye göre kütük batmalı, para yüzmeliydi; tam tersi olmuş. Öbür gözlemler düşünceyle uyumlu göründüğü için onu çürütmez.",
+   "zor": true
+  },
+  {
+   "s": "Çözünmeyen, içi dolu X cismi suda (1 g/cm³) yüzüyor, zeytinyağında (0,92 g/cm³) batıyor. X'in ölçümleri hangisi olabilir?",
+   "sec": [
+    "48 g, 50 cm³",
+    "40 g, 50 cm³",
+    "50 g, 50 cm³",
+    "55 g, 50 cm³"
+   ],
+   "a": "Yoğunluk 0,92 ile 1 arasında olmalıdır: 48 ÷ 50 = 0,96. Öbürleri 0,8; 1 ve 1,1'dir.",
+   "zor": true
+  },
+  {
+   "s": "İçi dolu, suda çözünmeyen dört cisim:\nK: 30 g, 20 cm³\nL: 18 g, 20 cm³\nM: 50 g, 40 cm³\nN: 44 g, 40 cm³\nHangisi suda yüzer?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Yalnız L'nin yoğunluğu 1'den küçüktür: 18 ÷ 20 = 0,9. Öbürleri 1,5; 1,25 ve 1,1'dir.",
+   "zor": true
+  },
+  {
+   "s": "İçi dolu bir cismin bir sıvıda batması için yoğunluğu sıvınınkine göre nasıl olmalıdır?",
+   "sec": [
+    "Büyük",
+    "Küçük",
+    "Eşit",
+    "Yarısı kadar"
+   ],
+   "a": "Cisim sıvıdan daha yoğunsa dibe iner."
+  },
+  {
+   "s": "Yoğunlukları verilen içi dolu cisimlerden hangisi suda batar?",
+   "sec": [
+    "1,3 g/cm³ olan",
+    "0,95 g/cm³ olan",
+    "0,7 g/cm³ olan",
+    "0,3 g/cm³ olan"
+   ],
+   "a": "Yalnız 1,3, suyun yoğunluğu olan 1'den büyüktür."
+  },
+  {
+   "s": "1 cm³ buz ile 1 cm³ suyun kütleleri karşılaştırılırsa hangisi doğrudur?",
+   "sec": [
+    "Buzun kütlesi daha azdır",
+    "Buzun kütlesi daha fazladır",
+    "İkisinin kütlesi eşittir",
+    "Buzun kütlesi sıfırdır"
+   ],
+   "a": "1 cm³ buz yaklaşık 0,92 g, 1 cm³ su 1 g'dır."
+  },
+  {
+   "s": "Kapaklı şişede su ile zeytinyağı iyice çalkalanıp bekletiliyor. Bir süre sonra ne görülür?",
+   "sec": [
+    "Yağ yine üstte toplanır",
+    "Yağ bu kez dipte toplanır",
+    "İkisi tek bir sıvıya dönüşür",
+    "Yağ suyun içinde yok olur"
+   ],
+   "a": "Karışmayan iki sıvı yeniden ayrılır; az yoğun olan yağ üste çıkar."
+  },
+  {
+   "s": "Su donarken:\nI. Kütlesi değişmez.\nII. Hacmi artar.\nIII. Yoğunluğu artar.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "Aynı kütle daha büyük hacme yayıldığı için yoğunluk azalır; III yanlıştır."
+  },
+  {
+   "s": "Oyun hamuru top hâlindeyken suda batıyor. Aynı hamura içi boş kayık biçimi verilince yüzüyor. Neden?",
+   "sec": [
+    "Kayık, içindeki havayla birlikte daha az yoğundur",
+    "Hamur şekil değiştirince kütlesini kaybetmiştir",
+    "Hamurun kendi yoğunluğu elde yarıya inmiştir",
+    "Kayık biçimi suyun yoğunluğunu artırmıştır"
+   ],
+   "a": "Kütle aynı kalır ama hamur ile içindeki havanın toplam hacmi büyür, ortalama yoğunluk küçülür."
+  },
+  {
+   "s": "Katı mum parçası, erimiş mumun içine bırakılınca dibe iniyor. Bu gözlemden hangi sonuç çıkar?",
+   "sec": [
+    "Mumun katısı sıvısından daha yoğundur",
+    "Mumun sıvısı katısından daha yoğundur",
+    "Mum da su gibi donarken genişler",
+    "Katı ile sıvı mumun yoğunluğu eşittir"
+   ],
+   "a": "Batan, daha yoğun olandır. Mum çoğu madde gibi donarken büzülür; su ise bu konuda farklıdır."
+  },
+  {
+   "s": "Yoğunluğu 1,1 g/cm³ olan içi dolu, çözünmeyen bir cisim grafikteki sıvıların hangilerinde yüzer?",
+   "sec": [
+    "Çok tuzlu su ve bal",
+    "Yalnız su",
+    "Zeytinyağı ve su",
+    "Su ve çok tuzlu su"
+   ],
+   "a": "Cisim, yoğunluğu 1,1'den büyük olan sıvılarda yüzer: 1,2 ve 1,4.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoğunluk (g/cm³)",
+    "veri": [
+     [
+      "Zeytinyağı",
+      0.92
+     ],
+     [
+      "Su",
+      1
+     ],
+     [
+      "Çok tuzlu su",
+      1.2
+     ],
+     [
+      "Bal",
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hava −15 °C iken yüzeyi buzla kaplı bir gölde ölçülen su sıcaklıkları grafiktedir. Bu verilerden hangi sonuç çıkar?",
+   "sec": [
+    "Ölçülen yerlerde derine inildikçe su daha sıcaktır",
+    "Göl suyu her derinlikte hava kadar soğuktur",
+    "Gölün dibi yüzeyinden önce donmuştur",
+    "Buz tabakası alttaki suyu kaynatmıştır"
+   ],
+   "a": "Sıcaklık 1, 2, 4 °C diye artıyor. Buz örtüsü altında su sıvı kalmış, havanın soğuğu dibe aynı ölçüde ulaşmamıştır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Su sıcaklığı (°C)",
+    "veri": [
+     [
+      "1 m derinde",
+      1
+     ],
+     [
+      "2 m derinde",
+      2
+     ],
+     [
+      "5 m derinde",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Hacmi 200 cm³ olan bir buz parçası 184 g'dır. Tamamen eriyince oluşan suyun hacmi kaç cm³ olur? (Suyun yoğunluğu 1 g/cm³)",
+   "sec": [
+    "184",
+    "200",
+    "216",
+    "92"
+   ],
+   "a": "Erirken kütle değişmez: 184 g su oluşur. 184 ÷ 1 = 184 cm³. Hacim 16 cm³ azalmıştır.",
+   "h": "184/1",
+   "zor": true
+  },
+  {
+   "s": "Karışmayan üç sıvıdan K, L'nin üstünde duruyor; M ise L'nin altında kalıyor. Çözünmeyen, içi dolu X cismi K'de batıyor, L'de yüzüyor. Yoğunluklar küçükten büyüğe nasıl sıralanır?",
+   "sec": [
+    "K, X, L, M",
+    "X, K, L, M",
+    "M, L, X, K",
+    "K, L, X, M"
+   ],
+   "a": "Sıvılar K < L < M'dir. X, K'den yoğun ve L'den az yoğun olduğu için ikisinin arasındadır.",
+   "zor": true
+  },
+  {
+   "s": "Geri dönüşüm tesisinde üç tür plastik parça karışmış: K 0,95; L 1,05; M 1,4 g/cm³. Elde bir su havuzu (1 g/cm³) ve bir tuzlu su havuzu (1,2 g/cm³) var. Üç tür nasıl ayrılır?",
+   "sec": [
+    "Önce su: K yüzer. Batanlar tuzlu suya: L yüzer, M batar.",
+    "Önce su: M yüzer. Batanlar tuzlu suya: K yüzer, L batar.",
+    "Yalnız su yeter: K yüzer, L askıda kalır, M batar.",
+    "Yalnız tuzlu su yeter: K batar, L yüzer, M askıda kalır."
+   ],
+   "a": "Suda yalnız K (0,95) yüzer. Batan L ve M tuzlu suya konunca 1,05'lik L yüzer, 1,4'lük M batar.",
+   "zor": true
+  }
+ ]
+}

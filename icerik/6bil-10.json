@@ -1,0 +1,887 @@
+{
+ "id": "6bil-10",
+ "ad": "Telif Hakkı ve Lisans Türleri",
+ "simge": "📜",
+ "ozet": "Eser sahibinin haklarını, izin almayı, kaynak göstermeyi ve yazılım lisanslarının farklarını öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Haftalarca uğraşıp bir resim yaptın. Biri onu fotoğraflayıp kendi adıyla kartpostal diye sattı. Ne hissederdin? Hukuk, eser sahibini bu haksızlığa karşı korur."
+  },
+  {
+   "t": "p",
+   "m": "İnsanın düşünerek ortaya koyduğu, kendi özelliğini taşıyan ürüne **eser** denir: öykü, şarkı, fotoğraf, çizim, film, bilgisayar programı. Eser sahibinin eseri üzerindeki haklarına **telif hakkı** denir. Eserin nasıl çoğaltılacağına, yayılacağına ve değiştirileceğine sahibi karar verir. Çocukların eserleri de korunur!"
+  },
+  {
+   "t": "p",
+   "m": "Fikir ile eser farklıdır. “Uzaya giden kedi” fikri herkesindir; ama bir yazarın bu konuda yazdığı öykü onundur. Aynı fikirden kendi öykünü yazabilirsin."
+  },
+  {
+   "t": "baslik",
+   "m": "İnternette bulduğum şey serbest mi?"
+  },
+  {
+   "t": "p",
+   "m": "Hayır. Bir görselin aramada çıkması ya da kolayca indirilebilmesi, onu dilediğin gibi kullanabileceğin anlamına gelmez. Önce koşuluna bakılır, koşul yazmıyorsa sahibinden **izin** istenir. Kullanırken de **kaynak gösterilir**: eserin adı, sahibi ve alındığı yer yazılır. CC lisanslı eserde lisansın adı da eklenir, değişiklik yaptıysan belirtilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Bir görsel buldum"
+     },
+     {
+      "s": "karar",
+      "m": "Başkasının eseri mi?",
+      "hayir": "Dilediğim gibi kullanırım"
+     },
+     {
+      "s": "islem",
+      "m": "Lisansına bak, gerekirse izin iste"
+     },
+     {
+      "s": "islem",
+      "m": "Koşula uy, kaynağını yaz"
+     }
+    ]
+   },
+   "alt": "Başkasının eserinde önce lisansa ya da izne bakılır"
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: **Kaynak göstermek her zaman iznin yerine geçmez.** “Sahibi Elif” yazman, Elif'in izin vermediği bir fotoğrafı afişe basmanı doğru yapmaz."
+  },
+  {
+   "t": "baslik",
+   "m": "Lisans: kullanma kuralları"
+  },
+  {
+   "t": "p",
+   "m": "**Lisans**, bir eserin ya da programın hangi koşullarla kullanılabileceğini söyleyen izindir. Yazılımlarda en sık şu türleri görürsün:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Ne demek?",
+    "Dikkat"
+   ],
+   "sat": [
+    [
+     "Ticari (ücretli)",
+     "Para ödenerek kullanılır",
+     "Kopyası dağıtılmaz"
+    ],
+    [
+     "Ücretsiz",
+     "Para ödemeden kullanılır",
+     "Kodu çoğu kez kapalıdır"
+    ],
+    [
+     "Deneme sürümü",
+     "Belli bir süre ya da sınırlı özellikle denenir",
+     "Süre bitince satın alınır ya da bırakılır"
+    ],
+    [
+     "Özgür ve açık kaynak",
+     "Kodu incelenir, değiştirilir, paylaşılır",
+     "Lisans koşulları yine vardır"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Resim, müzik ve yazılarda **Creative Commons (CC)** lisansları da kullanılır. Kısaltmaları küçük kurallardır: **BY** sahibini belirt, **NC** para kazanmak için kullanma, **ND** değiştirilmiş hâlini paylaşma, **SA** değiştirirsen aynı lisansla paylaş."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "BY 👤 sahibini yaz\nNC 🚫💰 ticari değil\nND 🚫✂️ değiştirme\nSA 🔄 aynı lisans"
+   },
+   "alt": "Creative Commons kısaltmalarının kısa anlamları"
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem sunumu için CC BY lisanslı bir kirpi fotoğrafı buldu. Altına fotoğrafın adını, çekenin adını, sitenin adını ve lisansını (CC BY) yazdı. Koşul sahibini belirtmekti, Kerem de koşula uydu."
+  },
+  {
+   "t": "ipucu",
+   "m": "En güvenli yol kendi eserini üretmektir: Fotoğrafı kendin çek, çizimi kendin yap. Hem sorunsuz hem özgün olur."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kurabiye kutuları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Dört kutu çiz. Her kutu bir yazılım türü olsun. Kutunun üstüne iki soru yaz: “Para istiyor mu?” ve “İçini, yani **kaynak kodunu** görebiliyor muyum?”"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "Ücretsiz",
+      "b": "Açık kaynak",
+      "ayriA": [
+       "Kodu kapalı olabilir"
+      ],
+      "ayriB": [
+       "Kodu incelenir",
+       "Değiştirilebilir"
+      ],
+      "ortak": [
+       "Çoğu bedavadır"
+      ]
+     },
+     "alt": "Ücretsiz ile açık kaynak benzeşir ama aynı şey değildir"
+    },
+    {
+     "t": "p",
+     "m": "Ücretsiz yazılım bedava verilen bir kurabiye gibidir: Yersin ama tarifini bilmezsin. Açık kaynak yazılımda **tarif** de verilir: İnceler, değiştirir, kendi kurabiyeni yaparsın. Tarifin altında yine de kurallar yazar."
+    },
+    {
+     "t": "p",
+     "m": "Deneme sürümü ise tadımlık küçük bir dilimdir: Süresi ya da özelliği sınırlıdır. Ticari yazılım parasını ödeyip aldığın kutudur."
+    },
+    {
+     "t": "ipucu",
+     "m": "“Bedava mı?” ile “Kodu açık mı?” iki ayrı sorudur. İkisini de ayrı ayrı cevapla."
+    }
+   ],
+   "soru": {
+    "s": "Para ödemeden kullanılan ama kodu gizli tutulan program hangi kutuya girer?",
+    "sec": [
+     "Ücretsiz yazılım",
+     "Açık kaynak yazılım",
+     "Ticari yazılım"
+    ],
+    "a": "Para istemediği için ücretsizdir; kodu kapalı olduğu için açık kaynak değildir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nehir'in kermes afişi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir kermes için afiş hazırlıyordu. İnternette harika bir kek fotoğrafı buldu ve altına “Fotoğraf: Deniz A.” yazdı. “Tamam, kaynağı gösterdim” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Ablası sordu: “Sayfada kullanım koşulu yazıyor mu?” Yazıyordu: **“İzinsiz kullanılamaz.”** Demek ki ad yazmak yetmiyordu. Nehir, öğretmeninin yardımıyla sahibine kısa ve kibar bir ileti hazırladı; fotoğrafın hangi etkinlikte, ne kadar süre kullanılacağını anlattılar."
+    },
+    {
+     "t": "p",
+     "m": "Cevap gecikince Nehir başka bir çözüm buldu: Babasının yaptığı keki masaya koydu ve fotoğrafını **kendisi** çekti. Afişin köşesine de “Fotoğraf: 6-B Kermes Grubu” yazdı."
+    },
+    {
+     "t": "ipucu",
+     "m": "Cevap gelmemesi “evet” demek değildir. İzin açıkça verilir."
+    }
+   ],
+   "soru": {
+    "s": "Nehir fotoğrafın sahibinden cevap alamadı. Ne yapması doğrudur?",
+    "sec": [
+     "Başka, izinli bir görsel kullanması",
+     "Susmayı izin sayıp kullanması",
+     "Fotoğrafı ters çevirip kullanması"
+    ],
+    "a": "Cevap gelmemesi izin değildir. Görseli çevirmek de onu başkasının eseri olmaktan çıkarmaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Eserin sahibi sensin",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Kuralı ezberlemeden önce **sahibin yerine geç**. Az önce bir şarkı yazdığını düşün ve kendi lisansını kur. Her satırda “evet” ya da “hayır” de."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Evet dersen",
+      "Hayır dersen"
+     ],
+     "sat": [
+      [
+       "Adım yazılmadan kullanılsın mı?",
+       "Ad şartı yok",
+       "BY koşulu"
+      ],
+      [
+       "Şarkımla para kazanılsın mı?",
+       "Ticari kullanım serbest",
+       "NC koşulu"
+      ],
+      [
+       "Değiştirip paylaşsınlar mı?",
+       "Uyarlama serbest",
+       "ND koşulu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Cevapların senin lisansındır. Şimdi yer değiştir: Aynı kararları vermiş bir müzisyenin şarkısını kullanacaksın. Hangi satırlara uyman gerektiğini artık kolayca görürsün."
+    },
+    {
+     "t": "ipucu",
+     "m": "Emin olamadığında kendine sor: “Bu benim eserim olsaydı bunu ister miydim?” Sonra yine de yazılı koşula bak."
+    }
+   ],
+   "soru": {
+    "s": "“Çizimim değiştirilip paylaşılmasın” diyen biri hangi koşulu seçer?",
+    "sec": [
+     "ND",
+     "NC",
+     "BY"
+    ],
+    "a": "ND, eserin değiştirilmiş hâlinin paylaşılmasına izin vermez."
+   }
+  }
+ ],
+ "derin": [
+  "Telif hakkı neden var? Bir yazar ya da programcı emeğinin karşılığını alabilirse yeni eserler üretmeye zaman ayırabilir. Öte yandan toplumun da bilgiye ve sanata ulaşması gerekir. Yasalar bu iki ihtiyacı dengelemeye çalışır: Haklar belli bir süre korunur; bazı özel durumlarda sınırlı kullanıma izin verilir.",
+  "Koruma sonsuza kadar sürmez. Süresi dolan eserlere **kamu malı** denir; herkes bunlardan yararlanabilir. Yine de dikkat: Yüzlerce yıllık bir masal serbest olabilir, ama o masalın bugün yapılmış çizimleri, çevirisi ya da ses kaydı ayrıca korunabilir.",
+  "Açık kaynak neden işe yarıyor? Kodu herkes görebilince pek çok kişi hata arayabilir, programı kendi diline çevirebilir, yeni özellik ekleyebilir. Paylaşmanın kuralları da vardır: Bazı lisanslar, değiştirdiğin sürümü dağıtırken senin de kodunu açmanı ister. “Özgür” sözcüğü burada bedava değil, **kullanma ve değiştirme özgürlüğü** demektir.",
+  "İzinsiz kopyalanan programa **korsan yazılım** denir. Yalnız emeğe haksızlık değildir; güvenlik sorunu da doğurur. Kaynağı belirsiz kopyaların içine zararlı yazılım konmuş olabilir, güncelleme de alamayabilirler. Pahalı bir program yerine çoğu zaman yasal ve ücretsiz bir seçenek bulunur."
+ ],
+ "ornekler": [
+  {
+   "soru": "Umut, komşusunun çektiği fotoğrafı okul dergisine koymak istiyor. Ne yapmalı?",
+   "adimlar": [
+    "Fotoğrafı çeken komşusudur, eser sahibi odur.",
+    "Dergide yayımlamak için izin istenir.",
+    "İzin alınınca fotoğrafın altına adı yazılır."
+   ],
+   "sonuc": "Önce izin almalı, sonra adını yazmalıdır."
+  },
+  {
+   "soru": "Bir programın sitesinde “30 gün bedava, sonra ücretli” yazıyor. Hangi lisans türüdür?",
+   "adimlar": [
+    "Para hemen istenmiyor, ama süresi sınırlı.",
+    "Süre bitince satın almak gerekiyor.",
+    "Tanımı deneme sürümüne uyuyor."
+   ],
+   "sonuc": "Deneme sürümü."
+  },
+  {
+   "soru": "Bir çizimin altında CC BY-NC yazıyor. Azra çizimi sınıf sunumunda, Kerem sattığı tişörtte kullanacak. Kim koşula uyar?",
+   "adimlar": [
+    "BY: Sahibi belirtilmeli.",
+    "NC: Para kazanmak için kullanılamaz.",
+    "Sunum ticari değildir; tişört satışı ticaridir."
+   ],
+   "sonuc": "Azra, sahibini yazarsa uyar; Kerem uymaz."
+  },
+  {
+   "soru": "Yıldızları sayan bir kaplumbağanın öyküsünü okuyan Baran, yıldızları merak eden bir kirpinin bambaşka olaylarını yazdı. Elif ise aynı öyküde yalnız kaplumbağayı kirpi yaptı. Kimin işi özgün?",
+   "adimlar": [
+    "Yıldızları merak etme fikri herkesindir.",
+    "Baran yeni olaylar ve yeni cümleler kurmuş.",
+    "Elif metni olduğu gibi alıp tek sözcüğü değiştirmiş.",
+    "Tek sözcük değişikliği yeni bir öykü yapmaz."
+   ],
+   "sonuc": "Baran'ınki özgündür; Elif'inki başkasının öyküsüdür."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "İnternette bulduğum her şey herkesindir.",
+   "dogru": "Kolay ulaşılmak serbest olmak değildir. Lisansına bakılır ya da izin istenir."
+  },
+  {
+   "yanlis": "Kaynağını yazarsam her eseri kullanabilirim.",
+   "dogru": "Kaynak göstermek emeğe saygıdır, ama izin gereken yerde iznin yerine geçmez."
+  },
+  {
+   "yanlis": "Ücretsiz program, açık kaynak program demektir.",
+   "dogru": "Ücretsiz programın kodu kapalı olabilir. Açık kaynakta kod incelenebilir ve lisansa göre değiştirilebilir."
+  },
+  {
+   "yanlis": "Açık kaynak yazılımda hiçbir kural yoktur.",
+   "dogru": "Açık kaynak yazılımın da lisansı vardır; örneğin yazarının belirtilmesini isteyebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Eser sahibinin eseri üzerindeki haklarına ne denir?",
+   "sec": [
+    "Telif hakkı",
+    "Oy hakkı",
+    "Söz hakkı",
+    "Seçme hakkı"
+   ],
+   "a": "Eserin kullanımına ilişkin haklar telif hakkıdır."
+  },
+  {
+   "s": "Bir eserin ya da programın hangi koşullarla kullanılacağını söyleyen izne ne ad verilir?",
+   "sec": [
+    "Lisans",
+    "Yedek",
+    "Etiket",
+    "Slayt"
+   ],
+   "a": "Lisans, kullanma kurallarını bildirir."
+  },
+  {
+   "s": "Hangisi bir **eserdir**?",
+   "sec": [
+    "Bir çocuğun yazdığı öykü",
+    "Kaldırımdaki çakıl taşı",
+    "Çatıdaki yağmur sesi",
+    "Haftanın ilk günü"
+   ],
+   "a": "Eser, insanın düşünerek ortaya koyduğu üründür; çocukların yazdıkları da eserdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 ✏️ 📖"
+   }
+  },
+  {
+   "s": "Belli bir süre ya da sınırlı özellikle kullanılabilen yazılım hangisidir?",
+   "sec": [
+    "Deneme sürümü",
+    "Açık kaynak yazılım",
+    "Zararlı yazılım",
+    "İşletim sistemi"
+   ],
+   "a": "Deneme sürümü satın almadan önce tanımak içindir."
+  },
+  {
+   "s": "Resimdeki CC koşulu ne anlama gelir?",
+   "sec": [
+    "Para kazanmak için kullanılamaz",
+    "Sahibinin adı hiç yazılmaz",
+    "Yalnız yetişkinler kullanabilir",
+    "Eser internetten indirilemez"
+   ],
+   "a": "NC, ticari olmayan kullanım demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "NC 🚫💰"
+   }
+  },
+  {
+   "s": "Koşulu yazmayan bir fotoğraf buldun. Dergide kullanmak için ne yapmalısın?",
+   "sec": [
+    "Sahibinden izin istemeliyim",
+    "Hemen alıp kullanmalıyım",
+    "Renklerini değiştirip kullanmalıyım",
+    "Dosya adını değiştirip kullanmalıyım"
+   ],
+   "a": "Koşul yazmaması serbest olduğu anlamına gelmez."
+  },
+  {
+   "s": "Açık kaynak yazılımı ötekilerden ayıran özellik hangisidir?",
+   "sec": [
+    "Kodunun incelenip değiştirilebilmesi",
+    "Yalnız bir ay boyunca çalışması",
+    "Ekranda sürekli reklam göstermesi",
+    "Yalnız okullara satılması"
+   ],
+   "a": "Kaynak kodu açıktır; lisansına uyularak değiştirilip paylaşılabilir."
+  },
+  {
+   "s": "Hangi davranış izinsiz kullanıma örnektir?",
+   "sec": [
+    "Ticari programı çoğaltıp dağıtmak",
+    "Kendi çektiği fotoğrafı afişe koymak",
+    "Yazarı izin veren şiiri adıyla okumak",
+    "Açık kaynak programın koduna bakmak"
+   ],
+   "a": "Ticari lisans genellikle kopya dağıtmaya izin vermez."
+  },
+  {
+   "s": "Nehir bir müziği okulun sitesinde paylaşacak. Müziğin koşulu: “CC BY-ND”. Planı: Müziği hızlandırıp yeni bir sürüm yapmak, sahibini yazmak ve paylaşmak. Plandaki sorun nedir?",
+   "sec": [
+    "Değiştirilmiş müziği paylaşması",
+    "Müziğin sahibini belirtmesi",
+    "Müziği para kazanmadan kullanması",
+    "Müziği okul sitesine koyması"
+   ],
+   "a": "ND, değiştirilmiş hâlin paylaşılmasına izin vermez. Sahibini yazmak ise BY koşuludur.",
+   "zor": true
+  },
+  {
+   "s": "Üç yazılımın özellikleri:\nP: Para istemiyor, kodu gizli.\nR: Para istemiyor, kodu açık, değiştirilebilir.\nS: 14 gün para istemiyor, sonra istiyor.\nDoğru eşleştirme hangisidir?",
+   "sec": [
+    "P ücretsiz, R açık kaynak, S deneme",
+    "P açık kaynak, R ücretsiz, S deneme",
+    "P deneme, R açık kaynak, S ücretsiz",
+    "P ücretsiz, R deneme, S açık kaynak"
+   ],
+   "a": "Kodun açıklığı R'yi, süre sınırı S'yi ayırır.",
+   "zor": true
+  },
+  {
+   "s": "Umut: “Dedemden duyduğum eski bir halk masalını kendi sözlerimle yazıp resimledim.”\nAzra: “Masal eski olduğu için senin resimlerini de izinsiz alabilirim.”\nAzra neden yanılıyor?",
+   "sec": [
+    "Umut'un resimleri yeni bir eserdir",
+    "Eski masalları anlatmak yasaktır",
+    "Masallar yalnız büyüklere aittir",
+    "Resimler hiçbir zaman eser sayılmaz"
+   ],
+   "a": "Masal ortak mirastır, ama yeni çizim Umut'un kendi eseridir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir okul dergisindeki 24 görselin nereden geldiğini gösteriyor. Dergi basılmadan önce kaç görselin durumu çözülmelidir?",
+   "sec": [
+    "5",
+    "24",
+    "9",
+    "14"
+   ],
+   "a": "Yalnız izni bilinmeyen 5 görsel sorunludur. Ötekiler ya öğrencilerin kendi çizimi ya izinli ya da lisansa uygundur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Dergideki görseller",
+    "veri": [
+     [
+      "Öğrenci çizimi",
+      10
+     ],
+     [
+      "İzin alınan",
+      3
+     ],
+     [
+      "CC (adı yazılı)",
+      6
+     ],
+     [
+      "İzni bilinmeyen",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İzinsiz kopyalanıp dağıtılan programa ne denir?",
+   "sec": [
+    "Korsan yazılım",
+    "Açık kaynak yazılım",
+    "Ücretsiz yazılım",
+    "Güvenlik yazılımı"
+   ],
+   "a": "İzinsiz kopya hem emeğe haksızlıktır hem de güvenlik riski taşıyabilir."
+  },
+  {
+   "s": "CC lisansındaki **BY** koşulu ne ister?",
+   "sec": [
+    "Eser sahibinin belirtilmesini",
+    "Eserin parayla satın alınmasını",
+    "Eserin kullanınca silinmesini",
+    "Eserin gizli tutulmasını"
+   ],
+   "a": "BY, eser sahibinin adının yazılmasını ister."
+  },
+  {
+   "s": "Ticari yazılım için hangisi doğrudur?",
+   "sec": [
+    "Kullanmak için ücret ödenir",
+    "Kodunu herkes değiştirip dağıtır",
+    "Süresi dolunca bedava olur",
+    "Arkadaşlara kopyası dağıtılır"
+   ],
+   "a": "Ticari yazılım ücret karşılığı, lisans koşuluyla kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💻 💳"
+   }
+  },
+  {
+   "s": "Kaynak gösterirken hangi bilgi **gerekmez**?",
+   "sec": [
+    "Eserin dosya boyutu",
+    "Eserin adı",
+    "Eser sahibinin adı",
+    "Eserin alındığı yer"
+   ],
+   "a": "Eserin adı, sahibi ve nereden alındığı yazılır."
+  },
+  {
+   "s": "“Arkadaşını arayan kayıp bir bulut” fikrini Elif de Kerem de düşündü ve iki **ayrı** öykü yazdı. Hangisi doğrudur?",
+   "sec": [
+    "İkisi de kendi öyküsünün sahibidir",
+    "Öyküler yalnız ilk düşünene aittir",
+    "İkisi de bu fikri kullanamaz",
+    "Öykülerin hiçbir sahibi yoktur"
+   ],
+   "a": "Fikir ortak olabilir; korunan, onu anlatan özgün eserdir."
+  },
+  {
+   "s": "Bir eserin sahibine yazılan izin iletisinde hangisi **mutlaka** bulunmalıdır?",
+   "sec": [
+    "Eserin ne için kullanılacağı",
+    "İsteyenin ev adresi",
+    "Eserin ne kadar kötü olduğu",
+    "İsteyenin hesap şifresi"
+   ],
+   "a": "Sahibi, kullanım amacını bilirse karar verebilir. Adres ve şifre yazılmaz."
+  },
+  {
+   "s": "Pahalı bir çizim programına ihtiyacı olan ama parası yetmeyen bir öğrenci ne yapabilir?",
+   "sec": [
+    "Yasal ve ücretsiz bir seçenek arayabilir",
+    "Korsan kopyasını indirebilir",
+    "Başkasının hesabına izinsiz girebilir",
+    "Deneme sürümünün kilidini kırabilir"
+   ],
+   "a": "Birçok iş için yasal ve ücretsiz ya da açık kaynak program vardır."
+  },
+  {
+   "s": "Hangi iki özellik bir programda **birlikte** bulunabilir?",
+   "sec": [
+    "Ücretsiz olmak ve açık kaynak olmak",
+    "Kodu gizli olmak ve açık kaynak olmak",
+    "Süresi sınırlı olmak ve hep bedava olmak",
+    "Korsan olmak ve lisansına uygun olmak"
+   ],
+   "a": "Birçok açık kaynak program ücretsizdir; iki özellik çelişmez. Öteki çiftler çelişir."
+  },
+  {
+   "s": "Baran okul şenliği için video hazırlıyor. Kullandıkları:\nI. Kendi çektiği bahçe görüntüsü\nII. Sevdiği bir sanatçının şarkısı, izin yok\nIII. CC BY lisanslı kuş sesi, sahibini yazmamış\nHangi bölümlerde düzeltme gerekir?",
+   "sec": [
+    "II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III"
+   ],
+   "a": "Şarkı için izin, kuş sesi için sahibinin adının yazılması gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Bir çizimin lisansı CC BY-NC-SA. Üç kullanımı var:\n1. Adı yazıldı, parasız sergide asıldı.\n2. Adı yazıldı, kupaya basılıp satıldı.\n3. Adı yazıldı, rengi değiştirildi, aynı lisansla parasız paylaşıldı.\nHangileri koşullara uyar?",
+   "sec": [
+    "1 ve 3",
+    "1 ve 2",
+    "2 ve 3",
+    "Yalnız 2"
+   ],
+   "a": "Satış NC'ye aykırıdır. 3'te değişiklik aynı lisansla paylaşıldığı için SA'ya uyulmuştur.",
+   "zor": true
+  },
+  {
+   "s": "Kerem bir programın sözleşmesinden şu bölümü okudu: “Programı bir bilgisayara kurabilirsin. Yedek kopya alabilirsin. Başkasına veremezsin.” Hangisi bu koşula **uygundur**?",
+   "sec": [
+    "Kendi belleğinde bir yedek tutmak",
+    "Kuzeninin bilgisayarına da kurmak",
+    "Sınıf arkadaşlarına birer kopya vermek",
+    "Programı internette herkese açmak"
+   ],
+   "a": "Sözleşme yedeğe izin veriyor, başkasına vermeye vermiyor.",
+   "zor": true
+  },
+  {
+   "s": "1600'lü yıllarda yaşamış bir şairin şiirleri kamu malı. Bir yayınevi geçen yıl bu şiirleri yeni çizimler ve açıklama yazılarıyla bastı. Nehir kitaptan neyi izin almadan kullanabilir?",
+   "sec": [
+    "Şairin eski şiirlerini",
+    "Kitabın yeni çizimlerini",
+    "Kitabın açıklama yazılarını",
+    "Kitabın taranmış bütün sayfalarını"
+   ],
+   "a": "Şiirlerin koruma süresi dolmuştur; yeni çizim ve açıklamalar ise ayrı eserlerdir.",
+   "zor": true
+  },
+  {
+   "s": "Koruma süresi dolmuş, herkesin yararlanabileceği eserlere ne denir?",
+   "sec": [
+    "Kamu malı",
+    "Deneme sürümü",
+    "Ticari ürün",
+    "Korsan kopya"
+   ],
+   "a": "Süresi dolan eserler toplumun ortak kullanımına geçer."
+  },
+  {
+   "s": "Hangi kısaltma “değiştirilmiş hâlini paylaşma” koşulunu bildirir?",
+   "sec": [
+    "ND",
+    "BY",
+    "NC",
+    "PDF"
+   ],
+   "a": "ND, uyarlanmış hâlin paylaşılmasına izin vermez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚫✂️ ➡️ ❓"
+   }
+  },
+  {
+   "s": "Bir programın **kaynak kodu** neye benzetilebilir?",
+   "sec": [
+    "Yemeğin tarifine",
+    "Yemeğin kokusuna",
+    "Tabağın rengine",
+    "Masanın örtüsüne"
+   ],
+   "a": "Tarif yemeğin nasıl yapıldığını gösterir; kaynak kod da programın nasıl çalıştığını."
+  },
+  {
+   "s": "Hangisi telif hakkıyla korunan bir eser **değildir**?",
+   "sec": [
+    "Bir yılda on iki ay olduğu bilgisi",
+    "Bir ressamın manzara tablosu",
+    "Bir müzisyenin bestesi",
+    "Bir programcının yazdığı oyun"
+   ],
+   "a": "Yalın bir gerçek kimsenin eseri değildir; onu anlatan özgün kitap ise korunur."
+  },
+  {
+   "s": "CC BY-ND lisanslı bir fotoğrafın **renklerini değiştirip** paylaşmak isteyen Umut şemada nereye ulaşır?",
+   "sec": [
+    "Başka görsel seç",
+    "Sahibini yaz, paylaş",
+    "Adsız paylaş",
+    "Fotoğrafı sat"
+   ],
+   "a": "Renk değiştirmek bir değişikliktir, ND buna izin vermez. Kararın cevabı hayırdır.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Fotoğrafı değiştireceğim"
+     },
+     {
+      "s": "karar",
+      "m": "Lisans değiştirmeye izin veriyor mu?",
+      "hayir": "Başka görsel seç"
+     },
+     {
+      "s": "islem",
+      "m": "Sahibini yaz, paylaş"
+     }
+    ]
+   }
+  },
+  {
+   "s": "“Şarkının yalnız 10 saniyesini aldım, izin gerekmez” diyen birine en uygun yanıt hangisidir?",
+   "sec": [
+    "Kısa olması onu serbest yapmaz",
+    "On saniyeye kadar her şarkı serbesttir",
+    "Yirmi saniye alsan da olurdu",
+    "Sesini kısarsan izin gerekmez"
+   ],
+   "a": "“Şu kadar saniye serbesttir” diye genel bir kural yoktur. Lisansa ya da izne bakılır."
+  },
+  {
+   "s": "Öğretmenin kendi hazırladığı soru kâğıdını bir öğrenci internette yayımladı. Önce hangi soru **sorulmalıydı**?",
+   "sec": [
+    "Yayımlamak için izin aldım mı?",
+    "Kâğıdın kenarları düzgün mü?",
+    "Kâğıdı hangi kalemle doldurdum?",
+    "Kâğıtta kaç soru bulunuyor?"
+   ],
+   "a": "Öğretmenin hazırladığı özgün kâğıt da bir eserdir."
+  },
+  {
+   "s": "Açık kaynak bir programı kendi diline çevirip paylaşmak isteyen Azra'nın **önce** yapması gereken nedir?",
+   "sec": [
+    "Lisans koşullarını okumak",
+    "Programcının adını silmek",
+    "Programı kendi yazdığını söylemek",
+    "Programı satışa çıkarmak"
+   ],
+   "a": "Açık kaynak lisansların da koşulları vardır; örneğin yazarın adının korunması istenebilir."
+  },
+  {
+   "s": "Elif'in afişindeki dört öge:\n• Kendi çizdiği ağaç\n• CC BY lisanslı kuş resmi, altında çizerinin adı\n• Aramada bulduğu logo, izni yok\n• Arkadaşının izin verdiği fotoğraf, altında adı\nAfiş tek değişiklikle uygun hâle gelecek. Hangi değişiklik?",
+   "sec": [
+    "Logoyu çıkarmak",
+    "Ağacı çıkarmak",
+    "Kuşun çizerini silmek",
+    "Fotoğraftaki adı silmek"
+   ],
+   "a": "Yalnız logo izinsizdir; öteki ögeler ya Elif'indir ya da koşuluna uyulmuştur.",
+   "zor": true
+  },
+  {
+   "s": "Okul 20 bilgisayara çizim programı kuracak.\nTicari program: bilgisayar başına 150 TL\nAçık kaynak program: ücretsiz, çoğaltılabilir\nAçık kaynak seçilirse kaç TL harcanmamış olur?",
+   "sec": [
+    "3 000 TL",
+    "150 TL",
+    "170 TL",
+    "300 TL"
+   ],
+   "a": "20 × 150 = 3 000 TL. Açık kaynak programda öğrenciler kodu da inceleyebilir.",
+   "h": "20*150",
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Şarkıyı videoma koydum ama para kazanmıyorum, o hâlde hiçbir koşula bakmama gerek yok.”\nNehir bu düşünceye karşı bir örnek verecek. Hangisi en uygundur?",
+   "sec": [
+    "“Tüm hakları saklıdır” yazan bir şarkı",
+    "CC BY lisanslı, sahibi yazılmış bir şarkı",
+    "Kerem'in kendi bestelediği bir şarkı",
+    "Süresi dolmuş, kamu malı bir ezgi"
+   ],
+   "a": "Bütün haklar saklıysa parasız kullanımda da izin gerekir. Öteki örneklerde kullanım zaten uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Bir programcı oyununu açık kaynak yaptı. Lisansı: “Değiştirebilirsin, paylaşabilirsin; ama dağıttığın değişik sürümün kodunu da açmalısın.” Hangisi bu koşula **aykırıdır**?",
+   "sec": [
+    "Değiştirip kodunu gizleyerek dağıtmak",
+    "Yeni bölüm ekleyip koduyla dağıtmak",
+    "Oyunu hiç değiştirmeden oynamak",
+    "Hata bulup programcıya bildirmek"
+   ],
+   "a": "Lisans, dağıtılan değişik sürümün kodunun da açık olmasını istiyor.",
+   "zor": true
+  },
+  {
+   "s": "“Ücretsiz” ve “açık kaynak” sözcükleri için hangisi doğrudur?",
+   "sec": [
+    "Biri fiyatla, öteki kodla ilgilidir",
+    "İkisi her zaman aynı anlama gelir",
+    "Açık kaynak programın kodu gizlidir",
+    "Ücretsiz program bir ay sonra silinir"
+   ],
+   "a": "Ücretsiz olmak fiyatı, açık kaynak olmak kodu görme ve değiştirme özgürlüğünü anlatır."
+  },
+  {
+   "s": "Kendi çizdiği karakteri izinsiz biçimde bir sitede gören Umut önce ne yapmalıdır?",
+   "sec": [
+    "Durumu ailesiyle konuşmalı",
+    "Bir daha hiç çizim yapmamalı",
+    "Siteye kırıcı iletiler yazmalı",
+    "Sitenin hesabına izinsiz girmeli"
+   ],
+   "a": "Eser sahibinin hakkı vardır; kaldırılmasını istemek gibi adımlar yetişkinle atılır."
+  },
+  {
+   "s": "Hangi cümle iznin ya da lisansın **yerine geçmez**?",
+   "sec": [
+    "“Altına ‘alıntıdır’ yazdım.”",
+    "“Sahibi yazılı olarak kabul etti.”",
+    "“Lisansı bu kullanıma uygundu.”",
+    "“Fotoğrafı ben kendim çektim.”"
+   ],
+   "a": "“Alıntıdır” yazmak ne sahibini belirtir ne de izin sağlar."
+  },
+  {
+   "s": "Korsan yazılımın kullanıcı için **güvenlik** riski hangisidir?",
+   "sec": [
+    "İçine zararlı yazılım eklenmiş olabilir",
+    "Ekranın boyutunu küçültmüş olabilir",
+    "Klavye harflerinin yerini değiştirebilir",
+    "Bilgisayarın rengini soldurabilir"
+   ],
+   "a": "Kaynağı belirsiz kopyalar değiştirilmiş olabilir, güncelleme de alamayabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💿 ❓ ➡️ ⚠️"
+   }
+  },
+  {
+   "s": "Başkasının görselini kullanırken izlenecek yol hangisidir?\nI. Koşula uygun kullanıp kaynağını yazmak\nII. Lisansına bakmak\nIII. Koşul yazmıyorsa izin istemek",
+   "sec": [
+    "II, III, I",
+    "I, II, III",
+    "III, I, II",
+    "I, III, II"
+   ],
+   "a": "Önce koşul öğrenilir, gerekirse izin alınır, en son uygun biçimde kullanılıp kaynak yazılır."
+  },
+  {
+   "s": "Deneme sürümünün süresi bitti. Program “Satın al ya da kaldır” diyor. Hangisi lisansa uygundur?",
+   "sec": [
+    "Kaldırıp ücretsiz bir program aramak",
+    "Tarihi geri alıp kullanmayı sürdürmek",
+    "Kilidi açan bir dosya indirmek",
+    "Başkasının satın alma kodunu yazmak"
+   ],
+   "a": "Süre bitince ya satın alınır ya bırakılır; süreyi aşmaya çalışmak koşula aykırıdır."
+  },
+  {
+   "s": "CC BY-SA lisanslı bir haritayı renklendirip paylaşan kişi yeni haritayı nasıl paylaşmalıdır?",
+   "sec": [
+    "Aynı lisansla ve sahibini yazarak",
+    "Yalnız kendi adını yazarak",
+    "“Tüm hakları saklıdır” diyerek",
+    "Hiçbir açıklama yazmadan"
+   ],
+   "a": "SA aynı lisansı, BY sahibini belirtmeyi ister."
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılmalıdır?",
+   "sec": [
+    "Lisansı vardır",
+    "Kodu gizlidir",
+    "Bedavadır",
+    "Süresi sınırlıdır"
+   ],
+   "a": "Ticari de açık kaynak da belli koşullarla kullanılır; ikisinin de lisansı vardır.",
+   "r": {
+    "tur": "venn",
+    "a": "Ticari",
+    "b": "Açık kaynak",
+    "ayriA": [
+     "Ücret ödenir"
+    ],
+    "ayriB": [
+     "Kodu incelenir"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir okul şarkı yarışması düzenliyor. Kural: “Söz de müzik de özgün olmalı.” Dört başvuru:\nA: Bilinen bir şarkının sözünü değiştirmiş\nB: Müziği ve sözü kendisi yazmış\nC: Yabancı bir şarkıyı çevirmiş\nD: Arkadaşının bestesini kendi adıyla göndermiş\nKurala hangisi uyar?",
+   "sec": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "a": "A ve C başkasının eserinden uyarlamadır, D başkasının eseridir. Yalnız B bütünüyle kendi ürünüdür.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın fotoğrafının yanındaki koşul: “Adımı yazarak kullanabilirsin. Para kazanmak için kullanamazsın. Değiştirip dilediğin koşulla paylaşabilirsin.” Bu koşulu anlatan CC lisansı hangisidir?",
+   "sec": [
+    "CC BY-NC",
+    "CC BY-ND",
+    "CC BY",
+    "CC BY-NC-ND"
+   ],
+   "a": "Ad yazma BY, ticari olmama NC'dir. Değiştirmeye izin verdiği için ND yoktur; CC BY ise ticari kullanıma da izin verirdi.",
+   "zor": true
+  },
+  {
+   "s": "Okul gezisinde Baran, Kerem'in fotoğraf makinesiyle bir manzara fotoğrafı çekti; kadrajı ve ışığı kendisi ayarladı. Fotoğrafın eser sahibi kimdir?",
+   "sec": [
+    "Baran, çünkü fotoğrafı tasarlayıp o çekti",
+    "Kerem, çünkü fotoğraf makinesi ona ait",
+    "Okul, çünkü fotoğraf okul gezisinde çekildi",
+    "Firma, çünkü makineyi o üretti"
+   ],
+   "a": "Eser sahibi aracın sahibi değil, eseri ortaya koyan kişidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir forumda “Bu programı herkese bedava veriyorum” yazıyor. Yazan kişi programı **yapan kişi değil**; programın resmî sitesinde fiyatı 400 TL. En güçlü sonuç hangisidir?",
+   "sec": [
+    "Kopya büyük olasılıkla izinsizdir",
+    "Program artık açık kaynak olmuştur",
+    "Forumda yazdığı için yasal sayılır",
+    "Resmî site fiyatı yanlış yazmıştır"
+   ],
+   "a": "Lisansı hak sahibi verir. Başkasının “bedava” demesi programı yasal yapmaz.",
+   "zor": true
+  }
+ ]
+}

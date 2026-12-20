@@ -1,0 +1,918 @@
+{
+ "id": "6bil-02",
+ "ad": "Tablolama Programını Tanıyorum",
+ "simge": "📋",
+ "ozet": "Satır, sütun ve hücreyi tanı; veriyi doğru yaz, biçimlendir, sırala ve sayfalara ayır.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Sınıfın turnuva sonuçlarını, harçlığını ya da kitap listeni düz yazıyla tutsan aradığını bulmak zorlaşır. Bilgiyi satır ve sütunlara yerleştiren, düzenleyen ve hesaplayan programa **tablolama programı** (elektronik tablo) denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Satır, sütun, hücre"
+  },
+  {
+   "t": "p",
+   "m": "**Sütunlar** yukarıdan aşağı uzanır ve harfle adlandırılır: A, B, C... **Satırlar** soldan sağa uzanır ve sayıyla adlandırılır: 1, 2, 3... Bir sütunla bir satırın kesiştiği kutu **hücredir**. Hücrenin adresinde önce sütun harfi, sonra satır sayısı gelir: **B3**."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "A",
+    "B",
+    "C"
+   ],
+   "sat": [
+    [
+     "1",
+     "Kitap",
+     "Sayfa",
+     "Tür"
+    ],
+    [
+     "2",
+     "Ay Işığı",
+     "120",
+     "Roman"
+    ],
+    [
+     "3",
+     "Kuşlar",
+     "64",
+     "Bilgi"
+    ],
+    [
+     "4",
+     "Dört Mevsim",
+     "88",
+     "Şiir"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Tabloda B3'ü bulalım. B sütununa git, 3. satıra in: 64. Yani “Kuşlar” kitabı 64 sayfadır. C4 hücresinde ise “Şiir” yazar."
+  },
+  {
+   "t": "p",
+   "m": "Seçili hücrenin adresi sol üstteki **ad kutusunda**, içeriği **formül çubuğunda** görünür. Yan yana ya da alt alta hücre topluluğuna **hücre aralığı** denir. İlk ve son hücrenin arasına iki nokta konur: **B2:B4**, B2'den B4'e kadar üç hücredir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sütun harfini bul: B",
+     "Satır sayısını bul: 3",
+     "Kesiştikleri hücre: B3",
+     "İçeriğini oku"
+    ]
+   },
+   "alt": "Bir hücreyi adresiyle bulmanın sırası"
+  },
+  {
+   "t": "baslik",
+   "m": "Doğru veri yazmak"
+  },
+  {
+   "t": "p",
+   "m": "Hücreye **metin**, **sayı** ya da **tarih** yazılır. Çoğu programda metin hücrenin soluna, sayı ve tarih sağına kendiliğinden yaslanır. Birim yazmak istersen onu başlığa koy: başlık “Ağırlık (kg)”, hücre yalnız “3”. Hücreye “3 kg” yazarsan program bunu sayı değil metin sayabilir."
+  },
+  {
+   "t": "baslik",
+   "m": "Biçimlendirme, sıralama, sayfalar"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Biçimlendirme:** Kalın yazı, dolgu rengi, kenarlık, sütun genişliği görünüşü değiştirir; içerik aynı kalır.",
+    "**Sıralama:** Satırları A'dan Z'ye ya da küçükten büyüğe dizer. Bütün tablo seçilirse her satırın bilgileri birlikte taşınır.",
+    "**Süzme (filtre):** Yalnız seçtiğin koşula uyan satırları gösterir. Ötekileri silmez, gizler.",
+    "**Sayfa:** Alttaki sekmelerle aynı dosyaya yeni sayfa eklenir. Her aya bir sayfa açabilirsin."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "📁 ➡️ 📄 Ocak 📄 Şubat 📄 Mart"
+   },
+   "alt": "Bir dosyanın içinde üç sayfa"
+  },
+  {
+   "t": "ipucu",
+   "m": "Hücrede **####** görürsen korkma. Genellikle sayı silinmemiştir; sütun ona dar gelmiştir. Sütunun kenarını sağa çekip genişlet."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Parmaklarınla koordinat bul",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kareli kâğıda 5 sütun, 5 satır çiz. Üste A'dan E'ye harfleri, sola 1'den 5'e sayıları yaz. Sol elinin parmağını harfe, sağ elininkini sayıya koy. Birini aşağı, ötekini sağa yürüt. Buluştukları yer hücredir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Sol parmak: D'den aşağı",
+       "Sağ parmak: 2'den sağa",
+       "Buluşma: D2"
+      ]
+     },
+     "alt": "İki parmakla D2 hücresini bulma"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi B2:D3 aralığını boya. B, C ve D sütunlarının 2. ve 3. satırları dolar. Ortaya 3 sütun ve 2 satırlık bir dikdörtgen çıkar."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kareli",
+      "en": 3,
+      "boy": 2
+     },
+     "alt": "B2:D3 aralığı: 3 sütun, 2 satır, 6 hücre"
+    }
+   ],
+   "soru": {
+    "s": "Parmakların C sütununda ve 5. satırda buluştu. Bu hücrenin adresi nedir?",
+    "sec": [
+     "C5",
+     "5C",
+     "C:5"
+    ],
+    "a": "Adreste önce sütun harfi, sonra satır sayısı bitişik yazılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sinemada koltuk bulmak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran'la Elif okulun film gösterimine gitti. Biletlerinde E7 ve E8 yazıyordu. Harf, koltuğun hangi **sütunda**, sayı hangi **satırda** olduğunu gösteriyordu. İkisi birlikte tek bir koltuğu anlatıyordu."
+    },
+    {
+     "t": "p",
+     "m": "Görevli “E7:E10 arası dört arkadaşın” dedi. Bu, E7, E8, E9 ve E10 demekti. Baran parmaklarıyla saydı: 10 − 7 = 3 diye düşündü ama koltuk dört taneydi. İlk koltuğu da saymak gerekiyordu."
+    },
+    {
+     "t": "p",
+     "m": "Görevlinin listesinde ad, koltuk ve yaş sütunları vardı. Adları sıralarken yalnız ad sütununu seçince herkes yanlış koltuğa yazıldı. İşlemi geri aldı, bütün tabloyu seçti, sonra yeniden sıraladı."
+    }
+   ],
+   "soru": {
+    "s": "E7:E10 aralığında kaç koltuk vardır?",
+    "sec": [
+     "4",
+     "3",
+     "17"
+    ],
+    "a": "7, 8, 9 ve 10. satırlar: 4 koltuk."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Her satır bir kart",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Tabloyu kutu kutu değil, **kart kart** düşün. Her satır bir kişiyi ya da nesneyi anlatan bir karttır. Her sütun da karttaki bir sorunun yanıtıdır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ad (soru 1)",
+      "Tür (soru 2)",
+      "Yaş (soru 3)"
+     ],
+     "sat": [
+      [
+       "Pamuk",
+       "Kedi",
+       "3"
+      ],
+      [
+       "Karabaş",
+       "Köpek",
+       "5"
+      ],
+      [
+       "Limon",
+       "Kuş",
+       "1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Yeni bir hayvan gelirse yeni satır açarsın. Yeni bir soru çıkarsa, örneğin “aşı tarihi”, yeni sütun açarsın. Sıralarken de kart destesini karıştırmadan dizersin; kartları ortasından kesmezsin."
+    },
+    {
+     "t": "ipucu",
+     "m": "Tablo kurmadan önce sor: **Kartım neyi anlatıyor? Karta hangi sorular yazılacak?**"
+    }
+   ],
+   "soru": {
+    "s": "Barınak tablosuna her hayvanın kilosunu da eklemek istiyorsun. Ne yaparsın?",
+    "sec": [
+     "Yeni bir sütun açarım",
+     "Yeni bir satır açarım",
+     "Hayvan adlarını silerim"
+    ],
+    "a": "Kilo, her karta eklenen yeni bir sorudur; sorular sütundur."
+   }
+  }
+ ],
+ "derin": [
+  "Harf ile sayı birlikte kullanıldığı için her hücrenin tek bir adresi vardır. Yalnız “3” deseydik bütün bir satırı, yalnız “B” deseydik bütün bir sütunu anlatmış olurduk. Haritada enlem ve boylam, satrançta kare adları da aynı fikirle çalışır: İki bilgi birleşince tek nokta bulunur.",
+  "Z sütunundan sonra ne gelir? Program harfleri bitirince ikili harflere geçer: AA, AB, AC... Böylece sütun sayısı 26 ile sınırlı kalmaz. Sütun adlarında İngiliz alfabesi kullanılır; bu yüzden Türkçe sürümde bile Ç, Ğ, İ, Ö, Ş ve Ü adlı sütun göremezsin.",
+  "Biçim ile içerik farklı şeylerdir. Hücrede 2,50 gösterilirken içinde 2,499 saklanıyor olabilir; program yalnız görünüşü yuvarlamıştır. Tersine, hücreyi kırmızıya boyamak sayıyı değiştirmez. Şüphelendiğinde hücreye tıkla ve formül çubuğundaki gerçek içeriğe bak.",
+  "Bir tablonun işe yaraması için aynı şey hep aynı biçimde yazılmalıdır. Bir satırda “Kedi”, ötekinde “kedicik”, birinde “KD” yazarsan program bunların aynı tür olduğunu bilemez. Boş satırlar ve birleştirilmiş hücreler de sıralamayı bozabilir. Temiz veri, sonraki hesapların temelidir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Tablodaki adları oku. A2: Elma, B2: 5, A3: Armut, B3: 8. Armudun kilosu hangi hücrededir?",
+   "adimlar": [
+    "Armut A3'te, yani 3. satırda.",
+    "Kilolar B sütununda.",
+    "B sütunu ile 3. satır kesişir: B3."
+   ],
+   "sonuc": "B3 hücresinde; değeri 8."
+  },
+  {
+   "soru": "A2:C5 aralığında kaç hücre vardır?",
+   "adimlar": [
+    "Sütunlar: A, B, C. Üç sütun.",
+    "Satırlar: 2, 3, 4, 5. Dört satır.",
+    "3 × 4 = 12."
+   ],
+   "sonuc": "12 hücre vardır."
+  },
+  {
+   "soru": "Duru ağırlıkları “4 kg”, “2 kg”, “11 kg” diye yazdı. Küçükten büyüğe sıralayınca önce 11 kg geldi. Neden?",
+   "adimlar": [
+    "Hücrelerde birim olduğu için program bunları metin saymış.",
+    "Metinde karşılaştırma ilk karakterden başlar: 1, 2'den ve 4'ten önce gelir.",
+    "Çözüm: birimi başlığa taşı, hücrelere yalnız sayı yaz."
+   ],
+   "sonuc": "Değerler metin olarak sıralanmış. “Ağırlık (kg)” başlığı altında 4, 2, 11 yazınca sıra 2, 4, 11 olur."
+  },
+  {
+   "soru": "Bir kulüp üyelerin kodunu, doğum tarihini ve katıldığı etkinlik sayısını her ay için tutacak. Tabloyu nasıl kurarsın?",
+   "adimlar": [
+    "Her satır bir üyeyi anlatsın.",
+    "Sütunlar: üye kodu, doğum tarihi, etkinlik sayısı.",
+    "Başlık satırını kalın yap ve renklendir.",
+    "Her ay için ayrı sayfa aç, sayfalara ay adını ver."
+   ],
+   "sonuc": "Üyeler satırda, bilgiler sütunda, aylar sayfalarda durur. Aynı düzen her sayfada tekrarlanınca karşılaştırmak kolaylaşır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Hücre adresi 3B biçiminde yazılır.",
+   "dogru": "Önce sütun harfi, sonra satır sayısı gelir: B3."
+  },
+  {
+   "yanlis": "B2:B6 yalnız iki hücredir, B2 ve B6.",
+   "dogru": "İki nokta “arasındakilerle birlikte” demektir. B2, B3, B4, B5, B6 olmak üzere beş hücredir."
+  },
+  {
+   "yanlis": "Hücrede #### varsa verim silinmiştir.",
+   "dogru": "Çoğu zaman sütun sayıya dar gelmiştir. Sütunu genişletince sayı görünür."
+  },
+  {
+   "yanlis": "Adları sıralarken yalnız ad sütununu seçmek yeter.",
+   "dogru": "Öteki sütunlar yerinde kalırsa bilgiler yanlış kişilere geçer. Bütün tabloyu seç."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Gizli Hücre Resmi",
+  "sure": "25 dakika",
+  "malzeme": [
+   "2 kareli kâğıt",
+   "Kurşun kalem",
+   "Boya kalemi"
+  ],
+  "adimlar": [
+   "Kareli kâğıda 8 sütun (A-H) ve 8 satırlık (1-8) bir tablo çiz.",
+   "Kareleri boyayarak basit bir resim tasarla: ev, kalp, balık ya da harf.",
+   "Boyadığın karelerin adreslerini listele. Yan yana olanları aralık olarak yaz: C2:F2 gibi.",
+   "Listeyi ailenden birine ver, resmi gösterme. Boş tabloya o boyasın.",
+   "İki resmi karşılaştırın. Farklı kare varsa yanlış adresi birlikte bulun."
+  ],
+  "bak": [
+   "Aralık yazmak listemi ne kadar kısalttı?",
+   "Harf ile sayının yerini karıştırdım mı?",
+   "Resmi daha az yazıyla anlatmanın yolu var mıydı?"
+  ]
+ },
+ "sorular": [
+  {
+   "s": "Tablolama programında satır ile sütunun kesiştiği kutuya ne denir?",
+   "sec": [
+    "Hücre",
+    "Sayfa",
+    "Sekme",
+    "Slayt"
+   ],
+   "a": "Her satır-sütun kesişimi bir hücredir."
+  },
+  {
+   "s": "Sütunlar çoğu programda ne ile adlandırılır?",
+   "sec": [
+    "Harflerle",
+    "Renklerle",
+    "Tarihlerle",
+    "Simgelerle"
+   ],
+   "a": "Sütunlar A, B, C diye; satırlar 1, 2, 3 diye adlandırılır."
+  },
+  {
+   "s": "D sütunu ile 6. satırın kesiştiği hücrenin adresi hangisidir?",
+   "sec": [
+    "D6",
+    "6D",
+    "D:6",
+    "6:D"
+   ],
+   "a": "Önce sütun harfi, sonra satır sayısı bitişik yazılır."
+  },
+  {
+   "s": "B2'den B6'ya kadar olan hücreler nasıl gösterilir?",
+   "sec": [
+    "B2:B6",
+    "B2+B6",
+    "B2=B6",
+    "B26"
+   ],
+   "a": "Hücre aralığında ilk ve son hücrenin arasına iki nokta konur."
+  },
+  {
+   "s": "Tablo şöyledir:\nA1: Meyve, B1: Kilo\nA2: Elma, B2: 5\nA3: Üzüm, B3: 2\nA4: Nar, B4: 7\nB3 hücresinde ne yazar?",
+   "sec": [
+    "2",
+    "5",
+    "7",
+    "Üzüm"
+   ],
+   "a": "B sütununda 3. satıra inince 2 görülür. Üzüm ise A3'tedir."
+  },
+  {
+   "s": "“Boy” sütununa hangi yazım en doğrudur? Başlıkta “Boy (cm)” yazıyor.",
+   "sec": [
+    "148",
+    "148 cm",
+    "yüz kırk sekiz",
+    "cm 148"
+   ],
+   "a": "Birim başlıkta olduğu için hücreye yalnız sayı yazılır; program onu sayı olarak tanır."
+  },
+  {
+   "s": "Hücrenin dolgu rengini sarı yapınca hücredeki 25 sayısı ne olur?",
+   "sec": [
+    "25 olarak kalır",
+    "26 olur",
+    "Silinir",
+    "Metne dönüşür"
+   ],
+   "a": "Biçimlendirme görünüşü değiştirir, içeriği değiştirmez."
+  },
+  {
+   "s": "B2:B6 aralığında kaç hücre vardır?",
+   "sec": [
+    "5",
+    "4",
+    "2",
+    "8"
+   ],
+   "a": "2, 3, 4, 5 ve 6. satırlar: 6 − 2 + 1 = 5 hücre.",
+   "h": "6-2+1"
+  },
+  {
+   "s": "Kerem tarih sütununda “####” görüyor. Hücreye tıklayınca formül çubuğunda tarih doğru görünüyor. Ne yapmalıdır?",
+   "sec": [
+    "Sütunu genişletmeli",
+    "Tarihi silip yazmalı",
+    "Yeni bir sayfa açmalı",
+    "Dosyayı silmeli"
+   ],
+   "a": "İçerik yerinde duruyor; sütun dar geldiği için gösterilemiyor.",
+   "zor": true
+  },
+  {
+   "s": "Resimdeki boyalı bölge A1'den başlayan bir hücre aralığıdır. Aralık hangisidir?",
+   "sec": [
+    "A1:D3",
+    "A1:C4",
+    "A1:D4",
+    "A1:C3"
+   ],
+   "a": "4 sütun A, B, C, D; 3 satır 1, 2, 3'tür. Son hücre D3 olur.",
+   "r": {
+    "tur": "kareli",
+    "en": 4,
+    "boy": 3
+   },
+   "zor": true
+  },
+  {
+   "s": "Elif ad ve puan tablosunda yalnız “Ad” sütununu seçip A'dan Z'ye sıraladı. Puan sütunu yerinden oynamadı. Sonuç ne olur?",
+   "sec": [
+    "Puanlar yanlış adların yanına düşebilir",
+    "Puanlar da adlarla birlikte sıralanır",
+    "Puan sütunu kendiliğinden silinir",
+    "Adlar hiçbir zaman yer değiştirmez"
+   ],
+   "a": "Satırlar bütün olarak taşınmadığı için ad-puan eşleşmesi bozulur.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın tablosu:\nA2: Umut, B2: 12\nA3: Ece, B3: 9\nA4: Can, B4: 15\nBütün tabloyu B sütununa göre **küçükten büyüğe** sıralarsa A3'te kim olur? (1. satır başlıktır.)",
+   "sec": [
+    "Umut",
+    "Ece",
+    "Can",
+    "Boş kalır"
+   ],
+   "a": "Sıra 9, 12, 15 olur: 2. satıra Ece, 3. satıra Umut, 4. satıra Can geçer.",
+   "zor": true
+  },
+  {
+   "s": "Satırlar tabloda hangi yönde uzanır?",
+   "sec": [
+    "Soldan sağa",
+    "Yukarıdan aşağı",
+    "Köşeden köşeye",
+    "İçten dışa"
+   ],
+   "a": "Satır yataydır, soldan sağa uzanır. Sütun ise dikeydir."
+  },
+  {
+   "s": "Seçili hücrenin adresi genellikle nerede görünür?",
+   "sec": [
+    "Ad kutusunda",
+    "Çöp kutusunda",
+    "Sayfa sekmesinde",
+    "Yazıcıda"
+   ],
+   "a": "Sol üstteki ad kutusu, seçili hücrenin adresini gösterir."
+  },
+  {
+   "s": "Aynı dosyada her ay için ayrı tablo tutmak isteyen biri ne ekler?",
+   "sec": [
+    "Yeni sayfalar",
+    "Yeni hoparlörler",
+    "Yeni slaytlar",
+    "Yeni fareler"
+   ],
+   "a": "Alttaki sekmelerle aynı dosyaya yeni sayfa eklenir ve adlandırılır."
+  },
+  {
+   "s": "Hangi yazım bir hücre adresi **olamaz**?",
+   "sec": [
+    "7C",
+    "C7",
+    "A15",
+    "F2"
+   ],
+   "a": "Adreste harf önce gelir; 7C yazımında sıra terstir."
+  },
+  {
+   "s": "Öğrenci listesinde yeni bir öğrenci için ne eklemek gerekir? (Her satır bir öğrenciyi anlatıyor.)",
+   "sec": [
+    "Yeni bir satır",
+    "Yeni bir sütun",
+    "Yeni bir dosya",
+    "Yeni bir kenarlık"
+   ],
+   "a": "Her öğrenci bir satır olduğuna göre yeni öğrenci yeni satırdır."
+  },
+  {
+   "s": "Sayısı fazla olan bir listede en yüksek puanı en üstte görmek için ne yapılır?",
+   "sec": [
+    "Puana göre büyükten küçüğe sıralanır",
+    "Ada göre A'dan Z'ye sıralanır",
+    "Puan sütunu kırmızıya boyanır",
+    "Puan sütunu daraltılır"
+   ],
+   "a": "Büyükten küçüğe sıralama en yüksek puanı üste getirir."
+  },
+  {
+   "s": "Bir hücredeki sayı kendiliğinden hücrenin soluna yaslandı. Biçimi hiç değiştirilmemişti. Neden kuşkulanmalısın?",
+   "sec": [
+    "Metin olarak girilmiş olabilir",
+    "Sayfanın adı yanlış olabilir",
+    "Sütun çok geniş olabilir",
+    "Sayı çok küçük olabilir"
+   ],
+   "a": "Çoğu programda sayı sağa, metin sola yaslanır. Solda duran “sayı” metin sayılmış olabilir."
+  },
+  {
+   "s": "A1:C4 aralığında kaç hücre vardır?",
+   "sec": [
+    "12",
+    "7",
+    "8",
+    "4"
+   ],
+   "a": "3 sütun × 4 satır = 12 hücre.",
+   "h": "3*4"
+  },
+  {
+   "s": "Akışa göre hangi hücreye ulaşılır?",
+   "sec": [
+    "E5",
+    "E2",
+    "C5",
+    "B5"
+   ],
+   "a": "C3'ten iki sağ: E3. İki aşağı: E5.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "C3 hücresinde başla",
+     "2 sütun sağa git",
+     "2 satır aşağı in",
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç tabloda aynı 20 ağırlık var. Grafik, “5 kg” gibi yazıldığı için metin sayılan hücreleri gösteriyor. Hangi tablo sayıya göre sıralamaya en hazır durumdadır?",
+   "sec": [
+    "2. tablo",
+    "1. tablo",
+    "3. tablo",
+    "Üçü de eşit"
+   ],
+   "a": "Metin sayılan hücre en az 2. tabloda, yalnız 1 tanedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Metin sayılan hücre",
+    "veri": [
+     [
+      "1. tablo",
+      9
+     ],
+     [
+      "2. tablo",
+      1
+     ],
+     [
+      "3. tablo",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir tabloda tür sütununda şunlar yazıyor: Kedi, kedicik, KD, Kedi. Hepsi aynı türü anlatıyor. Bu tablonun en büyük sorunu nedir?",
+   "sec": [
+    "Aynı bilginin farklı biçimlerde yazılması",
+    "Kedilerin dört satırda tutulması",
+    "Tür bilgisinin sütunda durması",
+    "Türlerin sayı yerine metin olması"
+   ],
+   "a": "Program farklı yazımları farklı tür sayar; sıralama ve sayım yanlış çıkar.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un takvimi: Sütunlar pazartesi B, salı C, çarşamba D. Satırlar 1. ders 2, 2. ders 3, 3. ders 4. Çarşamba 2. ders hangi hücrededir?",
+   "sec": [
+    "D3",
+    "D2",
+    "C3",
+    "B4"
+   ],
+   "a": "Çarşamba D sütunu, 2. ders 3. satırdır. Ders sayısı ile satır sayısı aynı değildir.",
+   "zor": true
+  },
+  {
+   "s": "Hücreye yazılan “12.05.2026” hangi veri türüdür?",
+   "sec": [
+    "Tarih",
+    "Resim",
+    "Hücre adresi",
+    "Aralık"
+   ],
+   "a": "Gün, ay ve yıldan oluşan bu içerik tarih olarak tanınır."
+  },
+  {
+   "s": "Başlık satırını öteki satırlardan ayırmanın uygun yolu hangisidir?",
+   "sec": [
+    "Kalın yapıp dolgu rengi vermek",
+    "Başlıkları silip boş bırakmak",
+    "Başlığı tablonun ortasına taşımak",
+    "Her başlığı başka dosyaya yazmak"
+   ],
+   "a": "Biçimlendirme, başlıkla veriyi ayırt etmeyi kolaylaştırır."
+  },
+  {
+   "s": "Z sütunundan sonra hangi sütun gelir?",
+   "sec": [
+    "AA",
+    "Z1",
+    "A",
+    "ZZ"
+   ],
+   "a": "Harfler bitince ikili harflere geçilir: AA, AB, AC..."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi için tablolama programı en uygundur?",
+   "sec": [
+    "40 ürünün fiyat ve stok listesi",
+    "Bir masalın giriş paragrafı",
+    "Doğum günü fotoğrafını kırpmak",
+    "Bir şarkının sesini kaydetmek"
+   ],
+   "a": "Çok satırlı, aynı düzende tekrar eden bilgi tabloda iyi durur."
+  },
+  {
+   "s": "Resim B2:D2 aralığını gösteriyor. Bu aralık hangi hücrelerden oluşur?",
+   "sec": [
+    "B2, C2, D2",
+    "B2, D2",
+    "B2, B3, B4",
+    "B2, C3, D4"
+   ],
+   "a": "Satır aynı (2), sütunlar B'den D'ye kadardır.",
+   "r": {
+    "tur": "kareli",
+    "en": 3,
+    "boy": 1
+   }
+  },
+  {
+   "s": "Venn şemasında “?” yerine hangisi yazılabilir?",
+   "sec": [
+    "Tablo içerebilir",
+    "Yalnız sayı tutar",
+    "Hücre adresi vardır",
+    "Slayt geçişi vardır"
+   ],
+   "a": "İki programda da tablo oluşturulabilir; hücre adresi ise tablolamaya özgüdür.",
+   "r": {
+    "tur": "venn",
+    "a": "Kelime işlemci",
+    "b": "Tablolama",
+    "ayriA": [
+     "uzun metin yazma"
+    ],
+    "ayriB": [
+     "çok veriyi sıralama"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Ad, sınıf, boy” sütunları olan listede boy sütununu büyükten küçüğe sıraladın, bütün tablo seçiliydi. Hangisi **değişmez**?",
+   "sec": [
+    "Her öğrencinin kendi boyu",
+    "Öğrencilerin listedeki yeri",
+    "En üstteki satır",
+    "Adların sırası"
+   ],
+   "a": "Satırlar bütün olarak taşınır; öğrencinin bilgileri yanında kalır."
+  },
+  {
+   "s": "Hücrede 3,14 görünüyor, formül çubuğunda 3,14159 yazıyor. Bu ne demektir?",
+   "sec": [
+    "Hücre biçimi az basamak gösteriyor",
+    "Sayı yarısından silinmiş",
+    "Formül çubuğu yanlış hücreyi gösteriyor",
+    "Sayı metne dönüşmüş"
+   ],
+   "a": "Görünen değer biçimle kısaltılmış, saklanan değer aynı kalmıştır."
+  },
+  {
+   "s": "C2:E7 aralığının her hücresine bir öğrenci kodu yazılacak. 20 kod var. Kaç kod **açıkta** kalır?",
+   "sec": [
+    "2",
+    "18",
+    "0",
+    "5"
+   ],
+   "a": "3 sütun × 6 satır = 18 hücre. 20 − 18 = 2 kod sığmaz.",
+   "h": "20-3*6",
+   "zor": true
+  },
+  {
+   "s": "Duru kitaplık tablosunu kuruyor: “Her kitabı bir sütuna, yazar ve sayfa bilgisini satıra yazarım.” 300 kitap var. Öğretmeni düzeni ters çevirmesini öneriyor. En iyi gerekçe hangisidir?",
+   "sec": [
+    "Kitaplar alt alta durunca sıralamak ve kaydırmak kolaylaşır",
+    "Programda en çok 26 sütun olduğu için kitaplar sığmaz",
+    "Yazar adları satıra yazılınca sayıya dönüşür",
+    "Sütunlara metin yazmak programda yasaktır"
+   ],
+   "a": "Her satırın bir kaydı anlatması sıralama ve okumayı kolaylaştırır. Sütun sayısı 26 ile sınırlı değildir.",
+   "zor": true
+  },
+  {
+   "s": "Şemaya göre Kerem'in “12 TL” yazdığı fiyat hücresine ne yapması gerekir?",
+   "sec": [
+    "TL'yi başlığa taşıyıp 12 yazması",
+    "Hücreyi renklendirip bırakması",
+    "Sütunu iki kat genişletmesi",
+    "Yazıyı on iki diye değiştirmesi"
+   ],
+   "a": "Hücrede birim var: Evet yolu, birimi başlığa taşımayı söylüyor.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Hücreye bak"
+     },
+     {
+      "s": "karar",
+      "m": "Sayının yanında birim var mı?",
+      "hayir": "Olduğu gibi bırak"
+     },
+     {
+      "s": "islem",
+      "m": "Birimi başlığa taşı"
+     },
+     {
+      "s": "uc",
+      "m": "Yalnız sayı kaldı"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Tablo (1. satır başlık):\nA2: Kek, B2: 3\nA3: Börek, B3: 1\nA4: Ayran, B4: 2\nÖnce ada göre A'dan Z'ye sıralanıyor. Sonra B3'teki sayı okunuyor. Kaç okunur? (Bütün tablo seçili.)",
+   "sec": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "a": "A'dan Z'ye sıra: Ayran (2), Börek (1), Kek (3). 3. satırda Börek vardır, B3 = 1.",
+   "h": "1",
+   "zor": true
+  },
+  {
+   "s": "Tabloda hücrelerin çevresine çizgi eklemeye ne denir?",
+   "sec": [
+    "Kenarlık ekleme",
+    "Sıralama",
+    "Sayfa ekleme",
+    "Aralık yazma"
+   ],
+   "a": "Kenarlık, tabloyu ekranda ve çıktıda daha okunur yapar."
+  },
+  {
+   "s": "Hücrenin içindeki gerçek içerik nerede görülür?",
+   "sec": [
+    "Formül çubuğunda",
+    "Sayfa sekmesinde",
+    "Sütun başlığında",
+    "Görev çubuğunda"
+   ],
+   "a": "Hücreyi seçince içeriği formül çubuğunda görünür."
+  },
+  {
+   "s": "Boyalı hücreler tek bir sütunda alt alta duruyor. Bu bölge hangi aralık olabilir?",
+   "sec": [
+    "F3:F9",
+    "A1:D1",
+    "B2:C2",
+    "A4:E4"
+   ],
+   "a": "F3:F9'da harf hep F'dir, yalnız satır değişir; 7 hücre alt alta durur.",
+   "r": {
+    "tur": "kareli",
+    "en": 1,
+    "boy": 7
+   }
+  },
+  {
+   "s": "Sayfa sekmelerine “Sayfa1, Sayfa2” yerine “Ocak, Şubat” yazmak neden yararlıdır?",
+   "sec": [
+    "Aranan sayfa çabuk bulunur",
+    "Sayılar kendiliğinden toplanır",
+    "Hücreler daha çok yer tutar",
+    "Tabloda yazım yanlışı kalmaz"
+   ],
+   "a": "Anlamlı ad, içeriği açmadan anlatır."
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+   "sec": [
+    "Satır: harfle adlandırılır",
+    "Hücre: kesişim kutusu",
+    "Aralık: B2:B8",
+    "Sayfa: alttaki sekme"
+   ],
+   "a": "Satırlar sayıyla, sütunlar harfle adlandırılır."
+  },
+  {
+   "s": "Boyu “142, 150, boş, 138” olan sütunda üçüncü öğrenci ölçülmemiş. Doğru davranış hangisidir?",
+   "sec": [
+    "Hücreyi boş bırakıp ölçünce doldurmak",
+    "Hücreye 0 yazıp geçmek",
+    "Komşusunun boyunu kopyalamak",
+    "Göz kararı bir sayı yazmak"
+   ],
+   "a": "0 ya da uydurma sayı gerçek değildir, sonraki hesapları yanıltır."
+  },
+  {
+   "s": "1. satırda başlıklar var. Altında 8 satır veri var, ilk veri 2. satırda. Son veri kaçıncı satırdadır?",
+   "sec": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "a": "2'den başlayan 8 veri: 2 + 8 − 1 = 9. satırda biter.",
+   "h": "2+8-1"
+  },
+  {
+   "s": "“Yalnız fiyatı 50'den az olanları görmek istiyorum, ötekiler silinmesin.” Bu isteği programda hangi araç karşılar?",
+   "sec": [
+    "Süzme (filtre)",
+    "Kenarlık",
+    "Sütunu silme",
+    "Yazı rengi"
+   ],
+   "a": "Süzme, koşula uymayan satırları geçici olarak gizler; veriler durur."
+  },
+  {
+   "s": "Bir turnuva tablosunda adlar A, takımlar B, puanlar C sütununda. 1. satır başlık, 12 oyuncu var. **Yalnız puanları** anlatan aralık hangisidir?",
+   "sec": [
+    "C2:C13",
+    "C1:C12",
+    "C2:C12",
+    "A2:C13"
+   ],
+   "a": "Puanlar 2. satırda başlar, 12 oyuncuyla 13. satırda biter.",
+   "zor": true
+  },
+  {
+   "s": "Yazılar metin sayıldığı için 9, 10, 100, 25 değerleri küçükten büyüğe sıralanınca nasıl dizilir?",
+   "sec": [
+    "10, 100, 25, 9",
+    "9, 10, 25, 100",
+    "100, 25, 10, 9",
+    "9, 25, 10, 100"
+   ],
+   "a": "Metin gibi karşılaştırınca ilk karaktere bakılır: 1, 1, 2, 9. “10”, “100”den önce gelir.",
+   "zor": true
+  },
+  {
+   "s": "Üç arkadaşın görüşleri:\nNehir: “Sıralama verinin kendisini değiştirir, sayılar büyür.”\nCan: “Sıralama satırların yerini değiştirir.”\nEce: “Biçimlendirme sayının değerini değiştirir.”\nKim haklıdır?",
+   "sec": [
+    "Yalnız Can",
+    "Yalnız Nehir",
+    "Can ve Ece",
+    "Nehir ve Ece"
+   ],
+   "a": "Sıralama yer değiştirir, biçimlendirme görünüşü değiştirir; ikisi de değere dokunmaz.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafik, 20 satırlık bir tablodaki hücre durumlarını gösteriyor. Tabloyu sıralamadan önce **düzeltilmesi ya da tamamlanması** gereken kaç satır vardır?",
+   "sec": [
+    "6",
+    "14",
+    "4",
+    "2"
+   ],
+   "a": "Birimli 4 + boş 2 = 6 satır. 14 satır zaten doğru.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Satır sayısı",
+    "veri": [
+     [
+      "Doğru yazılmış",
+      14
+     ],
+     [
+      "Birimli yazılmış",
+      4
+     ],
+     [
+      "Boş kalmış",
+      2
+     ]
+    ]
+   },
+   "h": "4+2",
+   "zor": true
+  }
+ ]
+}

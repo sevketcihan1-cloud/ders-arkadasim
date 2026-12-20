@@ -1,0 +1,905 @@
+{
+ "id": "7fen-16",
+ "ad": "Merceklerin Kullanım Alanları",
+ "simge": "🔬",
+ "ozet": "Büyüteçten uydu kamerasına kadar merceklerin nerelerde çalıştığını görecek, bir iş için hangi merceğin gerektiğine karar vereceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bugün kaç mercek kullandın? Biri gözlükte, biri telefonun kamerasında, ikisi de... **gözlerinin içinde**! Bu derste merceğin işini tanıyıp araçları kendin gruplandıracaksın."
+  },
+  {
+   "t": "p",
+   "m": "Hatırla: **İnce kenarlı** mercek ışığı toplar, yakındaki cismi büyük gösterir. **Kalın kenarlı** mercek ışığı dağıtır, cismi küçük gösterir. Bir aracı tanımak için şunu sor: Bu araçta ışık **toplanmalı mı, dağıtılmalı mı**?"
+  },
+  {
+   "t": "baslik",
+   "m": "Tek mercekle yapılan işler"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Araç ya da durum",
+    "Mercek",
+    "Neden?"
+   ],
+   "sat": [
+    [
+     "Büyüteç",
+     "İnce kenarlı",
+     "Yakındaki küçük ayrıntıyı büyük gösterir"
+    ],
+    [
+     "Yakını net göremeyenin gözlüğü",
+     "İnce kenarlı",
+     "Işığı göze girmeden biraz toplar"
+    ],
+    [
+     "Uzağı net göremeyenin gözlüğü",
+     "Kalın kenarlı",
+     "Işığı göze girmeden biraz dağıtır"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Uzağı net göremeyen** kişi tahtadaki yazıyı bulanık, elindeki kitabı net görür; **kalın kenarlı** mercek kullanır. **Yakını net göremeyen** kişi kitabı bulanık, uzaktaki tabelayı net görür; **ince kenarlı** mercek kullanır. Gözlüğün türüne ve numarasına göz doktoru karar verir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Yakın gözlüğü",
+    "b": "Uzak gözlüğü",
+    "ayriA": [
+     "ince kenarlı",
+     "ışığı toplar"
+    ],
+    "ayriB": [
+     "kalın kenarlı",
+     "ışığı dağıtır"
+    ],
+    "ortak": [
+     "net gördürür",
+     "ışığı kırar"
+    ]
+   },
+   "alt": "Yakın gözlüğü ile uzak gözlüğünün farklı ve ortak yanları"
+  },
+  {
+   "t": "baslik",
+   "m": "Birden çok parçayla çalışan araçlar"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Mikroskop:** Gözle görülemeyecek kadar küçük şeyleri, örneğin hücreyi gösterir. Merceklerden biri incelenen cisme, öteki göze yakındır. Biri büyütür, öteki onu bir daha büyütür.",
+    "**Dürbün:** Uzaktaki cisimleri yakındaymış gibi gösterir; her göz için ayrı bir bölümü vardır.",
+    "**Teleskop:** Uzaydaki çok uzak cisimlerden gelen ışığı toplar. Bazıları **mercek**, büyüklerinin çoğu **ayna** kullanır.",
+    "**Fotoğraf makinesi:** Öndeki mercek düzeni, dışarıdan gelen ışığı içerideki ışığa duyarlı yüzeyde toplar.",
+    "**Projeksiyon cihazı:** Küçük bir resimden çıkan ışığı mercekle perdeye yollar, perdede büyük görüntü oluşur."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Gözündeki **göz merceği** de ince kenarlıdır. Işığı toplayıp gözün arkasındaki ışığa duyarlı tabakada net görüntü oluşmasına yardım eder. Fotoğraf makinesi bu bakımdan göze benzer."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Çiçekten ışık gelir",
+     "Mercek ışığı toplar",
+     "Işık arkadaki duyarlı yüzeye düşer",
+     "Görüntü kaydedilir"
+    ]
+   },
+   "alt": "Fotoğraf makinesinde ışığın çiçekten kayda kadar izlediği dört adım"
+  },
+  {
+   "t": "p",
+   "m": "Uydular da merceklere ihtiyaç duyar. TÜBİTAK UZAY'ın **Optik Sistemler Araştırma Laboratuvarı**, yerli uydu kameralarında kullanılan mercek, ayna ve prizma gibi parçaların Türkiye'de üretilmesi için kuruldu. Işıkla çalışan bu parçalara **optik parça** denir."
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem pul biriktiriyor ve pulun kenarındaki minik tarihi okumak istiyor. Cisim **yakında** ve **küçük**; büyümesi gerek. Seçim: ince kenarlı mercek, yani **büyüteç**. Mikroskop fazla büyütürdü, dürbün ise uzaktaki cisim içindir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Önce ihtiyacı oku: **Yakında ve küçük** → büyüteç. **Gözle görülmeyecek kadar küçük** → mikroskop. **Yeryüzünde uzakta** → dürbün. **Uzayda** → teleskop. Bu araçlarla Güneş'e bakılmaz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Merceği araca bağlayan şema",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıda ‘Işığa ne yapmalı?’ yaz. Buradan iki ok çıkar: **topla** ve **dağıt**. ‘Topla’nın altına ince kenarlı, ‘dağıt’ın altına kalın kenarlı merceği çiz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "İşi oku"
+       },
+       {
+        "s": "karar",
+        "m": "Işık toplanmalı mı?",
+        "hayir": "Kalın kenarlı mercek"
+       },
+       {
+        "s": "islem",
+        "m": "İnce kenarlı mercek"
+       },
+       {
+        "s": "uc",
+        "m": "Aracı adlandır"
+       }
+      ]
+     },
+     "alt": "Işık toplanacaksa ince kenarlı, toplanmayacaksa kalın kenarlı merceği seçtiren karar şeması"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi araç kartlarını şemaya yerleştir: büyüteç, yakın gözlüğü ve fotoğraf makinesinin ana merceği ‘topla’ koluna; uzak gözlüğü ‘dağıt’ koluna."
+    },
+    {
+     "t": "ipucu",
+     "m": "Mikroskop ve dürbün gibi araçlarda birkaç mercek **birlikte** çalışır. Onlar için şemanın yanına ‘çok parçalı’ kutusu aç."
+    }
+   ],
+   "soru": {
+    "s": "‘Dağıt’ koluna hangi kart konur?",
+    "sec": [
+     "Uzağı göremeyenin gözlüğü",
+     "Yakını göremeyenin gözlüğü",
+     "Büyüteç"
+    ],
+    "a": "Uzağı net göremeyen kişi, ışığı dağıtan kalın kenarlı mercek kullanır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sınıfın gözlem gezisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Sınıf göl kıyısına gitti. Azra karşı kıyıdaki leyleği **dürbünle** izledi. Umut yaprağın üstündeki karıncanın antenlerini **büyüteçle** inceledi."
+    },
+    {
+     "t": "p",
+     "m": "Baran gözlüğünü evde unutmuştu: Elindeki haritayı rahat okuyor ama karşıdaki tabelayı seçemiyordu. Uzağı gözlüğüyle görürdü. Nehir de aynı tür gözlük kullanıyordu; “Numaralarımız farklı, benimki sana uymaz.” dedi ve tabelayı ona okudu."
+    },
+    {
+     "t": "p",
+     "m": "Akşam okulda göl suyundan alınan bir damlaya **mikroskopla** baktılar: İçinde gözle hiç görünmeyen canlılar vardı. Fotoğrafları **projeksiyonla** perdeye yansıttılar."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir gün, beş araç. Hepsinde iş mercekte ama **cismin uzaklığı ve büyüklüğü** hangi aracın seçileceğini belirledi."
+    }
+   ],
+   "soru": {
+    "s": "Umut, leyleği izlemek için büyütecini kullansaydı ne olurdu?",
+    "sec": [
+     "Uzaktaki leyleği yakın gösteremezdi",
+     "Leyleği dürbün kadar yakın gösterirdi",
+     "Leyleğin hücrelerini görürdü"
+    ],
+    "a": "Büyüteç yakındaki cisimler içindir. Uzak için dürbün gerekir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: İhtiyacı oku, merceği seç",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da 7-9. sınıf programında merceğin kullanımı gözlük, büyüteç ve fotoğraf makinesi örnekleriyle işlenir. Aynı örneklerle bir oyun oynayalım."
+    },
+    {
+     "t": "p",
+     "m": "Arkadaşınla sırayla bir **ihtiyaç kartı** oku: “Uzaktaki otobüsün numarasını seçemiyorum.” Öteki önce merceği, sonra aracı söylesin. Her doğru seçim bir puan, doğru **neden** bir puan daha."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İhtiyaç",
+      "Mercek",
+      "Araç"
+     ],
+     "sat": [
+      [
+       "Kitap harfleri bulanık",
+       "İnce kenarlı",
+       "Yakın gözlüğü"
+      ],
+      [
+       "Otobüs numarası bulanık",
+       "Kalın kenarlı",
+       "Uzak gözlüğü"
+      ],
+      [
+       "Böceğin ayağını incelemek",
+       "İnce kenarlı",
+       "Büyüteç"
+      ],
+      [
+       "Doğum gününü kaydetmek",
+       "Işığı toplayan mercek düzeni",
+       "Fotoğraf makinesi"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Kartları kendin çoğalt. Cümlede mercek adı geçmesin, yalnız ihtiyaç yazsın; oyun böyle zorlaşır."
+    }
+   ],
+   "soru": {
+    "s": "Kart: “Elimdeki ilaç kutusunun yazısını net göremiyorum, sokaktaki tabelayı görüyorum.” Hangi mercek seçilir?",
+    "sec": [
+     "İnce kenarlı",
+     "Kalın kenarlı",
+     "Düz cam"
+    ],
+    "a": "Yakını net göremeyen kişi ışığı toplayan ince kenarlı mercek kullanır."
+   }
+  }
+ ],
+ "derin": [
+  "Mikroskopta neden tek büyük mercek yetmez? Tek mercekle çok büyütmek için merceği çok şişkin yapmak gerekir; o zaman kenarlarda görüntü bozulur. İki merceği arka arkaya koyunca birincinin büyüttüğünü ikincisi **yeniden** büyütür. Biri 10, öteki 4 kat büyütüyorsa sonuç 10 × 4 = 40 kattır.",
+  "Teleskobun asıl işi büyütmekten önce **ışık toplamaktır**. Çok uzaktaki bir yıldızdan bize pek az ışık gelir. Geniş bir mercek ya da ayna, gözünün alabildiğinden çok daha fazla ışığı toplar. Büyük teleskoplarda ayna seçilir; çünkü dev bir cam mercek çok ağırdır ve yalnız kenarından tutulabildiği için kendi ağırlığıyla bükülür.",
+  "Göz merceğinin fotoğraf makinesindekinden farklı bir yeteneği vardır: **Biçimini değiştirebilir**. Yakına bakarken biraz şişkinleşir, uzağa bakarken yassılaşır. Yaş ilerledikçe mercek bu esnekliği yavaş yavaş kaybeder. Büyükannelerin ve dedelerin kitabı uzak tutup okumaya çalışması çoğu zaman bundandır.",
+  "Gözlük bir eksiklik işareti değil, ışığı doğru yere götüren zekice bir **araçtır**. Tıpkı yağmurda şemsiye gibi ihtiyaca göre kullanılır. Tahtayı bulanık görüyorsan, başın sık ağrıyorsa ya da gözlerini kısıyorsan bunu ailene söyle; göz muayenesi kısa sürer."
+ ],
+ "ornekler": [
+  {
+   "soru": "Dedesi gazeteyi kolunu uzatarak okuyor, uzaktaki minareyi net görüyor. Ona hangi mercek uygun olabilir?",
+   "adimlar": [
+    "Uzak net, yakın bulanık.",
+    "Yakını net göremeyen kişiye ışığı toplayan mercek gerekir."
+   ],
+   "sonuc": "İnce kenarlı mercek. Kesin kararı göz doktoru verir."
+  },
+  {
+   "soru": "Mikroskobun göze yakın merceği 10 kat, cisme yakın merceği 40 kat büyütüyor. Toplam büyütme kaç kattır?",
+   "adimlar": [
+    "Birinci mercek büyütür, ikincisi bunu yeniden büyütür.",
+    "Büyütmeler çarpılır: 10 × 40 = 400"
+   ],
+   "sonuc": "400 kat"
+  },
+  {
+   "soru": "Şu araçları tek mercekli ve çok parçalı diye ayır: büyüteç, mikroskop, dürbün, tek camlı gözlüğün bir camı.",
+   "adimlar": [
+    "Büyüteçte tek mercek vardır; gözlüğün her camı da tek mercektir.",
+    "Mikroskopta göze ve cisme yakın mercekler vardır.",
+    "Dürbünün her iki yanında birden çok mercek bulunur."
+   ],
+   "sonuc": "Tek mercekli: büyüteç, gözlük camı. Çok parçalı: mikroskop, dürbün."
+  },
+  {
+   "soru": "Bir köy okuluna bütçeyle iki araç alınacak. İstekler: gölet suyundaki tek hücreli canlılara bakmak ve gece Ay'ın kraterlerini incelemek. Hangi iki araç seçilmeli?",
+   "adimlar": [
+    "Tek hücreli canlı gözle görülmez; yakında ama çok küçüktür → mikroskop.",
+    "Ay çok uzaktadır, uzaydadır → teleskop.",
+    "Büyüteç birincisine yetmez; projeksiyon ise yalnız görüntüyü perdeye yollar."
+   ],
+   "sonuc": "Mikroskop ve teleskop"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Uzağı göremeyene ince kenarlı mercek gerekir sanmak.",
+   "dogru": "Uzağı net göremeyen **kalın kenarlı**, yakını net göremeyen **ince kenarlı** mercek kullanır."
+  },
+  {
+   "yanlis": "Dürbünü mikroskopla karıştırmak.",
+   "dogru": "Dürbün **uzaktaki** cisimler, mikroskop **çok küçük** cisimler içindir."
+  },
+  {
+   "yanlis": "Her teleskobun yalnız mercekle çalıştığını düşünmek.",
+   "dogru": "Mercekli teleskoplar da aynalı teleskoplar da vardır. Büyüklerin çoğunda ana parça aynadır."
+  },
+  {
+   "yanlis": "Numarası yüksek gözlüğün daha iyi olduğunu sanıp arkadaşının gözlüğünü kullanmak.",
+   "dogru": "Gözlük kişiye özeldir. Yanlış mercek ışığı yanlış yerde toplar, görüntü bulanıklaşır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Büyüteçte hangi mercek kullanılır?",
+   "sec": [
+    "İnce kenarlı mercek",
+    "Kalın kenarlı mercek",
+    "Düz ve paralel cam",
+    "Çukur ayna"
+   ],
+   "a": "Yakındaki cismi büyük gösteren mercek ince kenarlıdır."
+  },
+  {
+   "s": "Gözle görülemeyecek kadar küçük canlıları incelemek için hangi araç kullanılır?",
+   "sec": [
+    "Mikroskop",
+    "Dürbün",
+    "Teleskop",
+    "Projeksiyon cihazı"
+   ],
+   "a": "Mikroskop, çok küçük cisimleri birden çok mercekle art arda büyütür."
+  },
+  {
+   "s": "Uzağı net göremeyen kişinin gözlüğünde hangi mercek bulunur?",
+   "sec": [
+    "Kalın kenarlı",
+    "İnce kenarlı",
+    "Düz cam",
+    "Prizma"
+   ],
+   "a": "Işığı göze girmeden biraz dağıtan kalın kenarlı mercek kullanılır."
+  },
+  {
+   "s": "Resimdeki araç hangi iş için yapılmıştır?",
+   "sec": [
+    "Gök cisimlerini gözlemek",
+    "Hücreyi incelemek",
+    "Filmi perdeye yansıtmak",
+    "Yazıyı büyütmek"
+   ],
+   "a": "Teleskop, uzaydaki çok uzak cisimlerden gelen ışığı toplar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔭"
+   }
+  },
+  {
+   "s": "Gözümüzdeki göz merceği hangi çeşittir?",
+   "sec": [
+    "İnce kenarlı",
+    "Kalın kenarlı",
+    "İki yüzü düz",
+    "Iraksak"
+   ],
+   "a": "Göz merceği ışığı toplar; bu ince kenarlı merceğin işidir."
+  },
+  {
+   "s": "Işıkla çalışan mercek, ayna ve prizma gibi parçalara ne ad verilir?",
+   "sec": [
+    "Optik parça",
+    "Elektrikli parça",
+    "Yakıt parçası",
+    "Saydam olmayan parça"
+   ],
+   "a": "Işığı yönlendiren bu parçalara optik parça denir."
+  },
+  {
+   "s": "Elif gölün karşı kıyısındaki kuşu izlemek istiyor. Hangi aracı seçmelidir?",
+   "sec": [
+    "Dürbün",
+    "Büyüteç",
+    "Mikroskop",
+    "Yakın gözlüğü"
+   ],
+   "a": "Dürbün yeryüzündeki uzak cisimleri yakındaymış gibi gösterir."
+  },
+  {
+   "s": "Fotoğraf makinesinin öndeki mercek düzeni ne işe yarar?",
+   "sec": [
+    "Işığı duyarlı yüzeyde toplar",
+    "Işığı geldiği yere yollar",
+    "Işığın rengini tümüyle siler",
+    "Makineye elektrik üretir"
+   ],
+   "a": "Dışarıdan gelen ışık içerideki duyarlı yüzeyde toplanır ve net görüntü kaydedilir."
+  },
+  {
+   "s": "Göz doktorunun dört notu var:\nI. Ayla: kitabı bulanık, tabelayı net görüyor.\nII. Mert: tahtayı bulanık, telefonu net görüyor.\nIII. Sude: otobüs numarasını seçemiyor, kitabı rahat okuyor.\nKalın kenarlı mercek kimlere uygundur?",
+   "sec": [
+    "Mert ve Sude",
+    "Ayla ve Mert",
+    "Yalnız Ayla",
+    "Ayla ve Sude"
+   ],
+   "zor": true,
+   "a": "Mert ve Sude uzağı net göremiyor. Ayla yakını net göremiyor; ona ince kenarlı mercek uygundur."
+  },
+  {
+   "s": "Bir mikroskopta göze yakın mercek 10 kat, cisme yakın mercek 4, 10 ya da 40 kat büyütebiliyor. Toplam büyütmenin 100 kat olması için cisme yakın hangi mercek seçilmelidir?",
+   "sec": [
+    "10 kat büyüten",
+    "4 kat büyüten",
+    "40 kat büyüten",
+    "Hiçbir mercek takılmamalı"
+   ],
+   "zor": true,
+   "a": "Büyütmeler çarpılır: 10 × 10 = 100. Öteki seçimlerde 40 ve 400 kat olur."
+  },
+  {
+   "s": "Şemada ‘Hayır’ kutusuna yazılması gereken hangisidir?",
+   "sec": [
+    "Kalın kenarlı mercek",
+    "İnce kenarlı mercek",
+    "Düz ayna",
+    "Büyüteç"
+   ],
+   "zor": true,
+   "a": "Işık toplanmayacak, dağıtılacaksa kalın kenarlı mercek gerekir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "karar",
+      "m": "Işık toplanacak mı?",
+      "hayir": "?"
+     },
+     {
+      "s": "islem",
+      "m": "İnce kenarlı mercek"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Sınıf üç iş için araç seçiyor: pulun desenini incelemek, Satürn'ü görmek, soğan zarındaki hücreleri görmek. Doğru sıra hangisidir?",
+   "sec": [
+    "Büyüteç – teleskop – mikroskop",
+    "Mikroskop – dürbün – büyüteç",
+    "Büyüteç – mikroskop – teleskop",
+    "Dürbün – teleskop – büyüteç"
+   ],
+   "zor": true,
+   "a": "Pul yakında ve görünür: büyüteç. Satürn uzayda: teleskop. Hücre gözle görülmez: mikroskop."
+  },
+  {
+   "s": "Yakını net göremeyen birinin gözlüğü ışığa ne yapar?",
+   "sec": [
+    "Biraz toplar",
+    "Biraz dağıtır",
+    "Geri yansıtır",
+    "Hiç etkilemez"
+   ],
+   "a": "Yakın gözlüğünde ince kenarlı mercek vardır; ince kenarlı mercek ışığı toplar."
+  },
+  {
+   "s": "Projeksiyon cihazı ne yapar?",
+   "sec": [
+    "Küçük resmin büyük görüntüsünü perdede oluşturur",
+    "Perdedeki büyük resmi küçültüp kâğıda basar",
+    "Gözle görülmeyen canlıları büyütüp sayar",
+    "Gökyüzündeki yıldızların ışığını toplar"
+   ],
+   "a": "Küçük resimden çıkan ışık mercekle perdeye yollanır ve görüntü büyür."
+  },
+  {
+   "s": "Hangisinde merceğe ihtiyaç **yoktur**?",
+   "sec": [
+    "Düz boy aynasında",
+    "Mikroskopta",
+    "Fotoğraf makinesinde",
+    "Yakın gözlüğünde"
+   ],
+   "a": "Boy aynası ışığı yansıtarak görüntü verir; ışığı kıran bir mercek gerekmez."
+  },
+  {
+   "s": "Resimdeki araçla Ay'a bakan kişi için hangisi doğrudur?",
+   "sec": [
+    "Ay'ı yakındaymış gibi görür",
+    "Ay'ı olduğundan uzakta görür",
+    "Ay'ı perdeye yansıtır",
+    "Ay'ın ışığını artırır"
+   ],
+   "a": "Teleskop uzaktan gelen ışığı toplar ve uzak cismi yakındaymış gibi gösterir. Ay'ın kendisinde bir şey değişmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔭 ➡️ 🌙"
+   }
+  },
+  {
+   "s": "TÜBİTAK UZAY'ın Optik Sistemler Araştırma Laboratuvarı hangi amaçla kurulmuştur?",
+   "sec": [
+    "Yerli uyduların optik parçalarını ülkemizde üretmek",
+    "Uydular için roket yakıtı hazırlamak",
+    "Okullara numaralı gözlük dağıtmak",
+    "Sinemalar için film çekmek"
+   ],
+   "a": "Laboratuvar, uydu kameralarının mercek, ayna ve prizma gibi parçaları için çalışır."
+  },
+  {
+   "s": "Fotoğraf makinesi ile gözün ortak yanı hangisidir?",
+   "sec": [
+    "İkisinde de ışığı toplayan bir mercek vardır",
+    "İkisi de gördüğünü kâğıda basar",
+    "İkisi de ışığı kendisi üretir",
+    "İkisinde de kalın kenarlı tek mercek bulunur"
+   ],
+   "a": "Göz merceği de makinenin mercek düzeni de ışığı, ışığa duyarlı bölümde toplar."
+  },
+  {
+   "s": "Mikroskopta neden birden çok mercek bulunur?",
+   "sec": [
+    "Birinin büyüttüğünü öteki yeniden büyütsün diye",
+    "Birinin topladığı ışığı öteki söndürsün diye",
+    "İki kişi aynı anda bakabilsin diye",
+    "Cismin gerçek boyunu uzatsın diye"
+   ],
+   "a": "Mercekler art arda büyütür. Böylece gözle görülmeyen ayrıntı görünür olur."
+  },
+  {
+   "s": "Grafikte bir optikçinin bir günde sattığı gözlük camları var. Işığı dağıtan kaç cam satılmıştır?",
+   "sec": [
+    "14",
+    "10",
+    "6",
+    "24"
+   ],
+   "a": "Işığı dağıtan kalın kenarlı mercek uzak gözlüğünde kullanılır: 14 cam.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Satılan cam sayısı",
+    "veri": [
+     [
+      "Uzak gözlüğü",
+      14
+     ],
+     [
+      "Yakın gözlüğü",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Selin annesinin gözlüğünü yazıya yaklaştırınca harfler **büyüyor**. Annesi gözlüğü çıkarınca hangisinde zorlanır?",
+   "sec": [
+    "Kitap okurken",
+    "Karşı dağa bakarken",
+    "Uzaktaki tabelayı okurken",
+    "Ay'a bakarken"
+   ],
+   "zor": true,
+   "a": "Harfleri büyüten cam ince kenarlıdır. Bu camı yakını net göremeyen kişi kullanır."
+  },
+  {
+   "s": "Dört öğrenci araçları gruplandırdı. Kimin grubu **hatalıdır**?",
+   "sec": [
+    "Can: Dürbün ve büyüteç, hücre incelemek içindir",
+    "Ela: Teleskop ve dürbün, uzaktaki cisim içindir",
+    "Ege: Göz ve fotoğraf makinesi, ışığı toplar",
+    "Naz: Büyüteç ve yakın gözlüğü, ince kenarlıdır"
+   ],
+   "zor": true,
+   "a": "Hücre gözle görülemeyecek kadar küçüktür ve mikroskopla incelenir."
+  },
+  {
+   "s": "Büyük bir gözlemevi, ana parçası 8 metre genişliğinde bir teleskop yapacak. Cam mercek yerine ayna seçiliyor. En güçlü gerekçe hangisidir?",
+   "sec": [
+    "Dev mercek çok ağır olur ve kendi ağırlığıyla bükülür",
+    "Mercekler gece ışığı geçirmez",
+    "Aynalar ışığı kendisi üretir",
+    "Mercek yalnız yakındaki cisimler için çalışır"
+   ],
+   "zor": true,
+   "a": "Mercek yalnız kenarından tutulabilir. Ayna ise arkasından desteklenebilir; bu yüzden büyük yapılabilir."
+  },
+  {
+   "s": "Baran iki gözlük camına bakıyor. Tabloyu doldur:\nK camı: orta 2 mm, kenar 5 mm\nL camı: orta 4 mm, kenar 2 mm\nKitabı net görüp tahtayı bulanık gören Zeynep ile tersini yaşayan dedesi hangi camı kullanır?",
+   "sec": [
+    "Zeynep K, dedesi L",
+    "Zeynep L, dedesi K",
+    "İkisi de K",
+    "İkisi de L"
+   ],
+   "zor": true,
+   "a": "Zeynep uzağı net göremiyor: kalın kenarlı K. Dedesi yakını net göremiyor: ince kenarlı L."
+  },
+  {
+   "s": "Hücreyi görmek isteyen bir öğrenci büyüteçle başarılı olamadı. Bunun nedeni hangisidir?",
+   "sec": [
+    "Büyütecin yeterince büyütememesi",
+    "Büyütecin ışığı dağıtması",
+    "Hücrenin çok uzakta olması",
+    "Hücrenin ışığı yansıtmaması"
+   ],
+   "a": "Büyüteç de büyütür ama hücre için mikroskop kadar büyütme gerekir."
+  },
+  {
+   "s": "Yazısı bulanık görünen bir projeksiyonda görevli merceği ileri geri oynatıyor. Amacı nedir?",
+   "sec": [
+    "Perdede net görüntü oluşturmak",
+    "Merceği kalın kenarlı yapmak",
+    "Perdeyi büyütmek",
+    "Lambanın rengini değiştirmek"
+   ],
+   "a": "Merceğin yeri değişince ışığın toplandığı yer de değişir; görüntü perdede netleşir."
+  },
+  {
+   "s": "Resimdeki mercek aşağıdakilerin hangisinde kullanılır?",
+   "sec": [
+    "Uzağı göremeyenin gözlüğünde",
+    "Yakını göremeyenin gözlüğünde",
+    "Büyüteçte",
+    "Gözün içinde"
+   ],
+   "a": "Resimde ışınlar dağılıyor: kalın kenarlı mercek. Uzağı net göremeyen kişinin gözlüğünde bulunur.",
+   "r": {
+    "tur": "mercek",
+    "ad": "kalin"
+   }
+  },
+  {
+   "s": "Aynı tür gözlük kullanan iki arkadaş gözlüklerini değiştirmek istiyor. Doğrusu hangisidir?",
+   "sec": [
+    "Değiştirmemeli, çünkü gözlük kişiye özeldir",
+    "Değiştirebilir, çünkü bütün camlar aynıdır",
+    "Değiştirebilir, çünkü çerçeveler benzerdir",
+    "Değiştirmemeli, çünkü cam ışığı geçirmez"
+   ],
+   "a": "Her gözün ihtiyacı farklıdır. Merceği göz doktoru belirler."
+  },
+  {
+   "s": "Bir saat ustası minicik dişlileri onarırken gözüne küçük bir mercek takıyor. Bu mercek hangisi olmalıdır?",
+   "sec": [
+    "İnce kenarlı, çünkü yakını büyütür",
+    "Kalın kenarlı, çünkü yakını büyütür",
+    "İnce kenarlı, çünkü ışığı dağıtır",
+    "Kalın kenarlı, çünkü ışığı toplar"
+   ],
+   "a": "Dişli yakında ve küçük; onu büyük gösteren ince kenarlı mercektir."
+  },
+  {
+   "s": "Uydu kamerasındaki optik düzenin görevi hangisidir?",
+   "sec": [
+    "Yeryüzünden gelen ışığı toplamak",
+    "Uydunun hızını artırmak",
+    "Güneş'in ısısını depolamak",
+    "Uyduyu Dünya'ya indirmek"
+   ],
+   "a": "Kamera, yeryüzünden gelen ışığı toplayarak görüntü oluşturur."
+  },
+  {
+   "s": "Hangi cümle yalnız mikroskop için doğrudur?",
+   "sec": [
+    "Gözle görülmeyen küçük canlıları gösterir",
+    "Uzaktaki gemiyi yakın gösterir",
+    "Görüntüyü kocaman perdeye yollar",
+    "Uzaydaki gezegenleri izletir"
+   ],
+   "a": "Öteki cümleler sırasıyla dürbün, projeksiyon ve teleskop içindir."
+  },
+  {
+   "s": "Resimde fotoğraf makinesinin çalışma sırası var. Soru işaretine hangisi gelir?",
+   "sec": [
+    "Mercek ışığı toplar",
+    "Mercek ışığı üretir",
+    "Ayna ışığı yok eder",
+    "Işık cisme geri döner"
+   ],
+   "a": "Cisimden gelen ışık önce merceğe ulaşır, mercek onu duyarlı yüzeyde toplar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Cisimden ışık gelir",
+     "?",
+     "Işık duyarlı yüzeye düşer",
+     "Görüntü kaydedilir"
+    ]
+   }
+  },
+  {
+   "s": "Bir alet kutusunda dört etiket var ama biri yanlış yapıştırılmış. Hangisi yanlıştır?",
+   "sec": [
+    "Yakın gözlüğü: ışığı dağıtan mercek",
+    "Büyüteç: ışığı toplayan mercek",
+    "Uzak gözlüğü: ışığı dağıtan mercek",
+    "Göz: ışığı toplayan mercek"
+   ],
+   "zor": true,
+   "a": "Yakın gözlüğünde ışığı toplayan ince kenarlı mercek bulunur."
+  },
+  {
+   "s": "Umut evindeki merceği denedi: Kitabı büyük gösterdi ve kol uzaklığından bakınca karşıdaki binayı ters gösterdi. Bu mercek aşağıdaki işlerden hangisine uygun **değildir**?",
+   "sec": [
+    "Uzağı göremeyen birine gözlük yapmaya",
+    "Pulun ayrıntısını büyütmeye",
+    "Işığı bir yüzeyde toplamaya",
+    "Yakındaki küçük yazıyı okumaya"
+   ],
+   "zor": true,
+   "a": "Mercek ince kenarlıdır. Uzağı net göremeyen kişiye kalın kenarlı mercek gerekir."
+  },
+  {
+   "s": "Daire grafiği, bir sınıfın gözlem gezisinde kullandığı araçları gösteriyor. **Uzaktaki** cisimler için yapılmış araçları kaç öğrenci kullanmıştır?",
+   "sec": [
+    "13",
+    "9",
+    "17",
+    "11"
+   ],
+   "zor": true,
+   "a": "Dürbün (9) ve teleskop (4) uzaktaki cisimler içindir: 9 + 4 = 13.",
+   "h": "9+4",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Kullanılan araç (öğrenci)",
+    "veri": [
+     [
+      "Dürbün",
+      9
+     ],
+     [
+      "Teleskop",
+      4
+     ],
+     [
+      "Büyüteç",
+      8
+     ],
+     [
+      "Mikroskop",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir yazılımcı, telefon kamerasını ‘göz’ olarak kullanan bir robot yapıyor. Kameranın camına buğu oturunca görüntü bulanıklaşıyor. Gözde buna en çok benzeyen durum hangisidir?",
+   "sec": [
+    "Göz merceğinin saydamlığını yitirmesi",
+    "Kirpiklerin biraz uzaması",
+    "Gözlük çerçevesinin eskimesi",
+    "Odadaki ışığın renginin değişmesi"
+   ],
+   "zor": true,
+   "a": "İki durumda da ışığın geçtiği saydam parça bulanıklaşır; ışık düzgün toplanamaz."
+  },
+  {
+   "s": "Hangisi ince kenarlı merceğin kullanıldığı yerlerden biri **değildir**?",
+   "sec": [
+    "Uzağı net göremeyenin gözlüğü",
+    "Yakını net göremeyenin gözlüğü",
+    "Büyüteç",
+    "Fotoğraf makinesinin ana merceği"
+   ],
+   "a": "Uzak gözlüğünde kalın kenarlı mercek vardır."
+  },
+  {
+   "s": "Teleskop ile mikroskobun farkı hangisidir?",
+   "sec": [
+    "Teleskop uzak, mikroskop çok küçük cisimler içindir",
+    "Teleskop çok küçük, mikroskop uzak cisimler içindir",
+    "Teleskop gündüz, mikroskop yalnız gece kullanılır",
+    "Teleskop ışık üretir, mikroskop ışığı yok eder"
+   ],
+   "a": "Biri uzaktan gelen ışığı toplar, öteki yakındaki çok küçük cismi büyütür."
+  },
+  {
+   "s": "Şemada boş bırakılan bölüme hangisi gelmelidir?",
+   "sec": [
+    "ışığı dağıtır",
+    "ışığı toplar",
+    "yazıyı büyütür",
+    "ışığı üretir"
+   ],
+   "a": "Uzak gözlüğünün camı kalın kenarlıdır; ışığı dağıtır.",
+   "r": {
+    "tur": "venn",
+    "a": "Yakın gözlüğü",
+    "b": "Uzak gözlüğü",
+    "ayriA": [
+     "ışığı toplar"
+    ],
+    "ayriB": [
+     "?"
+    ],
+    "ortak": [
+     "ışığı kırar"
+    ]
+   }
+  },
+  {
+   "s": "Mercekli araçlarla ilgili hangi davranış **tehlikelidir**?",
+   "sec": [
+    "Dürbünle Güneş'e bakmak",
+    "Dürbünle Ay'a bakmak",
+    "Büyüteçle yaprağa bakmak",
+    "Mikroskopla tuz tanesine bakmak"
+   ],
+   "a": "Mercek güneş ışığını toplar ve göze kalıcı zarar verebilir."
+  },
+  {
+   "s": "Yaşlanan birçok insan kitabı uzakta tutarak okur. Onlara yardımcı olan gözlükte ne bulunur?",
+   "sec": [
+    "Ortası kenarından kalın cam",
+    "Kenarı ortasından kalın cam",
+    "Her yeri eşit kalınlıkta düz cam",
+    "Işığı dağıtan cam"
+   ],
+   "a": "Yakını net göremeyen kişi, ortası kalın yani ince kenarlı mercek kullanır."
+  },
+  {
+   "s": "Hangi iş–araç eşleştirmesi doğrudur?",
+   "sec": [
+    "Maçı tribünden yakın görmek – dürbün",
+    "Parmak izini incelemek – teleskop",
+    "Sunumu perdeye vermek – mikroskop",
+    "Kan hücresine bakmak – büyüteç"
+   ],
+   "a": "Saha uzaktadır, dürbün uygundur. Ötekiler sırayla büyüteç, projeksiyon ve mikroskop ister."
+  },
+  {
+   "s": "Resimdeki ışın yolu hangi aracın ana parçasında görülebilir?",
+   "sec": [
+    "Büyüteçte",
+    "Uzağı göremeyenin gözlüğünde",
+    "Düz pencere camında",
+    "Boy aynasında"
+   ],
+   "a": "Işınlar bir noktada toplanıyor: ince kenarlı mercek. Büyüteç bu mercekle yapılır.",
+   "r": {
+    "tur": "mercek",
+    "ad": "ince",
+    "adsiz": true
+   }
+  },
+  {
+   "s": "Göz merceği yakına bakarken şişkinleşir, uzağa bakarken yassılaşır. Daha şişkin mercek ışığı daha güçlü topladığına göre hangisi söylenebilir?",
+   "sec": [
+    "Yakına bakarken ışığın daha çok toplanması gerekir",
+    "Uzağa bakarken ışığın daha çok toplanması gerekir",
+    "Yakına bakarken göz ışığı dağıtır",
+    "Uzağa bakarken göz merceği yok olur"
+   ],
+   "a": "Yakına bakarken mercek şişkinleşiyorsa o anda daha güçlü toplama gerekiyor demektir."
+  },
+  {
+   "s": "Bir müze, 2 mm'lik bir mührün üzerindeki deseni kalabalık bir salona aynı anda göstermek istiyor. En uygun yol hangisidir?",
+   "sec": [
+    "Mührü yakından çekip projeksiyonla perdeye vermek",
+    "Her izleyiciye uzaktan bakması için dürbün dağıtmak",
+    "Mührü teleskopla salonun arkasından izletmek",
+    "Mührün önüne kalın kenarlı bir mercek koymak"
+   ],
+   "zor": true,
+   "a": "Kamera küçük deseni kaydeder, projeksiyon da büyük görüntüsünü herkese gösterir. Kalın kenarlı mercek deseni küçültürdü."
+  },
+  {
+   "s": "Işık toplama gücü genişlikle arttığına göre, sönük bir yıldızı görmek için hangi teleskop daha uygundur? (Öteki her şey aynı.)\nK: 6 cm, L: 10 cm, M: 20 cm, N: 15 cm genişlikte mercek",
+   "sec": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "zor": true,
+   "a": "En geniş mercek en çok ışığı toplar. Sönük yıldızlar için M daha uygundur."
+  },
+  {
+   "s": "Yerli bir uydunun görüntüleri bulanık geliyor. Mühendisler sırayla bakıyor: Yeryüzü iyi aydınlanmış, bilgisayar görüntüyü eksiksiz alıyor, ışığa duyarlı yüzey sağlam. Geriye hangi ihtimal kalır?",
+   "sec": [
+    "Mercek düzeni ışığı duyarlı yüzeyde toplayamıyordur",
+    "Mercek düzeni gereğinden fazla elektrik üretiyordur",
+    "Yeryüzü uyduya hiç ışık göndermiyordur",
+    "Bilgisayar görüntüyü yanlış renge boyuyordur"
+   ],
+   "zor": true,
+   "a": "Işık var, duyarlı yüzey sağlam, aktarım eksiksiz. Netliği sağlayan mercek düzeni ise henüz denetlenmemiştir."
+  },
+  {
+   "s": "Üç kardeşin gözlük camları yazıya yakın tutuluyor: Ada'nınki harfi büyütüyor, Efe'ninki küçültüyor, İpek'inki de küçültüyor. Gözlükleri yokken hangisi beklenir?",
+   "sec": [
+    "Efe ile İpek tahtayı, Ada kitabı bulanık görür",
+    "Efe ile İpek kitabı, Ada tahtayı bulanık görür",
+    "Üçü de yalnız kitabı bulanık görür",
+    "Üçü de yalnız tahtayı bulanık görür"
+   ],
+   "zor": true,
+   "a": "Küçülten cam kalın kenarlıdır: Efe ve İpek uzağı net göremez. Büyüten cam ince kenarlıdır: Ada yakını net göremez."
+  }
+ ]
+}

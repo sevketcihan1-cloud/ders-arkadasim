@@ -1,0 +1,926 @@
+{
+ "id": "6bil-08",
+ "ad": "İleri Düzey Arama",
+ "simge": "🔎",
+ "ozet": "Arama motorunun nasıl çalıştığını, arama işleçleriyle sonuçları nasıl daraltacağımızı ve web araçlarını nasıl seçeceğimizi öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Milyarlarca sayfanın içinden aradığını birkaç saniyede bulmak sihir gibi görünür. Aslında arama motoru sen yazmadan çok önce çalışmaya başlamıştır. Nasıl çalıştığını bilirsen ona daha iyi soru sorarsın."
+  },
+  {
+   "t": "p",
+   "m": "Arama motoru önce **tarar**: küçük programlar bağlantıdan bağlantıya geçerek sayfaları dolaşır. Sonra **dizinler**: sayfadaki sözcükleri, kitabın arkasındaki dizine benzer dev bir listeye yerleştirir. Sen arama yapınca da bu listeden uygun sayfaları bulur ve **sıralar**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tarama: sayfaları dolaş",
+     "Dizinleme: sözcükleri listeye yaz",
+     "Arama: kullanıcı sözcük yazar",
+     "Sıralama: uygun sayfaları diz"
+    ]
+   },
+   "alt": "Bir arama sonucunun ekrana gelene kadar geçtiği yol"
+  },
+  {
+   "t": "p",
+   "m": "Sıralama; sözcüklerin uygunluğuna, sayfanın yeniliğine, bazen bulunduğun yere göre yapılır. Bu yüzden **ilk sonuç en doğru sonuç demek değildir**; yalnızca motorun “en uygun” diye tahmin ettiği sonuçtur."
+  },
+  {
+   "t": "baslik",
+   "m": "Arama işleçleri"
+  },
+  {
+   "t": "p",
+   "m": "Arama kutusuna yazılan, sonuçları daraltan özel işaret ve sözcüklere **arama işleci** denir. En çok işine yarayacak beş tanesi şunlar:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İşleç",
+    "Ne yapar?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "“ ” (tırnak)",
+     "Sözcükleri tam bu sırayla, yan yana arar",
+     "“uçan balık türleri”"
+    ],
+    [
+     "- (eksi)",
+     "Yazdığın sözcüğün geçtiği sayfaları çıkarır",
+     "yunus -emre"
+    ],
+    [
+     "site:",
+     "Yalnız yazdığın sitede arar",
+     "deprem site:ornek.gov.tr"
+    ],
+    [
+     "filetype:",
+     "Yalnız o türdeki dosyaları arar",
+     "su döngüsü filetype:pdf"
+    ],
+    [
+     "intitle:",
+     "Sözcüğü sayfanın başlığında arar",
+     "intitle:volkan"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "İki yazım kuralına dikkat et: İki noktadan sonra **boşluk bırakılmaz**. Eksi işareti çıkarılacak sözcüğe **bitişik**, önceki sözcükten ayrı yazılır. İşleçler arama motoruna göre değişebilir; beklediğin sonuç gelmezse motorun yardım sayfasına bak."
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir yunus balıklarını araştırıyor ama karşısına hep şair Yunus Emre çıkıyor. Aramasını **yunus -emre** diye yazınca “emre” sözcüğünün geçtiği sayfalar listeden çıkıyor. Sunum dosyası isterse bir de **filetype:pptx** ekleyebilir."
+  },
+  {
+   "t": "baslik",
+   "m": "Web araçlarını seçmek"
+  },
+  {
+   "t": "p",
+   "m": "Web yalnız okunacak sayfalardan oluşmaz. Tarayıcıda çalışan **etkileşimli web araçlarıyla** zihin haritası çizebilir, anket hazırlayabilir, ortak panoya not bırakabilir, haritada gezebilirsin. Yeni bir araç görünce şunları sor:"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Amaç:** Benim işimi görüyor mu, daha basit bir yol var mı?",
+    "**Güvenlik:** Üyelik, kişisel bilgi ya da gereksiz izin istiyor mu? Yaş sınırı nedir?",
+    "**Kolaylık:** Dili anlaşılır mı, reklamı az mı, işimi kaydedip dışarı alabiliyor muyum?"
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Arama işleci",
+    "b": "Web aracı",
+    "ayriA": [
+     "Sonuçları süzer",
+     "Kutuya yazılır"
+    ],
+    "ayriB": [
+     "Ürün hazırlatır",
+     "Sitede çalışır"
+    ],
+    "ortak": [
+     "Amaca göre seçilir"
+    ]
+   },
+   "alt": "İşleç ile web aracı farklı işlere yarar, ikisi de amaca göre seçilir"
+  },
+  {
+   "t": "ipucu",
+   "m": "Önce işleçsiz ara. Sonuçlar dağınıksa **bir** işleç ekle ve neyin değiştiğine bak. Hepsini birden eklersen aradığın sayfayı da dışarıda bırakabilirsin."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Süzgeç kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İşleçleri üst üste konmuş **süzgeçler** gibi düşün. Her süzgeç bazı sayfaları tutar, bazılarını eler. Altı küçük karta sayfa adları yaz: “Volkan nedir – pdf”, “Volkan maketi – web”, “Volkan adlı film – web”..."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "volkan: 6 sayfa",
+       "volkan -film: 4 sayfa",
+       "volkan -film filetype:pdf: 2 sayfa"
+      ]
+     },
+     "alt": "Her yeni işleç kart sayısını azaltıyor"
+    },
+    {
+     "t": "p",
+     "m": "Masaya altı kartı diz. Önce “-film” süzgecini uygula: üzerinde “film” yazanları kaldır. Sonra “filetype:pdf” süzgecini uygula: pdf olmayanları kaldır. Elinde kalanlar sonuç listendir."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi süzgeçleri ters sırayla uygula. Aynı kartlar kaldı, değil mi? Çünkü sayfanın kalması için **bütün** koşulları sağlaması gerekir."
+    }
+   ],
+   "soru": {
+    "s": "Kartlarda “filetype:pdf” ve “-film” süzgeçleri var. Hangi kart kalır?",
+    "sec": [
+     "Volkanların oluşumu – pdf",
+     "Volkan filmi tanıtımı – pdf",
+     "Volkanların oluşumu – web"
+    ],
+    "a": "Kalan kart hem pdf olmalı hem de üzerinde “film” geçmemelidir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kütüphaneciye sorar gibi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran kütüphaneye girip “Kitap istiyorum” dedi. Kütüphaneci gülümsedi: “On bin kitabımız var!” Baran biraz düşündü: “Denizle ilgili olsun.” Hâlâ iki yüz kitap vardı."
+    },
+    {
+     "t": "p",
+     "m": "“Deniz fenerleriyle ilgili olsun, roman **olmasın**, yalnız **çocuk bölümünden** olsun” deyince kütüphaneci üç kitap getirdi. Baran farkında olmadan işleç kullanmıştı!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Baran'ın sözü",
+      "Aramadaki karşılığı"
+     ],
+     "sat": [
+      [
+       "Tam olarak “deniz feneri”",
+       "tırnak"
+      ],
+      [
+       "Roman olmasın",
+       "eksi"
+      ],
+      [
+       "Yalnız çocuk bölümünden",
+       "site:"
+      ],
+      [
+       "Adında “fener” geçsin",
+       "intitle:"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Arama kutusuna yazmadan önce isteğini bir kütüphaneciye söyler gibi içinden kur. “Olsun”, “olmasın”, “yalnız şurada” sözlerin işleçlerini gösterir."
+    }
+   ],
+   "soru": {
+    "s": "“Tarifte **fındık olmasın**” isteği hangi işlece karşılık gelir?",
+    "sec": [
+     "Eksi işaretine",
+     "Tırnak işaretine",
+     "intitle: işlecine"
+    ],
+    "a": "Eksi işareti, yazılan sözcüğün geçtiği sayfaları sonuçlardan çıkarır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Önce sonucu hayal et",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Aramaya **sondan** başla. Gözünü kapat ve bulmak istediğin sayfayı hayal et. Başlığında ne yazıyor? İçinde hangi sözcükler geçiyor? Bir dosya mı, web sayfası mı? Kimin sitesinde duruyor?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hayalindeki sayfa",
+      "Arama ifadesi"
+     ],
+     "sat": [
+      [
+       "Başlığında “göç” olan bir yazı",
+       "intitle:göç"
+      ],
+      [
+       "Bir kurumun hazırladığı pdf broşür",
+       "broşür filetype:pdf"
+      ],
+      [
+       "İçinde tam “leylek göç yolu” geçen sayfa",
+       "“leylek göç yolu”"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Soru cümlesi yazmak yerine **cevabın cümlesini** de arayabilirsin. “Leylekler nereye gider?” yerine “leylekler kışı ... geçirir” diye düşün; sayfalarda soru değil, çoğu kez cevap yazılıdır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Hayalindeki sayfa çıkmıyorsa hayali değiştir: belki konuyu başka sözcükle anlatıyorlardır (“göçmen kuş”, “göç rotası”)."
+    }
+   ],
+   "soru": {
+    "s": "Aradığın sayfanın başlığında “bisiklet bakımı” yazdığını düşünüyorsun. En uygun başlangıç hangisidir?",
+    "sec": [
+     "intitle:bisiklet",
+     "filetype:pdf",
+     "-bisiklet"
+    ],
+    "a": "Başlıkta geçen sözcüğü aramak için intitle: kullanılır; eksi ise bisikleti tümüyle çıkarırdı."
+   }
+  }
+ ],
+ "derin": [
+  "Arama motoru internetin kendisini değil, önceden hazırladığı **dizini** arar. Bu yüzden çok hızlıdır. Ama aynı nedenle bugün açılan bir sayfa henüz taranmamışsa listede görünmeyebilir. Okul sistemi gibi şifreyle girilen sayfalar da genellikle dizinde yer almaz.",
+  "Neden iki kişi aynı sözcüğü yazınca farklı sonuç görebilir? Motor bulunduğun yeri, dili ve bazen eski aramalarını da hesaba katar. “Eczane” yazan biri Van'da, öteki Muğla'da ise listeleri elbette farklı olur. Bu kolaylıktır, ama görmediğin sonuçlar olabileceğini de unutma.",
+  "Tırnak güçlü bir işleçtir, bazen fazla güçlü. “Ay'a ilk kim ayak bastı” ifadesini tırnakla ararsan yalnız bu sözleri aynen taşıyan sayfalar gelir. Cevabı “Ay'a ayak basan ilk insan” diye yazmış çok iyi bir sayfayı kaçırabilirsin. Tırnağı şarkı adı, atasözü, kitap adı gibi değişmeyen ifadelerde kullanmak daha akıllıcadır.",
+  "İşleçler bilginin doğruluğunu ölçmez, yalnız yığını küçültür. site: ile bir kuruma ulaşsan bile tarihine ve yazarına bakman gerekir. İleride veri tabanlarında ve programlamada da aynı düşünceyi göreceksin: koşulları birleştirip listeyi süzmek."
+ ],
+ "ornekler": [
+  {
+   "soru": "Kerem “mercan” araştırıyor ama karşısına hep Mercan adlı bir mahalle çıkıyor. Aramasını nasıl düzeltir?",
+   "adimlar": [
+    "İstenmeyen sayfalarda ortak sözcüğü bulur: “mahalle”.",
+    "Bu sözcüğü eksi ile çıkarır.",
+    "Eksiyi sözcüğe bitişik yazar."
+   ],
+   "sonuc": "mercan -mahalle"
+  },
+  {
+   "soru": "Azra, yalnız ornekmuze.gov.tr sitesinde “sikke” ile ilgili sayfaları görmek istiyor. Ne yazmalı?",
+   "adimlar": [
+    "Aradığı sözcük “sikke”.",
+    "Tek sitede aramak için site: gerekir.",
+    "İki noktadan sonra boşluk bırakılmaz."
+   ],
+   "sonuc": "sikke site:ornekmuze.gov.tr"
+  },
+  {
+   "soru": "Umut'un “ filetype: pdf su tasarrufu ” araması pdf dosyalarına daralmadı. Yanlış nerede?",
+   "adimlar": [
+    "İşleç doğru seçilmiş: dosya türü için filetype:.",
+    "Yazıma bakılır: iki nokta ile pdf arasında boşluk var.",
+    "Boşluk kaldırılır."
+   ],
+   "sonuc": "su tasarrufu filetype:pdf"
+  },
+  {
+   "soru": "Beş sayfa var: 1) Arı nedir (web) 2) Arı oyunu (web) 3) Arı kovanı (pdf) 4) Arı oyunu kuralları (pdf) 5) Arıların dansı (pdf). “arı -oyunu filetype:pdf” araması hangilerini getirir? (Her sayfada “arı” geçiyor; başlıktaki sözcükler sayfada da geçiyor.)",
+   "adimlar": [
+    "-oyunu koşulu 2 ve 4'ü çıkarır; 1, 3, 5 kalır.",
+    "filetype:pdf koşulu web sayfası olan 1'i çıkarır.",
+    "Geriye iki koşulu da sağlayan sayfalar kalır."
+   ],
+   "sonuc": "3 ve 5 numaralı sayfalar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "İlk sırada çıkan sonuç en doğru bilgidir.",
+   "dogru": "Sıralama uygunluk tahminidir, doğruluk ölçüsü değildir. Birkaç sonucu açıp karşılaştır."
+  },
+  {
+   "yanlis": "Ne kadar çok işleç yazarsam o kadar iyi sonuç bulurum.",
+   "dogru": "Her işleç bazı sayfaları eler. Fazlası aradığın sayfayı da eleyebilir. Teker teker ekle."
+  },
+  {
+   "yanlis": "“site: ornek.org” ile “site:ornek.org” aynıdır.",
+   "dogru": "İki noktadan sonra boşluk bırakılınca işleç beklendiği gibi çalışmaz. Bitişik yazılır."
+  },
+  {
+   "yanlis": "Çok bilinen her web aracına hemen üye olabilirim.",
+   "dogru": "Önce amaç, yaş sınırı ve istenen bilgiler incelenir; üyelik kararı yetişkinle verilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Arama motorunun sayfaları bağlantıdan bağlantıya geçerek dolaşmasına ne denir?",
+   "sec": [
+    "Tarama",
+    "Sıralama",
+    "Yazdırma",
+    "Sıkıştırma"
+   ],
+   "a": "Küçük programlar sayfaları dolaşır; bu işe tarama denir."
+  },
+  {
+   "s": "Arama kutusuna yazılan ve sonuçları daraltan özel işaretlere ne denir?",
+   "sec": [
+    "Arama işleci",
+    "Dosya uzantısı",
+    "Dijital ayak izi",
+    "Ağ bileşeni"
+   ],
+   "a": "Tırnak, eksi, site: gibi işaretler arama işlecidir."
+  },
+  {
+   "s": "Bir sözcüğün geçtiği sayfaları sonuçlardan **çıkarmak** için hangisi kullanılır?",
+   "sec": [
+    "- (eksi)",
+    "“ ” (tırnak)",
+    "site:",
+    "intitle:"
+   ],
+   "a": "Eksi işareti kendisine bitişik yazılan sözcüğü dışlar."
+  },
+  {
+   "s": "Sözcükleri tam yazdığın sırayla ve yan yana aratmak için ne kullanırsın?",
+   "sec": [
+    "“ ” (tırnak)",
+    "- (eksi)",
+    "filetype:",
+    "site:"
+   ],
+   "a": "Tırnak içindeki ifade olduğu gibi aranır."
+  },
+  {
+   "s": "Resimdeki isteğe hangi arama ifadesi uygundur?",
+   "sec": [
+    "penguen filetype:pdf",
+    "penguen -pdf",
+    "intitle:penguen",
+    "“penguen pdf yok”"
+   ],
+   "a": "Dosya türü istendiği için filetype: kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐧 ➕ 📄 (yalnız pdf)"
+   }
+  },
+  {
+   "s": "Elif yalnız ornekokul.edu.tr sitesindeki “bilim şenliği” sayfalarını arıyor. Hangisini yazmalıdır?",
+   "sec": [
+    "bilim şenliği site:ornekokul.edu.tr",
+    "bilim şenliği -ornekokul.edu.tr",
+    "bilim şenliği filetype:ornekokul",
+    "intitle:ornekokul.edu.tr"
+   ],
+   "a": "Tek sitede arama site: işleciyle yapılır."
+  },
+  {
+   "s": "Hangi arama ifadesi **doğru yazılmıştır**?",
+   "sec": [
+    "gezegen filetype:pdf",
+    "gezegen filetype: pdf",
+    "gezegen file type:pdf",
+    "gezegen pdf:filetype"
+   ],
+   "a": "İşleç bitişik yazılır, iki noktadan sonra boşluk bırakılmaz."
+  },
+  {
+   "s": "Arama motorunun çalışma sırası hangisidir?",
+   "sec": [
+    "Tarama, dizinleme, sıralama",
+    "Sıralama, tarama, dizinleme",
+    "Dizinleme, sıralama, tarama",
+    "Sıralama, dizinleme, tarama"
+   ],
+   "a": "Önce sayfalar dolaşılır, listeye yazılır; arama yapılınca uygun olanlar sıralanır."
+  },
+  {
+   "s": "Baran “kaplan” hayvanını arıyor ama sonuçların çoğu “Kaplan Market” ile ilgili. Hangi değişiklik sorunu en doğrudan çözer?",
+   "sec": [
+    "kaplan -market",
+    "“kaplan market”",
+    "intitle:market",
+    "kaplan market hayvan"
+   ],
+   "a": "“market” geçen sayfalar çıkarılınca hayvanla ilgili sayfalar öne gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐯 ✅   🏪 ❌"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafikte bir aramanın adım adım sonuç sayısı var. Hangi işleç listeyi **en çok** azaltmıştır?",
+   "sec": [
+    "site:",
+    "-oyun",
+    "filetype:",
+    "Üçü de eşit"
+   ],
+   "a": "Azalmalar sırasıyla 900 − 700 = 200, 700 − 200 = 500, 200 − 100 = 100. En büyük azalma site: adımındadır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Sonuç sayısı (işleçler sırayla ekleniyor)",
+    "veri": [
+     [
+      "uzay",
+      900
+     ],
+     [
+      "-oyun",
+      700
+     ],
+     [
+      "site:",
+      200
+     ],
+     [
+      "filetype:",
+      100
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç öğrenci aynı atasözünün tam olarak geçtiği sayfaları arıyor.\nUmut: atasözünü tırnak içinde yazdı.\nAzra: atasözünden yalnız bir sözcük yazdı.\nKerem: her sözcüğün önüne eksi koydu.\nHangisi amacına en yakındır?",
+   "sec": [
+    "Umut",
+    "Azra",
+    "Kerem",
+    "Azra ve Kerem"
+   ],
+   "a": "Tırnak ifadeyi aynen arar. Azra'nın araması çok genişler, Kerem'inki istediği sözcükleri çıkarır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in aramaları:\n1. arı → çok geniş\n2. arı -oyun -film -şarkı -resim “arı kovanı sıcaklığı nasıl korunur” filetype:pdf → hiç sonuç yok\nBundan sonra en mantıklı adım hangisidir?",
+   "sec": [
+    "Koşulları azaltıp teker teker denemek",
+    "Daha çok eksi ekleyip yeniden aramak",
+    "Konunun internette olmadığına karar vermek",
+    "İlk aramadaki ilk sonucu doğru kabul etmek"
+   ],
+   "a": "Çok sayıda koşul birlikte sağlanamamıştır. Birkaçı kaldırılıp hangisinin işe yaradığı denenir.",
+   "zor": true
+  },
+  {
+   "s": "Sayfalardaki sözcüklerin aranabilir dev bir listeye yerleştirilmesine ne denir?",
+   "sec": [
+    "Dizinleme",
+    "Tarama",
+    "Yazdırma",
+    "Paylaşma"
+   ],
+   "a": "Dizin, kitabın arkasındaki sözcük listesine benzer."
+  },
+  {
+   "s": "“intitle:gökkuşağı” araması ne yapar?",
+   "sec": [
+    "Başlığında gökkuşağı geçen sayfaları arar",
+    "Gökkuşağı geçen sayfaları listeden çıkarır",
+    "Yalnız gökkuşağı resmi olan sayfaları arar",
+    "Gökkuşağı adlı tek bir sitenin içinde arar"
+   ],
+   "a": "intitle: sözcüğü sayfa başlığında arar."
+  },
+  {
+   "s": "Eksi işaretinin doğru yazımı hangisidir?",
+   "sec": [
+    "elma -telefon",
+    "elma - telefon",
+    "elma- telefon",
+    "-elma-telefon"
+   ],
+   "a": "Eksi çıkarılacak sözcüğe bitişik, önceki sözcükten ayrı yazılır."
+  },
+  {
+   "s": "Sınıfça aynı anda fikir notları yapıştırmak için hangi web aracı uygundur?",
+   "sec": [
+    "Ortak çevrim içi pano",
+    "Hava durumu sayfası",
+    "Yazım kılavuzu sitesi",
+    "Çevrim içi hesap makinesi"
+   ],
+   "a": "Ortak panoya birçok kişi aynı anda not ekleyebilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 👦 👧 ➡️ 📌 📝 📝"
+   }
+  },
+  {
+   "s": "Yeni bir web aracını seçerken hangi soru **en az** önemlidir?",
+   "sec": [
+    "Simgesi hangi renkte?",
+    "Yaş sınırı var mı?",
+    "Benden hangi bilgileri istiyor?",
+    "İşimi kaydedebiliyor muyum?"
+   ],
+   "a": "Simge rengi aracın işe yararlığını ya da güvenliğini göstermez."
+  },
+  {
+   "s": "“Küçük su birikintisi” anlamına gelen bir sözcüğü değil, **bir kitabın tam adını** arıyorsun: Rüzgârın Getirdiği Harita. En uygun arama hangisidir?",
+   "sec": [
+    "“Rüzgârın Getirdiği Harita”",
+    "rüzgâr harita hava",
+    "harita -rüzgâr",
+    "filetype:harita"
+   ],
+   "a": "Kitap adı değişmeyen bir ifadedir; tırnakla aynen aranır."
+  },
+  {
+   "s": "Hangi bilgi arama sonuçlarının sırasını **etkileyebilir**?",
+   "sec": [
+    "Arama yapılan yer",
+    "Ekranın parlaklığı",
+    "Klavyenin rengi",
+    "Masanın yüksekliği"
+   ],
+   "a": "“Eczane” gibi aramalarda bulunduğun yere yakın sonuçlar öne çıkabilir."
+  },
+  {
+   "s": "Arama motorunda bulamadığın sayfa için hangisi doğru bir açıklama **olabilir**?",
+   "sec": [
+    "Sayfa henüz taranmamış olabilir",
+    "Sayfanın yazısı çok küçük olabilir",
+    "Bilgisayarın hoparlörü kapalı olabilir",
+    "Sayfayı açan kişi başka odadadır"
+   ],
+   "a": "Motor dizinini arar; yeni açılan ya da şifreli sayfalar dizinde bulunmayabilir."
+  },
+  {
+   "s": "Dört sayfa:\nA: Güneş enerjisi (pdf)\nB: Güneş gözlüğü satışı (web)\nC: Güneş sistemi (pdf)\nD: Güneş gözlüğü rehberi (pdf)\n“güneş -gözlüğü filetype:pdf” hangilerini getirir? (Başlıktaki sözcükler sayfada da geçiyor.)",
+   "sec": [
+    "A ve C",
+    "A, C ve D",
+    "Yalnız B",
+    "C ve D"
+   ],
+   "a": "B ve D “gözlüğü” sözcüğü nedeniyle elenir. Kalan A ile C pdf'tir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem “Balinalar nasıl uyur?” sorusunu tırnak içinde arattı, yalnız iki soru sayfası çıktı, cevap yoktu. Nedeni hangisidir?",
+   "sec": [
+    "Cevap veren sayfalar başka sözcüklerle yazılmıştır",
+    "Balinalar hiçbir zaman uyumadığı için cevap yoktur",
+    "Tırnak işareti yalnız sayı aramalarında kullanılır",
+    "Arama motorları soru işaretli konuları dizine almaz"
+   ],
+   "a": "Tırnak yalnız aynen bu ifadeyi arar. “Balinaların uykusu” diye yazan iyi sayfalar dışarıda kalır.",
+   "zor": true
+  },
+  {
+   "s": "Aracın inceleme kartı:\n• Amaca uygun: evet\n• Dil: anlaşılır\n• Üyelik: adres ve telefon istiyor\n• Yaş sınırı: 16\n11 yaşındaki Umut için en doğru karar hangisidir?",
+   "sec": [
+    "Başka bir araç aramak",
+    "Yaşını 16 yazarak üye olmak",
+    "Uydurma telefonla üye olmak",
+    "Ablasının adresini yazmak"
+   ],
+   "a": "Araç amaca uygun olsa da yaş sınırı ve istenen kişisel veriler uygun değildir.",
+   "zor": true
+  },
+  {
+   "s": "İki arama sonuç listesi veriliyor.\n1. arama: çay tarihi → 5 000 sonuç\n2. arama: intitle:çay tarihi site:ornekmuze.gov.tr → 12 sonuç\nBu bilgiye dayanarak hangisi **söylenemez**?",
+   "sec": [
+    "12 sonuçtaki bütün bilgiler doğrudur",
+    "İkinci aramada koşul sayısı artmıştır",
+    "İkinci arama tek bir siteyle sınırlıdır",
+    "İlk arama çok daha geniş bir listedir"
+   ],
+   "a": "İşleç listeyi daraltır, bilginin doğruluğunu garanti etmez.",
+   "zor": true
+  },
+  {
+   "s": "“filetype:” işleci neye göre arama yapar?",
+   "sec": [
+    "Dosyanın türüne",
+    "Yazarın adına",
+    "Sayfanın rengine",
+    "Sitenin yaşına"
+   ],
+   "a": "pdf, pptx gibi dosya türleri filetype: ile aranır."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "site: – bir sözcüğü çıkarır",
+    "“ ” – ifadeyi aynen arar",
+    "intitle: – başlıkta arar",
+    "filetype: – dosya türü arar"
+   ],
+   "a": "site: aramayı tek siteyle sınırlar; sözcük çıkarmak eksinin işidir."
+  },
+  {
+   "s": "Bilgiler arasındaki bağlantıyı dallar hâlinde göstermek için hangi araç uygundur?",
+   "sec": [
+    "Zihin haritası aracı",
+    "Ses kayıt programı",
+    "Çevrim içi saat sayacı",
+    "Çeviri programı"
+   ],
+   "a": "Zihin haritasında ana konudan dallar çıkar.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 ➡️ 🌳 (dallı şema)"
+   }
+  },
+  {
+   "s": "Arama sonucu çok dağınık geldi. İlk denenecek adım hangisidir?",
+   "sec": [
+    "Konuyu iyi anlatan tek işleç eklemek",
+    "Bütün işleçleri birlikte yazmak",
+    "Sonuçların tümünü baştan sona okumak",
+    "Aynı aramayı birkaç kez yinelemek"
+   ],
+   "a": "Tek işleç ekleyince neyin değiştiğini görebilirsin."
+  },
+  {
+   "s": "Azra sınıftan “en sevilen mevsim” bilgisini **adsız** toplamak istiyor. Hangi araç uygundur?",
+   "sec": [
+    "Çevrim içi anket aracı",
+    "Çevrim içi harita",
+    "Zaman çizelgesi aracı",
+    "Görsel düzenleme aracı"
+   ],
+   "a": "Anket aracı cevapları toplar; ad istemeyecek biçimde hazırlanabilir."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Sonuçlar dağınık mı?",
+    "Ekran yeterince parlak mı?",
+    "Klavye temizlenmiş mi?",
+    "Bugün günlerden ne?"
+   ],
+   "a": "Sonuçlar dağınıksa işleç eklenir, değilse kaynaklar incelenir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Başla"
+     },
+     {
+      "s": "islem",
+      "m": "Anahtar kelimeyle ara"
+     },
+     {
+      "s": "karar",
+      "m": "?",
+      "hayir": "Kaynakları incele"
+     },
+     {
+      "s": "islem",
+      "m": "Bir işleç ekle, yeniden ara"
+     }
+    ]
+   }
+  },
+  {
+   "s": "“jaguar -araba” araması için hangisi doğrudur?",
+   "sec": [
+    "“araba” geçmeyen jaguar sayfaları gelir",
+    "Yalnız araba sayfaları gelir",
+    "Jaguar ve araba birlikte geçer",
+    "Jaguar sözcüğü sonuçlardan çıkar"
+   ],
+   "a": "Eksi yalnız bitiştiği sözcüğü, yani arabayı çıkarır."
+  },
+  {
+   "s": "Aynı sözcüğü Van'daki Elif ve Muğla'daki Baran arattı, listeleri farklı çıktı. Arama sözcüğü hangisi ise bu fark **en beklenen** durumdur?",
+   "sec": [
+    "yakındaki müzeler",
+    "üçgenin iç açıları",
+    "suyun kaynama noktası",
+    "kedinin bilimsel adı"
+   ],
+   "a": "“Yakındaki” bulunulan yere bağlıdır; ötekilerin cevabı yere göre değişmez."
+  },
+  {
+   "s": "Sekiz sayfanın beşi pdf. Pdf olanlardan ikisinde “oyun” sözcüğü geçiyor. “-oyun filetype:pdf” eklenince kaç sayfa kalır?",
+   "sec": [
+    "3",
+    "5",
+    "6",
+    "1"
+   ],
+   "a": "5 pdf'in 2'si elenir: 5 − 2 = 3.",
+   "h": "5-2",
+   "zor": true
+  },
+  {
+   "s": "Üç ifade karşılaştırılıyor.\nI. deniz feneri\nII. “deniz feneri”\nIII. “deniz feneri” -otel\nSonuç sayıları küçükten büyüğe nasıl sıralanması beklenir?",
+   "sec": [
+    "III, II, I",
+    "I, II, III",
+    "II, III, I",
+    "III, I, II"
+   ],
+   "a": "Her yeni koşul listeyi daraltır; en çok koşul III'te, en az I'dedir.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya göre hangi araç ödev için **en uygundur**?\nAmaç: 4 arkadaşla aynı belgeye yazmak. Yaş: 11.\nA: ortak yazma var, yaş sınırı 18\nB: ortak yazma yok, yaş sınırı yok\nC: ortak yazma var, okul hesabıyla açılıyor\nD: ortak yazma var, yüz fotoğrafı istiyor",
+   "sec": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "a": "C hem amacı karşılar hem okulun verdiği hesapla güvenli biçimde kullanılır.",
+   "zor": true
+  },
+  {
+   "s": "Kerem ödevi için “site:ornekdernek.org kelaynak” yazdı. Gelen sayfa 2009 tarihli ve kelaynak sayısını veriyor. Ödev sorusu “Bugün kaç kelaynak var?” Ne yapmalıdır?",
+   "sec": [
+    "Daha yeni tarihli başka kaynak aramalı",
+    "Sayıyı bugünkü sayı diye yazmalı",
+    "2009 tarihini silip sayıyı kullanmalı",
+    "site: kullandığı için sayıya güvenmeli"
+   ],
+   "a": "site: yalnız yeri sınırlar. Değişen bir sayı için güncel kaynak gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi durumda tırnak kullanmak **en yararlıdır**?",
+   "sec": [
+    "Bir şiirin adını ararken",
+    "Genel bilgi toplarken",
+    "Konuyu yeni tanırken",
+    "Eş anlamlı sözcük ararken"
+   ],
+   "a": "Tırnak, değişmeyen ve aynen bilinen ifadelerde işe yarar."
+  },
+  {
+   "s": "Arama sonuçlarının ilk sırası için hangisi doğrudur?",
+   "sec": [
+    "Motorun en uygun bulduğu sonuçtur",
+    "Öğretmenlerin seçtiği sonuçtur",
+    "Doğruluğu kanıtlanmış sonuçtur",
+    "Her zaman en eski sayfadır"
+   ],
+   "a": "Sıralama bir uygunluk tahminidir; bilgi yine denetlenir."
+  },
+  {
+   "s": "Sayfanın yazarı konuyu “göçmen kuşlar” diye anlatmış, sen “leylek yolculuğu” yazmışsın. Sayfayı bulmak için ne yaparsın?",
+   "sec": [
+    "Aramayı eş ya da yakın anlamlı sözcükle denerim",
+    "Aynı sözcükleri büyük harfle yeniden yazarım",
+    "Aramamı tırnak içine alıp daha da daraltırım",
+    "Leylek sözcüğünün önüne eksi işareti koyarım"
+   ],
+   "a": "Aynı konu farklı sözcüklerle anlatılabilir; sözcüğü değiştirmek yeni sayfalar getirir."
+  },
+  {
+   "s": "Hangisi etkileşimli bir web aracıdır?",
+   "sec": [
+    "Yakınlaştırılabilen çevrim içi harita",
+    "Basılı duvar haritası",
+    "Kâğıt üzerindeki zihin haritası",
+    "Pille çalışan el feneri"
+   ],
+   "a": "Etkileşimli araç tarayıcıda çalışır ve senin işlemine yanıt verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️ 🔍 🖱️"
+   }
+  },
+  {
+   "s": "“ay” sözcüğünü aratan Umut, gök cismi yerine takvimdeki ayları buluyor. Hangi arama daha iyidir?",
+   "sec": [
+    "ay uydu krater",
+    "ay ay ay",
+    "ay takvim günleri",
+    "ay -uydu"
+   ],
+   "a": "Gök cismiyle birlikte geçen sözcükler eklenince anlam belirginleşir."
+  },
+  {
+   "s": "Diyagramda soru işareti yerine hangisi yazılabilir?",
+   "sec": [
+    "Sonuçları daraltır",
+    "Sözcüğü dışlar",
+    "Dosya türüne bakar",
+    "Başlığı arar"
+   ],
+   "a": "İki işleç de listeyi küçültür; öteki seçenekler tek bir işlece özgüdür ya da hiçbirine uymaz.",
+   "r": {
+    "tur": "venn",
+    "a": "Tırnak",
+    "b": "Eksi",
+    "ayriA": [
+     "İfadeyi aynen arar"
+    ],
+    "ayriB": [
+     "Sözcük çıkarır"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir arama hangi nedenle “hiç sonuç yok” diyebilir?",
+   "sec": [
+    "Aynı anda çok fazla koşul istenmiştir",
+    "Aramada yalnız bir sözcük yazılmıştır",
+    "Aranan konu çok sayıda sitede geçiyordur",
+    "Aramada çok bilinen bir ad kullanılmıştır"
+   ],
+   "a": "Bütün koşulları birlikte sağlayan sayfa kalmamış olabilir."
+  },
+  {
+   "s": "Umut “intitle:karınca filetype:pdf” yazdı. Gelecek sonuçlarla ilgili hangisi doğrudur?",
+   "sec": [
+    "Pdf olur ve başlığında karınca geçer",
+    "Pdf olmaz ama başlığında karınca geçer",
+    "Karınca sözcüğü hiçbir yerinde geçmez",
+    "Yalnız karınca adlı siteden gelir"
+   ],
+   "a": "İki işleç birlikte kullanılınca iki koşul da aranır."
+  },
+  {
+   "s": "Üyeliksiz çalışan bir çizim aracı **kameraya ve konuma** erişmek istiyor. En doğru yorum hangisidir?",
+   "sec": [
+    "Çizim için gereksiz izin istiyor, yetişkine danışmalı",
+    "Üyelik istemediği için her izne onay verilebilir",
+    "Kamera izni verilip konum izni geri çevrilmelidir",
+    "Çizim araçları kamera olmadan hiç çalışmaz"
+   ],
+   "a": "İstenen izin aracın amacıyla uyuşmalıdır. Gereksiz izin bir uyarı işaretidir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in isteği: “Kirpilerle ilgili, başlığında kirpi geçen, pdf biçiminde, içinde ‘masal’ sözcüğü **olmayan** kaynaklar.” Doğru ifade hangisidir?",
+   "sec": [
+    "intitle:kirpi filetype:pdf -masal",
+    "site:kirpi filetype:pdf “masal”",
+    "intitle:masal filetype:pdf -kirpi",
+    "“kirpi pdf masal” intitle:pdf"
+   ],
+   "a": "Başlık için intitle:, dosya türü için filetype:, dışlama için eksi kullanılır.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, aynı konuda yapılan dört aramanın ilk 10 sonucundan kaçının işe yaradığını gösteriyor. Hangi yorum doğrudur?",
+   "sec": [
+    "En verimli arama tırnaklı olandır",
+    "İşleç sayısı arttıkça yarar hep artmıştır",
+    "Tek sözcüklü arama hiç işe yaramamıştır",
+    "Üç işleçli arama en çok yararı sağlamıştır"
+   ],
+   "a": "Tırnaklı aramada 10 sonucun 8'i işe yaramış. Üç işleçte bu sayı 3'e düşmüştür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "İlk 10 sonuçta işe yarayan",
+    "veri": [
+     [
+      "Tek sözcük",
+      2
+     ],
+     [
+      "İki sözcük",
+      5
+     ],
+     [
+      "Tırnaklı",
+      8
+     ],
+     [
+      "Üç işleçli",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenciler tartışıyor.\nElif: “Arama motoru bir konuda sayfa bulmadıysa o bilgi dünyada yoktur.”\nKerem: “Sayfa dizinde olmayabilir ya da başka sözcükle yazılmış olabilir. Kitaplara da bakabiliriz.”\nKerem'in düşüncesini hangisi **destekler**?",
+   "sec": [
+    "Şifreyle açılan sayfalar çoğu zaman dizinde yoktur",
+    "Arama motoru her sayfayı açıldığı anda listeler",
+    "İnternette bütün kitapların tam metni bulunur",
+    "Her konu bütün sitelerde aynı sözcükle anlatılır"
+   ],
+   "a": "Dizinde olmayan sayfaların bulunması, “sonuç yok” demenin “bilgi yok” olmadığını gösterir.",
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,1152 @@
+{
+ "id": "7ing-03",
+ "ad": "How Often Do You Train? (Spor ve Sıklık)",
+ "simge": "🏃",
+ "ozet": "Hangi sporu ne sıklıkla yaptığını sormayı ve söylemeyi, sıklık zarflarını cümlede doğru yere koymayı öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yüzme takımına yeni girdin. Koç sana önce şunu sorar: **How often do you train?** (Ne sıklıkla antrenman yaparsın?) “How often” **ne kadar sık** olduğunu merak eder; saati ya da yeri değil."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 📅 ❓ 🔁"
+   },
+   "alt": "Yüzücü, takvim ve tekrar işareti"
+  },
+  {
+   "t": "baslik",
+   "m": "Cevabın iki yolu var"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Yol",
+    "Sözcükler",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Sıklık zarfı",
+     "never, sometimes, often, usually, always",
+     "I **often** go jogging. (Sık sık hafif koşuya giderim.)"
+    ],
+    [
+     "Sayı",
+     "**once / twice / three times** a week",
+     "I train **twice a week**. (Haftada iki kez antrenman yaparım.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Zarflar yaklaşık olarak böyle sıralanır: **never** (hiç) – **sometimes** (bazen) – **often** (sık sık) – **usually** (genellikle) – **always** (her zaman)."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "never: hiç",
+     "sometimes",
+     "often",
+     "usually",
+     "always: hep"
+    ]
+   },
+   "alt": "never, sometimes, often, usually, always giderek artar"
+  },
+  {
+   "t": "baslik",
+   "m": "Zarf nereye konur?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Fiilden önce:** She **always trains** hard. (Her zaman sıkı antrenman yapar.)",
+    "**am / is / are’dan sonra:** They **are always** late. (Hep geç kalırlar.)",
+    "**once, twice, three times a week** ise cümlenin sonunda durur: He goes swimming **once a week**. (Haftada bir kez yüzmeye gider.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Go + -ing"
+  },
+  {
+   "t": "p",
+   "m": "Pek çok spor için **go** fiilinden sonra **-ing** gelir ve araya **to** girmez: **go swimming** (yüzmeye gitmek), **go skating** (patene gitmek), **go running** (koşuya gitmek). He/she ile yalnız go değişir: She **goes** skating. (Patene gider.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Coach: Do you exercise every day, Lale? (Her gün egzersiz yapar mısın Lale?)\nLale: No, I don't. I go running three times a week. (Hayır. Haftada üç kez koşuya giderim.)\nCoach: How often does your brother train? (Kardeşin ne sıklıkla antrenman yapar?)\nLale: He never trains. He usually sleeps! (Hiç yapmaz. Genellikle uyur!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Never** zaten olumsuzdur, yanına don't almaz: I never go skating ✅, I don't never go skating ❌"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏋️",
+   "en": "train",
+   "tr": "antrenman yapmak",
+   "c": "We train on Tuesdays and Fridays.",
+   "ct": "Salı ve cuma günleri antrenman yaparız."
+  },
+  {
+   "s": "🤸",
+   "en": "exercise",
+   "tr": "egzersiz yapmak",
+   "c": "My grandparents exercise in the park.",
+   "ct": "Büyükannemle dedem parkta egzersiz yapar."
+  },
+  {
+   "s": "🌳",
+   "en": "go jogging",
+   "tr": "hafif tempoda koşuya gitmek",
+   "c": "They go jogging before breakfast.",
+   "ct": "Kahvaltıdan önce hafif tempoda koşuya giderler."
+  },
+  {
+   "s": "🏊",
+   "en": "go swimming",
+   "tr": "yüzmeye gitmek",
+   "c": "I go swimming with my cousin.",
+   "ct": "Kuzenimle yüzmeye giderim."
+  },
+  {
+   "s": "⛸️",
+   "en": "go skating",
+   "tr": "patene gitmek",
+   "c": "We go skating in winter.",
+   "ct": "Kışın patene gideriz."
+  },
+  {
+   "s": "🏃",
+   "en": "go running",
+   "tr": "koşuya gitmek",
+   "c": "Do you go running in the rain?",
+   "ct": "Yağmurda koşuya gider misin?"
+  },
+  {
+   "s": "🥗",
+   "en": "go on a diet",
+   "tr": "diyete başlamak",
+   "c": "Some athletes go on a diet with a doctor's help.",
+   "ct": "Bazı sporcular doktor yardımıyla diyete başlar."
+  },
+  {
+   "s": "🏟️",
+   "en": "indoor",
+   "tr": "kapalı alanda yapılan",
+   "c": "Table tennis is usually an indoor sport.",
+   "ct": "Masa tenisi genellikle kapalı alanda yapılan bir spordur."
+  },
+  {
+   "s": "🏕️",
+   "en": "outdoor",
+   "tr": "açık havada yapılan",
+   "c": "Skiing is an outdoor sport.",
+   "ct": "Kayak açık havada yapılan bir spordur."
+  },
+  {
+   "s": "1️⃣",
+   "en": "once",
+   "tr": "bir kez",
+   "c": "I play basketball once a week.",
+   "ct": "Haftada bir kez basketbol oynarım."
+  },
+  {
+   "s": "2️⃣",
+   "en": "twice",
+   "tr": "iki kez",
+   "c": "She brushes her teeth twice a day.",
+   "ct": "Günde iki kez dişlerini fırçalar."
+  },
+  {
+   "s": "💪",
+   "en": "gym",
+   "tr": "spor salonu",
+   "c": "There is a big gym near our school.",
+   "ct": "Okulumuzun yakınında büyük bir spor salonu var."
+  },
+  {
+   "s": "📣",
+   "en": "coach",
+   "tr": "antrenör",
+   "c": "Our coach is very patient.",
+   "ct": "Antrenörümüz çok sabırlıdır."
+  },
+  {
+   "s": "🍎",
+   "en": "healthy",
+   "tr": "sağlıklı",
+   "c": "Fruit is a healthy snack.",
+   "ct": "Meyve sağlıklı bir atıştırmalıktır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Haftalık kutular",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yedi kutu çiz; her kutu haftanın bir günü olsun. Antrenman yaptığın günleri boya. Sonra boyalı kutuları say: sayı sana **once, twice, three times a week** kalıbını verir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "Can",
+        "parca": [
+         {
+          "m": "Mo",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Tu",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "We",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Th",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Fr",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Sa",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "Su",
+          "oran": 1,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "Ece",
+        "parca": [
+         {
+          "m": "Mo",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Tu",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "We",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Th",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Fr",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Sa",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "Su",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Can pazartesi ve perşembe, Ece her gün antrenman yapıyor"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Boyalı kutu",
+      "Cümle"
+     ],
+     "sat": [
+      [
+       "2",
+       "Can trains **twice a week**. (Haftada iki kez antrenman yapar.)"
+      ],
+      [
+       "7",
+       "Ece trains **every day**. (Her gün antrenman yapar.)"
+      ],
+      [
+       "0",
+       "Mert **never** trains. (Hiç antrenman yapmaz.)"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Kutu yöntemi ay ve yıl için de çalışır: once a month (ayda bir), twice a year (yılda iki kez)."
+    }
+   ],
+   "soru": {
+    "s": "Üç kutu boyalıysa ne dersin?",
+    "sec": [
+     "three times a week",
+     "third a week",
+     "twice a week"
+    ],
+    "a": "Üçten başlayarak sayı + times kullanılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Spor salonunda anket",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir okul gazetesi için mahalledeki spor salonunun önünde küçük bir anket yapıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Nehir: Excuse me, how often do you come to the gym? (Affedersiniz, spor salonuna ne sıklıkla geliyorsunuz?)\nMr Demir: Three times a week. I'm seventy, but I never miss a class! (Haftada üç kez. Yetmiş yaşındayım ama hiçbir dersi kaçırmam!)\nNehir: Wow! Do you go running, too? (Vay! Koşuya da gider misiniz?)\nMr Demir: No, I don't. I go swimming once a week. (Hayır. Haftada bir yüzmeye giderim.)\nNehir: What do you usually eat? (Genellikle ne yersiniz?)\nMr Demir: Healthy food, and sometimes a little baklava! (Sağlıklı yiyecekler, bazen de azıcık baklava!)"
+    },
+    {
+     "t": "p",
+     "m": "Nehir’in defterine düşen notlar: gym ×3, swimming ×1. Bay Demir haftada toplam **four times** (dört kez) spor yapıyor."
+    },
+    {
+     "t": "ipucu",
+     "m": "Üç aile büyüğüne How often …? sorusu sor ve cevapları bir tabloya yaz. Elinde gerçek bir anket olur."
+    }
+   ],
+   "soru": {
+    "s": "Bay Demir ne sıklıkla yüzer?",
+    "sec": [
+     "once a week",
+     "three times a week",
+     "never"
+    ],
+    "a": "“I go swimming once a week.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçede zarf gezer, İngilizcede yeri belli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede sıklık sözcüğünü rahatça gezdirebilirsin: “**Sık sık** koşuya giderim.”, “Koşuya **sık sık** giderim.” İngilizcede always, usually, often, never için güvenli yer bellidir: öznenin arkası, fiilin önü."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "**Her zaman** erken kalkarım.",
+       "I **always** get up early."
+      ],
+      [
+       "O **hiç** yüzmeye git**mez**.",
+       "He **never** goes swimming."
+      ],
+      [
+       "Ayda **iki kez** patene gideriz.",
+       "We go skating **twice** a month."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir fark daha: Türkçede “hiç” yanında fiil de olumsuzdur (git**mez**). İngilizcede never tek başına yeter, fiil olumlu kalır: never **goes**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Aklında şu iki cümle dursun: I **always** train. (Hep antrenman yaparım.) I **am always** ready. (Hep hazırım.) Fiilden önce, be’den sonra!"
+    }
+   ],
+   "soru": {
+    "s": "“Antrenör hiç geç kalmaz.” hangisidir?",
+    "sec": [
+     "The coach is never late.",
+     "The coach isn't never late.",
+     "The coach never late."
+    ],
+    "a": "Be’den sonra never gelir, ikinci bir olumsuz gelmez."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “go swimming” derken **to** yok? Çünkü burada swimming bir yer değil, yaptığın etkinliktir. Yer söylemek istersen to geri gelir: I go **to the pool**. (Havuza giderim.) Takım ve top oyunlarında ise go yerine **play** kullanılır: play volleyball (voleybol oynamak).",
+  "**Once** ve **twice** çok eski sözcüklerdir; üçten başlayarak İngilizce düzenli yola geçer: three times, four times, ten times. Konuşmada “two times” diyen birini de duyabilirsin, ama **twice** daha kısa ve daha doğal gelir. Bir için de once tercih edilir.",
+  "Sıklık zarflarının kesin bir yüzdesi yoktur. Haftada üç kez koşmak sana **often** gelebilir, bir maratoncuya ise az! Bu yüzden bir araştırma yapan kişi “often” yerine “three times a week” gibi ölçülebilir bir cevap ister. Sayı, herkes için aynı anlama gelir.",
+  "**Diet** sözcüğü yalnız kilo vermek demek değildir. Bir kişinin ya da hayvanın düzenli yediği şeylerin tümüne de diet denir: a healthy diet (sağlıklı beslenme). Büyüme çağında vücudun her besine ihtiyacı vardır; özel bir beslenme programına ancak doktor ya da diyetisyen karar verir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Ablam sık sık koşuya gider.” cümlesini kuralım.",
+   "adimlar": [
+    "Kişi my sister (she): goes.",
+    "Often fiilden önce gelir: often goes.",
+    "Go + -ing: running."
+   ],
+   "sonuc": "My sister often goes running."
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “He is go always to swimming.”",
+   "adimlar": [
+    "Go zaten bir fiil; is gereksiz, he ile goes olur.",
+    "Always fiilden önce durur.",
+    "Go swimming arasında to olmaz."
+   ],
+   "sonuc": "He always goes swimming. (Hep yüzmeye gider.)"
+  },
+  {
+   "soru": "Cevap “Twice a month.” Soruyu bulalım: ____ do they go skating?",
+   "adimlar": [
+    "Cevap bir sıklık: ayda iki kez.",
+    "Sıklığı How often sorar.",
+    "They ile do kullanılır."
+   ],
+   "sonuc": "How often do they go skating? (Ne sıklıkla patene giderler?)"
+  },
+  {
+   "soru": "Tabloyu okuyalım: Ela: Mo, We, Fr – gym; Sa – swimming. Baran: Tu, Sa – gym. Kim spor salonuna daha sık gider?",
+   "adimlar": [
+    "Ela’nın gym günleri: üç.",
+    "Baran’ın gym günleri: iki.",
+    "Yüzme sayılmaz, soru gym için."
+   ],
+   "sonuc": "Ela. She goes to the gym three times a week. (Haftada üç kez gider.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“I go often jogging.”",
+   "dogru": "Zarf fiilden önce gelir: I **often go** jogging. (Sık sık hafif koşuya giderim.)"
+  },
+  {
+   "yanlis": "“Always he is late.”",
+   "dogru": "Always, be’den sonra gelir: He **is always** late. (Hep geç kalır.)"
+  },
+  {
+   "yanlis": "“I go to swimming.”",
+   "dogru": "Go + -ing arasında to yoktur: I **go swimming**. (Yüzmeye giderim.)"
+  },
+  {
+   "yanlis": "“She doesn't never exercise.”",
+   "dogru": "Never zaten olumsuzdur: She **never exercises**. (Hiç egzersiz yapmaz.)"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“How often do you train?” sorusu neyi sorar?",
+   "sec": [
+    "ne sıklıkla olduğunu",
+    "saat kaçta olduğunu",
+    "nerede olduğunu",
+    "kiminle olduğunu"
+   ],
+   "a": "How often ne sıklıkla demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔁 ❓"
+   }
+  },
+  {
+   "s": "“Haftada iki kez” nasıl denir?",
+   "sec": [
+    "twice a week",
+    "two a week",
+    "second a week",
+    "twice week"
+   ],
+   "a": "İki kez: twice. Haftada: a week.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ swimming on Sundays.”",
+   "sec": [
+    "go",
+    "do",
+    "play",
+    "make"
+   ],
+   "a": "Go swimming: yüzmeye gitmek.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊"
+   }
+  },
+  {
+   "s": "Sporculara ne yapacaklarını öğreten, onları çalıştıran kişi kimdir?",
+   "sec": [
+    "coach",
+    "spectator",
+    "gym",
+    "waiter"
+   ],
+   "a": "Coach antrenördür.",
+   "r": {
+    "tur": "emoji",
+    "m": "📣"
+   }
+  },
+  {
+   "s": "“Never” ne demektir?",
+   "sec": [
+    "hiçbir zaman",
+    "bazen",
+    "sık sık",
+    "genellikle"
+   ],
+   "a": "Never hiçbir zaman demektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She ____ running every morning.”",
+   "sec": [
+    "goes",
+    "go",
+    "going",
+    "is go"
+   ],
+   "a": "She ile geniş zamanda goes.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃‍♀️ 🌅"
+   }
+  },
+  {
+   "s": "Yağmur yağsa da içeride yapabildiğin sporlara ne denir?",
+   "sec": [
+    "indoor sports",
+    "outdoor sports",
+    "winter sports",
+    "water sports"
+   ],
+   "a": "Indoor kapalı alanda yapılan demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🏓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How ____ does he exercise?” – “Once a week.”",
+   "sec": [
+    "often",
+    "old",
+    "many",
+    "far"
+   ],
+   "a": "Cevap sıklık bildiriyor: How often."
+  },
+  {
+   "s": "Metni oku: “Kerem trains with the school team on Mondays, Wednesdays and Fridays. On Saturdays he goes swimming with his dad. He rests on Sundays.”\nKerem okul takımıyla ne sıklıkla antrenman yapar?",
+   "sec": [
+    "three times a week",
+    "twice a week",
+    "once a week",
+    "four times a week"
+   ],
+   "a": "Pazartesi, çarşamba, cuma: üç kez. Yüzme ayrıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 ⚽"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "Nil often goes jogging.",
+    "Nil goes often jogging.",
+    "Nil often go jogging.",
+    "Nil is often goes jogging."
+   ],
+   "a": "often + goes + jogging.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳 🏃‍♀️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: How often do you go to the gym?\nB: ____\nA: So you only go on Tuesdays?\nB: Yes, that's right.",
+   "sec": [
+    "Once a week.",
+    "Every day.",
+    "Three times a week.",
+    "At five o'clock."
+   ],
+   "a": "Yalnız salı günü gidiyor: haftada bir kez.",
+   "r": {
+    "tur": "emoji",
+    "m": "💪"
+   },
+   "zor": true
+  },
+  {
+   "s": "Tablo, üç arkadaşın antrenman günlerini gösteriyor:\nAzra – Mo, Tu, We, Th, Fr, Sa, Su\nCan – Tu, Th\nEfe – (hiç gün yok)\nHangisi doğrudur?",
+   "sec": [
+    "Efe never trains.",
+    "Can trains every day.",
+    "Azra trains twice a week.",
+    "Can never trains."
+   ],
+   "a": "Efe’nin hiç antrenman günü yok. Azra her gün, Can haftada iki kez.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They are ____ late. The coach is angry every day.”",
+   "sec": [
+    "always",
+    "never",
+    "once",
+    "twice"
+   ],
+   "a": "Her gün kızıyorsa hep geç kalıyorlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ 😠"
+   }
+  },
+  {
+   "s": "Buz pistinde kaymak için evden çıkan Ela ne yapar?",
+   "sec": [
+    "She goes skating.",
+    "She goes swimming.",
+    "She goes jogging.",
+    "She goes shopping."
+   ],
+   "a": "Go skating patene gitmektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛸️"
+   }
+  },
+  {
+   "s": "“Healthy” hangi boşluğa uyar?",
+   "sec": [
+    "Vegetables are ____ food.",
+    "I go swimming ____ a week.",
+    "Our ____ trains the team.",
+    "The ____ opens at nine."
+   ],
+   "a": "Healthy food: sağlıklı yiyecek.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥦"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ your parents exercise?”",
+   "sec": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "a": "Your parents (they) ile do kullanılır."
+  },
+  {
+   "s": "İçinde koşu bantları ve ağırlıklar olan yer neresidir?",
+   "sec": [
+    "gym",
+    "library",
+    "bakery",
+    "museum"
+   ],
+   "a": "Gym spor salonudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏋️"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: late / Mert / never / is",
+   "sec": [
+    "Mert is never late.",
+    "Mert never late is.",
+    "Mert late is never.",
+    "Never Mert is late."
+   ],
+   "a": "Sıklık zarfı is’ten sonra gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏱️"
+   }
+  },
+  {
+   "s": "“Outdoor sport” hangisidir?",
+   "sec": [
+    "climbing in the mountains",
+    "table tennis in the school hall",
+    "judo in the gym",
+    "yoga in the living room"
+   ],
+   "a": "Outdoor açık havada demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏔️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I ____ eat fast food. I don't like it at all.”",
+   "sec": [
+    "never",
+    "always",
+    "usually",
+    "often"
+   ],
+   "a": "Hiç sevmiyorsa hiç yemez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍔 ❌"
+   }
+  },
+  {
+   "s": "Grafik öğrencilerin bir ayda kaç kez yüzmeye gittiğini gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "Ela goes swimming twice a month.",
+    "Mert goes swimming once a month.",
+    "Lale goes swimming eight times a month.",
+    "Ela goes swimming more often than Lale."
+   ],
+   "a": "Ela 2, Lale 4, Mert 8 kez gidiyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Swimming (times a month)",
+    "veri": [
+     [
+      "Ela",
+      2
+     ],
+     [
+      "Lale",
+      4
+     ],
+     [
+      "Mert",
+      8
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “I usually get up at seven. I go to running in the park. My brother sometimes comes with me. We are always hungry after that.”\nHangi bölüm yanlıştır?",
+   "sec": [
+    "I go to running",
+    "I usually get up",
+    "My brother sometimes comes",
+    "We are always hungry"
+   ],
+   "a": "Go + -ing arasında to olmaz: I go running.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🌳"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Dear Coach, I can't come on Tuesday. I have a piano lesson once a week and it is always on Tuesday afternoon. I can train on the other days. Derin”\nDerin neden salı günü antrenmana gelemiyor?",
+   "sec": [
+    "She has a piano lesson.",
+    "She is ill on Tuesdays.",
+    "She doesn't like training.",
+    "She trains with another coach."
+   ],
+   "a": "Her salı piyano dersi var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎹 📨"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Twice a week. Do you want to come with me?\nII. Do you ever go skating, Umut?\nIII. How often do you go?\nIV. Yes, I do. I love it!",
+   "sec": [
+    "II – IV – III – I",
+    "II – III – IV – I",
+    "IV – II – I – III",
+    "III – I – II – IV"
+   ],
+   "a": "Önce soru, sonra evet, sonra sıklık sorusu ve cevabı.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛸️ 💬"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Once a month” ne demektir?",
+   "sec": [
+    "ayda bir kez",
+    "ayda iki kez",
+    "her hafta",
+    "yılda bir kez"
+   ],
+   "a": "Once bir kez, a month ayda demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗓️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My uncle ____ go jogging. He likes swimming.”",
+   "sec": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "a": "My uncle (he) ile olumsuz: doesn't go."
+  },
+  {
+   "s": "Bir güreşçiye doktoru özel bir beslenme listesi veriyor. Güreşçi pazartesi günü ne yapacak?",
+   "sec": [
+    "go on a diet",
+    "go on a trip",
+    "go to bed late",
+    "go shopping"
+   ],
+   "a": "Go on a diet diyete başlamaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👨‍⚕️ 🥗"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We train three ____ a week.”",
+   "sec": [
+    "times",
+    "time",
+    "timing",
+    "twice"
+   ],
+   "a": "Üç kez: three times.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔁"
+   }
+  },
+  {
+   "s": "“I usually train in the evening.” cümlesinin anlamı hangisidir?",
+   "sec": [
+    "Genellikle akşamları antrenman yaparım.",
+    "Her zaman akşamları antrenman yaparım.",
+    "Akşamları hiç antrenman yapmam.",
+    "Bazen akşamları antrenman yaparım."
+   ],
+   "a": "Usually genellikle demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌆"
+   }
+  },
+  {
+   "s": "Hangi soru “Yes, she does.” diye cevaplanır?",
+   "sec": [
+    "Does she exercise at home?",
+    "Is she a swimmer?",
+    "How often does she train?",
+    "Do they go running?"
+   ],
+   "a": "Does she …? sorusuna Yes, she does denir."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: do / how / go / often / you / skating / ?",
+   "sec": [
+    "How often do you go skating?",
+    "How do often you go skating?",
+    "How often you do go skating?",
+    "Do you how often go skating?"
+   ],
+   "a": "How often + do + you + fiil."
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Ali ____ goes to the gym and he ____ always full of energy.”",
+   "sec": [
+    "usually / is",
+    "is usually / is",
+    "usually / does",
+    "usual / is"
+   ],
+   "a": "Zarf goes’tan önce; full of energy için is gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚡"
+   }
+  },
+  {
+   "s": "Metni oku: “Nehir and Baran like different sports. Nehir loves being inside: she plays table tennis and does judo. Baran needs fresh air. He goes running in the forest and climbs mountains.”\nHangi eşleştirme doğrudur?",
+   "sec": [
+    "Nehir: indoor sports – Baran: outdoor sports",
+    "Nehir: outdoor sports – Baran: indoor sports",
+    "Nehir and Baran: indoor sports",
+    "Nehir and Baran: outdoor sports"
+   ],
+   "a": "Nehir içeride, Baran ormanda ve dağda spor yapıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏓 🏔️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Spor salonu afişi:\n“Yoga: Mon, Wed – Swimming: Tue, Thu, Sat – Boxing: Fri”\nHangisi doğrudur?",
+   "sec": [
+    "There is a boxing class once a week.",
+    "There is a yoga class three times a week.",
+    "There is a swimming class twice a week.",
+    "There is a swimming class every day."
+   ],
+   "a": "Boxing 1, yoga 2, swimming 3 gün.",
+   "r": {
+    "tur": "emoji",
+    "m": "📌 🥊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. He never trains on Sundays.\nII. We go always swimming.\nIII. She is usually tired after a race.\nIV. I don't never exercise.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: We always go swimming. IV: I never exercise.",
+   "zor": true
+  },
+  {
+   "s": "Şemaya göre hangisi doğrudur?",
+   "sec": [
+    "Both Ece and Can go swimming.",
+    "Both Ece and Can go skating.",
+    "Only Can goes skating.",
+    "Only Ece goes jogging."
+   ],
+   "a": "Ortak bölümde swimming var; skating yalnız Ece’nin, jogging yalnız Can’ın.",
+   "r": {
+    "tur": "venn",
+    "a": "Ece",
+    "b": "Can",
+    "ayriA": [
+     "skating"
+    ],
+    "ayriB": [
+     "jogging"
+    ],
+    "ortak": [
+     "swimming"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Olympic athletes ____ for many years before the Games.”",
+   "sec": [
+    "train",
+    "trains",
+    "training",
+    "is train"
+   ],
+   "a": "Athletes çoğuldur: train.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏅"
+   }
+  },
+  {
+   "s": "“Elif exercises every day.” Buna göre hangisi **söylenemez**?",
+   "sec": [
+    "Elif exercises once a week.",
+    "Elif exercises on Mondays.",
+    "Elif exercises at weekends.",
+    "Elif exercises seven days a week."
+   ],
+   "a": "Her gün yapıyorsa haftada yalnız bir kez değildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤸‍♀️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Do you play volleyball?” – “Yes, ____. I play on Fridays.”",
+   "sec": [
+    "I do",
+    "I am",
+    "I does",
+    "it is"
+   ],
+   "a": "Do you …? sorusuna Yes, I do denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏐"
+   }
+  },
+  {
+   "s": "“Jogging” nasıl bir etkinliktir?",
+   "sec": [
+    "yavaş tempoda koşmak",
+    "buzda kaymak",
+    "suda yüzmek",
+    "ağırlık kaldırmak"
+   ],
+   "a": "Jogging hafif tempolu koşudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Sleep well, drink water and exercise. Stay ____!”",
+   "sec": [
+    "healthy",
+    "indoor",
+    "once",
+    "late"
+   ],
+   "a": "Uyku, su ve egzersiz sağlıklı kalmak içindir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💧 😴"
+   }
+  },
+  {
+   "s": "Hangisinde sıklık en **azdır**?",
+   "sec": [
+    "once a year",
+    "once a week",
+    "twice a month",
+    "every day"
+   ],
+   "a": "Yılda bir, ötekilerin hepsinden azdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📉"
+   }
+  },
+  {
+   "s": "“I play basketball. My sister ____ it, too.” Boşluğa hangisi gelir?",
+   "sec": [
+    "plays",
+    "play",
+    "playing",
+    "is plays"
+   ],
+   "a": "My sister (she) ile fiil -s alır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏀"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ do you train?\nB: In the new gym.",
+   "sec": [
+    "Where",
+    "When",
+    "How often",
+    "Why"
+   ],
+   "a": "Cevap bir yer: where.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍"
+   }
+  },
+  {
+   "s": "Metni oku: “I'm Derya. I train six days a week because I'm on the national team. I get up at five and I'm never late. My coach says, ‘Rest is training, too.’ So on Sundays I don't exercise. I read or meet my friends.”\nKoçun sözü ne anlatmak istiyor?",
+   "sec": [
+    "Dinlenmek de önemlidir.",
+    "Pazar günü de antrenman vardır.",
+    "Erken kalkmak gereksizdir.",
+    "Arkadaşlar antrenmanı bozar."
+   ],
+   "a": "“Rest is training, too”: dinlenme de antrenmanın parçasıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛌 🏅"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ali’nin takvimi: her pazartesi ve perşembe yüzme, her cumartesi koşu. Ali dört haftada kaç kez yüzmeye gider?",
+   "sec": [
+    "eight times",
+    "four times",
+    "twelve times",
+    "twice"
+   ],
+   "a": "Haftada iki kez × 4 hafta = 8 kez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Are you usually free on Friday evenings?\nB: ____\nA: OK, then let's go jogging on Saturday.",
+   "sec": [
+    "No, I always train on Fridays.",
+    "Yes, I'm always free on Fridays.",
+    "Yes, I usually am. Let's meet.",
+    "No, I never train on Fridays."
+   ],
+   "a": "A başka gün öneriyor: B cuma müsait değil, çünkü antrenmanı var.",
+   "r": {
+    "tur": "emoji",
+    "m": "📆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Efe’nin paragrafı:\n“I go swimming **twice** a week. My brother **go** skating on Sundays. Our mum is **always** busy, but she sometimes **comes** with us.”\nHangi düzeltme gerekir?",
+   "sec": [
+    "go → goes",
+    "twice → two",
+    "always → every",
+    "comes → come"
+   ],
+   "a": "My brother (he) ile goes kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📔 ⛸️"
+   },
+   "zor": true
+  }
+ ]
+}

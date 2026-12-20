@@ -1,0 +1,955 @@
+{
+ "id": "6bil-07",
+ "ad": "İletişim Teknolojileri ve E-posta",
+ "simge": "📧",
+ "ozet": "İletişimin ögelerini ve teknolojilerini tanı, amacına uygun aracı seç, kibar ve eksiksiz bir e-posta yaz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Arkadaşına “Geliyor musun?” yazdın, yanıt gelmedi. Mesaj mı ulaşmadı, görmedi mi, yoksa düşünüyor mu? İletişim yalnız söz söylemek değildir; sözün karşıdakine ulaşması ve anlaşılması da gerekir."
+  },
+  {
+   "t": "baslik",
+   "m": "İletişimin ögeleri"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Öge",
+    "Görevi",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Gönderen",
+     "Mesajı yollar",
+     "Nehir"
+    ],
+    [
+     "Mesaj",
+     "Aktarılan bilgi ya da duygu",
+     "“Maç saat 3'te”"
+    ],
+    [
+     "Kanal",
+     "Mesajın gittiği yol",
+     "Telefon görüşmesi"
+    ],
+    [
+     "Alıcı",
+     "Mesajı alır",
+     "Can"
+    ],
+    [
+     "Geri bildirim",
+     "Alıcının tepkisi",
+     "“Tamam, geliyorum”"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Gönderen: Nehir",
+     "Mesaj: Maç saat 3'te",
+     "Kanal: telefon",
+     "Alıcı: Can",
+     "Geri bildirim: Tamam!"
+    ]
+   },
+   "alt": "Bir mesajın gönderenden alıcıya yolu ve dönüşü"
+  },
+  {
+   "t": "p",
+   "m": "Mesajın ulaşmasını ya da anlaşılmasını bozan her şeye **gürültü** denir. Yalnız ses değildir: cızırtılı hat, belirsiz bir cümle, yarım kalan yazı da gürültüdür."
+  },
+  {
+   "t": "baslik",
+   "m": "Aynı anda mı, farklı zamanda mı?"
+  },
+  {
+   "t": "p",
+   "m": "**Eş zamanlı iletişimde** taraflar aynı anda oradadır: telefon, görüntülü görüşme, canlı ders. **Farklı zamanlı iletişimde** biri gönderir, öteki sonra okur ya da dinler: e-posta, forum, sesli mesaj. Forum, üyelerin bir konuda yazı yazıp birbirini yanıtladığı sayfadır. Anlık mesajlaşma ise karşıdaki çevrim içiyse sohbet gibi işler, değilse mesaj bekler."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Telefon",
+    "b": "E-posta",
+    "ayriA": [
+     "aynı anda konuşulur"
+    ],
+    "ayriB": [
+     "sonra okunabilir",
+     "dosya eklenir"
+    ],
+    "ortak": [
+     "mesaj taşır"
+    ]
+   },
+   "alt": "Telefon görüşmesi ile e-postanın farkları ve ortak yönü"
+  },
+  {
+   "t": "baslik",
+   "m": "E-postanın parçaları"
+  },
+  {
+   "t": "p",
+   "m": "**E-posta**, internet üzerinden gönderilen mektuptur. Adres, @ işaretinin iki yanından oluşur: solda kullanıcı adı, sağda hizmeti veren yerin adı."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Bölüm",
+    "Ne yazılır?"
+   ],
+   "sat": [
+    [
+     "Alıcı (Kime)",
+     "Yanıt ya da iş beklediğin kişi"
+    ],
+    [
+     "Bilgi (CC)",
+     "Haberi olsun diye kopya gidenler; herkes onları görür"
+    ],
+    [
+     "Gizli (BCC)",
+     "Kopya gider ama öteki alıcılar bu adresleri görmez"
+    ],
+    [
+     "Konu",
+     "İçeriği anlatan kısa söz"
+    ],
+    [
+     "Metin",
+     "Selam, istek, teşekkür ve adının yazdığı imza"
+    ],
+    [
+     "Ek",
+     "Birlikte giden dosya"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Gelen iletiye üç yolla devam edilir. **Yanıtla** yalnız gönderene gider. **Tümünü yanıtla** gönderene, Kime ve CC bölümündeki herkese gider; BCC’dekilere gitmez. **İlet** iletiyi yeni bir kişiye gönderir."
+  },
+  {
+   "t": "ornek",
+   "m": "**Konu:** 6-B fen ödevi için soru. **Metin:** “Merhaba Öğretmenim, bitki ödevimizin teslim günü cuma mı, pazartesi mi? Taslağımı ekte gönderiyorum. Teşekkür ederim. Elif, 6-B” Kısa, kibar ve eksiksiz."
+  },
+  {
+   "t": "ipucu",
+   "m": "Göndermeden önce dört yere bak: **alıcı doğru mu, konu dolu mu, ek takılı mı, dilim kibar mı?** Kendi e-posta hesabın olması gerekmez; bu düzeni kâğıtta da çalışabilirsin. Hesap işleri ailenle kararlaştırılır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İpli telefon",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki karton bardağın dibini uzunca bir iple birbirine bağla; delikleri bir yetişkin açsın. İp gergin olsun. Sen konuş, kardeşin dinlesin. Sen **gönderen**, kardeşin **alıcı**, ip ve bardaklar **kanaldır**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Sen konuşursun",
+       "İp titreşimi taşır",
+       "Kardeşin duyar",
+       "“Duydum!” der"
+      ]
+     },
+     "alt": "İpli telefonda mesajın yolu ve geri bildirim"
+    },
+    {
+     "t": "p",
+     "m": "İpe parmağınla dokun. Ses bozulur: **gürültü** girdi. İpi gevşet, ses neredeyse hiç ulaşmaz: kanal bozuldu. Kardeşin “Ne dedin?” derse bu bir **geri bildirimdir**; mesajı yeniden, daha açık söylersin."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi aynı sözü kâğıda yaz ve masaya bırak. Kardeşin akşam okuyabilir. Kanal değişti, iletişim **farklı zamanlı** oldu."
+    }
+   ],
+   "soru": {
+    "s": "İpe dokununca sözlerin anlaşılmaması, hangi ögeye örnektir?",
+    "sec": [
+     "Gürültüye",
+     "Geri bildirime",
+     "Alıcıya"
+    ],
+    "a": "Mesajın ulaşmasını bozan etki gürültüdür."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Gezi günü karışıklığı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem'in sınıfı geziye gidecekti. Kerem arkadaşlarına şöyle yazdı: “Yarın orada buluşalım, geç kalmayın!” Hemen sorular geldi: “Nerede?”, “Saat kaçta?”, “Hangi kapıda?”"
+    },
+    {
+     "t": "p",
+     "m": "Mesaj ulaşmıştı ama belirsizlik gürültü yapmıştı. Kerem yeniden yazdı: “Yarın 08.30'da okulun ön kapısında buluşuyoruz. Yağmurluk getirin.” Bu kez yalnız “Tamam” yanıtı geldi."
+    },
+    {
+     "t": "p",
+     "m": "Sabah yolda servis bozuldu. Kerem öğretmenine e-posta yazmayı düşündü, sonra vazgeçti. Öğretmeni o an e-postaya bakmayabilirdi. Babasının telefonuyla aradı. Acil iş için **eş zamanlı** yol gerekiyordu."
+    },
+    {
+     "t": "p",
+     "m": "Geziden sonra müzeye teşekkür yazısını ise öğretmeniyle birlikte e-postayla gönderdiler. Acelesi yoktu, sınıfın çizdiği müze planı da ek olarak gitti."
+    }
+   ],
+   "soru": {
+    "s": "Servis bozulunca Kerem neden e-posta yerine telefonu seçti?",
+    "sec": [
+     "Hemen yanıt alması gerekiyordu",
+     "E-postayla yazı gönderilemiyordu",
+     "Telefonda dosya eklemek istiyordu"
+    ],
+    "a": "Acil durumda karşıdakinin aynı anda yanıt verebildiği kanal uygundur."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Tersinden oku",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: Mesajı yazan değil, **alan kişi** ol. Yazdığın metni, konuyu hiç bilmeyen birinin gözünden oku ve dört soru sor."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Alıcının sorusu",
+      "Mesajında karşılığı"
+     ],
+     "sat": [
+      [
+       "Bu kimden?",
+       "İmza: ad ve sınıf"
+      ],
+      [
+       "Ne hakkında?",
+       "Konu satırı"
+      ],
+      [
+       "Benden ne isteniyor?",
+       "Açık bir istek cümlesi"
+      ],
+      [
+       "Ne zamana kadar?",
+       "Gün ve saat"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Merhaba, o şey hazır mı?” mesajını sına: Kimden, hangi şey, ne zamana? Üç soru boşta. Şimdi boşlukları doldur: “Merhaba, ben 6-A'dan Can. Dergi yazısı perşembeye hazır olur mu?”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Alıcının soracağı soruyu önceden yanıtlarsan birkaç mesajlık iş tek mesajda biter."
+    }
+   ],
+   "soru": {
+    "s": "“Yarınki işi unutma!” mesajını alan kişi en çok neyi sorar?",
+    "sec": [
+     "Hangi iş?",
+     "Mesaj kaç harf?",
+     "Yazının rengi ne?"
+    ],
+    "a": "İşin adı yazılmamış; mesaj belirsiz."
+   }
+  }
+ ],
+ "derin": [
+  "Yazılı mesajda ses tonu ve yüz ifadesi yoktur. “Geldin demek.” sözü sevinçli de kırgın da okunabilir. Aradaki boşluğu çoğu zaman kendi duygumuzla doldururuz. Bu yüzden önemli ya da kırıcı olabilecek konular yüz yüze veya sesli konuşulur; yazarken de yanlış anlaşılabilecek şakadan kaçınılır.",
+  "E-posta doğrudan karşıdakinin cihazına uçmaz. Önce senin e-posta sunucuna gider, oradan alıcının sunucusuna aktarılır ve orada bekler. Alıcı cihazını kapatmış olsa bile mesaj kaybolmaz, posta kutusunu açınca görünür. Farklı zamanlı iletişimi mümkün kılan bu bekletmedir.",
+  "Bilgi (CC) ile gizli (BCC) neden ayrı düşünülmüş? CC açık davranmayı sağlar: Herkes kimin haberdar olduğunu görür. BCC ise birbirini tanımayan kişilere toplu duyuru giderken adresleri korur. Birini gizlice konuşmaya katmak için BCC kullanmak ise güveni zedeleyebilir.",
+  "“Hangi kanal daha iyidir?” sorusunun tek yanıtı yoktur. Acele mi, kalıcı kayıt gerekli mi, dosya var mı, konu duygusal mı, kaç kişi okuyacak? Araç bu sorulara göre seçilir. Sonradan belge olarak bakılacak karar yazılı, hemen çözülecek sorun sesli kanalla daha iyi yürür."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Azra, dedesine telefonda ‘Trenim 5'te varıyor’ dedi. Dedesi ‘Garda bekleyeceğim’ diye yanıtladı.” Ögeleri bul.",
+   "adimlar": [
+    "Gönderen: Azra. Alıcı: dedesi.",
+    "Mesaj: Trenin 5'te varacağı. Kanal: telefon.",
+    "Geri bildirim: “Garda bekleyeceğim.”"
+   ],
+   "sonuc": "Beş öge de vardır; geri bildirim mesajın anlaşıldığını gösterir."
+  },
+  {
+   "soru": "Şu iletişimleri ayır: görüntülü görüşme, forum yazısı, telefon görüşmesi, e-posta.",
+   "adimlar": [
+    "Taraflar aynı anda orada mı diye sor.",
+    "Görüntülü görüşme ve telefon: evet.",
+    "Forum ve e-posta: yazı sonra da okunabilir."
+   ],
+   "sonuc": "Eş zamanlı: görüntülü görüşme, telefon. Farklı zamanlı: forum, e-posta."
+  },
+  {
+   "soru": "Umut'un e-postası: Konu boş. “slm ödevi atıyorum bakın”. Ek yok, ad yok. Düzelt.",
+   "adimlar": [
+    "Konu yaz: “6-C sosyal ödevi”.",
+    "Selam ve açık istek yaz: “Merhaba Öğretmenim, ödevimi ekte gönderiyorum. İnceleyebilir misiniz?”",
+    "Dosyayı gerçekten ekle.",
+    "Teşekkür et, adını ve sınıfını yaz."
+   ],
+   "sonuc": "Konu, selam, kibar istek, ek ve imza tamamlanınca öğretmen kimin ne istediğini hemen anlar."
+  },
+  {
+   "soru": "Kulüp öğretmeni, birbirini tanımayan 25 veliye şenlik duyurusu gönderecek. Müdürün de haberi olduğunu herkesin görmesini istiyor. Adresler nereye yazılır?",
+   "adimlar": [
+    "Velilerin adresleri birbirine görünmemeli: Gizli (BCC).",
+    "Müdürün haberdar olduğu görünmeli: Bilgi (CC).",
+    "Kime bölümüne kulübün kendi adresi yazılabilir."
+   ],
+   "sonuc": "Veliler gizli (BCC), müdür bilgi (CC) bölümüne yazılır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Gürültü yalnız yüksek sestir.",
+   "dogru": "Mesajın ulaşmasını ya da anlaşılmasını bozan her şey gürültüdür: kesilen hat, belirsiz söz, okunmayan yazı."
+  },
+  {
+   "yanlis": "E-posta gönderince karşıdaki hemen okur.",
+   "dogru": "E-posta farklı zamanlıdır; alıcı saatler sonra bakabilir. Acil işte telefon gibi eş zamanlı bir yol seçilir."
+  },
+  {
+   "yanlis": "Bilgi (CC) bölümündeki adresleri kimse göremez.",
+   "dogru": "CC'deki adresleri bütün alıcılar görür. Öteki alıcılardan gizlenen bölüm BCC'dir."
+  },
+  {
+   "yanlis": "Konu satırı boş kalsa da olur, metinde yazıyor.",
+   "dogru": "Konu, alıcının mesajı açmadan ne hakkında olduğunu anlamasını ve sonra bulmasını sağlar."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Kâğıttan E-posta",
+  "sure": "25 dakika",
+  "malzeme": [
+   "2 boş kâğıt",
+   "Kurşun kalem",
+   "Renkli kalem"
+  ],
+  "adimlar": [
+   "İlk kâğıda şu hatalı mesajı yaz: “Konu: (boş). slm yarın gelemiycem ödev ne zaman CEVAP VERİN”.",
+   "Renkli kalemle sorunları işaretle: konu, selam, yazım, kibarlık, imza.",
+   "İkinci kâğıda Kime, Bilgi, Konu, Metin, Ek bölümlerini çiz.",
+   "Öğretmenine aynı isteği kibarca yaz. Adres yerine yalnız “Öğretmenim” yaz.",
+   "Mektubunu ailenden birine ver. Yalnız okuyarak kimin ne istediğini söylesin.",
+   "Anlaşılmayan yeri düzelt ve iki hâlini yan yana koy."
+  ],
+  "bak": [
+   "Alıcı benden ne istendiğini ilk okuyuşta anladı mı?",
+   "Büyük harfle yazılan söz nasıl bir duygu verdi?",
+   "Bu iş için telefon mu, e-posta mı daha uygundu?"
+  ],
+  "dikkat": "Gerçek adres, telefon ya da parola yazma. Bu etkinlik için hesap açman gerekmez."
+ },
+ "sorular": [
+  {
+   "s": "İletişimde mesajı yollayan ögeye ne denir?",
+   "sec": [
+    "Gönderen",
+    "Alıcı",
+    "Kanal",
+    "Gürültü"
+   ],
+   "a": "Gönderen mesajı başlatır, alıcı ise mesajı alır."
+  },
+  {
+   "s": "Mesajın gönderenden alıcıya gittiği yola ne denir?",
+   "sec": [
+    "Kanal",
+    "Konu",
+    "İmza",
+    "Ek"
+   ],
+   "a": "Telefon, e-posta ya da mektup birer kanaldır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi eş zamanlı iletişimdir?",
+   "sec": [
+    "Telefon görüşmesi",
+    "E-posta",
+    "Forum yazısı",
+    "Panoya asılan not"
+   ],
+   "a": "Telefonda iki taraf aynı anda konuşup dinler."
+  },
+  {
+   "s": "E-postada içeriği birkaç sözle anlatan bölüm hangisidir?",
+   "sec": [
+    "Konu",
+    "Ek",
+    "Gizli",
+    "İmza"
+   ],
+   "a": "Konu satırı, mesaj açılmadan ne hakkında olduğunu gösterir."
+  },
+  {
+   "s": "Alıcının “Anladım, saat 3'te oradayım” demesi hangi ögedir?",
+   "sec": [
+    "Geri bildirim",
+    "Gürültü",
+    "Kanal",
+    "Ek dosya"
+   ],
+   "a": "Alıcının tepkisi geri bildirimdir."
+  },
+  {
+   "s": "Hazırladığın belgeyi e-postayla öğretmenine nasıl iletirsin?",
+   "sec": [
+    "Dosyayı ek olarak koyarak",
+    "Dosyanın adını konuya yazarak",
+    "Dosyanın adını bilgi bölümüne yazarak",
+    "İmzanın altına dosya türünü yazarak"
+   ],
+   "a": "Dosyalar e-postaya ek olarak konur. Adını yazmak dosyayı göndermez."
+  },
+  {
+   "s": "“Yarın orada ol.” mesajındaki gürültü nedir?",
+   "sec": [
+    "Yerin ve saatin belirsiz olması",
+    "Mesajın yazılı olması",
+    "Alıcının bir kişi olması",
+    "Cümlenin kısa olması"
+   ],
+   "a": "Kısa mesaj açık olabilir; burada sorun eksik bilgidir."
+  },
+  {
+   "s": "Bilgi (CC) bölümüne yazılan kişi için hangisi doğrudur?",
+   "sec": [
+    "Kopyayı alır, adresi herkese görünür",
+    "Mesajı almaz, yalnız adı görünür",
+    "Kopyayı alır ama adresi gizli kalır",
+    "Mesajı gönderenin yerine imzalar"
+   ],
+   "a": "CC kopya gönderir ve adres bütün alıcılara görünür."
+  },
+  {
+   "s": "Durumlar:\nI. Kardeşin düştü, annene hemen ulaşman gerek.\nII. Öğretmenine üç sayfalık raporunu iletmen gerek.\nEn uygun kanallar sırasıyla hangileridir?",
+   "sec": [
+    "Telefon, e-posta",
+    "E-posta, telefon",
+    "Forum, telefon",
+    "E-posta, pano yazısı"
+   ],
+   "a": "Acil durumda eş zamanlı telefon, dosya için ek konabilen e-posta uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Elif'in e-postası:\nKonu: 6-A gezi izni\n“Merhaba Öğretmenim, izin belgem ektedir. Teşekkürler.”\nEk: belge.pdf\nÖğretmen mesajı yazanın hangi öğrenci olduğunu anlayamadı. Ne eksiktir?",
+   "sec": [
+    "İmza (ad ve sınıf)",
+    "Konu satırı",
+    "Ek dosya",
+    "Teşekkür sözü"
+   ],
+   "a": "Konu, selam, ek ve teşekkür var; ad yazılmamış.",
+   "zor": true
+  },
+  {
+   "s": "Akışta bir yazışma var. “?” yerine hangisi gelirse mesajın doğru anlaşıldığı **en açık** görülür?",
+   "sec": [
+    "Can: Tamam, 14.00'te kütüphanedeyim",
+    "Can: Hı hı, belki gelirim",
+    "Can: Bugün hava ne kadar sıcak",
+    "Can: Dün sinemaya gittim"
+   ],
+   "a": "Saati ve yeri yineleyen yanıt, mesajın doğru anlaşıldığını gösterir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Nehir: 14.00'te kütüphanede buluşalım",
+     "Kanal: anlık mesaj",
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir görevli 40 aileye kamp duyurusu gönderdi ve bütün adresleri “Kime” bölümüne yazdı. Birbirini tanımayan ailelerden biri rahatsız oldu. En olası neden ve çözüm hangisidir?",
+   "sec": [
+    "Adresler herkese göründü; BCC kullanılmalı",
+    "Duyuru ulaşmadı; konu silinmeli",
+    "Adresler gizli kaldı; CC kullanılmalı",
+    "Duyuru uzundu; imza kaldırılmalı"
+   ],
+   "a": "Kime ve CC'deki adresler bütün alıcılara görünür. Toplu duyuruda gizli bölüm adresleri korur.",
+   "zor": true
+  },
+  {
+   "s": "Farklı zamanlı iletişime örnek hangisidir?",
+   "sec": [
+    "Forumda soruya ertesi gün yanıt vermek",
+    "Canlı derste söz alıp konuşmak",
+    "Telefonda karşılıklı konuşmak",
+    "Görüntülü aramada selamlaşmak"
+   ],
+   "a": "Forumda yazan ile yanıtlayanın aynı anda orada olması gerekmez."
+  },
+  {
+   "s": "E-posta adresinde kullanıcı adı ile hizmet yerinin adını ayıran işaret hangisidir?",
+   "sec": [
+    "@",
+    "#",
+    "&",
+    "%"
+   ],
+   "a": "Adresin ortasında @ işareti bulunur."
+  },
+  {
+   "s": "Öğretmene yazılan e-postaya hangi selam uygundur?",
+   "sec": [
+    "Merhaba Öğretmenim,",
+    "Hey sen,",
+    "Alooo,",
+    "Bak şimdi,"
+   ],
+   "a": "Alıcıya uygun, saygılı bir selam seçilir."
+  },
+  {
+   "s": "Mesajın tamamını BÜYÜK HARFLE yazmak çoğu okurda hangi izlenimi bırakır?",
+   "sec": [
+    "Bağırma",
+    "Fısıltı",
+    "Teşekkür",
+    "Uyku"
+   ],
+   "a": "Yazışmada bütünüyle büyük harf genellikle bağırmak gibi algılanır."
+  },
+  {
+   "s": "Telefon hattının cızırdaması iletişimde neye örnektir?",
+   "sec": [
+    "Gürültüye",
+    "Alıcıya",
+    "Geri bildirime",
+    "Gönderene"
+   ],
+   "a": "Cızırtı, mesajın anlaşılmasını zorlaştırır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👧 📞 ⚡ 📞 👦"
+   }
+  },
+  {
+   "s": "Birbirini tanımayan kişilere toplu duyuruda adresleri gizlemek için hangi bölüm kullanılır?",
+   "sec": [
+    "Gizli (BCC)",
+    "Bilgi (CC)",
+    "Konu",
+    "İmza"
+   ],
+   "a": "BCC'deki adresleri öteki alıcılar göremez."
+  },
+  {
+   "s": "Gece geç saatte aklına ödevle ilgili, acil olmayan bir soru geldi. En uygun davranış hangisidir?",
+   "sec": [
+    "Kısa bir e-posta hazırlamak",
+    "Öğretmeni telefonla aramak",
+    "Bütün sınıfı görüntülü aramak",
+    "Aynı soruyu on kez göndermek"
+   ],
+   "a": "E-postayı öğretmen uygun zamanında okur; gece araması rahatsız edebilir."
+  },
+  {
+   "s": "E-postada “Dosya ektedir” yazıp dosyayı eklemeyi unutursan en olası sonuç nedir?",
+   "sec": [
+    "Alıcı dosyayı isteyen yeni bir mesaj yazar",
+    "Alıcı e-postanın konusunu göremez",
+    "Dosya alıcıya kendiliğinden ulaşır",
+    "Gönderenin adresi alıcıdan gizlenir"
+   ],
+   "a": "Ekte dosya yoksa iş uzar; göndermeden önce ek denetlenir."
+  },
+  {
+   "s": "Grafik, bir kulübün dört kanaldan sorduğu soruya bir saat içinde gelen yanıtları gösteriyor. Her kanaldan 20 kişiye sorulmuş. Hemen yanıt gereken bir iş için bu veriye göre hangisi seçilmelidir?",
+   "sec": [
+    "Telefon",
+    "E-posta",
+    "Forum",
+    "Anlık mesaj"
+   ],
+   "a": "Bir saatte 20 kişiden 19'u telefonda yanıt vermiş; en hızlı geri bildirim oradadır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bir saatte yanıt",
+    "veri": [
+     [
+      "Telefon",
+      19
+     ],
+     [
+      "Anlık mesaj",
+      14
+     ],
+     [
+      "E-posta",
+      6
+     ],
+     [
+      "Forum",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Can: “Öğretmene e-posta attım, iki saattir yanıt yok. Beni umursamıyor.” Hangi yanıt en doğru düşünceyi gösterir?",
+   "sec": [
+    "E-posta farklı zamanlıdır, henüz görmemiş olabilir",
+    "İki saat geçtiyse mesaj kesinlikle silinmiştir",
+    "Yanıt gelmediyse öğretmen sana kızmış demektir",
+    "Hemen yanıt alana kadar aynı mesajı göndermelisin"
+   ],
+   "a": "Alıcı aynı anda orada olmayabilir; beklemek gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Yazılı mesaj: “Aferin sana.” Baran bunu övgü, Ece alay sandı. Karışıklığın temel nedeni nedir?",
+   "sec": [
+    "Yazıda ses tonunun duyulmaması",
+    "Mesajın iki sözcük olması",
+    "Kanalın çok hızlı olması",
+    "Mesajın büyük harfle başlaması"
+   ],
+   "a": "Yüz ifadesi ve ton olmayınca aynı söz farklı yorumlanabilir.",
+   "zor": true
+  },
+  {
+   "s": "Karışık verilen e-posta metnini uygun sıraya koy:\nI. Teşekkür ederim.\nII. Merhaba Öğretmenim,\nIII. Azra, 6-B\nIV. Sunumumu salı günü yapabilir miyim?",
+   "sec": [
+    "II, IV, I, III",
+    "II, I, IV, III",
+    "III, II, IV, I",
+    "IV, II, I, III"
+   ],
+   "a": "Selam, istek, teşekkür ve imza sırası metni düzenli kılar.",
+   "zor": true
+  },
+  {
+   "s": "İletişimde aktarılan bilgi ya da duyguya ne ad verilir?",
+   "sec": [
+    "Mesaj",
+    "Kanal",
+    "Alıcı",
+    "Sunucu"
+   ],
+   "a": "Gönderenin iletmek istediği içerik mesajdır."
+  },
+  {
+   "s": "Uzaktaki birini görerek karşılıklı konuşmak için hangi teknoloji uygundur?",
+   "sec": [
+    "Görüntülü görüşme",
+    "Forum",
+    "E-posta eki",
+    "Sesli mesaj"
+   ],
+   "a": "Görüntülü görüşmede ses ve görüntü aynı anda iletilir."
+  },
+  {
+   "s": "Resimdeki çocuk notu yazıp kapıya bırakıyor, annesi akşam okuyor. Bu iletişim nasıldır?",
+   "sec": [
+    "Farklı zamanlı",
+    "Eş zamanlı",
+    "Kanalı olmayan",
+    "Alıcısı olmayan"
+   ],
+   "a": "Not sonra okunuyor; taraflar aynı anda iletişimde değil. Kanal not kâğıdı, alıcı annedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👦 📝 🚪 🌙 👩"
+   }
+  },
+  {
+   "s": "Hangi konu satırı en açıklayıcıdır?",
+   "sec": [
+    "Cuma günkü satranç kulübü saati",
+    "Merhaba, ben yine yazıyorum",
+    "Çok önemli, hemen okuyun!!!",
+    "Size bir şey soracağım"
+   ],
+   "a": "Konu satırı içeriği anlatmalıdır; “önemli” sözü neyin önemli olduğunu söylemez."
+  },
+  {
+   "s": "Yanlış kişiye e-posta göndermemek için hangi alışkanlık en iyisidir?",
+   "sec": [
+    "Göndermeden önce alıcıyı denetlemek",
+    "Konuyu her zaman boş bırakmak",
+    "Her mesajı iki kez göndermek",
+    "İmzayı metnin başına yazmak"
+   ],
+   "a": "Adresler benzer olabilir; son bir bakış yanlışlığı önler."
+  },
+  {
+   "s": "Beş kişilik grup e-postasını yazan kişiye, yalnız onun göreceği bir soru soracaksın. Hangisini seçersin?",
+   "sec": [
+    "Yanıtla",
+    "Tümünü yanıtla",
+    "Beş kişiye ilet",
+    "Beş kişiyi CC'ye ekle"
+   ],
+   "a": "Yanıtla yalnız gönderene, tümünü yanıtla ise gruptaki herkese gider."
+  },
+  {
+   "s": "E-postadaki “İlet” düğmesi ne yapar?",
+   "sec": [
+    "Gelen mesajı başka bir kişiye gönderir",
+    "Mesajı bütün kutulardan siler",
+    "Gönderenin adresini değiştirir",
+    "Mesajı sesli görüşmeye çevirir"
+   ],
+   "a": "İletmeden önce içinde paylaşılmaması gereken bilgi var mı diye bakılır."
+  },
+  {
+   "s": "Hangi cümle isteği **kibar ve açık** anlatır?",
+   "sec": [
+    "Raporumu perşembeye kadar inceler misiniz?",
+    "Rapora hemen bakın, acelem var!",
+    "Raporu biliyorsunuz işte, bekliyorum.",
+    "Rapor konusunda bir şeyler yapsak."
+   ],
+   "a": "Ne istendiği, ne zamana istendiği belli ve dil saygılı."
+  },
+  {
+   "s": "Venn şemasında “?” yerine hangisi yazılmalıdır?",
+   "sec": [
+    "Yazıyla iletilir",
+    "Yalnız sesle iletilir",
+    "Eş zamanlıdır",
+    "Alıcısı yoktur"
+   ],
+   "a": "E-posta ve forumda mesaj yazıyla iletilir. Farkları okuyan kitledir.",
+   "r": {
+    "tur": "venn",
+    "a": "E-posta",
+    "b": "Forum",
+    "ayriA": [
+     "seçilen kişiye"
+    ],
+    "ayriB": [
+     "üyelere açık"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kulübün üç isteği:\n• Karar sonradan belge olarak bulunsun.\n• 12 kişiye aynı metin gitsin.\n• Üyeler uygun zamanında okusun.\nÜçünü birlikte karşılayan kanal hangisidir?",
+   "sec": [
+    "E-posta",
+    "Telefon görüşmesi",
+    "Yüz yüze konuşma",
+    "Görüntülü görüşme"
+   ],
+   "a": "E-posta yazılı kayıt bırakır, çok kişiye gider ve sonra okunabilir.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un mesajı: “Toplantı 10'da.” Alıcıların yarısı bugün saat 10'da, yarısı ayın 10'unda geldi. En iyi düzeltme hangisidir?",
+   "sec": [
+    "Toplantı 12 Mayıs günü saat 10.00'da.",
+    "Toplantı kesinlikle 10'da, unutmayın!",
+    "TOPLANTI 10'DA, GEÇ KALMAYIN!",
+    "Toplantı 10'da, tekrar ediyorum 10'da."
+   ],
+   "a": "Belirsizlik, tarih ve saat ayrı yazılınca kalkar. Vurgulamak ya da yinelemek bilgiyi açmaz.",
+   "zor": true
+  },
+  {
+   "s": "Nehir haftaya yapılacak piknik için resimli plan gönderecek. Acelesi yok. Şemaya göre hangi yola varır?",
+   "sec": [
+    "E-posta yaz",
+    "Telefonla ara",
+    "Hiç haber verme",
+    "Görüntülü ara"
+   ],
+   "a": "İş acil değil: Hayır yolu e-postayı gösterir. Dosya eklemek için de uygundur.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Haber vereceksin"
+     },
+     {
+      "s": "karar",
+      "m": "Hemen yanıt gerekli mi?",
+      "hayir": "E-posta yaz"
+     },
+     {
+      "s": "islem",
+      "m": "Telefonla ara"
+     },
+     {
+      "s": "uc",
+      "m": "Geri bildirimi bekle"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "E-postada mesajla birlikte gönderilen dosyaya ne denir?",
+   "sec": [
+    "Ek",
+    "Konu",
+    "Bilgi",
+    "Kanal"
+   ],
+   "a": "Belge, resim gibi dosyalar ek olarak gönderilir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi iletişim kanalı **değildir**?",
+   "sec": [
+    "Teşekkür sözü",
+    "Telefon",
+    "E-posta",
+    "Mektup"
+   ],
+   "a": "Teşekkür sözü mesajdır; telefon, e-posta ve mektup onu taşıyan kanallardır."
+  },
+  {
+   "s": "Canlı ders sırasında sesin kesilip gelmesi iletişimi nasıl etkiler?",
+   "sec": [
+    "Mesajın bir bölümü anlaşılmaz",
+    "Ders farklı zamanlı olur",
+    "Alıcı gönderene dönüşür",
+    "Dersin konusu değişir"
+   ],
+   "a": "Kesinti, mesajın ulaşmasını bozan gürültüdür."
+  },
+  {
+   "s": "E-postanın sonuna ad ve sınıf yazmaya ne denir?",
+   "sec": [
+    "İmza",
+    "Konu",
+    "Ek",
+    "Kopya"
+   ],
+   "a": "İmza, mesajın kimden geldiğini gösterir."
+  },
+  {
+   "s": "Resimler sırasıyla telefon, e-posta, görüntülü görüşme ve mektubu gösteriyor. Hangileri **farklı zamanlıdır**?",
+   "sec": [
+    "E-posta ve mektup",
+    "Telefon ve mektup",
+    "Telefon ve görüntülü görüşme",
+    "E-posta ve görüntülü görüşme"
+   ],
+   "a": "E-posta ve mektup sonra okunabilir; ötekilerde iki taraf aynı anda oradadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 📧 📹 ✉️"
+   }
+  },
+  {
+   "s": "Arkadaşınla yazışırken kırıldığını fark ettin. Yanlış anlaşılmayı çözmek için hangisi daha uygundur?",
+   "sec": [
+    "Yüz yüze ya da sesli konuşmak",
+    "Hiç açıklama yapmadan beklemek",
+    "Yanıtları büyük harflerle yazmak",
+    "Mesajı bütün sınıfa iletmek"
+   ],
+   "a": "Ses tonu ve karşılıklı geri bildirim, duyguyu daha iyi aktarır."
+  },
+  {
+   "s": "Forumda başkasının sorusunu yanıtlarken hangisi doğrudur?",
+   "sec": [
+    "Soruyu okuyup konuya bağlı yazmak",
+    "Soruyu okumadan şaka yapmak",
+    "Soranın telefonunu paylaşmak",
+    "Aynı yanıtı yirmi kez göndermek"
+   ],
+   "a": "Forumu birçok kişi okur; konuya bağlı ve saygılı yanıt yararlıdır."
+  },
+  {
+   "s": "Bir e-postada Kime: öğretmen, Bilgi (CC): veli, Gizli (BCC): müdür yardımcısı. Öğretmen gelen mesajda hangi öteki alıcıyı görür?",
+   "sec": [
+    "Yalnız veliyi",
+    "Yalnız müdür yardımcısını",
+    "Veliyi ve müdür yardımcısını",
+    "Hiçbir alıcıyı"
+   ],
+   "a": "CC görünür, BCC öteki alıcılardan gizlenir."
+  },
+  {
+   "s": "Pasta grafik, yanlış anlaşılan 20 mesajın nedenlerini gösteriyor. Tek bir alışkanlıkla **en çok** yanlış anlaşılmayı azaltmak isteyen sınıf ne yapmalıdır?",
+   "sec": [
+    "Yer ve zaman gibi bilgileri tam yazmalı",
+    "İnternet bağlantısını hızlandırmalı",
+    "Yazım denetimini her zaman açmalı",
+    "Mesajların yazı rengini değiştirmeli"
+   ],
+   "a": "En büyük dilim eksik bilgidir (11 mesaj). Bilgileri tam yazmak bu yanlış anlaşılmaları azaltır.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Mesaj",
+    "veri": [
+     [
+      "Eksik bilgi",
+      11
+     ],
+     [
+      "Yazım yanlışı",
+      6
+     ],
+     [
+      "Bağlantı sorunu",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki e-posta:\n1. Konu: Merhaba. “Geçen günkü iş için yazıyorum. Ne oldu?” İmza yok, ek yok.\n2. Konu: Gazete yazısı, 4 Mart. “Merhaba, yazımın son hâli ektedir. Uygun mu? Ece, 6-C” Ek yok.\nHangi değerlendirme doğrudur?",
+   "sec": [
+    "1 belirsiz, 2'de dosya unutulmuş",
+    "1 eksiksiz, 2'de konu unutulmuş",
+    "İkisinde de imza unutulmuş",
+    "1'de konu açık, 2'de selam unutulmuş"
+   ],
+   "a": "1'de iş belirsiz ve ad yok. 2 düzenli ama “ektedir” denen dosya konmamış.",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in dedesi telefonda iyi duymuyor ama yazıları rahat okuyor ve mesajlarına sık bakıyor. Kerem yarın saat kaçta geleceğini bildirecek. En uygun yol hangisidir?",
+   "sec": [
+    "Günü ve saati açık yazan kısa bir mesaj",
+    "Telefonda hızlıca söylenen bir cümle",
+    "Uzun bir sesli mesaj kaydı",
+    "Dedesinin üye olmadığı foruma duyuru"
+   ],
+   "a": "Kanal, alıcının durumuna göre seçilir. Dedesi için okunabilen, açık bir yazı uygundur.",
+   "zor": true
+  },
+  {
+   "s": "Azra'nın e-postasında Kime'de Can ile Ece, CC'de Mert ile Duru, BCC'de Umut var. Can “Tümünü yanıtla” düğmesine basıyor. Yanıtı, Can dışında **kaç kişiye** gider?",
+   "sec": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "a": "Azra, Ece, Mert ve Duru: 1 + 1 + 2 = 4. Umut BCC'de olduğu için Can'a görünmez ve yanıt ona gitmez.",
+   "h": "1+1+2",
+   "zor": true
+  }
+ ]
+}

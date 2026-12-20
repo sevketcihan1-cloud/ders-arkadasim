@@ -1,0 +1,896 @@
+{
+ "id": "6tur-10",
+ "ad": "Hikâye Unsurları ve Yorumlama",
+ "simge": "🎭",
+ "ozet": "Olay, kişi, yer, zaman ve anlatıcının birbirini nasıl etkilediğini görür, bir hikâyeye başka bir kişinin gözünden bakmayı öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Geçen yıl hikâyenin beş unsurunu tanıdın: **olay, kişiler, yer, zaman, anlatıcı**. Bu yıl onlara tek tek bakmakla kalmayacağız. Bir saatin içindeki çarklar gibi birbirlerini nasıl **döndürdüklerini** göreceğiz. Bir çark değişirse hikâyede ne değişir?"
+  },
+  {
+   "t": "ornek",
+   "m": "**Son Vapur**\n“Aralık akşamıydı. İskelenin ışıkları sisin içinde küçücük kalmıştı. Son vapur on dakika önce kalkmış, Kerem'le Aras adada mahsur kalmıştı.\n— Ben sana sahile inmeyelim demiştim, dedi Kerem. Fermuarını çenesine kadar çekti.\nAras cevap vermedi, ayağının ucuyla bir taşı itip durdu. Derken iskelenin kulübesinden yaşlı bir görevli başını uzattı. Elinde iki bardak salep vardı.\n— Evinizi arayalım, dedi. Balıkçı Nuri az sonra karşıya geçecek.\nAras bardağı önce Kerem'e uzattı.”"
+  },
+  {
+   "t": "baslik",
+   "m": "Çarklar birbirini döndürür"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Unsur",
+    "“Son Vapur”da",
+    "Olaya etkisi"
+   ],
+   "sat": [
+    [
+     "Yer",
+     "bir ada iskelesi",
+     "Adadan yürüyerek çıkılamaz, çocuklar beklemek zorunda kalır."
+    ],
+    [
+     "Zaman",
+     "sisli bir aralık akşamı",
+     "Hava soğuk ve karanlıktır, kaygı artar."
+    ],
+    [
+     "Kişi",
+     "yardımsever görevli",
+     "Sorunu çözen kapıyı o açar."
+    ],
+    [
+     "Anlatıcı",
+     "olayın dışındaki bir ses",
+     "İki çocuğu da dışarıdan görürüz."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Şimdi bir çarkı değiştirelim. Aynı gecikme bir **yaz öğleninde**, **şehrin ortasında** olsaydı? Çocuklar otobüse biner, hikâye iki satırda biterdi. Yazar yeri ve zamanı süs olsun diye seçmez. Onlarla sorunu büyütür, duyguyu hazırlar, kişileri karar vermeye zorlar."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yer ve zaman: ada, kış akşamı",
+     "Sorun: Son vapur kaçtı",
+     "Kişiler: biri kızgın, biri suçlu hissediyor",
+     "Yardım: görevli ve balıkçı",
+     "Değişim: Aras bardağı önce Kerem'e verir"
+    ]
+   },
+   "alt": "Son Vapur hikâyesinde unsurların birbirini etkilemesi"
+  },
+  {
+   "t": "baslik",
+   "m": "Yorumlamak: kanıtla konuşmak"
+  },
+  {
+   "t": "p",
+   "m": "**Yorumlamak**, hikâyede olanlara anlam vermektir. Ama yorum, metinden **kanıt** ister. Aras'ın pişman olduğu yazmıyor. Cevap vermemesi, taşı itip durması ve bardağı önce arkadaşına uzatması bunu düşündürüyor. “Aras balık tutmayı seviyor.” diyemeyiz, çünkü hiçbir ipucu yok."
+  },
+  {
+   "t": "baslik",
+   "m": "Aynı olay, başka göz"
+  },
+  {
+   "t": "p",
+   "m": "Olayı **kimin** anlattığı, okurun ne bileceğini değiştirir. “Ben” diye anlatan kişi kendi içini bilir, başkasınınkini ancak tahmin eder. Aynı akşamı Aras anlatsaydı şöyle yazabilirdi: “Vapuru benim yüzümden kaçırdık. Kerem yüzüme bakmıyordu. Ne diyeceğimi bilemedim.” Olay aynı, **duygu ve bilgi** farklıdır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Kerem anlatırsa",
+    "b": "Aras anlatırsa",
+    "ayriA": [
+     "kızgınlığını bilir",
+     "“beni dinlemedi”"
+    ],
+    "ayriB": [
+     "pişmanlığını bilir",
+     "“benim yüzümden”"
+    ],
+    "ortak": [
+     "vapur kaçar"
+    ]
+   },
+   "alt": "Aynı olayın iki kişinin gözünden anlatılışı"
+  },
+  {
+   "t": "ipucu",
+   "m": "Başka bir kişinin gözünden anlatırken üç soru sor: O neyi **gördü**? Neyi **bilmiyordu**? Ne **hissetti**? Olayın kendisini değiştirme, yalnız bakışı değiştir."
+  },
+  {
+   "t": "p",
+   "m": "Bir hikâyede kişi de değişebilir. Başta kızgın olan sonda bağışlar, çekingen olan cesaret bulur. Bu değişimi yaratan genellikle **olaydır**. Öyleyse bir kişiyi anlamak için hikâyenin başındaki hâliyle sonundaki hâlini karşılaştır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Beş çarklı hikâye makinesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Beş yuvarlak karton kes. Üzerlerine olay, kişi, yer, zaman, anlatıcı yaz. Bildiğin bir hikâyeyi bu kartonlara dağıt. Sonra yalnız **bir** kartonu ters çevirip yeni bir şey yaz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Hikâye: Çoban, kaybolan kuzuyu gece arar",
+       "Değişen kart: gece yerine öğle",
+       "Kaybolan etki: fener, karanlık, korku",
+       "Yeni soru: Kuzuyu bulmak neden zor olsun?"
+      ]
+     },
+     "alt": "Zaman kartı değişince hikâyede olanlar"
+    },
+    {
+     "t": "p",
+     "m": "Öğle vakti kuzu uzaktan görünür, sorun küçülür. Hikâyeyi yeniden ilginç kılmak için başka bir engel gerekir: sis, kalabalık bir sürü, geniş bir orman. Bir çark dönünce ötekiler de döndü."
+    },
+    {
+     "t": "ipucu",
+     "m": "Aynı anda iki kartı birden değiştirme. Hangi değişikliğin hangi sonucu doğurduğunu göremezsin."
+    }
+   ],
+   "soru": {
+    "s": "Makinede “çoban” kartı yerine “sürüyü ilk kez güden çocuk” yazılırsa en çok ne değişir?",
+    "sec": [
+     "Sorunla baş etme biçimi",
+     "Kuzunun kaybolmuş olması",
+     "Olayın gece geçmesi"
+    ],
+    "a": "Yalnız kişi kartı değişti. Acemi bir çocuk, deneyimli çobandan farklı davranır ve hisseder. Öteki kartlar aynı kalır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kırılan vazonun üç anlatımı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Evde bir vazo kırıldı. Anne işten gelince üç kişiye sordu. **Abla:** “Ders çalışıyordum, bir şangırtı duydum.” **Küçük Can:** “Topum sekti, vazo düştü, çok korktum.” **Dede:** “Kapıdan girdim, Can yerdeki parçaların başında donup kalmıştı.”"
+    },
+    {
+     "t": "p",
+     "m": "Üçü de doğru söylüyor, ama hiçbiri olayın tümünü vermiyor. Abla yalnız sesi biliyor. Dede sonucu görmüş. Korkuyu içinden anlatan tek kişi Can."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Anne üç anlatımı birleştirince olayın bütününü gördü.",
+      "Hikâyede anlatıcı seçmek de “Bunu kime sorayım?” demektir.",
+      "Yazar vazoyu dedeye anlattırırsa merak artar: Vazo nasıl kırıldı?"
+     ]
+    }
+   ],
+   "soru": {
+    "s": "Yazar, okurun vazonun nasıl kırıldığını en başta **bilmemesini** istiyorsa kime anlattırabilir?",
+    "sec": [
+     "Dedeye",
+     "Topu oynayan Can'a",
+     "Her şeyi gören birine"
+    ],
+    "a": "Dede içeri girdiğinde vazo zaten kırılmıştı. Nasıl kırıldığını görmediği için okur da merak eder."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den: Aynı olayın anlatımlarını karşılaştır",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5. ve 6. yıl öğrencileri hikâyedeki kişileri, yerleri ve aynı olayın farklı anlatımlarını karşılaştırır, bakış açılarını tartışır. **Bakış açısı**, birinin olaya baktığı yerdir. Biz de iki anlatımı yan yana koyalım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Kaleci Ege",
+      "Seyirci Nil"
+     ],
+     "sat": [
+      [
+       "Ne gördü?",
+       "Topun ayaklar arasından çıkışını",
+       "Bütün sahayı"
+      ],
+      [
+       "Ne hissetti?",
+       "Utanç, sonra sevinç",
+       "Heyecan"
+      ],
+      [
+       "Neyi bilemez?",
+       "Tribünde söylenenleri",
+       "Ege'nin aklından geçeni"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "İki anlatım çelişmiyor, birbirini tamamlıyor. Tartışırken “Kim haklı?” yerine “Kim neyi görebildi?” diye sor. Cevabını da anlatımdan bir cümleyle göster."
+    }
+   ],
+   "soru": {
+    "s": "Hangi cümle yalnız kaleci Ege'nin anlatımında olabilir?",
+    "sec": [
+     "“Top gelirken dizlerimin titrediğini hissettim.”",
+     "“Yanımdaki amca atkısını salladı.”",
+     "“Yukarıdan bakınca iki takım da küçücüktü.”"
+    ],
+    "a": "Dizlerinin titrediğini içinden bilen Ege'dir. Öteki iki cümle tribünden görülenleri anlatır."
+   }
+  }
+ ],
+ "derin": [
+  "Yazarlar yeri neden uzun uzun betimler? Çünkü yer çoğu kez sessiz bir kişi gibidir. Dar bir asansör iki kişiyi konuşmaya zorlar. Issız bir yol yardım bulmayı güçleştirir. Kalabalık bir pazar ise kaybolmayı kolaylaştırır. Aynı insanlar başka yerde başka bir hikâye yaşar.",
+  "Zaman yalnız saat ve mevsim değildir. Hikâyenin **süresi** de önemlidir. “Bir saat içinde bulunmalı” diyen yazar olayı hızlandırır. “Yıllar geçti” diyen yazar kişinin büyüdüğünü, değiştiğini göstermeye hazırlanır. Süre kısaldıkça gerilim çoğunlukla artar.",
+  "“Ben” diyen anlatıcı her zaman haklı mıdır? Hayır. O, olayı kendi bildiği kadar anlatır ve yanılabilir. Okur bazen kişinin anlamadığını ondan önce anlar. “Elif bana küsmüş, kapıyı açmadı.” diyen kişi, Elif'in evde olmadığını bilmiyor olabilir. İyi okur bu boşluğu fark eder.",
+  "Yorum kişiden kişiye değişebilir, ama her yorum aynı değerde değildir. Değerini kanıtı belirler. İki okurdan biri görevliyi “yalnız”, öteki “yardımsever” bulabilir. Hikâyede salep uzatması yardımseverliğe açık bir kanıttır. Yalnızlık için ise yeni ipuçları aramak gerekir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Elektrikler kesildi. Apartmandakiler ellerinde mumlarla merdivene çıktı. Yıllardır selamlaşmayan komşular o gece ilk kez sohbet etti.” Hangi unsur olayı başlatmıştır?",
+   "adimlar": [
+    "Komşular neden merdivene çıktı? Çünkü karanlık oldu.",
+    "Gece ve apartman birlikte onları aynı yere topladı.",
+    "Elektrik gündüz kesilseydi kimse mumla merdivene çıkmayabilirdi."
+   ],
+   "sonuc": "Olayı elektriğin kesilmesi başlatır. Zaman (gece) ve yer (apartman) ise buluşmayı sağlar."
+  },
+  {
+   "soru": "“Nehir zarfı açmadan cebine koydu. ‘Sonra okurum.’ dedi, sesi titriyordu.” cümlelerinden Nehir için ne söylenebilir?",
+   "adimlar": [
+    "Kanıtları bul: zarfı açmıyor, sesi titriyor.",
+    "Titreyen ses heyecanı ya da kaygıyı düşündürür.",
+    "Zarfta ne olduğunu bilmiyoruz, onu uyduramayız."
+   ],
+   "sonuc": "Nehir mektuptan dolayı gergindir ve yüzleşmeyi erteliyordur."
+  },
+  {
+   "soru": "“Baran tramplenden atlamadan durdu, aşağıya baktı, geri indi. Arkadaşları güldü.” Olayı gülen arkadaşlardan Mete'nin ağzından yeniden anlat.",
+   "adimlar": [
+    "Mete ne gördü? Baran'ın durup indiğini.",
+    "Mete neyi bilmez? Baran'ın içinden geçeni.",
+    "Olayı değiştirme: Baran yine atlamaz.",
+    "“Ben/biz” dilini kullan."
+   ],
+   "sonuc": "“Baran tam atlayacak sandık. Uzun uzun suya baktı, sonra merdivenden indi. Biz güldük. Yüzünü çevirince güldüğüme pişman oldum.”"
+  },
+  {
+   "soru": "Bir hikâyede küçük bir teknede iki kardeş fırtınaya yakalanıyor, küsken barışıyor. Yazar yeri “geniş bir tarla” yaparsa barışma neden zorlaşır?",
+   "adimlar": [
+    "Teknede uzaklaşacak yer yoktur, birlikte kürek çekmek gerekir.",
+    "Tarlada küs kardeşler ayrı yönlere yürüyebilir.",
+    "Onları bir araya getiren zorunluluk kalkar.",
+    "Yazarın tarlada yeni bir neden bulması gerekir."
+   ],
+   "sonuc": "Yer, kardeşleri birlikte çalışmaya zorluyordu. Yer değişince bu etki kaybolur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Yer ve zaman yalnız süstür, olayı etkilemez.",
+   "dogru": "Yer ve zaman sorunu doğurabilir ya da büyütebilir. Ada ve gece olmasaydı vapurun kaçması bu kadar önemli olmazdı."
+  },
+  {
+   "yanlis": "Başka kişinin gözünden anlatırken olayları da değiştiririm.",
+   "dogru": "Olan biten aynı kalır. Değişen, kişinin gördüğü, bildiği ve hissettiğidir."
+  },
+  {
+   "yanlis": "Yorum benim düşüncem, kanıt göstermem gerekmez.",
+   "dogru": "Yorumun dayanağı metindir. “Nereden anladım?” sorusuna metinden bir cümle gösterebilmelisin."
+  },
+  {
+   "yanlis": "“Ben” diyen anlatıcı herkesin aklından geçeni bilir.",
+   "dogru": "O kişi yalnız kendi içini bilir. Başkasının duygusunu sözünden ve davranışından tahmin eder."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Sis öyle yoğundu ki kaptan limanı göremedi.” cümlesinde olayı en çok etkileyen nedir?",
+   "sec": [
+    "Hava durumu",
+    "Kaptanın yaşı",
+    "Limanın adı",
+    "Anlatıcının işi"
+   ],
+   "a": "Limanın görünmemesine sis yol açmıştır. Ortamın özelliği olayı etkilemiştir."
+  },
+  {
+   "s": "“Trenin penceresinden tarlalar akıp gidiyordu. Duru koltuğuna gömüldü.” Olay nerede geçiyor?",
+   "sec": [
+    "Trenin içinde",
+    "Tarlanın ortasında",
+    "Bir evin odasında",
+    "İstasyon binasında"
+   ],
+   "a": "Duru tarlaları pencereden görüyor, koltukta oturuyor. Yer, hareket eden trenin içidir."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisini olayı **yaşayan** kişi anlatmaktadır?",
+   "sec": [
+    "Anahtarı cebimde sanıyordum, yokmuş.",
+    "Emir anahtarı cebinde sanıyordu.",
+    "Çocuk anahtarını evde unutmuştu.",
+    "Anahtar kapının önünde duruyordu."
+   ],
+   "a": "“Cebimde sanıyordum” diyen kişi olayın içindedir, kendi başından geçeni anlatır."
+  },
+  {
+   "s": "“Selin kulaklarına kadar kızardı, başını sıranın üstüne eğdi.” Bu davranış en çok hangi duyguyu düşündürür?",
+   "sec": [
+    "Utanma",
+    "Öfke",
+    "Gurur",
+    "Merak"
+   ],
+   "a": "Kızarmak ve başını eğmek birlikte utanmayı düşündürür. Öfke ya da gurur için ipucu yok."
+  },
+  {
+   "s": "Bir hikâyeyi başka bir kişinin gözünden yeniden anlatırken hangisi **değişmez**?",
+   "sec": [
+    "Yaşanan olay",
+    "Anlatılan duygular",
+    "Anlatanın bildikleri",
+    "Olaya bakan kişi"
+   ],
+   "a": "Olay aynı kalır, bakan kişi değişir. Onunla birlikte duygu ve bilgiler de değişir."
+  },
+  {
+   "s": "Resimdeki akışta **zamanın** olayı zorlaştırdığı adım hangisidir?",
+   "sec": [
+    "Hava kararır, iz görünmez",
+    "Kardeşler patikaya çıkar",
+    "Bir çoban köpeği havlar",
+    "Çobanın evine varırlar"
+   ],
+   "a": "Havanın kararması zamanla ilgilidir ve izin görünmesini engeller. Öbür adımlar yer ve kişileri anlatır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kardeşler patikaya çıkar",
+     "Hava kararır, iz görünmez",
+     "Bir çoban köpeği havlar",
+     "Çobanın evine varırlar"
+    ]
+   }
+  },
+  {
+   "s": "“Yaşlı usta kırık kemanı eline aldı, uzun uzun baktı, sonra gülümseyerek ‘Yarın gel.’ dedi.” Ustanın sözünden ve davranışından ne anlaşılır?",
+   "sec": [
+    "Kemanı onarabileceği",
+    "Kemanı satın alacağı",
+    "Kemanı beğenmediği",
+    "Keman çalamadığı"
+   ],
+   "a": "Gülümseyip “Yarın gel.” demesi işi üstlendiğini düşündürür. Ötekiler için kanıt yoktur."
+  },
+  {
+   "s": "Bir hikâye “kalabalık pazar yeri”nden “boş bir sahil”e taşınırsa hangi olayın yaşanması **zorlaşır**?",
+   "sec": [
+    "Çocuğun kalabalıkta kaybolması",
+    "Çocuğun rüzgârda üşümesi",
+    "Çocuğun denize taş atması",
+    "Çocuğun tek başına yürümesi"
+   ],
+   "a": "Boş sahilde kalabalık yoktur. Öteki olaylar sahilde yaşanabilir."
+  },
+  {
+   "s": "“Yağmur çadırın bezini dövüyordu. ‘Haritayı sen alacaktın.’ dedi Ece. Tuna çantasını üçüncü kez boşalttı. Dışarıda patika çamura dönmüştü.”\nTuna'nın çantasını üçüncü kez boşaltması hakkında en uygun yorum hangisidir?",
+   "sec": [
+    "Haritayı bulma umudunu hâlâ bırakmamıştır.",
+    "Çantasını temizlemekten çok hoşlanmaktadır.",
+    "Ece'nin sözünü hiç duymamıştır.",
+    "Çadırı toplayıp yola çıkmaya hazırdır."
+   ],
+   "a": "Tartışma harita üzerinedir. Aynı yere üçüncü kez bakmak umutla, telaşla aramayı gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı an, iki anlatım:\nLina: “Mikrofonu elime alınca bütün sözleri unuttum, salon dönüyordu.”\nSunucu: “Küçük kız mikrofonu aldı, birkaç saniye sustu, sonra gülümseyip başladı.”\nİkisi karşılaştırılınca hangisi söylenebilir?",
+   "sec": [
+    "Sunucu, Lina'nın içinden geçeni bilmiyor.",
+    "Lina, sahneye hiç çıkmadığını söylüyor.",
+    "Sunucu, Lina'nın ağladığını anlatıyor.",
+    "İki anlatım iki ayrı günü anlatıyor."
+   ],
+   "a": "Sunucu yalnız sessizliği görür. Sözleri unuttuğunu ve başının döndüğünü Lina içeriden bilir.",
+   "zor": true
+  },
+  {
+   "s": "“Köyün tek yolu karla kapandı. Doktor gelemedi. Emekli hemşire Sevim Hanım, yıllar sonra çantasını dolaptan indirdi.”\nBu bölümde yer ve zamanın olaya etkisi nedir?",
+   "sec": [
+    "Doktoru engelleyerek Sevim Hanım'ı öne çıkarmıştır.",
+    "Doktorun köye daha erken varmasını sağlamıştır.",
+    "Sevim Hanım'ın emekli olmasına yol açmıştır.",
+    "Hastalığın bütün köye yayılmasına neden olmuştur."
+   ],
+   "a": "Tek yollu köy ve kar, doktoru durdurur. Çözüm için başka bir kişi gerekir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kar yağar",
+     "Tek yol kapanır",
+     "Doktor gelemez",
+     "Sevim Hanım çantasını çıkarır"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenciler “Son Vapur” hikâyesindeki şu cümleyi yorumluyor: “Aras bardağı önce Kerem'e uzattı.” Önceki bölümde Kerem, Aras'a sahile inmek istediği için kızmıştı.\nHangi öğrencinin yorumu kanıta dayanır?",
+   "sec": [
+    "Ada: “Gönlünü almak istiyor, bardağı önce ona veriyor.”",
+    "Can: “Salebi hiç sevmiyor, çünkü çocukların çoğu sevmez.”",
+    "Su: “Görevliden korkuyor, çünkü adam yaşlıymış.”",
+    "Ali: “Vapuru yine kaçıracak, bence hep böyle yapar.”"
+   ],
+   "a": "Ada, davranışı önceki kırgınlıkla birleştirmiş. Öbür yorumların metinde dayanağı yok.",
+   "zor": true
+  },
+  {
+   "s": "“Orman öyle sessizdi ki kendi ayak seslerimden ürktüm.” cümlesinde yer, kişide hangi duyguyu uyandırmıştır?",
+   "sec": [
+    "Ürperti",
+    "Neşe",
+    "Gurur",
+    "Kıskançlık"
+   ],
+   "a": "Sessiz orman kişiyi ürkütmüştür. Yer, duyguyu hazırlamıştır."
+  },
+  {
+   "s": "Hikâyede bir kişinin değiştiğini anlamak için ne yapılmalıdır?",
+   "sec": [
+    "Baştaki ve sondaki davranışlarını karşılaştırmak",
+    "Hikâyenin kaç sayfa olduğuna bakmak",
+    "Kişinin adının kaç kez geçtiğini saymak",
+    "Hikâyenin yalnızca ilk paragrafını okumak"
+   ],
+   "a": "Değişim iki durum arasındaki farktır. Bu yüzden başı ve sonu yan yana koyarız."
+  },
+  {
+   "s": "“Saat on ikiye beş vardı. Davetiyeler on ikide kapanacaktı. Kuyruk ise hiç ilerlemiyordu.” Zaman bu bölümde ne sağlar?",
+   "sec": [
+    "Gerilimi artırır.",
+    "Yeri tanıtır.",
+    "Olayı bitirir.",
+    "Kişiyi betimler."
+   ],
+   "a": "Beş dakika kalması ve kuyruğun durması “Yetişecek mi?” sorusunu doğurur."
+  },
+  {
+   "s": "Hangi cümle, olayın **dışındaki** bir anlatıcıya aittir?",
+   "sec": [
+    "Yusuf pencereyi sessizce kapattı.",
+    "Pencereyi sessizce kapattım.",
+    "Pencereyi kapatırken üşüdük.",
+    "Penceremi annem kapattı."
+   ],
+   "a": "Yusuf'un pencereyi kapattığını, olayın dışındaki bir ses “o” diyerek anlatır. Ötekilerde “ben” ya da “biz” anlatımı vardır."
+  },
+  {
+   "s": "“Berberin aynasında kendine baktı, şapkasını hemen başına geçirdi.” Bu kişi büyük olasılıkla ne düşünmüştür?",
+   "sec": [
+    "Saçını beğenmemiştir.",
+    "Yeni bir ayna almıştır.",
+    "Berber olmak istemiştir.",
+    "Şapkasını kaybetmiştir."
+   ],
+   "a": "Aynaya bakınca saçını hemen örtmesi, kesimi beğenmediğini düşündürür."
+  },
+  {
+   "s": "Grafikte bir öğrencinin, hikâyedeki kişiler hakkındaki yorumlarına metinden kaç kanıt gösterdiği var. Buna göre en zayıf dayanak hangi yorumdadır?",
+   "sec": [
+    "Usta yalnızdır",
+    "Çırak sabırlıdır",
+    "Müşteri telaşlıdır",
+    "Komşu yardımseverdir"
+   ],
+   "a": "Kanıt sayısı en az olan yorum en zayıf dayanağa sahiptir: “Usta yalnızdır” için hiç kanıt yok.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yoruma gösterilen kanıt sayısı",
+    "veri": [
+     [
+      "Çırak sabırlı",
+      3
+     ],
+     [
+      "Usta yalnız",
+      0
+     ],
+     [
+      "Müşteri telaşlı",
+      2
+     ],
+     [
+      "Komşu yardımsever",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Dalgıç Deniz suyun altında arkadaşına eliyle ‘yukarı’ işareti yaptı.” Hikâye sokakta geçseydi bu kişi neyi kullanabilirdi?",
+   "sec": [
+    "Sesini",
+    "Paletini",
+    "Hava tüpünü",
+    "Su gözlüğünü"
+   ],
+   "a": "Su altında konuşamadığı için işaret yapar. Yer sokak olunca konuşabilir, iletişim biçimi değişir."
+  },
+  {
+   "s": "“Emine Nine her akşam iki tabak çıkarırdı. Birini kendi önüne, ötekini karşısındaki boş sandalyenin önüne koyardı.” Bu davranıştan ne anlaşılabilir?",
+   "sec": [
+    "Eskiden birlikte yediği birini özlediği",
+    "Tabaklarını sergilemeyi sevdiği",
+    "Her akşam iki kişilik yemek yediği",
+    "Yeni bir sandalye almak istediği"
+   ],
+   "a": "Boş sandalyeye tabak koymak, artık orada olmayan birini düşündürür. Karşısı boş olduğu için iki kişilik yediği söylenemez."
+  },
+  {
+   "s": "“Kaybolan defter” hikâyesi:\n“Defterim yoktu. Zil çalınca Arda elinde defterle geldi. ‘Koridorda buldum.’ dedi. İnanmadım.”\nHikâyeyi Arda anlatsaydı hangi cümle **uygun olurdu**?",
+   "sec": [
+    "Defteri uzattım, yüzüme kuşkuyla baktı.",
+    "Arda'nın yalan söylediğini düşündüm.",
+    "Defterimi bulamayınca çok üzüldüm.",
+    "Arda elinde defterimle yanıma geldi."
+   ],
+   "a": "Arda “ben” diyerek defteri uzattığını anlatır. Öbür üç cümle defterin sahibinin ağzındandır.",
+   "zor": true
+  },
+  {
+   "s": "“Dükkânın tabelası sarkıyordu. Vitrindeki oyuncakların üstünü toz kaplamıştı. Kapının çıngırağı çalınca Hikmet Usta yerinden fırladı: ‘Hoş geldiniz!’”\nBu bölümden hangi sonuç çıkarılabilir?",
+   "sec": [
+    "Dükkâna uzun zamandır az müşteri gelmektedir.",
+    "Hikmet Usta müşterilerden hiç hoşlanmamaktadır.",
+    "Dükkân o sabah ilk kez açılmıştır.",
+    "Vitrindeki oyuncaklar yıllar önce satılmıştır."
+   ],
+   "a": "Sarkan tabela, toz ve ustanın heyecanla fırlaması, müşterinin seyrek geldiğini düşündürür.",
+   "zor": true
+  },
+  {
+   "s": "Bir hikâyenin planı resimde var. Yazar “Asansör bozulur” adımını çıkarırsa en çok ne olur?",
+   "sec": [
+    "İki komşunun tanışma nedeni ortadan kalkar.",
+    "Hikâyenin geçtiği apartman yıkılır.",
+    "Komşular tanışmadan önce küsmüş olur.",
+    "Hikâyenin anlatıcısı bir çocuğa dönüşür."
+   ],
+   "a": "Komşular asansör bozulunca bir arada kalıp konuşur. Bu olay çıkarsa sonraki adımın nedeni yok olur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İki komşu asansöre biner",
+     "Asansör bozulur",
+     "Beklerken konuşurlar",
+     "Ertesi gün birlikte kahvaltı ederler"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Ben kapıdaki eski paspasım. Bu sabah Ela üstümden hızla geçti, çantası açıktı. Bir kalem düştü, duymadı. Ona seslenemedim.”\nBu metnin anlatıcısı için hangisi söylenebilir?",
+   "sec": [
+    "Olayı görür, ama Ela'nın sınıfta yaşadığını bilemez.",
+    "Ela'nın bütün gün düşündüklerini okura aktarır.",
+    "Olayın içinde değildir, uzaktan “o” diye anlatılır.",
+    "Kalemin düştüğünü Ela'dan duyarak öğrenmiştir."
+   ],
+   "a": "Paspas kapıdadır ve “ben” diye konuşur. Yalnız gördüğünü bilir, kalemin düştüğünü kendisi fark etmiştir.",
+   "zor": true
+  },
+  {
+   "s": "Yazar, okuru **ürpertmek** istiyor. Hangi yer ve zaman buna daha uygundur?",
+   "sec": [
+    "Gece, terk edilmiş değirmen",
+    "Öğle, kalabalık park",
+    "Sabah, okulun kantini",
+    "Akşamüstü, mahalle fırını"
+   ],
+   "a": "Karanlık ve ıssız bir yer ürperti duygusunu hazırlar. Öbür yerler kalabalık ve tanıdıktır."
+  },
+  {
+   "s": "“Kuryenin motoru bozulunca paketi yürüyerek götürdü.” cümlesinde olayların ilişkisi nasıldır?",
+   "sec": [
+    "Bir sorun, yeni bir davranışa yol açmıştır.",
+    "Bir davranış, motoru bozmuştur.",
+    "İki olay birbirinden bağımsızdır.",
+    "Paketin gelmesi yolu uzatmıştır."
+   ],
+   "a": "Motor bozulduğu için kurye yürümüştür. Sorun, kişiyi yeni bir çözüme itmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛵 💥 ➡️ 🚶 📦"
+   }
+  },
+  {
+   "s": "“Ayça cevabı biliyordu ama parmağını kaldırmadı, gözlerini defterine indirdi.” Ayça nasıl biridir?",
+   "sec": [
+    "Çekingen",
+    "Kibirli",
+    "Öfkeli",
+    "Dalgın"
+   ],
+   "a": "Bildiği hâlde söz almıyor, bakışlarını kaçırıyor. Bu, çekingenliği gösterir. Bildiği için dalgın da değildir."
+  },
+  {
+   "s": "Bir olayı **en az** bilen anlatıcı hangisi olur? Olay: Mutfakta kek yanıyor.",
+   "sec": [
+    "O saatte yolda olan baba",
+    "Fırının başındaki abla",
+    "Dumanı gören komşu",
+    "Keki fırına koyan Ege"
+   ],
+   "a": "Baba evde değildir, olayı ancak sonradan duyar. Ötekiler olayın bir parçasını görmüştür."
+  },
+  {
+   "s": "“Kasabada kırk yıldır sinema yoktu. Gezici sinema gelince herkes meydana sandalyesini taşıdı.” İlk cümle hikâyede ne işe yarar?",
+   "sec": [
+    "Herkesin neden heyecanlandığını açıklar.",
+    "Sinemada hangi filmin oynadığını söyler.",
+    "Sandalyelerin nereden alındığını anlatır.",
+    "Meydanın neden küçük olduğunu gösterir."
+   ],
+   "a": "Kırk yıllık yokluk, gelen sinemaya gösterilen ilginin nedenidir."
+  },
+  {
+   "s": "Hangi yorum, “Deniz, yarışı kaybedince rakibinin elini sıktı.” cümlesinden çıkarılabilir?",
+   "sec": [
+    "Deniz yenilgiyi olgunlukla karşılamıştır.",
+    "Deniz yarışa hiç hazırlanmamıştır.",
+    "Rakibi Deniz'in yakın arkadaşıdır.",
+    "Deniz bir daha yarışmayacaktır."
+   ],
+   "a": "El sıkmak, kaybettiği hâlde rakibini kutladığını gösterir. Öteki yorumlar için ipucu yoktur."
+  },
+  {
+   "s": "Zaman çizelgesi bir hikâyenin olaylarını gösteriyor. Hikâye “Kuyunun başına geldiğimde artık su vardı.” diye, **son** olayla başlasaydı okur en çok neyi merak ederdi?",
+   "sec": [
+    "Suyun nasıl bulunduğunu",
+    "Kuyunun kaç kişi tarafından kazıldığını",
+    "Hikâyenin hangi yılda yazıldığını",
+    "Kuyunun içinde su bulunup bulunmadığını"
+   ],
+   "a": "Son baştan söylenince suyun varlığı bilinir. Merak, suyun nasıl geldiğine kayar.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "Haziran",
+      "Kuyu kurur"
+     ],
+     [
+      "Temmuz",
+      "Köylüler yeni damar arar"
+     ],
+     [
+      "Ağustos",
+      "Kuyuda yeniden su görünür"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Zeynep bavulunu kapattı, odasının duvarına elini sürdü, ışığı en son söndürdü.” Yazar Zeynep'in evden ayrılmak istemediğini nasıl duyurmuştur?",
+   "sec": [
+    "Davranışlarını göstererek",
+    "Duygusunu açıkça söyleyerek",
+    "Başka birini konuşturarak",
+    "Yolculuğun süresini vererek"
+   ],
+   "a": "Metinde “üzgündü” yazmaz. Duvara dokunması ve ışığı en son söndürmesi duyguyu gösterir."
+  },
+  {
+   "s": "“Sessiz Kompozisyon”\n“Öğretmen kâğıtları dağıttı. ‘En sevdiğiniz kişiyi yazın.’ dedi. Yalın kalemini bıraktı, pencereye baktı. Zil çaldığında kâğıdında tek cümle vardı: ‘Yazacak çok şey var, nereden başlayacağımı bilemedim.’ Öğretmen kâğıdı okudu, not vermedi. Altına ‘Baştan başla, vaktin var.’ yazdı.”\nÖğretmenin davranışı nasıl yorumlanır?",
+   "sec": [
+    "Yalın'ın duygusunu anlamış, ona fırsat tanımıştır.",
+    "Yalın'ın çalışmadığını düşünüp onu cezalandırmıştır.",
+    "Kâğıdı okumadan geri verip işi bitirmiştir.",
+    "Yalın'a çok kısa yazdığı için kırıcı davranmıştır."
+   ],
+   "a": "Öğretmen kâğıdı okur, düşük not vermek yerine süre verir. “Vaktin var.” sözü anlayışın kanıtıdır.",
+   "zor": true
+  },
+  {
+   "s": "Aynı hikâye iki biçimde başlıyor:\nA: “Bekçi, müzede bir gece daha geçirecekti. Saat üçte bir vitrinin ışığı yandı.”\nB: “Bekçi, müzede bir gün daha geçirecekti. Saat üçte bir vitrinin ışığı yandı.”\nB'de ışığın yanması neden daha az merak uyandırır?",
+   "sec": [
+    "Gündüz müzede ışığı yakabilecek insanlar vardır.",
+    "Gündüz müzede hiçbir vitrin bulunmaz.",
+    "Bekçi gündüz vitrinlerin yerini bilmez.",
+    "Saat üç yalnızca geceleri gelir."
+   ],
+   "a": "Gece boş müzede ışık yanması açıklama ister. Gündüz görevliler ve ziyaretçiler olduğu için olağan karşılanır.",
+   "zor": true
+  },
+  {
+   "s": "“Kardan Yol”\nEfe: “Ablam beni bekletti, çok üşüdüm. Umursamadı bile.”\nAblası: “Efe'nin ayakkabısı su alıyordu. Ona çorap almak için geri döndüm, koşa koşa geldim.”\nBu iki anlatımı okuyan biri hangi sonuca varır?",
+   "sec": [
+    "Efe, ablasının neden geciktiğini bilmeden yargıya varmıştır.",
+    "Ablası, Efe'yi üşütmek için bilerek geç kalmıştır.",
+    "İki kardeşten biri o gün dışarı hiç çıkmamıştır.",
+    "Efe, ablasının kendisine çorap aldığını görmüştür."
+   ],
+   "a": "Ablanın anlatımı gecikmenin nedenini verir. Efe bunu bilmediği için umursanmadığını sanmıştır.",
+   "zor": true
+  },
+  {
+   "s": "“Balıkçı Rıza'nın kulübesi” hikâyesinde yağmur yağar, yol kapanır, yolcu Asım kulübeye sığınır. İki adam eski bir dargınlığı konuşup barışır.\nHangi değişiklik barışmayı **en çok** zorlaştırır?",
+   "sec": [
+    "Yolun açık olması ve Asım'ın kulübeye uğramaması",
+    "Yağmur yerine yoğun karın yağması",
+    "Kulübede çay yerine çorba içilmesi",
+    "Olayın akşam yerine gece yarısı geçmesi"
+   ],
+   "a": "Barışma, ikisinin aynı yerde kalmasına bağlıdır. Öteki değişikliklerde yine birlikte kalırlar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yağmur yağar, yol kapanır",
+     "Asım kulübeye sığınır",
+     "İkisi konuşur",
+     "Barışırlar"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Çölde tek kuyu vardı ve kuyunun ipi kopmuştu.” Bu durumda sorunu doğuran unsurlar hangileridir?",
+   "sec": [
+    "Yerin özelliği ve olay",
+    "Anlatıcı ve başlık",
+    "Kişinin adı ve yaşı",
+    "Mevsim ve anlatıcı"
+   ],
+   "a": "Çölde tek kuyu olması yerin özelliğidir, ipin kopması olaydır. İkisi birleşince sorun büyür."
+  },
+  {
+   "s": "“O” diye anlatılan bir hikâye “ben” diye anlatılırsa “Melis sıraya oturdu, kalemini aradı.” cümlesi nasıl olur?",
+   "sec": [
+    "Sıraya oturdum, kalemimi aradım.",
+    "Sıraya oturdu, kalemini aradı.",
+    "Sıraya oturdun, kalemini aradın.",
+    "Melis sıraya oturmuş, kalemini aramış."
+   ],
+   "a": "Olay aynıdır, anlatan Melis'in kendisi olur: oturdum, aradım."
+  },
+  {
+   "s": "“Minibüs virajı dönünce herkes sustu. Aşağıda göl, gümüş bir tepsi gibi uzanıyordu.” Yolcuların susma nedeni nedir?",
+   "sec": [
+    "Manzaradan etkilenmeleri",
+    "Birbirlerine küsmeleri",
+    "Uykularının gelmesi",
+    "Şoförün uyarması"
+   ],
+   "a": "Susma, gölün görünmesiyle aynı anda olur. Manzara onları etkilemiştir."
+  },
+  {
+   "s": "Hikâyede kişinin duygusunu bulmak için hangisi **kanıt olamaz**?",
+   "sec": [
+    "Okurun o günkü ruh hâli",
+    "Kişinin davranışı",
+    "Kişinin sözleri",
+    "Anlatıcının betimlemesi"
+   ],
+   "a": "Kanıt metinde olmalıdır. Okurun kendi hâli metinde yazmaz."
+  },
+  {
+   "s": "Venn şemasında aynı olay için iki kişinin bildikleri var. Orta bölüme hangisi yazılabilir?",
+   "sec": [
+    "Sahne ışığı söndü",
+    "Kabloya ben bastım",
+    "Kuliste çok korktum",
+    "Balkondan izledim"
+   ],
+   "a": "Işığın söndüğünü ikisi de yaşar. Kabloya basmayı oyuncu, balkonu seyirci bilir. Kulis korkusu da yalnız oyuncuya aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Oyuncu",
+    "b": "Seyirci",
+    "ayriA": [
+     "sahnedeydi"
+    ],
+    "ayriB": [
+     "salondaydı"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Kütüphane saat yedide kapanacaktı. Ece aradığı kitabı yediye iki kala buldu.” cümlelerinde zaman verilmeseydi ne kaybolurdu?",
+   "sec": [
+    "Yetişme heyecanı",
+    "Kitabın varlığı",
+    "Olayın geçtiği yer",
+    "Ece'nin adı"
+   ],
+   "a": "Kapanış saati ile kalan iki dakika heyecanı kurar. Yer ve kişi yine bilinirdi."
+  },
+  {
+   "s": "“Huysuz komşu” hikâyesinin başında Kâzım Bey, topu bahçesine kaçan çocuklara bağırıyor, sonunda onlara bahçe kapısını açıyor. Bu değişimi en iyi ne açıklar?",
+   "sec": [
+    "Hikâyenin ortasında yaşanan bir olay",
+    "Hikâyenin çok kısa yazılması",
+    "Bahçe kapısının yeni olması",
+    "Anlatıcının adını söylememesi"
+   ],
+   "a": "Kişiler çoğu kez yaşadıkları bir olayla değişir. Nedeni hikâyenin ortasında ararız.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Başta: çocuklara bağırır",
+     "Ortada: ?",
+     "Sonda: bahçe kapısını açar"
+    ]
+   }
+  },
+  {
+   "s": "“Pencerenin buğusuna bir kalp çizdi, sonra eliyle hızla sildi.” Bu kişinin çizdiğini silmesi neyi düşündürür?",
+   "sec": [
+    "Birinin görmesini istemediğini",
+    "Pencereyi temizlemek istediğini",
+    "Kalp çizmeyi bilmediğini",
+    "Havanın ısındığını gördüğünü"
+   ],
+   "a": "Çizip hızla silmek, duygusunu saklamak istediğini düşündürür."
+  },
+  {
+   "s": "“Fener”\n“Elektrik gidince Mina'nın küçük kardeşi ağlamaya başladı. Mina da karanlıktan korkardı. Yine de çekmeceyi el yordamıyla açtı, feneri buldu, tavana tavşan gölgesi yaptı. Kardeşi güldü. Mina o gece feneri kapatıp uyudu.”\nMina'daki değişimin **kanıtı** olan cümle hangisidir?",
+   "sec": [
+    "Mina o gece feneri kapatıp uyudu.",
+    "Mina da karanlıktan korkardı.",
+    "Elektrik gidince kardeşi ağladı.",
+    "Kardeşi gölgeyi görünce güldü."
+   ],
+   "a": "Başta karanlıktan korkan Mina, sonda ışığı kendisi kapatıyor. Değişimi bu davranış gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Aynı “Fener” hikâyesini **küçük kardeş** anlatıyor: Elektrik gider, o ağlar, ablası Mina fener bulup gölge oyunu yapar. Mina korktuğunu kardeşine hiç söylememiştir.\nHangi cümle bu anlatımda **bulunamaz**?",
+   "sec": [
+    "Ablamın da karanlıktan korktuğunu o an biliyordum.",
+    "Ablam çekmeceleri karıştırdı, bir tıkırtı duydum.",
+    "Tavanda kulakları oynayan bir tavşan belirdi.",
+    "Işık gidince korktum, ağlamaya başladım."
+   ],
+   "a": "Mina korkusunu söylemediği için kardeşi bunu bilemez. Ötekiler onun duyduğu, gördüğü ve hissettiğidir.",
+   "zor": true
+  },
+  {
+   "s": "Bir hikâyenin planı şöyle:\n• Yer: uzay istasyonu\n• Zaman: oksijenin biteceği son iki saat\n• Kişiler: birbiriyle konuşmayan iki mühendis\n• Olay: bozulan tüpün onarılması\nBu plana göre okuru **en çok** hangi soru peşinden sürükler?",
+   "sec": [
+    "İki mühendis zamanında iş birliği yapabilecek mi?",
+    "İstasyonun duvarları hangi renge boyanmış?",
+    "Mühendisler çocukken hangi okula gitmiş?",
+    "Uzay istasyonuna ilk kim adım atmış?"
+   ],
+   "a": "Süre azdır, kişiler küstür, onarım gerekir. Unsurların hepsi “Birlikte başarabilecekler mi?” sorusunda birleşir.",
+   "zor": true
+  },
+  {
+   "s": "“Pazarcı Songül Hanım, tezgâhın önünde duran çocuğun şeftaliye baktığını gördü. Çocuk cebini yokladı, yürüyüp gitti. Songül Hanım arkasından seslendi: ‘Delikanlı, şu kasayı taşımama yardım eder misin? Ücretin bir kilo şeftali.’”\nSongül Hanım'ın iş teklif etmesi için en güçlü yorum hangisidir?",
+   "sec": [
+    "Çocuğu utandırmadan ona yardım etmek istemiştir.",
+    "Kasayı taşıyacak kimse bulamadığı için çaresizdir.",
+    "Şeftalileri kimse almadığı için elinden çıkarmıştır.",
+    "Çocuğun meyveyi izinsiz alacağından kuşkulanmıştır."
+   ],
+   "a": "Çocuğun baktığını, cebini yoklayıp gittiğini gördükten sonra seslenir. Karşılıksız vermek yerine iş önererek onu incitmez.",
+   "zor": true
+  }
+ ]
+}

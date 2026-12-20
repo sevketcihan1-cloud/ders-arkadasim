@@ -50,6 +50,12 @@ if (is === "karsilastir") {
   console.log(n + " soru karşılaştırıldı, " + fark + " fark"); process.exit(fark ? 1 : 0);
 }
 
+// Bir testte aynı harf üst üste dört kez doğru çıkmasın. Yalnız yayın dosyasında: okuyucu kâğıdının sırası değişmez.
+if (+sinif >= 7) for (const id in konular) konular[id].sorular.forEach((q, i, S) => {
+  const j = i % 12;
+  if (j > 2 && q.d === S[i - 1].d && q.d === S[i - 2].d && q.d === S[i - 3].d) { const y = (q.d + 1 + i % (q.sec.length - 1)) % q.sec.length; [q.sec[q.d], q.sec[y]] = [q.sec[y], q.sec[q.d]]; q.d = y; }
+});
+
 const ozet = {}; let toplam = 0, konuN = 0, ornekN = 0;
 for (const d in plan) {
   const uniteler = [], detay = {}; ozet[d] = [];

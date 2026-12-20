@@ -1,0 +1,889 @@
+{
+ "id": "6sos-01",
+ "ad": "Zamanla Değişen Gruplar ve Roller",
+ "simge": "⏳",
+ "ozet": "Üye olduğumuz gruplar ve bu gruplardaki rollerimiz yıllar içinde nasıl ve neden değişir?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Geçen yılın sınıf fotoğrafına bak. Aynı yüzler, ama bazı şeyler değişti: Biri başka okula gitti, biri takım kaptanı oldu, biri kulüpten ayrıldı. Beşinci sınıfta grubu ve rolü öğrenmiştin. Şimdi bu ikisine **zaman** gözlüğüyle bakacağız."
+  },
+  {
+   "t": "baslik",
+   "m": "Gruplar sabit değildir"
+  },
+  {
+   "t": "p",
+   "m": "Hayatımız boyunca bazı gruplara **katılır**, bazılarından **ayrılırız**. Anaokulu grubun bitti, ortaokul grubun başladı. Ayrılmak her zaman kötü bir şey olduğunu göstermez. Çoğu zaman büyümenin, taşınmanın ya da ilgilerin değişmesinin doğal sonucudur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "5 yaş",
+      "Anaokulu öğrencisi"
+     ],
+     [
+      "7 yaş",
+      "İlkokul öğrencisi, abla"
+     ],
+     [
+      "11 yaş",
+      "Ortaokul öğrencisi, koro üyesi"
+     ],
+     [
+      "20 yaş",
+      "Üniversite öğrencisi (hayali)"
+     ]
+    ]
+   },
+   "alt": "Azra’nın yaşına göre üstlendiği roller ve gelecek için hayali"
+  },
+  {
+   "t": "baslik",
+   "m": "Rolü değiştiren dört neden"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Neden",
+    "Ne olur?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Yaş",
+     "Yeni haklar ve görevler gelir",
+     "18 yaşını dolduran vatandaş seçmen olur"
+    ],
+    [
+     "Aile olayları",
+     "Ailedeki yerimize yeni rol eklenir",
+     "Yeğeni doğan Umut dayı olur"
+    ],
+    [
+     "Yer değişikliği",
+     "Eski grup biter, yenisi başlar",
+     "Taşınan Nehir yeni bir sınıfa girer"
+    ],
+    [
+     "Kendi seçimimiz",
+     "İsteyerek katılır ya da ayrılırız",
+     "Baran satranç kulübüne yazılır"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Değişim her zaman grup değiştirmekle olmaz. **Aynı grubun içinde de rol değişebilir.** Takımda yedek oyuncuyken kaptan olabilirsin. Grup aynıdır, senden beklenen iş değişmiştir."
+  },
+  {
+   "t": "p",
+   "m": "Bazı roller ise **ömür boyu sürer**: evlat olmak gibi. Yine de içi değişir. Dört yaşındaki evlada ayakkabısını ailesi giydirir. Kırk yaşındaki evlat, yaşlanan babasını doktora götürür. Rolün adı aynı, sorumluluğu farklıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "Hak ve sorumluluk da birlikte değişir"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Rol değişir",
+     "Haklar değişir",
+     "Sorumluluklar değişir",
+     "Yeni role uyum sağlanır"
+    ]
+   },
+   "alt": "Rol değişince hak ve sorumluluğun da değiştiğini gösteren şema"
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem geçen yıl okul gazetesinde yazardı: Yazı gönderme hakkı, yazısını zamanında teslim etme sorumluluğu vardı. Bu yıl editör seçildi. Artık sayfa düzenine karar verebiliyor ama bütün yazıların yetişmesinden de o sorumlu."
+  },
+  {
+   "t": "p",
+   "m": "**Gelecekteki** gruplarını kesin bilemezsin, yalnız **tahmin** edebilirsin. Müzik seven biri ileride orkestraya girebilir ya da müzik öğretmeni olabilir. Meslektaş, komşu, gönüllü, eş, anne, baba, seçmen gibi roller de ileride alınabilecek rollerdir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir değişimi anlamak için iki fotoğraf çek: **önce** ve **sonra**. İkisinde de aynı üç soruyu sor: Hangi grup? Hangi rol? Hangi hak ve sorumluluk?"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Rol merdiveni çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda dört basamaklı bir merdiven çiz. En alt basamağa “0-6 yaş”, sonrakilere “ilkokul”, “ortaokul” ve “gelecek” yaz. Her basamağa o dönemdeki gruplarını ve rollerini yaz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "0-6 yaş: torun, kardeş",
+       "İlkokul: torun, kardeş, öğrenci",
+       "Ortaokul: torun, kardeş, öğrenci, kaleci",
+       "Gelecek: ?"
+      ]
+     },
+     "alt": "Basamak basamak artan roller"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi üç renk kullan. Yeni gelen rolü **yeşille**, biten rolü **kırmızıyla**, süren rolü **maviyle** çiz. Yeşiller katıldığın, kırmızılar ayrıldığın grupları gösterir."
+    },
+    {
+     "t": "p",
+     "m": "Mavi roller çizgi gibi uzanır. Onların yanına küçük bir not ekle: “Bu rolde bugün, eskiden yapmadığım ne yapıyorum?” Böylece adı değişmeyen rolün de içten değiştiğini görürsün."
+    }
+   ],
+   "soru": {
+    "s": "Rol merdiveninde ilkokulda olan, ortaokulda bulunmayan bir rol hangi renkle gösterilir?",
+    "sec": [
+     "Kırmızı",
+     "Yeşil",
+     "Mavi"
+    ],
+    "a": "Kırmızı, biten rolleri gösterir. Yeşil yeni gelenler, mavi sürenler içindir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedenin eski fotoğraf kutusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif, dedesinin fotoğraf kutusunu açıyor. İlk resimde dedesi köy okulunun bahçesinde, elinde defterle duruyor. İkincisinde bir atölyede ustasının yanında: **çırak**."
+    },
+    {
+     "t": "p",
+     "m": "Üçüncü resimde aynı atölye var ama bu kez önlüğü giyen, çıraklara iş gösteren o: **usta**. “Aynı dükkân” diyor dedesi, “ama eskiden soruyu ben sorardım, sonra bana sormaya başladılar.”"
+    },
+    {
+     "t": "p",
+     "m": "Son fotoğrafta kucağında bebek Elif var. Atölyeden emekli olmuş, mahalle kütüphanesinde gönüllü çalışıyor. “Ustalık bitti mi?” diye soruyor Elif. “O grubun içinde artık değilim. Dedelik ise sen doğunca başladı!”"
+    },
+    {
+     "t": "p",
+     "m": "Kutudaki resimler sıraya dizilince bir hayatın rolleri ortaya çıkıyor. Kimi bitmiş, kimi yeni başlamış, kimi de yıllarca sürmüş."
+    }
+   ],
+   "soru": {
+    "s": "Dedenin çıraklıktan ustalığa geçişi neye örnektir?",
+    "sec": [
+     "Aynı grupta rolün değişmesine",
+     "Gruptan tamamen ayrılmaya",
+     "Doğuştan gelen bir role"
+    ],
+    "a": "Atölye aynı kalmış, dedenin orada üstlendiği iş ve sorumluluk değişmiştir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya’dan bir konu: toplumdaki gruplar",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya’nın 2014 tarihli programında, bizden büyük olan 7-9. sınıflarda toplumdaki gruplar ve aralarındaki farklar işlenir. Biz bu konuya bir zaman çizgisi ekleyelim ve şöyle bir yol deneyelim."
+    },
+    {
+     "t": "p",
+     "m": "Yakın çevrenden bir yetişkin seç. Ona üç soru sor: Benim yaşımdayken hangi gruplardaydın? Bugün hangilerindesin? Arada ne değişti?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Teyzem",
+      "11 yaşında",
+      "Bugün"
+     ],
+     "sat": [
+      [
+       "Gruplar",
+       "Aile, sınıf, folklor ekibi",
+       "Aile, hastane ekibi, apartman yönetimi"
+      ],
+      [
+       "Roller",
+       "Evlat, öğrenci, oyuncu",
+       "Evlat, anne, hemşire, yönetici"
+      ],
+      [
+       "Biten rol",
+       "-",
+       "Öğrenci, oyuncu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Tabloyu soldan sağa oku. **Aile** iki sütunda da var ama roller artmış: Teyzem evlat olmayı sürdürürken anne de olmuş. Sonra üçüncü bir sütun aç ve kendi geleceğin için tahminlerini yaz. Tahmin olduğunu unutma; değişebilir."
+    }
+   ],
+   "soru": {
+    "s": "Tabloya göre teyzenin iki dönemde de süren rolü hangisidir?",
+    "sec": [
+     "Evlat",
+     "Öğrenci",
+     "Hemşire"
+    ],
+    "a": "Evlat rolü iki sütunda da vardır. Öğrencilik bitmiş, hemşirelik sonradan başlamıştır."
+   }
+  }
+ ],
+ "derin": [
+  "Neden hep aynı gruplarda kalmıyoruz? Çünkü gruplar bir ihtiyacı karşılar, ihtiyaçlarımız da yaşla değişir. Beş yaşında oyun arkadaşına, on iki yaşında ortak ilgileri paylaşan dosta, yirmi beş yaşında iş arkadaşlarına daha çok gerek duyarız. İhtiyaç değişince grubun hayatımızdaki yeri de değişir.",
+  "Yeni bir role geçmek bazen tedirgin eder. Yeni okulun ilk günü kimin nerede oturduğunu bile bilmezsin. Buna uyum süreci denir: Önce gözler, sonra kuralları öğrenir, sonunda alışırsın. Soru sormak ve acele etmemek bu süreci kolaylaştırır. Zorlanmak, o role uygun olmadığın anlamına gelmez.",
+  "Roller yalnız kişilerin değil, toplumun değişmesiyle de farklılaşır. Yüz yıl önce var olan bazı işler bugün çok azaldı. Yüz yıl önce bilinmeyen yazılım geliştiricilik ise bugün bir meslek. Bu yüzden senin gelecekteki rollerinden biri, belki de henüz adı konmamış bir iş olacak.",
+  "Gruptan ayrılmak, orada öğrendiklerini silmez. Takımı bırakan oyuncu birlikte çalışmayı bilir. Koroda söyleyen çocuk kalabalık önünde konuşurken daha rahattır. Yani eski roller yeni rollere hazırlık olur. Geçmişteki arkadaşlıklar da istersen başka bir biçimde sürebilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Baran geçen yıl voleybol takımındaydı. Bu yıl takımdan ayrılıp tiyatro kulübüne yazıldı. Hangi rolü bitti, hangisi başladı?",
+   "adimlar": [
+    "Eski grubu bul: voleybol takımı. Rolü: oyuncu.",
+    "Yeni grubu bul: tiyatro kulübü. Rolü: kulüp üyesi.",
+    "Nedeni bul: Kendi seçimi."
+   ],
+   "sonuc": "Takım oyunculuğu bitti, tiyatro kulübü üyeliği başladı."
+  },
+  {
+   "soru": "Nehir iki yıldır aynı okulda. Beşinci sınıfta kitaplıktan kitap alırdı, şimdi ise kitaplık görevlisi. Grubu mu değişti, rolü mü?",
+   "adimlar": [
+    "Grup aynı: okul.",
+    "Eski durum: kitaplıktan yararlanan öğrenci.",
+    "Yeni durum: buna ek olarak görevli öğrenci; kitapları düzenliyor."
+   ],
+   "sonuc": "Grubu değişmedi; okul içindeki rollerine bir yenisi eklendi."
+  },
+  {
+   "soru": "Azra’nın annesi: “Eskiden hastanede hemşireydim. Şimdi hemşirelik öğrencilerine ders veriyorum. Bu yıl bir de teyze oldum.” Annenin rollerindeki değişimlerin nedenlerini bul.",
+   "adimlar": [
+    "Değişimleri ayır: hemşire → öğretim görevlisi; teyze olmak.",
+    "İlk değişim iş hayatıyla ilgili, kendi seçimi.",
+    "İkincisi ailedeki bir doğumla gelmiş.",
+    "Önceki bilgi boşa gitmemiş: Hemşirelik deneyimini derste kullanıyor."
+   ],
+   "sonuc": "Biri kendi iş seçimi, diğeri aile olayı nedeniyle değişmiştir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Bir gruptan ayrılmak her zaman başarısızlık ya da küslük demektir.",
+   "dogru": "Okul bitirmek, taşınmak ya da başka bir ilgiye yönelmek de ayrılma nedenidir. Çoğu doğal bir değişimdir."
+  },
+  {
+   "yanlis": "Rolüm değiştiyse mutlaka grubum da değişmiştir.",
+   "dogru": "Aynı grupta da rol değişir. Yedek oyuncunun kaptan olması gibi."
+  },
+  {
+   "yanlis": "Evlat olmak hiç değişmeyen bir roldür.",
+   "dogru": "Rolün adı sürer ama içindeki hak ve sorumluluklar yaşla değişir. Büyüyen çocuk ailesine daha çok destek olabilir."
+  },
+  {
+   "yanlis": "Gelecekteki rollerimi bugünden kesin olarak bilebilirim.",
+   "dogru": "Yalnız tahmin edebilir ve hazırlanabiliriz. İlgiler, koşullar ve meslekler değişebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "İlkokulu bitiren Umut ortaokula başladı. Umut’un hayatında hangi grup **değişti**?",
+   "sec": [
+    "Okul grubu",
+    "Aile grubu",
+    "Akraba grubu",
+    "Komşu grubu"
+   ],
+   "a": "Umut’un sınıfı ve okulu yenilendi. Ailesi ve komşuları aynı kaldı."
+  },
+  {
+   "s": "Yeğeni doğan Baran hangi yeni rolü kazanmış olabilir?",
+   "sec": [
+    "Dayı",
+    "Torun",
+    "Evlat",
+    "Kardeş"
+   ],
+   "a": "Kardeşinin çocuğu olan kişi amca ya da dayı olur. Torun, evlat ve kardeş rolleri daha önce de vardı."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi gelecekte üstlenilebilecek bir rol için yapılmış **tahmindir**?",
+   "sec": [
+    "İleride bir orkestrada çalabilirim.",
+    "Geçen yıl koro üyesiydim.",
+    "Bugün sınıfta nöbetçiyim.",
+    "Üç yıldır bir ablayım."
+   ],
+   "a": "Tahmin henüz gerçekleşmemiş durumla ilgilidir. Diğerleri geçmişi ya da bugünü anlatır."
+  },
+  {
+   "s": "Takımda yedek olan Elif bu yıl kaptan seçildi. Elif için ne değişti?",
+   "sec": [
+    "Takımdaki rolü",
+    "Oynadığı takım",
+    "Yaptığı spor dalı",
+    "Ailesindeki yeri"
+   ],
+   "a": "Elif aynı takımdadır. Değişen, takımdaki görevidir."
+  },
+  {
+   "s": "Zaman çizelgesine göre Nehir’in rolleriyle ilgili hangisi söylenebilir?",
+   "sec": [
+    "Öğrencilikten önce ablalığa başlamıştır.",
+    "Kulübe girince öğrenciliği bitmiştir.",
+    "Üç rolü de aynı yıl kazanmıştır.",
+    "Önce kulüp üyesi, sonra öğrenci olmuştur."
+   ],
+   "a": "Kardeşi 2019’da doğmuş, Nehir okula 2021’de başlamıştır.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "2019",
+      "Kardeşi doğdu"
+     ],
+     [
+      "2021",
+      "Okula başladı"
+     ],
+     [
+      "2025",
+      "Kulüp üyesi oldu"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir insan 4 yaşında da 40 yaşında da evlattır. Bu iki dönem arasında en çok ne değişir?",
+   "sec": [
+    "Rolün getirdiği sorumluluklar",
+    "Rolün aileyle ilgili olması",
+    "Rolün doğuştan gelmesi",
+    "Rolün adı"
+   ],
+   "a": "Evlat olma sürer, ancak yetişkin evlattan beklenenler küçük çocuktan beklenenlerden farklıdır."
+  },
+  {
+   "s": "Aşağıdakilerin hangisinde rol değişiminin nedeni **yer değişikliğidir**?",
+   "sec": [
+    "Can, ailesi taşınınca yeni bir sınıfa girdi.",
+    "Derin, kardeşi doğunca abla oldu.",
+    "Mert, 18’ini doldurunca seçmen oldu.",
+    "Su, çok istediği resim kulübüne yazıldı."
+   ],
+   "a": "Can’ın grubu taşınma yüzünden değişmiştir. Diğerlerinin nedeni aile olayı, yaş ve kendi seçimidir."
+  },
+  {
+   "s": "Çırakken usta olan bir marangoz için hangisi **yeni** bir sorumluluktur?",
+   "sec": [
+    "Çıraklara iş öğretmek",
+    "Atölyenin temizliğine özen göstermek",
+    "Güvenlik kurallarına uymak",
+    "İşe zamanında gelmek"
+   ],
+   "a": "Öğretme görevi ustalıkla gelir. Diğerleri çırakken de beklenen davranışlardır."
+  },
+  {
+   "s": "Ömer: “Yüzme takımını bıraktım, demek ki orada geçirdiğim üç yıl boşa gitti.”\nÖmer’e verilebilecek en uygun yanıt hangisidir?",
+   "sec": [
+    "Orada kazandığın çalışma alışkanlığı başka gruplarda da işine yarar.",
+    "Takımdan ayrılan biri bir daha spor grubuna katılamaz.",
+    "Takımdaki oyuncu rolün, ayrılmış olsan bile aynen sürüp gider.",
+    "Bir gruptan ayrılmak için önce başka grup bulmak şarttır."
+   ],
+   "a": "Ayrılınca rol biter ama öğrenilen beceriler kalır.",
+   "zor": true
+  },
+  {
+   "s": "I. Anaokulu öğrencisi\nII. Torun\nIII. Emekli öğretmen\nHayatın akışında bu rollerin **başlama** sırası hangisidir?",
+   "sec": [
+    "II - I - III",
+    "I - II - III",
+    "III - II - I",
+    "II - III - I"
+   ],
+   "a": "İnsan torun olarak doğar, sonra okula gider, uzun bir iş yaşamından sonra emekli olur.",
+   "zor": true
+  },
+  {
+   "s": "Sınıf başkanlığından kulüp başkanlığına geçen Ela’yla ilgili şu tablo hazırlanmış:\nEski hak: Sınıf toplantısını yönetmek\nYeni hak: Kulüp toplantısını yönetmek\nEski sorumluluk: Sınıf isteklerini iletmek\nYeni sorumluluk: ?\nBoş yere hangisi gelmelidir?",
+   "sec": [
+    "Kulüp çalışmalarını planlamak",
+    "Kulüp gezisine katılabilmek",
+    "Kulüpte söz alabilmek",
+    "Kulüp kararlarında oy verebilmek"
+   ],
+   "a": "Planlama, başkandan beklenen iştir. Diğerleri üyeye tanınan haklardır.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte Arda’nın farklı yaşlarda üye olduğu grup sayısı var. Yalnız bu grafiğe bakarak hangisi **söylenemez**?",
+   "sec": [
+    "Arda 12 yaşında en sevdiği grupları seçmiştir.",
+    "Arda’nın grup sayısı 6 yaştan 12 yaşa artmıştır.",
+    "Arda 9 yaşında üç gruba üyedir.",
+    "Arda’nın en az gruba üye olduğu yaş 6’dır."
+   ],
+   "a": "Grafik yalnız sayı verir. Arda’nın hangi grubu ne kadar sevdiği anlaşılmaz.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Üye olunan grup sayısı",
+    "veri": [
+     [
+      "6 yaş",
+      2
+     ],
+     [
+      "9 yaş",
+      3
+     ],
+     [
+      "12 yaş",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Emekli olan bir itfaiyecinin hangi rolü sona ermiştir?",
+   "sec": [
+    "İtfaiye ekibindeki görevi",
+    "Ailesindeki babalığı",
+    "Torunlarına dedeliği",
+    "Mahallesinde komşuluğu"
+   ],
+   "a": "Emeklilik iş hayatındaki rolü bitirir. Aile ve komşuluk rolleri sürer."
+  },
+  {
+   "s": "Hangisi insanın kendi seçimiyle katıldığı bir gruptur?",
+   "sec": [
+    "Halk oyunları kulübü",
+    "Doğduğu aile",
+    "Doğduğu yılın yaşıtları",
+    "Akrabaları"
+   ],
+   "a": "Kulübe isteyerek katılırız. Aile ve akrabalarımızı seçmeyiz."
+  },
+  {
+   "s": "Okulların açıldığı hafta yeni öğrencilere eşlik eden Azra’dan bu rolde en çok ne beklenir?",
+   "sec": [
+    "Yeni gelenlere yol göstermesi",
+    "Derslerin programını yapması",
+    "Öğrencilere not vermesi",
+    "Okulun kurallarını değiştirmesi"
+   ],
+   "a": "Eşlik eden öğrenci, yeni arkadaşlarının okula alışmasını kolaylaştırır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi ortaokul öğrencisinin **bugün** üstlenebileceği bir roldür?",
+   "sec": [
+    "Okul korosu üyesi",
+    "Milletvekili",
+    "Hastane başhekimi",
+    "Seçmen"
+   ],
+   "a": "Milletvekilliği, başhekimlik ve seçmenlik ileriki yaşlarda mümkündür."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Yeni sorumluluk: oyuncuları çalıştırmak",
+    "Yeni sorumluluk: maçı tribünden izlemek",
+    "Eski sorumluluk: takımın formasını giymek",
+    "Yeni hak: hiçbir kurala uymamak"
+   ],
+   "a": "Antrenörden oyuncuları çalıştırması beklenir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Eski rol: oyuncu",
+     "Yeni rol: antrenör",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Komşusu taşınan Zeynep: “Artık komşu değiliz ama mektuplaşıyoruz.” diyor. Bu durum neyi gösterir?",
+   "sec": [
+    "Grup bitse de ilişki başka biçimde sürebilir.",
+    "Taşınan kişi eski mahallesinde rolünü korur.",
+    "Komşuluk yalnız akrabalar arasında olur.",
+    "Arkadaşlık aynı sokakta oturmayı gerektirir."
+   ],
+   "a": "Komşuluk rolü sona ermiş, arkadaşlık sürmüştür."
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Kardeşin doğması → seçmen olmak",
+    "Okulun bitmesi → mezun olmak",
+    "İşe girmek → meslektaş olmak",
+    "Kulübe yazılmak → üye olmak"
+   ],
+   "a": "Kardeş doğunca abla ya da ağabey olunur. Seçmenlik yaşla ilgilidir."
+  },
+  {
+   "s": "Kübra ile ninesi aynı yaştaki hâllerini karşılaştırdı. Venn şemasına göre ikisinin 12 yaşındaki **ortak** rolü hangisidir?",
+   "sec": [
+    "Öğrenci",
+    "Çoban",
+    "Robot kulübü üyesi",
+    "Koro üyesi"
+   ],
+   "a": "Ortak bölmede yalnız öğrencilik vardır. Öbür roller birine aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Ninesi",
+    "b": "Kübra",
+    "ayriA": [
+     "çoban"
+    ],
+    "ayriB": [
+     "robot kulübü üyesi"
+    ],
+    "ortak": [
+     "öğrenci"
+    ]
+   }
+  },
+  {
+   "s": "Mahallede yeni kurulan spor okuluna ilk yıl herkes oyuncu olarak girdi. İkinci yıl bazıları küçüklere yardımcı oldu, biri malzeme sorumlusu seçildi.\nBu metinden çıkarılacak en uygun sonuç hangisidir?",
+   "sec": [
+    "Grup aynı kalsa da üyelerin rolleri çeşitlenebilir.",
+    "Yeni kurulan gruplarda rol dağılımı yapılmaz.",
+    "Bir grupta bir yıldan uzun süre kalınmaz.",
+    "Rol değişimi için grubun adının değişmesi gerekir."
+   ],
+   "a": "Spor okulu sürmüş, üyelerin bir bölümü yeni görevler almıştır.",
+   "zor": true
+  },
+  {
+   "s": "Deniz üç cümle yazdı:\nI. Üç yıl önce anaokulu sınıfımdaydım.\nII. Bugün kardeşime ödevinde yardım ediyorum.\nIII. İleride bir dağcılık grubuna katılabilirim.\nBu cümlelerin zamana göre eşleşmesi hangisidir?",
+   "sec": [
+    "I geçmiş, II bugün, III gelecek",
+    "I bugün, II geçmiş, III gelecek",
+    "I geçmiş, II gelecek, III bugün",
+    "I gelecek, II bugün, III geçmiş"
+   ],
+   "a": "“Üç yıl önce” geçmişi, “bugün” şimdiyi, “ileride” geleceği gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Selin sınıf temsilciliğine seçildi. Bir ay sonra arkadaşları “Toplantılarda bizim önerilerimizi anlatmıyorsun.” dedi. Selin hangi noktayı gözden kaçırmıştır?",
+   "sec": [
+    "Yeni rolün yeni sorumluluklar getirdiğini",
+    "Temsilcilerin seçimle belirlendiğini",
+    "Sınıfın bir grup olduğunu",
+    "Her öğrencinin öneri sunma hakkı olduğunu"
+   ],
+   "a": "Temsilci olmak yalnız unvan değildir. Arkadaşlarının sesini iletme görevi de gelir.",
+   "zor": true
+  },
+  {
+   "s": "Tarihçi adayı Kaan bir mektup buldu: “Dükkânı oğluma bıraktım. Artık sabahları bahçeyle uğraşıyorum, öğleden sonra kurs veriyorum.”\nMektubu yazanla ilgili hangi çıkarım **yapılamaz**?",
+   "sec": [
+    "Dükkânda çok para kazanmıştır.",
+    "Artık dükkânı kendisi yönetmemektedir.",
+    "Öğreten bir rol üstlenmiştir.",
+    "Bir oğlu vardır."
+   ],
+   "a": "Mektupta kazançtan söz edilmiyor. Diğerleri metinden çıkarılabilir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki rollerden hangisi belirli bir yaşa gelince, yasa gereği kazanılır?",
+   "sec": [
+    "Seçmen",
+    "Arkadaş",
+    "Abla",
+    "Koro üyesi"
+   ],
+   "a": "Türkiye’de 18 yaşını dolduran vatandaşlar, gerekli koşulları taşıyorsa seçmen olur."
+  },
+  {
+   "s": "Bir grubun üyesi olmaktan çıkan kişi için hangisi söylenebilir?",
+   "sec": [
+    "O gruptaki rolü sona erer.",
+    "Bütün rolleri sona erer.",
+    "Yeni bir gruba giremez.",
+    "Arkadaşlarını kaybeder."
+   ],
+   "a": "Yalnız o gruba bağlı rol biter. Diğer gruplardaki roller sürer."
+  },
+  {
+   "s": "Rol değişimini göstermek için en uygun çalışma hangisidir?",
+   "sec": [
+    "Açıklamalı tarih şeridi",
+    "Hava durumu tablosu",
+    "Yol haritası",
+    "Sözlük maddesi"
+   ],
+   "a": "Tarih şeridi olayları zaman sırasıyla gösterir; rollerin ne zaman başlayıp bittiği görülür."
+  },
+  {
+   "s": "Bir kişi için “eskiden oyuncuydu, şimdi antrenör” deniyorsa bu kişi hangi bilgisini yeni rolünde kullanabilir?",
+   "sec": [
+    "Oyun deneyimini",
+    "Forma numarasını",
+    "Doğum yerini",
+    "Komşularının adını"
+   ],
+   "a": "Oyunculukta öğrendikleri, başkalarını çalıştırırken işine yarar."
+  },
+  {
+   "s": "Resimdeki sıraya uygun rol değişimi hangisidir?",
+   "sec": [
+    "Öğrenci → mezun → doktor",
+    "Doktor → öğrenci → mezun",
+    "Mezun → doktor → öğrenci",
+    "Öğrenci → doktor → mezun"
+   ],
+   "a": "Önce okula gidilir, sonra mezun olunur, ardından meslek yapılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 ➡️ 🎓 ➡️ 🩺"
+   }
+  },
+  {
+   "s": "Ayşe Hanım: “Çocukken annem bana masal anlatırdı, şimdi ben ona gazete okuyorum.”\nBu söz en çok neyi anlatır?",
+   "sec": [
+    "Aile içinde rollerin ve desteğin yön değiştirebildiğini",
+    "Yaşlanan insanların zamanla ailelerinden ayrıldığını",
+    "Masal anlatmanın gazete okumaktan daha değerli olduğunu",
+    "Çocukların aile içinde hiçbir görevinin olmadığını"
+   ],
+   "a": "Destek veren ile destek alan zamanla yer değiştirmiştir. Aile bağı ise sürmüştür."
+  },
+  {
+   "s": "Hangi durumda kişi **hem** yeni gruba girmiş **hem** eski grubunda kalmıştır?",
+   "sec": [
+    "Efe, futbolu sürdürürken koroya da katıldı.",
+    "Ece, resim kursunu bırakıp gitar kursuna başladı.",
+    "Alp, okul değiştirip yeni sınıfına girdi.",
+    "Naz, takımında oyuncuyken kaptan oldu."
+   ],
+   "a": "Efe’nin iki grubu da sürüyor. Ece ve Alp eski grubundan ayrılmış, Naz ise yeni gruba girmemiştir."
+  },
+  {
+   "s": "Yeni okuluna başlayan bir öğrencinin uyumunu en çok hangisi kolaylaştırır?",
+   "sec": [
+    "Okul kurallarını öğrenip soru sormak",
+    "Eski okulundaki alışkanlıkların tümünü sürdürmek",
+    "İlk hafta kimseyle konuşmamak",
+    "Yeni sınıfındaki hataları saymak"
+   ],
+   "a": "Gözlemek, kuralları öğrenmek ve soru sormak yeni role alışmayı hızlandırır."
+  },
+  {
+   "s": "Murat’ın rol çizelgesi:\n10 yaş: öğrenci, kardeş, kaleci\n12 yaş: öğrenci, kardeş, kulüp başkanı\n14 yaş (tahmin): öğrenci, kardeş, gönüllü\nBu çizelgeye göre hangisi doğrudur?",
+   "sec": [
+    "Üç yaşta da süren iki rolü vardır.",
+    "12 yaşında toplam dört rolü vardır.",
+    "Kalecilik 14 yaşında yeniden başlamaktadır.",
+    "Kulüp başkanlığı 10 yaşında başlamıştır."
+   ],
+   "a": "Öğrencilik ve kardeşlik her üç satırda da yazılıdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir belediye, emekli ustaların gençlere eski meslekleri öğrettiği bir atölye açtı. Bu uygulama hangi düşünceye dayanır?",
+   "sec": [
+    "Biten bir iş rolünün bilgisi yeni bir rolde yaşayabilir.",
+    "Emekli olan bir ustanın toplumda artık hiçbir rolü kalmaz.",
+    "Gençler meslek seçerken ustalara uymak zorundadır.",
+    "Eski meslekler bugün en çok kazanç getiren işlerdir."
+   ],
+   "a": "Ustalar işten ayrılmıştır ama deneyimlerini eğitmen rolüyle aktarırlar.",
+   "zor": true
+  },
+  {
+   "s": "Can ve Lale tartışıyor.\nCan: “Büyüyünce hakların artar.”\nLale: “Yalnız haklar değil, sorumluluklar da artar.”\nHangi örnek **Lale’nin eklediği** düşünceyi destekler?",
+   "sec": [
+    "Ehliyet alan kişinin trafik kurallarından sorumlu olması",
+    "Ehliyet alan kişinin araç kullanabilmesi",
+    "18 yaşındaki vatandaşın oy kullanabilmesi",
+    "Üniversite öğrencisinin alacağı dersi seçebilmesi"
+   ],
+   "a": "Lale sorumluluğa dikkat çekiyor. Diğer örnekler yalnız kazanılan hakları anlatır.",
+   "zor": true
+  },
+  {
+   "s": "Pasta grafiği, bir sınıftaki 24 öğrencinin “Son iki yılda hangi nedenle yeni bir gruba girdin?” sorusuna yanıtını gösteriyor. Her öğrenci tek neden seçti. Hangisi doğrudur?",
+   "sec": [
+    "Öğrencilerin yarısı kendi isteğini neden göstermiştir.",
+    "Taşınma, okul değişiminden daha sık bir nedendir.",
+    "Yanıtların çoğu aile olaylarıyla ilgilidir.",
+    "En az seçilen neden okul değişimidir."
+   ],
+   "a": "24’ün yarısı 12’dir; kendi isteği 12 yanıt almıştır.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Yeni gruba girme nedeni",
+    "veri": [
+     [
+      "Kendi isteği",
+      12
+     ],
+     [
+      "Okul değişimi",
+      8
+     ],
+     [
+      "Taşınma",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerin hangisinde aynı grupta rol değişimi vardır?",
+   "sec": [
+    "Koroda şarkı söyleyen Ada’nın koro şefi olması",
+    "Ege’nin okulunu bitirip işe girmesi",
+    "Yağmur’un resim kursundan ayrılması",
+    "Poyraz’ın yeni bir şehre taşınması"
+   ],
+   "a": "Ada hâlâ aynı korodadır, görevi değişmiştir."
+  },
+  {
+   "s": "Gelecekteki rollerimizi düşünmenin en önemli yararı hangisidir?",
+   "sec": [
+    "Bugünden hazırlık yapabilmek",
+    "Geleceği kesin olarak bilmek",
+    "Bugünkü görevleri bırakabilmek",
+    "Başkalarının rollerini belirlemek"
+   ],
+   "a": "Tahminler kesin değildir ama ilgilerimize göre hazırlanmamıza yardım eder."
+  },
+  {
+   "s": "“Küçükken sofraya oturmam yeterliydi. Şimdi sofrayı ben kuruyorum.” diyen Hazal neyin değiştiğini anlatıyor?",
+   "sec": [
+    "Ailesindeki sorumluluğunun",
+    "Ailesinin kaç kişi olduğunun",
+    "Akrabalık bağının",
+    "Evlerinin yerinin"
+   ],
+   "a": "Hazal aynı ailenin çocuğudur, ondan beklenenler artmıştır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi bir gruptan ayrılmanın doğal bir nedeni **değildir**?",
+   "sec": [
+    "Doğum gününün kutlanması",
+    "Okulun bitmesi",
+    "Başka bir şehre taşınma",
+    "İlgi alanının değişmesi"
+   ],
+   "a": "Doğum günü kutlamak gruptan ayrılmayı gerektirmez."
+  },
+  {
+   "s": "Bir yazarın hayatı: “Öğrenciyken duvar gazetesine yazdı. Gazetede muhabir oldu. Bugün yazarlık atölyesinde eğitmen.”\nÜç rolün **ortak** yönü hangisidir?",
+   "sec": [
+    "Yazma becerisi istemesi",
+    "Hep aynı grupta geçmesi",
+    "Aynı yaşta yapılması",
+    "Okulda görev alması"
+   ],
+   "a": "Gruplar ve yaşlar farklıdır. Üç rolde de yazma becerisi vardır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Duvar gazetesi yazarı",
+     "Muhabir",
+     "Yazarlık eğitmeni"
+    ]
+   }
+  },
+  {
+   "s": "Tabloda Işık’ın takımındaki değişim var:\nÖnce: oyuncu – antrenmana gelir\nSonra: kaptan – antrenmana gelir, takım adına konuşur\nBu tabloya göre hangisi söylenebilir?",
+   "sec": [
+    "Eski görevine yeni bir görev eklenmiştir.",
+    "Antrenmana gelme görevi bitmiştir.",
+    "Sorumluluk sayısı azalmıştır.",
+    "Yeni bir takıma geçmiştir."
+   ],
+   "a": "Antrenmana gelmek sürmüş, takım adına konuşmak eklenmiştir."
+  },
+  {
+   "s": "Resimdeki akış, bir ailedeki değişimi anlatıyor. Bebeğin doğmasıyla hangi rol **başlamıştır**?",
+   "sec": [
+    "Anneanne",
+    "Evlat",
+    "Teyze",
+    "Komşu"
+   ],
+   "a": "Torunu doğunca kızın annesi anneanne olur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Anne ve kızı",
+     "Kızı evlenir",
+     "Kızının bebeği doğar",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "“Roller zamanla değişir.” düşüncesini **çürütmeyen**, yalnız sınırını gösteren örnek hangisidir?",
+   "sec": [
+    "Evlat olmanın ömür boyu sürmesi",
+    "Öğrencinin mezun olması",
+    "Çırağın usta olması",
+    "Oyuncunun takımı bırakması"
+   ],
+   "a": "Bazı roller bitmez. Bu, öteki rollerin değiştiği gerçeğini ortadan kaldırmaz."
+  },
+  {
+   "s": "Nil 6. sınıfta, kardeşi yok. Okul dergisinde çizer. Bu yaz ailesi başka bir ile taşınacak; aynı ay teyzesinin bebeği doğacak.\nYazdan sonra Nil için hangisi **kesin** değildir?",
+   "sec": [
+    "Yeni okulunda da dergi çizeri olacağı",
+    "Bir kuzeninin dünyaya geleceği",
+    "Evlat rolünün süreceği",
+    "Sınıf arkadaşlarının değişeceği"
+   ],
+   "a": "Yeni okulda dergi olup olmadığı ve Nil’in seçilip seçilmeyeceği bilinmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir araştırmacı üç kuşağa “12 yaşındayken hangi gruplardaydınız?” diye sordu.\nNine: aile, imece grubu\nAnne: aile, sınıf, voleybol takımı\nTorun: aile, sınıf, kodlama kulübü\nBu yanıtlardan hangi sonuca varılabilir?",
+   "sec": [
+    "Grupların bir bölümü dönemin koşullarıyla değişmiştir.",
+    "Kodlama kulübü üç kuşakta da vardır.",
+    "Aile yalnız torunun kuşağında önemlidir.",
+    "Ninenin çocukluğunda Türkiye’de okul yoktur."
+   ],
+   "a": "Aile ortaktır ama diğer gruplar kuşaktan kuşağa farklılaşmıştır. Ninenin okulu söylememesi okul olmadığını göstermez.",
+   "zor": true
+  },
+  {
+   "s": "Ozan hem tiyatro kulübünde hem basketbol takımında. Bu yıl tiyatroda başrol aldı; provalar iki katına çıktı, antrenmanlarla çakışıyor.\nOzan için en sorumlu davranış hangisidir?",
+   "sec": [
+    "Antrenörü ve kulüp öğretmeniyle konuşup program yapmak",
+    "Provalara gidip antrenörün durumu fark etmesini beklemek",
+    "İki gruba da haber vermeden ikisine birden bir süre ara vermek",
+    "Rolü kabul edip provaların yarısına gelmemek"
+   ],
+   "a": "Rolü büyüyünce sorumluluğu da artmıştır. İki grupla konuşmak çakışmayı çözer.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci konuyu birer cümleyle özetledi. Hangisinin özeti **hatalıdır**?",
+   "sec": [
+    "Rüzgâr: Rolüm değişirse haklarım ve görevlerim aynı kalır.",
+    "Beren: Yeni gruplara girer, bazılarından ayrılırım.",
+    "Toprak: Gelecekteki rollerimi ancak tahmin edebilirim.",
+    "Defne: Aynı grupta farklı zamanlarda farklı roller alabilirim."
+   ],
+   "a": "Rol değişince ona bağlı hak ve sorumluluklar da değişir.",
+   "zor": true
+  }
+ ]
+}

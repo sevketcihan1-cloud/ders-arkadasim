@@ -1,0 +1,960 @@
+{
+ "id": "6mat-19",
+ "ad": "Dörtgenlerin Kenar ve Açı Özellikleri",
+ "simge": "🔷",
+ "ozet": "Yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin kenar ve açı özelliklerini öğren, bilinmeyen açıları bul.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kâğıda iki paralel doğru çiz. Üzerlerinden, bu doğruların arasında kesişmeyen iki kesen geçir. Ortada dört kenarlı kapalı bir bölge kalır: bir **dörtgen**. Kesenlerin duruşunu değiştirdikçe dörtgen de değişir. Bu konuda işte bu dörtgenleri tanıyacaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      9,
+      0
+     ],
+     [
+      "C",
+      7,
+      4
+     ],
+     [
+      "D",
+      2,
+      4
+     ]
+    ]
+   },
+   "alt": "Yamuk: [AB] ile [DC] paralel, yan kenarlar paralel değil"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Dörtgen",
+    "Kenarları",
+    "Açıları"
+   ],
+   "sat": [
+    [
+     "Yamuk",
+     "Bir çift kenarı paraleldir",
+     "Her yan kenarın iki ucundaki açıların toplamı 180°"
+    ],
+    [
+     "Paralelkenar",
+     "Karşılıklı kenarları paralel ve eşit",
+     "Karşılıklı açıları eşit, komşu açıları toplamı 180°"
+    ],
+    [
+     "Eşkenar dörtgen",
+     "Karşılıklı kenarları paralel, dört kenarı eşit",
+     "Paralelkenardaki gibi"
+    ],
+    [
+     "Dikdörtgen",
+     "Karşılıklı kenarları paralel ve eşit",
+     "Dört açısı 90°"
+    ],
+    [
+     "Kare",
+     "Karşılıklı kenarları paralel, dört kenarı eşit",
+     "Dört açısı 90°"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Yamuğun** paralel olan iki kenarına **taban**, öbür iki kenarına **yan kenar** denir. Tabanlar paralel olduğu için her yan kenar bir kesen gibi davranır: Üst ucundaki iç açı ile alt ucundaki iç açı birbirini 180°ye tamamlar."
+  },
+  {
+   "t": "p",
+   "m": "**Paralelkenarda** iki kenar çifti de paraleldir. ABCD paralelkenarında A ile C karşılıklı, A ile B komşu köşelerdir. Karşılıklı açılar eşittir; komşu açıların toplamı 180°dir. Bu yüzden **tek bir açıyı bilmek dördünü de bulmaya yeter**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      0
+     ],
+     [
+      "B",
+      8,
+      0
+     ],
+     [
+      "C",
+      9.82,
+      5
+     ],
+     [
+      "D",
+      1.82,
+      5
+     ]
+    ],
+    "aci": [
+     "70°",
+     "110°",
+     "70°",
+     "110°"
+    ]
+   },
+   "alt": "Paralelkenar: karşılıklı açılar eşit, komşu açıların toplamı 180°"
+  },
+  {
+   "t": "ornek",
+   "m": "Paralelkenarın bir açısı 70° olsun. Karşısındaki de 70°dir. Komşuları 180° − 70° = 110° olur. Köşeleri sırayla dolaşınca açılar 70°, 110°, 70°, 110° diye gider."
+  },
+  {
+   "t": "p",
+   "m": "**Eşkenar dörtgen**, dört kenarı da eşit olan paralelkenardır; açıları dik olmak zorunda değildir. **Dikdörtgen**, dört açısı da dik olan paralelkenardır; kenarlarının hepsi eşit olmak zorunda değildir. **Kare** ise ikisini birden sağlar: hem dört kenarı eşit hem dört açısı diktir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Eşkenar dörtgen",
+    "b": "Dikdörtgen",
+    "ayriA": [
+     "4 kenar eşit"
+    ],
+    "ayriB": [
+     "4 açı 90°"
+    ],
+    "ortak": [
+     "kare burada"
+    ]
+   },
+   "alt": "Eşkenar dörtgen ve dikdörtgen kümelerinin kesişiminde kare var"
+  },
+  {
+   "t": "p",
+   "m": "Öyleyse her kare bir dikdörtgendir, aynı zamanda bir eşkenar dörtgendir. Ama tersi her zaman doğru değildir: Kenarları 4 cm ve 9 cm olan dikdörtgen kare değildir. Köşeleri yatık bir eşkenar dörtgen de kare değildir."
+  },
+  {
+   "t": "p",
+   "m": "**Dörtgenin iç açılarının toplamı 360°dir.** Karşılıklı iki köşeyi birleştirirsen dörtgen iki üçgene ayrılır. Her üçgende 180° var: 2 × 180° = 360°. Bu kural yalnız özel dörtgenlerde değil, bütün dörtgenlerde geçerlidir. Her köşeden birer tane alınan dış açıların toplamı da 360°dir."
+  },
+  {
+   "t": "ornek",
+   "m": "Bir dörtgenin üç iç açısı 85°, 110° ve 95° ise toplamları 290°dir. Dördüncü açı 360° − 290° = 70° olur."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Önce dörtgenin adına bak: Hangi kenarlar paralel?",
+    "Verilen açının karşısındaki ve komşusundaki açıyı işaretle.",
+    "Paralel kenar varsa 180°yi, dört açının tamamı gerekiyorsa 360°yi kullan.",
+    "Sonunda dört açıyı toplayıp 360° ettiğini kontrol et."
+   ]
+  },
+  {
+   "t": "ipucu",
+   "m": "Paralelkenarda iki kelimeyi aklında tut: **karşılıklı eşit, komşu 180°**. Yamukta ise “komşu 180°” yalnız aynı **yan kenarın** iki ucunda geçerlidir; aynı tabanın iki ucunda geçerli olmayabilir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Dört çubuk, dört raptiye",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kartondan 12 cm'lik dört şerit kes, uçlarından raptiyeyle birleştir. Köşeleri dik tut: Bir karen var. Şimdi üst kenarı yavaşça yana it."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Dört köşe 90°: kare",
+       "Üst kenarı yana it",
+       "Açılar 60° ve 120°: eşkenar dörtgen"
+      ]
+     },
+     "alt": "Kare yana itilince eşkenar dörtgene dönüşüyor"
+    },
+    {
+     "t": "p",
+     "m": "Kenarların uzunluğu hiç değişmedi, ama açılar değişti. Bir köşe ne kadar daralırsa komşusu o kadar genişledi; toplamları hep 180° kaldı. Karşılıklı köşeler ise hep aynı anda aynı ölçüde değişti."
+    },
+    {
+     "t": "p",
+     "m": "İki uzun, iki kısa şeritle aynısını yap; eş şeritler karşı karşıya gelsin. Bu kez dikdörtgenden paralelkenara geçersin. Elindeki model sana şunu gösterir: **Kenarları bilmek, açıları bilmeye yetmez.**"
+    }
+   ],
+   "soru": {
+    "s": "Dört eşit çubuklu modelde bir köşeyi 90°den 75°ye daralttın. Komşu köşe kaç derece oldu?",
+    "sec": [
+     "105°",
+     "75°",
+     "90°"
+    ],
+    "a": "Komşu açıların toplamı 180°dir: 180 − 75 = 105."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Bahçedeki yıkılmayan çit",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran ile dedesi bahçeye tahta kapı yapıyor. Baran karşılıklı tahtaları eşit kesti: 80 cm, 120 cm, 80 cm, 120 cm. “Dikdörtgen oldu!” dedi. Ama kapı yerine oturmadı."
+    },
+    {
+     "t": "p",
+     "m": "Dedesi bir köşeye gönye tuttu: Köşe 84° çıktı. Baran öbürlerini ölçmeden buldu: Karşı köşe 84°, komşu köşeler 180° − 84° = 96°. Kapı dikdörtgen değil, yatık bir **paralelkenar** olmuştu."
+    },
+    {
+     "t": "p",
+     "m": "Kapıyı ittiler, tek köşeyi 90° yapınca öbür üç köşe de kendiliğinden 90° oldu. Çünkü karşısı 90°, komşuları 180° − 90° = 90°dir."
+    },
+    {
+     "t": "p",
+     "m": "Baran defterine şunu yazdı: Karşılıklı kenarları eşit bir dörtgende **bir açının dik olduğunu görmek**, hepsinin dik olduğunu bilmek demektir."
+    }
+   ],
+   "soru": {
+    "s": "Karşılıklı kenarları eşit bir çerçevenin bir köşesi 88° ölçüldü. Karşısındaki köşe kaç derecedir?",
+    "sec": [
+     "88°",
+     "92°",
+     "90°"
+    ],
+    "a": "Çerçeve paralelkenardır; karşılıklı açılar eşittir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Japonya'dan: önce ayır, sonra ikiye böl",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Japonya'nın 2008 tarihli programında 4. sınıfta farklı dörtgenler **ortak özelliklerine göre ayrılır** ve çevreden örnekleri bulunur. 5. sınıfta ise dörtgen, köşegeninden iki üçgene ayrılarak iç açıların toplamı açıklanır."
+    },
+    {
+     "t": "p",
+     "m": "Birinci adımı dene: Kâğıttan beş altı farklı dörtgen kes. Önce “hiç paralel kenarı yok, bir çift var, iki çift var” diye grupla. Sonra iki çifti olanları “dört kenarı eşit mi, açıları dik mi?” diye yeniden ayır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Köşegenden kes",
+       "2 üçgen",
+       "2 × 180°",
+       "360°"
+      ]
+     },
+     "alt": "Dörtgen köşegeninden kesilince iki üçgen, toplam 360 derece"
+    },
+    {
+     "t": "p",
+     "m": "İkinci adımda hiç benzemeyen iki dörtgen seç ve ikisini de köşegeninden kes. Her seferinde tam iki üçgen çıkar. Dörtgenin köşe açıları, bu iki üçgenin altı açısından oluşur. Demek ki toplam şekle bağlı değildir."
+    }
+   ],
+   "soru": {
+    "s": "Çok yatık ve çarpık bir dörtgen köşegeninden kesildi. İç açıları toplamı için ne söylenir?",
+    "sec": [
+     "360°dir",
+     "360°den küçüktür",
+     "Ölçmeden bilinemez"
+    ],
+    "a": "Her dörtgen iki üçgene ayrılır: 2 × 180 = 360."
+   }
+  }
+ ],
+ "derin": [
+  "**Komşu açılar neden 180° eder?** Paralelkenarın karşılıklı iki kenarını paralel doğrular, aradaki kenarı da kesen gibi düşün. Kesenin iki ucundaki iç açıların biri küçüldükçe öbürü büyür. Yöndeş açı eşit olduğu için bu iki iç açı, yan yana konunca bir doğru açı oluşturur. Yamukta da aynı durum her yan kenarda yaşanır.",
+  "**Karşılıklı açılar neden eşittir?** A açısı B ile 180° eder. C açısı da B ile 180° eder. İkisi de aynı açıyı 180°ye tamamladığına göre A ile C eşit olmak zorundadır. Ölçüm yapmadan, yalnız düşünerek bir özelliği kanıtlamış oldun.",
+  "**Adlar iç içe kutular gibidir.** Paralelkenar büyük bir kutudur; içinde dikdörtgen ve eşkenar dörtgen kutuları vardır. Bu iki kutunun üst üste geldiği yerde kare durur. İçteki şekil, dıştaki kutunun bütün özelliklerini taşır. Bu yüzden paralelkenar için doğru olan her özellik kare için de doğrudur.",
+  "**Neden 360°?** Dörtgeni içinden bir köşegenle kesince iki üçgen çıkar. Beşgende aynı yolla üç, altıgende dört üçgen elde edersin. Dörtgenin özelliği şudur: Açıları tam bir tur eder. Bu nedenle eş dörtgen karolar, dört farklı köşeleri bir noktada buluşacak biçimde dizilince aralarında boşluk kalmaz."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir paralelkenarın bir açısı 52°. Öbür üç açıyı bul.",
+   "adimlar": [
+    "Karşısındaki açı eşittir: 52°",
+    "Komşu açılar 180°ye tamamlar: 180 − 52 = 128",
+    "Kontrol: 52 + 128 + 52 + 128 = 360"
+   ],
+   "sonuc": "52°, 128° ve 128°"
+  },
+  {
+   "soru": "ABCD yamuğunda [AB] ile [DC] paraleldir. A açısı 68°, B açısı 81° ise C ve D açıları kaç derecedir?",
+   "adimlar": [
+    "[AD] bir yan kenar: A ile D toplamı 180°. D = 180 − 68 = 112",
+    "[BC] öbür yan kenar: B ile C toplamı 180°. C = 180 − 81 = 99",
+    "Kontrol: 68 + 81 + 99 + 112 = 360"
+   ],
+   "sonuc": "C açısı 99°, D açısı 112°dir."
+  },
+  {
+   "soru": "Bir dörtgenin iki açısı 90° ve 130°. Kalan iki açı birbirine eşit. Her biri kaç derecedir?",
+   "adimlar": [
+    "Bilinenler: 90 + 130 = 220",
+    "Kalan: 360 − 220 = 140",
+    "İkiye böl: 140 ÷ 2 = 70"
+   ],
+   "sonuc": "70°"
+  },
+  {
+   "soru": "Bir eşkenar dörtgenin geniş açısı, dar açısının 4 katıdır. Çevresi 36 cm'dir. Dar açısı ve bir kenarı kaçtır?",
+   "adimlar": [
+    "Komşu açılar 1 pay ve 4 pay: toplam 5 pay = 180°",
+    "Bir pay: 180 ÷ 5 = 36, dar açı 36°",
+    "Dört kenar eşit: 36 ÷ 4 = 9 cm"
+   ],
+   "sonuc": "Dar açı 36°, bir kenar 9 cm"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Paralelkenarın bir açısı 70° ise bütün açıları 70°dir.”",
+   "dogru": "Yalnız karşılıklı açılar eşittir. Komşular 110° olur. 4 × 70 = 280 ettiği için 360° kuralı da bozulurdu."
+  },
+  {
+   "yanlis": "“Dört kenarı eşitse karedir.”",
+   "dogru": "Dört kenarın eşit olması eşkenar dörtgen için yeter. Kare demek için açıların da dik olması gerekir."
+  },
+  {
+   "yanlis": "“Kare dikdörtgen değildir, çünkü adı başka.”",
+   "dogru": "Karenin dört açısı diktir ve karşılıklı kenarları eşittir. Dikdörtgenin bütün şartlarını sağlar; o, kenarları da eşit olan özel bir dikdörtgendir."
+  },
+  {
+   "yanlis": "“Yamukta alt tabandaki iki açının toplamı hep 180°dir.”",
+   "dogru": "180° eden açılar aynı yan kenarın iki ucundadır: biri üst tabanda, biri alt tabanda. Alt tabandaki iki açı 60° ve 50° olabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir dörtgenin iç açılarının ölçüleri toplamı kaç derecedir?",
+   "sec": [
+    "360",
+    "180",
+    "270",
+    "540"
+   ],
+   "a": "Dörtgen, bir köşegeniyle iki üçgene ayrılır: 2 × 180 = 360.",
+   "h": "2*180"
+  },
+  {
+   "s": "Dört kenarı eşit ve dört açısı da 90° olan dörtgen hangisidir?",
+   "sec": [
+    "Kare",
+    "Yamuk",
+    "Paralelkenar",
+    "Dikdörtgen"
+   ],
+   "a": "Hem kenarların hepsi eşit hem açıların hepsi dik ise dörtgenin özel adı karedir. Dikdörtgende dört kenarın eşit olması şart değildir."
+  },
+  {
+   "s": "Şekildeki açı, bir paralelkenarın A köşesindeki iç açıdır. A'nın karşısındaki C köşesinin iç açısı kaç derecedir?",
+   "r": {
+    "tur": "aci",
+    "derece": 70
+   },
+   "sec": [
+    "70",
+    "110",
+    "35",
+    "90"
+   ],
+   "a": "Paralelkenarda karşılıklı açılar eşittir.",
+   "h": "70"
+  },
+  {
+   "s": "Dört kenarının eşit olması gereken ama açılarının dik olması gerekmeyen dörtgen hangisidir?",
+   "sec": [
+    "Eşkenar dörtgen",
+    "Dikdörtgen",
+    "Paralelkenar",
+    "Yamuk"
+   ],
+   "a": "Eşkenar dörtgende kenarların eşitliği yeter; açılar 90° de olabilir, başka da olabilir."
+  },
+  {
+   "s": "Bir paralelkenarın iki kenarı şekildeki gibi 65°lik açıyla birleşiyor. Bu açının komşu köşesindeki iç açı kaç derecedir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "kesisen",
+    "derece": 65
+   },
+   "sec": [
+    "115",
+    "65",
+    "25",
+    "295"
+   ],
+   "a": "Paralelkenarda komşu açıların toplamı 180°dir: 180 − 65 = 115.",
+   "h": "180-65"
+  },
+  {
+   "s": "Bir dörtgenin üç iç açısı 80°, 95° ve 110°dir. Dördüncü iç açı kaç derecedir?",
+   "sec": [
+    "75",
+    "85",
+    "105",
+    "70"
+   ],
+   "a": "80 + 95 + 110 = 285. 360 − 285 = 75.",
+   "h": "360-80-95-110"
+  },
+  {
+   "s": "Şekildeki dikdörtgende 9 cm uzunluğundaki kenarın karşısındaki kenar kaç santimetredir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "dikdortgen",
+    "en": "9 cm",
+    "boy": "5 cm"
+   },
+   "sec": [
+    "9",
+    "5",
+    "14",
+    "45"
+   ],
+   "a": "Dikdörtgende karşılıklı kenarlar eşit uzunluktadır.",
+   "h": "9"
+  },
+  {
+   "s": "ABCD yamuğunda [AB] ile [DC] paraleldir. A açısı 62° ise D açısı kaç derecedir?",
+   "sec": [
+    "118",
+    "62",
+    "128",
+    "28"
+   ],
+   "a": "A ve D, [AD] yan kenarının iki ucundadır; toplamları 180°dir: 180 − 62 = 118.",
+   "h": "180-62"
+  },
+  {
+   "s": "Kerem bir paralelkenarın yalnız bir açısını ölçüp 75° buldu ve “Öyleyse dört açısı da 75°” dedi. Yanlış düşündüğünü hangi hesap gösterir?",
+   "sec": [
+    "4 × 75 = 300 eder, oysa toplam 360 olmalıdır",
+    "2 × 75 = 150 eder, oysa toplam 180 olmalıdır",
+    "90 − 75 = 15 eder, oysa fark 0 olmalıdır",
+    "3 × 75 = 225 eder, oysa toplam 270 olmalıdır"
+   ],
+   "a": "İç açıların toplamı 360° olmalı. Doğru açılar 75°, 105°, 75°, 105°dir.",
+   "zor": true
+  },
+  {
+   "s": "Çevresi 48 cm olan bir eşkenar dörtgenin dar açısı 50°dir. Bir kenarı ve geniş açısı kaçtır?",
+   "sec": [
+    "12 cm ve 130°",
+    "12 cm ve 140°",
+    "24 cm ve 130°",
+    "16 cm ve 50°"
+   ],
+   "a": "Dört kenar eşit: 48 ÷ 4 = 12 cm. Komşu açılar 180° eder: 180 − 50 = 130.",
+   "zor": true
+  },
+  {
+   "s": "Bir paralelkenarda geniş açı, dar açının 3 katıdır. Dar açı kaç derecedir?",
+   "sec": [
+    "45",
+    "60",
+    "135",
+    "30"
+   ],
+   "a": "Komşu iki açı 1 + 3 = 4 pay eder ve toplamları 180°dir: 180 ÷ 4 = 45.",
+   "h": "180/(1+3)",
+   "zor": true
+  },
+  {
+   "s": "I. Karenin karşılıklı kenarları paraleldir.\nII. Dikdörtgenin dört kenarı her zaman eşittir.\nIII. Eşkenar dörtgenin karşılıklı açıları eşittir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "II yanlıştır: Dikdörtgende yalnız karşılıklı kenarların eşit olması yeter; 4 cm ve 9 cm kenarlı dikdörtgen gibi.",
+   "zor": true
+  },
+  {
+   "s": "Bir paralelkenarın yan yana iki kenarı 8 cm ve 5 cm'dir. Çevresi kaç santimetredir?",
+   "sec": [
+    "26",
+    "13",
+    "40",
+    "21"
+   ],
+   "a": "Karşılıklı kenarlar eşittir: 8 + 5 + 8 + 5 = 26.",
+   "h": "2*(8+5)"
+  },
+  {
+   "s": "Bir masanın yüzü dört kenarlıdır. Ön ve arka kenarı birbirine paralel, sağ ve sol kenarı ise paralel değildir. Masanın yüzü hangi dörtgendir?",
+   "sec": [
+    "Yamuk",
+    "Dikdörtgen",
+    "Paralelkenar",
+    "Eşkenar dörtgen"
+   ],
+   "a": "Burada bir çift kenar paraleldir; öbür üç dörtgende iki çift de paralel olurdu."
+  },
+  {
+   "s": "Bir dikdörtgende yan yana iki iç açının toplamı kaç derecedir?",
+   "sec": [
+    "180",
+    "90",
+    "360",
+    "270"
+   ],
+   "a": "Dikdörtgenin her açısı 90°dir: 90 + 90 = 180.",
+   "h": "90+90"
+  },
+  {
+   "s": "Her dikdörtgen için aşağıdaki adlardan hangisi de kullanılabilir?",
+   "sec": [
+    "Paralelkenar",
+    "Kare",
+    "Eşkenar dörtgen",
+    "Eşkenar üçgen"
+   ],
+   "a": "Her dikdörtgenin karşılıklı kenarları paraleldir. Ama kenarlarının hepsi eşit olmayabilir; kare ya da eşkenar dörtgen demek için bu gerekirdi."
+  },
+  {
+   "s": "Bir eşkenar dörtgenin bir açısı 108°dir. Öbür üç açısı hangisidir?",
+   "sec": [
+    "108°, 72°, 72°",
+    "108°, 108°, 36°",
+    "72°, 72°, 72°",
+    "108°, 82°, 62°"
+   ],
+   "a": "Karşısı 108°, iki komşusu 180 − 108 = 72°dir. Toplam 360° eder."
+  },
+  {
+   "s": "Şekildeki d ve k doğruları paraleldir. Birbirine paralel olmayan ve d ile k'nin arasında kesişmeyen iki kesen çiziliyor. Dört doğrunun arasında kalan dörtgen hangisidir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "paralel"
+   },
+   "sec": [
+    "Yamuk",
+    "Kare",
+    "Dikdörtgen",
+    "Eşkenar dörtgen"
+   ],
+   "a": "d ve k üzerindeki kenarlar paralel, kesenler üzerindeki kenarlar paralel değildir. Bu dörtgen yamuktur."
+  },
+  {
+   "s": "Üç iç açısı 90° olan bir dörtgen için hangisi kesinlikle söylenebilir?",
+   "sec": [
+    "Dördüncü açısı da 90°dir",
+    "Dört kenarı da eşittir",
+    "Dördüncü açısı 60°dir",
+    "Komşu kenarları paraleldir"
+   ],
+   "a": "360 − 3 × 90 = 90. Dörtgen dikdörtgendir; kare olup olmadığını bilmek için kenarlarını da bilmeliyiz."
+  },
+  {
+   "s": "Bir yamuğun yan kenarlarından biri tabanlara dik; bu kenarın iki ucundaki açılar 90°. Kalan iki açıdan biri şekilde gösterilmiştir. Öbür açı kaç derecedir?",
+   "r": {
+    "tur": "aci",
+    "derece": 125
+   },
+   "sec": [
+    "55",
+    "125",
+    "65",
+    "90"
+   ],
+   "a": "Öbür yan kenarın iki ucundaki açıların toplamı 180°dir: 180 − 125 = 55.",
+   "h": "360-90-90-125"
+  },
+  {
+   "s": "Aşağıda dörtgenlerin iç açıları köşeler sırayla dolaşılarak yazılmıştır. Hangisi bir paralelkenar olabilir?",
+   "sec": [
+    "70°, 110°, 70°, 110°",
+    "70°, 70°, 110°, 110°",
+    "80°, 100°, 100°, 80°",
+    "90°, 90°, 80°, 100°"
+   ],
+   "a": "Sırayla yazılınca birinci ile üçüncü, ikinci ile dördüncü açı karşılıklıdır. İkisi de eşit olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Nehir dörtgen biçiminde bir uçurtma yapıyor. Üst köşe 80°, alt köşe 60°; sağ ve sol köşeler birbirine eşit. Sağ köşe kaç derecedir?",
+   "sec": [
+    "110",
+    "220",
+    "100",
+    "70"
+   ],
+   "a": "360 − 80 − 60 = 220. İki eşit açıya bölünür: 220 ÷ 2 = 110.",
+   "h": "(360-80-60)/2",
+   "zor": true
+  },
+  {
+   "s": "Bir dörtgenin iç açıları modeldeki paylar kadardır. En büyük iç açı kaç derecedir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Açılar",
+      "parca": [
+       {
+        "m": "1 pay",
+        "oran": 1.4
+       },
+       {
+        "m": "2 pay",
+        "oran": 2
+       },
+       {
+        "m": "3 pay",
+        "oran": 3
+       },
+       {
+        "m": "4 pay",
+        "oran": 4,
+        "dolu": true
+       }
+      ]
+     }
+    ],
+    "toplam": "360°"
+   },
+   "sec": [
+    "144",
+    "108",
+    "36",
+    "160"
+   ],
+   "a": "1 + 2 + 3 + 4 = 10 pay, 360° eder. Bir pay 36°, dört pay 4 × 36 = 144°.",
+   "h": "360/10*4",
+   "zor": true
+  },
+  {
+   "s": "Umut bir dörtgeni sorularla tanıyor. Şemadaki soru işaretinin yerine hangi ad yazılmalıdır?",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Karşılıklı kenarlar paralel mi? Evet",
+     "Dört kenar eşit mi? Evet",
+     "Dört açı dik mi? Hayır",
+     "Şeklin adı: ?"
+    ]
+   },
+   "sec": [
+    "Eşkenar dörtgen",
+    "Dikdörtgen",
+    "Yamuk",
+    "Kare"
+   ],
+   "a": "Dört kenarı eşit ama açıları dik olmayan paralelkenar, eşkenar dörtgendir. Son cevap “Evet” olsaydı kare olurdu.",
+   "zor": true
+  },
+  {
+   "s": "Hangi dörtgende iki çift kenarın da paralel olması şart **değildir**?",
+   "sec": [
+    "Yamuk",
+    "Kare",
+    "Dikdörtgen",
+    "Eşkenar dörtgen"
+   ],
+   "a": "Yamuk için bir çift paralel kenar yeter. Öbürlerinde karşılıklı kenarların iki çifti de paraleldir."
+  },
+  {
+   "s": "Bir kenarı 7 cm olan eşkenar dörtgenin çevresi kaç santimetredir?",
+   "sec": [
+    "28",
+    "14",
+    "49",
+    "21"
+   ],
+   "a": "Dört kenarı da eşittir: 4 × 7 = 28.",
+   "h": "4*7"
+  },
+  {
+   "s": "Bir paralelkenarın geniş açısı şekildeki gibi 124°dir. Dar açısı kaç derecedir?",
+   "r": {
+    "tur": "aci",
+    "derece": 124
+   },
+   "sec": [
+    "56",
+    "66",
+    "34",
+    "124"
+   ],
+   "a": "Komşu açıların toplamı 180°dir: 180 − 124 = 56.",
+   "h": "180-124"
+  },
+  {
+   "s": "Kareyi, kare olmayan eşkenar dörtgenlerden ayıran özellik hangisidir?",
+   "sec": [
+    "Açılarının dik olması",
+    "Dört kenarının eşit olması",
+    "Karşılıklı kenarlarının paralel olması",
+    "İç açıları toplamının 360° olması"
+   ],
+   "a": "Öbür üç özellik bütün eşkenar dörtgenlerde vardır. Kareye özel olan, açıların 90° olmasıdır."
+  },
+  {
+   "s": "Çevresi 34 cm olan bir paralelkenarın uzun kenarı 10 cm'dir. Kısa kenarı kaç santimetredir?",
+   "sec": [
+    "7",
+    "14",
+    "24",
+    "12"
+   ],
+   "a": "Bir uzun ve bir kısa kenar, çevrenin yarısıdır: 34 ÷ 2 = 17. 17 − 10 = 7.",
+   "h": "34/2-10"
+  },
+  {
+   "s": "Bir dörtgenin iki açısı 100° ve 140°dir. Kalan iki açı birbirine eşitse her biri kaç derecedir?",
+   "sec": [
+    "60",
+    "120",
+    "80",
+    "40"
+   ],
+   "a": "360 − 100 − 140 = 120; 120 ÷ 2 = 60.",
+   "h": "(360-100-140)/2"
+  },
+  {
+   "s": "Şemada dikdörtgen ile eşkenar dörtgen karşılaştırılıyor. Ortak bölümdeki soru işaretinin yerine hangisi yazılabilir?",
+   "r": {
+    "tur": "venn",
+    "a": "Dikdörtgen",
+    "b": "Eşkenar dörtgen",
+    "ayriA": [
+     "4 açı hep 90°"
+    ],
+    "ayriB": [
+     "4 kenar hep eşit"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "sec": [
+    "Karşılıklı kenarları paraleldir",
+    "Komşu kenarları hep farklıdır",
+    "Yalnız bir çift kenarı paraleldir",
+    "Dört açısı da dar açıdır"
+   ],
+   "a": "İkisi de paralelkenar olduğu için karşılıklı kenarları paraleldir. Dörtgende dört açı birden dar olamaz, toplam 360°ye ulaşmaz."
+  },
+  {
+   "s": "Bir paralelkenarın karşılıklı iki geniş açısının toplamı 220°dir. Dar açılarından biri kaç derecedir?",
+   "sec": [
+    "70",
+    "110",
+    "140",
+    "80"
+   ],
+   "a": "Geniş açıların her biri 220 ÷ 2 = 110°. Komşusu 180 − 110 = 70°dir.",
+   "h": "180-220/2"
+  },
+  {
+   "s": "ABCD paralelkenarında [AB] kenarı B'den dışarıya uzatılınca B köşesinde 68°lik dış açı oluşuyor. D köşesindeki iç açı kaç derecedir?",
+   "sec": [
+    "112",
+    "68",
+    "22",
+    "136"
+   ],
+   "a": "B'nin iç açısı 180 − 68 = 112°. D, B'nin karşısındadır; o da 112°dir.",
+   "h": "180-68",
+   "zor": true
+  },
+  {
+   "s": "Elif, bir karenin dışına, bir kenarını ortak kullanarak eşkenar üçgen yapıştırıyor. Ortak kenarın bir ucunda karenin açısı ile üçgenin açısı yan yana geliyor. Bu iki açının toplamı kaç derecedir?",
+   "r": {
+    "tur": "emoji",
+    "m": "🟦 ➕ 🔺"
+   },
+   "sec": [
+    "150",
+    "120",
+    "135",
+    "180"
+   ],
+   "a": "Karenin açısı 90°, eşkenar üçgenin açısı 180 ÷ 3 = 60°. 90 + 60 = 150.",
+   "h": "90+180/3",
+   "zor": true
+  },
+  {
+   "s": "Azra bir çerçevenin kenarlarını sırayla ölçtü: 80 cm, 200 cm, 80 cm, 200 cm. “Bu kesin dikdörtgendir” dedi. Hangisi doğru bir değerlendirmedir?",
+   "sec": [
+    "Kesin değil, açıları dik olmayan paralelkenar olabilir",
+    "Kesin değil, dört kenarı eşit olan bir kare olabilir",
+    "Doğru, karşılıklı kenarların eşitliği bunu kanıtlar",
+    "Doğru, çevresi 560 cm olan dörtgen dikdörtgendir"
+   ],
+   "a": "Bu kenarlarla yatık bir paralelkenar da kurulabilir. Dikdörtgen demek için bir köşenin dik olduğuna da bakmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "ABCD dörtgeni, A ile C birleştirilerek iki üçgene ayrılıyor. ABC üçgeninde A köşesindeki açı 45°, B açısı 80°; ACD üçgeninde A köşesindeki açı 35°, D açısı 100°dir. Dörtgenin C açısı kaç derecedir?",
+   "sec": [
+    "100",
+    "55",
+    "45",
+    "80"
+   ],
+   "a": "ABC'de C parçası 180 − 125 = 55°, ACD'de 180 − 135 = 45°. Toplam 100°. Kontrol: 80 + 80 + 100 + 100 = 360.",
+   "h": "(180-45-80)+(180-35-100)",
+   "zor": true
+  },
+  {
+   "s": "Dört kenarı da 6 cm olan bir dörtgenin açıları sırayla 60°, 120°, 60°, 120°dir. Bu dörtgenin en uygun adı hangisidir?",
+   "sec": [
+    "Eşkenar dörtgen",
+    "Kare",
+    "Dikdörtgen",
+    "Düzgün altıgen"
+   ],
+   "a": "Kenarlar eşit, açılar dik değil. Bu yüzden kare ya da dikdörtgen olamaz."
+  },
+  {
+   "s": "Şekil bir karedir. Soru işareti olan kenar kaç santimetredir?",
+   "r": {
+    "tur": "olculu",
+    "ad": "kare",
+    "en": "6 cm",
+    "boy": "?"
+   },
+   "sec": [
+    "6",
+    "12",
+    "24",
+    "3"
+   ],
+   "a": "Karenin bütün kenarları eşittir.",
+   "h": "6"
+  },
+  {
+   "s": "Yamukta birbirine paralel olan iki kenara ne ad verilir?",
+   "sec": [
+    "Taban",
+    "Yan kenar",
+    "Köşe",
+    "Dış açı"
+   ],
+   "a": "Paralel kenarlar tabandır; öbür iki kenar yan kenardır."
+  },
+  {
+   "s": "Bir dörtgenin her köşesinden birer dış açı alınıyor. Bu dört dış açının toplamı kaç derecedir?",
+   "sec": [
+    "360",
+    "180",
+    "720",
+    "90"
+   ],
+   "a": "Her köşede iç ve dış açı 180° eder: 4 × 180 = 720. İç açıların 360°si çıkınca 360° kalır.",
+   "h": "4*180-360"
+  },
+  {
+   "s": "Bir paralelkenarda geniş açı, dar açıdan 40° fazladır. Dar açı kaç derecedir?",
+   "sec": [
+    "70",
+    "110",
+    "50",
+    "140"
+   ],
+   "a": "Toplam 180°. Fazlalığı çıkar: 180 − 40 = 140; iki eşit parçaya böl: 70. Kontrol: 70 + 110 = 180.",
+   "h": "(180-40)/2"
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi **yanlıştır**?",
+   "sec": [
+    "Her eşkenar dörtgen bir karedir",
+    "Her kare bir dikdörtgendir",
+    "Her dikdörtgen bir paralelkenardır",
+    "Her kare bir eşkenar dörtgendir"
+   ],
+   "a": "Açıları 60° ve 120° olan eşkenar dörtgen kare değildir. Karenin açıları dik olmak zorundadır."
+  },
+  {
+   "s": "Kenarları 6 cm olan iki eşkenar üçgen, birer kenarları tam çakışacak biçimde yan yana konuyor. Oluşan dörtgen hangisidir?",
+   "r": {
+    "tur": "emoji",
+    "m": "🔺🔻"
+   },
+   "sec": [
+    "Eşkenar dörtgen",
+    "Kare",
+    "Dikdörtgen",
+    "Yalnız iki kenarı eşit bir yamuk"
+   ],
+   "a": "Dış kenarların dördü de 6 cm'dir. Açılar 60°, 120°, 60°, 120° olduğundan şekil kare değildir."
+  },
+  {
+   "s": "ABCD yamuğunda [AB] ile [DC] paraleldir. A açısı 70°, B açısı 50° ise C açısı kaç derecedir?",
+   "sec": [
+    "130",
+    "110",
+    "120",
+    "50"
+   ],
+   "a": "C ile B aynı yan kenarın, [BC]'nin uçlarındadır: 180 − 50 = 130.",
+   "h": "180-50"
+  },
+  {
+   "s": "Bir duvar süsünde üç eş eşkenar dörtgenin geniş açıları tek bir noktada buluşuyor ve bu noktanın çevresinde hiç boşluk kalmıyor. Eşkenar dörtgenlerin dar açısı kaç derecedir?",
+   "sec": [
+    "60",
+    "120",
+    "90",
+    "45"
+   ],
+   "a": "Bir noktanın çevresi 360°dir: 360 ÷ 3 = 120 geniş açı. Dar açı 180 − 120 = 60.",
+   "h": "180-360/3",
+   "zor": true
+  },
+  {
+   "s": "Duvara takılı katlanır askının çubukları bir paralelkenar oluşturuyor. Askı çekilince 50°lik dar açı 80° oluyor. Komşu açıda nasıl bir değişiklik olur?",
+   "sec": [
+    "30° azalır",
+    "30° artar",
+    "50° azalır",
+    "Hiç değişmez"
+   ],
+   "a": "Komşu açı önce 180 − 50 = 130°, sonra 180 − 80 = 100°dir. 130 − 100 = 30 azalmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Üç arkadaş aynı dörtgen için ipucu veriyor.\nAzra: Karşılıklı kenarları paralel.\nUmut: Komşu kenarları farklı uzunlukta.\nNehir: Hiçbir açısı dik değil.\nBu dörtgen hangisidir?",
+   "sec": [
+    "Paralelkenar",
+    "Dikdörtgen",
+    "Eşkenar dörtgen",
+    "Kare"
+   ],
+   "a": "Umut'un ipucu kareyi ve eşkenar dörtgeni, Nehir'inki dikdörtgeni eler.",
+   "zor": true
+  },
+  {
+   "s": "ABCD yamuğunda [AB] ile [DC] paraleldir. A açısı, D açısının 2 katıdır; B açısı 75°dir. C açısı, D açısından kaç derece fazladır?",
+   "sec": [
+    "45",
+    "30",
+    "15",
+    "60"
+   ],
+   "a": "A + D = 180, D = 180 ÷ 3 = 60. C = 180 − 75 = 105. Fark 105 − 60 = 45.",
+   "h": "(180-75)-180/3",
+   "zor": true
+  }
+ ]
+}

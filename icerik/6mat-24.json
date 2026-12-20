@@ -1,0 +1,105 @@
+{
+"id":"6mat-24","ad":"Merkez Açı ve Yay","simge":"🎡","ozet":"Merkez açının gördüğü yayı tanı, yayın uzunluğunu çemberin bir kesri olarak hesapla.",
+"anlatim":[
+{"t":"p","m":"Dönme dolabın ortasından iki kabine uzanan iki kolu düşün. Kolların arasında bir açı, kabinlerin arasında ise çemberin bir parçası vardır. Kollar açıldıkça çember parçası da uzar. Bu konuda bu ikisinin ilişkisini bulacağız."},
+{"t":"p","m":"Köşesi çemberin **merkezinde** olan açıya **merkez açı** denir. Merkez O, çember üzerindeki iki nokta A ile B ise bu açı AOB açısıdır. Kolları çemberin yarıçapları boyunca uzanır."},
+{"t":"p","m":"Çemberin iki noktası arasında kalan parçasına **yay** denir. A ile B, çemberi iki yaya ayırır: kısa olanı **küçük yay**, uzun olanı **büyük yay**. Merkez açının kolları arasında kalan yaya, o açının **gördüğü yay** deriz."},
+{"t":"resim","r":{"tur":"pasta","baslik":"Çemberi ayıran iki merkez açı","veri":[["AOB açısı (derece)",90],["Kalan (derece)",270]]},"alt":"Çember 90 derecelik ve 270 derecelik iki bölüme ayrılmış"},
+{"t":"baslik","m":"Yayın iki farklı ölçüsü"},
+{"t":"p","m":"**Yayın ölçüsü** derecedir ve gören merkez açıya eşittir: 90°lik merkez açının gördüğü yay da 90°dir. **Yayın uzunluğu** ise cm ya da m ile söylenir; yayı bir ip gibi açıp cetvelle ölçersen bunu bulursun. İkisini karıştırma."},
+{"t":"p","m":"Çemberin tamamı 360°dir. 180° bunun yarısı olduğu için gördüğü yay da çemberin yarısıdır. 90° dörtte biri, 45° sekizde biridir. **Açı 360°nin kaçta kaçıysa, yay da çemberin o kadarıdır.**"},
+{"t":"tablo","bas":["Merkez açı","Çemberin kesri","Çevre 24 cm ise yay"],"sat":[["180°","1/2","12 cm"],["120°","1/3","8 cm"],["90°","1/4","6 cm"],["60°","1/6","4 cm"],["45°","1/8","3 cm"]]},
+{"t":"resim","r":{"tur":"kesir","pay":1,"payda":8,"sekil":"daire"},"alt":"Sekiz eş dilimden biri boyalı daire; dilimin merkez açısı 45 derece"},
+{"t":"ornek","m":"Çevresi 60 cm olan çemberde 90°lik merkez açının gördüğü yayı bulalım. 90/360 = 1/4. Çevrenin dörtte biri: 60 ÷ 4 = 15 cm."},
+{"t":"p","m":"Çevre verilmemişse önce onu bul. Yarıçap 4 cm ve π = 3 ise çevre 2 × 3 × 4 = 24 cm'dir. 45°lik açının yayı 24 ÷ 8 = 3 cm olur."},
+{"t":"p","m":"**Geriye gitmek** de kolaydır. 90°lik açının yayı 5 cm ise bütün çember bunun 4 katıdır: 20 cm. Çevresi 30 cm olan çemberde yay 10 cm ise çemberin 1/3'üdür; açısı 360 ÷ 3 = 120°dir."},
+{"t":"ipucu","m":"Önce kesri bul: Açı ÷ 360. Aklında tutacağın dört açı yeter: 180° yarım, 90° çeyrek, 60° altıda bir, 45° sekizde bir."}
+],
+"yollar":[
+{"tur":"model","ad":"Katlanan kâğıt çember","bloklar":[
+{"t":"p","m":"Bir tabağın çevresini çizip keserek kâğıttan daire yap. İkiye katla ve aç: Kat çizgisi merkezden geçer. Ortada 180°lik iki açı, kenarda iki eşit yay var."},
+{"t":"resim","r":{"tur":"akis","adim":["1 kat: 2 yay, 180°","2 kat: 4 yay, 90°","3 kat: 8 yay, 45°"]},"alt":"Her katlamada yay sayısı iki katına, açı yarıya iniyor"},
+{"t":"p","m":"Bir kez daha katlayınca 4 yay, bir daha katlayınca 8 yay olur. Her katlamada açı yarıya iner, yay da yarıya iner. İkisi **birlikte** küçülüyor."},
+{"t":"p","m":"Kenarına ip tut ve bir yayı ölç. 8 eş yaydan birinin uzunluğunu 8 ile çarparsan bütün çemberi bulursun. Çemberi baştan sona ölçmene gerek kalmaz."}
+],"soru":{"s":"Kâğıt 4 eş yaya ayrıldı. Bir yay 11 cm ölçüldü. Çemberin tamamı kaç cm'dir?","sec":["44","22","15"],"a":"4 × 11 = 44."}},
+{"tur":"gunluk","ad":"Dönme dolapta iki arkadaş","bloklar":[
+{"t":"p","m":"Lunaparktaki dönme dolapta 8 kabin var, aralıkları eşit. Çevresi 80 m. Defne sarı kabinde, Baran hemen sonraki mavi kabinde."},
+{"t":"p","m":"Merkezdeki iki kol arasındaki açı 360° ÷ 8 = 45°. Kabinlerin arasındaki yay ise 80 ÷ 8 = 10 m. Dolap 45° dönünce her kabin bir sonrakinin yerine gelir, yani 10 m'lik bir yay çizer."},
+{"t":"p","m":"Dolap 90° dönerse Defne 2 aralık, yani 20 m yol alır. Yarım turda 40 m gider ve aşağıdaysa en yukarı çıkar."},
+{"t":"p","m":"Daha küçük bir dolapta da 8 kabin olsa açı yine 45° olurdu. Ama çevresi 40 m olacağından iki kabinin arası 5 m'ye inerdi."}
+],"soru":{"s":"Çevresi 80 m olan dolap 135° döndü. Bir kabin kaç m yol aldı?","sec":["30","135","45"],"a":"135° üç tane 45°dir: 3 × 10 = 30 m."}},
+{"tur":"ulke","ad":"Pizza dilimi gibi düşün","bloklar":[
+{"t":"p","m":"Merkez açı ve yay uzunluğu Finlandiya'da da öğretilir; orada 7-9. sınıfların konuları arasındadır. Biz şöyle bir yol deneyelim: Çemberi bir pizza gibi bölelim."},
+{"t":"resim","r":{"tur":"emoji","m":"🍕🍕🍕🍕"},"alt":"Dört pizza dilimi"},
+{"t":"p","m":"Pizzayı 4'e böl: Her dilimin ucu 90°, kabuğu çevrenin dörtte biri. 8'e böl: Uç 45°, kabuk sekizde bir. Dilimin ucu **merkez açı**, kabuğu **yaydır**."},
+{"t":"p","m":"Küçük bir pizza ile büyük bir pizzayı yan yana düşün; ikisi de 8 dilim. Uçları aynı, 45°. Ama büyük pizzanın kabuğu daha uzun. Yani açı aynı olsa da yayın uzunluğu çemberin büyüklüğüne bağlıdır."}
+],"soru":{"s":"Kabuğunun tamamı 72 cm olan pizza 8 eş dilime ayrıldı. Bir dilimin kabuğu kaç cm'dir?","sec":["9","45","8"],"a":"72 ÷ 8 = 9 cm. 45, dilimin ucundaki açının derecesidir."}}
+],
+"derin":[
+"**Neden aynı kesir?** Çemberi 360 eş parçaya bölelim. Her 1°lik merkez açı bu parçalardan birini görür. 90°lik açı böyle 90 parça görür, yani 360 parçanın dörtte birini. Açının derecesi aslında “kaç parça gördüğümü” söyler. Kesrin açıda ve yayda aynı çıkması bundandır.",
+"**Aynı açı, farklı uzunluk.** İç içe iki çemberin merkezi ortak olsun. 60°lik tek bir açı ikisini de keser. İkisinde de çemberin altıda birini görür, ama dış çember daha uzun olduğu için onun altıda biri de daha uzundur. Açının ölçüsü aynı kalırken yay uzar.",
+"**Tablonun gösterdiği düzen.** Çevresi 24 cm olan çemberde 45° için 3 cm, 90° için 6 cm, 180° için 12 cm bulduk. Açı 2 katına çıkınca yay da 2 katına çıktı. Bu yüzden bir tek yayı bilmek, o çemberdeki başka yayları çarpma ya da bölmeyle bulmaya yeter.",
+"**Saatin içindeki çember.** Kadranda 12 eş aralık var, her birinin merkez açısı 30°. Yelkovan 5 dakikada bir aralık ilerler. 15 dakikada 90°, yarım saatte 180° döner. Yelkovanın uzunluğu yarıçap olduğuna göre ucunun çizdiği yayı bile hesaplayabilirsin."
+],
+"ornekler":[
+{"soru":"Çevresi 40 cm olan çemberde 45°lik merkez açının gördüğü yay kaç cm'dir?","adimlar":["45, 360'ın 1/8'idir.","40 ÷ 8 = 5"],"sonuc":"5 cm"},
+{"soru":"90°lik merkez açının gördüğü yay 9 cm ise çemberin uzunluğu kaç cm'dir?","adimlar":["90°, çemberin 1/4'üdür.","Bütün çember: 4 × 9 = 36"],"sonuc":"36 cm"},
+{"soru":"Yarıçapı 10 cm olan çemberde 60°lik merkez açının gördüğü yay kaç cm'dir? (π = 3 alınız.)","adimlar":["Çevre: 2 × 3 × 10 = 60","60°, çemberin 1/6'sıdır.","60 ÷ 6 = 10"],"sonuc":"10 cm"},
+{"soru":"Çevresi 72 m olan çember biçimindeki bir yolda Elif 18 m yürüdü. Merkezden bakan biri Elif'i izlerken kaç derece dönmüştür?","adimlar":["Yürünen yol çemberin kaçta kaçı? 18/72 = 1/4","360°nin 1/4'ü: 360 ÷ 4 = 90"],"sonuc":"90°"}
+],
+"hatalar":[
+{"yanlis":"“90°lik merkez açının yayı 90 cm'dir.”","dogru":"90° yayın ölçüsüdür. Uzunluk, çevrenin dörtte biridir; çevre 20 cm ise yay 5 cm olur."},
+{"yanlis":"“Büyük çemberde aynı açı daha büyüktür.”","dogru":"Açı aynıdır, çünkü çemberin kesri aynıdır. Yalnız yayın uzunluğu artar."},
+{"yanlis":"45° için çevreyi 4'e bölmek.","dogru":"360 ÷ 45 = 8 olduğundan 8'e bölünür. 4'e bölmek 90° içindir."}
+],
+"sorular":[
+{"s":"Köşesi çemberin merkezinde olan açıya ne denir?","sec":["Merkez açı","Doğru açı","Dış açı","Komşu açı"],"a":"Açının köşesi merkezde, kolları yarıçaplar boyuncadır."},
+{"s":"Şekildeki AOB merkez açısının gördüğü yayın ölçüsü kaç derecedir?","r":{"tur":"pasta","baslik":"Merkez açılar (derece)","veri":[["AOB",80],["Kalan",280]]},"sec":["80","280","40","160"],"a":"Yayın ölçüsü, onu gören merkez açının ölçüsüne eşittir.","h":"80"},
+{"s":"180°lik merkez açının gördüğü yay çemberin kaçta kaçıdır?","sec":["1/2","1/4","1/3","1/8"],"a":"180/360 = 1/2.","h":"180/360"},
+{"s":"Daire 4 eş dilime ayrılmış. Boyalı dilimin merkezindeki açı kaç derecedir?","r":{"tur":"kesir","pay":1,"payda":4,"sekil":"daire"},"sec":["90","45","60","120"],"a":"360 ÷ 4 = 90.","h":"360/4"},
+{"s":"Çevresi 40 cm olan çemberde 90°lik merkez açının gördüğü yay kaç cm'dir?","sec":["10","90","20","5"],"a":"90° çemberin dörtte biridir: 40 ÷ 4 = 10.","h":"40*90/360"},
+{"s":"Çevresi 48 cm olan çemberde 45°lik merkez açının gördüğü yay kaç cm'dir?","sec":["6","12","8","45"],"a":"45° çemberin sekizde biridir: 48 ÷ 8 = 6.","h":"48*45/360"},
+{"s":"Çevresi 60 cm olan bir çemberde bir yayın uzunluğu 30 cm'dir. Bu yayı gören merkez açı kaç derecedir?","sec":["180","30","90","120"],"a":"30/60 = 1/2. 360°nin yarısı 180°dir.","h":"360*30/60"},
+{"s":"Saat 12.00'den şekildeki ana kadar yelkovan kaç derecelik merkez açı kadar döner?","r":{"tur":"saat","saat":12,"dakika":15},"sec":["90","15","60","45"],"a":"15 dakika, 60 dakikanın dörtte biridir: 360 ÷ 4 = 90.","h":"360*15/60"},
+{"s":"Yarıçapı 8 cm olan çemberde 90°lik merkez açının gördüğü yay kaç cm'dir? (π = 3 alınız.)","sec":["12","6","48","24"],"a":"Çevre 2 × 3 × 8 = 48 cm, dörtte biri 12 cm.","h":"2*3*8/4","zor":true},
+{"s":"Kenarının tamamı 96 cm olan pizza 8 eş dilime ayrılıyor. Yan yana 3 dilimin kenar uzunluğu toplam kaç cm'dir?","r":{"tur":"emoji","m":"🍕🍕🍕"},"sec":["36","12","32","24"],"a":"Bir dilimin kenarı 96 ÷ 8 = 12 cm, üçü 36 cm.","h":"96/8*3","zor":true},
+{"s":"A ve B noktaları çemberi iki yaya ayırıyor. Küçük yayın ölçüsü 60° ise büyük yayın ölçüsü kaç derecedir?","sec":["300","120","240","60"],"a":"İki yay birlikte bütün çemberdir: 360 − 60 = 300.","h":"360-60","zor":true},
+{"s":"I. Aynı çemberde merkez açı büyürse gördüğü yay uzar.\nII. 90°lik merkez açı her çemberde aynı uzunlukta yay görür.\nIII. Çemberin tamamı 360°lik bir yaydır.\nHangileri doğrudur?","sec":["I ve III","I ve II","II ve III","Yalnız III"],"a":"II yanlıştır: 90° her çemberin dörtte birini görür, ama çemberlerin uzunlukları farklı olabilir.","zor":true},
+{"s":"Yay nedir?","sec":["Çemberin iki noktası arasındaki parçası","Merkezi çembere birleştiren doğru parçası","Merkezden geçen en uzun doğru parçası","Çemberin içinde kalan bölgenin tamamı"],"a":"Yay, çember çizgisinin bir parçasıdır. Öbürleri sırasıyla yarıçap, çap ve dairenin içidir."},
+{"s":"Bir çemberde çapın iki ucu arasında kalan yayı gören merkez açı kaç derecedir?","r":{"tur":"cember","goster":"cap"},"sec":["180","90","360","120"],"a":"Çap çemberi iki eş yaya ayırır: 360 ÷ 2 = 180.","h":"360/2"},
+{"s":"Çevresi 24 cm olan çemberde 180°lik merkez açının gördüğü yay kaç cm'dir?","sec":["12","6","24","180"],"a":"Çemberin yarısıdır: 24 ÷ 2 = 12.","h":"24/2"},
+{"s":"Bir çember 6 eş yaya ayrılıyor. Her yayı gören merkez açı kaç derecedir?","sec":["60","6","36","90"],"a":"360 ÷ 6 = 60.","h":"360/6"},
+{"s":"90°lik merkez açının gördüğü yay 7 cm'dir. Çemberin uzunluğu kaç cm'dir?","sec":["28","14","56","21"],"a":"Yay çemberin dörtte biri: 4 × 7 = 28.","h":"7*4"},
+{"s":"45°lik merkez açının gördüğü yayın 5 m olduğu bir havuzun çevresi kaç m'dir?","sec":["40","20","45","50"],"a":"45° çemberin sekizde biri: 8 × 5 = 40.","h":"5*360/45"},
+{"s":"Çevresi 54 cm olan çemberde 60°lik merkez açının gördüğü yay kaç cm'dir?","sec":["9","6","18","13,5"],"a":"60/360 = 1/6. 54 ÷ 6 = 9.","h":"54*60/360"},
+{"s":"Çevresi 36 cm olan bir saat kadranında 12 ile 1 rakamları arasındaki yay kaç cm'dir?","r":{"tur":"saat","saat":1,"dakika":0},"sec":["3","30","12","6"],"a":"Kadranda 12 eş aralık var: 36 ÷ 12 = 3.","h":"36/12"},
+{"s":"Çevresi 96 m olan bir dönme dolapta eşit aralıklı 12 kabin var. Elif'in kabini 3 aralık ilerledi. Kabin kaç m yol almıştır?","r":{"tur":"emoji","m":"🎡"},"sec":["24","8","32","36"],"a":"Bir aralık 96 ÷ 12 = 8 m, 3 aralık 24 m. Bu 90°lik bir dönüştür.","h":"96/12*3","zor":true},
+{"s":"Merkezleri aynı olan iki çemberin uzunlukları 20 cm ve 60 cm'dir. 90°lik bir merkez açının bu çemberlerde gördüğü yayların farkı kaç cm'dir?","sec":["10","40","15","20"],"a":"60 ÷ 4 = 15 ve 20 ÷ 4 = 5. Fark 10 cm.","h":"60/4-20/4","zor":true},
+{"s":"Uzunluğu 72 cm olan çember şekildeki merkez açılarla üç yaya ayrılıyor. En uzun yay kaç cm'dir?","r":{"tur":"pasta","baslik":"Merkez açılar (derece)","veri":[["K",120],["L",150],["M",90]]},"sec":["30","24","18","36"],"a":"1° için 72 ÷ 360 = 0,2 cm. 150 × 0,2 = 30. Öbür yaylar 24 ve 18 cm'dir.","h":"72*150/360","zor":true},
+{"s":"Yarıçapı 12 cm olan bir çemberde bir yayın uzunluğu 18 cm'dir. Yayı gören merkez açı kaç derecedir? (π = 3 alınız.)","sec":["90","45","60","120"],"a":"Çevre 2 × 3 × 12 = 72. 18/72 = 1/4, 360 ÷ 4 = 90.","h":"360*18/(2*3*12)","zor":true},
+{"s":"Şekildeki açı bir çemberin merkez açısıdır. Gördüğü yayın ölçüsü kaç derecedir?","r":{"tur":"aci","derece":130},"sec":["130","50","230","65"],"a":"Merkez açı ile gördüğü yayın ölçüleri eşittir.","h":"130"},
+{"s":"8 eş dilimden biri boyalıdır. Boyalı dilimin merkez açısı kaç derecedir?","r":{"tur":"kesir","pay":1,"payda":8,"sekil":"daire"},"sec":["45","90","30","80"],"a":"360 ÷ 8 = 45.","h":"360/8"},
+{"s":"Bir çember üzerindeki üç nokta, çemberi üç yaya ayırıyor. Bu yayların ölçüleri toplamı kaç derecedir?","sec":["360","180","270","540"],"a":"Üç yay birleşince çemberin tamamı olur.","h":"360"},
+{"s":"Çevresi 100 m olan çember biçimindeki bir yürüyüş yolunun çeyreği kaç m'dir?","sec":["25","50","40","75"],"a":"Çeyrek çember 90°lik yaydır: 100 ÷ 4 = 25.","h":"100/4"},
+{"s":"Aynı çemberde bir merkez açı 30°den 60°ye çıkarılıyor. Gördüğü yayın uzunluğu nasıl değişir?","sec":["2 katına çıkar","30 cm artar","Yarıya iner","Aynı kalır"],"a":"Açı 2 katına çıkınca yay da 2 katına çıkar. Kaç cm arttığı ise çevre bilinmeden söylenemez."},
+{"s":"Çevresi 32 cm olan çemberde 270°lik yay kaç cm'dir?","sec":["24","8","16","27"],"a":"270° üç çeyrektir: 32 ÷ 4 = 8, 3 × 8 = 24.","h":"32*270/360"},
+{"s":"Çevresi 36 cm olan çemberde 4 cm'lik yayı gören merkez açı kaç derecedir?","sec":["40","4","90","36"],"a":"4/36 = 1/9. 360 ÷ 9 = 40.","h":"360*4/36"},
+{"s":"Bir duvar saatinde yelkovanın ucu 1 saatte 90 cm yol alıyor. 20 dakikada kaç cm yol alır?","sec":["30","20","45","18"],"a":"20 dakika, 60 dakikanın üçte biridir: 90 ÷ 3 = 30.","h":"90*20/60"},
+{"s":"Genişliği 80 cm olan bir kapı 90° açılıyor. Kapının menteşeden en uzak kenarı yerde kaç cm'lik bir yay çizer? (π = 3 alınız.)","r":{"tur":"emoji","m":"🚪"},"sec":["120","480","240","80"],"a":"Yarıçap 80 cm: tam çember 2 × 3 × 80 = 480, dörtte biri 120.","h":"2*3*80/4","zor":true},
+{"s":"Yarıçapı 20 m olan çember biçimindeki yolda A ve B durakları arasındaki merkez açı 60°dir. A'dan B'ye kısa yaydan giden, uzun yaydan gidene göre kaç m az yürür? (π = 3 alınız.)","sec":["80","20","100","60"],"a":"Çevre 120 m. Kısa yay 120 ÷ 6 = 20, uzun yay 100 m. Fark 80.","h":"(120-120/6)-120/6","zor":true},
+{"s":"60°lik merkez açı küçük çemberde 5 cm'lik, büyük çemberde 10 cm'lik yay görüyor. Baran “Demek ki büyük çemberde açı daha büyük” diyor. Doğru açıklama hangisidir?","sec":["Açılar eşit, büyük çemberin çevresi daha uzundur","Açılar eşit, büyük çemberin pi sayısı daha büyüktür","Büyük çemberdeki açı gerçekten 120°dir","Küçük çemberdeki yay yanlış ölçülmüştür"],"a":"İki açı da çemberinin altıda birini görür. Çevreler 30 cm ve 60 cm olduğu için yaylar farklıdır.","zor":true},
+{"s":"Bir çemberde ölçümler şöyledir: 30° için 4 cm, 60° için 8 cm, 90° için 12 cm. Aynı düzenle 150° için yay kaç cm'dir?","sec":["20","16","15","24"],"a":"Her 30° için 4 cm geliyor. 150 ÷ 30 = 5, 5 × 4 = 20.","h":"150/30*4","zor":true},
+{"s":"Çemberin üçte birini gören merkez açı kaç derecedir?","sec":["120","30","90","60"],"a":"360 ÷ 3 = 120.","h":"360/3"},
+{"s":"Bir merkez açı ile gördüğü yay için her çemberde doğru olan hangisidir?","sec":["Derece olarak ölçüleri eşittir","Açının derecesi yayın cm'sine eşittir","Yayın derecesi açının iki katıdır","Yayın uzunluğu hep aynıdır"],"a":"Ölçüler derece olarak eşittir. Yayın uzunluğu ise çemberin büyüklüğüne de bağlıdır."},
+{"s":"Çevresi 80 cm olan bir tekerlek 45° dönüyor. Tekerin kenarındaki bir işaret, çember üzerinde kaç cm'lik yay çizer?","sec":["10","20","45","8"],"a":"45° sekizde birdir: 80 ÷ 8 = 10.","h":"80/8"},
+{"s":"Merkez açının kolları çemberin hangi elemanları boyunca uzanır?","sec":["Yarıçapları","Yayları","Kenarları","Köşegenleri"],"a":"Kollar merkezden başlayıp çember üzerindeki noktalardan geçer."},
+{"s":"Çevresi 50 cm olan çemberde 72°lik merkez açının gördüğü yay kaç cm'dir?","sec":["10","5","7,2","12,5"],"a":"360 ÷ 72 = 5 olduğundan yay çemberin 1/5'idir: 50 ÷ 5 = 10.","h":"50*72/360"},
+{"s":"Çemberi üç yaya ayıran merkez açılardan ikisi 140° ve 100°dir. Üçüncü yayın ölçüsü kaç derecedir?","sec":["120","60","240","80"],"a":"360 − 140 − 100 = 120.","h":"360-140-100"},
+{"s":"Çapı 20 cm olan çemberin yarısı kadar bir yaya şerit yapıştırılıyor. Şerit kaç cm'dir? (π = 3,14 alınız.)","sec":["31,4","62,8","15,7","10"],"a":"Çevre 3,14 × 20 = 62,8. Yarısı 31,4.","h":"3.14*20/2"},
+{"s":"Bir çember bir ucundan kesilip düz bir şerit gibi açılıyor. Boyalı parça 90°lik yaydır. Soru işareti olan parça kaç cm'dir?","r":{"tur":"cubukmodel","satir":[{"ad":"Çember","parca":[{"m":"6 cm","oran":1,"dolu":true},{"m":"?","oran":3}]}],"toplam":"360°"},"sec":["18","24","12","54"],"a":"Çember 4 × 6 = 24 cm'dir. Kalan 270°lik parça 24 − 6 = 18 cm.","h":"4*6-6"},
+{"s":"60 cm'lik ipin ucundaki bir top, sarkaç gibi bir yandan öbür yana 45°lik yay çizerek sallanıyor. Bir yandan öbür yana kaç cm yol alır? (π = 3 alınız.)","sec":["45","90","60","22,5"],"a":"İp yarıçaptır: çevre 2 × 3 × 60 = 360 cm. Sekizde biri 45 cm.","h":"2*3*60/8","zor":true},
+{"s":"Çevresi 120 m olan çember biçimindeki pistte bir robot her dakika 45°lik yay kadar ilerliyor. 5 dakikada kaç m yol alır?","r":{"tur":"emoji","m":"🤖"},"sec":["75","15","225","60"],"a":"Bir dakikada 120 ÷ 8 = 15 m, 5 dakikada 75 m.","h":"120/8*5","zor":true},
+{"s":"Yarıçapı 10 cm olan bir dairenin çeyreği kesiliyor. Bu parçanın bütün kenarına bant çekmek için kaç cm bant gerekir? (π = 3 alınız.)","sec":["35","15","25","60"],"a":"Yay 60 ÷ 4 = 15 cm. İki düz kenar da yarıçaptır: 15 + 10 + 10 = 35.","h":"2*3*10/4+10+10","zor":true},
+{"s":"Çevresi 45 cm olan bir çemberde 40°lik merkez açı çiziliyor.\nAzra: Gördüğü yayın ölçüsü 40°.\nKerem: Yayın uzunluğu 40 cm.\nUmut: Yayın uzunluğu 5 cm.\nKimler doğru söylüyor?","sec":["Azra ve Umut","Azra ve Kerem","Yalnız Kerem","Yalnız Umut"],"a":"Yayın ölçüsü açıya eşittir. 40/360 = 1/9 ve 45 ÷ 9 = 5 cm.","zor":true}
+]
+}

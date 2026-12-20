@@ -1,0 +1,931 @@
+{
+ "id": "6fen-04",
+ "ad": "Dengelenmiş ve Dengelenmemiş Kuvvetler",
+ "simge": "⚖️",
+ "ozet": "Bileşke sıfırken ve sıfırdan farklıyken cismin hareketine ne olduğunu öğrenecek, dengeleyici kuvveti bulacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Masadaki kitap duruyor. Üzerine hiç kuvvet etki etmediği için mi? Hayır! Yer çekimi kitabı aşağı çeker, masa da onu yukarı iter. İki kuvvet birbirinin etkisini yok eder. Geçen derste öğrendiğin **bileşke kuvvet** burada işimize yarayacak."
+  },
+  {
+   "t": "baslik",
+   "m": "Dengelenmiş kuvvetler"
+  },
+  {
+   "t": "p",
+   "m": "Bir cisme etki eden kuvvetlerin **bileşkesi sıfırsa** bu kuvvetlere **dengelenmiş kuvvetler** denir. Dengelenmiş kuvvetler cismin hareketini **değiştirmez**:"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Cisim **duruyorsa** durmaya devam eder.",
+    "Cisim **hareket ediyorsa** düz bir çizgide, hızlanmadan ve yavaşlamadan gitmeye devam eder."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sol": [
+     [
+      "20 N",
+      20
+     ]
+    ],
+    "sag": [
+     [
+      "20 N",
+      20
+     ]
+    ]
+   },
+   "alt": "Kutuya iki yandan eşit 20 newtonluk kuvvet uygulanıyor, kuvvetler dengelenmiş"
+  },
+  {
+   "t": "baslik",
+   "m": "Dengelenmemiş kuvvetler"
+  },
+  {
+   "t": "p",
+   "m": "Bileşke **sıfırdan farklıysa** kuvvetler **dengelenmemiştir**. Dengelenmemiş kuvvetler cismin hareketini **değiştirir**: Duran cismi harekete geçirir; hareketli cismi hızlandırır, yavaşlatır, durdurur ya da yönünü değiştirir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sol": [
+     [
+      "20 N",
+      20
+     ]
+    ],
+    "sag": [
+     [
+      "30 N",
+      30
+     ]
+    ]
+   },
+   "alt": "Kutuya sağa 30, sola 20 newton uygulanıyor, kuvvetler dengelenmemiş"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durum",
+    "Bileşke",
+    "Cisme ne olur?"
+   ],
+   "sat": [
+    [
+     "Duran cisim, dengelenmiş",
+     "0",
+     "Durur"
+    ],
+    [
+     "Giden cisim, dengelenmiş",
+     "0",
+     "Aynı biçimde gider"
+    ],
+    [
+     "Duran cisim, dengelenmemiş",
+     "sıfırdan farklı",
+     "Bileşke yönünde harekete geçer"
+    ],
+    [
+     "Giden cisim, dengelenmemiş",
+     "sıfırdan farklı",
+     "Hızlanır, yavaşlar ya da yön değiştirir"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Hareketli cisme bileşke **gidiş yönünde** etki ederse cisim hızlanır, **ters yönde** etki ederse yavaşlar. Bisiklette fren yapınca bileşke geriye doğrudur; bisiklet hemen geri gitmez, önce **yavaşlar**."
+  },
+  {
+   "t": "baslik",
+   "m": "Dengeleyici kuvvet"
+  },
+  {
+   "t": "p",
+   "m": "Bileşkeyi sıfır yapan kuvvete **dengeleyici kuvvet** denir. Büyüklüğü **bileşkeye eşit**, yönü **bileşkenin tersidir**."
+  },
+  {
+   "t": "ornek",
+   "m": "Bir kutuya sağa 15 N, sola 9 N etki ediyor. Bileşke 15 − 9 = 6 N, sağa. Kutunun dengelenmesi için **6 N, sola** bir kuvvet gerekir. Denetle: sağda 15, solda 9 + 6 = 15."
+  },
+  {
+   "t": "ipucu",
+   "m": "Kendine tek soru sor: “**Hareketinde bir değişiklik var mı?**” Yoksa kuvvetler dengelenmiş, varsa dengelenmemiştir. “Hareket var mı?” diye sorma; bu seni yanıltır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Bardaklı araba düzeneği",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Masanın ortasına küçük bir oyuncak araba koy. Önüne ve arkasına birer ip bağla. İpleri masanın iki kenarından sarkıt, uçlarına birer plastik bardak as. Bardaklara özdeş bilyeler koyacaksın."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🥤 ➖➖ 🚗 ➖➖ 🥤"
+     },
+     "alt": "Ortada araba, iki yanında ipe asılı birer bardak"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sol bardak",
+      "Sağ bardak",
+      "Araba (başta duruyor)"
+     ],
+     "sat": [
+      [
+       "4 bilye",
+       "4 bilye",
+       "Kıpırdamaz"
+      ],
+      [
+       "4 bilye",
+       "7 bilye",
+       "Sağa harekete geçer"
+      ],
+      [
+       "7 bilye",
+       "4 bilye",
+       "Sola harekete geçer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her denemede arabayı elinle tut, sonra bırak. Deneyde **değiştirdiğin** bilye sayısı, **baktığın** arabanın hareketi, **aynı tuttuğun** ise araba, masa ve iplerdir."
+    },
+    {
+     "t": "ipucu",
+     "m": "1 bilye farkta araba hiç kıpırdamayabilir. Deney bozuk değildir: Masa ile tekerlekler arasındaki **sürtünme** küçük farkı dengelemiştir. Bilye farkını artırınca araba harekete geçer."
+    }
+   ],
+   "soru": {
+    "s": "Sol bardakta 5, sağ bardakta 9 bilye var. Arabayı dengelemek için ne yapmalısın?",
+    "sec": [
+     "Sol bardağa 4 bilye eklemeliyim",
+     "Sağ bardağa 4 bilye eklemeliyim",
+     "Sol bardağa 9 bilye eklemeliyim"
+    ],
+    "a": "İki bardakta eşit bilye olunca çeken kuvvetler eşitlenir: 5 + 4 = 9."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kızak, halat ve paraşüt",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "**Halat çekme:** İki takım da var gücüyle çekiyor ama mendil yerinden oynamıyor. Kimse çekmiyor değil; kuvvetler **dengede**. Bir oyuncunun ayağı kayınca denge bozuluyor ve mendil öbür tarafa kaçıyor."
+    },
+    {
+     "t": "p",
+     "m": "**Kızak:** Baran ablasını kızakla çekiyor. Önce kızak harekete geçiyor: dengelenmemiş. Sonra Baran'ın çekmesi ile sürtünme eşitleniyor; kızak düz yolda **aynı çabuklukla** kayıyor: dengelenmiş. Baran yorulup az çekince sürtünme baskın çıkıyor, kızak yavaşlıyor: yeniden dengelenmemiş."
+    },
+    {
+     "t": "p",
+     "m": "**Paraşüt:** Paraşütçü açılmış paraşütle iniyor ve bir süre sonra hep aynı çabuklukla inmeye başlıyor. Çünkü yer çekimi ile havanın yukarı doğru direnci eşitlenmiştir. Hareket var ama kuvvetler dengelenmiş!"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Çekme > sürtünme: kızak hızlanır",
+       "Çekme = sürtünme: kızak aynı çabuklukla gider",
+       "Çekme < sürtünme: kızak yavaşlar"
+      ]
+     },
+     "alt": "Kızağın hareketi ile kuvvetlerin ilişkisi"
+    }
+   ],
+   "soru": {
+    "s": "Kızak düz yolda hızlanmadan ve yavaşlamadan kayıyor. Kuvvetler için ne söylenir?",
+    "sec": [
+     "Dengelenmiştir, bileşke sıfırdır",
+     "Dengelenmemiştir, çünkü kızak hareketlidir",
+     "Kızağa hiçbir kuvvet etki etmiyordur"
+    ],
+    "a": "Hareketinde değişiklik yok. Çekme kuvveti ile sürtünme eşit büyüklükte ve zıt yönlüdür."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Bir oyuncak, iki dinamometre",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 7-9. yılda (11-14 yaş) dengelenmiş ve dengelenmemiş kuvvetler işlenir. Biz şöyle bir yol deneyelim: Bir oyuncağın iki yanına birer dinamometre takalım ve iki yandan çekelim."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "dinamometre",
+      "deger": 4,
+      "son": 5
+     },
+     "alt": "İki dinamometreden biri 4 newton gösteriyor"
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Deneme 1:** İkisi de 4 N göstersin. Oyuncak duruyor.",
+      "**Deneme 2:** Sağdaki 4 N, soldaki 2 N. Oyuncak sağa harekete geçiyor.",
+      "**Deneme 3:** İkisini birlikte 2 N'a indir. Oyuncak yine yerinde kalıyor."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "1. ve 3. denemeyi karşılaştır. Kuvvetler farklı büyüklükte ama sonuç aynı. Demek ki önemli olan kuvvetlerin **ne kadar büyük** olduğu değil, birbirini **dengeleyip dengelemediğidir**."
+    }
+   ],
+   "soru": {
+    "s": "Soldaki dinamometre 3 N gösteriyor ve oyuncak duruyor. Sürtünme önemsiz sayıldığında sağdaki kaç newton gösterir?",
+    "sec": [
+     "3",
+     "0",
+     "6"
+    ],
+    "a": "Duran oyuncağın dengede kalması için zıt yönlü kuvvetler eşit olmalıdır."
+   }
+  }
+ ],
+ "derin": [
+  "“Hareket eden cisme mutlaka bir bileşke kuvvet etki eder” düşüncesi çok yaygındır; uzun yıllar bilim insanları da böyle sandı. Çünkü yerde yuvarlanan top sonunda durur. Oysa topu durduran, **sürtünmedir**. Buz üzerindeki bir disk, sürtünme azaldığı için çok daha uzağa gider. Sürtünme hiç olmasaydı disk aynı çabuklukla düz gitmeyi sürdürürdü.",
+  "Araba otobanda hep aynı çabuklukla, dümdüz gidiyor. Motor çalıştığına göre neden hızlanmıyor? Motorun öne doğru sağladığı kuvvet ile havanın ve yolun geriye doğru uyguladığı kuvvetler eşittir. Motor burada arabayı hızlandırmak için değil, onu yavaşlatmaya çalışan kuvvetleri **dengelemek** için çalışır.",
+  "Asılı duran bir avizeyi düşün. Yer çekimi onu aşağı, zinciri yukarı çeker. Zincirin kuvveti avizenin ağırlığına tam eşittir. Daha ağır bir avize asarsan zincir de daha büyük kuvvet uygular. Mühendisler köprü ve bina yaparken her parçanın bu dengeyi **taşıyıp taşıyamayacağını** hesaplar.",
+  "Dönemeçte aynı çabuklukla giden bisiklette kuvvetler dengelenmiş midir? Hayır. Çünkü hareketin **yönü** değişiyor. Yön değişikliği de hareketin değişmesidir. “Dengelenmiş” diyebilmek için iki koşul birlikte aranır: aynı çabukluk ve düz çizgi."
+ ],
+ "ornekler": [
+  {
+   "soru": "Tavana asılı lamba hareketsiz duruyor. Kuvvetler dengelenmiş midir?",
+   "adimlar": [
+    "Lamba duruyor ve durmaya devam ediyor.",
+    "Hareketinde değişiklik yok.",
+    "Yukarı çeken kablo ile aşağı çeken yer çekimi eşit."
+   ],
+   "sonuc": "Evet, dengelenmiş kuvvetler etkisindedir."
+  },
+  {
+   "soru": "Duran bir kutuya sağa 25 N, sola 25 N uygulanıyor. Sağdaki kuvvet 10 N azaltılırsa ne olur? (Sürtünme önemsiz.)",
+   "adimlar": [
+    "Önce 25 − 25 = 0; kutu durur.",
+    "Sağdaki kuvvet 25 − 10 = 15 N olur.",
+    "Yeni bileşke 25 − 15 = 10 N, sola."
+   ],
+   "sonuc": "Kuvvetler dengelenmemiş olur, kutu sola doğru harekete geçer."
+  },
+  {
+   "soru": "Bir cisme doğuya 14 N ve 8 N, batıya 12 N etki ediyor. Dengeleyici kuvveti bul.",
+   "adimlar": [
+    "Doğu toplamı: 14 + 8 = 22 N",
+    "Bileşke: 22 − 12 = 10 N, doğuya",
+    "Dengeleyici, bileşkenin tersi yöndedir."
+   ],
+   "sonuc": "10 N, batıya"
+  },
+  {
+   "soru": "Elif bir oyuncağın hareketini üç bölüme ayırdı: 1) hızlandı, 2) düz yolda aynı çabuklukla gitti, 3) yavaşlayıp durdu. Hangi bölümlerde kuvvetler dengelenmemiştir?",
+   "adimlar": [
+    "1. bölümde çabukluk arttı: değişiklik var.",
+    "2. bölümde çabukluk ve yön aynı: değişiklik yok.",
+    "3. bölümde çabukluk azaldı: değişiklik var."
+   ],
+   "sonuc": "1. ve 3. bölümlerde"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Duran cisme hiçbir kuvvet etki etmez.",
+   "dogru": "Duran cisme de kuvvetler etki eder; yalnız bileşkeleri sıfırdır. Masadaki kitabı yer çeker, masa iter."
+  },
+  {
+   "yanlis": "Hareket eden her cisim dengelenmemiş kuvvetler etkisindedir.",
+   "dogru": "Düz çizgide hep aynı çabuklukla giden cisim, dengelenmiş kuvvetler etkisindedir."
+  },
+  {
+   "yanlis": "Dengeleyici kuvvet, en büyük kuvvete eşittir.",
+   "dogru": "Dengeleyici kuvvet bileşkeye eşittir ve bileşkenin tersi yönündedir."
+  },
+  {
+   "yanlis": "Bileşke ters yöndeyse cisim hemen geri gider.",
+   "dogru": "Hareketli cisim önce yavaşlar ve durur. Kuvvet etki etmeyi sürdürürse ancak ondan sonra ters yöne gidebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bileşkesi sıfır olan kuvvetlere ne ad verilir?",
+   "sec": [
+    "Dengelenmiş kuvvetler",
+    "Dengelenmemiş kuvvetler",
+    "Aynı yönlü kuvvetler",
+    "Esnek kuvvetler"
+   ],
+   "a": "Bileşke sıfırsa kuvvetler birbirinin etkisini yok etmiştir, yani dengelenmiştir."
+  },
+  {
+   "s": "Duran bir cisme dengelenmiş kuvvetler etki ederse cisim ne yapar?",
+   "sec": [
+    "Durmaya devam eder",
+    "Yavaş yavaş hızlanır",
+    "Sağa doğru kayar",
+    "Geri geri gider"
+   ],
+   "a": "Dengelenmiş kuvvetler hareket durumunu değiştirmez."
+  },
+  {
+   "s": "Bir kutuya sağa 12 N, sola 12 N uygulanıyor. Kuvvetler için hangisi doğrudur?",
+   "sec": [
+    "Dengelenmiştir, bileşke 0 N'dur",
+    "Dengelenmemiştir, bileşke 24 N'dur",
+    "Dengelenmemiştir, bileşke 0 N'dur",
+    "Dengelenmiştir, bileşke 24 N'dur"
+   ],
+   "a": "Eşit ve zıt yönlü kuvvetlerde bileşke 12 − 12 = 0 N olur.",
+   "r": {
+    "tur": "kuvvet",
+    "cisim": "Kutu",
+    "sol": [
+     [
+      "12 N",
+      12
+     ]
+    ],
+    "sag": [
+     [
+      "12 N",
+      12
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Dengelenmemiş kuvvetlerde bileşke nasıldır?",
+   "sec": [
+    "Sıfırdan farklıdır",
+    "Her zaman sıfırdır",
+    "Her zaman 10 N'dur",
+    "Yönü belirsizdir"
+   ],
+   "a": "Bileşke sıfırdan farklı olduğu için cismin hareketi değişir."
+  },
+  {
+   "s": "Hangisinde dengelenmemiş kuvvetlerin etkisi vardır?",
+   "sec": [
+    "Duran topun vurulunca hızlanması",
+    "Vazonun masada durması",
+    "Tablonun duvarda asılı durması",
+    "Lambanın tavanda kıpırdamadan durması"
+   ],
+   "a": "Topun hareketi değişmiştir. Öbür cisimler durmaya devam eder."
+  },
+  {
+   "s": "Bileşkeyi sıfır yapan kuvvete ne denir?",
+   "sec": [
+    "Dengeleyici kuvvet",
+    "Net kuvvet",
+    "Sürtünme kuvveti",
+    "Esneklik kuvveti"
+   ],
+   "a": "Dengeleyici kuvvet, bileşkeye eşit büyüklükte ve ters yönde uygulanır."
+  },
+  {
+   "s": "Düz yolda hep aynı çabuklukla giden trene etki eden kuvvetler için hangisi doğrudur?",
+   "sec": [
+    "Dengelenmiştir, hareket değişmiyor",
+    "Dengelenmemiştir, tren hareket ediyor",
+    "Yalnız öne doğru kuvvet vardır",
+    "Trene hiçbir kuvvet etki etmiyor"
+   ],
+   "a": "Çabukluk ve yön değişmediği için bileşke sıfırdır. Çekme kuvveti, karşı koyan kuvvetlerle dengelenmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚆 ➡️"
+   }
+  },
+  {
+   "s": "Bir cisme etki eden bileşke kuvvet 8 N, sağa ise dengeleyici kuvvet hangisidir?",
+   "sec": [
+    "8 N, sola",
+    "8 N, sağa",
+    "16 N, sola",
+    "4 N, sola"
+   ],
+   "a": "Dengeleyici kuvvet, bileşkeyle aynı büyüklükte ve ona zıt yöndedir."
+  },
+  {
+   "s": "Bir sandığa sağa 30 N, sola 18 N uygulanıyor. Dengelenmesi için hangi kuvvet eklenmelidir?",
+   "sec": [
+    "12 N, sola",
+    "12 N, sağa",
+    "48 N, sola",
+    "18 N, sağa"
+   ],
+   "a": "Bileşke 30 − 18 = 12 N, sağa. Dengeleyici 12 N, sola.",
+   "zor": true
+  },
+  {
+   "s": "Umut: “Bisikletim düz yolda hep aynı çabuklukla gidiyor. Pedal çevirdiğime göre kuvvetler dengelenmemiştir.”\nUmut'a hangi cevap verilmelidir?",
+   "sec": [
+    "Kuvvetler dengelenmiş; pedalla sağladığın itme, karşı koyan kuvvetlere eşit",
+    "Haklısın; hareket eden her cisimde bileşke kuvvet sıfırdan farklıdır",
+    "Kuvvetler dengelenmiş; çünkü bisiklete hiçbir kuvvet etki etmiyor",
+    "Haklısın; pedal çevirmeyi bıraksan da aynı çabuklukla giderdin"
+   ],
+   "a": "Çabukluk ve yön değişmiyor, bileşke sıfırdır. Pedal bırakılınca sürtünme ve hava direnci bisikleti yavaşlatır.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir arabanın düz yoldaki çabukluğunu dört an için gösteriyor. Hangi iki an arasında kuvvetler dengelenmiş olabilir?",
+   "sec": [
+    "K ile L",
+    "L ile M",
+    "M ile N",
+    "K ile N"
+   ],
+   "a": "Dengelenmiş kuvvetlerde çabukluk değişmez. K ve L'de değer aynıdır, öbür aralıklarda değişir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Çabukluk göstergesi (km/h)",
+    "veri": [
+     [
+      "K",
+      40
+     ],
+     [
+      "L",
+      40
+     ],
+     [
+      "M",
+      60
+     ],
+     [
+      "N",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra, masadaki arabanın iki yanına ipli bardaklar astı. Sol bardakta 6, sağ bardakta 6 bilye varken araba duruyor. Sağdan 2 bilyeyi soldaki bardağa aktarırsa çeken kuvvetler nasıl olur?",
+   "sec": [
+    "Dengelenmez, sol taraf ağır basar",
+    "Dengelenmez, sağ taraf ağır basar",
+    "Dengede kalır, toplam bilye aynıdır",
+    "Dengede kalır, araba değişmemiştir"
+   ],
+   "a": "Sol 8, sağ 4 bilye olur. Toplam aynı kalsa da iki yan eşit değildir.",
+   "zor": true
+  },
+  {
+   "s": "Masada duran bir kitaba etki eden kuvvetler hangileridir?",
+   "sec": [
+    "Yer çekimi ve masanın itmesi",
+    "Yalnız yer çekimi",
+    "Yalnız masanın itmesi",
+    "Hiçbir kuvvet etki etmez"
+   ],
+   "a": "Yer çekimi aşağı, masa yukarı etki eder. İkisi eşit olduğundan kitap durur.",
+   "r": {
+    "tur": "emoji",
+    "m": "📕"
+   }
+  },
+  {
+   "s": "Hareket hâlindeki bir cisme gidiş yönünün **tersine** bileşke kuvvet etki ederse ilk olarak ne olur?",
+   "sec": [
+    "Cisim yavaşlar",
+    "Cisim hızlanır",
+    "Cisim aynen devam eder",
+    "Cisim ağırlaşır"
+   ],
+   "a": "Ters yöndeki bileşke, cismin çabukluğunu azaltır. Frenleme böyledir."
+  },
+  {
+   "s": "Aşağıdaki kuvvet çiftlerinden hangisi **dengelenmiştir**?",
+   "sec": [
+    "9 N sağa, 9 N sola",
+    "9 N sağa, 9 N sağa",
+    "9 N sağa, 6 N sola",
+    "6 N sola, 6 N sola"
+   ],
+   "a": "Dengelenmek için kuvvetlerin eşit büyüklükte ve zıt yönlü olması gerekir."
+  },
+  {
+   "s": "Yokuş aşağı giderken gittikçe hızlanan kızak için hangisi söylenir?",
+   "sec": [
+    "Dengelenmemiş kuvvetler etkisindedir",
+    "Dengelenmiş kuvvetler etkisindedir",
+    "Üzerine etki eden kuvvet yoktur",
+    "Bileşke kuvvet sıfırdır"
+   ],
+   "a": "Kızağın çabukluğu arttığına göre hareketi değişiyordur; bileşke sıfırdan farklıdır."
+  },
+  {
+   "s": "Duran bir kutuya doğuya 22 N, batıya 15 N uygulanıyor. Sürtünme önemsizse kutu ne yapar?",
+   "sec": [
+    "Doğuya doğru harekete geçer",
+    "Batıya doğru harekete geçer",
+    "Olduğu yerde durur",
+    "Önce batıya, sonra doğuya gider"
+   ],
+   "a": "Bileşke 22 − 15 = 7 N, doğuya. Duran cisim bileşke yönünde harekete geçer."
+  },
+  {
+   "s": "Durmakta olan bir dolabı 40 N ile iten Elif dolabı kıpırdatamıyor. Sürtünme kuvveti kaç newtondur?",
+   "sec": [
+    "40",
+    "0",
+    "80",
+    "20"
+   ],
+   "a": "Dolap durduğuna göre kuvvetler dengelenmiştir. Sürtünme, Elif'in kuvvetine eşit ve ters yönlüdür.",
+   "h": "40*1"
+  },
+  {
+   "s": "Paraşütçü, bir süre sonra hep aynı çabuklukla aşağı iniyor. Bu sırada hangisi doğrudur?",
+   "sec": [
+    "Yer çekimi ile havanın direnci eşittir",
+    "Yer çekimi havanın direncinden büyüktür",
+    "Havanın direnci yer çekiminden büyüktür",
+    "Paraşütçüye yer çekimi etki etmez"
+   ],
+   "a": "Düz çizgide aynı çabuklukla inen paraşütçüde kuvvetler dengelenmiştir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🪂"
+   }
+  },
+  {
+   "s": "Dengelenmiş ve dengelenmemiş kuvvetlerin farkı hangisinde doğru verilmiştir?",
+   "sec": [
+    "Birincisi hareketi değiştirmez, ikincisi değiştirir",
+    "Birincisi hareketi değiştirir, ikincisi değiştirmez",
+    "Birincisi yalnız büyük, ikincisi küçük cisimlere etki eder",
+    "Birincisi yalnız iterek, ikincisi çekerek uygulanır"
+   ],
+   "a": "Bileşke sıfırsa hareket durumu korunur, sıfırdan farklıysa değişir."
+  },
+  {
+   "s": "Bir cisme sağa 9 N ve 7 N, sola 10 N etki ediyor. Nehir cismi dengelemek için sola 16 N eklemeyi öneriyor. Nehir'in hatası hangisidir?",
+   "sec": [
+    "Sola etki eden 10 N'u hesaba katmamış",
+    "Dengeleyici kuvvetin yönünü ters seçmiş",
+    "Sağa etki eden kuvvetleri toplamamış",
+    "Bileşkeyi sıfır yapmaya çalışmamış"
+   ],
+   "a": "Sağ toplam 16 N ama solda zaten 10 N var. Gereken 16 − 10 = 6 N, sola.",
+   "zor": true
+  },
+  {
+   "s": "Baran düz yolda oyuncak kamyonu ipinden çekiyor. Kamyon önce hızlanıyor, sonra aynı çabuklukla gidiyor. Baran'ın ilk ve sonraki çekme kuvveti, sürtünmeye göre nasıl olmalıdır?",
+   "sec": [
+    "Önce sürtünmeden büyük, sonra ona eşit",
+    "Önce sürtünmeye eşit, sonra ondan büyük",
+    "Hep sürtünmeden büyük",
+    "Hep sürtünmeden küçük"
+   ],
+   "a": "Hızlanırken bileşke öne doğrudur. Aynı çabuklukla giderken çekme ile sürtünme eşittir.",
+   "zor": true
+  },
+  {
+   "s": "Üç cisimle ilgili notlar:\nK: Düz yolda aynı çabuklukla gidiyor.\nL: Dönemeçten aynı çabuklukla dönüyor.\nM: Yerinde duruyor.\nHangilerinde kuvvetler dengelenmiştir?",
+   "sec": [
+    "K ve M",
+    "K ve L",
+    "L ve M",
+    "Yalnız M"
+   ],
+   "a": "L'nin yönü değişiyor, yani hareketi değişiyor. K ve M'nin hareketinde değişiklik yoktur.",
+   "zor": true
+  },
+  {
+   "s": "Nehir deneyinde arabayı farklı sayıda bilyeyle çekip harekete geçip geçmediğine bakıyor. Deneyin adil olması için hangisini **aynı tutmalıdır**?",
+   "sec": [
+    "Kullandığı arabayı ve masayı",
+    "Çeken bilye sayısını",
+    "Arabanın hareketini",
+    "Çekme kuvvetini"
+   ],
+   "a": "Değiştirdiği tek şey çekme kuvveti, yani bilye sayısı olmalıdır. Araba ve yüzey değişirse sonucun nedeni anlaşılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Dengelenmiş kuvvetler etkisindeki bir cisim hangisini **yapamaz**?",
+   "sec": [
+    "Hızlanmak",
+    "Yerinde durmak",
+    "Asılı kalmak",
+    "Düz ve aynı çabuklukla gitmek"
+   ],
+   "a": "Hızlanmak hareketin değişmesidir; bunun için bileşke sıfırdan farklı olmalıdır."
+  },
+  {
+   "s": "Frene basılan otobüsün yavaşlaması neyin sonucudur?",
+   "sec": [
+    "Dengelenmemiş kuvvetlerin",
+    "Dengelenmiş kuvvetlerin",
+    "Yer çekiminin bitmesinin",
+    "Kütlenin azalmasının"
+   ],
+   "a": "Fren yapınca geriye doğru bir bileşke oluşur ve otobüsün çabukluğu azalır."
+  },
+  {
+   "s": "İki takım halatı çekiyor, mendil kıpırdamıyor. Takımların kuvvetleri nasıldır?",
+   "sec": [
+    "Eşit büyüklükte, zıt yönlü",
+    "Eşit büyüklükte, aynı yönlü",
+    "Farklı büyüklükte, zıt yönlü",
+    "Farklı büyüklükte, aynı yönlü"
+   ],
+   "a": "Mendil durduğuna göre bileşke sıfırdır: Kuvvetler eşit ve zıt yönlüdür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧑‍🤝‍🧑 ⬅️ 🎗️ ➡️ 👭"
+   }
+  },
+  {
+   "s": "Dengeleyici kuvvetin yönü nasıldır?",
+   "sec": [
+    "Bileşkenin tersi yönde",
+    "Bileşkeyle aynı yönde",
+    "En büyük kuvvetin yönünde",
+    "Her zaman yukarı doğru"
+   ],
+   "a": "Dengeleyici kuvvet, bileşkenin etkisini yok etmek için ona ters uygulanır."
+  },
+  {
+   "s": "Bir balon ipinden tutulmuş, havada kıpırdamadan duruyor. İp bırakılınca balon yükselmeye başlıyor. İp bırakılınca ne olmuştur?",
+   "sec": [
+    "Dengelenmiş kuvvetler dengelenmemiş hâle gelmiştir",
+    "Dengelenmemiş kuvvetler dengelenmiş hâle gelmiştir",
+    "Balona etki eden bütün kuvvetler yok olmuştur",
+    "Bileşke kuvvet aşağı doğru olmuştur"
+   ],
+   "a": "İpin aşağı çekmesi kalkınca bileşke yukarı doğru olur ve balon harekete geçer.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎈"
+   }
+  },
+  {
+   "s": "Duran bir arabaya 50 N öne, 50 N arkaya etki ediyor. Öndeki kuvvet 10 N artırılırsa bileşke ne olur?",
+   "sec": [
+    "10 N, öne",
+    "10 N, arkaya",
+    "60 N, öne",
+    "110 N, öne"
+   ],
+   "a": "Öne kuvvet 60 N olur: 60 − 50 = 10 N, öne."
+  },
+  {
+   "s": "Bir cisme sağa 6 N ve sola 14 N etki ediyor. Sağa kaç newton eklenirse cisim dengelenir?",
+   "sec": [
+    "8",
+    "20",
+    "14",
+    "6"
+   ],
+   "a": "Bileşke 14 − 6 = 8 N, sola. Dengelemek için sağa 8 N gerekir.",
+   "h": "14-6"
+  },
+  {
+   "s": "Aynı çabuklukla giden bir arabanın düz yoldan dönemece girip aynı çabuklukla dönmesi için hangisi doğrudur?",
+   "sec": [
+    "Yönü değiştiği için bileşke sıfırdan farklıdır",
+    "Çabukluğu değişmediği için bileşke sıfırdır",
+    "Dönerken arabaya kuvvet etki etmez",
+    "Düz yolda dengelenmemiş, dönemeçte dengelenmiştir"
+   ],
+   "a": "Yön değişikliği de hareketin değişmesidir. Dönemeçte kuvvetler dengelenmemiştir."
+  },
+  {
+   "s": "Kerem duran bir oyuncağa sırayla üç çift kuvvet uyguluyor (sağa – sola):\n1. 5 N – 5 N\n2. 20 N – 20 N\n3. 4 N – 1 N\nSürtünme önemsizse oyuncak hangisinde harekete geçer?",
+   "sec": [
+    "Yalnız 3",
+    "Yalnız 2",
+    "1 ve 2",
+    "2 ve 3"
+   ],
+   "a": "3'te bileşke 3 N, sağa. 2'de kuvvetler büyük olsa da eşit olduğu için bileşke sıfırdır.",
+   "zor": true
+  },
+  {
+   "s": "Bir asansör aşağıdaki gibi hareket ediyor. Hangi adımlarda kuvvetler dengelenmiştir?",
+   "sec": [
+    "1 ve 3",
+    "2 ve 4",
+    "1 ve 2",
+    "3 ve 4"
+   ],
+   "a": "Dururken ve aynı çabuklukla çıkarken hareket değişmez. Hızlanırken ve yavaşlarken bileşke sıfırdan farklıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "1. Katta duruyor",
+     "2. Hızlanarak çıkıyor",
+     "3. Aynı çabuklukla çıkıyor",
+     "4. Yavaşlıyor"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Buzda kayan bir disk, halıda kayan diskten daha uzağa gidiyor. Bu gözlem hangi düşünceyi destekler?",
+   "sec": [
+    "Cismi durduran, sürtünmenin oluşturduğu bileşkedir",
+    "Hareketin sürmesi için hep öne itmek gerekir",
+    "Buz, kayan diske öne doğru kuvvet uygular",
+    "Halıda diske hiçbir kuvvet etki etmez"
+   ],
+   "a": "Disk, sürtünme azaldıkça daha geç durur. Sürtünme hiç olmasaydı hareketi değişmeden sürerdi.",
+   "zor": true
+  },
+  {
+   "s": "Duran bir cisme zıt yönlü iki kuvvet uygulanıyor ve cisim hareketsiz kalıyor. Sağdaki kuvvet 3 katına çıkarılırken cismin yine durması isteniyor. Soldaki kuvvet ne yapılmalıdır?",
+   "sec": [
+    "3 katına çıkarılmalıdır",
+    "Aynı bırakılmalıdır",
+    "3 N artırılmalıdır",
+    "Üçte birine indirilmelidir"
+   ],
+   "a": "Başta kuvvetler eşittir. Eşit kalmaları için ikisi de aynı oranda artmalıdır. Örneğin 5 N ve 5 N, 15 N ve 15 N olur.",
+   "zor": true
+  },
+  {
+   "s": "Kuvvetlerin dengelenmiş olduğunu anlamak için sorulacak **en uygun** soru hangisidir?",
+   "sec": [
+    "“Cismin hareketinde değişiklik var mı?”",
+    "“Cisim hareket ediyor mu?”",
+    "“Cisim büyük mü, küçük mü?”",
+    "“Kuvvetler itme mi, çekme mi?”"
+   ],
+   "a": "Hareket olması dengesizlik anlamına gelmez. Önemli olan hareketin değişip değişmediğidir."
+  },
+  {
+   "s": "Hangi cisim dengelenmiş kuvvetlerin etkisinde **değildir**?",
+   "sec": [
+    "Daldan düşen elma",
+    "Rafta duran saksı",
+    "Çivide asılı palto",
+    "Yerde duran bavul"
+   ],
+   "a": "Düşen elma gittikçe hızlanır; hareketi değişiyordur. Öbür cisimler durur."
+  },
+  {
+   "s": "Bir kutuya sağa 10 N, sola 4 N ve sola 6 N etki ediyor. Kuvvetler için hangisi doğrudur?",
+   "sec": [
+    "Dengelenmiştir, sol toplam sağa eşittir",
+    "Dengelenmemiştir, solda iki kuvvet vardır",
+    "Dengelenmemiştir, 10 N en büyük kuvvettir",
+    "Dengelenmiştir, bileşke 20 N'dur"
+   ],
+   "a": "Sol toplam 4 + 6 = 10 N'dur. 10 − 10 = 0 olduğu için kuvvetler dengelenmiştir."
+  },
+  {
+   "s": "Dinamometrenin ucunda hareketsiz asılı duran cismi yukarı çeken yayın kuvveti, resimdeki değerdir. Cismin ağırlığı kaç newtondur?",
+   "sec": [
+    "7",
+    "10",
+    "3",
+    "14"
+   ],
+   "a": "Cisim durduğuna göre yukarı çekme ile ağırlık eşittir: 7 N.",
+   "r": {
+    "tur": "dinamometre",
+    "deger": 7,
+    "son": 10
+   },
+   "h": "7*1"
+  },
+  {
+   "s": "Duran bir cismin harekete geçmesi için ne gereklidir?",
+   "sec": [
+    "Bileşkenin sıfırdan farklı olması",
+    "Kuvvetlerin eşit ve zıt olması",
+    "En az üç kuvvetin etki etmesi",
+    "Kuvvetlerin 10 N'u geçmesi"
+   ],
+   "a": "Hareketi değiştiren, sıfırdan farklı bileşkedir. Kuvvetlerin sayısı tek başına belirleyici değildir."
+  },
+  {
+   "s": "Öne doğru giden topa gidiş yönünde bir kuvvet daha uygulanıyor ve bileşke öne doğru oluyor. Top ne yapar?",
+   "sec": [
+    "Hızlanır",
+    "Yavaşlar",
+    "Hemen durur",
+    "Geri döner"
+   ],
+   "a": "Bileşke gidiş yönündeyse cismin çabukluğu artar."
+  },
+  {
+   "s": "Çubuk modelde sağa ve sola etki eden kuvvetler var. Soru işaretli kuvvet kaç newton olursa cisim dengelenir?",
+   "sec": [
+    "5",
+    "13",
+    "9",
+    "4"
+   ],
+   "a": "Sağ 9 N, sol 4 N + ? olmalı: 9 − 4 = 5 N.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Sağa",
+      "parca": [
+       {
+        "m": "9 N",
+        "oran": 9,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Sola",
+      "parca": [
+       {
+        "m": "4 N",
+        "oran": 4,
+        "dolu": true
+       },
+       {
+        "m": "?",
+        "oran": 5
+       }
+      ]
+     }
+    ]
+   },
+   "h": "9-4"
+  },
+  {
+   "s": "Asılı duran bir çantaya kitap eklenince çanta yine hareketsiz duruyor. Askının yukarı doğru kuvveti için hangisi söylenir?",
+   "sec": [
+    "Artmıştır, çünkü ağırlık artmıştır",
+    "Azalmıştır, çünkü çanta dolmuştur",
+    "Değişmemiştir, çünkü çanta duruyor",
+    "Yok olmuştur, çünkü kitap eklendi"
+   ],
+   "a": "Çanta dengede kaldığına göre askının kuvveti artan ağırlığa eşitlenmiştir."
+  },
+  {
+   "s": "I. Duran cisme kuvvet etki edemez.\nII. Dengelenmiş kuvvetler hareketli cisme de etki edebilir.\nIII. Yavaşlayan cisme etki eden bileşke sıfırdan farklıdır.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız III"
+   ],
+   "a": "Duran cisme de kuvvet etki eder ama bileşke sıfırdır. Öbür iki cümle doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Halat çekmede A takımı 300 N, B takımı 260 N uyguluyor. B takımına 35 N'luk bir oyuncu daha katılıyor. Son durum hangisidir?",
+   "sec": [
+    "Dengelenmemiştir, bileşke A yönünde 5 N",
+    "Dengelenmiştir, bileşke sıfırdır",
+    "Dengelenmemiştir, bileşke B yönünde 5 N",
+    "Dengelenmemiştir, bileşke A yönünde 40 N"
+   ],
+   "a": "B toplamı 260 + 35 = 295 N. 300 − 295 = 5 N, A takımına doğru.",
+   "zor": true
+  },
+  {
+   "s": "Bir geminin motoru öne 500 N, su geriye 500 N uygularken gemi düz ve aynı çabuklukla gidiyor. Kaptan motoru durdurursa ilk anda ne olur?",
+   "sec": [
+    "Bileşke geriye doğru olur, gemi yavaşlamaya başlar",
+    "Bileşke sıfır kalır, gemi aynı çabuklukla gider",
+    "Bileşke geriye doğru olur, gemi anında geri gider",
+    "Bileşke öne doğru olur, gemi hızlanmaya başlar"
+   ],
+   "a": "Öne kuvvet kalkınca suyun geriye kuvveti dengesiz kalır. Gemi hemen durmaz, yavaşlar.",
+   "zor": true
+  },
+  {
+   "s": "Elif'in deney defteri (araba başta duruyor):\n4 – 4 bilye: kıpırdamadı\n4 – 5 bilye: kıpırdamadı\n4 – 8 bilye: hareket etti\nİkinci denemede arabanın kıpırdamamasının en iyi açıklaması hangisidir?",
+   "sec": [
+    "Sürtünme, 1 bilyelik farkı dengelemiştir",
+    "5 bilye arabayı hiç çekmemiştir",
+    "4 bilye, 5 bilyeden daha ağırdır",
+    "Araba yalnız 8 bilyeyle çekilebilir"
+   ],
+   "a": "Küçük bir fark, sürtünme kuvvetiyle dengelenebilir. Fark büyüyünce sürtünme yetmez.",
+   "zor": true
+  }
+ ]
+}

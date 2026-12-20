@@ -1,0 +1,1114 @@
+{
+ "id": "6ing-05",
+ "ad": "Numbers 100-500 and First to Fiftieth (Sayılar)",
+ "simge": "🔢",
+ "ozet": "100’den 500’e kadar sayıları okur, birinciden ellinciye kadar sıra sayılarını yazar ve kullanırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Kütüphanede 347. sayfayı arıyorsun, asansörde 12. kata basıyorsun, yarışta 3. oluyorsun. Sayılar iki iş yapar: **kaç tane** olduğunu söyler ya da **kaçıncı** olduğunu. İngilizcede bu iki işin sözcükleri farklıdır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🔢 🏢 📖 🏃 🥉"
+   },
+   "alt": "Sayıların kullanıldığı yerler: sayma, kat, sayfa, yarış, üçüncülük"
+  },
+  {
+   "t": "baslik",
+   "m": "100’den 500’e"
+  },
+  {
+   "t": "p",
+   "m": "Yüzlüğü söyle, **hundred** de, araya **and** koy, kalanı ekle: 347 = three hundred **and** forty-seven. (üç yüz kırk yedi) Onluk ile birlik arasına kısa çizgi gelir: forty-seven."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Sayı",
+    "Yazılışı"
+   ],
+   "sat": [
+    [
+     "100",
+     "a hundred / one hundred"
+    ],
+    [
+     "205",
+     "two hundred and five"
+    ],
+    [
+     "380",
+     "three hundred and eighty"
+    ],
+    [
+     "500",
+     "five hundred"
+    ]
+   ]
+  },
+  {
+   "t": "ipucu",
+   "m": "Sayıdan sonra **hundred** -s almaz: two **hundred** students (iki yüz öğrenci). “Two hundreds students” yanlıştır."
+  },
+  {
+   "t": "baslik",
+   "m": "Birinciden ellinciye"
+  },
+  {
+   "t": "p",
+   "m": "Sıra sayılarının çoğuna **-th** eklenir: six → six**th** (altıncı). Ama bazıları kendine özgüdür."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Grup",
+    "Örnekler"
+   ],
+   "sat": [
+    [
+     "Ezberlenecek üçlü",
+     "1st fir**st**, 2nd seco**nd**, 3rd thi**rd**"
+    ],
+    [
+     "Yazımı değişen",
+     "5th fi**fth**, 8th eigh**th**, 9th ni**nth**, 12th twel**fth**"
+    ],
+    [
+     "-y → -ieth",
+     "20th twent**ieth**, 30th thirt**ieth**, 40th fort**ieth**, 50th fift**ieth**"
+    ],
+    [
+     "Birleşik",
+     "21st twenty-**first**, 32nd thirty-**second**, 43rd forty-**third**"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Birleşik sayılarda yalnız **son parça** değişir: thirty-**fourth** (otuz dördüncü). Rakamla yazarken son iki harfi eklersin: 34**th**, 21**st**, 42**nd**. Dikkat: 11**th**, 12**th**, 13**th**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "1st first",
+     "2nd second",
+     "3rd third",
+     "4th fourth",
+     "5th fifth"
+    ]
+   },
+   "alt": "Birinciden beşinciye sıra sayıları"
+  },
+  {
+   "t": "ornek",
+   "m": "Elif: How many pages are there in this book? (Bu kitapta kaç sayfa var?)\nMert: Two hundred and sixty-four. (İki yüz altmış dört.)\nElif: Which page are you on? (Kaçıncı sayfadasın?)\nMert: On page forty. It's the **fortieth** page! (Kırkta. Yani kırkıncı sayfa!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sıra sayısının önüne çoğu zaman **the** gelir: **the** second row (ikinci sıra), **the** fifth floor (beşinci kat)."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "💯",
+   "en": "hundred",
+   "tr": "yüz (100)",
+   "c": "There are two hundred chairs here.",
+   "ct": "Burada iki yüz sandalye var."
+  },
+  {
+   "s": "🧮",
+   "en": "count",
+   "tr": "saymak",
+   "c": "Can you count to five hundred?",
+   "ct": "Beş yüze kadar sayabilir misin?"
+  },
+  {
+   "s": "🥇",
+   "en": "first",
+   "tr": "birinci",
+   "c": "She is the first student on the list.",
+   "ct": "Listedeki birinci öğrenci o."
+  },
+  {
+   "s": "🥈",
+   "en": "second",
+   "tr": "ikinci",
+   "c": "Our class is on the second floor.",
+   "ct": "Sınıfımız ikinci katta."
+  },
+  {
+   "s": "🥉",
+   "en": "third",
+   "tr": "üçüncü",
+   "c": "This is my third notebook.",
+   "ct": "Bu benim üçüncü defterim."
+  },
+  {
+   "s": "🖐️",
+   "en": "fifth",
+   "tr": "beşinci",
+   "c": "The fifth question is difficult.",
+   "ct": "Beşinci soru zor."
+  },
+  {
+   "s": "9️⃣",
+   "en": "ninth",
+   "tr": "dokuzuncu",
+   "c": "September is the ninth month.",
+   "ct": "Eylül dokuzuncu aydır."
+  },
+  {
+   "s": "🕛",
+   "en": "twelfth",
+   "tr": "on ikinci",
+   "c": "December is the twelfth month.",
+   "ct": "Aralık on ikinci aydır."
+  },
+  {
+   "s": "🎂",
+   "en": "twentieth",
+   "tr": "yirminci",
+   "c": "Today is her twentieth birthday.",
+   "ct": "Bugün onun yirminci doğum günü."
+  },
+  {
+   "s": "📅",
+   "en": "thirty-first",
+   "tr": "otuz birinci",
+   "c": "My birthday is on the thirty-first of May.",
+   "ct": "Doğum günüm mayısın otuz birinci günü."
+  },
+  {
+   "s": "🔢",
+   "en": "fortieth",
+   "tr": "kırkıncı",
+   "c": "Today is Dad's fortieth birthday.",
+   "ct": "Bugün babamın kırkıncı doğum günü."
+  },
+  {
+   "s": "🏁",
+   "en": "fiftieth",
+   "tr": "ellinci",
+   "c": "He is the fiftieth visitor.",
+   "ct": "O, ellinci ziyaretçi."
+  },
+  {
+   "s": "🏢",
+   "en": "floor",
+   "tr": "kat",
+   "c": "The lift stops at every floor.",
+   "ct": "Asansör her katta durur."
+  },
+  {
+   "s": "📄",
+   "en": "page",
+   "tr": "sayfa",
+   "c": "This page is empty.",
+   "ct": "Bu sayfa boş."
+  },
+  {
+   "s": "🎬",
+   "en": "row",
+   "tr": "sıra (yan yana dizili)",
+   "c": "We sit in the front row.",
+   "ct": "Ön sırada otururuz."
+  },
+  {
+   "s": "🏃",
+   "en": "race",
+   "tr": "yarış",
+   "c": "The race starts at ten.",
+   "ct": "Yarış onda başlar."
+  },
+  {
+   "s": "🏆",
+   "en": "winner",
+   "tr": "kazanan",
+   "c": "The winner gets a medal.",
+   "ct": "Kazanan bir madalya alır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sayı treni: yüzlük vagonu ve kalan vagonu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Üç basamaklı sayıyı iki vagona böl: **yüzlük** ve **kalan**. Vagonları birbirine bağlayan kanca **and** sözcüğüdür."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "347",
+        "parca": [
+         {
+          "m": "three hundred",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "and",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "forty-seven",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "205",
+        "parca": [
+         {
+          "m": "two hundred",
+          "oran": 3,
+          "dolu": true
+         },
+         {
+          "m": "and",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "five",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "400",
+        "parca": [
+         {
+          "m": "four hundred",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Üç sayının parçaları: three hundred and forty-seven, two hundred and five, four hundred"
+    },
+    {
+     "t": "p",
+     "m": "Kalan yoksa kanca da yoktur: 400 = four hundred. Basamak tablosuna bak, önce yüzlüğü, sonra geri kalanı oku."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "basamak",
+      "sayi": 347
+     },
+     "alt": "347 sayısının basamak tablosu: 3 yüzlük, 4 onluk, 7 birlik"
+    },
+    {
+     "t": "ipucu",
+     "m": "Sıra sayısında ise yalnız **son vagonun son parçası** kıyafet değiştirir: thirty-two → thirty-second."
+    }
+   ],
+   "soru": {
+    "s": "418 sayısının vagonları hangisidir?",
+    "sec": [
+     "four hundred + and + eighteen",
+     "four hundreds + and + eighteen",
+     "forty + and + eighteen"
+    ],
+    "a": "Dört yüzlük ve 18 kalan var. Hundred -s almaz."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul koşusunda elli koşucu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okul koşusunda elli öğrenci yarışıyor. Baran bitiş çizgisinde duruyor, gelenlerin sırasını yazıyor. Umut da seyircileri sayıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Umut: I am counting the visitors. There are three hundred and ten people! (Ziyaretçileri sayıyorum. Üç yüz on kişi var!)\nBaran: Great! Look, the first runner is here. It's Nehir! (Harika! Bak, birinci koşucu geldi. Bu Nehir!)\nUmut: Who is second? (İkinci kim?)\nBaran: Kerem. And Derin is twelfth. (Kerem. Derin de on ikinci.)\nUmut: Look at the fiftieth runner. He is smiling! (Ellinci koşucuya bak. Gülümsüyor!)"
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "🥇 Nehir 🥈 Kerem 🥉 Azra"
+     },
+     "alt": "Kürsü: birinci Nehir, ikinci Kerem, üçüncü Azra"
+    },
+    {
+     "t": "p",
+     "m": "Baran listeye hem rakam hem sözcük yazıyor: 1st first, 2nd second, 12th twelfth, 50th fiftieth."
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde sırayla merdiven çıkarken dene: first step, second step, third step … (birinci, ikinci, üçüncü basamak)"
+    }
+   ],
+   "soru": {
+    "s": "Yarışta Derin kaçıncı oldu?",
+    "sec": [
+     "12th",
+     "2nd",
+     "20th"
+    ],
+    "a": "Baran “Derin is twelfth.” diyor: on ikinci."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçedeki -(ı)ncı ve İngilizcedeki -th",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede sıra sayısı yapmak çok düzenlidir: altı → altı**ncı**, yirmi → yirmi**nci**. İngilizcede -th aynı işi yapar, ama ilk üç sayı bu kurala uymaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "dörd**üncü**",
+       "four**th**"
+      ],
+      [
+       "otuz altı**ncı**",
+       "thirty-six**th**"
+      ],
+      [
+       "bir**inci**, iki**nci**, üç**üncü**",
+       "**first, second, third**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede “iki yüz elli” derken araya bir şey koymayız. İngilizcede and gelir: two hundred **and** fifty. Türkçede sayıdan sonra ad tekil kalır (“iki yüz kitap”), İngilizcede ad çoğul olur ama hundred değişmez: two hundred book**s**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Öğrenme hilesi: Rakamın yanındaki iki harf, sözcüğün **son iki harfidir**: fir**st** → 1st, seco**nd** → 2nd, thi**rd** → 3rd, four**th** → 4th."
+    }
+   ],
+   "soru": {
+    "s": "“iki yüz kitap” İngilizcede nasıl yazılır?",
+    "sec": [
+     "two hundred books",
+     "two hundreds books",
+     "two hundred book"
+    ],
+    "a": "Ad çoğul olur, hundred ise -s almaz."
+   }
+  }
+ ],
+ "derin": [
+  "Neden 21 için “21th” değil de “21**st**” yazıyoruz? Çünkü söylediğimiz sözcüğün sonu first: twenty-**first**. Rakamdan sonraki iki harf her zaman söylenen sözcüğün kuyruğudur. 11, 12 ve 13 ise farklıdır: eleven, twelve, thirteen sözcüklerinin içinde first, second, third geçmez. Bu yüzden 11th, 12th, 13th yazarız.",
+  "Tarihler aslında sıra sayısıdır. “29 October” yazarız, ama bu, ekimin yirmi dokuzuncu günü demektir: the twenty-ninth of October. Bu yüzden takvimde 1st May, 2nd May gibi yazımlar da görürsün. Türkçede “29 Ekim” derken sıra eki kullanmadığımız için bu fark bize ilk başta garip gelir.",
+  "İngiliz ve Amerikan İngilizcesinde katların adı farklıdır. İngiliz İngilizcesinde girişteki kat **ground floor**, yani zemin kattır ve onun üstündeki **first floor** olur. Bu, bizim zemin kat ve birinci kat dememize benzer. Amerikan İngilizcesinde ise girişteki kata çoğunlukla first floor denir. Yabancı bir otelde asansöre binerken bunu hatırla.",
+  "Üç basamaklı sayıda **and** sözcüğü İngiliz İngilizcesinin kuralıdır: three hundred and ten. Amerikalıların bu and’i söylemediğini duyabilirsin. İkisi de anlaşılır, ama biz derslerimizde hep İngiliz İngilizcesini izliyoruz. En iyisi tek bir yazımı seçip ona bağlı kalmaktır."
+ ],
+ "ornekler": [
+  {
+   "soru": "463 sayısını sözcükle yazalım.",
+   "adimlar": [
+    "Yüzlük: 4 → four hundred.",
+    "Kalan: 63 → sixty-three, araya kısa çizgi girer.",
+    "İkisini and ile bağlayalım."
+   ],
+   "sonuc": "four hundred and sixty-three"
+  },
+  {
+   "soru": "“Otuz ikinci” sıra sayısını yazalım.",
+   "adimlar": [
+    "Önce sayıyı söyle: thirty-two.",
+    "Yalnız son parça değişir: two → second.",
+    "Rakamla yazarken son iki harf: nd."
+   ],
+   "sonuc": "thirty-second, 32nd (otuz ikinci)"
+  },
+  {
+   "soru": "Metni okuyalım: “Our school has five floors. My class is on the second floor. The music room is on the floor above. The library is on the fifth floor.” Müzik odası kaçıncı katta?",
+   "adimlar": [
+    "Sınıf ikinci katta: the second floor.",
+    "Above “üstünde” demektir: bir üst kat.",
+    "İkincinin üstü üçüncüdür: third."
+   ],
+   "sonuc": "on the third floor (üçüncü katta)"
+  },
+  {
+   "soru": "Konuşmadaki yanlışı bulalım:\nA: How many students are there in your school?\nB: There are three hundreds and twenty students.\nA: Which grade are you in?\nB: I'm in the six grade.",
+   "adimlar": [
+    "Sayıdan sonra hundred -s almaz: three hundred and twenty.",
+    "“Kaçıncı sınıf” sıra ister: six yerine sixth.",
+    "İki cümleyi yeniden yazalım."
+   ],
+   "sonuc": "There are three hundred and twenty students. I'm in the sixth grade. (Üç yüz yirmi öğrenci var. Altıncı sınıftayım.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“four hundreds and ten people”",
+   "dogru": "Sayıdan sonra hundred çoğul olmaz: four **hundred** and ten people."
+  },
+  {
+   "yanlis": "“the twenty-oneth page”",
+   "dogru": "Son parça first olur: the twenty-**first** page, 21st."
+  },
+  {
+   "yanlis": "“ninteenth, nineth, fiveth”",
+   "dogru": "Doğru yazımlar: nin**e**teenth, **ninth** (e düşer), **fifth** (ve, f’ye döner)."
+  },
+  {
+   "yanlis": "“I'm on the two floor.”",
+   "dogru": "Kaçıncı olduğunu söylerken sıra sayısı gerekir: I'm on the **second** floor."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Third” kaçıncı demektir?",
+   "sec": [
+    "üçüncü",
+    "on üçüncü",
+    "ikinci",
+    "otuzuncu"
+   ],
+   "a": "3rd, third: üçüncü.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥉"
+   }
+  },
+  {
+   "s": "Hangisi 200’dür?",
+   "sec": [
+    "two hundred",
+    "two hundreds",
+    "twenty",
+    "twelve hundred"
+   ],
+   "a": "İki yüz: two hundred. Hundred -s almaz."
+  },
+  {
+   "s": "“First” sözcüğünün rakamla yazımı hangisidir?",
+   "sec": [
+    "1st",
+    "1th",
+    "1nd",
+    "1rd"
+   ],
+   "a": "Son iki harf eklenir: first → 1st.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥇"
+   }
+  },
+  {
+   "s": "Hangi sıra sayısı doğru yazılmıştır?",
+   "sec": [
+    "fifth",
+    "fiveth",
+    "fivth",
+    "fith"
+   ],
+   "a": "Five sözcüğünde ve, f’ye döner: fifth.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖐️"
+   }
+  },
+  {
+   "s": "“Count” ne demektir?",
+   "sec": [
+    "saymak",
+    "yazmak",
+    "silmek",
+    "çizmek"
+   ],
+   "a": "Count to ten: ona kadar say."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“January is the ____ month of the year.”",
+   "sec": [
+    "first",
+    "one",
+    "fifth",
+    "twelfth"
+   ],
+   "a": "Ocak yılın birinci ayıdır, sıra sayısı gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 ❄️"
+   }
+  },
+  {
+   "s": "150 sayısı hangisidir?",
+   "sec": [
+    "one hundred and fifty",
+    "one hundred and fifteen",
+    "five hundred and one",
+    "one hundred and five"
+   ],
+   "a": "100 + 50: one hundred and fifty.",
+   "r": {
+    "tur": "basamak",
+    "sayi": 150
+   }
+  },
+  {
+   "s": "“Sekizinci ay” hangisinde doğru yazılmıştır?",
+   "sec": [
+    "the eighth month",
+    "the eightth month",
+    "the eight month",
+    "the eighteenth month"
+   ],
+   "a": "Eight zaten t ile biter, yalnız h eklenir: eighth."
+  },
+  {
+   "s": "Apartmanın katları:\n4 – Azra\n3 – Baran\n2 – Elif\n1 – Umut\nÜçüncü katta kim oturuyor? “____ lives on the third floor.”",
+   "sec": [
+    "Baran",
+    "Azra",
+    "Elif",
+    "Umut"
+   ],
+   "a": "Third üçüncü demektir, 3. katta Baran var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢"
+   },
+   "zor": true
+  },
+  {
+   "s": "Kitabın 264 sayfası var. Elif kitabı nasıl anlatır?",
+   "sec": [
+    "It has two hundred and sixty-four pages.",
+    "It has two hundred and forty-six pages.",
+    "It has six hundred and twenty-four pages.",
+    "It has two hundreds sixty-four pages."
+   ],
+   "a": "2 yüzlük, 64 kalan: two hundred and sixty-four.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖"
+   },
+   "zor": true
+  },
+  {
+   "s": "Yarışta sıralama: Nehir, Mert, Derin, Kerem, Elif. Hangi cümle doğrudur?",
+   "sec": [
+    "Kerem is fourth.",
+    "Derin is second.",
+    "Elif is third.",
+    "Mert is first."
+   ],
+   "a": "Sayalım: Nehir 1, Mert 2, Derin 3, Kerem 4, Elif 5.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃 🏃‍♀️ 🏃 🏃 🏃‍♀️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümlede yanlış vardır?",
+   "sec": [
+    "I am on the ten page.",
+    "There are ten pages.",
+    "I am on the tenth page.",
+    "This is page ten."
+   ],
+   "a": "Kaçıncı sayfa olduğu söylenirken tenth gerekir. “Page ten” ise doğru bir kullanımdır.",
+   "zor": true
+  },
+  {
+   "s": "“Twelfth” hangi sayının sırasıdır?",
+   "sec": [
+    "12",
+    "20",
+    "2",
+    "22"
+   ],
+   "a": "Twelve → twelfth: on ikinci.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕛"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Today is my brother's ____ birthday. He is twenty.”",
+   "sec": [
+    "twentieth",
+    "twenty",
+    "twelfth",
+    "twentyth"
+   ],
+   "a": "Twenty sözcüğünde y, ie’ye döner: twentieth.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂"
+   }
+  },
+  {
+   "s": "375 sayısı hangisidir?",
+   "sec": [
+    "three hundred and seventy-five",
+    "three hundred and fifty-seven",
+    "five hundred and seventy-three",
+    "three hundred and seventeen"
+   ],
+   "a": "300 + 75: three hundred and seventy-five."
+  },
+  {
+   "s": "“22nd” nasıl yazılır?",
+   "sec": [
+    "twenty-second",
+    "twenty-two",
+    "twentieth-second",
+    "twelfth-second"
+   ],
+   "a": "Yalnız son parça sıra sayısı olur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We sit in the second ____ in the cinema.”",
+   "sec": [
+    "row",
+    "race",
+    "count",
+    "hundred"
+   ],
+   "a": "Sinemada yan yana koltuk dizisine row denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 💺💺💺"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There are four ____ students in our school.”",
+   "sec": [
+    "hundred",
+    "hundreds",
+    "hundredth",
+    "the hundred"
+   ],
+   "a": "Sayıdan sonra hundred değişmez: four hundred students.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 👧👦"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Republic Day is on the ____ of October.”",
+   "sec": [
+    "twenty-ninth",
+    "twenty-nine",
+    "twenty-nineth",
+    "ninth-twenty"
+   ],
+   "a": "29’uncu gün: twenty-ninth. Ninth sözcüğünde e yoktur."
+  },
+  {
+   "s": "Yarışı kazanan kişi İngilizcede hangisidir?",
+   "sec": [
+    "winner",
+    "floor",
+    "row",
+    "page"
+   ],
+   "a": "The winner is first: kazanan birincidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏆"
+   }
+  },
+  {
+   "s": "Boşluktaki sayı hangisidir?\none hundred – two hundred – three hundred – ____ – five hundred",
+   "sec": [
+    "four hundred",
+    "forty",
+    "fourteen hundred",
+    "fourth hundred"
+   ],
+   "a": "Sayılar yüzer yüzer artıyor: 400.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte üç okulun öğrenci sayısı var. Hangi cümle doğrudur?",
+   "sec": [
+    "Sun School has three hundred and fifty students.",
+    "Moon School has three hundred and fifteen students.",
+    "Sky School has the most students.",
+    "Moon School has five hundred and forty students."
+   ],
+   "a": "Sun 350, Moon 450, Sky 200. En çok öğrenci Moon School’da.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Students",
+    "veri": [
+     [
+      "Sun School",
+      350
+     ],
+     [
+      "Moon School",
+      450
+     ],
+     [
+      "Sky School",
+      200
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra sırada. Önünde on bir kişi var.\n“Azra is the ____ person in the queue.” (queue: kuyruk)",
+   "sec": [
+    "twelfth",
+    "eleventh",
+    "tenth",
+    "twentieth"
+   ],
+   "a": "Önünde 11 kişi varsa Azra 12. kişidir: twelfth.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶🚶🚶 … 👧"
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut 35th yerine “thirty-fiveth” yazdı. Doğrusu hangisidir?",
+   "sec": [
+    "thirty-fifth",
+    "thirtieth-five",
+    "thirtieth-fifth",
+    "thirty-five"
+   ],
+   "a": "Yalnız son parça değişir: five → fifth.",
+   "zor": true
+  },
+  {
+   "s": "“Fortieth” kaçıncı demektir?",
+   "sec": [
+    "kırkıncı",
+    "on dördüncü",
+    "dördüncü",
+    "kırk birinci"
+   ],
+   "a": "Forty → fortieth: kırkıncı."
+  },
+  {
+   "s": "Hangi kısaltma **yanlıştır**?",
+   "sec": [
+    "12nd",
+    "22nd",
+    "32nd",
+    "42nd"
+   ],
+   "a": "On iki twelfth diye yazılır: 12th. Ötekilerin sonunda second vardır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ floor is the canteen on?\nB: It's on the first floor.",
+   "sec": [
+    "Which",
+    "How many",
+    "How old",
+    "Who"
+   ],
+   "a": "Kaçıncı, hangi kat olduğu soruluyor: Which floor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🥪"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ chairs are there in the hall?\nB: Four hundred and ten.",
+   "sec": [
+    "How many",
+    "Which",
+    "What time",
+    "How often"
+   ],
+   "a": "Cevap bir miktar, sayılabilen şeyler how many ile sorulur.",
+   "r": {
+    "tur": "emoji",
+    "m": "💺 ❓"
+   }
+  },
+  {
+   "s": "“Ninth” sözcüğünün harfle yazımı hangisinde doğrudur?",
+   "sec": [
+    "ninth",
+    "nineth",
+    "nintth",
+    "ninthe"
+   ],
+   "a": "Nine sözcüğünün sonundaki e düşer: ninth.",
+   "r": {
+    "tur": "emoji",
+    "m": "9️⃣"
+   }
+  },
+  {
+   "s": "490 sayısı hangisidir?",
+   "sec": [
+    "four hundred and ninety",
+    "four hundred and nineteen",
+    "nine hundred and forty",
+    "four hundred and nine"
+   ],
+   "a": "400 + 90. Ninety doksan, nineteen on dokuzdur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The last day of March is the ____ of March.”",
+   "sec": [
+    "thirty-first",
+    "thirteenth",
+    "thirtieth",
+    "twenty-first"
+   ],
+   "a": "Mart 31 gün çeker: thirty-first.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌷 📅"
+   }
+  },
+  {
+   "s": "Türkçesi hangisidir?\n“Open your books at the third page.”",
+   "sec": [
+    "Kitaplarınızın üçüncü sayfasını açın.",
+    "Kitaplarınızın on üçüncü sayfasını açın.",
+    "Üç kitap açın.",
+    "Üç sayfa okuyun."
+   ],
+   "a": "The third page: üçüncü sayfa."
+  },
+  {
+   "s": "Asansör bilmecesi: “I am on the sixth floor. I go up three floors. Then I go down one floor.”\nŞimdi hangi kattayım?",
+   "sec": [
+    "the eighth floor",
+    "the ninth floor",
+    "the tenth floor",
+    "the seventh floor"
+   ],
+   "a": "6 + 3 = 9, sonra bir kat aşağı: 8 → eighth.",
+   "r": {
+    "tur": "emoji",
+    "m": "⬆️ ⬆️ ⬆️ ⬇️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Three hundred and twenty students are in the school show. One hundred and ten students sing, and one hundred and ten students dance. The others play music.”\nKaç öğrenci müzik çalıyor?",
+   "sec": [
+    "a hundred",
+    "two hundred and twenty",
+    "a hundred and ten",
+    "two hundred"
+   ],
+   "a": "110 + 110 = 220, 320 − 220 = 100: a hundred.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 💃 🎻"
+   },
+   "zor": true
+  },
+  {
+   "s": "Müzedeki yazı: “The 50th visitor today gets a free book.” Kapıdaki sayaç 49’u gösteriyor ve sıradaki kişi Derin.\nBu durumda hangisi doğrudur?",
+   "sec": [
+    "Derin is the fiftieth visitor.",
+    "Derin is the forty-ninth visitor.",
+    "Derin is the fifteenth visitor.",
+    "Derin pays for the book."
+   ],
+   "a": "49 kişi girmiş, Derin 50. ziyaretçi: fiftieth. Kitap da ücretsiz (free).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️ 🎁"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Which row is it?\nII. I can't find my seat. Can you help me?\nIII. Thank you!\nIV. It's the fifth row, on the left.",
+   "sec": [
+    "II – I – IV – III",
+    "I – II – III – IV",
+    "IV – I – II – III",
+    "II – III – I – IV"
+   ],
+   "a": "Önce yardım istenir. “Which row is it?” yani “Hangi sırada?” sorusunun cevabı “the fifth row”dur. En sonda teşekkür gelir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi eşleştirme doğrudur?",
+   "sec": [
+    "43rd – forty-third",
+    "30th – thirteenth",
+    "14th – fortieth",
+    "21st – twelfth"
+   ],
+   "a": "30th thirtieth, 14th fourteenth, 21st twenty-first olmalıydı."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Nehir is the winner of the ____. She can run very fast.”",
+   "sec": [
+    "race",
+    "floor",
+    "page",
+    "row"
+   ],
+   "a": "Hızlı koşan kişi bir yarışı kazanır: race.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃‍♀️ 🏁"
+   }
+  },
+  {
+   "s": "“Thirteenth” ile “thirtieth” arasındaki fark nedir?",
+   "sec": [
+    "13. ve 30.",
+    "30. ve 13.",
+    "3. ve 13.",
+    "3. ve 30."
+   ],
+   "a": "Thirteen → thirteenth (on üçüncü), thirty → thirtieth (otuzuncu)."
+  },
+  {
+   "s": "Hangi sayı en **büyüktür**?",
+   "sec": [
+    "four hundred and five",
+    "three hundred and ninety",
+    "three hundred and ninety-nine",
+    "a hundred and forty-five"
+   ],
+   "a": "405 sayısı 399, 390 ve 145’ten büyüktür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔢 ⬆️"
+   }
+  },
+  {
+   "s": "Hangi cümle doğru yazılmıştır?",
+   "sec": [
+    "She is in the sixth grade.",
+    "She is in the six grade.",
+    "She is in sixth the grade.",
+    "She is in the grade sixth."
+   ],
+   "a": "Kaçıncı sınıf olduğu the + sıra sayısı + ad ile söylenir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I have five exams. This is my last exam, so it is my ____ exam.”",
+   "sec": [
+    "fifth",
+    "five",
+    "first",
+    "fifteenth"
+   ],
+   "a": "Beş sınavın sonuncusu beşincidir: fifth.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝📝📝📝📝"
+   }
+  },
+  {
+   "s": "Alfabenin sırasına göre hangi cümle doğrudur? (İngiliz alfabesi: A, B, C, D, E …)",
+   "sec": [
+    "D is the fourth letter.",
+    "C is the second letter.",
+    "B is the third letter.",
+    "E is the fourth letter."
+   ],
+   "a": "A 1, B 2, C 3, D 4, E 5: D dördüncü harftir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔤"
+   }
+  },
+  {
+   "s": "Basamak tablosundaki sayı için hangisi doğrudur?",
+   "sec": [
+    "It is three hundred and eight.",
+    "It is three hundred and eighty.",
+    "It is thirty-eight.",
+    "It is eight hundred and three."
+   ],
+   "a": "3 yüzlük, 0 onluk, 8 birlik: 308.",
+   "r": {
+    "tur": "basamak",
+    "sayi": 308
+   }
+  },
+  {
+   "s": "Kerem bir oyun yazdı: “Count in hundreds. Start at one hundred. Clap your hands at the third number.”\nArkadaşları hangi sayıda el çırpar?",
+   "sec": [
+    "three hundred",
+    "two hundred",
+    "one hundred and three",
+    "four hundred"
+   ],
+   "a": "100, 200, 300: yüzer sayınca üçüncü sayı 300’dür.",
+   "r": {
+    "tur": "emoji",
+    "m": "👏 💯"
+   },
+   "zor": true
+  },
+  {
+   "s": "Okul gezisi notu:\n“Bus 1: 48 students. Bus 2: 52 students. The museum has rooms on three floors. Dinosaurs are on the ground floor. Space is on the floor above. The cafe is on the second floor.”\nUzay bölümü hangi katta?",
+   "sec": [
+    "on the first floor",
+    "on the second floor",
+    "on the ground floor",
+    "on the third floor"
+   ],
+   "a": "Zemin katın (ground floor) bir üstü İngiliz İngilizcesinde first floor’dur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦕 🚀 ☕"
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un cümleleri:\nI. My birthday is on the 23rd of June.\nII. I am the two child in my family.\nIII. There are five hundred books in my room.\nIV. I live on the nineth floor.\nHangi cümlelerde yanlış vardır?",
+   "sec": [
+    "II ve IV",
+    "I ve II",
+    "III ve IV",
+    "I ve III"
+   ],
+   "a": "II: the second child. IV: the ninth floor olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Dört arkadaş yarıştı:\nI. Azra isn't first or last.\nII. Baran is third.\nIII. Elif is after Baran.\nIV. Derin is the winner.\nAzra kaçıncı oldu?",
+   "sec": [
+    "second",
+    "first",
+    "third",
+    "fourth"
+   ],
+   "a": "Derin 1., Baran 3., Elif ondan sonra 4. Azra’ya 2. sıra kalır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏁 🥇🥈🥉"
+   },
+   "zor": true
+  }
+ ]
+}

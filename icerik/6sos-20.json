@@ -1,0 +1,895 @@
+{
+ "id": "6sos-20",
+ "ad": "Telif ve Patent",
+ "simge": "📜",
+ "ozet": "Bir şiiri, bir buluşu ve bir ürün adını hangi haklar korur; başkasının emeğini nasıl kullanırız?",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Haftalarca uğraşıp bir hikâye yazdın. Bir sabah okul panosunda aynı hikâyeyi gördün, altında başka birinin adı var! Kızar mısın? Elbette. Çünkü orada çalınan yalnız sözcükler değil, **emeğindir**."
+  },
+  {
+   "t": "p",
+   "m": "İnsanların düşünüp ürettiği eser, buluş ve işaretler üzerindeki haklara **fikrî mülkiyet** denir. Mülkiyet, bir şeyin sahibi olmaktır. Bisikletin elle tutulur; şarkın tutulmaz, ama onun da bir sahibi vardır."
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi hak neyi korur?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Hak",
+    "Neyi korur?",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "**Telif**",
+     "Sahibinin özelliğini taşıyan **eseri**",
+     "Şiir, roman, beste, resim, film, fotoğraf, bilgisayar programı"
+    ],
+    [
+     "**Patent**",
+     "Yeni bir **buluşu**",
+     "Daha az su harcayan yeni bir musluk düzeneği"
+    ],
+    [
+     "**Marka**",
+     "Ürünü başkalarından ayıran **ad ve işareti**",
+     "Bir bisikletin adı ve logosu"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Telif hakkı**, eser ortaya çıkınca **kendiliğinden** doğar; ayrıca başvuru gerekmez. **Patent** ise kendiliğinden doğmaz: yetkili kuruma **başvurulur**, buluş incelenir, uygun görülürse **tescil** edilir. Tescil, bir hakkın resmî kayda geçirilmesidir. Markanın tescili için de başvuru yapılır."
+  },
+  {
+   "t": "p",
+   "m": "Patent verilmesi için buluşun üç özelliği aranır: **yeni** olması, uzman biri için bile **kolayca akla gelmeyecek** bir adım içermesi ve üretimde **uygulanabilmesi**. Doğada zaten var olan bir şeyi fark etmek **keşiftir**; patentle korunan ise buluştur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Buluş yapılır",
+     "Benzeri var mı araştırılır",
+     "Türk Patent ve Marka Kurumuna başvurulur",
+     "Buluş incelenir",
+     "Uygunsa tescil edilir"
+    ]
+   },
+   "alt": "Bir buluşun patent süreci"
+  },
+  {
+   "t": "p",
+   "m": "**Türk Patent ve Marka Kurumu**, Sanayi ve Teknoloji Bakanlığına bağlıdır; patent ve marka başvurularını alır, inceler, tescil eder. Telifle ilgili resmî bilgi ise **Kültür ve Turizm Bakanlığı**ndan öğrenilir. Topladığın bilgiyi en az **üç kaynakla** karşılaştır; en başa resmî siteyi koy."
+  },
+  {
+   "t": "baslik",
+   "m": "Başkasının emeğini kullanırken"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**İzin al:** Eseri çoğaltmak ya da yaymak için hak sahibinin izni gerekir. Kaynak gösterilen kısa alıntı gibi, kanunda belirtilen durumlar bunun dışındadır.",
+    "**Kaynak göster:** Ödevinde başkasının sözünü alıntılarsan yazarını ve eserini yaz.",
+    "**Kendi cümleni kur:** Okuduğunu anlayıp kendi sözlerinle yaz; yine de bilginin kaynağını belirt.",
+    "**Korsan ürün alma:** İzinsiz çoğaltılmış kitap ya da filme **korsan** denir."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Haklara uymak emeği ödüllendirir, yeni buluşlara cesaret verir, ülke ekonomisine katkı sağlar. Herkes kopyalasa kim yıllarını yeni bir fikre ayırırdı?"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "venn",
+    "a": "Telif",
+    "b": "Patent",
+    "ayriA": [
+     "eseri korur",
+     "kendiliğinden doğar"
+    ],
+    "ayriB": [
+     "buluşu korur",
+     "başvuru gerekir"
+    ],
+    "ortak": [
+     "emeği korur"
+    ]
+   },
+   "alt": "Telif ile patentin farkları ve ortak yönü"
+  },
+  {
+   "t": "ornek",
+   "m": "Deniz yeni bir bisiklet kilidi yaptı. Kilidin çalışma yöntemi **patentle**, ürünün adı ve logosu **markayla**, kullanma kitapçığındaki yazı ve çizimler **telifle** korunabilir. Tek kutuda üç hak!"
+  },
+  {
+   "t": "ipucu",
+   "m": "Ayırmak için sor: **Eser mi? → telif. Yeni çözüm mü? → patent. Ad ya da logo mu? → marka.**"
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Üç kapılı müze",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Üç kutu al, kapılarına **ESER, BULUŞ, İŞARET** yaz. Her kapının üstüne koruma adını ekle: telif, patent, marka. Evdeki on şeyi küçük kâğıtlara yazıp kapılara dağıt."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kart",
+      "Kapı",
+      "Koruma"
+     ],
+     "sat": [
+      [
+       "Kitaptaki öykü",
+       "Eser",
+       "Telif"
+      ],
+      [
+       "Yeni düzenekli şemsiye",
+       "Buluş",
+       "Patent"
+      ],
+      [
+       "Ayakkabının logosu",
+       "İşaret",
+       "Marka"
+      ],
+      [
+       "Bir şarkının bestesi",
+       "Eser",
+       "Telif"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Zor kartı sona bırak: **robot oyuncak**. Parçalara ayır! Yeni yürüme düzeneği buluş kapısına, adı işaret kapısına, kutudaki hikâye eser kapısına gider. Nesneyi değil, **korunan yanını** sınıflandırırsın."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Ürünü parçalara ayır",
+       "Her parçaya sor: eser, buluş, işaret?",
+       "Uygun kapıya koy"
+      ]
+     },
+     "alt": "Bir ürünün korunan yanlarını sınıflandırma"
+    }
+   ],
+   "soru": {
+    "s": "Robotun adı hangi kapıya konur?",
+    "sec": [
+     "İşaret",
+     "Eser",
+     "Buluş"
+    ],
+    "a": "Ürünü tanıtan ad ve logo marka konusudur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Bahçe sulayan şişe",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elif tatile gidince çiçekleri kuruyordu. Eski şişeye ip, süngerden bir tıpa ve ayar vidası ekledi. Toprak kurudukça su veriyordu! Teyzesi “Bunun patentini alalım mı?” diye sordu."
+    },
+    {
+     "t": "p",
+     "m": "Önce araştırdılar. Kurumun araştırma sayfasında ipli sulama şişesi çoktan vardı. Elif üzüldü. Teyzesi gösterdi: “Ama senin ayar vidan başka bir çözüm olabilir. Uzmanına soralım.” Elif deneylerini tarih tarih defterine yazdı ve icadı herkese anlatmadan önce büyüklerine danıştı."
+    },
+    {
+     "t": "p",
+     "m": "Bu arada kuzeni Baran, ürün için bir şarkı besteledi. “Onun için de patent mi alacağız?” dedi. Elif güldü: “Yok, şarkın eser. Telif hakkı zaten senin.” Arkadaşı Mert de ad buldu: “Damlacan”. “Bu da marka olabilir,” dedi teyzesi."
+    }
+   ],
+   "soru": {
+    "s": "Elif neden önce araştırma yaptı?",
+    "sec": [
+     "Benzer bir buluş olup olmadığını görmek için",
+     "Şarkının sözlerini ezberlemek için",
+     "Çiçeklerin adını değiştirmek için"
+    ],
+    "a": "Patent için buluşun yeni olması gerekir; önce var olanlara bakılır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Eser mi, buluş mu?” kartları",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya’da da 7-9. sınıflarda yazarın hakkı, kaynak gösterme ve izinsiz kopyalama konuları işlenir. Biz bunu şöyle bir kart oyunuyla deneyelim; patent kartlarını da ekleyelim."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kart",
+      "Eser mi, buluş mu?",
+      "Ne yapmalı?"
+     ],
+     "sat": [
+      [
+       "Yeni yazılmış tiyatro oyunu",
+       "Eser",
+       "Oynamak için izin al"
+      ],
+      [
+       "Katlanan yeni tekerlek",
+       "Buluş",
+       "Patent için araştır, başvur"
+      ],
+      [
+       "Arkadaşının çektiği fotoğraf",
+       "Eser",
+       "İzin al, adını yaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Kartı çek, yüksek sesle **“Çünkü...”** diye gerekçesini söyle. Gerekçesiz doğru cevap yarım puandır. Takıldığında resmî siteden birlikte bakın."
+    },
+    {
+     "t": "p",
+     "m": "Son turda **kaynak yazma** yarışı yapın. Bir kitaptan bir cümle seç; yazarını, kitabın adını ve sayfasını not et. Genel ağ kaynağında site adını ve baktığın tarihi ekle."
+    }
+   ],
+   "soru": {
+    "s": "Arkadaşının fotoğrafını sergide kullanmak için ne yapmalısın?",
+    "sec": [
+     "İzin alıp adını yazmalıyım",
+     "Adını silip kendiminkini yazmalıyım",
+     "Rengini değiştirip sormadan kullanmalıyım"
+    ],
+    "a": "Fotoğraf bir eserdir; renk değiştirmek izni gereksiz kılmaz."
+   }
+  }
+ ],
+ "derin": [
+  "Yalnız akıldan geçen bir fikir telifle korunur mu? “Kedili bir hikâye yazayım” düşüncesi herkesindir; iki kişi bambaşka kedi hikâyeleri yazabilir. Korunan, o düşüncenin **ifade edilmiş biçimidir**: senin cümlelerin, kahramanların, olay örgün. Bu yüzden aynı konuda yazmak suç değildir, metni kopyalamak haksızlıktır.",
+  "Patent alan buluş sonsuza dek gizli mi kalır? Tersine, buluşun nasıl yapıldığı başvuruda açıklanır ve yayımlanır. Karşılığında buluş sahibi, belirli bir süre başkalarının izinsiz üretmesini önleyebilir. Böylece hem mucit korunur hem öbür araştırmacılar bilgiyi okuyup daha iyi çözümler arayabilir.",
+  "Genel ağda bulduğun resim ücretsiz mi sayılır? Görebilmek, kullanabilmek demek değildir. Bazı sahipler eserlerini belli koşullarla paylaşıma açar; koşul yazılıdır. “Kaynağı belirt” diyorsa belirtirsin, “değiştirme” diyorsa değiştirmezsin. Koşul bulamıyorsan sahibine sormak ya da kendi resmini çizmek en temizidir.",
+  "Eski bir masalı herkes anlatabilir, çünkü bir toplumun ortak mirasıdır. Ama bir yazar o masalı yeni cümleler ve resimlerle kitap yaptıysa, onun kitabı korunur. Yani masalı kendi sözünle anlatabilirsin, fakat o kitabın sayfalarını izinsiz çoğaltamazsın. Ortak miras ile kişisel emek yan yana yaşar."
+ ],
+ "ornekler": [
+  {
+   "soru": "Azra yeni bir beste yaptı. Hakkının doğması için patent başvurusu yapmalı mı?",
+   "adimlar": [
+    "Beste bir buluş değil, eserdir.",
+    "Eserler telifle korunur.",
+    "Telif, eser ortaya çıkınca doğar."
+   ],
+   "sonuc": "Hayır. Besteyi yaptığı anda telif hakkı vardır."
+  },
+  {
+   "soru": "Umut denizde daha önce bilinmeyen bir balık gördü. Patent alabilir mi?",
+   "adimlar": [
+    "Balık doğada zaten vardı.",
+    "Umut onu yapmadı, fark etti: bu bir keşiftir.",
+    "Patent yeni buluşlara verilir."
+   ],
+   "sonuc": "Hayır; keşif patentle korunmaz."
+  },
+  {
+   "soru": "Bir ödevde Nil, kitaptan üç cümleyi aynen alıp sonuna “Ben yazdım” diyor. Nasıl düzeltilir?",
+   "adimlar": [
+    "Cümleler başkasının eseridir.",
+    "Alıntı tırnak içinde verilir.",
+    "Yazar, kitap ve sayfa belirtilir.",
+    "Yorum bölümünü Nil kendi sözleriyle yazar."
+   ],
+   "sonuc": "Tırnak ve kaynak eklenir, kendi yorumu ayrı yazılır."
+  },
+  {
+   "soru": "Bir firma, ağrısız çıkan yeni bir yara bandı geliştirdi. Adı “Nazik”, reklam şarkısı yeni. Hangi yan hangi hakla korunabilir?",
+   "adimlar": [
+    "Yapışma yöntemi yeni bir çözümdür: patent.",
+    "“Nazik” adı ürünü tanıtır: marka.",
+    "Reklam şarkısı eserdir: telif.",
+    "Başvuru gerekenler patent ve marka tescilidir; telif kendiliğinden doğar."
+   ],
+   "sonuc": "Yöntem – patent, ad – marka, şarkı – telif"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Şiirim için patent almalıyım.",
+   "dogru": "Şiir eserdir; telifle korunur. Telif, eser ortaya çıkınca kendiliğinden doğar."
+  },
+  {
+   "yanlis": "Genel ağdaki her resmi istediğim gibi kullanabilirim.",
+   "dogru": "Resmin bir sahibi olabilir. Kullanım koşuluna bakılır, gerekirse izin alınır ve kaynak gösterilir."
+  },
+  {
+   "yanlis": "Kaynağı yazarsam eserin tamamını çoğaltabilirim.",
+   "dogru": "Kaynak göstermek izin yerine geçmez. Kitabın tamamını çoğaltmak ya da yaymak için hak sahibinin izni gerekir."
+  },
+  {
+   "yanlis": "Marka ile patent aynı şeydir.",
+   "dogru": "Patent yeni buluşu, marka ürünün adını ve işaretini korur."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Düşünce ürünleri üzerindeki haklara genel olarak ne denir?",
+   "sec": [
+    "Fikrî mülkiyet",
+    "Doğal kaynak",
+    "Toplumsal rol",
+    "Yerel yönetim"
+   ],
+   "a": "Eser, buluş ve marka hakları fikrî mülkiyetin içindedir."
+  },
+  {
+   "s": "Bir romanı hangi hak korur?",
+   "sec": [
+    "Telif",
+    "Patent",
+    "Marka",
+    "Seçilme hakkı"
+   ],
+   "a": "Roman bir eserdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 ✍️"
+   }
+  },
+  {
+   "s": "Ülkemizde patent başvurusu hangi kuruma yapılır?",
+   "sec": [
+    "Türk Patent ve Marka Kurumu",
+    "Türk Dil Kurumu",
+    "Kamu Denetçiliği Kurumu",
+    "Yüksek Seçim Kurulu"
+   ],
+   "a": "Patent ve marka başvurularını bu kurum alır."
+  },
+  {
+   "s": "Ürünü başkalarından ayıran ad ve logo hangi konuya girer?",
+   "sec": [
+    "Marka",
+    "Telif",
+    "Patent",
+    "Keşif"
+   ],
+   "a": "Ad ve logo, ürünü tanıtan işaretlerdir."
+  },
+  {
+   "s": "Telif hakkı ne zaman doğar?",
+   "sec": [
+    "Eser ortaya çıkınca",
+    "Eser on yıl saklanınca",
+    "Eser çok satılınca",
+    "Eser yurt dışına gidince"
+   ],
+   "a": "Telif için ayrıca başvuru şart değildir."
+  },
+  {
+   "s": "“Tescil” sözcüğünün anlamı hangisidir?",
+   "sec": [
+    "Resmî kayda geçirme",
+    "İzinsiz çoğaltma",
+    "Ücretsiz dağıtma",
+    "Eski hâline getirme"
+   ],
+   "a": "Patent ve marka, kurumun resmî kaydına geçirilir."
+  },
+  {
+   "s": "Akışta “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Benzeri var mı araştırılır",
+    "Buluş çöpe atılır",
+    "Herkese kopyası verilir",
+    "Şarkısı bestelenir"
+   ],
+   "a": "Buluşun yeni olup olmadığı başvurudan önce araştırılır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Buluş yapılır",
+     "?",
+     "Kuruma başvurulur",
+     "İncelenir ve tescil edilir"
+    ]
+   }
+  },
+  {
+   "s": "Ödevde bir kitaptan alınan cümlenin yanında hangi bilgi bulunmalıdır?",
+   "sec": [
+    "Yazar ve kitap adı",
+    "Kitabın ağırlığı",
+    "Kitapçının adresi",
+    "Kitabın rengi"
+   ],
+   "a": "Kaynak, bilginin nereden alındığını göstermelidir."
+  },
+  {
+   "s": "Dört kart var: “yeni bir pompa düzeneği”, “pompanın logosu”, “pompa hakkında yazılmış şiir”, “pompanın adı”. Patentin konusu olabilecek kart **hangisidir**?",
+   "sec": [
+    "Yeni pompa düzeneği",
+    "Pompanın logosu",
+    "Pompa hakkındaki şiir",
+    "Pompanın adı"
+   ],
+   "a": "Yeni teknik çözüm buluştur. Logo ve ad marka, şiir telif konusudur.",
+   "zor": true
+  },
+  {
+   "s": "Kerem: “Yağmur ormanında bilinmeyen bir çiçek buldum, patentini alacağım.”\nEla’nın verebileceği en doğru cevap hangisidir?",
+   "sec": [
+    "“Sen onu keşfettin; patent yeni buluşlar içindir.”",
+    "“Çiçeği gördüğün anda patentin kendiliğinden doğdu.”",
+    "“Çiçeğin adı yoksa ona telif hakkı verilir.”",
+    "“Patent yalnız kitap yazanlara verilir.”"
+   ],
+   "a": "Çiçek doğada vardı; Kerem onu yapmadı, fark etti.",
+   "zor": true
+  },
+  {
+   "s": "Bir okul tiyatrosu, yaşayan bir yazarın oyununu biletli olarak sergilemek istiyor. Afişe yazarın adını yazmışlar ama kendisine ulaşmamışlar. Eksik olan hangisidir?",
+   "sec": [
+    "Hak sahibinden izin alınması",
+    "Afişin daha büyük yapılması",
+    "Oyunun adının değiştirilmesi",
+    "Oyuna patent başvurusu yapılması"
+   ],
+   "a": "Ad yazmak önemlidir, ama eseri halka sunmak için izin de gerekir.",
+   "zor": true
+  },
+  {
+   "s": "Araştırma ödevinde Baran üç kaynak bulmuş:\n1. Kurumun resmî sitesi\n2. Adsız bir yorum\n3. Kütüphanedeki güncel bir kitap\nİki kaynak “telif için başvuru şart değil” diyor, 2 numara “başvurmayan hakkını yitirir” diyor. Baran ne yapmalıdır?",
+   "sec": [
+    "Resmî siteyi ve güncel kitabı esas almalı",
+    "Adsız yorumu daha kısa diye seçmeli",
+    "Çelişki var diye ödevi bırakmalı",
+    "Üç bilgiyi birleştirip yarım doğru yazmalı"
+   ],
+   "a": "Yazarı ve dayanağı belli iki kaynak birbirini destekliyor; adsız yorum güvenilir değil.",
+   "zor": true
+  },
+  {
+   "s": "Yeni bir beste ortaya çıkınca bestecinin sahip olduğu hak hangisidir?",
+   "sec": [
+    "Telif hakkı",
+    "Patent hakkı",
+    "Marka hakkı",
+    "Tüketici hakkı"
+   ],
+   "a": "Beste eserdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎼 🎹"
+   }
+  },
+  {
+   "s": "İzinsiz çoğaltılıp satılan kitaba ne denir?",
+   "sec": [
+    "Korsan kitap",
+    "Patentli kitap",
+    "Tescilli kitap",
+    "Özgün kitap"
+   ],
+   "a": "Korsan ürün, hak sahibinin emeğini çalar."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi patent verilmesi için aranan özelliklerdendir?",
+   "sec": [
+    "Yeni olması",
+    "Pahalı olması",
+    "Renkli olması",
+    "Eski olması"
+   ],
+   "a": "Buluş daha önce bilinenlerden farklı, yani yeni olmalıdır."
+  },
+  {
+   "s": "Bir bilgisayar oyununun hikâyesi ve çizimleri hangi hakla korunur?",
+   "sec": [
+    "Telif",
+    "Marka",
+    "Patent",
+    "Seyahat"
+   ],
+   "a": "Yazı ve çizimler eserdir; oyunun adı ise marka olabilir."
+  },
+  {
+   "s": "Telif ve patent hakkına uyulması ekonomiye nasıl katkı sağlar?",
+   "sec": [
+    "Yeni üretim ve buluşları özendirir.",
+    "Herkesin aynı ürünü kopyalamasını sağlar.",
+    "Yeni fikirlerin gizlenmesini zorunlu kılar.",
+    "Üreticilerin kazancını ortadan kaldırır."
+   ],
+   "a": "Emeğinin korunacağını bilen kişi yeni eser ve buluşa daha çok cesaret eder."
+  },
+  {
+   "s": "Arkadaşı Can'ın hikâyesini izin alarak okuyan Nil, sınıfta nasıl sunmalıdır?",
+   "sec": [
+    "“Bu hikâyeyi Can yazdı.” diyerek",
+    "“Bunu dün gece ben yazdım.” diyerek",
+    "Yazarının adını sorana kadar gizleyerek",
+    "Can’ın adını kâğıttan silerek"
+   ],
+   "a": "Eser sahibinin adını belirtmek onun hakkına saygıdır."
+  },
+  {
+   "s": "“Kedilerle ilgili bir hikâye yazma” düşüncesi için hangisi doğrudur?",
+   "sec": [
+    "Herkes bu konuda kendi hikâyesini yazabilir.",
+    "Bu konuyu ilk düşünen kişi patent alır.",
+    "Bu konuda yalnız bir kişi yazabilir.",
+    "Konunun adı otomatik olarak markadır."
+   ],
+   "a": "Konu herkesindir; korunan, yazarın kendi cümleleriyle oluşturduğu eserdir."
+  },
+  {
+   "s": "Venn şemasında ortak bölüme hangisi yazılmalıdır?",
+   "sec": [
+    "Emeği korur",
+    "Yalnız buluş içindir",
+    "Yalnız şiir içindir",
+    "Başvurusuz doğar"
+   ],
+   "a": "Biri eseri, öbürü buluşu korur; ikisi de insan emeğini korur.",
+   "r": {
+    "tur": "venn",
+    "a": "Telif",
+    "b": "Patent",
+    "ayriA": [
+     "eser"
+    ],
+    "ayriB": [
+     "yeni buluş"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir bisiklet firması üç iş yapıyor:\nI. “Rüzgârcan” adını tescil ettiriyor.\nII. Yeni fren düzeneği için başvuruyor.\nIII. Tanıtım filmi çekiyor.\nHaklar sırayla hangisidir?",
+   "sec": [
+    "Marka – patent – telif",
+    "Patent – marka – telif",
+    "Telif – patent – marka",
+    "Marka – telif – patent"
+   ],
+   "a": "Ad marka, yeni düzenek patent, film telif konusudur.",
+   "zor": true
+  },
+  {
+   "s": "Umut, genel ağda bir çizim buluyor. Altında “Adımı yazarak okul ödevlerinde kullanabilirsiniz, çizimi değiştirmeyin.” notu var. Hangi kullanım bu koşula **uyar**?",
+   "sec": [
+    "Ödeve aynen koyup çizerin adını yazmak",
+    "Renklerini değiştirip çizerin adını yazmak",
+    "Aynen koyup altına kendi adını yazmak",
+    "Tişörte basıp okul önünde satmak"
+   ],
+   "a": "Koşullar üç tanedir: okul ödevi, ad yazma, değiştirmeme. Öbür kullanımlar bunlardan en az birini çiğniyor.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, hayalî bir yarışmaya gelen başvuruları gösteriyor. Danışman, patent konusunda bilgi verecek uzman arıyor. En çok kaç başvuru için bu uzmana ihtiyaç duyulabilir?",
+   "sec": [
+    "12",
+    "25",
+    "18",
+    "55"
+   ],
+   "a": "Patent yeni buluşlarla ilgilidir: 12 başvuru. Hikâye ve resim telif konusudur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Başvuru sayısı",
+    "veri": [
+     [
+      "Hikâye",
+      25
+     ],
+     [
+      "Resim",
+      18
+     ],
+     [
+      "Yeni buluş",
+      12
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Derya ödevini yapay zekâ aracına yazdırıp hiç okumadan “Tamamını ben yazdım.” diye veriyor. Dürüst davranmak için ne yapmalıydı?",
+   "sec": [
+    "Kendisi yazmalı, yararlandığı aracı ve kaynakları belirtmeliydi",
+    "Metnin yazı biçimini değiştirip aynı sözü söylemeliydi",
+    "Arkadaşına da aynı metni verip birlikte imzalamalıydı",
+    "Aracın adını gizleyip metni biraz kısaltmalıydı"
+   ],
+   "a": "Başkasının ya da bir aracın ürettiğini kendi emeği gibi göstermek dürüst değildir.",
+   "zor": true
+  },
+  {
+   "s": "Türk Patent ve Marka Kurumunun işlerinden biri hangisidir?",
+   "sec": [
+    "Marka başvurularını incelemek",
+    "Seçim sonuçlarını açıklamak",
+    "Kitapları okula taşımak",
+    "Hastaları muayene etmek"
+   ],
+   "a": "Kurum patent ve marka başvurularını alıp inceler."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi **eserdir**?",
+   "sec": [
+    "Yağlı boya tablo",
+    "Dağdaki kaya",
+    "Deniz suyu",
+    "Güneş ışığı"
+   ],
+   "a": "Tablo bir insanın yaratıcı emeğidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 🖌️"
+   }
+  },
+  {
+   "s": "Patent hangi ürünü korumaya en uygundur?",
+   "sec": [
+    "Yeni çalışan bir kilit düzeneği",
+    "Sevgi üzerine bir şiir",
+    "Ormanda çekilen fotoğraf",
+    "Tiyatro oyununun metni"
+   ],
+   "a": "Kilit düzeneği teknik bir çözümdür; diğerleri eserdir."
+  },
+  {
+   "s": "Alıntının başında ve sonunda hangi noktalama işareti kullanılır?",
+   "sec": [
+    "Tırnak",
+    "Ünlem",
+    "Soru",
+    "Üç nokta"
+   ],
+   "a": "Tırnak, sözün başkasına ait olduğunu gösterir; yanında kaynak da yazılır."
+  },
+  {
+   "s": "Bir mucidin, buluşunu başvurmadan önce herkese ayrıntısıyla anlatması neden sakıncalı olabilir?",
+   "sec": [
+    "Buluşun yeni sayılması zorlaşabilir.",
+    "Buluş kendiliğinden şiire dönüşür.",
+    "Telif hakkı bütün ülkeye geçer.",
+    "Marka adı ikiye bölünür."
+   ],
+   "a": "Patent için yenilik aranır; önceden açıklanan bilgi bunu etkileyebilir. Uzmana danışmak gerekir."
+  },
+  {
+   "s": "Kitabın bir sayfasını okuyup bilgiyi kendi cümleleriyle yazan öğrenci için hangisi doğrudur?",
+   "sec": [
+    "Bilginin kaynağını yine belirtmelidir.",
+    "Kitabın yazarı artık kendisidir.",
+    "Kaynak yazarsa ödevi geçersiz olur.",
+    "Kitap için patent almış sayılır."
+   ],
+   "a": "Cümle senin olsa da bilginin nereden geldiğini göstermek dürüstlüktür."
+  },
+  {
+   "s": "Markanın tüketiciye yararı hangisidir?",
+   "sec": [
+    "Ürünü başkasından ayırt etmesini kolaylaştırır",
+    "Ürünün bozulmasını tümüyle önler",
+    "Her ürünü aynı fiyata getirir",
+    "Ürünün buluş olduğunu kanıtlar"
+   ],
+   "a": "Ad ve logo, alıcının ürünü tanımasına yardım eder."
+  },
+  {
+   "s": "Aşağıdaki davranışlardan hangisi telif hakkını **çiğner**?",
+   "sec": [
+    "Filmi izinsiz kopyalayıp dağıtmak",
+    "Kütüphaneden kitap ödünç almak",
+    "Kendi yazdığı öyküyü bastırmak",
+    "İzin alınan fotoğrafı adıyla kullanmak"
+   ],
+   "a": "İzinsiz çoğaltma ve yayma, hak sahibinin emeğine zarar verir."
+  },
+  {
+   "s": "Üç öğrenci bir masalı kullanıyor:\nAda: Ninesinden duyduğu halk masalını kendi sözleriyle yazdı.\nCan: Yeni basılmış bir masal kitabının tüm sayfalarını izinsiz paylaştı.\nEla: Kitabı tanıtırken yazarının adını söyledi.\nKimin davranışı **yanlıştır**?",
+   "sec": [
+    "Can’ın",
+    "Ada’nın",
+    "Ela’nın",
+    "Ada ve Ela’nın"
+   ],
+   "a": "Halk masalı ortak mirastır; kendi sözünle anlatılabilir. Can ise bir kitabı izinsiz yaymıştır.",
+   "zor": true
+  },
+  {
+   "s": "Bir mucidin defteri: “12 Mart: Deneme 1, su sızdı. 20 Mart: Conta değişti. 3 Nisan: Sızmadı. 5 Nisan: Benzer ürünleri araştırdım.”\nDefterdeki bilgiye göre sıradaki **en uygun** adım hangisidir?",
+   "sec": [
+    "Uzmana danışıp patent başvurusunu hazırlamak",
+    "İlk denemeyi bitmiş ürün diye satmak",
+    "Defteri yırtıp çalışmaları gizlemek",
+    "Conta için bir şiir yarışması açmak"
+   ],
+   "a": "Buluş denenmiş, benzerleri araştırılmış; şimdi başvuru hazırlanabilir.",
+   "zor": true
+  },
+  {
+   "s": "Elif: “Telif hakkı sahibinin izni olmadan hiçbir koşulda tek cümle bile alınamaz.”\nÖğretmeni ödevde kısa bir alıntının, kaynağı gösterilerek yapılabileceğini söylüyor. Elif’in cümlesindeki sorun nedir?",
+   "sec": [
+    "Kanundaki ayrık durumları yok sayması",
+    "Telifin eserlerle ilgili olduğunu söylemesi",
+    "İzin almanın önemli olduğunu belirtmesi",
+    "Alıntıda kaynak gösterilmesini istemesi"
+   ],
+   "a": "Genel kural izindir; kanun kaynak gösterilen kısa alıntı gibi bazı durumlara izin verir.",
+   "zor": true
+  },
+  {
+   "s": "İki firma aynı mahallede:\nA: “Kardelen” adıyla tescilli dondurma satıyor.\nB: Dondurmasına “Kardelenn” adını ve neredeyse aynı logoyu koyuyor.\nB’nin davranışı neden sorunludur?",
+   "sec": [
+    "Alıcıyı yanıltıp A’nın marka hakkına zarar verebilir.",
+    "Dondurma üretmek yalnız A’ya ait bir haktır.",
+    "Bir mahallede iki dondurmacı bulunamaz.",
+    "B’nin, dondurma için önce roman yazması gerekir."
+   ],
+   "a": "Benzer ad ve logo, ürünlerin karıştırılmasına yol açar. Dondurma satmanın kendisi sorun değildir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki hak-konu eşleştirmelerinden hangisi **yanlıştır**?",
+   "sec": [
+    "Patent – roman",
+    "Telif – film",
+    "Marka – logo",
+    "Telif – beste"
+   ],
+   "a": "Roman bir eserdir; telifle korunur."
+  },
+  {
+   "s": "Bir bilgiyi üç kaynakla karşılaştırmanın amacı nedir?",
+   "sec": [
+    "Doğruluğunu kontrol etmek",
+    "Ödevi daha ağır yapmak",
+    "Kaynakları gizlemek",
+    "Telifi ortadan kaldırmak"
+   ],
+   "a": "Güvenilir kaynaklar aynı bilgiyi veriyorsa güven artar."
+  },
+  {
+   "s": "Telif konusunda resmî bilgi almak için hangi bakanlığın sayfasına bakılır?",
+   "sec": [
+    "Kültür ve Turizm Bakanlığı",
+    "Tarım ve Orman Bakanlığı",
+    "Millî Savunma Bakanlığı",
+    "Sağlık Bakanlığı"
+   ],
+   "a": "Telif haklarıyla ilgili işleri Kültür ve Turizm Bakanlığı yürütür."
+  },
+  {
+   "s": "Yeni bir şemsiye düzeneği ile şemsiyenin üstündeki özgün resim için sırayla hangi haklar düşünülür?",
+   "sec": [
+    "Patent – telif",
+    "Telif – patent",
+    "Marka – patent",
+    "Telif – marka"
+   ],
+   "a": "Düzenek buluş, resim eserdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "☂️ 🎨"
+   }
+  },
+  {
+   "s": "“Kaynak gösterdim, o hâlde kitabın tamamını sınıfa fotokopiyle satabilirim.” sözündeki yanlış nedir?",
+   "sec": [
+    "Kaynak göstermek izin yerine geçmez.",
+    "Kitapların kaynağı hiç yazılmaz.",
+    "Fotokopi yalnız renkli çekilir.",
+    "Kitapların hakkı patentle korunur."
+   ],
+   "a": "Çoğaltıp satmak için hak sahibinin izni gerekir."
+  },
+  {
+   "s": "Buluş ile keşif arasındaki fark hangisidir?",
+   "sec": [
+    "Buluş üretilir, keşif var olanı ortaya çıkarır.",
+    "Buluş doğada hazırdır, keşif atölyede yapılır.",
+    "Buluş şiirdir, keşif romandır.",
+    "Buluş eskidir, keşif hep yenidir."
+   ],
+   "a": "Ampul buluştur; bilinmeyen bir mağarayı bulmak keşiftir."
+  },
+  {
+   "s": "Okul gazetesi bir öğrencinin çizdiği karikatürü basacak. Çizerin emeğine saygı için hangi **iki** adım gerekir?",
+   "sec": [
+    "İzin istemek ve adını yazmak",
+    "Patent almak ve logosunu silmek",
+    "Çizgileri değiştirmek ve adını gizlemek",
+    "Kâğıdı saklamak ve öğretmenin adını yazmak"
+   ],
+   "a": "Karikatür eserdir; kullanmak için çizerin izni alınır, adı belirtilir."
+  },
+  {
+   "s": "Bir belgesel ekibi müzik seçiyor:\nMüzik 1: Sahibi izin vermedi.\nMüzik 2: Sahibi “Adımı yazın, kullanın.” diyor.\nMüzik 3: Sahibi bilinmiyor, koşul yazmıyor.\nEkip için **en güvenli** seçim hangisidir?",
+   "sec": [
+    "Müzik 2’yi adını yazarak kullanmak",
+    "Müzik 1’i sesini kısarak kullanmak",
+    "Müzik 3’ü kimseye sormadan kullanmak",
+    "Müzik 1 ve 3’ü birleştirerek kullanmak"
+   ],
+   "a": "Yalnız 2. müzikte açık izin ve koşul var."
+  },
+  {
+   "s": "Aynı fikir üç yere yazılmış:\nP1: “Kendi ısınan mama kabının ısıtma düzeneği”\nP2: “Pati Sıcağı adı ve logosu”\nP3: “Kullanma kitapçığının çizimleri”\nBu üründe **başvurusuz** doğan hak hangisiyle ilgilidir?",
+   "sec": [
+    "P3",
+    "P1",
+    "P2",
+    "P1 ve P2"
+   ],
+   "a": "Çizimler eserdir; telif kendiliğinden doğar. P1 patent, P2 marka tescili için başvuru gerektirir.",
+   "zor": true
+  },
+  {
+   "s": "Bir dergide iki tablo var. Hayalî ülkede patent başvurusu 2020’de 100, 2024’te 180. Yazar “Demek ki 180 patent verildi.” diyor. Yazarın hatası nedir?",
+   "sec": [
+    "Başvuruyu verilmiş patentle aynı sayması",
+    "Yılları küçükten büyüğe doğru yazması",
+    "2024 sayısının daha büyük olduğunu görmesi",
+    "Patentin buluşlarla ilgili olduğunu bilmesi"
+   ],
+   "a": "Başvurular incelenir; hepsi tescil edilmeyebilir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Patent başvurusu",
+    "veri": [
+     [
+      "2020",
+      100
+     ],
+     [
+      "2024",
+      180
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Sınıf tartışması:\nBaran: “Kopyalamak serbest olsa her şey ucuzlar, herkes kazanır.”\nAzra: “O zaman yıllarca çalışan mucit emeğinin karşılığını alamaz.”\nAzra’nın görüşünü **güçlendiren** kanıt hangisidir?",
+   "sec": [
+    "Kopyaları çıkan mucidin yeni projeyi bırakması",
+    "Kopya ürünün kutusunun mavi olması",
+    "Mucidin çocukken resim yapmayı sevmesi",
+    "Kopyanın aynı sokakta satılması"
+   ],
+   "a": "Olay, korunmayan emeğin yeni buluş isteğini azalttığını gösterir.",
+   "zor": true
+  },
+  {
+   "s": "Öğrenci kulübünün kuralları hazırlanıyor. Hangi kural fikrî mülkiyete saygıyı **en iyi** anlatır?",
+   "sec": [
+    "Yararlandığımız eserin sahibini yazar, gerekince izin alırız.",
+    "Beğendiğimiz her eseri kulübün adına çoğaltır, dağıtırız.",
+    "Eser sahibini bulamazsak kendi adımızı yazarız.",
+    "Yeni fikirleri söyleyeni gizler, projeyi sahipleniriz."
+   ],
+   "a": "Sahibi belirtmek ve izin almak emeğe saygının iki temel adımıdır.",
+   "zor": true
+  }
+ ]
+}

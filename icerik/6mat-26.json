@@ -1,0 +1,106 @@
+{
+"id":"6mat-26","ad":"Ortalama, Ortanca, Tepe Değer ve Açıklık","simge":"⚖️","ozet":"Bir veri grubunu tek sayıyla anlatmanın yollarını öğren ve hangisinin daha iyi anlattığına karar ver.",
+"anlatim":[
+{"t":"p","m":"Beş arkadaş bir haftada 2, 3, 3, 5 ve 7 kitap bölümü okudu. Biri sana “Bu grup ne kadar okudu?” diye sorsa beş sayıyı da söylemek yerine **tek bir sayı** vermek istersin. Bunun üç yolu var: ortalama, ortanca ve tepe değer. Verinin ne kadar yayıldığını ise açıklık söyler."},
+{"t":"p","m":"**Aritmetik ortalama:** Bütün verileri topla, veri sayısına böl. Toplam 2 + 3 + 3 + 5 + 7 = 20, veri sayısı 5. Ortalama 20 ÷ 5 = 4. Anlamı şudur: Okunanlar herkese **eşit paylaştırılsaydı** kişi başına 4 bölüm düşerdi."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Gerçek","parca":[{"m":"2","oran":2},{"m":"3","oran":3},{"m":"3","oran":3},{"m":"5","oran":5},{"m":"7","oran":7}]},{"ad":"Eşitlenmiş","parca":[{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true}]}],"toplam":"20 bölüm"},"alt":"Beş farklı parça ve aynı toplamın beş eşit parçaya bölünmüş hâli"},
+{"t":"p","m":"**Ortanca:** Verileri küçükten büyüğe **sırala**, tam ortadakini al. 2, 3, **3**, 5, 7 sırasında ortanca 3'tür. Sıralamadan ortadakini almak en sık yapılan hatadır."},
+{"t":"p","m":"Veri sayısı **çiftse** ortada iki sayı kalır. Ortanca, bu ikisinin ortalamasıdır. 4, 6, 9, 15 verilerinde ortadakiler 6 ve 9'dur: (6 + 9) ÷ 2 = 7,5."},
+{"t":"p","m":"**Tepe değer:** En çok tekrar eden veridir. 2, 3, 3, 5, 7 verilerinde tepe değer 3'tür. İki değer aynı sıklıkta en çok görülüyorsa **iki tepe değer** vardır. Bütün veriler birer kez görülmüşse tepe değer **yoktur**."},
+{"t":"p","m":"**Açıklık:** En büyük değerden en küçük değeri çıkar. Örneğimizde 7 − 2 = 5. Açıklık küçükse veriler birbirine yakın, büyükse en uçtaki değerler birbirinden uzaktır."},
+{"t":"tablo","bas":["Özet","Nasıl bulunur?","2, 3, 3, 5, 7 için"],"sat":[["Ortalama","Toplam ÷ veri sayısı","4"],["Ortanca","Sırala, ortadakini al","3"],["Tepe değer","En çok tekrar eden","3"],["Açıklık","En büyük − en küçük","5"]]},
+{"t":"baslik","m":"Hangisi daha iyi anlatır?"},
+{"t":"p","m":"Haftalık çözülen soru sayıları 10, 11, 12, 12 ve 105 olsun. Ortalama 150 ÷ 5 = 30 çıkar, ama beş kişinin dördü 12 ya da daha az soru çözmüş. Çok uçtaki **105**, ortalamayı yukarı çekti. Ortanca 12, bu grubu daha iyi anlatır."},
+{"t":"resim","r":{"tur":"dogru","bas":0,"son":12,"adim":1,"isaret":[2,3,5,7]},"alt":"Sayı doğrusunda 2, 3, 5 ve 7 işaretli"},
+{"t":"p","m":"Veriler birbirine yakınsa ortalama iyi bir özettir. Uçta kalan bir değer varsa **ortanca** daha güvenlidir. En çok istenen ayakkabı numarası ya da en sevilen meyve soruluyorsa **tepe değer** gerekir; meyvelerin ortalaması alınamaz."},
+{"t":"ipucu","m":"Sonucunu denetle: Ortalama da ortanca da en küçük ile en büyük değerin **arasında** (ya da onlara eşit) olmalıdır. Verilerin en büyüğü 9 iken ortalamayı 11 bulduysan hesabına geri dön."}
+],
+"yollar":[
+{"tur":"model","ad":"Kuleleri eşitle","bloklar":[
+{"t":"p","m":"Küplerden üç kule yap: 8, 3 ve 4 küp. Uzun kuleden alıp kısalara ver; üçü de aynı boya gelene kadar sürdür."},
+{"t":"resim","r":{"tur":"grafik","baslik":"Kulelerin ilk hâli","veri":[["1. kule",8],["2. kule",3],["3. kule",4]]},"alt":"8, 3 ve 4 küplük üç kule"},
+{"t":"p","m":"Birinciden ikinciye 2, üçüncüye 1 küp verince hepsi 5 oldu. İşte ortalama! Hesapla da aynısı çıkar: (8 + 3 + 4) ÷ 3 = 5. Uzunun verdiği 3 küp, kısaların eksiği olan 2 + 1 küpe eşittir."},
+{"t":"p","m":"Şimdi ortancayı gör: Kuleleri boy sırasına diz: 3, 4, 8. Ortadaki kule 4. Ortalama **küpleri paylaştırır**, ortanca **kuleleri sıraya dizer**. Açıklık da en uzun kulenin en kısadan ne kadar taştığıdır: 5 küp."}
+],"soru":{"s":"6, 2 ve 7 küplük üç kule eşitleniyor. Her kule kaç küp olur?","sec":["5","6","15"],"a":"(6 + 2 + 7) ÷ 3 = 15 ÷ 3 = 5."}},
+{"tur":"gunluk","ad":"Ayakkabıcının üç sorusu","bloklar":[
+{"t":"p","m":"Nehir'in dayısı ayakkabıcı. Bir günde satılan numaralar: 36, 38, 38, 38, 40, 41, 42. Dayısı üç ayrı şey merak ediyor."},
+{"t":"p","m":"“Hangi numaradan çok getirmeliyim?” Nehir: “**Tepe değer** 38.” Ortalama 273 ÷ 7 = 39, ama o gün 39 numara hiç satılmamış! Siparişi ortalamaya göre verselerdi yanılırlardı."},
+{"t":"p","m":"“Satışların yarısı hangi numaraya kadar?” Yedi veriyi sıralayıp dördüncüye bakıyor: **ortanca** 38. “Rafım kaç numaralık bir aralığı kapsamalı?” **Açıklık** 42 − 36 = 6."},
+{"t":"p","m":"Aynı yedi sayı, üç soruya üç farklı özetle cevap verdi. Önce soruya bak, sonra özeti seç."}
+],"soru":{"s":"Dondurmacı en çok hangi çeşidi yapacağına karar verecek. Hangi özete bakmalı?","sec":["Tepe değer","Ortanca","Açıklık"],"a":"En çok tercih edilen çeşit tepe değerdir. Dondurma çeşitleri toplanamaz ya da küçükten büyüğe sıralanamaz."}},
+{"tur":"ulke","ad":"Japonya'dan: eşitle, sonra dağılıma bak","bloklar":[
+{"t":"p","m":"Japonya'nın 2008 tarihli programında 6. sınıfta ortalama, değerleri **eşitleme** düşüncesiyle anlatılır. Ayrıca ortalaması aynı olan iki grubun sayı doğrusunda farklı dağılabildiği gösterilir."},
+{"t":"p","m":"Deneyelim. Elif'in atışları 5, 6, 7; Baran'ın atışları 2, 6, 10. İkisinin de toplamı 18, ortalaması 6. Öyleyse ikisi aynı mı oynadı?"},
+{"t":"resim","r":{"tur":"dogru","bas":0,"son":12,"adim":1,"isaret":[2,6,10]},"alt":"Baran'ın atışları 2, 6 ve 10 sayı doğrusunda birbirinden uzak"},
+{"t":"p","m":"Sayı doğrusunda Elif'in noktaları 6'nın hemen çevresinde toplanır, açıklığı 2'dir. Baran'ınkiler uzağa saçılır, açıklığı 8'dir. Ortalama “nerede”, açıklık ise “ne kadar yayılmış” sorusunu cevaplar. İkisini birlikte söylersen tablo tamamlanır."}
+],"soru":{"s":"İki oyuncunun ortalaması 10. Birinin açıklığı 3, öbürünün 14. Hangisinin en iyi ve en kötü sonucu birbirine daha yakındır?","sec":["Açıklığı 3 olanın","Açıklığı 14 olanın","İkisi de aynıdır"],"a":"Açıklık, en büyük ile en küçük değerin farkıdır; küçükse uçlar birbirine yakındır."}}
+],
+"derin":[
+"**Ortalama bir denge noktasıdır.** 2, 3, 3, 5, 7 verilerini bir tahterevallinin üstüne yerleştir. Ortalama olan 4'ün solundakiler 2, 1 ve 1 birim uzakta: toplam 4. Sağındakiler 1 ve 3 birim: yine 4. Eksiklerle fazlalar birbirini götürür. Uçtaki bir veri bu yüzden ortalamayı kendine doğru çeker.",
+"**Ortanca neden dayanıklıdır?** 2, 3, 3, 5, 7 verilerindeki 7'yi 70 yap. Sıralama değişmez, ortadaki yine 3'tür. Ama ortalama 4'ten 16,6'ya fırlar. Ortanca yalnız sıraya bakar, uçtaki değerin ne kadar uzak olduğunu umursamaz. Uç değerli verilerde ona bu yüzden güveniriz.",
+"**Ortalama verilerden biri olmak zorunda değildir.** Dört ailenin çocuk sayıları 1, 2, 2 ve 4 ise ortalama 9 ÷ 4 = 2,25 çıkar. 2,25 çocuklu bir aile yoktur! Bu sayı tek bir aileyi değil, grubun bütününü anlatır. Çift sayıda veride ortanca da verilerin arasında kalabilir.",
+"**Tek özet yetmeyebilir.** Bir havuzun ortalama derinliği 1 metre olabilir, ama bir ucu 30 cm, öbür ucu 2 metredir. Yalnız ortalamaya bakan biri yanılır. Karar verirken merkezi gösteren bir sayının yanına açıklığı da eklemek, verinin gerçek yüzünü daha iyi gösterir."
+],
+"ornekler":[
+{"soru":"7, 4, 10, 4, 5 verilerinin ortalamasını, ortancasını, tepe değerini ve açıklığını bul.","adimlar":["Sırala: 4, 4, 5, 7, 10","Ortalama: 30 ÷ 5 = 6","Ortanca: ortadaki 5","Tepe değer: iki kez görülen 4","Açıklık: 10 − 4 = 6"],"sonuc":"Ortalama 6, ortanca 5, tepe değer 4, açıklık 6"},
+{"soru":"12, 20, 9, 15, 18, 10 verilerinin ortancası kaçtır?","adimlar":["Sırala: 9, 10, 12, 15, 18, 20","6 veri var, ortadakiler 12 ve 15","(12 + 15) ÷ 2 = 13,5"],"sonuc":"13,5"},
+{"soru":"Kerem'in üç oyundaki ortalaması 14 puan. İlk iki oyunda 11 ve 13 puan aldı. Üçüncüde kaç puan almıştır?","adimlar":["Toplam = ortalama × veri sayısı: 14 × 3 = 42","Bilinenler: 11 + 13 = 24","42 − 24 = 18"],"sonuc":"18 puan"},
+{"soru":"Bir durakta bekleme süreleri (dakika): 4, 5, 5, 6, 40. Durak için “Genellikle 5 dakika beklenir” mi, “Genellikle 12 dakika beklenir” mi demek daha doğrudur?","adimlar":["Ortalama: 60 ÷ 5 = 12","Ortanca: 4, 5, 5, 6, 40 sırasında 5","Beş kişiden dördü 6 dakika ya da daha az beklemiş; 40 uçta bir değer."],"sonuc":"Ortanca olan 5 dakika, durumu daha iyi anlatır."}
+],
+"hatalar":[
+{"yanlis":"Verileri sıralamadan ortadakini ortanca saymak.","dogru":"9, 2, 7, 4, 5 verilerinde ortada yazan 7'dir ama ortanca değildir. Sırala: 2, 4, 5, 7, 9. Ortanca 5'tir."},
+{"yanlis":"Tepe değer olarak tekrar sayısını söylemek.","dogru":"6 değeri 4 kez görülmüşse tepe değer 6'dır, 4 değil. 4, onun sıklığıdır."},
+{"yanlis":"Ortalama alırken 0 olan veriyi saymamak.","dogru":"0 da bir veridir. 0, 6, 9 verilerinin ortalaması 15 ÷ 3 = 5'tir; 15 ÷ 2 değil."},
+{"yanlis":"“Ortalaması yüksek grupta herkes daha yüksek puan almıştır.”","dogru":"Ortalama grubu özetler. Tek bir çok yüksek puan ortalamayı yükseltmiş olabilir."}
+],
+"sorular":[
+{"s":"4, 6 ve 8 sayılarının aritmetik ortalaması kaçtır?","sec":["6","18","4","9"],"a":"4 + 6 + 8 = 18, 18 ÷ 3 = 6.","h":"(4+6+8)/3"},
+{"s":"3, 5, 7, 9, 11 verilerinin ortancası kaçtır?","sec":["7","5","9","8"],"a":"Veriler sıralıdır; beş verinin ortasındaki 7'dir.","h":"7"},
+{"s":"2, 4, 4, 5, 9 verilerinin tepe değeri kaçtır?","sec":["4","2","9","5"],"a":"En çok tekrar eden veri 4'tür; iki kez görülmüştür.","h":"4"},
+{"s":"12, 5, 20, 9 verilerinin açıklığı kaçtır?","sec":["15","3","20","8"],"a":"En büyük 20, en küçük 5: 20 − 5 = 15.","h":"20-5"},
+{"s":"8, 3, 10, 5, 6 verilerinin ortancası kaçtır?","sec":["6","10","5","8"],"a":"Sıralayalım: 3, 5, 6, 8, 10. Ortadaki 6'dır. Sıralamadan bakılırsa yanlışlıkla 10 alınır.","h":"6"},
+{"s":"4, 15, 6, 9 verilerinin ortancası kaçtır?","sec":["7,5","6","9","10,5"],"a":"Sıra: 4, 6, 9, 15. Ortadaki iki sayı 6 ve 9: (6 + 9) ÷ 2 = 7,5.","h":"(6+9)/2"},
+{"s":"Beş sayının toplamı 60'tır. Bu sayıların ortalaması kaçtır?","sec":["12","55","300","15"],"a":"60 ÷ 5 = 12.","h":"60/5"},
+{"s":"3, 7, 5, 9, 1 verilerinin tepe değeri için hangisi doğrudur?","sec":["Tepe değer yoktur","Tepe değer 9'dur","Tepe değer 5'tir","Beş tepe değer vardır"],"a":"Her veri yalnız bir kez görülmüş; öne çıkan bir tekrar yoktur. 9 en büyük değer, 5 ortancadır."},
+{"s":"Elif'in dört yarışmadaki puan ortalaması 80'dir. Üçünden 75, 85 ve 70 almıştır. Dördüncüden kaç almıştır?","sec":["90","80","77","85"],"a":"Toplam 4 × 80 = 320 olmalı. 75 + 85 + 70 = 230. 320 − 230 = 90.","h":"4*80-75-85-70","zor":true},
+{"s":"Beş arkadaşın topladığı mavi kapak sayıları 10, 11, 12, 12 ve 105'tir. Gruptakilerin çoğunu en iyi hangi sayı anlatır?","sec":["Ortanca olan 12","Ortalama olan 30","En büyük değer olan 105","Açıklık olan 95"],"a":"Ortalama 150 ÷ 5 = 30'dur ama dört kişi 12 ya da daha az toplamıştır. 105, ortalamayı yukarı çekmiştir.","zor":true},
+{"s":"Azra'nın atışları 9, 10, 11; Umut'un atışları 3, 10, 17. Hangisi doğrudur?","sec":["Ortalamaları eşit, açıklıkları farklıdır","Ortalamaları farklı, açıklıkları eşittir","Ortalamaları da açıklıkları da eşittir","Ortancaları farklı, açıklıkları eşittir"],"a":"İkisinin de toplamı 30, ortalaması 10. Açıklıklar 11 − 9 = 2 ve 17 − 3 = 14'tür.","zor":true},
+{"s":"I. Ortanca için veriler sıralanmalıdır.\nII. Bir veri grubunun iki tepe değeri olabilir.\nIII. Açıklık, en büyük değere eşittir.\nHangileri doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız I"],"a":"Açıklık, en büyük ile en küçük değerin farkıdır. En küçük değer 0 değilse en büyük değere eşit olmaz.","zor":true},
+{"s":"Grafikte dört günde dikilen fidanlar gösteriliyor. Günlük ortalama kaç fidan dikilmiştir?","r":{"tur":"grafik","baslik":"Dikilen fidan sayısı","veri":[["Pazartesi",6],["Salı",8],["Çarşamba",10],["Perşembe",4]]},"sec":["7","28","8","6"],"a":"6 + 8 + 10 + 4 = 28, 28 ÷ 4 = 7.","h":"(6+8+10+4)/4"},
+{"s":"Kök-yaprak gösteriminin açıklığı kaçtır? (1 | 2 = 12)\n1 | 2 8\n2 | 5\n3 | 0","sec":["18","30","2","8"],"a":"En küçük 12, en büyük 30: 30 − 12 = 18.","h":"30-12"},
+{"s":"Ortanca nedir?","sec":["Sıralanmış verinin ortasındaki değer","En çok tekrar eden değer","Verilerin toplamı","En büyük ile en küçüğün farkı"],"a":"Öbürleri sırasıyla tepe değer, toplam ve açıklıktır."},
+{"s":"Çocukların seçtiği meyveler resimdedir. Bu kategorik verinin tepe değeri hangisidir?","r":{"tur":"emoji","m":"🍎🍌🍎🍇🍎🍌"},"sec":["Elma","Muz","Üzüm","3"],"a":"Elma üç kez seçilmiştir. 3, elmanın sıklığıdır; tepe değerin kendisi elmadır."},
+{"s":"3, 3, 5, 8, 8, 9 verilerinin tepe değeri hangisidir?","sec":["3 ve 8","Yalnız 3","Yalnız 8","5 ve 9"],"a":"3 de 8 de ikişer kez görülmüş ve en çok görülenlerdir. İki tepe değer vardır."},
+{"s":"5, 6, 8, 11 sayılarının ortalaması kaçtır?","sec":["7,5","7","30","8"],"a":"Toplam 30, 30 ÷ 4 = 7,5. Ortalama tam sayı çıkmak zorunda değildir.","h":"(5+6+8+11)/4"},
+{"s":"Gösterimdeki verilerin ortancası kaçtır? (1 | 5 = 15)\n1 | 5 7\n2 | 1 3 8\n3 | 4","sec":["22","21","23","2"],"a":"Sıra: 15, 17, 21, 23, 28, 34. Ortadakiler 21 ve 23: 44 ÷ 2 = 22.","h":"(21+23)/2"},
+{"s":"Beş verinin ortalaması 14'tür. Gruba 20 verisi de eklenirse yeni ortalama kaç olur?","sec":["15","17","14","18"],"a":"Eski toplam 5 × 14 = 70, yeni toplam 90. Artık 6 veri var: 90 ÷ 6 = 15.","h":"(5*14+20)/6"},
+{"s":"Grafik, 10 öğrencinin bir ayda okuduğu kitap sayılarını gösteriyor. Öğrenci başına düşen ortalama kitap sayısı kaçtır?","r":{"tur":"grafik","baslik":"Okunan kitaba göre öğrenciler","veri":[["1 kitap",2],["2 kitap",3],["3 kitap",4],["4 kitap",1]]},"sec":["2,4","2,5","24","10"],"a":"Toplam 1 × 2 + 2 × 3 + 3 × 4 + 4 × 1 = 24 kitap. 24 ÷ 10 = 2,4.","h":"(1*2+2*3+3*4+4*1)/10","zor":true},
+{"s":"Bir ayakkabıcı yeni sezonda en çok hangi numaradan sipariş vereceğine karar verecek. Elinde geçen yıl satılan numaralar var. En çok işine yarayan özet hangisidir?","r":{"tur":"emoji","m":"👟"},"sec":["Tepe değer, çünkü en çok satılan numarayı gösterir","Ortalama, çünkü bütün numaraları toplar","Açıklık, çünkü iki uç numaranın farkını verir","Ortanca, çünkü en çok satılan numarayı gösterir"],"a":"Ortalama 38,4 gibi olmayan bir numara çıkabilir. Siparişte en çok tekrar eden numara önemlidir.","zor":true},
+{"s":"4, 7, 9, 12, 13 verilerindeki 13 yerine 40 yazılıyor. Hangisi olur?","sec":["Ortanca aynı kalır, ortalama artar","Ortanca artar, ortalama aynı kalır","Ortanca da ortalama da artar","Ortanca da ortalama da aynı kalır"],"a":"Sıra bozulmaz, ortadaki yine 9'dur. Toplam 27 arttığı için ortalama büyür.","zor":true},
+{"s":"Üç arkadaş kestanelerini eşit paylaşmak istiyor. Elif öbürlerine toplam kaç kestane vermelidir?","r":{"tur":"cubukmodel","satir":[{"ad":"Elif","parca":[{"m":"12","oran":12,"dolu":true}]},{"ad":"Baran","parca":[{"m":"7","oran":7}]},{"ad":"Defne","parca":[{"m":"5","oran":5}]}]},"sec":["4","8","5","3"],"a":"Ortalama (12 + 7 + 5) ÷ 3 = 8. Elif'in fazlası 12 − 8 = 4; 1'ini Baran'a, 3'ünü Defne'ye verir.","h":"12-(12+7+5)/3","zor":true},
+{"s":"2, 2, 2 ve 10 sayılarının ortalaması kaçtır?","sec":["4","2","16","6"],"a":"Toplam 16, 16 ÷ 4 = 4.","h":"(2+2+2+10)/4"},
+{"s":"7, 7, 7, 7 verilerinin açıklığı kaçtır?","sec":["0","7","28","1"],"a":"En büyük de en küçük de 7'dir: 7 − 7 = 0. Veriler hiç yayılmamıştır.","h":"7-7"},
+{"s":"40, 10, 30, 20, 50 verileri sıralandığında ortanca kaç olur?","sec":["30","20","40","50"],"a":"10, 20, 30, 40, 50 sırasında ortadaki 30'dur.","h":"30"},
+{"s":"Grafik, bir sınıftaki kardeş sayılarını gösteriyor. Kardeş sayısının tepe değeri kaçtır?","r":{"tur":"grafik","baslik":"Kardeş sayısına göre öğrenciler","veri":[["0 kardeş",4],["1 kardeş",9],["2 kardeş",6],["3 kardeş",2]]},"sec":["1","9","2","3"],"a":"En çok görülen kardeş sayısı 1'dir. 9 ise 1 kardeşi olan öğrenci sayısıdır.","h":"1"},
+{"s":"Açıklığı 14 olan bir veri grubunda en küçük değer 9'dur. En büyük değer kaçtır?","sec":["23","5","14","18"],"a":"En büyük = en küçük + açıklık: 9 + 14 = 23.","h":"9+14"},
+{"s":"Sayı doğrusunda işaretli beş verinin ortancası kaçtır?","r":{"tur":"dogru","bas":0,"son":12,"adim":1,"isaret":[1,4,5,9,11]},"sec":["5","6","4","9"],"a":"Soldan sağa 1, 4, 5, 9, 11. Üçüncü işaret ortadadır: 5.","h":"5"},
+{"s":"Hangi özeti bulmak için verileri küçükten büyüğe dizmek gerekir?","sec":["Ortanca","Ortalama","Toplam","Veri sayısı"],"a":"Ortanca sıradaki yere bağlıdır. Toplama ve sayma hangi sırayla yapılırsa yapılsın sonuç değişmez."},
+{"s":"Dört kutuda ortalama 25 kalem var. Kutulardaki kalemlerin toplamı kaçtır?","sec":["100","29","50","75"],"a":"Toplam = ortalama × veri sayısı: 25 × 4 = 100.","h":"25*4"},
+{"s":"Bir oyunda 4 kişilik grubun puan ortalaması 10, 6 kişilik grubun puan ortalaması 15'tir. İki grup birleşince ortalama kaç olur?","sec":["13","12,5","25","12"],"a":"Toplam 4 × 10 + 6 × 15 = 130. Kişi sayısı 10. 130 ÷ 10 = 13. Grupların kişi sayısı farklı olduğu için 10 ile 15'in ortası alınamaz.","h":"(4*10+6*15)/10","zor":true},
+{"s":"Küçükten büyüğe sıralı beş veri: 3, ?, 7, 8, 8. Ortalamaları 6'dır. Soru işaretinin yerindeki sayı kaçtır?","sec":["4","5","6","3"],"a":"Toplam 5 × 6 = 30. Bilinenler 3 + 7 + 8 + 8 = 26. 30 − 26 = 4.","h":"5*6-3-7-8-8","zor":true},
+{"s":"Umut, 9, 2, 7, 4, 5 verilerinin ortancasını 7 buldu. Umut'un hatası ve doğru sonuç hangisidir?","sec":["Verileri sıralamamış; ortanca 5'tir","Verileri toplamamış; ortanca 5,4'tür","Tepe değeri almış; ortanca 9'dur","En küçüğü çıkarmamış; ortanca 7'dir"],"a":"2, 4, 5, 7, 9 sırasında ortadaki 5'tir. Umut yazılış sırasının ortasındaki sayıyı almış.","zor":true},
+{"s":"Beş öğrenci bir haftada 5, 5, 6, 7 ve 127 soru çözmüştür. Kaç öğrenci, grubun ortalamasından **az** soru çözmüştür?","sec":["4","1","2","3"],"a":"Ortalama 150 ÷ 5 = 30. 5, 5, 6 ve 7, 30'dan azdır. Uç değer ortalamayı yukarı çekmiştir.","h":"4","zor":true},
+{"s":"10 ile 20 sayılarının ortalaması kaçtır?","sec":["15","30","10","5"],"a":"(10 + 20) ÷ 2 = 15.","h":"(10+20)/2"},
+{"s":"Grafikteki dört değerin açıklığı kaçtır?","r":{"tur":"grafik","baslik":"Gelen ziyaretçi sayısı","veri":[["Pazartesi",18],["Salı",25],["Çarşamba",31],["Perşembe",22]]},"sec":["13","31","4","7"],"a":"31 − 18 = 13.","h":"31-18"},
+{"s":"5, 6, 6, 7, 7, 7 verilerinin tepe değeri kaçtır?","sec":["7","6","3","5"],"a":"7 üç kez görülmüştür; en çok tekrar eden odur. 3, tekrar sayısıdır.","h":"7"},
+{"s":"Dokuz veri küçükten büyüğe sıralanıyor. Ortanca baştan kaçıncı veridir?","sec":["5.","4.","9.","3."],"a":"Beşinci verinin solunda 4, sağında 4 veri kalır; tam ortadadır.","h":"(9+1)/2"},
+{"s":"Bir gruptaki bütün puanlara 3 eklenirse ortalama nasıl değişir?","sec":["3 artar","3 katına çıkar","Aynı kalır","Veri sayısı kadar artar"],"a":"Örneğin 4, 6, 8'in ortalaması 6'dır. 7, 9, 11'in ortalaması 9 olur."},
+{"s":"1, 2, 2, 3, 12 verileri için hangisi doğrudur?","sec":["Ortalama, ortancadan büyüktür","Ortanca, ortalamadan büyüktür","Ortalama ile ortanca eşittir","Tepe değer, ortancadan büyüktür"],"a":"Ortalama 20 ÷ 5 = 4; ortanca 2, tepe değer 2'dir. 12 ortalamayı yükseltmiştir."},
+{"s":"11, 8, 5, 8 verilerinin ortancası kaçtır?","sec":["8","6,5","5","9,5"],"a":"Sıra: 5, 8, 8, 11. Ortadaki iki sayı da 8: (8 + 8) ÷ 2 = 8.","h":"(8+8)/2"},
+{"s":"Aşağıdakilerden hangisi **yanlıştır**?","sec":["Ortalama, verilerden biri olmak zorundadır","Bir veri grubunda tepe değer olmayabilir","Açıklık, iki değerin farkıyla bulunur","0 da ortalama hesabında bir veri sayılır"],"a":"5 ile 6'nın ortalaması 5,5'tir ve verilerin içinde yoktur."},
+{"s":"Bir şehirde haftanın ilk 4 gününün sıcaklık ortalaması 12 °C, 7 günün ortalaması 15 °C'dir. Son 3 günün ortalaması kaç °C'dir?","sec":["19","18","13,5","57"],"a":"7 × 15 = 105, 4 × 12 = 48. Son üç gün toplamı 57, ortalaması 57 ÷ 3 = 19.","h":"(7*15-4*12)/3","zor":true},
+{"s":"Bir okçuluk oyununda puanlar:\nNehir: 8, 8, 9, 9, 6\nKerem: 5, 10, 10, 5, 10\nOyuncularla ilgili hangisi doğrudur?","r":{"tur":"emoji","m":"🎯"},"sec":["Ortalamaları eşit, Nehir'in puanları birbirine daha yakındır","Ortalamaları eşit, Kerem'in puanları birbirine daha yakındır","Kerem'in ortalaması daha yüksek, açıklığı daha küçüktür","Nehir'in ortalaması daha yüksek, açıklığı daha büyüktür"],"a":"İki toplam da 40, ortalamalar 8. Açıklıklar Nehir'de 9 − 6 = 3, Kerem'de 10 − 5 = 5.","zor":true},
+{"s":"6, 8, 10, 12 verilerine bir sayı daha ekleniyor ve beş verinin ortancası 10 oluyor. Eklenen sayı hangisi olabilir?","sec":["15","7","9","3"],"a":"15 eklenince sıra 6, 8, 10, 12, 15 olur ve ortada 10 kalır. 9 eklenince ortanca 9, 7 ya da 3 eklenince 8 olur.","zor":true},
+{"s":"Beş sayı için ipuçları:\nAzra: Ortalaması 9.\nKerem: Tek tepe değeri 7.\nUmut: Açıklığı 6.\nBu sayılar hangisidir?","sec":["7, 7, 8, 10, 13","7, 7, 9, 9, 13","6, 7, 7, 12, 13","7, 7, 8, 9, 13"],"a":"7 + 7 + 8 + 10 + 13 = 45, 45 ÷ 5 = 9; 7 iki kez; 13 − 7 = 6. Öbürlerinde ipuçlarından biri tutmaz.","zor":true}
+]
+}

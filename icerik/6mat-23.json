@@ -1,0 +1,106 @@
+{
+"id":"6mat-23","ad":"Çemberin Uzunluğu","simge":"⭕","ozet":"Her çemberde çevrenin çapa oranının aynı olduğunu keşfet, pi sayısıyla çemberin uzunluğunu hesapla.",
+"anlatim":[
+{"t":"p","m":"Bir bardağın ağzına ip sar, ipi aç ve cetvelle ölç. Bulduğun sayı, çemberin **uzunluğudur**; ona **çemberin çevresi** de denir. Peki ip olmadan, yalnız çapı bilerek bu uzunluğu bulabilir miyiz?"},
+{"t":"p","m":"Hatırla: Merkezden çembere giden doğru parçası yarıçap (**r**), merkezden geçip iki ucu çemberde olan doğru parçası çaptır (**R**). Çap, yarıçapın 2 katıdır."},
+{"t":"resim","r":{"tur":"cember","goster":"cap","m":"10 cm"},"alt":"Çapı 10 cm olan çember"},
+{"t":"baslik","m":"Ölç ve böl"},
+{"t":"tablo","bas":["Nesne","Çap","Çevre (ölçüm)","Çevre ÷ çap"],"sat":[["Şişe kapağı","3 cm","9,4 cm","yaklaşık 3,13"],["Bardak","8 cm","25,1 cm","yaklaşık 3,14"],["Tabak","20 cm","62,9 cm","yaklaşık 3,15"]]},
+{"t":"p","m":"Nesne küçük de olsa büyük de olsa bölüm hep 3'ten biraz fazla çıkıyor. Küçük farklar ölçüm hatasındandır. Çevrenin çapa bölümü bütün çemberlerde **aynı sayıdır**. Bu sayıya **pi sayısı** denir ve **π** ile gösterilir."},
+{"t":"p","m":"π'nin virgülden sonraki basamakları hiç bitmez: 3,14159... Hesaplarda yaklaşık değerini kullanırız. Soruda sana **“π = 3 alınız”** ya da **“π = 3,14 alınız”** denir; hangisi yazıyorsa onu kullan."},
+{"t":"p","m":"Çevre ÷ çap = π ise **çevre = π × çap** olur. Çap 2 × r olduğundan aynı kural şöyle de yazılır: **Çevre = 2 × π × r**."},
+{"t":"ornek","m":"Yarıçapı 6 cm olan çemberde π = 3 alalım. Çevre = 2 × 3 × 6 = 36 cm. Çaptan gidersek: çap 12 cm, 3 × 12 = 36 cm. İki yol aynı sonucu verir."},
+{"t":"resim","r":{"tur":"cember","goster":"yaricap","m":"6 cm"},"alt":"Yarıçapı 6 cm olan çember"},
+{"t":"p","m":"**Geriye gitmek:** Çevreyi biliyorsan çapı bulmak için π'ye böl. Çevresi 45 cm olan çemberde π = 3 ise çap 45 ÷ 3 = 15 cm, yarıçap 15 ÷ 2 = 7,5 cm'dir."},
+{"t":"p","m":"Bir tekerlek kaymadan **bir tam tur** dönünce, çevresi kadar yol alır. Bu yüzden “kaç tur atar, kaç metre gider” soruları aslında çevre sorularıdır. Yol ile çevreyi aynı birime çevirmeyi unutma."},
+{"t":"ipucu","m":"İşleme başlamadan önce bak: Verilen uzunluk **yarıçap mı, çap mı**? Sonunda da kontrol et: π = 3 aldıysan çevre çapın tam 3 katı, 3,14 aldıysan 3 katından biraz fazla çıkar."}
+],
+"yollar":[
+{"tur":"model","ad":"Çap kaç kez sığar?","bloklar":[
+{"t":"p","m":"Yuvarlak bir kapak al. Çapı kadar uzunlukta ip parçaları kes. Bu parçaları kapağın kenarına, çember boyunca yan yana yapıştır."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Çap","parca":[{"m":"1 çap","oran":10,"dolu":true}]},{"ad":"Çevre","parca":[{"m":"1 çap","oran":10,"dolu":true},{"m":"1 çap","oran":10,"dolu":true},{"m":"1 çap","oran":10,"dolu":true},{"m":"","oran":1.4}]}]},"alt":"Çevre şeridi, üç çap ve küçük bir artan parçadan oluşuyor"},
+{"t":"p","m":"Üç parça sığar ve geriye küçücük bir boşluk kalır. O boşluk, çapın yaklaşık yedide biri kadardır. Kapağın yerine kova ya da tencere kullansan da aynısı olur."},
+{"t":"p","m":"Demek ki π'yi bir sayı olarak ezberlemeden önce şöyle düşünebilirsin: **Çevre, üç çap ve biraz daha.**"}
+],"soru":{"s":"Çapı 20 cm olan bir kovanın çevresi için hangi tahmin uygundur?","sec":["60 cm'den biraz fazla","40 cm'den biraz fazla","20 cm'den biraz fazla"],"a":"Çevre, üç çaptan biraz fazladır: 3 × 20 = 60."}},
+{"tur":"gunluk","ad":"Bisikletle ölçülen bahçe","bloklar":[
+{"t":"p","m":"Kerem okul bahçesinin uzun kenarını ölçmek istiyor ama metresi yok. Bisikletinin tekerine beyaz bir işaret koyuyor. İşaret her yere değdiğinde bir tur tamamlanmış oluyor."},
+{"t":"p","m":"Tekerin çapı 60 cm. π = 3 alınca çevresi 3 × 60 = 180 cm, yani 1,8 m. Bisikleti iterek yürüyor ve 25 tur sayıyor."},
+{"t":"resim","r":{"tur":"akis","adim":["Çap 60 cm","Çevre 3 × 60 = 180 cm = 1,8 m","25 × 1,8 = 45 m"]},"alt":"Çaptan çevreye, çevreden yola geçiş"},
+{"t":"p","m":"Bahçe yaklaşık 45 m. Çapı daha küçük bir tekerle ölçseydi tur sayısı artardı, ama bahçenin uzunluğu yine aynı çıkardı."}
+],"soru":{"s":"Çapı 50 cm olan teker 4 tur dönüyor. π = 3 alınırsa kaç metre yol gider?","sec":["6","1,5","600"],"a":"Çevre 150 cm = 1,5 m. 4 × 1,5 = 6 m."}},
+{"tur":"ulke","ad":"Japonya'dan: ölçerek bulunan oran","bloklar":[
+{"t":"p","m":"Japonya'nın 2008 tarihli programında 5. sınıfta çeşitli çemberlerin çevresi ve çapı **ölçülür**. Oranın hep aynı kaldığı bu ölçümlerden bulunur; hesaplarda pi için 3,14 alınır."},
+{"t":"p","m":"Sen de dene: Evde beş yuvarlak eşya seç. İpi çevresine bir kez sar, işaretle, cetvelle ölç. Çapı ölçerken en geniş yeri ara; cetveli merkezden geçir."},
+{"t":"tablo","bas":["Çap","3,14 × çap","Ölçtüğün çevre"],"sat":[["6 cm","18,84 cm","yaklaşık 19 cm"],["10 cm","31,4 cm","yaklaşık 31 cm"],["25 cm","78,5 cm","yaklaşık 78 cm"]]},
+{"t":"p","m":"Sonuçların tam 3,14 çıkmazsa üzülme. İpin kalınlığı ve cetveli okuyuşun sayıyı biraz oynatır. Beş bölümün ortak noktasına bak: Hepsi 3,14'e yakın."}
+],"soru":{"s":"Bir öğrenci çapı 10 cm, çevreyi 22 cm ölçtü. Ne düşünmelidir?","sec":["Ölçümde hata var","Bu çemberde pi 2,2'dir","Çap çevreden büyüktür"],"a":"Oran bütün çemberlerde yaklaşık 3,14'tür; çevre 31 cm dolayında olmalıydı."}}
+],
+"derin":[
+"**Oran neden hep aynı?** Bir çemberin fotoğrafını iki kat büyüttüğünü düşün. Çapı iki katına çıkar, çevresi de iki katına çıkar. İkisi birlikte büyüdüğü için bölümleri değişmez. Bütün çemberler birbirinin büyütülmüş ya da küçültülmüş hâlidir; bu yüzden tek bir π hepsine yeter.",
+"**Neden 3'ten büyük?** Çemberin içine, köşeleri çemberin üstünde duran düzgün bir altıgen çiz. Her kenarı yarıçapa eşittir. Çevresi 6 yarıçap, yani tam 3 çap eder. Çember ise altıgenin köşeleri arasında dışarıdan dolaşır, daha uzun yol alır. Demek ki çevre 3 çaptan fazladır.",
+"**Arşimet'in fikri.** İki bin yıldan uzun süre önce yaşayan Arşimet, çemberi içten ve dıştan çok kenarlı çokgenlerle sıkıştırdı. Kenar sayısını 96'ya kadar çıkardı ve π'nin 3 tam 10/71 ile 3 tam 1/7 arasında olduğunu gösterdi. Çemberi değil, hesaplayabildiği düz kenarları ölçtü.",
+"**3 mü, 3,14 mü?** İkisi de π'nin kendisi değil, yaklaşık değeridir. Kabaca tahmin için 3 yeter. Çapı 100 cm olan çemberde 3 ile 300 cm, 3,14 ile 314 cm bulursun; gerçek değer yaklaşık 314,2 cm'dir. Ne kadar çok basamak alırsan o kadar yaklaşırsın."
+],
+"ornekler":[
+{"soru":"Çapı 14 cm olan çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)","adimlar":["Çevre = π × çap","3 × 14 = 42"],"sonuc":"42 cm"},
+{"soru":"Yarıçapı 5 cm olan çemberin uzunluğu kaç cm'dir? (π = 3,14 alınız.)","adimlar":["Çap: 2 × 5 = 10","3,14 × 10 = 31,4"],"sonuc":"31,4 cm"},
+{"soru":"Çevresi 54 m olan çember biçimindeki havuzun yarıçapı kaç m'dir? (π = 3 alınız.)","adimlar":["Çap = çevre ÷ π: 54 ÷ 3 = 18","Yarıçap = çap ÷ 2: 18 ÷ 2 = 9"],"sonuc":"9 m"},
+{"soru":"Çapı 40 cm olan bir teker, 60 m'lik yolda kaç tam tur döner? (π = 3 alınız.)","adimlar":["Bir turda alınan yol: 3 × 40 = 120 cm","Birimleri eşitle: 60 m = 6000 cm","6000 ÷ 120 = 50"],"sonuc":"50 tur"}
+],
+"hatalar":[
+{"yanlis":"Yarıçapı 5 cm olan çemberde 3 × 5 = 15 cm demek.","dogru":"π **çapla** çarpılır. Çap 10 cm, çevre 3 × 10 = 30 cm'dir."},
+{"yanlis":"“Büyük çemberin pi sayısı da büyüktür.”","dogru":"π bütün çemberlerde aynıdır. Büyük çemberin çevresi büyüktür ama çapı da o kadar büyüktür."},
+{"yanlis":"“π tam olarak 3,14'tür.”","dogru":"3,14 yaklaşık değerdir. π'nin virgülden sonraki basamakları hiç bitmez."},
+{"yanlis":"Çevreden yarıçapı bulurken yalnız π'ye bölüp durmak.","dogru":"Çevre ÷ π **çapı** verir. Yarıçap için bir de 2'ye bölmelisin."}
+],
+"sorular":[
+{"s":"Bir çemberin çevresinin çapına bölümüne ne ad verilir?","sec":["Pi sayısı","Yarıçap","Merkez","Yüzde"],"a":"Bu oran bütün çemberlerde aynıdır ve π ile gösterilir."},
+{"s":"Şekildeki çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)","r":{"tur":"cember","goster":"cap","m":"10 cm"},"sec":["30","15","60","13"],"a":"Çevre = π × çap: 3 × 10 = 30.","h":"3*10"},
+{"s":"Şekildeki çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)","r":{"tur":"cember","goster":"yaricap","m":"4 cm"},"sec":["24","12","48","7"],"a":"Yarıçap verilmiş: 2 × 3 × 4 = 24.","h":"2*3*4"},
+{"s":"Yarıçapı r olan çemberin uzunluğu hangi işlemle bulunur?","sec":["2 × π × r","π × r ÷ 2","π + 2 × r","2 × r"],"a":"Çevre = π × çap ve çap = 2 × r olduğundan çevre 2 × π × r'dir."},
+{"s":"Çapı 5 cm olan bir bilekliğin uzunluğu kaç cm'dir? (π = 3,14 alınız.)","sec":["15,7","31,4","8,14","157"],"a":"3,14 × 5 = 15,7.","h":"3.14*5"},
+{"s":"Uzunluğu 36 cm olan çemberin çapı kaç cm'dir? (π = 3 alınız.)","sec":["12","6","108","18"],"a":"Çap = çevre ÷ π: 36 ÷ 3 = 12.","h":"36/3"},
+{"s":"Uzunluğu 42 m olan çember biçimindeki bir pistin yarıçapı kaç m'dir? (π = 3 alınız.)","sec":["7","14","21","6"],"a":"Çap 42 ÷ 3 = 14, yarıçap 14 ÷ 2 = 7.","h":"42/3/2"},
+{"s":"Umut bir kavanoz kapağında çapı 7 cm, çevreyi 22 cm ölçtü. Çevreyi çapa bölünce hangi sonuca en yakın değeri bulur?","sec":["3,14","2,14","4,14","0,32"],"a":"22 ÷ 7 yaklaşık 3,14'tür. Bütün çemberlerde bu oran aynıdır."},
+{"s":"Çapı 60 cm olan bir bisiklet tekeri 10 tam tur dönüyor. Bisiklet kaç metre yol alır? (π = 3 alınız.)","r":{"tur":"emoji","m":"🚲"},"sec":["18","1800","9","36"],"a":"Bir tur 3 × 60 = 180 cm. 10 tur 1800 cm = 18 m.","h":"3*60*10/100","zor":true},
+{"s":"Bir çemberin çapı 2 katına çıkarılırsa çevresi nasıl değişir?","sec":["2 katına çıkar","4 katına çıkar","3 katına çıkar","Değişmez"],"a":"π × çap çarpımında çap 2 katına çıkınca sonuç da 2 katına çıkar.","zor":true},
+{"s":"Yarım daire biçimindeki bir iletkinin düz kenarı 20 cm'dir. Kenarının tamamına kurdele yapıştırılacaktır. Kaç cm kurdele gerekir? (π = 3 alınız.)","sec":["50","30","80","60"],"a":"Tam çember 3 × 20 = 60, yarısı 30 cm. Düz kenar da eklenir: 30 + 20 = 50.","h":"3*20/2+20","zor":true},
+{"s":"Azra, yarıçapı 8 cm olan çember için “3 × 8 = 24 cm” hesabını yaptı. (π = 3 alınmıştır.) Hatası nedir?","sec":["Çap yerine yarıçapla çarpmıştır","Pi yerine çapla çarpmıştır","Sonucu 2'ye bölmeyi unutmuştur","Çarpma yerine toplama yapmıştır"],"a":"Çap 16 cm'dir; doğru sonuç 3 × 16 = 48 cm olur.","zor":true},
+{"s":"Yarıçapı 10 cm olan çemberin uzunluğu kaç cm'dir? (π = 3,14 alınız.)","sec":["62,8","31,4","314","6,28"],"a":"Çap 20 cm: 3,14 × 20 = 62,8.","h":"2*3.14*10"},
+{"s":"Çapı 7 cm olan bir bardak altlığının çevresi kaç cm'dir? (π = 3 alınız.)","sec":["21","42","10","10,5"],"a":"3 × 7 = 21.","h":"3*7"},
+{"s":"Yuvarlak bir tencere kapağının çevresini doğrudan ölçmek için en uygun yol hangisidir?","sec":["Kenarına ip sarıp ipi cetvelle ölçmek","Merkezden kenara cetvel tutmak","Kapağı terazide tartmak","Açıölçerle bir açısını ölçmek"],"a":"İp eğri çizgiyi izler; sonra düz açılıp ölçülür. Merkezden kenara ölçülen uzunluk yarıçaptır."},
+{"s":"Çapı 9 cm olan bir kâsenin ağız çevresi için en iyi tahmin hangisidir?","sec":["27 cm'den biraz fazla","18 cm'den biraz fazla","9 cm'den biraz fazla","81 cm'den biraz fazla"],"a":"Çevre, çapın 3 katından biraz fazladır: 3 × 9 = 27."},
+{"s":"Uzunluğu 62,8 cm olan bir çemberin çapı kaç cm'dir? (π = 3,14 alınız.)","sec":["20","10","40","31,4"],"a":"62,8 ÷ 3,14 = 20.","h":"62.8/3.14"},
+{"s":"Bir saatin yelkovanının uzunluğu, merkezden ucuna 10 cm'dir. Yelkovanın ucu 1 saatte kaç cm yol alır? (π = 3 alınız.)","r":{"tur":"saat","saat":3,"dakika":0},"sec":["60","30","120","600"],"a":"1 saatte bir tam tur döner. Yarıçap 10 cm: 2 × 3 × 10 = 60.","h":"2*3*10"},
+{"s":"Yarıçapları 5 cm ve 6 cm olan iki çemberin uzunlukları arasındaki fark kaç cm'dir? (π = 3 alınız.)","sec":["6","1","3","66"],"a":"2 × 3 × 6 = 36 ve 2 × 3 × 5 = 30. Fark 6 cm.","h":"2*3*6-2*3*5"},
+{"s":"Şekildeki karenin içine, dört kenarına da değen bir çember çiziliyor. Çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)","r":{"tur":"olculu","ad":"kare","en":"8 cm","boy":"8 cm"},"sec":["24","32","48","12"],"a":"Çemberin çapı karenin kenarına eşittir: 3 × 8 = 24.","h":"3*8"},
+{"s":"Çapı 120 cm olan yuvarlak bir masanın çevresinde her kişiye 60 cm'lik yer ayrılıyor. Masaya en çok kaç kişi oturabilir? (π = 3 alınız.)","sec":["6","2","12","3"],"a":"Çevre 3 × 120 = 360 cm. 360 ÷ 60 = 6.","h":"3*120/60","zor":true},
+{"s":"Bir koşu pisti, her biri 100 m olan iki düz yol ve uçlardaki iki yarım çemberden oluşuyor. Yarım çemberlerin çapı 50 m'dir. Pistin bir turu kaç m'dir? (π = 3 alınız.)","sec":["350","250","500","300"],"a":"İki yarım çember bir tam çember eder: 3 × 50 = 150. İki düz yol 200 m. Toplam 350 m.","h":"2*100+3*50","zor":true},
+{"s":"Nehir 100 cm'lik telden yarıçapı 6 cm olan iki çember yapıyor. Geriye kaç cm tel kalır? (π = 3 alınız.)","sec":["28","64","72","36"],"a":"Bir çember 2 × 3 × 6 = 36 cm, ikisi 72 cm. 100 − 72 = 28.","h":"100-2*(2*3*6)","zor":true},
+{"s":"I. Pi sayısı büyük çemberlerde daha büyüktür.\nII. Çapları eşit olan çemberlerin çevreleri de eşittir.\nIII. Çemberin uzunluğu, çapının 3 katından fazladır.\nHangileri doğrudur?","sec":["II ve III","I ve II","I ve III","Yalnız II"],"a":"π bütün çemberlerde aynıdır, I yanlıştır. π yaklaşık 3,14 olduğu için III doğrudur.","zor":true},
+{"s":"Yarıçapı 1,5 cm olan düğmenin çevresi kaç cm'dir? (π = 3 alınız.)","sec":["9","4,5","18","6"],"a":"Çap 3 cm: 3 × 3 = 9.","h":"2*3*1.5"},
+{"s":"Çapı 100 m olan çember biçimindeki bir gölet çevresinde bir tur kaç m'dir? (π = 3,14 alınız.)","sec":["314","628","157","31,4"],"a":"3,14 × 100 = 314.","h":"3.14*100"},
+{"s":"Hangi çemberin uzunluğu en büyüktür?","sec":["Yarıçapı 6 cm olan","Çapı 10 cm olan","Yarıçapı 4 cm olan","Çapı 11 cm olan"],"a":"Çapları karşılaştır: 12, 10, 8 ve 11 cm. Çapı en büyük olanın çevresi de en büyüktür."},
+{"s":"Pi sayısı için hangisi doğrudur?","sec":["3,14 onun yaklaşık değeridir","Tam olarak 3'e eşittir","Çemberin yarıçapıyla değişir","4'ten biraz büyüktür"],"a":"π = 3,14159... biçiminde sürüp gider; 3 ve 3,14 yaklaşık değerlerdir."},
+{"s":"Bir afişe, uzunluğu 48 cm olan bir çember çizilecek. Çemberi çizerken pergel kaç cm açılmalıdır? (π = 3 alınız.)","sec":["8","16","24","6"],"a":"Pergel açıklığı yarıçaptır: 48 ÷ 3 = 16, 16 ÷ 2 = 8.","h":"48/3/2"},
+{"s":"Çapı 80 cm olan bir hulahopun uzunluğu kaç m'dir? (π = 3 alınız.)","sec":["2,4","240","4,8","0,24"],"a":"3 × 80 = 240 cm = 2,4 m.","h":"3*80/100"},
+{"s":"Grafikte üç çemberin çapları verilmiştir. K ile M çemberlerinin uzunlukları arasındaki fark kaç cm'dir? (π = 3 alınız.)","r":{"tur":"grafik","baslik":"Çaplar (cm)","veri":[["K",4],["L",6],["M",9]]},"sec":["15","5","30","9"],"a":"M: 3 × 9 = 27, K: 3 × 4 = 12. 27 − 12 = 15.","h":"3*9-3*4"},
+{"s":"Çapı 15 cm olan yuvarlak bir kutunun çevresine kurdele sarılıyor. Uçların üst üste gelmesi için 5 cm fazladan kurdele kesiliyor. Toplam kaç cm kurdele gerekir? (π = 3 alınız.)","sec":["50","45","60","95"],"a":"Çevre 3 × 15 = 45, fazlasıyla 45 + 5 = 50.","h":"3*15+5"},
+{"s":"Tekerinin çapı 50 cm olan bir bisiklet 1,5 km gidiyor. Teker kaç tam tur döner? (π = 3 alınız.)","sec":["1000","100","500","1500"],"a":"Bir tur 150 cm = 1,5 m. 1,5 km = 1500 m. 1500 ÷ 1,5 = 1000.","h":"1500/(3*50/100)","zor":true},
+{"s":"Bir traktörün ön tekerinin yarıçapı 40 cm, arka tekerinin yarıçapı 80 cm'dir. Ön teker 30 tur dönünce arka teker kaç tur döner? (Tekerler kaymıyor.)","r":{"tur":"emoji","m":"🚜"},"sec":["15","60","30","70"],"a":"Arka tekerin çevresi 2 kat olduğu için aynı yolda tur sayısı yarıya iner: 30 ÷ 2 = 15.","h":"30*40/80","zor":true},
+{"s":"Kenarı 12 cm olan kare biçiminde bükülmüş bir tel açılıp aynı telden çember yapılıyor. Çemberin yarıçapı kaç cm olur? (π = 3 alınız.)","sec":["8","16","6","12"],"a":"Telin boyu 4 × 12 = 48 cm. Çap 48 ÷ 3 = 16, yarıçap 8.","h":"4*12/3/2","zor":true},
+{"s":"Çapı 50 cm olan bir çemberin uzunluğunu Elif π = 3, Baran π = 3,14 alarak hesaplıyor. Sonuçları arasındaki fark kaç cm'dir?","sec":["7","14","0,14","3,5"],"a":"Elif 150, Baran 157 bulur. Fark 7 cm.","h":"3.14*50-3*50","zor":true},
+{"s":"Yarıçapı 11 cm olan bir davulun kenarına ip dolanacak. Bir tur için kaç cm ip gerekir? (π = 3 alınız.)","r":{"tur":"emoji","m":"🥁"},"sec":["66","33","22","99"],"a":"2 × 3 × 11 = 66.","h":"2*3*11"},
+{"s":"Uzunluğu 15 cm olan bir çemberin çapı kaç cm'dir? (π = 3 alınız.)","sec":["5","2,5","45","12"],"a":"15 ÷ 3 = 5.","h":"15/3"},
+{"s":"Bir madeni para masada kaymadan yuvarlanıp tam bir tur dönüyor. Aldığı yol neye eşittir?","sec":["Çevresine","Çapına","Yarıçapına","Çapının iki katına"],"a":"Kenarındaki bütün noktalar masaya birer kez değer; yol, çevrenin açılmış hâlidir."},
+{"s":"Çapı 3 dm olan bir tepsinin çevresi kaç cm'dir? (π = 3 alınız.)","sec":["90","9","900","45"],"a":"3 dm = 30 cm. 3 × 30 = 90.","h":"3*30"},
+{"s":"Şemada soru işaretinin yerine hangi sayı gelmelidir? (π = 3 alınız.)","r":{"tur":"akis","adim":["Yarıçap 9 cm","Çap 18 cm","Çevre ? cm"]},"sec":["54","27","108","21"],"a":"3 × 18 = 54.","h":"3*18"},
+{"s":"Bir çemberin yarıçapı 3 cm artırılırsa çevresi kaç cm artar? (π = 3 alınız.)","sec":["18","3","6","9"],"a":"Yarıçap 3 cm artınca çap 6 cm artar. Çevre 3 × 6 = 18 cm artar.","h":"3*2*3"},
+{"s":"Kalın bir ağaç gövdesinin çevresi şerit metreyle 1,2 m ölçülüyor. Gövdenin çapı yaklaşık kaç cm'dir? (π = 3 alınız.)","sec":["40","20","360","60"],"a":"1,2 m = 120 cm. 120 ÷ 3 = 40.","h":"120/3"},
+{"s":"30 cm uzunluğundaki bir kutuya üç eş yuvarlak kurabiye, birbirine değecek biçimde tam sığıyor. Üç kurabiyenin çevreleri toplamı kaç cm'dir? (π = 3 alınız.)","r":{"tur":"emoji","m":"🍪🍪🍪"},"sec":["90","30","45","180"],"a":"Her kurabiyenin çapı 30 ÷ 3 = 10 cm, çevresi 30 cm. Üçü 90 cm.","h":"3*(3*(30/3))"},
+{"s":"Çapı 8 m olan yuvarlak bir havuzun kenarından her yönde 1 m uzağa çember biçiminde çit çekiliyor. Çit kaç m uzunluktadır? (π = 3 alınız.)","sec":["30","27","24","54"],"a":"Çit çemberinin çapı iki yandan birer metre artar: 8 + 2 = 10 m. 3 × 10 = 30.","h":"3*(8+2)","zor":true},
+{"s":"Bahçe düzeltmede kullanılan silindirin çapı 70 cm'dir. Silindir 21 m'lik yolu geçerken kaç tam tur döner? (π = 3 alınız.)","sec":["10","30","100","5"],"a":"Bir tur 3 × 70 = 210 cm = 2,1 m. 21 ÷ 2,1 = 10.","h":"2100/(3*70)","zor":true},
+{"s":"A'dan B'ye 40 m var. Birinci yol, çapı 40 m olan bir yarım çemberdir. İkinci yol ise art arda gelen, çapları 20'şer metre olan iki yarım çemberdir. Yollar için hangisi doğrudur? (π = 3 alınız.)","sec":["İkisi de 60 m'dir","Birinci 60 m, ikinci 30 m'dir","Birinci 120 m, ikinci 60 m'dir","İkisi de 40 m'dir"],"a":"Birinci: 3 × 40 ÷ 2 = 60. İkinci: 2 × (3 × 20 ÷ 2) = 60.","zor":true},
+{"s":"Tabloda dört kapağın ölçüleri not edilmiş:\nMavi: çap 5 cm, çevre 15,8 cm\nSarı: çap 8 cm, çevre 25,1 cm\nYeşil: çap 10 cm, çevre 35,5 cm\nMor: çap 12 cm, çevre 37,6 cm\nHangi kapağın ölçümünde belirgin bir hata vardır?","sec":["Yeşil","Mavi","Sarı","Mor"],"a":"Çevre ÷ çap 3,14 dolayında olmalı. Yeşilde 35,5 ÷ 10 = 3,55 çıkar; öbürleri 3,14'e çok yakındır.","zor":true}
+]
+}

@@ -1,0 +1,922 @@
+{
+ "id": "6fen-08",
+ "ad": "Tohumun Çimlenmesi",
+ "simge": "🌰",
+ "ozet": "Tohumun çimlenmesi için gerekenleri öğrenecek, hipotez kurup bağımsız, bağımlı ve kontrol değişkenlerini belirleyeceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Mutfak dolabındaki kuru fasulyeler aylardır orada duruyor ama hiçbiri filiz vermiyor. Aynı fasulyeyi ıslak pamuğa koyarsan birkaç gün sonra ucundan minik bir kök çıkıyor. Ne değişti? Tohum “uyanmak” için doğru koşulları bekliyordu."
+  },
+  {
+   "t": "p",
+   "m": "Tohumun içinde bitki taslağı olan **embriyo** ve onun besin deposu vardır. Uygun koşullarda embriyonun büyümeye başlayıp tohum kabuğundan çıkmasına **çimlenme** denir. Genellikle önce **kök**, sonra **gövde ve ilk yapraklar** görünür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Tohum su alıp şişer",
+     "Kabuk çatlar, kök çıkar",
+     "Gövde yukarı uzar",
+     "İlk yapraklar açılır: fide"
+    ]
+   },
+   "alt": "Tohumun su almasından fide olmasına kadar dört adım"
+  },
+  {
+   "t": "baslik",
+   "m": "Çimlenme için üç koşul"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Koşul",
+    "Neden gerekli?",
+    "Yoksa ne olur?"
+   ],
+   "sat": [
+    [
+     "**Su (nem)**",
+     "Tohumu şişirir, kabuğu yumuşatır, embriyoyu harekete geçirir",
+     "Tohum beklemeye devam eder"
+    ],
+    [
+     "**Uygun sıcaklık**",
+     "Canlılık olayları çok soğukta yavaşlar, çok sıcakta bozulur",
+     "Çimlenme gecikir ya da olmaz"
+    ],
+    [
+     "**Oksijen**",
+     "Embriyo solunum yapar",
+     "Enerji elde edemez, çürüyebilir"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Peki ışık?** Çoğu tohum karanlıkta da çimlenir; toprağın altı zaten karanlıktır. Çünkü embriyo ilk günlerde kendi **besin deposunu** kullanır. Işık, yapraklar açıldıktan sonra fidenin besin yapması ve **büyümesi** için gerekir. Marul gibi kimi bitkilerin tohumları ise istisnadır, çimlenirken ışık da ister."
+  },
+  {
+   "t": "baslik",
+   "m": "Hipotez ve değişkenler"
+  },
+  {
+   "t": "p",
+   "m": "**Hipotez**, bir soruya verilen ve **deneyle sınanabilen** geçici cevaptır. Kolay kalıbı “... ise ... olur” cümlesidir: “Tohuma su verilirse çimlenir.” Hipotez yanlış da çıkabilir; bu başarısızlık değildir, yeni bir şey öğrenmişsindir."
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Bağımsız değişken**: Bilerek **değiştirdiğin** şey.",
+    "**Bağımlı değişken**: Sonucunu **gözlediğin, ölçtüğün** şey.",
+    "**Kontrol değişkeni**: Deney boyunca **aynı tuttuğun** şeyler."
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Azra suyun etkisini araştırıyor. İki kaba aynı cins onar fasulye koyuyor; birinin pamuğunu ıslatıyor, öbürünü kuru bırakıyor. İkisi de aynı odada. **Bağımsız değişken:** su. **Bağımlı değişken:** çimlenen tohum sayısı. **Kontrol değişkenleri:** tohumun cinsi ve sayısı, sıcaklık, ışık, kap, pamuk."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Azra'nın deneyi: çimlenen tohum sayısı",
+    "veri": [
+     [
+      "Islak pamuk",
+      9
+     ],
+     [
+      "Kuru pamuk",
+      0
+     ]
+    ]
+   },
+   "alt": "Islak pamukta 9, kuru pamukta 0 tohumun çimlendiğini gösteren sütun grafiği"
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir deneyde **yalnız bir şeyi değiştir**. Hem suyu hem sıcaklığı değiştirirsen sonucun hangisinden geldiğini bilemezsin. Oksijeni evde sınamaya çalışma: Tohumun çevresindeki havayı tam olarak ayırmak kolay değildir; bu koşulu bilgi olarak öğreniyoruz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cam kenarında tohum penceresi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Saydam bir bardağın içini ıslak kâğıt havluyla kapla. Havlu ile cam arasına dört fasulye yerleştir. Artık toprağın altında olup biteni **pencereden** izleyebilirsin."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "zaman",
+      "olay": [
+       [
+        "1. gün",
+        "Tohum su alır, şişer"
+       ],
+       [
+        "3. gün",
+        "Kabuk çatlar, kök görünür"
+       ],
+       [
+        "6. gün",
+        "Gövde yukarı kıvrılır"
+       ],
+       [
+        "9. gün",
+        "İlk yapraklar açılır"
+       ]
+      ]
+     },
+     "alt": "Fasulyenin yaklaşık olarak günlere göre değişimi"
+    },
+    {
+     "t": "p",
+     "m": "Günler yaklaşıktır; tohumun cinsine ve odanın sıcaklığına göre değişir. Her gün aynı saatte çiz, cetvelle kökün boyunu ölç. Tohumlardan birini **yan**, birini **ters** koy: Kök yine aşağı, gövde yukarı döner!"
+    },
+    {
+     "t": "p",
+     "m": "İkinci bir bardağı karanlık dolaba koy. İki bardakta da çimlenme görürsün. Birkaç gün sonra dolaptaki fide uzun, ince ve **soluk** olur. Böylece çimlenme ile **sonraki büyümenin** farklı şeyler istediğini kendi gözünle görürsün."
+    }
+   ],
+   "soru": {
+    "s": "Karanlık dolaptaki fasulye çimlendi ama fidesi soluk ve cılız oldu. Bundan ne çıkarılır?",
+    "sec": [
+     "Işık çimlenme için değil, sonraki büyüme için gerekti",
+     "Işık yalnız kökün çıkması için gerekti",
+     "Fasulye çimlenmek için suya gerek duymadı"
+    ],
+    "a": "Tohum besin deposuyla çimlendi. Yapraklar sağlıklı gelişip besin yapmak için ışık ister."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Dedemin nohut tarlası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran şubatta dedesine sordu: “Nohutları neden hemen ekmiyoruz? Yağmur da yağdı.” Dedesi elini toprağa soktu: “Su var ama toprak **buz gibi**. Tohum üşürse uyanmaz, beklerken çürür.”"
+    },
+    {
+     "t": "p",
+     "m": "Baharda toprak ısındı, ektiler. Bir köşede yağmur suyu günlerce göllendi. Her yer yeşerirken o köşe çıplak kaldı. Baran şaşırdı: “En çok su oradaydı!” Dedesi açıkladı: “Toprağın içinde hava kalmadı. Tohum da **nefes alır**.”"
+    },
+    {
+     "t": "p",
+     "m": "Baran defterine üç sözcük yazdı: su, sıcaklık, hava. Yanına da ekledi: “Üçünden **biri** eksikse öbür ikisi yetmiyor.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Çiftçinin toprağı ekimden önce kabartması da bu yüzden işe yarar: Kabaran toprağın aralarına **hava** dolar."
+    }
+   ],
+   "soru": {
+    "s": "Suyun göllendiği köşede tohumlar neden çimlenmedi?",
+    "sec": [
+     "Toprakta tohumun kullanacağı hava kalmadığı için",
+     "Su, tohumun kabuğunu hiç ıslatmadığı için",
+     "Tohumlar güneş ışığını göremediği için"
+    ],
+    "a": "Su, toprak tanelerinin arasındaki havanın yerini alır. Oksijensiz kalan tohum çürüyebilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den bir fikir: Büyümek için ne gerekir?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'de 2. yılda (6-7 yaş) tohum ve soğanların büyümesi **gözlenir**, büyümek için gerekenler araştırılır. Biz bunu 6. sınıfa uyarlayalım: Dört saksı kuralım ve doğru ikilileri karşılaştıralım."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Saksı",
+      "Su",
+      "Sıcaklık",
+      "Işık"
+     ],
+     "sat": [
+      [
+       "1",
+       "var",
+       "ılık",
+       "var"
+      ],
+      [
+       "2",
+       "**yok**",
+       "ılık",
+       "var"
+      ],
+      [
+       "3",
+       "var",
+       "**soğuk** (buzdolabı)",
+       "**yok**"
+      ],
+      [
+       "4",
+       "var",
+       "ılık",
+       "**yok**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Karşılaştırırken iki saksı arasında **yalnız bir** fark olmalı. 2'yi 1 ile karşılaştır: yalnız su farklı. 4'ü 1 ile karşılaştır: yalnız ışık farklı. Buzdolabının kapısı kapanınca içi karanlık olur; bu yüzden 3'ü 1 ile değil, karanlıktaki **4. saksıyla** karşılaştır: yalnız sıcaklık farklı."
+    },
+    {
+     "t": "p",
+     "m": "Sonucu görmeden önce tahminini yaz. Bilim insanları da önce hipotez kurar, sonra **kanıtın** ne dediğine bakar."
+    }
+   ],
+   "soru": {
+    "s": "Buzdolabındaki saksıyı neden karanlıktaki ılık saksıyla karşılaştırmalıyız?",
+    "sec": [
+     "Yalnız sıcaklıkları farklı olsun diye",
+     "Yalnız suları farklı olsun diye",
+     "Yalnız ışıkları farklı olsun diye"
+    ],
+    "a": "İkisi de karanlıkta ve sulu. Böylece sonucu değiştiren tek şey sıcaklık olur."
+   }
+  }
+ ],
+ "derin": [
+  "Tohum neden kuruyken bekler? Çünkü içindeki su çok azdır ve canlılık olayları neredeyse durmuştur. Bu durum bitki için büyük bir yarardır: Tohum kışı, kuraklığı bekleyerek geçirir. Yağmur gelip toprak ısındığında uyanır. Böylece fide, yaşama şansının en yüksek olduğu zamanda çıkar.",
+  "Kök nereye gideceğini gözü olmadan nasıl bilir? Bitkiler **yer çekimine** tepki verir: Kök yer çekimi yönünde, gövde tersine uzar. Yapraklanınca işe ışık da karışır, gövde ışığa yönelir. Bu yüzden tohumu ters ekmen genellikle sorun olmaz; kök yolunu bulur.",
+  "Neden on tohum kullanıyoruz da bir tohum yetmiyor? Tek tohum zayıf ya da cansız olabilir. O çimlenmezse nedenin koşul mu, tohum mu olduğunu bilemezsin. On tohumdan dokuzu çimlenirse sonuca daha çok güvenirsin. Deneyi birkaç kez **tekrarlamak** da aynı nedenle önemlidir.",
+  "Her tohumun istediği sıcaklık farklıdır. Buğday ve ıspanak serin toprakta da çimlenir, domates ve kavun ise daha sıcak toprak bekler. Çiftçilerin ekim takvimi bu bilgiye dayanır. Seralar da sıcaklığı ve nemi ayarlayarak tohuma uygun ortamı mevsim dışında sağlar.",
+  "Dünyanın bazı yerlerinde bitki tohumları soğuk ve kuru depolarda saklanır. Bunlara **tohum bankası** denir. Soğuk ve kuru ortamda tohum çimlenmez ama uzun süre canlı kalabilir. Bir bitki türü doğada azalırsa bu tohumlarla yeniden yetiştirilebilir. Çimlenmeyi **önlemeyi** bilmek de işe yarar!"
+ ],
+ "ornekler": [
+  {
+   "soru": "Kuru mercimek kavanozda aylarca durur ama çimlenmez. Eksik olan koşul hangisidir?",
+   "adimlar": [
+    "Kavanozda hava var, oda ılık.",
+    "Tohumlar kuru."
+   ],
+   "sonuc": "Su eksiktir."
+  },
+  {
+   "soru": "“Sıcaklık, nohudun çimlenme süresini etkiler mi?” sorusu için hipotez kur ve değişkenleri belirle.",
+   "adimlar": [
+    "Hipotez: “Ortam 5 °C yerine 20 °C olursa nohut daha kısa sürede çimlenir.”",
+    "Değiştirilen: sıcaklık, bağımsız değişken.",
+    "Ölçülen: çimlenme süresi, bağımlı değişken.",
+    "Aynı tutulanlar: nohut cinsi ve sayısı, su, kap, ışık."
+   ],
+   "sonuc": "Hipotez sınanabilir; her denemede yalnız sıcaklık değişir."
+  },
+  {
+   "soru": "Elif iki kap hazırladı. K: 10 fasulye, ıslak, ılık, aydınlık. L: 10 fasulye, kuru, soğuk, aydınlık. K'de çimlenme oldu. “Suyun etkisini buldum” diyebilir mi?",
+   "adimlar": [
+    "K ve L arasındaki farkları say: su ve sıcaklık.",
+    "İki şey birden değişmiş.",
+    "Sonuç sudan da sıcaklıktan da gelmiş olabilir."
+   ],
+   "sonuc": "Diyemez. L'yi de ılık yerde tutmalı, yalnız suyu değiştirmeliydi."
+  },
+  {
+   "soru": "Umut'un sonuçları: 5 °C'ta 1, 15 °C'ta 6, 25 °C'ta 9, 45 °C'ta 0 tohum çimlenmiş (her kapta 10 tohum). “Sıcaklık arttıkça çimlenme hep artar” denebilir mi?",
+   "adimlar": [
+    "5'ten 25 °C'a kadar sayı artmış: 1, 6, 9.",
+    "45 °C'ta sayı 0'a düşmüş.",
+    "Aşırı sıcak, tohuma zarar vermiş olabilir."
+   ],
+   "sonuc": "Denemez. Bu tohum için denenen sıcaklıklar içinde en uygunu 25 °C'tur."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Her tohumun çimlenmesi için ışık şarttır.",
+   "dogru": "Çoğu tohum karanlıkta da çimlenir. Işık asıl, yaprakları açılan fidenin büyümesi için gereklidir."
+  },
+  {
+   "yanlis": "Ne kadar çok su verilirse tohum o kadar iyi çimlenir.",
+   "dogru": "Aşırı su topraktaki havayı çıkarır. Oksijensiz kalan tohum çürüyebilir."
+  },
+  {
+   "yanlis": "Hipotez yanlış çıkarsa deney boşa gitmiştir.",
+   "dogru": "Yanlışlanan hipotez de bilgi verir. Önemli olan, deneyin adil yapılması ve sonucun dürüstçe yazılmasıdır."
+  },
+  {
+   "yanlis": "Bağımlı değişken, bizim değiştirdiğimiz değişkendir.",
+   "dogru": "Bizim değiştirdiğimiz bağımsız değişkendir. Bağımlı değişken ona bağlı olarak değişen, ölçtüğümüz sonuçtur."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Uygun koşullarda embriyonun büyümeye başlayıp tohumdan çıkmasına ne denir?",
+   "sec": [
+    "Çimlenme",
+    "Tozlaşma",
+    "Döllenme",
+    "Yayılma"
+   ],
+   "a": "Çimlenmede embriyo büyür ve kabuktan önce genellikle kök çıkar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌰 ➡️ 🌱"
+   }
+  },
+  {
+   "s": "Hangisi çimlenme için gerekli koşullardan biridir?",
+   "sec": [
+    "Uygun sıcaklık",
+    "Bol gübre",
+    "Renkli saksı",
+    "Rüzgâr"
+   ],
+   "a": "Çimlenme için su, uygun sıcaklık ve oksijen gerekir."
+  },
+  {
+   "s": "Çimlenen tohumda genellikle ilk görünen kısım hangisidir?",
+   "sec": [
+    "Kök",
+    "Çiçek",
+    "Yaprak",
+    "Meyve"
+   ],
+   "a": "Önce kök çıkıp suya ulaşır, ardından gövde ve yapraklar gelir."
+  },
+  {
+   "s": "Deneyde bilerek değiştirdiğimiz değişkene ne ad verilir?",
+   "sec": [
+    "Bağımsız değişken",
+    "Bağımlı değişken",
+    "Kontrol değişkeni",
+    "Hipotez"
+   ],
+   "a": "Araştırmacının değiştirdiği bağımsız, ölçtüğü bağımlı değişkendir."
+  },
+  {
+   "s": "Çimlenen embriyo ilk günlerde besinini nereden sağlar?",
+   "sec": [
+    "Tohumdaki besin deposundan",
+    "Güneş ışığından",
+    "Saksının kenarından",
+    "Taç yapraklarından"
+   ],
+   "a": "Yapraklar açılana kadar embriyo, tohumdaki hazır besini kullanır."
+  },
+  {
+   "s": "Hangi cümle deneyle sınanabilecek bir hipotezdir?",
+   "sec": [
+    "Sıcaklık artarsa fasulye daha erken çimlenir",
+    "Fasulye çok sevimli bir bitkidir",
+    "Fasulye yetiştirmek bence eğlencelidir",
+    "Fasulyeler keşke hemen çimlense"
+   ],
+   "a": "Hipotez gözlem ve ölçümle doğrulanabilir ya da yanlışlanabilir. Beğeni ve dilek sınanamaz."
+  },
+  {
+   "s": "Azra iki özdeş kaba aynı tohumlardan koydu, yalnız birini suladı. Aynı tuttuğu tohum cinsi hangi değişkendir?",
+   "sec": [
+    "Kontrol değişkeni",
+    "Bağımsız değişken",
+    "Bağımlı değişken",
+    "Değişken değildir"
+   ],
+   "a": "Deney boyunca aynı tutulan her etken kontrol değişkenidir."
+  },
+  {
+   "s": "Çoğu tohum toprağın altında, karanlıkta çimlenir. Bu bilgi neyi gösterir?",
+   "sec": [
+    "Çimlenme için ışığın çoğu tohumda gerekmediğini",
+    "Fidenin hiçbir zaman ışığa ihtiyaç duymadığını",
+    "Tohumların karanlıkta besin ürettiğini",
+    "Işığın tohumu her zaman çürüttüğünü"
+   ],
+   "a": "Tohum, besin deposuyla çimlenir. Fide ise yapraklandıktan sonra ışık ister."
+  },
+  {
+   "s": "Grafik, her birinde 10 tohum bulunan kaplardaki sonuçları gösteriyor. Kaplar yalnız sıcaklık bakımından farklıdır. Bu tohum için denenen en uygun sıcaklık hangisidir?",
+   "sec": [
+    "25 °C",
+    "5 °C",
+    "15 °C",
+    "45 °C"
+   ],
+   "a": "En çok tohum (9) 25 °C'ta çimlenmiştir. 45 °C bu tohum için fazla sıcaktır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Çimlenen tohum sayısı",
+    "veri": [
+     [
+      "5 °C",
+      1
+     ],
+     [
+      "15 °C",
+      5
+     ],
+     [
+      "25 °C",
+      9
+     ],
+     [
+      "45 °C",
+      0
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem'in deneyi: 1. kapta 10 nohut, ıslak pamuk, oda. 2. kapta 10 mercimek, kuru pamuk, oda. Suyun etkisini araştıran Kerem'in hatası nedir?",
+   "sec": [
+    "Tohumun cinsini de değiştirmiştir",
+    "Tohum sayısını eşit tutmuştur",
+    "İki kabı da odada bırakmıştır",
+    "İki kapta da pamuk kullanmıştır"
+   ],
+   "a": "Su ile birlikte tohum cinsi de farklı. Sonucun hangisinden geldiği anlaşılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Nehir saksısını her gün taşacak kadar suladı. Tohumları çimlenmedi, kazınca çürüdüklerini gördü. En uygun açıklama hangisidir?",
+   "sec": [
+    "Fazla su, tohumların oksijen almasını engellemiştir",
+    "Tohumlar yeterince su alamamıştır",
+    "Işık tohumlara doğrudan zarar vermiştir",
+    "Fazla su, toprağı çok ısıtmıştır"
+   ],
+   "a": "Toprağın boşlukları suyla dolunca hava kalmaz, embriyo solunum yapamaz.",
+   "zor": true
+  },
+  {
+   "s": "I. Su\nII. Işık\nIII. Oksijen\nIV. Uygun sıcaklık\nÇoğu tohumun çimlenmesi için hangileri gereklidir?",
+   "sec": [
+    "I, III ve IV",
+    "I, II ve III",
+    "II, III ve IV",
+    "I ve II"
+   ],
+   "a": "Su, oksijen ve uygun sıcaklık gerekir. Işık, çoğu tohumun çimlenmesinde şart değildir.",
+   "zor": true
+  },
+  {
+   "s": "Deneyde ölçülen ya da gözlenen sonuç hangi değişkendir?",
+   "sec": [
+    "Bağımlı değişken",
+    "Bağımsız değişken",
+    "Kontrol değişkeni",
+    "Sabit değişken"
+   ],
+   "a": "Sonuç, değiştirdiğimiz etkene bağlı olarak değişir; bu yüzden bağımlı denir."
+  },
+  {
+   "s": "Kavanozdaki kuru fasulyelerin çimlenmemesinin nedeni hangisidir?",
+   "sec": [
+    "Su almamaları",
+    "Işık almamaları",
+    "Gübre almamaları",
+    "Rüzgâr almamaları"
+   ],
+   "a": "Kavanozda hava vardır ve oda ılıktır; eksik olan sudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌰 ☀️ ❌💧"
+   }
+  },
+  {
+   "s": "Tohum su alınca ilk olarak ne olur?",
+   "sec": [
+    "Şişer ve kabuğu yumuşar",
+    "Yapraklarını açar",
+    "Çiçek oluşturur",
+    "Meyveye dönüşür"
+   ],
+   "a": "Su tohumu şişirir, kabuğu yumuşatır; sonra kök çıkar."
+  },
+  {
+   "s": "Hipotez ne demektir?",
+   "sec": [
+    "Deneyle sınanabilen geçici cevap",
+    "Deneyden sonra yazılan kesin kural",
+    "Deneyde kullanılan araçların listesi",
+    "Deneyde aynı tutulan koşullar"
+   ],
+   "a": "Hipotez deneyden önce kurulur ve sonuçlara göre desteklenir ya da reddedilir."
+  },
+  {
+   "s": "“Sıcaklık, çimlenme süresini etkiler mi?” deneyinde bağımsız değişken hangisidir?",
+   "sec": [
+    "Sıcaklık",
+    "Çimlenme süresi",
+    "Tohumun cinsi",
+    "Su miktarı"
+   ],
+   "a": "Araştırmacı sıcaklığı değiştirir, süreyi ölçer. Tohum ve su aynı tutulur."
+  },
+  {
+   "s": "Çimlenme aşamaları hangi seçenekte doğru sıralanmıştır?",
+   "sec": [
+    "Şişme, kökün çıkması, gövdenin uzaması",
+    "Kökün çıkması, şişme, gövdenin uzaması",
+    "Gövdenin uzaması, kökün çıkması, şişme",
+    "Şişme, gövdenin uzaması, kökün çıkması"
+   ],
+   "a": "Tohum önce su alıp şişer, sonra kök, ardından gövde görünür."
+  },
+  {
+   "s": "Karanlık dolapta çimlenen fidenin soluk ve cılız olmasının nedeni hangisidir?",
+   "sec": [
+    "Yaprakların ışık alamaması",
+    "Tohumun hiç su almaması",
+    "Kökün toprağa değmemesi",
+    "Tohumun çok büyük olması"
+   ],
+   "a": "Tohumun deposu bitince fide kendi besinini yapmak için ışığa gerek duyar."
+  },
+  {
+   "s": "Oksijenin çimlenmedeki görevi hangisidir?",
+   "sec": [
+    "Embriyonun solunumunda kullanılmak",
+    "Tohumun kabuğunu boyamak",
+    "Toprağa mineral eklemek",
+    "Tohumu rüzgârla taşımak"
+   ],
+   "a": "Embriyo solunum yaparak enerji elde eder; bunun için oksijen gerekir."
+  },
+  {
+   "s": "Baran, her birinde 20 tohum bulunan iki kaptan ılık olanda 18, soğuk olanda 5 tohumun çimlendiğini gördü. Ilık kapta kaç tohum daha fazla çimlenmiştir?",
+   "sec": [
+    "13",
+    "23",
+    "15",
+    "2"
+   ],
+   "a": "18 − 5 = 13 tohum. Kaplar yalnız sıcaklık bakımından farklıysa fark sıcaklıktan gelir.",
+   "h": "18-5",
+   "zor": true
+  },
+  {
+   "s": "Elif iki saksıda ışığın etkisini araştıracak. Hangi düzenek **adildir**?",
+   "sec": [
+    "Biri aydınlık, biri karanlık; sıcaklık ve su aynı",
+    "Biri aydınlık ve sulu, biri karanlık ve kuru",
+    "Biri aydınlık ve sıcak, biri karanlık ve soğuk",
+    "İkisi de aydınlık; sıcaklık ve su aynı"
+   ],
+   "a": "Yalnız araştırılan etken, yani ışık farklı olmalıdır. İki saksı da aydınlıkta olursa karşılaştırma yapılamaz.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un hipotezi: “Tohumlar yalnız aydınlıkta çimlenir.” Deneyinde aydınlıkta 9, karanlıkta 9 fasulye çimlendi. Umut ne yazmalıdır?",
+   "sec": [
+    "Sonuçlar hipotezimi desteklemedi",
+    "Sonuçlar hipotezimi doğruladı",
+    "Deneyim geçersiz, sonuçları sildim",
+    "Fasulyelerin suya ihtiyacı yokmuş"
+   ],
+   "a": "Karanlıkta da aynı sayıda tohum çimlenmiştir. Yanlış çıkan hipotez de dürüstçe yazılır.",
+   "zor": true
+  },
+  {
+   "s": "Tabloda iki kap var:\nK: 10 buğday, 50 mL su, 20 °C\nL: 10 buğday, 50 mL su, 8 °C\nBu deneyle hangi soruya cevap aranmaktadır?",
+   "sec": [
+    "Sıcaklık çimlenmeyi etkiler mi?",
+    "Su miktarı çimlenmeyi etkiler mi?",
+    "Tohum cinsi çimlenmeyi etkiler mi?",
+    "Tohum sayısı çimlenmeyi etkiler mi?"
+   ],
+   "a": "İki kap arasında farklı olan tek şey sıcaklıktır. Araştırılan bağımsız değişken odur.",
+   "zor": true
+  },
+  {
+   "s": "Deneyde aynı tutulan etkenlere ne denir?",
+   "sec": [
+    "Kontrol değişkeni",
+    "Bağımlı değişken",
+    "Bağımsız değişken",
+    "Deney sonucu"
+   ],
+   "a": "Kontrol değişkenleri aynı kalır; böylece sonuç yalnız değiştirdiğimiz etkene bağlanabilir."
+  },
+  {
+   "s": "Ekilen tohum ters konursa kök genellikle nereye uzar?",
+   "sec": [
+    "Aşağıya",
+    "Yukarıya",
+    "Yalnız sağa",
+    "Hiç uzamaz"
+   ],
+   "a": "Kök yer çekimi yönünde uzar. Tohum nasıl konursa konsun aşağı döner."
+  },
+  {
+   "s": "Toprağı ekimden önce kabartmanın çimlenmeye yararı hangisidir?",
+   "sec": [
+    "Toprağın arasına hava girmesi",
+    "Tohumun rengini koyulaştırması",
+    "Toprağın bütün suyunu çıkarması",
+    "Tohumun kabuğunu soyması"
+   ],
+   "a": "Havadaki oksijen, embriyonun solunumu için gereklidir."
+  },
+  {
+   "s": "Buzdolabının serin gözündeki nemli tohumların çok geç çimlenmesinin nedeni hangisidir?",
+   "sec": [
+    "Sıcaklığın düşük olması",
+    "Tohumun havasız kalması",
+    "Suyun fazla temiz olması",
+    "Tohumun besin deposunun olmaması"
+   ],
+   "a": "Düşük sıcaklıkta canlılık olayları yavaşlar, çimlenme gecikir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌰 💧 ❄️"
+   }
+  },
+  {
+   "s": "Boş bırakılan adıma hangisi gelmelidir?",
+   "sec": [
+    "Deney yapılır",
+    "Sonuç silinir",
+    "Saksı boyanır",
+    "Soru değiştirilir"
+   ],
+   "a": "Hipotez kurulduktan sonra deneyle sınanır, ardından veriler yorumlanır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Soru sorulur",
+     "Hipotez kurulur",
+     "?",
+     "Sonuç yorumlanır"
+    ]
+   }
+  },
+  {
+   "s": "“Su miktarı, fasulyenin çimlenmesini etkiler mi?” deneyinde hangisi kontrol değişkeni **olamaz**?",
+   "sec": [
+    "Verilen su miktarı",
+    "Fasulyenin cinsi",
+    "Odanın sıcaklığı",
+    "Saksının büyüklüğü"
+   ],
+   "a": "Su miktarı bilerek değiştirildiği için bağımsız değişkendir. Öbürleri aynı tutulmalıdır."
+  },
+  {
+   "s": "Bir deneyde kap başına tek tohum yerine on tohum kullanmak neden daha iyidir?",
+   "sec": [
+    "Cansız bir tohumun sonucu yanıltma olasılığı azalır",
+    "Tohumlar birbirine su vererek daha hızlı büyür",
+    "Daha çok değişkeni aynı anda değiştirebiliriz",
+    "Hipotez kurmamıza gerek kalmaz"
+   ],
+   "a": "Tek tohum bozuk olabilir. Çok tohumla sonuç daha güvenilir olur."
+  },
+  {
+   "s": "Hangi davranış tohumların **uzun süre çimlenmeden** saklanması için uygundur?",
+   "sec": [
+    "Kuru ve serin yerde tutmak",
+    "Nemli ve ılık yerde tutmak",
+    "Islak pamuğa sarmak",
+    "Sulanmış toprağa gömmek"
+   ],
+   "a": "Su ve uygun sıcaklık olmayınca tohum çimlenmez. Tohum bankaları da böyle çalışır."
+  },
+  {
+   "s": "Grafik, dört gün boyunca aynı fidenin boyunu gösteriyor. Boy en çok hangi iki gün arasında artmıştır?",
+   "sec": [
+    "7. ve 8. gün",
+    "5. ve 6. gün",
+    "6. ve 7. gün",
+    "5. ve 7. gün"
+   ],
+   "a": "5-6 arası 1 cm, 6-7 arası 2 cm, 7-8 arası 4 cm artmıştır. 5-7 arası ise 3 cm'dir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Fidenin boyu (cm)",
+    "veri": [
+     [
+      "5. gün",
+      2
+     ],
+     [
+      "6. gün",
+      3
+     ],
+     [
+      "7. gün",
+      5
+     ],
+     [
+      "8. gün",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra üç kap hazırlıyor: 1) ılık ve sulu, 2) ılık ve susuz, 3) soğuk ve sulu. Sıcaklığın etkisini görmek için hangi kapları karşılaştırmalıdır?",
+   "sec": [
+    "1 ve 3",
+    "1 ve 2",
+    "2 ve 3",
+    "Yalnız 3"
+   ],
+   "a": "1 ve 3'te su aynı, yalnız sıcaklık farklıdır. 1 ve 2 ise suyun etkisini gösterir.",
+   "zor": true
+  },
+  {
+   "s": "İki çiftçi aynı tohumu ekiyor. Biri şubatta 3 °C'taki toprağa, öbürü nisanda 15 °C'taki toprağa. İkisi de suluyor. İlk tarlada çimlenme çok az. Çiftçi gelecek yıl ne yapmalıdır?",
+   "sec": [
+    "Toprağın ısınmasını bekleyip ekmeli",
+    "Aynı tarihte daha çok su vermeli",
+    "Aynı tarihte daha çok gübre atmalı",
+    "Tohumu ekmeden önce kurutmalı"
+   ],
+   "a": "Su vardı, eksik olan uygun sıcaklıktı. Ekim zamanı toprağın ısısına göre seçilmelidir.",
+   "zor": true
+  },
+  {
+   "s": "I. Bağımlı değişkeni araştırmacı doğrudan ayarlar.\nII. Aynı deneyde yalnız bir bağımsız değişken olması sonucu yorumlamayı kolaylaştırır.\nIII. Hipotez deneyden önce kurulur.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Araştırmacının ayarladığı bağımsız değişkendir; I yanlıştır. Öbürleri doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Tohumun içindeki bitki taslağı hangisidir?",
+   "sec": [
+    "Embriyo",
+    "Kabuk",
+    "Besin deposu",
+    "Polen"
+   ],
+   "a": "Embriyo çimlenince kök, gövde ve yaprağa gelişir."
+  },
+  {
+   "s": "Hangisi bağımlı değişkene örnek olabilir?",
+   "sec": [
+    "Çimlenen tohum sayısı",
+    "Seçilen sıcaklık",
+    "Verilen su miktarı",
+    "Kullanılan tohum cinsi"
+   ],
+   "a": "Çimlenen tohum sayısı sonuçtur, sayılarak bulunur. Öbürlerini araştırmacı belirler."
+  },
+  {
+   "s": "Hipotez kalıbına uyan cümle hangisidir?",
+   "sec": [
+    "“Toprak ıslaksa nohut çimlenir.”",
+    "“Nohut nasıl çimlenir?”",
+    "“Nohutları tart.”",
+    "“Nohut ne güzel bir yiyecek!”"
+   ],
+   "a": "Hipotez bir neden ile beklenen sonucu bildirir. Öbürleri soru, yönerge ve beğenidir."
+  },
+  {
+   "s": "Çimlenen tohumun kökünün ilk görevlerinden biri hangisidir?",
+   "sec": [
+    "Topraktan su almak",
+    "Işığı yakalamak",
+    "Polen üretmek",
+    "Tohumu rüzgârda uçurmak"
+   ],
+   "a": "Kök su alır ve bitkiyi toprağa bağlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌱 💧"
+   }
+  },
+  {
+   "s": "Çimlenme ile fidenin büyümesi karşılaştırılıyor. Şemada yalnız fideye ait bölüme hangisi yazılmalıdır?",
+   "sec": [
+    "Işık gerekir",
+    "Su gerekir",
+    "Hava gerekir",
+    "Ilıklık gerekir"
+   ],
+   "a": "Su, hava ve uygun sıcaklık ikisinde de gerekir. Çoğu bitkide ışık, yapraklı fide için gereklidir.",
+   "r": {
+    "tur": "venn",
+    "a": "Çimlenme",
+    "b": "Fide büyümesi",
+    "ayriA": [
+     "Depo besin yeter"
+    ],
+    "ayriB": [
+     "?"
+    ],
+    "ortak": [
+     "Su",
+     "Hava",
+     "Uygun sıcaklık"
+    ]
+   }
+  },
+  {
+   "s": "Nehir'in yaptığı tabloda sütunlar şöyle: “Kap, sıcaklık, çimlenen tohum sayısı.” Bu tablodaki bağımsız ve bağımlı değişkenler sırasıyla hangileridir?",
+   "sec": [
+    "Sıcaklık, çimlenen tohum sayısı",
+    "Çimlenen tohum sayısı, sıcaklık",
+    "Kap, sıcaklık",
+    "Kap, çimlenen tohum sayısı"
+   ],
+   "a": "Sıcaklığı Nehir ayarlar, çimlenen tohumları sayar."
+  },
+  {
+   "s": "Çimlenme deneyinde oksijenin etkisi evde neden kolayca sınanmaz?",
+   "sec": [
+    "Tohumun çevresindeki havayı ayırmak zordur",
+    "Oksijen tohum için gerekli değildir",
+    "Oksijenin etkisi zaten ışıkla aynıdır",
+    "Tohumlar oksijeni kendi üretir"
+   ],
+   "a": "Hava her yerdedir. Tohumu yalnız oksijensiz bırakıp öbür koşulları aynı tutmak özel araç ister."
+  },
+  {
+   "s": "Ekili tarlada tohumların hemen hepsi çimlenmiş, yalnız taşlaşmış sert toprak bölümünde çimlenme az olmuştur. Bu bölümde hangi koşulun yetersiz kalmış olması **en olasıdır**?",
+   "sec": [
+    "Toprak aralarındaki hava",
+    "Tohumun içindeki embriyo",
+    "Tohumların sayısı",
+    "Fidelerin alacağı gölge"
+   ],
+   "a": "Sıkışmış toprakta boşluk azdır; hava ve su tohuma güç ulaşır."
+  },
+  {
+   "s": "Kerem'in verileri (her kapta 10 tohum):\nKuru: 0\nAz nemli: 7\nNemli: 9\nSu altında: 1\nBu verilerden hangi sonuç çıkarılır?",
+   "sec": [
+    "Su gereklidir ama fazlası çimlenmeyi azaltır",
+    "Su arttıkça çimlenme sürekli artar",
+    "Su, çimlenme için gerekli değildir",
+    "Tohumlar yalnız su altında çimlenir"
+   ],
+   "a": "Kuruda çimlenme yok, nemlide en çok, su altında çok azdır. Yani uygun miktar önemlidir.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki şema bir tohumu inceliyor. Soru işareti yerine ne yazılmalıdır?",
+   "sec": [
+    "Çimlenme gecikir",
+    "Çimlenme hızlanır",
+    "Çiçek açar",
+    "Tohum ışık üretir"
+   ],
+   "a": "Sıcaklık uygun değilse çimlenme gecikir ya da hiç gerçekleşmez.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Havalı toprakta canlı tohum"
+     },
+     {
+      "s": "karar",
+      "m": "Su var mı?",
+      "hayir": "Beklemeye devam"
+     },
+     {
+      "s": "karar",
+      "m": "Sıcaklık uygun mu?",
+      "hayir": "?"
+     },
+     {
+      "s": "uc",
+      "m": "Çimlenir"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut dört kap hazırladı. Kaplarda su, sıcaklık ve ışık şöyledir:\n1. var, 20 °C, aydınlık\n2. var, 20 °C, karanlık\n3. yok, 20 °C, aydınlık\n4. var, 4 °C, karanlık\nSıcaklığın etkisini görmek için hangi iki kap karşılaştırılmalıdır?",
+   "sec": [
+    "2 ve 4",
+    "1 ve 4",
+    "1 ve 3",
+    "3 ve 4"
+   ],
+   "a": "2 ve 4'te su var, ikisi de karanlıkta; yalnız sıcaklık farklı. 1 ve 4'te ışık da farklıdır.",
+   "zor": true
+  },
+  {
+   "s": "Elif, tohum paketindeki “10 tohumdan en az 8'i çimlenir” bilgisini sınıyor. 50 tohum ekiyor. Pakette yazana göre en az kaç tohumun çimlenmesini beklemelidir?",
+   "sec": [
+    "40",
+    "8",
+    "48",
+    "32"
+   ],
+   "a": "50 tohumda 5 tane onluk grup vardır: 5 × 8 = 40.",
+   "h": "50/10*8",
+   "zor": true
+  }
+ ]
+}

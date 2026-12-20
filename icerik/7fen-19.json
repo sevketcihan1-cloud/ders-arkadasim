@@ -1,0 +1,1308 @@
+{
+ "id": "7fen-19",
+ "ad": "Moleküller, Elementler ve Bileşikler",
+ "simge": "🧪",
+ "ozet": "Atomların nasıl molekül oluşturduğunu modelleyecek, saf bir maddenin element mi bileşik mi olduğunu içindeki atom çeşidine bakarak söyleyeceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yirmi dokuz harfle binlerce sözcük yazarsın. Doğa da buna benzer bir iş yapar: Yüz kadar atom çeşidini farklı biçimlerde bir araya getirip çevrendeki bütün maddeleri kurar."
+  },
+  {
+   "t": "p",
+   "m": "İki ya da daha çok atomun birleşerek oluşturduğu taneciğe **molekül** denir. Birleşen atomlar **aynı cins** de olabilir, **farklı cins** de. Soluduğun oksijenin bir molekülünde 2 oksijen atomu, suyun bir molekülünde 2 hidrojen ile 1 oksijen atomu vardır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0.5
+     ],
+     [
+      "O",
+      1.4,
+      0.5
+     ],
+     [
+      "O",
+      4.4,
+      0
+     ],
+     [
+      "H",
+      3.3,
+      1
+     ],
+     [
+      "H",
+      5.5,
+      1
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "alt": "Solda iki oksijen atomundan oluşan oksijen molekülü, sağda bir oksijen ve iki hidrojen atomundan oluşan su molekülü"
+  },
+  {
+   "t": "ipucu",
+   "m": "Model kuralı: **Aynı cins** atomlar aynı renk ve aynı büyüklükte, **farklı cins** atomlar farklı renkte ya da farklı büyüklükte yapılır. Resimlerimizde O oksijeni, H hidrojeni, C karbonu, N azotu gösterir. Gerçek atomların renkli toplar olmadığını unutma."
+  },
+  {
+   "t": "baslik",
+   "m": "Saf maddeyi ikiye ayıralım"
+  },
+  {
+   "t": "p",
+   "m": "Saf maddede yalnız tek çeşit madde bulunduğunu biliyorsun. Saf maddeler içlerindeki atom çeşidine göre ikiye ayrılır:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Element",
+    "Bileşik"
+   ],
+   "sat": [
+    [
+     "Atomları",
+     "**Tek cins**",
+     "En az **iki farklı cins**"
+    ],
+    [
+     "Nasıl oluşur?",
+     "Aynı cins atomlar bir aradadır",
+     "Farklı cins atomlar **belirli oranda** birleşir"
+    ],
+    [
+     "Örnek",
+     "Oksijen, azot, demir, bakır",
+     "Su, karbondioksit, etil alkol"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Etil alkol, temizlikte kullanılan kolonyanın ve dezenfektanın içindeki maddedir; karbon, hidrojen ve oksijen atomlarından oluşur."
+  },
+  {
+   "t": "p",
+   "m": "**Belirli oran** şu demektir: Suyun her molekülünde hep 2 hidrojene karşılık 1 oksijen vardır. Bardaktaki su da denizden damıtılan su da aynıdır. Oran değişirse ortaya çıkan madde artık su olmaz."
+  },
+  {
+   "t": "baslik",
+   "m": "İki önemli uyarı"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Her element molekül yapılı değildir.** Oksijen ve azot iki atomlu moleküllerden oluşur. Demir ve bakırda ise atomlar, ayrı moleküller kurmadan düzenli biçimde yan yana dizilir.",
+    "**Her molekül bileşik değildir.** Oksijen molekülünde tek cins atom vardır; oksijen elementtir."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "Fe",
+      0,
+      0
+     ],
+     [
+      "Fe",
+      1.4,
+      0
+     ],
+     [
+      "Fe",
+      2.8,
+      0
+     ],
+     [
+      "Fe",
+      0,
+      1.4
+     ],
+     [
+      "Fe",
+      1.4,
+      1.4
+     ],
+     [
+      "Fe",
+      2.8,
+      1.4
+     ],
+     [
+      "N",
+      5,
+      0.7
+     ],
+     [
+      "N",
+      6.4,
+      0.7
+     ]
+    ],
+    "bag": [
+     [
+      6,
+      7
+     ]
+    ]
+   },
+   "alt": "Solda yan yana dizilmiş demir atomları, sağda iki atomlu azot molekülü; ikisi de element"
+  },
+  {
+   "t": "ornek",
+   "m": "Hidrojen yanan, oksijen yanmaya yardım eden bir gazdır. Birleşince oluşan **su** ise birçok yangını söndürmeye yarar. Demek ki bileşik, kendisini oluşturan elementlerin **özelliklerini göstermez**; yeni bir maddedir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Hamurdan moleküller",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Beyaz, kırmızı ve siyah oyun hamuru al. Beyazdan küçük toplar (hidrojen), kırmızı (oksijen) ve siyahtan (karbon) daha büyük toplar yap. Kürdanları yetişkin gözetiminde kullan ya da topları birbirine bastır."
+    },
+    {
+     "t": "p",
+     "m": "Önce iki kırmızıyı birleştir: oksijen. Sonra bir siyahın iki yanına birer kırmızı koy: karbondioksit."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "molekul",
+      "at": [
+       [
+        "O",
+        0,
+        0
+       ],
+       [
+        "C",
+        1.5,
+        0
+       ],
+       [
+        "O",
+        3,
+        0
+       ]
+      ],
+      "bag": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "alt": "Karbondioksit molekülü modeli: ortada bir karbon, iki yanında birer oksijen"
+    },
+    {
+     "t": "ipucu",
+     "m": "Modeli kurunca **renkleri say**: Tek renkse element, iki ya da daha çok renkse bileşik. Top sayısı değil, renk sayısı karar verir!"
+    }
+   ],
+   "soru": {
+    "s": "Beş kırmızı top iki ikişer birleşti, biri arttı. Ortadaki modeller için hangisi doğrudur?",
+    "sec": [
+     "Tek renk olduğu için hepsi oksijen elementini gösterir",
+     "Çift oldukları için bileşik molekülüdür",
+     "Beş top olduğu için beş farklı elementtir"
+    ],
+    "a": "Kararı top sayısı değil, atom çeşidi verir. Yalnız kırmızı var."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Düğme kutusu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir, anneannesinin düğme kutusunu boşalttı. Önce **yalnız mavi** düğmeleri ayırdı. Bazılarını tek tek bıraktı, bazılarını ikişer ikişer ipe dizdi. “Hepsi mavi, düğme çeşidi **tek**.” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Sonra her ipe **iki beyaz, bir kırmızı** düğme dizmeye başladı. On ip yaptı. Hepsi aynı kurala göreydi. Kardeşi bir ipe üçüncü beyazı takınca Nehir durdurdu: “O artık benim kolyemden değil!”"
+    },
+    {
+     "t": "p",
+     "m": "Mavi düğmeler **element** gibidir: İster tek tek ister ikişerli, çeşit tektir. Kurallı kolyeler **bileşik** gibidir: Farklı çeşitler **belirli oranda** dizilmiştir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Benzetmenin eksiği: Düğme dizilince yine düğmedir. Atomlar birleşip bileşik oluşturunca ise özellikleri bambaşka yeni bir madde ortaya çıkar."
+    }
+   ],
+   "soru": {
+    "s": "Kardeşinin eklediği üçüncü beyaz düğme hangi kuralı bozdu?",
+    "sec": [
+     "Belirli oran kuralını",
+     "Aynı renk kuralını",
+     "Saydamlık kuralını"
+    ],
+    "a": "Bileşikte atomlar belirli oranda birleşir. Oran değişince madde değişir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Modelden maddeye",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'da molekül, element ve bileşik 7. sınıfta aynı ünitede işlenir; 7-9. sınıflardaki kimya dersinde molekül modelleri kurulup incelenir. Biz de modelden yola çıkıp maddeyi tanıyalım."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "molekul",
+      "at": [
+       [
+        "N",
+        1.5,
+        0
+       ],
+       [
+        "H",
+        0.2,
+        1
+       ],
+       [
+        "H",
+        2.8,
+        1
+       ],
+       [
+        "H",
+        1.5,
+        1.6
+       ]
+      ],
+      "bag": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     },
+     "alt": "Bir azot ve üç hidrojen atomundan oluşan amonyak molekülü modeli"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sorulacak soru",
+      "Bu modelde yanıt"
+     ],
+     "sat": [
+      [
+       "Kaç atom var?",
+       "4"
+      ],
+      [
+       "Kaç **çeşit** atom var?",
+       "2 (azot, hidrojen)"
+      ],
+      [
+       "Element mi, bileşik mi?",
+       "Bileşik"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Aynı üç soruyu kendi kurduğun modellere de sor. ‘Kaç atom’ ile ‘kaç çeşit’ sorularını karıştırmamak, bu konunun yarısıdır."
+    }
+   ],
+   "soru": {
+    "s": "Bir modelde 6 atom ve 1 çeşit atom var. Bu madde hangisidir?",
+    "sec": [
+     "Element",
+     "Bileşik",
+     "Ne element ne bileşik"
+    ],
+    "a": "Atom sayısı kaç olursa olsun tek çeşit atom varsa madde elementtir."
+   }
+  }
+ ],
+ "derin": [
+  "Bileşik neden elementlerine benzemez? Çünkü maddenin özelliklerini yalnız hangi atomların bulunduğu değil, atomların **nasıl birleştiği** de belirler. Atomlar birleşince elektronlarının düzeni değişir. Aynı tuğlalarla köprü de kurulur duvar da; tuğla aynıdır ama ortaya çıkan şeyin işi başkadır.",
+  "Sofra tuzu bir bileşiktir: sodyum ve klordan oluşur. Ama tuzun içinde **ayrı ayrı moleküller yoktur**. Sodyum ve klor tanecikleri, her yöne uzayan düzenli bir yapıda bire bir oranda sıralanır. Bu yüzden ‘tuz molekülü’ demek doğru olmaz. Demek ki bileşiklerin hepsi de molekül yapılı değildir.",
+  "Helyum gibi bazı elementlerin atomları tek tek dolaşır, birbiriyle birleşmez. Oksijen ve azot atomları ikişerli gezer. Demirde ise sayısız atom yan yana dizilir. Üçü de elementtir. Elementi element yapan, atomların dizilişi değil **tek cins** oluşudur.",
+  "Bir bileşik, süzerek ya da eleyerek elementlerine ayrılamaz; çünkü atomlar birbirine bağlıdır. Su, uygun araçlarla içinden elektrik akımı geçirilerek hidrojen ve oksijene ayrılabilir. Bu işlem laboratuvarda uzman gözetiminde yapılır. Elementler ise daha basit bir maddeye böyle ayrılamaz."
+ ],
+ "ornekler": [
+  {
+   "soru": "Bir madde yalnız bakır atomlarından oluşuyor. Element mi, bileşik mi?",
+   "adimlar": [
+    "Atom çeşidi: bir.",
+    "Tek cins atomdan oluşan saf madde elementtir."
+   ],
+   "sonuc": "Element"
+  },
+  {
+   "soru": "Bir karbondioksit molekülünde 1 karbon, 2 oksijen atomu var. 5 molekülde toplam kaç atom bulunur?",
+   "adimlar": [
+    "Bir molekülde 1 + 2 = 3 atom var.",
+    "5 molekülde 5 × 3 = 15 atom var."
+   ],
+   "sonuc": "15 atom (5 karbon, 10 oksijen)"
+  },
+  {
+   "soru": "Elinde 8 hidrojen ve 3 oksijen atomu modeli var. En çok kaç su molekülü kurarsın, ne artar?",
+   "adimlar": [
+    "Her su molekülüne 2 hidrojen ve 1 oksijen gerekir.",
+    "3 oksijen en çok 3 moleküle yeter.",
+    "3 molekül 3 × 2 = 6 hidrojen kullanır.",
+    "8 − 6 = 2 hidrojen artar."
+   ],
+   "sonuc": "3 su molekülü; 2 hidrojen artar."
+  },
+  {
+   "soru": "Baran üç resim çizdi. K: ikişerli aynı renk toplar. L: ayrı duran aynı renk toplar. M: bir siyah, iki kırmızıdan oluşan üçlüler. Hangileri element, hangileri molekül içerir?",
+   "adimlar": [
+    "Element için renk çeşidine bak: K ve L tek renk.",
+    "Molekül için birleşmiş atomlara bak: K ve M'de atomlar birleşmiş.",
+    "M iki renk olduğu için bileşiktir."
+   ],
+   "sonuc": "Element: K ve L. Molekül içeren: K ve M. Yani K hem element hem molekül yapılıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "‘Molekül varsa bileşiktir’ demek.",
+   "dogru": "Oksijen molekül yapılıdır ama **elementtir**. Bileşik için en az iki **farklı cins** atom gerekir."
+  },
+  {
+   "yanlis": "Her elementin molekül yapılı olduğunu sanmak.",
+   "dogru": "Demir ve bakırda atomlar ayrı moleküller oluşturmaz; yan yana dizilir."
+  },
+  {
+   "yanlis": "Atom sayısı ile atom çeşidini karıştırmak.",
+   "dogru": "Su molekülünde **3 atom** ama **2 çeşit** atom vardır. Sınıflandırırken çeşide bak."
+  },
+  {
+   "yanlis": "Bileşiğin, kendisini oluşturan elementler gibi davranacağını beklemek.",
+   "dogru": "Hidrojen yanıcıdır, oksijen yakıcıdır; ikisinden oluşan su yanmaz. Bileşik yeni özellikli bir maddedir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "İki ya da daha çok atomun birleşerek oluşturduğu taneciğe ne denir?",
+   "sec": [
+    "Molekül",
+    "Proton",
+    "Çekirdek",
+    "Element"
+   ],
+   "a": "Birleşmiş atomlardan oluşan tanecik moleküldür."
+  },
+  {
+   "s": "Tek cins atomdan oluşan saf maddeye ne ad verilir?",
+   "sec": [
+    "Element",
+    "Bileşik",
+    "Çözelti",
+    "Elektron"
+   ],
+   "a": "Demir, bakır, oksijen ve azot gibi tek cins atomlu saf maddeler elementtir."
+  },
+  {
+   "s": "Hangisi bileşiktir?",
+   "sec": [
+    "Su",
+    "Demir",
+    "Oksijen",
+    "Bakır"
+   ],
+   "a": "Su, hidrojen ve oksijen atomlarının belirli oranda birleşmesiyle oluşur."
+  },
+  {
+   "s": "Resimdeki molekülde kaç atom vardır?",
+   "sec": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "a": "Bir karbon ve iki oksijen: toplam 3 atom. Atom çeşidi ise 2'dir.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      0
+     ],
+     [
+      "O",
+      3,
+      0
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Model yaparken aynı cins atomlar nasıl gösterilmelidir?",
+   "sec": [
+    "Aynı renk ve aynı büyüklükte",
+    "Aynı renk ve farklı büyüklükte",
+    "Farklı renk ve aynı büyüklükte",
+    "Farklı renk ve farklı büyüklükte"
+   ],
+   "a": "Modele bakan kişi aynı cins atomları tanıyabilsin diye renk ve büyüklük aynı tutulur."
+  },
+  {
+   "s": "Demir neden elementtir?",
+   "sec": [
+    "Yalnız demir atomlarından oluştuğu için",
+    "Katı ve sert olduğu için",
+    "Doğada bulunduğu için",
+    "Molekül yapılı olduğu için"
+   ],
+   "a": "Element olmanın ölçütü tek cins atomdan oluşmaktır. Demirde ayrı moleküller bulunmaz."
+  },
+  {
+   "s": "Su molekülünde kaç çeşit atom vardır?",
+   "sec": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "a": "Hidrojen ve oksijen: 2 çeşit. Atom sayısı ise 3'tür."
+  },
+  {
+   "s": "Hangisinde yalnız elementler verilmiştir?",
+   "sec": [
+    "Azot, demir, bakır",
+    "Su, azot, demir",
+    "Oksijen, karbondioksit, bakır",
+    "Etil alkol, oksijen, azot"
+   ],
+   "a": "Su, karbondioksit ve etil alkol farklı cins atomlar içerir; onlar bileşiktir."
+  },
+  {
+   "s": "Resimde iki tür tanecik var. Bunlar için hangisi doğrudur?",
+   "sec": [
+    "Soldaki element, sağdaki bileşik molekülüdür",
+    "Soldaki bileşik, sağdaki element molekülüdür",
+    "İkisi de element molekülüdür",
+    "İkisi de bileşik molekülüdür"
+   ],
+   "zor": true,
+   "a": "Soldakinde yalnız azot var: element. Sağdakinde azot ve hidrojen var: bileşik.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "N",
+      0,
+      0.8
+     ],
+     [
+      "N",
+      1.4,
+      0.8
+     ],
+     [
+      "N",
+      4.9,
+      0
+     ],
+     [
+      "H",
+      3.6,
+      1
+     ],
+     [
+      "H",
+      6.2,
+      1
+     ],
+     [
+      "H",
+      4.9,
+      1.6
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Elif'in elinde 10 hidrojen ve 4 oksijen atomu modeli var. En çok kaç su molekülü kurabilir?",
+   "sec": [
+    "4",
+    "5",
+    "10",
+    "14"
+   ],
+   "zor": true,
+   "a": "Her molekül 2 hidrojen, 1 oksijen ister. Hidrojen 5 moleküle yeter ama oksijen yalnız 4'e yeter."
+  },
+  {
+   "s": "Üç öğrenci konuşuyor.\nAda: “Her molekül bileşiktir.”\nCan: “Her bileşikte en az iki çeşit atom vardır.”\nEge: “Her element molekül yapılıdır.”\nKim haklıdır?",
+   "sec": [
+    "Yalnız Can",
+    "Yalnız Ada",
+    "Ada ve Ege",
+    "Can ve Ege"
+   ],
+   "zor": true,
+   "a": "Oksijen molekülü bileşik değildir (Ada yanlış). Demir molekül yapılı değildir (Ege yanlış)."
+  },
+  {
+   "s": "Hidrojen yanan bir gaz, oksijen yanmaya yardım eden bir gazdır. İkisinden oluşan su ise sıvıdır ve yanmaz. Buradan hangi sonuç çıkar?",
+   "sec": [
+    "Bileşik, elementlerinden farklı özellikler taşır",
+    "Bileşik, elementlerinin bütün özelliklerini taşır",
+    "Su, hidrojen ile oksijenin karışmış hâlidir",
+    "Su oluşurken atomlar yok olmuştur"
+   ],
+   "zor": true,
+   "a": "Atomlar yok olmaz, birleşir. Ortaya çıkan madde yeni özellikler gösterir."
+  },
+  {
+   "s": "Azot gazının bir molekülünde kaç azot atomu vardır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Azot, oksijen gibi iki atomlu moleküllerden oluşur."
+  },
+  {
+   "s": "Hangi madde bakırla aynı gruba (element) girer?",
+   "sec": [
+    "Oksijen",
+    "Karbondioksit",
+    "Su",
+    "Etil alkol"
+   ],
+   "a": "Oksijen de bakır gibi tek cins atom içerir."
+  },
+  {
+   "s": "Resimdeki madde için hangisi doğrudur?",
+   "sec": [
+    "Elementtir, atomları ayrı moleküller kurmamıştır",
+    "Bileşiktir, atomları iki çeşittir",
+    "Elementtir, ikişerli moleküllerden oluşur",
+    "Bileşiktir, çünkü çok sayıda atomu vardır"
+   ],
+   "a": "Bütün atomlar bakır; aralarında ikişerli ya da üçerli gruplar yok, düzenli biçimde dizilmişler.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "Cu",
+      0,
+      0
+     ],
+     [
+      "Cu",
+      1.4,
+      0
+     ],
+     [
+      "Cu",
+      2.8,
+      0
+     ],
+     [
+      "Cu",
+      0,
+      1.4
+     ],
+     [
+      "Cu",
+      1.4,
+      1.4
+     ],
+     [
+      "Cu",
+      2.8,
+      1.4
+     ],
+     [
+      "Cu",
+      0,
+      2.8
+     ],
+     [
+      "Cu",
+      1.4,
+      2.8
+     ],
+     [
+      "Cu",
+      2.8,
+      2.8
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Etil alkol karbon, hidrojen ve oksijen atomlarından oluşur. Etil alkol nedir?",
+   "sec": [
+    "Bileşik",
+    "Element",
+    "Tek bir atom",
+    "Proton"
+   ],
+   "a": "Üç farklı cins atom içeren saf maddedir; yani bileşiktir."
+  },
+  {
+   "s": "Bileşik oluşurken atomlar nasıl bir araya gelir?",
+   "sec": [
+    "Belirli oranda birleşerek",
+    "İstenilen her oranda karışarak",
+    "Yalnız aynı cinsler birleşerek",
+    "Atomlar eriyip yok olarak"
+   ],
+   "a": "Her bileşikte farklı cins atomların oranı bellidir. Suda hep 2 hidrojene 1 oksijen düşer."
+  },
+  {
+   "s": "4 karbondioksit molekülünde kaç oksijen atomu vardır?",
+   "sec": [
+    "8",
+    "4",
+    "12",
+    "2"
+   ],
+   "a": "Her molekülde 2 oksijen atomu var: 4 × 2 = 8.",
+   "h": "4*2"
+  },
+  {
+   "s": "Bir saf maddenin element mi bileşik mi olduğunu anlamak için hangi soru sorulmalıdır?",
+   "sec": [
+    "Kaç çeşit atomu var?",
+    "Toplam kaç atomu var?",
+    "Hangi hâlde bulunuyor?",
+    "Rengi nasıl görünüyor?"
+   ],
+   "a": "Sınıflandırmanın ölçütü atom çeşididir. Hâl, renk ve atom sayısı ayırt ettirmez."
+  },
+  {
+   "s": "Resimde kaç molekül vardır?",
+   "sec": [
+    "4",
+    "8",
+    "2",
+    "1"
+   ],
+   "a": "İkişer ikişer birleşmiş dört çift var: 4 molekül, 8 atom.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "O",
+      1.4,
+      0
+     ],
+     [
+      "O",
+      4,
+      0
+     ],
+     [
+      "O",
+      5.4,
+      0
+     ],
+     [
+      "O",
+      0,
+      2
+     ],
+     [
+      "O",
+      1.4,
+      2
+     ],
+     [
+      "O",
+      4,
+      2
+     ],
+     [
+      "O",
+      5.4,
+      2
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Kerem dört kavanozdaki saf maddeyi tabloya yazdı (atom çeşidi – bir molekülündeki atom sayısı):\nK: 1 – 2\nL: 2 – 3\nM: 3 – 9\nN: 1 – 3\nHangileri bileşiktir?",
+   "sec": [
+    "L ve M",
+    "K ve N",
+    "K ve L",
+    "M ve N"
+   ],
+   "zor": true,
+   "a": "Bileşikte en az iki çeşit atom olur: L (2) ve M (3). N'de üç atom var ama hepsi aynı cinstir."
+  },
+  {
+   "s": "Kırmızı toplar oksijeni, beyaz toplar hidrojeni gösteriyor. Umut bir moleküle 2 beyaz, 2 kırmızı top koyup “Bu su.” diyor. En doğru yorum hangisidir?",
+   "sec": [
+    "Su değildir; suda 2 hidrojene 1 oksijen düşer",
+    "Sudur; içinde hidrojen ve oksijen vardır",
+    "Su değildir; suda oksijen bulunmaz",
+    "Elementtir; toplar eşit sayıdadır"
+   ],
+   "zor": true,
+   "a": "Aynı iki element farklı oranda birleşirse başka bir bileşik oluşur. Suyun oranı 2'ye 1'dir."
+  },
+  {
+   "s": "Aynı madde iki yerde inceleniyor: Deniz suyu damıtılarak elde edilen saf su ve kardan elde edilen saf su. Moleküllerindeki hidrojen ve oksijen oranı için ne beklenir?",
+   "sec": [
+    "İkisinde de 2'ye 1'dir",
+    "Denizden gelende hidrojen daha fazladır",
+    "Kardan gelende oksijen daha fazladır",
+    "Her molekülde oran değişir"
+   ],
+   "zor": true,
+   "a": "Saf suyun her molekülünde 2 hidrojen, 1 oksijen bulunur. Suyun nereden geldiği bunu değiştirmez."
+  },
+  {
+   "s": "Karar şemasında soru işaretine hangisi gelmelidir?",
+   "sec": [
+    "Element",
+    "Bileşik",
+    "Molekül",
+    "Saf olmayan madde"
+   ],
+   "zor": true,
+   "a": "Saf maddede farklı cins atom yoksa, yani tek cins atom varsa madde elementtir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Saf madde"
+     },
+     {
+      "s": "karar",
+      "m": "Farklı cins atom var mı?",
+      "hayir": "?"
+     },
+     {
+      "s": "uc",
+      "m": "Bileşik"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Hangisi farklı cins atomlardan oluşan bir moleküldür?",
+   "sec": [
+    "Karbondioksit molekülü",
+    "Oksijen molekülü",
+    "Azot molekülü",
+    "Hidrojen molekülü"
+   ],
+   "a": "Karbondioksitte karbon ve oksijen vardır. Ötekilerin her biri iki aynı atomdan oluşur."
+  },
+  {
+   "s": "Demir ile oksijen arasındaki fark hangisidir?",
+   "sec": [
+    "Oksijen molekül yapılıdır, demir değildir",
+    "Demir elementtir, oksijen bileşiktir",
+    "Oksijen saf maddedir, demir değildir",
+    "Demir iki çeşit, oksijen tek çeşit atomludur"
+   ],
+   "a": "İkisi de elementtir. Oksijen atomları ikişerli moleküller kurar, demir atomları yan yana dizilir."
+  },
+  {
+   "s": "Resimdeki model hangi maddeyi gösterir?",
+   "sec": [
+    "Su",
+    "Karbondioksit",
+    "Oksijen",
+    "Azot"
+   ],
+   "a": "Bir oksijene bağlı iki hidrojen var: su molekülü.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      1.3,
+      0
+     ],
+     [
+      "H",
+      0.1,
+      1
+     ],
+     [
+      "H",
+      2.5,
+      1
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hangi ifade **yanlıştır**?",
+   "sec": [
+    "Bileşikler tek cins atomdan oluşur",
+    "Elementler saf maddedir",
+    "Bileşikler saf maddedir",
+    "Su bir bileşiktir"
+   ],
+   "a": "Bileşiklerde en az iki farklı cins atom bulunur."
+  },
+  {
+   "s": "Modelde kırmızı ve beyaz toplardan oluşan beş aynı üçlü var. Bir üçlüde 1 kırmızı, 2 beyaz top bulunuyor. Toplam kaç beyaz top kullanılmıştır?",
+   "sec": [
+    "10",
+    "5",
+    "15",
+    "2"
+   ],
+   "a": "Her üçlüde 2 beyaz: 5 × 2 = 10.",
+   "h": "5*2"
+  },
+  {
+   "s": "Sofra tuzu sodyum ve klordan oluşur ama içinde ayrı moleküller bulunmaz. Buna göre sofra tuzu için hangisi söylenir?",
+   "sec": [
+    "Molekül yapılı olmayan bir bileşiktir",
+    "Molekül yapılı bir elementtir",
+    "Molekülü olmadığı için elementtir",
+    "Tek cins atomdan oluşmuştur"
+   ],
+   "a": "İki farklı cins element içerdiği için bileşiktir. Molekül yapılı olmak bileşik olmanın şartı değildir."
+  },
+  {
+   "s": "Havadaki iki gaz için bilgi: Biri 2 azot atomlu, öteki 1 karbon ve 2 oksijen atomlu moleküllerden oluşuyor. Hangi sınıflandırma doğrudur?",
+   "sec": [
+    "Birincisi element, ikincisi bileşik",
+    "Birincisi bileşik, ikincisi element",
+    "İkisi de element",
+    "İkisi de bileşik"
+   ],
+   "a": "Azot gazında tek cins, karbondioksitte iki cins atom vardır."
+  },
+  {
+   "s": "Bir modelde yeni kanıt öğreniliyor: Maddenin molekülünde sanılandan bir hidrojen atomu daha varmış. Modeli yapan öğrenci ne yapmalıdır?",
+   "sec": [
+    "Modele bir hidrojen eklemeli",
+    "Modeli değiştirmeden saklamalı",
+    "Bütün atomları aynı renge boyamalı",
+    "Oksijen toplarını küçültmeli"
+   ],
+   "a": "Bilimsel model, yeni kanıta göre yenilenir."
+  },
+  {
+   "s": "Resimdeki tanecikleri inceleyen Azra üç not yazdı.\nI. Toplam 3 molekül var.\nII. İki çeşit molekül var.\nIII. Bütün moleküller bileşik molekülüdür.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "zor": true,
+   "a": "İki oksijen molekülü ve bir su molekülü var: toplam 3 molekül, 2 çeşit. Oksijen molekülü element molekülüdür; III yanlış.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "O",
+      1.4,
+      0
+     ],
+     [
+      "O",
+      0,
+      2
+     ],
+     [
+      "O",
+      1.4,
+      2
+     ],
+     [
+      "O",
+      5,
+      0.5
+     ],
+     [
+      "H",
+      3.8,
+      1.5
+     ],
+     [
+      "H",
+      6.2,
+      1.5
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Grafik, bir bileşiğin bir molekülündeki atom sayılarını gösteriyor. Aynı bileşiğin 3 molekülünde toplam kaç atom bulunur?",
+   "sec": [
+    "27",
+    "9",
+    "12",
+    "18"
+   ],
+   "zor": true,
+   "a": "Bir molekülde 2 + 6 + 1 = 9 atom var. 3 molekülde 3 × 9 = 27.",
+   "h": "3*(2+6+1)",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bir moleküldeki atom sayısı",
+    "veri": [
+     [
+      "Karbon",
+      2
+     ],
+     [
+      "Hidrojen",
+      6
+     ],
+     [
+      "Oksijen",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Öğretmen bir bileşiğin yanlış anlatıldığı cümleyi soruyor. Hangisi düzeltilmelidir?",
+   "sec": [
+    "“Su yanar, çünkü içinde hidrojen vardır.”",
+    "“Karbondioksit, karbon ve oksijen içerir.”",
+    "“Suyun oluşması için iki element gerekir.”",
+    "“Etil alkolde üç çeşit atom vardır.”"
+   ],
+   "zor": true,
+   "a": "Bileşik, elementlerinin özelliğini göstermez. Hidrojen yanar ama su yanmaz."
+  },
+  {
+   "s": "Defne'nin kutusunda şu toplar var: 6 siyah (karbon), 8 kırmızı (oksijen). Yalnız karbondioksit modeli yapacak. Toplar bitince hangisi doğru olur?",
+   "sec": [
+    "4 molekül yapar, 2 karbon artar",
+    "6 molekül yapar, hiç top artmaz",
+    "4 molekül yapar, 2 oksijen artar",
+    "8 molekül yapar, 2 karbon artar"
+   ],
+   "zor": true,
+   "a": "Her molekül 1 karbon, 2 oksijen ister. 8 oksijen 4 moleküle yeter; 6 − 4 = 2 karbon artar."
+  },
+  {
+   "s": "Saf maddeler hangi iki gruba ayrılır?",
+   "sec": [
+    "Element ve bileşik",
+    "Proton ve nötron",
+    "Katı ve molekül",
+    "Atom ve çekirdek"
+   ],
+   "a": "Saf madde tek cins atomluysa element, farklı cins atomluysa bileşiktir."
+  },
+  {
+   "s": "Bir molekülde 1 karbon ve 1 oksijen atomu var. Bu madde için hangisi doğrudur?",
+   "sec": [
+    "2 atomlu bir bileşiktir",
+    "2 atomlu bir elementtir",
+    "1 atomlu bir elementtir",
+    "3 atomlu bir bileşiktir"
+   ],
+   "a": "İki atom var ve ikisi farklı cins: bileşik molekülü."
+  },
+  {
+   "s": "Resimdeki tanecikler tek tek dolaşan helyum atomlarıdır. Helyum için hangisi doğrudur?",
+   "sec": [
+    "Elementtir, molekül yapılı değildir",
+    "Bileşiktir, molekül yapılı değildir",
+    "Elementtir, iki atomlu moleküllüdür",
+    "Bileşiktir, atomları birleşmiştir"
+   ],
+   "a": "Tek cins atom: element. Atomlar birleşmediği için molekül yoktur.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "He",
+      0,
+      0
+     ],
+     [
+      "He",
+      2.5,
+      1
+     ],
+     [
+      "He",
+      5,
+      0.2
+     ],
+     [
+      "He",
+      1,
+      2.5
+     ],
+     [
+      "He",
+      4.2,
+      2.6
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Hangi eşleştirme **yanlıştır**?",
+   "sec": [
+    "Azot – bileşik",
+    "Bakır – element",
+    "Su – bileşik",
+    "Oksijen – element"
+   ],
+   "a": "Azot yalnız azot atomlarından oluşur; elementtir."
+  },
+  {
+   "s": "Şemanın ortak bölümüne hangisi yazılmalıdır?",
+   "sec": [
+    "saf maddedir",
+    "tek cins atomludur",
+    "farklı cins atomludur",
+    "hep molekül yapılıdır"
+   ],
+   "a": "Element de bileşik de saf maddedir. Atom çeşidi ise onları ayırır.",
+   "r": {
+    "tur": "venn",
+    "a": "Element",
+    "b": "Bileşik",
+    "ayriA": [
+     "tek cins atom"
+    ],
+    "ayriB": [
+     "farklı cins atom"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Üç oksijen atomunun birleşmesiyle oluşan bir molekül de vardır. Bu molekülün maddesi hangisidir?",
+   "sec": [
+    "Element, çünkü yalnız oksijen atomu içerir",
+    "Bileşik, çünkü üç atom içerir",
+    "Bileşik, çünkü iki atomdan fazladır",
+    "Element, çünkü atomları birleşmemiştir"
+   ],
+   "a": "Kaç atom olduğu önemli değildir. Tek cins atom varsa element olur."
+  },
+  {
+   "s": "Element ile bileşiği ayırırken hangi özellik işe **yaramaz**?",
+   "sec": [
+    "Oda sıcaklığındaki hâli",
+    "İçindeki atom çeşidi",
+    "Farklı cins atom bulunması",
+    "Tek cins atomdan oluşması"
+   ],
+   "a": "Element de bileşik de katı, sıvı ya da gaz olabilir. Hâl bu ayrımı yaptırmaz."
+  },
+  {
+   "s": "Bileşiklerin elementlerine süzerek ayrılamamasının nedeni hangisidir?",
+   "sec": [
+    "Atomlar birbirine bağlanmıştır",
+    "Bileşikler her zaman katıdır",
+    "Bileşiklerin atomu yoktur",
+    "Elementler süzgeçten büyüktür"
+   ],
+   "a": "Farklı cins atomlar birleşip yeni bir madde oluşturmuştur; süzme bu bağlılığı bozmaz."
+  },
+  {
+   "s": "Bir oyunda kartlar şöyle: 🔴🔴, 🔴⚪⚪, ⚫🔴🔴, ⚪⚪. Her renk bir atom çeşididir ve her kart bir moleküldür. Rastgele değil, bilerek **element** kartlarını toplayan Mert kaç kart alır?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "zor": true,
+   "a": "Tek renkli kartlar elementtir: 🔴🔴 ve ⚪⚪. Ötekiler farklı cins atom içerir."
+  },
+  {
+   "s": "Bir laboratuvar defterinde: “X maddesi saf. Elektrik akımıyla iki farklı gaza ayrıldı. Gazların her biri tek cins atom içeriyor.” Bu bilgilere göre hangisi **kesindir**?",
+   "sec": [
+    "X bir bileşiktir",
+    "X bir elementtir",
+    "Çıkan gazlar bileşiktir",
+    "X'in tek çeşit atomu vardır"
+   ],
+   "zor": true,
+   "a": "İki farklı elemente ayrılan saf madde, en az iki cins atom içeren bir bileşiktir."
+  },
+  {
+   "s": "Resimdeki modeli kuran Ela “İki çeşit atom gösterdim.” diyor ama arkadaşı modelin **yanlış anlaşılacağını** söylüyor. Resme göre hangi uyarı yerindedir?",
+   "sec": [
+    "İkisi farklı cinsse renkleri ya da boyları da farklı olmalı",
+    "İkisi farklı cinsse birbirine bağlanmamalı",
+    "İki atomdan molekül yapılamaz",
+    "Atomlar yuvarlak gösterilemez"
+   ],
+   "zor": true,
+   "a": "Resimde iki top aynı renk ve boyda, yani aynı cins atom gibi görünüyor. Farklı cins atomlar ayırt edilebilmelidir.",
+   "r": {
+    "tur": "molekul",
+    "at": [
+     [
+      "O",
+      0,
+      0
+     ],
+     [
+      "O",
+      1.4,
+      0
+     ]
+    ],
+    "bag": [
+     [
+      0,
+      1
+     ]
+    ],
+    "adsiz": true
+   }
+  },
+  {
+   "s": "Üç torbadaki saf maddeler için ipuçları:\nK: Atomları düzenli dizili, ayrı molekül yok, tek cins.\nL: İki atomlu moleküller, tek cins.\nM: Üç atomlu moleküller, iki cins.\nSırasıyla hangi maddeler olabilir?",
+   "sec": [
+    "Demir, azot, karbondioksit",
+    "Azot, demir, su",
+    "Demir, su, oksijen",
+    "Bakır, karbondioksit, azot"
+   ],
+   "zor": true,
+   "a": "K metal gibi dizili element: demir. L iki atomlu element molekülü: azot. M iki cins üç atomlu bileşik: karbondioksit."
+  }
+ ]
+}

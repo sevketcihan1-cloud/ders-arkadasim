@@ -1,0 +1,1046 @@
+{
+ "id": "6fen-23",
+ "ad": "Elektriksel Direnç",
+ "simge": "💡",
+ "ozet": "Telin uzunluğunun, kalınlığının ve cinsinin direnci nasıl değiştirdiğini ampul parlaklığından anlayacak, reostayı tanıyacaksın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "İletkenler elektriği iletir ama hepsi aynı kolaylıkla iletmez. Bir maddenin elektriğin geçişine gösterdiği zorluğa **elektriksel direnç** denir. Direncin birimi **ohm**'dur ve **Ω** işaretiyle gösterilir."
+  },
+  {
+   "t": "p",
+   "m": "Direnci gözle göremeyiz ama **ampulden** anlarız. Pil ve ampul aynı kalırken devredeki telin direnci **artarsa ampul sönükleşir**, direnci **azalırsa ampul parlaklaşır**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Telin direnci artar",
+     "Elektrik daha zor geçer",
+     "Ampul daha sönük yanar"
+    ]
+   },
+   "alt": "Direnç artınca ampulün sönükleşmesini anlatan üç adım"
+  },
+  {
+   "t": "baslik",
+   "m": "Direnci ne değiştirir?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Uzunluk**: Tel uzadıkça direnç **artar**. Aynı araba uzun yolda daha çok yorulur.",
+    "**Dik kesit alanı**: Teli dik keserek baktığında gördüğün yüzeyin büyüklüğüdür; kalın telde büyüktür. Tel **kalınlaştıkça direnç azalır**. Çift şeritli yolda araçlar daha rahat geçer.",
+    "**Cins**: Telin yapıldığı madde. Aynı boy ve kalınlıkta bakırın direnci küçük, nikel-kromun direnci büyüktür. Asfaltta gitmek çakılda gitmekten kolaydır."
+   ]
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Değişiklik (öbürleri aynı)",
+    "Direnç",
+    "Ampul"
+   ],
+   "sat": [
+    [
+     "Tel uzatılır",
+     "artar",
+     "sönükleşir"
+    ],
+    [
+     "Tel kısaltılır",
+     "azalır",
+     "parlaklaşır"
+    ],
+    [
+     "Daha kalın tel konur",
+     "azalır",
+     "parlaklaşır"
+    ],
+    [
+     "Nikel-krom yerine bakır konur",
+     "azalır",
+     "parlaklaşır"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Adil deney"
+  },
+  {
+   "t": "p",
+   "m": "Üç özelliği birden değiştirirsen ampulün neden değiştiğini anlayamazsın. Uzunluğu araştırıyorsan **yalnız uzunluğu** değiştir: Bu **bağımsız değişkendir**. Gözlediğin parlaklık **bağımlı değişkendir**. Telin cinsi, kalınlığı, pil ve ampul ise aynı tutulan **kontrol edilen değişkenlerdir**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Nikel-krom telde ampul parlaklığı (puan)",
+    "veri": [
+     [
+      "10 cm",
+      9
+     ],
+     [
+      "20 cm",
+      6
+     ],
+     [
+      "40 cm",
+      3
+     ]
+    ]
+   },
+   "alt": "Tel 10, 20, 40 cm olunca parlaklığın 9, 6, 3 puana düştüğünü gösteren sütun grafiği"
+  },
+  {
+   "t": "baslik",
+   "m": "Reosta: ayarlanabilir direnç"
+  },
+  {
+   "t": "p",
+   "m": "**Reosta**, direnci değiştirilebilen devre elemanıdır. Üzerindeki **sürgü**, uzun direnç telinin ne kadarının devrede kullanılacağını belirler. Kullanılan tel uzarsa direnç artar ve ampul sönükleşir; kısalırsa ampul parlaklaşır. Işığı kısılıp açılabilen lambalarda da ayarlama düşüncesi benzerdir."
+  },
+  {
+   "t": "ornek",
+   "m": "Elif aynı kalınlıkta, 30 cm'lik iki tel denedi. Bakırda ampul parlak, nikel-kromda sönük yandı. Uzunluk ve kalınlık aynı olduğuna göre farkın nedeni telin **cinsidir**: Nikel-kromun direnci daha büyüktür."
+  },
+  {
+   "t": "ipucu",
+   "m": "**Uzun = zor, kalın = kolay.** Önce dirence karar ver, sonra ampulü tersine çevir: Direnç çoksa ışık azdır. Deneyde yalnız kalem pil kullan; ince teller ısınabilir, dokunma ve devreyi uzun süre açık tutma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Pipet ve nefes modeli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Elektriğin geçişini nefesine, teli pipete benzetelim. Bir pipetten üfle ve ne kadar zorlandığına bak. Pipetlerini kimseyle paylaşma, başın dönerse bırak."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Pipet",
+      "Üflemek",
+      "Teldeki karşılığı"
+     ],
+     "sat": [
+      [
+       "Uzun ve ince",
+       "çok zor",
+       "uzun, ince tel: büyük direnç"
+      ],
+      [
+       "Kısa ve ince",
+       "daha kolay",
+       "kısa, ince tel: daha küçük direnç"
+      ],
+      [
+       "Kısa ve kalın",
+       "en kolay",
+       "kısa, kalın tel: en küçük direnç"
+      ]
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "K pipeti",
+        "parca": [
+         {
+          "m": "10 cm",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "L pipeti",
+        "parca": [
+         {
+          "m": "20 cm",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "M pipeti",
+        "parca": [
+         {
+          "m": "30 cm",
+          "oran": 3,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Aynı kalınlıkta 10, 20 ve 30 cm uzunluğunda üç pipet"
+    },
+    {
+     "t": "p",
+     "m": "Çizimdeki üç pipetin kalınlığı aynı. En zor M'den üflersin, çünkü hava en uzun yolu onda alır. Aynı cins ve kalınlıkta üç tel olsaydı direnci en büyük olan yine **M** olurdu."
+    },
+    {
+     "t": "p",
+     "m": "Benzetmenin sınırı da var: Pipetin içi boştur, telin içi doludur. Ayrıca pipet **cins** farkını iyi göstermez. Cinsi düşünürken pipetin içine pamuk koyduğunu hayal edebilirsin."
+    }
+   ],
+   "soru": {
+    "s": "Aynı uzunluktaki iki pipetten hangisi, direnci küçük olan tele benzer?",
+    "sec": [
+     "Kalın olan",
+     "İnce olan",
+     "Rengi koyu olan"
+    ],
+    "a": "Kalın pipetten hava kolay geçer; kalın telin direnci de küçüktür."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul yolundaki trafik",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran'ın servisi her sabah aynı sayıda araçla yola çıkıyor. Bir hafta boyunca yol değişti, Baran da defterine not aldı."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "**Pazartesi**: Uzun çevre yolu kullanıldı, yolculuk zorlaştı.",
+      "**Salı**: Kısa yol açıldı, servis rahat gitti.",
+      "**Çarşamba**: Kısa yol tek şeride düştü, araçlar sıkıştı.",
+      "**Perşembe**: Aynı yol çift şeritli oldu, trafik açıldı.",
+      "**Cuma**: Asfalt söküldü, çakıllı yolda herkes yavaşladı."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Baran fen dersinde defterini açtı: “Bu bizim tel!” Uzun yol **uzun tel**, dar yol **ince tel**, çakıllı yol ise elektriği daha zor ileten **cinsten** bir teldi."
+    },
+    {
+     "t": "p",
+     "m": "Salı ile çarşambayı karşılaştırınca yalnız yolun **genişliği** değişmişti. Pazartesi ile cumayı karşılaştırmak ise işe yaramaz, çünkü hem uzunluk hem yüzey farklıydı."
+    }
+   ],
+   "soru": {
+    "s": "Çift şeritli yol, hangi tele benzetilebilir?",
+    "sec": [
+     "Dik kesit alanı büyük tele",
+     "Uzunluğu fazla olan tele",
+     "Direnci büyük olan tele"
+    ],
+    "a": "Geniş yol kalın teldir; elektrik daha kolay geçer, direnç küçüktür."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Sırayla tek özellik",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'nın 7-9. sınıf programında direncin iletkenin **cinsine ve boyutlarına** bağlı olduğu işlenir. Biz bunu üç turluk bir araştırmaya bölelim. Kural: **Her turda yalnız bir özellik değişecek.**"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tur",
+      "Değişen",
+      "Aynı kalan"
+     ],
+     "sat": [
+      [
+       "1",
+       "uzunluk: 10 cm, 40 cm",
+       "cins, kalınlık"
+      ],
+      [
+       "2",
+       "kalınlık: ince, kalın",
+       "cins, uzunluk"
+      ],
+      [
+       "3",
+       "cins: bakır, nikel-krom",
+       "uzunluk, kalınlık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her turdan önce tahminini yaz: “Tel uzarsa ampul sönükleşir, çünkü…” Sonra devreyi kısa süre kapat, parlaklığı karşılaştır, devreyi aç. Pili ve ampulü hiç değiştirme."
+    },
+    {
+     "t": "p",
+     "m": "Üç turun sonucunu tek cümlede birleştir: **En büyük direnç; uzun, ince ve elektriği zor ileten cinsten teldedir.** En küçük direnç ise kısa, kalın ve iyi iletken teldedir."
+    }
+   ],
+   "soru": {
+    "s": "İkinci turda uzunluk neden aynı tutulur?",
+    "sec": [
+     "Parlaklık farkının yalnız kalınlıktan geldiğini bilmek için",
+     "Uzunluk direnci hiç etkilemediği için",
+     "Ampulün yanmasını engellemek için"
+    ],
+    "a": "Uzunluk da direnci etkiler. O da değişirse farkın nedeni belli olmaz."
+   }
+  }
+ ],
+ "derin": [
+  "Direnç neden oluşur? Elektrik geçerken telin içindeki hareketli minicik parçacıklar, yerinde titreşen öbür taneciklere çarpa çarpa ilerler. Yol uzadıkça çarpışma artar. Tel kalınsa yan yana daha çok parçacık geçebilir. Bu çarpışmalar teli **ısıtır**; tost makinesinin ve elektrikli sobanın teli bu yüzden kızarır.",
+  "Direnç kötü bir şey midir? Yerine göre değişir. Evdeki kablolarda direncin küçük olmasını isteriz ki enerji boşa gitmesin, kablo ısınmasın. Ütü ve ekmek kızartıcıda ise ısı isteriz; orada direnci büyük teller kullanılır. Mühendis, işe göre direnç seçer.",
+  "Eski tip telli ampullerin içinde çok ince ve sarmal hâlde uzun bir tungsten teli vardır. İnce ve uzun olduğu için direnci büyüktür, çok ısınır ve ışık saçar. Günümüzde daha az enerji harcayan LED lambalar yaygındır; onlar başka bir yolla ışık verir.",
+  "Bu sınıfta direnci ampulün parlaklığıyla karşılaştırıyoruz. İleriki sınıflarda direnci ölçecek ve onunla hesap yapacaksın. O zaman da işin temeli aynı kalacak: uzunluk, dik kesit alanı ve cins. Ohm adı, elektrik üzerine çalışan Alman bilim insanı Georg Ohm'dan gelir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Aynı bakır telden 10 cm ve 50 cm'lik iki parça kesiliyor. Hangisinin direnci daha büyüktür?",
+   "adimlar": [
+    "Cins ve kalınlık aynıdır.",
+    "Uzun telin direnci büyüktür."
+   ],
+   "sonuc": "50 cm'lik parçanın."
+  },
+  {
+   "soru": "Reostanın sürgüsü kaydırılınca ampul parlaklaştı. Devrede kullanılan telin uzunluğu nasıl değişti?",
+   "adimlar": [
+    "Ampul parlaklaştıysa direnç azalmıştır.",
+    "Reostada direnç, kullanılan tel kısalınca azalır."
+   ],
+   "sonuc": "Kullanılan tel kısaldı."
+  },
+  {
+   "soru": "K: 20 cm, ince; L: 20 cm, kalın; M: 60 cm, ince. Üçü de nikel-krom. Ampul parlaklığını büyükten küçüğe sırala.",
+   "adimlar": [
+    "K ile L: Uzunluk aynı, L kalın. L'nin direnci daha küçük.",
+    "K ile M: Kalınlık aynı, M uzun. M'nin direnci daha büyük.",
+    "Direnç küçükten büyüğe L, K, M.",
+    "Direnci küçük olan daha parlak yakar."
+   ],
+   "sonuc": "L, K, M"
+  },
+  {
+   "soru": "Azra 20 cm ince bakır tel ile 20 cm kalın demir teli karşılaştırdı ve “Cinsin etkisini buldum.” dedi. Çıkarımı neden geçersizdir?",
+   "adimlar": [
+    "Araştırdığı değişken: cins.",
+    "Uzunluk aynı ama kalınlık da farklı.",
+    "İki değişken birden değişmiş, fark hangisinden geldi bilinemez."
+   ],
+   "sonuc": "Kalınlığı da eşitlemeliydi: 20 cm ince bakır ile 20 cm ince demir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kalın telin direnci daha büyüktür sanmak, çünkü içinde daha çok madde vardır.",
+   "dogru": "Kalın tel geniş yol gibidir. Elektrik daha kolay geçer, direnç **küçülür**."
+  },
+  {
+   "yanlis": "Direnç artınca ampul daha parlak yanar diye düşünmek.",
+   "dogru": "Direnç geçişi zorlaştırır. Pil ve ampul aynıyken direnç artınca ışık azalır."
+  },
+  {
+   "yanlis": "Reosta pile enerji ekler sanmak.",
+   "dogru": "Reosta enerji üretmez. Yalnız direnci değiştirerek ampulün parlaklığını ayarlar."
+  },
+  {
+   "yanlis": "İletkenlerin direnci yoktur demek.",
+   "dogru": "Deneylerde kullandığımız bakır telin de direnci vardır, yalnız çok küçüktür."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir maddenin elektriğin geçişine gösterdiği zorluğa ne denir?",
+   "sec": [
+    "Elektriksel direnç",
+    "Elektrik pili",
+    "İletim hızı",
+    "Yoğunluk"
+   ],
+   "a": "Direnç, elektriğin geçişini zorlaştıran özelliktir."
+  },
+  {
+   "s": "Direncin birimi aşağıdakilerden hangisidir?",
+   "sec": [
+    "Ohm",
+    "Newton",
+    "Gram",
+    "Santimetreküp"
+   ],
+   "a": "Newton kuvvetin, gram kütlenin, santimetreküp hacmin birimidir."
+  },
+  {
+   "s": "Pil ve ampul aynıyken devredeki telin direnci artarsa ampul nasıl yanar?",
+   "sec": [
+    "Daha sönük",
+    "Daha parlak",
+    "Aynı parlaklıkta",
+    "Önce parlak, sonra hep aynı"
+   ],
+   "a": "Elektrik daha zor geçer, ışık azalır."
+  },
+  {
+   "s": "Reosta nedir?",
+   "sec": [
+    "Direnci ayarlanabilen devre elemanı",
+    "Elektrik enerjisi üreten devre elemanı",
+    "Elektriği hiç iletmeyen kılıf",
+    "Pilin takıldığı yuva"
+   ],
+   "a": "Reostanın sürgüsüyle direnç artırılıp azaltılır."
+  },
+  {
+   "s": "Şemadaki K ve L telleri aynı cins ve aynı kalınlıktadır. Aynı devreye sırayla bağlanırlarsa hangisinde ampul daha parlak yanar?",
+   "sec": [
+    "K telinde",
+    "L telinde",
+    "İkisinde aynı parlaklıkta",
+    "İkisinde de hiç yanmaz"
+   ],
+   "a": "K daha kısadır, direnci daha küçüktür. Bu yüzden ampul daha parlak yanar.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "K teli",
+      "parca": [
+       {
+        "m": "20 cm",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "L teli",
+      "parca": [
+       {
+        "m": "40 cm",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Aynı cins ve aynı uzunluktaki iki telden kalın olanın direnci nasıldır?",
+   "sec": [
+    "İnce olanınkinden küçüktür",
+    "İnce olanınkinden büyüktür",
+    "İnce olanınkine eşittir",
+    "Sıfırdır, kalın telin direnci olmaz"
+   ],
+   "a": "Dik kesit alanı büyüdükçe elektrik daha kolay geçer, direnç azalır."
+  },
+  {
+   "s": "Tel uzunluğunun ampul parlaklığına etkisini araştıran Elif hangi iki teli seçmelidir?",
+   "sec": [
+    "20 cm ince bakır – 40 cm ince bakır",
+    "20 cm ince bakır – 40 cm kalın bakır",
+    "20 cm ince bakır – 40 cm ince demir",
+    "20 cm ince bakır – 20 cm kalın bakır"
+   ],
+   "a": "Yalnız uzunluk farklı, cins ve kalınlık aynı olmalıdır."
+  },
+  {
+   "s": "Telin cinsinin etkisini araştıran bir deneyde hangileri kontrol edilen değişkendir?",
+   "sec": [
+    "Telin uzunluğu ve kalınlığı",
+    "Telin cinsi ve kalınlığı",
+    "Telin cinsi ve ampulün parlaklığı",
+    "Yalnız ampulün parlaklığı"
+   ],
+   "a": "Cins bağımsız, parlaklık bağımlı değişkendir. Uzunluk ve kalınlık aynı tutulur."
+  },
+  {
+   "s": "Aynı cins ve kalınlıktaki teller aynı devrede deneniyor, parlaklıklar grafikteki gibi çıkıyor. Hangi sonuç doğrudur?",
+   "sec": [
+    "Tel uzadıkça direnç artmış, parlaklık azalmıştır",
+    "Tel uzadıkça direnç azalmış, parlaklık artmıştır",
+    "Tel uzadıkça hem direnç hem parlaklık artmıştır",
+    "Telin uzunluğu parlaklığı etkilememiştir"
+   ],
+   "a": "Uzunluk 10'dan 40 cm'ye çıkarken parlaklık 8'den 3'e düşmüştür; direnç artmış demektir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ampul parlaklığı (puan)",
+    "veri": [
+     [
+      "10 cm",
+      8
+     ],
+     [
+      "20 cm",
+      6
+     ],
+     [
+      "40 cm",
+      3
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem 10 cm kalın bakır telde ampulü parlak, 40 cm ince nikel-krom telde sönük görüyor ve “Farkın nedeni telin uzunluğudur.” diyor. Neden bu sonuca varamaz?",
+   "sec": [
+    "Uzunlukla birlikte kalınlık ve cins de değişmiştir",
+    "Uzunluk hiçbir zaman parlaklığı etkilemez",
+    "Ampulün parlaklığı gözle karşılaştırılamaz",
+    "Bakır tel elektriği iletmediği için deney olmaz"
+   ],
+   "a": "Üç değişken birden değişmiş. Fark hangisinden ya da hangilerinden geldi, bilinemez.",
+   "zor": true
+  },
+  {
+   "s": "Aynı maddeden yapılmış üç tel:\nK: 20 cm, ince\nL: 40 cm, ince\nM: 20 cm, kalın\nDirençleri büyükten küçüğe nasıl sıralanır?",
+   "sec": [
+    "L, K, M",
+    "M, K, L",
+    "K, L, M",
+    "L, M, K"
+   ],
+   "a": "L, K'den uzun olduğu için direnci daha büyüktür. M, K'den kalın olduğu için direnci daha küçüktür.",
+   "zor": true
+  },
+  {
+   "s": "Elektrik bir reosta teline A ucundan giriyor ve sürgüden çıkıyor. Ampulün **en parlak** yanması için sürgü nerede olmalıdır?",
+   "sec": [
+    "A ucuna en yakın yerde",
+    "A ucuna en uzak yerde",
+    "Telin tam ortasında",
+    "Sürgünün yeri parlaklığı değiştirmez"
+   ],
+   "a": "Sürgü A'ya yaklaştıkça devrede kullanılan tel kısalır, direnç azalır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi telin direncini **etkilemez**?",
+   "sec": [
+    "Plastik kılıfının rengi",
+    "Uzunluğu",
+    "Dik kesit alanı",
+    "Yapıldığı madde"
+   ],
+   "a": "Direnç uzunluğa, dik kesit alanına ve cinse bağlıdır. Kılıfın rengi bunlardan biri değildir."
+  },
+  {
+   "s": "Direncin biriminin işareti hangisidir?",
+   "sec": [
+    "Ω",
+    "N",
+    "°C",
+    "g/cm³"
+   ],
+   "a": "Ω, ohm diye okunur. N newton, °C santigrat derece, g/cm³ yoğunluk birimidir."
+  },
+  {
+   "s": "Bir teli dik kesince görünen yüzeyin büyüklüğüne ne denir?",
+   "sec": [
+    "Dik kesit alanı",
+    "Telin uzunluğu",
+    "Telin cinsi",
+    "Telin direnci"
+   ],
+   "a": "Kalın tellerde bu alan büyük, ince tellerde küçüktür."
+  },
+  {
+   "s": "Elektriği yoldaki araçlara benzetirsek **uzun tel** hangisine benzer?",
+   "sec": [
+    "Uzun bir yola",
+    "Çok şeritli bir yola",
+    "Kısa bir yola",
+    "Yeni asfaltlanmış bir yola"
+   ],
+   "a": "Yol uzadıkça hedefe ulaşmak zorlaşır; tel uzadıkça da direnç artar."
+  },
+  {
+   "s": "Devredeki telin direncini **azaltmak** için hangisi yapılabilir?",
+   "sec": [
+    "Aynı boyda daha kalın tel kullanmak",
+    "Aynı kalınlıkta daha uzun tel kullanmak",
+    "Aynı boyda daha ince tel kullanmak",
+    "Telin ucuna aynı telden bir parça eklemek"
+   ],
+   "a": "Kalın telde dik kesit alanı büyür, direnç azalır. Öbürleri direnci artırır."
+  },
+  {
+   "s": "Aynı uzunluk ve kalınlıkta bakır ve nikel-krom teller sırayla aynı devreye takılıyor. Hangisi beklenir?",
+   "sec": [
+    "Bakırda ampul daha parlak yanar",
+    "Nikel-kromda ampul daha parlak yanar",
+    "İkisinde de aynı parlaklıkta yanar",
+    "İkisinde de ampul hiç yanmaz"
+   ],
+   "a": "Bakır elektriği daha iyi iletir, direnci daha küçüktür."
+  },
+  {
+   "s": "Nehir aynı uzunlukta, aynı cins ama farklı kalınlıkta üç telle deney yapıyor ve ampulü gözlüyor. Bağımsız değişken hangisidir?",
+   "sec": [
+    "Telin kalınlığı",
+    "Ampulün parlaklığı",
+    "Telin uzunluğu",
+    "Telin cinsi"
+   ],
+   "a": "Bilerek değiştirdiği kalınlıktır. Parlaklık ise gözlenen sonuçtur."
+  },
+  {
+   "s": "Aynı boy ve kalınlıktaki dört farklı madde aynı devreye sırayla bağlanıyor. Parlaklıklar grafiktedir. Direnci **en büyük** olan hangisidir?",
+   "sec": [
+    "N",
+    "K",
+    "L",
+    "M"
+   ],
+   "a": "Direnç büyükse ışık azdır. En sönük ampul N'dedir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ampul parlaklığı (puan)",
+    "veri": [
+     [
+      "K",
+      9
+     ],
+     [
+      "L",
+      8
+     ],
+     [
+      "M",
+      5
+     ],
+     [
+      "N",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Bir telin hem uzunluğu artırılıyor hem de yerine daha kalını konuyor, cinsi aynı kalıyor. Ne kadar değiştikleri söylenmiyor. Direnç için ne söylenebilir?",
+   "sec": [
+    "Kesin bir şey söylenemez, iki etki birbirine terstir",
+    "Kesinlikle artar, çünkü tel uzamıştır",
+    "Kesinlikle azalır, çünkü tel kalınlaşmıştır",
+    "Kesinlikle değişmez, çünkü cins aynıdır"
+   ],
+   "a": "Uzama direnci artırır, kalınlaşma azaltır. Hangisinin baskın çıktığını bilmeden karar veremeyiz.",
+   "zor": true
+  },
+  {
+   "s": "I. Aynı cins ve kalınlıkta uzun telin direnci, kısa olandan büyüktür.\nII. Aynı cins ve uzunlukta kalın telin direnci, ince olandan büyüktür.\nIII. Boyları ve kalınlıkları aynı, cinsleri farklı tellerin direnci farklı olabilir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "II yanlıştır: Kalın telin direnci daha küçüktür.",
+   "zor": true
+  },
+  {
+   "s": "Umut aynı noktalar arasına, ince bir direnç telinin yanına onun aynısı bir tel daha **yan yana** bağlıyor. Elektrik ikisinden birden geçebiliyor. Ampul için ne beklenir?",
+   "sec": [
+    "Parlaklaşır, iki tel tek bir kalın tel gibi davranır",
+    "Sönükleşir, iki tel tek bir uzun tel gibi davranır",
+    "Değişmez, aynı cins tellerin etkisi olmaz",
+    "Söner, ikinci tel yolu tamamen keser"
+   ],
+   "a": "Yan yana iki tel, tek şeritli yolun çift şeride çıkması gibidir; direnç azalır. Uç uca ekleseydi tel uzardı.",
+   "zor": true
+  },
+  {
+   "s": "Elif reostalı masa lambası modelinde ışığı **kısmak** istiyor. Sürgüyle hangi değişikliği yapmalıdır?",
+   "sec": [
+    "Devrede kullanılan teli uzatmalı",
+    "Devrede kullanılan teli kısaltmalı",
+    "Devrede kullanılan teli kalınlaştırmalı",
+    "Reostanın direncini azaltmalı"
+   ],
+   "a": "Kullanılan tel uzayınca direnç artar ve ışık azalır.",
+   "zor": true
+  },
+  {
+   "s": "Reostanın sürgüsü hareket edince doğrudan ne değişir?",
+   "sec": [
+    "Devrede kullanılan telin uzunluğu",
+    "Devredeki pil sayısı",
+    "Devredeki ampul sayısı",
+    "Telin yapıldığı madde"
+   ],
+   "a": "Sürgü, telin ne kadarının devrede olacağını belirler."
+  },
+  {
+   "s": "Çok şeritli, geniş bir yol hangi tele benzer?",
+   "sec": [
+    "Dik kesit alanı büyük tele",
+    "Uzunluğu çok olan tele",
+    "Dik kesit alanı küçük tele",
+    "Elektriği iletmeyen ipe"
+   ],
+   "a": "Geniş yol kalın teldir; geçiş kolaydır."
+  },
+  {
+   "s": "Dört telin direnci grafiktedir. Aynı devreye sırayla bağlanırlarsa ampul hangisinde **en parlak** yanar?",
+   "sec": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "a": "Direnci en küçük olan K'de ampul en parlak yanar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Direnç (ohm)",
+    "veri": [
+     [
+      "K",
+      2
+     ],
+     [
+      "L",
+      5
+     ],
+     [
+      "M",
+      9
+     ],
+     [
+      "N",
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Tost makinesinin içindeki tel elektrik geçince kızarıp ısınır. Bu tel için hangisi doğrudur?",
+   "sec": [
+    "Direnci büyük bir maddeden yapılmıştır",
+    "Elektriği hiç iletmeyen bir maddeden yapılmıştır",
+    "Elektriği kendisi üreten bir maddedir",
+    "Direnci olmayan bir maddeden yapılmıştır"
+   ],
+   "a": "Direnci büyük tellerde elektrik geçerken belirgin ısınma olur. Hiç iletmeseydi elektrik geçmezdi."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi deneyle sınanabilecek bir hipotezdir?",
+   "sec": [
+    "Tel kalınlaşırsa ampul daha parlak yanar",
+    "Kalın teller ince tellerden daha güzeldir",
+    "Neden bazı teller kalındır?",
+    "Tel, uzun ve ince bir metal parçasıdır"
+   ],
+   "a": "Hipotez, deneyle doğrulanıp çürütülebilecek bir tahmindir. Öbürleri beğeni, soru ve tanımdır."
+  },
+  {
+   "s": "“Aynı cins ve kalınlıkta 10, 20 ve 30 cm teller aynı devrede denenecek, ampule bakılacak.” Bu planda hangi eşleştirme doğrudur?",
+   "sec": [
+    "Bağımlı değişken: ampulün parlaklığı",
+    "Bağımlı değişken: telin uzunluğu",
+    "Bağımsız değişken: telin cinsi",
+    "Kontrol edilen değişken: telin uzunluğu"
+   ],
+   "a": "Uzunluk değiştirilir (bağımsız), parlaklık gözlenir (bağımlı), cins ve kalınlık sabit tutulur."
+  },
+  {
+   "s": "Şemadaki teller aynı cins ve aynı kalınlıktadır. Aynı devreye sırayla bağlanırsa ampul parlaklığı **büyükten küçüğe** nasıl sıralanır?",
+   "sec": [
+    "K, M, L",
+    "L, M, K",
+    "K, L, M",
+    "M, K, L"
+   ],
+   "a": "Kısa telin direnci küçük, ışığı çoktur: 10 cm, 20 cm, 30 cm.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "K teli",
+      "parca": [
+       {
+        "m": "10 cm",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "L teli",
+      "parca": [
+       {
+        "m": "30 cm",
+        "oran": 3,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "M teli",
+      "parca": [
+       {
+        "m": "20 cm",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Ev kablolarında bakırın tercih edilmesinin dirençle ilgili nedeni nedir?",
+   "sec": [
+    "Direnci küçük olduğu için enerji kaybı ve ısınma az olur",
+    "Direnci büyük olduğu için kablo hemen ısınır",
+    "Direnci büyük olduğu için lambalar sönük yanar",
+    "Direnci küçük olduğu için elektrik hiç geçmez"
+   ],
+   "a": "Kabloların görevi enerjiyi taşımaktır; küçük direnç istenir."
+  },
+  {
+   "s": "Bir grubun sonuçları (aynı pil ve ampul):\n1. nikel-krom, 20 cm, ince: 4 puan\n2. nikel-krom, 40 cm, ince: 2 puan\n3. nikel-krom, 20 cm, kalın: 7 puan\n4. bakır, 20 cm, ince: 9 puan\n**Kalınlığın** etkisini görmek için hangi iki sonuç karşılaştırılmalıdır?",
+   "sec": [
+    "1 ve 3",
+    "1 ve 2",
+    "1 ve 4",
+    "2 ve 3"
+   ],
+   "a": "1 ve 3'te cins ve uzunluk aynı, yalnız kalınlık farklıdır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ampul parlaklığı (puan)",
+    "veri": [
+     [
+      "1. deney",
+      4
+     ],
+     [
+      "2. deney",
+      2
+     ],
+     [
+      "3. deney",
+      7
+     ],
+     [
+      "4. deney",
+      9
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aynı cins ve kalınlıktaki tellerle yapılan deneyde 20 cm'de parlaklık 6 puan, 40 cm'de 2 puan ölçülüyor. Aynı devrede 30 cm'lik tel denense parlaklık için en uygun tahmin hangisidir?",
+   "sec": [
+    "2 ile 6 puan arasında olur",
+    "6 puandan fazla olur",
+    "2 puandan az olur",
+    "Tam 0 puan olur"
+   ],
+   "a": "30 cm, 20 ile 40 cm'nin arasındadır. Uzadıkça parlaklık azaldığı için sonuç da iki değerin arasında beklenir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ampul parlaklığı (puan)",
+    "veri": [
+     [
+      "20 cm",
+      6
+     ],
+     [
+      "40 cm",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Sürgüyü kaydırınca ampul parlaklaşıyor.\nBaran: “Reosta pile enerji ekledi.”\nAzra: “Reostanın direnci azaldı.”\nNehir: “Reostada kullanılan tel uzadı.”\nKim haklıdır?",
+   "sec": [
+    "Yalnız Azra",
+    "Yalnız Baran",
+    "Azra ve Nehir",
+    "Baran ve Nehir"
+   ],
+   "a": "Parlaklığın artması direncin azaldığını gösterir; bunun için kullanılan tel kısalmış olmalıdır. Reosta enerji üretmez.",
+   "zor": true
+  },
+  {
+   "s": "Aynı cins ve uzunluktaki K ve L telleri ayrı ayrı kapalı kutulardadır. Aynı devreye bağlanınca K'de ampul parlak, L'de sönük yanıyor. L teli için hangisi söylenir?",
+   "sec": [
+    "Dik kesit alanı K'ninkinden küçüktür",
+    "Dik kesit alanı K'ninkinden büyüktür",
+    "Direnci K'ninkinden küçüktür",
+    "Elektriği hiç iletmeyen bir yalıtkandır"
+   ],
+   "a": "Sönük yanma L'nin direncinin büyük olduğunu gösterir. Cins ve uzunluk aynı olduğuna göre L daha incedir. Ampul yandığı için yalıtkan değildir.",
+   "zor": true
+  },
+  {
+   "s": "Direnci küçük olan bir telden elektrik nasıl geçer?",
+   "sec": [
+    "Daha kolay",
+    "Daha zor",
+    "Hiç geçmez",
+    "Yalnız gece geçer"
+   ],
+   "a": "Direnç, geçişe gösterilen zorluktur; küçükse geçiş kolaydır."
+  },
+  {
+   "s": "40 cm'lik bir direnç teli ortadan kesilip yalnız 20 cm'lik parçası devrede kullanılıyor. Kullanılan telin direnci önceye göre nasıldır?",
+   "sec": [
+    "Daha küçüktür",
+    "Daha büyüktür",
+    "Aynıdır",
+    "Sıfırdır"
+   ],
+   "a": "Cins ve kalınlık aynı, uzunluk yarıya inmiştir. Kısa telin direnci daha küçüktür."
+  },
+  {
+   "s": "İletken telin direncini belirleyen üç özellik hangi seçenekte **tam** verilmiştir?",
+   "sec": [
+    "Uzunluk, dik kesit alanı, cins",
+    "Uzunluk, renk, kütle",
+    "Cins, koku, parlaklık",
+    "Dik kesit alanı, renk, fiyat"
+   ],
+   "a": "Direnç bu üç özelliğe bağlıdır."
+  },
+  {
+   "s": "Ayarlanabilir direnç düşüncesi hangisinde kullanılabilir?",
+   "sec": [
+    "Işığı kısılıp açılabilen lambada",
+    "Elektriksiz bir el testeresinde",
+    "Cam bir su bardağında",
+    "Tahta bir kitaplıkta"
+   ],
+   "a": "Direnç değiştirilerek ampulün parlaklığı ayarlanabilir."
+  },
+  {
+   "s": "Akıştaki soru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "Direnç artar",
+    "Direnç azalır",
+    "Pil sayısı artar",
+    "Tel kalınlaşır"
+   ],
+   "a": "Kullanılan tel uzayınca direnç artar, bunun sonucu ampul sönükleşir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Reostanın sürgüsü kaydırılır",
+     "Devrede kullanılan tel uzar",
+     "?",
+     "Ampul sönükleşir"
+    ]
+   }
+  },
+  {
+   "s": "Pilli bir bahçe maketinde lamba, uzun ve çok ince direnç teliyle bağlandığı için sönük yanıyor. Lambanın yeri ve telin cinsi değişmeden ışığı artırmak için ne yapılabilir?",
+   "sec": [
+    "Aynı boyda daha kalın tel kullanmak",
+    "Aynı boyda daha ince tel kullanmak",
+    "Teli dolaştırıp daha da uzatmak",
+    "Telin dışını başka renge boyamak"
+   ],
+   "a": "Kalın telin direnci küçüktür, ampul daha parlak yanar."
+  },
+  {
+   "s": "Umut: “Kalın telde daha çok madde var, elektrik daha çok zorlanır.” Bu düşünce nasıl düzeltilmelidir?",
+   "sec": [
+    "Kalın tel geniş yol gibidir, elektrik daha kolay geçer",
+    "Kalın tel uzun yol gibidir, elektrik daha zor geçer",
+    "Kalın telde elektrik hiç yol bulamaz, geçemez",
+    "Kalınlık dirençle ilgili değildir, yalnız renk önemlidir"
+   ],
+   "a": "Dik kesit alanı büyüdükçe direnç azalır."
+  },
+  {
+   "s": "Nehir uzunluğun etkisini araştırıyor. 10 cm'lik teli eski pille, 40 cm'lik teli yeni pille deniyor. Deneyin hatası nedir?",
+   "sec": [
+    "Kontrol edilmesi gereken pil değişmiştir",
+    "Bağımsız değişken olan uzunluk değişmiştir",
+    "Ampulün parlaklığı gözlenmiştir",
+    "Teller aynı cinsten seçilmiştir"
+   ],
+   "a": "Pil de parlaklığı etkiler, her denemede aynı durumda olmalıdır. Uzunluğu değiştirmek ise zaten gereklidir."
+  },
+  {
+   "s": "Dört telin özellikleri:\nK: bakır, 10 cm, kalın\nL: bakır, 10 cm, ince\nM: bakır, 30 cm, ince\nN: nikel-krom, 30 cm, ince\nDirençleri **küçükten büyüğe** nasıl sıralanır?",
+   "sec": [
+    "K, L, M, N",
+    "N, M, L, K",
+    "L, K, M, N",
+    "K, L, N, M"
+   ],
+   "a": "L, K'den ince; M, L'den uzun; N ise M ile aynı boyutta ama direnci daha büyük cinstendir. Her adımda direnç artar.",
+   "zor": true
+  },
+  {
+   "s": "Reosta sürgüsünün dört konumundaki dirençler grafiktedir. Sürgü 3. konumdan 1. konuma getirilirse ne olur?",
+   "sec": [
+    "Direnç 10 ohm azalır, ampul parlaklaşır",
+    "Direnç 10 ohm artar, ampul sönükleşir",
+    "Direnç 5 ohm azalır, ampul sönükleşir",
+    "Direnç 15 ohm azalır, ampul parlaklaşır"
+   ],
+   "a": "15 ohm'dan 5 ohm'a inilir: 10 ohm azalma. Direnç azalınca ışık artar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Reostanın direnci (ohm)",
+    "veri": [
+     [
+      "1. konum",
+      5
+     ],
+     [
+      "2. konum",
+      10
+     ],
+     [
+      "3. konum",
+      15
+     ],
+     [
+      "4. konum",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kerem boydan boya açılmış bir kalemin grafit ucuna pilli devrenin iki kablosunu değdiriyor. Kablolardan birini öbürüne doğru yavaşça kaydırıyor, kablolar birbirine değmiyor. Ne gözler, neden?",
+   "sec": [
+    "Ampul parlaklaşır, elektriğin geçtiği grafit kısalır",
+    "Ampul sönükleşir, elektriğin geçtiği grafit kısalır",
+    "Ampul parlaklaşır, elektriğin geçtiği grafit uzar",
+    "Ampul söner, grafit yalıtkan bir maddedir"
+   ],
+   "a": "Grafit iletkendir ama direnci vardır. İki değme noktası yaklaşınca geçilen yol kısalır. Bu, basit bir reostadır.",
+   "zor": true
+  },
+  {
+   "s": "Aynı devrede elde edilen sonuçlar:\n1. demir, 20 cm, ince: 5 puan\n2. nikel-krom, 20 cm, ince: 3 puan\n3. demir, 40 cm, ince: 3 puan\nBu verilerle hangi sonuca **ulaşılamaz**?",
+   "sec": [
+    "Kalınlık parlaklığı etkiler",
+    "Uzunluk parlaklığı etkiler",
+    "Cins parlaklığı etkiler",
+    "Aynı boyda demirin direnci nikel-kromdan küçüktür"
+   ],
+   "a": "1 ve 3 uzunluğun, 1 ve 2 cinsin etkisini gösterir. Bütün teller aynı incelikte olduğu için kalınlık hakkında bu veriler bir şey söylemez.",
+   "zor": true
+  }
+ ]
+}

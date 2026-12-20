@@ -1,0 +1,106 @@
+{
+"id":"6mat-14","ad":"Örüntünün Kuralı","simge":"🧵","ozet":"Sabit artan ya da azalan örüntülerin kuralını n harfiyle yazar, istediğin adımı tek hesapla bulursun.",
+"anlatim":[
+{"t":"p","m":"5, 8, 11, 14... örüntüsünde her terimin “adım sayısının 3 katının 2 fazlası” olduğunu geçen yıl sözle söylemiştin. Artık elinde değişken var. Adım sayısına **n** dersen bu uzun cümle kısacık bir ifadeye iner: **3n + 2**."},
+{"t":"p","m":"Adım sayısını terime bağlayan bu ifadeye örüntünün **kuralı** ya da **genel terimi** denir. n yerine 1 yazınca 1. terim, 50 yazınca 50. terim çıkar: 3 × 50 + 2 = 152."},
+{"t":"baslik","m":"Kural nasıl bulunur?"},
+{"t":"liste","m":["**Farka bak:** 7, 11, 15, 19... örüntüsünde artış hep 4. Bu sayı n’nin **katsayısı** olur: 4n.","**Karşılaştır:** n = 1 için 4n, 4 verir; terim ise 7. Demek ki 3 eklemek gerekiyor: 4n + 3.","**Sına:** Kuralı başka bir adımda dene."]},
+{"t":"tablo","bas":["n (adım)","4n","Terim","Fark"],"sat":[["1","4","7","+ 3"],["2","8","11","+ 3"],["3","12","15","+ 3"],["10","40","43","+ 3"]]},
+{"t":"resim","r":{"tur":"grafik","baslik":"4n + 3 örüntüsü","veri":[["n = 1",7],["n = 2",11],["n = 3",15],["n = 4",19]]},"alt":"Her adımda 4 uzayan sütunlar: 7, 11, 15, 19"},
+{"t":"p","m":"Aynı örüntüyü dört yolla gösterebilirsin: **sayı dizisi**, **tablo**, **grafik** ve **söz** (“adım sayısının 4 katının 3 fazlası”). Grafikte sütunlar hep aynı miktar yükselir; o miktar katsayıdır."},
+{"t":"p","m":"Bazen sayı eklenmez, **çıkarılır**. 2, 5, 8, 11... örüntüsünde artış 3, ama 3n ilk adımda 3 verir; terim 2. Kural 3n − 1’dir. **Azalan** örüntüde ise n’li terim çıkarılır: 40, 36, 32, 28... için 44 − 4n. Dene: 44 − 4 = 40, 44 − 8 = 36."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"n = 1","parca":[{"m":"3","oran":3},{"m":"4","oran":4,"dolu":true}]},{"ad":"n = 2","parca":[{"m":"3","oran":3},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true}]},{"ad":"n = 3","parca":[{"m":"3","oran":3},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true},{"m":"4","oran":4,"dolu":true}]}]},"alt":"Her adımda 3’lük sabit parça aynı kalıyor, 4’lük parçalar adım sayısı kadar oluyor"},
+{"t":"ornek","m":"Tersine soru: 4n + 3 kuralında 83 kaçıncı terimdir? Eklenen 3’ü geri al: 80. 4’e böl: 20. Demek ki 83, 20. terimdir. 85 için 82 ÷ 4 tam çıkmaz; 85 bu örüntüde **yoktur**."},
+{"t":"ipucu","m":"Yazdığın kuralı en az **iki** adımda sına. Yalnız 1. adımda tutması yetmez: 7 veren 7n de, n + 6 da, 4n + 3 de 1. adımda doğrudur."}
+],
+"yollar":[
+{"tur":"model","ad":"Çubuklarla kare zinciri","bloklar":[
+{"t":"p","m":"4 çubukla bir kare yap. Yanına ikinci kareyi ortak kenarla ekle: yalnız 3 çubuk gerekir. Üçüncüsü de 3 çubuk ister. Çubuk sayıları 4, 7, 10..."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"1 kare","parca":[{"m":"1","oran":1},{"m":"3","oran":3,"dolu":true}]},{"ad":"2 kare","parca":[{"m":"1","oran":1},{"m":"3","oran":3,"dolu":true},{"m":"3","oran":3,"dolu":true}]},{"ad":"3 kare","parca":[{"m":"1","oran":1},{"m":"3","oran":3,"dolu":true},{"m":"3","oran":3,"dolu":true},{"m":"3","oran":3,"dolu":true}]}]},"alt":"Başta 1 çubuk, her kare için 3 çubuk"},
+{"t":"p","m":"En soldaki tek çubuğu kırmızıya boya. Artık her kare tam 3 çubuktan oluşuyor. n kare için 3n, bir de kırmızı çubuk: **3n + 1**."},
+{"t":"p","m":"Arkadaşın başka türlü sayabilir: İlk kare 4 çubuk, sonraki n − 1 karenin her biri 3 çubuk. O da 4 + 3(n − 1) yazar. n = 5 ile dene: ikisi de 16. Yollar farklı, ifadeler **denk**."}],
+"soru":{"s":"Kare zincirinde 10 kare için kaç çubuk gerekir?","sec":["31","40","30"],"a":"3 × 10 + 1 = 31. 40 bulan, ortak kenarları iki kez saymıştır."}},
+{"tur":"gunluk","ad":"Nehir’in kitap kumbarası","bloklar":[
+{"t":"p","m":"Nehir istediği 260 TL’lik çizgi roman takımı için para biriktiriyor. Kumbarada 60 TL var ve her hafta 25 TL ekleyecek. n hafta sonra: **25n + 60** TL."},
+{"t":"tablo","bas":["Hafta (n)","Kumbara (TL)"],"sat":[["1","85"],["2","110"],["4","160"],["8","260"]]},
+{"t":"p","m":"Takımı ne zaman alır? 260 − 60 = 200 TL daha gerekli, 200 ÷ 25 = 8. Yani 8. haftanın sonunda. Kuralı tersine çalıştırmış olduk."},
+{"t":"p","m":"Ağabeyi “Haftada 40 TL atarsan?” dedi. Kural 40n + 60 oldu; 5 haftada 260 TL. Katsayı **hızı**, sabit terim **başlangıcı** anlatıyor."}],
+"soru":{"s":"Kumbarada 30 TL var, her hafta 15 TL ekleniyor. n hafta sonraki para hangisidir?","sec":["15n + 30","30n + 15","45n"],"a":"Her hafta artan 15 katsayı, baştaki 30 sabit terimdir."}},
+{"tur":"ulke","ad":"Yan yana yaz, farkı oku","bloklar":[
+{"t":"p","m":"İngiltere’de de sabit artan sayı dizileri oluşturmak ve anlatmak 6. yılda, yani 10-11 yaşlarında işlenir. Biz de şöyle bir yol deneyelim: Adım numarası ile terimi iki sütuna yazıp aradaki **gizli işlemi** arayalım."},
+{"t":"tablo","bas":["n","Terim","Deneme: 6n","Ne kaldı?"],"sat":[["1","10","6","4"],["2","16","12","4"],["3","22","18","4"]]},
+{"t":"p","m":"Terim sütununu **aşağı doğru** okursan artışı (6) görürsün. Satırları **soldan sağa** okursan kuralı görürsün: n → 6n + 4. Uzak adımlar için sana soldan sağa okuma gerekir."},
+{"t":"ipucu","m":"Bir arkadaşınla oyna: Sen aklından bir kural tut, o n söylesin, sen terimi söyle. Kaç denemede kuralını bulacak?"}],
+"soru":{"s":"n = 1, 2, 3 için terimler 8, 13, 18. Kural hangisidir?","sec":["5n + 3","8n","3n + 5"],"a":"Artış 5 olduğundan 5n. n = 1’de 5, terim 8: 3 eklenir. 3n + 5 ise 2. adımda 11 verir, tutmaz."}}
+],
+"derin":[
+"Katsayı neden artış miktarına eşittir? n bir arttığında 4n, 4 tane fazladan sayı kazanır: 4 × 6 = 24, 4 × 7 = 28. Sabit terim ise hiç değişmez. Öyleyse terimler arasındaki bütün değişim 4n’den gelir. Artış her adımda aynı değilse, örneğin 1, 4, 9, 16... gibi, kural “sayı × n + sayı” biçiminde yazılamaz.",
+"Sabit terime “0. adım” gözüyle bakabilirsin. 7, 11, 15... örüntüsünde bir adım geri git: 7 − 4 = 3. İşte 4n + 3’teki 3! Örüntü n = 1’den başlasa da, sanki 3’ten yola çıkmış ve her adımda 4 atlamış gibidir. Bu yüzden ilk terimden artışı çıkarmak sabit terimi verir.",
+"Aynı örüntü birden çok ifadeyle yazılabilir. 6, 9, 12... için biri 3n + 3, öteki 3(n + 1) der. İlki “3’er artan ve 3 fazla”, ikincisi “adımın bir fazlasının 3 katı” diye düşünmüştür. İki ifade her n için aynı sayıyı verir. Şekle farklı bakan gözler, denk ifadeler bulur.",
+"Örüntü kuralları gerçek hayatta tahmin aracıdır: Depodaki su, biriken para, yürünen yol sabit hızla değişiyorsa geleceği hesaplayabilirsin. Yine de dikkatli ol. Fidan her ay 4 cm uzuyor diye 100 yıl sonra da öyle uzayacak değildir. Kural, yalnız düzen sürdüğü sürece geçerlidir."
+],
+"ornekler":[
+{"soru":"10, 16, 22, 28... örüntüsünün kuralı ve 15. terimi nedir?","adimlar":["Artış 6, öyleyse 6n.","n = 1 için 6; terim 10. 4 eklenir: 6n + 4.","Sınama: n = 3 için 18 + 4 = 22. Tuttu.","n = 15: 6 × 15 + 4 = 94."],"sonuc":"6n + 4; 15. terim 94."},
+{"soru":"4. terimi 19, 5. terimi 24 olan sabit artan örüntünün kuralı nedir?","adimlar":["Artış 24 − 19 = 5, öyleyse 5n.","n = 4 için 5n = 20, terim 19: 1 çıkarılır.","Kural 5n − 1. Sınama: n = 5 için 24."],"sonuc":"5n − 1"},
+{"soru":"150 litrelik dolu depodan dakikada 6 litre su boşalıyor. n dakika sonra kaç litre kalır? 12. dakikanın sonunda?","adimlar":["n dakikada 6n litre boşalır.","Kalan: 150 − 6n.","n = 12: 150 − 72 = 78."],"sonuc":"150 − 6n; 12. dakikanın sonunda 78 litre."},
+{"soru":"Elif’in 10 TL’si var, haftada 20 TL ekliyor. Kerem’in 50 TL’si var, haftada 10 TL ekliyor. Elif ilk kez hangi haftanın sonunda Kerem’i geçer?","adimlar":["Elif: 20n + 10. Kerem: 10n + 50.","n = 3: 70 ve 80. Kerem önde.","n = 4: 90 ve 90. Eşitler.","n = 5: 110 ve 100. Elif geçti."],"sonuc":"5. haftanın sonunda."}
+],
+"hatalar":[
+{"yanlis":"7, 11, 15... için artış 4, ilk terim 7 diye 4n + 7 yazmak.","dogru":"4n + 7, 1. adımda 11 verir. n = 1’de zaten bir tane 4 vardır; 7 − 4 = 3 eklenir: 4n + 3."},
+{"yanlis":"Katsayı ile sabit terimi karıştırıp 5, 8, 11... için 2n + 3 demek.","dogru":"n’nin önüne **artış** yazılır: 3n + 2. 2n + 3, 2. adımda 7 verir; terim ise 8’dir."},
+{"yanlis":"Yalnız ilk terimde sınayıp 10, 16, 22... için 10n demek.","dogru":"10n, 2. adımda 20 verir, 16 değil. En az iki adımda sına: 6n + 4."},
+{"yanlis":"10. terimi bulmak için 5. terimi 2 ile çarpmak.","dogru":"Sabit terim de iki katına çıkar ve sonuç kayar. 4n + 3’te 5. terim 23, 10. terim 46 değil 43’tür."}
+],
+"sorular":[
+{"s":"4, 7, 10, 13... örüntüsü her adımda kaç artar?","sec":["3","4","7","6"],"a":"7 − 4 = 3, 10 − 7 = 3, 13 − 10 = 3.","h":"7-4"},
+{"s":"Kuralı 5n olan örüntünün ilk üç terimi hangisidir?","sec":["5, 10, 15","5, 6, 7","1, 5, 25","0, 5, 10"],"a":"n yerine 1, 2, 3 yazılır: 5, 10, 15. (n, 1’den başlar.)"},
+{"s":"Kuralı 2n + 1 olan örüntünün 4. terimi kaçtır?","sec":["9","25","8","7"],"a":"2 × 4 + 1 = 9.","h":"2*4+1"},
+{"s":"6, 12, 18, 24... örüntüsünün kuralı hangisidir?","sec":["6n","n + 6","6n + 6","n + 5"],"a":"Her terim adım sayısının 6 katıdır. n + 5 yalnız 1. adımda tutar."},
+{"s":"6, 10, 14, 18... örüntüsünün kuralı hangisidir?","sec":["4n + 2","2n + 4","4n + 6","6n"],"a":"Artış 4: 4n. n = 1 için 4, terim 6; 2 eklenir: 4n + 2."},
+{"s":"Kuralı 4n − 1 olan örüntünün 10. terimi kaçtır?","sec":["39","41","13","36"],"a":"4 × 10 − 1 = 39.","h":"4*10-1"},
+{"s":"Şekil örüntüsünün n. adımındaki toplam hangisidir?","r":{"tur":"cubukmodel","satir":[{"ad":"1. adım","parca":[{"m":"1","oran":1},{"m":"5","oran":5,"dolu":true}]},{"ad":"2. adım","parca":[{"m":"1","oran":1},{"m":"5","oran":5,"dolu":true},{"m":"5","oran":5,"dolu":true}]},{"ad":"3. adım","parca":[{"m":"1","oran":1},{"m":"5","oran":5,"dolu":true},{"m":"5","oran":5,"dolu":true},{"m":"5","oran":5,"dolu":true}]}]},"sec":["5n + 1","n + 5","6n","5n + 6"],"a":"1 hep sabit, 5’lik parçalar adım sayısı kadar: 5n + 1."},
+{"s":"9, 16, 23, 30... örüntüsünün kuralı 7n + ■ biçimindedir. ■ kaçtır?","sec":["2","9","7","16"],"a":"n = 1 için 7n = 7, terim 9. 9 − 7 = 2 eklenir.","h":"9-7"},
+{"s":"Kuralı 3n + 4 olan örüntüde 61 kaçıncı terimdir?","sec":["19","57","20","187"],"a":"61 − 4 = 57, 57 ÷ 3 = 19. Sınama: 3 × 19 + 4 = 61.","h":"(61-4)/3","zor":true},
+{"s":"Kare bir masaya 4 kişi oturuyor. Masalar yan yana bitiştirildikçe her yeni masa 2 kişilik yer ekliyor: 4, 6, 8... 12 masa bitiştirilirse kaç kişi oturur?","r":{"tur":"emoji","m":"🪑 🪑"},"sec":["26","48","24","28"],"a":"Kural 2n + 2. n = 12: 24 + 2 = 26.","h":"2*12+2","zor":true},
+{"s":"Hangi sayı, kuralı 4n + 1 olan örüntünün terimi **değildir**?","sec":["35","21","41","57"],"a":"35 − 1 = 34, 4’e tam bölünmez. Ötekiler: 20 ÷ 4 = 5, 40 ÷ 4 = 10, 56 ÷ 4 = 14.","zor":true},
+{"s":"Kuralları 5n + 1 ve 3n + 11 olan iki örüntünün aynı adımdaki terimleri kaçıncı adımda eşittir?","sec":["5","4","6","10"],"a":"n = 5: 5 × 5 + 1 = 26 ve 3 × 5 + 11 = 26. n = 4’te 21-23, n = 6’da 31-29 çıkar.","h":"5","zor":true},
+
+{"s":"3n + 2 kuralında n neyi gösterir?","sec":["Adım sayısını","Terimlerin toplamını","Her adımdaki artışı","Örüntünün ilk terimini"],"a":"n kaçıncı adımda olduğumuzu söyler. Artışı gösteren sayı 3’tür."},
+{"s":"8, 16, 24... örüntüsünün 4. terimi kaçtır?","sec":["32","28","40","26"],"a":"Artış 8: 24 + 8 = 32. Kuralla: 8 × 4 = 32.","h":"8*4"},
+{"s":"Kuralı n + 6 olan örüntünün ilk terimi kaçtır?","sec":["7","6","1","12"],"a":"n = 1: 1 + 6 = 7.","h":"1+6"},
+{"s":"50, 45, 40, 35... örüntüsü için hangisi doğrudur?","sec":["Her adımda 5 azalır","Her adımda 5 artar","Her adımda yarıya iner","Her adımda 45 azalır"],"a":"50 − 45 = 5, 45 − 40 = 5: sabit azalan örüntü."},
+{"s":"9, 14, 19, 24... örüntüsünün kuralı hangisidir?","sec":["5n + 4","4n + 5","5n + 9","9n"],"a":"Artış 5. n = 1 için 5, terim 9: 4 eklenir. n = 2: 10 + 4 = 14."},
+{"s":"50, 47, 44, 41... örüntüsünün kuralı hangisidir?","sec":["53 − 3n","50 − 3n","3n + 47","47 + n"],"a":"n = 1: 53 − 3 = 50; n = 2: 53 − 6 = 47. 50 − 3n ise ilk adımda 47 verir."},
+{"s":"Grafikteki örüntünün kuralı hangisidir?","r":{"tur":"grafik","baslik":"Terimler","veri":[["n = 1",3],["n = 2",5],["n = 3",7],["n = 4",9]]},"sec":["2n + 1","3n","n + 2","2n + 3"],"a":"Sütunlar 2’şer uzuyor: 2n. n = 1 için 2, terim 3: 1 eklenir."},
+{"s":"Kerem, 9, 15, 21... için “artış 6, ilk terim 9, kural 6n + 9” dedi. Doğru değerlendirme hangisidir?","sec":["Yanlış; kural 6n + 3 olmalı","Doğru; ilk terim sabit terimdir","Yanlış; kural 9n + 6 olmalı","Yanlış; kural 9n olmalı"],"a":"6n + 9, n = 1 için 15 verir. 6n + 3 ise 9, 15, 21 verir."},
+{"s":"Çubuklarla, her beşgen bir öncekiyle bir kenarını paylaşacak biçimde yan yana beşgen zinciri yapılıyor: 5, 9, 13... çubuk. 20 beşgen için kaç çubuk gerekir?","r":{"tur":"cubukmodel","satir":[{"ad":"1 beşgen","parca":[{"m":"5","oran":5,"dolu":true}]},{"ad":"2 beşgen","parca":[{"m":"5","oran":5,"dolu":true},{"m":"4","oran":4}]},{"ad":"3 beşgen","parca":[{"m":"5","oran":5,"dolu":true},{"m":"4","oran":4},{"m":"4","oran":4}]}]},"sec":["81","100","80","84"],"a":"Kural 4n + 1. 4 × 20 + 1 = 81.","h":"4*20+1","zor":true},
+{"s":"Kuralı 6n − 2 olan örüntü için:\nI. İlk terimi 4’tür.\nII. Her adımda 6 artar.\nIII. Bütün terimleri tek sayıdır.\nHangileri doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız II"],"a":"Terimler 4, 10, 16, 22...: 6’şar artar ve hepsi çifttir.","zor":true},
+{"s":"Depodaki su grafikteki gibi sabit hızla azalıyor. n dakika sonra kalan su hangisidir?","r":{"tur":"grafik","baslik":"Depodaki su (litre)","veri":[["Başta",200],["1. dk",192],["2. dk",184],["3. dk",176]]},"sec":["200 − 8n","192 − 8n","8n + 200","208 − 8n"],"a":"Her dakika 8 litre azalıyor. n dakikada 8n litre boşalır: 200 − 8n. n = 3: 200 − 24 = 176.","zor":true},
+{"s":"Sabit artan bir örüntünün 5. terimi 23, 6. terimi 27’dir. Kural hangisidir?","sec":["4n + 3","4n + 23","3n + 8","5n − 2"],"a":"Artış 4. n = 5 için 4n = 20, terim 23: 3 eklenir. 3n + 8 ve 5n − 2, 5. adımda tutar ama 6. adımda 26 ve 28 verir.","zor":true},
+
+{"s":"Kuralı 9n olan örüntünün 7. terimi kaçtır?","sec":["63","16","97","54"],"a":"9 × 7 = 63.","h":"9*7"},
+{"s":"12, 15, 18, ■, 24 örüntüsünde ■ kaçtır?","sec":["21","20","22","19"],"a":"Artış 3: 18 + 3 = 21, 21 + 3 = 24.","h":"18+3"},
+{"s":"3n + 5 örüntüsünün her terimi, 3n örüntüsünün aynı adımdaki teriminden kaç fazladır?","sec":["5","3","8","15"],"a":"İkisinde de 3n var; tek fark sabit terim 5’tir.","h":"5"},
+{"s":"“Adım sayısının 4 katının 1 eksiği” kuralı nasıl yazılır?","sec":["4n − 1","4(n − 1)","n − 4","1 − 4n"],"a":"Önce 4 katı (4n), sonra 1 eksiği: 4n − 1."},
+{"s":"4, 9, 14, 19... örüntüsünün 20. terimi kaçtır?","sec":["99","100","101","80"],"a":"Kural 5n − 1. 5 × 20 − 1 = 99.","h":"5*20-1"},
+{"s":"Bir çekirge işaretli sayılara basarak ilerliyor: ilk bastığı 1, ikinci 5, üçüncü 9. n. bastığı sayı hangisidir?","r":{"tur":"dogru","bas":0,"son":12,"adim":1,"isaret":[1,5,9]},"sec":["4n − 3","4n + 1","n + 4","5n − 4"],"a":"Artış 4. n = 1 için 4, terim 1: 3 çıkarılır. n = 3: 12 − 3 = 9. 5n − 4 ise 1, 6, 11 verir."},
+{"s":"Kuralı n + 12 olan örüntü her adımda kaç artar?","sec":["1","12","13","2"],"a":"n’nin katsayısı 1’dir: 13, 14, 15...","h":"1"},
+{"s":"Elif bir kitaptan her gün 15 sayfa okuyor. n günde 15n sayfa okur. 180 sayfalık kitap kaç günde biter?","r":{"tur":"emoji","m":"📖"},"sec":["12","15","165","10"],"a":"15n = 180 olan n aranır: 180 ÷ 15 = 12.","h":"180/15"},
+{"s":"Resim örüntünün **1. şeklidir**. Sütun sayısı hep 3 kalıyor, her adımda alta bir satır ekleniyor. 8. şekilde kaç birimkare olur?","r":{"tur":"kareli","en":3,"boy":3},"sec":["30","24","27","33"],"a":"n. şekilde n + 2 satır vardır: 3(n + 2) birimkare. n = 8: 3 × 10 = 30.","h":"3*(8+2)","zor":true},
+{"s":"Azra’nın 20 TL’si var ve her hafta 15 TL ekliyor. Baran’ın 80 TL’si var ve her hafta 5 TL ekliyor. Azra’nın parası ilk kez kaçıncı haftanın sonunda Baran’ınkini **geçer**?","sec":["7","6","5","4"],"a":"15n + 20 ve 5n + 80. 6. haftada ikisi de 110 TL; 7. haftada 125 ve 115 TL.","h":"(80-20)/(15-5)+1","zor":true},
+{"s":"Kuralı 5n − 3 olan örüntünün 50’den küçük kaç terimi vardır?","sec":["10","9","11","47"],"a":"10. terim 47, 11. terim 52’dir. İlk 10 terim 50’den küçüktür.","h":"(47+3)/5","zor":true},
+{"s":"Kuralı 7n + 1 olan örüntünün 12. terimi, 9. teriminden kaç fazladır?","sec":["21","3","7","22"],"a":"Arada 3 adım var, her adımda 7 artar: 3 × 7 = 21. Sınama: 85 − 64 = 21.","h":"(7*12+1)-(7*9+1)","zor":true},
+
+{"s":"Kuralı 6n − 5 olan örüntünün ilk terimi kaçtır?","sec":["1","6","5","11"],"a":"6 × 1 − 5 = 1.","h":"6*1-5"},
+{"s":"30, 27, 24, 21... örüntüsünde sonraki terim kaçtır?","sec":["18","24","19","17"],"a":"Her adımda 3 azalır: 21 − 3 = 18.","h":"21-3"},
+{"s":"Kuralı 10n olan örüntünün 15. terimi kaçtır?","sec":["150","25","1015","140"],"a":"10 × 15 = 150.","h":"10*15"},
+{"s":"Hangisi **sabit artan** bir örüntüdür?","sec":["3, 7, 11, 15","1, 2, 4, 8","1, 4, 9, 16","2, 3, 5, 8"],"a":"3, 7, 11, 15 hep 4 artar. Ötekilerde artış her adımda değişir."},
+{"s":"Sabit artan örüntünün 1. terimi 11, 2. terimi 14, 4. terimi 20’dir. Kural hangisidir?","sec":["3n + 8","8n + 3","11n","3n + 11"],"a":"Artış 3. n = 1 için 3, terim 11: 8 eklenir. n = 4: 12 + 8 = 20."},
+{"s":"Şemaya sırayla n = 1, 2, 3 giriliyor. Çıkan sayılar hangisidir?","r":{"tur":"akis","adim":["n’yi gir","4 ile çarp","3 çıkar","Sonucu yaz"]},"sec":["1, 5, 9","1, 4, 7","4, 8, 12","7, 11, 15"],"a":"Kural 4n − 3: 1, 5, 9."},
+{"s":"Bir ayın ilk salısı ayın 3’üne geliyor. O ayın n. salısının tarihi hangisidir?","sec":["7n − 4","7n + 3","3n","n + 7"],"a":"Salılar 3, 10, 17, 24... Artış 7; 7 − 4 = 3 olduğundan 7n − 4."},
+{"s":"2n + 5 ifadesi n gün sonraki durumu gösteriyor. Hangi hikâyeye uyar?","sec":["5 TL’lik kumbaraya her gün 2 TL atılıyor","2 TL’lik kumbaraya her gün 5 TL atılıyor","5 TL’lik kumbaradan her gün 2 TL alınıyor","Boş kumbaraya her gün 7 TL atılıyor"],"a":"Katsayı 2 her günkü artış, sabit terim 5 başlangıçtaki paradır."},
+{"s":"Bir salonun 1. sırasında 14 koltuk var, her sıra bir öncekinden 2 koltuk fazla. **Son sırada** 40 koltuk olduğuna göre kaç sıra vardır?","r":{"tur":"emoji","m":"🎭 💺💺💺"},"sec":["14","13","20","12"],"a":"Kural 2n + 12. 40 − 12 = 28, 28 ÷ 2 = 14. sıra.","h":"(40-12)/2","zor":true},
+{"s":"Sabit artan ■, 17, ▲, 29 örüntüsünün kuralı hangisidir?","sec":["6n + 5","12n + 5","6n + 11","4n + 9"],"a":"17’den 29’a iki adımda 12, bir adımda 6 artar. İlk terim 11; 11 − 6 = 5: 6n + 5. Sınama: n = 2 için 17, n = 4 için 29.","zor":true},
+{"s":"Kuralı 4n + 2 olan örüntünün 100’den **büyük** ilk terimi kaçtır?","sec":["102","101","104","106"],"a":"24. terim 98, 25. terim 102’dir.","h":"4*25+2","zor":true},
+{"s":"6, 9, 12, 15... için Nehir 3(n + 1), Umut 3n + 3 yazdı. Hangisi doğrudur?","sec":["İkisi de doğru; ifadeler denktir","Yalnız Nehir’inki doğrudur","Yalnız Umut’unki doğrudur","İkisi de yanlış; kural 6n’dir"],"a":"n = 1, 2, 3 için ikisi de 6, 9, 12 verir. İkisi her n için aynı sonucu verir.","zor":true}
+]}

@@ -1,0 +1,930 @@
+{
+ "id": "6mat-20",
+ "ad": "Dörtgenlerin Köşegenleri",
+ "simge": "❌",
+ "ozet": "Köşegenler ortalanıyor mu, eşit mi, dik mi? Bu üç soruyla dörtgenleri tanı ve iki çubuktan dörtgen kur.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir dörtgende yan yana olmayan iki köşeyi birleştiren doğru parçası **köşegendir**. Her dörtgende iki köşegen vardır: ABCD dörtgeninde bunlar [AC] ve [BD]'dir. Kestikleri noktaya O diyelim. Bu konuda dörtgeni kenarlarından değil, bu iki köşegenden tanıyacağız."
+  },
+  {
+   "t": "baslik",
+   "m": "Üç soru sor"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Birbirini ortalıyor mu?** Yani O noktası iki köşegenin de tam ortası mı?",
+    "**Uzunlukları eşit mi?** Yani |AC| ile |BD| aynı mı?",
+    "**Dik mi kesişiyorlar?** Yani O'daki açılar 90° mi?"
+   ]
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Dörtgen",
+    "Ortalar mı?",
+    "Her zaman eşit mi?",
+    "Her zaman dik mi?"
+   ],
+   "sat": [
+    [
+     "Paralelkenar",
+     "Evet",
+     "Hayır",
+     "Hayır"
+    ],
+    [
+     "Dikdörtgen",
+     "Evet",
+     "Evet",
+     "Hayır"
+    ],
+    [
+     "Eşkenar dörtgen",
+     "Evet",
+     "Hayır",
+     "Evet"
+    ],
+    [
+     "Kare",
+     "Evet",
+     "Evet",
+     "Evet"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Birbirini ortalamak**, kesişme noktasının iki köşegeni de iki eş parçaya ayırması demektir. |AO| = |OC| ve |BO| = |OD| olur. Dikkat: |AO| ile |BO| eşit olmak zorunda değildir; onlar ayrı köşegenlerin parçalarıdır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "[AC]",
+      "parca": [
+       {
+        "m": "AO: 8 cm",
+        "oran": 8,
+        "dolu": true
+       },
+       {
+        "m": "OC: 8 cm",
+        "oran": 8
+       }
+      ]
+     },
+     {
+      "ad": "[BD]",
+      "parca": [
+       {
+        "m": "BO: 5 cm",
+        "oran": 5,
+        "dolu": true
+       },
+       {
+        "m": "OD: 5 cm",
+        "oran": 5
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "16 cm ve 10 cm uzunluğunda iki köşegen, ikisi de ortasından ikiye ayrılmış"
+  },
+  {
+   "t": "ornek",
+   "m": "Bir paralelkenarda |AO| = 8 cm ve |BO| = 5 cm olsun. Köşegenler birbirini ortaladığı için |AC| = 2 × 8 = 16 cm, |BD| = 2 × 5 = 10 cm'dir."
+  },
+  {
+   "t": "p",
+   "m": "**Dikdörtgende** köşegenler hem ortalanır hem eşittir. O hâlde dört yarım parça da eşittir: |AO| = |BO| = |CO| = |DO|. Köşegeni 20 cm olan dikdörtgende O noktası her köşeye 10 cm uzaktadır."
+  },
+  {
+   "t": "p",
+   "m": "**Eşkenar dörtgende** köşegenler birbirini **dik** ortalar. Uzunlukları farklı olabilir. Köşegenler şekli dört dik üçgene ayırır. **Karede** üç özellik birden vardır: ortalar, eşittir, diktir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "geo",
+    "k": [
+     [
+      "A",
+      0,
+      3
+     ],
+     [
+      "B",
+      4,
+      0
+     ],
+     [
+      "C",
+      8,
+      3
+     ],
+     [
+      "D",
+      4,
+      6
+     ]
+    ],
+    "kos": true
+   },
+   "alt": "Eşkenar dörtgende köşegenler O noktasında birbirini dik ortalar"
+  },
+  {
+   "t": "p",
+   "m": "**Tersten gidelim.** Elinde birbirini ortalayan iki doğru parçası varsa uçlarını birleştir: Mutlaka bir **paralelkenar** çıkar. Parçalar ayrıca eşitse dikdörtgen, ayrıca dikse eşkenar dörtgen, hem eşit hem dikse kare olur."
+  },
+  {
+   "t": "p",
+   "m": "**Yalnız bir çift kenarı paralel olan yamukta** köşegenler birbirini ortalamaz. Bu yüzden iki çubuğu ortalarından bağlayarak böyle bir yamuk yapamazsın."
+  },
+  {
+   "t": "ipucu",
+   "m": "Önce hep **ortalama** sorusunu sor. Köşegenlerin yalnız eşit ya da yalnız dik olması yetmez: Ortalamıyorlarsa dörtgen dikdörtgen de eşkenar dörtgen de olamaz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "İki çubuk, bir lastik",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki çubuk ve uzun bir lastik al. Çubukları ortalarından raptiyeyle birleştir, lastiği dört uçtan geçir. Çubuklar **köşegen**, lastik ise dörtgenin **kenarları** oldu."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "dogrular",
+      "durum": "kesisen",
+      "derece": 50
+     },
+     "alt": "Ortalarından birleşen iki çubuk, aralarında 50 derece"
+    },
+    {
+     "t": "p",
+     "m": "Eş çubuklarla başla: Çubukları nasıl döndürürsen döndür, lastiğin köşeleri hep dik kalır; **dikdörtgen** olur. Çubukları tam dik getirince lastiğin dört kenarı da eşitlenir: **kare**."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi birini daha kısa seç. Çubuklar eğikken **paralelkenar**, dikken **eşkenar dörtgen** görürsün. Çubukların boyu ve aradaki açı, şeklin adını belirliyor."
+    }
+   ],
+   "soru": {
+    "s": "15 cm'lik iki çubuk ortalarından 70°lik açıyla birleştirildi. Uçlardan geçen lastik hangi şekli oluşturur?",
+    "sec": [
+     "Dikdörtgen",
+     "Eşkenar dörtgen",
+     "Yamuk"
+    ],
+    "a": "Köşegenler eşit ve birbirini ortalıyor ama dik değil: dikdörtgen."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Marangozun gizli ölçüsü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Defne'nin annesi marangoz. Dört tahtadan pencere çerçevesi yaptı: karşılıklı tahtalar eşit. Defne “Köşelere gönye tutmayacak mısın?” diye sordu."
+    },
+    {
+     "t": "p",
+     "m": "Annesi metreyi çerçevenin bir köşesinden çapraz köşesine uzattı: 130 cm. Sonra öbür çaprazı ölçtü: 126 cm. “Eşit değil, demek ki çerçeve yatık duruyor,” dedi."
+    },
+    {
+     "t": "p",
+     "m": "Çerçeveyi hafifçe itti, iki çapraz da 128 cm olunca çivileri sıktı. Karşılıklı kenarları eşit olan dörtgen zaten paralelkenardı; **köşegenleri de eşitlenince** dikdörtgen oldu."
+    },
+    {
+     "t": "p",
+     "m": "Sen de evdeki bir kapıda dene: Karşılıklı kenarları eşit olan bir kapıda iki çaprazın boyu aynıysa köşeler diktir."
+    }
+   ],
+   "soru": {
+    "s": "Karşılıklı kenarları eşit bir çerçevenin çaprazları 90 cm ve 94 cm. Bu çerçeve için hangisi doğrudur?",
+    "sec": [
+     "Dikdörtgen değildir",
+     "Karedir",
+     "Köşeleri diktir"
+    ],
+    "a": "Dikdörtgende köşegenler eşit olurdu. Bu çerçeve yatık bir paralelkenardır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Japonya'dan: kes, çevir, üst üste koy",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Japonya'nın 2008 tarihli programında 4. sınıfta çocuklar kâğıt paralelkenarı **köşegenlerinden keser** ve parçaları üst üste koyar. Eşkenar dörtgende ise köşegenlerin dik kesiştiğini ve birbirini ortaladığını fark ederler."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Paralelkenar çiz, kes",
+       "İki köşegenden kes: 4 üçgen",
+       "Karşılıklı üçgenleri üst üste koy",
+       "İkişer ikişer eşler"
+      ]
+     },
+     "alt": "Paralelkenarı kesip karşılıklı üçgenleri eşleştirme adımları"
+    },
+    {
+     "t": "p",
+     "m": "Dene: Dört üçgen çıkar. Karşı karşıya duran iki üçgen yarım tur çevrilince tam çakışır. Demek ki köşegenin O'nun iki yanındaki parçaları da eşittir."
+    },
+    {
+     "t": "p",
+     "m": "Aynısını eşkenar dörtgenle yap. Bu kez **dört üçgenin dördü de** çakışır; bazılarını ters yüzüne çevirmen gerekir. O köşesine gönye tut: Dördü de diktir."
+    }
+   ],
+   "soru": {
+    "s": "Eşkenar dörtgen iki köşegeninden kesildi. Parçalar için hangisi doğrudur?",
+    "sec": [
+     "Dört eş dik üçgendir",
+     "Dört eşkenar üçgendir",
+     "İki büyük, iki küçük üçgendir"
+    ],
+    "a": "Köşegenler dik kesişip birbirini ortaladığı için dört eş dik üçgen oluşur."
+   }
+  }
+ ],
+ "derin": [
+  "**Neden ortalar?** Paralelkenarı O noktası çevresinde yarım tur döndür. A köşesi C'nin, B köşesi D'nin yerine gelir; şekil tam kendi üstüne oturur. A, C'nin yerine geldiğine göre ikisi de O'ya aynı uzaklıktadır. Bu yüzden O, köşegenlerin tam ortasıdır.",
+  "**Dikdörtgenin köşegenleri neden eşit?** Dikdörtgeni ortasından, sol yarısı sağ yarısının üstüne gelecek gibi katla. Bir köşegen, öbür köşegenin üstüne tam oturur. Yatık paralelkenarda böyle bir katlama yoktur; bu yüzden bir köşegeni uzun, öbürü kısadır.",
+  "**Aynı şekli iki yoldan anlatmak.** “Dört açısı dik olan paralelkenar” da “köşegenleri eşit olup birbirini ortalayan dörtgen” de dikdörtgeni anlatır. Bir şekli kenarlarından, açılarından ya da köşegenlerinden tanıyabilmek, elindeki bilgi azken bile doğru ada ulaşmanı sağlar.",
+  "**İki özellik yetmediğinde.** Köşegenleri dik ve eşit olan bir dörtgen düşün. Ama kesişme noktası ortada olmasın. Bu dörtgen kare değildir! Birçok uçurtmada çıtalar dik bağlanır, ama biri ortasından bağlanırken öbürü ortasından bağlanmaz. Bu yüzden “ortalar” sorusu ilk sırada durur."
+ ],
+ "ornekler": [
+  {
+   "soru": "ABCD dikdörtgeninde köşegenler O'da kesişiyor. |AO| = 9 cm ise |BD| kaç santimetredir?",
+   "adimlar": [
+    "Köşegenler birbirini ortalar: |AC| = 2 × 9 = 18",
+    "Dikdörtgende köşegenler eşittir: |BD| = |AC|"
+   ],
+   "sonuc": "18 cm"
+  },
+  {
+   "soru": "Köşegenleri 24 cm ve 10 cm olan eşkenar dörtgende O'nun köşelere uzaklıkları kaçtır?",
+   "adimlar": [
+    "Her köşegen ortasından ikiye ayrılır.",
+    "24 ÷ 2 = 12",
+    "10 ÷ 2 = 5"
+   ],
+   "sonuc": "İki köşeye 12 cm, iki köşeye 5 cm uzaktadır."
+  },
+  {
+   "soru": "Eşkenar dörtgende köşegenler O'da kesişiyor. AOB üçgeninde A köşesindeki açı 28° ise B köşesindeki açı kaç derecedir?",
+   "adimlar": [
+    "Köşegenler diktir: O açısı 90°",
+    "Üçgende toplam 180°: 180 − 90 − 28 = 62"
+   ],
+   "sonuc": "62°"
+  },
+  {
+   "soru": "Bir dikdörtgende köşegenlerin O'da oluşturduğu AOB açısı 80°. Köşegen ile [AB] kenarı arasındaki açı kaç derecedir?",
+   "adimlar": [
+    "Dört yarım köşegen eşittir: |AO| = |BO|",
+    "AOB ikizkenardır; A ve B açıları eşittir.",
+    "180 − 80 = 100",
+    "100 ÷ 2 = 50"
+   ],
+   "sonuc": "50°"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Köşegenler birbirini ortalıyorsa uzunlukları da eşittir.”",
+   "dogru": "Ortalamak, her köşegenin kendi içinde ikiye bölünmesidir. 16 cm ve 10 cm'lik iki köşegen de birbirini ortalayabilir."
+  },
+  {
+   "yanlis": "“Köşegenleri dik kesişen her dörtgen eşkenar dörtgendir.”",
+   "dogru": "Birbirlerini ortalamaları da gerekir. Birçok uçurtmanın çıtaları diktir ama dört kenarı eşit değildir."
+  },
+  {
+   "yanlis": "“Dikdörtgenin köşegenleri dik kesişir, çünkü köşeleri diktir.”",
+   "dogru": "Köşe açısı başka, köşegenlerin kesişme açısı başkadır. Dikdörtgende köşegenler ancak şekil kareyse dik kesişir."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir dörtgenin kaç köşegeni vardır?",
+   "sec": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "a": "Yan yana olmayan köşe çiftleri iki tanedir: A ile C, B ile D.",
+   "h": "4*(4-3)/2"
+  },
+  {
+   "s": "“Köşegenler birbirini ortalar” ne demektir?",
+   "sec": [
+    "Kesişme noktası ikisini de iki eş parçaya ayırır",
+    "Köşegenlerin ikisi de aynı uzunluktadır",
+    "Köşegenler 90°lik açıyla kesişir",
+    "Köşegenler kenarlara paralel durur"
+   ],
+   "a": "Ortalamak, orta noktadan geçmektir. Uzunluk eşitliği ve diklik ayrı özelliklerdir."
+  },
+  {
+   "s": "Bir paralelkenarda [AC] köşegeni 14 cm'dir. Köşegenler O'da kesişiyor. |AO| kaç santimetredir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "[AC]",
+      "parca": [
+       {
+        "m": "AO: ?",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "OC",
+        "oran": 1
+       }
+      ]
+     }
+    ],
+    "toplam": "14 cm"
+   },
+   "sec": [
+    "7",
+    "14",
+    "28",
+    "4"
+   ],
+   "a": "O noktası [AC]'nin ortasıdır: 14 ÷ 2 = 7.",
+   "h": "14/2"
+  },
+  {
+   "s": "Hangi dörtgenin köşegenleri **her zaman** eşit uzunluktadır?",
+   "sec": [
+    "Dikdörtgen",
+    "Paralelkenar",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "a": "Dikdörtgende iki köşegen eşittir. Öbürlerinde eşit olması şart değildir."
+  },
+  {
+   "s": "Eşkenar dörtgenin köşegenleri kesişince oluşan açıların her biri kaç derecedir?",
+   "sec": [
+    "90",
+    "60",
+    "45",
+    "120"
+   ],
+   "a": "Eşkenar dörtgenin köşegenleri birbirini dik ortalar.",
+   "h": "360/4"
+  },
+  {
+   "s": "ABCD dikdörtgeninde |AC| = 18 cm ise |BD| kaç santimetredir?",
+   "sec": [
+    "18",
+    "9",
+    "36",
+    "27"
+   ],
+   "a": "Dikdörtgenin köşegenleri eşit uzunluktadır.",
+   "h": "18"
+  },
+  {
+   "s": "Köşegenleri birbirini ortalayan, uzunlukları farklı olan ve şekildeki açıyla kesişen dörtgen hangisidir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "kesisen",
+    "derece": 60
+   },
+   "sec": [
+    "Paralelkenar",
+    "Dikdörtgen",
+    "Kare",
+    "Eşkenar dörtgen"
+   ],
+   "a": "Eşit olmadığı için dikdörtgen, dik olmadığı için eşkenar dörtgen değildir. Geriye paralelkenar kalır."
+  },
+  {
+   "s": "Karenin köşegenleri için hangisi **yanlıştır**?",
+   "sec": [
+    "Karenin kenarıyla aynı uzunluktadır",
+    "Birbirine eşit uzunluktadır",
+    "Birbirini ortalar",
+    "Birbirine diktir"
+   ],
+   "a": "Köşegen, karenin kenarından uzundur. Öbür üçü karenin köşegen özellikleridir."
+  },
+  {
+   "s": "Elif, 20 cm'lik iki çubuğu ortalarından şekildeki açıyla birleştirip uçlarını iple çevreliyor. İp hangi dörtgeni oluşturur?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "kesisen",
+    "derece": 50
+   },
+   "sec": [
+    "Dikdörtgen",
+    "Kare",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "a": "Köşegenler birbirini ortalıyor ve eşit, ama dik değil. Bu dikdörtgendir; açı 90° olsaydı kare olurdu.",
+   "zor": true
+  },
+  {
+   "s": "Umut 16 cm ve 10 cm'lik iki çubuğu ortalarından dik bağlayıp bir eşkenar dörtgen elde etti. Kare elde etmek için neyi değiştirmelidir?",
+   "sec": [
+    "Çubukları eşit uzunlukta seçmeli",
+    "Çubukların arasındaki açıyı daraltmalı",
+    "Çubukları uçlarından birleştirmeli",
+    "Kısa çubuğu 2 cm daha kısaltmalı"
+   ],
+   "a": "Köşegenler zaten dik ve birbirini ortalıyor. Karede eksik kalan özellik, uzunlukların eşit olmasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Dikdörtgen biçimindeki bir bahçede çapraz iki yol O noktasında kesişiyor. O'dan bir köşeye 65 m yürünüyor. İki yolun uzunlukları toplamı kaç metredir?",
+   "sec": [
+    "260",
+    "130",
+    "195",
+    "325"
+   ],
+   "a": "Her yol 2 × 65 = 130 m. İki yol eşittir: 2 × 130 = 260.",
+   "h": "2*(2*65)",
+   "zor": true
+  },
+  {
+   "s": "I. Dikdörtgenin köşegenleri her zaman dik kesişir.\nII. Paralelkenarın köşegenleri birbirini ortalar.\nIII. Karenin köşegenleri eşit uzunluktadır.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "I yanlıştır: Uzun bir dikdörtgende köşegenler dar ve geniş açılarla kesişir.",
+   "zor": true
+  },
+  {
+   "s": "Hangi dörtgenin köşegenleri birbirini ortalamak zorunda **değildir**?",
+   "sec": [
+    "Yamuk",
+    "Paralelkenar",
+    "Eşkenar dörtgen",
+    "Dikdörtgen"
+   ],
+   "a": "Yalnız bir çift kenarı paralel olan yamukta köşegenler birbirini ortalamaz. Öbür üçünde hep ortalar."
+  },
+  {
+   "s": "Eşkenar dörtgenin köşegenleri O'da kesişiyor. |BO| = 5 cm ise |BD| kaç santimetredir?",
+   "sec": [
+    "10",
+    "5",
+    "20",
+    "15"
+   ],
+   "a": "O, [BD]'nin ortasıdır: 2 × 5 = 10.",
+   "h": "2*5"
+  },
+  {
+   "s": "Eşit uzunlukta iki doğru parçası birbirini ortalıyor ve şekildeki gibi kesişiyor. Uçları birleştirilince hangi dörtgen oluşur?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "dik"
+   },
+   "sec": [
+    "Kare",
+    "Yamuk",
+    "Kare olmayan dikdörtgen",
+    "Kare olmayan eşkenar dörtgen"
+   ],
+   "a": "Köşegenler eşit, dik ve birbirini ortalıyor: Üç özellik birden yalnız karede bulunur."
+  },
+  {
+   "s": "Köşeleri sırayla K, L, M, N olan dörtgenin köşegenleri hangileridir?",
+   "sec": [
+    "[KM] ve [LN]",
+    "[KL] ve [MN]",
+    "[KN] ve [LM]",
+    "[KL] ve [LM]"
+   ],
+   "a": "Köşegen, yan yana olmayan köşeleri birleştirir: K ile M, L ile N."
+  },
+  {
+   "s": "Bir paralelkenarın köşegenleri O'da kesişiyor. |AO| = 4 cm, |BO| = 7 cm ise köşegenlerin uzunlukları toplamı kaç santimetredir?",
+   "sec": [
+    "22",
+    "11",
+    "28",
+    "18"
+   ],
+   "a": "|AC| = 8, |BD| = 14. Toplam 22 cm.",
+   "h": "2*4+2*7"
+  },
+  {
+   "s": "Köşegeni 24 cm olan dikdörtgen bir kartonun köşegenlerinin kesişme noktasına delik açılıyor. Delik, kartonun her bir köşesinden kaç santimetre uzaktadır?",
+   "sec": [
+    "12",
+    "24",
+    "6",
+    "8"
+   ],
+   "a": "Yarım köşegenlerin dördü de eşittir: 24 ÷ 2 = 12.",
+   "h": "24/2"
+  },
+  {
+   "s": "Bir dörtgenin köşegenleri için şu notlar alınmış: “Ortalar: evet. Eşit: evet. Dik: hayır.” Bu dörtgen hangisidir?",
+   "sec": [
+    "Dikdörtgen",
+    "Eşkenar dörtgen",
+    "Kare",
+    "Yamuk"
+   ],
+   "a": "Ortalayan ve eşit köşegenler dikdörtgeni verir. Dik olmadıkları için kare değildir."
+  },
+  {
+   "s": "Eşkenar dörtgende köşegenler O'da kesişiyor. AOB üçgeninde A köşesindeki açı 35° ise B köşesindeki açı kaç derecedir?",
+   "sec": [
+    "55",
+    "35",
+    "145",
+    "65"
+   ],
+   "a": "O açısı 90°dir: 180 − 90 − 35 = 55.",
+   "h": "180-90-35"
+  },
+  {
+   "s": "Bir dikdörtgenin köşegenleri O'da kesişiyor. AOB açısı 60° ve |AB| = 8 cm. Köşegenin uzunluğu kaç santimetredir?",
+   "sec": [
+    "16",
+    "8",
+    "24",
+    "12"
+   ],
+   "a": "|AO| = |BO| olduğundan A ve B açıları eşittir: (180 − 60) ÷ 2 = 60. Üçgen eşkenardır, |AO| = 8. Köşegen 2 × 8 = 16.",
+   "h": "2*8",
+   "zor": true
+  },
+  {
+   "s": "Selin bir dörtgenin köşegenlerinin dik kesiştiğini gördü ve “Eşkenar dörtgendir” dedi. Öğretmeni “Bir bilgi daha gerek” dedi. Hangi bilgi Selin'i haklı çıkarır?",
+   "sec": [
+    "Köşegenlerin birbirini ortaladığı",
+    "Dörtgenin iki köşegeni olduğu",
+    "İç açılar toplamının 360° olduğu",
+    "Köşegenlerden birinin daha uzun olduğu"
+   ],
+   "a": "Dik kesişen ve birbirini ortalayan köşegenler eşkenar dörtgeni verir. 360° kuralı her dörtgende vardır, ayırt etmez.",
+   "zor": true
+  },
+  {
+   "s": "Baran 12 cm'lik iki çubuğu bağlıyor. Birini tam ortasından, öbürünü ise bir ucuna 4 cm uzaklıktan tutturuyor. Uçları birleştirilen dörtgen için hangisi kesindir?",
+   "sec": [
+    "Paralelkenar olamaz",
+    "Kare olur",
+    "Dikdörtgen olur",
+    "Eşkenar dörtgen olur"
+   ],
+   "a": "İkinci çubuk 4 cm ve 8 cm'ye ayrılır, ortalanmaz. Paralelkenar, dikdörtgen, eşkenar dörtgen ve karede köşegenler hep birbirini ortalar.",
+   "zor": true
+  },
+  {
+   "s": "Dikdörtgen biçimindeki parkın A köşesinden çıkan Azra, köşegen yol üzerinden O noktasına, oradan öbür köşegen üzerinden B köşesine yürüyor. [AC] köşegeni 150 m ise Azra kaç metre yürümüştür?",
+   "sec": [
+    "150",
+    "75",
+    "300",
+    "225"
+   ],
+   "a": "|AO| = 75 ve |OB| = 75 m'dir, çünkü yarım köşegenlerin hepsi eşittir. 75 + 75 = 150.",
+   "h": "150/2+150/2",
+   "zor": true
+  },
+  {
+   "s": "ABCD paralelkenarının köşegenleri O'da kesişiyor. O noktası [BD] için nedir?",
+   "sec": [
+    "Orta noktası",
+    "Uç noktası",
+    "[BD]'nin dışında bir nokta",
+    "B'ye daha yakın bir nokta"
+   ],
+   "a": "Paralelkenarda köşegenler birbirini ortalar; O, [BD]'nin tam ortasıdır."
+  },
+  {
+   "s": "Köşegenleri her zaman dik kesişen iki dörtgen hangileridir?",
+   "sec": [
+    "Kare ve eşkenar dörtgen",
+    "Kare ve dikdörtgen",
+    "Paralelkenar ve yamuk",
+    "Dikdörtgen ve eşkenar dörtgen"
+   ],
+   "a": "Dört kenarı eşit olan bu iki dörtgende köşegenler birbirini dik ortalar."
+  },
+  {
+   "s": "Bir köşegeni 30 cm olan dikdörtgenin iki köşegeninin toplamı kaç santimetredir?",
+   "sec": [
+    "60",
+    "30",
+    "90",
+    "120"
+   ],
+   "a": "Köşegenler eşittir: 30 + 30 = 60.",
+   "h": "2*30"
+  },
+  {
+   "s": "Şekilde bir paralelkenarın [AC] köşegeni gösterilmiştir. O, köşegenlerin kesişme noktasıdır. |OC| kaç santimetredir?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "[AC]",
+      "parca": [
+       {
+        "m": "AO: 9 cm",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "OC: ?",
+        "oran": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sec": [
+    "9",
+    "18",
+    "4,5",
+    "3"
+   ],
+   "a": "O, [AC]'yi iki eş parçaya ayırır; iki parça da 9 cm'dir.",
+   "h": "9"
+  },
+  {
+   "s": "Biri 18 cm, öbürü 12 cm olan iki çıta ortalarından bağlanıyor ve şekildeki gibi duruyor. Uçlar iple birleştirilince hangi dörtgen oluşur?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "dik"
+   },
+   "sec": [
+    "Eşkenar dörtgen",
+    "Kare",
+    "Dikdörtgen",
+    "Yamuk"
+   ],
+   "a": "Çıtalar birbirini dik ortalıyor ama eşit değil. Bu, kare olmayan bir eşkenar dörtgendir."
+  },
+  {
+   "s": "Şemada köşegen özellikleri karşılaştırılıyor. Ortak bölümdeki soru işaretinin yerine hangisi yazılmalıdır?",
+   "r": {
+    "tur": "venn",
+    "a": "Dikdörtgen",
+    "b": "Eşkenar dörtgen",
+    "ayriA": [
+     "hep eşit"
+    ],
+    "ayriB": [
+     "hep dik"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "sec": [
+    "Birbirini ortalar",
+    "Hiç kesişmez",
+    "Kenara eşittir",
+    "Kenara paraleldir"
+   ],
+   "a": "İkisi de paralelkenar olduğu için köşegenleri birbirini ortalar."
+  },
+  {
+   "s": "Köşegenleri 16 cm ve 12 cm olan eşkenar dörtgende kesişme noktasının uzak köşelerden birine uzaklığı, yakın köşelerden birine uzaklığından kaç santimetre fazladır?",
+   "sec": [
+    "2",
+    "4",
+    "14",
+    "8"
+   ],
+   "a": "Yarım köşegenler 8 cm ve 6 cm'dir: 8 − 6 = 2.",
+   "h": "16/2-12/2"
+  },
+  {
+   "s": "Kareyi, kare olmayan dikdörtgenlerden ayıran köşegen özelliği hangisidir?",
+   "sec": [
+    "Dik kesişmeleri",
+    "Eşit uzunlukta olmaları",
+    "Birbirini ortalamaları",
+    "Köşeleri birleştirmeleri"
+   ],
+   "a": "Eşitlik ve ortalama bütün dikdörtgenlerde vardır. Diklik ise dikdörtgenlerin yalnız kare olanlarında görülür."
+  },
+  {
+   "s": "Şekildeki çemberde bir çap çizilidir. Merkezden, bu çapla 40°lik açı yapan ikinci bir çap çiziliyor ve dört uç nokta sırayla birleştiriliyor. Hangi dörtgen oluşur?",
+   "r": {
+    "tur": "cember",
+    "goster": "cap",
+    "m": "12 cm"
+   },
+   "sec": [
+    "Dikdörtgen",
+    "Kare",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "a": "Çaplar eşittir ve merkezde birbirini ortalar. Dik olmadıkları için şekil kare değil, dikdörtgendir.",
+   "zor": true
+  },
+  {
+   "s": "ABCD dikdörtgeninde köşegenler O'da kesişiyor. AOB açısı 110° ise [AC] ile [AB] arasındaki açı kaç derecedir?",
+   "sec": [
+    "35",
+    "55",
+    "70",
+    "110"
+   ],
+   "a": "|AO| = |BO| olduğu için AOB ikizkenardır: (180 − 110) ÷ 2 = 35.",
+   "h": "(180-110)/2",
+   "zor": true
+  },
+  {
+   "s": "ABCD eşkenar dörtgeninin bir kenarı 10 cm. Köşegenler O'da kesişiyor ve |AO| = 8 cm. ABC üçgeninin çevresi kaç santimetredir?",
+   "sec": [
+    "36",
+    "28",
+    "26",
+    "40"
+   ],
+   "a": "|AB| = |BC| = 10 cm, |AC| = 2 × 8 = 16 cm. Çevre 10 + 10 + 16 = 36 cm.",
+   "h": "10+10+2*8",
+   "zor": true
+  },
+  {
+   "s": "Köşegenlere bakarak dörtgen bulan şemada soru işaretinin yerine ne gelmelidir?",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Birbirini ortalıyor mu? Evet",
+     "Eşit uzunlukta mı? Hayır",
+     "Dik kesişiyor mu? Evet",
+     "Dörtgen: ?"
+    ]
+   },
+   "sec": [
+    "Eşkenar dörtgen",
+    "Dikdörtgen",
+    "Kare",
+    "Yamuk"
+   ],
+   "a": "Birbirini dik ortalayan ama eşit olmayan köşegenler, kare olmayan bir eşkenar dörtgenindir.",
+   "zor": true
+  },
+  {
+   "s": "Paralelkenarın köşegenleri için her zaman doğru olan hangisidir?",
+   "sec": [
+    "Birbirini ortalar",
+    "Birbirine diktir",
+    "Birbirine eşittir",
+    "Birbirine paraleldir"
+   ],
+   "a": "Diklik ve eşitlik yalnız özel paralelkenarlarda görülür. Köşegenler kesiştiği için paralel olamaz."
+  },
+  {
+   "s": "Bir karenin köşegeni 10 cm'dir. Köşegenlerin kesişme noktası bir köşeye kaç santimetre uzaktadır?",
+   "sec": [
+    "5",
+    "10",
+    "20",
+    "2,5"
+   ],
+   "a": "Köşegenler birbirini ortalar: 10 ÷ 2 = 5.",
+   "h": "10/2"
+  },
+  {
+   "s": "Bir dörtgenin iki köşegeni çizilip şekil bu çizgiler boyunca kesiliyor. Kaç üçgen parça elde edilir?",
+   "sec": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "a": "Kesişme noktası dört köşeyle birleşmiş olur; her kenarın üstünde bir üçgen kalır.",
+   "h": "4"
+  },
+  {
+   "s": "Köşegenlerinden biri 6 cm, öbürü 10 cm olan bir dörtgen aşağıdakilerden hangisi **olamaz**?",
+   "sec": [
+    "Dikdörtgen",
+    "Paralelkenar",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "a": "Dikdörtgende köşegenlerin eşit olması gerekir. Öbürlerinde köşegenler farklı uzunlukta olabilir."
+  },
+  {
+   "s": "Bir paralelkenarın köşegenleri şekildeki gibi kesişiyor. 75°lik açının yanındaki açı kaç derecedir?",
+   "r": {
+    "tur": "dogrular",
+    "durum": "kesisen",
+    "derece": 75
+   },
+   "sec": [
+    "105",
+    "75",
+    "15",
+    "285"
+   ],
+   "a": "Yan yana açılar doğru açı oluşturur: 180 − 75 = 105.",
+   "h": "180-75"
+  },
+  {
+   "s": "Hangisi **yanlış** bir genellemedir?",
+   "sec": [
+    "Köşegenleri eşit olan her dörtgen dikdörtgendir",
+    "Köşegenleri birbirini ortalayan dörtgen paralelkenardır",
+    "Her karenin köşegenleri birbirini dik ortalar",
+    "Her dikdörtgenin köşegenleri birbirini ortalar"
+   ],
+   "a": "Köşegenler eşit olsa da birbirini ortalamıyorsa şekil dikdörtgen değildir; bazı yamuklarda köşegenler eşittir."
+  },
+  {
+   "s": "Bir marangoz, karşılıklı kenarları eşit bir kapının çaprazlarını 215 cm ve 209 cm ölçüyor. Bu ölçüye göre hangisi söylenebilir?",
+   "sec": [
+    "Kapının köşeleri dik değildir",
+    "Kapı karşılıklı kenarları eşit bir dikdörtgendir",
+    "Kapının dört kenarı da eşittir",
+    "Çaprazlar dik kesişmektedir"
+   ],
+   "a": "Dikdörtgen olsaydı köşegenler eşit çıkardı. Kapı yatık bir paralelkenardır."
+  },
+  {
+   "s": "Kareli kâğıtta bir paralelkenarın köşegenleri O noktasında kesişiyor. A'dan O'ya 3 kare sağa, 2 kare yukarı gidiliyor. O'dan C köşesine nasıl gidilir?",
+   "sec": [
+    "3 kare sağa, 2 kare yukarı",
+    "3 kare sola, 2 kare aşağı",
+    "2 kare sağa, 3 kare yukarı",
+    "6 kare sağa, 4 kare yukarı"
+   ],
+   "a": "O, [AC]'nin ortasıdır. Aynı yol bir kez daha gidilince C'ye varılır."
+  },
+  {
+   "s": "Dikdörtgen bir çadırın tabanında orta noktadan dört köşeye ayrı ayrı ip çekiliyor. Tabanın köşegeni 5 m ise ve her ip için fazladan yarım metre ip kullanılıyorsa toplam kaç metre ip gerekir?",
+   "sec": [
+    "12",
+    "10",
+    "22",
+    "14"
+   ],
+   "a": "Her köşeye 5 ÷ 2 = 2,5 m, bağla birlikte 3 m. Dört köşe için 4 × 3 = 12 m.",
+   "h": "4*(5/2+0.5)",
+   "zor": true
+  },
+  {
+   "s": "Bir paralelkenarda köşegenler 18 cm ve 10 cm'dir, O'da kesişir. [AB] kenarı 11 cm ise AOB üçgeninin çevresi kaç santimetredir?",
+   "sec": [
+    "25",
+    "39",
+    "28",
+    "20"
+   ],
+   "a": "Yarım köşegenler 9 cm ve 5 cm'dir: 9 + 5 + 11 = 25.",
+   "h": "18/2+10/2+11",
+   "zor": true
+  },
+  {
+   "s": "Üç arkadaş bir dörtgenin köşegenlerini inceliyor.\nKerem: İkisini de ölçtüm, 13 cm.\nNehir: Kesişme noktası ikisinin de ortası.\nDefne: Kesişme açısını ölçtüm, 90°.\nBu dörtgen hangisidir?",
+   "sec": [
+    "Kare",
+    "Yamuk",
+    "Kare olmayan dikdörtgen",
+    "Kare olmayan eşkenar dörtgen"
+   ],
+   "a": "Eşit, birbirini ortalayan ve dik kesişen köşegenler karenindir.",
+   "zor": true
+  },
+  {
+   "s": "ABCD eşkenar dörtgeninde B açısı 70°dir. [AC] köşegeni çiziliyor. ABC üçgeninde A köşesindeki açı kaç derecedir?",
+   "sec": [
+    "55",
+    "35",
+    "70",
+    "110"
+   ],
+   "a": "|AB| = |BC| olduğundan ABC ikizkenardır. (180 − 70) ÷ 2 = 55.",
+   "h": "(180-70)/2",
+   "zor": true
+  }
+ ]
+}

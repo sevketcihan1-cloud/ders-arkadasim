@@ -1,0 +1,868 @@
+{
+ "id": "6fen-22",
+ "ad": "Elektriğin İletimi",
+ "simge": "🔌",
+ "ozet": "Maddeleri pilli devrede sınayıp iletken ve yalıtkan diye ayıracak, bunların güvenli kullanımını öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir kablonun içine baktığında parlak **bakır** teller, dışında yumuşak **plastik** görürsün. Neden iki ayrı madde? Çünkü birinin işi elektriği taşımak, öbürünün işi elektriği dışarı geçirmemektir."
+  },
+  {
+   "t": "p",
+   "m": "Elektriği iyi ileten maddelere **iletken**, çok az ileten ya da iletmeyen maddelere **yalıtkan** denir. 5. sınıfta ısıyı iyi ileten ve iletmeyen maddeleri görmüştün. Burada konumuz **elektriğin** iletimi."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "İletkenler",
+    "Yalıtkanlar"
+   ],
+   "sat": [
+    [
+     "Bakır, demir, alüminyum, altın gibi metaller",
+     "Plastik, kauçuk"
+    ],
+    [
+     "Kalem ucundaki grafit",
+     "Cam, porselen"
+    ],
+    [
+     "Tuzlu su, musluk suyu",
+     "Kuru tahta, kâğıt, kumaş"
+    ],
+    [
+     "İnsan vücudu",
+     "Hava (pille yapılan deneylerde)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Nasıl sınarız?"
+  },
+  {
+   "t": "p",
+   "m": "Pil, ampul ve kablolardan bir devre kurup iki kablo ucu arasında boşluk bırakırız. Sınayacağımız maddeyi bu boşluğa yerleştiririz. **Ampul yanarsa** yol tamamlanmıştır: madde iletkendir. Yanmazsa madde yalıtkandır ya da bu ampulü yakamayacak kadar az iletiyordur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "devre",
+    "pil": 1,
+    "ampul": 1,
+    "anahtar": true
+   },
+   "alt": "Bir pil ve bir ampullü, yolu tamamlanmış devre; ampul yanıyor"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "devre",
+    "pil": 1,
+    "ampul": 1,
+    "anahtar": false
+   },
+   "alt": "Bir pil ve bir ampullü, yolunda boşluk olan devre; ampul yanmıyor"
+  },
+  {
+   "t": "p",
+   "m": "Önce iki ucu birbirine değdir ve ampulün yandığını gör. Böylece devrenin sağlam olduğunu bilirsin. Sonra her maddeyi **aynı devrede** dene ve sonucu tabloya yaz."
+  },
+  {
+   "t": "baslik",
+   "m": "İkisi de gerekli"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**İletken kullanılan yerler**: kablonun içi, fişin metal uçları, pil yatağının yayları, anahtarın değme noktaları.",
+    "**Yalıtkan kullanılan yerler**: kablonun dışı, priz ve fiş gövdesi, tornavida ve pense sapları, elektrikçi eldiveni, direklerdeki porselen ya da cam parçalar."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Su ve vücudumuz**: Musluk suyunun içinde çözünmüş maddeler vardır ve elektriği iletir. Vücudumuz da iletir. Bu yüzden **ıslak elle** prize, fişe ya da elektrikli alete dokunulmaz."
+  },
+  {
+   "t": "ornek",
+   "m": "Kerem boyalı bir ataşı devreye koydu, ampul yanmadı. Ataşın uçlarındaki boyayı bir yetişkin kazıdı, bu kez ampul yandı. Demek ki ataşın metali iletken, üzerindeki **boya yalıtkandı**."
+  },
+  {
+   "t": "ipucu",
+   "m": "**Güvenlik**: Deneylerde yalnız kalem pil kullan. Prize hiçbir cisim sokma. Pilin iki ucunu ampulsüz, doğrudan birleştirme. Kopmuş tele yaklaşma, uzaklaş ve 112'yi ara ya da bir yetişkine haber ver."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kablo köprüsü modeli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Devreyi bir oyuncak tren yolu gibi düşün. Pil istasyon, ampul şehir, kablolar ise raydır. Rayda bir boşluk var. Bu boşluğa koyduğun her madde bir **köprü adayıdır**."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Pilden çıkan yol",
+       "Boşluk: köprü adayı madde",
+       "Ampul",
+       "Pile dönen yol"
+      ]
+     },
+     "alt": "Pil, aday madde, ampul ve pile dönüşten oluşan yol"
+    },
+    {
+     "t": "p",
+     "m": "Metal çivi sağlam bir köprüdür: Yol tamamlanır, ampul yanar. Plastik cetvel ise köprü gibi görünür ama elektriği geçirmez: Ampul yanmaz."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi iki boşluk olduğunu düşün. Birine çivi, öbürüne silgi koy. Tek hat üzerinde **bir köprü bile geçit vermezse** tren şehre ulaşamaz. Ampulün yanması için iki adayın da iletken olması gerekir."
+    }
+   ],
+   "soru": {
+    "s": "Tek hatlı devrenin iki boşluğundan birine bakır tel, öbürüne cam çubuk konuyor. Ampul için ne söylenir?",
+    "sec": [
+     "Yanmaz, cam yolu keser",
+     "Yanar, bakır tek başına yeter",
+     "Yarı parlak yanar"
+    ],
+    "a": "Aynı hattaki yalıtkan, yolun tamamını keser."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Elektrikçi Nermin'in çantası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Okuldaki bir lamba bozulmuştu. Elektrikçi Nermin önce **sigortayı kapattı**, sonra çantasını açtı. Umut uzaktan izliyor, merak ettiklerini soruyordu."
+    },
+    {
+     "t": "p",
+     "m": "“Pensenizin sapı neden kalın plastik?” Nermin, “Sapı **yalıtkan**, ucu **iletken** çelik.” dedi. “Sapında çatlak olsaydı bu penseyi kullanmazdım. Çatlaktan metale dokunabilirim.”"
+    },
+    {
+     "t": "p",
+     "m": "“Eldiven de bu yüzden mi?” “Evet, özel **kauçuk** eldiven. Ama eldivenin ıslak ya da delik olmaması gerekir. Bir de kurala dikkat: Önce elektriği kes, sonra kontrol aletiyle kesildiğinden emin ol.”"
+    },
+    {
+     "t": "ipucu",
+     "m": "Umut'un defterine yazdığı cümle: **İletken işi yapar, yalıtkan bizi korur.** Elektrik onarımı ise çocukların değil, uzmanların işidir."
+    }
+   ],
+   "soru": {
+    "s": "Nermin, sapı çatlamış penseyi neden kullanmaz?",
+    "sec": [
+     "Çatlaktan metal bölüme dokunabileceği için",
+     "Çatlak sap pensenin ucunu yalıtkan yaptığı için",
+     "Çatlak plastik çok iyi bir iletkene dönüştüğü için"
+    ],
+    "a": "Koruyan şey bütün hâldeki yalıtkan kılıftır. Çatlakta altındaki metale değilebilir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere ve Ontario'da da bu konu: Önce tahmin et",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinde 2007 tarihli programın 6. sınıfında ve İngiltere'de 4. yılda iyi iletken ve yalıtkan maddeler belirlenir. Biz şöyle bir yol deneyelim: **Tahmin et, dene, karşılaştır.**"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Eşya",
+      "Tahminim",
+      "Deney",
+      "Doğru mu?"
+     ],
+     "sat": [
+      [
+       "Metal anahtar",
+       "iletken",
+       "ampul yandı",
+       "evet"
+      ],
+      [
+       "Silgi",
+       "yalıtkan",
+       "ampul yanmadı",
+       "evet"
+      ],
+      [
+       "Kalem ucu",
+       "yalıtkan",
+       "ampul yandı",
+       "hayır"
+      ],
+      [
+       "Alüminyum folyo",
+       "iletken",
+       "ampul yandı",
+       "evet"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "En öğretici satır, **yanlış çıkan tahmindir**. Kalem ucu metal değildir ama içindeki **grafit** elektriği iletir. Demek ki “yalnız metaller iletir” düşüncesi eksikmiş."
+    },
+    {
+     "t": "p",
+     "m": "Kendi tablonu evde yap: kalem pil, küçük ampul, kablo ve beş eşya yeter. Her eşya için önce tahminini **kalemle** yaz, sonra değiştirme!"
+    }
+   ],
+   "soru": {
+    "s": "Tablodaki kalem ucu deneyi bize neyi gösterir?",
+    "sec": [
+     "Metal olmayan bazı maddeler de iletkendir",
+     "Bütün kalemler metalden yapılır",
+     "Tahminler hep doğru çıkar"
+    ],
+    "a": "Grafit metal değildir ama elektriği iletir."
+   }
+  }
+ ],
+ "derin": [
+  "Metaller elektriği neden iyi iletir? Metalin içinde, yerinden kolayca hareket edebilen çok sayıda minicik parçacık vardır. Pil bağlanınca bunlar birlikte akmaya başlar. Plastik ve camda ise bu parçacıklar yerlerine sıkıca bağlıdır. Bu konunun ayrıntısını ileriki sınıflarda göreceksin.",
+  "İletken ile yalıtkan arasında kesin bir duvar yoktur. Gümüş ve bakır çok iyi, musluk suyu çok daha az iletir. Damıtılmış su ise o kadar az iletir ki deney ampulü yanmaz. “Ampul yanmadı” sonucu “hiç iletmiyor” anlamına gelmeyebilir; daha duyarlı bir alet küçük bir iletimi fark edebilir.",
+  "Koşullar da sonucu değiştirir. Kuru tahta yalıtkandır ama ıslanınca elektriği iletebilir. Hava, pille yapılan deneylerde yalıtkandır; ancak fırtınada bulutla yer arasındaki çok büyük elektrik etkisi havayı bile geçer. Yıldırım budur. Bu yüzden fırtınada yüksek ve yalnız ağaçların altına sığınılmaz.",
+  "Gümüş elektriği bakırdan biraz daha iyi iletir. Peki kablolar neden gümüşten değil? Çünkü gümüş pahalıdır. Mühendisler yalnız en iyi iletene bakmaz; fiyatı, dayanıklılığı, bükülebilmesi ve ağırlığı da hesaba katar. Uzun havai hatlarda hafif olduğu için çoğu zaman alüminyum kullanılır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Devredeki boşluğa sırayla çelik kaşık ve plastik kaşık konuyor. Hangisinde ampul yanar?",
+   "adimlar": [
+    "Çelik bir metaldir, iletkendir.",
+    "Plastik yalıtkandır."
+   ],
+   "sonuc": "Yalnız çelik kaşıkta yanar."
+  },
+  {
+   "soru": "Bir uzatma kablosunun hangi bölümleri iletken, hangi bölümleri yalıtkan olmalıdır?",
+   "adimlar": [
+    "Elektriğin geçtiği yerler: kablonun içindeki teller ve fişin uçları.",
+    "Elimizin değdiği yerler: kablonun dışı, fişin ve prizin gövdesi."
+   ],
+   "sonuc": "Geçiş yerleri iletken, dokunduğumuz yerler yalıtkan olmalıdır."
+  },
+  {
+   "soru": "Nehir'in devresinde hangi maddeyi koyarsa koysun ampul yanmıyor. Maddelerin hepsi yalıtkan mıdır?",
+   "adimlar": [
+    "Denenenler arasında bakır tel de var; bakır iletkendir, yanmalıydı.",
+    "Demek ki sorun maddelerde değil, devrede olabilir.",
+    "İki kablo ucunu birbirine değdirip ampulün yanıp yanmadığına bakmalı."
+   ],
+   "sonuc": "Bu sonuç çıkarılamaz. Önce pil, ampul ve bağlantılar kontrol edilmelidir."
+  },
+  {
+   "soru": "Tek hatlı devrede art arda üç boşluk var: 1'de demir çivi, 2'de kuru tahta, 3'te alüminyum folyo. Ampulü yakmak için en az kaç madde değişmelidir?",
+   "adimlar": [
+    "Demir ve alüminyum iletkendir, sorun çıkarmaz.",
+    "Kuru tahta yalıtkandır, yolu keser.",
+    "Yalnız 2. boşluğa bir iletken konması yeter."
+   ],
+   "sonuc": "Bir madde: tahtanın yerine örneğin bakır tel konmalıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Yalnız metaller elektriği iletir sanmak.",
+   "dogru": "Grafit, tuzlu su, musluk suyu ve insan vücudu da iletir."
+  },
+  {
+   "yanlis": "Yalıtkanı gereksiz, işe yaramaz madde saymak.",
+   "dogru": "Yalıtkanlar bizi elektrik çarpmasından korur ve tellerin birbirine değmesini önler."
+  },
+  {
+   "yanlis": "Plastik saplı aletle her yere güvenle dokunulabileceğini düşünmek.",
+   "dogru": "Sap çatlak ya da ıslak olabilir. Ev elektriğine yalnız uzmanlar, elektriği keserek müdahale eder."
+  },
+  {
+   "yanlis": "Isıyı ve elektriği aynı şey sanmak.",
+   "dogru": "Metaller ikisini de iyi iletir ama bunlar iki ayrı özelliktir. Elektrik iletkenliğini devre kurarak sınarız."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Elektriği iyi ileten maddelere ne ad verilir?",
+   "sec": [
+    "İletken",
+    "Yalıtkan",
+    "Saydam",
+    "Çözücü"
+   ],
+   "a": "Elektriğin geçmesine izin veren maddeler iletkendir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi elektrik yalıtkanıdır?",
+   "sec": [
+    "Cam",
+    "Bakır",
+    "Demir",
+    "Alüminyum"
+   ],
+   "a": "Cam elektriği iletmez. Öbür üçü metaldir ve iletkendir."
+  },
+  {
+   "s": "Kabloların içinde neden bakır tel kullanılır?",
+   "sec": [
+    "Elektriği iyi ilettiği için",
+    "Elektriği hiç iletmediği için",
+    "Suda kolay çözündüğü için",
+    "Işığı geçirdiği için"
+   ],
+   "a": "Kablonun görevi elektriği taşımaktır; bakır iyi bir iletkendir."
+  },
+  {
+   "s": "Kabloların dışı neden plastikle kaplanır?",
+   "sec": [
+    "Dokunanı elektrikten korumak için",
+    "Elektriği daha hızlı iletmek için",
+    "Telin kütlesini artırmak için",
+    "Ampulü daha parlak yakmak için"
+   ],
+   "a": "Plastik yalıtkandır. Hem bizi korur hem tellerin birbirine değmesini önler."
+  },
+  {
+   "s": "Devrenin iki kablo ucu arasına X cismi konunca ampul şekildeki gibi yanıyor. X için hangisi doğrudur?",
+   "sec": [
+    "X elektriği iletmiştir",
+    "X elektriği kesmiştir",
+    "X elektrik üretmiştir",
+    "X pilin yerini almıştır"
+   ],
+   "a": "Ampul yandığına göre yol X üzerinden tamamlanmıştır; X iletkendir. Elektriği üreten pildir.",
+   "r": {
+    "tur": "devre",
+    "pil": 1,
+    "ampul": 1,
+    "anahtar": true
+   }
+  },
+  {
+   "s": "Hangi grupta bulunanların **tamamı** yalıtkandır?",
+   "sec": [
+    "Kuru tahta, cam, plastik",
+    "Kuru tahta, demir, plastik",
+    "Cam, bakır, kauçuk",
+    "Grafit, cam, kumaş"
+   ],
+   "a": "Öbür gruplarda demir, bakır ve grafit iletkendir."
+  },
+  {
+   "s": "Tornavidanın ucu çelik, sapı plastiktir. Sapın plastik olmasının elektrik güvenliği açısından yararı nedir?",
+   "sec": [
+    "Elektriğin ele geçmesini zorlaştırır",
+    "Elektriğin vidaya geçmesini hızlandırır",
+    "Çelik ucu yalıtkan hâle getirir",
+    "Tornavidanın pil gibi çalışmasını sağlar"
+   ],
+   "a": "Plastik yalıtkandır, eli metal bölümden ayırır."
+  },
+  {
+   "s": "Islak elle prize ya da fişe dokunmak neden çok tehlikelidir?",
+   "sec": [
+    "Musluk suyu elektriği ilettiği için",
+    "Su elektriği yok ettiği için",
+    "Su fişi paslandırıp büyüttüğü için",
+    "Islak el yalıtkan olduğu için"
+   ],
+   "a": "Musluk suyu ve vücudumuz elektriği iletir; ıslak el çarpılma tehlikesini artırır."
+  },
+  {
+   "s": "Azra'nın deney tablosu:\nAtaş (çıplak çelik): yandı\nSilgi: yanmadı\nKalem ucu (grafit): yandı\nPlastik cetvel: yanmadı\nAlüminyum folyo: yandı\nGrafit metal olmadığına göre tablodan hangi sonuç çıkar?",
+   "sec": [
+    "Metal olmayan bazı maddeler de elektriği iletir",
+    "Elektriği yalnız metaller iletir",
+    "Metaller elektriği iletmez",
+    "Yazı yazmaya yarayan her şey iletkendir"
+   ],
+   "a": "Grafit metal değildir ama ampul yanmıştır. Plastik cetvel ve silgi ise iletmemiştir.",
+   "zor": true
+  },
+  {
+   "s": "Elif'in deney devresinde bakır tel dâhil hiçbir maddede ampul yanmıyor. Elif'in ilk yapması gereken hangisidir?",
+   "sec": [
+    "İki kablo ucunu birbirine değdirip devreyi sınamak",
+    "Bütün maddeleri yalıtkan diye yazmak",
+    "Devreyi ev prizine bağlayıp yeniden denemek",
+    "Daha büyük bir silgiyle deneyi yinelemek"
+   ],
+   "a": "Bakırda bile yanmıyorsa sorun devrede olabilir. Uçlar birleştiğinde ampul yanıyorsa devre sağlamdır. Prizle asla deney yapılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Boyalı bir metal ataş devreye konuyor, ampul yanmıyor. Uçlarındaki boya kazınınca ampul yanıyor. Bu gözlem neyi gösterir?",
+   "sec": [
+    "Boyanın yalıtkan, ataşın metalinin iletken olduğunu",
+    "Boyanın iletken, ataşın metalinin yalıtkan olduğunu",
+    "Boyanın da ataşın metalinin de yalıtkan olduğunu",
+    "Kazınan her maddenin iletken olduğunu"
+   ],
+   "a": "Boya, kablo ucu ile metal arasına girip yolu kesmişti. Kalkınca metal elektriği iletti.",
+   "zor": true
+  },
+  {
+   "s": "I. Metaller elektriği iletir.\nII. Bütün sıvılar yalıtkandır.\nIII. Kauçuk yalıtkandır.\nHangileri doğrudur?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve III",
+    "Yalnız III"
+   ],
+   "a": "Tuzlu su ve musluk suyu iletkendir, bu yüzden II yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "Yalıtkan madde nedir?",
+   "sec": [
+    "Elektriği iletmeyen ya da çok az ileten madde",
+    "Elektriği en hızlı ileten madde",
+    "Elektrik enerjisi üreten madde",
+    "Yalnız sıcakta elektrik ileten madde"
+   ],
+   "a": "Yalıtkanlar elektriğin geçişine izin vermez ya da çok azına izin verir."
+  },
+  {
+   "s": "Resimdeki eşyalardan (metal anahtar, çorap, kâğıt, yün eldiven) hangisi deney devresinde ampulü yakar?",
+   "sec": [
+    "Metal anahtar",
+    "Çorap",
+    "Kâğıt",
+    "Yün eldiven"
+   ],
+   "a": "Anahtar metaldir. Kumaş, yün ve kâğıt yalıtkandır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔑 🧦 📄 🧤"
+   }
+  },
+  {
+   "s": "Elektrikçilerin özel eldivenleri hangi maddeden yapılırsa koruyucu olur?",
+   "sec": [
+    "Kauçuk",
+    "Alüminyum",
+    "Bakır tel örgü",
+    "Çelik"
+   ],
+   "a": "Kauçuk iyi bir yalıtkandır. Öbürleri elektriği iletir."
+  },
+  {
+   "s": "Fişi prizden çıkarırken doğru davranış hangisidir?",
+   "sec": [
+    "Fişin plastik gövdesinden tutup çekmek",
+    "Kablodan asılarak hızla çekmek",
+    "Fişin metal uçlarından tutmak",
+    "Islak bezle sarıp çekmek"
+   ],
+   "a": "Gövde yalıtkandır. Kablodan çekmek iletkenlerin kopmasına ve açığa çıkmasına yol açabilir."
+  },
+  {
+   "s": "Şekildeki devrede anahtarın iki ucu arasında hava var ve ampul yanmıyor. Bunun nedeni hangisidir?",
+   "sec": [
+    "Aradaki hava pilin elektriğini iletmez",
+    "Aradaki hava pilin enerjisini bitirir",
+    "Ampul havayla temas edince bozulur",
+    "Hava çok iyi bir iletkendir"
+   ],
+   "a": "Hava bu deneyde yalıtkandır. Anahtar kapanınca metal metale değer ve yol tamamlanır.",
+   "r": {
+    "tur": "devre",
+    "pil": 1,
+    "ampul": 1,
+    "anahtar": false
+   }
+  },
+  {
+   "s": "İletkenlik deneyinin adımları karışık verilmiştir:\n1. Maddeyi boşluğa yerleştir.\n2. Uçları değdirip devrenin çalıştığını gör.\n3. Sonucu tabloya yaz.\n4. Pil, ampul ve kablolarla devreyi kur.\n5. Ampulü gözle.\nHangi sıra uygundur?",
+   "sec": [
+    "4 – 2 – 1 – 5 – 3",
+    "1 – 4 – 5 – 2 – 3",
+    "4 – 1 – 3 – 5 – 2",
+    "2 – 4 – 1 – 5 – 3"
+   ],
+   "a": "Önce devre kurulup sınanır, sonra madde yerleştirilir, gözlem yapılır ve yazılır."
+  },
+  {
+   "s": "Elektrik direklerinde tel ile direk arasına konan porselen ya da cam parçaların görevi nedir?",
+   "sec": [
+    "Elektriğin direğe geçmesini önlemek",
+    "Elektriği direkten toprağa taşımak",
+    "Telin ışık vermesini sağlamak",
+    "Teldeki elektriği depolamak"
+   ],
+   "a": "Porselen ve cam yalıtkandır; teli taşır ama elektriği direğe geçirmez."
+  },
+  {
+   "s": "Aşağıdaki parçalardan hangisi yalıtkan bir maddeden yapılmalıdır?",
+   "sec": [
+    "Priz kapağı",
+    "Fişin prize giren uçları",
+    "Pil yatağının yayları",
+    "Kablonun içindeki teller"
+   ],
+   "a": "Priz kapağına elimiz değer, bizi korumalıdır. Öbürleri elektriği taşımalıdır."
+  },
+  {
+   "s": "Tek hatlı bir devrenin art arda üç boşluğunda bakır tel, kuru tahta ve demir çivi var. Ampul yanmıyor. Tek bir değişiklikle ampulü yakmak isteyen Umut ne yapmalıdır?",
+   "sec": [
+    "Tahtanın yerine alüminyum folyo koymalı",
+    "Bakır telin yerine gümüş tel koymalı",
+    "Demir çivinin yerine plastik koymalı",
+    "Bakır telin yerine cam çubuk koymalı"
+   ],
+   "a": "Yolu kesen yalnız tahtadır. Onun yerine iletken konunca üç boşluk da iletken olur.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Pil",
+     "Bakır tel",
+     "Kuru tahta",
+     "Demir çivi",
+     "Ampul (yanmıyor)",
+     "Pile dönüş"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Kapalı bir laboratuvar deneyinde aynı pilli devrenin uçları önce damıtılmış suya, sonra bol tuz karıştırılmış suya daldırılıyor. İlkinde ampul yanmıyor, ikincisinde yanıyor. Hangi sonuç çıkar?",
+   "sec": [
+    "Suda çözünen tuz iletkenliği artırmıştır",
+    "Suda çözünen tuz suyu yalıtkan yapmıştır",
+    "Damıtılmış su pili tüketmiştir",
+    "Bütün sıvılar aynı ölçüde iletir"
+   ],
+   "a": "Değişen tek şey tuzdur. Musluk suyunda da çözünmüş maddeler olduğu için o da iletir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir: “Uçurtmamın ipi pamuktan, pamuk yalıtkan. Öyleyse elektrik tellerinin yakınında uçurabilirim.”\nBu düşünceye verilecek en doğru karşılık hangisidir?",
+   "sec": [
+    "Yanlış, ip nemlenince elektriği iletebilir, tellerden uzak durulmalı",
+    "Doğru, pamuk ip her koşulda tam koruma sağlar",
+    "Doğru, yalnız metal uçurtmalar tehlikelidir",
+    "Yanlış, pamuk kuruyken bakırdan daha iyi iletir"
+   ],
+   "a": "Yalıtkanlık koşula göre değişebilir. Uçurtma, elektrik tellerinden uzak, açık alanda uçurulur.",
+   "zor": true
+  },
+  {
+   "s": "Öğretmen iki öğrenciden görüş alıyor.\nBaran: “Ampul yanmadıysa madde elektriği kesinlikle hiç iletmiyordur.”\nAzra: “Belki çok az iletiyordur ama ampulü yakmaya yetmiyordur.”\nHangisi doğrudur?",
+   "sec": [
+    "Azra haklıdır, ampul çok az iletimi gösteremez",
+    "Baran haklıdır, ampul her iletimi gösterir",
+    "İkisi de haklıdır, sonuçlar aynı anlama gelir",
+    "İkisi de haksızdır, ampul yalnız yalıtkanda yanar"
+   ],
+   "a": "Ampulün yanması için yeterli iletim gerekir. Duyarlı aletler daha zayıf iletimi de fark eder.",
+   "zor": true
+  },
+  {
+   "s": "Hangi eşleştirme **iletken – yalıtkan** sırasıyla doğrudur?",
+   "sec": [
+    "Gümüş – kauçuk",
+    "Cam – bakır",
+    "Plastik – tahta",
+    "Demir – alüminyum"
+   ],
+   "a": "Gümüş metaldir ve iletir, kauçuk yalıtkandır."
+  },
+  {
+   "s": "Kurşun kalemin hangi bölümü elektriği iletir?",
+   "sec": [
+    "Grafitten yapılan ucu",
+    "Kuru tahtadan yapılan gövdesi",
+    "Arkasındaki silgi",
+    "Gövdesindeki boya"
+   ],
+   "a": "Kalem ucunda grafit vardır. Adı “kurşun kalem” olsa da içinde kurşun metali yoktur."
+  },
+  {
+   "s": "Ütü, tost makinesi gibi aletlerin tutma yerleri neden plastikten yapılır?",
+   "sec": [
+    "Plastik elektriği ve ısıyı iyi iletmediği için",
+    "Plastik elektriği metalden iyi ilettiği için",
+    "Plastik elektrik ürettiği için",
+    "Plastik aleti daha sıcak yaptığı için"
+   ],
+   "a": "Plastik hem elektrik hem ısı yalıtkanıdır. Böylece el korunur."
+  },
+  {
+   "s": "Bir fişin prize giren iki ucu neden metaldir?",
+   "sec": [
+    "Elektriğin kabloya geçebilmesi için",
+    "Elektriğin kabloya geçmemesi için",
+    "Fişin suda yüzebilmesi için",
+    "Elimizi elektrikten koruması için"
+   ],
+   "a": "Uçlar iletken olmalıdır; koruma görevi yalıtkan gövdenindir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔌"
+   }
+  },
+  {
+   "s": "Şemada soru işaretinin yerine hangisi yazılabilir?",
+   "sec": [
+    "cam",
+    "demir",
+    "grafit",
+    "altın"
+   ],
+   "a": "Yalıtkanlar bölümüne cam yazılır. Öbürleri iletkendir.",
+   "r": {
+    "tur": "venn",
+    "a": "İletken",
+    "b": "Yalıtkan",
+    "ayriA": [
+     "bakır",
+     "alüminyum"
+    ],
+    "ayriB": [
+     "plastik",
+     "?"
+    ],
+    "ortak": [
+     "günlük hayatta var"
+    ]
+   }
+  },
+  {
+   "s": "Kerem maddeleri şöyle ayırmış:\nİletken: demir, altın, cam\nYalıtkan: kâğıt, kuru kumaş, kauçuk\nHangi madde yanlış gruptadır?",
+   "sec": [
+    "Cam",
+    "Altın",
+    "Kâğıt",
+    "Kauçuk"
+   ],
+   "a": "Cam elektriği iletmez, yalıtkanlar arasında olmalıdır."
+  },
+  {
+   "s": "Maddelerin iletkenliğini adil biçimde karşılaştırmak isteyen biri deneyde neyi değiştirmelidir?",
+   "sec": [
+    "Yalnız boşluğa konan maddeyi",
+    "Hem maddeyi hem pil sayısını",
+    "Hem maddeyi hem ampulü",
+    "Yalnız kabloların rengini"
+   ],
+   "a": "Devre aynı kalmalıdır. Pil ya da ampul de değişirse sonucun nedeni anlaşılmaz."
+  },
+  {
+   "s": "Oyuncak arabanın pil yatağındaki metal yay paslanmış ve araba çalışmıyor. Bir yetişkin pası temizleyince araba çalışıyor. Bu olay neyi gösterir?",
+   "sec": [
+    "Pasın elektriği iyi iletmediğini",
+    "Pasın elektriği metalden iyi ilettiğini",
+    "Pasın pilin enerjisini artırdığını",
+    "Yayın plastikten yapıldığını"
+   ],
+   "a": "Pas tabakası pil ile yay arasındaki yolu kesmişti. Temizlenince metal yeniden pile değdi."
+  },
+  {
+   "s": "Kapalı bir kutudan A, B ve C uçları çıkıyor. Kerem uçları pilli deney devresine ikişer ikişer bağlıyor:\nA – B: ampul yandı\nA – C: yanmadı\nB – C: yanmadı\nKutunun içi için en uygun açıklama hangisidir?",
+   "sec": [
+    "Yalnız A ile B bir iletkenle bağlıdır",
+    "Yalnız B ile C bir iletkenle bağlıdır",
+    "A, B ve C'nin üçü de birbirine bağlıdır",
+    "Hiçbir uç öbürüne bağlı değildir"
+   ],
+   "a": "Ampul yalnız A – B bağlantısında yanmış; iletken yol yalnız bu ikisi arasındadır.",
+   "zor": true
+  },
+  {
+   "s": "Dört madde grubunun her birinden 10 farklı eşya deneniyor. Ampulü yakan eşya sayıları grafiktedir. Veriye en uygun cümle hangisidir?",
+   "sec": [
+    "Denenen bütün metal eşyalar elektriği iletmiştir",
+    "Dünyadaki her madde elektriği iletir",
+    "Denenen cam eşyaların yarısı elektriği iletmiştir",
+    "Metal eşyalar yalıtkan, öbürleri iletkendir"
+   ],
+   "a": "Metallerde 10 eşyadan 10'u iletmiş, öbür gruplarda hiçbiri iletmemiştir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ampulü yakan eşya sayısı",
+    "veri": [
+     [
+      "Metal",
+      10
+     ],
+     [
+      "Plastik",
+      0
+     ],
+     [
+      "Cam",
+      0
+     ],
+     [
+      "Kuru tahta",
+      0
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra pilli bir “soru-cevap kartı” yapıyor. Her soruyu cevabına ince folyo şeritle bağlıyor. Şeritlerden ikisi üst üste gelecek. Araya bant yapıştırmasının nedeni nedir?",
+   "sec": [
+    "İki yolun birbirine değip karışmasını önlemek",
+    "Folyonun elektriği daha iyi iletmesini sağlamak",
+    "Ampulün hiç yanmamasını sağlamak",
+    "Folyoyu ısıtıp kartı kurutmak"
+   ],
+   "a": "Bant yalıtkandır. Olmasaydı folyolar birbirine değer, yanlış cevapta da ampul yanardı.",
+   "zor": true
+  },
+  {
+   "s": "Evde birini elektrik çarptığını gören çocuk için en doğru davranış hangisidir?",
+   "sec": [
+    "Ona dokunmadan yetişkine seslenip 112'yi aramak",
+    "Onu hemen elinden tutup çekmek",
+    "Üzerine su döküp uyandırmaya çalışmak",
+    "Islak bir sopayla teli itmeye çalışmak"
+   ],
+   "a": "İnsan vücudu iletkendir; dokunan da çarpılabilir. Su da tehlikeyi artırır. Elektriği bir yetişkin sigortadan keser.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki eşyalardan hangisi bütünüyle yalıtkan bir maddeden yapılmıştır?",
+   "sec": [
+    "Cam bardak",
+    "Çelik çatal",
+    "Alüminyum folyo",
+    "Bakır cezve"
+   ],
+   "a": "Cam yalıtkandır. Çelik, alüminyum ve bakır metaldir."
+  },
+  {
+   "s": "İletkenlik deneyini evde yapacak bir öğrenci enerji kaynağı olarak ne kullanmalıdır?",
+   "sec": [
+    "Kalem pil",
+    "Ev prizi",
+    "Uzatma kablosu",
+    "Araba aküsü"
+   ],
+   "a": "Küçük piller güvenlidir. Ev elektriği ölümcül olabilir."
+  },
+  {
+   "s": "İnsan vücudu elektrik bakımından nasıldır?",
+   "sec": [
+    "İletkendir, bu yüzden dikkatli olunmalıdır",
+    "Yalıtkandır, bu yüzden güvendedir",
+    "Yalnız geceleri iletkendir",
+    "Yalnız kemikler elektrik üretir"
+   ],
+   "a": "Vücudumuz elektriği iletir; çarpılma tehlikesi bundan doğar."
+  },
+  {
+   "s": "Yağmur sonrası yerde kopmuş bir elektrik teli gören kişi ne yapmalıdır?",
+   "sec": [
+    "Uzaklaşıp 112'ye ya da bir yetişkine haber vermeli",
+    "Teli kuru elle kenara çekmeli",
+    "Telin ucunu toprağa gömmeli",
+    "Yakınına gidip telefonla fotoğrafını çekmeli"
+   ],
+   "a": "Tel hâlâ elektrikli olabilir ve ıslak zemin elektriği iletir. Yaklaşmamak gerekir."
+  },
+  {
+   "s": "I. Kablonun içi\nII. Kablonun dışı\nIII. Priz gövdesi\nBu bölümler için sırasıyla hangi tür madde seçilmelidir?",
+   "sec": [
+    "İletken, yalıtkan, yalıtkan",
+    "Yalıtkan, iletken, yalıtkan",
+    "İletken, iletken, yalıtkan",
+    "Yalıtkan, yalıtkan, iletken"
+   ],
+   "a": "İçeride elektrik taşınır; dışarısı ve gövde dokunulan yerlerdir."
+  },
+  {
+   "s": "Tek hat üzerinde art arda demir çivi ve plastik kaşık bulunan pilli devrede ampul için ne beklenir?",
+   "sec": [
+    "Yanmaz, çünkü plastik yolu keser",
+    "Yanar, çünkü demir iletkendir",
+    "Yarı parlak yanar, çünkü biri iletkendir",
+    "Daha parlak yanar, çünkü iki madde vardır"
+   ],
+   "a": "Tek hatta yolun her parçası iletken olmalıdır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Pil",
+     "Demir çivi",
+     "Plastik kaşık",
+     "Ampul",
+     "Pile dönüş"
+    ]
+   }
+  },
+  {
+   "s": "“Kuru tahta sopa yalıtkandır.” bilgisini öğrenen Baran, yağmurda ıslanmış sopa için ne düşünmelidir?",
+   "sec": [
+    "Islandığı için elektriği iletebilir",
+    "Islansa da yalıtkanlığı hiç değişmez",
+    "Islanınca bakırdan iyi iletir",
+    "Islanınca elektrik üretmeye başlar"
+   ],
+   "a": "Tahtanın emdiği su elektriği iletebilir. Yalıtkanlık, maddenin kuru olup olmamasına da bağlıdır."
+  },
+  {
+   "s": "Gümüş, elektriği bakırdan biraz daha iyi iletir. Yine de ev kablolarında bakır kullanılmasının temel nedeni nedir?",
+   "sec": [
+    "Bakır çok daha ucuzdur ve iletkenliği yeterlidir",
+    "Bakır yalıtkan olduğu için daha güvenlidir",
+    "Gümüş elektriği hiç iletmez",
+    "Gümüş oda sıcaklığında sıvıdır"
+   ],
+   "a": "Malzeme seçerken iletkenlikle birlikte fiyat da düşünülür."
+  },
+  {
+   "s": "Bir öğrencinin tablosu:\nÇelik çivi: yandı\nBakır tel: yanmadı\nAlüminyum folyo: yandı\nCam çubuk: yanmadı\nŞüpheli sonuç hangisidir ve ne yapılmalıdır?",
+   "sec": [
+    "Bakır tel; değme yerleri kontrol edilip yinelenmeli",
+    "Cam çubuk; daha büyük bir camla yinelenmeli",
+    "Çelik çivi; tablodan silinmeli",
+    "Alüminyum folyo; yalıtkan diye yazılmalı"
+   ],
+   "a": "Bakır iletkendir, yanmalıydı. Uç gevşek kalmış ya da tel verniklenmiş olabilir. Şaşırtıcı sonuçta ölçüm yinelenir.",
+   "zor": true
+  },
+  {
+   "s": "Kablo dışı için madde seçilecek:\nK: iletir, esnek, suda çözünmez\nL: iletmez, sert ve kırılgan, suda çözünmez\nM: iletmez, esnek, suda çözünmez\nN: iletmez, esnek, suda çözünür\nHangisi en uygundur?",
+   "sec": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "a": "Kablo kılıfı yalıtkan, bükülebilir ve suya dayanıklı olmalıdır. Üç koşulu da yalnız M sağlar.",
+   "zor": true
+  },
+  {
+   "s": "Baran'ın pilli kapı zilinde iki metal levha arasında ortası delik bir sünger var. Basınca levhalar delikten birbirine değip zil çalıyor. Süngerin yerine aynı kalınlıkta metal konursa ne olur?",
+   "sec": [
+    "Zil basılmasa da sürekli çalar",
+    "Zil basılsa da hiç çalmaz",
+    "Zil yalnız basılınca çalar",
+    "Zil yalnız bırakılınca çalar"
+   ],
+   "a": "Sünger yalıtkandı ve levhaları ayırıyordu. Metal ise levhaları sürekli birbirine bağlar, yol hep tamam olur.",
+   "zor": true
+  },
+  {
+   "s": "Dört öğrencinin çıkarımı:\nElif: Deneyde iletmeyen plastik, kablo kılıfı olabilir.\nUmut: Musluk suyu ilettiği için banyoda elektrikli alet kullanılmamalı.\nNehir: Grafit ilettiğine göre metaldir.\nKerem: Boyalı metalde ampul yanmazsa boya yolu kesmiş olabilir.\nHangisinin çıkarımı **hatalıdır**?",
+   "sec": [
+    "Nehir",
+    "Elif",
+    "Umut",
+    "Kerem"
+   ],
+   "a": "İletken olmak metal olmak demek değildir. Grafit metal olmadığı hâlde iletir.",
+   "zor": true
+  }
+ ]
+}

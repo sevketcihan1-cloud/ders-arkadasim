@@ -1,0 +1,1113 @@
+{
+ "id": "6ing-01",
+ "ad": "Who Does What at School? (Okulda Görevler)",
+ "simge": "🧑‍🏫",
+ "ozet": "Okulda kimin hangi görevi yaptığını geniş zamanla anlatır, “Who leads the team?” gibi sorularla görevliyi bulursun.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Her okulda işler paylaşılır: Biri kapıyı açar, biri kitapları düzenler, biri takıma önderlik eder. Bu derste **kim ne yapar** sorusunu İngilizce sorup cevaplıyoruz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🧑‍🏫 📚 🧹 🙋‍♀️ 🤝 📋"
+   },
+   "alt": "Okuldaki görevleri anlatan simgeler: öğretmen, kitaplar, temizlik, gönüllü, yardımlaşma, liste"
+  },
+  {
+   "t": "baslik",
+   "m": "Görev anlatırken geniş zaman"
+  },
+  {
+   "t": "p",
+   "m": "Bir kişinin görevi her gün ya da her hafta tekrarlanan bir iştir. Bu yüzden **geniş zaman** kullanırız: Our caretaker opens the gate at eight. (Hizmetlimiz kapıyı saat sekizde açar.)"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "I / you / we / they",
+    "he / she / it"
+   ],
+   "sat": [
+    [
+     "+",
+     "We help new students. (Yeni öğrencilere yardım ederiz.)",
+     "She helps new students. (Yeni öğrencilere yardım eder.)"
+    ],
+    [
+     "−",
+     "We don't help. (Yardım etmeyiz.)",
+     "She doesn't help. (Yardım etmez.)"
+    ],
+    [
+     "?",
+     "Do they help? (Yardım ederler mi?)",
+     "Does she help? (Yardım eder mi?)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "-s eklerken yazım"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "Çoğu eylem: lead → lead**s**, support → support**s**",
+    "Sonu -ch, -sh, -s, -x ya da -o olan: teach → teach**es**, go → go**es**",
+    "Sonu ünsüz + y olan: carry → carr**ies**, tidy → tid**ies**. Ünlü + y ise değişmez: play → play**s**"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Görevi sormak: iki ayrı soru"
+  },
+  {
+   "t": "p",
+   "m": "Kişiyi biliyor, **işi** soruyorsan does gerekir: What **does** the librarian **do**? (Kütüphaneci ne iş yapar?) İşi biliyor, **kişiyi** soruyorsan who cümlenin başına, kişinin yerine oturur ve does gelmez: **Who leads** the team? (Takıma kim önderlik eder?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Cümle",
+      "parca": [
+       {
+        "m": "Mert",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "leads",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "the team",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Soru",
+      "parca": [
+       {
+        "m": "Who",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "leads",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "the team",
+        "oran": 2,
+        "dolu": true
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Mert leads the team cümlesinde Mert yerine Who geçince Who leads the team sorusu oluşur"
+  },
+  {
+   "t": "ornek",
+   "m": "Azra: Who waters the plants in our class? (Sınıfımızda bitkileri kim sular?)\nUmut: Nehir waters them. (Onları Nehir sular.)\nAzra: And what does Baran do? (Peki Baran ne yapar?)\nUmut: He is the class president. He supports everybody. (O sınıf başkanı. Herkese destek olur.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Who sorusunda eyleme **-s** gelir, çünkü who burada “o kişi” gibi düşünülür: Who **helps**? Who **cleans**? Kısa cevap da kolaydır: Nehir does. (Nehir yapar.)"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🎯",
+   "en": "responsibility",
+   "tr": "sorumluluk",
+   "c": "My responsibility is the class library.",
+   "ct": "Benim sorumluluğum sınıf kitaplığı."
+  },
+  {
+   "s": "🧑‍🎓",
+   "en": "class president",
+   "tr": "sınıf başkanı",
+   "c": "Our class president speaks to the teachers.",
+   "ct": "Sınıf başkanımız öğretmenlerle konuşur."
+  },
+  {
+   "s": "🚩",
+   "en": "leader",
+   "tr": "önder",
+   "c": "A good leader listens to the team.",
+   "ct": "İyi bir önder ekibini dinler."
+  },
+  {
+   "s": "🧭",
+   "en": "lead",
+   "tr": "önderlik etmek",
+   "c": "They lead the chess club together.",
+   "ct": "Satranç kulübüne birlikte önderlik ederler."
+  },
+  {
+   "s": "🤝",
+   "en": "support",
+   "tr": "destek olmak",
+   "c": "We support our friends.",
+   "ct": "Arkadaşlarımıza destek oluruz."
+  },
+  {
+   "s": "💛",
+   "en": "care for",
+   "tr": "ilgilenmek, bakmak",
+   "c": "Two students care for the school cat.",
+   "ct": "Okulun kedisine iki öğrenci bakar."
+  },
+  {
+   "s": "🙋‍♀️",
+   "en": "volunteer",
+   "tr": "gönüllü",
+   "c": "Every volunteer has a blue badge.",
+   "ct": "Her gönüllünün mavi bir yaka kartı var."
+  },
+  {
+   "s": "🗺️",
+   "en": "guide",
+   "tr": "rehber",
+   "c": "Our guide shows the school to visitors.",
+   "ct": "Rehberimiz okulu ziyaretçilere gezdirir."
+  },
+  {
+   "s": "✅",
+   "en": "permission",
+   "tr": "izin",
+   "c": "You need permission to leave the class.",
+   "ct": "Sınıftan çıkmak için izin alman gerekir."
+  },
+  {
+   "s": "📋",
+   "en": "instruction",
+   "tr": "yönerge",
+   "c": "Read the first instruction again.",
+   "ct": "İlk yönergeyi yeniden oku."
+  },
+  {
+   "s": "😊",
+   "en": "helpful",
+   "tr": "yardımsever",
+   "c": "Our caretaker is very helpful.",
+   "ct": "Hizmetlimiz çok yardımseverdir."
+  },
+  {
+   "s": "🔥",
+   "en": "keen",
+   "tr": "hevesli",
+   "c": "Baran is a keen member of the team.",
+   "ct": "Baran ekibin hevesli bir üyesi."
+  },
+  {
+   "s": "🏆",
+   "en": "successful",
+   "tr": "başarılı",
+   "c": "They are a successful team.",
+   "ct": "Onlar başarılı bir takım."
+  },
+  {
+   "s": "🔍",
+   "en": "carefully",
+   "tr": "dikkatle",
+   "c": "She reads every question carefully.",
+   "ct": "Her soruyu dikkatle okur."
+  },
+  {
+   "s": "🧹",
+   "en": "caretaker",
+   "tr": "hizmetli",
+   "c": "The caretaker locks the doors at six.",
+   "ct": "Hizmetli kapıları saat altıda kilitler."
+  },
+  {
+   "s": "👥",
+   "en": "team",
+   "tr": "ekip, takım",
+   "c": "Our team has five students.",
+   "ct": "Ekibimizde beş öğrenci var."
+  },
+  {
+   "s": "🚪",
+   "en": "gate",
+   "tr": "bahçe kapısı",
+   "c": "The gate is open in the morning.",
+   "ct": "Bahçe kapısı sabah açıktır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Who, boş sandalyeye oturur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cümleyi yan yana üç sandalye gibi düşün: **kim + ne yapar + neyi**. Kişiyi bilmiyorsan ilk sandalye boş kalır. Oraya **Who** oturur, ötekiler yerinden kıpırdamaz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "+",
+        "parca": [
+         {
+          "m": "Elif",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "tidies",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "the books",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Kim?",
+        "parca": [
+         {
+          "m": "Who",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "tidies",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "the books",
+          "oran": 2,
+          "dolu": true
+         }
+        ]
+       },
+       {
+        "ad": "Ne?",
+        "parca": [
+         {
+          "m": "What does",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "Elif",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "tidy?",
+          "oran": 1,
+          "dolu": true
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "Elif tidies the books. Who tidies the books? What does Elif tidy? cümlelerinin parçaları"
+    },
+    {
+     "t": "p",
+     "m": "Üçüncü şeritte kişi (Elif) belli, sorduğumuz şey **neyi** düzenlediği. O zaman does yardıma gelir, -s’yi de üstüne alır ve tidies yeniden **tidy** olur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kişiyi soruyorsan: Who + eylem**-s**. Başka bir şeyi soruyorsan: What / When / Where + **does** + kişi + yalın eylem."
+    }
+   ],
+   "soru": {
+    "s": "“Umut opens the windows.” cümlesinde Umut’u bilmiyorsun. Nasıl sorarsın?",
+    "sec": [
+     "Who opens the windows?",
+     "Who does opens the windows?",
+     "What opens Umut?"
+    ],
+    "a": "Who, Umut’un yerine oturur. Cümlenin geri kalanı aynı kalır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Görev panosunun önünde",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Pazartesi sabahı sınıfın **görev panosu** yenilenmiş. Okula yeni gelen Derin panoya bakıyor, Kerem de ona rehberlik ediyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Derin: Who cares for the fish? (Balıklara kim bakar?)\nKerem: Azra does. She feeds them every morning. (Azra bakar. Onları her sabah besler.)\nDerin: What does the class president do? (Sınıf başkanı ne yapar?)\nKerem: He collects our ideas and talks to the teacher. (Fikirlerimizi toplar ve öğretmenle konuşur.)\nDerin: I am keen on computers. (Ben bilgisayarlara hevesliyim.)\nKerem: Great! Mert needs a helper for the smart board. (Harika! Mert’in akıllı tahta için bir yardımcıya ihtiyacı var.)"
+    },
+    {
+     "t": "p",
+     "m": "Derin artık panoyu okuyabiliyor: Azra feeds the fish. (Azra balıkları besler.) Mert turns on the smart board. (Mert akıllı tahtayı açar.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Evde de dene: Who cooks? Who washes the dishes? Who feeds the cat? (Kim yemek yapar? Bulaşıkları kim yıkar? Kediyi kim besler?)"
+    }
+   ],
+   "soru": {
+    "s": "Derin hangi göreve uygun?",
+    "sec": [
+     "helping with the smart board",
+     "feeding the fish in the morning",
+     "talking to the teacher"
+    ],
+    "a": "Derin bilgisayarlara hevesli olduğunu söylüyor, Mert’in de akıllı tahta için yardımcıya ihtiyacı var."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Kim” Türkçede nerede, İngilizcede nerede?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede soru sözcüğü genellikle sorduğun şeyin yerinde durur: “Takıma **kim** önderlik eder?” İngilizcede who her zaman **en başa** gelir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Bitkileri **kim** sular?",
+       "**Who** waters the plants?"
+      ],
+      [
+       "Rehber **ne** yapar?",
+       "**What** does the guide do?"
+      ],
+      [
+       "Kapıyı **ne zaman** açar?",
+       "**When** does she open the gate?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçede eylemin sonundaki kişi eki değişir: sular-ım, sular-sın, sular. İngilizcede ise yalnız he, she, it için bir **-s** vardır. Öğreneceğin tek ek budur, ama unutulması da en kolay olanıdır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Öğrenme hilesi: Parmağınla Türkçe cümledeki soru sözcüğünü bul, onu cümlenin başına taşı, sonra İngilizcesini kur."
+    }
+   ],
+   "soru": {
+    "s": "“Yeni öğrencilere kim yardım eder?” cümlesinin İngilizcesi hangisidir?",
+    "sec": [
+     "Who helps the new students?",
+     "The new students who help?",
+     "Who help the new students?"
+    ],
+    "a": "Who en başa gelir, eylem de -s alır: helps."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “Who leads the team?” derken does kullanmıyoruz? Çünkü does, kişi ile eylemin yerini ayarlamak için gelir. Oysa burada kişi bilinmiyor, who onun yerine oturuyor. Yer değiştirecek bir şey olmadığı için yardımcıya da gerek kalmıyor.",
+  "Does gerçekte do eyleminin -s almış hâlidir: do + es. Bu yüzden “What does she do?” sorusunda iki tane do görürsün. Birincisi soru kuran yardımcı, ikincisi “yapmak” anlamındaki asıl eylemdir. Cevapta ikisi de kaybolur, yerine işin kendisi gelir: She teaches music. (Müzik öğretir.)",
+  "Görev anlatırken işin **nasıl** yapıldığını da söyleyebilirsin. İngilizcede bunun için birçok sıfata **-ly** eklenir: careful (dikkatli) → carefully (dikkatle), quiet (sessiz) → quietly (sessizce). Bu sözcük çoğu zaman cümlenin sonunda durur: He carries the boxes carefully. (Kutuları dikkatle taşır.)",
+  "**Leader** ve **lead**, **helper** ve **help**, **teacher** ve **teach** arasında bir ortaklık var: Eyleme -er eklenince o işi yapan kişi ortaya çıkar. Bu küçük kural sayesinde daha önce hiç görmediğin bir görev adını da tahmin edebilirsin: organise (düzenlemek) → organiser (düzenleyen kişi)."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Nehir panoyu düzenler.” cümlesini tidy eylemiyle kuralım. (pano: noticeboard)",
+   "adimlar": [
+    "Nehir tek kişi, she gibi: eylem -s ister.",
+    "Tidy ünsüz + y ile biter, y düşer, -ies gelir: tidies.",
+    "Sıra: kişi + eylem + neyi."
+   ],
+   "sonuc": "Nehir tidies the noticeboard."
+  },
+  {
+   "soru": "Şu soruyu düzeltelim: “Who do open the gate?” (Bahçe kapısını kim açar?)",
+   "adimlar": [
+    "Sorulan şey kişinin kendisi, yani who kişinin yerinde. Do gerekmez: Who open the gate?",
+    "Who “o kişi” gibi düşünülür, eyleme -s gelir: opens."
+   ],
+   "sonuc": "Who opens the gate?"
+  },
+  {
+   "soru": "Metni okuyalım: “Our team has three members. Baran writes the text. Azra draws the pictures. Elif doesn't write or draw. She checks the work carefully.” Who finds the mistakes?",
+   "adimlar": [
+    "Mistakes yanlışlar demek. Yanlışları işi kontrol eden bulur.",
+    "Baran yazar, Azra çizer.",
+    "Elif dikkatle kontrol eder: checks the work carefully."
+   ],
+   "sonuc": "Elif does. (Elif bulur.)"
+  },
+  {
+   "soru": "Konuşmanın eksik sorusunu bulalım:\nA: ____\nB: She helps students and gives them books.",
+   "adimlar": [
+    "Cevap she ile başlıyor, yani kişi belli.",
+    "Cevapta yapılan iş anlatılıyor, demek ki soru “ne yapar?” olmalı.",
+    "Kalıp: What does + kişi + do? Kitap veren kişi kütüphanecidir."
+   ],
+   "sonuc": "What does the librarian do? (Kütüphaneci ne iş yapar?)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Our leader help the new students.”",
+   "dogru": "Our leader tek kişidir (he / she), eylem -s alır: Our leader **helps** the new students."
+  },
+  {
+   "yanlis": "“Who does open the gate?”",
+   "dogru": "Kişiyi sorarken does gerekmez, who kişinin yerine geçer: Who **opens** the gate?"
+  },
+  {
+   "yanlis": "“What does the guide does?”",
+   "dogru": "Does bir kez çekimlenir, sondaki asıl eylem yalın kalır: What does the guide **do**?"
+  },
+  {
+   "yanlis": "“He carrys the boxes.”",
+   "dogru": "Ünsüz + y ile biten eylemde y düşer, -ies gelir: He **carries** the boxes."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Resimdeki kişiler okulda işleri bölüşüyor. “Responsibility” ne demektir?",
+   "sec": [
+    "sorumluluk",
+    "izin",
+    "başarı",
+    "kural"
+   ],
+   "a": "My responsibility: benim sorumluluğum, benim görevim.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋 🙋‍♀️ 🙋‍♂️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Our caretaker ____ the doors every evening.”",
+   "sec": [
+    "locks",
+    "lock",
+    "locking",
+    "are lock"
+   ],
+   "a": "Our caretaker tek kişidir, geniş zamanda eylem -s alır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔑 🚪"
+   }
+  },
+  {
+   "s": "“Volunteer” kime denir?",
+   "sec": [
+    "gönüllü yardım edene",
+    "okulu yönetene",
+    "izin isteyene",
+    "geç kalana"
+   ],
+   "a": "Volunteer gönüllü demektir, işi isteyerek yapar."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ our friends in the project.”",
+   "sec": [
+    "support",
+    "supports",
+    "supporting",
+    "doesn't support"
+   ],
+   "a": "We ile eylem yalın kalır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ leads your team?” – “Mert does.”",
+   "sec": [
+    "Who",
+    "What",
+    "Where",
+    "When"
+   ],
+   "a": "Cevap bir kişi, o yüzden soru Who ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "👥 ❓"
+   }
+  },
+  {
+   "s": "“Carry” eyleminin he / she ile kullanılan biçimi hangisidir?",
+   "sec": [
+    "carries",
+    "carrys",
+    "carryes",
+    "carry"
+   ],
+   "a": "Ünsüz + y ile biten eylemde y düşer, -ies gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 ➕ -s"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The librarian ____ talk loudly.”",
+   "sec": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "aren't"
+   ],
+   "a": "The librarian tek kişidir, olumsuz geniş zamanda doesn't gelir."
+  },
+  {
+   "s": "“You need permission.” diyen öğretmen ne anlatıyor?",
+   "sec": [
+    "İzin alman gerekir.",
+    "Yardım etmen gerekir.",
+    "Beklemen gerekmez.",
+    "Yönergeyi oku."
+   ],
+   "a": "Permission izin demektir, need ise gerek duymak."
+  },
+  {
+   "s": "Metni oku: “Elif is our guide. She meets visitors at the gate and shows them the school. She answers their questions, too.”\nElif’in görevi **değildir**:",
+   "sec": [
+    "cleaning the rooms",
+    "meeting visitors",
+    "showing the school",
+    "answering questions"
+   ],
+   "a": "Metinde karşılama, gezdirme ve cevaplama var, temizlikten söz edilmiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️ 🏫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğru yazılmıştır?",
+   "sec": [
+    "Who waters the plants?",
+    "Who water the plants?",
+    "Who does waters the plants?",
+    "Who do water the plants?"
+   ],
+   "a": "Who kişinin yerindedir, eylem -s alır, does gelmez.",
+   "zor": true
+  },
+  {
+   "s": "Tabloya bak:\nMonday – Baran – clean the board\nTuesday – Azra – feed the fish\nWednesday – Umut – open the windows\nHangi cümle tabloya uyar?",
+   "sec": [
+    "Azra feeds the fish on Tuesdays.",
+    "Baran opens the windows on Mondays.",
+    "Umut feeds the fish on Wednesdays.",
+    "Azra cleans the board on Tuesdays."
+   ],
+   "a": "Salı satırında Azra ve feed the fish yazıyor.",
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. She supports us and leads the meetings.\nII. Who is the class president?\nIII. It's Nehir.\nIV. What does she do?",
+   "sec": [
+    "II – III – IV – I",
+    "II – I – IV – III",
+    "IV – III – II – I",
+    "I – II – III – IV"
+   ],
+   "a": "Önce kişi sorulur ve söylenir, sonra ne yaptığı sorulur ve anlatılır.",
+   "zor": true
+  },
+  {
+   "s": "“Helpful” bir öğrenci nasıldır?",
+   "sec": [
+    "yardımsever",
+    "dikkatsiz",
+    "sessiz",
+    "yorgun"
+   ],
+   "a": "Helpful, help sözcüğünden gelir: yardımsever.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤝 😊"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“What ____ the caretaker do?”",
+   "sec": [
+    "does",
+    "do",
+    "is",
+    "has"
+   ],
+   "a": "The caretaker tek kişidir, soru does ile kurulur."
+  },
+  {
+   "s": "“Teach” eyleminin he / she ile kullanılan biçimi hangisidir?",
+   "sec": [
+    "teaches",
+    "teachs",
+    "teachies",
+    "teaching"
+   ],
+   "a": "-ch ile biten eyleme -es eklenir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Two students ____ for the school cat.”",
+   "sec": [
+    "care",
+    "cares",
+    "is care",
+    "caring"
+   ],
+   "a": "Two students çoğuldur (they), eylem yalın kalır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐈 💛"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Does Baran lead the team?\nB: No, he ____.",
+   "sec": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "leads"
+   ],
+   "a": "Does ile sorulan soruya doesn't ile olumsuz cevap verilir."
+  },
+  {
+   "s": "“Dikkatle” anlamını hangi sözcük verir?\n“He reads the instructions ____.”",
+   "sec": [
+    "carefully",
+    "careful",
+    "keen",
+    "helpful"
+   ],
+   "a": "Eylemin nasıl yapıldığını -ly’li sözcük anlatır: carefully."
+  },
+  {
+   "s": "“They lead the club.” cümlesinde They yerine She gelirse hangisi doğru olur?",
+   "sec": [
+    "She leads the club.",
+    "She lead the club.",
+    "She is lead the club.",
+    "She leades the club."
+   ],
+   "a": "She ile lead sonuna yalnız -s gelir."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: does / what / your / do / guide / ?",
+   "sec": [
+    "What does your guide do?",
+    "What your guide does do?",
+    "What do does your guide?",
+    "Does what your guide do?"
+   ],
+   "a": "Sıra: soru sözcüğü + does + kişi + yalın eylem.",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "?",
+      "parca": [
+       {
+        "m": "?",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "?",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "?",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "?",
+        "oran": 1,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "s": "Öğrenci “Our leader don't shouts.” yazdı. Doğrusu hangisidir?",
+   "sec": [
+    "Our leader doesn't shout.",
+    "Our leader don't shout.",
+    "Our leader doesn't shouts.",
+    "Our leader isn't shout."
+   ],
+   "a": "Tek kişi için doesn't gelir, -s ona geçtiği için shout yalın kalır.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, görevlerde kaç gönüllü olduğunu gösteriyor. Hangi cümle doğrudur?",
+   "sec": [
+    "The garden has six volunteers.",
+    "The library has six volunteers.",
+    "The canteen has nine volunteers.",
+    "The garden has four volunteers."
+   ],
+   "a": "Garden sütunu 6, library 9, canteen 4 gönüllü gösteriyor.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Volunteers",
+    "veri": [
+     [
+      "garden",
+      6
+     ],
+     [
+      "library",
+      9
+     ],
+     [
+      "canteen",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğretmen: “I need a student for the photo corner. The student takes photos, prints them and writes short texts.”\nBu görev için en uygun öğrenci hangisi?",
+   "sec": [
+    "Derin likes cameras and writing.",
+    "Umut likes cameras but hates writing.",
+    "Azra likes cooking and gardening.",
+    "Kerem likes writing but hates cameras."
+   ],
+   "a": "Görev hem fotoğraf çekmeyi hem yazmayı istiyor, ikisini de seven Derin.",
+   "r": {
+    "tur": "emoji",
+    "m": "📷 ✍️"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Baran gives instructions. Everybody listens to him. He doesn't shout, and he listens to their ideas, too.”\nBaran için hangisi söylenebilir?",
+   "sec": [
+    "He is a good leader.",
+    "He never listens.",
+    "He is a new visitor.",
+    "He shouts at the team."
+   ],
+   "a": "Yönerge veriyor, bağırmıyor, ekibini dinliyor: iyi bir önder.",
+   "zor": true
+  },
+  {
+   "s": "“Keen” sözcüğü hangi öğrenciyi anlatır?",
+   "sec": [
+    "çok istekli olanı",
+    "hep geç kalanı",
+    "hiç konuşmayanı",
+    "çok uzun olanı"
+   ],
+   "a": "Keen hevesli, istekli demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔥 🙋‍♂️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The bell rings and Kerem ____ to the gate.”",
+   "sec": [
+    "goes",
+    "gos",
+    "go",
+    "going"
+   ],
+   "a": "Go eylemi he ile -es alır: goes."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Read the ____ first, then start the task.”",
+   "sec": [
+    "instructions",
+    "volunteers",
+    "leaders",
+    "gates"
+   ],
+   "a": "İşe başlamadan önce yönergeler okunur.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋 👀"
+   }
+  },
+  {
+   "s": "“Who cleans the classroom?” sorusuna hangi cevap uyar?",
+   "sec": [
+    "Our caretaker does.",
+    "Yes, she does.",
+    "On Fridays.",
+    "With a brush."
+   ],
+   "a": "Who kişi sorar, cevap da bir kişi olmalıdır."
+  },
+  {
+   "s": "“Umut tidies the books.” cümlesinin sorusu hangisi olabilir?",
+   "sec": [
+    "What does Umut tidy?",
+    "What does Umut tidies?",
+    "What do Umut tidy?",
+    "What Umut tidies?"
+   ],
+   "a": "Does -s’yi üstüne alır, tidies yeniden tidy olur."
+  },
+  {
+   "s": "Hangisi bir **kişi** **değildir**?",
+   "sec": [
+    "permission",
+    "leader",
+    "guide",
+    "volunteer"
+   ],
+   "a": "Permission izin demektir, ötekiler okulda görev alan kişilerdir."
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Nehir and Baran ____ the club. Nehir ____ the messages.”",
+   "sec": [
+    "lead / writes",
+    "leads / writes",
+    "lead / write",
+    "leads / write"
+   ],
+   "a": "Nehir and Baran iki kişi: lead. Nehir tek kişi: writes."
+  },
+  {
+   "s": "“Our team is successful because everybody works.”\nBu cümlenin Türkçesi hangisidir?",
+   "sec": [
+    "Herkes çalıştığı için ekibimiz başarılı.",
+    "Ekibimiz büyük olduğu için herkes çalışıyor.",
+    "Herkes çalışsa da ekibimiz başarısız.",
+    "Ekibimiz başarılı, çünkü herkes evde."
+   ],
+   "a": "Successful başarılı, because çünkü demektir."
+  },
+  {
+   "s": "Not:\n“Class 6-B. Mert opens the windows before lessons. Elif turns on the smart board. Umut normally waters the plants, but he is ill and he hasn't got a helper this week.”\nNota göre bu hafta hangi soruya “Nobody.” diye cevap verilir? (nobody: hiç kimse)",
+   "sec": [
+    "Who waters the plants?",
+    "Who opens the windows?",
+    "Who turns on the smart board?",
+    "Who is ill this week?"
+   ],
+   "a": "Çiçekleri Umut sular, ama hasta ve yardımcısı yok. Öteki soruların cevapları notta yazıyor: Mert, Elif, Umut.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋 🌬️ 💻"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi soru ile cevap birbirine uyar?",
+   "sec": [
+    "Who helps you? – My friends do.",
+    "What does he do? – Yes, he does.",
+    "Does she lead? – She is leader Elif.",
+    "Who feeds the cat? – No, I don't."
+   ],
+   "a": "Who kişi sorar, My friends do kişiyi söyler. Öteki cevaplar sorulan şeye uymuyor.",
+   "zor": true
+  },
+  {
+   "s": "Üç öğrencinin görevi:\nI. Azra checks the list at the gate.\nII. Baran carries the chairs.\nIII. Derin makes the posters.\nOkul konserinde resim yapmayı seven öğrenci hangi görevi almıştır?",
+   "sec": [
+    "Derin’in görevini",
+    "Azra’nın görevini",
+    "Baran’ın görevini",
+    "Azra ve Baran’ın görevini"
+   ],
+   "a": "Posters afişlerdir, afiş hazırlamak resim yapmayı seven birine uyar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎵 🖌️ 📋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden kaç tanesi **yanlış** yazılmıştır?\nI. Who lead the team?\nII. She teaches music.\nIII. They doesn't help.\nIV. What do you do?",
+   "sec": [
+    "iki",
+    "bir",
+    "üç",
+    "dört"
+   ],
+   "a": "I: leads olmalı. III: don't olmalı. II ve IV doğru.",
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“A good leader ____ for the team.”",
+   "sec": [
+    "cares",
+    "care",
+    "caring",
+    "carries"
+   ],
+   "a": "Care for: ilgilenmek. A good leader tek kişidir: cares. Carries taşır demektir, burada for ile uymaz."
+  },
+  {
+   "s": "“Class president” okulda kimi anlatır?",
+   "sec": [
+    "sınıf başkanını",
+    "okul müdürünü",
+    "nöbetçi öğretmeni",
+    "kulüp üyesini"
+   ],
+   "a": "Class sınıf, president başkan demektir."
+  },
+  {
+   "s": "“Baran washes the brushes.” cümlesinin olumsuzu hangisidir?",
+   "sec": [
+    "Baran doesn't wash the brushes.",
+    "Baran doesn't washes the brushes.",
+    "Baran don't wash the brushes.",
+    "Baran not washes the brushes."
+   ],
+   "a": "Doesn't gelince eylem yalın kalır: wash.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖌️ 💧"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ does the guide meet the visitors?\nB: At the gate.",
+   "sec": [
+    "Where",
+    "Who",
+    "When",
+    "What"
+   ],
+   "a": "Cevap bir yer: kapıda. Yer Where ile sorulur."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Who ____ the flowers?\nB: Azra and Umut do.",
+   "sec": [
+    "waters",
+    "water does",
+    "is water",
+    "does waters"
+   ],
+   "a": "Who sorusunda eylem -s alır, cevabın iki kişi olması soruyu değiştirmez."
+  },
+  {
+   "s": "Sözcükleri sıraya koy: helps / students / who / new / the / ?",
+   "sec": [
+    "Who helps the new students?",
+    "Who the new students helps?",
+    "The who helps new students?",
+    "Helps who the new students?"
+   ],
+   "a": "Who başa gelir, sonra eylem ve kime yardım edildiği."
+  },
+  {
+   "s": "Zıt davranışı seç: “He supports his team.”",
+   "sec": [
+    "He doesn't help his team.",
+    "He leads his team well.",
+    "He works with his team.",
+    "He likes his team."
+   ],
+   "a": "Support destek olmaktır, karşıtı yardım etmemektir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My ____ is the class library. I tidy the books every Friday.”",
+   "sec": [
+    "responsibility",
+    "permission",
+    "instruction",
+    "volunteer"
+   ],
+   "a": "Her hafta yaptığı iş onun sorumluluğudur.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 🗓️"
+   }
+  },
+  {
+   "s": "İlan: “Our school garden needs volunteers! We water the plants and collect the leaves. We meet on Wednesdays after school. Bring gloves.”\nDerin çarşamba günleri okuldan hemen sonra müzik kursuna gidiyor. Ne söyler?",
+   "sec": [
+    "I can't come on Wednesdays.",
+    "I haven't got a garden at home.",
+    "I don't like music lessons.",
+    "The garden is closed today."
+   ],
+   "a": "Buluşma günü çarşamba okul çıkışı, Derin’in kursu da aynı saatte.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌱 🧤"
+   },
+   "zor": true
+  },
+  {
+   "s": "Venn şemasına göre hangi cümle doğrudur?",
+   "sec": [
+    "Elif and Mert both carry boxes.",
+    "Elif and Mert both sing.",
+    "Mert draws the posters.",
+    "Elif takes the photos."
+   ],
+   "a": "Ortak bölümde carry boxes var: ikisi de kutu taşır. Both ikisi de demektir.",
+   "r": {
+    "tur": "venn",
+    "a": "Elif",
+    "b": "Mert",
+    "ayriA": [
+     "draw posters"
+    ],
+    "ayriB": [
+     "take photos"
+    ],
+    "ortak": [
+     "carry boxes"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Umut’un paragrafı: “My sister is a school guide. She show the labs to visitors. She doesn't speak fast. She smiles at everybody.”\nHangi sözcük düzeltilmelidir?",
+   "sec": [
+    "show → shows",
+    "speak → speaks",
+    "smiles → smile",
+    "doesn't → don't"
+   ],
+   "a": "My sister tek kişidir: shows. Doesn't speak ve smiles doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Bulmaca: Kerem, Nehir ve Baran üç görev paylaşıyor: leader, writer, photographer.\nI. Kerem doesn't write and doesn't take photos.\nII. Nehir hasn't got a camera.\nFotoğrafları kim çeker?",
+   "sec": [
+    "Baran does.",
+    "Nehir does.",
+    "Kerem does.",
+    "Nehir and Kerem do."
+   ],
+   "a": "Kerem önder olur. Nehir’in kamerası yok, o yazar. Fotoğraf Baran’a kalır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚩 ✍️ 📷"
+   },
+   "zor": true
+  }
+ ]
+}

@@ -1,0 +1,928 @@
+{
+ "id": "6fen-17",
+ "ad": "Beyaz Işık ve Renkler",
+ "simge": "🌈",
+ "ozet": "Beyaz ışığın renklerden oluştuğunu, ışığın ana ve ara renklerini ve cisimlerin neden siyah, beyaz ya da renkli göründüğünü öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Mağazada lacivert diye aldığın kazak evde siyah mı göründü? Kazak değişmedi, **ışık** değişti. Gördüğümüz renk yalnız cisme değil, üzerine düşen ışığa ve cismin hangi renkleri yansıttığına da bağlıdır."
+  },
+  {
+   "t": "baslik",
+   "m": "Beyaz ışığın içinde ne var?"
+  },
+  {
+   "t": "p",
+   "m": "Güneş ışığına **beyaz ışık** deriz. Beyaz ışık tek bir renk değildir; **bütün ışık renklerinin birleşimidir**. Yağmurdan sonra su damlaları beyaz ışığı renklerine ayırınca **gökkuşağını** görürüz: kırmızı, turuncu, sarı, yeşil, mavi, lacivert, mor. Cam bir **prizma** da aynı işi yapar."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "prizma"
+   },
+   "alt": "Beyaz ışık prizmadan geçerken renklerine ayrılır: kırmızıdan mora"
+  },
+  {
+   "t": "p",
+   "m": "Tersi de olur. Bir daireyi bu yedi renge boyayıp hızla döndürürsen gözün renkleri tek tek ayıramaz, hepsini birlikte algılar. Daire **beyaza yakın** (çoğu zaman açık gri) görünür. Buna **Newton çarkı** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Işığın ana ve ara renkleri"
+  },
+  {
+   "t": "p",
+   "m": "Işığın **ana renkleri kırmızı, yeşil ve mavidir**. İkişer ikişer birleşince **ara renkler** oluşur. Üçü eşit güçte birleşirse beyaz görürüz."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Birleşen ışıklar",
+    "Görünen renk"
+   ],
+   "sat": [
+    [
+     "Kırmızı + yeşil",
+     "Sarı"
+    ],
+    [
+     "Yeşil + mavi",
+     "Camgöbeği (cyan)"
+    ],
+    [
+     "Kırmızı + mavi",
+     "Macenta (morumsu pembe)"
+    ],
+    [
+     "Kırmızı + yeşil + mavi",
+     "Beyaz"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: Bunlar **ışığın** renkleridir, boyanın değil. Boyaları karıştırınca başka sonuçlar çıkar; resim dersindeki kuralı burada kullanma."
+  },
+  {
+   "t": "baslik",
+   "m": "Cisimler neden renkli görünür?"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Beyaz cisim** üzerine düşen renklerin hemen hepsini yansıtır.",
+    "**Siyah cisim** hemen hepsini soğurur; gözümüze çok az ışık gelir.",
+    "**Renkli cisim** kendi rengindeki ışığı yansıtır, öbürlerinin çoğunu soğurur. Kırmızı elma kırmızı ışığı yansıttığı için kırmızı görünür."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Beyaz kâğıt",
+      "parca": [
+       {
+        "m": "K",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "Y",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "M",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     },
+     {
+      "ad": "Yeşil yaprak",
+      "parca": [
+       {
+        "m": "",
+        "oran": 1
+       },
+       {
+        "m": "Y",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "",
+        "oran": 1
+       }
+      ]
+     },
+     {
+      "ad": "Siyah kumaş",
+      "parca": [
+       {
+        "m": "",
+        "oran": 1
+       },
+       {
+        "m": "",
+        "oran": 1
+       },
+       {
+        "m": "",
+        "oran": 1
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Yansıtılan ana renkler: beyaz kâğıt kırmızı, yeşil ve maviyi; yeşil yaprak yalnız yeşili yansıtır; siyah kumaş hiçbirini yansıtmaz"
+  },
+  {
+   "t": "ornek",
+   "m": "Karanlık odada yalnız **kırmızı ışık** yanıyor. Beyaz kâğıt gelen kırmızıyı yansıtır: kırmızı görünür. Kırmızı elma da kırmızı görünür. Yeşil yaprak ise kırmızıyı soğurur ve yansıtacak yeşil bulamaz: **siyah** görünür."
+  },
+  {
+   "t": "ipucu",
+   "m": "İki soru sor: ‘Cisme **hangi ışık geliyor**?’ ve ‘Cisim **hangisini yansıtıyor**?’ İkisinde ortak olan renk görünür; ortak renk yoksa cisim siyah görünür. Güneş'e ve güçlü ışıklara doğrudan bakma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kendi Newton çarkını yap",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kalın kartondan bir daire kes, yedi eşit dilime ayır. Sırayla kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mora boya. Ortasına kısa bir kurşun kalem geçir: topaç hazır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "❤️🧡💛💚💙💜\n⬇️ 🌀 ⬇️\n⚪"
+     },
+     "alt": "Kırmızıdan mora kadar renkler hızla dönünce beyaza yakın görünür"
+    },
+    {
+     "t": "p",
+     "m": "Yavaş çevir: Renkleri ayırt edersin. Hızlandır: Renkler kaybolur, daire açık griye döner. Boyalar kusursuz olmadığı ve bir bölüm ışığı soğurduğu için bembeyaz olmaz."
+    },
+    {
+     "t": "p",
+     "m": "Renkler gerçekten yok mu oldu? Hayır. Çark durunca hepsi yerinde. Değişen, gözüne aynı anda ulaşan ışıkların **birleşmesidir**."
+    }
+   ],
+   "soru": {
+    "s": "Hızla dönen Newton çarkı neden beyaza yakın görünür?",
+    "sec": [
+     "Göz, renklerin ışığını birlikte algılar",
+     "Boyalar dönerken karttan silinir",
+     "Çark dönerken ışığın tümünü soğurur"
+    ],
+    "a": "Çark hızlı dönünce göz renkleri ayıramaz; birleşimleri beyaza yakın görünür."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Umut'un okul gösterisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut sahne ışıklarından sorumlu. Üç feneri var: kırmızı, yeşil, mavi. Beyaz perdeye kırmızıyı ve yeşili üst üste düşürünce perde **sarı** oluyor. Arkadaşı şaşırıyor: ‘Boyada böyle olmuyordu!’ Umut gülüyor: ‘Burada boya değil, ışık karıştırıyorum.’"
+    },
+    {
+     "t": "p",
+     "m": "Maviyi de açıyor: Perde **beyaz**. Sonra yalnız yeşil ışığı bırakıyor. Sahneye kırmızı pelerinli Azra çıkıyor, pelerini **siyah** görünüyor! Öğretmen telaşlanıyor: ‘Pelerine ne oldu?’"
+    },
+    {
+     "t": "p",
+     "m": "Umut açıklıyor: ‘Pelerin yeşil ışığı soğuruyor. Yansıtacağı kırmızı ışık gelmiyor.’ Kırmızı feneri de açınca pelerin yeniden kırmızı oluyor."
+    },
+    {
+     "t": "p",
+     "m": "O günden sonra Umut kostümleri sahne ışığının altında denemeden gösteriye çıkmıyor."
+    }
+   ],
+   "soru": {
+    "s": "Yalnız yeşil ışıkta kırmızı pelerin neden siyah görünür?",
+    "sec": [
+     "Yeşili soğurur, yansıtacak kırmızı ışık gelmez",
+     "Yeşili yansıtır, kırmızı ışığı da üretir",
+     "Pelerinin boyası sahnede değişmiştir"
+    ],
+    "a": "Kırmızı cisim yalnız kırmızı ışığı yansıtır. Yeşil ışık soğurulunca göze ışık gelmez."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Ontario'dan: prizmayla ışığı aç",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinin 2007 tarihli programında 4. sınıfta prizmanın ışığı renklere ayırması incelenir. İngiltere'de de 6. yılda gökkuşağı gibi ışık olayları araştırılır."
+    },
+    {
+     "t": "p",
+     "m": "Prizman yoksa su işe yarar. Güneş alan pencerenin önüne, yarısı su dolu bir kaba eğik bir düz ayna yerleştir. Işık sudan geçip aynadan yansıyınca tavanda ya da beyaz kâğıtta **küçük bir gökkuşağı** belirir. Bir büyüğünle yap, ışığı gözüne yansıtma."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "☀️ ➡️ 💧 ➡️ 🌈"
+     },
+     "alt": "Güneş ışığının sudan geçince renklerine ayrılması"
+    },
+    {
+     "t": "p",
+     "m": "Renklerin sırasını yaz ve birkaç kez dene. Sıra hep aynıdır: Bir uçta kırmızı, öbür uçta mor vardır. Su ışığa renk katmadı; içinde zaten olan renkleri **ayırdı**."
+    }
+   ],
+   "soru": {
+    "s": "Prizmadan geçen beyaz ışıkta görülen renkler nereden gelir?",
+    "sec": [
+     "Beyaz ışığın içinden",
+     "Prizmanın boyasından",
+     "Arkadaki duvarın renginden"
+    ],
+    "a": "Prizma saydamdır, renk eklemez. Beyaz ışığı oluşturan renkleri birbirinden ayırır."
+   }
+  }
+ ],
+ "derin": [
+  "Telefon ya da televizyon ekranındaki milyonlarca rengi yalnız üç renk yapar: kırmızı, yeşil, mavi. Ekran çok küçük ışıklı noktalardan oluşur. Üçü birlikte güçlü yanınca beyaz, hiçbiri yanmayınca siyah görürsün. Işık miktarları değiştikçe turuncudan mora bütün renkler ortaya çıkar.",
+  "Boya neden farklı davranır? Işıkları karıştırınca göze gelen ışık **artar**. Boyaları karıştırınca ise her boya bir bölüm ışığı soğurur, göze gelen ışık **azalır**. Bu yüzden üç ana ışık beyaza gider, birçok boyanın karışımı ise koyu kahverengiye ya da siyaha yaklaşır.",
+  "Sarı bir muz beyaz ışık altında yalnız sarı ışığı değil, kırmızı ve yeşil ışığı da yansıtır; ikisi birlikte sarı görünür. Bu yüzden muz kırmızı ışıkta kırmızı, yeşil ışıkta yeşil, yalnız mavi ışıkta ise neredeyse siyah görünür. Ara renkteki cisimlerin sırrı budur.",
+  "Renklerin nasıl oluştuğu çok eski bir meraktır. Yaklaşık bin yıl önce yaşayan **İbnülheysem** ve 15. yüzyılda İstanbul'da da çalışan gök bilimci **Ali Kuşçu**, ışık ile renk arasındaki ilişki üzerine yazdı; her konuda aynı görüşte değillerdi. Daha sonra Isaac Newton, prizmayla beyaz ışığın renklerden oluştuğunu gösterdi.",
+  "Siyah aslında bir ışık rengi değildir; gözümüze ışık gelmediğinde gördüğümüz şeydir. Siyah kumaşı yine de görebilirsin, çünkü çevresindeki cisimlerden ışık gelir ve kumaşın biçimi belli olur. Ayrıca gerçek siyah yüzeyler de az miktarda ışık yansıtır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Karanlık odada beyaz perdeye mavi ve yeşil ışık üst üste düşürülüyor. Perde hangi renk görünür?",
+   "adimlar": [
+    "Beyaz perde gelen iki rengi de yansıtır.",
+    "Yeşil ve mavi ışığın birleşimi camgöbeğidir."
+   ],
+   "sonuc": "Perde camgöbeği (cyan) görünür."
+  },
+  {
+   "soru": "Mavi bir top beyaz ışıkta, mavi ışıkta ve kırmızı ışıkta hangi renk görünür?",
+   "adimlar": [
+    "Beyaz ışıkta mavi de vardır: top maviyi yansıtır.",
+    "Mavi ışıkta yine maviyi yansıtır.",
+    "Kırmızı ışığı soğurur; yansıtacak mavi yoktur."
+   ],
+   "sonuc": "Sırasıyla mavi, mavi, siyah."
+  },
+  {
+   "soru": "Üzerinde yeşil yaprak ve beyaz zemin olan bir kâğıt yalnız yeşil ışıkla aydınlatılıyor. Yaprak neden zor seçilir?",
+   "adimlar": [
+    "Beyaz zemin gelen yeşil ışığı yansıtır: yeşil görünür.",
+    "Yeşil yaprak da yeşil ışığı yansıtır: yeşil görünür.",
+    "İkisi aynı renk olduğundan sınırları belirsizleşir."
+   ],
+   "sonuc": "Zemin ve yaprak aynı renk göründüğü için yaprak zor seçilir."
+  },
+  {
+   "soru": "Bir tişört kırmızı ışıkta kırmızı, mavi ışıkta siyah, yeşil ışıkta siyah görünüyor. Beyaz ışıkta hangi renktir?",
+   "adimlar": [
+    "Kırmızı ışığı yansıtıyor.",
+    "Mavi ve yeşil ışığı soğuruyor.",
+    "Beyaz ışıktaki renklerden yalnız kırmızı yansıyacak."
+   ],
+   "sonuc": "Tişört beyaz ışıkta kırmızıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Işığın ana renkleri kırmızı, sarı ve mavidir.",
+   "dogru": "Işığın ana renkleri kırmızı, **yeşil** ve mavidir. Kırmızı ile yeşil ışık birleşince sarı oluşur. Boya renkleriyle karıştırma."
+  },
+  {
+   "yanlis": "Prizma beyaz ışığı boyar.",
+   "dogru": "Prizma renk eklemez. Beyaz ışığın içindeki renkleri birbirinden ayırır."
+  },
+  {
+   "yanlis": "Kırmızı cisim kırmızı ışığı soğurduğu için kırmızı görünür.",
+   "dogru": "Kırmızı cisim kırmızı ışığı **yansıttığı** için kırmızı görünür; öbür renklerin çoğunu soğurur."
+  },
+  {
+   "yanlis": "Beyaz cisim her ışıkta beyaz görünür.",
+   "dogru": "Beyaz cisim gelen rengi yansıtır. Yalnız mavi ışıkta mavi, yalnız kırmızı ışıkta kırmızı görünür."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Beyaz ışık nasıl oluşur?",
+   "sec": [
+    "Bütün ışık renklerinin birleşmesiyle",
+    "Yalnız mavi ışığın güçlenmesiyle",
+    "Bütün renklerin soğurulmasıyla",
+    "Yalnız sarı ışığın yansımasıyla"
+   ],
+   "a": "Beyaz ışık, ışık renklerinin birleşimidir."
+  },
+  {
+   "s": "Işığın ana renkleri hangileridir?",
+   "r": {
+    "tur": "emoji",
+    "m": "🔦 🔦 🔦"
+   },
+   "sec": [
+    "Kırmızı, yeşil, mavi",
+    "Kırmızı, sarı, mavi",
+    "Sarı, mor, turuncu",
+    "Siyah, beyaz, gri"
+   ],
+   "a": "Işığın ana renkleri kırmızı, yeşil ve mavidir."
+  },
+  {
+   "s": "Üzerine düşen ışığın hemen hepsini soğuran cisim hangi renkte görünür?",
+   "sec": [
+    "Siyah",
+    "Beyaz",
+    "Sarı",
+    "Pembe"
+   ],
+   "a": "Göze çok az ışık geldiği için cisim siyah görünür."
+  },
+  {
+   "s": "Yağmurdan sonra güneş ışığının renklerine ayrılmasıyla ne görürüz?",
+   "sec": [
+    "Gökkuşağı",
+    "Gölge",
+    "Ay tutulması",
+    "Buhar"
+   ],
+   "a": "Su damlaları beyaz ışığı renklerine ayırır; gökkuşağı görünür."
+  },
+  {
+   "s": "Kırmızı elma beyaz ışıkta neden kırmızı görünür?",
+   "sec": [
+    "Kırmızı ışığı yansıttığı için",
+    "Kırmızı ışığı soğurduğu için",
+    "Kırmızı ışık ürettiği için",
+    "Beyaz ışığı geçirdiği için"
+   ],
+   "a": "Elma kırmızıyı yansıtır, öbür renklerin çoğunu soğurur."
+  },
+  {
+   "s": "Kırmızı ve yeşil ışık beyaz perdede birleşince hangi renk görülür?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Işıklar",
+      "parca": [
+       {
+        "m": "kırmızı",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "yeşil",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     }
+    ],
+    "toplam": "?"
+   },
+   "sec": [
+    "Sarı",
+    "Mavi",
+    "Siyah",
+    "Kahverengi"
+   ],
+   "a": "Kırmızı ile yeşil ışığın ara rengi sarıdır."
+  },
+  {
+   "s": "Newton çarkı hızla döndürülünce nasıl görünür?",
+   "sec": [
+    "Beyaza yakın",
+    "Koyu siyah",
+    "Parlak kırmızı",
+    "Koyu yeşil"
+   ],
+   "a": "Göz renkleri birlikte algılar; çark beyaza yakın görünür."
+  },
+  {
+   "s": "Beyaz kâğıt, karanlık odada yalnız mavi ışıkla aydınlatılırsa hangi renk görünür?",
+   "sec": [
+    "Mavi",
+    "Beyaz",
+    "Siyah",
+    "Sarı"
+   ],
+   "a": "Beyaz kâğıt üzerine gelen ışığı yansıtır; gelen yalnız mavidir."
+  },
+  {
+   "s": "Yalnız yeşil ışıkla aydınlatılan odada şu cisimler var: beyaz tabak, yeşil bardak, kırmızı kaşık. Sırasıyla nasıl görünürler?",
+   "sec": [
+    "Yeşil, yeşil, siyah",
+    "Beyaz, yeşil, kırmızı",
+    "Yeşil, siyah, kırmızı",
+    "Beyaz, yeşil, siyah"
+   ],
+   "a": "Beyaz tabak ve yeşil bardak yeşili yansıtır. Kırmızı kaşık yeşili soğurur, siyah görünür.",
+   "zor": true
+  },
+  {
+   "s": "Azra bir kazağı mağazanın sarımsı lambası altında seçti, evde gün ışığında farklı bir tonda gördü. En iyi açıklama hangisidir?",
+   "sec": [
+    "Kazağa düşen ışığın renkleri farklıdır",
+    "Kazak yolda yeni bir renge boyanmıştır",
+    "Gün ışığında kazak ışığı hiç yansıtmaz",
+    "Kazak mağazada kendi ışığını üretmiştir"
+   ],
+   "a": "Cismin yansıtabileceği renkler, üzerine gelen ışıkta bulunan renklere bağlıdır.",
+   "zor": true
+  },
+  {
+   "s": "Tabloda bir cismin görünüşü var.\nBeyaz ışıkta: yeşil\nYeşil ışıkta: yeşil\nMavi ışıkta: ?\nSoru işaretinin yerine hangisi gelmelidir?",
+   "sec": [
+    "Siyah",
+    "Mavi",
+    "Yeşil",
+    "Beyaz"
+   ],
+   "a": "Yeşil cisim mavi ışığı soğurur. Yansıtacağı yeşil ışık olmadığından siyah görünür.",
+   "zor": true
+  },
+  {
+   "s": "Baran: Prizmanın içinde boya olmalı, çünkü beyaz ışık giriyor, renkler çıkıyor.\nBu düşünceyi sınamak için en uygun deneme hangisidir?",
+   "sec": [
+    "Çıkan renkleri yeniden birleştirip beyaz olup olmadığına bakmak",
+    "Prizmayı karanlık dolapta bir gün bekletip rengine bakmak",
+    "Prizmanın kütlesini tartıp ışık verdikten sonra yeniden tartmak",
+    "Prizmayı suyla yıkayıp suyun kirlenip kirlenmediğine bakmak"
+   ],
+   "a": "Renkler birleşince yine beyaz oluyorsa prizma renk eklememiş, yalnız ayırmıştır.",
+   "zor": true
+  },
+  {
+   "s": "Beyaz ışığı renklerine ayıran saydam cisim hangisidir?",
+   "sec": [
+    "Prizma",
+    "Tahta blok",
+    "Demir küp",
+    "Karton kutu"
+   ],
+   "a": "Cam prizma beyaz ışığı renklerine ayırır."
+  },
+  {
+   "s": "Hangisi ışığın ana renklerinden biri **değildir**?",
+   "sec": [
+    "Sarı",
+    "Kırmızı",
+    "Yeşil",
+    "Mavi"
+   ],
+   "a": "Sarı, kırmızı ile yeşil ışığın birleşmesinden oluşan ara renktir."
+  },
+  {
+   "s": "Beyaz görünen cisim beyaz ışığa ne yapar?",
+   "sec": [
+    "Renklerin hemen hepsini yansıtır",
+    "Renklerin hemen hepsini soğurur",
+    "Yalnız kırmızıyı yansıtır",
+    "Yalnız maviyi geçirir"
+   ],
+   "a": "Bütün renkler yansıyınca göz cismi beyaz görür."
+  },
+  {
+   "s": "Kırmızı, yeşil ve mavi ışık eşit güçte birleşince hangi renk oluşur?",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "Işıklar",
+      "parca": [
+       {
+        "m": "kırmızı",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "yeşil",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "mavi",
+        "oran": 1,
+        "dolu": true
+       }
+      ]
+     }
+    ],
+    "toplam": "?"
+   },
+   "sec": [
+    "Beyaz",
+    "Siyah",
+    "Kahverengi",
+    "Turuncu"
+   ],
+   "a": "Üç ana ışık rengi birleşince beyaz görülür."
+  },
+  {
+   "s": "Yeşil yaprak hangi ışıkların çoğunu **soğurur**?",
+   "sec": [
+    "Kırmızı ve mavi",
+    "Yeşil ve sarı",
+    "Yalnız yeşil",
+    "Yeşil ve mavi"
+   ],
+   "a": "Yeşil yaprak yeşili yansıtır, kırmızı ve mavinin çoğunu soğurur."
+  },
+  {
+   "s": "Mavi ve kırmızı ışığın birleşiminden oluşan ara renk hangisidir?",
+   "sec": [
+    "Macenta",
+    "Sarı",
+    "Camgöbeği",
+    "Yeşil"
+   ],
+   "a": "Kırmızı ile mavi ışık macentayı (morumsu pembe) oluşturur."
+  },
+  {
+   "s": "Siyah tişört kırmızı ışık altında hangi renk görünür?",
+   "sec": [
+    "Siyah",
+    "Kırmızı",
+    "Beyaz",
+    "Mavi"
+   ],
+   "a": "Siyah, kırmızı ışığın da çoğunu soğurur; siyah görünmeyi sürdürür."
+  },
+  {
+   "s": "Zifirî karanlık bir odada kırmızı topu göremeyiz. Nedeni hangisidir?",
+   "sec": [
+    "Topun yansıtacağı ışık yoktur",
+    "Top karanlıkta beyaza döner",
+    "Top karanlıkta ışığı geçirir",
+    "Gözümüz yalnız maviyi görür"
+   ],
+   "a": "Top ışık üretmez. Üzerine ışık düşmezse yansıtacak bir şey bulamaz."
+  },
+  {
+   "s": "Grafik bir kumaşın beyaz ışıktaki ana renklerden ne kadar yansıttığını gösteriyor. Kumaş hangi renk görünür?",
+   "r": {
+    "tur": "grafik",
+    "baslik": "100 birimden yansıyan",
+    "veri": [
+     [
+      "Kırmızı",
+      8
+     ],
+     [
+      "Yeşil",
+      6
+     ],
+     [
+      "Mavi",
+      85
+     ]
+    ]
+   },
+   "sec": [
+    "Mavi",
+    "Kırmızı",
+    "Yeşil",
+    "Beyaz"
+   ],
+   "a": "Göze en çok mavi ışık gelir; kumaş mavi görünür.",
+   "zor": true
+  },
+  {
+   "s": "Nehir karanlık odada iki feneri beyaz perdede üst üste düşürdü ve sarı gördü. Fenerlerden birini kapatınca perde yeşil oldu. Kapattığı fener hangi renktir?",
+   "sec": [
+    "Kırmızı",
+    "Mavi",
+    "Yeşil",
+    "Sarı"
+   ],
+   "a": "Sarı = kırmızı + yeşil. Yeşil kaldığına göre kapanan kırmızıdır.",
+   "zor": true
+  },
+  {
+   "s": "I. Beyaz cisim her ışıkta beyaz görünür.\nII. Siyah cisim ışığın çoğunu soğurur.\nIII. Mavi cisim kırmızı ışıkta siyah görünür.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Beyaz cisim gelen ışığın renginde görünür; I yanlıştır. II ve III doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Kırmızı zemine mavi harflerle yazılmış bir ilan var. Gece yalnız kırmızı ışıkla aydınlatılıyor. İlan nasıl görünür?",
+   "sec": [
+    "Kırmızı zeminde siyah harfler",
+    "Siyah zeminde mavi harfler",
+    "Kırmızı zeminde kırmızı harfler",
+    "Siyah zeminde siyah harfler"
+   ],
+   "a": "Zemin kırmızıyı yansıtır. Mavi harfler kırmızıyı soğurur ve siyah görünür.",
+   "zor": true
+  },
+  {
+   "s": "Gökkuşağındaki renkler arasında hangisi **yoktur**?",
+   "r": {
+    "tur": "emoji",
+    "m": "🌈"
+   },
+   "sec": [
+    "Siyah",
+    "Sarı",
+    "Yeşil",
+    "Mor"
+   ],
+   "a": "Siyah bir ışık rengi değildir; ışığın gelmemesidir."
+  },
+  {
+   "s": "Newton çarkı neyi göstermek için yapılır?",
+   "sec": [
+    "Renklerin birleşince beyaz ışık verdiğini",
+    "Işığın doğrusal yayıldığını",
+    "Aynanın görüntüyü büyüttüğünü",
+    "Siyahın daha çok ısındığını"
+   ],
+   "a": "Çark, beyaz ışığın renklerin birleşimi olduğunu gösteren bir modeldir."
+  },
+  {
+   "s": "Sarı, camgöbeği ve macenta ışıkta neyi oluşturur?",
+   "sec": [
+    "Ara renkleri",
+    "Ana renkleri",
+    "Gölgeyi",
+    "Soğurulan ışığı"
+   ],
+   "a": "Ana renklerin ikişer ikişer birleşmesinden ara renkler oluşur."
+  },
+  {
+   "s": "Mavi bir kitap beyaz ışıkta mavi görünür. Bu kitap için hangisi doğrudur?",
+   "sec": [
+    "Mavi ışığı yansıtır",
+    "Mavi ışığı soğurur",
+    "Bütün renkleri yansıtır",
+    "Bütün renkleri geçirir"
+   ],
+   "a": "Cisim hangi rengi yansıtırsa o renkte görünür."
+  },
+  {
+   "s": "Renklerin sırasını inceleyen Kerem, gökkuşağının iki ucunda hangi renkleri görür?",
+   "sec": [
+    "Kırmızı ve mor",
+    "Sarı ve yeşil",
+    "Mavi ve turuncu",
+    "Yeşil ve kırmızı"
+   ],
+   "a": "Gökkuşağı kırmızıyla başlar, morla biter."
+  },
+  {
+   "s": "Yeşil ve mavi ışık birleşince hangi renk görülür?",
+   "sec": [
+    "Camgöbeği",
+    "Sarı",
+    "Macenta",
+    "Turuncu"
+   ],
+   "a": "Yeşil + mavi = camgöbeği (cyan)."
+  },
+  {
+   "s": "Resim dersinde Elif üç boyayı karıştırıp koyu bir renk elde etti, fen dersinde üç feneri birleştirip beyaz gördü. Fark neden doğmuştur?",
+   "sec": [
+    "Işıklar birleşince göze gelen ışık artar, boyalar ise ışık soğurur",
+    "Boyalar birleşince göze gelen ışık artar, fenerler ise ışık soğurur",
+    "Fenerler yalnız beyaz perdeyi boyar, boyalar yalnız kâğıdı aydınlatır",
+    "İki derste de aynı şey olur, Elif renkleri yanlış görmüştür"
+   ],
+   "a": "Işık eklendikçe aydınlık artar. Her boya ise ışığın bir bölümünü soğurur; karışım koyulaşır."
+  },
+  {
+   "s": "Şemada ‘ortak’ bölüme hangisi yazılabilir?",
+   "r": {
+    "tur": "venn",
+    "a": "Beyaz kâğıt",
+    "b": "Kırmızı kâğıt",
+    "ayriA": [
+     "Maviyi yansıtır"
+    ],
+    "ayriB": [
+     "Maviyi soğurur"
+    ],
+    "ortak": [
+     "?"
+    ]
+   },
+   "sec": [
+    "Kırmızıyı yansıtır",
+    "Yeşili yansıtır",
+    "Işık üretir",
+    "Her ışıkta siyahtır"
+   ],
+   "a": "İkisi de kırmızı ışığı yansıtır. Yeşili ise yalnız beyaz kâğıt yansıtır."
+  },
+  {
+   "s": "Bir sahnede yalnız mavi ışık var. Siyah görünmesi istenen bir kostüm için hangisi **uygun değildir**?",
+   "sec": [
+    "Beyaz kostüm",
+    "Kırmızı kostüm",
+    "Yeşil kostüm",
+    "Siyah kostüm"
+   ],
+   "a": "Beyaz kostüm mavi ışığı yansıtır ve mavi görünür. Öbürleri maviyi soğurup siyah görünür.",
+   "zor": true
+  },
+  {
+   "s": "Sarı bir muz beyaz ışıkta kırmızı ve yeşil ışığı yansıtır, maviyi soğurur. Yalnız kırmızı ışıkta muz hangi renk görünür?",
+   "sec": [
+    "Kırmızı",
+    "Sarı",
+    "Siyah",
+    "Yeşil"
+   ],
+   "a": "Gelen yalnız kırmızıdır ve muz kırmızıyı yansıtabilir. Bu yüzden kırmızı görünür.",
+   "zor": true
+  },
+  {
+   "s": "Bir cisim kırmızı ışıkta kırmızı, yeşil ışıkta yeşil, mavi ışıkta mavi görünüyor. Cisim beyaz ışıkta hangi renktir?",
+   "sec": [
+    "Beyaz",
+    "Siyah",
+    "Sarı",
+    "Mavi"
+   ],
+   "a": "Üç ana rengi de yansıttığına göre beyaz ışıkta beyaz görünür.",
+   "zor": true
+  },
+  {
+   "s": "Defne'nin Newton çarkı hızlı dönünce beyaz değil, belirgin sarımsı göründü. Çarkta hangi sorun olabilir?",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Defne'nin dilimleri (derece)",
+    "veri": [
+     [
+      "Kırmızı",
+      110
+     ],
+     [
+      "Yeşil",
+      110
+     ],
+     [
+      "Sarı",
+      110
+     ],
+     [
+      "Mavi",
+      30
+     ]
+    ]
+   },
+   "sec": [
+    "Mavi dilim öbürlerine göre çok küçüktür",
+    "Kırmızı dilim hiç boyanmamıştır",
+    "Çark tam yuvarlak kesilmemiştir",
+    "Dilimlerin tümü maviye boyanmıştır"
+   ],
+   "a": "Kırmızı, yeşil ve sarı çok, mavi az. Mavi eksik kalınca karışım sarıya kayar.",
+   "zor": true
+  },
+  {
+   "s": "Güneş'ten gelen ışığa ne ad veririz?",
+   "sec": [
+    "Beyaz ışık",
+    "Siyah ışık",
+    "Ara ışık",
+    "Soğuk ışık"
+   ],
+   "a": "Güneş ışığı bütün renkleri içeren beyaz ışıktır."
+  },
+  {
+   "s": "Işık ile renk arasındaki ilişkiyi inceleyen, 15. yüzyılda yaşamış gök bilimci kimdir?",
+   "sec": [
+    "Ali Kuşçu",
+    "Mimar Sinan",
+    "Evliya Çelebi",
+    "Nasreddin Hoca"
+   ],
+   "a": "Ali Kuşçu gök bilimiyle ve ışık-renk ilişkisiyle ilgilenmiştir."
+  },
+  {
+   "s": "Yeşil ışık altında yeşil bir şapka hangi renk görünür?",
+   "sec": [
+    "Yeşil",
+    "Siyah",
+    "Kırmızı",
+    "Beyaz"
+   ],
+   "a": "Şapka yeşil ışığı yansıtır."
+  },
+  {
+   "s": "Televizyon ekranındaki renkler hangi üç ışığın karışımıyla oluşur?",
+   "r": {
+    "tur": "emoji",
+    "m": "📺 🔍"
+   },
+   "sec": [
+    "Kırmızı, yeşil, mavi",
+    "Siyah, sarı, mor",
+    "Turuncu, pembe, gri",
+    "Sarı, kahverengi, beyaz"
+   ],
+   "a": "Ekrandaki küçük noktalar ışığın ana renkleriyle yanar."
+  },
+  {
+   "s": "Hangi cümle **yanlıştır**?",
+   "sec": [
+    "Kırmızı gül kırmızı ışığı soğurur",
+    "Siyah çanta ışığın çoğunu soğurur",
+    "Beyaz perde ışığın çoğunu yansıtır",
+    "Sarı ışık, kırmızı ve yeşilden oluşabilir"
+   ],
+   "a": "Kırmızı gül kırmızı ışığı yansıtır; bu yüzden kırmızı görünür."
+  },
+  {
+   "s": "Tiyatroda kırmızı halı, yalnız mavi ışık açılınca siyah görünüyor. Halının yeniden kırmızı görünmesi için hangi ışık eklenmelidir?",
+   "sec": [
+    "Kırmızı",
+    "Yeşil",
+    "Biraz daha mavi",
+    "Camgöbeği"
+   ],
+   "a": "Halının yansıtabileceği kırmızı ışık gelmelidir. Camgöbeği yalnız yeşil ve mavi içerir."
+  },
+  {
+   "s": "Newton çarkı yavaş döndürülünce ne görülür?",
+   "sec": [
+    "Renkler tek tek seçilebilir",
+    "Çark hemen beyaz olur",
+    "Bütün renkler siyaha döner",
+    "Çark ışık üretmeye başlar"
+   ],
+   "a": "Yavaş dönüşte göz renkleri ayırabilir. Birleşme etkisi hızlanınca ortaya çıkar."
+  },
+  {
+   "s": "Bir kâğıt güneşte beyaz, odada yalnız kırmızı lamba yanınca kırmızı görünüyor. Kâğıdın gerçek özelliği nasıl anlatılır?",
+   "sec": [
+    "Gelen bütün renkleri yansıtabilir",
+    "Yalnız kırmızı ışığı yansıtabilir",
+    "Gelen bütün renkleri soğurur",
+    "Odaya girince rengini kendisi değiştirir"
+   ],
+   "a": "Beyaz kâğıt gelen her rengi yansıtır; görünen renk gelen ışığa göre değişir."
+  },
+  {
+   "s": "Üç cisim üç ışıkta denendi. ‘+’ görünür renkte, ‘−’ siyah demektir.\nP: kırmızı +, yeşil −, mavi −\nR: kırmızı −, yeşil −, mavi −\nS: kırmızı +, yeşil +, mavi +\nP, R, S beyaz ışıkta hangi renklerdedir?",
+   "sec": [
+    "Kırmızı, siyah, beyaz",
+    "Kırmızı, beyaz, siyah",
+    "Mavi, siyah, beyaz",
+    "Beyaz, siyah, kırmızı"
+   ],
+   "a": "P yalnız kırmızıyı, S bütün renkleri yansıtır. R hiçbirini yansıtmaz.",
+   "zor": true
+  },
+  {
+   "s": "Umut beyaz kâğıda kırmızı kalemle gizli bir not yazdı. Notun **en zor** okunacağı ışık hangisidir?",
+   "sec": [
+    "Kırmızı ışık",
+    "Yeşil ışık",
+    "Mavi ışık",
+    "Beyaz ışık"
+   ],
+   "a": "Kırmızı ışıkta hem kâğıt hem yazı kırmızı görünür. Yeşil ve mavi ışıkta yazı siyah, beyaz ışıkta kırmızı seçilir.",
+   "zor": true
+  },
+  {
+   "s": "Bir sınıf şu sonucu yazdı: ‘Prizma ışığa renk ekler, Newton çarkı ışıktan renk siler.’ Doğrusu hangisidir?",
+   "sec": [
+    "Prizma renkleri ayırır, çark renkleri birlikte gösterir",
+    "Prizma renkleri siler, çark renkleri üretir",
+    "Prizma ışığı soğurur, çark ışığı ikiye böler",
+    "Prizma ışığı üretir, çark ışığı yok eder"
+   ],
+   "a": "Renkler beyaz ışıkta zaten vardır. Prizma ayırır; çarkta göz hepsini birlikte algılar.",
+   "zor": true
+  },
+  {
+   "s": "Karanlık odada kırmızı, yeşil ve mavi fener beyaz perdeyi birlikte aydınlatıyor. Yeşil fenerin önüne bir karton konuyor. Perde hangi renge döner?",
+   "sec": [
+    "Macenta",
+    "Camgöbeği",
+    "Sarı",
+    "Siyah"
+   ],
+   "a": "Yeşil kesilince kırmızı ve mavi kalır; birleşimleri macentadır.",
+   "zor": true
+  }
+ ]
+}

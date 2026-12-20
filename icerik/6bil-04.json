@@ -1,0 +1,1006 @@
+{
+ "id": "6bil-04",
+ "ad": "Veri Toplama ve Grafik",
+ "simge": "📊",
+ "ozet": "Araştırma sorusu kur, veriyi topla, hatalarını temizle ve bulgunu anlatan doğru grafiği seç.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "“Bence herkes yürüyerek geliyor.” Bu bir tahmindir. “30 kişiye sorduk, 18'i yürüyerek geliyor.” Bu ise veriye dayanan bir bulgudur. Bu derste bir merakı soruya, soruyu veriye, veriyi de grafiğe çevireceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Problemi belirle",
+     "Araştırma sorusunu yaz",
+     "Veriyi topla",
+     "Veriyi düzenle",
+     "Grafiği çiz",
+     "Sonucu yorumla"
+    ]
+   },
+   "alt": "Veriyle araştırmanın altı adımı"
+  },
+  {
+   "t": "baslik",
+   "m": "Veriyle yanıtlanan soru"
+  },
+  {
+   "t": "p",
+   "m": "**Araştırma sorusu**, sayarak, ölçerek ya da sorarak yanıtlanabilen sorudur. “Kütüphane güzel mi?” belirsizdir. “6. sınıflar kütüphaneye haftada kaç kez gidiyor?” ise kime, neyi, hangi sürede soracağını söyler."
+  },
+  {
+   "t": "baslik",
+   "m": "Toplama planı"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Kimden ya da neden?** Araştırılan gruba **hedef grup** denir.",
+    "**Nasıl?** Sorarak (anket), izleyerek (gözlem) ya da ölçerek.",
+    "**Ne zaman, ne kadar?** Her gün aynı saatte, beş gün boyunca gibi.",
+    "**Gizlilik:** Ad, telefon, adres toplama. Kişilere K1, K2 gibi **kod** ver; katılmak istemeyeni zorlama."
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Anket sorusu yönlendirici olmamalı. “Harika kantinimizi seviyorsun, değil mi?” yanıtı önceden fısıldar. “Kantinden ne kadar memnunsun?” tarafsızdır. Sayı isteyen seçenekler de çakışmamalı: 0-2, 3-5, 6 ve üstü gibi."
+  },
+  {
+   "t": "baslik",
+   "m": "Veriyi düzenlemek"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kod",
+    "Yazılan",
+    "Sorun",
+    "Ne yapılır?"
+   ],
+   "sat": [
+    [
+     "K1",
+     "6 bardak",
+     "Birim hücrede",
+     "6 yaz, birimi başlığa taşı"
+    ],
+    [
+     "K2",
+     "(boş)",
+     "Eksik veri",
+     "Yeniden sor; olmazsa boş bırak, not düş"
+    ],
+    [
+     "K3",
+     "600",
+     "Olası yazım yanlışı",
+     "Kaynağına bak, kanıtla düzelt"
+    ],
+    [
+     "K1",
+     "6",
+     "Aynı kayıt iki kez",
+     "Fazlasını çıkar"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Hangi grafik?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Grafik",
+    "En iyi anlattığı şey",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Sütun",
+     "Grupları karşılaştırma",
+     "Sınıfların topladığı kapak"
+    ],
+    [
+     "Çizgi",
+     "Zaman içindeki değişim",
+     "Beş günlük sıcaklık"
+    ],
+    [
+     "Daire",
+     "Bütünün parçaları",
+     "24 saatin dağılımı"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Nehir beş gün içtiği suyu saydı. Programda gün ve bardak sütunlarını başlıklarıyla seçti, **Ekle** bölümünden çizgi grafiği seçti. “Günlere göre içilen su” başlığını ve “Bardak sayısı” eksen adını yazdı. Çarşamba günü beden dersi olduğunu da not etti."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "İçilen su (bardak)",
+    "veri": [
+     [
+      "Pzt",
+      5
+     ],
+     [
+      "Sal",
+      6
+     ],
+     [
+      "Çar",
+      8
+     ],
+     [
+      "Per",
+      6
+     ],
+     [
+      "Cum",
+      5
+     ]
+    ]
+   },
+   "alt": "Beş günde içilen suyun çizgi grafiği"
+  },
+  {
+   "t": "ipucu",
+   "m": "Grafiğini hiç bilmeyen birine göster. “Bu neyi anlatıyor?” diye sormak zorunda kalıyorsa başlık, eksen adı ya da birim eksiktir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kaşıkla sütun grafiği",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Mutfaktaki kaşıkları, tabakları ve bardakları say. Her biri için kâğıda aynı boyda kareler çiz ve üst üste boya. Boyalı kule, **sütun grafiğinin** ta kendisidir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "Mutfaktaki eşya",
+      "veri": [
+       [
+        "Kaşık",
+        9
+       ],
+       [
+        "Tabak",
+        7
+       ],
+       [
+        "Bardak",
+        4
+       ]
+      ]
+     },
+     "alt": "Kaşık, tabak ve bardak sayısının sütunları"
+    },
+    {
+     "t": "p",
+     "m": "Kareler aynı boyda olmalı. Kaşık karelerini büyük, tabak karelerini küçük çizersen kuleler yalan söyler. Programın ekseni de bu yüzden eşit aralıklıdır."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi kareleri tek bir uzun şeritte birleştirip şeridi halka yap. Her rengin halkadaki payı, **daire grafiğindeki** dilimine benzer."
+    }
+   ],
+   "soru": {
+    "s": "Kulelerde kareleri neden aynı boyda çizeriz?",
+    "sec": [
+     "Kule boyları sayıları doğru göstersin diye",
+     "Kuleler daha renkli görünsün diye",
+     "Her kulenin boyu aynı olsun diye"
+    ],
+    "a": "Eşit kare, eşit miktar demektir. Yoksa uzun kule çok sayı anlamına gelmez."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Boşa akan musluk",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kerem okulun bahçe musluğunun sık sık açık kaldığını fark etti. Müdüre “Hep açık” dedi. Müdür gülümsedi: “Hep mi? Ne zaman, kaç kez?” Kerem'in elinde yanıt yoktu."
+    },
+    {
+     "t": "p",
+     "m": "Azra ile beş gün boyunca her teneffüsün sonunda musluğa baktılar. Kimin açık bıraktığını yazmadılar, yalnız açık mı kapalı mı diye işaretlediler. Salı günü bir teneffüsü kaçırdılar; uydurmak yerine “bakılmadı” yazdılar."
+    },
+    {
+     "t": "p",
+     "m": "Tablo, musluğun en çok öğle arasından sonra açık kaldığını gösterdi. Sütun grafiğini müdüre götürdüler. Öğle arası için bir hatırlatma yazısı asıldı."
+    },
+    {
+     "t": "p",
+     "m": "Bir hafta sonra yeniden saydılar. Aynı saatlerde, aynı biçimde saydıkları için iki haftayı karşılaştırabildiler."
+    }
+   ],
+   "soru": {
+    "s": "Kaçırılan teneffüs için yapılan hangi davranış doğruydu?",
+    "sec": [
+     "“Bakılmadı” diye not düşmek",
+     "Öteki günün sayısını yazmak",
+     "Açık kaldığını varsaymak"
+    ],
+    "a": "Eksik veri gizlenmez ve uydurulmaz."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Sonuçtan geriye yürü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: İşe sonundan başla. Boş bir kâğıda, görmek istediğin grafiğin **sayısız taslağını** çiz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Taslağa sor",
+      "Yanıtın sana söylediği"
+     ],
+     "sat": [
+      [
+       "Yatay eksende ne var?",
+       "Kaydedeceğin gruplar ya da günler"
+      ],
+      [
+       "Dikey eksende ne var?",
+       "Ölçeceğin ya da sayacağın şey"
+      ],
+      [
+       "Hangi cümleyi kurmak istiyorum?",
+       "Araştırma sorun"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Örneğin yatay eksende “ulaşım yolu”, dikeyde “öğrenci sayısı” olsun. O hâlde ankette öğrencinin en sevdiği rengi sormana gerek yok. Taslak, gereksiz soruyu daha baştan eler."
+    },
+    {
+     "t": "ipucu",
+     "m": "Taslakta yeri olmayan bilgiyi toplama. Bu hem zamanı hem insanların gizliliğini korur."
+    }
+   ],
+   "soru": {
+    "s": "Taslağın dikey ekseninde “uyku süresi (saat)” yazıyor. Hangi veriyi toplamalısın?",
+    "sec": [
+     "Kişilerin kaç saat uyuduğunu",
+     "Kişilerin telefon numarasını",
+     "Kişilerin yastık rengini"
+    ],
+    "a": "Dikey eksen, ölçülecek şeyi gösterir: uyku süresi."
+   }
+  }
+ ],
+ "derin": [
+  "Kaç kişiye sormalısın? Üç arkadaşın okuldaki yüzlerce öğrencinin yerine konuşamaz. Ama kalabalık tek başına yetmez. Yalnız basketbol takımına “En sevdiğin spor?” diye sorarsan yüz kişi olsa da sonuç yanlı çıkar. İyi bir grup, araştırılan topluluğun farklı bölümlerinden kişiler içerir.",
+  "Dikey eksen sıfırdan başlamazsa sütun grafiği göz yanıltabilir. 98 ile 100 arasındaki fark azdır; eksen 97'den başlarsa ikinci sütun ilkinin üç katı boyda görünür. Sayılar doğrudur ama izlenim yanlıştır. Grafik okurken önce eksendeki sayılara bakmak bu yüzden iyi bir alışkanlıktır.",
+  "İki şeyin birlikte artması, birinin ötekine yol açtığını göstermez. Yazın hem dondurma satışı hem güneş gözlüğü satışı artar. Dondurma gözlük aldırmaz; ikisini de artıran sıcak ve güneşli havadır. Bu yüzden grafikten neden çıkarırken “Başka ne etkilemiş olabilir?” diye sorulur.",
+  "Veriyi temizlemek, hoşuna gitmeyen sayıyı silmek değildir. Çok büyük bir değer yazım yanlışı olabilir ama gerçek de olabilir. Araştırmacı kaynağa döner, ne yaptığını not eder. İlk toplanan verinin bir kopyası da saklanır; böylece başkası yapılan düzeltmeleri denetleyebilir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Çocuklar teneffüste ne yapıyor?” sorusunu veriyle yanıtlanır hâle getir.",
+   "adimlar": [
+    "Hedef grubu belirle: okulumuzun 6. sınıfları.",
+    "Neyi sayacağını belirle: oyun oynayan, oturan, kitap okuyan.",
+    "Zamanı belirle: beş gün, ikinci teneffüs."
+   ],
+   "sonuc": "“Okulumuzun 6. sınıfları beş gün boyunca ikinci teneffüste en çok hangi etkinliği yapıyor?”"
+  },
+  {
+   "soru": "Veriler: K1: 7, K2: boş, K3: 5, K4: 70, K3: 5 (aynı kayıt). Uyku süresi saat olarak sorulmuş. Neleri düzeltirsin?",
+   "adimlar": [
+    "K2 eksik: yeniden sorarım.",
+    "K4'te 70 saat bir gece için olanaksız: kayda ya da kişiye dönerim.",
+    "K3 iki kez yazılmış: birini çıkarırım."
+   ],
+   "sonuc": "Bir eksik, bir olanaksız değer, bir yinelenen kayıt vardır. Hiçbirini tahminle doldurmam."
+  },
+  {
+   "soru": "Bir bitkinin boyu her pazartesi ölçüldü: 4, 6, 9, 13 cm. Hangi grafik uygundur, ne anlatır?",
+   "adimlar": [
+    "Aynı bitki zaman içinde ölçülmüş.",
+    "Zamanla değişim çizgi grafiğiyle gösterilir.",
+    "Artışlar: 2, 3, 4 cm."
+   ],
+   "sonuc": "Çizgi grafiği. Bitki her hafta uzamış, haftalık uzama da artmıştır."
+  },
+  {
+   "soru": "Kantin önünde 40 kişiye soruldu: 22 kişi yiyecek çeşidini az buluyor. Duru, “Okuldaki öğrencilerin çoğu çeşidi az buluyor” yazdı. Bu sonucu değerlendir.",
+   "adimlar": [
+    "40'ın yarısı 20'dir; 22 kişi sorulanların çoğudur.",
+    "Yalnız kantine gelenlere sorulmuş, yiyeceğini evden getirenler yok.",
+    "Okulun bütünü için söz söylemek güvenli değildir."
+   ],
+   "sonuc": "Doğru cümle: “Kantin önünde sorduğumuz 40 kişinin 22'si çeşidi az buluyor.” Okul için farklı yerlerden kişilere de sorulmalıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Boş kalan yanıta yakın bir sayı yazarım.",
+   "dogru": "Uydurulan sayı veri değildir. Yeniden sor; olmuyorsa boş bırakıp not et."
+  },
+  {
+   "yanlis": "Her veri için daire grafiği çizilebilir.",
+   "dogru": "Daire grafiği bütünün parçalarını gösterir. Beş günün sıcaklığı bir bütünün parçaları değildir; çizgi grafiği uygundur."
+  },
+  {
+   "yanlis": "Anketin sonunda ad ve telefon yazdırmak gerekir.",
+   "dogru": "Araştırma için gerekmeyen kişisel bilgi toplanmaz. Yanıtlara kod verilir."
+  },
+  {
+   "yanlis": "Grafikte sütunlar varsa başlığa gerek yoktur.",
+   "dogru": "Başlık ve eksen adı yoksa sayının neyi, hangi birimle anlattığı bilinmez."
+  }
+ ],
+ "etkinlik": {
+  "ad": "Beş Günlük Su Günlüğü",
+  "sure": "Günde 5 dakika",
+  "malzeme": [
+   "Çizelge için kâğıt",
+   "Kalem",
+   "Cetvel",
+   "Varsa tablolama programı"
+  ],
+  "adimlar": [
+   "Ailene sor: İçtikleri bardak sayısını tutmak isterler mi? İstemeyeni yazma.",
+   "Katılanlara K1, K2 gibi kod ver. Satıra günleri, sütuna kodları yaz.",
+   "Beş gün boyunca aynı boy bardakla içilen suyu çentikle say.",
+   "Unutulan günü uydurma, “eksik” yaz.",
+   "Her günün toplamını bul. Başlıklı, eksen adı yazılı bir çizgi grafiği çiz.",
+   "Ailene bir bulgu cümlesi ve bir soru söyle."
+  ],
+  "bak": [
+   "En çok ve en az su içilen gün hangisi?",
+   "Bunun nedeni ne olabilir, kanıtım var mı?",
+   "Yeniden yapsam neyi değiştirirdim?"
+  ],
+  "dikkat": "Bu bir yarış değildir. Kimseyi gereğinden çok içmeye zorlama; herkes her zamanki gibi içsin."
+ },
+ "sorular": [
+  {
+   "s": "Hangisi veri toplayarak yanıtlanabilecek bir araştırma sorusudur?",
+   "sec": [
+    "Sınıfımız haftada kaç kitap okuyor?",
+    "Kitap okumak ne hoş, değil mi?",
+    "Haydi birlikte kitap okuyalım mı?",
+    "Keşke herkes okusa, olmaz mı?"
+   ],
+   "a": "Sayıyla yanıtlanan, kime sorulacağı belli bir sorudur."
+  },
+  {
+   "s": "İnsanlara aynı soruları sorarak veri toplama yoluna ne denir?",
+   "sec": [
+    "Anket",
+    "Deney tüpü",
+    "Biçimlendirme",
+    "Sıralama"
+   ],
+   "a": "Ankette hedef gruptaki kişilere önceden hazırlanmış sorular sorulur."
+  },
+  {
+   "s": "Beş günlük sıcaklık değişimini göstermek için en uygun grafik hangisidir?",
+   "sec": [
+    "Çizgi grafiği",
+    "Daire grafiği",
+    "Başlıksız tablo",
+    "Hikâye panosu"
+   ],
+   "a": "Çizgi grafiği zaman içindeki değişimi gösterir."
+  },
+  {
+   "s": "Ankete katılanlara K1, K2 gibi kod verilmesinin nedeni nedir?",
+   "sec": [
+    "Kimliklerini gizli tutmak",
+    "Yanıtlarını değiştirmek",
+    "Onları yaşça sıralamak",
+    "Yanıtları uzatmak"
+   ],
+   "a": "Kod, kimin ne dediğini gizler; kişisel bilgiyi korur."
+  },
+  {
+   "s": "Bir günün 24 saatinin uyku, okul, oyun gibi bölümlere dağılımını göstermek için hangisi uygundur?",
+   "sec": [
+    "Daire grafiği",
+    "Çizgi grafiği",
+    "Hücre adresi",
+    "Formül çubuğu"
+   ],
+   "a": "24 saat bir bütündür; daire grafiği bütünün parçalarını gösterir."
+  },
+  {
+   "s": "Grafikte dikey eksende yalnız sayılar var, neyi gösterdiği yazmıyor. Ne eksiktir?",
+   "sec": [
+    "Eksen adı",
+    "Dosya adı",
+    "Sayfa sekmesi",
+    "Hücre rengi"
+   ],
+   "a": "Eksen adı ve birim, sayıların ne anlattığını söyler."
+  },
+  {
+   "s": "Hangi anket sorusu tarafsızdır?",
+   "sec": [
+    "Okul bahçesinden ne kadar memnunsun?",
+    "Harika bahçemizi seviyorsun, değil mi?",
+    "Sıkıcı bahçeden bıktın mı?",
+    "Herkes gibi sen de memnun musun?"
+   ],
+   "a": "Ötekiler bir yanıta doğru itiyor; tarafsız soru fısıldamaz."
+  },
+  {
+   "s": "Boy ölçümlerinde “1450 cm” görüyorsun. İlk olarak ne yaparsın?",
+   "sec": [
+    "Ölçüm kaydına dönüp denetlerim",
+    "Olduğu gibi grafiğe koyarım",
+    "Rastgele başka bir sayı yazarım",
+    "Bütün tabloyu silerim"
+   ],
+   "a": "Bir çocuk 1450 cm olamaz; düzeltme kaynağa bakarak yapılır."
+  },
+  {
+   "s": "Karışık adımları sırala:\nI. Grafiği çizmek\nII. Araştırma sorusunu yazmak\nIII. Eksik ve hatalı veriyi düzeltmek\nIV. Veriyi toplamak",
+   "sec": [
+    "II, IV, III, I",
+    "II, III, IV, I",
+    "IV, II, I, III",
+    "I, II, IV, III"
+   ],
+   "a": "Soru toplamayı yönlendirir; grafik ise temizlenmiş veriden çizilir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik bir haftada toplanan kapakları gösteriyor. Hangi cümle grafikten **çıkarılabilir**?",
+   "sec": [
+    "6-B, 6-A'dan 15 kapak fazla toplamıştır",
+    "6-C en az öğrencisi olan sınıftır",
+    "6-B gelecek hafta da birinci olacaktır",
+    "6-A çevreye en az önem veren sınıftır"
+   ],
+   "a": "40 − 25 = 15. Öğrenci sayısı, gelecek ve önem verme grafikte yoktur.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Toplanan kapak",
+    "veri": [
+     [
+      "6-A",
+      25
+     ],
+     [
+      "6-B",
+      40
+     ],
+     [
+      "6-C",
+      20
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Anket seçenekleri: “0-2 saat, 2-4 saat, 4 ve üstü”. Tam 2 saat diyen biri için sorun nedir?",
+   "sec": [
+    "İki seçeneğe birden uyması",
+    "Hiçbir seçeneğe uymaması",
+    "Seçeneklerin sayı içermesi",
+    "Seçeneklerin çok kısa olması"
+   ],
+   "a": "2 hem ilk hem ikinci aralıkta var. Seçenekler çakışmamalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Elif “Okulumuz en çok hangi sporu seviyor?” sorusunu yalnız voleybol takımına sordu; 12 kişiden 11'i voleybol dedi. En büyük sorun hangisidir?",
+   "sec": [
+    "Grup okulu temsil etmiyor",
+    "Soru spordan söz ediyor",
+    "11 sayısı tek sayı",
+    "Yanıtlar sayılabiliyor"
+   ],
+   "a": "Voleybol oynayanlar voleybolu seçmeye daha yatkındır. Farklı kişilere de sorulmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Sınıfların topladığı kâğıt miktarını karşılaştırmak için en uygun grafik hangisidir?",
+   "sec": [
+    "Sütun grafiği",
+    "Çizgi grafiği",
+    "Daire biçimli saat",
+    "Akış şeması"
+   ],
+   "a": "Sütun grafiği ayrı grupları karşılaştırmayı kolaylaştırır."
+  },
+  {
+   "s": "Araştırmada bilgi toplanan topluluğa ne ad verilir?",
+   "sec": [
+    "Hedef grup",
+    "Veri hücresi",
+    "Eksen adı",
+    "Alt klasör"
+   ],
+   "a": "Soru kimi ilgilendiriyorsa hedef grup odur."
+  },
+  {
+   "s": "Kuşları rahatsız etmeden pencereden sayıp not almak hangi veri toplama yoludur?",
+   "sec": [
+    "Gözlem",
+    "Anket",
+    "Tahmin",
+    "Sunum"
+   ],
+   "a": "İzleyerek ve kaydederek veri toplamaya gözlem denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 🐦 🐦 👀 📝"
+   }
+  },
+  {
+   "s": "Okula geliş yollarını araştıran ankete hangi soru **konmamalıdır**?",
+   "sec": [
+    "Ev adresin nedir?",
+    "Okula nasıl geliyorsun?",
+    "Yolun kaç dakika sürüyor?",
+    "Kaçıncı sınıftasın?"
+   ],
+   "a": "Ev adresi kişisel bilgidir ve bu araştırma için gerekmez."
+  },
+  {
+   "s": "Aynı kişinin yanıtı tabloya iki kez yazılmış. Ne yapılır?",
+   "sec": [
+    "Fazla kayıt çıkarılır",
+    "İkisi toplanıp yazılır",
+    "Bir kez daha yazılır",
+    "Başka kişiye aktarılır"
+   ],
+   "a": "Yinelenen kayıt sayıları olduğundan büyük gösterir."
+  },
+  {
+   "s": "İyi bir grafik başlığı hangisidir?",
+   "sec": [
+    "6. sınıfların okula geliş yolları",
+    "Benim güzel grafiğim",
+    "Grafik 1 yeni son",
+    "Renkli sütunlar"
+   ],
+   "a": "Başlık, grafikte kimin ve neyin gösterildiğini anlatmalıdır."
+  },
+  {
+   "s": "Programda grafik eklemeden önce genellikle ne yapılır?",
+   "sec": [
+    "Verinin bulunduğu hücreler seçilir",
+    "Bütün başlıklar silinir",
+    "Sayılar yazıyla yazılır",
+    "Dosya sıkıştırılır"
+   ],
+   "a": "Program, seçilen hücrelerdeki veriyi grafiğe çevirir."
+  },
+  {
+   "s": "Daire grafiği hangi veri için **uygun değildir**?",
+   "sec": [
+    "Bir bitkinin haftalık boyu",
+    "Sınıfın göz rengi dağılımı",
+    "Bütçenin harcama payları",
+    "Oyların adaylara dağılımı"
+   ],
+   "a": "Bitkinin boyu zamanla değişir, bir bütünün parçaları değildir."
+  },
+  {
+   "s": "30 öğrencinin her biri okula tek bir yolla geliyor. 14'ü yürüyor, 8'i otobüse biniyor, kalanlar servisle geliyor. Daire grafiğinin servis dilimi kaç öğrenciyi gösterir?",
+   "sec": [
+    "8",
+    "16",
+    "22",
+    "10"
+   ],
+   "a": "14 + 8 = 22, 30 − 22 = 8.",
+   "h": "30-(14+8)",
+   "zor": true
+  },
+  {
+   "s": "Çizgi grafiği bir kütüphaneye gelenleri gösteriyor. Baran “Perşembe yağmur yağdığı için sayı düştü.” diyor. En doğru değerlendirme hangisidir?",
+   "sec": [
+    "Düşüş görülüyor, nedeni grafikte yok",
+    "Düşüş yok, neden doğru",
+    "Grafik yağmuru da gösteriyor",
+    "Sayı her gün düşmüş"
+   ],
+   "a": "Grafik yalnız kişi sayısını verir. Neden için hava kaydı gibi başka veri gerekir.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Gelen kişi",
+    "veri": [
+     [
+      "Pzt",
+      30
+     ],
+     [
+      "Sal",
+      34
+     ],
+     [
+      "Çar",
+      38
+     ],
+     [
+      "Per",
+      20
+     ],
+     [
+      "Cum",
+      33
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "İki arkadaş kitap okuma süresini ölçtü. Ece her akşam kronometre tuttu. Can ise cuma günü bütün haftayı hatırlayıp yazdı. Ece'nin verisi neden daha güvenilirdir?",
+   "sec": [
+    "Olay sırasında ölçüldüğü için",
+    "Daha çok okuduğu için",
+    "Akşam yazıldığı için",
+    "Sayıları daha büyük olduğu için"
+   ],
+   "a": "Hafıza yanılabilir; anında yapılan ölçüm daha güvenilirdir.",
+   "zor": true
+  },
+  {
+   "s": "Bir grafikte “A: 98, B: 100” var. Dikey eksen 97'den başlıyor ve B sütunu A'nın üç katı görünüyor. Doğru yorum hangisidir?",
+   "sec": [
+    "Fark gerçekte az, eksen farkı büyütüyor",
+    "B gerçekten A'nın üç katıdır",
+    "A ile B tam olarak eşittir",
+    "Sayılar yanlış olduğu için grafik çizilemez"
+   ],
+   "a": "100 ile 98 arasında yalnız 2 fark vardır. Eksen sıfırdan başlasa boylar yakın görünürdü.",
+   "zor": true
+  },
+  {
+   "s": "Araştırmanın ilk adımı hangisidir?",
+   "sec": [
+    "Problemi belirlemek",
+    "Grafiği boyamak",
+    "Sonucu duyurmak",
+    "Veriyi sıralamak"
+   ],
+   "a": "Neyi merak ettiğini bilmeden doğru veri toplanamaz."
+  },
+  {
+   "s": "Tabloda bir yanıt boş kalmış ve kişiye ulaşılamıyor. Doğrusu hangisidir?",
+   "sec": [
+    "Boş bırakıp eksik olduğunu yazmak",
+    "En çok verilen yanıtı yazmak",
+    "Sıfır yazıp toplama katmak",
+    "Kendi yanıtını yazmak"
+   ],
+   "a": "Uydurulan değer veri sayılmaz; eksik veri açıkça belirtilir."
+  },
+  {
+   "s": "Bir odanın sıcaklığını termometreyle bulmak hangi yola örnektir?",
+   "sec": [
+    "Ölçüm",
+    "Anket",
+    "Tahmin",
+    "Oylama"
+   ],
+   "a": "Araçla bir değeri belirlemek ölçümdür."
+  },
+  {
+   "s": "Sütun grafiğinde en uzun sütun neyi gösterir?",
+   "sec": [
+    "En büyük değeri",
+    "En eski veriyi",
+    "En doğru yanıtı",
+    "En küçük grubu"
+   ],
+   "a": "Sütunun boyu değerle birlikte artar.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Ağaç sayısı",
+    "veri": [
+     [
+      "Park",
+      12
+     ],
+     [
+      "Okul",
+      7
+     ],
+     [
+      "Cadde",
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Öğrenciler mutlu mu?” sorusunu veriyle yanıtlanır yapan en iyi değişiklik hangisidir?",
+   "sec": [
+    "6. sınıflar okuldan memnunluğa 1-5 arası kaç veriyor?",
+    "Öğrenciler gerçekten çok ama çok mutlu mu acaba?",
+    "Öğrenciler mutlu olmalı, değil mi?",
+    "Mutluluk nedir ve neden güzeldir?"
+   ],
+   "a": "Grup ve ölçü belli olunca yanıt sayılabilir."
+  },
+  {
+   "s": "Beş gün sürecek sayımın adil olması için hangisi gerekir?",
+   "sec": [
+    "Her gün aynı biçimde saymak",
+    "Her gün başka şeyi saymak",
+    "Yalnız kalabalık günü saymak",
+    "Sonucu önceden belirlemek"
+   ],
+   "a": "Yöntem değişirse günler karşılaştırılamaz."
+  },
+  {
+   "s": "Seçenekleri “otobüs, yürüyerek, bisiklet” olan ankete servisle gelenler de katılıyor. Ne eklemek doğrudur?",
+   "sec": [
+    "“Servis” ve “diğer” seçeneklerini",
+    "Katılanların soyadını",
+    "İkinci bir “otobüs” seçeneğini",
+    "Uzun bir teşekkür yazısını"
+   ],
+   "a": "Seçenekler olası bütün yanıtları karşılamalıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚌 🚶 🚲 ❓"
+   }
+  },
+  {
+   "s": "Grafikteki renklerin hangi grubu anlattığını gösteren küçük kutuya ne denir?",
+   "sec": [
+    "Açıklama (gösterge)",
+    "Ad kutusu",
+    "Formül çubuğu",
+    "Sekme"
+   ],
+   "a": "Açıklama kutusu hangi rengin neyi gösterdiğini yazar."
+  },
+  {
+   "s": "Duru'nun verisi:\nK1: 3, K2: 5, K3: 4, K2: 5 (aynı kayıt), K4: 6\nYinelenen kayıt çıkarılınca toplam kaç olur?",
+   "sec": [
+    "18",
+    "23",
+    "13",
+    "20"
+   ],
+   "a": "K2 bir kez sayılır: 3 + 5 + 4 + 6 = 18.",
+   "h": "3+5+4+6",
+   "zor": true
+  },
+  {
+   "s": "Yazın hem dondurma satışı hem bisiklet kiralama artıyor. Umut, “Dondurma yiyenler bisiklete biniyor, artışın nedeni bu.” diyor. Hangi soru bu sonucu en iyi sınar?",
+   "sec": [
+    "İkisini de artıran sıcak hava olabilir mi?",
+    "Dondurmanın kaç çeşidi var?",
+    "Bisikletler hangi renkte boyanmış?",
+    "Umut en çok hangisini seviyor?"
+   ],
+   "a": "Birlikte artan iki şeyin ortak bir nedeni olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir sınıfta günde içilen süt bardağını gösteriyor. Hangi ifade **yanlıştır**?",
+   "sec": [
+    "Her gün bir öncekinden çok içilmiştir",
+    "En çok çarşamba içilmiştir",
+    "Salı ile perşembe eşittir",
+    "Pazartesi en az içilmiştir"
+   ],
+   "a": "Çarşamba 14'ten perşembe 11'e düşmüştür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bardak süt",
+    "veri": [
+     [
+      "Pzt",
+      8
+     ],
+     [
+      "Sal",
+      11
+     ],
+     [
+      "Çar",
+      14
+     ],
+     [
+      "Per",
+      11
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç bulgu ve üç grafik:\n1. Dört köyün nüfusu\n2. Bir pastanın malzeme oranları\n3. Altı ayda bebeğin kilosu\nSırasıyla en uygun grafikler hangileridir?",
+   "sec": [
+    "Sütun, daire, çizgi",
+    "Çizgi, sütun, daire",
+    "Daire, çizgi, sütun",
+    "Sütun, çizgi, daire"
+   ],
+   "a": "Karşılaştırma için sütun, bütünün parçaları için daire, zamanla değişim için çizgi.",
+   "zor": true
+  },
+  {
+   "s": "Araştırma sonunda söylenen, veriye dayalı cümleye ne denir?",
+   "sec": [
+    "Bulgu",
+    "Dilek",
+    "Uzantı",
+    "Hücre"
+   ],
+   "a": "Bulgu, toplanan verinin gösterdiği sonuçtur."
+  },
+  {
+   "s": "Grafik ile tablo için hangisi doğrudur?",
+   "sec": [
+    "Grafik farkı bir bakışta gösterir",
+    "Grafik yalnız yazıdan oluşur",
+    "Tabloda sayı bulunamaz",
+    "Tablodan grafik yapılamaz"
+   ],
+   "a": "Tablo sayıları düzenler, grafik onları görünür kılar."
+  },
+  {
+   "s": "Ankete katılmak istemeyen birine nasıl davranılır?",
+   "sec": [
+    "Kararına saygı gösterilir",
+    "Yerine biri yanıt uydurur",
+    "Adı tahtaya yazılır",
+    "Katılması için zorlanır"
+   ],
+   "a": "Katılım isteğe bağlıdır; uydurma yanıt da veriyi bozar."
+  },
+  {
+   "s": "Hangi veri **sayıyla** kaydedilir?",
+   "sec": [
+    "Yoldaki süre (dakika)",
+    "En sevilen renk",
+    "Okula geliş yolu",
+    "Göz rengi"
+   ],
+   "a": "Süre ölçülür ve sayıyla yazılır; ötekiler kategoridir."
+  },
+  {
+   "s": "Bir sütuna “evet, Evet, EVET!, e” yazılmış. Saymadan önce ne yapılmalıdır?",
+   "sec": [
+    "Yazımlar tek biçime getirilmeli",
+    "Evet diyenler silinmeli",
+    "Her yazım ayrı grup sayılmalı",
+    "Yanıtlar hayıra çevrilmeli"
+   ],
+   "a": "Aynı yanıt aynı biçimde yazılırsa doğru sayılır."
+  },
+  {
+   "s": "Gazetede başlığı ve birimi olmayan bir grafik gördün: A 5, B 50. Ne söylenebilir?",
+   "sec": [
+    "Neyin sayıldığı bilinmeden yorum yapılamaz",
+    "B kesinlikle A'dan daha iyidir",
+    "A on kat daha başarılıdır",
+    "B, 50 öğrenciyi gösterir"
+   ],
+   "a": "Birim ve başlık yoksa 50'nin iyi mi kötü mü olduğu bile bilinmez."
+  },
+  {
+   "s": "Araştırma sorusu “6. sınıflar hafta içi kaç saat uyuyor?” ise hangisi **gereksiz** veridir?",
+   "sec": [
+    "En sevdiği yemek",
+    "Yatma saati",
+    "Kalkma saati",
+    "Hangi gün olduğu"
+   ],
+   "a": "Yemek, uyku süresini bulmaya yaramaz. Gerekmeyen veri toplanmaz."
+  },
+  {
+   "s": "Aynı veriden önce sütun, sonra daire grafiği yapıldı. Ne değişmiştir?",
+   "sec": [
+    "Verinin gösterim biçimi",
+    "Toplanan sayılar",
+    "Katılan kişi sayısı",
+    "Araştırma sorusunun yanıtı"
+   ],
+   "a": "Grafik türü gösterimi değiştirir, sayıları değiştirmez."
+  },
+  {
+   "s": "Pasta grafik, 20 kişinin uygun bulduğu kulüp gününü gösteriyor. Okul tek bir gün seçecek. “Çoğunluk (yarıdan fazlası) çarşamba dedi.” cümlesi için ne söylenir?",
+   "sec": [
+    "Yanlış; çarşamba en çok ama yarıdan az",
+    "Doğru; çarşamba yarıdan fazla",
+    "Yanlış; en çok salı seçilmiş",
+    "Doğru; herkes çarşambayı seçmiş"
+   ],
+   "a": "20'nin yarısı 10'dur; çarşamba 9 kişi. En çok seçilen gündür ama yarıyı geçmez.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "Kişi",
+    "veri": [
+     [
+      "Salı",
+      6
+     ],
+     [
+      "Çarşamba",
+      9
+     ],
+     [
+      "Perşembe",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert çöp kutularını araştırıyor. İlk hafta teneffüsten hemen sonra, ikinci hafta temizlikten sonra saydı. “İkinci hafta çöp azaldı.” dedi. Asıl sorun nedir?",
+   "sec": [
+    "İki hafta farklı zamanda sayılmış",
+    "İki hafta aynı okulda sayılmış",
+    "Sayılar tabloya yazılmış",
+    "Konu olarak çöp seçilmiş"
+   ],
+   "a": "Temizlikten sonra kutu zaten boştur. Karşılaştırma için koşullar aynı olmalıdır.",
+   "zor": true
+  },
+  {
+   "s": "Şemaya göre, bir bitkinin 6 haftalık boy ölçümünü gösterecek olan Nehir hangi grafiğe varır?",
+   "sec": [
+    "Çizgi grafiğine",
+    "Sütun grafiğine",
+    "Daire grafiğine",
+    "Grafiksiz yazıya"
+   ],
+   "a": "Zamanla değişim var mı? Evet. Aşağıdaki kutu çizgi grafiğidir.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Veriye bak"
+     },
+     {
+      "s": "karar",
+      "m": "Zamanla değişim mi?",
+      "hayir": "Sütun ya da daire düşün"
+     },
+     {
+      "s": "islem",
+      "m": "Çizgi grafiği seç"
+     },
+     {
+      "s": "islem",
+      "m": "Başlık ve eksen adı yaz"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın raporu: “60 kişiye sorduk. 15'i kahvaltı yapmıyor. Öyleyse ülkedeki öğrencilerin dörtte biri kahvaltı yapmıyor.” Raporun hangi bölümü düzeltilmelidir?",
+   "sec": [
+    "Sonucu bütün ülkeye genellemesi",
+    "60 kişiye soru sorması",
+    "15 kişiyi sayıyla yazması",
+    "15'in 60'ın dörtte biri olması"
+   ],
+   "a": "15 ÷ 60 gerçekten dörtte birdir; ama 60 kişiden ülke için sonuç çıkarılamaz.",
+   "zor": true
+  }
+ ]
+}

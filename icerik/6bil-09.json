@@ -1,0 +1,913 @@
+{
+ "id": "6bil-09",
+ "ad": "Siber Güvenlik ve Bilişim Suçları",
+ "simge": "🛡️",
+ "ozet": "Zararlı yazılımları, sahte iletileri, bilgi güvenliğinin üç ögesini ve bilişim suçlarına karşı alınacak önlemleri öğreniriz.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Evden çıkarken kapıyı kilitler, pencereyi kapatırsın. Dijital dünyada da kapılar ve pencereler var. Cihazları, ağları ve bilgileri zarardan koruma işine **siber güvenlik** denir. Korkmana gerek yok: Basit alışkanlıklar çoğu tehlikeyi kapıda durdurur."
+  },
+  {
+   "t": "baslik",
+   "m": "Bilgi güvenliğinin üç ögesi"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Gizlilik:** Bilgiyi yalnız yetkili kişiler görür. Günlüğünü başkasının okuyamaması gibi.",
+    "**Bütünlük:** Bilgi izinsiz değiştirilmez, bozulmaz. Karnedeki notla kimsenin oynayamaması gibi.",
+    "**Erişilebilirlik:** Yetkili kişi, gerektiğinde bilgiye ulaşabilir. Ödev dosyanın teslim günü açılabilmesi gibi."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🔒 Gizlilik\n🧩 Bütünlük\n🚪 Erişilebilirlik"
+   },
+   "alt": "Bilgi güvenliğinin üç ögesi: kimse gizlice görmesin, kimse bozmasın, gerektiğinde açılsın"
+  },
+  {
+   "t": "baslik",
+   "m": "Zararlı yazılımlar"
+  },
+  {
+   "t": "p",
+   "m": "Cihaza ya da bilgiye zarar vermek için hazırlanan programlara **zararlı yazılım** denir. Türleri davranışlarına göre ayrılır:"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tür",
+    "Nasıl davranır?"
+   ],
+   "sat": [
+    [
+     "Virüs",
+     "Bir dosyaya tutunur, dosya açılınca çalışıp başka dosyalara bulaşır"
+    ],
+    [
+     "Solucan",
+     "Kendi kendine çoğalır, ağ üzerinden cihazdan cihaza yayılır"
+    ],
+    [
+     "Truva atı",
+     "Yararlı bir program gibi görünür, içinde zararlı kısım saklar"
+    ],
+    [
+     "Fidye yazılımı",
+     "Dosyaları kilitler, açmak için para ister"
+    ],
+    [
+     "Casus yazılım",
+     "Yapılanları gizlice izler, bilgi toplar"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Oltalama ve önlemler"
+  },
+  {
+   "t": "p",
+   "m": "Bazı tuzaklar cihazı değil **insanı** kandırır. Banka, kargo ya da oyun şirketi gibi görünüp bilgi çalmaya çalışan sahte iletilere **oltalama** denir. Acele ettirmesi, ödül vadetmesi, yazım yanlışları, tuhaf adres ve şifre istemesi tipik işaretlerdir. Önlemler şunlardır: sistemi ve uygulamaları **güncelle**, **güvenlik yazılımı** kullan, önemli dosyaları **yedekle**, programı yalnız resmî kaynaktan ve yetişkinle kur."
+  },
+  {
+   "t": "p",
+   "m": "Dijital ortamda işlenen ve yasaların yasakladığı davranışlara **bilişim suçu** denir. Başkasının hesabına izinsiz girmek, verisini çalmak, bozmak ya da silmek suçtur. “Şaka yaptım” demek bunu değiştirmez. Birini internette tekrar tekrar incitmeye ise **siber zorbalık** denir. Kanıtı sakla, engelle, siteye bildir ve güvendiğin bir yetişkine söyle. Yetişkine söylemek için beklemen gerekmez."
+  },
+  {
+   "t": "ornek",
+   "m": "Elif'e “Kargonuz bekliyor, 10 dakika içinde kart bilgisi girin” iletisi geldi. Kargo beklemiyordu, adres de tuhaftı. Bağlantıya dokunmadı, annesine gösterdi. Annesi kargo şirketinin resmî sitesini **kendisi yazarak** açtı: Böyle bir kargo yoktu."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Beklenmedik ileti geldi",
+     "Dur, dokunma",
+     "Ne istediğine bak",
+     "Yetişkine göster",
+     "Resmî siteden doğrula"
+    ]
+   },
+   "alt": "Şüpheli bir ileti gelince izlenecek yol"
+  },
+  {
+   "t": "ipucu",
+   "m": "Bir ileti seni korkutuyor ya da acele ettiriyorsa **dur**. Tuzaklar çoğu kez acele ettirir. Acele ettirmese de şifre ya da kart bilgisi istiyorsa dur ve doğrula. Tehdit varsa ailenle polise başvurabilirsiniz; acil tehlikede 112 aranır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kaleyi koru",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kâğıdın ortasına hazineyi, yani **bilgilerini** çiz. Çevresine iç içe üç duvar çiz. Her duvar bir önlemdir. Hazinenin bir eşini de kâğıdın uzak köşesine koy: Bu, yedeğindir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Dikkatli kullanıcı",
+       "Güncel sistem",
+       "Güvenlik yazılımı",
+       "Hazine: bilgilerin"
+      ]
+     },
+     "alt": "Saldırganın hazineye ulaşmak için geçmesi gereken üç duvar"
+    },
+    {
+     "t": "p",
+     "m": "Şimdi saldırganları çiz: dosyayla gelen virüs, ağdan sızan solucan, hediye paketi gibi duran truva atı. Her birinin hangi duvarda durdurulabileceğini okla göster."
+    },
+    {
+     "t": "p",
+     "m": "Son olarak bir duvarı sil. Güncelleme yapılmazsa hangi saldırgan kolay geçer? Tek bir duvar hiçbir zaman tam koruma sağlamaz; bu yüzden önlemler **birlikte** kullanılır."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kalenin anahtarı sende. Kapıyı tuzakçıya kendin açarsan duvarların çoğu işe yaramaz."
+    }
+   ],
+   "soru": {
+    "s": "Kalede bütün duvarlar aşıldı ve dosyalar bozuldu. Hangi önlem dosyaları geri getirebilir?",
+    "sec": [
+     "Uzakta saklanan yedek",
+     "Ekranı daha parlak yapmak",
+     "Dosyalara yeni ad vermek"
+    ],
+    "a": "Yedek, özgün dosya bozulunca kullanılan ayrı bir kopyadır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul şenliğinde bir gizem",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut'un kulübü şenlik programını okul bilgisayarında hazırlıyordu. Bir sabah dosyada saatler değişmişti: Tiyatro 14.00 yerine gece 02.00'de görünüyordu! Bilgi kaybolmamış, ama **bütünlüğü** bozulmuştu."
+    },
+    {
+     "t": "p",
+     "m": "Öğretmenleri panik yapmadı. Önceki günün **yedeğini** açtı, doğru saatleri geri getirdi. Sonra ne olduğunu araştırdılar: Hesap açık bırakılmış, biri dosyayla oynamıştı."
+    },
+    {
+     "t": "p",
+     "m": "Kulüp üç karar aldı: Oturumlar kapatılacak, dosyayı yalnız iki kişi değiştirebilecek, her gün yedek alınacak. Değiştiren öğrenci de çıkıp söyledi ve özür diledi. “Şakaydı” demişti ama yüz kişiyi yanlış saatte bekletebilirdi."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir sorun çıkınca önce zararı durdur, sonra nedenini bul, en son yeniden olmaması için kural koy."
+    }
+   ],
+   "soru": {
+    "s": "Saatlerin izinsiz değiştirilmesi öncelikle hangi ögeye zarar vermiştir?",
+    "sec": [
+     "Bütünlüğe",
+     "Gizliliğe",
+     "Erişilebilirliğe"
+    ],
+    "a": "Bilgi hâlâ açılabiliyordu; ama içeriği izinsiz değişmişti. Bu, bütünlüğün bozulmasıdır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Dedektif gibi oku",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Şöyle bir yol deneyelim: İletiyi okurken “Bu doğru mu?” yerine **“Bu ileti benden ne yapmamı istiyor?”** diye sor. Dedektif üç ipucu arar: kim, ne istiyor, neden acele ettiriyor?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İpucu",
+      "Güvenli görünüm",
+      "Şüpheli görünüm"
+     ],
+     "sat": [
+      [
+       "Kim?",
+       "Tanıdığın, beklediğin kişi",
+       "Tuhaf adres, beklenmedik ad"
+      ],
+      [
+       "Ne istiyor?",
+       "Bilgi veriyor",
+       "Şifre, kart, bağlantıya dokunma"
+      ],
+      [
+       "Süre?",
+       "Rahat",
+       "“Hemen, son 5 dakika!”"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Her şüpheli kutuya bir puan ver. Bir puan bile varsa dur, iletinin dışındaki bir yoldan doğrula: kişiyi ara, resmî siteyi kendin yaz."
+    },
+    {
+     "t": "ipucu",
+     "m": "Tanıdığının hesabı ele geçirilmiş olabilir. Arkadaşın garip bir şey isterse ona **başka bir yoldan** sor."
+    }
+   ],
+   "soru": {
+    "s": "Kuzeninden “Acil, bana doğrulama kodunu yolla” iletisi geldi. Dedektif ne yapar?",
+    "sec": [
+     "Kuzenini telefonla arar",
+     "Kodu hemen gönderir",
+     "İletiyi herkese yollar"
+    ],
+    "a": "Hesap başkasının eline geçmiş olabilir. İletinin dışındaki bir yoldan doğrulanır."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “güncelleme” bu kadar önemlidir? Programları insanlar yazar, insanlar da hata yapar. Bazı hatalar saldırganlar için aralık kalmış bir pencere gibidir. Üretici hatayı fark edince onu kapatan bir yama hazırlar. Güncelleme yapmayan kişinin penceresi ise açık kalır, üstelik artık o pencerenin yerini bilenler çoğalmıştır.",
+  "Üç öge bazen birbirini çeker. Bir dosyayı yüz kilidin ardına koyarsan gizlilik artar, ama sen de zor ulaşırsın. Herkese açarsan erişmek kolaylaşır, gizlilik kalmaz. İyi güvenlik, bilginin değerine göre **denge** kurmaktır. Bu yüzden oyun puanınla sağlık bilgin aynı biçimde korunmaz.",
+  "Yedek neden ayrı yerde durmalı? Fidye yazılımı bilgisayara takılı duran diski de kilitleyebilir. Su baskını aynı odadaki iki kopyayı birden bozar. Güvenlikçiler bu yüzden birkaç kopya bulundurmayı ve en az birini **başka bir yerde** saklamayı önerir.",
+  "Siber güvenlik yalnız kötü haberlerden oluşmaz. Sistemlerin açıklarını **izin alarak** arayan ve kapatılmasına yardım eden uzmanlar vardır. Aynı bilgi izinsiz kullanılırsa suç, izinle ve korumak için kullanılırsa meslek olur. Aradaki farkı izin, amaç ve dürüstlük belirler."
+ ],
+ "ornekler": [
+  {
+   "soru": "Azra'nın tabletine kurulan “bedava oyun” açılıyor ama arka planda dosyaları da siliyor. Bu hangi zararlı yazılım türüdür?",
+   "adimlar": [
+    "Program kendini yararlı, eğlenceli bir şey gibi göstermiş.",
+    "Zararlı kısmı içinde saklamış.",
+    "Adını içine asker saklanan tahta attan alan tür budur."
+   ],
+   "sonuc": "Truva atı."
+  },
+  {
+   "soru": "Hastanenin bilgisayarları iki saat açılmadı. Kayıtlar başkasınca okunmadı, değişmedi, ama doktorlar ulaşamadı. Hangi öge bozuldu?",
+   "adimlar": [
+    "Gizlilik: Başkası görmedi, bozulmadı.",
+    "Bütünlük: Kayıt değişmedi, bozulmadı.",
+    "Yetkili kişiler gerektiğinde ulaşamadı."
+   ],
+   "sonuc": "Erişilebilirlik bozulmuştur."
+  },
+  {
+   "soru": "İletide şunlar yazıyor: “Sayin müşteri, hesabın bugün kapanacak. Şifreni yaz, 1 000 puan kazan.” Kaç tuzak işareti bulabilirsin?",
+   "adimlar": [
+    "“Sayin” yazım yanlışıdır.",
+    "“Bugün kapanacak” acele ettirir.",
+    "“Şifreni yaz” gizli bilgi ister.",
+    "“Puan kazan” ödül vadeder."
+   ],
+   "sonuc": "Dört işaret: yazım yanlışı, acele, şifre isteği, ödül vaadi."
+  },
+  {
+   "soru": "Baran, arkadaşının açık kalan hesabından şaka olsun diye ödevini sildi. Bu davranışı değerlendir.",
+   "adimlar": [
+    "Hesap açık kalsa da kullanma izni verilmemiştir.",
+    "Veri silinmiş, başkasına zarar verilmiştir.",
+    "“Şaka” niyeti, izinsiz girme ve silme gerçeğini değiştirmez.",
+    "Baran durumu söylemeli, özür dileyip zararı gidermeye yardım etmelidir."
+   ],
+   "sonuc": "Yanlıştır; izinsiz giriş ve veri silme bilişim suçlarına giren davranışlardandır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Güvenlik yazılımım var, her dosyayı açabilirim.",
+   "dogru": "Hiçbir program tam koruma sağlamaz. Güncelleme, yedek ve dikkatli davranış da gerekir."
+  },
+  {
+   "yanlis": "Açık kalmış bir hesaba girmekte sakınca yoktur.",
+   "dogru": "Açık kapı, eve girme izni değildir. İzin verilmeden girilen hesap başkasına aittir."
+  },
+  {
+   "yanlis": "Yazım yanlışı yoksa ileti kesin gerçektir.",
+   "dogru": "Özenle hazırlanmış sahte iletiler de vardır. Ne istediğine bak ve başka yoldan doğrula."
+  },
+  {
+   "yanlis": "Siber zorbalıkta iletiyi hemen silmek en iyisidir.",
+   "dogru": "Önce kanıtı sakla, sonra engelle ve yetişkine söyle. Silinen ileti bildirimi zorlaştırır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Cihazları, ağları ve bilgileri zarardan koruma işine ne denir?",
+   "sec": [
+    "Siber güvenlik",
+    "Veri tablolama",
+    "Dosya sıkıştırma",
+    "Blok kodlama"
+   ],
+   "a": "Dijital dünyadaki koruma işine siber güvenlik denir."
+  },
+  {
+   "s": "Yararlı bir program gibi görünüp içinde zararlı kısım saklayan yazılım hangisidir?",
+   "sec": [
+    "Truva atı",
+    "Solucan",
+    "Yedekleme programı",
+    "İşletim sistemi"
+   ],
+   "a": "Truva atı, adını hediye gibi görünen tahta attan alır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎁 ➡️ ❗"
+   }
+  },
+  {
+   "s": "Dosyaları kilitleyip açmak için para isteyen yazılım hangisidir?",
+   "sec": [
+    "Fidye yazılımı",
+    "Casus yazılım",
+    "Sunum yazılımı",
+    "Güvenlik yazılımı"
+   ],
+   "a": "Fidye, bir şeyi geri vermek için istenen paradır."
+  },
+  {
+   "s": "Güvenilir bir kurum gibi görünüp bilgi çalmaya çalışan sahte iletilere ne ad verilir?",
+   "sec": [
+    "Oltalama",
+    "Yedekleme",
+    "Güncelleme",
+    "Dizinleme"
+   ],
+   "a": "İleti, oltadaki yem gibi insanı kandırmaya çalışır."
+  },
+  {
+   "s": "“Bilgiyi yalnız yetkili kişilerin görmesi” hangi ögedir?",
+   "sec": [
+    "Gizlilik",
+    "Bütünlük",
+    "Erişilebilirlik",
+    "Güncellik"
+   ],
+   "a": "Yetkisiz kişilerin görememesi gizliliktir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👀 🚫 📄"
+   }
+  },
+  {
+   "s": "Solucanı virüsten ayıran en belirgin özellik hangisidir?",
+   "sec": [
+    "Ağda kendi kendine yayılabilmesi",
+    "Yalnız kâğıt belgelerde bulunması",
+    "Dosyaları düzenli hâle getirmesi",
+    "Kullanıcının izniyle kurulması"
+   ],
+   "a": "Virüs genellikle bir dosyaya tutunur; solucan kendi kendine çoğalıp ağda yayılabilir."
+  },
+  {
+   "s": "Hangisi bilişim suçu sayılan bir davranıştır?",
+   "sec": [
+    "Başkasının hesabına izinsiz girmek",
+    "Kendi dosyasını yedeklemek",
+    "Kendi şifresini değiştirmek",
+    "Şüpheli iletiyi siteye bildirmek"
+   ],
+   "a": "İzinsiz erişim yasaların yasakladığı bir davranıştır."
+  },
+  {
+   "s": "Programların güncellenmesi öncelikle ne işe yarar?",
+   "sec": [
+    "Bulunan güvenlik açıklarını kapatmaya",
+    "Bütün eski belgeleri silmeye",
+    "Cihazın ekranını büyütmeye",
+    "İnterneti tümüyle kapatmaya"
+   ],
+   "a": "Güncellemeler çoğu kez hataları ve güvenlik açıklarını giderir."
+  },
+  {
+   "s": "Üç olay ve üç öge eşleştirilecek.\n1. Listedeki 70 puan, izinsizce 90 yapılmış.\n2. Sağlık raporunu ilgisiz biri okumuş.\n3. Sınav sitesi sınav saatinde açılmamış.\nDoğru eşleştirme hangisidir?",
+   "sec": [
+    "1 bütünlük, 2 gizlilik, 3 erişilebilirlik",
+    "1 gizlilik, 2 bütünlük, 3 erişilebilirlik",
+    "1 erişilebilirlik, 2 gizlilik, 3 bütünlük",
+    "1 bütünlük, 2 erişilebilirlik, 3 gizlilik"
+   ],
+   "a": "Değiştirme bütünlüğü, izinsiz okuma gizliliği, açılmama erişilebilirliği bozar.",
+   "zor": true
+  },
+  {
+   "s": "Azra'ya gelen ileti: “Okul yönetiminden: Notunu görmek için bağlantıya dokun, e-posta şifreni gir.” Azra'nın notu zaten okul sisteminde görünüyor. İletideki en güçlü tuzak işareti hangisidir?",
+   "sec": [
+    "E-posta şifresinin istenmesi",
+    "İletide not sözcüğünün geçmesi",
+    "İletinin tek cümle olması",
+    "Okulda bir yönetimin bulunması"
+   ],
+   "a": "Kurumlar notu göstermek için e-posta şifresi istemez. Gizli bilgi isteği en açık işarettir.",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in bilgisayarında dosyalar kilitlendi, ekranda para isteyen bir yazı çıktı. Kerem'in dosyaları geçen haftadan kalma bir yedekte duruyor. En doğru yol hangisidir?",
+   "sec": [
+    "Yetişkine haber verip temizlenen cihaza yedeği yüklemek",
+    "İstenen parayı gönderip dosyaların açılmasını beklemek",
+    "Yedek diski kilitli bilgisayara hemen takmak",
+    "Yazıyı görmezden gelip oyuna devam etmek"
+   ],
+   "a": "Para ödemek dosyaların geleceğini garanti etmez. Cihaz temizlenmeden yedeği takmak onu da tehlikeye atar.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir kütüphanede bir ayda karşılaşılan güvenlik sorunlarını gösteriyor. Sorun sayısını **en çok** azaltması beklenen önlem hangisidir?",
+   "sec": [
+    "Sahte iletileri tanıma eğitimi",
+    "Ekranların daha sık silinmesi",
+    "Güncellemelerin durdurulması",
+    "Yedeklerin tümünün silinmesi"
+   ],
+   "a": "En sık sorun 14 ile sahte iletidir; insanları eğitmek bunu azaltır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bir ayda yaşanan sorun",
+    "veri": [
+     [
+      "Sahte ileti",
+      14
+     ],
+     [
+      "Virüs",
+      4
+     ],
+     [
+      "Eski sürüm",
+      5
+     ],
+     [
+      "Kayıp dosya",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Önemli bir dosyanın ayrı yerde saklanan kopyasına ne denir?",
+   "sec": [
+    "Yedek",
+    "Olta",
+    "Solucan",
+    "İşleç"
+   ],
+   "a": "Özgün dosya bozulursa yedek kullanılır."
+  },
+  {
+   "s": "Yapılanları gizlice izleyip bilgi toplayan yazılım hangisidir?",
+   "sec": [
+    "Casus yazılım",
+    "Fidye yazılımı",
+    "Tablolama yazılımı",
+    "Çizim yazılımı"
+   ],
+   "a": "Casus yazılım fark edilmeden izler."
+  },
+  {
+   "s": "Resimdeki yayılma biçimi hangi zararlı yazılıma aittir?",
+   "sec": [
+    "Virüse",
+    "Casus yazılıma",
+    "Fidye yazılımına",
+    "Oltalama iletisine"
+   ],
+   "a": "Virüs bir dosyaya tutunur, dosya açılınca çalışır ve başka dosyalara bulaşır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Bozuk dosya gelir",
+     "Kullanıcı dosyayı açar",
+     "Zararlı kod çalışır",
+     "Başka dosyalara bulaşır"
+    ]
+   }
+  },
+  {
+   "s": "Siber zorbalıkta ekran görüntüsü almak neden yararlıdır?",
+   "sec": [
+    "Yaşananı gösteren kanıt olur",
+    "İletiyi göndereni hemen üzer",
+    "İletinin anlamını değiştirir",
+    "Cihazın hızını artırır"
+   ],
+   "a": "Kanıt, durumu yetişkine ve siteye anlatırken işe yarar."
+  },
+  {
+   "s": "Bilgisayara yeni bir program kurmak isteyen çocuk için en güvenli yol hangisidir?",
+   "sec": [
+    "Yetişkinle, resmî kaynağından kurmak",
+    "Sohbette gelen bağlantıdan kurmak",
+    "Açılan reklam penceresinden kurmak",
+    "Güvenlik yazılımını kapatıp kurmak"
+   ],
+   "a": "Resmî kaynak ve yetişkin denetimi truva atı riskini azaltır."
+  },
+  {
+   "s": "Hangi durum **erişilebilirliğin** bozulduğunu gösterir?",
+   "sec": [
+    "Öğretmenin ders dosyasını açamaması",
+    "Bir yabancının günlüğü okuması",
+    "Listedeki bir adın değiştirilmesi",
+    "Mesajın ilgisiz birine gösterilmesi"
+   ],
+   "a": "Yetkili kişi gerektiğinde bilgiye ulaşamıyorsa erişilebilirlik bozulmuştur."
+  },
+  {
+   "s": "Bir kurumdan gelmiş görünen iletinin gerçek olup olmadığını anlamak için **en sağlam** yol hangisidir?",
+   "sec": [
+    "Kurumun sitesini kendin yazıp oradan bakmak",
+    "İletideki telefon numarasını hemen aramak",
+    "İletiye “Gerçek misin?” diye cevap yazmak",
+    "İletinin sonundaki imzaya güvenmek"
+   ],
+   "a": "İletideki numara, bağlantı ve imza da sahte olabilir; iletinin dışındaki yoldan doğrulanır."
+  },
+  {
+   "s": "Hangisi siber güvenlik için **yanlış** bir düşüncedir?",
+   "sec": [
+    "Güvenlik yazılımı varsa güncelleme gerekmez",
+    "Önemli dosyalar ayrı yerde yedeklenmelidir",
+    "Beklenmedik ekler dikkatle karşılanmalıdır",
+    "Hiçbir önlem tek başına tam korumaz"
+   ],
+   "a": "Güvenlik yazılımı açıkların tümünü kapatmaz; güncelleme yine gerekir."
+  },
+  {
+   "s": "Dört kişinin bilgisayarı:\nA: Güncel sistem, yedek var\nB: Eski sistem, yedek var\nC: Güncel sistem, yedek yok\nD: Eski sistem, yedek yok\nHem saldırıya daha açık olan hem de dosyalarını kaybederse geri getiremeyecek olan hangisidir?",
+   "sec": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "a": "Eski sistem saldırıya daha açıktır, yedeksizlik geri dönüşü engeller. İkisi birden D'dedir.",
+   "zor": true
+  },
+  {
+   "s": "Umut anlatıyor: “Sınıf arkadaşımın hesabı açıktı, mesajlarını okuyup çıktım. Hiçbir şeyi değiştirmedim, yanlış bir şey yapmadım.”\nUmut'un sözündeki hata nedir?",
+   "sec": [
+    "İzinsiz okumak da gizliliği bozar",
+    "Yalnız dosya silmek yanlış sayılır",
+    "Açık kalan hesap herkesindir",
+    "Mesaj okumak bütünlüğü korur"
+   ],
+   "a": "Değişiklik yapmamış olmak, izinsiz giriş ve okumayı doğru kılmaz.",
+   "zor": true
+  },
+  {
+   "s": "Nehir'in aldığı üç ileti:\nI. Öğretmeni, derste söylediği ödevin sayfa numarasını yazmış.\nII. Tanımadığı biri “Bu fotoğrafta sen misin?” diyerek bağlantı göndermiş.\nIII. Arkadaşının hesabından “Bana şifreni yaz, sürpriz yapacağım” iletisi gelmiş.\nHangileri şüphelidir?",
+   "sec": [
+    "II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III"
+   ],
+   "a": "Merak uyandıran yabancı bağlantı ve şifre isteği şüphelidir. Arkadaşın hesabı ele geçmiş olabilir.",
+   "zor": true
+  },
+  {
+   "s": "Okul, notların tutulduğu dosyayı korumak istiyor. Öneriler:\n1. Dosyayı herkesin düzenlemesine açmak\n2. Yalnız yetkili öğretmenlere izin vermek\n3. Her gün ayrı yere yedek almak\nBütünlük ve erişilebilirlik için hangi öneriler birlikte seçilmelidir?",
+   "sec": [
+    "2 ve 3",
+    "1 ve 2",
+    "1 ve 3",
+    "Yalnız 1"
+   ],
+   "a": "İzin sınırlaması izinsiz değişikliği, yedek ise dosyaya ulaşamamayı önler.",
+   "zor": true
+  },
+  {
+   "s": "Dijital ortamda işlenen ve yasaların yasakladığı davranışlara ne denir?",
+   "sec": [
+    "Bilişim suçu",
+    "Bilişim ürünü",
+    "Arama işleci",
+    "Sistem yedeği"
+   ],
+   "a": "İzinsiz hesaba girmek, veri çalmak ve silmek bilişim suçlarındandır."
+  },
+  {
+   "s": "Virüs, solucan ve truva atının ortak adı nedir?",
+   "sec": [
+    "Zararlı yazılım",
+    "İşletim sistemi",
+    "Güvenlik yazılımı",
+    "Açık kaynak yazılım"
+   ],
+   "a": "Üçü de cihaza ya da bilgiye zarar vermek için hazırlanır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦠 🐛 🐴"
+   }
+  },
+  {
+   "s": "Hangi ileti **acele ettirme** tuzağı içeriyor?",
+   "sec": [
+    "“Son 3 dakika, yoksa hesabın silinir!”",
+    "“Toplantı gelecek salı saat 15.00'te.”",
+    "“Kitabını kütüphaneye getirebilirsin.”",
+    "“Fotoğraflar okul panosuna asıldı.”"
+   ],
+   "a": "Kısa süre korkutması, düşünmeden davranmanı ister."
+  },
+  {
+   "s": "Siber zorbalığa uğrayan biri hangisinden **kaçınmalıdır**?",
+   "sec": [
+    "Durumu herkesten saklamaktan",
+    "Göndereni engellemekten",
+    "Rehber öğretmenle konuşmaktan",
+    "Siteye bildirimde bulunmaktan"
+   ],
+   "a": "Saklamak sorunu uzatır. Güvenilen bir yetişkine anlatmak gerekir."
+  },
+  {
+   "s": "Aşağıdaki akışta soru işareti yerine hangisi gelmelidir?",
+   "sec": [
+    "Dokunma, yetişkine göster",
+    "Bağlantıya dokun ve bak",
+    "Şifreni yazıp gönder",
+    "Bütün arkadaşlarına yolla"
+   ],
+   "a": "Bilgi isteyen iletide dokunmadan yetişkine başvurulur.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "İleti geldi"
+     },
+     {
+      "s": "karar",
+      "m": "Şifre ya da kart istiyor mu?",
+      "hayir": "Göndereni kontrol et"
+     },
+     {
+      "s": "islem",
+      "m": "?"
+     },
+     {
+      "s": "uc",
+      "m": "Bitir"
+     }
+    ]
+   }
+  },
+  {
+   "s": "Ailenin fotoğrafları yalnız dizüstü bilgisayarda duruyor. Kaybolma riskini en iyi hangisi azaltır?",
+   "sec": [
+    "Ayrı bir yere ikinci kopya almak",
+    "Aynı diskte yeni klasör açmak",
+    "Dosya adlarını kısaltmak",
+    "Fotoğrafları küçük göstermek"
+   ],
+   "a": "Aynı diskteki kopya diskle birlikte bozulur; ayrı yerdeki kopya kalır."
+  },
+  {
+   "s": "Sahte iletideki bağlantıya yanlışlıkla dokunan bir çocuk ne yapmalıdır?",
+   "sec": [
+    "Hemen bir yetişkine söylemelidir",
+    "Kızarlar diye gizlemelidir",
+    "Bağlantıya bir kez daha dokunmalıdır",
+    "İletiyi arkadaşlarına da göndermelidir"
+   ],
+   "a": "Erken söylemek zararı azaltır. Yanılmak utanılacak bir şey değildir."
+  },
+  {
+   "s": "Hangisi cihazda zararlı yazılım olabileceğini **düşündüren** bir belirtidir?",
+   "sec": [
+    "Kendiliğinden açılan programlar",
+    "Ekranın çıkış birimi olması",
+    "Klavyede harflerin bulunması",
+    "Pilin kullandıkça azalması"
+   ],
+   "a": "Senin açmadığın programların çalışması ya da dosyaların değişmesi şüphelidir, incelenir."
+  },
+  {
+   "s": "Çizgi grafiği bir ağda solucan bulaşan cihaz sayısını gösteriyor. Sayı neden böyle hızlanıyor olabilir?",
+   "sec": [
+    "Bulaşan her cihaz başkalarına da yayıyor",
+    "Solucan yalnız ilk cihazda kalıyor",
+    "Her saat yalnız bir yeni cihaz ekleniyor",
+    "Cihazlar zamanla kendiliğinden temizleniyor"
+   ],
+   "a": "Sayı her saat ikiye katlanıyor. Bulaşan cihazlar da yayıcı olduğu için artış hızlanır.",
+   "r": {
+    "tur": "cizgi",
+    "baslik": "Solucan bulaşan cihaz",
+    "veri": [
+     [
+      "09.00",
+      1
+     ],
+     [
+      "10.00",
+      2
+     ],
+     [
+      "11.00",
+      4
+     ],
+     [
+      "12.00",
+      8
+     ],
+     [
+      "13.00",
+      16
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran iki uygulama buldu.\nA: Hesap makinesi; hiçbir izin istemiyor, resmî mağazada.\nB: Hesap makinesi; mesajları okumak ve mikrofonu açmak istiyor, bir sohbet bağlantısından iniyor.\nB için en güçlü şüphe hangisidir?",
+   "sec": [
+    "Casus yazılım ya da truva atı olabilir",
+    "Toplama işlemini yavaş yapıyor olabilir",
+    "Çok eski bir telefon için hazırlanmıştır",
+    "Hesap makinesi olduğu için güvenlidir"
+   ],
+   "a": "Hesap makinesinin mesaj ve mikrofona gereksinimi yoktur; kaynağı da belirsizdir.",
+   "zor": true
+  },
+  {
+   "s": "Bir gazete sitesi açılmıyor. Teknik ekip: “Haberler yerinde duruyor, kimse değiştirmemiş. Aynı anda gelen çok fazla sahte istek siteyi yormuş.” Bu bilgiye göre hangisi doğrudur?",
+   "sec": [
+    "Erişilebilirlik bozulmuş, bütünlük korunmuştur",
+    "Bütünlük bozulmuş, erişilebilirlik korunmuştur",
+    "Yalnız gizlilik bozulmuş, site açık kalmıştır",
+    "Üç öge de bozulmuş, haberler silinmiştir"
+   ],
+   "a": "Okurlar siteye ulaşamıyor (erişilebilirlik), ama haberler değişmemiş (bütünlük).",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in yedek planı: “Her cuma ödevlerimi USB belleğe kopyalıyorum. Belleği hep bilgisayara takılı bırakıyorum.” Hangi öneri planı **en çok** güçlendirir?",
+   "sec": [
+    "Kopyaladıktan sonra belleği ayrı yerde saklamak",
+    "Belleği bilgisayarın başka bir girişine takmak",
+    "Belleğin adını “çok önemli” diye değiştirmek",
+    "Yalnız cuma yerine ayda bir kez kopyalamak"
+   ],
+   "a": "Takılı bellek fidye yazılımından, elektrik sorunundan ya da hırsızlıktan bilgisayarla birlikte etkilenebilir.",
+   "zor": true
+  },
+  {
+   "s": "“Bilginin izinsiz değiştirilmemesi” hangi ögeyi anlatır?",
+   "sec": [
+    "Bütünlük",
+    "Gizlilik",
+    "Erişilebilirlik",
+    "Dizinleme"
+   ],
+   "a": "Bütünlük, bilginin doğru ve bozulmamış kalmasıdır."
+  },
+  {
+   "s": "Hangisi bir güvenlik önlemi **değildir**?",
+   "sec": [
+    "Her eki merakla açmak",
+    "Sistemi güncel tutmak",
+    "Düzenli yedek almak",
+    "Güvenlik yazılımı kullanmak"
+   ],
+   "a": "Beklenmeyen ek, zararlı yazılım taşıyabilir."
+  },
+  {
+   "s": "Zorbalık yapan birine öfkeli karşılık vermek neden önerilmez?",
+   "sec": [
+    "Tartışmayı büyütüp sorunu uzatabilir",
+    "Bilgisayar öfkeli yazıları silebilir",
+    "Karşılık yazmak cihazı yavaşlatabilir",
+    "Zorbalık yapan hep haklı olabilir"
+   ],
+   "a": "Yanıt vermemek, kanıt saklamak ve yetişkine söylemek daha etkilidir."
+  },
+  {
+   "s": "Bir sistemin açıklarını **izinle** arayıp kapatılmasına yardım eden kişi için ne söylenebilir?",
+   "sec": [
+    "Güvenliğe katkı sağlar",
+    "Bilişim suçu işler",
+    "Zararlı yazılım yayar",
+    "Verinin gizliliğini bozar"
+   ],
+   "a": "İzin, amaç ve dürüstlük bu işi suçtan ayırır."
+  },
+  {
+   "s": "Diyagramda ortak bölgeye hangisi yazılabilir?",
+   "sec": [
+    "Zarar verebilir",
+    "Dosya kilitler",
+    "Gizlice izler",
+    "Cihazı hızlandırır"
+   ],
+   "a": "İkisi de zararlı yazılımdır. Kilitlemek fidyeye, izlemek casusa özgüdür.",
+   "r": {
+    "tur": "venn",
+    "a": "Fidye yazılımı",
+    "b": "Casus yazılım",
+    "ayriA": [
+     "Para ister"
+    ],
+    "ayriB": [
+     "Bilgi toplar"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Okul sitesinin adresi **ornekokul.edu.tr**. Hangi adres onu taklit eden bir tuzak **olabilir**?",
+   "sec": [
+    "ornekokul-giris.com",
+    "ornekokul.edu.tr/duyurular",
+    "ornekokul.edu.tr/ogretmenler",
+    "ornekokul.edu.tr/kitaplik"
+   ],
+   "a": "Ötekilerde site adı aynıdır, yalnız sayfa değişir. İlkinde site adı bambaşkadır."
+  },
+  {
+   "s": "Bir uzman “En zayıf halka bazen insandır” diyor. Bununla ne anlatmak istemiş olabilir?",
+   "sec": [
+    "Kandırılan kişi kapıyı kendisi açabilir",
+    "İnsanlar bilgisayardan daha yavaş yazar",
+    "İnsanlar ağır bilgisayarları taşıyamaz",
+    "Bilgisayarlar insana hiç gerek duymaz"
+   ],
+   "a": "Oltalama cihazı değil insanı kandırır; teknik önlem tek başına yetmez."
+  },
+  {
+   "s": "Sınıfın ortak dosyasında izinsiz değişiklik yapıldığı anlaşıldı. **İlk** ne yapmak uygundur?",
+   "sec": [
+    "Durumu öğretmene bildirmek",
+    "Birini herkesin içinde suçlamak",
+    "Dosyayı tümüyle silip unutmak",
+    "Başka dosyaları da değiştirmek"
+   ],
+   "a": "Önce sorumluya bildirilir; sonra yedek açılır ve olay incelenir. Kanıtsız suçlama yapılmaz."
+  },
+  {
+   "s": "“Degerli kullanıcı! 1 saat içinde giriş yapmazsan oyun hesabın silinecek. Kullanıcı adını ve şifreni yaz. Bonus: 5 000 altın hediye!”\nYazım yanlışı, acele ettirme, gizli bilgi isteme, ödül vaadi ve **tanıdık birinin adını kullanma** işaretlerinden kaçı bu iletide vardır?",
+   "sec": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "a": "“Degerli” yazım yanlışı, “1 saat” acele, şifre isteği ve altın vaadi var. Tanıdık birinin adı geçmiyor.",
+   "zor": true
+  },
+  {
+   "s": "Bir okulda 40 kişiye öğretmenlerin hazırladığı **zararsız deneme** iletisi gönderildi. Grafik, bağlantıya dokunanları gösteriyor. Hangi sonuç bu verilerden çıkar?",
+   "sec": [
+    "Dokunanların sayısı dörtte birine inmiştir",
+    "Artık hiç kimse sahte iletiye kanmamaktadır",
+    "Dokunanların sayısı yarıya inmiştir",
+    "Eğitim dokunanların sayısını artırmıştır"
+   ],
+   "a": "20'nin dörtte biri 5'tir. Yine de 5 kişi dokunduğu için risk bitmemiştir.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Bağlantıya dokunan kişi",
+    "veri": [
+     [
+      "Eğitimden önce",
+      20
+     ],
+     [
+      "Eğitimden sonra",
+      5
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Azra'nın ağabeyinin bilgisayarında güvenlik yazılımı ve yedek var, ama güncelleme uyarısını altı aydır “Sonra” diye erteliyor. Haberde “Yeni solucan, eski sürümlerdeki açıktan giriyor” deniyor. Hangi yorum doğrudur?",
+   "sec": [
+    "Öncelik güncellemektir, açık kapatılmalıdır",
+    "Yedek olduğu için solucan içeri giremez",
+    "Güvenlik yazılımı varken haber önemsizdir",
+    "Güvenlik yazılımını silmek açığı kapatır"
+   ],
+   "a": "Haberdeki açık güncellemeyle kapanır. Yedek girişi engellemez, yalnız kaybı azaltır.",
+   "zor": true
+  },
+  {
+   "s": "Umut'a kırıcı iletiler geliyor. Yaptıkları:\n1. Cevap yazmadı.\n2. İletileri sildi.\n3. Göndereni engelledi.\n4. Akşam annesine anlattı; annesi iletileri görmek istedi.\nUmut hangi adımı değiştirseydi annesi durumu daha iyi görebilirdi?",
+   "sec": [
+    "2. adımda önce ekran görüntüsü alsaydı",
+    "1. adımda öfkeyle cevap yazsaydı",
+    "3. adımda göndereni engellemeseydi",
+    "4. adımda konuyu annesinden saklasaydı"
+   ],
+   "a": "Kanıt saklanmadığı için annesi iletileri göremedi. Öteki adımları doğrudur.",
+   "zor": true
+  }
+ ]
+}

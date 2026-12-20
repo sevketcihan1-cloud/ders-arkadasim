@@ -1,0 +1,108 @@
+{
+"id":"6mat-12","ad":"Uzunluk Ölçme Birimleri","simge":"📐","ozet":"Kilometreden milimetreye uzunluk birimlerini tanır, aralarındaki 10’ar katlı düzenle birimleri çevirirsin.",
+"anlatim":[
+{"t":"p","m":"Kapının boyu 2 **metre**, kalemin kalınlığı 7 **milimetre**, iki şehrin arası 300 **kilometre**. Hepsi uzunluk ama hepsini aynı birimle söylemek zor olurdu. Bu yüzden temel birim olan **metre**den (m) büyük ve küçük birimler türetilmiştir."},
+{"t":"p","m":"Metreden küçük birimlere metrenin **as katları**, büyük birimlere **üst katları** denir. Yandaki birime geçerken uzunluk hep **10 kat** değişir."},
+{"t":"resim","r":{"tur":"akis","adim":["Kilometre (km) = 1000 m","Hektometre (hm) = 100 m","Dekametre (dam) = 10 m","Metre (m): temel birim"]},"alt":"Metrenin üst katları büyükten küçüğe: km, hm, dam, sonra metre"},
+{"t":"resim","r":{"tur":"akis","adim":["Metre (m): temel birim","Desimetre (dm): 1 m = 10 dm","Santimetre (cm): 1 m = 100 cm","Milimetre (mm): 1 m = 1000 mm"]},"alt":"Metrenin as katları büyükten küçüğe: dm, cm, mm"},
+{"t":"p","m":"Hektometre ile dekametreyi günlük hayatta pek duymazsın; sırayı tamamladıkları için adlarını bilmen yeter. Çevirmeleri **km ile m** ve **m, dm, cm, mm** arasında yapacağız."},
+{"t":"baslik","m":"Birim çevirme"},
+{"t":"p","m":"**Büyük birimden küçüğe** geçerken çarparız, çünkü aynı uzunluğa daha çok sayıda küçük parça sığar: 2,5 m = 2,5 × 100 = 250 cm. **Küçük birimden büyüğe** geçerken böleriz: 47 mm = 47 ÷ 10 = 4,7 cm."},
+{"t":"tablo","bas":["Geçiş","İşlem","Örnek"],"sat":[["km → m","× 1000","0,75 km = 750 m"],["m → cm","× 100","1,35 m = 135 cm"],["cm → mm","× 10","8 cm = 80 mm"],["mm → m","÷ 1000","1250 mm = 1,25 m"],["m → km","÷ 1000","6000 m = 6 km"]]},
+{"t":"baslik","m":"Virgülden sonraki rakamlar ne söyler?"},
+{"t":"p","m":"Metre ile yazılmış ondalık bir uzunlukta **onda birler dm’yi, yüzde birler cm’yi, binde birler mm’yi** gösterir. 4,386 m = 4 m 3 dm 8 cm 6 mm. Bir basamak boşsa 0 yazılır: 3 m 5 cm = 3,05 m. 3,5 m ise 3 m 50 cm’dir."},
+{"t":"ornek","m":"4 m’lik kurdeleden 60 cm’lik 6 parça kesilsin. Önce aynı birime geç: 4 m = 400 cm. Kesilen 6 × 60 = 360 cm. Kalan 400 − 360 = 40 cm, yani 0,4 m."},
+{"t":"p","m":"Birimi işe göre seç: Defterin kalınlığına mm, masanın enine cm, odanın boyuna m, şehirler arasına km uygundur. Uygun birim, ne çok büyük ne de çok küçük sayı çıkarandır."},
+{"t":"ipucu","m":"Toplamadan ya da karşılaştırmadan önce bütün uzunlukları **aynı birime** çevir. Sonra sor: Birim küçüldüyse sayı büyüdü mü? Büyümediyse yönü ters almışsın."}
+],
+"yollar":[
+{"tur":"model","ad":"Metrelik şerit yap","bloklar":[
+{"t":"p","m":"Kâğıt şeritleri uç uca yapıştırıp tam 1 m’lik bir şerit hazırla. Onu 10 eş parçaya böl: her parça 1 dm. Bir desimetreyi 10’a böl: her biri 1 cm. Bir santimetrenin içine de 10 küçük çizgi çiz: mm."},
+{"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"1 m","parca":[{"m":"1 dm","oran":1,"dolu":true},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1},{"m":"1 dm","oran":1}]}],"toplam":"1 m"},"alt":"On eş desimetreye bölünmüş bir metrelik şerit"},
+{"t":"p","m":"Şeritle bir sandalyenin yüksekliğini ölç. Diyelim 8 tam desimetre, sonra 4 santimetre, sonra 5 milimetre geldi. Bunu 0,845 m diye yazarsın: basamaklar şeridin bölmeleridir."},
+{"t":"p","m":"Aynı yükseklik 84,5 cm ya da 845 mm diye de yazılır. Sandalye değişmedi, yalnız onu ölçtüğün parça değişti."}],
+"soru":{"s":"Şeritte 6 desimetre ve 3 santimetre ölçüldü. Bu kaç metredir?","sec":["0,63","6,3","0,063"],"a":"6 dm onda birler, 3 cm yüzde birler basamağına yazılır: 0,63 m."}},
+{"tur":"gunluk","ad":"Kerem’in okul yolu","bloklar":[
+{"t":"p","m":"Kerem’in evi okula 1,2 km. Büfe yolun üstünde, eve 450 m uzakta. Büfeden sonra ne kadar yol kalır? 1,2 − 450 yazmak anlamsız; birimler farklı."},
+{"t":"p","m":"Önce çevirir: 1,2 km = 1200 m. Sonra çıkarır: 1200 − 450 = **750 m**. Kerem’in bir adımı 60 cm. 750 m = 75 000 cm olduğundan 75 000 ÷ 60 = 1250 adım eder."},
+{"t":"p","m":"Haftanın 5 günü gidip geldiğinde 5 × 2 × 1,2 = 12 km yürür. Burada km kullanmak daha rahattır; 12 000 m ya da 1 200 000 cm demek kimseye bir şey hissettirmez."},
+{"t":"ipucu","m":"Kendi adımını bir kez ölç. Sonra her yerde yanında taşıdığın bir ölçü aletin olur."}],
+"soru":{"s":"Park eve 0,9 km, market eve 350 m uzakta. İkisi de aynı yolun üstünde ve evin aynı yanında. Park marketten ne kadar ileridedir?","sec":["550 m","349,1 m","1250 m"],"a":"0,9 km = 900 m. 900 − 350 = 550 m."}},
+{"tur":"ulke","ad":"Önce hisset, sonra çevir","bloklar":[
+{"t":"p","m":"İngiltere’de de metrik birimler arasında çevirme 5. yılda, yani 9-10 yaşlarında işlenir. Biz de şöyle bir yol deneyelim: Her birime elimizle tutabileceğimiz bir **arkadaş** bulalım."},
+{"t":"tablo","bas":["Birim","Arkadaşı (yaklaşık)"],"sat":[["1 mm","Banka kartının kalınlığına yakın"],["1 cm","Küçük parmağının eni"],["1 dm","Bir yetişkinin avuç eni"],["1 m","Bir yetişkinin büyük adımı"],["1 km","Yürüyerek 12-15 dakika"]]},
+{"t":"p","m":"Şimdi bir sonuca bakıp “olur mu?” diye sor. Hesapta defterin boyu 2,9 m çıktıysa, üç büyük adım uzunluğunda defter olmaz! Doğrusu 29 cm, yani 0,29 m olmalı."},
+{"t":"p","m":"Önce göz kararı tahmin et, sonra ölç, sonra çevir. Tahminin hesabını denetler; hesabın da tahminini keskinleştirir."}],
+"soru":{"s":"Bir su bardağının yüksekliği için hangisi akla yatkındır?","sec":["12 cm","12 mm","12 dm"],"a":"12 mm bir parmak eni kadar, 12 dm ise 1,2 metredir. Bardak 12 cm olabilir."}}
+],
+"derin":[
+"Neden hep 10? Çünkü sayı sistemimiz de onlu. Basamaklarda sola gittikçe değer 10 katına çıkar; uzunluk birimlerinde de öyle. Bu yüzden birim çevirmek çoğu zaman yalnızca virgülü kaydırmaktır. Saatlerde 60’lı düzen olduğu için 2,5 saat 2 saat 50 dakika değildir; metrede ise 2,5 m gerçekten 2 m 50 cm’dir.",
+"Eskiden uzunluklar karış, arşın, adım gibi ölçülerle söylenirdi. Karışlar kişiden kişiye, arşınlar bölgeden bölgeye değişebildiği için alışverişte anlaşmak zordu. Türkiye’de 1931’de çıkarılan ölçüler yasasıyla metre düzenine geçildi. Ortak birim, herkesin aynı sayıdan aynı uzunluğu anlaması demektir.",
+"Birim adlarındaki ön ekler sana ipucu verir. Kilo bin kat, santi yüzde bir, mili binde bir demektir. Bu ekler yalnız uzunlukta çalışmaz: Kilogram 1000 gram, mililitre litrenin binde biridir. Bir kez öğrendiğinde kütle ve sıvı ölçülerini de çözmüş olursun.",
+"Hiçbir ölçüm tam kusursuz değildir. Cetvelin en küçük çizgisi 1 mm ise kalemin 13,4 cm ile 13,5 cm arasında kaldığını görebilirsin, daha incesini göremezsin. Ölçerken cetvelin sıfır çizgisini uca yerleştirmek ve tam karşıdan bakmak, hatayı küçültmenin en kolay yoludur."
+],
+"ornekler":[
+{"soru":"1 m 35 cm kaç metredir?","adimlar":["1 cm, metrenin yüzde biridir.","35 cm = 0,35 m.","1 + 0,35 = 1,35."],"sonuc":"1,35 m"},
+{"soru":"0,4 m + 35 cm + 120 mm toplamı kaç cm’dir?","adimlar":["0,4 m = 40 cm.","120 mm = 12 cm.","40 + 35 + 12 = 87."],"sonuc":"87 cm"},
+{"soru":"Cetvelin başı kırık. Kalemin bir ucu 2 cm’de, öteki ucu 15,6 cm’de. Kalem kaç mm’dir?","adimlar":["Uzunluk, iki uç arasındaki farktır: 15,6 − 2 = 13,6 cm.","13,6 × 10 = 136."],"sonuc":"136 mm"},
+{"soru":"4,2 m’lik duvara eni 80 cm olan 4 pano asılacak. Panoların arası ve duvar uçlarındaki boşluklar eşit olacak. Her boşluk kaç cm’dir?","adimlar":["4,2 m = 420 cm.","Panolar: 4 × 80 = 320 cm.","Kalan boşluk: 420 − 320 = 100 cm.","4 panonun iki ucunda ve aralarında toplam 5 boşluk var: 100 ÷ 5 = 20."],"sonuc":"Her boşluk 20 cm’dir."}
+],
+"hatalar":[
+{"yanlis":"3 m 5 cm = 3,5 m yazmak.","dogru":"5 cm yüzde 5 metredir: 3,05 m. 3,5 m ise 3 m 50 cm’dir."},
+{"yanlis":"“Milimetre küçük birim, o hâlde sayı da küçülür” deyip 8 cm = 0,8 mm demek.","dogru":"Birim küçülünce parça sayısı **artar**: 8 cm = 80 mm."},
+{"yanlis":"2 m ile 180 cm’yi karşılaştırırken birime bakmadan “180 daha büyük” demek.","dogru":"Önce aynı birim: 2 m = 200 cm. 200 cm, 180 cm’den uzundur."},
+{"yanlis":"1 km = 100 m sanmak.","dogru":"1 km = **1000** m’dir. Metre ile kilometre arasında dam ve hm da olduğundan üç basamak vardır: 10 × 10 × 10."}
+],
+"sorular":[
+{"s":"3 metre kaç santimetredir?","sec":["300","30","3000","0,03"],"a":"1 m = 100 cm. 3 × 100 = 300.","h":"3*100"},
+{"s":"5 kilometrelik bir yürüyüş kaç metredir?","r":{"tur":"emoji","m":"🚶 🌳🌳🌳 🏁"},"sec":["5000","500","50","50 000"],"a":"1 km = 1000 m. 5 × 1000 = 5000.","h":"5*1000"},
+{"s":"Hangisi metrenin **as katlarından** (küçük birimlerinden) biridir?","sec":["Desimetre","Dekametre","Hektometre","Kilometre"],"a":"Desimetre metrenin onda biridir. Dekametre, hektometre ve kilometre üst katlardır."},
+{"s":"İki şehir arasındaki uzaklığı söylemek için en uygun birim hangisidir?","sec":["Kilometre","Desimetre","Santimetre","Milimetre"],"a":"Çok uzun mesafelerde kilometre kullanışlı büyüklükte sayılar verir."},
+{"s":"3,2 m kumaş kaç cm’dir?","sec":["320","32","3200","302"],"a":"3,2 × 100 = 320.","h":"3.2*100"},
+{"s":"Bir böceğin boyu 63 mm’dir. Bu kaç cm’dir?","sec":["6,3","630","0,63","60,3"],"a":"10 mm = 1 cm. 63 ÷ 10 = 6,3.","h":"63/10"},
+{"s":"Boyu 1 m 48 cm olan Nehir’in boyu kaç metredir?","sec":["1,48","14,8","1,048","148"],"a":"48 cm = 0,48 m. 1 + 0,48 = 1,48.","h":"1+48/100"},
+{"s":"Büyükten küçüğe sıralanan birimlerde boş bırakılan yere hangisi gelir?","r":{"tur":"akis","adim":["Kilometre","?","Dekametre","Metre"]},"sec":["Hektometre","Desimetre","Santimetre","Milimetre"],"a":"Sıra km, hm, dam, m diye gider."},
+{"s":"5,274 m için hangisi doğrudur?","sec":["5 m 2 dm 7 cm 4 mm","5 m 2 cm 7 dm 4 mm","52 m 7 dm 4 cm","5 m 27 dm 4 cm"],"a":"Onda birler dm, yüzde birler cm, binde birler mm’dir.","zor":true},
+{"s":"Kerem’in evi okula 1,2 km uzakta. Haftada 5 gün okula yürüyerek gidip dönüyor. Haftada kaç km yürür?","sec":["12","6","10","1200"],"a":"Bir gün 2 × 1,2 = 2,4 km. 5 gün 5 × 2,4 = 12 km.","h":"1.2*2*5","zor":true},
+{"s":"3 m’lik kurdeleden her biri 45 cm olan 5 parça kesiliyor. Geriye kaç cm kurdele kalır?","sec":["75","225","255","78"],"a":"300 − 5 × 45 = 300 − 225 = 75.","h":"3*100-5*45","zor":true},
+{"s":"Üç arkadaşın evlerinin parka uzaklığı:\nBaran: 850 m\nElif: 0,8 km\nUmut: 8200 dm\nYakından uzağa sıralama hangisidir?","sec":["Elif, Umut, Baran","Elif, Baran, Umut","Baran, Umut, Elif","Umut, Baran, Elif"],"a":"Elif 800 m, Umut 8200 ÷ 10 = 820 m, Baran 850 m.","zor":true},
+
+{"s":"7 dm kaç cm’dir?","sec":["70","700","0,7","17"],"a":"1 dm = 10 cm. 7 × 10 = 70.","h":"7*10"},
+{"s":"9000 m kaç kilometredir?","sec":["9","90","900","0,9"],"a":"9000 ÷ 1000 = 9.","h":"9000/1000"},
+{"s":"12 cm’lik bir çizgi kaç mm’dir?","sec":["120","1,2","1200","22"],"a":"1 cm = 10 mm. 12 × 10 = 120.","h":"12*10"},
+{"s":"Yarım metre kaç santimetredir?","sec":["50","5","500","0,5"],"a":"1 m = 100 cm, yarısı 50 cm’dir.","h":"100/2"},
+{"s":"0,45 km kaç metredir?","sec":["450","45","4500","4,5"],"a":"0,45 × 1000 = 450.","h":"0.45*1000"},
+{"s":"1750 mm kaç metredir?","sec":["1,75","17,5","175","0,175"],"a":"1 m = 1000 mm. 1750 ÷ 1000 = 1,75.","h":"1750/1000"},
+{"s":"Çizgi, santimetre bölmeli bir cetveli gösteriyor. Bir tebeşirin uçları işaretli iki noktada. Tebeşir kaç **mm**’dir?","r":{"tur":"dogru","bas":0,"son":6,"adim":0.5,"isaret":[1.5,5]},"sec":["35","3,5","50","65"],"a":"Uçlar 1,5 cm ve 5 cm’de. 5 − 1,5 = 3,5 cm = 35 mm.","h":"(5-1.5)*10"},
+{"s":"Bir sınıf kapısının yüksekliği için en uygun tahmin hangisidir?","r":{"tur":"emoji","m":"🚪"},"sec":["2 m","2 dm","20 m","20 mm"],"a":"2 dm bir karış kadar, 20 m ise çok katlı bina kadardır. Kapı yaklaşık 2 m’dir."},
+{"s":"Umut, 4 m 8 cm uzunluğunu 4,8 m diye yazdı. Hangi yorum doğrudur?","sec":["Yanlış; 4,08 m yazmalıydı","Doğru; 8 cm, 0,8 m’dir","Yanlış; 4,008 m yazmalıydı","Yanlış; 48 m yazmalıydı"],"a":"8 cm = 8/100 m = 0,08 m. Onda birler basamağı boş olduğundan 0 yazılır.","zor":true},
+{"s":"Azra fasulyesinin boyunu yazmış:\n1. hafta: 18 mm\n2. hafta: 4,5 cm\n3. hafta: 0,9 dm\nFasulye 1. haftadan 3. haftaya kaç **mm** uzadı?","sec":["72","27","90","108"],"a":"0,9 dm = 9 cm = 90 mm. 90 − 18 = 72 mm.","h":"0.9*100-18","zor":true},
+{"s":"1 km’lik koşu parkurunda başlangıçtan sonra her 125 m’de bir su masası var. Son masa bitiş çizgisinde. Kaç masa vardır?","sec":["8","7","9","80"],"a":"1 km = 1000 m. 1000 ÷ 125 = 8. Başlangıçta masa olmadığı için 1 eklenmez.","h":"1000/125","zor":true},
+{"s":"I. Büyük birimden küçüğe çevirirken çarparım.\nII. 1 m, 10 dm’ye eşittir.\nIII. 1 km, 100 m’ye eşittir.\nHangileri doğrudur?","sec":["I ve II","I ve III","II ve III","Yalnız II"],"a":"1 km = 1000 m olduğundan III yanlıştır.","zor":true},
+
+{"s":"4 m 20 cm kaç santimetredir?","sec":["420","4200","24","402"],"a":"4 m = 400 cm. 400 + 20 = 420.","h":"4*100+20"},
+{"s":"9 dm kaç metredir?","sec":["0,9","90","0,09","9,10"],"a":"10 dm = 1 m. 9 ÷ 10 = 0,9.","h":"9/10"},
+{"s":"Aynı masayı önce cm, sonra mm ile ölçüyoruz. Ne olur?","sec":["Sayı büyür, masa aynı kalır","Sayı küçülür, masa aynı kalır","Sayı büyür, masa da uzar","Sayı da masa da aynı kalır"],"a":"Milimetre daha küçük bir birimdir; aynı uzunluğa 10 kat çok sayıda sığar."},
+{"s":"12 500 m’lik bisiklet turu kaç km’dir?","r":{"tur":"emoji","m":"🚴 🛣️"},"sec":["12,5","125","1,25","1250"],"a":"12 500 ÷ 1000 = 12,5.","h":"12500/1000"},
+{"s":"Dikdörtgen masanın çevresi kaç metredir?","r":{"tur":"olculu","ad":"dikdortgen","en":"1,2 m","boy":"80 cm"},"sec":["4","2","162,4","40"],"a":"80 cm = 0,8 m. 2 × (1,2 + 0,8) = 2 × 2 = 4 m.","h":"2*(1.2+0.8)"},
+{"s":"2 m 4 dm 6 mm kaç metredir?","sec":["2,406","2,46","2,046","24,06"],"a":"4 dm onda birler, cm yok (0), 6 mm binde birler: 2,406.","h":"2+4/10+6/1000"},
+{"s":"Hangi eşleştirme günlük kullanıma **uygun değildir**?","sec":["Defterin kalınlığı – metre","İki köyün arası – kilometre","Kitabın eni – santimetre","Odanın boyu – metre"],"a":"Defter birkaç milimetre kalınlıktadır; mm ile söylemek uygundur."},
+{"s":"0,3 m + 25 cm + 150 mm toplamı kaç cm’dir?","sec":["70","175,3","43","190"],"a":"30 + 25 + 15 = 70 cm.","h":"0.3*100+25+150/10"},
+{"s":"Bir karınca dakikada 90 cm yürüyor. 4,5 m’lik yolu kaç dakikada yürür?","r":{"tur":"emoji","m":"🐜 ➡️ 🍞"},"sec":["5","20","0,05","50"],"a":"4,5 m = 450 cm. 450 ÷ 90 = 5 dakika.","h":"4.5*100/90","zor":true},
+{"s":"İki kat arası yükseklik 3,6 m, her basamak 18 cm yüksekliğinde. Üst kata kaç basamakla çıkılır?","sec":["20","2","18","65"],"a":"3,6 m = 360 cm. 360 ÷ 18 = 20.","h":"3.6*100/18","zor":true},
+{"s":"25 m’lik kumaştan her biri 2 m 40 cm isteyen 3 elbise ile her biri 85 cm isteyen 5 önlük dikiliyor. Kaç metre kumaş kalır?","sec":["13,55","11,45","17,8","21,75"],"a":"Elbise: 3 × 2,4 = 7,2 m. Önlük: 5 × 0,85 = 4,25 m. 25 − 11,45 = 13,55 m.","h":"25-(3*2.4+5*0.85)","zor":true},
+{"s":"Başı kırık cetvelle ölçülen kalemin bir ucu 3 cm’de, öteki ucu 17,4 cm’de. Kalem kaç mm’dir?","sec":["144","174","204","14,4"],"a":"17,4 − 3 = 14,4 cm. 14,4 × 10 = 144 mm.","h":"(17.4-3)*10","zor":true},
+
+{"s":"6 cm kaç metredir?","sec":["0,06","0,6","600","0,006"],"a":"6 ÷ 100 = 0,06.","h":"6/100"},
+{"s":"1,08 km kaç metredir?","sec":["1080","108","1800","10 800"],"a":"1,08 × 1000 = 1080.","h":"1.08*1000"},
+{"s":"Bir madenî paranın kalınlığını ölçmek için en uygun birim hangisidir?","r":{"tur":"emoji","m":"💰"},"sec":["Milimetre","Metre","Desimetre","Kilometre"],"a":"Çok ince nesnelerde milimetre uygundur."},
+{"s":"300 mm kaç desimetredir?","sec":["3","30","0,3","3000"],"a":"300 mm = 30 cm = 3 dm.","h":"300/100"},
+{"s":"Hangi karşılaştırma doğrudur?","sec":["3,4 m < 345 cm","2 km < 1900 m","50 mm > 6 cm","0,7 m > 75 cm"],"a":"3,4 m = 340 cm, 345’ten kısadır. Ötekilerde: 2000 m > 1900 m, 5 cm < 6 cm, 70 cm < 75 cm."},
+{"s":"1 metrelik ip üç parçaya kesilmiş. “?” kaç cm’dir?","r":{"tur":"cubukmodel","satir":[{"ad":"İp","parca":[{"m":"42 cm","oran":42,"dolu":true},{"m":"3,5 dm","oran":35},{"m":"?","oran":23,"dolu":true}]}],"toplam":"1 m"},"sec":["23","54,5","58","77"],"a":"3,5 dm = 35 cm. 100 − 42 − 35 = 23.","h":"100-42-35"},
+{"s":"Tekeri bir turda 2 m ilerleyen bisiklet, 1,5 km yolda kaç tur döner?","sec":["750","75","3000","7500"],"a":"1,5 km = 1500 m. 1500 ÷ 2 = 750.","h":"1.5*1000/2"},
+{"s":"Dekametre (dam) için hangisi doğrudur?","sec":["Metrenin 10 katıdır","Metrenin onda biridir","Kilometrenin 10 katıdır","Desimetrenin 10 katıdır"],"a":"1 dam = 10 m. Metrenin onda biri desimetredir; desimetrenin 10 katı ise metredir."},
+{"s":"6,2 m’lik duvara eni 140 cm olan 3 pano asılacak. Panoların arası ve duvar uçlarındaki boşluklar **eşit** olacak. Her boşluk kaç cm olur?","r":{"tur":"cubukmodel","satir":[{"ad":"Duvar","parca":[{"m":"?","oran":5},{"m":"pano","oran":14,"dolu":true},{"m":"?","oran":5},{"m":"pano","oran":14,"dolu":true},{"m":"?","oran":5},{"m":"pano","oran":14,"dolu":true},{"m":"?","oran":5}]}],"toplam":"6,2 m"},"sec":["50","100","200","120"],"a":"620 − 3 × 140 = 200 cm boşluk kalır, 4 eşit boşluk vardır: 200 ÷ 4 = 50.","h":"(6.2*100-3*140)/4","zor":true},
+{"s":"Bir adımı 55 cm olan Elif, 1,1 km’lik sahil yolunu kaç adımda yürür?","sec":["2000","200","605","20 000"],"a":"1,1 km = 1100 m = 110 000 cm. 110 000 ÷ 55 = 2000.","h":"1.1*1000*100/55","zor":true},
+{"s":"Uzun atlama sonuçları:\nElif: 2,85 m\nAzra: 279 cm\nBaran: 2 m 9 dm\nKerem: 2805 mm\n**İkinci** olan kim, kaç cm atlamıştır?","sec":["Elif, 285 cm","Baran, 290 cm","Kerem, 280,5 cm","Azra, 279 cm"],"a":"Sıra: Baran 290, Elif 285, Kerem 280,5, Azra 279 cm.","zor":true},
+{"s":"İç yüksekliği 20 cm olan kutuya, her biri 18 mm kalınlığında kitaplar yatık ve üst üste konuyor. En çok kaç kitap sığar?","r":{"tur":"emoji","m":"📚 📦"},"sec":["11","12","111","10"],"a":"20 cm = 200 mm. 11 kitap 198 mm tutar, sığar. 12 kitap 216 mm tutar, sığmaz.","zor":true}
+]}

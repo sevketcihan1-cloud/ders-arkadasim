@@ -1,0 +1,892 @@
+{
+ "id": "7fen-14",
+ "ad": "Işığın Kırılması",
+ "simge": "🥤",
+ "ozet": "Işığın bir ortamdan ötekine geçerken neden yön değiştirdiğini görecek, normale yaklaşmayı ve uzaklaşmayı çizimle ayırt edeceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Su dolu bardağa bir kalem koy ve yandan bak: Kalem, su yüzeyinde kırılmış gibi görünür. Kalemi çıkarırsın, sapasağlamdır. Kırılan kalem değil, **kalemden gelen ışığın yoludur**."
+  },
+  {
+   "t": "p",
+   "m": "Işığın içinden geçebildiği saydam maddelere burada **ortam** diyeceğiz: hava, su, cam... Işık aynı ortamda düz gider. Bir saydam ortamdan başka bir saydam ortama **eğik** girince doğrultusu değişir. Bu olaya **ışığın kırılması** denir. Yansımada ışık geldiği ortama geri döner; kırılmada **öteki ortama geçer**."
+  },
+  {
+   "t": "baslik",
+   "m": "Çizimin dili"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**Gelen ışın:** İki ortamı ayıran yüzeye gelen ışın.",
+    "**Kırılan ışın:** İkinci ortama geçip yeni doğrultuda ilerleyen ışın.",
+    "**Normal:** Işının yüzeye değdiği noktada yüzeye **dik** çizilen yardımcı doğru. 6. sınıfta yansımada da kullanmıştın.",
+    "**Gelme açısı:** Gelen ışın ile normal arasındaki açı.",
+    "**Kırılma açısı:** Kırılan ışın ile normal arasındaki açı."
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kirilma",
+    "gel": 50,
+    "kir": 35,
+    "ust": "Hava",
+    "alt": "Su",
+    "yazi": [
+     "50°",
+     "35°"
+    ]
+   },
+   "alt": "Havadan suya giren ışın: gelme açısı 50 derece, kırılma açısı 35 derece. Işın normale yaklaşıyor"
+  },
+  {
+   "t": "baslik",
+   "m": "Az yoğun, çok yoğun"
+  },
+  {
+   "t": "p",
+   "m": "Işık bakımından hava **az yoğun**, su **daha yoğun**, cam sudan da yoğun bir ortamdır. Buradaki ‘yoğun’ sözü ışık için söylenir: Işık, çok yoğun ortamda daha yavaş ilerler. Geçen yıl kütleyi hacme bölerek bulduğun yoğunlukla karıştırma."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Işığın geçişi",
+    "Işın ne yapar?",
+    "Açılar"
+   ],
+   "sat": [
+    [
+     "Az yoğundan çok yoğuna (hava → su)",
+     "Normale **yaklaşır**",
+     "Kırılma açısı daha küçük"
+    ],
+    [
+     "Çok yoğundan az yoğuna (su → hava)",
+     "Normalden **uzaklaşır**",
+     "Kırılma açısı daha büyük"
+    ],
+    [
+     "Yüzeye dik gelirse",
+     "**Kırılmaz**, düz geçer",
+     "İki açı da 0°"
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "kirilma",
+    "gel": 30,
+    "kir": 49,
+    "ust": "Cam",
+    "alt": "Hava",
+    "yazi": [
+     "30°",
+     "49°"
+    ]
+   },
+   "alt": "Camdan havaya çıkan ışın: gelme açısı 30 derece, kırılma açısı 49 derece. Işın normalden uzaklaşıyor"
+  },
+  {
+   "t": "p",
+   "m": "Dik gelen ışın normalin üstünden gelir. Gelme açısı **0°**'dir, doğrultusu değişmeden geçer. Gelen ışın, kırılan ışın ve normal hep **aynı düzlemdedir**; üçünü tek bir düz kâğıda çizebilirsin."
+  },
+  {
+   "t": "p",
+   "m": "Beyaz ışık cam **prizmadan** geçerken kırılır. Her renk biraz farklı miktarda kırıldığı için renkler yelpaze gibi açılır. En az kırılan **kırmızı**, en çok kırılan **mordur**. Gökkuşağında da su damlaları ışığı kırıp renklere ayırır. Osmanlı bilim insanı **Mîrim Çelebi** (ölümü 1525), gökkuşağını anlatan eserinde görme, yansıma ve kırılmayı da işlemişti."
+  },
+  {
+   "t": "ornek",
+   "m": "Işın, su yüzeyiyle 40° açı yaparak havadan suya giriyor. Açı **yüzeyle** verilmiş! Gelme açısı 90 − 40 = **50°**. Işın çok yoğun ortama geçtiği için kırılma açısı 50°'den **küçük** olur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Üç soru sor: ‘Işın dik mi geliyor?’ Evetse kırılma yok. ‘Hangi ortam daha yoğun?’ Işın **yoğun** ortamda normale **yakın** durur. ‘Açı normalle mi, yüzeyle mi?’ Deneylerde Güneş'e, fenere ya da lazer ışığına doğrudan bakma."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Kâğıt üzerinde ışın yolu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıdın ortasına yatay bir çizgi çek. Üstüne ‘hava’, altına ‘cam’ yaz. Alt yarıyı mavi boya. Çizgiyi ortadan dik kesen kesikli doğru normaldir."
+    },
+    {
+     "t": "p",
+     "m": "Normalin sol üstünden ortadaki noktaya eğik bir ışın çiz. Şimdi cetveli aynı doğrultuda uzatıp **çok silik** bir çizgi çek. Işık kırılmasaydı buradan gidecekti."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "kirilma",
+      "gel": 60,
+      "kir": 35,
+      "ust": "Hava",
+      "alt": "Cam",
+      "yazi": [
+       "60°",
+       "35°"
+      ]
+     },
+     "alt": "Havadan cama giren ışın: gelme açısı 60 derece, kırılma açısı 35 derece"
+    },
+    {
+     "t": "p",
+     "m": "Cam daha yoğun olduğu için gerçek ışını silik çizginin **normale yakın** tarafına çiz. Silik çizgi ile gerçek ışın arasındaki boşluk, ışığın ne kadar yön değiştirdiğini gösterir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Resimde fark 60 − 35 = **25°**. Yani ışın, düz gideceği yoldan 25° sapmış."
+    }
+   ],
+   "soru": {
+    "s": "Silik çizgi (kırılmasaydı gideceği yol) ile gerçek ışın ne zaman üst üste gelir?",
+    "sec": [
+     "Işın yüzeye dik geldiğinde",
+     "Işın çok eğik geldiğinde",
+     "Işın camdan havaya geçtiğinde"
+    ],
+    "a": "Dik gelen ışın doğrultusunu değiştirmez, bu yüzden iki çizgi aynıdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Havuzun şaşırtan dibi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran havuz kenarında durup suya baktı. “Burası belime gelir.” dedi. Cankurtaran duvardaki yazıyı gösterdi: **Derinlik 2 metre**."
+    },
+    {
+     "t": "p",
+     "m": "Dipteki karodan çıkan ışık sudan havaya geçerken normalden uzaklaşır ve Baran'ın gözüne öyle gelir. Beyin ise ışığın **dümdüz geldiğini** sanır. Işını geriye doğru düz uzatınca karoyu gerçek yerinden **daha yukarıda** görür."
+    },
+    {
+     "t": "p",
+     "m": "Bu yüzden havuz, dere ve deniz **olduğundan sığ** görünür. Sudaki balık da gerçek yerinden yüzeye yakın görünür."
+    },
+    {
+     "t": "ipucu",
+     "m": "Göz yanılabilir: Derinliği bilmediğin suya atlama, girmeden önce derinlik yazısına bak ve yanında mutlaka bir yetişkin olsun."
+    }
+   ],
+   "soru": {
+    "s": "Baran havuzun dibini neden olduğundan yukarıda gördü?",
+    "sec": [
+     "Dipten gelen ışık sudan çıkarken kırıldığı için",
+     "Su, dipteki karoları yukarı doğru kaldırdığı için",
+     "Dipten gelen ışık su yüzeyinde durduğu için"
+    ],
+    "a": "Işık kırılarak göze gelir, beyin ise düz geldiğini varsayar."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Estonya'dan bir konu: Dikmeye göre düşün",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Estonya'nın programında 7-9. sınıflarda ışığın ortam değiştirince yüzeyin dikmesine yaklaşması ya da ondan uzaklaşması açıklanır. Yani sorunun merkezinde **dikme**, bizim adımızla **normal** vardır."
+    },
+    {
+     "t": "p",
+     "m": "Biz de ışını unutup önce dikmeye bakalım. Her ortama bir ‘çekim notu’ verelim: hava 1, su 2, cam 3. Not büyüdükçe ışın dikmeye daha yakın durur. (Bunlar gerçek ölçüm değil, yalnız sıralamayı hatırlatan numaralar.)"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Geçiş",
+      "Not",
+      "Işın dikmeye göre"
+     ],
+     "sat": [
+      [
+       "Hava → cam",
+       "1 → 3",
+       "Yaklaşır"
+      ],
+      [
+       "Cam → su",
+       "3 → 2",
+       "Uzaklaşır"
+      ],
+      [
+       "Su → cam",
+       "2 → 3",
+       "Yaklaşır"
+      ],
+      [
+       "Su → hava",
+       "2 → 1",
+       "Uzaklaşır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Evde yalnız su ve kalemle dene: Kaleme tam üstten, sonra yandan bak. Kalemi dik tut, sonra eğ. Hangi durumda kalem daha ‘kırık’ görünüyor? Gördüğünü çizerek kaydet."
+    }
+   ],
+   "soru": {
+    "s": "Işın sudan cama eğik giriyor. Nota göre ne olur?",
+    "sec": [
+     "Dikmeye yaklaşır",
+     "Dikmeden uzaklaşır",
+     "Hiç kırılmadan geçer"
+    ],
+    "a": "Not 2'den 3'e büyür; ışın daha yoğun ortamda dikmeye yaklaşır."
+   }
+  }
+ ],
+ "derin": [
+  "Işık neden yön değiştirir? Çünkü **hızı değişir**. Işık havada çok hızlıdır, suda yavaşlar, camda daha da yavaşlar. Bir alışveriş arabasını düşün: Düz zeminden halıya eğik giriyorsun. Halıya önce değen tekerlek yavaşlar, öteki hâlâ hızlıdır. Araba bu yüzden döner. Işığın doğrultusu da buna benzer biçimde değişir.",
+  "Araba halıya **dik** girerse ne olur? İki ön tekerlek aynı anda yavaşlar, araba dönmez, yalnız yavaşlar. Yüzeye dik gelen ışık da böyledir: Hızı değişir ama doğrultusu değişmez. Demek ki ‘kırılmadı’ demek ‘hiçbir şey olmadı’ demek değildir.",
+  "Işığın yolu **geri çevrilebilir**. Havadan suya 50° ile gelip 35° ile kırılan ışını ters yöne gönderseydik sudan 35° ile gelir, havaya 50° ile çıkardı. Yaklaşma ve uzaklaşma kuralları bu yüzden birbirinin tersidir; ikisini ayrı ayrı ezberlemene gerek yoktur.",
+  "Su yüzeyine gelen ışığın bir bölümü **yansır**, bir bölümü **kırılarak suya girer**. Göl kıyısında hem karşıdaki ağacın görüntüsünü hem de dipteki taşları görebilmen bundandır. Biz çizimlerde konuyu sade tutmak için çoğu zaman yalnız kırılan ışını gösteririz."
+ ],
+ "ornekler": [
+  {
+   "soru": "Havadan suya giren ışının gelme açısı 40°. Kırılma açısı 29°, 40° ya da 59° olabilir. Hangisidir?",
+   "adimlar": [
+    "Su, havadan daha yoğun ortamdır.",
+    "Işın normale yaklaşır; kırılma açısı gelme açısından küçük olur.",
+    "40°'den küçük tek seçenek 29°'dir."
+   ],
+   "sonuc": "29°"
+  },
+  {
+   "soru": "Bir ışın cam yüzeyiyle 60° açı yaparak havadan cama geliyor. Kırılan ışın normalle 19° açı yapıyor. Işın kaç derece sapmıştır?",
+   "adimlar": [
+    "Gelme açısı normalle ölçülür: 90 − 60 = 30°",
+    "Işın kırılmasaydı normalle yine 30° yapacaktı.",
+    "Sapma: 30 − 19 = 11°"
+   ],
+   "sonuc": "11°"
+  },
+  {
+   "soru": "K ortamından L ortamına geçen ışın normalden uzaklaşıyor. L'den M'ye geçerken yine normalden uzaklaşıyor. Üç ortamı çok yoğundan az yoğuna sırala.",
+   "adimlar": [
+    "Normalden uzaklaşma, daha az yoğun ortama geçildiğini gösterir.",
+    "İlk geçiş: K, L'den yoğun.",
+    "İkinci geçiş: L, M'den yoğun."
+   ],
+   "sonuc": "K > L > M"
+  },
+  {
+   "soru": "Işın kalın, iki yüzü paralel bir cama havadan 45° ile giriyor, içeride 28° ile ilerliyor, öbür yüzden yeniden havaya çıkıyor. Çıkarken normalle kaç derece yapar?",
+   "adimlar": [
+    "Camın iki yüzü paralel olduğundan ışın ikinci yüze de normalle 28° yaparak gelir.",
+    "Işığın yolu geri çevrilebilir: havadan 45° → camda 28° ise camda 28° → havada 45°.",
+    "Camdan havaya geçerken normalden uzaklaşması da bunu doğrular."
+   ],
+   "sonuc": "45°. Işın ilk doğrultusuna paralel çıkar, yalnız biraz yana kaymıştır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Gelme ve kırılma açısını yüzeyle ışın arasında ölçmek.",
+   "dogru": "Açılar **normalle** ölçülür. Yüzeyle verilmişse 90'dan çıkar."
+  },
+  {
+   "yanlis": "Işık ortam değiştirince mutlaka kırılır sanmak.",
+   "dogru": "Yüzeye dik gelen ışın doğrultusunu değiştirmeden geçer."
+  },
+  {
+   "yanlis": "Çok yoğun ortama geçen ışının normalden uzaklaştığını düşünmek.",
+   "dogru": "Yoğun ortamda ışın normale **yakındır**. Yaklaşma az yoğundan çok yoğuna, uzaklaşma tersine geçişte olur."
+  },
+  {
+   "yanlis": "Kırılmayı yansımayla karıştırmak.",
+   "dogru": "Yansımada ışık geldiği ortama döner. Kırılmada ikinci ortama geçer ve orada yeni doğrultuda ilerler."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Işığın bir saydam ortamdan başka bir saydam ortama eğik geçerken doğrultu değiştirmesine ne denir?",
+   "sec": [
+    "Kırılma",
+    "Yansıma",
+    "Soğurulma",
+    "Titreşme"
+   ],
+   "a": "Işık öteki ortama geçerken doğrultusu değişirse buna kırılma denir."
+  },
+  {
+   "s": "Gelme açısı hangi ikisinin arasındadır?",
+   "sec": [
+    "Gelen ışın ile normal",
+    "Gelen ışın ile yüzey",
+    "Kırılan ışın ile normal",
+    "Kırılan ışın ile yüzey"
+   ],
+   "a": "Işıkla ilgili bu açılar hep normalle ölçülür. Gelme açısı gelen ışın ile normal arasındadır."
+  },
+  {
+   "s": "Işık havadan suya eğik girerse ne olur?",
+   "sec": [
+    "Normale yaklaşır",
+    "Normalden uzaklaşır",
+    "Havaya geri dönmeden durur",
+    "Normalin üstünde ilerler"
+   ],
+   "a": "Su, havadan yoğun bir ortamdır. Çok yoğun ortama geçen ışın normale yaklaşır."
+  },
+  {
+   "s": "Resimde kesikli çizilen doğrunun görevi nedir?",
+   "sec": [
+    "Açıları ölçmek için başlangıç olmak",
+    "Işığın kırılmadan önceki yolunu göstermek",
+    "İki ortamı birbirinden ayırmak",
+    "Suyun derinliğini göstermek"
+   ],
+   "a": "Kesikli doğru normaldir. Gerçek bir ışın değildir; gelme ve kırılma açısı ona göre ölçülür.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 40,
+    "kir": 29,
+    "ust": "Hava",
+    "alt": "Su"
+   }
+  },
+  {
+   "s": "Su dolu bardaktaki sağlam bir kaşık neden kırıkmış gibi görünür?",
+   "sec": [
+    "Kaşıktan gelen ışık sudan çıkarken kırıldığı için",
+    "Su kaşığı gerçekten büktüğü için",
+    "Cam bardak kaşığı ısıttığı için",
+    "Kaşık suda ışık üretmeye başladığı için"
+   ],
+   "a": "Suyun içindeki bölümden gelen ışık havaya geçerken doğrultu değiştirir; beyin kaşığı farklı yerde görür."
+  },
+  {
+   "s": "Havadan suya giren ışının gelme açısı 60°'dir. Kırılma açısı hangisi olabilir?",
+   "sec": [
+    "41°",
+    "60°",
+    "75°",
+    "90°"
+   ],
+   "a": "Işın daha yoğun ortama geçtiği için normale yaklaşır; kırılma açısı 60°'den küçük olmalıdır."
+  },
+  {
+   "s": "Işın su yüzeyine dik geliyor. Kırılma açısı kaç derecedir?",
+   "sec": [
+    "0°",
+    "45°",
+    "90°",
+    "180°"
+   ],
+   "a": "Dik gelen ışın normalin üstündedir ve doğrultusu değişmez. Normalle açısı 0° kalır."
+  },
+  {
+   "s": "Bir ışın, cam yüzeyiyle 35° açı yaparak cama geliyor. Gelme açısı kaç derecedir?",
+   "sec": [
+    "55°",
+    "35°",
+    "145°",
+    "90°"
+   ],
+   "a": "Normal yüzeye diktir: 90 − 35 = 55.",
+   "h": "90-35"
+  },
+  {
+   "s": "Elif dört geçiş yazdı:\nI. Hava → su\nII. Cam → hava\nIII. Su → cam\nIV. Su → hava\nIşın eğik geliyorsa hangilerinde normalden uzaklaşır?",
+   "sec": [
+    "II ve IV",
+    "I ve III",
+    "I ve II",
+    "III ve IV"
+   ],
+   "zor": true,
+   "a": "Çok yoğun ortamdan az yoğun ortama geçişlerde uzaklaşır: camdan havaya ve sudan havaya."
+  },
+  {
+   "s": "Kerem, ışını havadan suya üç farklı açıyla gönderip ölçümlerini yazdı:\nGelme 20° → kırılma 15°\nGelme 40° → kırılma 29°\nGelme 60° → kırılma 72°\nHangi sonuç çıkarılır?",
+   "sec": [
+    "Üçüncü ölçüm yanlış yazılmış olmalı",
+    "Birinci ölçüm yanlış yazılmış olmalı",
+    "Gelme açısı büyüyünce kırılma açısı küçülür",
+    "Kırılma açısı her ölçümde gelme açısından büyüktür"
+   ],
+   "zor": true,
+   "a": "Havadan suya geçen ışının kırılma açısı gelme açısından küçük olur. 72°, 60°'den büyük olduğu için hatalıdır."
+  },
+  {
+   "s": "Resimde bir ışın X ortamından Y ortamına geçiyor. Buna göre hangisi doğrudur?",
+   "sec": [
+    "X ortamı Y'den daha yoğundur",
+    "Y ortamı X'ten daha yoğundur",
+    "X ile Y aynı ortamdır",
+    "Işın, normale yaklaşmıştır"
+   ],
+   "zor": true,
+   "a": "Kırılma açısı (50°) gelme açısından (35°) büyük. Işın normalden uzaklaşmış, yani daha az yoğun ortama geçmiş.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 35,
+    "kir": 50,
+    "ust": "X",
+    "alt": "Y",
+    "yazi": [
+     "35°",
+     "50°"
+    ]
+   }
+  },
+  {
+   "s": "Nehir dere kenarında duruyor ve sudaki taşı gösteriyor: “Taş şu derinlikte, ayağımı bassam yeter.” Arkadaşının en doğru uyarısı hangisidir?",
+   "sec": [
+    "“Dikkat et, taş göründüğünden daha derindedir.”",
+    "“Merak etme, taş göründüğünden daha yukarıdadır.”",
+    "“Taş gördüğün yerde, yalnız rengi farklıdır.”",
+    "“Taş suda büyüdüğü için derin görünüyor.”"
+   ],
+   "zor": true,
+   "a": "Taştan gelen ışık sudan çıkarken kırılır ve taş olduğundan yukarıda görünür. Gerçek derinlik daha fazladır."
+  },
+  {
+   "s": "Kırılan ışın nerede ilerler?",
+   "sec": [
+    "İkinci ortamın içinde",
+    "Geldiği ortamın içinde",
+    "Yalnız yüzeyin üstünde",
+    "Yalnız normalin üstünde"
+   ],
+   "a": "Kırılan ışın öteki ortama geçmiş ışındır. Geldiği ortama dönen ışın ise yansıyan ışındır."
+  },
+  {
+   "s": "Işık için en yoğun ortam hangisidir?",
+   "sec": [
+    "Cam",
+    "Su",
+    "Hava",
+    "Su buharı karışmış hava"
+   ],
+   "a": "Derste sıralamayı gördük: hava en az yoğun, su daha yoğun, cam sudan da yoğundur."
+  },
+  {
+   "s": "Beyaz ışığı renklerine ayıran resimdeki araç hangisidir?",
+   "sec": [
+    "Prizma",
+    "Düz ayna",
+    "Dinamometre",
+    "Dereceli silindir"
+   ],
+   "a": "Prizmada her renk farklı miktarda kırılır ve renkler birbirinden ayrılır.",
+   "r": {
+    "tur": "prizma"
+   }
+  },
+  {
+   "s": "Gökkuşağını anlatan eserinde kırılmayı da işleyen Osmanlı bilim insanı kimdir?",
+   "sec": [
+    "Mîrim Çelebi",
+    "Evliya Çelebi",
+    "Mimar Sinan",
+    "Piri Reis"
+   ],
+   "a": "Mîrim Çelebi, gökkuşağı ve hâle üzerine eserinde görme, yansıma ve kırılmayı ele aldı."
+  },
+  {
+   "s": "Işın camdan havaya 25° gelme açısıyla çıkıyor. Kırılma açısı için hangisi söylenebilir?",
+   "sec": [
+    "25°'den büyüktür",
+    "25°'den küçüktür",
+    "Tam olarak 25°'dir",
+    "0°'dir"
+   ],
+   "a": "Işın daha az yoğun ortama geçtiği için normalden uzaklaşır; açı büyür."
+  },
+  {
+   "s": "Hangisi kırılma ile yansıma arasındaki farktır?",
+   "sec": [
+    "Kırılmada ışık öteki ortama geçer, yansımada geri döner",
+    "Kırılmada ışık geri döner, yansımada öteki ortama geçer",
+    "Kırılma yalnız suda, yansıma yalnız aynada olur",
+    "Kırılmada normal çizilir, yansımada çizilmez"
+   ],
+   "a": "İki olayda da normal kullanılır. Ayırt eden, ışığın hangi ortamda yoluna devam ettiğidir."
+  },
+  {
+   "s": "Resimde ışın neden kırılmadan geçmiştir?",
+   "sec": [
+    "Yüzeye dik geldiği için",
+    "Havadan geldiği için",
+    "Cam çok kalın olduğu için",
+    "Işık çok güçlü olduğu için"
+   ],
+   "a": "Dik gelen ışında gelme açısı 0°'dir. Doğrultusu değişmeden ikinci ortama geçer.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 0,
+    "kir": 0,
+    "ust": "Hava",
+    "alt": "Cam"
+   }
+  },
+  {
+   "s": "Hangi olay kırılmayla **açıklanmaz**?",
+   "sec": [
+    "Aynada kendi yüzünü görmek",
+    "Havuzun olduğundan sığ görünmesi",
+    "Sudaki kalemin kırık görünmesi",
+    "Prizmada renklerin ayrılması"
+   ],
+   "a": "Aynadaki görüntü yansımayla oluşur. Ötekilerde ışık ortam değiştirir ve kırılır."
+  },
+  {
+   "s": "Azra ışını havadan üç farklı sıvıya aynı 50° gelme açısıyla gönderdi. Kırılma açılarını ölçtü:\nK sıvısı 35°, L sıvısı 31°, M sıvısı 33°\nSıvılar ışık için çok yoğundan az yoğuna nasıl sıralanır?",
+   "sec": [
+    "L, M, K",
+    "K, M, L",
+    "K, L, M",
+    "L, K, M"
+   ],
+   "zor": true,
+   "a": "Gelme açısı aynı. Işını normale en çok yaklaştıran, yani açısı en küçük olan sıvı en yoğundur: 31, 33, 35."
+  },
+  {
+   "s": "Umut'un defterinde şu cümleler var:\nI. Normal yüzeye diktir.\nII. Gelen ışın, kırılan ışın ve normal aynı düzlemdedir.\nIII. Işık, her geçişte mutlaka yön değiştirir.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "zor": true,
+   "a": "III yanlış: Dik gelen ışın doğrultu değiştirmeden geçer."
+  },
+  {
+   "s": "Resimdeki ışın ters yönde, alttaki sudan üstteki havaya gönderilseydi ve sudaki açısı 22° olsaydı havada normalle kaç derece yapardı?",
+   "sec": [
+    "30°",
+    "22°",
+    "8°",
+    "52°"
+   ],
+   "zor": true,
+   "a": "Işığın yolu geri çevrilebilir. Havada 30°, suda 22° olan yol tersine de aynıdır; sudan çıkan ışın normalden uzaklaşıp 30° yapar.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 30,
+    "kir": 22,
+    "ust": "Hava",
+    "alt": "Su",
+    "yazi": [
+     "30°",
+     "22°"
+    ]
+   }
+  },
+  {
+   "s": "Bir zıpkıncı kuş, kıyıdan eğik baktığı balığı yakalamak için gördüğü yeri hedef almıyor. Gagasını balığın göründüğü yere göre nereye yöneltmelidir?",
+   "sec": [
+    "Biraz daha derine",
+    "Biraz daha yüzeye",
+    "Tam göründüğü noktaya",
+    "Suyun dışındaki yansımasına"
+   ],
+   "zor": true,
+   "a": "Balıktan gelen ışık sudan çıkarken kırılır, balık yüzeye yakın görünür. Gerçek yeri daha derindedir."
+  },
+  {
+   "s": "Işığın içinden geçtiği hava, su ve cam gibi maddelere bu konuda ne ad verilir?",
+   "sec": [
+    "Ortam",
+    "Normal",
+    "Işın",
+    "Yüzey"
+   ],
+   "a": "Işığın içinde ilerlediği saydam maddeye ortam denir."
+  },
+  {
+   "s": "Çok yoğun ortamdan az yoğun ortama eğik geçen ışının kırılma açısı, gelme açısına göre nasıldır?",
+   "sec": [
+    "Daha büyüktür",
+    "Daha küçüktür",
+    "Ona eşittir",
+    "Onun yarısıdır"
+   ],
+   "a": "Işın normalden uzaklaştığı için normalle yaptığı açı büyür."
+  },
+  {
+   "s": "Resimde soru işareti olan açının adı nedir?",
+   "sec": [
+    "Kırılma açısı",
+    "Gelme açısı",
+    "Yansıma açısı",
+    "Yüzey açısı"
+   ],
+   "a": "Soru işareti, ikinci ortama geçmiş ışın ile normal arasındadır. Bu, kırılma açısıdır.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 45,
+    "kir": 32,
+    "ust": "Hava",
+    "alt": "Su",
+    "yazi": [
+     "45°",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Prizmadan çıkan renklerden en çok kırılan hangisidir?",
+   "sec": [
+    "Mor",
+    "Kırmızı",
+    "Sarı",
+    "Yeşil"
+   ],
+   "a": "En az kırılan kırmızı, en çok kırılan mordur. Öteki renkler arada kalır."
+  },
+  {
+   "s": "‘Cam, ışık için sudan daha yoğun bir ortamdır.’ cümlesi ne anlatır?",
+   "sec": [
+    "Işığın camda sudakinden yavaş ilerlediğini",
+    "Camın her zaman sudan daha ağır olduğunu",
+    "Işığın camın içine hiç giremediğini",
+    "Camın kütlesinin hacmine eşit olduğunu"
+   ],
+   "a": "Buradaki yoğunluk, kütlenin hacme bölümü değildir. Işığın o ortamda ne kadar yavaşladığıyla ilgilidir."
+  },
+  {
+   "s": "Havadan cama giren ışının gelme açısı 45°, kırılma açısı 28°'dir. Işın düz gideceği yoldan kaç derece sapmıştır?",
+   "sec": [
+    "17°",
+    "73°",
+    "28°",
+    "62°"
+   ],
+   "a": "Kırılmasaydı normalle 45° yapacaktı. Sapma 45 − 28 = 17.",
+   "h": "45-28"
+  },
+  {
+   "s": "Işın sudan havaya çıkıyor. Hangi açı çifti (gelme – kırılma) bu geçişe uygun olabilir?",
+   "sec": [
+    "30° – 42°",
+    "42° – 30°",
+    "30° – 30°",
+    "30° – 22°"
+   ],
+   "a": "Sudan havaya geçen ışın normalden uzaklaşır. Kırılma açısı gelme açısından büyük olmalıdır."
+  },
+  {
+   "s": "Deniz gözlük camının iki yüzüne de bakıyor. Işık camdan geçerken kaç kez ortam değiştirir?",
+   "sec": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": "Havadan cama girerken bir, camdan havaya çıkarken bir kez: toplam iki.",
+   "h": "1+1"
+  },
+  {
+   "s": "Boş bir kâsenin dibine madeni para konuyor. Defne geriye çekiliyor ve kâsenin kenarı yüzünden parayı göremez oluyor. Yerinden kıpırdamadan arkadaşı kâseye su dolduruyor ve para görünüyor. Neden?",
+   "sec": [
+    "Paradan gelen ışık su yüzeyinde kırılıp göze ulaştığı için",
+    "Su parayı yukarı doğru yüzdürdüğü için",
+    "Para suyun içinde ışık üretmeye başladığı için",
+    "Su, kâsenin kenarını saydam yaptığı için"
+   ],
+   "zor": true,
+   "a": "Sudan çıkan ışın normalden uzaklaşarak eğilir ve kenarın üstünden göze ulaşır. Para yerindedir."
+  },
+  {
+   "s": "Bir ışın su yüzeyiyle 30° açı yaparak havadan suya giriyor. Aşağıdaki açı çiftlerinden hangisi (gelme – kırılma) doğru olabilir?",
+   "sec": [
+    "60° – 41°",
+    "30° – 22°",
+    "60° – 75°",
+    "30° – 41°"
+   ],
+   "zor": true,
+   "a": "Önce çevir: 90 − 30 = 60°, gelme açısıdır. Su daha yoğun olduğundan kırılma açısı 60°'den küçük olmalıdır."
+  },
+  {
+   "s": "Ali ile Zeynep aynı resme bakıyor.\nAli: “Işın daha yoğun ortama geçmiş.”\nZeynep: “Işın 20° sapmış.”\nHangisi doğrudur?",
+   "sec": [
+    "İkisi de haklı",
+    "Yalnız Ali haklı",
+    "Yalnız Zeynep haklı",
+    "İkisi de haksız"
+   ],
+   "zor": true,
+   "a": "Açı 55°'den 35°'ye küçülmüş: Işın normale yaklaşmış, yani daha yoğun ortama geçmiş. Sapma da 55 − 35 = 20°.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 55,
+    "kir": 35,
+    "ust": "K",
+    "alt": "L",
+    "yazi": [
+     "55°",
+     "35°"
+    ]
+   }
+  },
+  {
+   "s": "Bir deneyde yalnız ortamın kırılmaya etkisi araştırılacak. Hangi düzen uygundur?",
+   "sec": [
+    "Işını havadan su ve cama aynı gelme açısıyla göndermek",
+    "Işını havadan suya üç farklı gelme açısıyla göndermek",
+    "Işını havadan suya 30°, havadan cama 60° ile göndermek",
+    "Işını havadan cama dik, havadan suya eğik göndermek"
+   ],
+   "zor": true,
+   "a": "Yalnız ortam değişmeli, gelme açısı aynı kalmalıdır. 6. sınıftaki bağımsız ve kontrollü değişken fikri budur."
+  },
+  {
+   "s": "Hangi geçişte eğik gelen ışın normale yaklaşır?",
+   "sec": [
+    "Sudan cama",
+    "Camdan suya",
+    "Camdan havaya",
+    "Sudan havaya"
+   ],
+   "a": "Cam sudan yoğundur. Daha yoğun ortama geçen ışın normale yaklaşır."
+  },
+  {
+   "s": "Resme bakarak sonuç çıkar. Işın için hangisi doğrudur?",
+   "sec": [
+    "Normalden uzaklaşmıştır",
+    "Normale yaklaşmıştır",
+    "Kırılmadan geçmiştir",
+    "Geldiği ortama dönmüştür"
+   ],
+   "a": "Alttaki açı üsttekinden büyüktür. Işın camdan daha az yoğun olan suya geçmiştir.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 40,
+    "kir": 46,
+    "ust": "Cam",
+    "alt": "Su",
+    "yazi": [
+     "40°",
+     "46°"
+    ]
+   }
+  },
+  {
+   "s": "Havuza baktığımızda dipteki karolar bize nasıl görünür?",
+   "sec": [
+    "Olduğundan yüzeye yakın",
+    "Olduğundan daha derinde",
+    "Yalnız su bulanıksa yakın",
+    "Tam gerçek derinliğinde"
+   ],
+   "a": "Sudan çıkan ışık kırılır. Beyin ışığı düz gelmiş sayar ve dibi yukarıda görür."
+  },
+  {
+   "s": "Işın yüzeye hangi açıyla (yüzeyle yaptığı açı) gelirse doğrultusu değişmez?",
+   "sec": [
+    "90°",
+    "60°",
+    "45°",
+    "30°"
+   ],
+   "a": "Yüzeyle 90° yapan ışın dik gelir. Gelme açısı 0°'dir ve ışın kırılmaz."
+  },
+  {
+   "s": "Havadan suya giren bir ışında gelme açısı 20°'den 60°'ye çıkarılıyor. Kırılma açısı da 15°'den 41°'ye çıkıyor. Buna göre hangisi söylenebilir?",
+   "sec": [
+    "Gelme açısı büyüdükçe kırılma açısı da büyümüştür",
+    "Gelme açısı büyüdükçe kırılma açısı küçülmüştür",
+    "İki açı arasındaki fark hiç değişmemiştir",
+    "60°'de ışın normalden uzaklaşmıştır"
+   ],
+   "a": "İki açı birlikte büyür. Fark ilkinde 5°, ikincide 19°; yani fark da değişmiştir. Işın iki durumda da normale yaklaşır."
+  },
+  {
+   "s": "Işın havadan bir cam bloğa giriyor, sonra camın içinden suya geçiyor. Eğik gelen ışın için sırasıyla ne olur?",
+   "sec": [
+    "Yaklaşır, uzaklaşır",
+    "Yaklaşır, yaklaşır",
+    "Uzaklaşır, yaklaşır",
+    "Uzaklaşır, uzaklaşır"
+   ],
+   "a": "Cam en yoğun ortamdır. Havadan cama girerken normale yaklaşır, camdan suya geçerken normalden uzaklaşır."
+  },
+  {
+   "s": "Bir kaynakta şöyle yazıyor: “Işın havadan suya 50° ile geldi, normalle 35° yaparak ilerledi.” Aynı durumda kırılan ışının su yüzeyiyle yaptığı açı kaç derecedir?",
+   "sec": [
+    "55°",
+    "35°",
+    "40°",
+    "50°"
+   ],
+   "a": "Normal yüzeye dik olduğundan 90 − 35 = 55.",
+   "h": "90-35"
+  },
+  {
+   "s": "Prizma yerine düz bir ayna kullansaydık beyaz ışıktan renkler elde edemezdik. Bunun nedeni hangisidir?",
+   "sec": [
+    "Aynada renkler aynı açıyla yansır, birbirinden ayrılmaz",
+    "Ayna ışığı öteki tarafına geçirip renkleri yok eder",
+    "Ayna yalnız mor ışığı yansıtır, kalanını soğurur",
+    "Aynaya gelen beyaz ışığın içinde renk bulunmaz"
+   ],
+   "a": "Yansıma açısı her renk için gelme açısına eşittir. Kırılmada ise her renk farklı miktarda sapar."
+  },
+  {
+   "s": "Ela bir projektör ışığını saydam jöleye tutup şu verileri aldı. Işık havadan jöleye giriyor.\nGelme 0° → kırılma 0°\nGelme 30° → kırılma 22°\nGelme 45° → kırılma ?\nSoru işaretine en uygun değer hangisidir?",
+   "sec": [
+    "32°",
+    "22°",
+    "45°",
+    "58°"
+   ],
+   "zor": true,
+   "a": "Kırılma açısı gelme açısından küçük (45°'den az), ama 30°'deki 22°'den büyük olmalıdır. Yalnız 32° uyar."
+  },
+  {
+   "s": "Üç saydam katman üst üste: üstte K, ortada L, altta M. Eğik ışın K'den L'ye geçerken normale yaklaşıyor, L'den M'ye geçerken normalden uzaklaşıyor. Hangisi **kesin** olarak söylenir?",
+   "sec": [
+    "En yoğun ortam L'dir",
+    "En yoğun ortam M'dir",
+    "K, M'den daha yoğundur",
+    "K ile M aynı maddedir"
+   ],
+   "zor": true,
+   "a": "L, hem K'den hem M'den yoğundur. K ile M'nin kendi arasındaki sırası bu bilgiyle bilinemez."
+  },
+  {
+   "s": "Resimde ışının gelme açısı verilmiş. Işın havadan X maddesine giriyor. X'in camdan daha yoğun olduğu ve aynı açıyla cama giren ışının kırılma açısının 35° olduğu biliniyor. Soru işareti hangisi olabilir?",
+   "sec": [
+    "23°",
+    "35°",
+    "47°",
+    "60°"
+   ],
+   "zor": true,
+   "a": "X camdan yoğunsa ışını normale daha çok yaklaştırır. Kırılma açısı 35°'den küçük olmalıdır.",
+   "r": {
+    "tur": "kirilma",
+    "gel": 60,
+    "kir": 23,
+    "ust": "Hava",
+    "alt": "X",
+    "yazi": [
+     "60°",
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Bir müze, vitrindeki eserin gerçek yerini ölçmek istiyor. Eser, su dolu bir havuzun dibinde. Görevli kıyıdan bakarak derinliği tahmin ediyor: 1 metre. Sarkıtılan ipli ölçü ise farklı gösteriyor. İpli ölçü hangisi olabilir?",
+   "sec": [
+    "1,3 metre",
+    "1 metre",
+    "0,7 metre",
+    "0,5 metre"
+   ],
+   "zor": true,
+   "a": "Suyun dibi olduğundan sığ görünür. Gerçek derinlik gözle tahmin edilen 1 metreden fazla olmalıdır."
+  }
+ ]
+}

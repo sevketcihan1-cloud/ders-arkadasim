@@ -1,0 +1,875 @@
+{
+ "id": "6tur-14",
+ "ad": "Metni Değerlendirme, Eleştirme ve Çözüm Üretme",
+ "simge": "⚖️",
+ "ozet": "Bir metnin içeriğini ve başlığını ölçütlerle değerlendirir, görüşünü gerekçeyle söyler, metindeki soruna yeni bir çözüm önerirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir arkadaşın yazısını uzatıp “Nasıl olmuş?” diye sorsa ne dersin? “Güzel.” demek kibardır, ama ona yardım etmez. **Değerlendirmek**, metne belli **ölçütlerle** bakıp güçlü ve eksik yanlarını söylemektir. **Eleştirmek** ise bu yargıyı **gerekçesiyle** ortaya koymaktır. Eleştiri yalnız kusur bulmak değildir, iyi yanı da gösterir."
+  },
+  {
+   "t": "ornek",
+   "m": "**Renkli Balonlar**\n“Parkımızda akşamları çok çöp kalıyor. Geçen cumartesi piknikten sonra iki çöp kutusu doldu, kalanlar yere düştü. Rüzgâr poşetleri havuza taşıdı, ördekler poşetlerin arasında yüzdü. Belediye her sabah temizliyor, ama öğlene kalmadan park yine kirleniyor. Bence parka daha çok temizlik görevlisi gelmeli.”"
+  },
+  {
+   "t": "baslik",
+   "m": "Dört ölçütle bak"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ölçüt",
+    "Soru",
+    "Bu metinde"
+   ],
+   "sat": [
+    [
+     "**Başlık**",
+     "İçeriği karşılıyor mu?",
+     "Hayır. Metinde balon yok."
+    ],
+    [
+     "**Bilgi**",
+     "Düşünce destekleniyor mu?",
+     "Evet. Dolan kutular ve havuz anlatılmış."
+    ],
+    [
+     "**Bütünlük**",
+     "Bütün cümleler aynı konuda mı?",
+     "Evet. Hepsi parktaki çöp hakkında."
+    ],
+    [
+     "**Çözüm**",
+     "Önerilen yol sorunun nedenine değiyor mu?",
+     "Kısmen. Kirlenmeyi durdurmuyor, yalnız temizliği artırıyor."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "İyi bir başlık üç işi görür: Konuyu ya da ana fikri **sezdirir**, metnin **bütününü** kapsar, **merak** uyandırır. “Parkın Çöpü Nereye Gidiyor?” bu metne uyar. “Ördekler” ise yalnız bir ayrıntıyı karşılar, dar kalır. “Çevre” de çok geniştir."
+  },
+  {
+   "t": "baslik",
+   "m": "Eleştiri cümlesi kurmak"
+  },
+  {
+   "t": "p",
+   "m": "Yapıcı bir eleştiri üç parçadır: **Ne gördüm + neden böyle düşünüyorum + ne önerebilirim.** Örnek: “Ördekleri anlatman sorunu gözümde canlandırdı. Ama başlık metne uymuyor, çünkü metinde balon geçmiyor. ‘Parkın Çöpü’ diyebilirsin.” Yazana değil, **yazıya** konuşuruz. “Sen başlık bulamıyorsun.” demeyiz."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Güçlü yanı söyle",
+     "Eksiği metinden göster",
+     "Nedenini açıkla: çünkü...",
+     "Bir öneri ver"
+    ]
+   },
+   "alt": "Yapıcı eleştirinin adımları"
+  },
+  {
+   "t": "baslik",
+   "m": "Metindeki soruna başka bir çözüm"
+  },
+  {
+   "t": "p",
+   "m": "Yazarın çözümü tek yol değildir. Önce **sorunu**, sonra **nedenini** bul. Parkta neden çöp var? Kutular az ve çabuk doluyor. Öyleyse yazarın söylemediği bir çözüm üretelim: Piknik masalarının yanına kapaklı büyük kutular konsun. Bu öneri yazarınkinden **farklıdır** ve **nedene** dokunur."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sorun: Park öğleye kalmadan kirleniyor",
+     "Neden: İki kutu yetmiyor, poşetler uçuyor",
+     "Yazarın çözümü: daha çok görevli",
+     "Yeni çözüm: masa yanına kapaklı büyük kutu",
+     "Sınama: Yapılabilir mi? Nedene değiyor mu?"
+    ]
+   },
+   "alt": "Sorundan yeni çözüme giden yol"
+  },
+  {
+   "t": "ipucu",
+   "m": "Önerini üç soruyla sına: **Sorunla ilgili mi? Nedenine değiyor mu? Eldeki olanaklarla yapılabilir mi?** “Piknik yasaklansın.” çöpü keser, ama parkı insanlardan alır. Yeni bir sorun doğuruyorsa çözümü yeniden düşün."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sorun ağacı çiz",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir ağaç çiz. Gövdeye **sorunu**, köklere **nedenleri**, dallara **sonuçları** yaz. Çözüm üretirken dalları değil kökleri hedefle. Dalı budarsan yeniden uzar, köke dokunursan ağaç değişir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Kök: Pil kutusu yalnız müdür odasında",
+       "Gövde: Biten piller çöpe atılıyor",
+       "Dal: Piller toprağa karışabiliyor",
+       "Köke çözüm: Her kata pil kutusu"
+      ]
+     },
+     "alt": "Pil sorununun nedeni, kendisi, sonucu ve çözümü"
+    },
+    {
+     "t": "p",
+     "m": "“Toprağı değiştirelim.” dala yönelir, piller yine çöpe gider. “Her kata kutu koyalım.” köke yönelir, çünkü pili atacak yakın yer olmaması sorunun nedenidir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir sorunun birkaç kökü olabilir. Metinde yazan kökleri ayrı renkle işaretle, kendi tahminlerini karıştırma."
+    }
+   ],
+   "soru": {
+    "s": "Sorun ağacında “Öğrenciler servise geç kalıyor.” gövdedeyse hangisi **kök** olabilir?",
+    "sec": [
+     "Çıkış zili ile servis arasında iki dakika var.",
+     "Servis kapısında tartışma çıkıyor.",
+     "Geç kalanlar eve yürüyerek gidiyor."
+    ],
+    "a": "Kısa süre, geç kalmanın nedenidir. Tartışma ve yürümek ise geç kalmanın sonuçlarıdır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Umut'un afişine iki yorum",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut okul tiyatrosu için afiş yazdı: “**Yağmurdan Sonra**. Cuma günü salonda. Gelmeyi unutmayın!” İki arkadaşına gösterdi."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Sarp: “Hiç olmamış, boş ver.”",
+      "Nehir: “Başlık merak uyandırıyor. Ama saat yazmıyor, çünkü yalnız ‘cuma’ demişsin. Altına saati ekleyebilirsin.”"
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Umut, Sarp'ın sözünden sonra ne yapacağını bilemedi. Nehir'inkinden sonra iki dakikada saati ekledi. Nehir afişin iyi yanını söylemiş, eksiği göstermiş, nedenini açıklamış, yol önermişti."
+    },
+    {
+     "t": "p",
+     "m": "Kibarlık eksiği saklamak değildir. Nehir eksiği açıkça söyledi, ama Umut'a değil afişe konuştu."
+    }
+   ],
+   "soru": {
+    "s": "Sarp'ın sözünün en büyük eksiği nedir?",
+    "sec": [
+     "Gerekçesinin bulunmaması",
+     "Çok uzun olması",
+     "Afişi övmesi"
+    ],
+    "a": "“Hiç olmamış” bir yargıdır, ama nedenini ve çözümünü söylemez. Bu yüzden yol göstermez."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "İngiltere'den: Görüşünü savun, kibarca karşı çık",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İngiltere'nin programında 5. ve 6. yıl öğrencileri okudukları hakkında görüşlerini gerekçeyle savunur, başkasının düşüncesine kibarca karşı çıkar. Biz de bir kitap tartışması kuralım."
+    },
+    {
+     "t": "ornek",
+     "m": "Ada: “Hikâyenin sonu kötüydü, çünkü kayıp köpek bulunmuyor.”\nBora: “Seni anlıyorum, son üzücü. Ama bence yerinde. Çünkü yazar baştan beri her şeyin planladığımız gibi gitmediğini anlatıyor.”"
+    },
+    {
+     "t": "p",
+     "m": "Bora önce Ada'yı dinlediğini gösterdi, sonra metne dayandı. “Saçmalama!” demedi. İki görüş de gerekçeli olduğu için ikisi de dinlenmeye değer."
+    },
+    {
+     "t": "ipucu",
+     "m": "Cebinde üç kalıp bulunsun: “Haklı olduğun bir yan var, ...”, “Ben farklı düşünüyorum, çünkü ...”, “Metinde şöyle yazıyor: ...”"
+    }
+   ],
+   "soru": {
+    "s": "Hangi söz bir düşünceye kibarca **karşı çıkar**?",
+    "sec": [
+     "Ben farklı düşünüyorum, çünkü kahraman sonunda özür diliyor.",
+     "Çok haklısın, aynı şeyi ben de düşündüm.",
+     "Sen zaten hiçbir hikâyeyi anlamazsın."
+    ],
+    "a": "“Farklı düşünüyorum, çünkü” sözü görüşü gerekçesiyle ve saygıyla söyler. “Haklısın” katılmaktır, “anlamazsın” ise kişiye yöneliktir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden ölçüt kullanırız? Ölçüt yoksa değerlendirme beğeniye döner. Biri “güzel”, öteki “sıkıcı” der, konuşma orada biter. “Başlık içeriğe uyuyor mu?” diye sorarsak ikimiz de metne bakarız. Ölçüt, farklı zevkteki insanların aynı masada konuşmasını sağlar.",
+  "Bir metni beğenmemekle onu zayıf bulmak aynı şey değildir. Balıklar ilgini çekmeyebilir. Yine de balıkları anlatan yazı açık, doğru ve düzenli olabilir. İyi bir okur “Konusu ilgimi çekmedi, ama örnekleri çok açıktı.” diyebilen okurdur.",
+  "Çözüm üretirken ilk gelen fikirle yetinme. İlk fikir genellikle herkesin aklına gelendir. Üç dört fikir yazıp sonra ölçütlerle elemek daha iyi sonuç verir. Önce çoğalt, sonra seç. İkisini aynı anda yapmak güzel fikirleri daha doğmadan susturabilir.",
+  "Eleştiri almak da bir beceridir. Yazına gelen yorumu iki kutuya ayır: Metne yönelik olan, gerekçesi olan yorumları sakla. Yalnız kırıcı olanları bırak. Pek çok yazar, kitabını yayımlamadan önce güvendiği okurlara verir ve onların sorularıyla metni yeniden yazar."
+ ],
+ "ornekler": [
+  {
+   "soru": "Metin, gece gökyüzünde yıldızların neden göz kırpar gibi göründüğünü anlatıyor. “Gökyüzü” ve “Yıldızlar Neden Göz Kırpar?” başlıklarından hangisi uygundur?",
+   "adimlar": [
+    "Metnin bütünü tek soruya cevap veriyor: Yıldızlar neden göz kırpar gibi görünür?",
+    "“Gökyüzü” çok geniş. Bulut, Ay, kuş hepsini kapsar.",
+    "İkinci başlık konuyu tam karşılar ve merak uyandırır."
+   ],
+   "sonuc": "“Yıldızlar Neden Göz Kırpar?” uygundur."
+  },
+  {
+   "soru": "“Yazın kötü.” eleştirisini yapıcı hâle getir. Yazıda örnek yok, ama dili açık.",
+   "adimlar": [
+    "Güçlü yanı söyle: Dilin açık.",
+    "Eksiği göster: Örnek yok.",
+    "Nedenini ekle: Örnek olmayınca düşünce havada kalıyor.",
+    "Öneri ver: Bir örnek ekle."
+   ],
+   "sonuc": "“Yazının dili çok açık. Örnek olmadığı için düşünce biraz havada kalmış. Bir örnek eklersen güçlenir.”"
+  },
+  {
+   "soru": "Metin: “Sınıfımız çok gürültülü. Çünkü sıraların ayaklarında lastik yok, her kıpırtıda gıcırdıyor. Öğretmenimiz kıpırdamamamızı istiyor.” Metindekinden **farklı** bir çözüm üret.",
+   "adimlar": [
+    "Sorun: gürültü. Metindeki neden: lastiksiz sıra ayakları.",
+    "Metindeki çözüm: kıpırdamamak. Bunu yinelemeyeceğiz.",
+    "Nedene dokunan bir yol düşün: ayaklara yumuşak bir şey geçirmek.",
+    "Yapılabilir mi? Eski tenis topu ya da keçe bulunabilir."
+   ],
+   "sonuc": "Sıra ayaklarına keçe ya da kesilmiş eski tenis topu takılabilir. Öneri hem yeni hem de nedene yöneliktir."
+  },
+  {
+   "soru": "Kitap kulübünde Eda “Bu hikâye gerçekçi değil, çünkü bir kedi konuşuyor.” dedi. Hikâye ise bir masal. Eda'nın eleştirisini değerlendir.",
+   "adimlar": [
+    "Görüş: Gerçekçi değil. Gerekçe: Kedi konuşuyor. Yani gerekçe var.",
+    "Ölçüt metnin türüne uygun mu? Masalda olağanüstü olaylar beklenir.",
+    "Öyleyse “gerçekçilik” bu metin için yerinde bir ölçüt değildir.",
+    "Daha uygun ölçüt: Kedinin sözleri olayı ilerletiyor mu?"
+   ],
+   "sonuc": "Eda gerekçe göstermiş, ama ölçütü türe uymuyor. Masal, masalın özelliklerine göre değerlendirilmelidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Eleştirmek, kusur bulmaktır.",
+   "dogru": "Eleştiri güçlü yanı da söyler. “Betimlemelerin canlı, çünkü kokuyu bile duydum.” cümlesi olumlu bir eleştiridir."
+  },
+  {
+   "yanlis": "Beğendim ya da beğenmedim demek değerlendirmedir.",
+   "dogru": "Bu yalnız duyguyu bildirir. Değerlendirmede ölçüt ve gerekçe bulunur."
+  },
+  {
+   "yanlis": "Başlık dikkat çekiyorsa yeterlidir.",
+   "dogru": "Başlık içerikle de uyuşmalıdır. Metinde hiç olmayan bir şeyi söyleyen başlık okuru yanıltır."
+  },
+  {
+   "yanlis": "Yeni çözüm üretmek, yazarınkini başka sözcüklerle yazmaktır.",
+   "dogru": "Yeni çözüm farklı bir yol önerir. “Daha çok görevli gelsin.” ile “Temizlikçi sayısı artsın.” aynı çözümdür."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Bir metni değerlendirirken sorduğumuz “Başlık içeriği karşılıyor mu?” sorusu nedir?",
+   "sec": [
+    "Bir ölçüt",
+    "Bir özet",
+    "Bir çözüm",
+    "Bir örnek"
+   ],
+   "a": "Ölçüt, metne bakarken kullandığımız sorudur. Herkes aynı soruyla metne dönebilir."
+  },
+  {
+   "s": "Hangi cümlede yalnız beğeni değil, **gerekçe** de vardır?",
+   "sec": [
+    "Yazıyı sevdim, çünkü örnekleri anlaşılır.",
+    "Yazı bence bu yılın en güzel yazısı.",
+    "Yazıyı baştan sona iki kez okudum.",
+    "Yazıyı hiç sevmedim, çok sıkıldım."
+   ],
+   "a": "“Çünkü” ile beğeninin nedeni metne dayandırılmış. Sıkılmak bir duygudur, metindeki nedeni söylenmemiş."
+  },
+  {
+   "s": "Eleştiri hangisine yöneltilmelidir?",
+   "sec": [
+    "Yazıya",
+    "Yazarın görünüşüne",
+    "Yazarın ailesine",
+    "Yazarın okuluna"
+   ],
+   "a": "Yapıcı eleştiri kişiyi değil, ortaya konan işi değerlendirir."
+  },
+  {
+   "s": "Metin, arıların yönlerini nasıl bulduğunu anlatıyor. En uygun başlık hangisidir?",
+   "sec": [
+    "Arılar Yolunu Nasıl Bulur?",
+    "Bal Kavanozu",
+    "Hayvanlar Dünyası",
+    "Bahçemizdeki Çiçekler"
+   ],
+   "a": "Başlık metnin bütününü karşılamalı. “Hayvanlar Dünyası” çok geniştir, ötekiler başka konudur."
+  },
+  {
+   "s": "“Okulumuzun musluğu gün boyu damlıyor.” sorununa **nedenine yönelik** çözüm hangisidir?",
+   "sec": [
+    "Musluğun contasını yeniletmek",
+    "Damlayan suyun sesini dinlemek",
+    "Yerdeki suyu her gün silmek",
+    "Musluğun fotoğrafını çekmek"
+   ],
+   "a": "Conta, suyu tutan parçadır. Yeri silmek yalnız sonucu temizler, musluk damlamayı sürdürür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚰 💧 💧 💧"
+   }
+  },
+  {
+   "s": "Şemada yapıcı eleştirinin adımları var. “?” yerine hangisi gelmelidir?",
+   "sec": [
+    "Nedenini açıkla",
+    "Yazıyı yırt",
+    "Konuyu değiştir",
+    "Başkasına şikâyet et"
+   ],
+   "a": "Eksik gösterildikten sonra “çünkü” ile nedeni söylenir, ardından öneri verilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "İyi yanı söyle",
+     "Eksiği göster",
+     "?",
+     "Öneri ver"
+    ]
+   }
+  },
+  {
+   "s": "“Şiirinde deniz sesini duyar gibi oldum, çünkü ‘hışırdayan köpük’ demişsin.” cümlesi ne tür bir sözdür?",
+   "sec": [
+    "Gerekçeli olumlu eleştiri",
+    "Gerekçesiz olumsuz eleştiri",
+    "Soruna çözüm önerisi",
+    "Metnin kısa özeti"
+   ],
+   "a": "İyi yan söylenmiş, kanıtı metinden gösterilmiş. Eleştiri olumlu da olabilir."
+  },
+  {
+   "s": "Bir metinde sorun: “Kütüphanede aranan kitap bulunamıyor.” Neden: “Kitaplar karışık diziliyor.” Yazarın çözümü: “Kitapları konularına göre dizmek.” Hangisi **farklı** bir çözümdür?",
+   "sec": [
+    "Raflara renkli harf etiketleri yapıştırmak",
+    "Aynı konudaki kitapları bir araya koymak",
+    "Kitapları konu konu yerleştirmek",
+    "Kitapları konularına ayırarak dizmek"
+   ],
+   "a": "Öbür üç öneri yazarın çözümünü başka sözle yineler. Harf etiketi ise yeni bir yoldur."
+  },
+  {
+   "s": "“Kayıp Anahtar”\n“Sokağımızda kırk yıllık bir çınar var. Yazın altında dondurma yeriz. Geçen ay belediye yol genişletmek için çınarı işaretledi. Komşular toplandı, imza topladı. Çınar yerinde kaldı.”\nBu metnin başlığı için hangi değerlendirme doğrudur?",
+   "sec": [
+    "İçerikle ilgisizdir, “Çınarı Koruyan Sokak” daha uygundur.",
+    "Metnin ana olayını verir, değiştirilmesi gerekmez.",
+    "Konuya uygun ama çok geniştir, “Anahtar” yeterlidir.",
+    "Yalnız bir ayrıntıyı verir, “Dondurma Zamanı” daha uygundur."
+   ],
+   "a": "Metinde anahtar geçmiyor. Olay, çınarın korunmasıdır. “Dondurma Zamanı” da yalnız bir ayrıntıyı karşılar.",
+   "zor": true
+  },
+  {
+   "s": "Aynı yazıya dört yorum yapıldı. Yazı doğru bilgiler veriyor, ama hiç örnek içermiyor.\nHangi yorum yazarın metni **geliştirmesine** en çok yardım eder?",
+   "sec": [
+    "“Bilgilerin açık. Bir örnek eklersen düşüncen gözümde canlanır.”",
+    "“Bilgilerin açık. Eline sağlık, bence hiçbir şeyi değiştirme.”",
+    "“Bu konu bana göre değil, başka bir şey yazsaydın keşke.”",
+    "“Örnek vermeyi bilmiyorsun, zaten hep böyle yapıyorsun.”"
+   ],
+   "a": "Doğru yorum iyi yanı söylüyor, eksiği gösteriyor ve öneri veriyor. “Zaten hep böyle yapıyorsun” sözü ise kişiye yöneliktir.",
+   "zor": true
+  },
+  {
+   "s": "Metin: “Mahalle kütüphanesi akşam beşte kapanıyor. Anne babalar işten altıda çıkıyor. Bu yüzden küçük çocuklar kütüphaneye gidemiyor. Yazar, ‘Evde daha çok kitap alınmalı.’ diyor.”\nAşağıdakilerden hangisi sorunun **metindeki nedenine** yönelen yeni bir çözümdür?",
+   "sec": [
+    "Kütüphaneyi haftada bir gün sekize kadar açık tutmak",
+    "Kütüphaneye daha parlak lambalar taktırmak",
+    "Her eve bir kitap alma parası dağıtmak",
+    "Kütüphaneye daha çok bilgisayar koymak"
+   ],
+   "a": "Neden, kapanış saatinin erken olmasıdır. Saati uzatmak buna dokunur. Para dağıtmak yazarın çözümünün benzeridir.",
+   "zor": true
+  },
+  {
+   "s": "Grafiğe göre bir yazı dört ölçütte 5 üzerinden puan aldı. Yazar yalnız **bir** şeyi düzeltecek. Metnin en çok hangisine ihtiyacı var?",
+   "sec": [
+    "İçeriğe uygun bir başlık",
+    "Daha açık cümleler",
+    "Daha doğru bilgiler",
+    "Konuya bağlı paragraflar"
+   ],
+   "a": "En düşük puan başlıktadır. Öteki ölçütler 4 ve 5 puan almış.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Yazının puanları (5 üzerinden)",
+    "veri": [
+     [
+      "Başlık uyumu",
+      1
+     ],
+     [
+      "Açıklık",
+      4
+     ],
+     [
+      "Doğruluk",
+      5
+     ],
+     [
+      "Bütünlük",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Başlığın çok **geniş** olması ne demektir?",
+   "sec": [
+    "Metnin konusundan fazlasını kapsaması",
+    "Çok uzun sözcüklerden oluşması",
+    "Büyük harflerle yazılmış olması",
+    "Yalnız bir ayrıntıyı göstermesi"
+   ],
+   "a": "Örneğin yalnız kedileri anlatan yazıya “Hayvanlar” demek başlığı geniş tutar. Tek ayrıntıyı gösteren başlık ise dardır."
+  },
+  {
+   "s": "Hangi söz **yazarı değil yazıyı** değerlendirir?",
+   "sec": [
+    "İkinci paragraf konudan uzaklaşmış.",
+    "Sen bu yazma işini beceremezsin.",
+    "Sen yazarken hep acele ediyorsun.",
+    "Senin yazın hiç gelişmez."
+   ],
+   "a": "“İkinci paragraf” diyen söz metindeki belli bir yeri gösterir. Ötekiler kişiyi yargılar."
+  },
+  {
+   "s": "“Bence hikâyenin sonu aceleye gelmiş, çünkü ____” Cümleyi hangisi iyi bir gerekçeyle tamamlar?",
+   "sec": [
+    "sorunun nasıl çözüldüğü anlatılmamış.",
+    "ben uzun hikâyeleri hiç okumam.",
+    "kitabın kapağı mavi renkteymiş.",
+    "arkadaşım da öyle düşünüyormuş."
+   ],
+   "a": "Gerekçe metne dayanmalı. Sorunun çözülme biçiminin eksik olması acele yazıldığını gösterir."
+  },
+  {
+   "s": "“Hava durumuna baktım, yarın yağmur yağacakmış. Elma kırmızıdır. Yağmurluk almalıyım.” Bu metin hangi ölçütte zayıftır?",
+   "sec": [
+    "Bütünlük",
+    "Yazının uzunluğu",
+    "Başlığın rengi",
+    "Yazarın yaşı"
+   ],
+   "a": "“Elma kırmızıdır.” cümlesinin yağmurla ilgisi yok. Cümleler aynı konuda toplanmıyor."
+  },
+  {
+   "s": "Servis aracında emniyet kemerini takmayan öğrenciler var. Nedeni: Kemerler koltuğun arkasına sıkışmış. Hangi öneri nedene yöneliktir?",
+   "sec": [
+    "Kemerleri sıkıştığı yerden çıkarıp düzenlemek",
+    "Kemer takmayanların adını okumak",
+    "Servisin camlarını temizletmek",
+    "Servisin kalkış saatini değiştirmek"
+   ],
+   "a": "Kemer sıkıştığı için takılamıyor. Kemer erişilir olunca neden ortadan kalkar."
+  },
+  {
+   "s": "Sorun ağacına bakıp hangi çözüm **köke** yöneliktir?",
+   "sec": [
+    "Bahçeye geniş saçaklı bir bekleme yeri yapmak",
+    "Islanan defterleri kaloriferde kurutmak",
+    "Yeni defter alacak öğrencilere para vermek",
+    "Defterlerin ıslandığını tutanağa yazmak"
+   ],
+   "a": "Kök, yağmurdan korunacak yer olmamasıdır. Kurutmak ve yeni defter almak sonuçla uğraşır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Kök: Bekleme yerinin üstü açık",
+     "Gövde: Öğrenciler yağmurda ıslanıyor",
+     "Dal: Defterler ıslanıyor"
+    ]
+   }
+  },
+  {
+   "s": "“Yapılabilir mi?” ölçütüne göre bir sınıfın hangi önerisi **elenir**?",
+   "sec": [
+    "Okulu bir gecede başka bir şehre taşımak",
+    "Sınıfa geri dönüşüm kutusu koymak",
+    "Haftada bir gün bitki sulamak",
+    "Kitap değişim rafı kurmak"
+   ],
+   "a": "Okulu bir gecede taşımak eldeki olanaklarla yapılamaz. Ötekiler sınıfın başarabileceği işlerdir."
+  },
+  {
+   "s": "Eren, Nil'in düşüncesine katılmıyor. Hangi söz hem karşı çıkar hem saygılıdır?",
+   "sec": [
+    "“Seni anlıyorum, ama metinde tersi yazıyor.”",
+    "“Yanılıyorsun, konuşmayı bırak artık.”",
+    "“Haklısın, ben de aynen öyle düşünüyorum.”",
+    "“Fikrin yok ki, boşuna söz alıyorsun.”"
+   ],
+   "a": "“Seni anlıyorum” sözü karşısındakini dinlediğini gösterir ve metne dayanır. “Haklısın” karşı çıkma değildir."
+  },
+  {
+   "s": "Film kulübünde tartışma:\nAda: “Filmi beğenmedim.”\nCan: “Film zayıftı, çünkü kahramanın neden yalan söylediği hiç açıklanmıyor.”\nSu: “Film kötü, çünkü salonda patlamış mısır yoktu.”\nMert: “Film iyi, çünkü babam öyle dedi.”\nFilmin içeriğini gerekçeyle değerlendiren kimdir?",
+   "sec": [
+    "Can",
+    "Ada",
+    "Su",
+    "Mert"
+   ],
+   "a": "Can, filmin içinden bir eksik gösteriyor. Su'nun gerekçesi salonla, Mert'inki babasının görüşüyle ilgilidir.",
+   "zor": true
+  },
+  {
+   "s": "Metin: “Mert'in köyünde telefon çekmiyor. Acil durumda doktora ulaşmak zor. Yazar ‘Köye baz istasyonu kurulmalı.’ diyor. Kurulması iki yıl sürecek. Köyde bir okul, okulda nöbetçi bir bekçi var.”\nİki yıl boyunca işe yarayacak, metindeki olanaklara en uygun **ek çözüm** hangisidir?",
+   "sec": [
+    "Okula, bekçinin kullanabileceği bir telsiz koymak",
+    "Baz istasyonunun kurulmasını sessizce beklemek",
+    "Köyde herkese son model telefon dağıtmak",
+    "Okulu kapatıp bekçiyi başka köye göndermek"
+   ],
+   "a": "Telefon çekmediği için yeni telefon işe yaramaz. Metinde nöbetçi bekçi var, telsiz bu olanağı kullanır.",
+   "zor": true
+  },
+  {
+   "s": "Bir eleştiri yazısı: “(1) ‘Son Yaprak Düşünce’ adlı hikâyeyi okudum. (2) Kahramanın suskunluğu çok iyi anlatılmış, pencereye dokunuşu bile üzüntüsünü gösteriyor. (3) Yazarın soyadı uzunmuş. (4) Sondaki mektup ise yarım kalmış, kime yazıldığı belli değil.”\nHangi cümle eleştiriye **katkı sağlamaz**?",
+   "sec": [
+    "3. cümle",
+    "1. cümle",
+    "2. cümle",
+    "4. cümle"
+   ],
+   "a": "Yazarın soyadının uzunluğu hikâyenin değeriyle ilgili değildir. 1 metni tanıtır, 2 güçlü yanı, 4 eksiği gösterir.",
+   "zor": true
+  },
+  {
+   "s": "İki çözüm karşılaştırılıyor. Sorun: “Yemekhanede çok ekmek israf ediliyor, çünkü dilimler çok büyük.”\nI. Ekmekleri küçük dilimlere ayırmak\nII. Artan ekmekleri kuşlara götürmek\nHangi değerlendirme doğrudur?",
+   "sec": [
+    "I nedene yöneliktir, II yalnız artanı kullanır.",
+    "II nedene yöneliktir, I yalnız artanı kullanır.",
+    "İkisi de ekmeğin büyük kesilme nedenini artırır.",
+    "İkisi de sorunla ilgisiz olduğu için elenir."
+   ],
+   "a": "İsraf büyük dilimden doğuyor. Küçük dilim nedeni değiştirir. II iyi niyetlidir, ama dilimler yine artar.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Dilimler çok büyük",
+     "Ekmek yarım kalıyor",
+     "Kalan ekmek israf ediliyor"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Aşağıdakilerden hangisi değerlendirme için **uygun bir ölçüt değildir**?",
+   "sec": [
+    "Yazarın saç rengi",
+    "Bilgilerin doğruluğu",
+    "Başlığın uygunluğu",
+    "Cümlelerin açıklığı"
+   ],
+   "a": "Saç rengi metnin niteliği hakkında bir şey söylemez. Ötekiler metnin içinde denetlenebilir."
+  },
+  {
+   "s": "Metnin tümü bir köydeki hasat şenliğini anlatıyor. “Davulcu” başlığı neden dar kalır?",
+   "sec": [
+    "Şenliğin yalnız bir parçasını karşıladığı için",
+    "Tek sözcükten oluşan bir ad olduğu için",
+    "Şenlikte davul hiç çalınmadığı için",
+    "Okurda merak uyandırmayı başardığı için"
+   ],
+   "a": "Davulcu şenlikte bir kişidir. Başlık bütün şenliği karşılamalıdır. Tek sözcük olması kusur sayılmaz."
+  },
+  {
+   "s": "“Güzel olmuş.” diyen birine hangi soru sorulursa sözü **gerekçeli** hâle gelebilir?",
+   "sec": [
+    "Hangi yanını, neden beğendin?",
+    "Kaç dakikada okudun?",
+    "Başka kim okudu?",
+    "Yazı kaç sayfaydı?"
+   ],
+   "a": "“Neden” sorusu görüşün dayanağını ister. Öteki sorular görüşü açıklamaz."
+  },
+  {
+   "s": "Bir çözüm yeni bir soruna yol açıyorsa ne yapılmalıdır?",
+   "sec": [
+    "Çözüm yeniden düşünülmelidir.",
+    "Çözüm gizlice uygulanmalıdır.",
+    "Sorunun adı değiştirilmelidir.",
+    "Yeni sorun görmezden gelinmelidir."
+   ],
+   "a": "İyi çözüm bir sorunu giderirken başkasını doğurmamalıdır. Önerinin sonuçları da düşünülür."
+  },
+  {
+   "s": "“Okul dergimiz geç çıkıyor, çünkü yazılar son gün teslim ediliyor.” Hangi öneri **metindeki nedene** yöneliktir?",
+   "sec": [
+    "Yazılar için bir hafta önceye teslim günü koymak",
+    "Derginin kapağını daha parlak kâğıda basmak",
+    "Dergiyi daha az sayıda öğrenciye dağıtmak",
+    "Derginin adını sınıfça yeniden belirlemek"
+   ],
+   "a": "Gecikme son günde toplanan yazılardan doğuyor. Erken teslim günü bu nedeni değiştirir."
+  },
+  {
+   "s": "Pasta grafiğinde bir yazıya gelen 20 yorumun türü var. Yazar metnini düzeltirken en çok hangi gruptaki yorumlardan yararlanır?",
+   "sec": [
+    "Gerekçeli öneri",
+    "Yalnız övgü",
+    "Yalnız yergi",
+    "Konu dışı söz"
+   ],
+   "a": "Gerekçeli öneri neyin, neden değişeceğini söyler. Sayısının az olması değerini düşürmez.",
+   "r": {
+    "tur": "pasta",
+    "baslik": "20 yorumun türü",
+    "veri": [
+     [
+      "Yalnız övgü",
+      9
+     ],
+     [
+      "Yalnız yergi",
+      4
+     ],
+     [
+      "Konu dışı söz",
+      4
+     ],
+     [
+      "Gerekçeli öneri",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "s": "“Yağmur Suyu Deposu” başlıklı metin şu cümlelerle sürüyor: “Yağmur suyu çatıdan boruyla depoya iner. Depodaki su bahçeyi sular.” Başlık için ne denir?",
+   "sec": [
+    "İçeriğe uygundur, çünkü metin depoyu anlatıyor.",
+    "İçeriğe uymaz, çünkü metinde su geçmiyor.",
+    "Çok geniştir, çünkü bütün mevsimleri kapsar.",
+    "Çok dardır, çünkü yalnız boruyu karşılıyor."
+   ],
+   "a": "Metin suyun depoya gelişini ve kullanılışını anlatır. Başlık bunu tam karşılar."
+  },
+  {
+   "s": "Hangi cümle kanıtı **metinden** almıştır?",
+   "sec": [
+    "Yazar çok araştırmış, dört ayrı köyde yapılan ölçümleri yazmış.",
+    "Yazar çok araştırmış, çünkü gözlük takan biriymiş.",
+    "Yazar çok araştırmış, öyle olduğunu hissettim.",
+    "Yazar çok araştırmış, kitabın sayfaları kalın."
+   ],
+   "a": "Dört köydeki ölçümler metinde görülebilir. Öbür gerekçeler tahmin, duygu ya da kâğıtla ilgilidir."
+  },
+  {
+   "s": "Metin: “Parkta kaydırağın altı toprak. Yağmurdan sonra çamur oluyor, çocuklar ayakkabıları kirlenince oynamıyor. Yazar ‘Kaydırak kaldırılsın.’ diyor.”\nYazarın çözümü için en iyi eleştiri ve öneri hangisidir?",
+   "sec": [
+    "Kaydırak gidince oyun da biter. Altına yumuşak kauçuk zemin döşenebilir.",
+    "Kaydırak gitmeli, çünkü çamur yağmurdan sonra kuruyor.",
+    "Yazar haklı. Parkta kaydıraktan başka hiçbir şey sevilmiyor.",
+    "Çocuklar zaten oynamıyor. Kaydırağın rengi değiştirilebilir."
+   ],
+   "a": "Sorun çamurdur, kaydırak değil. Kauçuk zemin çamuru önler, oyun da sürer.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Yağmur yağar",
+     "Kaydırağın altı çamur olur",
+     "Ayakkabılar kirlenir",
+     "Çocuklar oynamaz"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir sınıfın metindeki soruna bulduğu dört çözümün ölçüt puanlarını gösteriyor. Puanlar yapılabilirlik ve nedene yönelme puanlarının toplamıdır. Sınıf “en yüksek puanlıyı seçelim” kuralını koydu. Ancak “Robot temizlikçi”nin yapılabilirlik puanı 0. Kural: **0 alan öneri elenir.** Hangisi seçilir?",
+   "sec": [
+    "Kapaklı kutu",
+    "Robot temizlikçi",
+    "Uyarı tabelası",
+    "Gönüllü ekip"
+   ],
+   "a": "Robot 0 aldığı için elenir. Kalanlar içinde en yüksek toplam 8 ile kapaklı kutudadır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Çözümlerin toplam puanı",
+    "veri": [
+     [
+      "Robot temizlikçi",
+      9
+     ],
+     [
+      "Kapaklı kutu",
+      8
+     ],
+     [
+      "Uyarı tabelası",
+      5
+     ],
+     [
+      "Gönüllü ekip",
+      6
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Deniz'in kitap yorumu: “Bu kitabı okumayın. Kapakta gemi var, ama hikâye çölde geçiyor. Ayrıca kahramanın adı benim komşumun adı.”\nDeniz'in **geçerli** sayılabilecek eleştirisi hangisidir?",
+   "sec": [
+    "Kapak resminin içerikle uyuşmaması",
+    "Kahramanın adının komşusuyla aynı olması",
+    "Hikâyenin çöl gibi bir yerde geçmesi",
+    "Kitabın Deniz'e önceden armağan edilmesi"
+   ],
+   "a": "Kapak da başlık gibi içeriğe uymalıdır, okuru yanıltmamalıdır. Komşunun adı metnin niteliğiyle ilgisizdir.",
+   "zor": true
+  },
+  {
+   "s": "Metin: “Sınıf bitkileri tatilde kurudu. Çünkü iki hafta kimse okulda yoktu. Yazarın çözümü: Bitkileri öğrenciler evine götürsün.”\nOkurlardan biri “Bizim evimizde yer yok.” dedi. Yazarın çözümünden **farklı** ve bu okura da uyan öneri hangisidir?",
+   "sec": [
+    "Saksılara damla damla su veren şişeler yerleştirmek",
+    "Bitkileri öğrencilerin evlerine eşit paylaştırmak",
+    "Bitkileri en çok seven öğrencinin evine bırakmak",
+    "Bitkileri okula en yakın eve taşıyıp toplamak"
+   ],
+   "a": "Öbür üç öneri de bitkiyi eve götürür, yani yazarınkinin benzeridir. Damlatan şişe okulda da işler.",
+   "zor": true
+  },
+  {
+   "s": "Yapıcı eleştiride hangisi **bulunmaz**?",
+   "sec": [
+    "Alay",
+    "Gerekçe",
+    "Öneri",
+    "Örnek"
+   ],
+   "a": "Alay kişiyi incitir, metni geliştirmez. Öteki üçü yazana yol gösterir."
+  },
+  {
+   "s": "“Dağ bisikleti kullanırken güvenlik” konulu metne hangi başlık **en dar** kalır?",
+   "sec": [
+    "Kask Kayışı",
+    "Dağ Bisikletinde Güvenlik",
+    "Bisiklet",
+    "Spor"
+   ],
+   "a": "Kask kayışı güvenliğin tek bir ayrıntısıdır. “Bisiklet” ve “Spor” ise fazla geniştir."
+  },
+  {
+   "s": "Metindeki sorun “Köy yolunda karanlıkta yürümek zor.” Hangi öneri sorunla **ilgisizdir**?",
+   "sec": [
+    "Yola tatlı satan bir büfe açmak",
+    "Yola güneş enerjili lamba dikmek",
+    "Yol kenarını yansıtıcıyla belirlemek",
+    "Yürüyenlere el feneri vermek"
+   ],
+   "a": "Sorun ışıktır. Büfe karanlığı azaltmak için önerilmiş bir yol değildir."
+  },
+  {
+   "s": "Elif, Arda'nın yazısında bir bilgi yanlışı buldu. En yapıcı söz hangisidir?",
+   "sec": [
+    "“Tarih yanlış yazılmış, ansiklopediden birlikte bakalım mı?”",
+    "“Bu yanlışı herkese göstereceğim, çok komik.”",
+    "“Yanlış var ama söylemeyeyim, sen bul.”",
+    "“Bence bilgiler önemli değil, böyle kalsın.”"
+   ],
+   "a": "Elif yanlışı açıkça söylüyor ve düzeltmek için bir yol öneriyor."
+  },
+  {
+   "s": "“Kitap, konuyu çocukların anlayacağı sözcüklerle anlatıyor.” Bu değerlendirme hangi ölçüte aittir?",
+   "sec": [
+    "Dilin açıklığı",
+    "Başlığın kısalığı",
+    "Olayların sırası",
+    "Resimlerin sayısı"
+   ],
+   "a": "Anlaşılır sözcük kullanmak dille ilgilidir. Olay sırası ya da resimden söz edilmemiş."
+  },
+  {
+   "s": "👶 😭 ➡️ 📱 🔇 ➡️ 👶 😴\nBu dizide bir sorun ve çözümü anlatılıyor: “Gürültü yüzünden bebek uyanıyor.” Gösterilen çözüm hangisidir?",
+   "sec": [
+    "Telefonun sesi kapatılır.",
+    "Telefon bebeğe verilir.",
+    "Bebeğin odası boyanır.",
+    "Telefon yenisiyle değiştirilir."
+   ],
+   "a": "Üçüncü emoji kapatılmış sesi gösterir. Neden gürültü olduğuna göre bu çözüm uyar."
+  },
+  {
+   "s": "“Haberde iki tarafın da görüşüne yer verilmiş.” diyen okur metnin hangi yanını **olumlu** bulmuştur?",
+   "sec": [
+    "Konuya birden çok yönden bakmasını",
+    "Haberin kısa cümlelerle yazılmasını",
+    "Haberin başlığının merak uyandırmasını",
+    "Haberin sabah yayımlanmasını"
+   ],
+   "a": "İki tarafı dinlemek, konuyu tek yönlü anlatmamaktır. Okur bunu güçlü yan saymış."
+  },
+  {
+   "s": "Hangi ikili aynı çözümün iki ayrı söylenişidir?",
+   "sec": [
+    "“Ağaç dikelim.” – “Fidan dikip büyütelim.”",
+    "“Ağaç dikelim.” – “Tente gerelim.”",
+    "“Kutu koyalım.” – “Afiş asalım.”",
+    "“Yolu aydınlatalım.” – “Yolu kapatalım.”"
+   ],
+   "a": "Ağaç dikmek ve fidan dikip büyütmek aynı yoldur. Ötekilerde iki ayrı yol var."
+  },
+  {
+   "s": "Metin: “Okul gezisinde kaybolan Yusuf'u iki saat aradık. Çünkü toplanma yerini kimse ona söylememişti. Yazar ‘Geziye daha az öğrenci gitsin.’ diyor.”\nÜç öneri geldi:\nI. Geziden önce toplanma yerini herkese yazılı vermek\nII. Öğrencileri ikişerli eşleştirip eşlere toplanma yerini anlatmak\nIII. Geziyi yağmurlu bir günde yapmak\nMetindeki nedene yönelen öneriler hangileridir?",
+   "sec": [
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I ve III"
+   ],
+   "a": "Neden, yerin söylenmemesidir. I ve II bilgiyi Yusuf'a ulaştırır. Havanın bununla ilgisi yoktur.",
+   "zor": true
+  },
+  {
+   "s": "Nazlı'nın eleştirisi: “‘Kuyunun Sırrı’ hikâyesinde sır, daha ikinci sayfada söylendiği için merakım bitti. Yazar sırrı sona saklasaydı heyecan sürerdi. Yine de kuyunun betimlemesi çok canlıydı.”\nBu eleştiri için hangisi **söylenemez**?",
+   "sec": [
+    "Yargılar gerekçesiz bırakılmıştır.",
+    "Olumlu bir yan da belirtilmiştir.",
+    "Yazara bir öneride bulunulmuştur.",
+    "Hikâyenin kurgusu değerlendirilmiştir."
+   ],
+   "a": "“Söylendiği için merakım bitti” bir gerekçedir. Ayrıca öneri ve olumlu yan da var.",
+   "zor": true
+  },
+  {
+   "s": "Haber: “Sahilde her yaz martılar çöp poşetlerini deliyor. Belediye poşetlerin daha kalınını kullanmaya başladı. Martılar onları da deldi.”\nBir öğrenci “Bu deneme bize şunu gösteriyor: ____” diye yazacak. Boşluğa en uygun düşünce ve yeni yol hangisidir?",
+   "sec": [
+    "Poşet değişse de çöp ortada kalıyor; kapaklı kutu denenmeli.",
+    "Kalın poşet işe yaradı; aynı poşetten daha çok alınmalı.",
+    "Martılar poşeti deliyor; çöpler geceleri sahile dökülmeli.",
+    "Poşetin rengi sorun olmuş; haberde rengi de yazılmalıydı."
+   ],
+   "a": "Kalın poşet denenmiş ve olmamış. Martıların ulaşamayacağı kapaklı kutu farklı bir yoldur.",
+   "zor": true
+  },
+  {
+   "s": "Başlıksız metin: “Dedem saatini hiç kurmaz. ‘Ekmek kokusu gelince altıdır.’ der. Ezan, horoz, fırın, okul zili... Ona göre mahalle kocaman bir saattir.”\nDört başlık önerisi değerlendiriliyor. Hangi öneri ve gerekçe en uygundur?",
+   "sec": [
+    "“Mahalle Saati” – metnin bütünündeki düşünceyi taşıyor.",
+    "“Ekmek” – metinde geçen bir sözcük olduğu için yeterli.",
+    "“Dedem” – kısa olduğu için metnin bütününü taşıyor.",
+    "“Horozun Ötüşü” – metnin ana düşüncesini özetliyor."
+   ],
+   "a": "Metin, mahalledeki seslerin ve kokuların saat gibi kullanıldığını anlatır. Öteki başlıklar yalnız bir parçasını gösterir.",
+   "zor": true
+  }
+ ]
+}

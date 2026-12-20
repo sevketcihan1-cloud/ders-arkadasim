@@ -1,0 +1,841 @@
+{
+ "id": "6fen-02",
+ "ad": "Güneş ve Ay Tutulmaları",
+ "simge": "🌘",
+ "ozet": "Güneş ve Ay tutulmasında kimin ortada olduğunu, gölgenin nereye düştüğünü ve neden her ay tutulma olmadığını öğreneceksin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Öğle vakti havanın birkaç dakikalığına kararması ya da parlak dolunayın yavaş yavaş gölgelenmesi... Eskiden insanlar bunlardan korkardı. Oysa ikisi de bildiğin bir olaydır: **gölge**. Işığın önüne opak bir cisim girince arkasında gölge oluşur. Uzayda bu işi Ay ve Dünya yapar."
+  },
+  {
+   "t": "p",
+   "m": "Güneş, Dünya ve Ay **aynı doğrultuya** (bir çizgi üzerine) geldiğinde birinin gölgesi öbürünün üzerine düşebilir. Bu olaya **tutulma** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Güneş tutulması"
+  },
+  {
+   "t": "p",
+   "m": "**Ay, Güneş ile Dünya'nın arasına** girer. Ay'ın gölgesi Dünya'nın küçük bir bölümüne düşer. O bölgedeki insanlar için Ay, Güneş'in önünü kapatır. Güneş tutulması yalnız **yeni ay** evresinde ve **gündüz** olan yerlerden görülür."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "tutulma",
+    "ad": "gunes"
+   },
+   "alt": "Güneş tutulması: Ay ortada, gölgesi Dünya'nın küçük bir bölümüne düşer. Boyutlar ve uzaklıklar ölçekli değildir."
+  },
+  {
+   "t": "p",
+   "m": "Ay küçük olduğu için gölgesi de Dünya'nın tamamını örtmez. Gölgenin tam ortasında kalan dar bölgede Güneş bütünüyle kapanır: **tam tutulma**. Çevresindeki bölgede Güneş'in yalnız bir parçası kapanır: **parçalı tutulma**. Daha uzaktaki yerlerde tutulma hiç görülmez."
+  },
+  {
+   "t": "baslik",
+   "m": "Ay tutulması"
+  },
+  {
+   "t": "p",
+   "m": "**Dünya, Güneş ile Ay'ın arasına** girer. Dünya'nın gölgesi Ay'ın üzerine düşer. Ay kendi ışığını üretmediği, Güneş ışığını yansıttığı için gölgede kalınca kararır. Ay tutulması yalnız **dolunay** evresinde olur. O sırada **gece** olan ve Ay'ı görebilen her yerden izlenebilir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "tutulma",
+    "ad": "ay"
+   },
+   "alt": "Ay tutulması: Dünya ortada, Ay onun gölgesine girer. Boyutlar ve uzaklıklar ölçekli değildir."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Özellik",
+    "Güneş tutulması",
+    "Ay tutulması"
+   ],
+   "sat": [
+    [
+     "Ortadaki",
+     "Ay",
+     "Dünya"
+    ],
+    [
+     "Kimin gölgesi?",
+     "Ay'ın",
+     "Dünya'nın"
+    ],
+    [
+     "Gölge nereye düşer?",
+     "Dünya'ya",
+     "Ay'a"
+    ],
+    [
+     "Ay'ın evresi",
+     "yeni ay",
+     "dolunay"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Neden her ay olmaz?** Her ay bir yeni ay, bir dolunay yaşarız ama Ay'ın Dünya çevresindeki yolu, Dünya'nın Güneş çevresindeki yoluna göre **biraz eğiktir**. Ay çoğu zaman Güneş ile Dünya'yı birleştiren çizginin biraz üstünden ya da altından geçer; gölgeler boşluğa düşer. Tutulma, ancak üçü tam hizaya gelince olur."
+  },
+  {
+   "t": "ipucu",
+   "m": "Adı, **görünmez olanı** söyler: Güneş tutulmasında Güneş, Ay tutulmasında Ay kararır. Onu karartan ise hep **ortadaki** cisimdir. **Dikkat:** Güneş'e tutulma sırasında da çıplak gözle, güneş gözlüğüyle, dürbünle bakılmaz; göz kalıcı zarar görebilir. Ay tutulmasını izlemek güvenlidir."
+  },
+  {
+   "t": "ornek",
+   "m": "Azra'nın şehrinde gece yarısı dolunay kararmaya başladı. Evre dolunay, kararan Ay. Öyleyse ortadaki cisim Dünya'dır ve gördüğü olay **Ay tutulmasıdır**."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Bir karton, üç daire",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir kartona yan yana üç daire çiz: büyük sarı Güneş, orta boy mavi Dünya, küçük gri Ay. Ay'ı ayrı kes ve Dünya'nın çevresinde dönebilecek biçimde bir raptiyeyle tuttur."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "emoji",
+      "m": "☀️ ➖➖➖ 🌑 ➖ 🌍"
+     },
+     "alt": "Solda Güneş, ortada Ay, sağda Dünya aynı çizgi üzerinde"
+    },
+    {
+     "t": "p",
+     "m": "Cetvelle Güneş'in üst kenarından Ay'ın üst kenarına, alt kenarından da alt kenarına değen iki çizgi çek ve uzat. Çizgiler Ay'ın arkasında birbirine yaklaşır. Aralarını karala: Burası Ay'ın **tam gölgesi**. Ucu Dünya'ya dokunduğunda yalnız **küçük bir noktayı** örter."
+    },
+    {
+     "t": "p",
+     "m": "Şimdi Ay'ı Dünya'nın öbür yanına çevir ve aynı çizimi Dünya için yap. Dünya daha büyük olduğu için gölgesi de **büyüktür**; Ay bütünüyle içine sığar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Çizimde ne gördün?",
+      "Ne anlama gelir?"
+     ],
+     "sat": [
+      [
+       "Ay'ın gölgesi küçük",
+       "Güneş tutulması dar bir bölgeden görülür"
+      ],
+      [
+       "Dünya'nın gölgesi büyük",
+       "Ay tutulması uzun sürer"
+      ]
+     ]
+    }
+   ],
+   "soru": {
+    "s": "Çiziminde Dünya'nın gölgesi Ay'ın gölgesinden neden daha büyük çıktı?",
+    "sec": [
+     "Dünya, Ay'dan büyük olduğu için",
+     "Dünya, Güneş'e değdiği için",
+     "Ay, ışığı geçirdiği için"
+    ],
+    "a": "Işığın önünü daha büyük bir cisim kesince arkasındaki gölge de daha büyük olur."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Sinemada öndeki şapka",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Umut sinemada. Perde pırıl pırıl. Tam o sırada öndeki adam şapkasını taktı ve Umut perdenin ortasını göremez oldu. Perde sönmedi, yalnız **önüne bir şey girdi**. Yan koltuktaki Elif ise perdeyi rahatça görüyor."
+    },
+    {
+     "t": "p",
+     "m": "Güneş tutulması da böyledir: Perde Güneş, şapka Ay, Umut ise gölgenin düştüğü yerdeki insan. Güneş sönmez. Başka şehirdeki insanlar, yani Elif'in koltuğunda oturanlar, o anda Güneş'i görmeyi sürdürür."
+    },
+    {
+     "t": "p",
+     "m": "Peki küçücük şapka koca perdeyi nasıl kapattı? Çünkü Umut'a **yakın**. Ay da Güneş'ten çok küçüktür ama bize çok daha yakındır; bu yüzden gökyüzünde ikisi hemen hemen aynı boyda görünür."
+    },
+    {
+     "t": "ipucu",
+     "m": "Ay tutulmasında ise durum başkadır: Kararan şey sahnenin **kendisidir**. Sahnenin önüne biri geçip ışığı kesmiştir; salondaki herkes kararmayı görür."
+    }
+   ],
+   "soru": {
+    "s": "Elif'in perdeyi görmeye devam etmesi neye benzer?",
+    "sec": [
+     "Gölgenin dışındaki yerlerde tutulmanın görülmemesine",
+     "Tutulma sırasında Güneş'in sönmesine",
+     "Ay'ın kendi ışığını üretmesine"
+    ],
+    "a": "Tutulma, yalnız Ay'ın gölgesinin ulaştığı yerlerden görülür. Öbür yerlerde Güneş her zamanki gibidir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kanada'dan bir fikir: Olayı canlandırarak açıkla",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kanada'nın Ontario eyaletinde, 6. sınıf fen programının 2007 baskısında Güneş, Dünya ve Ay'ın konumları **model ya da benzetimle** gösterilir, tutulmalar da buradan açıklanır. Biz şu modeli deneyelim: Bir masa lambası Güneş, orta boy bir top Dünya, pinpon topu Ay olsun."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Karanlık odada lambayı aç. Lambaya değil, **topların yüzeyine** bak.",
+      "Pinpon topunu lamba ile büyük topun arasına getir: Büyük topta küçük yuvarlak bir gölge belirir. Bu, **Güneş tutulması**.",
+      "Pinpon topunu büyük topun arkasına geçir: Küçük top gölgede kalır. Bu, **Ay tutulması**."
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi pinpon topunu aynı turda biraz **yukarıdan** geçir. Gölge büyük topun üstünden kayar, hiçbir yere düşmez. İşte çoğu ayda olan budur!"
+    },
+    {
+     "t": "p",
+     "m": "Modelini sına: “Hangi yönü gerçeğe benziyor, hangisi benzemiyor?” Lamba gerçek Güneş kadar büyük değildir ve toplar gerçekte olduğundan çok daha yakındır. Ama **sıra** ve **gölge** doğrudur."
+    }
+   ],
+   "soru": {
+    "s": "Pinpon topunu biraz yukarıdan geçirince gölge büyük topa düşmedi. Bu, neyi açıklar?",
+    "sec": [
+     "Neden her ay tutulma olmadığını",
+     "Neden Ay'ın ışık üretmediğini",
+     "Neden Dünya'nın Ay'dan büyük olduğunu"
+    ],
+    "a": "Ay'ın yolu biraz eğiktir. Çoğu ay, gölge Dünya'nın üstünden ya da altından geçer."
+   }
+  }
+ ],
+ "derin": [
+  "Ay'ın çapı Güneş'inkinin yaklaşık 400'de biridir ama Ay bize yaklaşık 400 kat daha yakındır. Bu yüzden gökyüzünde aynı boyda görünürler ve Ay, Güneş'i tam örtebilir. Ay'ın uzaklığı biraz değişir. En uzak olduğu günlerde Güneş'i tam kapatamaz, çevresinde parlak bir çember kalır. Buna **halkalı tutulma** denir.",
+  "Güneş tutulmasında tam karanlık bir yerde yalnız birkaç dakika sürer. Çünkü Ay'ın gölgesi küçüktür ve Dünya üzerinde hızla kayar. Ay tutulması ise birkaç saat sürebilir; çünkü Ay, Dünya'nın geniş gölgesinin içinden geçmek zorundadır. Tam tutulma Türkiye'den en son 29 Mart 2006'da, örneğin Antalya'dan izlendi.",
+  "Tam Ay tutulmasında Ay çoğu kez kapkara olmaz, bakır kırmızısı bir renk alır. Güneş ışığının bir bölümü Dünya'nın atmosferinden geçerken bükülür ve Ay'a kızılımsı bir ışık ulaşır. Halk arasında buna “Kanlı Ay” denir. Uğursuzlukla ya da felaketle ilgisi yoktur; gün batımının kızıllığına benzer bir ışık olayıdır.",
+  "Tutulmalar rastgele değildir, önceden hesaplanır. 800'lü yıllarda yaşayan gökbilimci **Fergani** gök cisimlerinin hareketlerini ve tutulmaları inceledi. Yüzyıllar sonra **Uluğ Bey** de gözlemeviyle bu alana katkı yaptı. Bugün gelecekteki tutulmaların günü, saati ve nereden görüleceği çok önceden bilinir. Bu, gök cisimlerinin düzenli hareket ettiğini gösterir.",
+  "Güneş tutulması nasıl güvenle izlenir? En kolay yol, bilim kurumlarının canlı yayınıdır. Bir yol da gölgesine bakmaktır: Kartona küçük bir delik aç, **sırtını Güneş'e dön** ve ışığı delikten yere düşür. Yerdeki minik ışık lekesi, tutulma ilerledikçe hilale benzer. Delikten Güneş'e bakılmaz, yalnız yere bakılır."
+ ],
+ "ornekler": [
+  {
+   "soru": "Gökyüzünde Ay görünmüyor, öğle vakti Güneş'in yarısı kararmış. Bu hangi tutulmadır?",
+   "adimlar": [
+    "Kararan cisim Güneş.",
+    "Olay gündüz yaşanıyor; Ay'ın evresi yeni ay."
+   ],
+   "sonuc": "Parçalı Güneş tutulması"
+  },
+  {
+   "soru": "Ay tutulması sırasında Türkiye'de öğle vaktiyse bu tutulma Türkiye'den izlenir mi?",
+   "adimlar": [
+    "Ay tutulması dolunayda olur.",
+    "Dolunayda Ay, Dünya'nın Güneş'e uzak yanındadır; yani gece olan yerlerden görülür.",
+    "Türkiye o sırada gündüzdür."
+   ],
+   "sonuc": "İzlenemez. Tutulmayı gece yaşayan ülkeler görür."
+  },
+  {
+   "soru": "Kerem: “Geçen dolunayda tutulma olmadı, demek ki Dünya'nın gölgesi yoktu.” Yanlışı bul.",
+   "adimlar": [
+    "Dünya opaktır ve Güneş ışığı alır; arkasında her zaman gölge vardır.",
+    "Ay'ın yolu biraz eğiktir.",
+    "O gece Ay, gölgenin üstünden ya da altından geçmiştir."
+   ],
+   "sonuc": "Gölge vardı ama Ay onun içine girmedi."
+  },
+  {
+   "soru": "Bir gözlem defterinde iki not var. 1. not: “Olay 3 saat sürdü, bütün komşu ülkelerden görüldü.” 2. not: “Tam karanlık 3 dakika sürdü, yan ilde parçalı görüldü.” Hangi not hangi tutulmadır?",
+   "adimlar": [
+    "Geniş bölgeden görülen ve uzun süren olay, Dünya'nın büyük gölgesiyle ilgilidir.",
+    "Kısa süren ve yere göre değişen olay, Ay'ın küçük gölgesiyle ilgilidir."
+   ],
+   "sonuc": "1. not Ay tutulması, 2. not Güneş tutulmasıdır."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Ay tutulmasında Ay'ı bulutlar ya da başka bir gezegen kapatır.",
+   "dogru": "Ay'ı karartan, Dünya'nın gölgesidir. Dünya, Güneş ile Ay'ın arasına girer."
+  },
+  {
+   "yanlis": "Her yeni ayda Güneş tutulması olur.",
+   "dogru": "Ay'ın yolu biraz eğiktir. Gölgesi çoğu ay Dünya'nın üstünden ya da altından geçer."
+  },
+  {
+   "yanlis": "Güneş tutulması bütün Dünya'dan aynı anda görülür.",
+   "dogru": "Ay'ın gölgesi küçüktür. Tutulma yalnız gölgenin ulaştığı bölgelerden görülür."
+  },
+  {
+   "yanlis": "Ay'ın hilal biçiminde görünmesi bir Ay tutulmasıdır.",
+   "dogru": "Evreler, Ay'ın aydınlık yüzünün ne kadarını gördüğümüzle ilgilidir. Tutulmada ise Dünya'nın gölgesi Ay'a düşer."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Güneş tutulmasında ortada hangi gök cismi bulunur?",
+   "sec": [
+    "Ay",
+    "Dünya",
+    "Güneş",
+    "Mars"
+   ],
+   "a": "Ay, Güneş ile Dünya'nın arasına girer ve Güneş'in önünü kapatır."
+  },
+  {
+   "s": "Ay tutulmasında Ay'ın üzerine hangi cismin gölgesi düşer?",
+   "sec": [
+    "Dünya",
+    "Güneş",
+    "Venüs",
+    "Jüpiter"
+   ],
+   "a": "Dünya, Güneş ile Ay'ın arasına girince gölgesi Ay'a düşer."
+  },
+  {
+   "s": "Ay tutulması hangi evrede gerçekleşir?",
+   "sec": [
+    "Dolunay",
+    "Yeni ay",
+    "İlk dördün",
+    "Son dördün"
+   ],
+   "a": "Ay'ın, Dünya'nın arkasında kalması gerekir. Bu dizilişte evre dolunaydır."
+  },
+  {
+   "s": "Güneş tutulması günün hangi bölümünde izlenir?",
+   "sec": [
+    "Gündüz",
+    "Gece yarısı",
+    "Yalnız gün batımında",
+    "Yalnız gün doğmadan"
+   ],
+   "a": "Kararan Güneş olduğuna göre onun gökyüzünde bulunması, yani gündüz olması gerekir."
+  },
+  {
+   "s": "Aşağıdaki dizilişte hangi olay gerçekleşebilir?",
+   "sec": [
+    "Güneş tutulması",
+    "Ay tutulması",
+    "Dolunay evresi",
+    "İlk dördün evresi"
+   ],
+   "a": "Ay ortadadır, gölgesi Dünya'ya düşebilir. Bu bir Güneş tutulmasıdır.",
+   "r": {
+    "tur": "tutulma",
+    "ad": "gunes"
+   }
+  },
+  {
+   "s": "Tutulmanın gerçekleşmesi için Güneş, Dünya ve Ay nasıl durmalıdır?",
+   "sec": [
+    "Aynı doğrultuda",
+    "Üçgen biçiminde",
+    "Birbirine değecek kadar yakın",
+    "Birbirinden eşit uzaklıkta"
+   ],
+   "a": "Gölgenin öbür cisme düşmesi için üçünün bir çizgi üzerine gelmesi gerekir."
+  },
+  {
+   "s": "Ay tutulurken neden kararır?",
+   "sec": [
+    "Dünya, Güneş ışığının Ay'a ulaşmasını engellediği için",
+    "Ay, o gece kendi ürettiği ışığı azalttığı için",
+    "Güneş, o saatlerde ışık vermeyi bıraktığı için",
+    "Ay, Güneş'in arkasına geçip gözden kaybolduğu için"
+   ],
+   "a": "Ay, Güneş'ten gelen ışığı yansıtır. Dünya ışığın önünü kesince Ay gölgede kalır."
+  },
+  {
+   "s": "Güneş tutulmasını izlemek isteyen biri için güvenli davranış hangisidir?",
+   "sec": [
+    "Bilim kurumunun canlı yayınını izlemek",
+    "Güneş gözlüğü takıp Güneş'e bakmak",
+    "Dürbünle kısa kısa Güneş'e bakmak",
+    "Gözünü kısıp bir an Güneş'e bakmak"
+   ],
+   "a": "Güneş gözlüğü, dürbün ya da göz kısma gözü korumaz. Canlı yayında göze zarar gelmez."
+  },
+  {
+   "s": "Nehir: “Geçen hafta dolunay vardı, dün de Ay tutuldu.”\nNehir'in sözünde neden bir yanlışlık vardır?",
+   "sec": [
+    "Ay tutulması ancak dolunay evresinde olabilir",
+    "Ay tutulması ancak gündüz saatlerinde olabilir",
+    "Dolunay bir aydan uzun süren bir evredir",
+    "Dolunayda Ay, Güneş ile Dünya arasındadır"
+   ],
+   "a": "Dolunaydan bir hafta sonra Ay son dördündedir. O sırada Dünya'nın gölgesi Ay'a düşmez.",
+   "zor": true
+  },
+  {
+   "s": "Bir Güneş tutulmasında A kentinde Güneş tam kapandı, B kentinde yarısı kapandı, C kentinde hiç kapanmadı. Bunun açıklaması hangisidir?",
+   "sec": [
+    "Kentler, Ay'ın gölgesine göre farklı yerlerdedir",
+    "Kentlerde bulutların kalınlığı farklıdır",
+    "Güneş, kentlere farklı miktarda ışık üretir",
+    "Ay, üç kente üç ayrı evrede görünür"
+   ],
+   "a": "A tam gölgenin içindedir. B gölgenin kıyısında, C ise dışındadır.",
+   "zor": true
+  },
+  {
+   "s": "I. Ortada Dünya bulunur.\nII. Gölge Dünya'nın üzerine düşer.\nIII. Yeni ay evresinde olur.\nBunlardan hangileri Güneş tutulması için doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız III"
+   ],
+   "a": "Güneş tutulmasında ortada Ay vardır. Ay'ın gölgesi Dünya'ya düşer ve evre yeni aydır.",
+   "zor": true
+  },
+  {
+   "s": "Baran, lamba (Güneş), büyük top (Dünya) ve küçük topla (Ay) bir deney yapıyor. Küçük topu büyük topun arkasına, gölgesine sokuyor. Hangi olayı canlandırmıştır?",
+   "sec": [
+    "Ay tutulmasını",
+    "Güneş tutulmasını",
+    "Yeni ay evresini",
+    "İlk dördün evresini"
+   ],
+   "a": "Dünya ortada kalmış, gölgesi Ay'a düşmüştür.",
+   "zor": true
+  },
+  {
+   "s": "Güneş tutulması hangi evrede olabilir?",
+   "sec": [
+    "Yeni ay",
+    "Dolunay",
+    "Son dördün",
+    "İlk dördün"
+   ],
+   "a": "Ay'ın, Güneş ile Dünya arasında olduğu evre yeni aydır."
+  },
+  {
+   "s": "Resimdeki evrede hangi tutulma gerçekleşebilir?",
+   "sec": [
+    "Ay tutulması",
+    "Güneş tutulması",
+    "İki tutulma aynı anda",
+    "İkisinden biri, fark etmez"
+   ],
+   "a": "Resimdeki evre dolunaydır. Ay tutulması yalnız dolunayda olur.",
+   "r": {
+    "tur": "ay",
+    "evre": "dolunay"
+   }
+  },
+  {
+   "s": "Güneş'in yalnız bir bölümünün kapandığı tutulmaya ne ad verilir?",
+   "sec": [
+    "Parçalı Güneş tutulması",
+    "Tam Güneş tutulması",
+    "Parçalı Ay tutulması",
+    "Tam Ay tutulması"
+   ],
+   "a": "Güneş'in bir parçası açıkta kalıyorsa tutulma parçalıdır."
+  },
+  {
+   "s": "Ay'ı görebilen bir yerde Ay tutulmasını çıplak gözle izlemek nasıl bir davranıştır?",
+   "sec": [
+    "Güvenlidir, Ay gözü yakacak kadar parlak değildir",
+    "Tehlikelidir, Ay tutulurken zararlı ışık yayar",
+    "Tehlikelidir, göz ancak dürbünle korunur",
+    "Yasaktır, tutulma yalnız kapalı yerde izlenir"
+   ],
+   "a": "Ay yalnız yansıttığı ışıkla görünür ve tutulurken daha da sönükleşir. Gözü koruma uyarısı Güneş tutulması içindir."
+  },
+  {
+   "s": "Güneş, Ay'dan çok büyük olduğu hâlde Ay, Güneş'i örtebilir. Bunun nedeni hangisidir?",
+   "sec": [
+    "Ay'ın bize çok daha yakın olması",
+    "Ay'ın Güneş'ten daha parlak olması",
+    "Güneş'in tutulmada küçülmesi",
+    "Ay'ın tutulmada büyümesi"
+   ],
+   "a": "Yakındaki küçük cisim, uzaktaki büyük cismi örtebilir. Parmağınla uzaktaki bir binayı kapatabilmen gibi."
+  },
+  {
+   "s": "Her ay bir yeni ay yaşanır ama her ay Güneş tutulması olmaz. Nedeni hangisidir?",
+   "sec": [
+    "Ay'ın yolunun biraz eğik olması",
+    "Ay'ın bazı aylar ışık üretmesi",
+    "Dünya'nın bazı aylar dönmemesi",
+    "Güneş'in bazı aylar uzaklaşması"
+   ],
+   "a": "Eğik yol yüzünden Ay'ın gölgesi çoğu ay Dünya'nın üstünden ya da altından geçer."
+  },
+  {
+   "s": "Şemada ortak bölüme hangisi yazılmalıdır?",
+   "sec": [
+    "Gölge oluşur",
+    "Ay ortadadır",
+    "Dolunayda olur",
+    "Gündüz görülür"
+   ],
+   "a": "İki tutulmada da bir cismin gölgesi öbürünün üzerine düşer. Öbür yazılar yalnız birine aittir.",
+   "r": {
+    "tur": "venn",
+    "a": "Güneş tut.",
+    "b": "Ay tut.",
+    "ayriA": [
+     "Yeni ay"
+    ],
+    "ayriB": [
+     "Dünya ortada"
+    ],
+    "ortak": [
+     "?"
+    ]
+   }
+  },
+  {
+   "s": "Ay tutulması, Güneş tutulmasına göre neden daha geniş bir bölgeden izlenir?",
+   "sec": [
+    "Gece olan ve Ay'ı gören her yer izleyebilir",
+    "Ay, Güneş'ten daha büyük bir gök cismidir",
+    "Dünya'nın gölgesi Dünya'nın her yerine düşer",
+    "Ay tutulurken Dünya'ya çok yaklaşır"
+   ],
+   "a": "Kararan Ay'ın kendisidir; onu gökyüzünde gören herkes kararmayı görür."
+  },
+  {
+   "s": "Elif bir tutulma modelini şöyle kurmuş. Bu model Ay tutulmasını göstersin diye ne yapmalıdır?",
+   "sec": [
+    "Dünya ile Ay'ın yerini değiştirmelidir",
+    "Güneş ile Dünya'nın yerini değiştirmelidir",
+    "Güneş'i iki cismin arasına koymalıdır",
+    "Ay'ı Güneş'in öbür yanına koymalıdır"
+   ],
+   "a": "Ay tutulmasında sıra Güneş, Dünya, Ay olmalıdır. Elif'in modelinde ortada Ay var.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Güneş",
+     "Ay",
+     "Dünya"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir gözlemci 15 gün tuttuğu günlüğüne şunları yazdı:\n1. gün: Yeni ay, öğleyin Güneş'in bir kısmı kapandı.\n15. gün: Ay bütünüyle aydınlık göründü, sonra bir kenarından karardı.\nGözlemci hangi olayları görmüştür?",
+   "sec": [
+    "Önce Güneş, sonra Ay tutulması",
+    "Önce Ay, sonra Güneş tutulması",
+    "İki kez Güneş tutulması",
+    "İki kez Ay tutulması"
+   ],
+   "a": "Yeni ayda Güneş, yaklaşık iki hafta sonraki dolunayda Ay tutulmuştur.",
+   "zor": true
+  },
+  {
+   "s": "Azra iddia ediyor: “Ay'ın yarısını karanlık gördüm, demek ki yarısına Dünya'nın gölgesi düşmüş.” Takvimde o gün için aşağıdaki evre yazıyor. Doğru yorum hangisidir?",
+   "sec": [
+    "Tutulma değildir, Ay ilk dördün evresindedir",
+    "Parçalı Ay tutulması görmüştür",
+    "Tam Ay tutulması başlamak üzeredir",
+    "Parçalı Güneş tutulması görmüştür"
+   ],
+   "a": "İlk dördünde Ay, Dünya'nın gölgesinde değildir. Aydınlık yüzünün yarısını görürüz.",
+   "r": {
+    "tur": "ay",
+    "evre": "ilkdordun"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir kasabada şu haberler yayılıyor. Hangisi bilimsel bilgiye **uygundur**?",
+   "sec": [
+    "“Tutulmanın günü ve saati önceden hesaplanır.”",
+    "“Tutulma olduğunda depremler başlar.”",
+    "“Tutulmada Güneş birkaç dakika söner.”",
+    "“Tutulma günü yemekler bozulur.”"
+   ],
+   "a": "Gök cisimleri düzenli hareket eder; bu yüzden tutulmalar hesaplanabilir. Güneş sönmez, yalnız önü kapanır.",
+   "zor": true
+  },
+  {
+   "s": "Ay tutulmasında Güneş, Dünya ve Ay'ın sırası hangisidir?",
+   "sec": [
+    "Güneş – Dünya – Ay",
+    "Güneş – Ay – Dünya",
+    "Dünya – Güneş – Ay",
+    "Ay – Güneş – Dünya"
+   ],
+   "a": "Dünya ortada olur ve gölgesi Ay'a düşer."
+  },
+  {
+   "s": "Tutulmaların oluşması ışığın hangi özelliğiyle açıklanır?",
+   "sec": [
+    "Opak cismin arkasında gölge oluşmasıyla",
+    "Işığın saydam cisimlerden geçmesiyle",
+    "Işığın aynada yansımasıyla",
+    "Işığın suda renklere ayrılmasıyla"
+   ],
+   "a": "Ay ve Dünya ışığı geçirmez. Arkalarında ışığın ulaşmadığı bir bölge, gölge oluşur."
+  },
+  {
+   "s": "Tam Güneş tutulması sırasında hava nasıl olur?",
+   "sec": [
+    "Kısa süreliğine kararır",
+    "Birkaç gün karanlık kalır",
+    "Her zamankinden aydınlık olur",
+    "Yalnız geceleri kararır"
+   ],
+   "a": "Ay'ın gölgesinde kalan yer birkaç dakika alaca karanlık olur, sonra yeniden aydınlanır."
+  },
+  {
+   "s": "Dünya'nın gölgesi Ay'a düşüyorsa gözlediğimiz olay hangisidir?",
+   "sec": [
+    "Ay tutulması",
+    "Güneş tutulması",
+    "Hilal evresi",
+    "Gündüzün uzaması"
+   ],
+   "a": "Gölgede kalan Ay'dır; bu nedenle olaya Ay tutulması denir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "☀️",
+     "🌍",
+     "🌕 ?"
+    ]
+   }
+  },
+  {
+   "s": "Ay tutulması neden Güneş tutulmasına göre daha uzun sürer?",
+   "sec": [
+    "Dünya'nın gölgesi, Ay'ın gölgesinden geniştir",
+    "Ay, tutulma başlayınca durup bekler",
+    "Güneş, geceleri daha az ışık verir",
+    "Dünya, Ay'dan daha küçük bir cisimdir"
+   ],
+   "a": "Ay'ın geniş gölgeden geçmesi saatler alabilir. Ay'ın küçük gölgesi ise bir kentin üzerinden dakikalar içinde geçer."
+  },
+  {
+   "s": "Fergani ve Uluğ Bey'in tutulmalarla ilgili çalışmaları hangisine örnektir?",
+   "sec": [
+    "Gök olaylarının gözlem ve hesapla incelenmesine",
+    "Tutulmaların insanları korkutmak için kullanılmasına",
+    "Tutulmaların hiç önceden bilinemeyeceğine",
+    "Gök cisimlerinin düzensiz hareket ettiğine"
+   ],
+   "a": "Bu bilim insanları gök cisimlerini gözledi ve tutulma zamanlarını hesaplamaya çalıştı."
+  },
+  {
+   "s": "Modelde Ay, Güneş ile Dünya'yı birleştiren çizginin biraz yukarısından geçiriliyor. Ne olması beklenir?",
+   "sec": [
+    "Gölge Dünya'ya düşmez, tutulma olmaz",
+    "Gölge büyür ve bütün Dünya'yı örter",
+    "Ay tutulması yeni ayda gerçekleşir",
+    "Dünya'nın gölgesi Güneş'e düşer"
+   ],
+   "a": "Hiza bozulunca Ay'ın gölgesi boşluğa düşer. Çoğu ay tutulma olmamasının nedeni budur."
+  },
+  {
+   "s": "Hangi bilgi Güneş tutulması için **yanlıştır**?",
+   "sec": [
+    "Gölge, Ay'ın üzerine düşer",
+    "Evre yeni aydır",
+    "Gündüz izlenir",
+    "Ay ortadadır"
+   ],
+   "a": "Güneş tutulmasında gölge Ay'a değil Dünya'ya düşer."
+  },
+  {
+   "s": "Üç öğrenci aynı tutulmayı anlatıyor.\nKerem: Gece yarısıydı.\nAzra: Ay bütünüyle aydınlıktı, sonra kenarından karardı.\nUmut: Başka ülkelerden de izlendi.\nBu tutulma sırasında ortadaki gök cismi hangisidir?",
+   "sec": [
+    "Dünya",
+    "Ay",
+    "Güneş",
+    "Venüs"
+   ],
+   "a": "Gece, dolunayda kararan Ay: Ay tutulması. Ay tutulmasında ortada Dünya bulunur.",
+   "zor": true
+  },
+  {
+   "s": "Tabloyu dolduran Baran'ın hangi satırı düzeltmesi gerekir?\n1. Güneş tutulması: yeni ay\n2. Ay tutulması: dolunay\n3. Güneş tutulması: gölge Dünya'ya düşer\n4. Ay tutulması: gölge Güneş'e düşer",
+   "sec": [
+    "4. satır",
+    "3. satır",
+    "2. satır",
+    "1. satır"
+   ],
+   "a": "Ay tutulmasında Dünya'nın gölgesi Ay'a düşer. Işık kaynağı olan Güneş'in üzerine gölge düşmez.",
+   "zor": true
+  },
+  {
+   "s": "Grafik, bir Güneş tutulmasında dört kentten görünen Güneş'in yüzde kaçının kapandığını gösteriyor. Ay'ın tam gölgesinde kalan kent hangisidir?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Tam gölgede kalan kentten Güneş bütünüyle kapalı görünür. Bu yalnız L'de %100'dür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Güneş'in kapanan bölümü (%)",
+    "veri": [
+     [
+      "K",
+      60
+     ],
+     [
+      "L",
+      100
+     ],
+     [
+      "M",
+      85
+     ],
+     [
+      "N",
+      0
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Ay üzerinde bir gözlemci olduğunu düşün. Dünya'dan Ay tutulması izlenirken Ay'daki gözlemci Güneş'e doğru baktığında ne görür?",
+   "sec": [
+    "Dünya'nın Güneş'i kapattığını",
+    "Ay'ın Güneş'i kapattığını",
+    "Güneş'in Dünya'yı kapattığını",
+    "Güneş'in her zamanki gibi parladığını"
+   ],
+   "a": "Ay, Dünya'nın gölgesindedir. Oradan bakınca Güneş ile gözlemcinin arasında Dünya vardır.",
+   "zor": true
+  },
+  {
+   "s": "Tutulmalarda kararan cisim ile tutulmanın adı arasındaki ilişki hangisidir?",
+   "sec": [
+    "Tutulma, kararan cismin adını alır",
+    "Tutulma, ortadaki cismin adını alır",
+    "Tutulma, izlenen ülkenin adını alır",
+    "Tutulma, en büyük cismin adını alır"
+   ],
+   "a": "Güneş tutulmasında Güneş, Ay tutulmasında Ay kararmış görünür."
+  },
+  {
+   "s": "Hangi ikili doğrudur?",
+   "sec": [
+    "Yeni ay – Güneş tutulması",
+    "Dolunay – Güneş tutulması",
+    "İlk dördün – Ay tutulması",
+    "Son dördün – Güneş tutulması"
+   ],
+   "a": "Güneş tutulması yeni ayda, Ay tutulması dolunayda olur. Dördün evrelerinde tutulma olmaz."
+  },
+  {
+   "s": "Güneş tutulmasını görmek için Dünya üzerinde nerede olmak gerekir?",
+   "sec": [
+    "Ay'ın gölgesinin ulaştığı bir yerde",
+    "O sırada gece olan herhangi bir yerde",
+    "Dünya'nın gölgesinin düştüğü bir yerde",
+    "Deniz kıyısında ya da bir dağın tepesinde"
+   ],
+   "a": "Ay'ın gölgesi Dünya'nın yalnız bir bölümüne düşer. Tutulma oradan görülür."
+  },
+  {
+   "s": "Tutulma modelinde el feneri hangi gök cisminin yerine kullanılır?",
+   "sec": [
+    "Güneş",
+    "Dünya",
+    "Ay",
+    "Mars"
+   ],
+   "a": "Işık kaynağı olan Güneş'tir. Dünya ve Ay için opak toplar kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔦 ➡️ ⚾ ➡️ 🏀"
+   }
+  },
+  {
+   "s": "Aşağıdaki dizilişlerden hangisi Güneş ya da Ay tutulması oluşturmaz?\n1. Güneş – Ay – Dünya (aynı çizgide)\n2. Güneş – Dünya – Ay (aynı çizgide)\n3. Güneş – Dünya çizgisinin yanında duran Ay",
+   "sec": [
+    "Yalnız 3",
+    "Yalnız 1",
+    "Yalnız 2",
+    "1 ve 2"
+   ],
+   "a": "Ay yanda durunca üçü aynı doğrultuda olmaz, gölge öbür cisme düşmez."
+  },
+  {
+   "s": "Bir yıl içinde en az 12 yeni ay yaşanır ama Dünya'nın tamamında yılda yalnız birkaç Güneş tutulması görülür. Bu bilgi neyi destekler?",
+   "sec": [
+    "Tutulma için yeni ay olması tek başına yetmez",
+    "Tutulma için yeni ay olması hiç gerekmez",
+    "Güneş tutulması dolunay evresinde de olur",
+    "Yeni ay yılda yalnız birkaç kez gerçekleşir"
+   ],
+   "a": "Yeni ay gereklidir ama üç cismin hizalanması da gerekir."
+  },
+  {
+   "s": "Ay tutulması başladığında Ay'ın kenarındaki gölgenin sınırı eğri, yay gibi görünür. Bu gözlem hangisine kanıt olabilir?",
+   "sec": [
+    "Dünya'nın yuvarlak olduğuna",
+    "Ay'ın ışık ürettiğine",
+    "Güneş'in Dünya'dan küçük olduğuna",
+    "Dünya'nın durduğuna"
+   ],
+   "a": "Gölge, cismin biçimine benzer. Ay'a düşen gölge Dünya'nındır ve yuvarlaktır."
+  },
+  {
+   "s": "Güneş tutulmasını iğne delikli kartonla izleyen biri nereye bakmalıdır?",
+   "sec": [
+    "Yere düşen ışık lekesine",
+    "Delikten doğruca Güneş'e",
+    "Güneş'in hemen yanına",
+    "Ay'ın gökyüzündeki yerine"
+   ],
+   "a": "Sırt Güneş'e dönük durulur ve yerdeki ışık lekesi izlenir. Delikten Güneş'e bakmak göze zarar verir."
+  },
+  {
+   "s": "Okul gazetesine gönderilen haber: “Dün gece tam Güneş tutulması yaşandı. Dünya araya girince şehrimiz karardı.” Haberdeki yanlışlarla ilgili hangi düzeltme doğrudur?",
+   "sec": [
+    "Olay gündüz olur ve araya Ay girer",
+    "Olay gece olur ama araya Ay girer",
+    "Olay gündüz olur ve araya Dünya girer",
+    "Olay gece olur ama araya Güneş girer"
+   ],
+   "a": "Güneş tutulması gündüz izlenir ve ortada Ay bulunur. Haberde iki yanlış vardır.",
+   "zor": true
+  },
+  {
+   "s": "Bir öğretmen üç modelin başına birer soru yazdı. Nehir'in modelinde lamba, büyük top ve küçük top aynı hizada ama küçük top lambayla büyük topun arasında. Küçük topun gölgesi büyük topun yalnız küçük bir noktasında görünüyor. Bu model hangi soruyu yanıtlar?",
+   "sec": [
+    "Güneş tutulması neden her yerden görülmez?",
+    "Ay tutulması neden dolunayda olur?",
+    "Ay neden kendi ışığını üretmez?",
+    "Ay'ın neden hep aynı yüzünü görürüz?"
+   ],
+   "a": "Gölge Dünya'nın küçük bir yerine düşer. Tutulma yalnız oradan görülür.",
+   "zor": true
+  },
+  {
+   "s": "I. Ay tutulması olduğunda Dünya'nın her yerinde gecedir.\nII. Tam Güneş tutulmasında Güneş ışık üretmeye devam eder.\nIII. Ay'ın yolu eğik olmasaydı her yeni ayda Güneş tutulması beklenirdi.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Dünya'nın bir yarısı geceyken öbür yarısı gündüzdür; I yanlıştır. Öbür iki cümle doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Bir gezgin, tutulma için yola çıkacak. Takvimde iki tarih var: Birincisinde Ay dolunay, ikincisinde yeni ay. Gezgin gündüz oluşan kısa süreli karanlığı yaşamak istiyor. Hangi planı yapmalıdır?",
+   "sec": [
+    "İkinci tarihte, gölgenin geçeceği yerde olmalı",
+    "İkinci tarihte, gece olan bir yerde olmalı",
+    "Birinci tarihte, gölgenin geçeceği yerde olmalı",
+    "Birinci tarihte, gündüz olan bir yerde olmalı"
+   ],
+   "a": "Gündüz kararan, Güneş tutulmasıdır. Yeni ayda olur ve yalnız Ay'ın gölgesinin geçtiği yerden görülür.",
+   "zor": true
+  }
+ ]
+}
