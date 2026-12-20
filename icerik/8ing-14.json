@@ -1,0 +1,1342 @@
+{
+ "id": "8ing-14",
+ "ad": "In My Opinion (Tatil Tercihi ve Görüş)",
+ "simge": "🧳",
+ "ozet": "Gezilecek yerler arasında seçim yapar, In my opinion ile görüşünü nedenli ve kibarca söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Ailen tatil broşürlerini masaya serdi: deniz kenarında bir tesis mi, tarihî bir kent mi? Bu derste iki yer arasında **seçim yapacak**, görüşünü **In my opinion** ile söyleyip **nedenini** açıklayacaksın."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ ❓ 🏛️"
+   },
+   "alt": "Bir yanda kumsal, öbür yanda tarihî bir yapı: hangisi?"
+  },
+  {
+   "t": "baslik",
+   "m": "Tercih sor, tercih söyle"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Soru",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "Which one do you prefer, the beach or the mountains? (Hangisini tercih edersin, kumsal mı dağlar mı?)",
+     "I prefer the mountains. (Dağları tercih ederim.)"
+    ],
+    [
+     "Where would you rather go? (Nereye gitmeyi yeğlersin?)",
+     "I'd rather visit a historic city because I love museums. (Tarihî bir kenti gezmeyi yeğlerim çünkü müzeleri severim.)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Görüşünü söyle: tek giriş yeter"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**In my opinion,** this resort is too expensive. (Bence bu tatil köyü fazla pahalı.)",
+    "**To me,** local food is the best part. (Bana göre yerel yemekler en güzel yanı.)",
+    "**I think / I believe / I guess / I suppose** it is a good choice. (Sanırım iyi bir seçim.)"
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Bunlardan **yalnız birini** kullan. “In my opinion I think …” demek “bence bence” demek gibidir. “According to me” de denmez; **In my opinion** yeter."
+  },
+  {
+   "t": "baslik",
+   "m": "Nasıl görünüyor, kulağa nasıl geliyor?"
+  },
+  {
+   "t": "p",
+   "m": "**Looks** ve **sounds** ardından doğrudan **sıfat** gelir: It looks **beautiful**. (Güzel görünüyor.) That sounds **fun**. (Kulağa eğlenceli geliyor.) Araya like girmez."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Price for a night (TL)",
+    "veri": [
+     [
+      "bed and breakfast",
+      1200
+     ],
+     [
+      "city hotel",
+      2000
+     ],
+     [
+      "resort",
+      4500
+     ]
+    ]
+   },
+   "alt": "Bir gecelik fiyatlar: pansiyon 1200, kent oteli 2000, tatil köyü 4500 TL"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Konaklama",
+    "Özelliği"
+   ],
+   "sat": [
+    [
+     "bed and breakfast",
+     "yatak ve kahvaltı; küçük ve sade"
+    ],
+    [
+     "resort",
+     "havuzu, parkı, etkinliği olan büyük tatil köyü"
+    ],
+    [
+     "all-inclusive",
+     "yemek ve içecekler fiyatın içinde"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Dad: This brochure looks interesting. Which one do you prefer, the resort or the old town? (Bu broşür ilginç görünüyor. Hangisini tercih edersin, tatil köyü mü eski kent mi?)\nEge: In my opinion, the old town is more attractive. (Bence eski kent daha çekici.)\nMum: But the resort is all-inclusive! (Ama tatil köyü her şey dâhil!)\nEge: I'd rather eat local food and go sightseeing. (Yerel yemekler yemeyi ve gezip görmeyi yeğlerim.)\nDad: OK, I suppose you're right. (Peki, sanırım haklısın.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Görüş cümlesini üç parça düşün: **giriş** (In my opinion) + **görüş** (it's more attractive) + **neden** (because …). Neden yoksa görüşün eksik kalır."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "📍",
+   "en": "destination",
+   "tr": "gidilecek yer",
+   "c": "Our destination is a small island.",
+   "ct": "Gideceğimiz yer küçük bir ada."
+  },
+  {
+   "s": "🎡",
+   "en": "attraction",
+   "tr": "turistlerin ilgisini çeken yer",
+   "c": "The old clock is the main attraction here.",
+   "ct": "Buranın en çok ilgi çeken yeri eski saattir."
+  },
+  {
+   "s": "🎭",
+   "en": "cultural",
+   "tr": "kültürel",
+   "c": "We joined a cultural tour of the city.",
+   "ct": "Kentte kültürel bir tura katıldık."
+  },
+  {
+   "s": "🏖️",
+   "en": "seaside",
+   "tr": "deniz kıyısı",
+   "c": "They have a house at the seaside.",
+   "ct": "Deniz kıyısında bir evleri var."
+  },
+  {
+   "s": "🏝️",
+   "en": "resort",
+   "tr": "tatil köyü",
+   "c": "The resort has got four pools.",
+   "ct": "Tatil köyünün dört havuzu var."
+  },
+  {
+   "s": "🍽️",
+   "en": "all-inclusive",
+   "tr": "her şey dâhil",
+   "c": "Drinks are free at all-inclusive hotels.",
+   "ct": "Her şey dâhil otellerde içecekler ücretsizdir."
+  },
+  {
+   "s": "🥐",
+   "en": "bed and breakfast",
+   "tr": "oda-kahvaltı pansiyonu",
+   "c": "We stayed at a family bed and breakfast.",
+   "ct": "Bir ailenin işlettiği oda-kahvaltı pansiyonunda kaldık."
+  },
+  {
+   "s": "🛏️",
+   "en": "accommodation",
+   "tr": "konaklama",
+   "c": "The price includes accommodation and lunch.",
+   "ct": "Fiyata konaklama ve öğle yemeği dâhil."
+  },
+  {
+   "s": "📸",
+   "en": "sightseeing",
+   "tr": "gezip görme",
+   "c": "We went sightseeing in the morning.",
+   "ct": "Sabah gezip görmeye çıktık."
+  },
+  {
+   "s": "🧺",
+   "en": "local",
+   "tr": "yerel",
+   "c": "You can buy local cheese at the market.",
+   "ct": "Pazarda yerel peynir alabilirsin."
+  },
+  {
+   "s": "🏢",
+   "en": "modern",
+   "tr": "modern, çağdaş",
+   "c": "The airport is new and modern.",
+   "ct": "Havaalanı yeni ve modern."
+  },
+  {
+   "s": "💎",
+   "en": "attractive",
+   "tr": "çekici",
+   "c": "The garden makes the hotel attractive.",
+   "ct": "Bahçe oteli çekici kılıyor."
+  },
+  {
+   "s": "📖",
+   "en": "brochure",
+   "tr": "broşür",
+   "c": "There is a map in the brochure.",
+   "ct": "Broşürde bir harita var."
+  },
+  {
+   "s": "💭",
+   "en": "in my opinion",
+   "tr": "bence",
+   "c": "In my opinion, trains are better than planes.",
+   "ct": "Bence trenler uçaklardan daha iyi."
+  },
+  {
+   "s": "🤔",
+   "en": "suppose",
+   "tr": "sanmak, varsaymak",
+   "c": "I suppose the museum is closed today.",
+   "ct": "Sanırım müze bugün kapalı."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Görüş hamburgeri",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İyi bir görüş üç katlıdır: üstte **giriş**, ortada **görüş**, altta onu taşıyan **neden**. Bir kat eksik olursa dağılır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "In my opinion,",
+       "the village is more attractive",
+       "because it is quiet."
+      ]
+     },
+     "alt": "Giriş, görüş ve neden sırayla"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kat",
+      "Seçenekler"
+     ],
+     "sat": [
+      [
+       "Giriş (birini seç)",
+       "In my opinion, / To me, / I think …"
+      ],
+      [
+       "Görüş",
+       "… is more attractive. / I'd rather go …"
+      ],
+      [
+       "Neden",
+       "because it is quiet / cheap / near the sea"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Giriş katında **iki** söz varsa birini çıkar. “In my opinion I think” hamburgerin üstüne ikinci bir ekmek koymaktır."
+    }
+   ],
+   "soru": {
+    "s": "Hangi görüşün üç katı da tamdır?",
+    "sec": [
+     "To me, the island is better because it's quiet.",
+     "In my opinion, the island.",
+     "I think because it's quiet."
+    ],
+    "a": "Giriş, görüş ve neden birlikte."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Ailede oylama",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Toprak’ın ailesi yaz tatili için oylama yapıyor. Anne broşürleri okuyor, herkes görüşünü söylüyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Mum: Number one: an all-inclusive resort at the seaside. (Bir numara: Deniz kıyısında her şey dâhil bir tatil köyü.)\nAsya: That sounds lovely! (Kulağa çok hoş geliyor!)\nToprak: To me, it looks boring. I'd rather go sightseeing. (Bana sıkıcı görünüyor. Gezip görmeyi yeğlerim.)\nMum: Number two: a bed and breakfast near an old town. It's cheaper. (İki numara: Eski bir kente yakın bir pansiyon. Daha ucuz.)\nDad: And the sea is only ten minutes away! (Üstelik deniz yalnız on dakika uzakta!)\nAsya: Then I prefer number two, too. (O zaman ben de iki numarayı tercih ederim.)"
+    },
+    {
+     "t": "p",
+     "m": "Asya fikrini değiştirdi, çünkü yeni bir **bilgi** aldı: deniz yakın. İyi bir neden görüşleri değiştirebilir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Katılmadığında kibar kal: I see, but to me … (Anlıyorum ama bana göre …)."
+    }
+   ],
+   "soru": {
+    "s": "Asya neden fikrini değiştirdi?",
+    "sec": [
+     "The sea is near number two.",
+     "Number one is closed.",
+     "She hates the sea."
+    ],
+    "a": "Baba denizin on dakika uzakta olduğunu söyledi."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Bana göre” tuzağı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “bana göre” ve “uzmanlara göre” aynı sözle kurulur. İngilizcede bunlar **ayrılır**: başkasının görüşü için according to, kendi görüşün için **in my opinion** ya da **to me**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Bana göre / bence",
+       "**In my opinion**, … / **To me**, …"
+      ],
+      [
+       "Broşüre göre",
+       "**According to** the brochure, …"
+      ],
+      [
+       "Güzel görünüyor.",
+       "It **looks beautiful**."
+      ],
+      [
+       "Kulağa harika geliyor.",
+       "It **sounds great**."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "**Accommodation** da bir tuzaktır. Türkçede “konaklamalar” diyebiliriz ama İngiliz İngilizcesinde bu sözcük sayılmaz, sonuna -s gelmez: cheap **accommodation**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kendine sor: “Görüş benim mi, başkasının mı?” Benimse according to yazma."
+    }
+   ],
+   "soru": {
+    "s": "“Bence burası çok güzel.” hangisidir?",
+    "sec": [
+     "In my opinion, it's lovely here.",
+     "According to me, it's lovely here.",
+     "In my opinion I think it's lovely here."
+    ],
+    "a": "Kendi görüşün için yalnız In my opinion."
+   }
+  }
+ ],
+ "derin": [
+  "**Look** ardından sıfat, **look like** ardından ad gelir: It looks **beautiful**. / It looks like **a palace**. (Saraya benziyor.) Sound için de aynısı geçerlidir: That sounds **fun**. / That sounds like **a good plan**. Yani like tümüyle yasak değildir; onu **ad** ister, sıfat istemez.",
+  "**All-inclusive** sözcüğü **include** (içermek) fiiliyle aynı aileden gelir. “All” bütün demektir; yani fiyat her şeyi içerir. Ucuz görünen bir otelde yemek ayrı ödeniyorsa toplam daha pahalı olabilir. Fiyatları karşılaştırırken yalnız sayıya değil, **fiyatın neyi içerdiğine** de bak.",
+  "**I suppose** ve **I guess** görüşü yumuşatır: “Sanırım öyledir.” **I believe** daha güçlü bir inancı, **in my opinion** ise açıkça kişisel bir görüşü gösterir. Hepsi doğru cümle kurar; fark kesinlik derecesindedir. Konuşmada sürekli aynı girişi kullanmamak anlatımını zenginleştirir.",
+  "Turistlerin ilgisini çeken yerler (**attractions**) yalnız yapılar değildir. Bir şelale, bir pazar, hatta bir festival de olabilir. Sözcük **attract** (çekmek) fiilinden gelir; mıknatısın demiri çekmesi için de aynı fiil kullanılır. **Attractive** ise o çekiciliği taşıyan şeyi anlatır."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bence eski kent tatil köyünden daha çekici.” cümlesini kuralım.",
+   "adimlar": [
+    "Giriş: In my opinion,",
+    "Karşılaştırma: the old town is more attractive",
+    "Karşılaştırılan: than the resort."
+   ],
+   "sonuc": "In my opinion, the old town is more attractive than the resort."
+  },
+  {
+   "soru": "Yanlışları düzeltelim: “According to me, this hotel looks like beautiful.”",
+   "adimlar": [
+    "Kendi görüşüm: In my opinion.",
+    "Sıfattan önce like olmaz: looks beautiful."
+   ],
+   "sonuc": "In my opinion, this hotel looks beautiful. (Bence bu otel güzel görünüyor.)"
+  },
+  {
+   "soru": "Toplam fiyatı bulalım: City hotel 2000 TL a night, meals 900 TL a day. Resort 2700 TL a night, all-inclusive. Bir gün bir gece için hangisi ucuz?",
+   "adimlar": [
+    "Kent oteli: 2000 + 900 = 2900 TL.",
+    "Tatil köyü: yemek dâhil 2700 TL.",
+    "2700 < 2900."
+   ],
+   "sonuc": "The resort is cheaper because meals are in the price. (Yemekler dâhil olduğu için tatil köyü daha ucuz.)"
+  },
+  {
+   "soru": "Kişiye tatil seçelim: “Mr and Mrs Er have a baby. They'd rather not travel a lot every day. They don't want to cook.” Seçenekler: a city tour by bus, an all-inclusive resort, a tent in the forest.",
+   "adimlar": [
+    "Her gün yol istemiyorlar: otobüs turu olmaz.",
+    "Yemek pişirmek istemiyorlar: çadır olmaz.",
+    "Yemeği hazır, tek bir yer: tatil köyü."
+   ],
+   "sonuc": "An all-inclusive resort is the best for them. (Onlar için en iyisi her şey dâhil tatil köyü.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“In my opinion I think it's great.”",
+   "dogru": "İki girişten yalnız birini kullan: **In my opinion**, it's great."
+  },
+  {
+   "yanlis": "“According to me, …”",
+   "dogru": "Kendi görüşün için **In my opinion** ya da **To me** denir."
+  },
+  {
+   "yanlis": "“It looks like beautiful.”",
+   "dogru": "Sıfattan önce like gelmez: It **looks beautiful**."
+  },
+  {
+   "yanlis": "“We need cheap accommodations.”",
+   "dogru": "İngiliz İngilizcesinde bu sözcük çoğul olmaz: cheap **accommodation**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Deniz kıyısı” hangisidir?",
+   "sec": [
+    "seaside",
+    "brochure",
+    "countryside",
+    "resort"
+   ],
+   "a": "Seaside: deniz kıyısı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ 🌊"
+   }
+  },
+  {
+   "s": "“In my opinion” ne demektir?",
+   "sec": [
+    "bence",
+    "sence",
+    "herkese göre",
+    "aslında"
+   ],
+   "a": "In my opinion: bence.",
+   "r": {
+    "tur": "emoji",
+    "m": "💭"
+   }
+  },
+  {
+   "s": "Fiyatına yemek ve içeceğin de girdiği otel nasıl bir oteldir?",
+   "sec": [
+    "all-inclusive",
+    "modern",
+    "local",
+    "cultural"
+   ],
+   "a": "All-inclusive: her şey dâhil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍽️ 🥤 🏨"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Which one do you ____, the lake or the sea?”",
+   "sec": [
+    "prefer",
+    "prefers",
+    "preferring",
+    "rather"
+   ],
+   "a": "Do you + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏞️ 🌊"
+   }
+  },
+  {
+   "s": "“Broşür” hangisidir?",
+   "sec": [
+    "brochure",
+    "destination",
+    "attraction",
+    "accommodation"
+   ],
+   "a": "Brochure: broşür.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 🗺️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This island looks ____.”",
+   "sec": [
+    "beautiful",
+    "like beautiful",
+    "beautifully",
+    "beauty"
+   ],
+   "a": "Looks + sıfat.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏝️ 😍"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'd rather ____ a museum than go to the beach.”",
+   "sec": [
+    "visit",
+    "visiting",
+    "to visit",
+    "visits"
+   ],
+   "a": "Would rather + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 🏖️"
+   }
+  },
+  {
+   "s": "“Local food” ne demektir?",
+   "sec": [
+    "yerel yemek",
+    "hızlı yemek",
+    "tatlı yemek",
+    "pahalı yemek"
+   ],
+   "a": "Local: yerel.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 🍲"
+   }
+  },
+  {
+   "s": "Kişileri tatillerle eşleştir:\nK: “I want to lie in the sun and I don't want to pay for every meal.”\nL: “I love old buildings and museums.”\nM: “I haven't got much money. A clean room and tea in the morning are enough.”\n\n1. a bed and breakfast\n2. an all-inclusive resort\n3. a cultural city tour",
+   "sec": [
+    "K-2, L-3, M-1",
+    "K-1, L-3, M-2",
+    "K-3, L-2, M-1",
+    "K-2, L-1, M-3"
+   ],
+   "a": "Güneş ve dâhil yemek → tatil köyü; müzeler → kültür turu; az para, oda ve kahvaltı → pansiyon.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🏛️ 🥐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nEla: Which one do you prefer, a tent or a hotel?\nKaan: ____\nEla: Why?\nKaan: Because I like sleeping under the stars.",
+   "sec": [
+    "I'd rather stay in a tent.",
+    "I'd rather stay in a hotel.",
+    "I slept in a hotel yesterday.",
+    "Yes, I do. Thank you."
+   ],
+   "a": "Yıldızların altında uyumak: çadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛺ 🌟"
+   },
+   "zor": true
+  },
+  {
+   "s": "Tabloya göre Aylin’e hangi otel uyar?\nHotel – Price – Pool – Distance to the sea\nK – 1500 TL – yes – 2 km\nL – 1800 TL – yes – 200 m\nM – 1400 TL – no – 100 m\nN – 1700 TL – no – 3 km\n“I want a pool, and I'd rather walk to the sea in five minutes.”\n(distance = uzaklık)",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Havuzu olan ve denize yakın (200 m) tek otel L.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏨 🏊 🚶"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“My brother says, ‘In my opinion, big cities are the best destinations because there is always something to do.’ I see, but to me they are too crowded. After two days in a big city, I only want to hear birds.”\nYazar nereyi tercih eder?",
+   "sec": [
+    "a quiet place in nature",
+    "a big modern city",
+    "a crowded shopping centre",
+    "a busy seaside resort"
+   ],
+   "a": "Kalabalıktan hoşlanmıyor, kuş sesi duymak istiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏙️ 🐦"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Konaklama” hangisidir?",
+   "sec": [
+    "accommodation",
+    "sightseeing",
+    "attraction",
+    "destination"
+   ],
+   "a": "Accommodation: konaklama.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ 🏨"
+   }
+  },
+  {
+   "s": "“Sightseeing” yapan biri ne yapar?",
+   "sec": [
+    "Kentin görülecek yerlerini gezer.",
+    "Otelde uyuyup dinlenir.",
+    "Evde eski broşürleri okur.",
+    "Yerel yemekler pişirir."
+   ],
+   "a": "Go sightseeing: gezip görmek.",
+   "r": {
+    "tur": "emoji",
+    "m": "📸 🏛️"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "In my opinion, the castle is amazing.",
+    "According to me, the castle is amazing.",
+    "In my opinion I think the castle is amazing.",
+    "My opinion, the castle is amazing."
+   ],
+   "a": "Kendi görüşün için tek giriş: In my opinion.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏰 💭"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Let's have breakfast by the sea!\nB: That ____ lovely!",
+   "sec": [
+    "sounds",
+    "sound",
+    "listens",
+    "hears"
+   ],
+   "a": "Öneriyi duyunca: That sounds …",
+   "r": {
+    "tur": "emoji",
+    "m": "🥐 🌊"
+   }
+  },
+  {
+   "s": "“Gidilecek yer” hangisidir?",
+   "sec": [
+    "destination",
+    "brochure",
+    "accommodation",
+    "opinion"
+   ],
+   "a": "Destination: varılacak, gidilecek yer.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍 🧳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The new museum is very ____. It has got glass walls and robots.”",
+   "sec": [
+    "modern",
+    "ancient",
+    "rural",
+    "salty"
+   ],
+   "a": "Cam duvar ve robotlar: modern.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🤖"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'd rather go to the mountains ____ I don't like hot weather.”",
+   "sec": [
+    "because",
+    "but",
+    "than",
+    "or"
+   ],
+   "a": "Neden bildiriyor: because.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛰️ 🥵"
+   }
+  },
+  {
+   "s": "“Bed and breakfast” fiyatına hangisi **dâhil değildir**?",
+   "sec": [
+    "dinner",
+    "breakfast",
+    "a bed",
+    "a room"
+   ],
+   "a": "Yalnız oda ve kahvaltı dâhildir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ 🥐"
+   }
+  },
+  {
+   "s": "Grafik bir sınıfın tatil tercihini gösteriyor. Her öğrenci bir seçim yaptı. Hangisi doğrudur?",
+   "sec": [
+    "The seaside is more popular than camping and city tours together.",
+    "City tours are more popular than camping and the mountains together.",
+    "Nobody prefers the mountains to other places.",
+    "Camping is less popular than the mountains."
+   ],
+   "a": "Deniz 14; kamp 5 + kent turu 7 = 12.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Students",
+    "veri": [
+     [
+      "seaside",
+      14
+     ],
+     [
+      "city tours",
+      7
+     ],
+     [
+      "camping",
+      5
+     ],
+     [
+      "mountains",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Because the food is wonderful and the museums are free on Sundays.\nII. Where would you rather go, to the city or to the beach?\nIII. Free museums? Then I'll come with you!\nIV. To the city, I suppose.\nV. Why?",
+   "sec": [
+    "II – IV – V – I – III",
+    "II – V – IV – I – III",
+    "IV – II – V – III – I",
+    "II – IV – I – V – III"
+   ],
+   "a": "Soru, tercih, “neden?”, gerekçe, katılma.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏙️ 🏖️ 🖼️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Broşüre göre hangisi doğrudur?",
+   "sec": [
+    "Guests don't pay more for dinner.",
+    "The resort is in a big city.",
+    "Accommodation is for five nights.",
+    "Guests must pay for the boat trip."
+   ],
+   "a": "All-inclusive olduğundan yemek fiyatın içinde.",
+   "r": {
+    "tur": "belge",
+    "cins": "afis",
+    "baslik": "BLUE BAY FAMILY RESORT",
+    "metin": "Four nights, all-inclusive! Three pools, a children's club and a long sandy beach. Boat trip on the second day: free for our guests. The nearest city is 60 km away. Book before May and pay 20% less.",
+    "not": "Bu ders için yazıldı."
+   },
+   "zor": true
+  },
+  {
+   "s": "Aile üyelerinin görüşleri:\nMum: “I'd rather not fly.”\nDad: “I can't drive for more than three hours.”\nSon: “To me, a holiday without the sea isn't a holiday.”\n\nK: an island, only by plane\nL: a seaside town, two hours by car\nM: a mountain village, one hour by car\nN: a seaside resort, seven hours by car\nHangi yer uygundur?",
+   "sec": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "a": "Uçak yok, en çok üç saat, deniz var: L.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚗 ✈️ 🌊"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Çekici” hangisidir?",
+   "sec": [
+    "attractive",
+    "attraction",
+    "cultural",
+    "crowded"
+   ],
+   "a": "Attractive: çekici.",
+   "r": {
+    "tur": "emoji",
+    "m": "💎"
+   }
+  },
+  {
+   "s": "“I suppose it's a good idea.” ne demektir?",
+   "sec": [
+    "Sanırım iyi bir fikir.",
+    "Kesinlikle kötü bir fikir.",
+    "Bu fikir kimin?",
+    "İyi bir fikrim yok."
+   ],
+   "a": "Suppose: sanmak, varsaymak.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤔"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“In my opinion, trains are ____ comfortable than buses.”",
+   "sec": [
+    "more",
+    "most",
+    "much",
+    "many"
+   ],
+   "a": "Uzun sıfat + than: more comfortable.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚆 🚌"
+   }
+  },
+  {
+   "s": "Hangi cümle **yanlıştır**?",
+   "sec": [
+    "The hotel looks like expensive.",
+    "The hotel looks expensive.",
+    "The hotel looks like a palace.",
+    "The hotel looks modern."
+   ],
+   "a": "Like ardından ad gelir, sıfat gelmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏨 💰"
+   }
+  },
+  {
+   "s": "İngiliz İngilizcesinde boşluğa hangisi gelir?\n“We need cheap ____ for three nights.”",
+   "sec": [
+    "accommodation",
+    "accommodations",
+    "an accommodation",
+    "accommodate"
+   ],
+   "a": "Sayılmaz; -s ve an almaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛏️ 🌙"
+   }
+  },
+  {
+   "s": "“Which one do you prefer, tea or lemonade?” sorusuna hangisi uyar?",
+   "sec": [
+    "Lemonade. It's cold.",
+    "Yes, please. Thank you.",
+    "No, I don't prefer.",
+    "I drank it yesterday."
+   ],
+   "a": "İkisinden birini seçmelisin.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍵 🍋"
+   }
+  },
+  {
+   "s": "“Cultural” bir etkinlik hangisidir?",
+   "sec": [
+    "a traditional dance show",
+    "a swim in the hotel pool",
+    "a nap on the beach",
+    "a ride in a lift"
+   ],
+   "a": "Geleneksel dans gösterisi kültüreldir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎭"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The waterfall is the most popular ____ of our town. Thousands of people visit it.”",
+   "sec": [
+    "attraction",
+    "brochure",
+    "accommodation",
+    "opinion"
+   ],
+   "a": "Turistlerin ilgisini çeken yer: attraction.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏞️ 📸"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nOya: In my opinion, we should go to the museum in the morning.\nTarık: ____\nOya: Really? Then let's go to the market first and to the museum after lunch.",
+   "sec": [
+    "But it opens at one o'clock.",
+    "But it closes at noon.",
+    "That's right. Let's go now.",
+    "But I don't like markets."
+   ],
+   "a": "Öğleden sonraya aldıklarına göre müze sabah kapalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️ 🧺"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Our hotel in the photos: a big pool, flowers, a blue sea. Our hotel in real life: a small pool, two plants and a car park! Next time I'll read the visitors' comments before I choose.”\nYazarın öğüdü ne olabilir?",
+   "sec": [
+    "Don't choose a hotel only by its photos.",
+    "Don't stay at hotels with a pool.",
+    "Don't write comments about hotels.",
+    "Don't take photos on holiday."
+   ],
+   "a": "Fotoğraflar gerçeği göstermemiş; yorumları okumak gerek.",
+   "r": {
+    "tur": "emoji",
+    "m": "📷 🏨 🅿️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört günlük plan:\nDay 1: boat trip\nDay 2: ancient theatre and palace\nDay 3: free time at the beach\nDay 4: local market and cooking class\nNehir: “I like swimming, but I prefer learning about the past.” En çok hangi günü sever?",
+   "sec": [
+    "Day 2",
+    "Day 1",
+    "Day 3",
+    "Day 4"
+   ],
+   "a": "Geçmişi öğrenmeyi tercih ediyor: antik tiyatro ve saray.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "İki otel:\nSun Hotel: 1000 TL a night, breakfast 200 TL, dinner 400 TL\nMoon Hotel: 1500 TL a night, all-inclusive\nUmut otelde bir gece kalıp kahvaltı ve akşam yemeği yiyecek. Hangisi doğrudur?",
+   "sec": [
+    "Moon Hotel is cheaper for him.",
+    "Sun Hotel is cheaper for him.",
+    "The price is the same for him.",
+    "Sun Hotel is all-inclusive."
+   ],
+   "a": "Sun: 1000 + 200 + 400 = 1600 TL; Moon 1500 TL.",
+   "r": {
+    "tur": "emoji",
+    "m": "☀️ 🌙 💰"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Tatil köyü” hangisidir?",
+   "sec": [
+    "resort",
+    "village",
+    "seaside",
+    "palace"
+   ],
+   "a": "Resort: tatil köyü.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏝️ 🏊"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“To ____, the best holiday is a holiday with friends.”",
+   "sec": [
+    "me",
+    "I",
+    "my",
+    "mine"
+   ],
+   "a": "Bana göre: to me.",
+   "r": {
+    "tur": "emoji",
+    "m": "👫 🧳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We went ____ all day and saw ten different places.”",
+   "sec": [
+    "sightseeing",
+    "accommodation",
+    "brochure",
+    "opinion"
+   ],
+   "a": "On yer gördüler: go sightseeing.",
+   "r": {
+    "tur": "emoji",
+    "m": "📸 🚶"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy:\n“opinion / the / in / is / my / village / lovely”",
+   "sec": [
+    "In my opinion, the village is lovely.",
+    "In opinion my, the village is lovely.",
+    "My opinion in, the village is lovely.",
+    "In my opinion, the village lovely is."
+   ],
+   "a": "In my opinion + özne + is + sıfat.",
+   "r": {
+    "tur": "emoji",
+    "m": "💭 🏘️"
+   }
+  },
+  {
+   "s": "“The modern part of the city” ile “the ancient part of the city” arasındaki fark nedir?",
+   "sec": [
+    "Biri yeni, öteki çok eskidir.",
+    "Biri pahalı, öteki ucuzdur.",
+    "Biri kalabalık, öteki boştur.",
+    "Biri uzak, öteki yakındır."
+   ],
+   "a": "Modern çağdaş, ancient çok eski.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🏛️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Why would you rather stay at a bed and breakfast?\nB: Because ____",
+   "sec": [
+    "it's cheaper than a resort.",
+    "I'd rather stay at a resort.",
+    "I don't want any breakfast.",
+    "all the meals are free there."
+   ],
+   "a": "Pansiyon sade ve ucuzdur; yalnız kahvaltı verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥐 💰"
+   }
+  },
+  {
+   "s": "Hangi sözcük bir **yer** anlatır?",
+   "sec": [
+    "destination",
+    "sightseeing",
+    "suppose",
+    "attractive"
+   ],
+   "a": "Destination: gidilecek yer.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍"
+   }
+  },
+  {
+   "s": "Hangi söz bir teklifi **beğendiğini** gösterir?",
+   "sec": [
+    "That sounds fun!",
+    "I'd rather not.",
+    "It looks boring.",
+    "It's too far for me."
+   ],
+   "a": "Kulağa eğlenceli geliyor: beğeni."
+  },
+  {
+   "s": "Konuşmayı oku:\nAgent: Would you rather stay in the centre or near the beach?\nMr Uz: My wife can't sleep in noisy places.\nAgent: The centre is noisy at night, but the beach is quiet.\nMr Uz: Then it's easy!\nHangi konaklamayı seçecekler?",
+   "sec": [
+    "a hotel near the beach",
+    "a hotel in the centre",
+    "a room over a night market",
+    "a noisy city hotel"
+   ],
+   "a": "Merkez gece gürültülü, kumsal sakin.",
+   "r": {
+    "tur": "emoji",
+    "m": "😴 🏖️ 🏙️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Venn şemasına göre hangisi doğrudur?",
+   "sec": [
+    "You can go sightseeing in both places.",
+    "There is a beach in both places.",
+    "You can ski only in Town B.",
+    "There are mountains in both places."
+   ],
+   "a": "Ortak bölgede sightseeing var; kayak ve dağlar yalnız A’da.",
+   "r": {
+    "tur": "venn",
+    "a": "Town A",
+    "b": "Town B",
+    "ayriA": [
+     "skiing",
+     "mountains"
+    ],
+    "ayriB": [
+     "beach",
+     "boats"
+    ],
+    "ortak": [
+     "sightseeing"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Ten years ago my town was a quiet place at the seaside. Now there are big resorts, and thousands of tourists come every summer. People find jobs more easily, but the beach is dirty in August. In my opinion, we need tourists and rules.”\nYazar turizm hakkında ne düşünüyor?",
+   "sec": [
+    "It has both good and bad sides.",
+    "It has only good sides.",
+    "It has only bad sides.",
+    "It isn't important for his town."
+   ],
+   "a": "İş bulmak kolay ama kumsal kirli: iki yan da var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️ 🧳 🗑️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mesajı oku:\n“Hi Cansu! I'm looking at two brochures. The first one is a modern hotel with a water park. The second one is an old stone house in a village: local food, horses, no internet. You know me, I can't live without the internet! Which one do I prefer? – Emir”\nEmir hangisini tercih eder?",
+   "sec": [
+    "the modern hotel, because the village has no internet",
+    "the stone house, because he loves horses",
+    "the stone house, because the food is local",
+    "the modern hotel, because he loves local food"
+   ],
+   "a": "İnternetsiz yapamıyor; köy evinde internet yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 🏨 🐴"
+   },
+   "zor": true
+  },
+  {
+   "s": "Görüş bildiren sözü tamamla:\n“In my ____, the zoo is too small.”",
+   "sec": [
+    "opinion",
+    "brochure",
+    "accommodation",
+    "destination"
+   ],
+   "a": "In my opinion: bence.",
+   "r": {
+    "tur": "emoji",
+    "m": "💭"
+   }
+  },
+  {
+   "s": "“Yerel pazar” hangisidir?",
+   "sec": [
+    "local market",
+    "modern market",
+    "cultural market",
+    "crowded market"
+   ],
+   "a": "Local: yerel.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 🍅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Which one is ____, the train or the plane?” – “The train. It's only 300 TL.”",
+   "sec": [
+    "cheaper",
+    "cheap than",
+    "more cheaper",
+    "more expensive"
+   ],
+   "a": "Cevap ucuz olanı söylüyor: cheaper.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚆 ✈️ 💰"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“That tower ____ very old, but it's only five years old.”",
+   "sec": [
+    "looks",
+    "sounds",
+    "listens",
+    "watches"
+   ],
+   "a": "Göze eski görünüyor: looks.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗼 👀"
+   }
+  },
+  {
+   "s": "Hangi cümlede görüş **nedeniyle** birlikte söylenmiştir?",
+   "sec": [
+    "To me, the island is better because it's quiet.",
+    "In my opinion, the island is better than the city.",
+    "I suppose the island is far from here.",
+    "I'd rather visit the island than the city."
+   ],
+   "a": "Because nedeni ekler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏝️ 🤫"
+   }
+  },
+  {
+   "s": "“I'd rather stay at home this summer.” cümlesinden ne anlaşılır?",
+   "sec": [
+    "Bu yaz evde kalmayı yeğliyor.",
+    "Geçen yaz evde kalmış.",
+    "Bu yaz evini satacak.",
+    "Her yaz tatile gidiyor."
+   ],
+   "a": "Would rather: yeğlemek.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 ☀️"
+   }
+  },
+  {
+   "s": "Bir otel kendini övmek için hangi cümleyi kullanır?",
+   "sec": [
+    "“Our attractive rooms have a sea view!”",
+    "“Our rooms are small and noisy at night.”",
+    "“The beach is far and dirty.”",
+    "“There is nothing to see near us.”"
+   ],
+   "a": "Attractive: çekici; övgü cümlesi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏨 🌊"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“I prefer sightseeing ____ swimming, so I'd rather visit a city ____ go to the beach.”",
+   "sec": [
+    "to / than",
+    "than / to",
+    "than / than",
+    "to / to"
+   ],
+   "a": "Prefer … to; rather … than.",
+   "r": {
+    "tur": "emoji",
+    "m": "📸 🏊"
+   }
+  },
+  {
+   "s": "Grafiğe göre hangisi doğrudur?",
+   "sec": [
+    "Teenagers prefer the seaside to city tours.",
+    "Adults prefer the seaside to city tours.",
+    "Camping is more popular with adults than with teenagers.",
+    "City tours are the favourite of teenagers."
+   ],
+   "a": "Gençler: deniz 12, kent turu 5, kamp 8. Yetişkinler: deniz 7, kent turu 11, kamp 4.",
+   "r": {
+    "tur": "cokgrafik",
+    "bicim": "sutun",
+    "baslik": "Which do you prefer?",
+    "grup": [
+     "teenagers",
+     "adults"
+    ],
+    "veri": [
+     [
+      "seaside",
+      12,
+      7
+     ],
+     [
+      "city tours",
+      5,
+      11
+     ],
+     [
+      "camping",
+      8,
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAgent: We have two tours. The first one is three days, and the second one is a week.\nMs Kara: ____\nAgent: Then the first one is better for you. You can be home on Sunday evening.",
+   "sec": [
+    "I must be at work on Monday.",
+    "I've got two free weeks.",
+    "I'd rather travel for a long time.",
+    "I don't want to go home early."
+   ],
+   "a": "Görevli kısa turu öneriyor: pazartesi işte olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 💼"
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç yorumu puanlarla eşleştir (5 en iyi puan):\nK: “Clean room, kind people, incredible breakfast!”\nL: “The room was OK, but the food was cold.”\nM: “No hot water, no clean towels. Never again!”",
+   "sec": [
+    "K: 5, L: 3, M: 1",
+    "K: 3, L: 5, M: 1",
+    "K: 5, L: 1, M: 3",
+    "K: 1, L: 3, M: 5"
+   ],
+   "a": "K yalnız övgü, L karışık, M yalnız yakınma.",
+   "r": {
+    "tur": "emoji",
+    "m": "⭐ ⭐ ⭐ ⭐ ⭐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mektuba göre Duru neden köyü seçti?",
+   "sec": [
+    "She wanted to see local life.",
+    "She wanted to stay near big shops.",
+    "The resort was closed in summer.",
+    "Her friends were in the village."
+   ],
+   "a": "“I'd rather see real local life” diyor.",
+   "r": {
+    "tur": "belge",
+    "cins": "mektup",
+    "baslik": "Dear Pelin,",
+    "metin": "My friends went to a resort, but I'm in a small village with my aunt. To me, a pool is the same in every country. I'd rather see real local life. Today I milked a goat and learned a folk song! In my opinion, it's the best holiday.",
+    "not": "Bu ders için yazıldı.",
+    "kimden": "Duru"
+   },
+   "zor": true
+  }
+ ]
+}
