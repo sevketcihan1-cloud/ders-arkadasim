@@ -1,474 +1,146 @@
 <!doctype html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#6cc3ff">
-<meta name="description" content="3, 4, 5, 6, 7 ve 8. sınıflar için konu anlatımı, testler, İngilizce ve oyun. Ücretsiz ve reklamsız.">
-<title>Ders Arkadaşım</title>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#13142a" media="(prefers-color-scheme:dark)">
+<meta name="description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
+<title>Ders Arkadaşım · Okul dersleri ve İngilizce</title>
 <link rel="icon" type="image/svg+xml" href="logo/logo.svg">
 <link rel="apple-touch-icon" href="logo/simge-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Nunito:wght@600..800&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&display=swap">
 <style>
-:root{
-  --zemin:#f4f9ff;--kart:#fff;--yazi:#17233b;--soluk:#55657f;--cizgi:#dce6f5;
-  --gok1:#58b8ff;--gok2:#bfe6ff;--gunes:#ffd23f;--gunes2:#ffb703;--bulut:#fff;
-  --tepe1:#7ed957;--tepe2:#4fbf4a;--tepe3:#37a544;
-  --mavi:#2f7df6;--mavi-k:#1b56c4;--yesil:#22b455;--yesil-k:#15803d;--turuncu:#ff8a3d;--turuncu-k:#d9621a;
-  --bant:#fff7df;
-}
-@media (prefers-color-scheme:dark){:root{
-  --zemin:#0e1730;--kart:#19254a;--yazi:#eef3ff;--soluk:#a9b6d3;--cizgi:#2a3a66;
-  --gok1:#16224d;--gok2:#2c3f85;--gunes:#f6f1d5;--gunes2:#d9d2a8;--bulut:#5c6ea8;
-  --tepe1:#2f8a4a;--tepe2:#24703f;--tepe3:#1a5733;
-  --bant:#1d2a55;
-}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--zemin);color:var(--yazi);font:700 17px/1.5 "Nunito","Trebuchet MS",system-ui,sans-serif}
-h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
-p{margin:0}
-a{color:inherit}
-.ic{max-width:1040px;margin:0 auto;padding:0 18px}
+:root{--zemin:#fff;--yazi:#1b1f3b;--soluk:#565b7a;--cizgi:#dcdeea;--sari:#ffd23f;--sari2:#ffe48a;--mor:#2b2a6b;--mor2:#3c3b8a;--mor-s:#cfcff0;--ton:#f3f3fa;--vurgu:#3a38a3;--kart:#fff}
+@media (prefers-color-scheme:dark){:root{--zemin:#13142a;--yazi:#f1f1fb;--soluk:#b4b6d3;--cizgi:#34365c;--ton:#1b1d3a;--vurgu:#b5b4ff;--kart:#1b1d3a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:400 18px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+a{color:inherit}:focus-visible{outline:3px solid var(--vurgu);outline-offset:3px;border-radius:6px}
+.ic{max-width:1180px;margin:0 auto;padding-inline:24px}
+.ust .ic{display:flex;align-items:center;justify-content:space-between;min-height:72px;max-width:none}
+.marka{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none;white-space:nowrap}
+.marka img{display:block;width:38px;height:38px}
+.hes{display:flex;gap:6px}
+button{font:inherit;cursor:pointer}
+.hes button{min-height:44px;padding:0 16px;border-radius:22px;border:0;background:none;color:var(--yazi);font-weight:600;font-size:16px}
+.hes button:not(#u-giris){background:var(--yazi);color:var(--zemin)}
+.hes button{white-space:nowrap}@media (max-width:460px){#u-kayit{display:none}#u-giris{border:1.5px solid var(--cizgi)}.ust .ic{padding-inline:20px}}
+/* iki kapı */
+.kapi{display:grid}
+@media (min-width:860px){.kapi{grid-template-columns:1fr 1fr;min-height:min(720px,calc(100vh - 72px))}}
+.k{display:flex;flex-direction:column;padding:clamp(32px,5vw,72px) clamp(24px,5vw,72px)}
+.k1{background:var(--sari);color:#1b1f3b}.k2{background:var(--mor);color:#fff}
+.k .kim{font-weight:600;font-size:18px}
+.k h1,.k h2{font-size:clamp(42px,5.6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:.98;margin:10px 0 18px}
+.k>p{max-width:38ch;font-size:19px}.k2>p:not(.kim){color:var(--mor-s)}
+.sec{margin-top:auto;padding-top:36px}
+.sec>span{display:block;font-weight:600;margin-bottom:10px}
+.sira{display:grid;gap:8px;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);max-width:480px}
+.sira a{display:grid;place-items:center;height:76px;border-radius:14px;font-size:28px;font-weight:700;text-decoration:none;transition:transform .15s}
+.k1 .sira a{background:#1b1f3b;color:#fff}.k2 .sira a{background:#fff;color:var(--mor)}
+.sira a:hover{transform:translateY(-4px)}
+.k .alt{margin-top:18px;font-weight:600;font-size:17px}.k .alt a{display:inline-block;padding:6px 0;text-underline-offset:4px}
+.k1 :focus-visible{outline-color:#1b1f3b}.k2 :focus-visible{outline-color:#ffd23f}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sira a{transition:none}}
+section{padding-block:clamp(56px,8vw,104px)}
+/* gün */
+.kisi{display:grid;gap:56px}
+@media (min-width:860px){.kisi{grid-template-columns:1fr 1fr;gap:0}.kisi>div{padding-right:56px}.kisi>div+div{padding:0 0 0 56px;border-left:1px solid var(--cizgi)}}
+.kisi li{padding:20px 0;border-bottom:1px solid var(--cizgi)}.kisi ul{margin-top:20px;border-top:1px solid var(--cizgi)}
+.kisi h3{font-size:20px;font-weight:700}.kisi li p{color:var(--soluk);margin-top:6px}
+.ton{background:var(--ton)}
+.cumle{font-size:clamp(26px,3.6vw,44px);font-weight:600;line-height:1.22;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
+.cumle b{font-weight:800;color:var(--vurgu)}
+.alti{color:var(--soluk);margin-top:20px;max-width:58ch}
+.bilgi{display:grid;gap:36px}@media (min-width:860px){.bilgi{grid-template-columns:.8fr 1.2fr;gap:72px}}
+.bilgi p{color:var(--soluk);margin-top:14px}
+details{border-bottom:1px solid var(--cizgi)}summary{padding:18px 0;font-weight:600;cursor:pointer}details p{margin:0 0 20px}
 [hidden]{display:none!important}
-:focus-visible{outline:3px solid #ff8a3d;outline-offset:3px;border-radius:12px}
-
-/* ---- üst: gökyüzü ---- */
-.gok{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--gok1),var(--gok2));padding-top:env(safe-area-inset-top,0px)}
-.ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 0;position:relative;z-index:3}
-.marka{display:flex;align-items:center;gap:10px;font:800 24px/1 "Baloo 2",sans-serif;color:#fff;text-decoration:none;text-shadow:0 2px 0 rgba(0,0,0,.14)}
-.marka img{width:42px;height:42px;display:block;border-radius:50%;box-shadow:0 0 0 3px #fff}
-.ust-d{display:flex;gap:8px;align-items:center}
-.hap{border:0;border-radius:999px;padding:10px 16px;font:800 15px/1 "Nunito",sans-serif;cursor:pointer;background:#fff;color:#17233b;box-shadow:0 3px 0 rgba(0,0,0,.16);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
-.hap.dolu{background:var(--turuncu);color:#fff;box-shadow:0 3px 0 var(--turuncu-k)}
-.kahraman{position:relative;z-index:3;text-align:center;padding:34px 0 170px}
-.rozet{display:inline-block;background:rgba(255,255,255,.92);color:#1b56c4;border-radius:999px;padding:7px 15px;font-size:14.5px;font-weight:800;box-shadow:0 2px 0 rgba(0,0,0,.1)}
-.kahraman h1{font-size:clamp(38px,8.6vw,76px);color:#fff;text-shadow:0 4px 0 rgba(0,0,0,.16);margin:14px auto 10px;max-width:13ch}
-.kahraman h1 em{font-style:normal;color:var(--gunes);display:inline-block;transform:rotate(-2deg)}
-.kahraman .alt{color:#fff;font-size:clamp(17px,2.6vw,21px);max-width:34ch;margin:0 auto;text-shadow:0 1px 0 rgba(0,0,0,.18)}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:18px;padding:15px 24px;font:800 20px/1 "Baloo 2",sans-serif;cursor:pointer;text-decoration:none;transition:transform .08s}
-.btn:active{transform:translateY(3px)}
-.btn.bir{background:var(--yesil);color:#fff;box-shadow:0 5px 0 var(--yesil-k)}
-.btn.iki{background:#fff;color:#17233b;box-shadow:0 5px 0 rgba(0,0,0,.18)}
-.gunes{position:absolute;top:112px;right:max(4vw,calc(50% - 470px));width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--gunes),var(--gunes2));box-shadow:0 0 0 14px rgba(255,255,255,.16),0 0 0 30px rgba(255,255,255,.09);z-index:1}
-.bulut{position:absolute;background:var(--bulut);border-radius:999px;opacity:.92;z-index:1;animation:kay 38s linear infinite alternate}
-.bulut::before,.bulut::after{content:"";position:absolute;background:inherit;border-radius:50%}
-.b1{width:120px;height:36px;top:120px;left:6%}
-.b1::before{width:54px;height:54px;left:16px;top:-26px}.b1::after{width:40px;height:40px;left:60px;top:-16px}
-.b2{width:90px;height:28px;top:210px;right:14%;animation-duration:52s;animation-direction:alternate-reverse}
-.b2::before{width:40px;height:40px;left:12px;top:-20px}.b2::after{width:30px;height:30px;left:44px;top:-12px}
-.b3{width:70px;height:22px;top:64px;left:38%;opacity:.7;animation-duration:64s}
-.b3::before{width:30px;height:30px;left:10px;top:-14px}.b3::after{width:22px;height:22px;left:34px;top:-9px}
-@keyframes kay{to{transform:translateX(46px)}}
-.ucan{position:absolute;bottom:90px;z-index:1;font:800 30px/1 "Baloo 2",sans-serif;color:#fff;opacity:0;text-shadow:0 2px 0 rgba(0,0,0,.14);animation:yuksel 11s linear infinite;pointer-events:none}
-.ucan.kutu{background:rgba(255,255,255,.9);color:#1b56c4;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;font-size:26px;text-shadow:none;box-shadow:0 3px 0 rgba(0,0,0,.12)}
-.u1{left:8%}.u2{left:22%;animation-delay:3.5s}.u3{left:74%;animation-delay:1.8s}.u4{left:88%;animation-delay:6s}.u5{left:60%;animation-delay:8s}.u6{left:36%;animation-delay:5.2s}
-@keyframes yuksel{0%{transform:translateY(0) rotate(-8deg) scale(.7);opacity:0}12%{opacity:.95}70%{opacity:.9}100%{transform:translateY(-360px) rotate(14deg) scale(1.05);opacity:0}}
-.roket{position:absolute;left:-60px;top:62%;z-index:2;font-size:40px;animation:uc 16s ease-in infinite;pointer-events:none}
-@keyframes uc{0%,55%{transform:translate(0,0) rotate(0);opacity:0}58%{opacity:1}100%{transform:translate(115vw,-340px) rotate(-6deg);opacity:1}}
-.cocuk{position:absolute;bottom:84px;width:118px;z-index:3;animation:zip 2.4s ease-in-out infinite;pointer-events:none}
-.cocuk.sol{left:max(2vw,calc(50% - 540px))}.cocuk.sag{right:max(2vw,calc(50% - 540px));animation-delay:1.2s}
-.cocuk .kol{transform-box:fill-box;transform-origin:10% 90%;animation:salla 1.1s ease-in-out infinite alternate}
-.cocuk.sag .kol{transform-origin:90% 90%;animation-name:salla2}
-.cocuk .goz{transform-box:fill-box;transform-origin:center;animation:kirp 4.2s infinite}
-@keyframes zip{50%{transform:translateY(-9px)}}
-@keyframes salla{from{transform:rotate(-14deg)}to{transform:rotate(22deg)}}
-@keyframes salla2{from{transform:rotate(14deg)}to{transform:rotate(-22deg)}}
-@keyframes kirp{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
-.kahraman h1 em{animation:oyna 3.2s ease-in-out infinite}
-@keyframes oyna{0%,100%{transform:rotate(-2deg) scale(1)}50%{transform:rotate(2deg) scale(1.06)}}
-.kahraman>*{animation:gel .7s both}.kahraman>*:nth-child(2){animation-delay:.12s}.kahraman>*:nth-child(3){animation-delay:.24s}.kahraman>*:nth-child(4){animation-delay:.36s}
-@keyframes gel{from{opacity:0;transform:translateY(18px)}}
-@media (max-width:760px){.cocuk{width:74px;bottom:66px}.cocuk.sol{left:6px}.cocuk.sag{right:6px}.u2,.u3,.u5,.u6{display:none}.u1{left:3%}.u4{left:86%}.ucan{font-size:24px}.roket{font-size:30px}}
-
-.yildiz{position:absolute;z-index:2;font-size:26px;animation:pir 2.6s ease-in-out infinite}
-.y1{top:150px;left:17%}.y2{top:300px;right:9%;animation-delay:.9s;font-size:20px}.y3{top:96px;right:30%;animation-delay:1.6s;font-size:18px}
-@keyframes pir{50%{transform:scale(1.35) rotate(18deg);opacity:.65}}
-.tepe{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:170px;z-index:2;display:block}
-@media (max-width:560px){
-  .marka{font-size:19px;gap:8px}.marka img{width:36px;height:36px}
-  #u-giris{display:none}
-  .hap{padding:9px 13px;font-size:14px}
-  .gunes{width:58px;height:58px;top:78px;right:14px;box-shadow:0 0 0 9px rgba(255,255,255,.16),0 0 0 20px rgba(255,255,255,.09)}
-  .b1{top:92px;left:-30px;transform:scale(.7)}.b2,.b3,.y2,.y3{display:none}
-  .y1{top:84px;left:34%;font-size:18px}
-  .kahraman{padding-top:74px}
-  .rozet{font-size:13px;padding:6px 12px}
-}
-@media (prefers-reduced-motion:reduce){.bulut,.yildiz,.cocuk,.cocuk *,.kahraman h1 em,.kahraman>*{animation:none}.ucan,.roket{display:none}html{scroll-behavior:auto}}
-
-/* ---- hesap şeridi ---- */
-.hesap{position:relative;z-index:4;margin:16px auto 0;background:var(--kart);border:1px solid var(--cizgi);border-radius:24px;padding:16px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 30px rgba(20,40,90,.14)}
-.hesap p{flex:1 1 230px;font-size:16.5px}
-.hesap small{display:block;color:var(--soluk);font-weight:600;font-size:14px}
-.dugmeler{display:flex;gap:8px;flex-wrap:wrap}
-.d{border:0;border-radius:14px;padding:12px 18px;font:800 16px/1 "Nunito",sans-serif;cursor:pointer;background:var(--mavi);color:#fff;box-shadow:0 3px 0 var(--mavi-k)}
-.d.ikinci{background:var(--zemin);color:var(--yazi);box-shadow:0 0 0 1px var(--cizgi)}
-
-/* ---- bölümler ---- */
-section{padding:54px 0 0}
-.bas{text-align:center;margin-bottom:24px}
-.bas h2{font-size:clamp(28px,5vw,40px)}
-.bas p{color:var(--soluk);font-weight:600;margin-top:6px}
-.kutular{display:grid;gap:18px}
-@media (min-width:760px){.kutular{grid-template-columns:repeat(3,1fr)}}
-.kutu{display:flex;flex-direction:column;background:var(--kart);border:1px solid var(--cizgi);border-radius:26px;overflow:hidden;text-decoration:none;box-shadow:0 7px 0 rgba(15,35,80,.1);transition:transform .15s,box-shadow .15s}
-.kutu:hover{transform:translateY(-5px);box-shadow:0 12px 0 rgba(15,35,80,.1)}
-.kutu:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(15,35,80,.1)}
-.resim{height:132px;display:grid;place-items:center;font-size:66px;position:relative}
-.resim span{filter:drop-shadow(0 5px 0 rgba(0,0,0,.14))}
-.r1{background:linear-gradient(135deg,#4f9bff,#7cc4ff)}
-.r2{background:linear-gradient(135deg,#2fc36b,#8be28f)}
-.r3{background:linear-gradient(135deg,#ffb23f,#ffd66b)}
-.resim::after{content:"";position:absolute;inset:auto -10% -28px -10%;height:56px;background:var(--kart);border-radius:50% 50% 0 0}
-.govde{position:relative;z-index:1;padding:6px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.govde h3{font-size:27px}
-.govde p{color:var(--soluk);font-weight:600;font-size:15.5px}
-.etiketler{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
-.etiket{background:var(--zemin);border:1px solid var(--cizgi);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:var(--soluk)}
-.git{margin-top:auto;padding-top:10px;font:800 18px/1 "Baloo 2",sans-serif}
-.k1 .git{color:var(--mavi)}.k2 .git{color:var(--yesil)}.k3 .git{color:var(--turuncu)}
-
-.sayilar{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;background:var(--bant);border-radius:26px;padding:22px 16px;text-align:center}
-@media (min-width:700px){.sayilar{grid-template-columns:repeat(3,1fr);row-gap:22px}}
-.sayilar b{display:block;font:800 clamp(32px,6vw,46px)/1 "Baloo 2",sans-serif;color:var(--turuncu)}
-.sayilar span{color:var(--soluk);font-weight:700;font-size:15px}
-
-.adimlar{display:grid;gap:16px;counter-reset:a}
-@media (min-width:760px){.adimlar{grid-template-columns:repeat(3,1fr)}}
-.adim{background:var(--kart);border:1px solid var(--cizgi);border-radius:22px;padding:20px 20px 20px 74px;position:relative}
-.adim::before{counter-increment:a;content:counter(a);position:absolute;left:18px;top:18px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--mavi);color:#fff;font:800 22px/1 "Baloo 2",sans-serif;box-shadow:0 3px 0 var(--mavi-k)}
-.adim h3{font-size:21px}
-.adim p{color:var(--soluk);font-weight:600;font-size:15.5px;margin-top:4px}
-
-.dersler{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.ders{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:10px 14px;font-weight:800;font-size:15.5px;box-shadow:0 3px 0 rgba(15,35,80,.08)}
-
-.veli{background:var(--kart);border:1px solid var(--cizgi);border-radius:28px;padding:26px 22px;display:grid;gap:22px}
-@media (min-width:820px){.veli{grid-template-columns:1fr 1.25fr;align-items:start;padding:34px}}
-.veli h2{font-size:clamp(26px,4.4vw,36px)}
-.veli .giris{color:var(--soluk);font-weight:600;margin-top:8px}
-.liste{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.liste li{display:flex;gap:12px;align-items:flex-start;font-weight:600;font-size:16px}
-.liste li i{font-style:normal;flex:none;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--zemin);font-size:19px}
-.liste b{display:block;font-weight:800}
-.liste span{color:var(--soluk)}
-
-details{background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:0 18px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 0;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:800 24px/1 "Baloo 2",sans-serif;color:var(--mavi)}
-details[open] summary::after{content:"–"}
-details p{color:var(--soluk);font-weight:600;padding:0 0 16px;font-size:16px}
-.sss{max-width:760px;margin:0 auto}
-
-.son{margin-top:60px;background:linear-gradient(180deg,var(--tepe2),var(--tepe3));color:#fff;text-align:center;padding:46px 0 calc(env(safe-area-inset-bottom,0px) + 34px)}
-.son h2{font-size:clamp(28px,5.4vw,42px);text-shadow:0 3px 0 rgba(0,0,0,.14)}
-.son .cta{margin-top:18px}
-.son small{display:block;margin-top:26px;font-weight:600;opacity:.9;font-size:14px}
-
-/* ---- taslak: hızlı giriş, hikâye, video, iletişim, alt bağlantılar ---- */
-.hizli{position:relative;z-index:4;display:grid;gap:10px;margin:-40px 0 0}
-.hizli{grid-template-columns:1fr 1fr}
-@media (min-width:700px){.hizli{grid-template-columns:repeat(4,1fr)}}
-.hizli a{display:flex;align-items:center;justify-content:center;gap:6px;background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:15px 8px;text-decoration:none;font:800 17px/1 "Baloo 2",sans-serif;box-shadow:0 5px 0 rgba(15,35,80,.1)}
-.hizli a:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(15,35,80,.1)}
-.hizli .h3{color:var(--mavi)}.hizli .h4{color:var(--yesil)}.hizli .h5{color:#8b5cf0}.hizli .h6{color:#d13b5c}.hizli .h7{color:#0c8585}.hizli .h8{color:#a8620a}.hizli .hi{color:var(--turuncu)}
-.hikaye{background:var(--kart);border:1px solid var(--cizgi);border-radius:26px;padding:26px 22px;display:grid;gap:14px}
-.hikaye h2{font-size:clamp(26px,4.4vw,36px)}
-.hikaye p{color:var(--soluk);font-weight:600;font-size:16.5px}
-.hikaye .imza{color:var(--yazi);font-weight:800;font-style:normal;background:var(--bant);border-radius:14px;padding:12px 14px}
-.bos{background:var(--bant);border:2px dashed var(--cizgi);border-radius:20px;padding:20px;text-align:center;color:var(--soluk);font-weight:700}
-.video-izgara{display:grid;gap:14px}
-@media (min-width:760px){.video-izgara{grid-template-columns:repeat(2,1fr)}}
-.video-izgara iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}
-.video-izgara p{font-weight:800;margin-top:6px}
-.iletisim{display:grid;gap:10px}
-.iletisim div{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px 16px}
-.iletisim b{display:block;font-weight:800}
-.iletisim span{color:var(--soluk);font-weight:600}
-.alt-baglanti{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:16px;font-weight:800}
-.alt-baglanti a{text-decoration:underline;text-underline-offset:3px}
-.takip{margin-top:18px;background:var(--kart);border:1px solid var(--cizgi);border-radius:22px;padding:18px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.takip p{flex:1 1 260px;font-weight:600;color:var(--soluk);font-size:16px}
-.takip p b{color:var(--yazi);font-weight:800}
-.takip .btn{font-size:17px;padding:12px 18px}
-</style>
-</head>
-<body>
-
-<header class="gok">
-  <div class="gunes" aria-hidden="true"></div>
-  <div class="bulut b1" aria-hidden="true"></div><div class="bulut b2" aria-hidden="true"></div><div class="bulut b3" aria-hidden="true"></div>
-  <div class="yildiz y1" aria-hidden="true">⭐</div><div class="yildiz y2" aria-hidden="true">✨</div><div class="yildiz y3" aria-hidden="true">⭐</div>
-  <span class="ucan u1 kutu" aria-hidden="true">7</span><span class="ucan u2" aria-hidden="true">📖</span><span class="ucan u3 kutu" aria-hidden="true">A</span><span class="ucan u4" aria-hidden="true">✏️</span><span class="ucan u5 kutu" aria-hidden="true">+</span><span class="ucan u6" aria-hidden="true">🌍</span>
-  <div class="roket" aria-hidden="true">🚀</div>
-  <svg class="cocuk sol" viewBox="0 0 120 150" aria-hidden="true"><g stroke="#17233b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path class="kol" d="M84 96 L104 62" fill="none" stroke-width="9" stroke="#fcd9b6"/><path class="kol" d="M84 96 L104 62" fill="none"/>
-    <path d="M28 146 Q28 86 60 86 Q92 86 92 146Z" fill="#60a5fa"/>
-    <rect x="18" y="104" width="30" height="24" rx="4" fill="#fde047"/><path d="M33 104 V128" fill="none"/>
-    <circle cx="60" cy="50" r="34" fill="#fcd9b6"/><path d="M26 44 Q30 10 62 12 Q96 14 94 46 Q74 24 26 44Z" fill="#17233b"/>
-    <g class="goz" stroke="none" fill="#17233b"><circle cx="48" cy="54" r="4.5"/><circle cx="72" cy="54" r="4.5"/></g>
-    <path d="M48 68 Q60 80 72 68" fill="none"/></g></svg>
-  <svg class="cocuk sag" viewBox="0 0 120 150" aria-hidden="true"><g stroke="#17233b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path class="kol" d="M36 96 L16 62" fill="none" stroke-width="9" stroke="#fcd9b6"/><path class="kol" d="M36 96 L16 62" fill="none"/>
-    <circle cx="20" cy="56" r="12" fill="#7c2d12"/><circle cx="100" cy="56" r="12" fill="#7c2d12"/>
-    <path d="M28 146 Q28 86 60 86 Q92 86 92 146Z" fill="#f472b6"/>
-    <path d="M74 112 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2z" fill="#fde047" stroke-width="3"/>
-    <circle cx="60" cy="50" r="34" fill="#fcd9b6"/><path d="M26 46 Q26 12 60 12 Q94 12 94 46 Q78 28 60 30 Q42 28 26 46Z" fill="#7c2d12"/>
-    <g class="goz" stroke="none" fill="#17233b"><circle cx="48" cy="54" r="4.5"/><circle cx="72" cy="54" r="4.5"/></g>
-    <path d="M48 68 Q60 80 72 68" fill="none"/></g></svg>
-
-
-  <div class="ic">
-    <div class="ust">
-      <a class="marka" href="./"><img src="logo/logo.svg" alt="" width="42" height="42">Ders Arkadaşım</a>
-      <div class="ust-d">
-        <button class="hap" id="u-giris">Giriş yap</button>
-        <button class="hap dolu" id="u-kayit">Kayıt ol</button>
-        <button class="hap" id="u-hesap" hidden></button>
-      </div>
-    </div>
-
-    <div class="kahraman">
-      <span class="rozet">3, 4, 5, 6, 7 ve 8. sınıflar için · ücretsiz · reklamsız</span>
-      <h1>Öğrenmek burada <em>oyun gibi!</em></h1>
-      <p class="alt">Konuyu oku, soruları çöz, yıldızları topla. Dersler, İngilizce ve oyun tek yerde.</p>
-      <div class="cta">
-        <a class="btn bir" href="ders/">🚀 Derslere başla</a>
-        <a class="btn iki" href="#bolumler">Neler var?</a>
-      </div>
-    </div>
-  </div>
-
-  <svg class="tepe" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="var(--tepe1)" d="M0 96 C220 20 420 40 640 92 S1100 150 1440 60 V170 H0Z"/>
-    <path fill="var(--tepe2)" d="M0 128 C260 70 520 150 800 112 S1240 70 1440 118 V170 H0Z"/>
-    <path fill="var(--zemin)" d="M0 150 C300 118 560 168 860 146 S1260 126 1440 150 V170 H0Z"/>
-  </svg>
-</header>
-
-<main class="ic">
-  <nav class="hizli" aria-label="Hızlı giriş">
-    <a class="h3" href="ders/?sinif=3">📘 3. sınıf dersleri</a>
-    <a class="h4" href="ders/?sinif=4">📗 4. sınıf dersleri</a>
-    <a class="h5" href="ders/?sinif=5">📙 5. sınıf dersleri</a>
-    <a class="h6" href="ders/?sinif=6">📕 6. sınıf dersleri</a>
-    <a class="h7" href="ders/?sinif=7">📓 7. sınıf dersleri</a>
-    <a class="h8" href="ders/?sinif=8">📒 8. sınıf dersleri</a>
-    <a class="hi" href="ingilizce-kursu/">🔤 İngilizce</a>
-  </nav>
-
-  <div class="hesap" aria-live="polite">
-    <p id="h-yazi"></p>
-    <div class="dugmeler">
-      <button class="d" id="h-giris">Giriş yap</button>
-      <button class="d ikinci" id="h-kayit">Kayıt ol</button>
-      <button class="d ikinci" id="h-hesap" hidden>Hesabım</button>
-    </div>
-  </div>
-
-  <section id="bolumler">
-    <div class="bas"><h2>Bugün ne yapmak istersin?</h2><p>Birini seç, hemen başla.</p></div>
-    <div class="kutular">
-      <a class="kutu k1" href="ders/">
-        <div class="resim r1"><span>📘</span></div>
-        <div class="govde">
-          <h3>Dersler</h3>
-          <p>Resimli konu anlatımı, adım adım çözümlü örnekler, ardından bol bol test. Her konuda yıldız kazanırsın.</p>
-          <div class="etiketler"><span class="etiket">3. sınıf</span><span class="etiket">4. sınıf</span><span class="etiket">5. sınıf</span><span class="etiket">6. sınıf</span><span class="etiket">7. sınıf</span><span class="etiket">8. sınıf</span><span class="etiket">11 ders</span><span class="etiket">Çarpım tablosu</span></div>
-          <div class="git">Derslere git →</div>
-        </div>
-      </a>
-      <a class="kutu k2" href="ingilizce-kursu/">
-        <div class="resim r2"><span>🔤</span></div>
-        <div class="govde">
-          <h3>İngilizce</h3>
-          <p>A1’den B2’ye adım adım İngilizce. Türkçe anlatım, bol test; okuma, dinleme, yazma ve konuşma. Çocuklar için resimli kelime yolu da içinde.</p>
-          <div class="etiketler"><span class="etiket">A1</span><span class="etiket">A2</span><span class="etiket">B1</span><span class="etiket">B2</span><span class="etiket">Seviye testi</span></div>
-          <div class="git">İngilizceye git →</div>
-        </div>
-      </a>
-      <a class="kutu k3" href="https://bizim-mahalle.onrender.com/" id="oyun">
-        <div class="resim r3"><span>🏡</span></div>
-        <div class="govde">
-          <h3>Bizim Mahalle</h3>
-          <p>Arkadaşlarınla oynadığın mahalle oyunu. Yalnız davetliler girebilir.</p>
-          <div class="etiketler"><span class="etiket">Oyun</span><span class="etiket">🔒 Parola ile</span></div>
-          <div class="git">Oyuna git →</div>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section id="basari" hidden>
-    <div class="bas"><h2>🏆 Başarı tablosu</h2><p>Bu yarışta herkes kazanır: test çöz, puan topla, sıranı yükselt.</p></div>
-    <div id="basari-kutu"></div>
-  </section>
-
-  <section>
-    <div class="sayilar">
-      <div><b>910</b><span>konu anlatımı</span></div>
-      <div><b>42.949</b><span>test sorusu</span></div>
-      <div><b>3.161</b><span>adım adım çözümlü örnek</span></div>
-      <div><b>12</b><span>hareketli anlatım</span></div>
-      <div><b>11</b><span>ders</span></div>
-      <div><b>0 TL</b><span>ücret yok, reklam yok</span></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="bas"><h2>Nasıl çalışır?</h2><p>Üç kolay adım.</p></div>
-    <div class="adimlar">
-      <div class="adim"><h3>Konuyu oku</h3><p>Her konu kısa, resimli ve örnekli anlatılır. İstersen ayrıntılı anlatımı ve çözümlü örnekleri de açarsın.</p></div>
-      <div class="adim"><h3>Soruları çöz</h3><p>Doğru mu yanlış mı, hemen görürsün.</p></div>
-      <div class="adim"><h3>Yıldız topla</h3><p>Giriş yaparsan yıldızların ve kaldığın yer saklanır.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="bas"><h2>Hangi dersler var?</h2></div>
-    <div class="dersler">
-      <span class="ders">🔢 Matematik</span><span class="ders">📖 Türkçe</span><span class="ders">🔬 Fen Bilimleri</span>
-      <span class="ders">🌱 Hayat Bilgisi</span><span class="ders">🌍 Sosyal Bilgiler</span><span class="ders">🤝 İnsan Hakları</span>
-      <span class="ders">🚦 Trafik Güvenliği</span><span class="ders">🕊️ Din Kültürü</span><span class="ders">🔤 İngilizce</span>
-    </div>
-  </section>
-
-  <section id="hikaye">
-    <div id="hikaye-kutu"></div>
-  </section>
-
-  <section id="videolar">
-    <div class="bas"><h2>Videolar</h2><p>Önce izle, sonra çöz.</p></div>
-    <div id="video-kutu"></div>
-    <div class="takip">
-      <p><b>Beğendiysen 👍 bir beğeni bırak, 🔔 takip et!</b><br>Yeni konular geldikçe haberin olsun. Önce velinle birlikte izle.</p>
-      <a class="btn bir" href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube'da takip et</a>
-    </div>
-  </section>
-
-  <section id="veliler">
-    <div class="veli">
-      <div>
-        <h2>👨‍👩‍👧 Veliler için</h2>
-        <p class="giris">Bu site, çocuğumuz ve arkadaşları evde rahatça ders çalışsın diye hazırlandı. Ticari bir amacı yoktur.</p>
-      </div>
-      <ul class="liste">
-        <li><i>🚫</i><div><b>Reklam ve ücret yok</b><span>Hiçbir sayfada reklam, satın alma ya da abonelik çıkmaz.</span></div></li>
-        <li><i>🕵️</i><div><b>Kişisel bilgi istenmez</b><span>Kayıt için yalnız bir takma ad ve kod yeter. E-posta, telefon, gerçek ad sorulmaz. Başarı tablosunda yalnız takma ad görünür.</span></div></li>
-        <li><i>💬</i><div><b>Sohbet ve yabancı yok</b><span>Derslerde ve İngilizcede çocuklar birbirine yazamaz, kimse onlara ulaşamaz.</span></div></li>
-        <li><i>📱</i><div><b>Telefon, tablet, bilgisayar</b><span>Hepsinde çalışır. Giriş yapınca hangi cihazdan girerse girsin kaldığı yerden devam eder.</span></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <div class="bas"><h2>Sık sorulanlar</h2></div>
-    <div class="sss">
-      <details><summary>Kayıt olmak zorunda mıyım?</summary><p>Hayır. Kayıt olmadan da her şeyi kullanabilirsin. Kayıt olursan yıldızların ve kaldığın yer saklanır, başka cihazdan girince de karşına çıkar.</p></details>
-      <details><summary>Nasıl kayıt olurum?</summary><p>"Kayıt ol" düğmesine bas, kendine bir takma ad ve bir kod seç. Kodunu bir kâğıda yaz ya da velinle paylaş.</p></details>
-      <details><summary>Kodumu unuttum, ne yapmalıyım?</summary><p>Seni siteye davet eden veliye söyle; kodunu o yeniletebilir. Yıldızların silinmez.</p></details>
-      <details><summary>Siteyi telefonun ana ekranına nasıl eklerim?</summary><p>Telefonda tarayıcının menüsünü aç, "Ana ekrana ekle" seçeneğine dokun. Artık uygulama gibi tek dokunuşla açılır.</p></details>
-      <details><summary>Bizim Mahalle neden parola istiyor?</summary><p>Oyun yalnız arkadaş grubumuz içindir. Parolayı veli girer; parolası olmayan giremez.</p></details>
-    </div>
-  </section>
-  <section id="iletisim">
-    <div class="bas"><h2>İletişim</h2><p>Soru ve görüşleriniz için.</p></div>
-    <div class="iletisim" id="iletisim-kutu"></div>
-  </section>
+.ust .marka{flex:none}.hes{min-width:0;margin-left:12px}#u-hesap{min-width:0;max-width:240px;overflow:hidden;text-overflow:ellipsis}
+.ust2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 32px;margin-bottom:28px}
+.ust2 p{color:var(--soluk);margin-top:8px}.ust2 a{font-weight:600;text-underline-offset:4px;padding:6px 0}
+#basari .sr-izgara{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.sr-izgara .sr{border-width:1px;border-radius:14px}
+.vid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:var(--mor)}.vid p{margin-top:10px;font-weight:600}
+.ilet{display:grid;gap:20px 40px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.ilet b{display:block}.ilet span{color:var(--soluk)}
+.bilgi .imza{font-weight:600;color:var(--yazi)}
+body .ea-perde,body .ea-kutu h2,body .ea-ana{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+footer{background:var(--mor);color:var(--mor-s);padding-block:40px;font-size:17px}
+footer .ic{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}footer .marka{color:#fff;margin-right:auto}
+footer a{text-decoration:none;padding:6px 0}footer a:hover{text-decoration:underline}
+</style></head><body>
+<header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a><div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
+<main>
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Ders Arkadaşım: okul dersleri ve İngilizce</h1>
+<div class="kapi">
+  <div class="k k1"><p class="kim">Öğrenciler için</p><h2>Okul dersleri</h2><p>Matematik, Türkçe, Fen, Sosyal ve diğerleri. Konuyu oku, çözümlü örneğe bak, testi çöz.</p>
+    <div class="sec"><span>Kaçıncı sınıftasın?</span><div class="sira" id="s1"></div><p class="alt"><a href="ders/">Bütün dersleri gör</a></p></div></div>
+  <div class="k k2"><p class="kim">Yetişkinler ve meraklılar için</p><h2>İngilizce kursu</h2><p>Sıfırdan B2’ye, Türkçe anlatımla. Okuma, dinleme, yazma ve konuşma her ünitede var.</p>
+    <div class="sec"><span>Seviyen hangisi?</span><div class="sira" id="s2"></div><p class="alt"><a href="ingilizce-kursu/#/seviye">Bilmiyorum, seviyemi bul</a></p></div></div>
+</div>
+<section><div class="ic kisi">
+  <div><h2>Öğrenci ne bulur?</h2><ul>
+    <li><h3>Kısa ve resimli anlatım</h3><p>Her konu örneklerle başlar. İsteyen ayrıntılı anlatımı da açar.</p></li>
+    <li><h3>Adım adım çözümlü örnekler</h3><p>3.161 örnekte sorunun nasıl çözüldüğünü görür.</p></li>
+    <li><h3>Yanlışın nedeni</h3><p>Yanlış cevapta doğrusu açıklamasıyla birlikte çıkar.</p></li></ul></div>
+  <div><h2>İngilizce öğrenen ne bulur?</h2><ul>
+    <li><h3>Aynı konu, birkaç ayrı yoldan</h3><p>Düz anlatım, Türkçeden köprü, sahne, şema ve hazır kalıplar.</p></li>
+    <li><h3>Türklerin sık yaptığı hatalar</h3><p>Her ünitede hangi hataya dikkat edeceğin gösterilir.</p></li>
+    <li><h3>Zamanı gelince tekrar</h3><p>Kelimeler ve yanlışların günler sonra yeniden karşına çıkar.</p></li></ul></div>
+</div></section>
+<section class="ton" id="basari" hidden><div class="ic"><div class="ust2"><div><h2>Başarı tablosu</h2><p>Test çöz, puan topla, sıranı yükselt.</p></div></div><div id="basari-kutu"></div></div></section>
+<section id="sayilar"><div class="ic"><p class="cumle"><b>910</b> konu ve ünite, <b>42.949</b> soru. Ücret yok, reklam yok.</p><p class="alti">Kayıt için yalnız bir takma ad ve kod yeter; e-posta, telefon ve gerçek ad sorulmaz. Derslerde ve İngilizcede kullanıcılar birbirine mesaj gönderemez.</p></div></section>
+<section class="ton" id="videolar" hidden><div class="ic"><div class="ust2"><h2>Videolu anlatımlar</h2><a id="kanal" target="_blank" rel="noopener" hidden>YouTube kanalımıza abone ol</a></div><div class="vid" id="video-kutu"></div></div></section>
+<section id="hikaye"><div class="ic bilgi"><div id="hikaye-kutu"></div>
+<div id="sorular"><h2>Sık sorulanlar</h2><details><summary>Kayıt olmak zorunda mıyım?</summary><p>Hayır. Kayıt olmadan da her şeyi kullanabilirsin. Kayıt olursan ilerlemen saklanır.</p></details><details><summary>Başka cihazdan devam edebilir miyim?</summary><p>Evet. Aynı takma ad ve kodla girince kaldığın yer karşına çıkar.</p></details><details><summary>Küçük çocuklar için İngilizce var mı?</summary><p>Var. Her sınıfın kendi İngilizce dersi ve ayrıca resimli kelime yolu bulunur.</p></details>
+<details><summary>Nasıl kayıt olurum?</summary><p>“Giriş yap” düğmesine basıp “Kayıt ol”u seç. Kendine bir takma ad ve bir kod belirle. Kodunu bir kâğıda yaz ya da velinle paylaş.</p></details>
+<details><summary>Kodumu unuttum, ne yapmalıyım?</summary><p>Seni siteye davet eden kişiye söyle; kodunu o yeniletebilir. İlerlemen silinmez.</p></details>
+<details><summary>Siteyi telefonun ana ekranına nasıl eklerim?</summary><p>Tarayıcının menüsünü aç, “Ana ekrana ekle” seçeneğine dokun. Artık uygulama gibi tek dokunuşla açılır.</p></details>
+<details><summary>Bizim Mahalle neden parola istiyor?</summary><p>Oyun yalnız arkadaş grubumuz içindir. Parolayı veli girer; parolası olmayan giremez.</p></details></div></div></section>
+<section class="ton" id="iletisim" hidden><div class="ic"><div class="ust2"><h2>İletişim</h2></div><div class="ilet" id="iletisim-kutu"></div></div></section>
 </main>
-
-<footer class="son">
-  <div class="ic">
-    <h2>Hazır mısın? Bugünkü yıldızın seni bekliyor ⭐</h2>
-    <div class="cta">
-      <a class="btn iki" href="ders/">📘 Dersler</a>
-      <a class="btn iki" href="ingilizce-kursu/">🔤 İngilizce</a>
-    </div>
-    <div class="alt-baglanti" id="alt-baglanti"></div>
-    <small>Ders Arkadaşım · eysaneliz.com · Ücretsiz ve reklamsız</small>
-  </div>
-</footer>
-
+<footer><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a><a href="ders/">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a><a href="carpim/">Çarpım tablosu</a><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div></footer>
 <script src="hesap.js?v=4"></script>
 <script src="siralama.js?v=1"></script>
-<script>
-Hesap.baslat({ sayfa: null, dugme: false });
-Siralama.yerlestir(document.getElementById("basari-kutu"), { siniflar: [3, 4, 5, 6, 7, 8], adet: 3, kapsayici: document.getElementById("basari") });
-function el(k) { return document.getElementById(k); }
-var y = el("h-yazi"), g = el("h-giris"), k = el("h-kayit"), h = el("h-hesap"), ug = el("u-giris"), uk = el("u-kayit"), uh = el("u-hesap");
-g.onclick = ug.onclick = function () { Hesap.ac("giris"); };
-k.onclick = uk.onclick = function () { Hesap.ac("kayit"); };
-h.onclick = uh.onclick = function () { Hesap.ac(); };
-Hesap.degisince(function (ad) {
-  g.hidden = k.hidden = ug.hidden = uk.hidden = !!ad; h.hidden = uh.hidden = !ad;
-  uh.textContent = ad ? "👋 " + ad : "";
-  y.innerHTML = "";
-  var b = document.createElement("b"), s = document.createElement("small");
-  b.textContent = ad ? "👋 Merhaba " + ad + "!" : "👤 Giriş yapmadın";
-  s.textContent = ad ? "Yıldızların ve kaldığın yer kaydediliyor." : "İlerlemen yalnız bu cihazda duruyor. Kayıt olursan her cihazda saklanır.";
-  y.appendChild(b); y.appendChild(s);
-});
-</script>
-<script src="site-ayarlari.js"></script>
+<script src="site-ayarlari.js?v=2"></script>
 <script>
 (function () {
-  var A = window.SITE_AYARLARI || {};
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  // Yeni sınıf açılınca yalnız bu satır değişir (bir de yukarıdaki açıklama ve sayılar).
+  var SINIFLAR = [3, 4, 5, 6, 7, 8], SEVIYELER = ["A1", "A2", "B1", "B2"];
+  function el(k) { return document.getElementById(k); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function bos(x) { return !x || (typeof x === "string" && !x.trim()); }
+  el("s1").innerHTML = SINIFLAR.map(function (n) { return '<a href="ders/?sinif=' + n + '" aria-label="' + n + '. sınıf dersleri">' + n + "</a>"; }).join("");
+  el("s2").innerHTML = SEVIYELER.map(function (n) { return '<a href="ingilizce-kursu/#/' + n.toLowerCase() + '" aria-label="' + n + ' İngilizce">' + n + "</a>"; }).join("");
 
-  // Hikâye
-  var h = A.hakkimizda, hk = document.getElementById("hikaye-kutu");
-  if (h && hk) {
-    hk.className = "hikaye";
-    var html = "<h2>" + esc(h.baslik || "Hikâyemiz") + "</h2>";
-    (h.paragraflar || []).forEach(function (p) { html += "<p>" + esc(p) + "</p>"; });
-    if (!bos(h.imza)) html += "<p class=\"imza\">" + esc(h.imza) + "</p>";
-    hk.innerHTML = html;
+  // Hesap ve başarı tablosu
+  Hesap.baslat({ sayfa: null, dugme: false });
+  Siralama.yerlestir(el("basari-kutu"), { siniflar: SINIFLAR, adet: 3, kapsayici: el("basari") });
+  el("u-giris").onclick = function () { Hesap.ac("giris"); };
+  el("u-kayit").onclick = function () { Hesap.ac("kayit"); };
+  el("u-hesap").onclick = function () { Hesap.ac(); };
+  Hesap.degisince(function (ad) {
+    el("u-giris").hidden = el("u-kayit").hidden = !!ad; el("u-hesap").hidden = !ad;
+    el("u-hesap").textContent = ad || ""; el("u-hesap").setAttribute("aria-label", "Hesabım: " + (ad || ""));
+  });
+
+  // Site ayarlarından gelen bölümler (site-ayarlari.js); boş olan gösterilmez
+  var A = window.SITE_AYARLARI || {}, h = A.hakkimizda;
+  if (h) el("hikaye-kutu").innerHTML = "<h2>" + esc(h.baslik || "Hikâyemiz") + "</h2>" + (h.paragraflar || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + (bos(h.imza) ? "" : '<p class="imza">' + esc(h.imza) + "</p>");
+  if ((A.videolar || []).length) {
+    el("video-kutu").innerHTML = A.videolar.map(function (x) {
+      return '<div><iframe src="https://www.youtube-nocookie.com/embed/' + esc(x.id) + '" title="' + esc(x.baslik || "Video") + '" loading="lazy" allowfullscreen></iframe><p>' + esc(x.baslik || "") + "</p></div>";
+    }).join("");
+    el("videolar").hidden = false;
   }
-
-  // Videolar
-  var vk = document.getElementById("video-kutu");
-  if (vk) {
-    var v = A.videolar || [];
-    if (v.length) {
-      vk.className = "video-izgara";
-      vk.innerHTML = v.map(function (x) {
-        return "<div><iframe src=\"https://www.youtube-nocookie.com/embed/" + esc(x.id) + "\" title=\"" + esc(x.baslik || "Video") + "\" loading=\"lazy\" allowfullscreen></iframe><p>" + esc(x.baslik || "") + "</p></div>";
-      }).join("");
-    } else {
-      vk.className = "bos";
-      vk.innerHTML = "Videolar yakında burada.<br>" + (A.youtubeKanalUrl ? "<a href=\"" + esc(A.youtubeKanalUrl) + "\" target=\"_blank\" rel=\"noopener\">YouTube kanalımız</a>" : "");
-    }
-  }
-
-  // İletişim
-  var ik = document.getElementById("iletisim-kutu");
-  if (ik) {
-    var satirlar = [];
-    if (!bos(A.eposta)) satirlar.push(["E-posta", A.eposta]);
-    if (!bos(A.whatsapp)) satirlar.push(["WhatsApp", A.whatsapp]);
-    if (!bos(A.calismaSaatleri)) satirlar.push(["Cevap saatleri", A.calismaSaatleri]);
-    if (!bos(A.adres)) satirlar.push(["Adres", A.adres]);
-    if (!bos(A.sirketAdi)) satirlar.push(["Şirket", A.sirketAdi]);
-    ik.innerHTML = satirlar.length
-      ? satirlar.map(function (s) { return "<div><b>" + esc(s[0]) + "</b><span>" + esc(s[1]) + "</span></div>"; }).join("")
-      : "<div><b>İletişim bilgileri yakında eklenecek</b><span>Bu alan hazır olunca e-posta, WhatsApp ve cevap saatleri burada görünecek.</span></div>";
-  }
-
-  // Alt bağlantılar (yalnız tanımlı olanlar)
-  var ab = document.getElementById("alt-baglanti"), y = A.yasal || {}, bag = [];
-  if (!bos(y.gizlilik)) bag.push(["Gizlilik politikası", y.gizlilik]);
-  if (!bos(y.kullanimKosullari)) bag.push(["Kullanım koşulları", y.kullanimKosullari]);
-  if (!bos(y.cerez)) bag.push(["Çerez politikası", y.cerez]);
-  if (!bos(y.sss)) bag.push(["SSS", y.sss]);
-  if (ab) ab.innerHTML = bag.map(function (b) { return "<a href=\"" + esc(b[1]) + "\">" + esc(b[0]) + "</a>"; }).join("");
-
+  if (!bos(A.youtubeKanalUrl)) { el("kanal").href = A.youtubeKanalUrl + "?sub_confirmation=1"; el("kanal").hidden = false; }
+  var ilet = [["E-posta", A.eposta], ["WhatsApp", A.whatsapp], ["Cevap saatleri", A.calismaSaatleri], ["Adres", A.adres], ["Şirket", A.sirketAdi]].filter(function (x) { return !bos(x[1]); });
+  if (ilet.length) { el("iletisim-kutu").innerHTML = ilet.map(function (x) { return "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>"; }).join(""); el("iletisim").hidden = false; }
+  var y = A.yasal || {};
+  el("alt-baglanti").innerHTML = [["Gizlilik politikası", y.gizlilik], ["Kullanım koşulları", y.kullanimKosullari], ["Çerez politikası", y.cerez]].filter(function (x) { return !bos(x[1]); }).map(function (x) { return '<a href="' + esc(x[1]) + '">' + esc(x[0]) + "</a>"; }).join(" ");
 })();
 </script>
-</body>
-</html>
+</body></html>
