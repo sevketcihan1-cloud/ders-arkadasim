@@ -18,7 +18,7 @@
 ],
 "yollar":[
 {"tur":"model","ad":"Kalabalık koridor ve enerji okları","bloklar":[
-{"t":"p","m":"Okul koridorunu **tel**, öğrencileri **elektron** say. Geniş koridordan rahat geçilir; dar koridorda herkes birbirine sürtünür, ortam ısınır. Dar koridor **ince tel**, uzun koridor **uzun teldir**."},
+{"t":"p","m":"Okul koridorunu **tel**, öğrencileri **elektron** say. İki koridordan da aynı sayıda öğrenci geçsin (aynı akım). Geniş koridordan rahat geçilir; dar koridorda herkes birbirine sürtünür, ortam ısınır. Dar koridor **ince tel**, uzun koridor **uzun teldir**."},
 {"t":"resim","r":{"tur":"cubukmodel","satir":[{"ad":"Akkor","parca":[{"m":"ışık","oran":1,"dolu":true},{"m":"ısı","oran":9}]},{"ad":"LED","parca":[{"m":"ışık","oran":4,"dolu":true},{"m":"ısı","oran":6}]}]},"alt":"Aynı miktar elektrikten akkor ampulde az, LED'de daha çok ışık elde ediliyor; oranlar yaklaşıktır"},
 {"t":"p","m":"Çubuklar, **aynı miktar** elektrikten ne çıktığını yaklaşık gösterir. İki çubuğun boyu eşittir: Enerji kaybolmamış, ikiye bölünmüştür. Kullanmadığımız bölüm ısıdır."},
 {"t":"p","m":"Evdeki her aygıt için böyle bir çubuk çiz: **istenen** bölümü boya. Elektrikli sobanın çubuğu neredeyse tümüyle boyalı olur, çünkü orada istenen şey ısıdır!"}],
