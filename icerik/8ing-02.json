@@ -1,0 +1,1294 @@
+{
+ "id": "8ing-02",
+ "ad": "Would You Like to Come Over? (Davet, Ret ve Özür)",
+ "simge": "💌",
+ "ozet": "Arkadaşını davet eder, önerilerde bulunur, daveti kabul eder ya da özür dileyip nedenini söyleyerek geri çevirirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Arkadaşın telefonuna bir mesaj attı: **Would you like to come over?** (Bize gelmek ister misin?) Gidebiliyorsan sevinçle, gidemiyorsan kırmadan cevap vermelisin. Bu derste davet etmeyi, kabul etmeyi, özür dileyerek geri çevirmeyi ve nedenini söylemeyi öğreneceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 ➡️ 🏠 🍿 ➡️ 👍 👎"
+   },
+   "alt": "Telefonla gelen davet, evde patlamış mısır ve iki olası cevap: evet ya da hayır"
+  },
+  {
+   "t": "baslik",
+   "m": "Davet et, öner, ikram et"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ne yapıyorsun?",
+    "Kalıp",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Davet",
+     "Would you like **to** + fiil",
+     "Would you like **to watch** a film? (Film izlemek ister misin?)"
+    ],
+    [
+     "İkram",
+     "Would you like **some** + ad",
+     "Would you like **some** popcorn? (Patlamış mısır ister misin?)"
+    ],
+    [
+     "Öneri",
+     "How about + fiil**-ing**",
+     "How about **playing** chess? (Satranç oynamaya ne dersin?)"
+    ],
+    [
+     "Plan sorma",
+     "Are you busy …?",
+     "Are you busy tomorrow evening? (Yarın akşam meşgul müsün?)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Kabul et ya da özür dile"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cevap",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "👍",
+     "Sure, that sounds fun! / Sounds awesome!",
+     "Tabii, kulağa eğlenceli geliyor! / Harika!"
+    ],
+    [
+     "👍",
+     "Yeah, why not?",
+     "Evet, neden olmasın?"
+    ],
+    [
+     "👎",
+     "I'm sorry, but I can't.",
+     "Üzgünüm ama gelemem."
+    ],
+    [
+     "👎 ikrama",
+     "No, thanks. I'm stuffed.",
+     "Hayır, sağ ol. Tıka basa doydum."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: “**Are you busy?**” sorusuna “No, not at all.” (Hayır, hiç değilim.) diyen kişi daveti geri çevirmiyor; boş olduğunu söylüyor. Yani bu “hayır”, davete **yeşil ışıktır**."
+  },
+  {
+   "t": "p",
+   "m": "Geri çevirirken neden söylemek kibarlıktır: I'm sorry, but I can't **because** my cousin **is coming** tonight. (Üzgünüm ama gelemem çünkü bu akşam kuzenim geliyor.) Ayarlanmış planlarda **şimdiki zaman** kullanırız: I'm visiting my gran on Sunday. (Pazar günü ninemi ziyaret ediyorum.)"
+  },
+  {
+   "t": "ornek",
+   "m": "Arda: Hi, Mert! Are you busy on Saturday? (Selam Mert! Cumartesi meşgul müsün?)\nMert: No, not at all. Why? (Hayır, hiç değilim. Neden?)\nArda: I'm having a sleepover. Would you like to come over? (Yatılı misafirlik düzenliyorum. Bize gelmek ister misin?)\nMert: That sounds awesome! What time? (Kulağa harika geliyor! Saat kaçta?)\nArda: At six. I'll text you the address. (Altıda. Sana adresi mesajla atarım.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Invitation: Would you like to ...?",
+     "Apology: I'm sorry, but I can't",
+     "Reason: because ...",
+     "New idea: How about ...?"
+    ]
+   },
+   "alt": "Kibar ret basamakları: davet, özür, neden, yeni öneri"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Because** ardından cümle gelir: because my cousin is coming. **Because of** ardından yalnız ad gelir: because of the rain (yağmur yüzünden). “because of my cousin is coming” olmaz."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏠",
+   "en": "come over",
+   "tr": "bize gelmek, uğramak",
+   "c": "Can you come over after school?",
+   "ct": "Okuldan sonra bize gelebilir misin?"
+  },
+  {
+   "s": "💌",
+   "en": "invitation",
+   "tr": "davet",
+   "c": "Thank you for the invitation.",
+   "ct": "Davet için teşekkür ederim."
+  },
+  {
+   "s": "🤲",
+   "en": "offer",
+   "tr": "teklif etmek, teklif",
+   "c": "They always offer us tea.",
+   "ct": "Bize her zaman çay teklif ederler."
+  },
+  {
+   "s": "✅",
+   "en": "accept",
+   "tr": "kabul etmek",
+   "c": "I'm happy to accept your invitation.",
+   "ct": "Davetini kabul etmekten mutluyum."
+  },
+  {
+   "s": "🙅",
+   "en": "refuse",
+   "tr": "geri çevirmek",
+   "c": "She has to refuse because she is ill.",
+   "ct": "Hasta olduğu için geri çevirmek zorunda."
+  },
+  {
+   "s": "🙏",
+   "en": "apologise",
+   "tr": "özür dilemek",
+   "c": "I want to apologise for being late.",
+   "ct": "Geç kaldığım için özür dilemek istiyorum."
+  },
+  {
+   "s": "📅",
+   "en": "busy",
+   "tr": "meşgul",
+   "c": "My dad is busy this weekend.",
+   "ct": "Babam bu hafta sonu meşgul."
+  },
+  {
+   "s": "😮",
+   "en": "stuffed",
+   "tr": "tıka basa tok",
+   "c": "No more cake for me, I'm stuffed!",
+   "ct": "Ben daha pasta almayayım, tıka basa doydum!"
+  },
+  {
+   "s": "🤩",
+   "en": "awesome",
+   "tr": "harika, müthiş",
+   "c": "The view from here is awesome.",
+   "ct": "Buradan manzara müthiş."
+  },
+  {
+   "s": "👂",
+   "en": "sound",
+   "tr": "kulağa … gelmek",
+   "c": "Your plans sound great.",
+   "ct": "Planların kulağa çok iyi geliyor."
+  },
+  {
+   "s": "💬",
+   "en": "text",
+   "tr": "mesaj atmak",
+   "c": "Please text me when you get home.",
+   "ct": "Eve varınca lütfen bana mesaj at."
+  },
+  {
+   "s": "🚶",
+   "en": "go for a walk",
+   "tr": "yürüyüşe çıkmak",
+   "c": "Let's go for a walk by the river.",
+   "ct": "Hadi nehir kenarında yürüyüşe çıkalım."
+  },
+  {
+   "s": "🛌",
+   "en": "sleepover",
+   "tr": "yatılı misafirlik",
+   "c": "We watched two films at the sleepover.",
+   "ct": "Yatılı misafirlikte iki film izledik."
+  },
+  {
+   "s": "👵",
+   "en": "visit",
+   "tr": "ziyaret etmek",
+   "c": "We visit our grandparents every month.",
+   "ct": "Her ay ninemizi ve dedemizi ziyaret ederiz."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Cevabın yol haritası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir davet gelince kafanda tek bir soru var: **Boş muyum?** Cevabın ona göre iki yoldan birine girer."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "Would you like to come over?"
+       },
+       {
+        "s": "karar",
+        "m": "Are you free?",
+        "hayir": "I'm sorry, but I can't."
+       },
+       {
+        "s": "islem",
+        "m": "Sure, that sounds fun!"
+       },
+       {
+        "s": "uc",
+        "m": "What time?"
+       }
+      ]
+     },
+     "alt": "Boşsan kabul et ve saati sor; boş değilsen özür dile"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Parça",
+      "Geri çeviren cümle",
+      "Türkçesi"
+     ],
+     "sat": [
+      [
+       "Özür",
+       "I'm sorry,",
+       "Üzgünüm,"
+      ],
+      [
+       "Ret",
+       "but I can't come",
+       "ama gelemem"
+      ],
+      [
+       "Neden",
+       "because I'm studying for an exam.",
+       "çünkü sınava çalışıyorum."
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "“Hayır” yolunu da boş bırakma: özür + neden + yeni öneri. How about meeting on Sunday? (Pazar günü buluşmaya ne dersin?)"
+    }
+   ],
+   "soru": {
+    "s": "“I'm sorry, but I can't” sözünden sonra en uygun parça hangisidir?",
+    "sec": [
+     "because I'm ill",
+     "because of I'm ill",
+     "because ill"
+    ],
+    "a": "Because ardından özne + fiil gelir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Üç mesaj, üç cevap",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir cumartesi günü yürüyüşe çıkmak istiyor ve üç arkadaşına aynı mesajı atıyor: **Would you like to go for a walk on Saturday?** (Cumartesi yürüyüşe çıkmak ister misin?)"
+    },
+    {
+     "t": "ornek",
+     "m": "Baran: Yeah, why not? Where shall we meet? (Evet, neden olmasın? Nerede buluşalım?)\nElif: I'm sorry, but I can't. My aunt is coming on Saturday. (Üzgünüm ama gelemem. Cumartesi teyzem geliyor.)\nUmut: Saturday is difficult. How about going on Sunday? (Cumartesi zor. Pazar gitmeye ne dersin?)"
+    },
+    {
+     "t": "p",
+     "m": "Baran **kabul etti**: yer soruyor. Elif **geri çevirdi**: özür ve neden söyledi. Umut ise cumartesiyi geri çevirip **yeni bir gün önerdi**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Boşluk doldururken yalnız boşluğa bakma. Sonraki cümle “Where shall we meet?” ise cevap kabuldür; “Maybe next time” (Belki bir dahaki sefere) ise rettir."
+    }
+   ],
+   "soru": {
+    "s": "Pazar günü yürüyüşe gitmeyi kim öneriyor?",
+    "sec": [
+     "Umut",
+     "Baran",
+     "Elif"
+    ],
+    "a": "“How about going on Sunday?” diyen Umut."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Türkçe düşün, İngilizce kur",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede “Film izleyelim mi?”, “Film izlemeye ne dersin?”, “Film izlemek ister misin?” hep davettir. İngilizcede her birinin kendi kalıbı ve kendi **fiil biçimi** var."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce",
+      "Fiil"
+     ],
+     "sat": [
+      [
+       "Film izlemek ister misin?",
+       "Would you like **to watch** a film?",
+       "to + fiil"
+      ],
+      [
+       "Film izlemeye ne dersin?",
+       "How about **watching** a film?",
+       "fiil + -ing"
+      ],
+      [
+       "Hadi film izleyelim.",
+       "Let's **watch** a film.",
+       "yalın fiil"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "“Kulağa harika geliyor” sözünde Türkçe “geliyor” der; İngilizce **sound** fiilini kullanır ve ardından **sıfat** getirir: That sounds **great**. “Greatly” gibi bir zarf gelmez."
+    },
+    {
+     "t": "ipucu",
+     "m": "Ezber yolu: like **to**, about **-ing**, let's **yalın**. Üçünü aynı fiille art arda söyle: to play, playing, play."
+    }
+   ],
+   "soru": {
+    "s": "“Yüzmeye gitmeye ne dersin?” hangisidir?",
+    "sec": [
+     "How about going swimming?",
+     "How about go swimming?",
+     "How about to go swimming?"
+    ],
+    "a": "How about ardından -ing gelir."
+   }
+  }
+ ],
+ "derin": [
+  "“Would you like …?” ile “Do you want …?” aynı şeyi sorar ama tonları farklıdır. İlki daha kibardır; ikincisi yakın arkadaşlar arasında rahatça kullanılır. Kibar olmak istediğinde, örneğin arkadaşının annesine bir şey ikram ederken **would** iyi bir seçimdir.",
+  "Neden “My cousin **is coming** tonight” diyoruz, kuzen şu anda yolda bile değilken? Çünkü İngilizcede şimdiki zaman, **önceden ayarlanmış** gelecek planlarını da anlatır. Türkçede de böyledir: “Bu akşam kuzenim geliyor.” Cümledeki tonight, tomorrow, on Sunday gibi sözler, şimdiden değil gelecekten söz edildiğini gösterir.",
+  "**Sorry** ile **apologise** aynı işi görür ama biri sıfat, öteki fiildir: I **am** sorry. / I **apologise**. “I'm apologise” ya da “I sorry” bu yüzden yanlıştır. Apologise daha resmîdir; bir mektupta ya da öğretmenine yazarken uygun düşer. Amerikan İngilizcesinde apologize yazımını da görebilirsin.",
+  "Boşluk doldurma sorularında en güvenli yöntem, boşluktan **sonraki** cümleyi okumaktır. “Great! See you at five.” yazıyorsa boşlukta kabul vardır; “Never mind. Maybe next week.” (Boş ver. Belki haftaya.) yazıyorsa ret vardır. Dil bilgisi iki seçenekte de doğru olabilir; kararı konuşmanın devamı verir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Bu akşam bize gelmek ister misin?” davetini kuralım.",
+   "adimlar": [
+    "Davet: Would you like to …?",
+    "Bize gelmek: come over.",
+    "Zaman sona: tonight / this evening."
+   ],
+   "sonuc": "Would you like to come over this evening?"
+  },
+  {
+   "soru": "Yanlışları düzeltelim: “How about go to the cinema? – That sounds greatly!”",
+   "adimlar": [
+    "How about ardından -ing: going.",
+    "Sound ardından sıfat: great."
+   ],
+   "sonuc": "How about going to the cinema? – That sounds great! (Sinemaya gitmeye ne dersin? – Kulağa harika geliyor!)"
+  },
+  {
+   "soru": "Boşluğu dolduralım: “A: Would you like to play tennis? B: ____ A: Oh, get well soon!”",
+   "adimlar": [
+    "Get well soon: geçmiş olsun.",
+    "Demek ki B hasta ve gelemiyor.",
+    "Özür + neden: I'm sorry, but I can't because I'm ill."
+   ],
+   "sonuc": "I'm sorry, but I can't because I'm ill. (Üzgünüm ama oynayamam çünkü hastayım.)"
+  },
+  {
+   "soru": "Mesajı okuyalım: “Hi Lara! Sorry, I can't come to your party on Friday. My sister's concert is at the same time. Can I visit you on Saturday?” Kim, neyi, neden geri çeviriyor ve ne öneriyor?",
+   "adimlar": [
+    "Can't come … on Friday: cuma partisini geri çeviriyor.",
+    "Neden: kız kardeşinin konseri aynı saatte.",
+    "Öneri: cumartesi ziyaret."
+   ],
+   "sonuc": "Partiye gelemiyor çünkü konser var; bunun yerine cumartesi ziyaret etmeyi öneriyor."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“How about go to the park?”",
+   "dogru": "How about ardından -ing gelir: How about **going** to the park?"
+  },
+  {
+   "yanlis": "“That sounds greatly.”",
+   "dogru": "Sound ardından sıfat gelir: That sounds **great**."
+  },
+  {
+   "yanlis": "“… because of my cousin is coming.”",
+   "dogru": "Cümleden önce yalnız because: **because** my cousin is coming."
+  },
+  {
+   "yanlis": "“I'm sorry, but I don't can.”",
+   "dogru": "Can’in olumsuzu can't’tir: I'm sorry, but I **can't**."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Meşgul” anlamına gelen sözcük hangisidir?",
+   "sec": [
+    "busy",
+    "awesome",
+    "stuffed",
+    "free"
+   ],
+   "a": "Busy: meşgul. Free boş, stuffed tıka basa tok, awesome harika demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 📚 ⏰"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Would you like ____ over this evening?”",
+   "sec": [
+    "to come",
+    "come",
+    "coming",
+    "comes"
+   ],
+   "a": "Davette would you like + to + fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🌙"
+   }
+  },
+  {
+   "s": "“That sounds awesome!” ne demektir?",
+   "sec": [
+    "Kulağa harika geliyor!",
+    "Çok ses yapıyor!",
+    "Bu beni korkutuyor!",
+    "Hiç duymadım!"
+   ],
+   "a": "Sound: kulağa … gelmek, awesome: harika.",
+   "r": {
+    "tur": "emoji",
+    "m": "👂 🤩"
+   }
+  },
+  {
+   "s": "“I'm stuffed.” diyen kişi nasıldır?",
+   "sec": [
+    "Tıka basa tok",
+    "Çok uykulu",
+    "Biraz üzgün",
+    "Çok susamış"
+   ],
+   "a": "Stuffed: tıka basa doymuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍝 🍰 😮"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How about ____ a board game?”",
+   "sec": [
+    "playing",
+    "play",
+    "to play",
+    "played"
+   ],
+   "a": "How about + fiil-ing.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎲"
+   }
+  },
+  {
+   "s": "Hangisi bir daveti **kabul eder**?",
+   "sec": [
+    "Sure, that sounds fun!",
+    "I'm sorry, but I can't.",
+    "Maybe next time.",
+    "Sorry, I'm busy then."
+   ],
+   "a": "Sure: tabii. Ötekiler geri çevirir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👍 😄"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm sorry, but I can't come ____ I'm ill.”",
+   "sec": [
+    "because",
+    "because of",
+    "so",
+    "but"
+   ],
+   "a": "Ardından cümle (I'm ill) geliyor ve bu bir neden: because.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤒 🛏️"
+   }
+  },
+  {
+   "s": "“Özür dilemek” hangisidir?",
+   "sec": [
+    "apologise",
+    "accept",
+    "visit",
+    "offer"
+   ],
+   "a": "Apologise özür dilemek; accept kabul etmek, visit ziyaret etmek, offer teklif etmektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙏 😔"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nArda: Are you busy tomorrow evening?\nSude: ____\nArda: Great! How about going bowling?\nSude: Sounds fun!",
+   "sec": [
+    "No, not at all.",
+    "Yes, very busy.",
+    "Yes, I have a course.",
+    "No, I don't like it."
+   ],
+   "a": "Arda “Great!” deyip öneri yapıyor: Sude boş olduğunu söylemiş. “Not at all”: hiç değil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎳 🌆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nEce: Would you like to come over and watch a film tonight?\nNaz: ____\nEce: Oh, good luck! We can watch it after your exam.",
+   "sec": [
+    "I'd love to, but I have an exam tomorrow.",
+    "Yes, I'm free. What time is the film?",
+    "No, I don't like films at all.",
+    "Sure! I can bring some popcorn."
+   ],
+   "a": "Ece sınav için başarı diliyor ve izlemeyi sonraya bırakıyor: Naz sınav nedeniyle gelemiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 📝"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mesajı oku. Selin neden gelemiyor?",
+   "sec": [
+    "Her cousins are visiting her.",
+    "She is ill and tired.",
+    "She doesn't like picnics.",
+    "She is visiting Deniz."
+   ],
+   "a": "“My cousins are coming from Bursa”: kuzenleri ziyarete geliyor.",
+   "r": {
+    "tur": "belge",
+    "cins": "mektup",
+    "baslik": "Re: Picnic",
+    "metin": "Hi Deniz! Thanks for the invitation. Your picnic sounds awesome, but I'm sorry, I can't come. My cousins are coming from Bursa this Sunday. Have fun! I'll text you on Monday.",
+    "not": "Bu ders için yazıldı.",
+    "kimden": "Selin"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört davet ve cevap. Hangisinde cevap davete **uymaz**?",
+   "sec": [
+    "“Would you like to dance?” – “Yes, just one spoon, please.”",
+    "“Would you like some soup?” – “Yes, please.”",
+    "“How about having a picnic?” – “Yeah, why not?”",
+    "“Would you like to come over?” – “Sure! What time?”"
+   ],
+   "a": "“Bir kaşık lütfen” yiyecek ya da şeker ikramına verilen cevaptır, dans davetine değil.",
+   "zor": true
+  },
+  {
+   "s": "“Let's go for a walk.” diyen kişi ne öneriyor?",
+   "sec": [
+    "yürüyüşe çıkmayı",
+    "arabayla gezmeyi",
+    "koşu yarışını",
+    "eve dönmeyi"
+   ],
+   "a": "Go for a walk: yürüyüşe çıkmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶 🌳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Would you like ____ orange juice?”",
+   "sec": [
+    "some",
+    "to",
+    "a",
+    "many"
+   ],
+   "a": "Sayılamayan bir şeyi ikram ederken some.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍊 🥤"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My grandparents ____ us tomorrow. We're all excited.”",
+   "sec": [
+    "are visiting",
+    "visited",
+    "is visiting",
+    "visiting"
+   ],
+   "a": "Yarın için ayarlanmış plan: şimdiki zaman; özne çoğul: are visiting.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 👴 🧳"
+   }
+  },
+  {
+   "s": "Arkadaşının evinde gece kalacağın buluşmaya ne denir?",
+   "sec": [
+    "sleepover",
+    "invitation",
+    "picnic",
+    "meeting"
+   ],
+   "a": "Sleepover: yatılı misafirlik.",
+   "r": {
+    "tur": "emoji",
+    "m": "🛌 🌙 👭"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "How about going to the beach?",
+    "How about go to the beach?",
+    "How about to go to the beach?",
+    "How about we going to the beach?"
+   ],
+   "a": "How about + fiil-ing.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏖️"
+   }
+  },
+  {
+   "s": "“I'll text you the address.” ne demektir?",
+   "sec": [
+    "Sana adresi mesajla atarım.",
+    "Adresini kitapta buldum.",
+    "Sana adresi sesli okurum.",
+    "Adresini bana yazar mısın?"
+   ],
+   "a": "Text: mesaj atmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 📍"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She wants to ____ my invitation, because she really likes birthday parties.”",
+   "sec": [
+    "accept",
+    "refuse",
+    "apologise",
+    "text"
+   ],
+   "a": "Partileri sevdiğine göre kabul etmek istiyor."
+  },
+  {
+   "s": "“because of” hangi cümlede doğru kullanılmıştır?",
+   "sec": [
+    "We can't go out because of the rain.",
+    "I can't come because of I'm busy.",
+    "She is happy because of she won.",
+    "He is late because of he missed the bus."
+   ],
+   "a": "Because of ardından yalnız ad gelir: the rain. Ötekilerde cümle var, because olmalıydı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ 🏠"
+   }
+  },
+  {
+   "s": "Duyuruyu oku. Ege (14) cumartesi 15.00’e kadar kursta. Arkadaşına hangisini yazabilir?",
+   "sec": [
+    "I can come, but I'll be late.",
+    "I can't come because I'm too young.",
+    "I can come at two o'clock.",
+    "I can't come because it's on Sunday."
+   ],
+   "a": "Şenlik 14.00–18.00 arası, 12 yaş üstü. Ege 15.00’te çıkınca gidebilir ama başlangıcını kaçırır.",
+   "r": {
+    "tur": "belge",
+    "cins": "afis",
+    "baslik": "GAMES AFTERNOON",
+    "metin": "Would you like to play board games with us? Come and join us on Saturday, 2 p.m. – 6 p.m. at the City Library. For ages 12 and over. Free snacks!",
+    "not": "Bu ders için yazıldı."
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Sounds awesome! What time?\nII. Are you free on Friday evening?\nIII. Yes, I am. Why?\nIV. I'm having a pizza party. Would you like to come over?",
+   "sec": [
+    "II – III – IV – I",
+    "II – I – IV – III",
+    "IV – III – II – I",
+    "III – II – I – IV"
+   ],
+   "a": "Önce boş mu diye sorulur, “Why?” ile neden sorulur, davet gelir, sonunda kabul edilip saat sorulur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍕 🗓️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört öğrenci cumartesi davetine cevap verdi:\nK: “Yeah, why not?”\nL: “I'd love to, but I have a match.”\nM: “Sounds great! Can I bring a cake?”\nN: “Sorry, I'm visiting my uncle.”\nKimler gelecek?",
+   "sec": [
+    "K and M",
+    "K and L",
+    "L and N",
+    "M and N"
+   ],
+   "a": "K ve M kabul etti. L “I'd love to, but …” diyerek, N ise özür dileyerek geri çevirdi.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Kerem's neighbour offered him some fish. Kerem doesn't eat fish. He said, ‘Thank you, it looks lovely, but I don't eat fish.’ She smiled and gave him some salad.”\nHangisi doğrudur?",
+   "sec": [
+    "He refused the offer politely.",
+    "He accepted the fish happily.",
+    "He apologised for eating the salad.",
+    "He invited his neighbour to dinner."
+   ],
+   "a": "Teşekkür edip nedenini söyledi: kibarca geri çevirdi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟 🥗"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Thank you for your ____. I'd love to come to your party!”",
+   "sec": [
+    "invitation",
+    "apology",
+    "reason",
+    "refusal"
+   ],
+   "a": "Partiye gelmek istiyor: davet için teşekkür ediyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "💌 🎉"
+   }
+  },
+  {
+   "s": "“Yeah, why not?” hangi anlama gelir?",
+   "sec": [
+    "Evet, neden olmasın?",
+    "Hayır, neden gideyim?",
+    "Evet ama neden yok?",
+    "Neden beni çağırmadın?"
+   ],
+   "a": "Samimi bir kabul cevabıdır."
+  },
+  {
+   "s": "Yanlış hangi sözcüktedir?\n“That sounds greatly! What time is the concert?”",
+   "sec": [
+    "greatly",
+    "sounds",
+    "What",
+    "concert"
+   ],
+   "a": "Sound ardından sıfat gelir: great.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎸 ✏️"
+   }
+  },
+  {
+   "s": "“I can't come.” cümlesinden sonra hangisi **neden** bildirir?",
+   "sec": [
+    "I'm helping my mum this afternoon.",
+    "How about meeting on Sunday?",
+    "Have a great time!",
+    "What time does it start?"
+   ],
+   "a": "Annesine yardım edecek olması gelememe nedenidir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ you like to join our chess club?\nB: Yes, I'd love to.",
+   "sec": [
+    "Would",
+    "Do",
+    "Are",
+    "Can"
+   ],
+   "a": "“Would you like to …?” – “I'd love to.”",
+   "r": {
+    "tur": "emoji",
+    "m": "♟️"
+   }
+  },
+  {
+   "s": "Hangisi **ikram** cümlesidir?",
+   "sec": [
+    "Would you like some biscuits?",
+    "Would you like to help me?",
+    "Are you busy on Monday?",
+    "How about studying together?"
+   ],
+   "a": "İkramda some + ad var. Ötekiler rica, plan sorma ve öneridir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍪 🍵"
+   }
+  },
+  {
+   "s": "“We're having dinner with the Kayas on Thursday.” cümlesi neyi anlatır?",
+   "sec": [
+    "perşembe için bir planı",
+    "her perşembe yapılan işi",
+    "geçen perşembe olanı",
+    "şu anda olan bir olayı"
+   ],
+   "a": "Şimdiki zaman + on Thursday: ayarlanmış plan.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍽️ 📅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Would you like some more cake?\nB: No, thanks. It's delicious, but ____.",
+   "sec": [
+    "I'm stuffed",
+    "I'm hungry",
+    "I'm thirteen",
+    "I'm free"
+   ],
+   "a": "“Daha istemem” diyor: tok olduğu için.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍰 🙅"
+   }
+  },
+  {
+   "s": "Beş arkadaş birlikte buluşmak istiyor. Grafik her gün kaçının boş olduğunu gösteriyor. En iyi öneri hangisidir?",
+   "sec": [
+    "How about meeting on Saturday?",
+    "How about meeting on Thursday?",
+    "How about meeting on Friday?",
+    "How about meeting on Sunday?"
+   ],
+   "a": "Beşinin de boş olduğu tek gün cumartesi.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "How many friends are free?",
+    "veri": [
+     [
+      "Thursday",
+      2
+     ],
+     [
+      "Friday",
+      3
+     ],
+     [
+      "Saturday",
+      5
+     ],
+     [
+      "Sunday",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nOya: How about going to the museum on Saturday?\nCan: I'm sorry, but I can't. I'm playing in a match.\nOya: ____\nCan: Sunday is perfect. See you then!",
+   "sec": [
+    "That's OK. Are you free on Sunday?",
+    "That's OK. Can I come to the match?",
+    "Great! See you on Saturday.",
+    "Why don't you like museums?"
+   ],
+   "a": "Can “pazar olur” dediğine göre Oya pazar gününü sormuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️ ⚽"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Last week Irmak forgot Tuna's birthday. She called him and said, ‘I'm really sorry. I was very busy with my exams.’ Then she offered to buy him an ice cream. Tuna laughed and accepted.”\nOlaylar hangi sırayla oldu?",
+   "sec": [
+    "forgot – apologised – offered – accepted",
+    "apologised – forgot – accepted – offered",
+    "forgot – offered – apologised – accepted",
+    "offered – accepted – forgot – apologised"
+   ],
+   "a": "Unuttu, özür diledi, dondurma önerdi; Tuna kabul etti.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🍦"
+   },
+   "zor": true
+  },
+  {
+   "s": "Davete verilen cevabı oku:\n“Thanks for inviting me to the sleepover. It sounds fun, but my little brother is ill and I'm staying with him. How about a film at my house next week?”\nHangisi metinde **yoktur**?",
+   "sec": [
+    "the time of the film",
+    "a thank you",
+    "a reason",
+    "a new invitation"
+   ],
+   "a": "Filmin saati söylenmiyor. Teşekkür, neden (kardeşi hasta) ve yeni davet var.",
+   "zor": true
+  },
+  {
+   "s": "“Refuse” sözcüğünün karşıtı hangisidir?",
+   "sec": [
+    "accept",
+    "apologise",
+    "invite",
+    "visit"
+   ],
+   "a": "Refuse geri çevirmek, accept kabul etmek.",
+   "r": {
+    "tur": "emoji",
+    "m": "❌ ↔️ ✅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Let's ____ for a walk after dinner.”",
+   "sec": [
+    "go",
+    "going",
+    "to go",
+    "goes"
+   ],
+   "a": "Let's + yalın fiil: go for a walk.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🚶"
+   }
+  },
+  {
+   "s": "Hangi cümlede **sound** “kulağa … gelmek” anlamındadır?",
+   "sec": [
+    "Your idea sounds interesting.",
+    "I heard a strange sound.",
+    "The sound of rain is nice.",
+    "Turn the sound down, please."
+   ],
+   "a": "Ötekilerde sound “ses” anlamında bir addır.",
+   "r": {
+    "tur": "emoji",
+    "m": "💡 👂"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm sorry, but I ____ help you today.”",
+   "sec": [
+    "can't",
+    "don't can",
+    "not can",
+    "can't to"
+   ],
+   "a": "Can’in olumsuzu can't; ardından yalın fiil gelir."
+  },
+  {
+   "s": "Öğretmenine geç kaldığın için yazıyorsun. Hangisi uygundur?",
+   "sec": [
+    "I apologise for being late.",
+    "I'm apologise for being late.",
+    "I apology for being late.",
+    "I'm sorry because of I'm late."
+   ],
+   "a": "Apologise bir fiildir: I apologise.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏰ 🏫"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy:\n“like / over / you / would / to / Sunday / come / on / ?”",
+   "sec": [
+    "Would you like to come over on Sunday?",
+    "Would like you to come over on Sunday?",
+    "Would you like come to over on Sunday?",
+    "You would like to come on over Sunday?"
+   ],
+   "a": "Would + you + like + to come over + zaman."
+  },
+  {
+   "s": "Hangi sorunun cevabı “At half past five.” olabilir?",
+   "sec": [
+    "What time shall I come over?",
+    "Would you like to come over?",
+    "Who is coming over?",
+    "Why can't you come over?"
+   ],
+   "a": "Cevap saat bildiriyor: What time?",
+   "r": {
+    "tur": "saat",
+    "saat": 5,
+    "dakika": 30
+   }
+  },
+  {
+   "s": "“Maybe next time.” hangi durumda söylenir?",
+   "sec": [
+    "bir daveti geri çevirirken",
+    "bir ikramı alırken",
+    "bir yeri tarif ederken",
+    "bir davete sevinirken"
+   ],
+   "a": "Belki bir dahaki sefere: kibar bir ret."
+  },
+  {
+   "s": "Üç mesajı oku:\nI. “I'd love to, but I'm babysitting.”\nII. “Are you busy after lunch?”\nIII. “Sure! I'll bring my guitar.”\nMesajların amacı sırayla nedir?",
+   "sec": [
+    "refusing – asking about plans – accepting",
+    "accepting – asking about plans – refusing",
+    "refusing – accepting – asking about plans",
+    "asking about plans – refusing – accepting"
+   ],
+   "a": "I geri çevirme, II plan sorma, III kabul.",
+   "r": {
+    "tur": "emoji",
+    "m": "📱 💬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Davetiyeye göre hangisi doğrudur?",
+   "sec": [
+    "Guests should bring a sleeping bag.",
+    "The sleepover is on Sunday night.",
+    "Guests should answer on Friday night.",
+    "Breakfast is at Mina's grandma's house."
+   ],
+   "a": "“Please bring your sleeping bag.” Gece cumartesi; cevap perşembeye kadar; kahvaltı Mina’nın evinde.",
+   "r": {
+    "tur": "belge",
+    "cins": "mektup",
+    "baslik": "Sleepover at Mina's!",
+    "metin": "Would you like to come over on Saturday evening? We're watching films and telling stories. Please bring your sleeping bag. Breakfast is at my house on Sunday at 9. Text me by Thursday!",
+    "not": "Bu ders için yazıldı.",
+    "kimden": "Mina"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nBora: I'm going to the swimming pool. Would you like to come?\nİnci: ____\nBora: Don't worry. My sister can teach you. She's a swimming teacher.\nİnci: Really? OK, then!",
+   "sec": [
+    "I'd like to, but I can't swim.",
+    "I'm sorry, I'm visiting my aunt.",
+    "Sure! I'm a very good swimmer.",
+    "No, thanks. I'm stuffed."
+   ],
+   "a": "Bora “ablam öğretebilir” diyor: İnci yüzme bilmediğini söylemiş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 👩"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Doruk gets three invitations for Sunday: Ali's football match at 11.00, Su's picnic at 13.00 and Ela's film at 18.00. He has breakfast with his family until 12.00, and he must be at home at 19.00. The film is two hours long.”\nHangi daveti kabul edebilir?",
+   "sec": [
+    "only Su's picnic",
+    "only Ali's match",
+    "Su's picnic and Ela's film",
+    "Ali's match and Ela's film"
+   ],
+   "a": "Maç kahvaltıyla çakışıyor. Film 20.00’de bitiyor, oysa 19.00’da evde olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ 🧺 🎬"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Offer” hangi durumda yapılır?",
+   "sec": [
+    "Misafire çay sunarken",
+    "Yanlış numara ararken",
+    "Ödevini teslim ederken",
+    "Otobüsten inerken"
+   ],
+   "a": "Offer: teklif, ikram.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍵 🤲"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Are you busy ____ Saturday afternoon?”",
+   "sec": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "a": "Gün adı olunca on: on Saturday afternoon."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Would you like to go for a walk?\nB: Sorry, I can't. ____",
+   "sec": [
+    "I'm doing my homework now.",
+    "That sounds awesome!",
+    "I'm not busy at all.",
+    "Where shall we meet?"
+   ],
+   "a": "Geri çevirme ardından neden gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶 📚"
+   }
+  },
+  {
+   "s": "“Would you like to visit the castle?” sorusunda kişi ne yapıyor?",
+   "sec": [
+    "davet ediyor",
+    "özür diliyor",
+    "ikram ediyor",
+    "geri çeviriyor"
+   ],
+   "a": "Would you like to + fiil: davet.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏰"
+   }
+  },
+  {
+   "s": "Hangi cümle **yanlıştır**?",
+   "sec": [
+    "Would you like some help me?",
+    "Would you like some help?",
+    "Would you like to help me?",
+    "Would you like some lemonade?"
+   ],
+   "a": "“some help” ya da “to help me” olmalı; ikisi karışmış."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: I can't come to your party because my grandma is in hospital.\nB: ____",
+   "sec": [
+    "I'm sorry to hear that.",
+    "That sounds awesome!",
+    "Yes, please.",
+    "No, not at all."
+   ],
+   "a": "Kötü bir habere üzüldüğünü söylersin.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏥 💐"
+   }
+  },
+  {
+   "s": "“I'm meeting Yusuf tonight.” cümlesindeki plan ne zaman?",
+   "sec": [
+    "bu akşam",
+    "dün akşam",
+    "her akşam",
+    "yarın sabah"
+   ],
+   "a": "Tonight: bu akşam.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌃"
+   }
+  },
+  {
+   "s": "Hangi ikili doğru eşleşmiştir?",
+   "sec": [
+    "accept – “Sure, I'd love to.”",
+    "refuse – “Yeah, why not?”",
+    "apologise – “Sounds fun!”",
+    "invite – “I'm really sorry.”"
+   ],
+   "a": "“Sure, I'd love to.” kabul etmektir."
+  },
+  {
+   "s": "Venn şemasına göre Ayla ve Koray’a birlikte ne önerebilirsin?",
+   "sec": [
+    "How about playing table tennis on Friday?",
+    "How about playing chess on Friday?",
+    "How about going swimming on Monday?",
+    "How about playing table tennis on Monday?"
+   ],
+   "a": "İkisinin ortak sevdiği masa tenisi, ortak boş günü cuma.",
+   "r": {
+    "tur": "venn",
+    "a": "Ayla",
+    "b": "Koray",
+    "ayriA": [
+     "swimming",
+     "free on Monday"
+    ],
+    "ayriB": [
+     "chess",
+     "free on Sunday"
+    ],
+    "ortak": [
+     "table tennis",
+     "free on Friday"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku:\nHande: How about going to the cinema tonight?\nMete: I'm tired. How about watching a film at home?\nHande: OK. Shall I come over at seven?\nMete: Eight is better. I'm having dinner with my family at seven.\nNe olacak?",
+   "sec": [
+    "Hande will go to Mete's house at eight.",
+    "They will go to the cinema at seven.",
+    "Mete will go to Hande's house at eight.",
+    "Hande will have dinner with Mete's family."
+   ],
+   "a": "Film evde, Hande geliyor (come over), saat sekizde.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬 🏠"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Some people say ‘yes’ to every invitation because they don't want to make anybody sad. Then they have no time to rest or study. A polite ‘no’ with a short reason doesn't hurt your friends. Real friends understand.”\nYazara göre ne yapmalıyız?",
+   "sec": [
+    "refuse politely when we need to",
+    "accept every invitation we get",
+    "refuse without saying anything",
+    "stop inviting our friends"
+   ],
+   "a": "Kısa bir nedenle kibar “hayır” arkadaşını kırmaz, diyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙅 😊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cevabı oku:\n“Hi Cenk! Your barbecue sounds awesome, and I'm free on that day. But I don't eat meat. Can I bring some vegetables for me?”\nBu cevap hangi davete yazılmıştır?",
+   "sec": [
+    "Come to my garden on Sunday! We're cooking burgers.",
+    "Would you like to go to a new pizza restaurant?",
+    "How about eating fish sandwiches by the sea tonight?",
+    "Would you like to come over for a birthday cake?"
+   ],
+   "a": "Barbecue: mangal. Bahçede burger pişirilen davet buna uyar; et yemediği için sebze getirecek.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍔 🥕 🌽"
+   },
+   "zor": true
+  }
+ ]
+}

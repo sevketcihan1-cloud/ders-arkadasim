@@ -1,0 +1,1355 @@
+{
+ "id": "8ing-06",
+ "ad": "What Do We Need? (Malzemeler, Tatlar ve Tercihler)",
+ "simge": "🧺",
+ "ozet": "Malzeme ve mutfak aracı sorar, ne kadar gerektiğini bulur, yemeğin tadını anlatır ve tercihini söylersin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Tarifi biliyorsun. Peki dolapta her şey var mı? Bu derste **malzeme** ve **araç** soracak, bir yemeğin **tadını** anlatacak ve neyi pişirmeyi tercih ettiğini söyleyeceksin."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🥄 🍴 🔪 🥣 🍽️"
+   },
+   "alt": "Mutfak araçları: kaşık, çatal, bıçak, kâse, tabak"
+  },
+  {
+   "t": "baslik",
+   "m": "Ne kadar? Kaç tane?"
+  },
+  {
+   "t": "p",
+   "m": "Malzemeyi (**ingredients**) sorarken önce şunu düşün: sayabiliyor musun? Yumurtayı sayarsın, unu sayamazsın."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Sayılan",
+    "Sayılamayan"
+   ],
+   "sat": [
+    [
+     "Soru",
+     "**How many** eggs do we need? (Kaç yumurta lazım?)",
+     "**How much** flour do we need? (Ne kadar un lazım?)"
+    ],
+    [
+     "Var",
+     "We've got **some** eggs. (Birkaç yumurtamız var.)",
+     "We've got **some** oil. (Biraz yağımız var.)"
+    ],
+    [
+     "Yok",
+     "We haven't got **any** eggs. (Hiç yumurtamız yok.)",
+     "We haven't got **any** oil. (Hiç yağımız yok.)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Neyle yapayım?"
+  },
+  {
+   "t": "p",
+   "m": "Araç sorarken amaç **to + fiil** ile söylenir: What should I use **to cut** the bread? (Ekmeği kesmek için ne kullanmalıyım?) – Use a knife. (Bıçak kullan.) What can I use **to mix** the eggs? (Yumurtaları karıştırmak için ne kullanabilirim?) – A fork. (Çatal.) İki seçenek de sunabilirsin: Do I use two **or** three eggs? (İki yumurta mı, üç yumurta mı kullanayım?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "knife: to cut",
+     "spoon: to eat soup",
+     "pan: to fry",
+     "oven: to bake",
+     "bowl: to mix",
+     "plate: to serve"
+    ]
+   },
+   "alt": "Araçlar ve işleri: bıçak kesmek, kaşık çorba içmek, tava kızartmak, fırın pişirmek, kâse karıştırmak, tabak servis için"
+  },
+  {
+   "t": "baslik",
+   "m": "Tadı nasıl?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Tat",
+    "Türkçesi",
+    "Örnek yiyecek"
+   ],
+   "sat": [
+    [
+     "bitter",
+     "acı, buruk",
+     "black coffee, grapefruit (sade kahve, greyfurt)"
+    ],
+    [
+     "spicy",
+     "baharatlı, acılı",
+     "hot pepper (acı biber)"
+    ],
+    [
+     "sour",
+     "ekşi",
+     "lemon (limon)"
+    ],
+    [
+     "salty",
+     "tuzlu",
+     "olives, crisps (zeytin, cips)"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Can: Do you prefer cooking pizza or pasta? (Pizza pişirmeyi mi makarna pişirmeyi mi tercih edersin?)\nEda: Pasta. It's quick. Let's make a spicy one! (Makarna. Çabuk olur. Hadi acılı bir tane yapalım!)\nCan: How much oil do we need? (Ne kadar yağ lazım?)\nEda: Just two spoons. Have we got any peppers? (Yalnız iki kaşık. Hiç biberimiz var mı?)\nCan: Yes, some. Mmm, this is going to be a tasty meal. (Evet, biraz. Mmm, bu lezzetli bir öğün olacak.)"
+  },
+  {
+   "t": "p",
+   "m": "**Tasty** “lezzetli” demektir; her güzel yemek için söylenir: It's a tasty **meal**. (Lezzetli bir yemek, öğün.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Knife** çoğul olunca f, v’ye döner: one knife, two **knives**. Fork ve spoon ise düzenlidir: forks, spoons."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🧺",
+   "en": "ingredients",
+   "tr": "malzemeler",
+   "c": "All the ingredients are on the table.",
+   "ct": "Bütün malzemeler masanın üstünde."
+  },
+  {
+   "s": "🌾",
+   "en": "flour",
+   "tr": "un",
+   "c": "We need some flour for the cake.",
+   "ct": "Kek için biraz un lazım."
+  },
+  {
+   "s": "🌻",
+   "en": "oil",
+   "tr": "yağ (sıvı)",
+   "c": "Put a little oil in the salad.",
+   "ct": "Salataya biraz yağ koy."
+  },
+  {
+   "s": "🔪",
+   "en": "knife",
+   "tr": "bıçak",
+   "c": "Be careful with that knife.",
+   "ct": "O bıçakla dikkatli ol."
+  },
+  {
+   "s": "🥄",
+   "en": "spoon",
+   "tr": "kaşık",
+   "c": "I need a spoon for my soup.",
+   "ct": "Çorbam için bir kaşık lazım."
+  },
+  {
+   "s": "🍴",
+   "en": "fork",
+   "tr": "çatal",
+   "c": "She eats salad with a fork.",
+   "ct": "Salatayı çatalla yer."
+  },
+  {
+   "s": "🍳",
+   "en": "pan",
+   "tr": "tava",
+   "c": "The pan is still hot.",
+   "ct": "Tava hâlâ sıcak."
+  },
+  {
+   "s": "🍽️",
+   "en": "plate",
+   "tr": "tabak",
+   "c": "Put the biscuits on a plate.",
+   "ct": "Bisküvileri bir tabağa koy."
+  },
+  {
+   "s": "♨️",
+   "en": "oven",
+   "tr": "fırın",
+   "c": "The bread is in the oven.",
+   "ct": "Ekmek fırında."
+  },
+  {
+   "s": "🥣",
+   "en": "bowl",
+   "tr": "kâse",
+   "c": "I have a bowl of soup for lunch.",
+   "ct": "Öğle yemeğinde bir kâse çorba içerim."
+  },
+  {
+   "s": "🍛",
+   "en": "meal",
+   "tr": "yemek, öğün",
+   "c": "Breakfast is my favourite meal.",
+   "ct": "Kahvaltı en sevdiğim öğündür."
+  },
+  {
+   "s": "☕",
+   "en": "bitter",
+   "tr": "acı, buruk",
+   "c": "Dark chocolate tastes bitter.",
+   "ct": "Bitter çikolatanın tadı buruktur."
+  },
+  {
+   "s": "🧂",
+   "en": "salty",
+   "tr": "tuzlu",
+   "c": "This white cheese is too salty.",
+   "ct": "Bu beyaz peynir fazla tuzlu."
+  },
+  {
+   "s": "🍋",
+   "en": "sour",
+   "tr": "ekşi",
+   "c": "Green plums are sour.",
+   "ct": "Yeşil erikler ekşidir."
+  },
+  {
+   "s": "🌶️",
+   "en": "spicy",
+   "tr": "baharatlı, acılı",
+   "c": "I can't eat spicy kebabs.",
+   "ct": "Acılı kebap yiyemem."
+  },
+  {
+   "s": "😋",
+   "en": "tasty",
+   "tr": "lezzetli",
+   "c": "Your soup is really tasty.",
+   "ct": "Çorban gerçekten lezzetli."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Sayılır kutu, ölçülür kutu",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "İki kutu hayal et. Birinciye **tane tane** saydıklarını, ikinciye **ölçtüklerini** (kaşık, bardak, gram) koy. Kutunun üstündeki etiket soruyu belirler."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "venn",
+      "a": "How many ...?",
+      "b": "How much ...?",
+      "ayriA": [
+       "eggs",
+       "tomatoes",
+       "spoons"
+      ],
+      "ayriB": [
+       "flour",
+       "oil",
+       "milk"
+      ],
+      "ortak": [
+       "some / any"
+      ]
+     },
+     "alt": "Sayılanlar how many, ölçülenler how much; some ve any iki tarafta da kullanılır"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Malzeme",
+      "Soru"
+     ],
+     "sat": [
+      [
+       "potatoes",
+       "How **many** potatoes …?"
+      ],
+      [
+       "salt",
+       "How **much** salt …?"
+      ],
+      [
+       "spoons of sugar",
+       "How **many** spoons of sugar …?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son satıra dikkat: şeker ölçülür ama burada saydığımız şey **kaşık**. Bu yüzden how many!"
+    },
+    {
+     "t": "ipucu",
+     "m": "Sözcüğün sonunda çoğul -s varsa çoğunlukla how many gelir."
+    }
+   ],
+   "soru": {
+    "s": "“____ flour do we need?” başına ne gelir?",
+    "sec": [
+     "How much",
+     "How many",
+     "How any"
+    ],
+    "a": "Un sayılmaz, ölçülür."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Okul kermesinde kurabiye",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Nehir ve Kerem kermes için kurabiye yapacak. Kerem dolaba bakıyor, Nehir tarifi okuyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Nehir: Have we got any flour? (Hiç unumuz var mı?)\nKerem: Yes, two kilos. But we haven't got any butter. (Evet, iki kilo. Ama hiç tereyağımız yok.)\nNehir: Let's use oil. Do we use one or two eggs? (Yağ kullanalım. Bir yumurta mı iki yumurta mı kullanıyoruz?)\nKerem: Two. What can I use to mix everything? (İki. Her şeyi karıştırmak için ne kullanabilirim?)\nNehir: That big bowl and a spoon. (Şu büyük kâseyi ve bir kaşığı.)"
+    },
+    {
+     "t": "p",
+     "m": "Tarif ile dolabı **karşılaştırdılar**: un var, tereyağı yok, yerine yağ. Liste sorularında da aynısını yap: gereken – var olan = **alınacak**."
+    },
+    {
+     "t": "ipucu",
+     "m": "Listede her malzemenin yanına ✔️ ya da ✖️ koy; sorunun cevabı ✖️ olanlardır."
+    }
+   ],
+   "soru": {
+    "s": "Tereyağı yerine ne kullanıyorlar?",
+    "sec": [
+     "oil",
+     "flour",
+     "eggs"
+    ],
+    "a": "“Let's use oil.” diyor Nehir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Acı” hangi acı?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede biber de acıdır, kahve de. İngilizce bu iki tadı **ayırır**. Çeviri yaparken önce yiyeceği düşün."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "Ağızda ne olur?",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "acı biber",
+       "yakar",
+       "**spicy**"
+      ],
+      [
+       "acı kahve",
+       "buruk bir tat bırakır",
+       "**bitter**"
+      ],
+      [
+       "ekşi limon",
+       "yüzünü buruşturur",
+       "**sour**"
+      ],
+      [
+       "tuzlu peynir",
+       "susatır",
+       "**salty**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Bir de “yağ” var: Türkçede ikisi de yağdır ama sıvı olan **oil**, kahvaltıda ekmeğe sürülen **butter** olur."
+    },
+    {
+     "t": "ipucu",
+     "m": "Yüz ifadenle çalış: su arıyorsan spicy, gözünü kısıyorsan sour, yüzünü ekşitip “öğk” diyorsan bitter!"
+    }
+   ],
+   "soru": {
+    "s": "Acı biberli bir çorba nasıldır?",
+    "sec": [
+     "spicy",
+     "bitter",
+     "sour"
+    ],
+    "a": "Yakan acı: spicy."
+   }
+  }
+ ],
+ "derin": [
+  "Neden “flour” sayılmaz da “biscuit” sayılır? İngilizce, tek tek **birimi** olan şeyleri sayar. Un, yağ, süt, tuz bir bütündür; saymak için bir kap gerekir: two glasses of milk (iki bardak süt), a spoon of oil (bir kaşık yağ). Türkçede de böyledir: “üç süt” derken aslında üç kutu ya da üç bardak demek isteriz.",
+  "**What should I use to cut it?** cümlesindeki “to cut” **amaç** bildirir: kesmek için. Türkçedeki “için” sözü yüzünden “for cut” demek gelir insanın aklına ama fiilden önce for gelmez. For’dan sonra ad gelir: a knife **for** bread (ekmek için bıçak). Fiil varsa **to**.",
+  "Bilmediğin bir sözcüğü metinden **tahmin** edebilirsin. “I put the soup in a ladle and filled the bowls” cümlesinde ladle’ı bilmesen de çorbayı alıp kâselere doldurduğunu görüyorsun: kepçe! Önce çevresindeki fiile, sonra nesneye bak.",
+  "Tat sözcükleri **it's** ya da **tastes** ile kullanılır: It's sour. / It tastes sour. (Tadı ekşi.) **Too** eklersen “fazla, gereğinden çok” olur: It's too salty (Fazla tuzlu) bir yakınmadır; It's very tasty (Çok lezzetli) ise övgü. Very ile too bu yüzden aynı şey değildir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Soğanları doğramak için ne kullanmalıyım?” sorusunu kuralım.",
+   "adimlar": [
+    "Ne kullanmalıyım: What should I use …?",
+    "Amaç: doğramak için → to chop.",
+    "Nesne: the onions."
+   ],
+   "sonuc": "What should I use to chop the onions?"
+  },
+  {
+   "soru": "Yanlışları düzeltelim: “How many flour do we need? We need two knifes, too.”",
+   "adimlar": [
+    "Flour sayılmaz: how much.",
+    "Knife çoğulu: knives."
+   ],
+   "sonuc": "How much flour do we need? We need two knives, too. (Ne kadar un lazım? İki bıçak da lazım.)"
+  },
+  {
+   "soru": "Alışveriş listesini bulalım. Tarif: 3 eggs, 200 g flour, 1 lemon. Dolap: 1 egg, 500 g flour, no lemons.",
+   "adimlar": [
+    "Yumurta: 3 gerekli, 1 var → 2 al.",
+    "Un: 200 g gerekli, 500 g var → alma.",
+    "Limon: 1 gerekli, hiç yok → 1 al."
+   ],
+   "sonuc": "They need to buy two eggs and a lemon. (İki yumurta ve bir limon almaları gerek.)"
+  },
+  {
+   "soru": "Anlamı metinden bulalım: “The soup was too **bland**, so I added salt, pepper and lemon.” Bland ne olabilir?",
+   "adimlar": [
+    "So: bu yüzden tuz, biber, limon ekledi.",
+    "Tadı güçlendirmek istiyor.",
+    "Demek ki çorba tatsız tuzsuzdu."
+   ],
+   "sonuc": "Bland: tatsız, yavan."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“How many flour do we need?”",
+   "dogru": "Un sayılmaz: How **much** flour do we need?"
+  },
+  {
+   "yanlis": "“What should I use for cut the bread?”",
+   "dogru": "Amaç bildiren fiil **to** alır: What should I use **to cut** the bread?"
+  },
+  {
+   "yanlis": "“We need two knifes.”",
+   "dogru": "Çoğulda f, v olur: two **knives**."
+  },
+  {
+   "yanlis": "“This pepper is very bitter; my mouth is on fire!”",
+   "dogru": "Biberin yakan acısı **spicy**’dir; bitter kahve gibi buruk tattır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Un” hangisidir?",
+   "sec": [
+    "flour",
+    "oil",
+    "salt",
+    "oven"
+   ],
+   "a": "Flour: un. Oil yağ, salt tuz, oven fırın demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌾 🍞"
+   }
+  },
+  {
+   "s": "Limonun tadı nasıldır?",
+   "sec": [
+    "sour",
+    "spicy",
+    "salty",
+    "bitter"
+   ],
+   "a": "Limon ekşidir: sour.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 😖"
+   }
+  },
+  {
+   "s": "Çorbayı neyle içersin?",
+   "sec": [
+    "with a spoon",
+    "with a fork",
+    "with a knife",
+    "with a plate"
+   ],
+   "a": "Çorba kaşıkla içilir: spoon.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲 🥄"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How ____ eggs do we need?”",
+   "sec": [
+    "many",
+    "much",
+    "any",
+    "some"
+   ],
+   "a": "Yumurta sayılır: how many.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚 🥚 🥚"
+   }
+  },
+  {
+   "s": "“Malzemeler” hangisidir?",
+   "sec": [
+    "ingredients",
+    "recipes",
+    "meals",
+    "plates"
+   ],
+   "a": "Ingredients: malzemeler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 🥕 🧅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We fry eggs in a ____.”",
+   "sec": [
+    "pan",
+    "bowl",
+    "fork",
+    "plate"
+   ],
+   "a": "Yumurta tavada kızarır: pan.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“There isn't ____ milk in the fridge.”",
+   "sec": [
+    "any",
+    "some",
+    "many",
+    "a"
+   ],
+   "a": "Olumsuz cümle, sayılamayan ad: any.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛 🙅"
+   }
+  },
+  {
+   "s": "“Mmm, this soup is really tasty!” diyen kişi çorbayı nasıl buluyor?",
+   "sec": [
+    "lezzetli",
+    "fazla tuzlu",
+    "ekşi",
+    "soğuk"
+   ],
+   "a": "Tasty: lezzetli.",
+   "r": {
+    "tur": "emoji",
+    "m": "😋 🍜"
+   }
+  },
+  {
+   "s": "Tarif: 4 tomatoes, 2 onions, some oil.\nDolap: 1 tomato, 3 onions, no oil.\nNe almaları gerekir?",
+   "sec": [
+    "three tomatoes and some oil",
+    "three tomatoes and an onion",
+    "four tomatoes and two onions",
+    "an onion and some oil"
+   ],
+   "a": "4 − 1 = 3 domates. Soğan yeterli, yağ hiç yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍅 🧅 🛒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAli: I want to make a cake. ____\nMum: Two glasses.\nAli: And how many eggs?\nMum: Three.",
+   "sec": [
+    "How much flour do I need?",
+    "How many apples do I need?",
+    "What should I use to cut it?",
+    "Do you prefer cake or fruit?"
+   ],
+   "a": "“İki bardak” ölçü bildiriyor: un sorulmuş. Elma sayılır, bardakla ölçülmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🥚"
+   },
+   "zor": true
+  },
+  {
+   "s": "Menüye göre Su ne yemeli?\n“I'm Su. I can't eat spicy food and I don't like fish.”",
+   "sec": [
+    "vegetable soup",
+    "hot pepper pasta",
+    "fish sandwich",
+    "spicy chicken"
+   ],
+   "a": "Acılı olanlar ve balıklı sandviç elenir; sebze çorbası kalır.",
+   "r": {
+    "tur": "belge",
+    "cins": "afis",
+    "baslik": "GARDEN CAFÉ MENU",
+    "metin": "Hot pepper pasta - 180 TL. Fish sandwich - 150 TL. Spicy chicken - 200 TL. Vegetable soup - 90 TL.",
+    "not": "Bu ders için yazıldı."
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç kişinin yemeği hakkında sözleri:\nK: “I need water! My mouth is on fire.”\nL: “Is there a whole box of salt in this?”\nM: “It's like eating a lemon.”\nHangi tatlar sırayla uyar?",
+   "sec": [
+    "spicy – salty – sour",
+    "bitter – sour – salty",
+    "salty – spicy – bitter",
+    "spicy – bitter – sour"
+   ],
+   "a": "Ağız yanması spicy, tuz kutusu salty, limon gibi sour.",
+   "zor": true
+  },
+  {
+   "s": "Kek nerede pişer?",
+   "sec": [
+    "in the oven",
+    "in the fridge",
+    "in the kettle",
+    "on a plate"
+   ],
+   "a": "Kek fırında pişer: oven.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 🔥"
+   }
+  },
+  {
+   "s": "“Knife” sözcüğünün çoğulu hangisidir?",
+   "sec": [
+    "knives",
+    "knifes",
+    "knive",
+    "knifs"
+   ],
+   "a": "Çoğulda f → v: knives.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔪 🔪"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“What should I use ____ the bread?”",
+   "sec": [
+    "to cut",
+    "for cut",
+    "cutting",
+    "cut"
+   ],
+   "a": "Amaç: to + fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍞 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“How ____ oil do we need?” – “Just one spoon.”",
+   "sec": [
+    "much",
+    "many",
+    "any",
+    "old"
+   ],
+   "a": "Oil sayılamaz: how much."
+  },
+  {
+   "s": "Hangisi **bitter** olabilir?",
+   "sec": [
+    "black coffee",
+    "honey",
+    "ice cream",
+    "crisps"
+   ],
+   "a": "Sade kahvenin tadı buruktur: bitter.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕ 🍯 🍦"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Put the salad on a ____ and take a fork.”",
+   "sec": [
+    "plate",
+    "spoon",
+    "knife",
+    "oven"
+   ],
+   "a": "Salata tabağa konur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥗 🍴"
+   }
+  },
+  {
+   "s": "“Do you prefer cooking soup or pasta?” sorusuna hangisi uyar?",
+   "sec": [
+    "Pasta. It's quicker.",
+    "Yes, I do. Thank you.",
+    "No, I don't like it.",
+    "Two spoons, please."
+   ],
+   "a": "İki seçenekten biri söylenir, evet/hayır denmez.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲 🍝"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Breakfast is the most important ____ of the day for me.”",
+   "sec": [
+    "meal",
+    "bowl",
+    "recipe",
+    "taste"
+   ],
+   "a": "Kahvaltı bir öğündür: meal.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🍳"
+   }
+  },
+  {
+   "s": "Grafik üç tarifte kullanılan un miktarını gösteriyor. 500 gram unun var. Hangi **iki** tarifi birlikte yapabilirsin?",
+   "sec": [
+    "pancakes and biscuits",
+    "bread and biscuits",
+    "bread and pancakes",
+    "only bread"
+   ],
+   "a": "150 + 250 = 400 g yeter. Bread + pancakes = 550, bread + biscuits = 650 g.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Flour (g)",
+    "veri": [
+     [
+      "pancakes",
+      150
+     ],
+     [
+      "biscuits",
+      250
+     ],
+     [
+      "bread",
+      400
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“For breakfast Baran has olives, white cheese and crisps. His sister Ela has a lemon drink and green plums. Their dad drinks black coffee without sugar.”\nHangisi doğrudur?",
+   "sec": [
+    "Baran likes salty food.",
+    "Ela likes spicy food.",
+    "Their dad's drink is sweet.",
+    "Baran's breakfast is sour."
+   ],
+   "a": "Zeytin, beyaz peynir ve cips tuzludur. Ela ekşi sever, şekersiz kahve buruktur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀 ☕ 🍋"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. How much milk do we need, then?\nII. Let's make pancakes. Have we got any eggs?\nIII. Half a litre. I'll get it.\nIV. Yes, we've got some. But there isn't any milk.",
+   "sec": [
+    "II – IV – I – III",
+    "II – I – IV – III",
+    "IV – II – III – I",
+    "I – III – II – IV"
+   ],
+   "a": "Önce yumurta sorulur; süt olmadığı öğrenilir, ne kadar lazım diye sorulur, alınır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥞 🥛"
+   },
+   "zor": true
+  },
+  {
+   "s": "Anlamı metinden tahmin et:\n“I took the hot dish out of the oven with my **oven gloves**.” Koyu yazılmış söz ne olabilir?",
+   "sec": [
+    "elini sıcaktan koruyan şey",
+    "keki kesmeye yarayan şey",
+    "yemeğe konan bir malzeme",
+    "fırının içindeki ışık"
+   ],
+   "a": "Sıcak kabı onunla tutuyor: fırın eldiveni.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧤 🔥"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Kâse” hangisidir?",
+   "sec": [
+    "bowl",
+    "plate",
+    "pan",
+    "fork"
+   ],
+   "a": "Bowl kâse, plate tabaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I can't drink this soup. There is too much salt in it. It's very ____.”",
+   "sec": [
+    "salty",
+    "sour",
+    "bitter",
+    "tasty"
+   ],
+   "a": "Çok tuz var: salty.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧂 🍲"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Do I use two ____ three eggs?”",
+   "sec": [
+    "or",
+    "but",
+    "because",
+    "to"
+   ],
+   "a": "Seçenek sunarken or.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚 ❓"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "We need some tomatoes.",
+    "We need much tomatoes.",
+    "We need any tomatoes.",
+    "We need a tomatoes."
+   ],
+   "a": "Olumlu cümle, çoğul ad: some.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍅 🍅"
+   }
+  },
+  {
+   "s": "Hangi araç ile işi **yanlış** eşleşmiştir?",
+   "sec": [
+    "bowl – to fry",
+    "knife – to cut",
+    "oven – to bake",
+    "spoon – to eat soup"
+   ],
+   "a": "Kızartma tavada (pan) yapılır; kâse karıştırmak içindir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣 🔪 🥄"
+   }
+  },
+  {
+   "s": "“Sour” ile “spicy” sırayla ne demektir?",
+   "sec": [
+    "ekşi – acılı",
+    "acılı – ekşi",
+    "tuzlu – ekşi",
+    "ekşi – tuzlu"
+   ],
+   "a": "Sour ekşi, spicy baharatlı, acılı."
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“How ____ sugar and how ____ lemons do we need?”",
+   "sec": [
+    "much / many",
+    "many / much",
+    "much / much",
+    "many / many"
+   ],
+   "a": "Sugar sayılamaz, lemons sayılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍬 🍋"
+   }
+  },
+  {
+   "s": "Hangi sorunun cevabı “Yes, there are some in the fridge.” olabilir?",
+   "sec": [
+    "Are there any eggs?",
+    "Is there any flour?",
+    "How many eggs are there?",
+    "Do you prefer eggs or cheese?"
+   ],
+   "a": "There are: çoğul, evet/hayır sorusu: Are there any …?",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚 ❄️"
+   }
+  },
+  {
+   "s": "Öğrenciler en sevdikleri tadı seçti. Grafiğe göre hangisi doğrudur?",
+   "sec": [
+    "Spicy food is less popular than salty food.",
+    "Sour food is the most popular.",
+    "Salty and spicy are equally popular.",
+    "Bitter is more popular than sour."
+   ],
+   "a": "Salty 11, spicy 7, sour 4, bitter 2.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "My favourite taste",
+    "veri": [
+     [
+      "salty",
+      11
+     ],
+     [
+      "spicy",
+      7
+     ],
+     [
+      "sour",
+      4
+     ],
+     [
+      "bitter",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nNaz: The soup is ready, but I can't serve it.\nTuna: Why not?\nNaz: ____\nTuna: Look in that cupboard. The spoons are there, too.",
+   "sec": [
+    "I can't find the bowls.",
+    "I can't find the oven.",
+    "I need some more salt.",
+    "I don't like this soup."
+   ],
+   "a": "Tuna dolabı gösteriyor ve “kaşıklar da orada” diyor: Naz servis için kâse arıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍲 🗄️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Dört kişilik tarif: 2 eggs, 1 glass of milk, 300 g flour.\nDefne aynı keki **sekiz** kişi için yapacak. Hangisi doğrudur?",
+   "sec": [
+    "She needs four eggs.",
+    "She needs 300 g of flour.",
+    "She needs three glasses of milk.",
+    "She needs two eggs."
+   ],
+   "a": "Sekiz kişi, dört kişinin iki katı: 4 yumurta, 2 bardak süt, 600 g un.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎂 👥"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“My grandma never uses a recipe. She says, ‘Your eyes and tongue are better than a book.’ She tastes the food and adds a little salt or lemon. Her meals are always tasty.”\nNine yemeğe ne koyacağına nasıl karar veriyor?",
+   "sec": [
+    "by tasting the food",
+    "by reading a book",
+    "by asking her friends",
+    "by watching a video"
+   ],
+   "a": "“She tastes the food and adds …”: tadarak.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 🥄"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Yağ” (sıvı) hangisidir?",
+   "sec": [
+    "oil",
+    "milk",
+    "vinegar",
+    "water"
+   ],
+   "a": "Oil: sıvı yağ. Vinegar sirkedir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌻 🍳"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Can I have a ____, please? I want to cut my steak.”",
+   "sec": [
+    "knife",
+    "spoon",
+    "bowl",
+    "pan"
+   ],
+   "a": "Kesmek için bıçak.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥩 🔪"
+   }
+  },
+  {
+   "s": "“We haven't got any flour.” cümlesine göre hangisi doğrudur?",
+   "sec": [
+    "Evde hiç un yok.",
+    "Evde biraz un var.",
+    "Evde çok un var.",
+    "Un almaları gerekmez."
+   ],
+   "a": "Haven't got any: hiç yok.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌾 ✖️"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy:\n“use / what / mix / can / to / I / eggs / the / ?”",
+   "sec": [
+    "What can I use to mix the eggs?",
+    "What I can use to mix the eggs?",
+    "Can what I use to mix the eggs?",
+    "What can use I to mix the eggs?"
+   ],
+   "a": "What + can + I + use + to + fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥚 🥣"
+   }
+  },
+  {
+   "s": "Hangisi bir **araç** değil, malzemedir?",
+   "sec": [
+    "flour",
+    "fork",
+    "pan",
+    "knife"
+   ],
+   "a": "Un malzemedir; ötekiler mutfak aracı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍴 🍳 🔪 🌾"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“This chilli sauce is too ____ for me. Give me some yoghurt!”",
+   "sec": [
+    "spicy",
+    "sour",
+    "salty",
+    "bitter"
+   ],
+   "a": "Chilli acı biberdir: spicy.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌶️ 🥵"
+   }
+  },
+  {
+   "s": "“How many spoons of sugar do you want?” sorusunda neden **many** var?",
+   "sec": [
+    "kaşıklar sayıldığı için",
+    "şeker sayıldığı için",
+    "soru uzun olduğu için",
+    "şeker tatlı olduğu için"
+   ],
+   "a": "Sayılan şey spoons, yani kaşıklar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥄 🥄 🍵"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Have we got ____ lemons?\nB: No, but we've got ____ oranges.",
+   "sec": [
+    "any / some",
+    "some / any",
+    "any / any",
+    "much / some"
+   ],
+   "a": "Soruda any, olumluda some.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍋 🍊"
+   }
+  },
+  {
+   "s": "Metni oku:\n“Today's lunch was a surprise. The pasta looked lovely, but Emir used sugar instead of salt! We all laughed and ate bread and cheese. Emir said, ‘Next time I'm going to read the box first.’”\nMakarnanın sorunu neydi?",
+   "sec": [
+    "It was sweet.",
+    "It was too salty.",
+    "It was spicy.",
+    "It was cold."
+   ],
+   "a": "Tuz yerine şeker kullandı: tatlı olmuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍝 🍬 😂"
+   },
+   "zor": true
+  },
+  {
+   "s": "İki alışveriş listesini karşılaştır:\nArda: eggs, milk, flour, butter\nBeren: milk, butter, lemons, honey\nHangisi doğrudur?",
+   "sec": [
+    "Both of them need milk and butter.",
+    "Only Arda needs butter.",
+    "Both of them need flour.",
+    "Beren needs eggs and lemons."
+   ],
+   "a": "Ortak olanlar milk ve butter.",
+   "r": {
+    "tur": "venn",
+    "a": "Arda",
+    "b": "Beren",
+    "ayriA": [
+     "eggs",
+     "flour"
+    ],
+    "ayriB": [
+     "lemons",
+     "honey"
+    ],
+    "ortak": [
+     "milk",
+     "butter"
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku:\nSude: Do you prefer sweet or salty snacks?\nKaya: Salty. But not spicy!\nSude: Then don't eat the red crisps. You'll need a lot of water! Take the cheese crackers.\nKaya: Thanks!\nKırmızı cipsler nasıl olmalı?",
+   "sec": [
+    "spicy",
+    "sweet",
+    "sour",
+    "bitter"
+   ],
+   "a": "Kaya acılı istemediği için Sude kırmızı cipsi yeme diyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧀 🔴"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mutfakta yalnız bir kâse, bir kaşık ve bir bıçak var; tava ve fırın yok. Hangisi yapılabilir?",
+   "sec": [
+    "fruit salad",
+    "fried potatoes",
+    "chocolate cake",
+    "cheese omelette"
+   ],
+   "a": "Meyve salatası kesilip karıştırılır. Ötekiler tava ya da fırın ister.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣 🥄 🔪"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Çatal” hangisidir?",
+   "sec": [
+    "fork",
+    "spoon",
+    "knife",
+    "bowl"
+   ],
+   "a": "Fork: çatal.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍴"
+   }
+  },
+  {
+   "s": "Hangi cümle **yanlıştır**?",
+   "sec": [
+    "How many milk do you want?",
+    "How many apples do you want?",
+    "How much water do you want?",
+    "How much milk do you want?"
+   ],
+   "a": "Milk sayılamaz: how much.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥛"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I prefer ____ meals at home to eating in restaurants.”",
+   "sec": [
+    "cooking",
+    "cook",
+    "cooks",
+    "cooked"
+   ],
+   "a": "Prefer + -ing … to + -ing.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 👨‍🍳"
+   }
+  },
+  {
+   "s": "“Too salty” ile “very tasty” için hangisi doğrudur?",
+   "sec": [
+    "Biri yakınma, öteki övgüdür.",
+    "İkisi de övgüdür.",
+    "İkisi de yakınmadır.",
+    "Biri övgü, öteki sorudur."
+   ],
+   "a": "Too salty: fazla tuzlu. Very tasty: çok lezzetli.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧂 😋"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: What's in this soup? It's delicious!\nB: The main ____ are tomatoes, rice and mint.",
+   "sec": [
+    "ingredients",
+    "plates",
+    "recipes",
+    "forks"
+   ],
+   "a": "Domates, pirinç, nane: malzemeler.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍅 🍚 🌿"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Use a ____ to fry the fish and an ____ to bake the bread.”",
+   "sec": [
+    "pan / oven",
+    "bowl / oven",
+    "pan / onion",
+    "spoon / apple"
+   ],
+   "a": "Kızartmak için tava, pişirmek için fırın.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐟 🍞"
+   }
+  },
+  {
+   "s": "Hangi soru **malzeme miktarını** sorar?",
+   "sec": [
+    "How much flour do we need?",
+    "What can I use to cut it?",
+    "Do you like spicy food?",
+    "Where is the big bowl?"
+   ],
+   "a": "How much: ne kadar."
+  },
+  {
+   "s": "“Coffee without sugar is bitter for me.” diyen kişi ne yapabilir?",
+   "sec": [
+    "Kahveye şeker ekleyebilir.",
+    "Kahveye limon sıkabilir.",
+    "Kahveye tuz ekleyebilir.",
+    "Şekeri azaltabilir."
+   ],
+   "a": "Buruk tat şekerle yumuşar.",
+   "r": {
+    "tur": "emoji",
+    "m": "☕ 🍬"
+   }
+  },
+  {
+   "s": "Mesajı oku. Işık hangisini almamalıdır?",
+   "sec": [
+    "butter",
+    "yoghurt",
+    "lemons",
+    "honey"
+   ],
+   "a": "Annesi “butter: evde var” diyor.",
+   "r": {
+    "tur": "belge",
+    "cins": "mektup",
+    "baslik": "Shopping",
+    "metin": "Hi Işık! Please buy some lemons and two kilos of yoghurt. We haven't got any honey, so get a small jar. Don't buy butter; I bought some yesterday. Thanks!",
+    "not": "Bu ders için yazıldı.",
+    "kimden": "Mum"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nWaiter: How is your meal?\nGuest: ____\nWaiter: I'm sorry. I'll bring you some water and some yoghurt.",
+   "sec": [
+    "It's tasty, but it's too spicy for me.",
+    "It's perfect. Thank you very much.",
+    "It's cold. Can you heat it, please?",
+    "I haven't got a fork. Can I have one?"
+   ],
+   "a": "Su ve yoğurt ağız yanınca iyi gelir: fazla acılı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥵 💧"
+   },
+   "zor": true
+  },
+  {
+   "s": "Yarışma kuralı: “Use only three ingredients, and one of them must be sour. No flour!” Hangi tabak kurala uyar?",
+   "sec": [
+    "fish, lemon, olive oil",
+    "flour, eggs, lemon",
+    "honey, bananas, milk",
+    "tomatoes, cheese, bread, lemon"
+   ],
+   "a": "Üç malzeme, limon ekşi, un yok. Ötekilerde un var, ekşi yok ya da dört malzeme var.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏆 🍋 🐟"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Lina and Mert are making dinner for six people. They have four plates, six forks and five spoons. They are making soup and salad. Mert says, ‘We can't start before I visit the neighbour!’”\nMert komşudan ne isteyecek?",
+   "sec": [
+    "two plates and a spoon",
+    "two plates and a fork",
+    "two forks and a spoon",
+    "a plate and two spoons"
+   ],
+   "a": "6 − 4 = 2 tabak, 6 − 5 = 1 kaşık; çatal yeterli.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍽️ 🥄 🏘️"
+   },
+   "zor": true
+  }
+ ]
+}

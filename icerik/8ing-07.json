@@ -1,0 +1,1334 @@
+{
+ "id": "8ing-07",
+ "ad": "May I Speak to Ece, Please? (Telefon Görüşmesi)",
+ "simge": "📞",
+ "ozet": "Telefonda kendini tanıtır, birini ister, bekletir, mesaj alır ve görüşmeyi kibarca bitirirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Telefonda yüzün görünmez, elinle işaret edemezsin; bütün işi **sözler** yapar. Bu derste telefonu açmayı, birini istemeyi, bekletmeyi ve mesaj bırakmayı öğreneceksin. Hepsi kısa, hazır kalıplardır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 👋 ➡️ ⏳ ➡️ 📝 ➡️ 👋"
+   },
+   "alt": "Arama, selam, bekleme, not alma ve veda"
+  },
+  {
+   "t": "baslik",
+   "m": "Görüşmenin dört durağı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durak",
+    "İngilizce",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "Kendini tanıt",
+     "Hello! **This is** Mert calling.",
+     "Merhaba! Ben Mert, arıyorum."
+    ],
+    [
+     "Birini iste",
+     "**May I speak to** Ece, please? / Is Ece there?",
+     "Ece ile görüşebilir miyim? / Ece orada mı?"
+    ],
+    [
+     "Beklet",
+     "**Hang on** a minute. / Can you **hold** on a moment, please?",
+     "Bir dakika bekle. / Bir dakika bekler misiniz lütfen?"
+    ],
+    [
+     "Mesaj al",
+     "Would you like to **leave a message**?",
+     "Mesaj bırakmak ister misiniz?"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Aranan kişi yoksa: **I'm afraid** she is not **available** at the moment. She has gone out. (Korkarım şu anda müsait değil. Dışarı çıktı.) Buradaki **I'm afraid** korku değil, kibar bir “ne yazık ki”dir. **She has gone out** kalıbını da şimdilik bütün olarak öğren: dışarı çıktı, burada değil."
+  },
+  {
+   "t": "baslik",
+   "m": "Telefon fiilleri"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Fiil",
+    "Türkçesi",
+    "Ne zaman?"
+   ],
+   "sat": [
+    [
+     "dial",
+     "numara çevirmek",
+     "aramadan önce"
+    ],
+    [
+     "pick up",
+     "telefonu açmak",
+     "çalınca"
+    ],
+    [
+     "hang **on**",
+     "beklemek",
+     "görüşme sürerken"
+    ],
+    [
+     "hang **up**",
+     "telefonu kapatmak",
+     "görüşme bitince"
+    ],
+    [
+     "connect / put through",
+     "bağlamak",
+     "santral seni başkasına aktarırken"
+    ]
+   ]
+  },
+  {
+   "t": "ornek",
+   "m": "Secretary: Good morning, Sun Dental Clinic. (Günaydın, Güneş Diş Kliniği.)\nMr Kaya: Good morning. This is Ahmet Kaya calling. May I speak to Dr Demir, please? (Günaydın. Ben Ahmet Kaya. Doktor Demir ile görüşebilir miyim lütfen?)\nSecretary: Hold on a moment, please. I'll put you through. … I'm afraid her line is engaged. (Bir dakika bekleyin lütfen. Sizi bağlıyorum. … Korkarım hattı meşgul.)\nMr Kaya: Can I leave a message? (Mesaj bırakabilir miyim?)\nSecretary: Of course. (Elbette.)"
+  },
+  {
+   "t": "p",
+   "m": "Kalabalık iş yerlerinde herkesin kendi dâhilî numarası, yani **extension**’ı vardır: Extension 24, please. (Dâhilî 24, lütfen.) **Engaged** sözünü “nişanlı” olarak görmüştün; hat için söylenince **meşgul** demektir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "The phone rings.",
+     "Pick up: Hello?",
+     "Who is calling, please?",
+     "Hold on a moment, please.",
+     "Would you like to leave a message?",
+     "Goodbye! Hang up."
+    ]
+   },
+   "alt": "Telefon çalar, açılır, kimin aradığı sorulur, bekletilir, mesaj teklif edilir, vedalaşıp kapatılır"
+  },
+  {
+   "t": "ipucu",
+   "m": "Karşındakini tanımıyorsan “Who are you?” deme, kaba duyulur. **Who is calling, please?** (Kim arıyor lütfen?) hem doğru hem **polite** (kibar) olur."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🔢",
+   "en": "dial",
+   "tr": "numara çevirmek",
+   "c": "Dial the number again, please.",
+   "ct": "Numarayı tekrar çevir lütfen."
+  },
+  {
+   "s": "📲",
+   "en": "pick up",
+   "tr": "telefonu açmak",
+   "c": "Nobody wants to pick up the phone.",
+   "ct": "Kimse telefonu açmak istemiyor."
+  },
+  {
+   "s": "📴",
+   "en": "hang up",
+   "tr": "telefonu kapatmak",
+   "c": "Don't hang up! I need to tell you something.",
+   "ct": "Kapatma! Sana bir şey söylemem lazım."
+  },
+  {
+   "s": "⏳",
+   "en": "hang on",
+   "tr": "beklemek (samimi)",
+   "c": "Please hang on a minute.",
+   "ct": "Lütfen bir dakika bekle."
+  },
+  {
+   "s": "✋",
+   "en": "hold",
+   "tr": "hatta beklemek",
+   "c": "Can you hold for a moment, please?",
+   "ct": "Bir dakika hatta bekler misiniz lütfen?"
+  },
+  {
+   "s": "📶",
+   "en": "line",
+   "tr": "telefon hattı",
+   "c": "I can't hear you, the line is bad.",
+   "ct": "Seni duyamıyorum, hat kötü."
+  },
+  {
+   "s": "🚫",
+   "en": "engaged",
+   "tr": "meşgul (hat)",
+   "c": "I called twice, but it was engaged.",
+   "ct": "İki kez aradım ama meşguldü."
+  },
+  {
+   "s": "🙋",
+   "en": "available",
+   "tr": "müsait",
+   "c": "Is the manager available now?",
+   "ct": "Müdür şu an müsait mi?"
+  },
+  {
+   "s": "🔌",
+   "en": "connect",
+   "tr": "hattı bağlamak",
+   "c": "I'll connect you to the library.",
+   "ct": "Sizi kütüphaneye bağlayacağım."
+  },
+  {
+   "s": "➡️",
+   "en": "put through",
+   "tr": "başkasına aktarmak",
+   "c": "The secretary put through my call.",
+   "ct": "Sekreter aramamı aktardı."
+  },
+  {
+   "s": "☎️",
+   "en": "extension",
+   "tr": "dâhilî numara",
+   "c": "My extension is 305.",
+   "ct": "Dâhilî numaram 305."
+  },
+  {
+   "s": "💬",
+   "en": "speak",
+   "tr": "konuşmak, görüşmek",
+   "c": "Can I speak to your mum?",
+   "ct": "Annenle görüşebilir miyim?"
+  },
+  {
+   "s": "📝",
+   "en": "leave a message",
+   "tr": "mesaj bırakmak",
+   "c": "You can leave a message after the tone.",
+   "ct": "Sinyal sesinden sonra mesaj bırakabilirsiniz."
+  },
+  {
+   "s": "🎩",
+   "en": "polite",
+   "tr": "kibar",
+   "c": "Her voice is calm and polite.",
+   "ct": "Sesi sakin ve kibar."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Görüşmenin haritası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Telefon konuşması bir yol ayrımıdır: aranan kişi ya **oradadır** ya değildir. Haritayı bir kez çizersen her konuşmada nerede olduğunu bilirsin."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "sema",
+      "adim": [
+       {
+        "s": "uc",
+        "m": "May I speak to Ece, please?"
+       },
+       {
+        "s": "karar",
+        "m": "Is Ece available?",
+        "hayir": "Take a message"
+       },
+       {
+        "s": "islem",
+        "m": "Hold on a moment, please."
+       },
+       {
+        "s": "uc",
+        "m": "Hello, this is Ece."
+       }
+      ]
+     },
+     "alt": "Ece müsaitse beklet ve bağla; değilse mesaj al"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yol",
+      "Duyacağın söz"
+     ],
+     "sat": [
+      [
+       "Orada ✔️",
+       "Hang on a minute. I'll get her. (Bir dakika. Onu çağırayım.)"
+      ],
+      [
+       "Orada değil ✖️",
+       "I'm afraid she has gone out. (Korkarım dışarı çıktı.)"
+      ],
+      [
+       "Hattı dolu ✖️",
+       "I'm afraid the line is engaged. (Korkarım hat meşgul.)"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Boşluk doldururken önce yolu bul: devamında “Can I leave a message?” varsa kişi **müsait değildir**."
+    }
+   ],
+   "soru": {
+    "s": "“Hang on a minute. I'll get him.” sözüne göre aranan kişi nerede?",
+    "sec": [
+     "at home, he is available",
+     "out, he has gone out",
+     "on another line"
+    ],
+    "a": "Onu çağıracak; demek ki orada."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Nine telefonda",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra, arkadaşı Derin’i evden arıyor. Telefonu Derin’in ninesi açıyor. Azra kibar olmaya çalışıyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Gran: Hello? (Alo?)\nAzra: Hello! This is Azra, Derin's friend. May I speak to Derin, please? (Merhaba! Ben Azra, Derin’in arkadaşı. Derin ile görüşebilir miyim lütfen?)\nGran: I'm afraid she isn't in. She has gone out with her dog. (Korkarım evde yok. Köpeğiyle dışarı çıktı.)\nAzra: Oh. Can I leave a message? (Aa. Mesaj bırakabilir miyim?)\nGran: Sure. Hang on, I need a pen. … OK! (Tabii. Bekle, kalem lazım. … Tamam!)\nAzra: The film starts at five, not six. Thank you! (Film altıda değil, beşte başlıyor. Teşekkür ederim!)"
+    },
+    {
+     "t": "p",
+     "m": "Ninenin not kâğıdında üç bilgi olmalı: **kim aradı** (Azra), **kime** (Derin), **ne dedi** (film beşte). Telefon notu sorularında da bu üçünü ara."
+    },
+    {
+     "t": "ipucu",
+     "m": "“Is Derin **in**?” sorusundaki in “evde, yerinde” demektir; karşıtı **out**."
+    }
+   ],
+   "soru": {
+    "s": "Film saat kaçta başlıyor?",
+    "sec": [
+     "at five",
+     "at six",
+     "at four"
+    ],
+    "a": "“at five, not six”: altıda değil beşte."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“Ben Ece” neden “This is Ece” olur?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede telefonda “Ben Ece” deriz. İngilizcede ise kendinden **this** diye söz edersin: This is Ece. Sanki sesini gösterip “bu duyduğun kişi Ece” diyorsun."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "Yüz yüze",
+      "Telefonda"
+     ],
+     "sat": [
+      [
+       "Ben Ece.",
+       "I'm Ece.",
+       "**This is** Ece."
+      ],
+      [
+       "Sen kimsin?",
+       "What's your name?",
+       "**Who is calling**, please?"
+      ],
+      [
+       "Mert’le görüşebilir miyim?",
+       "Can I talk to Mert?",
+       "**May I speak to** Mert, please?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Türkçedeki “Mert **ile** görüşmek” İngilizcede çoğunlukla **to** alır: speak **to** Mert. “May I speak Mert?” cümlesinde bu küçük sözcük eksiktir. (Yalnız diller to almaz: speak English.)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Ezber oyunu: eline bir muz al, telefon say ve üç cümleyi art arda söyle: This is … / May I speak to …? / Thank you, goodbye!"
+    }
+   ],
+   "soru": {
+    "s": "Telefonda kendini nasıl tanıtırsın?",
+    "sec": [
+     "Hello, this is Mert.",
+     "Hello, I am calling Mert.",
+     "Hello, who is Mert?"
+    ],
+    "a": "This is + ad."
+   }
+  }
+ ],
+ "derin": [
+  "**Hang on** ile **hang up** aynı fiilden doğmuş iki zıt iştir. Eski telefonlar duvara takılıydı; konuşma bitince ahize yerine **asılırdı** (hang: asmak). Hang up bu yüzden kapatmaktır. Hang on ise “tutunmaya devam et” gibidir: hattı bırakma, bekle.",
+  "**May I** ile **Can I** ikisi de izin ister. May biraz daha resmîdir; bir iş yerini ararken ya da tanımadığın bir büyükle konuşurken güzel durur. Can ise arkadaşının evini ararken yeterlidir. Her ikisinde de **please** cümleyi yumuşatır.",
+  "“Engaged” İngiltere’de kullanılan sözdür; Amerikan İngilizcesinde hat için **busy** denir: The line is busy. İki cümle de aynı şeyi anlatır. Aynı sözcüğün “nişanlı” anlamı da boşuna değildir: ikisinde de kişi ya da hat “birine bağlıdır”.",
+  "Kibar bir görüşmenin gizli kuralı **neden–çözüm** ikilisidir. “He isn't here.” deyip susmak görüşmeyi çıkmaza sokar. “I'm afraid he isn't available at the moment. Would you like to leave a message?” ise hem durumu açıklar hem çıkış yolu gösterir. Diyalog tamamlarken bu ikiliyi ara."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Merhaba, ben Nehir. Doktor Aydın ile görüşebilir miyim lütfen?” diyelim.",
+   "adimlar": [
+    "Tanıtma: Hello, this is Nehir.",
+    "İsteme: May I speak to …?",
+    "Kibarlık sözü sona: please."
+   ],
+   "sonuc": "Hello, this is Nehir. May I speak to Dr Aydın, please?"
+  },
+  {
+   "soru": "Yanlışları düzeltelim: “Hello, I am Ege. May I speak Su? – The line is engage.”",
+   "adimlar": [
+    "Telefonda: This is Ege.",
+    "Speak + to + kişi.",
+    "Meşgul: engaged."
+   ],
+   "sonuc": "Hello, this is Ege. May I speak to Su? – The line is engaged."
+  },
+  {
+   "soru": "Konuşmayı dizelim: I. This is her brother. Hang on a minute, please. II. Hello! Is Ela there? III. Hello, this is Ela. IV. Thank you.",
+   "adimlar": [
+    "Arayan sorar: II.",
+    "Açan kişi bekletir: I.",
+    "Arayan teşekkür eder: IV, sonra Ela gelir: III."
+   ],
+   "sonuc": "II – I – IV – III"
+  },
+  {
+   "soru": "Notu okuyalım: “For: Dad. From: Mr Er. Please call him before 6 p.m. He can't come to the meeting tomorrow.” Kim kimi, ne zamana kadar aramalı ve neden?",
+   "adimlar": [
+    "For: not babaya. From: arayan Bay Er.",
+    "Before 6 p.m.: saat 18.00’den önce.",
+    "Neden: yarınki toplantıya gelemiyor."
+   ],
+   "sonuc": "Dad should call Mr Er before six o'clock. (Baba, Bay Er’i altıdan önce aramalı.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Hello, I am Ece.” (telefonda)",
+   "dogru": "Telefonda kendini **This is** Ece diye tanıtırsın."
+  },
+  {
+   "yanlis": "“Who are you?” (arayan kişiye)",
+   "dogru": "Kibar soru: **Who is calling**, please?"
+  },
+  {
+   "yanlis": "“May I speak Ece?”",
+   "dogru": "Kişiden önce to gerekir: May I speak **to** Ece?"
+  },
+  {
+   "yanlis": "“Hang up a minute!” (bekle demek isterken)",
+   "dogru": "Hang up kapatmaktır. Beklemek: **Hang on** a minute!"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "“Telefonu kapatmak” hangisidir?",
+   "sec": [
+    "hang up",
+    "pick up",
+    "hang on",
+    "dial"
+   ],
+   "a": "Hang up kapatmak, pick up açmak, hang on beklemektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📴 👋"
+   }
+  },
+  {
+   "s": "Telefonda kendini nasıl tanıtırsın?",
+   "sec": [
+    "This is Arda.",
+    "That is Arda.",
+    "Here is Arda.",
+    "He is Arda."
+   ],
+   "a": "Telefonda “This is + ad” denir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 👦"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“May I speak ____ Zeynep, please?”",
+   "sec": [
+    "to",
+    "at",
+    "of",
+    "on"
+   ],
+   "a": "Speak to + kişi.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 👧"
+   }
+  },
+  {
+   "s": "Çalan telefonu açmak hangisidir?",
+   "sec": [
+    "pick up",
+    "hang up",
+    "dial",
+    "hold"
+   ],
+   "a": "Pick up: telefonu açmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📲 🔔"
+   }
+  },
+  {
+   "s": "“The line is engaged.” ne demektir?",
+   "sec": [
+    "Hat meşgul.",
+    "Hat kesildi.",
+    "Hat bozuk.",
+    "Nişanlandılar."
+   ],
+   "a": "Hat için engaged meşgul demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚫 📞"
+   }
+  },
+  {
+   "s": "“Kibar” anlamına gelen sözcük hangisidir?",
+   "sec": [
+    "polite",
+    "available",
+    "engaged",
+    "angry"
+   ],
+   "a": "Polite: kibar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎩 🙏"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“To call your friend, first you ____ the number.”",
+   "sec": [
+    "dial",
+    "hang up",
+    "leave",
+    "speak"
+   ],
+   "a": "Önce numara çevrilir: dial.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔢 📱"
+   }
+  },
+  {
+   "s": "“Hang on a minute.” diyen kişi ne istiyor?",
+   "sec": [
+    "Beklemeni",
+    "Telefonu kapatmanı",
+    "Mesaj bırakmanı",
+    "Yüksek sesle konuşmanı"
+   ],
+   "a": "Hang on: beklemek.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏳"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nMrs Ak: Hello?\nKerem: Hello, Mrs Ak. This is Kerem. Is Ozan in?\nMrs Ak: ____\nKerem: OK. Thank you. I'm waiting.",
+   "sec": [
+    "Yes, he is. Hang on a minute.",
+    "No, he has gone out.",
+    "No, he isn't. Who is Ozan?",
+    "Yes, he is. Goodbye, Kerem."
+   ],
+   "a": "Kerem “bekliyorum” diyor: Ozan evde ve Kerem hatta bekletiliyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 🏠"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nAylin: May I speak to Mr Bulut, please?\nSecretary: I'm afraid he is in a meeting.\nAylin: ____\nSecretary: Of course. Let me get a pen.",
+   "sec": [
+    "Can I leave a message?",
+    "Is he in a meeting?",
+    "Can you hang up, please?",
+    "I'm sorry, wrong number."
+   ],
+   "a": "Sekreter kalem alıyor: not yazacak, demek ki mesaj bırakılacak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🖊️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Telefon notunu oku. Not ne istiyor?",
+   "sec": [
+    "Cem should call Deniz tonight.",
+    "Deniz should call Cem tonight.",
+    "Cem should go to Deniz's house.",
+    "Deniz should bring a football."
+   ],
+   "a": "Not Cem’e yazılmış (Dear Cem), arayan Deniz.",
+   "r": {
+    "tur": "belge",
+    "cins": "mektup",
+    "baslik": "Phone message",
+    "metin": "Dear Cem, Deniz called at 4.15. He wants to talk to you about the football match. Please call him back after 8 p.m. His new number is on the fridge.",
+    "not": "Bu ders için yazıldı.",
+    "kimden": "Dad"
+   },
+   "zor": true
+  },
+  {
+   "s": "Amaçları ifadelerle eşleştir:\nI. Kendini tanıtmak\nII. Bekletmek\nIII. Mesaj teklif etmek\nK: “Can you hold on a moment, please?”\nL: “Would you like to leave a message?”\nM: “Hello, this is Selin calling.”",
+   "sec": [
+    "I–M, II–K, III–L",
+    "I–M, II–L, III–K",
+    "I–K, II–M, III–L",
+    "I–L, II–K, III–M"
+   ],
+   "a": "This is … tanıtma, hold on bekletme, leave a message mesaj teklifi.",
+   "zor": true
+  },
+  {
+   "s": "“Dâhilî numara” hangisidir?",
+   "sec": [
+    "extension",
+    "message",
+    "line",
+    "minute"
+   ],
+   "a": "Extension: dâhilî numara.",
+   "r": {
+    "tur": "emoji",
+    "m": "☎️ 🏢"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Who is ____, please?” (telefonda)",
+   "sec": [
+    "calling",
+    "call",
+    "calls",
+    "called"
+   ],
+   "a": "Who is calling?: Kim arıyor?",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 ❓"
+   }
+  },
+  {
+   "s": "Hangisi kibar bir istektir?",
+   "sec": [
+    "May I speak to the manager, please?",
+    "Give me the manager!",
+    "I want the manager now!",
+    "Where is he? Quick!"
+   ],
+   "a": "May I … please? kibar kalıptır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 🙏"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm afraid he isn't ____ at the moment. Please call again at three.”",
+   "sec": [
+    "available",
+    "engaging",
+    "polite",
+    "calling"
+   ],
+   "a": "Şu an müsait değil: not available.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙅‍♂️ 🕒"
+   }
+  },
+  {
+   "s": "“I'm afraid she has gone out.” cümlesinde **I'm afraid** ne anlam katar?",
+   "sec": [
+    "kibarca “ne yazık ki”",
+    "“çok korkuyorum”",
+    "“emin değilim”",
+    "“çok sevindim”"
+   ],
+   "a": "Kötü haberi yumuşatır: korkarım, ne yazık ki."
+  },
+  {
+   "s": "“I'll put you through to the school library.” diyen kişi ne yapacak?",
+   "sec": [
+    "seni kütüphaneye bağlayacak",
+    "seni kütüphaneye götürecek",
+    "kütüphaneyi kapatacak",
+    "sana kitap getirecek"
+   ],
+   "a": "Put through: telefonda başkasına aktarmak, bağlamak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 🔌"
+   }
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "Can I leave a message?",
+    "Can I leave to a message?",
+    "Can I leaving a message?",
+    "Can I to leave a message?"
+   ],
+   "a": "Can I + yalın fiil: leave a message.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Don't ____! I'm getting my mum. She wants to talk to you.”",
+   "sec": [
+    "hang up",
+    "pick up",
+    "hang on",
+    "hold on"
+   ],
+   "a": "Annesi konuşacak: telefonu kapatma.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩 📞"
+   }
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Speaking. Who is calling, please?\nII. This is Doruk from the chess club.\nIII. Hello! May I speak to Irmak, please?\nIV. Oh, hi Doruk! How are you?",
+   "sec": [
+    "III – I – II – IV",
+    "III – II – I – IV",
+    "I – III – II – IV",
+    "II – IV – III – I"
+   ],
+   "a": "Irmak istenir; “Speaking” (buyurun, benim) der ve kim olduğunu sorar; Doruk tanıtır, Irmak selamlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "♟️ 📞"
+   },
+   "zor": true
+  },
+  {
+   "s": "Listeyi oku:\nExtension 10: tickets\nExtension 20: lost and found\nExtension 30: timetables\nUmut otobüste şapkasını unuttu. Ne demelidir?",
+   "sec": [
+    "Extension 20, please. I've got a problem.",
+    "Extension 10, please. I want a ticket.",
+    "Extension 30, please. What time is the bus?",
+    "Extension 10, please. I can't find my hat."
+   ],
+   "a": "Lost and found: kayıp eşya. Dâhilî 20.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧢 🚌 ☎️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku:\nNil: Hello, is Tuna there?\nMan: Who? There's no Tuna here. This is a bakery.\nNil: Oh, I'm so sorry!\nSorun nedir?",
+   "sec": [
+    "Nil dialled the wrong number.",
+    "Tuna has gone out to buy bread.",
+    "The line is engaged at the bakery.",
+    "The man doesn't want to find Tuna."
+   ],
+   "a": "Fırını aramış: yanlış numara çevirmiş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥖 📞"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Eylül called her aunt three times this morning. The first time, the line was engaged. The second time, nobody picked up. The third time, her aunt said, ‘Hello, dear! I was in the garden.’”\nİkinci aramada ne oldu?",
+   "sec": [
+    "Her aunt didn't answer the phone.",
+    "Her aunt was talking to someone else.",
+    "Eylül hung up before it rang.",
+    "Eylül left a message for her aunt."
+   ],
+   "a": "Nobody picked up: kimse telefonu açmadı. Teyzesi bahçedeymiş.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩 🌻 🔔"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Telefon hattı” hangisidir?",
+   "sec": [
+    "line",
+    "dial",
+    "tone",
+    "call"
+   ],
+   "a": "Line: hat.",
+   "r": {
+    "tur": "emoji",
+    "m": "📶"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Can I ____ to Yusuf, please?\nB: He's at school now.",
+   "sec": [
+    "speak",
+    "tell",
+    "say",
+    "leave"
+   ],
+   "a": "Biriyle görüşmek: speak to.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫 📞"
+   }
+  },
+  {
+   "s": "“Can you hold on a moment, please?” sorusuna hangisi uyar?",
+   "sec": [
+    "Sure. No problem.",
+    "Yes, she is.",
+    "No, it isn't mine.",
+    "It's on the table."
+   ],
+   "a": "Beklemeyi kabul ediyorsun.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏳ 👍"
+   }
+  },
+  {
+   "s": "“Hang on” ile “hang up” için hangisi doğrudur?",
+   "sec": [
+    "Biri beklemek, öteki kapatmaktır.",
+    "İkisi de beklemektir.",
+    "İkisi de kapatmaktır.",
+    "Biri aramak, öteki beklemektir."
+   ],
+   "a": "Hang on: beklemek; hang up: kapatmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏳ 📴"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She isn't ____. She has gone out.”",
+   "sec": [
+    "in",
+    "on",
+    "out",
+    "off"
+   ],
+   "a": "In: evde, yerinde.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🚶‍♀️"
+   }
+  },
+  {
+   "s": "Hangi cümlede **engaged** “meşgul” anlamındadır?",
+   "sec": [
+    "Her phone is engaged.",
+    "My cousin got engaged last week.",
+    "They got engaged in Rize.",
+    "The engaged couple are smiling."
+   ],
+   "a": "Telefon hattı meşgul; ötekilerde nişanlı, nişanlanmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 💍"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy:\n“like / leave / you / to / message / would / a / ?”",
+   "sec": [
+    "Would you like to leave a message?",
+    "Would like you to leave a message?",
+    "Would you leave to like a message?",
+    "You would like to a leave message?"
+   ],
+   "a": "Would + you + like + to leave + a message.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 ❓"
+   }
+  },
+  {
+   "s": "Arayan kişiye kim olduğunu nasıl sorarsın?",
+   "sec": [
+    "Who is calling, please?",
+    "Who are you calling?",
+    "Whose phone is this?",
+    "Who is available?"
+   ],
+   "a": "“Who are you calling?” “Kimi arıyorsun?” demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 🤔"
+   }
+  },
+  {
+   "s": "Konuşmayı tamamla:\nClerk: City Hotel, good evening.\nMs Tan: Good evening. Room 12, please.\nClerk: ____\nMs Tan: No, it's OK. I'll call again in ten minutes.",
+   "sec": [
+    "The line is engaged. Would you like to hold?",
+    "I'm connecting you now. Just a moment.",
+    "The room is very big and has a sea view.",
+    "Would you like a room for one night?"
+   ],
+   "a": "Ms Tan beklemek istemiyor, sonra arayacak: hat meşgulmüş ve bekleyip beklemeyeceği sorulmuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏨 ☎️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik bir okulun telefonuna gelen aramaları gösteriyor. Sekreter saat kaçta yardıma **en çok** ihtiyaç duyar?",
+   "sec": [
+    "at 9 o'clock",
+    "at 11 o'clock",
+    "at 1 o'clock",
+    "at 3 o'clock"
+   ],
+   "a": "En çok arama 9’da: 24.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Phone calls",
+    "veri": [
+     [
+      "9:00",
+      24
+     ],
+     [
+      "11:00",
+      10
+     ],
+     [
+      "13:00",
+      6
+     ],
+     [
+      "15:00",
+      15
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“I don't like phone calls at dinner. My dad has a rule: when we eat, our phones stay in a basket. We call people back after the meal. Now we talk to each other more.”\nBu kuralın sonucu nedir?",
+   "sec": [
+    "The family talks more at dinner.",
+    "The family never uses phones.",
+    "Nobody calls them any more.",
+    "They eat dinner very quickly."
+   ],
+   "a": "“Now we talk to each other more.”",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 📱 🍽️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Telefon görüşmesinden sonra sekreter şu notu yazdı:\n“For: Ms Yurt / From: Mr Gül / New meeting time: Tuesday, 2 p.m.”\nMr Gül telefonda ne demiş olabilir?",
+   "sec": [
+    "“Can you tell Ms Yurt the meeting is on Tuesday at two?”",
+    "“Can I speak to Mr Gül about the meeting on Tuesday?”",
+    "“Can you tell Ms Yurt I can't come on Tuesday at all?”",
+    "“Is Ms Yurt free at two o'clock on Thursday?”"
+   ],
+   "a": "Not Ms Yurt’a; yeni saat salı 14.00.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Mesaj bırakmak” hangisidir?",
+   "sec": [
+    "leave a message",
+    "pick up the phone",
+    "hold the line",
+    "dial a number"
+   ],
+   "a": "Leave a message: mesaj bırakmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 💬"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Just a moment, please. I'm trying to ____ you to the doctor.”",
+   "sec": [
+    "connect",
+    "dial",
+    "pick",
+    "hang"
+   ],
+   "a": "Birini hatta bağlamak: connect you to …",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍⚕️ 🔌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Hello! Can I speak to Baran?\nB: ____ speaking.",
+   "sec": [
+    "Baran",
+    "Hold",
+    "Line",
+    "Call"
+   ],
+   "a": "“Baran speaking”: Baran benim, buyurun.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 👦"
+   }
+  },
+  {
+   "s": "Hangisi telefonda **kaba** duyulur?",
+   "sec": [
+    "What do you want?",
+    "How can I help you?",
+    "Who is calling, please?",
+    "Can you hold on, please?"
+   ],
+   "a": "“Ne istiyorsun?” kabadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "😠 📞"
+   }
+  },
+  {
+   "s": "Hangi sıralama doğrudur?",
+   "sec": [
+    "dial – speak – hang up",
+    "hang up – dial – speak",
+    "speak – dial – hang up",
+    "dial – hang up – speak"
+   ],
+   "a": "Numarayı çevir, konuş, kapat.",
+   "r": {
+    "tur": "emoji",
+    "m": "1️⃣ 2️⃣ 3️⃣"
+   }
+  },
+  {
+   "s": "“He is not available at the moment.” cümlesine göre hangisi doğrudur?",
+   "sec": [
+    "Şu an görüşemez.",
+    "Her zaman müsaittir.",
+    "Artık orada çalışmıyor.",
+    "Telefonu yok."
+   ],
+   "a": "At the moment: şu anda; not available: müsait değil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙅‍♂️ ⏰"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Hello! ____ is Melis. ____ I speak to Ada, please?”",
+   "sec": [
+    "This / May",
+    "I / Do",
+    "She / Am",
+    "This / Am"
+   ],
+   "a": "Telefonda This is …; izin isterken May I …?",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 👩"
+   }
+  },
+  {
+   "s": "“The line is bad. I can't hear you.” diyen kişiye ne demek uygundur?",
+   "sec": [
+    "I'll call you again.",
+    "You're welcome.",
+    "I'm fine, thanks.",
+    "It's on line two."
+   ],
+   "a": "Hat kötü: yeniden aramayı önerirsin.",
+   "r": {
+    "tur": "emoji",
+    "m": "📶 👂"
+   }
+  },
+  {
+   "s": "Telesekreter mesajını oku:\n“Hello, this is the Book Corner. We are closed now. We are open from nine to six, Monday to Saturday. Please leave a message after the tone.”\nBu mesajı **ne zaman** duyabilirsin?",
+   "sec": [
+    "on Sunday at noon",
+    "on Monday at ten",
+    "on Friday at five",
+    "on Saturday at eleven"
+   ],
+   "a": "Dükkân kapalıyken duyulur: pazar günü kapalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 🔒"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku:\nElif: Hello, Grandpa! Can you pick up Mum's phone? It's ringing.\nGrandpa: I can't find it. Is it in the kitchen?\nElif: No, I think it's under the red cushion.\nGrandpa: Ah, here it is. Oh no, they hung up!\nNe oldu?",
+   "sec": [
+    "Grandpa was too late to answer.",
+    "Grandpa called Mum from the kitchen.",
+    "Elif hung up Mum's phone.",
+    "Nobody called Mum's phone."
+   ],
+   "a": "Telefonu bulana kadar arayan kapatmış.",
+   "r": {
+    "tur": "emoji",
+    "m": "👴 📱 🛋️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bir görüşmede şu cümleler geçti:\nK: “Who is calling, please?”\nL: “Is Mr Uçar there?”\nM: “I'm afraid he has gone out.”\nN: “This is his brother.”\nArayan kişinin sözleri hangileridir?",
+   "sec": [
+    "L and N",
+    "K and M",
+    "K and L",
+    "M and N"
+   ],
+   "a": "Arayan Bay Uçar’ı istiyor (L) ve kendini tanıtıyor (N). K ve M telefonu açanın sözleri.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 💬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nBoy: Hello, can I speak to Lara?\nGirl: Lara? ____\nBoy: 555 01 23.\nGirl: This is 555 01 32.\nBoy: Oh, sorry!",
+   "sec": [
+    "What number did you dial?",
+    "How old is Lara?",
+    "What time is it now?",
+    "Where are you calling from?"
+   ],
+   "a": "Cevap bir numara: hangi numarayı çevirdiği sorulmuş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔢 😳"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Müsait” anlamına gelen sözcük hangisidir?",
+   "sec": [
+    "available",
+    "engaged",
+    "polite",
+    "extension"
+   ],
+   "a": "Available müsait; engaged (hat) meşguldür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🙋 ✅"
+   }
+  },
+  {
+   "s": "Yanlış hangi sözcüktedir?\n“I'm sorry, the line is engage. Can you call again later?”",
+   "sec": [
+    "engage",
+    "line",
+    "call",
+    "later"
+   ],
+   "a": "Doğrusu engaged: The line is engaged.",
+   "r": {
+    "tur": "emoji",
+    "m": "✏️ 📞"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'll give her your ____ when she comes home.”",
+   "sec": [
+    "message",
+    "line",
+    "extension",
+    "minute"
+   ],
+   "a": "Eve gelince mesajını iletecek.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🏠"
+   }
+  },
+  {
+   "s": "“Is Koray in?” sorusunun en uygun olumsuz cevabı hangisidir?",
+   "sec": [
+    "I'm afraid he has gone out.",
+    "Yes, he's in his room.",
+    "No, I'm not Koray's friend.",
+    "No, he doesn't like phones."
+   ],
+   "a": "“Evde mi?” sorusuna: korkarım dışarı çıktı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪 🚶"
+   }
+  },
+  {
+   "s": "Bir iş yerini arıyorsun ve Bay Deniz’in dâhilî numarasını biliyorsun: 42. Ne dersin?",
+   "sec": [
+    "Extension 42, please.",
+    "Message 42, please.",
+    "Hang up 42, please.",
+    "Pick up 42, please."
+   ],
+   "a": "Extension: dâhilî numara.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏢 4️⃣ 2️⃣"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My phone is ringing, but my hands are wet. Can you ____, please?”",
+   "sec": [
+    "pick it up",
+    "hang it up",
+    "dial it",
+    "put it through"
+   ],
+   "a": "Çalan telefonu açmasını istiyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "💦 🙌 📱"
+   }
+  },
+  {
+   "s": "Hangisi görüşmenin **sonunda** söylenir?",
+   "sec": [
+    "Thanks for calling. Goodbye!",
+    "Hello, who is calling?",
+    "May I speak to your dad?",
+    "Hold on, I'll get him."
+   ],
+   "a": "Teşekkür ve veda sonda gelir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👋"
+   }
+  },
+  {
+   "s": "“Would you like to leave a message?” sorusuna hangisi uyar?",
+   "sec": [
+    "Yes, please. Tell him I called.",
+    "Yes, I like messages very much.",
+    "No, I'm not a message.",
+    "Yes, he is at home now."
+   ],
+   "a": "Mesaj bırakmayı kabul edip mesajı söylüyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 👍"
+   }
+  },
+  {
+   "s": "Şemaya bak. Bayan Kılıç ile görüşmek istiyorsun ama hattı meşgul. Sekreter ne der?",
+   "sec": [
+    "Can you call again later, please?",
+    "I'll put you through now.",
+    "Ms Kılıç is ready to speak to you.",
+    "Hang up. I'm not listening."
+   ],
+   "a": "Hat meşgulse şema “Call again later” yoluna gidiyor.",
+   "r": {
+    "tur": "sema",
+    "adim": [
+     {
+      "s": "uc",
+      "m": "Can I speak to Ms Kılıç?"
+     },
+     {
+      "s": "karar",
+      "m": "Is her line free?",
+      "hayir": "Call again later"
+     },
+     {
+      "s": "islem",
+      "m": "Put the caller through"
+     }
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı oku:\nReceptionist: Green Sports Centre. How can I help you?\nArda: Hello. I'd like to speak to Coach Yaman.\nReceptionist: He's with the swimming team until four.\nArda: OK. I'll try again at half past four. Thanks!\nArda neden daha sonra arayacak?",
+   "sec": [
+    "The coach isn't available now.",
+    "The line is engaged at the centre.",
+    "Arda dialled the wrong number.",
+    "The sports centre is closed today."
+   ],
+   "a": "Koç dörde kadar takımla: şu an müsait değil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 ☎️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku:\n“Some students are afraid of phone calls in English. Here is my advice: write your first two sentences on paper. Speak slowly. You can always say, ‘Can you repeat that, please?’ It's polite.”\nMetin kime yazılmıştır?",
+   "sec": [
+    "students who are nervous on the phone",
+    "teachers who write English books",
+    "people who repair old phones",
+    "students who never use paper"
+   ],
+   "a": "İngilizce telefon görüşmesinden çekinen öğrencilere öneri veriyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "📞 😰 📄"
+   },
+   "zor": true
+  },
+  {
+   "s": "Duyuruyu ve durumu oku:\nMina’nın dersi 15.30’da bitiyor. Yüzme kursunu sormak istiyor. Nereyi, ne zaman arayabilir?",
+   "sec": [
+    "extension 2, at four o'clock",
+    "extension 1, at four o'clock",
+    "extension 2, at half past five",
+    "extension 3, at three o'clock"
+   ],
+   "a": "Kurslar dâhilî 2. Saat 17.00’de kapanıyor; 15.30’dan sonra, 16.00 uygun.",
+   "r": {
+    "tur": "belge",
+    "cins": "afis",
+    "baslik": "CITY POOL",
+    "metin": "Call us on 0000 111 22 33 between 10 a.m. and 5 p.m. Tickets: extension 1. Swimming courses: extension 2. Lost things: extension 3. Is the line engaged? Please hold or call again.",
+    "not": "Bu ders için yazıldı."
+   },
+   "zor": true
+  }
+ ]
+}
