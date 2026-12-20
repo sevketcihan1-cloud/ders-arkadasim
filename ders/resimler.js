@@ -74,13 +74,13 @@
     sema: function (r) {
       var y = 4, ic = "", karar = r.adim.some(function (a) { return a.s === "karar"; }), W = karar ? 350 : 250, X = karar ? 115 : 125, son = 0;
       r.adim.forEach(function (a, i) {
-        var l = bol(a.m, a.s === "karar" ? 15 : 22), h = (a.s === "karar" ? 46 : 18) + l.length * 18, g = 105, o = y + h / 2, f = '" fill="' + (a.s === "karar" ? A : K) + '" stroke="' + M + '" stroke-width="2" stroke-linejoin="round"/>';
-        if (a.s === "uc") ic += '<ellipse cx="' + X + '" cy="' + o + '" rx="70" ry="' + h / 2 + f;
+        var l = bol(a.m, a.s === "karar" ? 15 : a.s === "uc" ? 20 : 22), h = (a.s === "karar" ? 46 : 18) + l.length * 18, g = 105, o = y + h / 2, f = '" fill="' + (a.s === "karar" ? A : K) + '" stroke="' + M + '" stroke-width="2" stroke-linejoin="round"/>';
+        if (a.s === "uc") ic += '<ellipse cx="' + X + '" cy="' + o + '" rx="92" ry="' + h / 2 + f;
         else if (a.s === "islem") ic += R(X - g, y, 2 * g, h, K, 2, 0);
         else ic += '<polygon points="' + (a.s === "veri" ? [[X - g + 14, y], [X + g, y], [X + g - 14, y + h], [X - g, y + h]] : [[X, y], [X + g, o], [X, y + h], [X - g, o]]).map(function (p) { return p.join(","); }).join(" ") + f;
         l.forEach(function (s, j) { ic += Y(X, o + 5 + (j - (l.length - 1) / 2) * 18, s, 13); });
         if (a.s === "karar" && a.hayir) { var hl = bol(a.hayir, 13), hh = 16 + hl.length * 17, ty = o + h / 2 + 10; ic += C(X + g, o, 290, o, 3) + ok(290, o, 290, ty) + Y(256, o - 7, "Hayır", 12) + R(236, ty, 108, hh, K, 2, 0); hl.forEach(function (s, j) { ic += Y(290, ty + 20 + j * 17, s, 12); }); son = ty + hh; }
-        y += h; if (i < r.adim.length - 1) { ic += ok(X, y, X, y + 24); if (a.s === "karar") ic += Y(X - 22, y + 16, "Evet", 12); y += 26; }
+        y += h; if (i < r.adim.length - 1) { var sn = r.adim[i + 1], ara = 26; if (sn.s === "karar" && sn.hayir) ara = Math.max(ara, son + 24 - y - (46 + bol(sn.m, 15).length * 18) / 2); ic += ok(X, y, X, y + ara - 2); if (a.s === "karar") ic += Y(X - 22, y + 16, "Evet", 12); y += ara; }
       });
       return S(W, Math.max(y, son) + 4, ic);
     },
@@ -88,7 +88,7 @@
     geo: function (r) {
       var xs = r.k.map(function (p) { return p[1]; }), ys = r.k.map(function (p) { return p[2]; }), n = r.k.length;
       if (r.yuk) xs.push(r.yuk[1]);
-      var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), b = Math.min(230 / (x1 - x0), 150 / (y1 - y0)), W = (x1 - x0) * b + 100, H = (y1 - y0) * b + 64;
+      var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), b = Math.min(230 / (x1 - x0), 150 / (y1 - y0)), W = (x1 - x0) * b + 100, H = (y1 - y0) * b + 64, sol = 0, sag = W;
       var P = r.k.map(function (p) { return [50 + (p[1] - x0) * b, 32 + (y1 - p[2]) * b]; }), cx = 0, cy = 0, ic = "";
       P.forEach(function (p) { cx += p[0] / n; cy += p[1] / n; });
       var it = function (x, y, d) { var u = Math.hypot(x - cx, y - cy) || 1; return [x + (x - cx) / u * d, y + (y - cy) / u * d]; };
@@ -104,12 +104,12 @@
       r.k.forEach(function (p, i) {
         var q = it(P[i][0], P[i][1], 15), s = P[(i + 1) % n], mx = (P[i][0] + s[0]) / 2, my = (P[i][1] + s[1]) / 2, t = (r.kenar || [])[i], a = (r.aci || [])[i];
         if (p[0]) ic += Y(q[0], q[1] + 5, p[0], 14);
-        if (t) { var ux = s[1] - P[i][1], uy = P[i][0] - s[0], l = Math.hypot(ux, uy); if ((mx - cx) * ux + (my - cy) * uy < 0) { ux = -ux; uy = -uy; } ic += Y(mx + ux / l * 16, my + uy / l * 14 + 5, t, 13, { yer: ux / l > .5 ? "start" : ux / l < -.5 ? "end" : "middle" }); }
+        if (t) { var ux = s[1] - P[i][1], uy = P[i][0] - s[0], l = Math.hypot(ux, uy); if ((mx - cx) * ux + (my - cy) * uy < 0) { ux = -ux; uy = -uy; } var tx = mx + ux / l * 16, gen = t.length * 8; if (ux / l > .5) sag = Math.max(sag, tx + gen); if (ux / l < -.5) sol = Math.min(sol, tx - gen); ic += Y(tx, my + uy / l * 14 + 5, t, 13, { yer: ux / l > .5 ? "start" : ux / l < -.5 ? "end" : "middle" }); }
         if (a) { var v = it(P[i][0], P[i][1], -(a.length > 3 ? 32 : 28)); ic += Y(v[0], v[1] + 5, a, 13); }
       });
       (r.ek || []).forEach(function (q) { var X = function (x) { return 50 + (x - x0) * b; }, T = function (y) { return 32 + (y1 - y) * b; }; ic += C(X(q[0]), T(q[1]), X(q[2]), T(q[3]), 2.5, "#7440bf"); if (q[4]) ic += Y(X(q[2]), T(q[3]) + (q[3] <= y0 ? 18 : -8), q[4], 13, { renk: "#7440bf" }); });
       if (r.kos) ic += Y(cx + 11, cy - 8, "O", 13);
-      return S(Math.round(W), Math.round(H), ic);
+      return S(Math.round(sag - sol), Math.round(H), sol < 0 ? '<g transform="translate(' + -sol.toFixed(1) + ')">' + ic + "</g>" : ic);
     },
     // iki paralel doğru ve kesen; ust/alt açı yazıları: [sağ üst, sol üst, sol alt, sağ alt]
     kesen: function (r) {
@@ -179,7 +179,7 @@
         if (!s[0]) return; var n = s[0].length, cx = 0, cy = 0; s[0].forEach(function (p) { cx += X(p[1]) / n; cy += T(p[2]) / n; });
         if (n > 2) ic += '<polygon points="' + s[0].map(function (p) { return X(p[1]) + "," + T(p[2]); }).join(" ") + '" fill="' + s[1] + '" stroke="' + s[2] + '" stroke-width="3" stroke-linejoin="round"/>';
         else if (n === 2) ic += C(X(s[0][0][1]), T(s[0][0][2]), X(s[0][1][1]), T(s[0][1][2]), 3.5, s[2]);
-        s[0].forEach(function (p) { var x = X(p[1]), y = T(p[2]), u = Math.hypot(x - cx, y - cy) || 1; if (n < 3) ic += N(x, y, 4, s[2], 0); if (p[0]) ic += Y(x + (x - cx) / u * 11, y + (n === 1 ? -9 : (y - cy) / u * 11 + 4), p[0], 12); });
+        s[0].forEach(function (p) { var x = X(p[1]), y = T(p[2]), u = Math.hypot(x - cx, y - cy) || 1; if (n < 3) ic += N(x, y, 4, s[2], 0); var us = n === 1 && r.eksen && r.eksen[0] === r.eksen[2] && r.eksen[0] === p[1]; if (p[0]) ic += Y(us ? x + 14 : x + (x - cx) / u * 11, us ? y + 4 : y + (n === 1 ? -9 : (y - cy) / u * 11 + 4), p[0], 12); });
       });
       if (r.eksen) ic += C(X(r.eksen[0]), T(r.eksen[1]), X(r.eksen[2]), T(r.eksen[3]), 3, "#7440bf", "8 6");
       return S(r.en * b + 16, r.boy * b + 16, ic);
@@ -188,7 +188,7 @@
     kupler: function (r) {
       var c = 25, s = 13, h = 29, d = r.kat.length, w = r.kat[0].length, en = 0, ic = "", g = function (k, f) { return '<polygon points="' + k.map(function (p) { return p.map(function (q) { return q.toFixed(1); }).join(","); }).join(" ") + '" fill="' + f + '" stroke="' + M + '" stroke-width="1.8" stroke-linejoin="round"/>'; };
       r.kat.forEach(function (l) { l.forEach(function (y) { en = Math.max(en, y); }); });
-      var ox = d * c + 34, oy = en * h + 10;
+      var ox = Math.max(d * c + 34, 58 + (d - w / 2) * c), oy = en * h + 10;
       r.kat.forEach(function (l, z) { l.forEach(function (y, x) { for (var i = 0; i < y; i++) {
         var p = function (a, e2, f) { return [ox + (x + a - z - f) * c, oy + (x + a + z + f) * s - (i + e2) * h]; };
         ic += g([p(0, 1, 0), p(1, 1, 0), p(1, 1, 1), p(0, 1, 1)], K) + g([p(0, 0, 1), p(1, 0, 1), p(1, 1, 1), p(0, 1, 1)], A) + g([p(1, 0, 0), p(1, 0, 1), p(1, 1, 1), p(1, 1, 0)], D);
@@ -250,8 +250,11 @@
       var ic = R(8, cy, 304, 100, A, 0) + C(8, cy, 312, cy, 3) + C(cx, 12, cx, 208, 2, M, "6 6") + Y(16, 100, r.ust, 13, { yer: "start" }) + Y(16, 202, r.alt, 13, { yer: "start" });
       var gx = cx - L * Math.sin(g), gy = cy - L * Math.cos(g), kx = cx + L * Math.sin(k), ky = cy + L * Math.cos(k);
       ic += C(gx, gy, cx, cy, 3.5, O) + ok((gx + cx) / 2 - 4 * Math.sin(g), (gy + cy) / 2 - 4 * Math.cos(g), (gx + cx) / 2 + 8 * Math.sin(g), (gy + cy) / 2 + 8 * Math.cos(g)) + C(cx, cy, kx, ky, 3.5, O) + ok(kx - 12 * Math.sin(k), ky - 12 * Math.cos(k), kx, ky);
-      if (r.gel) ic += Y(cx - 46 * Math.sin(g / 2) - 4, cy - 46 * Math.cos(g / 2), y[0] || "", 13, { yer: "end" });
-      if (r.kir) ic += Y(cx + 52 * Math.sin(k / 2) + 4, cy + 56 * Math.cos(k / 2), y[1] || "", 13, { yer: "start" });
+      // yazı ışınla normalin arasına sığmazsa ışının öbür yanına geçer
+      [[r.gel, g, -1, y[0]], [r.kir, k, 1, y[1]]].forEach(function (q) {
+        if (!q[0] || !q[3]) return; var dar = q[0] < 28, b = dar ? q[1] + 0.34 : q[1] / 2, u = dar ? 62 : 82, n = 34;
+        ic += '<path d="M' + cx + " " + (cy + q[2] * n) + " A" + n + " " + n + " 0 0 0 " + (cx + q[2] * n * Math.sin(q[1])).toFixed(1) + " " + (cy + q[2] * n * Math.cos(q[1])).toFixed(1) + '" fill="none" stroke="' + M + '" stroke-width="2"/>' + Y((cx + q[2] * u * Math.sin(b)).toFixed(1), (cy + q[2] * u * Math.cos(b) + 4).toFixed(1), q[3], 13);
+      });
       return S(320, 216, ic + Y(cx + 6, 22, r.normal === false ? "" : "Normal", 12, { yer: "start" }));
     },
     // mercek ve paralel ışınlar
