@@ -10,7 +10,7 @@
 {"t":"p","m":"√49 yalnız 7’dir. (−7) × (−7) de 49 eder ama √ işareti negatif olmayan sayıyı gösterir; zaten bir kenar uzunluğu negatif olamaz. Karekök almak **yarıya bölmek de değildir**: √100 = 10’dur, 50 değil."},
 {"t":"p","m":"Kökün içinde işlem varsa önce **içerisi** hesaplanır: √(9 + 16) = √25 = 5. Oysa √9 + √16 = 3 + 4 = 7’dir. Toplamın karekökü, kareköklerin toplamı değildir."},
 {"t":"p","m":"Ya 50? Karesi 50 olan bir doğal sayı yok. √50 yine de bir sayıdır: alanı 50 olan karenin kenarı. Yerini bulmak için 50’nin iki yanındaki tam karelere bak: 49 < 50 < 64. Öyleyse **7 < √50 < 8**."},
-{"t":"p","m":"Hangisine yakın? Farklara bak: 50 − 49 = 1, 64 − 50 = 14. 50, 49’a çok daha yakındır; √50 de **7’ye daha yakındır**. Bu yol, farklar birbirine çok yakın olmadığında güvenle kullanılır."},
+{"t":"p","m":"Hangisine yakın? Farklara bak: 50 − 49 = 1, 64 − 50 = 14. 50, 49’a çok daha yakındır; √50 de **7’ye daha yakındır**. Kök içi doğal sayı olduğunda bu yol hep doğru sonuç verir."},
 {"t":"p","m":"Karşılaştırırken doğal sayıyı da kök içine alabilirsin: 6 ile √40’tan hangisi büyük? 6 = √36 ve 36 < 40, demek ki 6 < √40. Pozitif iki sayıdan büyüğünün karekökü de büyüktür."},
 {"t":"ornek","m":"√130 nerede? 11² = 121, 12² = 144. 121 < 130 < 144 olduğundan 11 < √130 < 12. Farklar 9 ve 14; √130, 11’e daha yakındır."},
 {"t":"ipucu","m":"Son rakam da bir ipucudur: Tam kareler yalnız 0, 1, 4, 5, 6 ya da 9 ile biter. 2, 3, 7 ya da 8 ile biten bir sayı tam kare olamaz. Ama 0, 1, 4, 5, 6, 9 ile biten her sayı tam kare değildir: 20 gibi."}
@@ -41,7 +41,7 @@
 "Tam kareler arasındaki boşluk düzenli büyür: 1’den 4’e 3, 4’ten 9’a 5, 9’dan 16’ya 7... Farklar ardışık tek sayılardır. Nedeni resimde: n × n karesini büyütmek için bir yana n, öteki yana n, köşeye de 1 tane eklersin; 2n + 1 eder. Bu yüzden 1 + 3 + 5 + 7 = 16 = 4² olur.",
 "Tam karelerin asal çarpanları hep çift çift gelir. 144 = 2⁴ × 3² = (2² × 3)² = 12². Üslerin hepsi çiftse sayı tam karedir. 72 = 2³ × 3²’de 2’nin üssü tektir; bir tane 2 eşsiz kalır, sayı tam kare olmaz. Bir sonraki konuda bu eşsiz kalanları kök içinde bırakacağız.",
 "√50 gibi sayıların ondalık yazılışı bitmez ve düzenli biçimde tekrar etmez. Bu, sayının belirsiz olduğu anlamına gelmez: Sayı doğrusunda tek ve kesin bir yeri vardır. Böyle sayıların adını ve ailesini 11. konuda öğreneceksin.",
-"Neden kareler farkına bakarak yakınlık kararı verirken dikkatli olmalıyız? Karekök, sayılar büyüdükçe yavaşlar; 7 ile 8’in tam ortası olan 7,5’in karesi 56,25’tir, 49 ile 64’ün ortası 56,5 ise biraz daha büyüktür. Aradaki fark çok küçük olduğundan yalnız tam ortaya düşen sayılarda sorun çıkar."
+"Neden kareler farkına bakarak yakınlık kararı verirken dikkatli olmalıyız? Karekök, sayılar büyüdükçe yavaşlar; 7 ile 8’in tam ortası olan 7,5’in karesi 56,25’tir, 49 ile 64’ün ortası 56,5 ise biraz daha büyüktür. Kök içi doğal sayıysa bu küçük fark kararı hiç değiştirmez; yalnız 56,3 gibi bu iki değer arasında kalan ondalık sayılarda yanıltır."
 ],
 "ornekler":[
 {"soru":"√225 kaçtır?","adimlar":["Karesi 225 olan sayıyı ara.","15 × 15 = 225."],"sonuc":"15"},

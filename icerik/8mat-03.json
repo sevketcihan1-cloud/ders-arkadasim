@@ -40,7 +40,7 @@
 "soru":{"s":"Bir problemi 2 ve 3 ile denedin, yanıt 6 çıktı. Asıl sayılarla ne bulmalısın?","sec":["EKOK","EBOB","Toplam"],"a":"6, 2 ile 3’ün en küçük ortak katıdır. EBOB 1, toplam 5 olurdu."}}
 ],
 "derin":[
-"“Adında ‘en büyük’ geçen soruda EBOB, ‘en küçük’ geçende EKOK” ezberi yanıltır. “**En az** kaç paket?” sorusunda çoğu zaman EBOB, “belli bir sayıdan küçük **en büyük** ortak kat” sorusunda EKOK gerekir. Güvenilir olan söz değil durumdur: Verilen sayılar parçalanıyor mu, yoksa tekrarlanıyor mu?",
+"“Adında ‘en büyük’ geçen soruda EBOB, ‘en küçük’ geçende EKOK” ezberi yanıltır. “**En az** kaç paket?” sorusunda bazen EBOB, bazen EKOK; “belli bir sayıdan küçük **en büyük** ortak kat” sorusunda EKOK gerekir. Güvenilir olan söz değil durumdur: Verilen sayılar parçalanıyor mu, yoksa tekrarlanıyor mu?",
 "Neden en büyük paket en az paket demek? 24 ve 36 meyveyi 2’şerli koyarsan 30 paket, 6’şarlı koyarsan 10 paket, 12’şerli koyarsan 5 paket gerekir. Toplam 60 sabit; bir paketin içi büyüdükçe paket sayısı azalır. Biri en büyükken öteki en küçüktür.",
 "İki olay bir kez buluştuysa sonrası düzenlidir. 10 ve 15 dakikada bir kalkan otobüsler 30, 60, 90. dakikalarda buluşur. Ortak katların hepsi EKOK’un katı olduğu için yalnız EKOK’u bilmek bütün buluşmaları bilmek demektir. Üç saatte kaç kez buluştuklarını 180 ÷ 30 ile bulursun.",
 "Gerçek hayat matematik kadar düzgün değildir: Otobüs trafiğe takılır, bir elma çürük çıkar. Problemdeki “tam zamanında”, “hiç artmadan”, “eşit aralıklarla” sözleri bu yüzden önemlidir; bize hangi düzeni varsaydığımızı söyler. Böyle bir söz yoksa hesap yapmadan önce neyi varsaydığını kendin yaz."
