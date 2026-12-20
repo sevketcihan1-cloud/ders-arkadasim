@@ -1,0 +1,872 @@
+{
+ "id": "6din-06",
+ "ad": "Oruç İbadeti",
+ "simge": "🥣",
+ "ozet": "Orucun ne olduğunu, kimlere farz olduğunu, sahurdan iftara bir oruç gününü, orucu bozan ve bozmayan temel durumları ve fitreyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Yarışa çıkan bir koşucu “Başla!” ile yola çıkar, bitiş çizgisinde durur. Oruç gününün de bir başlangıcı ve bitişi vardır. **Oruç**, ibadet niyetiyle tan yerinin ağarmasından güneşin batmasına kadar yemekten ve içmekten uzak durmaktır. İslam'ın beş şartından biridir."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sahur: oruç öncesi yemek",
+     "İmsak: oruç başlar",
+     "Gündüz: oruçlu geçirilir",
+     "İftar: gün batar, oruç açılır",
+     "Teravih: yatsıdan sonra namaz"
+    ]
+   },
+   "alt": "Bir oruç gününün sahurdan teravihe beş basamağı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Kavram",
+    "Anlamı"
+   ],
+   "sat": [
+    [
+     "Sahur",
+     "İmsaktan önce yenen yemek"
+    ],
+    [
+     "İmsak",
+     "Orucun başladığı vakit; tan yerinin ağarması"
+    ],
+    [
+     "İftar",
+     "Güneş batınca orucu açmak"
+    ],
+    [
+     "Teravih",
+     "Ramazan gecelerinde yatsı namazından sonra kılınan sünnet namaz"
+    ],
+    [
+     "Niyet",
+     "Allah rızası için oruç tutmayı içinden geçirmek"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Peygamberimiz “Sahur yapın, sahurda bereket vardır.” buyurmuştur (Buhârî). Vakit girince iftarı geciktirmemeyi öğütlemiş, orucunu hurma ya da suyla açmıştır. Sahurun bereketi bedene güç vermesidir; ailece sofrada buluşmak da güzeldir."
+  },
+  {
+   "t": "baslik",
+   "m": "Oruç kimlere farzdır?"
+  },
+  {
+   "t": "p",
+   "m": "Ramazan orucu **Müslüman**, **akıllı** ve **ergenlik çağına girmiş** olan kişilere farzdır. Çocuklara farz değildir. Denemek isteyen çocuk bunu ailesiyle konuşur; tutmadığı için ayıplanmaz."
+  },
+  {
+   "t": "p",
+   "m": "Dinimiz kolaylık gösterir. Bakara suresinde (184-185. ayetler) **hasta ve yolcu** olanların oruçlarını başka günlerde tutabileceği bildirilir. Sonradan tutmaya **kaza** denir. Hamile ve emziren anneler de oruçlarını sonraya bırakabilir. Çok yaşlı olan ya da iyileşmesi beklenmeyen kişi ise tutamadığı günler için bir yoksulu doyurur; buna **fidye** denir."
+  },
+  {
+   "t": "baslik",
+   "m": "Orucu bozan ve bozmayan durumlar"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Durum",
+    "Orucu bozar mı?"
+   ],
+   "sat": [
+    [
+     "Bilerek yemek, içmek",
+     "Bozar"
+    ],
+    [
+     "Unutarak yemek, içmek",
+     "Bozmaz; hatırlayınca bırakılır, oruca devam edilir"
+    ],
+    [
+     "Diş fırçalamak",
+     "Bozmaz; macun ya da su yutulursa bozar"
+    ],
+    [
+     "Yıkanmak",
+     "Bozmaz; su yutmamaya dikkat edilir"
+    ],
+    [
+     "Kan vermek",
+     "Bozmaz"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "**Oruç çeşitleri:** Ramazan orucu ile onun kazası **farzdır**. Adak orucu **vaciptir**; “Şu işim olursa Allah için oruç tutacağım.” diye söz veren bunu yerine getirir. Öteki günlerde isteyerek tutulanlar **sünnet (nafile)** oruçtur: pazartesi ve perşembe, muharremin 9 ve 10. günleri, şevval ayında altı gün gibi. Ramazan Bayramı'nın ilk günü ve Kurban Bayramı günlerinde oruç tutulmaz."
+  },
+  {
+   "t": "p",
+   "m": "**Fitre** (fıtır sadakası), Ramazan'da ihtiyaç sahiplerine verilen yardımdır ve vaciptir. Dinen zengin sayılan kişi kendisi ve küçük çocukları için verir. Bayram namazından önce verilmesi güzeldir; böylece ihtiyacı olan da bayrama sevinçle girer."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🍽️ 🤲 💰 ➡️ 👨‍👩‍👧 😊"
+   },
+   "alt": "Ramazan'da verilen fitrenin bir aileyi bayramda sevindirmesini anlatan simgeler"
+  },
+  {
+   "t": "ipucu",
+   "m": "Sırayı baş harflerle hatırla: **S-İ-İ-T**. Sahur, imsak, iftar, teravih. İki “İ”den imsak önce gelir; çünkü **imsak başlatır, iftar açar**."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Vakit cetveli",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda uzun bir cetvel çiz. Sol uca gece, ortaya gündüz, sağ uca yeniden gece yaz. İki yere kalın çizgi koy: İlki **imsak**, ikincisi **iftar**. Oruç bu iki çizginin arasındadır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "zaman",
+      "olay": [
+       [
+        "04.30",
+        "Sahur yemeği"
+       ],
+       [
+        "05.10",
+        "İmsak: oruç başlar"
+       ],
+       [
+        "19.40",
+        "İftar: oruç açılır"
+       ],
+       [
+        "21.10",
+        "Yatsı ve teravih"
+       ]
+      ]
+     },
+     "alt": "Örnek bir oruç gününün saatlerini gösteren çizgi"
+    },
+    {
+     "t": "p",
+     "m": "Bu saatler yalnız bir örnektir. İmsak ve iftar vakitleri güne ve bulunduğun ile göre değişir. Doğru saatlere **imsakiyeden** bakılır. İmsakiye, Ramazan'daki vakitleri gösteren çizelgedir."
+    },
+    {
+     "t": "p",
+     "m": "Örnekte oruç ne kadar sürmüş? 05.10'dan 19.40'a kadar 14 saat 30 dakika. Yazın gündüzler uzadığı için bu süre uzar, kışın kısalır."
+    }
+   ],
+   "soru": {
+    "s": "Cetvelde oruç hangi iki çizginin arasındadır?",
+    "sec": [
+     "İmsak ile iftar",
+     "Sahur ile imsak",
+     "İftar ile teravih"
+    ],
+    "a": "Oruç imsakla başlar, iftarla açılır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Unutulan bardak",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ramazan'ın üçüncü günüydü. Can'ın ağabeyi Kerem okuldan döndü, mutfağa girip bir bardak su içti. Bardağı bırakınca gözleri büyüdü: “Ben oruçluydum!”"
+    },
+    {
+     "t": "p",
+     "m": "“Bozuldu işte, bari yemek de yiyeyim.” dedi üzülerek. Dedesi gülümsedi: “Unutarak içtin. Peygamberimiz, unutarak yiyip içenin orucuna devam etmesini söyler. Hatırladın, bıraktın; orucun sürüyor.”"
+    },
+    {
+     "t": "p",
+     "m": "Kerem rahatladı. Dedesi ekledi: “Ama şimdi bilerek yersen o zaman bozulur. Unutmak başka, bilmek başka.”"
+    }
+   ],
+   "soru": {
+    "s": "Kerem hatırladıktan sonra ne yapmalıdır?",
+    "sec": [
+     "İçmeyi bırakıp oruca devam etmeli",
+     "Orucu bozuldu diye yemek yemeli",
+     "Bardaktaki suyu da bitirmeli"
+    ],
+    "a": "Unutarak içmek orucu bozmaz; hatırlayınca bırakmak gerekir."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Gün çizgisinde yürü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yere bir ip uzat. İpin üstüne aralıklarla dört kâğıt koy: sahur, imsak, iftar, teravih. Her durakta dur ve bir cümle söyle."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Durak",
+      "Söyleyeceğin cümle"
+     ],
+     "sat": [
+      [
+       "Sahur",
+       "Güç almak için yemek yerim."
+      ],
+      [
+       "İmsak",
+       "Oruç şimdi başlar."
+      ],
+      [
+       "İftar",
+       "Güneş battı, orucumu açarım."
+      ],
+      [
+       "Teravih",
+       "Yatsıdan sonra namaz kılarım."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Şimdi geriye doğru yürü: teravihten önce ne vardı, iftardan önce ne vardı? Sırayı tersten söyleyebilirsen iyi öğrenmişsin demektir."
+    },
+    {
+     "t": "ipucu",
+     "m": "Son olarak bir arkadaşın kâğıtları karıştırsın, sen doğru sıraya diz."
+    }
+   ],
+   "soru": {
+    "s": "Gün çizgisinde teravihten geriye bir adım atınca hangi durağa gelirsin?",
+    "sec": [
+     "İftar",
+     "İmsak",
+     "Sahur"
+    ],
+    "a": "Sıra sahur, imsak, iftar, teravihtir; teravihten önceki durak iftardır."
+   }
+  }
+ ],
+ "derin": [
+  "Kur'an, orucun amacını anlatırken “sakınmanız için” der (Bakara, 183). Sakınmak, kötülükten uzak durmaya çalışmaktır. Yani oruç yalnız mideyle değil, davranışla da ilgilidir. Dilini kırıcı sözden, elini haksızlıktan korumak da orucun ruhuna uygundur.",
+  "Aynı surede (185. ayet) hasta ve yolcuya tanınan kolaylıktan sonra anlamca “Allah sizin için kolaylık ister, zorluk istemez.” buyrulur. Oruç insana zarar vermek için değildir. Doktorun oruç tutmasını uygun görmediği bir hasta, tutmadığı için suçluluk duymamalıdır.",
+  "Kaza ile fidye arasındaki fark, ileride oruç tutulabilip tutulamayacağıdır. Gribe yakalanan kişi iyileşince tutabilir, bu yüzden kaza eder. İyileşmesi beklenmeyen kişi ya da çok yaşlı biri sonradan da tutamayacağı için fidye verir.",
+  "Fitrenin iki amacı olduğu bildirilir: Oruç tutanın günlük hatalarından arınması ve ihtiyacı olanların yiyeceğe kavuşması (Ebû Dâvûd). Fitre insanın kendi anne babasına, çocuklarına ve eşine verilmez; çünkü onlara zaten bakmakla sorumludur. Verilecek en az miktar her yıl açıklanır."
+ ],
+ "ornekler": [
+  {
+   "soru": "İmsak 05.20, iftar 19.05 olan bir günde oruç kaç saat kaç dakika sürer?",
+   "adimlar": [
+    "Başlangıç imsak, bitiş iftardır.",
+    "05.20'den 19.20'ye 14 saattir.",
+    "19.05, 19.20'den 15 dakika öncedir: 14 saatten 15 dakika çıkar."
+   ],
+   "sonuc": "Oruç 13 saat 45 dakika sürer."
+  },
+  {
+   "soru": "Babaanne çok yaşlı ve doktoru oruç tutmasını hiçbir zaman uygun görmüyor. Baba ise gripten iki gün oruç tutamadı. İkisi ne yapar?",
+   "adimlar": [
+    "Babayı düşün: İyileşince tutabilir mi? Evet.",
+    "Babaanneyi düşün: Sonradan tutabilir mi? Hayır.",
+    "Kaza ile fidyeyi ayır."
+   ],
+   "sonuc": "Baba iki gün kaza orucu tutar, babaanne tutamadığı günler için fidye verir."
+  },
+  {
+   "soru": "Elif'in ablası oruçluyken önce unutarak bir kurabiye ısırdı, hatırlayınca ağzını çalkaladı. Sonra bilerek çay içti. Orucu hangisi bozdu?",
+   "adimlar": [
+    "Kurabiyede bilerek mi yaptı? Hayır, unutarak.",
+    "Ağız çalkalamada su yuttu mu? Yutmadıysa bozulmaz.",
+    "Çayı bilerek içti."
+   ],
+   "sonuc": "Orucu bozan, bilerek çay içmesidir."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Unutarak su içen kişinin orucu bozulur.",
+   "dogru": "Unutarak yiyip içmek orucu **bozmaz**. Hatırlayınca bırakılır ve oruca devam edilir."
+  },
+  {
+   "yanlis": "İmsak, orucun açıldığı vakittir.",
+   "dogru": "İmsakta oruç **başlar**. Oruç **iftarda** açılır."
+  },
+  {
+   "yanlis": "Hasta olan kişi ne olursa olsun oruç tutmalıdır.",
+   "dogru": "Hasta olan orucunu **sonraya bırakabilir**. Allah kullarına kolaylık ister."
+  },
+  {
+   "yanlis": "Fitre ile fidye aynı şeydir.",
+   "dogru": "**Fitre** Ramazan'da verilen yardımdır. **Fidye**, sonradan da oruç tutamayacak kişinin tutamadığı günler için yoksulu doyurmasıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "İmsaktan önce yenen yemeğe ne denir?",
+   "sec": [
+    "Sahur",
+    "İftar",
+    "Teravih",
+    "Fitre"
+   ],
+   "a": "Sahur, oruçtan önce yenen yemektir."
+  },
+  {
+   "s": "Güneş batınca orucu açmaya ne denir?",
+   "sec": [
+    "İftar",
+    "İmsak",
+    "Sahur",
+    "Niyet"
+   ],
+   "a": "İftar, orucu açmaktır."
+  },
+  {
+   "s": "Oruç hangi vakitte başlar?",
+   "sec": [
+    "İmsakta",
+    "Öğlede",
+    "İkindide",
+    "Yatsıda"
+   ],
+   "a": "İmsak, tan yerinin ağardığı ve orucun başladığı vakittir."
+  },
+  {
+   "s": "Ramazan gecelerinde yatsıdan sonra kılınan sünnet namaz hangisidir?",
+   "sec": [
+    "Teravih",
+    "Cuma",
+    "Cenaze",
+    "Bayram"
+   ],
+   "a": "Teravih, Ramazan gecelerine özgü sünnet namazdır."
+  },
+  {
+   "s": "Ramazan orucu kime farzdır?",
+   "sec": [
+    "Akıllı ve ergenlik çağına girmiş Müslümana",
+    "Bütün çocuklara ve bebeklere",
+    "Yalnız zengin olan Müslümana",
+    "Yalnız altmış yaşını geçenlere"
+   ],
+   "a": "Farz olması için Müslüman, akıllı ve ergenlik çağına girmiş olmak gerekir."
+  },
+  {
+   "s": "Şemada soru işareti yerine hangisi gelir?",
+   "sec": [
+    "İmsak",
+    "Fitre",
+    "Bayram",
+    "Öğle"
+   ],
+   "a": "Sahurdan sonra imsakla oruç başlar, gün batınca iftar edilir.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "Sahur",
+     "?",
+     "İftar",
+     "Teravih"
+    ]
+   }
+  },
+  {
+   "s": "Ramazan'da ihtiyaç sahiplerine verilen ve vacip olan yardım hangisidir?",
+   "sec": [
+    "Fitre",
+    "Adak",
+    "Kaza",
+    "Nafile"
+   ],
+   "a": "Fıtır sadakasına kısaca fitre denir."
+  },
+  {
+   "s": "Oruçluyken hangisi orucu bozar?",
+   "sec": [
+    "Bilerek su içmek",
+    "Yüzünü yıkamak",
+    "Kan vermek",
+    "Unutarak su içmek"
+   ],
+   "a": "Bilerek yemek ve içmek orucu bozar; ötekiler bozmaz."
+  },
+  {
+   "s": "Azra'nın teyzesi uzun bir yolculukta oruç tutmadı. Azra “Artık o günün orucu silindi mi?” diye sordu.\nEn doğru cevap hangisidir?",
+   "sec": [
+    "Hayır, başka bir günde kazasını tutar.",
+    "Evet, yolculukta olanın borcu kalmaz.",
+    "Hayır, aynı gece uyumadan tutar.",
+    "Evet, yerine fitre verince biter."
+   ],
+   "a": "Bakara suresinde yolcunun tutamadığı günleri başka günlerde tutabileceği bildirilir.",
+   "zor": true
+  },
+  {
+   "s": "İmsak 05.30, iftar 18.50 olan günde oruç ne kadar sürer?",
+   "sec": [
+    "13 saat 20 dakika",
+    "12 saat 20 dakika",
+    "13 saat 50 dakika",
+    "14 saat 20 dakika"
+   ],
+   "a": "05.30'dan 18.30'a 13 saat, 18.50'ye 20 dakika daha vardır.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "05.30",
+      "İmsak"
+     ],
+     [
+      "18.50",
+      "İftar"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Baran'ın babası gripten üç gün, çok yaşlı dedesi ise sağlığı elvermediği için ay boyunca oruç tutamadı. Dedenin sonradan da tutması beklenmiyor.\nHangisi doğrudur?",
+   "sec": [
+    "Babası kaza eder, dedesi fidye verir.",
+    "Babası fidye verir, dedesi kaza eder.",
+    "İkisi de kaza etmek zorundadır.",
+    "İkisi de bir şey yapmaz."
+   ],
+   "a": "Sonradan tutabilecek olan kaza eder; tutamayacak olan fidye verir.",
+   "zor": true
+  },
+  {
+   "s": "I. Diş fırçalarken macunu yutmamak gerekir.\nII. Unutarak yiyen hatırlayınca bırakır.\nIII. Yıkanmak orucu bozar.\nHangileri doğrudur?",
+   "sec": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "a": "Yıkanmak orucu bozmaz; III yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "“İmsakiye” neyi gösterir?",
+   "sec": [
+    "Ramazan'daki vakitleri",
+    "Pide tariflerini",
+    "Bayram şiirlerini",
+    "Otobüs saatlerini"
+   ],
+   "a": "İmsakiye, imsak ve iftar gibi vakitlerin çizelgesidir."
+  },
+  {
+   "s": "Peygamberimiz orucunu çoğunlukla ne ile açardı?",
+   "sec": [
+    "Hurma ya da su",
+    "Bal ya da peynir",
+    "Ekmek ya da et",
+    "Süt ya da pilav"
+   ],
+   "a": "Hurmayla, bulamazsa suyla iftar ederdi."
+  },
+  {
+   "s": "Tutulamayan orucu sonradan tutmaya ne denir?",
+   "sec": [
+    "Kaza",
+    "Fidye",
+    "Sahur",
+    "Niyet"
+   ],
+   "a": "Kaza, vaktinde yapılamayan ibadeti sonra yerine getirmektir."
+  },
+  {
+   "s": "Oruç, İslam'ın kaç şartından biridir?",
+   "sec": [
+    "Beş",
+    "Üç",
+    "Yedi",
+    "On"
+   ],
+   "a": "İslam'ın beş şartından biri Ramazan orucudur."
+  },
+  {
+   "s": "“Sahur yapın, sahurda bereket vardır.” sözüne uygun davranış hangisidir?",
+   "sec": [
+    "İmsaktan önce kalkıp bir şeyler yemek",
+    "İftar yemeğini gece yarısına bırakmak",
+    "Öğle vakti sofra kurmak",
+    "Akşamdan hiçbir şey yememek"
+   ],
+   "a": "Sahur imsaktan önce yapılır ve oruç için güç verir."
+  },
+  {
+   "s": "Oruç çeşidi ile örneği eşleştirilmiştir. Hangisi doğrudur?",
+   "sec": [
+    "Vacip – adak orucu",
+    "Farz – perşembe orucu",
+    "Vacip – Ramazan orucu",
+    "Sünnet – Ramazan'ın kazası"
+   ],
+   "a": "Adak orucu vaciptir. Ramazan ve kazası farz, perşembe orucu sünnettir."
+  },
+  {
+   "s": "Hangi gün oruç **tutulmaz**?",
+   "sec": [
+    "Ramazan Bayramı'nın ilk günü",
+    "Şevval ayının onuncu günü",
+    "Muharrem ayının onuncu günü",
+    "Ramazan ayının ilk günü"
+   ],
+   "a": "Bayram sevinç günüdür; Ramazan Bayramı'nın ilk günü oruç tutulmaz."
+  },
+  {
+   "s": "Fitreyi bayram namazından önce vermek neden güzeldir?",
+   "sec": [
+    "İhtiyacı olan bayrama sevinçle girsin diye",
+    "Bayram namazı daha kısa sürsün diye",
+    "Oruç bir gün daha uzasın diye",
+    "Bayram yemeği daha geç yensin diye"
+   ],
+   "a": "Fitre erken ulaşırsa aile bayram hazırlığını yapabilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💰 ➡️ 👨‍👩‍👧 ➡️ 🎉"
+   }
+  },
+  {
+   "s": "Nehir on yaşında. Ablası gibi oruç tutmak istiyor. Sınıfta bir arkadaşı “Tutmazsan ayıp olur.” diyor.\nHangisi en doğru cevaptır?",
+   "sec": [
+    "Çocuklara farz değil, ailemle konuşup karar veririm.",
+    "Ayıp olmasın diye herkesten gizli tutarım.",
+    "Çocukların oruç tutması yasaktır, deneyemem.",
+    "Arkadaşım tutuyorsa ben de zorunluyum."
+   ],
+   "a": "Oruç çocuklara farz değildir; tutmayan ayıplanmaz, isteyen ailesine danışır.",
+   "zor": true
+  },
+  {
+   "s": "Kerem'in ağabeyi şöyle dedi: “Unutarak bir lokma yedim; orucum nasılsa bozuldu, öğle yemeğimi de yedim.”\nOrucu bozan hangi davranıştır?",
+   "sec": [
+    "Bilerek öğle yemeği yemesi",
+    "Unutarak bir lokma yemesi",
+    "Yediğini hatırlaması",
+    "Olayı kardeşine anlatması"
+   ],
+   "a": "Unutmak orucu bozmaz; hatırladıktan sonra bilerek yemek bozar.",
+   "zor": true
+  },
+  {
+   "s": "“Allah sizin için kolaylık ister, zorluk istemez.” (Bakara, 185)\nAşağıdakilerden hangisi bu ilkeye örnektir?",
+   "sec": [
+    "Hastanın orucunu iyileşince tutabilmesi",
+    "İftarın geç saate bırakılması",
+    "Sahura kalkmadan oruç tutulması",
+    "Yolcunun daha uzun oruç tutması"
+   ],
+   "a": "Hastaya ve yolcuya tanınan izin bu kolaylığın örneğidir.",
+   "zor": true
+  },
+  {
+   "s": "Grafikte dört ayın örnek oruç süreleri saat olarak verilmiştir. Hangi yorum doğrudur?",
+   "sec": [
+    "En uzun oruç haziranda tutulur.",
+    "En kısa oruç nisanda tutulur.",
+    "Ekim ile nisan süreleri eşittir.",
+    "Aralıkta süre 16 saati geçer."
+   ],
+   "a": "Haziranda gündüz uzundur: 17 saat. En kısası 11 saatle aralıktır.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Örnek oruç süresi (saat)",
+    "veri": [
+     [
+      "Nisan",
+      15
+     ],
+     [
+      "Haziran",
+      17
+     ],
+     [
+      "Ekim",
+      13
+     ],
+     [
+      "Aralık",
+      11
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Tan yerinin ağarmasından gün batımına kadar ibadet niyetiyle yememek ve içmemek hangi ibadettir?",
+   "sec": [
+    "Oruç",
+    "Namaz",
+    "Zekât",
+    "Hac"
+   ],
+   "a": "Bu, orucun tanımıdır."
+  },
+  {
+   "s": "Oruç için “niyet” ne demektir?",
+   "sec": [
+    "Allah rızası için oruç tutmayı içinden geçirmek",
+    "İftarda ne yiyeceğini düşünmek",
+    "Sahura kaçta kalkacağını yazmak",
+    "Oruç tuttuğunu herkese duyurmak"
+   ],
+   "a": "Niyet, ibadeti Allah için yapmaya karar vermektir."
+  },
+  {
+   "s": "Fidyede ne yapılır?",
+   "sec": [
+    "Bir yoksul doyurulur",
+    "Bayram namazı kılınır",
+    "Gece uykusu bölünür",
+    "Altı gün oruç tutulur"
+   ],
+   "a": "Sonradan da tutamayacak kişi, tutamadığı günler için yoksul doyurur."
+  },
+  {
+   "s": "Hangisi orucu **bozmaz**?",
+   "sec": [
+    "Kan vermek",
+    "Bilerek çay içmek",
+    "Bilerek elma yemek",
+    "Bilerek şeker yemek"
+   ],
+   "a": "Kan vermek bozmaz; bilerek yemek içmek bozar."
+  },
+  {
+   "s": "Cetvelde “imsak” ile “iftar” arasına hangisi yazılır?",
+   "sec": [
+    "Oruç tutulan süre",
+    "Sahur yemeğinin süresi",
+    "Teravih namazının süresi",
+    "Gece uykusunun süresi"
+   ],
+   "a": "Oruç imsakla iftar arasındadır."
+  },
+  {
+   "s": "Pazartesi günü isteyerek tutulan oruç hangi çeşittir?",
+   "sec": [
+    "Sünnet (nafile)",
+    "Farz",
+    "Vacip",
+    "Kaza"
+   ],
+   "a": "Pazartesi ve perşembe oruçları sünnettir."
+  },
+  {
+   "s": "Fitreyi dinen zengin sayılan kişi kimler için verir?",
+   "sec": [
+    "Kendisi ve küçük çocukları için",
+    "Yalnız uzaktaki akrabaları için",
+    "Yalnız çalıştığı iş yeri için",
+    "Mahallesindeki bütün evler için"
+   ],
+   "a": "Fitre kişinin kendisi ve küçük çocukları adına verilir."
+  },
+  {
+   "s": "Ramazan boyunca vakitlere uymanın en doğru yolu hangisidir?",
+   "sec": [
+    "Bulunduğun ilin imsakiyesine bakmak",
+    "Başka bir ilin iftar saatine bakmak",
+    "Geçen ayın hava durumuna bakmak",
+    "Acıkınca iftar vakti geldi saymak"
+   ],
+   "a": "Vakitler güne ve ile göre değişir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📍 🕰️ 📋"
+   }
+  },
+  {
+   "s": "Bir çizelgede şu sıra var: imsak, sahur, iftar, teravih. Hangi değişiklik sırayı düzeltir?",
+   "sec": [
+    "İmsak ile sahur yer değiştirir.",
+    "İftar ile teravih yer değiştirir.",
+    "Sahur ile teravih yer değiştirir.",
+    "İmsak ile iftar yer değiştirir."
+   ],
+   "a": "Doğru sıra sahur, imsak, iftar, teravihtir.",
+   "zor": true
+  },
+  {
+   "s": "Umut'un dayısı: “Sınavı kazanırsam Allah için üç gün oruç tutacağım.” dedi ve kazandı.\nBu oruçla ilgili hangisi doğrudur?",
+   "sec": [
+    "Adak orucudur ve sözünü tutmalıdır.",
+    "Farz oruçtur ve herkes tutmalıdır.",
+    "Yalnız Ramazan'da tutulabilir.",
+    "Sınavı kazandığı için gerekmez."
+   ],
+   "a": "Adak, Allah'a verilen sözdür; yerine getirilmesi vaciptir.",
+   "zor": true
+  },
+  {
+   "s": "Doktor bir hastaya “Bu hafta oruç tutman sana zarar verir.” diyor. Hasta yine de tutmak için ilacını içmiyor.\nHangi cümle dinin bu konudaki bakışını anlatır?",
+   "sec": [
+    "Hastaya kolaylık vardır, sonra kaza edebilir.",
+    "Hasta ilacını gizlice içip oruç tutmalıdır.",
+    "Hasta tutmazsa Ramazan'ı boşa geçirir.",
+    "Hastanın sonradan tutması kabul edilmez."
+   ],
+   "a": "Kur'an hastaya başka günlerde tutma izni verir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤒 👩‍⚕️ 💊"
+   },
+   "zor": true
+  },
+  {
+   "s": "Aynı gün iki farklı ilde iftar saatleri 19.12 ve 19.48'dir. Bunun nedeni nedir?",
+   "sec": [
+    "Güneşin illerde farklı saatlerde batması",
+    "İllerde orucun farklı günde başlaması",
+    "Saatlerin bir ilde bozuk olması",
+    "Teravihin illere göre değişmesi"
+   ],
+   "a": "İftar vakti gün batımıdır; gün batımı saati bulunulan yere göre değişir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌇 📍 🕖 📍 🕗"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ramazan orucunun hükmü nedir?",
+   "sec": [
+    "Farz",
+    "Vacip",
+    "Sünnet",
+    "Nafile"
+   ],
+   "a": "Ramazan orucu, şartları taşıyanlara farzdır."
+  },
+  {
+   "s": "Sahur yemeği ne zaman **biter**?",
+   "sec": [
+    "İmsak vakti girince",
+    "İftar vakti girince",
+    "Öğle ezanı okununca",
+    "Teravih kılınınca"
+   ],
+   "a": "İmsakla oruç başladığı için yemek ve içmek bırakılır."
+  },
+  {
+   "s": "Kimler orucunu sonraya bırakabilir?",
+   "sec": [
+    "Hasta ve yolcular",
+    "Erken uyananlar",
+    "Sahur yapanlar",
+    "Teravih kılanlar"
+   ],
+   "a": "Bakara suresinde hasta ve yolculara bu kolaylık tanınır."
+  },
+  {
+   "s": "Oruçluyken diş fırçalayan Elif'in annesi neye dikkat etmelidir?",
+   "sec": [
+    "Su ya da macun yutmamaya",
+    "Yalnız sol elini kullanmaya",
+    "Fırçayı hiç ıslatmamaya",
+    "Aynaya bakmamaya"
+   ],
+   "a": "Diş fırçalamak bozmaz; boğaza su ya da macun kaçarsa bozulur."
+  },
+  {
+   "s": "Simgeler bir oruç gününün hangi iki anını sırayla gösteriyor?",
+   "sec": [
+    "Sahur ve iftar",
+    "İftar ve imsak",
+    "Teravih ve sahur",
+    "Öğle ve ikindi"
+   ],
+   "a": "İlk sofra ay varken, imsaktan önce; ikincisi gün batarkendir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 🍞 ➡️ 🌇 🥣"
+   }
+  },
+  {
+   "s": "“Sakınmanız için” (Bakara, 183) sözünü en iyi hangi davranış yansıtır?",
+   "sec": [
+    "Oruçluyken kırıcı konuşmamaya özen göstermek",
+    "Oruçluyken bütün gün uyumak",
+    "Oruçluyken herkesten saygı beklemek",
+    "Oruçluyken kardeşine bağırmak"
+   ],
+   "a": "Sakınmak, kötülükten uzak durmaya çalışmaktır."
+  },
+  {
+   "s": "Üç kişi konuşuyor:\nAli: Fitre Ramazan'da verilir.\nEce: Fidye, sonradan oruç tutamayacak olan içindir.\nCan: Kaza, yoksul doyurmaktır.\nKimin bilgisi yanlıştır?",
+   "sec": [
+    "Yalnız Can'ın",
+    "Yalnız Ali'nin",
+    "Ali ile Ece'nin",
+    "Ece ile Can'ın"
+   ],
+   "a": "Kaza, orucu sonradan tutmaktır; yoksul doyurmak fidyedir."
+  },
+  {
+   "s": "İmsak 04.50, iftar 19.30. Defne'nin babası saat 12.10'da ne kadar süredir oruçludur ve iftara ne kadar vardır?",
+   "sec": [
+    "7 saat 20 dakika; 7 saat 20 dakika",
+    "7 saat 20 dakika; 6 saat 20 dakika",
+    "6 saat 40 dakika; 7 saat 20 dakika",
+    "8 saat 20 dakika; 7 saat 40 dakika"
+   ],
+   "a": "04.50'den 12.10'a 7 saat 20 dakika, 12.10'dan 19.30'a yine 7 saat 20 dakika vardır."
+  },
+  {
+   "s": "Bir kişi fitresini kendi çocuğuna vermek istiyor. Neden uygun değildir?",
+   "sec": [
+    "Ona zaten bakmakla sorumludur.",
+    "Çocuklara hediye verilmez.",
+    "Fitre yalnız bayramdan sonra verilir.",
+    "Çocuklar yardım alamaz."
+   ],
+   "a": "Anne baba, çocuk ve eşin geçimi kişinin kendi sorumluluğudur.",
+   "zor": true
+  },
+  {
+   "s": "Hangi soru, kişinin **kaza mı fidye mi** vereceğini ayırt etmeye yarar?",
+   "sec": [
+    "İleride oruç tutabilecek mi?",
+    "Sahurda ne yemiş?",
+    "Hangi ilde oturuyor?",
+    "Teravihe gitmiş mi?"
+   ],
+   "a": "Sonradan tutabilecek olan kaza eder, tutamayacak olan fidye verir.",
+   "zor": true
+  },
+  {
+   "s": "Bir ay süren iki Ramazan düşün: biri aralıkta, öteki haziranda. Bizim ülkemizde hangisi doğrudur?",
+   "sec": [
+    "Haziranda günlük oruç daha uzundur.",
+    "Aralıkta günlük oruç daha uzundur.",
+    "Haziranda sahur yapılmaz.",
+    "Aralıkta iftar yapılmaz."
+   ],
+   "a": "Haziranda gündüz uzun olduğu için imsakla iftar arası açılır.",
+   "zor": true
+  },
+  {
+   "s": "Aşağıdaki günlükten hangi bilgi **yanlıştır**?\n“(1) Sahurda çorba içtik. (2) İmsakla oruç başladı. (3) Öğlen unutarak bisküvi yedim, orucum bozuldu. (4) Gün batınca iftar ettik.”",
+   "sec": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": "Unutarak yemek orucu bozmaz.",
+   "zor": true
+  }
+ ]
+}

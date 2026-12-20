@@ -1,0 +1,831 @@
+{
+ "id": "6din-05",
+ "ad": "Ramazan: Oruç ve Kur'an Ayı",
+ "simge": "🌙",
+ "ozet": "Ramazan ayını değerli yapan olayları, Kadir Gecesi'ni, mukabeleyi ve paylaşma geleneğini öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bazı aylar bize bir şey hatırlatır: Eylül okulu, temmuz tatili. Müslümanlar için yılın en özel ayı **Ramazan**'dır. Bu yüzden ona “on bir ayın sultanı” denir. Peki onu bu kadar değerli yapan nedir?"
+  },
+  {
+   "t": "p",
+   "m": "Ramazan, ay takvimine (hicri takvim) göre yılın **dokuzuncu** ayıdır. Ay takviminde ayların başlangıcı Ay'ın evrelerine göre belirlenir ve bir ay 29 ya da 30 gün sürer. Bu takvimin yılı, kullandığımız takvimden yaklaşık 11 gün kısadır. Bu yüzden Ramazan her yıl biraz daha erkene gelir; bazen kışa, bazen yaza rastlar."
+  },
+  {
+   "t": "baslik",
+   "m": "Kur'an ayı"
+  },
+  {
+   "t": "p",
+   "m": "Ramazan, Kur'an'da adı geçen tek aydır. Bakara suresinde (185. ayet) Kur'an'ın bu ayda indirildiği, insanlara yol gösterici olduğu anlatılır ve bu aya ulaşanların oruç tutması istenir. Kur'an bir günde bütünüyle gelmedi; Peygamberimize Ramazan'da **gelmeye başladı** ve yıllar içinde tamamlandı."
+  },
+  {
+   "t": "baslik",
+   "m": "Kadir Gecesi"
+  },
+  {
+   "t": "p",
+   "m": "Kur'an'ın indirildiği geceye **Kadir Gecesi** denir. Kadir suresi bu geceyi anlatır: “Kadir Gecesi bin aydan daha hayırlıdır.” O gece melekler iner, tan yeri ağarana kadar esenlik vardır. Hangi gece olduğu kesin bildirilmemiştir. Peygamberimiz onu Ramazan'ın **son on gününde** aramayı öğütlemiştir. Toplumumuzda genellikle 27. gecede karşılanır."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "İlk gün",
+      "İlk oruç tutulur"
+     ],
+     [
+      "Ay boyunca",
+      "Oruç, Kur'an, paylaşma"
+     ],
+     [
+      "Son on gün",
+      "Kadir Gecesi aranır"
+     ],
+     [
+      "Ayın bitişi",
+      "Ramazan Bayramı başlar"
+     ]
+    ]
+   },
+   "alt": "Ramazan ayının ilk gününden bayrama uzanan zaman çizgisi"
+  },
+  {
+   "t": "p",
+   "m": "**Mukabele**, bir kişi Kur'an okurken ötekilerin dinleyip Mushaf'tan takip etmesidir. Mushaf, Kur'an'ın kitap hâlidir. Bu geleneğin kökü Peygamberimize uzanır: Cebrail her Ramazan gelir, Peygamberimizle Kur'an'ı karşılıklı okurdu (Buhârî). Camilerde ve evlerde bir ay boyunca her gün bir bölüm okunur."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Ramazan'da",
+    "Ne yapılır?"
+   ],
+   "sat": [
+    [
+     "Oruç",
+     "Bu ayın temel ibadetidir."
+    ],
+    [
+     "Kur'an",
+     "Okunur, dinlenir, anlamı öğrenilir."
+    ],
+    [
+     "Dua ve namaz",
+     "Daha çok zaman ayrılır, teravih kılınır."
+    ],
+    [
+     "Paylaşma",
+     "İftara davet edilir, ihtiyacı olana yardım edilir."
+    ]
+   ]
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 📖 🤲 🥣"
+   },
+   "alt": "Ramazan ayını, Kur'an okumayı, duayı ve sofra paylaşmayı anlatan simgeler"
+  },
+  {
+   "t": "p",
+   "m": "Peygamberimiz çok cömertti, Ramazan'da daha da cömert olurdu. Bir oruçluya iftar ettirenin de oruçlu gibi sevap kazanacağını, oruçlunun sevabından ise bir şey eksilmeyeceğini söylemiştir (Tirmizî). **İftar**, gün batınca orucu açmaktır."
+  },
+  {
+   "t": "ornek",
+   "m": "İftar sofrasını paylaşmak için zengin olmak gerekmez. Bir hurma, bir tas çorba, kapı komşusuna uzatılan sıcak bir pide de paylaşmadır. Yardım ederken karşıdakini utandırmamak, vermenin kendisi kadar önemlidir."
+  },
+  {
+   "t": "ipucu",
+   "m": "Üç sözcüğü birlikte hatırla: **Ramazan** (ay), **Kur'an** (gelmeye başladı), **Kadir** (gece). Üçü aynı olayın parçalarıdır."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Ayın bölümleri çizelgesi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Kâğıda otuz kutulu bir çizelge çiz. İlk yirmi kutuyu maviye, son on kutuyu sarıya boya. Sarı kutular Kadir Gecesi'nin arandığı günlerdir."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "grafik",
+      "baslik": "30 günlük bir Ramazan",
+      "veri": [
+       [
+        "İlk 20 gün",
+        20
+       ],
+       [
+        "Son on gün",
+        10
+       ]
+      ]
+     },
+     "alt": "Otuz günlük bir Ramazan'ın ilk yirmi gününü ve son on gününü gösteren sütunlar"
+    },
+    {
+     "t": "p",
+     "m": "Yirmi altıncı ile yirmi yedinci kutunun arasına küçük bir yıldız koy, çünkü gece yirmi altıncı günün akşamı başlar. Bu, toplumumuzda Kadir Gecesi'nin çoğunlukla karşılandığı gecedir. Ama unutma: Kesin gün bildirilmediği için bütün sarı kutular değerlidir."
+    },
+    {
+     "t": "p",
+     "m": "Her kutuya o gün yapacağın küçük bir iyiliği yazabilirsin: bir sayfa okumak, sofrayı kurmak, birine teşekkür etmek."
+    }
+   ],
+   "soru": {
+    "s": "Çizelgede sarı kutular neyi gösterir?",
+    "sec": [
+     "Kadir Gecesi'nin arandığı son on günü",
+     "Bayramdan sonraki on günü",
+     "Ramazan'dan önceki on günü"
+    ],
+    "a": "Kadir Gecesi Ramazan'ın son on gününde aranır."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Üçüncü katın çorbası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Ramazan'ın ilk akşamı Azra'nın annesi büyük bir tencere mercimek çorbası pişirdi. “Bu kadar çorbayı kim içecek?” diye sordu Azra. Annesi üç kâse ayırdı: “Üçüncü kattaki Hatice nine, yeni taşınan aile ve kapıcı amca.”"
+    },
+    {
+     "t": "p",
+     "m": "Azra kapıları tek tek çaldı. Hatice nine: “Yalnız yemeyi sevmiyordum, sesini duymak bile iyi geldi.” dedi. Ertesi akşam yeni taşınan aile, yıkanmış kâseyi içine kurabiye koyarak getirdi."
+    },
+    {
+     "t": "p",
+     "m": "Azra o gece günlüğüne yazdı: “Çorba azalmadı, komşumuz çoğaldı.” Ramazan'da paylaşmak, yalnız yemeği değil gönülleri de yakınlaştırır."
+    }
+   ],
+   "soru": {
+    "s": "Azra'nın “komşumuz çoğaldı” sözü neyi anlatır?",
+    "sec": [
+     "Paylaşmanın insanları yakınlaştırdığını",
+     "Apartmana yeni bir kat yapıldığını",
+     "Çorbanın çok fazla piştiğini"
+    ],
+    "a": "Aynı apartmandaki insanlar birbirini tanımış ve yakınlaşmıştır."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Takvim ve kavram ağı",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bu yolda önce zamanı, sonra bağlantıları kurarsın. Takvimden bu yılın Ramazan ayını bul; ilk gününü, son on gününü ve bayramı işaretle."
+    },
+    {
+     "t": "p",
+     "m": "Sonra bir kâğıdın ortasına “Ramazan” yaz ve daire içine al. Çevresine şu sözcükleri koy: oruç, Kur'an, Kadir Gecesi, mukabele, iftar, paylaşma."
+    },
+    {
+     "t": "liste",
+     "m": [
+      "Her sözcükten ortaya bir ok çiz.",
+      "Okun üzerine bağı anlatan bir söz yaz: “Kur'an – bu ayda gelmeye başladı.”",
+      "İki sözcüğü de birbirine bağla: “Mukabele – Kur'an'ı birlikte okumak.”"
+     ]
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "akis",
+      "adim": [
+       "Takvimde günleri işaretle",
+       "Ortaya Ramazan yaz",
+       "Sözcükleri çevresine koy",
+       "Okların üstüne bağı yaz"
+      ]
+     },
+     "alt": "Takvim ve kavram ağı hazırlamanın dört adımı"
+    }
+   ],
+   "soru": {
+    "s": "“İftar” ile “paylaşma” arasındaki oka hangi söz yazılabilir?",
+    "sec": [
+     "Sofraya misafir çağırılır",
+     "Ay takvimine göre hesaplanır",
+     "Kadir suresinde anlatılır"
+    ],
+    "a": "İftar sofrasına davet, paylaşmanın bir örneğidir."
+   }
+  }
+ ],
+ "derin": [
+  "Kadir Gecesi'nin “bin aydan hayırlı” olması ne demektir? Bin ay, 83 yıldan uzun bir süredir; yani neredeyse bir insan ömrü. Sure, o gecenin değerinin uzunluğuyla değil, içinde yaşanan büyük olayla ölçüldüğünü anlatır: Vahiy insanlığa ulaşmaya başlamıştır.",
+  "Kadir Gecesi'nin günü neden açıkça söylenmemiş olabilir? Bilginler bunun, insanların yalnız bir geceye değil bütün gecelere ve aya önem vermesine yardım ettiğini söyler. Tek bir gece bilinseydi öteki geceler gözden kaçabilirdi.",
+  "Peygamberimiz, Kadir Gecesi'ni inanarak ve karşılığını Allah'tan bekleyerek ibadetle geçirenin geçmiş günahlarının bağışlanacağını müjdeler (Buhârî). Aynı müjde Ramazan orucu için de verilir. “Karşılığını Allah'tan beklemek” önemlidir: İyilik gösteriş için yapılmaz.",
+  "Müslümanlara Ramazan orucu, Mekke'den Medine'ye göç edildikten yaklaşık on sekiz ay sonra farz kılınmıştır. Bakara suresinde (183. ayet) orucun daha önceki topluluklara da farz kılındığı bildirilir. Yani oruç, geçmişi çok eskiye uzanan bir ibadettir."
+ ],
+ "ornekler": [
+  {
+   "soru": "Ramazan ay takviminin kaçıncı ayıdır ve en çok kaç gün sürebilir?",
+   "adimlar": [
+    "Ay takvimindeki sırasını hatırla: dokuzuncu.",
+    "Bu takvimde aylar 29 ya da 30 gündür."
+   ],
+   "sonuc": "Dokuzuncu aydır, en çok 30 gün sürer."
+  },
+  {
+   "soru": "Can: “Kur'an bir gecede baştan sona yeryüzündeki insanlara okundu.” diyor. Düzelt.",
+   "adimlar": [
+    "Ramazan'da ne olduğunu hatırla: Kur'an gelmeye başladı.",
+    "Tamamlanmasının ne kadar sürdüğünü düşün: yıllar."
+   ],
+   "sonuc": "Kur'an Kadir Gecesi'nde Peygamberimize gelmeye başlamış, yıllar içinde tamamlanmıştır."
+  },
+  {
+   "soru": "Bir mahallede altı genç her akşam aynı bölümü açıyor; biri okuyor, beşi Mushaf'tan takip ediyor. Yaptıklarının adı nedir? Bu gelenek kimi örnek alır?",
+   "adimlar": [
+    "Biri okur, ötekiler takip eder: mukabele.",
+    "Kökenini düşün: Cebrail ile Peygamberimizin her Ramazan karşılıklı okuması."
+   ],
+   "sonuc": "Mukabele yapıyorlar; Peygamberimizin Cebrail'le Kur'an okumasını örnek alıyorlar."
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "Kur'an, Ramazan'da bir günde bütünüyle tamamlanmıştır.",
+   "dogru": "Kur'an Ramazan'da **gelmeye başlamış**, yıllar içinde tamamlanmıştır."
+  },
+  {
+   "yanlis": "Kadir Gecesi kesin olarak 27. gecedir.",
+   "dogru": "Kesin günü bildirilmemiştir. **Son on günde** aranır; toplumumuzda çoğunlukla 27. gecede karşılanır."
+  },
+  {
+   "yanlis": "Ramazan her yıl aynı mevsime gelir.",
+   "dogru": "Ay takviminin yılı daha kısa olduğu için Ramazan her yıl yaklaşık **11 gün erkene** gelir."
+  },
+  {
+   "yanlis": "Mukabele, herkesin ayrı ayrı yerleri okumasıdır.",
+   "dogru": "Mukabelede **biri okur, ötekiler aynı yeri** dinleyip takip eder."
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Ramazan ay takviminin kaçıncı ayıdır?",
+   "sec": [
+    "Dokuzuncu",
+    "Birinci",
+    "Beşinci",
+    "On ikinci"
+   ],
+   "a": "Ramazan, hicri takvimin dokuzuncu ayıdır."
+  },
+  {
+   "s": "Kur'an hangi ayda indirilmeye başlanmıştır?",
+   "sec": [
+    "Ramazan",
+    "Muharrem",
+    "Şaban",
+    "Şevval"
+   ],
+   "a": "Bakara suresinde Kur'an'ın Ramazan ayında indirildiği bildirilir."
+  },
+  {
+   "s": "Kadir suresine göre Kadir Gecesi hangi süreden daha hayırlıdır?",
+   "sec": [
+    "Bin ay",
+    "Bin gece",
+    "Yüz ay",
+    "On ay"
+   ],
+   "a": "Surede “bin aydan daha hayırlıdır” buyrulur."
+  },
+  {
+   "s": "Bir kişinin Kur'an okuyup ötekilerin Mushaf'tan takip etmesine ne denir?",
+   "sec": [
+    "Mukabele",
+    "İftar",
+    "Sahur",
+    "Teravih"
+   ],
+   "a": "Mukabele, Kur'an'ı karşılıklı okuma geleneğidir."
+  },
+  {
+   "s": "Toplumumuzda Ramazan için hangi söz kullanılır?",
+   "sec": [
+    "On bir ayın sultanı",
+    "Dört mevsimin kışı",
+    "Yedi günün ilki",
+    "On iki ayın sonuncusu"
+   ],
+   "a": "Ramazan değerli olduğu için “on bir ayın sultanı” diye anılır."
+  },
+  {
+   "s": "Ramazan'da Kur'an'ı Peygamberimizle karşılıklı okuyan melek kimdir?",
+   "sec": [
+    "Cebrail",
+    "Azrail",
+    "Mikail",
+    "İsrafil"
+   ],
+   "a": "Vahiy meleği Cebrail, her Ramazan Peygamberimizle Kur'an okurdu."
+  },
+  {
+   "s": "Simgelerle anlatılan paylaşma hangisidir?",
+   "sec": [
+    "Komşuya iftar yemeği götürmek",
+    "Mukabelede Kur'an dinlemek",
+    "Takvimde günleri işaretlemek",
+    "Gece gökyüzünü gözlemlemek"
+   ],
+   "a": "Çorba kâsesi bir evden komşunun evine gidiyor; bu, Ramazan'daki paylaşmadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🥣 ➡️ 🏠 😊"
+   }
+  },
+  {
+   "s": "Ramazan ayı en çok kaç gün sürer?",
+   "sec": [
+    "30",
+    "28",
+    "31",
+    "40"
+   ],
+   "a": "Ay takviminde aylar 29 ya da 30 gündür."
+  },
+  {
+   "s": "Ali: Ramazan bu yıl kışa geldi, hep kışın olur.\nEce: Ramazan her yıl yaklaşık 11 gün erkene gelir.\nUmut: Zamanla bütün mevsimlere rastlar.\nKimler doğru söylüyor?",
+   "sec": [
+    "Ece ve Umut",
+    "Ali ve Ece",
+    "Yalnız Ali",
+    "Ali ve Umut"
+   ],
+   "a": "Ay takvimi yılı daha kısadır; bu yüzden Ramazan mevsimler içinde yer değiştirir.",
+   "zor": true
+  },
+  {
+   "s": "Çizelgede kaç gün Kadir Gecesi'nin arandığı bölümdedir?",
+   "sec": [
+    "10",
+    "20",
+    "27",
+    "30"
+   ],
+   "a": "Son on gün bu bölümdür.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "30 günlük Ramazan",
+    "veri": [
+     [
+      "İlk bölüm",
+      20
+     ],
+     [
+      "Son bölüm",
+      10
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“Kadir Gecesi'nin günü kesin bildirilmemiştir.” Bu bilgiye göre en uygun davranış hangisidir?",
+   "sec": [
+    "Son on günün her gecesine değer vermek",
+    "Geceyi aramaktan tümüyle vazgeçmek",
+    "Yalnız ayın ilk gecesini beklemek",
+    "Yalnız bayram gecesini önemsemek"
+   ],
+   "a": "Peygamberimiz onu son on günde aramayı öğütlemiştir.",
+   "zor": true
+  },
+  {
+   "s": "Nehir oruçlu komşularına iftar hazırladı. Kardeşi sordu: “Onların sevabı bize geçince onlarınki azalır mı?”\nPeygamberimizin sözüne göre doğru cevap hangisidir?",
+   "sec": [
+    "Azalmaz, iftar ettiren de sevap kazanır.",
+    "Azalır, sevap ikiye bölünür.",
+    "Azalmaz ama iftar ettirene sevap yoktur.",
+    "Azalır, bütün sevap bize geçer."
+   ],
+   "a": "Hadiste iftar ettirene de oruçlu kadar sevap verileceği, onunkinden bir şey eksilmeyeceği söylenir.",
+   "zor": true
+  },
+  {
+   "s": "Kadir Gecesi hangi ayın içindedir?",
+   "sec": [
+    "Ramazan",
+    "Şevval",
+    "Muharrem",
+    "Şaban"
+   ],
+   "a": "Kadir Gecesi Ramazan'dadır, son on gününde aranır."
+  },
+  {
+   "s": "“Mushaf” ne demektir?",
+   "sec": [
+    "Kur'an'ın kitap hâli",
+    "Ramazan'ın ilk gecesi",
+    "İftar sofrası",
+    "Ay takvimi"
+   ],
+   "a": "Kur'an'ın sayfalarının toplandığı kitaba Mushaf denir."
+  },
+  {
+   "s": "Toplumumuzda Kadir Gecesi genellikle Ramazan'ın hangi gecesinde karşılanır?",
+   "sec": [
+    "27. gece",
+    "1. gece",
+    "7. gece",
+    "15. gece"
+   ],
+   "a": "Kesin olmamakla birlikte 27. gece yaygın kabul görür."
+  },
+  {
+   "s": "Ramazan biterken hangi bayram başlar?",
+   "sec": [
+    "Ramazan Bayramı",
+    "Kurban Bayramı",
+    "Cumhuriyet Bayramı",
+    "Zafer Bayramı"
+   ],
+   "a": "Ramazan ayının ardından Ramazan Bayramı gelir."
+  },
+  {
+   "s": "Zaman çizgisinde soru işareti yerine hangisi gelir?",
+   "sec": [
+    "Kadir Gecesi aranır",
+    "İlk oruç tutulur",
+    "Kurban Bayramı başlar",
+    "Yılbaşı kutlanır"
+   ],
+   "a": "Son on gün, Kadir Gecesi'nin arandığı günlerdir.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "İlk gün",
+      "İlk oruç"
+     ],
+     [
+      "Son on gün",
+      "?"
+     ],
+     [
+      "Ayın bitişi",
+      "Ramazan Bayramı"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "Ramazan'ı Kur'an'la ilişkilendiren en önemli olay hangisidir?",
+   "sec": [
+    "Kur'an'ın bu ayda gelmeye başlaması",
+    "Kur'an'ın bu ayda basılması",
+    "Surelerin bu ayda adlandırılması",
+    "Kur'an'ın bu ayda çevrilmesi"
+   ],
+   "a": "İlk vahiy Ramazan'da, Kadir Gecesi'nde gelmiştir."
+  },
+  {
+   "s": "Ramazan'ın her yıl farklı bir tarihe gelmesinin nedeni nedir?",
+   "sec": [
+    "Ay takvimi yılının daha kısa olması",
+    "Mevsimlerin her yıl yer değiştirmesi",
+    "Ramazan'ın uzunluğunun iki katına çıkması",
+    "Bayramın her yıl ertelenmesi"
+   ],
+   "a": "İki takvimin yılı arasında yaklaşık 11 gün fark vardır."
+  },
+  {
+   "s": "“Kadir Gecesi'nde tan yeri ağarana kadar ... vardır.” Kadir suresine göre boşluğa ne gelir?",
+   "sec": [
+    "esenlik",
+    "fırtına",
+    "sıkıntı",
+    "yarış"
+   ],
+   "a": "Surede gecenin tan yeri ağarana kadar esenlik olduğu bildirilir. Esenlik, huzur ve güven demektir."
+  },
+  {
+   "s": "Baran: “Kadir Gecesi bin ay sürer.”\nBaran'ın yanlışını düzelten cümle hangisidir?",
+   "sec": [
+    "Süresi değil, değeri bin aydan üstündür.",
+    "Bin ay değil, on ay sürer.",
+    "Bin yıl sürer, ay değil.",
+    "Bin ayda yalnız bir kez gelir."
+   ],
+   "a": "O da bir gecedir; değeri, Kur'an'ın indirilmesinden gelir.",
+   "zor": true
+  },
+  {
+   "s": "Bir camide mukabele saati. Elif Mushaf'ta, okuyanın bulunduğu satırı parmağıyla izliyor. Can aynı anda başka bir sureyi sesli okuyor.\nHangisi doğrudur?",
+   "sec": [
+    "Elif mukabeleye uygun davranıyor.",
+    "Can mukabeleye uygun davranıyor.",
+    "İkisi de mukabeleye uygun davranıyor.",
+    "Mukabelede kimse Mushaf'a bakmaz."
+   ],
+   "a": "Mukabelede okuyanı dinlemek ve aynı yeri takip etmek gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕌 📖 👂"
+   },
+   "zor": true
+  },
+  {
+   "s": "Zengin bir kişi yardım kolilerini dağıtırken alanların fotoğrafını çekip adlarıyla paylaşıyor.\nBu davranışın eksik yanı nedir?",
+   "sec": [
+    "Yardım alanları incitebilmesi",
+    "Yardımın Ramazan'da yapılması",
+    "Yardımın kolilere konması",
+    "Yardımın çok kişiye ulaşması"
+   ],
+   "a": "Paylaşırken karşıdakini utandırmamak gerekir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 📸 😔"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Yirmi dördüncü gece olabilir, yirmi dokuzuncu gece de olabilir.” diyen Kerem, Kadir Gecesi hakkında hangi bilgiye dayanıyor?",
+   "sec": [
+    "Son on günde aranmasına",
+    "Ayın ilk yarısında aranmasına",
+    "Bayramdan sonra aranmasına",
+    "Her ay bir kez aranmasına"
+   ],
+   "a": "İki gece de son on günün içindedir.",
+   "zor": true
+  },
+  {
+   "s": "Bakara suresinin 185. ayetinde, Ramazan ayına ulaşanlardan ne istenir?",
+   "sec": [
+    "Oruç tutmaları",
+    "Yolculuğa çıkmaları",
+    "Kurban kesmeleri",
+    "Yeni ev almaları"
+   ],
+   "a": "Ayette bu aya ulaşanın oruç tutması istenir."
+  },
+  {
+   "s": "Orucu gün batınca açmaya ne denir?",
+   "sec": [
+    "İftar",
+    "Mukabele",
+    "Mushaf",
+    "Kadir"
+   ],
+   "a": "İftar, orucu açmak demektir."
+  },
+  {
+   "s": "Kadir Gecesi'ni anlatan sure hangisidir?",
+   "sec": [
+    "Kadir suresi",
+    "Felak suresi",
+    "Alak suresi",
+    "A'lâ suresi"
+   ],
+   "a": "Kadir suresi bu gecenin değerini anlatır."
+  },
+  {
+   "s": "Peygamberimizin Ramazan'da daha da arttırdığı güzel huy hangisidir?",
+   "sec": [
+    "Cömertlik",
+    "Unutkanlık",
+    "Acelecilik",
+    "Suskunluk"
+   ],
+   "a": "O insanların en cömerdiydi, Ramazan'da daha da cömert olurdu."
+  },
+  {
+   "s": "Kavram ağında “Mukabele” en çok hangi sözcükle bağlanır?",
+   "sec": [
+    "Kur'an",
+    "Ay takvimi",
+    "Bayram",
+    "Pide"
+   ],
+   "a": "Mukabele, Kur'an'ın karşılıklı okunmasıdır."
+  },
+  {
+   "s": "Hangisi Ramazan'ın temel ibadetidir?",
+   "sec": [
+    "Oruç",
+    "Hac",
+    "Kurban",
+    "Yolculuk"
+   ],
+   "a": "Ramazan ayında oruç tutmak farzdır. Hac ve kurbanın zamanı başkadır."
+  },
+  {
+   "s": "Yalnız yaşayan yaşlı bir komşu için Ramazan'da yapılabilecek en anlamlı davranış hangisidir?",
+   "sec": [
+    "Onu iftar sofrasına çağırmak",
+    "Ona hep sessiz kalmasını söylemek",
+    "Onun kapısına hiç uğramamak",
+    "Ona kaç yaşında olduğunu sormak"
+   ],
+   "a": "Sofrayı paylaşmak hem ihtiyacı giderir hem yalnızlığı azaltır."
+  },
+  {
+   "s": "Hangisi Kadir suresinde anlatılır?",
+   "sec": [
+    "O gece meleklerin inmesi",
+    "O gece bayram yapılması",
+    "O gece ekin biçilmesi",
+    "O gece yolculuğa çıkılması"
+   ],
+   "a": "Surede meleklerin ve Cebrail'in indiği bildirilir."
+  },
+  {
+   "s": "I. Ramazan 31 gün sürebilir.\nII. Ramazan, Kur'an'da adı geçen tek aydır.\nIII. Kur'an Ramazan'da gelmeye başlamıştır.\nHangileri doğrudur?",
+   "sec": [
+    "II ve III",
+    "I ve II",
+    "I ve III",
+    "Yalnız II"
+   ],
+   "a": "Ay takviminde aylar 29 ya da 30 gündür; I yanlıştır.",
+   "zor": true
+  },
+  {
+   "s": "Bu yıl Ramazan 20 Nisan'da başlasa gelecek yıl **yaklaşık** hangi tarihte başlar?",
+   "sec": [
+    "9 Nisan",
+    "20 Nisan",
+    "1 Mayıs",
+    "20 Mayıs"
+   ],
+   "a": "Yaklaşık 11 gün erkene gelir: 20 - 11 = 9 Nisan.",
+   "r": {
+    "tur": "emoji",
+    "m": "📅 🔄 🌙"
+   },
+   "zor": true
+  },
+  {
+   "s": "“İnanarak ve karşılığını Allah'tan bekleyerek” yapılan bir iyilik hangisidir?",
+   "sec": [
+    "Adını söylemeden bir aileye yardım etmek",
+    "Övülmek için herkesin önünde bağış yapmak",
+    "Ödül verilirse yardım etmeye söz vermek",
+    "Arkadaşını kıskandırmak için hediye almak"
+   ],
+   "a": "Karşılığını Allah'tan bekleyen, gösteriş ve çıkar aramaz.",
+   "zor": true
+  },
+  {
+   "s": "Defne'nin özeti: “Bir gecenin değeri uzunluğundan değil, o gece yaşanandan gelir.”\nDefne'nin anlattığı gece ve olay hangisidir?",
+   "sec": [
+    "Kadir Gecesi, Kur'an'ın indirilmeye başlanması",
+    "Bayram gecesi, yeni giysilerin hazırlanması",
+    "Yılbaşı gecesi, takvimin değişmesi",
+    "Kış gecesi, gündüzün kısalması"
+   ],
+   "a": "Kadir Gecesi'ni değerli yapan, vahyin o gece inmeye başlamasıdır.",
+   "zor": true
+  },
+  {
+   "s": "Ay takviminde bir ayın başlangıcı neye göre belirlenir?",
+   "sec": [
+    "Ay'ın evrelerine",
+    "Güneş'in sıcaklığına",
+    "Yağmurun yağmasına",
+    "Yıldızların rengine"
+   ],
+   "a": "Hicri takvim Ay'ın evrelerini temel alır."
+  },
+  {
+   "s": "Ramazan orucunun farz kılınması hangi olaydan sonradır?",
+   "sec": [
+    "Medine'ye göçten",
+    "Peygamberimizin vefatından",
+    "Peygamberimizin veda haccından",
+    "İstanbul'un fethinden"
+   ],
+   "a": "Göçten yaklaşık on sekiz ay sonra Medine'de farz kılınmıştır."
+  },
+  {
+   "s": "Hangi eşleştirme doğrudur?",
+   "sec": [
+    "Kadir Gecesi – son on günde aranır",
+    "Mukabele – orucu açmak",
+    "İftar – Kur'an'ı takip etmek",
+    "Ramazan – ay takviminin ilk ayı"
+   ],
+   "a": "Mukabele Kur'an'ı takip etmek, iftar orucu açmaktır; Ramazan dokuzuncu aydır."
+  },
+  {
+   "s": "Oruçla ilgili hangisi Bakara suresinin 183. ayetinde bildirilir?",
+   "sec": [
+    "Önceki topluluklara da farz kılındığı",
+    "Yalnız kış aylarında tutulduğu",
+    "Yalnız zenginlere emredildiği",
+    "Bir gün sürdüğü"
+   ],
+   "a": "Ayette orucun öncekilere farz kılındığı gibi müminlere de farz kılındığı anlatılır."
+  },
+  {
+   "s": "Mukabele geleneğinin akışında ilk kutuya hangisi yazılır?",
+   "sec": [
+    "Cebrail ile Peygamberimiz karşılıklı okur",
+    "Bugün evlerde mukabele yapılır",
+    "Çocuklar büyüklerinden mukabeleyi öğrenir",
+    "Camilerde yeni Mushaf basılır"
+   ],
+   "a": "Gelenek, Cebrail'in her Ramazan gelip Peygamberimizle Kur'an okumasına dayanır.",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "?",
+     "Müslümanlar bunu örnek alır",
+     "Camide ve evde mukabele okunur"
+    ]
+   }
+  },
+  {
+   "s": "Paylaşmayla ilgili hangi düşünce **yanlıştır**?",
+   "sec": [
+    "Yalnız zenginler paylaşabilir.",
+    "Küçük bir ikram da değerlidir.",
+    "Yardım edilen kişi utandırılmamalıdır.",
+    "Sofraya davet de paylaşmadır."
+   ],
+   "a": "Bir hurma ya da bir kâse çorba bile paylaşmadır."
+  },
+  {
+   "s": "Azra'nın günlüğü: “Çorba azalmadı, komşumuz çoğaldı.”\nBu cümlede asıl anlatılan hangisidir?",
+   "sec": [
+    "Paylaşınca dostlukların arttığı",
+    "Çorbanın hiç içilmediği",
+    "Apartmana yeni insanların taşındığı",
+    "Tencerenin çok büyük olduğu"
+   ],
+   "a": "Komşular zaten oradaydı; paylaşma onları yakınlaştırdı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥣 🤝 🏘️"
+   }
+  },
+  {
+   "s": "“Bin ay” yaklaşık kaç yıl eder ve sure bununla neyi anlatır?",
+   "sec": [
+    "83 yıl; gecenin çok değerli olduğunu",
+    "12 yıl; gecenin çok uzun olduğunu",
+    "100 gün; gecenin tekrarlandığını",
+    "30 yıl; ayın uzun sürdüğünü"
+   ],
+   "a": "1000 ÷ 12, 83'ten biraz fazladır; neredeyse bir ömür."
+  },
+  {
+   "s": "Bir öğrenci kavram ağında “Kadir Gecesi” ile “Kur'an” arasına ok çizdi. Okun üstüne en uygun açıklama hangisidir?",
+   "sec": [
+    "Kur'an bu gece inmeye başladı.",
+    "Kur'an bu gece bitirilip kaldırılır.",
+    "Kur'an'da bu geceden söz edilmez.",
+    "Kur'an yalnız bu gece okunur."
+   ],
+   "a": "Kadir suresi, Kur'an'ın bu gece indirildiğini bildirir.",
+   "zor": true
+  },
+  {
+   "s": "“Ramazan yalnız aç kalınan bir aydır.” düşüncesine karşı en güçlü kanıt hangisidir?",
+   "sec": [
+    "Kur'an, dua ve paylaşmanın da bu ayda çoğalması",
+    "Sofralarda değişik yemeklerin pişmesi",
+    "Ramazan'ın bazen yaza rastlaması",
+    "Ayın bazen 29 gün sürmesi"
+   ],
+   "a": "Ramazan ibadet, Kur'an ve yardımlaşma ayıdır; yalnız yemeğe ara vermekten oluşmaz.",
+   "zor": true
+  },
+  {
+   "s": "Kadir Gecesi'nin gününün açıkça bildirilmemesinin, bilginlere göre insanlara yararı nedir?",
+   "sec": [
+    "Tek geceyle yetinmeyip ötekilere de önem vermeleri",
+    "O geceyi hiç önemsemeden geçirmeleri",
+    "Ramazan'ı yılın her ayında kutlamaları",
+    "Orucu yalnız bir gün tutmaları"
+   ],
+   "a": "Gün bilinseydi öteki geceler gözden kaçabilirdi.",
+   "zor": true
+  },
+  {
+   "s": "Ece bir afişe üç cümle yazdı:\n1. Kur'an bu ayda gelmeye başladı.\n2. Bu ayda oruç tutulur.\n3. Bu ayda bir gece bin aydan hayırlıdır.\nAfişin başlığı hangisi olmalıdır?",
+   "sec": [
+    "Ramazan'ı değerli yapanlar",
+    "Dört mevsimin özellikleri",
+    "Bayram sabahı yapılacaklar",
+    "Hicri takvimin on iki ayı"
+   ],
+   "a": "Üç cümle de Ramazan'ın neden değerli olduğunu anlatır.",
+   "zor": true
+  }
+ ]
+}
