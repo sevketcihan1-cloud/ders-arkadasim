@@ -1,0 +1,1159 @@
+{
+ "id": "7ing-04",
+ "ad": "She Wants to Win a Medal (Maçlar ve Nedenler)",
+ "simge": "🏅",
+ "ozet": "Bir sporcunun düzenli yaptıklarını nedeniyle anlatmayı ve maç sonuçlarını söylemeyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Ela her sabah beşte kalkıp havuza gidiyor. Merak etmez misin: **Why does she get up at five?** (Neden beşte kalkıyor?) Cevap hazır: **Because she wants to win a medal.** (Çünkü madalya kazanmak istiyor.)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🌅 🏊‍♀️ 💭 🏅"
+   },
+   "alt": "Sabah erkenden yüzen ve madalya hayal eden bir kız"
+  },
+  {
+   "t": "baslik",
+   "m": "Neden sorusu ve cevabı"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Parça",
+    "Kalıp",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "Soru",
+     "**Why do / does** + kişi + fiil?",
+     "Why does he train every day? (Neden her gün antrenman yapar?)"
+    ],
+    [
+     "Cevap",
+     "**because** + kişi + fiil",
+     "Because he wants to score goals. (Çünkü gol atmak istiyor.)"
+    ],
+    [
+     "İstek",
+     "**want(s) to** + yalın fiil",
+     "They want to win. (Kazanmak istiyorlar.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Yazarken because’lu bölümü ana cümleye bağla: She trains hard **because** she wants to win. (Kazanmak istediği için sıkı çalışıyor.) Konuşurken kısa cevap olarak “Because she wants to win.” demek ise çok doğaldır."
+  },
+  {
+   "t": "baslik",
+   "m": "Maç bitti, sonuç ne?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Fiil",
+    "Anlamı",
+    "Örnek"
+   ],
+   "sat": [
+    [
+     "win",
+     "kazanmak (maçı, kupayı)",
+     "They often **win** matches. (Sık sık maç kazanırlar.)"
+    ],
+    [
+     "beat",
+     "yenmek (rakibi)",
+     "They always **beat** our team. (Hep takımımızı yenerler.)"
+    ],
+    [
+     "lose",
+     "kaybetmek",
+     "We sometimes **lose**. (Bazen kaybederiz.)"
+    ],
+    [
+     "draw",
+     "berabere kalmak",
+     "The two teams often **draw**. (İki takım sık sık berabere kalır.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Geçmiş biçimleri de tanı: win → **won**, beat → **beat** (değişmez), lose → **lost**, draw → **drew**."
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "win",
+      "parca": [
+       {
+        "m": "win",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "a match",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     },
+     {
+      "ad": "beat",
+      "parca": [
+       {
+        "m": "beat",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "a team",
+        "oran": 3,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "win a match, beat a team"
+  },
+  {
+   "t": "ornek",
+   "m": "Can: Why does your sister always carry that big bag? (Kardeşin neden hep o büyük çantayı taşıyor?)\nNil: Because her equipment is in it. She plays hockey. (Çünkü malzemeleri içinde. Hokey oynuyor.)\nCan: Is her team good? (Takımı iyi mi?)\nNil: Yes! They usually win. Last week they beat Yıldız School 3–1. (Evet! Genellikle kazanırlar. Geçen hafta Yıldız Okulu’nu 3-1 yendiler.)"
+  },
+  {
+   "t": "ipucu",
+   "m": "Arkasına bak: **maç, yarış, madalya** varsa win; **takım ya da oyuncu** varsa beat."
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🧗",
+   "en": "achieve",
+   "tr": "başarmak, ulaşmak",
+   "c": "You can achieve your goals with hard work.",
+   "ct": "Çok çalışarak hedeflerine ulaşabilirsin."
+  },
+  {
+   "s": "👊",
+   "en": "beat",
+   "tr": "yenmek",
+   "c": "We want to beat their team.",
+   "ct": "Onların takımını yenmek istiyoruz."
+  },
+  {
+   "s": "🤝",
+   "en": "draw",
+   "tr": "berabere kalmak",
+   "c": "The teams often draw 1–1.",
+   "ct": "Takımlar sık sık 1-1 berabere kalır."
+  },
+  {
+   "s": "🎒",
+   "en": "equipment",
+   "tr": "spor malzemesi",
+   "c": "Our equipment is in the blue bag.",
+   "ct": "Malzemelerimiz mavi çantada."
+  },
+  {
+   "s": "🎾",
+   "en": "hit",
+   "tr": "vurmak",
+   "c": "Players hit the ball with a racket.",
+   "ct": "Oyuncular topa raketle vurur."
+  },
+  {
+   "s": "🩹",
+   "en": "injury",
+   "tr": "sakatlık",
+   "c": "He can't play because of a knee injury.",
+   "ct": "Dizindeki sakatlık yüzünden oynayamıyor."
+  },
+  {
+   "s": "😞",
+   "en": "lose",
+   "tr": "kaybetmek",
+   "c": "They never lose at home.",
+   "ct": "Kendi sahalarında hiç kaybetmezler."
+  },
+  {
+   "s": "🏆",
+   "en": "win",
+   "tr": "kazanmak",
+   "c": "I want to win this race.",
+   "ct": "Bu yarışı kazanmak istiyorum."
+  },
+  {
+   "s": "🏅",
+   "en": "medal",
+   "tr": "madalya",
+   "c": "She keeps her gold medal in a box.",
+   "ct": "Altın madalyasını bir kutuda saklar."
+  },
+  {
+   "s": "🔢",
+   "en": "score",
+   "tr": "sayı yapmak, gol atmak",
+   "c": "Our captain can score from far away.",
+   "ct": "Kaptanımız uzaktan gol atabilir."
+  },
+  {
+   "s": "🥅",
+   "en": "goal",
+   "tr": "gol",
+   "c": "What a beautiful goal!",
+   "ct": "Ne güzel bir gol!"
+  },
+  {
+   "s": "➕",
+   "en": "point",
+   "tr": "puan",
+   "c": "Our team needs one more point.",
+   "ct": "Takımımızın bir puana daha ihtiyacı var."
+  },
+  {
+   "s": "👏",
+   "en": "spectator",
+   "tr": "seyirci",
+   "c": "Every spectator has got a ticket.",
+   "ct": "Her seyircinin bileti var."
+  },
+  {
+   "s": "🌟",
+   "en": "success",
+   "tr": "başarı",
+   "c": "Teamwork is the secret of their success.",
+   "ct": "Başarılarının sırrı takım çalışmasıdır."
+  },
+  {
+   "s": "👥",
+   "en": "team",
+   "tr": "takım",
+   "c": "There are eleven players in our team.",
+   "ct": "Takımımızda on bir oyuncu var."
+  },
+  {
+   "s": "🟨",
+   "en": "referee",
+   "tr": "hakem",
+   "c": "The referee has got a whistle.",
+   "ct": "Hakemin bir düdüğü var."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Neden-sonuç köprüsü",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Bir köprü düşün. Sol ayağı **olan şey**, sağ ayağı **nedeni**. Ortadaki taş **because**. Köprünün iki yanında da tam bir cümle durur: kişi + fiil."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "köprü",
+        "parca": [
+         {
+          "m": "She trains",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "because",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "she wants",
+          "oran": 3,
+          "dolu": false
+         },
+         {
+          "m": "to win.",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "She trains because she wants to win."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olan şey",
+      "because",
+      "Nedeni"
+     ],
+     "sat": [
+      [
+       "He can't play (Oynayamıyor)",
+       "because",
+       "he has got an injury. (Sakatlığı var.)"
+      ],
+      [
+       "The spectators are happy (Seyirciler mutlu)",
+       "because",
+       "their team is winning. (Takımları kazanıyor.)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Köprüyü sağdan sola da geçebilirsin. Nedenini merak ediyorsan olan şeyi **Why** ile sorarsın: Why can't he play? (Neden oynayamıyor?)"
+    },
+    {
+     "t": "ipucu",
+     "m": "Because’dan sonra kişi yoksa köprü çöker: because wants ❌, because **she** wants ✅"
+    }
+   ],
+   "soru": {
+    "s": "Hangi köprü sağlamdır?",
+    "sec": [
+     "We run because we want to win.",
+     "We run because want to win.",
+     "We run because to win."
+    ],
+    "a": "Because’dan sonra kişi + fiil gelir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Maç günü meraklı kuzen",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Baran’ın küçük kuzeni Efe ilk kez hentbol maçına gelmiş. Durmadan soruyor."
+    },
+    {
+     "t": "ornek",
+     "m": "Efe: Who is the man in black? (Siyahlı adam kim?)\nBaran: He's the referee. (O, hakem.)\nEfe: Why is number 7 sitting down? (7 numara neden oturuyor?)\nBaran: Because he has got an injury. (Çünkü sakatlandı.)\nEfe: Why are the spectators shouting? (Seyirciler neden bağırıyor?)\nBaran: Because we need one more goal. It's 20–20! (Çünkü bir gol daha lazım. Durum 20-20!)\nEfe: GOAL! Is it 21–20 now? (GOL! Şimdi 21-20 mi?)\nBaran: Yes! And the match is over. We are the winners! (Evet! Maç da bitti. Kazanan biziz!)"
+    },
+    {
+     "t": "p",
+     "m": "Efe’nin her **Why** sorusuna Baran bir **Because** ile karşılık verdi. Merak eden soru sorar, bilen gerekçe söyler."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir maç izlerken üç Why sorusu uydur ve kendin cevapla: Why is he running? Because … (Neden koşuyor? Çünkü …)"
+    }
+   ],
+   "soru": {
+    "s": "Seyirciler neden bağırıyordu?",
+    "sec": [
+     "They wanted one more goal.",
+     "The referee was tired.",
+     "Number 7 was late."
+    ],
+    "a": "Skor 20-20’ydi ve bir gol daha gerekiyordu."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Kazanmak ve yenmek ayrı fiillerdir",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede de iki fiil var: **maçı kazanırız** ama **rakibi yeneriz**. “Rakibi kazandık” demeyiz. İngilizce de aynı ayrımı yapar; bu kez Türkçe sana yardım eder!"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Maçı **kazanırız**.",
+       "We **win** the match."
+      ],
+      [
+       "Rakibi **yeneriz**.",
+       "We **beat** the other team."
+      ],
+      [
+       "1-1 **berabere kalırız**.",
+       "We **draw** 1–1."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Neden anlatırken ise sıra değişir. Türkçede neden çoğu kez önce gelir: “Kazanmak **istediği için** çalışıyor.” İngilizcede genellikle önce sonuç, ardından neden söylenir: She trains **because she wants** to win."
+    },
+    {
+     "t": "ipucu",
+     "m": "Türkçe cümlede “-diği için” görürsen o bölümü sona taşı ve başına **because** koy."
+    }
+   ],
+   "soru": {
+    "s": "“Geçen hafta onları yendik.” hangisidir?",
+    "sec": [
+     "We beat them last week.",
+     "We won them last week.",
+     "We lost them last week."
+    ],
+    "a": "Rakibi yenmek beat ile söylenir."
+   }
+  }
+ ],
+ "derin": [
+  "Neden **equipment** çoğul olmaz? Çünkü raket, top, kask gibi pek çok şeyin toplu adıdır; İngilizce bunları tek tek saymaz, bir bütün gibi görür. Saymak istersen araya bir sözcük koyarsın: a piece of equipment (bir parça malzeme). Türkçede “malzemeler” diyebildiğimiz için bu fark kolayca unutulur.",
+  "**Want to** kalıbında yalnız want kişiye göre değişir: he want**s** to win. To’dan sonraki fiil ise hep yalındır. Böyle düşün: ilk fiil işin bekçisidir, -s ekini o taşır; arkadaki fiil rahatça yürür. Soruda bekçi **does** olur ve want da yalın kalır: Does he want to win? (Kazanmak istiyor mu?)",
+  "**Goal** iki anlam taşır: futbolda **gol**, hayatta **hedef**. “Achieve a goal” hedefe ulaşmak, “score a goal” ise gol atmaktır. İkisinin ortak fikri aynıdır: ulaşmaya çalıştığın bir nokta. Hangi anlamda olduğunu yanındaki fiil söyler.",
+  "Gerekçe söylemek yalnız dil dersinde değil, her yerde işe yarar. “Bu takım iyi.” bir görüştür; “Bu takım iyi, çünkü son beş maçı kazandı.” ise dayanağı olan bir görüştür. **Because** sözcüğü, bir fikri kanıta bağlayan küçük ama güçlü bir çengeldir."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Madalya kazanmak istediği için çok çalışıyor.” cümlesini kuralım (o: erkek).",
+   "adimlar": [
+    "Önce sonuç: He works hard.",
+    "Sonra neden: because he wants.",
+    "Want to + yalın fiil: to win a medal."
+   ],
+   "sonuc": "He works hard because he wants to win a medal."
+  },
+  {
+   "soru": "Şu soruyu düzeltelim: “Why she wants to beats them?”",
+   "adimlar": [
+    "Geniş zaman sorusunda she ile does gerekir.",
+    "Does gelince want yalın olur.",
+    "To’dan sonra beat yalın kalır."
+   ],
+   "sonuc": "Why does she want to beat them? (Neden onları yenmek istiyor?)"
+  },
+  {
+   "soru": "Win mi, beat mi? “We want to ____ the cup, so we must ____ Güneş School.”",
+   "adimlar": [
+    "İlk boşluğun arkasında kupa (the cup) var: win.",
+    "İkincinin arkasında rakip okul var: beat."
+   ],
+   "sonuc": "win / beat (Kupayı kazanmak istiyoruz, bu yüzden Güneş Okulu’nu yenmeliyiz.)"
+  },
+  {
+   "soru": "Metni okuyalım: “A win is 3 points and a draw is 1 point. Our team has got 2 wins, 1 draw and 1 loss.” Kaç puanımız var?",
+   "adimlar": [
+    "2 wins: 2 × 3 = 6.",
+    "1 draw: 1.",
+    "Loss (yenilgi): 0."
+   ],
+   "sonuc": "Seven points. (Yedi puan.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“They won Japan.” (Japonya’yı yendiler demek isterken)",
+   "dogru": "Rakip için **beat** gerekir: They **beat** Japan."
+  },
+  {
+   "yanlis": "“Why she trains?”",
+   "dogru": "Soruda does gerekir: **Why does she train?** (Neden antrenman yapıyor?)"
+  },
+  {
+   "yanlis": "“because she want to win”",
+   "dogru": "She ile want -s alır: because she **wants** to win (kazanmak istediği için)"
+  },
+  {
+   "yanlis": "“We have got new equipments.”",
+   "dogru": "Equipment çoğul eki almaz: We have got new **equipment**. (Yeni malzememiz var.)"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Maçı yöneten, düdük çalan kişi kimdir?",
+   "sec": [
+    "referee",
+    "spectator",
+    "goalkeeper",
+    "coach"
+   ],
+   "a": "Referee hakemdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🟨 🟥"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Why ____ she train every day?”",
+   "sec": [
+    "does",
+    "do",
+    "is",
+    "has"
+   ],
+   "a": "She ile geniş zaman sorusu does ister.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏋️‍♀️ ❓"
+   }
+  },
+  {
+   "s": "“Medal” hangisidir?",
+   "sec": [
+    "madalya",
+    "kupa",
+    "forma",
+    "düdük"
+   ],
+   "a": "Medal madalyadır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏅"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“He runs fast because he wants ____ the race.”",
+   "sec": [
+    "to win",
+    "win",
+    "winning",
+    "wins"
+   ],
+   "a": "want to + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏃 🏁"
+   }
+  },
+  {
+   "s": "Tribünde oturup maçı izleyen kişiye ne denir?",
+   "sec": [
+    "spectator",
+    "referee",
+    "player",
+    "captain"
+   ],
+   "a": "Spectator seyircidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏟️ 👏"
+   }
+  },
+  {
+   "s": "“Lose” fiilinin karşıtı hangisidir?",
+   "sec": [
+    "win",
+    "draw",
+    "hit",
+    "train"
+   ],
+   "a": "Kaybetmenin karşıtı kazanmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "😞 ↔️ 😄"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“I'm happy ____ our team is the champion!”",
+   "sec": [
+    "because",
+    "but",
+    "or",
+    "why"
+   ],
+   "a": "İkinci bölüm sevinmenin nedeni.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏆"
+   }
+  },
+  {
+   "s": "Raket, top, kask ve dizliklerin hepsine birden ne denir?",
+   "sec": [
+    "equipment",
+    "injury",
+    "success",
+    "point"
+   ],
+   "a": "Equipment spor malzemesidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎾 🏸"
+   }
+  },
+  {
+   "s": "Metni oku: “Umut is a goalkeeper. He does special exercises for his hands every day because he wants to catch the ball better. He doesn't like running.”\nUmut neden özel egzersizler yapar?",
+   "sec": [
+    "He wants to catch the ball better.",
+    "He wants to run faster than others.",
+    "He has got a hand injury.",
+    "He doesn't like his team."
+   ],
+   "a": "Because’dan sonra neden yazıyor: topu daha iyi tutmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧤 ⚽"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi cümle doğrudur?",
+   "sec": [
+    "We want to beat the green team.",
+    "We want to win the green team.",
+    "We want beat the green team.",
+    "We wants to beat the green team."
+   ],
+   "a": "Rakip için beat; we ile want to.",
+   "r": {
+    "tur": "emoji",
+    "m": "👥 💚"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Why isn't Ece playing today?\nB: ____\nA: Oh no! I hope she gets better soon.",
+   "sec": [
+    "Because she's got an injury.",
+    "Because she's the best player.",
+    "Because she likes the match.",
+    "Because she's at a wedding."
+   ],
+   "a": "“Umarım çabuk iyileşir” dediğine göre sakatlanmış.",
+   "r": {
+    "tur": "emoji",
+    "m": "🩹"
+   },
+   "zor": true
+  },
+  {
+   "s": "Skorlar:\nBulut 2 – 2 Irmak\nDeniz 3 – 1 Orman\nGüneş 0 – 1 Yıldız\nHangisi doğrudur?",
+   "sec": [
+    "Bulut and Irmak drew.",
+    "Orman beat Deniz.",
+    "Güneş won the match.",
+    "Yıldız lost the match."
+   ],
+   "a": "2-2 beraberliktir. Deniz ve Yıldız kazanmıştır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📊 ⚽"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“In tennis, you ____ the ball with a racket.”",
+   "sec": [
+    "hit",
+    "win",
+    "lose",
+    "draw"
+   ],
+   "a": "Topa raketle vurulur: hit.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎾"
+   }
+  },
+  {
+   "s": "“Her success is not a surprise.” cümlesindeki **success** ne demektir?",
+   "sec": [
+    "başarı",
+    "sakatlık",
+    "seyirci",
+    "yenilgi"
+   ],
+   "a": "Success başarı demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌟"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She practises a lot because she ____ to be a champion.”",
+   "sec": [
+    "wants",
+    "want",
+    "wanting",
+    "to want"
+   ],
+   "a": "She ile wants.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥇"
+   }
+  },
+  {
+   "s": "Maç 1-1 bitiyorsa iki takım ne yapar?",
+   "sec": [
+    "They draw.",
+    "They win.",
+    "They lose.",
+    "They hit."
+   ],
+   "a": "Draw berabere kalmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚽ 🤝"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Our team always ____ the matches at home.”",
+   "sec": [
+    "wins",
+    "beats",
+    "scores",
+    "hits"
+   ],
+   "a": "Maç kazanılır: win a match.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🏆"
+   }
+  },
+  {
+   "s": "“Score a goal” ne demektir?",
+   "sec": [
+    "gol atmak",
+    "gol yemek",
+    "kaleyi korumak",
+    "maçı durdurmak"
+   ],
+   "a": "Score a goal gol atmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥅 ⚽"
+   }
+  },
+  {
+   "s": "“Why does he drink a lot of water?” sorusuna hangisi uyar?",
+   "sec": [
+    "Because he trains in hot weather.",
+    "Yes, he does, every day.",
+    "He drinks two litres.",
+    "At three o'clock."
+   ],
+   "a": "Why bir neden ister.",
+   "r": {
+    "tur": "emoji",
+    "m": "💧"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: wants / because / she / win / to / trains / she",
+   "sec": [
+    "She trains because she wants to win.",
+    "She trains she because wants to win.",
+    "She because trains she wants to win.",
+    "She trains because she to win wants."
+   ],
+   "a": "Sonuç + because + neden."
+  },
+  {
+   "s": "Puan cetveli: win = 3 points, draw = 1 point, loss = 0.\nIrmak’ın maçları: win, win, draw.\nIrmak’ın kaç puanı var?",
+   "sec": [
+    "seven points",
+    "six points",
+    "three points",
+    "nine points"
+   ],
+   "a": "3 + 3 + 1 = 7.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧮"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci şöyle yazdı: “My brother plays volleyball. He has got new equipment. He trains hard because want to win. His coach is proud of him.”\nHangi bölüm yanlıştır?",
+   "sec": [
+    "because want to win",
+    "plays volleyball",
+    "has got new equipment",
+    "is proud of him"
+   ],
+   "a": "Kişi ve -s eksik: because he wants to win.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 🏐"
+   },
+   "zor": true
+  },
+  {
+   "s": "Grafik bir sezonda atılan golleri gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "Nil scored more goals than Ali.",
+    "Ali scored ten goals.",
+    "Can scored more goals than Nil.",
+    "Nil and Can scored the same."
+   ],
+   "a": "Nil 10, Can 7, Ali 4 gol.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Goals this season",
+    "veri": [
+     [
+      "Nil",
+      10
+     ],
+     [
+      "Can",
+      7
+     ],
+     [
+      "Ali",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Because I want to be in the school team.\nII. Why do you want to be in the team?\nIII. Why do you practise every afternoon?\nIV. Because my best friends play in it.",
+   "sec": [
+    "III – I – II – IV",
+    "III – IV – II – I",
+    "II – I – III – IV",
+    "I – III – IV – II"
+   ],
+   "a": "Önce neden çalıştığı, cevaptaki takım için ikinci soru, son gerekçe.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏀 💬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ayağını burkan bir oyuncunun neyi vardır?",
+   "sec": [
+    "an injury",
+    "a medal",
+    "a point",
+    "a goal"
+   ],
+   "a": "Injury sakatlıktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦶"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They want ____ their goals this year.”",
+   "sec": [
+    "to achieve",
+    "achieve",
+    "achieving",
+    "achieves"
+   ],
+   "a": "want to + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎯"
+   }
+  },
+  {
+   "s": "Bir takım maç boyunca hiç gol atamıyor ama üç gol yiyor. Sonuç ne olur?",
+   "sec": [
+    "It loses.",
+    "It wins.",
+    "It draws.",
+    "It scores."
+   ],
+   "a": "0-3: kaybeder.",
+   "r": {
+    "tur": "emoji",
+    "m": "😞 ⚽"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The quiz is over. Our team has got ten ____ and their team has got eight.”",
+   "sec": [
+    "points",
+    "medal",
+    "teams",
+    "injuries"
+   ],
+   "a": "Yarışmada puan sayılır: ten points.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔟"
+   }
+  },
+  {
+   "s": "“Takımımız onları sık sık yener.” hangisidir?",
+   "sec": [
+    "Our team often beats them.",
+    "Our team often wins them.",
+    "Our team often draws them.",
+    "Our team beats often them."
+   ],
+   "a": "Rakip için beat; often fiilden önce."
+  },
+  {
+   "s": "Hangisi hakemin (referee) işi **değildir**?",
+   "sec": [
+    "selling the tickets",
+    "stopping the match",
+    "watching the players",
+    "showing a red card"
+   ],
+   "a": "Hakem bilet satmaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🟥"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“Why ____ the players wear helmets?” – “Because the ball ____ very hard.”",
+   "sec": [
+    "do / is",
+    "does / is",
+    "do / are",
+    "are / does"
+   ],
+   "a": "The players: do. The ball: is.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏏"
+   }
+  },
+  {
+   "s": "On bir futbolcu sahaya birlikte çıkıyor. Bu grup nedir?",
+   "sec": [
+    "a team",
+    "a referee",
+    "a point",
+    "a medal"
+   ],
+   "a": "Team takım demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👥"
+   }
+  },
+  {
+   "s": "Metni oku: “Derin is a wheelchair basketball player. She trains four times a week. Her arms are very strong because she pushes her chair and throws the ball for hours. She wants to win a medal with the national team.”\nDerin’in kolları neden güçlü?",
+   "sec": [
+    "She pushes her chair and throws the ball.",
+    "She trains with her friends once a week.",
+    "She has got a gold medal from last year.",
+    "She wants to have very strong legs."
+   ],
+   "a": "Because’dan sonraki bölüm nedeni söylüyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏀 💪"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“First we have to ____ Orman School. Then we can ____ the cup.”",
+   "sec": [
+    "beat / win",
+    "win / beat",
+    "win / win",
+    "beat / beat"
+   ],
+   "a": "Okul rakip: beat. Kupa kazanılır: win.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. Why does he want a new racket?\nII. Why they train at night?\nIII. She is sad because her team lost.\nIV. I like it because is fun.",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: Why do they train … olmalı. IV: because it is fun olmalı.",
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “The score is 4–4. There is one minute left. The spectators are standing. Azra gets the ball, runs and scores!”\nMaç bu golle biterse sonuç ne olur?",
+   "sec": [
+    "Azra's team wins 5–4.",
+    "The match is a draw.",
+    "Azra's team loses 5–4.",
+    "Azra's team wins 4–3."
+   ],
+   "a": "4-4 iken Azra’nın takımı bir gol daha atıyor: 5-4.",
+   "r": {
+    "tur": "emoji",
+    "m": "⏱️ 🥅"
+   },
+   "zor": true
+  },
+  {
+   "s": "“Achieve” hangi boşluğa uyar?",
+   "sec": [
+    "Work hard and you can ____ great things.",
+    "Please ____ the door quietly.",
+    "I ____ my teeth every night.",
+    "We ____ in a small flat."
+   ],
+   "a": "Achieve bir şeyi başarmaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧗"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We lost the match ____ our goalkeeper was ill.”",
+   "sec": [
+    "because",
+    "why",
+    "but",
+    "or"
+   ],
+   "a": "Kalecinin hastalığı yenilginin nedeni.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤒 🧤"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Does Can want to play tennis?\nB: Yes, he ____.",
+   "sec": [
+    "does",
+    "wants",
+    "is",
+    "do"
+   ],
+   "a": "Does …? sorusuna Yes, he does.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎾"
+   }
+  },
+  {
+   "s": "“Beat” fiilinin geçmiş biçimi hangisidir?",
+   "sec": [
+    "beat",
+    "beated",
+    "beats",
+    "bought"
+   ],
+   "a": "Beat geçmişte değişmez: Yesterday we beat them."
+  },
+  {
+   "s": "“We drew 2–2.” cümlesinin anlamı hangisidir?",
+   "sec": [
+    "2-2 berabere kaldık.",
+    "2-2’lik bir resim çizdik.",
+    "Maçı 2-0 kazandık.",
+    "İki gol yiyip kaybettik."
+   ],
+   "a": "Drew, draw fiilinin geçmişidir: berabere kalmak.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤝"
+   }
+  },
+  {
+   "s": "“The spectators are very sad.” Bunun nedeni hangisi olabilir?",
+   "sec": [
+    "Because their team lost.",
+    "Because their team scored.",
+    "Because their team won the cup.",
+    "Because it's a great match."
+   ],
+   "a": "Takımı kaybeden seyirci üzülür.",
+   "r": {
+    "tur": "emoji",
+    "m": "😢 🏟️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Is this your tennis ____?” – “Yes. My racket, my shoes and the balls.”",
+   "sec": [
+    "equipment",
+    "equipments",
+    "injury",
+    "referee"
+   ],
+   "a": "Equipment çoğul eki almaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎾 👟"
+   }
+  },
+  {
+   "s": "“Neden kazanmak istiyorlar?” hangisidir?",
+   "sec": [
+    "Why do they want to win?",
+    "Why they want to win?",
+    "Why do they want win?",
+    "Why are they want to win?"
+   ],
+   "a": "Why + do + they + want to + fiil."
+  },
+  {
+   "s": "Puan tablosu (win 3, draw 1, loss 0):\nDeniz: 3 wins, 0 draws, 1 loss\nOrman: 2 wins, 2 draws, 0 losses\nHangisi doğrudur?",
+   "sec": [
+    "Deniz has got more points than Orman.",
+    "Orman has got more points than Deniz.",
+    "Deniz and Orman have got the same points.",
+    "Orman lost one match this season."
+   ],
+   "a": "Deniz 9, Orman 6 + 2 = 8 puan. Orman hiç kaybetmedi.",
+   "r": {
+    "tur": "emoji",
+    "m": "📋 🏆"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Mert lost his first ten chess matches. He wasn't sad. After every match he studied his mistakes. Now he usually wins, and his little sister asks him, ‘What is the secret of your success?’”\nMert’in cevabı hangisi olabilir?",
+   "sec": [
+    "I learn from my mistakes.",
+    "I never lost a match.",
+    "I play only with weak players.",
+    "I have got expensive equipment."
+   ],
+   "a": "Her maçtan sonra hatalarını incelemiş.",
+   "r": {
+    "tur": "emoji",
+    "m": "♟️ 🌟"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: Why are you so tired?\nB: Because I trained for three hours.\nA: Three hours! Why?\nB: ____",
+   "sec": [
+    "Because we have got a big match tomorrow.",
+    "Because I didn't train at all today.",
+    "Because the match was last year.",
+    "Because I never go to the gym."
+   ],
+   "a": "Uzun antrenmanın mantıklı nedeni yarınki büyük maç.",
+   "r": {
+    "tur": "emoji",
+    "m": "😓 📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "Nehir’in haberi:\n“Our school team **beat** Yıldız School 2–1. Baran **scored** both goals. The **spectators** were happy because our team **beat** the match.”\nHangi düzeltme gerekir?",
+   "sec": [
+    "Son cümledeki “beat” yerine “won”",
+    "İlk cümledeki “beat” yerine “won”",
+    "“Scored” yerine “hit”",
+    "“Spectators” yerine “referee”"
+   ],
+   "a": "Maç için win kullanılır: our team won the match.",
+   "r": {
+    "tur": "emoji",
+    "m": "📰 ⚽"
+   },
+   "zor": true
+  }
+ ]
+}

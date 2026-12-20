@@ -1,0 +1,1213 @@
+{
+ "id": "7ing-06",
+ "ad": "Why Did He Move Abroad? (Geçmişi Sormak)",
+ "simge": "🧳",
+ "ozet": "Did ve was/were ile geçmiş hakkında soru sormayı, biyografide bilgi bulmayı ve nedenini söylemeyi öğrenirsin.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "Bir yazarla röportaj yapacaksın. Hayatını biliyorsun ama **nedenlerini** bilmiyorsun. Geçmişi sormanın anahtarı tek sözcüktür: **did**. Why **did** you **move** abroad? (Neden yurt dışına taşındın?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤 📓 ❓ 🧳 ✈️"
+   },
+   "alt": "Mikrofon, not defteri, bavul ve uçak"
+  },
+  {
+   "t": "baslik",
+   "m": "Did geçmişi üstüne alır"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "",
+    "Cümle",
+    "Türkçesi"
+   ],
+   "sat": [
+    [
+     "+",
+     "She **moved** to Spain.",
+     "İspanya’ya taşındı."
+    ],
+    [
+     "−",
+     "She **didn't move** to Spain.",
+     "İspanya’ya taşınmadı."
+    ],
+    [
+     "?",
+     "**Did** she **move** to Spain?",
+     "İspanya’ya taşındı mı?"
+    ],
+    [
+     "kısa",
+     "Yes, she **did**. / No, she **didn't**.",
+     "Evet, taşındı. / Hayır, taşınmadı."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Did ve didn't geçmişi gösterir; ardındaki fiil **yalın** kalır: did move ✅, did moved ❌"
+  },
+  {
+   "t": "baslik",
+   "m": "Soru sözcüğü en başa"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "cubukmodel",
+    "satir": [
+     {
+      "ad": "soru",
+      "parca": [
+       {
+        "m": "Why",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "did",
+        "oran": 1,
+        "dolu": true
+       },
+       {
+        "m": "he",
+        "oran": 1,
+        "dolu": false
+       },
+       {
+        "m": "leave",
+        "oran": 2,
+        "dolu": true
+       },
+       {
+        "m": "home?",
+        "oran": 2,
+        "dolu": false
+       }
+      ]
+     }
+    ]
+   },
+   "alt": "Why did he leave home?"
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Soru",
+    "Cevap"
+   ],
+   "sat": [
+    [
+     "**When** did he leave? (Ne zaman ayrıldı?)",
+     "In 2005. (2005’te.)"
+    ],
+    [
+     "**Where** did she study? (Nerede okudu?)",
+     "In Vienna. (Viyana’da.)"
+    ],
+    [
+     "**Why** did they move? (Neden taşındılar?)",
+     "**To study** physics. (Fizik okumak için.)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "m": "Neden cevabında **to study physics** (fizik okumak için) ya da because’lu bir cümle kullanabilirsin. Şimdilik “to + fiil” bölümünü hazır bir kalıp olarak öğren."
+  },
+  {
+   "t": "baslik",
+   "m": "Was ve were did istemez"
+  },
+  {
+   "t": "p",
+   "m": "Cümlenin fiili **be** ise soruyu kendisi kurar: **Was** he a poet? (Şair miydi?) When **was** she born? (Ne zaman doğdu?) **Were** they famous? (Ünlüler miydi?)"
+  },
+  {
+   "t": "ornek",
+   "m": "Ece: Did your aunt win the prize? (Teyzen ödülü kazandı mı?)\nCan: Yes, she did! She's a novelist. (Evet, kazandı! O bir romancı.)\nEce: When did she publish her first book? (İlk kitabını ne zaman yayımladı?)\nCan: In 2016. She didn't have a computer. She wrote it by hand! (2016’da. Bilgisayarı yoktu. Elle yazdı!)"
+  },
+  {
+   "t": "ipucu",
+   "m": "**Abroad** (yurt dışı, yurt dışına) önüne **to** almaz: She went abroad. (Yurt dışına gitti.)"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "🏵️",
+   "en": "award",
+   "tr": "ödül (başarı için verilen)",
+   "c": "The actor got an award for his work.",
+   "ct": "Oyuncu çalışmasıyla bir ödül aldı."
+  },
+  {
+   "s": "🥇",
+   "en": "prize",
+   "tr": "ödül (yarışmada kazanılan)",
+   "c": "First prize is a new bike.",
+   "ct": "Birincilik ödülü yeni bir bisiklet."
+  },
+  {
+   "s": "💎",
+   "en": "brilliant",
+   "tr": "parlak zekâlı",
+   "c": "She was a brilliant student.",
+   "ct": "Parlak zekâlı bir öğrenciydi."
+  },
+  {
+   "s": "👩‍🔬",
+   "en": "scientist",
+   "tr": "bilim insanı",
+   "c": "The scientist works in a lab.",
+   "ct": "Bilim insanı laboratuvarda çalışıyor."
+  },
+  {
+   "s": "🖋️",
+   "en": "poet",
+   "tr": "şair",
+   "c": "The poet wrote about the sea.",
+   "ct": "Şair denizi yazdı."
+  },
+  {
+   "s": "📚",
+   "en": "novelist",
+   "tr": "romancı",
+   "c": "The novelist writes every morning.",
+   "ct": "Romancı her sabah yazar."
+  },
+  {
+   "s": "🎨",
+   "en": "painter",
+   "tr": "ressam",
+   "c": "The painter used bright colours.",
+   "ct": "Ressam parlak renkler kullandı."
+  },
+  {
+   "s": "⚛️",
+   "en": "physics",
+   "tr": "fizik",
+   "c": "Physics is my favourite subject.",
+   "ct": "Fizik en sevdiğim derstir."
+  },
+  {
+   "s": "✈️",
+   "en": "abroad",
+   "tr": "yurt dışı, yurt dışında",
+   "c": "My uncle lives abroad.",
+   "ct": "Amcam yurt dışında yaşıyor."
+  },
+  {
+   "s": "🦋",
+   "en": "become",
+   "tr": "olmak, hâline gelmek",
+   "c": "He wants to become a pilot.",
+   "ct": "Pilot olmak istiyor."
+  },
+  {
+   "s": "🚪",
+   "en": "leave",
+   "tr": "ayrılmak",
+   "c": "I leave home at eight.",
+   "ct": "Evden sekizde ayrılırım."
+  },
+  {
+   "s": "🤔",
+   "en": "decide",
+   "tr": "karar vermek",
+   "c": "We can decide tomorrow.",
+   "ct": "Yarın karar verebiliriz."
+  },
+  {
+   "s": "📰",
+   "en": "publish",
+   "tr": "yayımlamak",
+   "c": "They publish a school magazine.",
+   "ct": "Bir okul dergisi yayımlıyorlar."
+  },
+  {
+   "s": "🎻",
+   "en": "talented",
+   "tr": "yetenekli",
+   "c": "Nil is a talented musician.",
+   "ct": "Nil yetenekli bir müzisyendir."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Geçmiş şapkası",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Cümlede **tek bir geçmiş şapkası** olduğunu düşün. Düz cümlede şapkayı fiil takar: mov**ed**. Soru sorunca şapka öne atlar: **did**. Fiil şapkasız, yani yalın kalır."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "cubukmodel",
+      "satir": [
+       {
+        "ad": "+",
+        "parca": [
+         {
+          "m": "He",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "decided",
+          "oran": 2,
+          "dolu": true
+         },
+         {
+          "m": "quickly",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "?",
+        "parca": [
+         {
+          "m": "Did",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "he",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "decide",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "quickly?",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       },
+       {
+        "ad": "−",
+        "parca": [
+         {
+          "m": "He",
+          "oran": 1,
+          "dolu": false
+         },
+         {
+          "m": "didn't",
+          "oran": 1,
+          "dolu": true
+         },
+         {
+          "m": "decide",
+          "oran": 2,
+          "dolu": false
+         },
+         {
+          "m": "quickly",
+          "oran": 2,
+          "dolu": false
+         }
+        ]
+       }
+      ]
+     },
+     "alt": "He decided quickly. Did he decide quickly? He didn't decide quickly."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İki şapkalı (yanlış)",
+      "Tek şapkalı (doğru)"
+     ],
+     "sat": [
+      [
+       "Did she **went**?",
+       "Did she **go**? (Gitti mi?)"
+      ],
+      [
+       "He didn't **became** a poet.",
+       "He didn't **become** a poet. (Şair olmadı.)"
+      ],
+      [
+       "Why did they **left**?",
+       "Why did they **leave**? (Neden ayrıldılar?)"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Cümleni yazınca geçmiş işaretlerini say. İki tane bulursan fiildekini sil."
+    }
+   ],
+   "soru": {
+    "s": "“Did she published it?” cümlesinde neyi silersin?",
+    "sec": [
+     "-ed",
+     "did",
+     "she"
+    ],
+    "a": "Geçmişi did taşıyor: Did she publish it?"
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Kütüphanede yazar söyleşisi",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Yazar Aylin Tunç (uydurma bir yazar) okulun kütüphanesine geliyor. 7. sınıflar sorularını hazırlamış."
+    },
+    {
+     "t": "ornek",
+     "m": "Baran: When did you decide to become a novelist? (Romancı olmaya ne zaman karar verdiniz?)\nAylin: At the age of twelve. I was your age! (On iki yaşında. Sizin yaşınızdaydım!)\nElif: Did your family help you? (Aileniz size yardım etti mi?)\nAylin: Yes, they did. My father was a poet. (Evet, etti. Babam şairdi.)\nBaran: Why did you go abroad? (Neden yurt dışına gittiniz?)\nAylin: To study art history. But I didn't stay long. I missed home! (Sanat tarihi okumak için. Ama uzun kalmadım. Evimi özledim!)"
+    },
+    {
+     "t": "p",
+     "m": "Üç soru türü gördün: **When did …?** tarih, **Did …?** evet-hayır, **Why did …?** neden ister. Elif’in sorusuna “In 2005” diye cevap verilemezdi."
+    },
+    {
+     "t": "ipucu",
+     "m": "Bir tanıdığınla röportaj yap: bir When, bir Where, bir Why ve bir Did sorusu hazırla."
+    }
+   ],
+   "soru": {
+    "s": "Aylin Hanım neden yurt dışına gitti?",
+    "sec": [
+     "to study art history",
+     "to visit her father",
+     "to publish a poem"
+    ],
+    "a": "“To study art history.” diyor."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "“-di mi?” ve did",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Türkçede geçmiş eki soruda da fiilin üstünde kalır: Taşın**dı mı**? İngilizcede ise geçmişi öne çekip **did** yapar, fiili rahat bırakırız. “Did she moved?” hatası, Türkçedeki -dı’yı fiilde tutma alışkanlığından gelebilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Türkçe",
+      "İngilizce"
+     ],
+     "sat": [
+      [
+       "Neden ayrıl**dı**?",
+       "Why **did** she leave?"
+      ],
+      [
+       "Ayrıl**madı**.",
+       "She **didn't** leave."
+      ],
+      [
+       "Ne zaman doğ**du**?",
+       "When **was** she born?"
+      ],
+      [
+       "Yurt dışı**na** gitti.",
+       "She went **abroad**."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Son iki satır özeldir: born, was ile yaşar; abroad ise “-na” anlamını içinde taşır, ayrıca to istemez."
+    },
+    {
+     "t": "ipucu",
+     "m": "Kalıp cümlen: **Why did + kişi + yalın fiil?** Bunu üç farklı fiille arka arkaya söyle: move, leave, decide."
+    }
+   ],
+   "soru": {
+    "s": "“Neden karar vermedi?” sorusunda fiil hangi biçimde olur?",
+    "sec": [
+     "decide",
+     "decided",
+     "decides"
+    ],
+    "a": "Didn't geçmişi taşır: Why didn't she decide?"
+   }
+  }
+ ],
+ "derin": [
+  "İngilizcede **did** aslında do fiilinin geçmişidir. Geniş zamanda soruyu do/does kurar, geçmişte did. Güzel bir kolaylık: did her kişiyle aynıdır. I, you, he, they… hepsi için yalnız did. Geniş zamandaki do/does seçimi burada yoktur.",
+  "“Why?” sorusu bir biyografiyi canlandırır. Tarihler bize **ne** olduğunu, nedenler ise kişinin **kim** olduğunu anlatır. “1998’de yurt dışına gitti” bir bilgidir; “fizik okumak için gitti” ise bir hayaldir. İyi bir röportajcı önce When, sonra Why sorar.",
+  "**Award** ve **prize** çoğu yerde birbirinin yerine geçebilir. Küçük bir eğilim vardır: prize yarışma ya da çekilişte kazanılan şeyi, award ise başarı için verilen ödülü çağrıştırır. Ama kural değil, alışkanlıktır. Örneğin Nobel için **Nobel Prize** denir, çünkü adı böyledir.",
+  "Marie Curie’nin yaşamı bu konunun sorularıyla özetlenebilir. Where was she born? In Warsaw. Where did she study? In Paris. Nobel Ödülü’nü 1903’te fizik, 1911’de kimya alanında aldı. İki farklı bilim dalında Nobel kazanan ilk kişi odur."
+ ],
+ "ornekler": [
+  {
+   "soru": "“Ne zaman Paris’e taşındı?” sorusunu kuralım (o: kadın).",
+   "adimlar": [
+    "Soru sözcüğü başa: When.",
+    "Geçmişi did taşır: did she.",
+    "Fiil yalın: move to Paris."
+   ],
+   "sonuc": "When did she move to Paris?"
+  },
+  {
+   "soru": "Şu cümleyi düzeltelim: “When he was born and why did he left home?”",
+   "adimlar": [
+    "Born sorusunda was kişiden önce gelir: When was he born.",
+    "Did’den sonra fiil yalındır.",
+    "Left yerine leave yazılır."
+   ],
+   "sonuc": "When was he born and why did he leave home? (Ne zaman doğdu ve evden neden ayrıldı?)"
+  },
+  {
+   "soru": "Cevap şu: “No, he didn't. He became a painter.” Soru hangisi: Was he a doctor? / Did he become a doctor?",
+   "adimlar": [
+    "Cevap didn't ile verilmiş.",
+    "Öyleyse soru Did ile başlar.",
+    "Was ile sorulsaydı cevap wasn't olurdu."
+   ],
+   "sonuc": "Did he become a doctor? (Doktor mu oldu?)"
+  },
+  {
+   "soru": "Metni okuyalım: “Aziz Sancar graduated from Istanbul University in 1969. Later he went to the USA to study biochemistry. He won the Nobel Prize in Chemistry in 2015.” Neden ABD’ye gitti?",
+   "adimlar": [
+    "Why sorusu: neden arıyoruz.",
+    "“Went to the USA” cümlesine bakarız.",
+    "Ardında to study biochemistry var."
+   ],
+   "sonuc": "To study biochemistry. (Biyokimya okumak için.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“Did she moved?”",
+   "dogru": "Did’den sonra fiil yalındır: Did she **move**? (Taşındı mı?)"
+  },
+  {
+   "yanlis": "“When she was born?”",
+   "dogru": "Soruda was öne geçer: When **was she** born? (Ne zaman doğdu?)"
+  },
+  {
+   "yanlis": "“She didn't went.”",
+   "dogru": "Didn't geçmişi taşır: She **didn't go**. (Gitmedi.)"
+  },
+  {
+   "yanlis": "“He went to abroad.”",
+   "dogru": "Abroad önüne to gelmez: He **went abroad**. (Yurt dışına gitti.)"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ you watch the interview last night?”",
+   "sec": [
+    "Did",
+    "Do",
+    "Are",
+    "Was"
+   ],
+   "a": "Last night geçmiştir: Did you …?",
+   "r": {
+    "tur": "emoji",
+    "m": "📺 🌙"
+   }
+  },
+  {
+   "s": "Şiir yazan kişiye ne denir?",
+   "sec": [
+    "poet",
+    "painter",
+    "scientist",
+    "pilot"
+   ],
+   "a": "Poet şairdir."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“She didn't ____ the house.”",
+   "sec": [
+    "leave",
+    "left",
+    "leaves",
+    "leaving"
+   ],
+   "a": "Didn't’ten sonra fiil yalındır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚪"
+   }
+  },
+  {
+   "s": "“Abroad” ne demektir?",
+   "sec": [
+    "yurt dışı",
+    "köy",
+    "sahil",
+    "tahta"
+   ],
+   "a": "Abroad yurt dışıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "✈️ 🌍"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Did he win?\nB: Yes, he ____.",
+   "sec": [
+    "did",
+    "winning",
+    "was",
+    "does"
+   ],
+   "a": "Did sorusunun kısa cevabı did ile verilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏁"
+   }
+  },
+  {
+   "s": "Tablo yapan sanatçı kimdir?",
+   "sec": [
+    "painter",
+    "novelist",
+    "scientist",
+    "coach"
+   ],
+   "a": "Painter ressamdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖼️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“When ____ she born?”",
+   "sec": [
+    "was",
+    "did",
+    "were",
+    "is"
+   ],
+   "a": "Born was ile kullanılır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👶 ❓"
+   }
+  },
+  {
+   "s": "“Decide” ne demektir?",
+   "sec": [
+    "karar vermek",
+    "yayımlamak",
+    "ayrılmak",
+    "kazanmak"
+   ],
+   "a": "Decide karar vermektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤔"
+   }
+  },
+  {
+   "s": "Metni oku: “Cem Aras was a talented violinist. In 2003 he went to Vienna to study music. He stayed there for five years and came back to Izmir.”\nCem neden Viyana’ya gitti?",
+   "sec": [
+    "to study music",
+    "to visit his family",
+    "to teach maths",
+    "to buy a violin"
+   ],
+   "a": "Went to Vienna to study music.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎻"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi soru doğrudur?",
+   "sec": [
+    "Where did they live?",
+    "Where did they lived?",
+    "Where they did live?",
+    "Where were they live?"
+   ],
+   "a": "Soru sözcüğü + did + kişi + yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏘️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: ____\nB: In 2011.\nA: And did people like it?\nB: Yes! They bought a million copies.",
+   "sec": [
+    "When did she publish the novel?",
+    "Why did she publish the novel?",
+    "Where did she publish the novel?",
+    "Did she publish the novel?"
+   ],
+   "a": "Cevap bir yıl: When.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚"
+   },
+   "zor": true
+  },
+  {
+   "s": "Bilgi kartı:\nName: Lina Soral – Job: painter\nBorn: 1931, Antakya – Moved abroad: 1950\nHangi sorunun cevabı kartta **yoktur**?",
+   "sec": [
+    "Why did she move abroad?",
+    "When was she born?",
+    "Where was she born?",
+    "When did she move abroad?"
+   ],
+   "a": "Yıllar ve yer var ama neden yazmıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗂️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Laboratuvarda deney yapan, doğayı araştıran kişi kimdir?",
+   "sec": [
+    "scientist",
+    "poet",
+    "novelist",
+    "waiter"
+   ],
+   "a": "Scientist bilim insanıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🔬"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“He ____ a famous actor in 1990.”",
+   "sec": [
+    "became",
+    "become",
+    "becomes",
+    "becoming"
+   ],
+   "a": "1990 geçmiştir: became.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎬"
+   }
+  },
+  {
+   "s": "“He didn't publish his poems.” cümlesinin anlamı hangisidir?",
+   "sec": [
+    "Şiirlerini yayımlamadı.",
+    "Şiirlerini yazmadı.",
+    "Şiirlerini yayımlamıyor.",
+    "Şiirlerini kaybetti."
+   ],
+   "a": "Publish yayımlamak, didn't geçmiş olumsuz.",
+   "r": {
+    "tur": "emoji",
+    "m": "📰"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ your grandparents poor?” – “No, they weren't.”",
+   "sec": [
+    "Were",
+    "Did",
+    "Was",
+    "Do"
+   ],
+   "a": "Cevap weren't: soru Were ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "👵 👴"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Why did she ____ to leave her job?”",
+   "sec": [
+    "decide",
+    "decided",
+    "decides",
+    "deciding"
+   ],
+   "a": "Did’den sonra yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "💼"
+   }
+  },
+  {
+   "s": "“Physics” hangisidir?",
+   "sec": [
+    "fizik dersi",
+    "beden eğitimi",
+    "kimya dersi",
+    "felsefe dersi"
+   ],
+   "a": "Physics fiziktir.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚛️"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: he / why / abroad / did / go / ?",
+   "sec": [
+    "Why did he go abroad?",
+    "Why he did go abroad?",
+    "Did why he go abroad?",
+    "Why did go he abroad?"
+   ],
+   "a": "Why + did + he + go + abroad."
+  },
+  {
+   "s": "“Was he a poet?” sorusuna hangi cevap doğrudur?",
+   "sec": [
+    "No, he wasn't.",
+    "No, he didn't.",
+    "No, he isn't.",
+    "No, he weren't."
+   ],
+   "a": "Was ile sorulur, wasn't ile cevaplanır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖋️"
+   }
+  },
+  {
+   "s": "Metni oku: “Marie Curie was born in Warsaw in 1867. In 1891 she went to Paris to study. She won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911.”\nHangi sorunun cevabı “In 1911.” olur?",
+   "sec": [
+    "When did she win the chemistry prize?",
+    "When did she win the physics prize?",
+    "When did she go to Paris?",
+    "When was she born?"
+   ],
+   "a": "1911 kimya ödülünün yılıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "👩‍🔬"
+   },
+   "zor": true
+  },
+  {
+   "s": "Öğrenci dört soru yazdı. Hangisi **yanlıştır**?",
+   "sec": [
+    "When did she became a pilot?",
+    "Where did she grow up?",
+    "Was she a good student?",
+    "Did she live alone?"
+   ],
+   "a": "Did’den sonra yalın fiil: did she become.",
+   "r": {
+    "tur": "emoji",
+    "m": "📝 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Çizelgeye göre “Did Emre live in Rome in 2012?” sorusunun doğru cevabı hangisidir?",
+   "sec": [
+    "Yes, he did. He left Rome in 2015.",
+    "No, he didn't. He was in Bursa.",
+    "No, he didn't. He went there in 2015.",
+    "Yes, he did. He was born in Rome."
+   ],
+   "a": "2009’da Roma’ya taşındı, 2015’te ayrıldı: 2012’de oradaydı.",
+   "r": {
+    "tur": "zaman",
+    "olay": [
+     [
+      "1990",
+      "born in Bursa"
+     ],
+     [
+      "2009",
+      "moved to Rome"
+     ],
+     [
+      "2015",
+      "left Rome"
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı sıraya koy:\nI. Because he wanted to see the world.\nII. Did your uncle work in Turkey?\nIII. Why did he go there?\nIV. No, he didn't. He worked in Brazil.",
+   "sec": [
+    "II – IV – III – I",
+    "II – I – IV – III",
+    "III – IV – II – I",
+    "IV – III – I – II"
+   ],
+   "a": "Soru, cevap, “neden oraya?” ve gerekçe.",
+   "r": {
+    "tur": "emoji",
+    "m": "🇧🇷"
+   },
+   "zor": true
+  },
+  {
+   "s": "Roman yazan kişi kimdir?",
+   "sec": [
+    "novelist",
+    "scientist",
+    "painter",
+    "referee"
+   ],
+   "a": "Novel roman, novelist romancıdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "📚 ✍️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We ____ see the painter at the gallery yesterday. She was ill.”",
+   "sec": [
+    "didn't",
+    "don't",
+    "weren't",
+    "wasn't"
+   ],
+   "a": "Yesterday ve yalın fiil see: didn't.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎨 🤒"
+   }
+  },
+  {
+   "s": "“Her father was a brilliant scientist.” cümlesinde babası nasıl biridir?",
+   "sec": [
+    "çok zeki ve başarılı",
+    "çok utangaç",
+    "çok inatçı",
+    "çok yorgun"
+   ],
+   "a": "Brilliant parlak zekâlı demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💎"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“My cousin went ____ last year. She lives in Canada now.”",
+   "sec": [
+    "abroad",
+    "to abroad",
+    "at abroad",
+    "in abroad"
+   ],
+   "a": "Abroad önüne edat almaz.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍁"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Why did they move to the city?\nB: ____ a better school.",
+   "sec": [
+    "To find",
+    "Found",
+    "Finds",
+    "They find to"
+   ],
+   "a": "Amaç: To find (bulmak için).",
+   "r": {
+    "tur": "emoji",
+    "m": "🏫"
+   }
+  },
+  {
+   "s": "“Evden kaçta ayrıldın?” hangisidir?",
+   "sec": [
+    "What time did you leave home?",
+    "What time did you left home?",
+    "What time you left home?",
+    "What time do you leave home?"
+   ],
+   "a": "Geçmiş: did + you + yalın fiil. Do olursa geniş zaman olur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🕗"
+   }
+  },
+  {
+   "s": "Ayda bir çıkan bir dergiyi basıp okurlara sunan kişiler ne yapar?",
+   "sec": [
+    "They publish a magazine.",
+    "They leave a magazine.",
+    "They become a magazine.",
+    "They decide a magazine."
+   ],
+   "a": "Publish yayımlamaktır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗞️"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“____ she talented?” – “Yes, very! She ____ her first picture at four.”",
+   "sec": [
+    "Was / painted",
+    "Did / painted",
+    "Was / paint",
+    "Were / painted"
+   ],
+   "a": "Talented sıfat: Was. Düz geçmiş cümle: painted.",
+   "r": {
+    "tur": "emoji",
+    "m": "🖍️"
+   }
+  },
+  {
+   "s": "Metni oku: “Hakan didn't like school at first. Then a new physics teacher came. She did exciting experiments every week. Hakan decided to become a scientist, and today he teaches at a university.”\nHakan’ın fikrini ne değiştirdi?",
+   "sec": [
+    "his physics teacher's lessons",
+    "his first day at university",
+    "a book about scientists",
+    "his job at a school"
+   ],
+   "a": "Yeni öğretmenin heyecanlı deneylerinden sonra karar verdi.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧲 👩‍🏫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. Did he win an award?\nII. She didn't decided.\nIII. Why were they abroad?\nIV. When you left?",
+   "sec": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "a": "II: didn't decide. IV: When did you leave?",
+   "zor": true
+  },
+  {
+   "s": "Grafik, öğrencilerin “Who did you write about?” sorusuna cevaplarını gösteriyor. Hangisi doğrudur?",
+   "sec": [
+    "Nine students wrote about a scientist.",
+    "Six students wrote about a painter.",
+    "Most students wrote about a poet.",
+    "Four students didn't write about a poet."
+   ],
+   "a": "Scientist 9, poet 6, painter 4.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Our biography project",
+    "veri": [
+     [
+      "scientist",
+      9
+     ],
+     [
+      "poet",
+      6
+     ],
+     [
+      "painter",
+      4
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "Röportajdan bir bölüm:\nQ: ____\nA: No, I didn't. I was shy and I had only one friend.\nQ: And when did things change?\nA: At university.\nBoşluğa hangi soru gelir?",
+   "sec": [
+    "Did you have many friends at school?",
+    "Were you happy at university?",
+    "When did you go to school?",
+    "Was your friend talented?"
+   ],
+   "a": "Cevap “No, I didn't” ile başlıyor ve arkadaş sayısını anlatıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤"
+   },
+   "zor": true
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Our school play got an ____ for the best costumes.”",
+   "sec": [
+    "award",
+    "abroad",
+    "physics",
+    "novelist"
+   ],
+   "a": "Award başarı için verilen ödüldür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎭 🏵️"
+   }
+  },
+  {
+   "s": "“Leave” fiilinin geçmiş biçimi hangisidir?",
+   "sec": [
+    "left",
+    "leaved",
+    "lived",
+    "lost"
+   ],
+   "a": "Leave düzensizdir: left."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Selin is very ____. She plays three instruments.”",
+   "sec": [
+    "talented",
+    "abroad",
+    "poet",
+    "decide"
+   ],
+   "a": "Talented yetenekli demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎹 🎸 🥁"
+   }
+  },
+  {
+   "s": "“He didn't become a doctor.” cümlesine göre hangisi doğrudur?",
+   "sec": [
+    "He isn't a doctor.",
+    "He is a doctor now.",
+    "He was a good doctor.",
+    "He works in a hospital as a doctor."
+   ],
+   "a": "Doktor olmadı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🩺 ❌"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“____ did you meet the poet?” – “In a bookshop.”",
+   "sec": [
+    "Where",
+    "Who",
+    "When",
+    "Why"
+   ],
+   "a": "In a bookshop (bir kitapçıda) bir yerdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "📖 🎪"
+   }
+  },
+  {
+   "s": "“Birincilik ödülü” İngilizcede nasıl söylenir?",
+   "sec": [
+    "first prize",
+    "first physics",
+    "first poet",
+    "first point"
+   ],
+   "a": "Prize yarışmada kazanılan ödüldür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥇"
+   }
+  },
+  {
+   "s": "Hangi cümle bir **nedeni** bildirir?",
+   "sec": [
+    "She went to Rome to study art.",
+    "She went to Rome in 2012.",
+    "She went to Rome by train.",
+    "She went to Rome with Ali."
+   ],
+   "a": "To study art: sanat okumak için.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏛️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Did they ____ the prize?” – “No, they came second.”",
+   "sec": [
+    "win",
+    "won",
+    "wins",
+    "winning"
+   ],
+   "a": "Did’den sonra yalın fiil.",
+   "r": {
+    "tur": "emoji",
+    "m": "🥈"
+   }
+  },
+  {
+   "s": "Metni oku: “Nuri Deniz was a fisherman and a poet. He wrote poems on his boat, but he didn't show them to anyone. After his death in 1987 his daughter found two hundred poems in a box. She published them in 1990.”\nŞiirleri kim yayımladı?",
+   "sec": [
+    "his daughter",
+    "Nuri Deniz",
+    "a fisherman",
+    "his wife"
+   ],
+   "a": "Kızı şiirleri buldu ve 1990’da yayımladı.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎣 🖋️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Aynı metinden bir soru: “He didn't show his poems to anyone.”\nBu bilgiyi almak için hangi soru sorulur?",
+   "sec": [
+    "Did he show his poems to his friends?",
+    "Did his friends write poems, too?",
+    "When did he buy his boat?",
+    "Was his boat very old?"
+   ],
+   "a": "“Kimseye göstermedi” cümlesi, arkadaşlarına gösterip göstermediği sorusunu yanıtlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "📦 ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Üç bilgi:\nAda: born in Muş, didn't go abroad, became a novelist\nEfe: born in Muş, went abroad, became a painter\nNil: born in Ordu, went abroad, became a novelist\n“Was this person born in Muş? Yes. Did this person go abroad? Yes.” Bu kim?",
+   "sec": [
+    "Efe",
+    "Ada",
+    "Nil",
+    "Ada and Nil"
+   ],
+   "a": "İki cevabın da evet olduğu kişi Efe.",
+   "r": {
+    "tur": "emoji",
+    "m": "🕵️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert’in röportaj soruları:\n“1. Where **were** you born? 2. When did you **leave** home? 3. **Did** you win a prize? 4. Why did you **went** abroad?”\nHangi düzeltme gerekir?",
+   "sec": [
+    "went → go",
+    "were → did",
+    "leave → left",
+    "Did → Were"
+   ],
+   "a": "Did’den sonra yalın fiil: Why did you go abroad?",
+   "r": {
+    "tur": "emoji",
+    "m": "📔 🎤"
+   },
+   "zor": true
+  }
+ ]
+}
