@@ -18,7 +18,7 @@
 "yollar":[
 {"tur":"model","ad":"İki sütunlu dedektif panosu","bloklar":[
 {"t":"p","m":"Bir kâğıdı ikiye böl: solda **ASİT**, sağda **BAZ**. Altlarına ipucu kartları as. Yeni bir maddeyle karşılaşınca kartlara bakıp karar ver. Maddeye dokunma, tadına bakma; sana **verilen bilgileri** kullan."},
-{"t":"tablo","bas":["Asit kartları","Baz kartları"],"sat":[["Ekşi yiyecek","Temizlik ve sabun"],["Mermerde kabarcık","Mermerde kabarcık yok"],["Çinkoda gaz çıkışı","Yağı parçalar (kuvvetliyse)"]]},
+{"t":"tablo","bas":["Asit kartları","Baz kartları"],"sat":[["Ekşi yiyecek","Temizlik ve sabun"],["Mermerde kabarcık","Mermerde kabarcık yok"],["Kireci çözer","Yağı parçalar (kuvvetliyse)"]]},
 {"t":"resim","r":{"tur":"sema","adim":[{"s":"uc","m":"Bilinmeyen madde X"},{"s":"karar","m":"Mermerde gaz çıkarıyor mu?","hayir":"Başka kanıt ara"},{"s":"islem","m":"X asit olabilir"}]},"alt":"Mermer gözleminden karar verme şeması"},
 {"t":"p","m":"“Elektriği iletiyor” kartı iki sütuna da asılır. Yani tek başına ayırt edemez! Yalnız iletkenliğe bakıp asit ya da baz demek hatadır."}],
 "soru":{"s":"Hangi ipucu asit ile bazı ayırmaya **yaramaz**?","sec":["Çözeltinin elektriği iletmesi","Mermerde gaz çıkarması","Sabun yapımında kullanılması"],"a":"İkisinin çözeltisi de iyon içerir ve elektriği iletir."}},
@@ -35,7 +35,7 @@
 "soru":{"s":"Etiket avında neden kapaklar açılmaz?","sec":["Ürünler yakıcı ya da zehirli olabilir","Etiketler kapak açılınca okunmaz","Ürünler açılınca hemen donar"],"a":"Bilgi etikettedir; ürüne dokunmaya ya da onu koklamaya gerek yoktur."}}
 ],
 "derin":[
-"Bir asidin yenebilir, ötekinin yakıcı olmasının nedeni nedir? Asitlerin kuvveti ve sudaki miktarı farklıdır. Limondaki asit zayıftır. Midendeki asit kuvvetlidir ama midenin iç yüzü onu koruyan bir tabakayla kaplıdır. Bu tabaka zedelenince mide yanması ve yara görülebilir.",
+"Bir asidin yenebilir, ötekinin yakıcı olmasının nedeni nedir? Asitlerin kuvveti ve sudaki miktarı farklıdır. Limondaki asit zayıftır. Midendeki asit kuvvetlidir ama midenin iç yüzü onu koruyan bir tabakayla kaplıdır. Bu tabaka zedelenince mide ağrısı ve yara görülebilir.",
 "Sabun kiri nasıl uzaklaştırır? Yağ ile su birbirine karışmaz. Sabunun bir ucu yağa, öteki ucu suya tutunur; yağı küçük damlacıklara bölüp suyla birlikte götürür. Lavabo açıcıdaki kuvvetli baz ise daha ileri gider, yağı ve saçı kimyasal olarak parçalar. Bu yüzden biri elimizi yıkar, öteki elimizi yakar.",
 "Asit ile baz uygun miktarda karışınca birbirlerinin etkisini azaltır; buna nötrleşme denir, ayrıntısını lisede göreceksin. Mide yanmasında doktorun verdiği bazı ilaçlar baz özelliğindedir. Yine de dökülen bir kuvvetli asidi evde başka bir ürünle gidermeye çalışma: Karışım ısınabilir, sıçrayabilir, gaz çıkarabilir.",
 "Çamaşır suyu ile tuz ruhu karışınca klor gazı çıkar; bu gaz solunum yollarına zarar verir. Çamaşır suyunun başka temizlik ürünleriyle karışması da tehlikelidir. “İki ürün daha iyi temizler” düşüncesi bu yüzden yanlıştır. Banyoda böyle bir koku duyulursa hemen temiz havaya çıkılır, yetişkinlere haber verilir."
