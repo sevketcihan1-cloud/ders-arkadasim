@@ -1,0 +1,1101 @@
+{
+ "id": "6ing-20",
+ "ad": "A Day in Nature (Geçmişi Anlatma ve Sorma)",
+ "simge": "🦉",
+ "ozet": "Doğada geçen bir günü sırayla anlatır, düzensiz fiillerle soru sorar ve “değil mi?” diye onaylatırsın.",
+ "anlatim": [
+  {
+   "t": "p",
+   "m": "İyi bir hikâyede iki şey vardır: olaylar **sırayla** gelir ve dinleyen **soru sorar**. Bu konuda ikisini de öğreneceksin. Önce sıra sözcükleri!"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "akis",
+    "adim": [
+     "First, we walked along the stream.",
+     "Then we saw a squirrel.",
+     "After that, we had a picnic.",
+     "Finally, we went home."
+    ]
+   },
+   "alt": "Önce dere boyunca yürüdük, sonra sincap gördük, ondan sonra piknik yaptık, en sonunda eve gittik"
+  },
+  {
+   "t": "baslik",
+   "m": "Olayları sıraya dizmek"
+  },
+  {
+   "t": "liste",
+   "m": [
+    "**First,** we walked along the stream. (Önce dere boyunca yürüdük.)",
+    "**Then** we saw a squirrel. (Sonra bir sincap gördük.)",
+    "**After that,** we had a picnic. (Ondan sonra piknik yaptık.)",
+    "**Suddenly,** it started to rain! (Birdenbire yağmur başladı!)",
+    "**Finally,** we went home. (En sonunda eve gittik.)"
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Soru sormak: fiil yalın hâline döner"
+  },
+  {
+   "t": "p",
+   "m": "Saw, went, found gibi düzensiz fiiller **did** gelince yalın hâline geri döner."
+  },
+  {
+   "t": "tablo",
+   "bas": [
+    "Cümle",
+    "Evet/hayır sorusu",
+    "Soru sözcüğüyle"
+   ],
+   "sat": [
+    [
+     "They **saw** an owl. (Baykuş gördüler.)",
+     "Did they **see** an owl? (Baykuş gördüler mi?)",
+     "What did they **see**? (Ne gördüler?)"
+    ],
+    [
+     "She **went** home. (Eve gitti.)",
+     "Did she **go** home? (Eve gitti mi?)",
+     "Where did she **go**? (Nereye gitti?)"
+    ]
+   ]
+  },
+  {
+   "t": "baslik",
+   "m": "Onaylatmak: …, didn't you?"
+  },
+  {
+   "t": "p",
+   "m": "Fiil düzensiz olsa da soru ekinde yine did ya da didn't kullanırız: You **saw** the owl, **didn't you**? (Baykuşu gördün, değil mi?) He **didn't fall**, **did he**? (Düşmedi, değil mi?)"
+  },
+  {
+   "t": "resim",
+   "r": {
+    "tur": "emoji",
+    "m": "🐿️ 🦉 🦔 🦋 🍂"
+   },
+   "alt": "Sincap, baykuş, kirpi, kelebek ve yapraklar"
+  },
+  {
+   "t": "ornek",
+   "m": "Dad: What did you do in the forest today? (Bugün ormanda ne yaptınız?)\nEla: First, we looked for footprints. Then Can found a hedgehog! (Önce ayak izi aradık. Sonra Can bir kirpi buldu!)\nDad: You didn't touch it, did you? (Ona dokunmadınız, değil mi?)\nEla: No, we didn't. We watched it quietly. (Hayır. Onu sessizce izledik.)"
+  },
+  {
+   "t": "p",
+   "m": "Dikkat: **after** tek başına “-den sonra” demektir ve yanına bir ad ya da bir cümle ister: after lunch (öğle yemeğinden sonra), after we had lunch (öğle yemeği yedikten sonra). “Ondan sonra” demek için **after that** kullan."
+  },
+  {
+   "t": "ipucu",
+   "m": "Was ve were cümlelerinde soru eki did ile kurulmaz: It **was** cold, **wasn't it**? (Hava soğuktu, değil mi?)"
+  }
+ ],
+ "kelimeler": [
+  {
+   "s": "💧",
+   "en": "stream",
+   "tr": "dere",
+   "c": "The stream is cold and clear.",
+   "ct": "Dere soğuk ve berrak."
+  },
+  {
+   "s": "🌾",
+   "en": "meadow",
+   "tr": "çayır",
+   "c": "There are flowers in the meadow.",
+   "ct": "Çayırda çiçekler var."
+  },
+  {
+   "s": "🐿️",
+   "en": "squirrel",
+   "tr": "sincap",
+   "c": "A squirrel lives in this tree.",
+   "ct": "Bu ağaçta bir sincap yaşıyor."
+  },
+  {
+   "s": "🦉",
+   "en": "owl",
+   "tr": "baykuş",
+   "c": "The owl sleeps in the daytime.",
+   "ct": "Baykuş gündüz uyur."
+  },
+  {
+   "s": "🦔",
+   "en": "hedgehog",
+   "tr": "kirpi",
+   "c": "A hedgehog has got sharp spines.",
+   "ct": "Kirpinin sivri dikenleri vardır."
+  },
+  {
+   "s": "👣",
+   "en": "footprint",
+   "tr": "ayak izi",
+   "c": "This footprint is very big!",
+   "ct": "Bu ayak izi çok büyük!"
+  },
+  {
+   "s": "🍂",
+   "en": "leaves",
+   "tr": "yapraklar",
+   "c": "In autumn the leaves are yellow.",
+   "ct": "Sonbaharda yapraklar sarıdır."
+  },
+  {
+   "s": "🍓",
+   "en": "berries",
+   "tr": "küçük orman meyveleri",
+   "c": "We picked red berries with Grandma.",
+   "ct": "Büyükannemle kırmızı orman meyveleri topladık."
+  },
+  {
+   "s": "🔭",
+   "en": "binoculars",
+   "tr": "dürbün",
+   "c": "I watch birds with my binoculars.",
+   "ct": "Kuşları dürbünümle izlerim."
+  },
+  {
+   "s": "🦋",
+   "en": "butterfly",
+   "tr": "kelebek",
+   "c": "A blue butterfly is on the flower.",
+   "ct": "Çiçeğin üstünde mavi bir kelebek var."
+  },
+  {
+   "s": "➡️",
+   "en": "then",
+   "tr": "sonra",
+   "c": "We ate, and then we slept.",
+   "ct": "Yemek yedik, sonra uyuduk."
+  },
+  {
+   "s": "⏭️",
+   "en": "after that",
+   "tr": "ondan sonra",
+   "c": "After that, we crossed the stream.",
+   "ct": "Ondan sonra dereyi geçtik."
+  },
+  {
+   "s": "🏁",
+   "en": "finally",
+   "tr": "en sonunda",
+   "c": "Finally, we got to the top.",
+   "ct": "En sonunda tepeye vardık."
+  },
+  {
+   "s": "⚡",
+   "en": "suddenly",
+   "tr": "birdenbire",
+   "c": "Suddenly, the dog ran away.",
+   "ct": "Köpek birdenbire kaçtı."
+  },
+  {
+   "s": "👀",
+   "en": "notice",
+   "tr": "fark etmek",
+   "c": "Did you notice the small nest?",
+   "ct": "Küçük yuvayı fark ettin mi?"
+  },
+  {
+   "s": "🍁",
+   "en": "fall",
+   "tr": "düşmek",
+   "c": "The apples fall from the tree.",
+   "ct": "Elmalar ağaçtan düşer."
+  },
+  {
+   "s": "🧺",
+   "en": "picnic",
+   "tr": "piknik",
+   "c": "We had a picnic under a tree.",
+   "ct": "Bir ağacın altında piknik yaptık."
+  }
+ ],
+ "yollar": [
+  {
+   "tur": "model",
+   "ad": "Hikâye treni",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Hikâyeni bir tren gibi düşün. Lokomotif **first**, vagonlar **then** ve **after that**, son vagon **finally**. Birdenbire trene bir olay atlarsa ona **suddenly** deriz."
+    },
+    {
+     "t": "resim",
+     "r": {
+      "tur": "zaman",
+      "olay": [
+       [
+        "First",
+        "We went to the meadow."
+       ],
+       [
+        "Then",
+        "We watched butterflies."
+       ],
+       [
+        "Suddenly",
+        "It started to rain!"
+       ],
+       [
+        "After that",
+        "We ran to a cabin."
+       ],
+       [
+        "Finally",
+        "We drank hot tea there."
+       ]
+      ]
+     },
+     "alt": "Önce çayıra gittik, sonra kelebekleri izledik, birdenbire yağmur başladı, ondan sonra kulübeye koştuk, en sonunda çay içtik"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Vagon",
+      "Dinleyenin sorusu"
+     ],
+     "sat": [
+      [
+       "First, we went to the meadow. (Önce çayıra gittik.)",
+       "Where did you go first? (Önce nereye gittiniz?)"
+      ],
+      [
+       "Then we watched butterflies. (Sonra kelebekleri izledik.)",
+       "What did you watch? (Ne izlediniz?)"
+      ],
+      [
+       "After that, we ran to a cabin. (Ondan sonra kulübeye koştuk.)",
+       "Why did you run? (Neden koştunuz?)"
+      ]
+     ]
+    },
+    {
+     "t": "ipucu",
+     "m": "Her vagona bir soru sor. Cevaplayabiliyorsan hikâyen yeterince açık demektir."
+    }
+   ],
+   "soru": {
+    "s": "Trenin son vagonunda hangi sözcük olur?",
+    "sec": [
+     "finally",
+     "first",
+     "suddenly"
+    ],
+    "a": "Finally “en sonunda” demektir."
+   }
+  },
+  {
+   "tur": "gunluk",
+   "ad": "Orman meyvelerini kim yedi?",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Azra ile dedesi ormanda bir sepet orman meyvesi topladı. Sepeti bir ağacın altına bıraktılar. Döndüklerinde sepet boştu! Azra dedektif oldu."
+    },
+    {
+     "t": "ornek",
+     "m": "Azra: Grandad, you didn't eat the berries, did you? (Dede, meyveleri sen yemedin, değil mi?)\nDede: No, I didn't. I was with you! Did you notice these footprints? (Hayır. Ben seninleydim! Bu ayak izlerini fark ettin mi?)\nAzra: They're very small. Did a bear make them? (Çok küçükler. Bunları bir ayı mı bıraktı?)\nDede: No. Look behind the leaves! (Hayır. Yaprakların arkasına bak!)\nAzra: A hedgehog! It ate our berries! (Bir kirpi! Meyvelerimizi o yemiş!)"
+    },
+    {
+     "t": "p",
+     "m": "Azra önce bir tahminini onaylattı (did you?), sonra did ile soru sordu, en sonunda ipucunu buldu."
+    },
+    {
+     "t": "ipucu",
+     "m": "Arkadaşınla dedektif oyunu oyna: biri dün yaptığı bir işi aklında tutsun, öteki “Did you …?” diye sorarak bulsun."
+    }
+   ],
+   "soru": {
+    "s": "Meyveleri kim yedi?",
+    "sec": [
+     "a hedgehog",
+     "a bear",
+     "Grandad"
+    ],
+    "a": "Yaprakların arkasından kirpi çıktı."
+   }
+  },
+  {
+   "tur": "ulke",
+   "ad": "Uzun hikâyeyi üç soruyla anlat",
+   "bloklar": [
+    {
+     "t": "p",
+     "m": "Hikâye anlatmanın her dilde işe yarayan bir yolu var: **Where? What? How?** Nereye gittin, ne oldu, sonunda ne hissettin?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "Where did you go? (Nereye gittin?)",
+       "I went to the lake. (Göle gittim.)"
+      ],
+      [
+       "What did you see? (Ne gördün?)",
+       "I saw an owl. (Bir baykuş gördüm.)"
+      ],
+      [
+       "How did you feel? (Ne hissettin?)",
+       "I felt happy. (Mutlu hissettim.)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "m": "Dikkat et: sorudaki go, see, feel cevapta **went, saw, felt** oluyor. Türkçede böyle bir değişme yoktur: “gittin mi?” – “gittim”, kök hep git-."
+    },
+    {
+     "t": "ipucu",
+     "m": "Üç cevabı first, then, finally ile bağla: First, I went to the lake. Then I saw an owl. Finally, I felt happy. Hikâyen hazır!"
+    }
+   ],
+   "soru": {
+    "s": "“Where did you go?” sorusunun cevabında hangi fiil olur?",
+    "sec": [
+     "went",
+     "go",
+     "goed"
+    ],
+    "a": "Soruda go yalındır, olumlu cevapta went olur."
+   }
+  }
+ ],
+ "derin": [
+  "**After** ve **after that** neden karışır? Türkçede “sonra” tek başına yeter: “Yemek yedik, sonra yürüdük.” İngilizcede after bir edattır, arkasında bir ad ya da cümle ister: after dinner (akşam yemeğinden sonra). Ad söylemek istemezsen **that** onun yerini tutar: after that (bundan sonra). İkisi de işine yarar, yeter ki arkasını boş bırakma.",
+  "Cevabı “kim” olan sorular biraz farklıdır. “**Who saw** the owl?” (Baykuşu kim gördü?) cümlesinde did yoktur, çünkü who zaten işi yapan kişinin yerinde durur ve fiil saw olarak kalır. Ama işi yapan belliyse did gerekir: “What did Ela see?” (Ela ne gördü?) Bunu ileride daha çok göreceksin; şimdilik bir merak bilgisi olarak aklında dursun.",
+  "Soru eki her zaman bilgi istemez, bazen yalnızca sohbeti sürdürür. “We had a great day, didn't we?” (Harika bir gün geçirdik, değil mi?) diyen kişi cevabı zaten bilir. Senden beklediği “Yes, we did!” gibi sıcak bir yanıttır. Bu küçük ekler konuşmanı daha arkadaşça yapar.",
+  "Doğa gözlemcileri gördüklerini hep aynı düzende yazar: tarih, yer, ne gördüm, ne yapıyordu. Küçük bir defter ve bir dürbün sana da yeter. Yaban hayvanına yaklaşmadan, onu beslemeden ve yuvasına dokunmadan izlersen hem sen güvende olursun hem o."
+ ],
+ "ornekler": [
+  {
+   "soru": "Cevaba bakıp soruyu kuralım. Cevap: “I found a feather near the stream.” Soru: “Where ____?”",
+   "adimlar": [
+    "Where yer sorar, cevap yeri: near the stream.",
+    "Geçmiş: did. Cevap veren “I”, soru “you” ile kurulur.",
+    "Found yalın hâline döner: find."
+   ],
+   "sonuc": "Where did you find the feather? (Tüyü nerede buldun?)"
+  },
+  {
+   "soru": "“Can fell into the stream, ____?” cümlesine soru eki bulalım.",
+   "adimlar": [
+    "Fell geçmiş zamandır (fall → fell) ve cümle olumlu.",
+    "Ek olumsuz olur: didn't.",
+    "Can yerine he."
+   ],
+   "sonuc": "Can fell into the stream, didn't he? (Can dereye düştü, değil mi?)"
+  },
+  {
+   "soru": "Cümleleri sıraya koyalım:\nI. After that, we washed the cups in the stream.\nII. First, we put our blanket in the meadow.\nIII. Finally, we put everything in our bags.\nIV. Then we ate our sandwiches and drank tea.",
+   "adimlar": [
+    "First her zaman başta: II.",
+    "Then: battaniyeden sonra yemek: IV.",
+    "After that: bardaklar yemekten sonra yıkanır: I.",
+    "Finally en sonda: III."
+   ],
+   "sonuc": "II – IV – I – III"
+  },
+  {
+   "soru": "Metni okuyalım: “Derin took her binoculars to the forest. She didn't see any owls because it was noon. She noticed a nest, but it was empty.” Derin baykuşları neden göremedi?",
+   "adimlar": [
+    "It was noon: öğle vaktiydi.",
+    "Baykuşlar gündüz uyur, gece avlanır.",
+    "Soruya because ile cevap verelim."
+   ],
+   "sonuc": "Because it was noon and owls sleep in the daytime. (Çünkü öğle vaktiydi ve baykuşlar gündüz uyur.)"
+  }
+ ],
+ "hatalar": [
+  {
+   "yanlis": "“What did you saw?”",
+   "dogru": "Did varken fiil yalındır: What did you **see**?"
+  },
+  {
+   "yanlis": "“We ate lunch. After we swam.”",
+   "dogru": "Tek başına after yetmez: **After that**, we swam."
+  },
+  {
+   "yanlis": "“You went to the lake, weren't you?”",
+   "dogru": "Went bir iş anlatır, ek did ile kurulur: You went to the lake, **didn't you**?"
+  },
+  {
+   "yanlis": "“Where you found it?”",
+   "dogru": "Did’i unutma: Where **did** you **find** it?"
+  }
+ ],
+ "sorular": [
+  {
+   "s": "Kuruyunca sarı, kahverengi olup ağaçtan düşen şeyler hangisidir?",
+   "sec": [
+    "leaves",
+    "footprints",
+    "binoculars",
+    "berries"
+   ],
+   "a": "Leaves yapraklar demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌳 ⬇️"
+   }
+  },
+  {
+   "s": "Gece uyanık olan, büyük gözlü kuş hangisidir?",
+   "sec": [
+    "owl",
+    "squirrel",
+    "butterfly",
+    "hedgehog"
+   ],
+   "a": "Owl baykuştur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌙 👀"
+   }
+  },
+  {
+   "s": "Hikâyeye başlarken hangisini kullanırsın?",
+   "sec": [
+    "First,",
+    "Finally,",
+    "After that,",
+    "Suddenly,"
+   ],
+   "a": "First “önce” demektir, ilk olayı anlatır."
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“Did you ____ a squirrel in the park?”",
+   "sec": [
+    "see",
+    "saw",
+    "seed",
+    "seeing"
+   ],
+   "a": "Did varken fiil yalındır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐿️"
+   }
+  },
+  {
+   "s": "Uzaktaki kuşları yakından görmek için ne kullanırsın?",
+   "sec": [
+    "binoculars",
+    "berries",
+    "a blanket",
+    "a stream"
+   ],
+   "a": "Binoculars dürbündür.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐦 ❓"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: ____ did you go last Sunday?\nB: I went to the meadow.",
+   "sec": [
+    "Where",
+    "What",
+    "Who",
+    "When"
+   ],
+   "a": "Cevap bir yer: Where.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌾"
+   }
+  },
+  {
+   "s": "“Suddenly” ne demektir?",
+   "sec": [
+    "birdenbire",
+    "en sonunda",
+    "her zaman",
+    "yavaşça"
+   ],
+   "a": "Suddenly beklenmedik bir anda olan işi anlatır.",
+   "r": {
+    "tur": "emoji",
+    "m": "⚡ 😮"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: Did they have a picnic?\nB: Yes, they ____.",
+   "sec": [
+    "did",
+    "had",
+    "have",
+    "were"
+   ],
+   "a": "Did sorusunun kısa cevabı did ile verilir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺"
+   }
+  },
+  {
+   "s": "Metni oku: “First, Umut and his sister walked to the stream. Then they had a picnic there. After that, they looked for footprints. Finally, they went home by bus.”\nPiknikten **hemen sonra** ne yaptılar?",
+   "sec": [
+    "They looked for footprints.",
+    "They went home by bus.",
+    "They walked to the stream.",
+    "They swam in the stream."
+   ],
+   "a": "After that: piknikten sonra ayak izi aradılar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 ➡️ ❓"
+   },
+   "zor": true
+  },
+  {
+   "s": "Hangi soru doğru kurulmuştur?",
+   "sec": [
+    "What did you find in the forest?",
+    "What did you found in the forest?",
+    "What you found in the forest?",
+    "What found you in the forest?"
+   ],
+   "a": "What + did + kişi + yalın fiil.",
+   "zor": true
+  },
+  {
+   "s": "Resimli günlükteki olayları sıraya koy:\nI. Finally, the butterfly flew away.\nII. First, we sat quietly in the meadow.\nIII. After that, I took a photo of it.\nIV. Then a blue butterfly came and sat on a flower.",
+   "sec": [
+    "II – IV – III – I",
+    "II – III – IV – I",
+    "IV – II – I – III",
+    "I – IV – III – II"
+   ],
+   "a": "Otururlar, kelebek gelir, fotoğraf çekilir, kelebek uçar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦋 🌼 📷"
+   },
+   "zor": true
+  },
+  {
+   "s": "“You went to the forest, ____?” boşluğuna hangisi gelir?",
+   "sec": [
+    "didn't you",
+    "weren't you",
+    "did you not go",
+    "don't you"
+   ],
+   "a": "Went geçmişte bir iş ve cümle olumlu: didn't you?",
+   "zor": true
+  },
+  {
+   "s": "Küçük akarsuya ne denir?",
+   "sec": [
+    "stream",
+    "meadow",
+    "picnic",
+    "owl"
+   ],
+   "a": "Stream deredir.",
+   "r": {
+    "tur": "emoji",
+    "m": "💧 🏞️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We had lunch. ____, we played in the meadow.”",
+   "sec": [
+    "After that",
+    "After",
+    "Then that",
+    "After it was"
+   ],
+   "a": "“Ondan sonra”: After that. After tek başına kalamaz."
+  },
+  {
+   "s": "Sırtı sivri dikenlerle kaplı küçük hayvan hangisidir?",
+   "sec": [
+    "hedgehog",
+    "squirrel",
+    "owl",
+    "butterfly"
+   ],
+   "a": "Hedgehog kirpidir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦔"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“When did Nehir ____ home?”",
+   "sec": [
+    "come",
+    "came",
+    "comes",
+    "coming"
+   ],
+   "a": "Did varken yalın fiil: come.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏠 🕕"
+   }
+  },
+  {
+   "s": "Karda hayvanların bıraktığı izlere ne denir?",
+   "sec": [
+    "footprints",
+    "leaves",
+    "berries",
+    "spines"
+   ],
+   "a": "Foot ayak, print izdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "❄️ 🐾"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“He didn't fall, ____ he?”",
+   "sec": [
+    "did",
+    "didn't",
+    "does",
+    "was"
+   ],
+   "a": "Cümle olumsuz, ek olumlu: did he?",
+   "r": {
+    "tur": "emoji",
+    "m": "🚶 ⚠️"
+   }
+  },
+  {
+   "s": "“Notice” hangi cümlede doğru kullanılmıştır?",
+   "sec": [
+    "Did you notice the owl in the tree?",
+    "I notice my teeth every morning.",
+    "We notice to school by bus.",
+    "She drank a notice."
+   ],
+   "a": "Notice fark etmek demektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "👀 🌳"
+   }
+  },
+  {
+   "s": "Sözcükleri sıraya koy: you / did / what / the / near / see / stream / ?",
+   "sec": [
+    "What did you see near the stream?",
+    "What you did see near the stream?",
+    "Did what you see near the stream?",
+    "What did see you near the stream?"
+   ],
+   "a": "Soru sözcüğü + did + kişi + yalın fiil + yer."
+  },
+  {
+   "s": "Öğretmen soruyor: “Who went to the forest, and when?” Çizelge:\nElif – lake – Saturday\nKerem – forest – Saturday\nMert – forest – Sunday\nDerya – meadow – Sunday\nPazar günü ormana giden kim?",
+   "sec": [
+    "Mert",
+    "Kerem",
+    "Derya",
+    "Elif"
+   ],
+   "a": "Forest ve Sunday aynı satırda yalnız Mert’te.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌲 📅"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cevap: “Because it started to rain.” Soru hangisidir?",
+   "sec": [
+    "Why did you leave the picnic?",
+    "When did you leave the picnic?",
+    "Where did you have the picnic?",
+    "Did you enjoy the picnic?"
+   ],
+   "a": "Because neden bildirir, soru Why ile başlar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧺 🌧️"
+   },
+   "zor": true
+  },
+  {
+   "s": "Ela’nın yazısında **yanlış** olan bölüm hangisidir?\n“We went to the lake. **Did we swim?** Yes! **Did we saw** any fish? No, we **didn't see** any fish. The water **wasn't** clear.”",
+   "sec": [
+    "Did we saw",
+    "Did we swim",
+    "didn't see",
+    "wasn't"
+   ],
+   "a": "Did’den sonra yalın fiil gelir: Did we see.",
+   "r": {
+    "tur": "emoji",
+    "m": "🏊 🐟"
+   },
+   "zor": true
+  },
+  {
+   "s": "Metni oku: “Baran was under an old tree. Suddenly, something fell on his head. He looked up and saw a squirrel with a nut. There was another nut on the ground.”\nBaran’ın başına ne düştü?",
+   "sec": [
+    "a nut",
+    "a squirrel",
+    "a leaf",
+    "an egg"
+   ],
+   "a": "Sincabın elinde bir fındık var, biri de yerde: başına fındık düşmüş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌰 😲"
+   },
+   "zor": true
+  },
+  {
+   "s": "Çiçeklerle, otlarla dolu açık yeşil alan hangisidir?",
+   "sec": [
+    "meadow",
+    "stream",
+    "cabin",
+    "binoculars"
+   ],
+   "a": "Meadow çayırdır.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌼 🌾"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“We lost our map, but a farmer helped us. ____, we found the campsite at 8 p.m.”",
+   "sec": [
+    "Finally",
+    "First",
+    "Tomorrow",
+    "Never"
+   ],
+   "a": "En sonunda kamp alanını buldular: Finally.",
+   "r": {
+    "tur": "emoji",
+    "m": "🗺️ 🏕️"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“What ____ you drink at the picnic?”",
+   "sec": [
+    "did",
+    "were",
+    "was",
+    "had"
+   ],
+   "a": "Geçmişte yapılan iş did ile sorulur.",
+   "r": {
+    "tur": "emoji",
+    "m": "🧃"
+   }
+  },
+  {
+   "s": "Renkli kanatlarıyla çiçekten çiçeğe uçan böcek hangisidir?",
+   "sec": [
+    "butterfly",
+    "hedgehog",
+    "squirrel",
+    "owl"
+   ],
+   "a": "Butterfly kelebektir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌸 🌺"
+   }
+  },
+  {
+   "s": "“It was a great day, ____?” boşluğuna hangisi gelir?",
+   "sec": [
+    "wasn't it",
+    "didn't it",
+    "was it not day",
+    "isn't it"
+   ],
+   "a": "Cümlede was var, ek de was ile kurulur: wasn't it?",
+   "r": {
+    "tur": "emoji",
+    "m": "🌞"
+   }
+  },
+  {
+   "s": "“Kuşu nerede gördün?” hangisidir?",
+   "sec": [
+    "Where did you see the bird?",
+    "Where do you see the bird?",
+    "Where did you saw the bird?",
+    "Where saw you the bird?"
+   ],
+   "a": "Gördün: geçmiş. Did + yalın see."
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\nA: Did you ____ any berries?\nB: Yes, I ____ some near the path.",
+   "sec": [
+    "find / found",
+    "found / found",
+    "find / find",
+    "found / find"
+   ],
+   "a": "Soruda yalın find, olumlu cevapta found.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍓"
+   }
+  },
+  {
+   "s": "Hangi sözcük **zaman sırası** anlatmaz?",
+   "sec": [
+    "notice",
+    "then",
+    "finally",
+    "after that"
+   ],
+   "a": "Notice bir fiildir: fark etmek."
+  },
+  {
+   "s": "Metni oku: “Azra's class went to the forest. They had one hour. The teacher said, ‘Find three different leaves, but don't pick them from the trees.’ Azra found four leaves on the ground.”\nHangisi doğrudur?",
+   "sec": [
+    "Azra followed the rule and found enough leaves.",
+    "Azra picked leaves from a tree.",
+    "Azra didn't find enough leaves.",
+    "Azra found only three leaves."
+   ],
+   "a": "Yapraklar yerdeydi (kurala uydu) ve dört tane buldu (üç yeterdi).",
+   "r": {
+    "tur": "emoji",
+    "m": "🍂 4️⃣"
+   },
+   "zor": true
+  },
+  {
+   "s": "Konuşmayı tamamla:\nA: You didn't feed the wild animals, did you?\nB: ____ We only watched them.",
+   "sec": [
+    "No, we didn't.",
+    "Yes, we did.",
+    "No, we weren't.",
+    "Yes, we fed."
+   ],
+   "a": "“Yalnızca izledik” dediğine göre beslemediler: No, we didn't.",
+   "r": {
+    "tur": "emoji",
+    "m": "🦊 🚫"
+   },
+   "zor": true
+  },
+  {
+   "s": "Cümlelerden hangileri doğrudur?\nI. First, we put up the tent.\nII. After we had lunch, we went for a walk.\nIII. Then did we saw a fox.\nIV. She lost her hat, didn't she?",
+   "sec": [
+    "I, II ve IV",
+    "I ve III",
+    "yalnız II",
+    "II, III ve IV"
+   ],
+   "a": "III: Then we saw a fox olmalı. II’de after’ın yanında bir cümle var, doğrudur.",
+   "zor": true
+  },
+  {
+   "s": "Kuş gözlem grafiğine göre hangi sorunun cevabı “Five” olur?",
+   "sec": [
+    "How many owls did they see?",
+    "How many ducks did they see?",
+    "How many birds did they see in all?",
+    "How many eagles did they see?"
+   ],
+   "a": "Owls sütunu 5. Ducks 9, eagles 2, toplam 16.",
+   "r": {
+    "tur": "grafik",
+    "baslik": "Birds we saw",
+    "veri": [
+     [
+      "ducks",
+      9
+     ],
+     [
+      "owls",
+      5
+     ],
+     [
+      "eagles",
+      2
+     ]
+    ]
+   },
+   "zor": true
+  },
+  {
+   "s": "“We picked berries.” cümlesinde ne toplandı?",
+   "sec": [
+    "küçük orman meyveleri",
+    "kuru yapraklar",
+    "yaban çiçekleri",
+    "ceviz kabukları"
+   ],
+   "a": "Berries küçük meyvelerdir.",
+   "r": {
+    "tur": "emoji",
+    "m": "🍓 🍇"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“The baby bird can't fly. Did it ____ from the nest?”",
+   "sec": [
+    "fall",
+    "fell",
+    "falls",
+    "falling"
+   ],
+   "a": "Did varken yalın fiil: fall.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐣"
+   }
+  },
+  {
+   "s": "Boşluklara sırayla hangileri gelir?\n“____, we packed our bags. ____, we took the bus to the lake. ____, we came back home.”",
+   "sec": [
+    "First / Then / Finally",
+    "Finally / First / Then",
+    "Then / Finally / First",
+    "Finally / Then / First"
+   ],
+   "a": "Hazırlık, yolculuk, dönüş.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎒 🚌 🏠"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\nA: How ____ you get to the meadow?\nB: We walked.",
+   "sec": [
+    "did",
+    "were",
+    "are",
+    "was"
+   ],
+   "a": "Get bir iş anlatır, cevap geçmişte: did.",
+   "r": {
+    "tur": "emoji",
+    "m": "👟 🌾"
+   }
+  },
+  {
+   "s": "“Can went home early, didn't he?” cümlesinin anlamı hangisidir?",
+   "sec": [
+    "Can eve erken gitti, değil mi?",
+    "Can eve erken gitmedi mi hiç?",
+    "Can eve neden erken gitti?",
+    "Can eve erken mi gidecek?"
+   ],
+   "a": "Olumlu cümle + didn't he: onaylatma."
+  },
+  {
+   "s": "Bir sincap ağaca tırmanıyor. Hangi soru cevapsız kalır?\nMetin: “A squirrel took a nut and ran up the tree at four o'clock.”",
+   "sec": [
+    "Why did it run?",
+    "When did it run?",
+    "What did it take?",
+    "Where did it go?"
+   ],
+   "a": "Saat (four o'clock), aldığı şey (a nut) ve yer (the tree) var; neden koştuğu yazmıyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "🐿️ 🌰"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi gelir?\n“They ____ a picnic because the weather was bad.”",
+   "sec": [
+    "didn't have",
+    "didn't had",
+    "had",
+    "not have"
+   ],
+   "a": "Hava kötüydü, piknik yapmadılar: didn't + yalın have.",
+   "r": {
+    "tur": "emoji",
+    "m": "🌧️ 🧺"
+   }
+  },
+  {
+   "s": "Boşluğa hangisi uyar?\n“It was quiet in the forest. ____, we heard a loud noise!”",
+   "sec": [
+    "Suddenly",
+    "First",
+    "Every day",
+    "Usually"
+   ],
+   "a": "Sessizlikte beklenmedik bir ses: Suddenly.",
+   "r": {
+    "tur": "emoji",
+    "m": "🤫 💥"
+   }
+  },
+  {
+   "s": "Metni oku: “First, Kerem saw big footprints near the stream. Then he noticed a blue hat in the grass. After that, he heard a man singing. The man had big boots, and he wanted his hat back.”\nAyak izleri kime aitti?",
+   "sec": [
+    "the man with the boots",
+    "a brown bear",
+    "Kerem's dad",
+    "a big dog"
+   ],
+   "a": "Adamın botları büyük, şapkası da orada: ipuçları onu gösteriyor.",
+   "r": {
+    "tur": "emoji",
+    "m": "👣 🎩"
+   },
+   "zor": true
+  },
+  {
+   "s": "Röportajda soruları cevaplarla eşleştir:\n1. Where did you sleep?  2. What did you eat?  3. Who did you go with?\na. fish and bread  b. in a small cabin  c. with my uncle",
+   "sec": [
+    "1b – 2a – 3c",
+    "1a – 2b – 3c",
+    "1c – 2a – 3b",
+    "1b – 2c – 3a"
+   ],
+   "a": "Where yer (cabin), what yiyecek (fish), who kişi (uncle) ister.",
+   "r": {
+    "tur": "emoji",
+    "m": "🎤"
+   },
+   "zor": true
+  },
+  {
+   "s": "Gezi planı ve gerçek:\nPlan: walk → picnic → boat trip\nNehir: “First, we walked. Then we had our picnic. Suddenly, the weather changed, so we didn't take the boat. We played cards in the café.”\nPlana göre ne değişti?",
+   "sec": [
+    "They played cards and didn't take the boat.",
+    "They had a picnic and didn't walk.",
+    "They took the boat and didn't play cards.",
+    "They walked and didn't have a picnic."
+   ],
+   "a": "Tekne gezisi yerine kafede kart oynadılar.",
+   "r": {
+    "tur": "emoji",
+    "m": "🚤 ❌ 🃏"
+   },
+   "zor": true
+  },
+  {
+   "s": "Mert’in hikâyesinde sıra sözcüğü yanlış yerde:\n“**First**, we got up early. **Finally**, we had breakfast. **After that**, we climbed the hill. **Then** we came home and slept.”\nHangi iki sözcük yer değiştirmelidir?",
+   "sec": [
+    "Finally ile Then",
+    "First ile Then",
+    "First ile Finally",
+    "After that ile First"
+   ],
+   "a": "Kahvaltı ortada (Then), eve dönüş en sonda (Finally) olmalı.",
+   "r": {
+    "tur": "emoji",
+    "m": "⛰️ 🏠"
+   },
+   "zor": true
+  }
+ ]
+}
