@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2b2a6b">
+<title>Özel Eğitim · Ders Arkadaşım</title>
+<meta name="description" content="Konuşma ve sesler, okuma, yazma, para, günlük yaşam ve okul dersleri: büyük düğmeli, sesli, adım adım çalışma.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ders Arkadaşım">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://eysaneliz.com/ozel-egitim/">
+<meta property="og:title" content="Özel Eğitim · Ders Arkadaşım">
+<meta property="og:description" content="Konuşma ve sesler, okuma, yazma, para, günlük yaşam ve okul dersleri: büyük düğmeli, sesli, adım adım çalışma.">
+<meta property="og:image" content="https://eysaneliz.com/logo/onizleme.png">
+<link rel="icon" type="image/svg+xml" href="../logo/logo.svg">
+<link rel="apple-touch-icon" href="../logo/simge-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f6fb,#14152b);--card:light-dark(#fff,#1f2145);--ink:light-dark(#1b1f3b,#f1f1fb);--soft:light-dark(#555a7c,#b9bbd8);--line:light-dark(#d5d8e8,#3a3c64);--deep:#2b2a6b;--sun:#ffd23f;--ok:light-dark(#1d7f4e,#7fe0aa);--okbg:light-dark(#e2f6ea,#173b2b);--ip:light-dark(#fff3c4,#3e3517);--ipb:#e09a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.45 Andika,Verdana,sans-serif;overflow-x:clip}
+header{background:var(--deep);color:#fff;padding:10px max(4vw,14px);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-size:22px;margin:0;flex:1 0 auto;white-space:nowrap}
+@media(max-width:420px){header{gap:8px}header h1{font-size:18px}header button[type]{padding:0 9px;font-size:15px}}
+header button{background:#ffffff22;color:#fff;border:0;border-radius:12px;min-height:44px;padding:0 16px;font:700 17px Andika,Verdana,sans-serif;cursor:pointer}
+.marka{display:grid;place-items:center;min-width:44px;min-height:44px;background:#fff;border-radius:12px}.marka img{display:block}
+footer{max-width:880px;margin:auto;padding:0 max(4vw,14px) 40px;text-align:center;font-size:16px;color:var(--soft)}footer a{color:var(--ink);font-weight:700;display:inline-block;padding:10px}
+main{max-width:880px;margin:auto;padding:18px max(4vw,14px) 60px}
+h2{font-size:30px;margin:4px 0 6px;line-height:1.15}
+p{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
+.tile{background:var(--card);color:var(--ink);border:3px solid var(--line);border-radius:20px;padding:18px;text-align:left;cursor:pointer;font:inherit;min-height:120px}
+.tile b{display:block;font-size:24px;margin-bottom:4px}.tile span{color:var(--soft);font-size:16px}
+.tile.big{border-color:var(--sun);background:linear-gradient(var(--card),var(--card)) padding-box,var(--sun)}
+.tile .bar{height:8px;border-radius:4px;background:var(--line);margin-top:10px;overflow:hidden}.tile .bar i{display:block;height:100%;background:var(--ok)}
+.card{background:var(--card);border-radius:22px;padding:clamp(16px,3vw,26px);box-shadow:0 6px 0 #00000014}
+.say{font-size:clamp(40px,9vw,72px);font-weight:700;text-align:center;line-height:1.1;margin:10px 0 4px;letter-spacing:.02em}
+.say u{text-decoration:none;background:var(--sun);color:#1b1f3b;border-radius:8px;padding:0 4px}
+.sub{text-align:center;color:var(--soft);font-size:17px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0}
+.btn{min-height:52px;padding:0 20px;border:0;border-radius:14px;font:700 18px Andika,Verdana,sans-serif;cursor:pointer;background:var(--sun);color:#1b1f3b}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn.rec{background:#c2321f;color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.tabs button{flex:1 1 100px;min-height:46px;border:2px solid var(--deep);background:var(--card);color:var(--ink);border-radius:12px;font:700 16px Andika,Verdana,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--deep);color:#fff}
+.adult{border-top:2px dashed var(--line);margin-top:18px;padding-top:12px;font:16px/1.45 Verdana,sans-serif;color:var(--soft)}
+.adult b{color:var(--ink)}
+.rate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.rate button{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Verdana,sans-serif;cursor:pointer;padding:4px}
+.rate button.on{border-color:var(--ok);background:var(--okbg)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:10px}
+.opt{min-height:96px;background:var(--card);border:4px solid var(--line);border-radius:18px;cursor:pointer;padding:10px;font:700 24px Andika,Verdana,sans-serif;color:var(--ink)}
+.opt svg{width:100%;height:90px;display:block}
+.opt.ip{border-color:var(--ipb);background:var(--ip)}.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt:disabled{cursor:default}
+.opt.txt{font-size:19px;text-align:left;min-height:70px}
+.msg{min-height:30px;text-align:center;font-size:20px;margin-top:12px}
+.dots{display:flex;gap:6px;justify-content:center;margin:2px 0 8px}.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--deep)}.dots i.done{background:var(--ok)}
+.sign{margin:6px auto 4px;display:block;width:min(100%,360px);height:auto}
+.slots,.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.slots span{width:56px;height:64px;border-bottom:4px solid var(--deep);display:grid;place-items:center;font:700 38px Andika,Verdana,sans-serif}
+.slots span.hint{color:var(--line)}
+.tiles button{width:60px;height:64px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 34px Andika,Verdana,sans-serif;cursor:pointer}
+.tiles button.ip{border-color:var(--ipb);background:var(--ip)}
+.wallet{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+.note{width:112px;height:58px;border-radius:8px;border:0;color:#fff;font:700 22px Andika,Verdana,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 4px #ffffff55}
+.paid{min-height:66px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;border:2px dashed var(--line);border-radius:14px;padding:6px;margin:6px 0}
+.paid .note{width:84px;height:44px;font-size:17px}
+button:focus-visible{outline:3px solid #c2321f;outline-offset:2px}
+.pics{display:flex;justify-content:center;gap:10px}.pics svg{width:min(42%,170px);height:auto}
+.opt .pics{flex:none;width:60px}.opt .pics svg{width:60px}.opts:has(.txt){grid-template-columns:1fr}.opt.txt{display:flex;gap:10px;align-items:center}
+.kat{font-size:21px;margin:22px 0 10px}
+.metin{background:var(--ip);border-radius:14px;padding:14px 16px;font-size:21px;line-height:1.5;margin:6px 0 4px}
+.step{font-size:clamp(24px,4.5vw,34px);font-weight:700;text-align:center;line-height:1.25;margin:12px 0}
+.sayac{text-align:center;font:700 64px Andika,Verdana,sans-serif;min-height:80px}
+.sirali{font-size:20px;margin:0 0 6px}.sirali li{color:var(--ok);font-weight:700}
+.back{background:none;border:0;color:var(--soft);font:700 17px Andika,Verdana,sans-serif;cursor:pointer;min-height:44px;padding:0}
+small{font-size:14px;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){.ok{transition:background .2s}}
+</style></head><body>
+<header><a class="marka" href="../" aria-label="Ders Arkadaşım ana sayfası"><img src="../logo/logo.svg" alt="" width="40" height="40"></a><h1>Özel Eğitim</h1><button type="button" id="home">Bölümler</button><button type="button" id="sesAyar">Yavaş ses</button></header>
+<main id="app"></main>
+<footer><a href="../">Ders Arkadaşım ana sayfası</a><p>Buradaki ilerleme yalnız bu cihazda saklanır, sunucuya gönderilmez.</p></footer>
+<script>{
+const app=document.getElementById('app');
+/* ---------- kayıt ---------- */
+let K={};try{K=JSON.parse(localStorage.getItem('ozel-egitim-v1')||'{}')}catch(e){}
+const kaydet=()=>{try{localStorage.setItem('ozel-egitim-v1',JSON.stringify(K))}catch(e){}};
+/* ---------- ses ---------- */
+let trv=null,hiz=.75;
+const vo=()=>{try{trv=speechSynthesis.getVoices().find(v=>/^tr/i.test(v.lang))||trv}catch(e){}};
+vo();try{speechSynthesis.addEventListener('voiceschanged',vo)}catch(e){}
+const soyle=(s,r)=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='tr-TR';if(trv)u.voice=trv;u.rate=r||hiz;speechSynthesis.speak(u)}catch(e){}};
+document.getElementById('sesAyar').onclick=e=>{hiz=hiz<.7?.85:.6;e.target.textContent=hiz<.7?'Normal ses':'Yavaş ses';soyle('Böyle konuşacağım.')};
+/* ---------- kayıt (mikrofon) ---------- */
+const mikOK=!!(navigator.mediaDevices&&window.MediaRecorder&&isSecureContext);
+let kayitci=null,sonKayit=null;
+async function kayit(btn,cal){
+ if(kayitci){kayitci.stop();return}
+ try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const parca=[];kayitci=new MediaRecorder(st);
+  kayitci.ondataavailable=e=>parca.push(e.data);
+  kayitci.onstop=()=>{st.getTracks().forEach(t=>t.stop());kayitci=null;if(sonKayit)URL.revokeObjectURL(sonKayit);sonKayit=URL.createObjectURL(new Blob(parca));btn.textContent='Kendini kaydet';btn.classList.remove('rec');cal.hidden=false};
+  kayitci.start();btn.textContent='Bitir';btn.classList.add('rec');setTimeout(()=>kayitci&&kayitci.stop(),6000);
+ }catch(e){btn.textContent='Mikrofon açılamadı';btn.disabled=true}
+}
+/* ---------- çizimler ---------- */
+const sv=b=>`<svg viewBox="0 0 120 100" aria-hidden="true">${b}</svg>`;
+const R={
+su:sv('<path d="M34 10h52l-7 80H41z" fill="#eaf6fd" stroke="#6b8fb0" stroke-width="3"/><path d="M37 34h46l-5 53H42z" fill="#58b4ea"/><ellipse cx="60" cy="34" rx="23" ry="4" fill="#9ad5f6"/>'),
+saat:sv('<circle cx="60" cy="52" r="40" fill="#fff" stroke="#2b2a6b" stroke-width="6"/><path d="M60 52V26M60 52l18 10" stroke="#1b1f3b" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="52" r="4" fill="#c2321f"/>'),
+simit:sv('<circle cx="60" cy="52" r="38" fill="#b8692c"/><circle cx="60" cy="52" r="15" fill="var(--card,#fff)"/><g fill="#fff3d0"><circle cx="40" cy="30" r="2.5"/><circle cx="75" cy="27" r="2.5"/><circle cx="88" cy="55" r="2.5"/><circle cx="35" cy="66" r="2.5"/><circle cx="62" cy="83" r="2.5"/><circle cx="83" cy="75" r="2.5"/></g>'),
+masa:sv('<path d="M14 40h92v10H14z" fill="#a9652a"/><path d="M14 36h92v6H14z" fill="#d18a3c"/><path d="M22 50h8v42h-8zM90 50h8v42h-8z" fill="#7d461a"/>'),
+top:sv('<circle cx="60" cy="52" r="38" fill="#3a8ee6"/><path d="M26 40c20 10 48 10 68 0M28 66c20-8 44-8 64 0" stroke="#fff" stroke-width="6" fill="none"/>'),
+radyo:sv('<rect x="14" y="30" width="92" height="58" rx="10" fill="#c2321f"/><circle cx="44" cy="59" r="18" fill="#1b1f3b"/><circle cx="44" cy="59" r="7" fill="#555"/><rect x="70" y="44" width="26" height="10" rx="3" fill="#fff"/><circle cx="83" cy="72" r="6" fill="#fff"/><path d="M30 30L80 8" stroke="#555" stroke-width="4"/>'),
+araba:sv('<path d="M10 66V52l14-4 14-18h40l16 18 14 4v14z" fill="#e3462f"/><path d="M42 34h16v14H32zM62 34h14l12 14H62z" fill="#cfeaff"/><circle cx="34" cy="70" r="12" fill="#1b1f3b"/><circle cx="88" cy="70" r="12" fill="#1b1f3b"/><circle cx="34" cy="70" r="5" fill="#bbb"/><circle cx="88" cy="70" r="5" fill="#bbb"/>'),
+kapi:sv('<rect x="30" y="6" width="60" height="90" rx="4" fill="#8a5a2b"/><rect x="38" y="14" width="44" height="34" rx="3" fill="#a9733f"/><rect x="38" y="54" width="44" height="34" rx="3" fill="#a9733f"/><circle cx="78" cy="52" r="4" fill="#ffd23f"/>'),
+kalem:sv('<path d="M20 78L80 18l14 14-60 60H20z" fill="#ffd23f"/><path d="M80 18l8-8 14 14-8 8z" fill="#e88"/><path d="M20 78v14h14z" fill="#f2d2a2"/><path d="M20 92l5-5" stroke="#1b1f3b" stroke-width="5"/>'),
+elma:sv('<path d="M60 32c-14-12-38-4-36 22 2 22 18 38 28 36 5-1 11-1 16 0 10 2 26-14 28-36 2-26-22-34-36-22z" fill="#d93a32"/><path d="M60 34c0-10 2-18 8-24" stroke="#6d4424" stroke-width="5" fill="none"/><path d="M66 22c8-10 20-10 26-6-6 10-18 12-26 6z" fill="#4d9a45"/>'),
+ekmek:sv('<path d="M12 62c0-24 22-36 48-36s48 12 48 36c0 14-8 20-20 20H32c-12 0-20-6-20-20z" fill="#d18a3c"/><path d="M36 36l10 16M56 31l10 17M77 33l9 16" stroke="#ffe0a8" stroke-width="6" stroke-linecap="round"/>')};
+/* ---------- içerik ---------- */
+const SES={
+s:{ad:'S sesi',agiz:'Dişler hafifçe kapalı, dudaklar gülümser gibi. Dil ucu dişlerin arkasında durur; hava ince bir ıslık gibi çıkar: sssss.',uzat:'sssss',
+ hece:['sa','se','sı','si','so','sö','su','sü','as','es','is','us'],
+ kelime:{'Başta':['su','saat','simit','sabun','sandalye'],'Ortada':['masa','kase','bisiklet','pasta'],'Sonda':['ses','otobüs','tenis','kurs']},
+ cumle:['Su içmek istiyorum.','Saat kaç?','Masada simit var.','Otobüs geliyor.'],
+ ayirt:[['su',1],['top',0],['saat',1],['elma',0],['simit',1],['kapı',0],['masa',1],['radyo',0]]},
+r:{ad:'R sesi',agiz:'Ağız biraz açık. Dil ucu üst dişlerin arkasındaki kabarık yere hafifçe vurur, titrer: rrr.',uzat:'rrr',
+ hece:['ra','re','rı','ri','ro','rö','ru','rü','ar','er','ır','ur'],
+ kelime:{'Başta':['radyo','resim','renk','reçel'],'Ortada':['araba','kiraz','para','kırmızı'],'Sonda':['kar','nar','şeker','çocuklar']},
+ cumle:['Araba geldi.','Bir ekmek alabilir miyim?','Kırmızı kalemi ver.','Kar yağıyor.'],
+ ayirt:[['radyo',1],['su',0],['araba',1],['top',0],['resim',1],['kalem',0],['renk',1],['simit',0]]},
+k:{ad:'K sesi',agiz:'Dilin arkası ağzın arka tavanına değer, hava tutulur ve birden bırakılır: k, k, k.',uzat:'k k k',
+ hece:['ka','ke','kı','ki','ko','kö','ku','kü','ak','ek','ık','uk'],
+ kelime:{'Başta':['kapı','kalem','kek','kitap'],'Ortada':['makas','ekmek','bakkal','okul'],'Sonda':['köpek','çiçek','bardak','ekmek']},
+ cumle:['Kapıyı kapat.','Kalemimi kaybettim.','Ekmek aldım.','Okula gidiyorum.'],
+ ayirt:[['kapı',1],['su',0],['kalem',1],['top',0],['kek',1],['radyo',0],['kitap',1],['masa',0]]},
+ş:{ad:'Ş sesi',agiz:'Dudaklar öne doğru yuvarlanır, dişler birbirine yakın. Hava geniş ve yumuşak çıkar, "sus" der gibi: şşşş.',uzat:'şşşş',
+ hece:['şa','şe','şı','şi','şo','şö','şu','şü','aş','eş','ış','uş'],
+ kelime:{'Başta':['şeker','şapka','şemsiye','şişe'],'Ortada':['kaşık','bulaşık','ışık','akşam'],'Sonda':['güneş','kuş','beş','duş']},
+ cumle:['Şapkamı taktım.','Akşam duş alırım.','Şemsiyeni unutma.','Bulaşıkları yıkadım.'],
+ ayirt:[['şeker',1],['su',0],['kuş',1],['saat',0],['şişe',1],['kalem',0],['güneş',1],['simit',0]]},
+z:{ad:'Z sesi',agiz:'Ağız S sesindeki gibi durur: dişler yakın, dil ucu dişlerin arkasında. Ama boğaz titrer, arı gibi vızıldar: zzzz. Eli boğaza koyunca titreşim hissedilir; S sesinde hissedilmez.',uzat:'zzzz',
+ hece:['za','ze','zı','zi','zo','zö','zu','zü','az','ez','ız','uz'],
+ kelime:{'Başta':['zil','zeytin','zürafa','zaman'],'Ortada':['kazak','kuzu','gözlük','yazı'],'Sonda':['kiraz','buz','tuz','deniz']},
+ cumle:['Kazağımı giydim.','Zil çaldı.','Denize gidelim.','Bir bardak buzlu su lütfen.'],
+ ayirt:[['zil',1],['su',0],['kiraz',1],['simit',0],['buz',1],['saat',0],['tuz',1],['masa',0]]},
+l:{ad:'L sesi',agiz:'Dil ucu üst dişlerin arkasına değer ve orada kalır. Hava dilin iki yanından akar: llll.',uzat:'llll',
+ hece:['la','le','lı','li','lo','lö','lu','lü','al','el','ıl','ul'],
+ kelime:{'Başta':['limon','lamba','lokanta','lira'],'Ortada':['elma','kalem','bilet','salata'],'Sonda':['okul','el','bal','otel']},
+ cumle:['Elma almak istiyorum.','Kalemim nerede?','Okula gidiyorum.','Lambayı yak.'],
+ ayirt:[['elma',1],['radyo',0],['kalem',1],['araba',0],['okul',1],['top',0],['lamba',1],['kapı',0]]},
+ç:{ad:'Ç sesi',agiz:'Dudaklar öne yuvarlanır. Dil önce ağzın tavanına değer, sonra hava birden çıkar: ç, ç, ç. T ile Ş birlikte söylenmiş gibidir.',uzat:'ç ç ç',
+ hece:['ça','çe','çı','çi','ço','çö','çu','çü','aç','eç','iç','uç'],
+ kelime:{'Başta':['çay','çanta','çocuk','çatal'],'Ortada':['uçak','bıçak','içecek','üçgen'],'Sonda':['ağaç','saç','üç','ilaç']},
+ cumle:['Çay içer misin?','Çantamı aldım.','Üç simit lütfen.','İlacımı içtim.'],
+ ayirt:[['çay',1],['şeker',0],['çatal',1],['top',0],['uçak',1],['su',0],['ağaç',1],['kuş',0]]}};
+const resim=w=>R[{'kapı':'kapi'}[w]||w];
+const TABELA=[
+ {y:'ÇIKIŞ',r:'#1d7f4e',s:'Dışarı çıkmak istiyorsun. Bu tabelada ne yazıyor?',o:['ÇIKIŞ','GİRİŞ','DUR']},
+ {y:'GİRİŞ',r:'#2b5fb3',s:'İçeri girmek istiyorsun. Bu tabelada ne yazıyor?',o:['ECZANE','GİRİŞ','ÇIKIŞ']},
+ {y:'ECZANE',r:'#c2321f',s:'İlaç almak istiyorsun. Bu tabelada ne yazıyor?',o:['OKUL','ECZANE','TUVALET']},
+ {y:'TUVALET',r:'#555a7c',s:'Tuvalete gitmek istiyorsun. Bu tabelada ne yazıyor?',o:['TUVALET','GİRİŞ','ACİL']},
+ {y:'DUR',r:'#c2321f',s:'Yolda bunu gördün. Ne yazıyor?',o:['GEÇ','DUR','ÇIKIŞ'],sekiz:1}];
+const KELIME=['EKMEK','SU','OKUL','SAAT','KAPI'];
+const PARA=[{f:15,ad:'Simit'},{f:25,ad:'Ayran ve simit'},{f:40,ad:'Defter'},{f:70,ad:'Tişört'}];
+const NOT=[[5,'#7b4b94'],[10,'#c2321f'],[20,'#2e8b57'],[50,'#e07b1a'],[100,'#2b6cb0']];
+const SOSYAL=[
+ {s:'Markette kasada sıra var. Ne yaparsın?',o:['Sıranın sonuna geçerim.','En öne geçerim.','Ürünü bırakıp giderim.'],d:0},
+ {s:'Tanımadığın biri "Gel, seni arabayla götüreyim" diyor. Ne yaparsın?',o:['Arabaya binerim.','"Hayır" derim ve güvendiğim kişiye söylerim.','Bir şey demeden beklerim.'],d:1,uzman:1},
+ {s:'Otobüste yanlış durakta indin ve yolu bilmiyorsun. Ne yaparsın?',o:['Ağlarım ve beklerim.','Ailemi telefonla ararım ya da bir görevliden yardım isterim.','Rastgele yürürüm.'],d:1},
+ {s:'Arkadaşın sana kızdı. Ne yaparsın?',o:['Ona bağırırım.','Sakin olur, "Neden kızdın?" diye sorarım.','Eşyasını alırım.'],d:1},
+ {s:'Biri sana "Merhaba, nasılsın?" dedi. Ne dersin?',o:['Bir şey demem.','"İyiyim, teşekkür ederim. Sen nasılsın?"','"Git buradan."'],d:1}];
+
+/* ---------- günlük yaşam ---------- */
+const I={
+musluk:'<path d="M20 30h46v12H20z" fill="#8a94b8"/><path d="M58 30h14a12 12 0 0 1 12 12v12H72V44H58z" fill="#7e89a8"/><rect x="34" y="20" width="18" height="10" rx="3" fill="#5b6585"/><path d="M78 64c4 6 4 10 0 12s-6-6 0-12zM78 82c3 4 3 7 0 8s-5-4 0-8z" fill="#58b4ea"/>',
+eller:'<path d="M18 92V54c0-6 9-6 9 0V40c0-6 9-6 9 0v-4c0-6 9-6 9 0v6c0-6 9-6 9 0v26l6-8c4-5 11 0 8 5L56 92z" fill="#f1c19a" stroke="#c98a5c" stroke-width="2"/><path d="M102 92V54c0-6-9-6-9 0V40c0-6-9-6-9 0v-4c0-6-9-6-9 0v6c0-6-9-6-9 0v26" fill="#e9b48a" stroke="#c98a5c" stroke-width="2"/>',
+sabun:'<rect x="26" y="46" width="68" height="38" rx="16" fill="#f4a7c6"/><rect x="26" y="46" width="68" height="14" rx="7" fill="#f9c8dc"/><circle cx="40" cy="34" r="8" fill="#dff1fb" stroke="#8ab" stroke-width="2"/><circle cx="58" cy="24" r="6" fill="#dff1fb" stroke="#8ab" stroke-width="2"/><circle cx="74" cy="34" r="5" fill="#dff1fb" stroke="#8ab" stroke-width="2"/>',
+havlu:'<path d="M22 14h76v70H22z" fill="#58b4ea"/><path d="M22 14h76v14H22z" fill="#3a8ee6"/><path d="M22 70h76v6H22z" fill="#fff"/>',
+firca:'<rect x="10" y="58" width="78" height="12" rx="6" fill="#3a8ee6"/><rect x="84" y="40" width="26" height="14" rx="3" fill="#fff" stroke="#8a94b8" stroke-width="2"/><path d="M86 54v6h22v-6" fill="#3a8ee6"/><path d="M88 40v-8M94 40v-8M100 40v-8M106 40v-8" stroke="#bfe3f7" stroke-width="4"/>',
+macun:'<path d="M14 40h70l18 8v10l-18 8H14z" fill="#fff" stroke="#8a94b8" stroke-width="3"/><path d="M14 40h20v26H14z" fill="#c2321f"/><rect x="102" y="46" width="10" height="14" rx="2" fill="#555a7c"/>',
+lavabo:'<path d="M10 44h100c0 26-20 40-50 40S10 70 10 44z" fill="#e8ecf7" stroke="#8a94b8" stroke-width="3"/><ellipse cx="60" cy="56" rx="8" ry="3" fill="#8a94b8"/>',
+tabak:'<ellipse cx="60" cy="58" rx="50" ry="30" fill="#b9c2dc"/><ellipse cx="60" cy="54" rx="50" ry="30" fill="#f7f9ff" stroke="#8a94b8" stroke-width="2"/><ellipse cx="60" cy="54" rx="30" ry="17" fill="#e4e9f7"/>',
+ekmek:'<path d="M28 92V40c-12-2-14-26 6-28h52c20 2 18 26 6 28v52z" fill="#e8b46a" stroke="#a9652a" stroke-width="4"/><path d="M36 44h48v42H36z" fill="#fbe6bd"/>',
+peynir:'<path d="M14 40l60-16 32 16v32l-60 16-32-16z" fill="#fffbea" stroke="#d6c88f" stroke-width="3"/><path d="M14 40l32 16 60-16M46 56v32" fill="none" stroke="#d6c88f" stroke-width="3"/>',
+domates:'<circle cx="60" cy="56" r="34" fill="#e03a2c"/><path d="M60 24l-12-6 6 12-14 2 14 4 6 10 6-10 14-4-14-2 6-12z" fill="#3e8e41"/>',
+gecit:'<rect x="4" y="20" width="112" height="70" fill="#5b6070"/><g fill="#fff"><rect x="12" y="26" width="96" height="9"/><rect x="12" y="44" width="96" height="9"/><rect x="12" y="62" width="96" height="9"/><rect x="12" y="80" width="96" height="6"/></g>',
+kirmizi:'<rect x="34" y="4" width="52" height="92" rx="10" fill="#1b1f3b"/><circle cx="60" cy="28" r="18" fill="#e53935"/><circle cx="60" cy="70" r="18" fill="#2c3a34"/><path d="M56 18h8v6h-8zM53 26h14v12h-3v8h-8v-8h-3z" fill="#fff"/>',
+yesil:'<rect x="34" y="4" width="52" height="92" rx="10" fill="#1b1f3b"/><circle cx="60" cy="28" r="18" fill="#4a2a2a"/><circle cx="60" cy="70" r="18" fill="#2ecc71"/><path d="M58 58h7v6h-7zM54 66l10-1 6 8-4 2-4-5-2 6 5 7-4 2-6-8-3 7-4-2z" fill="#fff"/>',
+bak:'<circle cx="60" cy="50" r="22" fill="#f1c19a"/><path d="M38 44c2-16 42-16 44 0-8-6-36-6-44 0z" fill="#4a3426"/><circle cx="52" cy="50" r="3" fill="#1b1f3b"/><circle cx="68" cy="50" r="3" fill="#1b1f3b"/><path d="M30 50H6m0 0l10-8M6 50l10 8M90 50h24m0 0l-10-8m10 8l-10 8" stroke="#c2321f" stroke-width="5" fill="none" stroke-linecap="round"/>',
+durak:'<rect x="56" y="30" width="8" height="66" fill="#555a7c"/><rect x="26" y="6" width="68" height="34" rx="6" fill="#2b6cb0"/><text x="60" y="30" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="18" fill="#fff">DURAK</text>',
+otobus:'<rect x="6" y="18" width="108" height="58" rx="10" fill="#2e8b57"/><rect x="14" y="26" width="20" height="40" fill="#cfeaff"/><g fill="#cfeaff"><rect x="40" y="26" width="18" height="18"/><rect x="62" y="26" width="18" height="18"/><rect x="84" y="26" width="22" height="18"/></g><rect x="84" y="50" width="22" height="12" fill="#ffd23f"/><text x="95" y="60" text-anchor="middle" font-size="11" font-weight="700" font-family="Verdana" fill="#1b1f3b">42</text><circle cx="30" cy="80" r="10" fill="#1b1f3b"/><circle cx="92" cy="80" r="10" fill="#1b1f3b"/>',
+kart:'<rect x="16" y="24" width="88" height="56" rx="8" fill="#ffd23f"/><rect x="26" y="36" width="20" height="16" rx="3" fill="#c9a227"/><path d="M26 64h60" stroke="#1b1f3b" stroke-width="4"/><path d="M84 30c8 6 8 18 0 24M92 26c12 10 12 26 0 34" stroke="#2b2a6b" stroke-width="3" fill="none"/>',
+koltuk:'<path d="M30 10h40v50H30z" fill="#c2321f"/><path d="M26 56h56v14H26z" fill="#a02818"/><path d="M34 70v22M74 70v22" stroke="#555a7c" stroke-width="6"/><path d="M96 4v92" stroke="#ffd23f" stroke-width="7"/>',
+dugme:'<rect x="30" y="20" width="60" height="64" rx="10" fill="#ffd23f"/><circle cx="60" cy="46" r="16" fill="#c2321f"/><text x="60" y="76" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="11" fill="#1b1f3b">İNECEK VAR</text>'};
+
+Object.assign(I,{
+yatak:'<rect x="8" y="50" width="104" height="26" rx="4" fill="#7d461a"/><rect x="8" y="30" width="12" height="58" rx="3" fill="#5c3312"/><rect x="18" y="40" width="92" height="16" rx="6" fill="#f7f9ff"/><path d="M48 38h62v24H48z" fill="#3a8ee6"/><rect x="22" y="32" width="26" height="14" rx="7" fill="#fff" stroke="#b9c2dc" stroke-width="2"/>',
+tisort:'<path d="M40 12l-26 14 10 20 10-5v50h52V41l10 5 10-20-26-14c-2 8-10 12-20 12s-18-4-20-12z" fill="#e07b1a"/>',
+ayakkabi:'<path d="M10 70V48c10 0 24 4 34 10l40 6c14 2 24 8 26 16v4H10z" fill="#2b2a6b"/><path d="M10 82h100v8H10z" fill="#fff" stroke="#8a94b8" stroke-width="2"/><path d="M48 58l6-8M58 60l6-8M68 62l6-8" stroke="#fff" stroke-width="3"/>',
+canta:'<rect x="28" y="22" width="64" height="72" rx="16" fill="#c2321f"/><path d="M46 22c0-14 28-14 28 0" stroke="#7a1d12" stroke-width="6" fill="none"/><rect x="38" y="56" width="44" height="26" rx="6" fill="#a02818"/><rect x="54" y="54" width="12" height="6" rx="2" fill="#ffd23f"/>',
+telefon:'<rect x="36" y="4" width="48" height="92" rx="10" fill="#1b1f3b"/><rect x="41" y="14" width="38" height="66" rx="3" fill="#cfeaff"/><circle cx="60" cy="40" r="10" fill="#f1c19a"/><path d="M46 62c2-10 26-10 28 0z" fill="#3a8ee6"/><circle cx="60" cy="88" r="4" fill="#555a7c"/>',
+ara:'<rect x="36" y="4" width="48" height="92" rx="10" fill="#1b1f3b"/><rect x="41" y="14" width="38" height="66" rx="3" fill="#cfeaff"/><circle cx="60" cy="62" r="11" fill="#2ecc71"/><path d="M55 57c2 5 5 8 10 10l2-3 3 2-2 4c-8-2-14-8-16-16l4-2 2 3z" fill="#fff"/><text x="60" y="38" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="12" fill="#1b1f3b">Anne</text>',
+n112:'<rect x="36" y="4" width="48" height="92" rx="10" fill="#1b1f3b"/><rect x="41" y="14" width="38" height="66" rx="3" fill="#fff"/><text x="60" y="54" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="20" fill="#c2321f">112</text>',
+liste:'<rect x="28" y="6" width="64" height="88" rx="4" fill="#fff" stroke="#8a94b8" stroke-width="3"/><g stroke="#8a94b8" stroke-width="4"><path d="M50 26h32M50 46h32M50 66h32"/></g><path d="M34 26l4 4 8-8M34 46l4 4 8-8" stroke="#1d7f4e" stroke-width="4" fill="none"/><rect x="34" y="60" width="10" height="10" fill="none" stroke="#8a94b8" stroke-width="3"/>',
+sepet:'<path d="M14 40h92l-10 46H24z" fill="#c2321f"/><path d="M30 40l14-26M90 40L76 14" stroke="#555a7c" stroke-width="6" stroke-linecap="round"/><g stroke="#a02818" stroke-width="4"><path d="M40 48v30M60 48v30M80 48v30"/></g>',
+para:'<rect x="10" y="26" width="100" height="50" rx="6" fill="#2e8b57"/><rect x="16" y="32" width="88" height="38" rx="4" fill="none" stroke="#ffffff88" stroke-width="2"/><text x="60" y="58" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="20" fill="#fff">TL</text>',
+fis:'<path d="M34 6h52v88l-6-5-7 5-7-5-6 5-7-5-6 5-7-5-6 5z" fill="#fff" stroke="#8a94b8" stroke-width="2"/><g stroke="#8a94b8" stroke-width="3"><path d="M42 22h36M42 34h28M42 46h36M42 62h36"/></g>',
+sunger:'<rect x="20" y="40" width="80" height="40" rx="8" fill="#ffd23f"/><rect x="20" y="30" width="80" height="16" rx="6" fill="#3e8e41"/><g fill="#e0b52c"><circle cx="36" cy="60" r="3"/><circle cx="56" cy="68" r="3"/><circle cx="80" cy="58" r="3"/></g>',
+katli:'<rect x="22" y="56" width="76" height="20" rx="4" fill="#3a8ee6"/><rect x="26" y="38" width="68" height="20" rx="4" fill="#e07b1a"/><rect x="30" y="20" width="60" height="20" rx="4" fill="#2e8b57"/>',
+corap:'<path d="M28 10h20v46l16 14c6 6 0 16-8 12L30 64c-2-2-2-4-2-6z" fill="#7b4b94"/><path d="M62 10h20v46l16 14c6 6 0 16-8 12L64 64c-2-2-2-4-2-6z" fill="#7b4b94"/><path d="M28 18h20M62 18h20" stroke="#fff" stroke-width="4"/>',
+nefes:'<circle cx="60" cy="50" r="26" fill="#f1c19a"/><path d="M36 44c2-18 46-18 48 0-8-8-40-8-48 0z" fill="#4a3426"/><path d="M50 50h6M64 50h6" stroke="#1b1f3b" stroke-width="3"/><path d="M54 62q6 4 12 0" stroke="#1b1f3b" stroke-width="3" fill="none"/><path d="M92 40c10 4 14 12 10 20M100 30c14 8 18 22 10 34" stroke="#58b4ea" stroke-width="4" fill="none"/>',
+ev:'<path d="M14 50L60 12l46 38v44H14z" fill="#e8b46a"/><path d="M6 54L60 8l54 46" stroke="#c2321f" stroke-width="8" fill="none" stroke-linejoin="round"/><rect x="50" y="62" width="20" height="32" fill="#7d461a"/><rect x="26" y="58" width="16" height="16" fill="#cfeaff"/><rect x="78" y="58" width="16" height="16" fill="#cfeaff"/>'});
+
+Object.assign(I,{
+dus:'<path d="M30 10h40v10" stroke="#8a94b8" stroke-width="6" fill="none"/><path d="M58 20h24l6 12H52z" fill="#7e89a8"/><g stroke="#58b4ea" stroke-width="4" stroke-linecap="round"><path d="M58 40l-6 16M70 40v18M82 40l6 16M62 64l-4 12M78 64l4 12"/></g><rect x="20" y="86" width="80" height="8" rx="3" fill="#b9c2dc"/>',
+kapali:'<rect x="30" y="6" width="60" height="90" rx="3" fill="#a0522d"/><rect x="36" y="12" width="48" height="36" rx="2" fill="#8b4513"/><rect x="36" y="54" width="48" height="36" rx="2" fill="#8b4513"/><circle cx="78" cy="52" r="4" fill="#ffd23f"/><path d="M92 40h18M100 32l10 8-10 8" stroke="#1d7f4e" stroke-width="5" fill="none"/>',
+catal:'<ellipse cx="60" cy="56" rx="30" ry="22" fill="#f7f9ff" stroke="#8a94b8" stroke-width="3"/><path d="M14 30v20M20 30v20M26 30v20M14 50h12M20 50v40" stroke="#555a7c" stroke-width="4" stroke-linecap="round"/><path d="M100 30c-8 0-8 22 0 22v38" stroke="#555a7c" stroke-width="5" fill="none" stroke-linecap="round"/>',
+bardak:'<path d="M38 24h44l-6 66H44z" fill="#cfeaff" stroke="#3a8ee6" stroke-width="3"/><path d="M42 50h36l-4 38H46z" fill="#58b4ea"/>',
+oda:'<rect x="10" y="60" width="50" height="30" rx="3" fill="#3a8ee6"/><rect x="66" y="20" width="44" height="70" rx="3" fill="#e8b46a"/><path d="M66 44h44M66 66h44" stroke="#a9652a" stroke-width="3"/><circle cx="88" cy="32" r="3" fill="#7d461a"/><circle cx="88" cy="55" r="3" fill="#7d461a"/><circle cx="88" cy="78" r="3" fill="#7d461a"/><rect x="18" y="44" width="16" height="16" fill="#e07b1a"/><rect x="36" y="48" width="14" height="12" fill="#2e8b57"/>',
+cop:'<rect x="8" y="30" width="32" height="60" rx="4" fill="#555a7c"/><rect x="44" y="30" width="32" height="60" rx="4" fill="#3a8ee6"/><rect x="80" y="30" width="32" height="60" rx="4" fill="#2e8b57"/><path d="M50 60l10-12 10 12M60 48v24" stroke="#fff" stroke-width="4" fill="none"/><path d="M6 26h36M42 26h36M78 26h36" stroke="#1b1f3b" stroke-width="5"/>',
+kafe:'<path d="M26 40h56v24c0 16-12 26-28 26S26 80 26 64z" fill="#fff" stroke="#8a94b8" stroke-width="3"/><path d="M82 48h8a10 10 0 0 1 0 20h-8" stroke="#8a94b8" stroke-width="4" fill="none"/><path d="M42 30c-4-6 4-10 0-18M56 30c-4-6 4-10 0-18M70 30c-4-6 4-10 0-18" stroke="#b9c2dc" stroke-width="3" fill="none"/>',
+konus:'<circle cx="32" cy="50" r="18" fill="#f1c19a"/><circle cx="88" cy="50" r="18" fill="#e9b48a"/><path d="M14 92c2-18 34-18 36 0zM70 92c2-18 34-18 36 0z" fill="#3a8ee6"/><path d="M44 18h36a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H60l-8 8v-8h-8a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6z" fill="#ffd23f"/>',
+saglik:'<rect x="36" y="4" width="48" height="92" rx="10" fill="#1b1f3b"/><rect x="41" y="14" width="38" height="66" rx="3" fill="#fff"/><path d="M54 30h12v12h12v12H66v12H54V54H42V42h12z" fill="#c2321f"/>',
+takvim:'<rect x="16" y="16" width="88" height="76" rx="6" fill="#fff" stroke="#8a94b8" stroke-width="3"/><rect x="16" y="16" width="88" height="20" rx="6" fill="#c2321f"/><g fill="#b9c2dc"><rect x="26" y="46" width="14" height="12"/><rect x="46" y="46" width="14" height="12"/><rect x="66" y="46" width="14" height="12"/><rect x="26" y="66" width="14" height="12"/><rect x="66" y="66" width="14" height="12"/></g><rect x="46" y="66" width="14" height="12" fill="#2e8b57"/>',
+kimlik:'<rect x="10" y="24" width="100" height="62" rx="8" fill="#e4e9f7" stroke="#2b6cb0" stroke-width="3"/><circle cx="36" cy="52" r="12" fill="#f1c19a"/><path d="M22 76c2-12 26-12 28 0z" fill="#3a8ee6"/><g stroke="#8a94b8" stroke-width="4"><path d="M60 44h38M60 56h30M60 68h38"/></g>',
+gorevli:'<circle cx="60" cy="34" r="16" fill="#f1c19a"/><path d="M42 24h36l-4-10H46z" fill="#2b6cb0"/><path d="M30 96c2-30 58-30 60 0z" fill="#2b6cb0"/><rect x="52" y="62" width="16" height="10" rx="2" fill="#ffd23f"/>',
+delik:'<rect x="30" y="6" width="60" height="90" rx="3" fill="#a0522d"/><circle cx="60" cy="34" r="8" fill="#1b1f3b"/><circle cx="60" cy="34" r="4" fill="#58b4ea"/><circle cx="78" cy="56" r="4" fill="#ffd23f"/><rect x="74" y="60" width="12" height="4" fill="#555a7c"/>',
+hayir:'<circle cx="60" cy="50" r="40" fill="#c2321f"/><rect x="30" y="42" width="60" height="16" rx="4" fill="#fff"/>'});
+const ikon=a=>`<div class="pics">${a.map(n=>`<svg viewBox="0 0 120 100" aria-hidden="true">${I[n]}</svg>`).join('')}</div>`;
+const YASAM=[
+{id:'el',kat:'Kişisel bakım',ad:'El yıkama',st:[['Musluğu aç, ellerini ıslat.',['musluk','eller']],['Sabunu al.',['sabun']],['Ellerini köpürt ve ov: avuçlar, el sırtları, parmak araları.',['eller','sabun'],20],['Ellerini suyla durula.',['musluk','eller']],['Musluğu kapat.',['musluk']],['Havluyla kurula.',['havlu','eller']]]},
+{id:'dis',kat:'Kişisel bakım',ad:'Diş fırçalama',not:'Üç fırçalama adımındaki sayaçlar toplam iki dakika eder. Diş hekimleri günde iki kez fırçalamayı önerir.',st:[['Fırçayı suyla ıslat.',['firca','musluk']],['Fırçaya az macun sür.',['macun','firca']],['Üst dişlerini fırçala.',['firca'],40],['Alt dişlerini fırçala.',['firca'],40],['Dişlerinin iç yüzünü ve üstünü fırçala.',['firca'],40],['Macunu tükür, fırçayı yıka, yerine koy.',['lavabo','firca']]]},
+{id:'sand',kat:'Evde',ad:'Peynirli sandviç',st:[['Ellerini yıka.',['musluk','eller']],['Tabağı masaya koy.',['tabak']],['İki dilim ekmek al, tabağa koy.',['ekmek','tabak']],['Peyniri bir dilimin üstüne koy.',['peynir','ekmek']],['İstersen domates ekle.',['domates','ekmek']],['Öteki dilimle kapat.',['ekmek']],['Masayı topla, artanları buzdolabına koy.',['tabak']]]},
+{id:'yol',kat:'Dışarıda',ad:'Karşıdan karşıya geçme',uzman:1,not:'Önce birlikte, el ele, sakin bir sokakta çalışın. Tek başına geçmesine siz karar verin.',st:[['Yaya geçidine git.',['gecit']],['Kaldırımın kenarında dur.',['gecit']],['Yaya ışığına bak. Kırmızıysa bekle.',['kirmizi']],['Işık yeşil olunca önce sola, sonra sağa, sonra yine sola bak.',['yesil','bak']],['Araç gelmiyorsa ya da durduysa yürüyerek geç. Koşma.',['gecit','yesil']]]},
+{id:'otobus',kat:'Dışarıda',ad:'Otobüse binme',not:'Kapı ve kart kuralları şehre göre değişir; kendi şehrinize göre birlikte konuşun.',st:[['Otobüs durağına git.',['durak']],['Gelen otobüsün numarasına bak. Senin otobüsün mü?',['otobus']],['Otobüs durunca ön kapıdan bin.',['otobus']],['Kartını okut.',['kart']],['Boş yere otur ya da tutamağa tutun.',['koltuk']],['İneceğin durak yaklaşınca düğmeye bas.',['dugme']],['Otobüs durunca arka kapıdan in.',['otobus']]]},
+{id:'hazir',kat:'Kişisel bakım',ad:'Okula hazırlanma',st:[['Pijamanı çıkar, katla, yerine koy.',['tisort','katli']],['Havaya bak: soğuksa kalın, sıcaksa ince giysi seç.',['tisort']],['Giyin: önce iç çamaşırı, sonra pantolon, sonra üst.',['tisort']],['Çoraplarını ve ayakkabılarını giy.',['corap','ayakkabi']],['Ders programına bak, çantanı hazırla.',['liste','canta']],['Kahvaltını yap, dişlerini fırçala.',['ekmek','firca']]]},
+{id:'yatak',kat:'Evde',ad:'Yatağını toplama',st:[['Yastığı kaldır, kenara koy.',['yatak']],['Çarşafı düzelt, gerginleştir.',['yatak']],['Yorganı yatağın üstüne düzgünce yay.',['yatak']],['Yastığı başucuna koy.',['yatak']],['Pijamanı katla, dolaba koy.',['katli']]]},
+{id:'bulasik',kat:'Evde',ad:'Bulaşık yıkama',st:[['Tabaktaki artıkları çöpe at.',['tabak']],['Musluğu aç; su ılık olsun, sıcak değil.',['musluk']],['Süngere biraz deterjan koy.',['sunger','sabun']],['Tabağı süngerle iki yüzünden sil.',['sunger','tabak']],['Tabağı suyla durula.',['musluk','tabak']],['Tabağı kurumaya koy, musluğu kapat.',['tabak','musluk']]]},
+{id:'camasir',kat:'Evde',ad:'Temiz çamaşırı katlama',st:[['Temiz çamaşırları masaya koy.',['katli']],['Çorapları eşleştir, birbirine kat.',['corap']],['Tişörtü masaya düz ser.',['tisort']],['Kollarını içe doğru kat.',['tisort']],['Tişörtü ortadan ikiye kat.',['katli']],['Katladıklarını dolaba yerleştir.',['katli']]]},
+{id:'market',kat:'Dışarıda',ad:'Listeyle market alışverişi',not:'Önce evde liste yazın; okuyamıyorsa listeye ürünlerin resmini yapıştırın. Para bölümündeki alıştırmalar ödeme adımına hazırlar.',st:[['Alışveriş listeni ve paranı al.',['liste','para']],['Markete girince bir sepet al.',['sepet']],['Listedeki ürünü raflarda bul.',['liste']],['Ürünü sepete koy, listede işaretle.',['sepet','liste']],['Hepsi bitince kasada sıraya gir.',['sepet']],['Ödemeyi yap.',['para']],['Para üstünü ve fişi al.',['para','fis']]]},
+{id:'ara',kat:'Güvenlik',ad:'Ailemi telefonla arama',not:'Rehberde aileyi "Anne", "Baba" gibi açık adla ve fotoğrafla kaydedin. Telefon yanında değilken de bulabilmesi için bir yakının numarasını ezberlemeyi ayrıca çalışın.',st:[['Telefonun kilidini aç.',['telefon']],['Rehbere dokun.',['telefon']],['"Anne" ya da "Baba" adını bul.',['ara']],['Yeşil düğmeye bas.',['ara']],['Açınca adını ve nerede olduğunu söyle.',['telefon','ev']],['Konuşma bitince kırmızı düğmeye bas.',['telefon']]]},
+{id:'acil',kat:'Güvenlik',ad:'Acil durumda 112',uzman:1,not:'112 yalnız gerçek acil durumda aranır; çalışırken numarayı gerçekten aramayın, telefon kapalıyken canlandırın. Adresini bir kartta yanında taşısın.',st:[['Sakin ol, derin nefes al.',['nefes']],['Telefondan 112 numarasını ara.',['n112']],['"Yardım lazım" de, ne olduğunu söyle.',['n112']],['Adresini ya da nerede olduğunu söyle.',['ev']],['Görevli söyleyene kadar telefonu kapatma.',['telefon']]]},
+{id:'dus',kat:'Kişisel bakım',ad:'Duş alma',not:'Mahremiyet bu becerinin parçası: banyo kapısı kapalı olur, giyinme banyoda ya da kendi odasında yapılır. Suyun sıcaklığını ilk zamanlar birlikte ayarlayın.',st:[['Banyoya gir, kapıyı kapat.',['kapali']],['Temiz giysilerini ve havlunu hazırla.',['katli','havlu']],['Suyu aç, elinle dene: ılık olsun.',['dus','eller']],['Saçını şampuanla yıka, durula.',['dus','sabun']],['Vücudunu sabunla yıka, durula.',['dus','sabun']],['Suyu kapat, havluyla kurulan.',['dus','havlu']],['Giyin, kirlileri sepete koy.',['tisort','sepet']]]},
+{id:'masa',kat:'Evde',ad:'Sofrayı kurma',st:[['Masayı silerek temizle.',['sunger']],['Herkes için birer tabak koy.',['tabak']],['Çatalı tabağın soluna, kaşık ve bıçağı sağına koy.',['catal']],['Her tabağın yanına bir bardak koy.',['bardak']],['Ekmeği ve suyu masanın ortasına koy.',['ekmek','bardak']],['"Sofra hazır!" diye seslen.',['konus']]]},
+{id:'oda',kat:'Evde',ad:'Odamı toplama',st:[['Yerdeki giysileri topla: kirliler sepete, temizler dolaba.',['tisort','sepet']],['Kitap ve defterlerini masana koy.',['liste']],['Oyuncak ve eşyaları kutusuna ya da çekmecesine koy.',['oda']],['Çöpleri çöp kutusuna at.',['cop']],['Yatağını topla.',['yatak']],['Odana bak: her şey yerinde mi?',['oda']]]},
+{id:'cop',kat:'Evde',ad:'Çöpü ayırma',not:'Geri dönüşüm kutularının renkleri belediyeye göre değişebilir; kendi sokağınızdaki kutulara birlikte bakın.',st:[['Çöpün ne olduğuna bak.',['cop']],['Kâğıt, plastik şişe ve cam: geri dönüşüm kutusuna.',['cop','bardak']],['Yemek artıkları: normal çöpe.',['cop','tabak']],['Pil: ayrı pil kutusuna, normal çöpe değil.',['cop']],['Dolan torbanın ağzını bağla, çöp konteynerine götür.',['cop']]]},
+{id:'kafe',kat:'Dışarıda',ad:'Kafede sipariş verme',st:[['Sıraya gir, sıranı bekle.',['konus']],['Menüye bak, ne istediğine karar ver.',['liste']],['Görevliye "Merhaba" de.',['konus']],['"Bir çay lütfen" gibi, ne istediğini söyle.',['konus','kafe']],['Fiyatı dinle, ödemeyi yap.',['para']],['Siparişini al, "Teşekkür ederim" de.',['kafe','konus']]]},
+{id:'randevu',kat:'Dışarıda',ad:'Doktor randevusu alma',not:'Randevu MHRS uygulamasından ya da 182 numarasından alınır; e-Devlet şifresi gerekir. Şifreyi yetişkin girer, genç adımları birlikte izler.',st:[['Kimliğini hazırla.',['kimlik']],['Telefondan MHRS uygulamasını aç ya da 182\'yi ara.',['saglik']],['Hangi bölüme gitmek istediğini söyle ya da seç.',['saglik']],['Gün ve saat seç.',['takvim']],['Randevu gününü ve saatini takvime yaz.',['takvim','liste']],['O gün kimliğinle zamanında hastanede ol.',['kimlik','takvim']]]},
+{id:'kayip',kat:'Güvenlik',ad:'Kaybolursam',uzman:1,not:'Yanında adı ve bir yakının telefonu yazan bir kart taşısın. Hangi kişilerden yardım istenebileceğini (polis, mağaza görevlisi, çocuklu bir aile) önceden birlikte konuşun.',st:[['Dur. Olduğun yerde kal, sakin ol.',['nefes']],['Telefonun varsa ailemi ara.',['ara']],['Telefonun yoksa bir görevliden ya da polisten yardım iste.',['gorevli']],['"Kayboldum, ailemi arar mısınız?" de, kartını göster.',['kimlik','konus']],['Yabancıyla bir yere gitme, arabasına binme.',['hayir']]]},
+{id:'kapiac',kat:'Güvenlik',ad:'Kapı çalınca',uzman:1,not:'Evde yalnızken kime kapı açılacağını ailece kararlaştırın ve bu listeyi kapının yanına asın.',st:[['Kapıyı hemen açma.',['kapali']],['"Kim o?" diye sor ya da delikten bak.',['delik']],['Tanıdığın biri mi? Evet ise açabilirsin.',['delik']],['Tanımadığın biriyse açma: "Annem şimdi gelemiyor" de.',['hayir']],['Ailemi arayıp haber ver.',['ara']]]}];
+const bugun=()=>{const d=new Date();return d.getDate()+'.'+(d.getMonth()+1)+'.'+d.getFullYear()};
+const yYuzde=b=>Math.round(b.st.filter((x,i)=>K['g:'+b.id+':'+i]===3).length/b.st.length*100);
+function yasam(){
+ ekran(`${geri('ana')}<h2>Günlük yaşam</h2><p>Bir beceri seç. Önce ekranla birlikte adım adım yap, sonra gerçekten yap.</p>
+ ${[...new Set(YASAM.map(b=>b.kat))].map(k=>`<h3 class="kat">${h(k)}</h3><div class="grid">${YASAM.filter(b=>b.kat===k).map(b=>`<button type="button" class="tile" data-b="${b.id}"><b>${h(b.ad)}</b><span>${b.st.length} adım${K['gh:'+b.id]?' · gerçekte yaptı: '+h(K['gh:'+b.id]):''}</span><div class="bar"><i style="width:${yYuzde(b)}%"></i></div></button>`).join('')}</div>`).join('')}
+ <div class="adult"><b>Yetişkin için:</b> Çubuk, son çalışmada "kendi başına" yapılan adımların oranını gösterir. MEB programlarındaki beceri analizi gibi: her adımı ayrı işaretleyin, zorlanılan adımı ayrıca çalışın.</div>`);
+ app.querySelectorAll('[data-b]').forEach(t=>t.onclick=()=>beceri(t.dataset.b));
+}
+function beceri(id){
+ const b=YASAM.find(x=>x.id===id);
+ ekran(`${geri('yasam')}<h2>${h(b.ad)}</h2><div class="grid">
+ <button type="button" class="tile big" id="bY"><b>Birlikte yap</b><span>Adımları tek tek izle ve yap</span></button>
+ <button type="button" class="tile" id="bS"><b>Sırala</b><span>Hangi adım önce gelir?</span></button></div>
+ <div class="card" style="margin-top:16px"><ol style="margin:0;padding-left:24px">${b.st.map((x,i)=>{const v=K['g:'+id+':'+i];return `<li>${h(x[0])} <small>${v===3?'· kendi başına':v===2?'· ipucuyla':v===1?'· yardımla':''}</small></li>`}).join('')}</ol>
+ ${b.not||b.uzman?`<div class="adult">${b.not?h(b.not):''}${b.uzman?' <small>Güvenlik adımları uzman onayı bekliyor.</small>':''}</div>`:''}</div>`);
+ document.getElementById('bY').onclick=()=>adim(id,0);
+ document.getElementById('bS').onclick=()=>sirala(id);
+}
+function adim(id,i){
+ const b=YASAM.find(x=>x.id===id),[t,pic,sn]=b.st[i],v=K['g:'+id+':'+i];
+ ekran(`${geri('b:'+id)}<h2>${h(b.ad)}</h2><div class="card">
+ <div class="dots">${b.st.map((x,j)=>`<i class="${j===i?'on':j<i?'done':''}"></i>`).join('')}</div>
+ <p class="sub">Adım ${i+1} / ${b.st.length}</p>${ikon(pic)}
+ <p class="step">${h(t)}</p>
+ <div class="row"><button type="button" class="btn" id="dn">Dinle</button>${sn?`<button type="button" class="btn alt" id="sy">${sn} saniye say</button>`:''}</div>
+ ${sn?'<div class="sayac" id="sc" aria-live="polite"></div>':''}
+ <div class="adult"><b>Yetişkin işaretler:</b> Bu adımı nasıl yaptı?<div class="rate">${[['3','Kendi başına'],['2','İpucuyla'],['1','Yardımla']].map(([k,x])=>`<button type="button" data-p="${k}" class="${v==k?'on':''}">${x}</button>`).join('')}</div></div>
+ <div class="row"><button type="button" class="btn alt" id="once" ${i?'':'disabled'}>‹ Önceki</button><button type="button" class="btn alt" id="sonra">${i<b.st.length-1?'Sonraki ›':'Bitir'}</button></div></div>`);
+ const ileri=()=>i<b.st.length-1?adim(id,i+1):bitti(id);
+ document.getElementById('dn').onclick=()=>soyle(t);gecikme(()=>soyle(t),300);
+ document.getElementById('once').onclick=()=>adim(id,i-1);
+ document.getElementById('sonra').onclick=ileri;
+ app.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>{K['g:'+id+':'+i]=+x.dataset.p;kaydet();ileri()});
+ const sy=document.getElementById('sy');
+ if(sy)sy.onclick=()=>{const n=sayfa,sc=document.getElementById('sc');let k=0;sy.disabled=true;
+  const tik=()=>{if(n!==sayfa)return;k++;sc.textContent=k;if(k%5===0||k<4)soyle(String(k),1);if(k<sn)setTimeout(tik,1000);else{sc.textContent='Tamam!';soyle('Tamam');sy.disabled=false}};tik()};
+}
+function bitti(id){
+ const b=YASAM.find(x=>x.id===id),n=b.st.filter((x,i)=>K['g:'+id+':'+i]===3).length;
+ ekran(`${geri('b:'+id)}<h2>${h(b.ad)}</h2><div class="card"><div class="say" style="font-size:44px">Bitti!</div>
+ <p class="sub">${b.st.length} adımın ${n} tanesini kendi başına yaptı.</p>
+ <div class="row"><button type="button" class="btn" id="gh">Bugün gerçekte de yaptı</button><button type="button" class="btn alt" id="dn">Becerilere dön</button></div>
+ <p class="msg" aria-live="polite">${K['gh:'+id]?'Son gerçek uygulama: '+h(K['gh:'+id]):''}</p>
+ <div class="adult"><b>Yetişkin için:</b> Ekranda öğrenmek yetmez; aynı gün gerçek lavaboda, mutfakta ya da sokakta birlikte yapın, sonra bu düğmeye basın.</div></div>`);
+ soyle('Bitti! Aferin.');
+ document.getElementById('gh').onclick=()=>{K['gh:'+id]=bugun();kaydet();app.querySelector('.msg').textContent='Kaydedildi: '+K['gh:'+id]};
+ document.getElementById('dn').onclick=yasam;
+}
+function sirala(id,dizi){
+ const b=YASAM.find(x=>x.id===id);
+ if(!dizi){dizi={sira:[],kar:b.st.map((x,i)=>i).sort(()=>Math.random()-.5)};if(dizi.kar.every((x,i)=>x===i))dizi.kar.reverse()}
+ const bekle=dizi.sira.length,bitdi=bekle===b.st.length;
+ ekran(`${geri('b:'+id)}<h2>${h(b.ad)}: sırala</h2><div class="card">
+ <p class="sub">${bitdi?'Hepsi doğru sırada!':`${bekle+1}. adım hangisi? Dokun.`}</p>
+ <ol class="sirali">${dizi.sira.map(i=>`<li>${h(b.st[i][0])}</li>`).join('')}</ol>
+ <div class="opts">${dizi.kar.filter(i=>!dizi.sira.includes(i)).map(i=>`<button type="button" class="opt txt" data-i="${i}">${ikon(b.st[i][1].slice(0,1))}${h(b.st[i][0])}</button>`).join('')}</div>
+ <p class="msg" aria-live="polite"></p>${bitdi?'<div class="row"><button type="button" class="btn" id="tk">Yeniden karıştır</button></div>':''}
+ <div class="adult"><b>Yetişkin için:</b> Okuyamıyorsa seçeneklere dokunmadan önce siz sesli okuyun.</div></div>`);
+ if(bitdi){soyle('Hepsi doğru sırada!');document.getElementById('tk').onclick=()=>sirala(id);return}
+ app.querySelectorAll('[data-i]').forEach(x=>x.onclick=()=>{const i=+x.dataset.i;
+  if(i===bekle){soyle(b.st[i][0]);sirala(id,{sira:dizi.sira.concat(i),kar:dizi.kar})}
+  else{app.querySelector(`[data-i="${bekle}"]`).classList.add('ip');app.querySelector('.msg').textContent='Önce parlayanı yaparız.';soyle(b.st[bekle][0])}});
+}
+
+/* ---------- okul dersleri ---------- */
+// {s:soru, o:seçenekler, d:doğru sıra, m:okuma metni (isteğe bağlı)}
+const OKUL={
+orta:{ad:'Ortaokul',alt:'5-8. sınıf · özel eğitim sınıfı, kaynaştırma',
+ not:'Hafif düzey ortaokul için ayrı bir MEB Türkçe, Matematik, Sosyal Bilgiler ya da Din Kültürü programı bulamadık; MEB ders çizelgesine göre dersler öğrencinin BEP\'ine (bireyselleştirilmiş eğitim programı) göre işlenir. Buradaki konular bu programın temel becerilerinden seçildi; hangi konunun çalışılacağına BEP ekibi karar verir.',
+ ders:[
+ {id:'tr',ad:'Türkçe',u:[
+  {ad:'Okuduğunu anlama',q:[
+   {m:'Elif sabah erkenden kalktı. Kahvaltıda peynir ve zeytin yedi. Sonra okul servisine bindi.',s:'Elif kahvaltıda ne yedi?',o:['Peynir ve zeytin','Simit ve çay','Çorba'],d:0},
+   {m:'Elif sabah erkenden kalktı. Kahvaltıda peynir ve zeytin yedi. Sonra okul servisine bindi.',s:'Elif okula neyle gitti?',o:['Yürüyerek','Servisle','Bisikletle'],d:1},
+   {m:'Ali parkta topunu kaybetti. Çok üzüldü. Arkadaşı Can topu ağacın altında buldu ve Ali\'ye verdi.',s:'Topu kim buldu?',o:['Ali','Öğretmen','Can'],d:2},
+   {m:'Ali parkta topunu kaybetti. Çok üzüldü. Arkadaşı Can topu ağacın altında buldu ve Ali\'ye verdi.',s:'Ali topunu kaybedince ne hissetti?',o:['Üzüldü','Güldü','Uyudu'],d:0}]},
+  {ad:'Sözcük bilgisi',q:[
+   {s:'"Büyük" sözcüğünün zıt anlamlısı hangisi?',o:['Uzun','Küçük','Geniş'],d:1},
+   {s:'"Hızlı" sözcüğünün zıt anlamlısı hangisi?',o:['Yavaş','Çabuk','Güçlü'],d:0},
+   {s:'"Okul" sözcüğüyle aynı anlamdaki sözcük hangisi?',o:['Ev','Mektep','Bahçe'],d:1},
+   {s:'Hangisi bir meslektir?',o:['Masa','Elma','Doktor'],d:2}]},
+  {ad:'Yazım ve noktalama',q:[
+   {s:'Hangisi doğru yazılmış?',o:['ankara güzel bir şehir.','Ankara güzel bir şehir.','Ankara Güzel bir şehir.'],d:1},
+   {s:'"Saat kaç ___" cümlesinin sonuna ne gelir?',o:['Nokta (.)','Soru işareti (?)','Virgül (,)'],d:1},
+   {s:'Kişi adları nasıl yazılır?',o:['Büyük harfle başlar','Hep küçük harfle','Hep büyük harfle'],d:0},
+   {s:'"Ben de geliyorum." cümlesinde "de" nasıl yazılır?',o:['Bitişik: "Bende"','Ayrı: "Ben de"','"Ben-de"'],d:1}]},
+  {ad:'Konuşma ve dinleme',q:[
+   {s:'Biriyle konuşurken ne yaparız?',o:['Başka yere bakarız','Yüzüne bakarız','Sözünü keseriz'],d:1},
+   {s:'Arkadaşın konuşurken sen ne yaparsın?',o:['Sözü bitene kadar dinlerim','Bağırırım','Telefona bakarım'],d:0},
+   {s:'Sınıfta söz almak için ne yaparız?',o:['Bağırırız','Parmak kaldırırız','Kalkıp gideriz'],d:1},
+   {s:'Bir şeyi anlamadığında öğretmenine ne dersin?',o:['Hiçbir şey demem','"Anlamadım, tekrar anlatır mısınız?"','"Sıkıldım."'],d:1}]}]},
+ {id:'mat',ad:'Matematik',u:[
+  {ad:'Sayılar',q:[
+   {s:'Hangisi en büyük sayı?',o:['47','74','70'],d:1},
+   {s:'39\'dan sonra hangi sayı gelir?',o:['30','40','38'],d:1},
+   {s:'"Yüz yirmi beş" nasıl yazılır?',o:['125','1025','152'],d:0},
+   {s:'Hangisi çift sayıdır?',o:['13','27','18'],d:2}]},
+  {ad:'Toplama ve çıkarma',q:[
+   {s:'25 + 10 = ?',o:['35','15','25'],d:0},
+   {s:'48 - 8 = ?',o:['50','40','46'],d:1},
+   {s:'Elimde 12 kalem var, 5 tane daha aldım. Kaç kalemim oldu?',o:['7','17','15'],d:1},
+   {s:'20 lira param vardı, 8 liraya ekmek aldım. Kaç liram kaldı?',o:['12','28','10'],d:0}]},
+  {ad:'Çarpma ve bölme',q:[
+   {s:'3 × 4 = ?',o:['7','12','10'],d:1},
+   {s:'Bir kutuda 5 elma var. 2 kutuda kaç elma vardır?',o:['10','7','25'],d:0},
+   {s:'10 şekeri 2 arkadaşa eşit paylaştırdım. Her birine kaç şeker düştü?',o:['8','5','20'],d:1},
+   {s:'Hangisi 2\'nin katıdır?',o:['9','15','14'],d:2}]},
+  {ad:'Kesirler',q:[
+   {s:'Bir ekmeği ikiye eşit böldüm. Bir parçası ekmeğin ne kadarı?',o:['Yarısı','Çeyreği','Tamamı'],d:0},
+   {s:'Bir pizzayı 4 eşit parçaya böldüm. Bir parça nedir?',o:['Yarım','Çeyrek','Bütün'],d:1},
+   {s:'Hangisi daha büyük?',o:['Yarım ekmek','Çeyrek ekmek','İkisi aynı'],d:0}]},
+  {ad:'Ölçme: saat ve uzunluk',q:[
+   {s:'Bir saat kaç dakikadır?',o:['30','60','100'],d:1},
+   {s:'Bir gün kaç saattir?',o:['12','24','7'],d:1},
+   {s:'Bir metre kaç santimetredir?',o:['10','100','1000'],d:1},
+   {s:'Saatin büyük kolu 12\'de, küçük kolu 3\'te. Saat kaç?',o:['12.15','3.00','3.12'],d:1}]},
+  {ad:'Geometri',q:[
+   {s:'Üç kenarı olan şekil hangisi?',o:['Kare','Üçgen','Daire'],d:1},
+   {s:'Dört kenarı eşit olan şekil hangisi?',o:['Kare','Üçgen','Daire'],d:0},
+   {s:'Top hangi şekle benzer?',o:['Küp','Küre','Silindir'],d:1}]}]},
+ {id:'sos',ad:'Sosyal Bilgiler',u:[
+  {ad:'Ben, ailem ve okulum',q:[
+   {s:'Okulda bir sorun yaşadığında kime söylersin?',o:['Öğretmenime','Kimseye','Yabancı birine'],d:0},
+   {s:'Hangisi bir aile görevidir?',o:['Odamı toplamak','Okula gitmemek','Bağırmak'],d:0},
+   {s:'Sınıf kuralları ne işe yarar?',o:['Herkes rahat ve güvenli olsun diye','Ceza vermek için','Hiçbir işe yaramaz'],d:0}]},
+  {ad:'Haklarım ve sorumluluklarım',q:[
+   {s:'Hangisi her çocuğun hakkıdır?',o:['Eğitim almak','Her gün geç yatmak','Kurallara uymamak'],d:0},
+   {s:'Hangisi bir sorumluluktur?',o:['Ödevini yapmak','Oyun oynamak','Uyumak'],d:0},
+   {s:'Sınıf başkanını nasıl seçeriz?',o:['Oy vererek','Kavga ederek','En uzun boylu olan olur'],d:0}]},
+  {ad:'Ülkemiz Türkiye',q:[
+   {s:'Türkiye\'nin başkenti neresidir?',o:['İstanbul','Ankara','İzmir'],d:1},
+   {s:'Türkiye Cumhuriyeti\'nin kurucusu kimdir?',o:['Mustafa Kemal Atatürk','Fatih Sultan Mehmet','Mimar Sinan'],d:0},
+   {s:'Bayrağımızın renkleri nedir?',o:['Mavi ve beyaz','Kırmızı ve beyaz','Yeşil ve sarı'],d:1},
+   {s:'29 Ekim hangi bayramdır?',o:['Cumhuriyet Bayramı','Çocuk Bayramı','Zafer Bayramı'],d:0}]},
+  {ad:'Meslekler ve ekonomi',q:[
+   {s:'Ekmeği kim yapar?',o:['Fırıncı','Doktor','Polis'],d:0},
+   {s:'Hastalandığımızda kime gideriz?',o:['Berbere','Doktora','Marangoza'],d:1},
+   {s:'Paramızı nasıl harcamalıyız?',o:['Önce ihtiyaçlarımıza','Hepsini şekere','Hiç harcamamalıyız'],d:0},
+   {s:'Hangisi tasarruftur?',o:['Boşta kalan ışığı kapatmak','Musluğu açık bırakmak','Yemeği çöpe atmak'],d:0}]}]},
+ {id:'din',ad:'Din Kültürü',u:[
+  {ad:'Güzel ahlak',q:[
+   {s:'Hangisi güzel bir davranıştır?',o:['Yalan söylemek','Doğru söylemek','Kıskanmak'],d:1},
+   {s:'Bir yaşlı otobüse bindi, yer yok. Ne yaparsın?',o:['Yerimi veririm','Görmezden gelirim','Gülerim'],d:0},
+   {s:'Komşumuza nasıl davranırız?',o:['Saygıyla ve yardımseverce','Gürültü yaparak','Selam vermeden'],d:0},
+   {s:'Birinin eşyasını izinsiz almak doğru mu?',o:['Evet','Hayır','Bazen'],d:1}]},
+  {ad:'Bayramlarımız',q:[
+   {s:'Ramazan ayının sonunda hangi bayram kutlanır?',o:['Ramazan Bayramı','Kurban Bayramı','Cumhuriyet Bayramı'],d:0},
+   {s:'Bayramda ne yaparız?',o:['Büyüklerimizi ziyaret ederiz','Kimseyle konuşmayız','Kavga ederiz'],d:0},
+   {s:'Bayramda büyüklerimizle karşılaşınca ne yaparız?',o:['Bayramlarını kutlarız','Arkamızı döneriz','Bağırırız'],d:0}]},
+  {ad:'Temel bilgiler',q:[
+   {s:'Müslümanların kutsal kitabı hangisidir?',o:['Kur\'an-ı Kerim','Sözlük','Atlas'],d:0},
+   {s:'İslam dininin peygamberi kimdir?',o:['Hz. Muhammed','Mevlana','Yunus Emre'],d:0},
+   {s:'Ramazan ayında tutulan ibadet hangisidir?',o:['Oruç','Kurban','Hac'],d:0}]},
+  {ad:'Paylaşma ve yardımlaşma',q:[
+   {s:'Arkadaşının kalemi yok. Ne yaparsın?',o:['Kalemimi ödünç veririm','Gülerim','Saklarım'],d:0},
+   {s:'Hangisi yardımlaşmadır?',o:['Annemle sofrayı kurmak','Kardeşimin oyuncağını kırmak','Yalnız yemek'],d:0},
+   {s:'Teşekkür etmek neden güzeldir?',o:['Karşımızdakini mutlu eder','Zaman kaybıdır','Gereksizdir'],d:0}]}]}]},
+meslek:{ad:'Özel eğitim meslek okulu',alt:'9-12. sınıf · hafif düzey',
+ not:'Konu başlıkları MEB\'in "Özel Eğitim Meslek Okulu" hafif düzey Türkçe, Matematik, Sosyal Hayat ve Din Kültürü ve Ahlak Bilgisi (2025) öğretim programlarındaki öğrenme alanlarıdır. Din Kültürü\'nde programın 10 öğrenme alanının hepsi var. Sorular bu alanlardan örnektir; programın tamamı değildir.',
+ ders:[
+ {id:'tr',ad:'Türkçe',u:[
+  {ad:'Okuma',q:[
+   {m:'DUYURU: Okulumuzun yemekhanesi pazartesi günü bakım nedeniyle kapalı olacaktır. Öğrencilerimiz yanlarında yemek getirebilir.',s:'Yemekhane hangi gün kapalı?',o:['Pazartesi','Cuma','Her gün'],d:0},
+   {m:'DUYURU: Okulumuzun yemekhanesi pazartesi günü bakım nedeniyle kapalı olacaktır. Öğrencilerimiz yanlarında yemek getirebilir.',s:'Yemekhane neden kapalı?',o:['Tatil olduğu için','Bakım yapılacağı için','Yemek bittiği için'],d:1},
+   {m:'Zeynep bir pastanede çalışıyor. Her sabah saat sekizde işe gidiyor. En çok kurabiye yapmayı seviyor.',s:'Zeynep nerede çalışıyor?',o:['Hastanede','Pastanede','Okulda'],d:1},
+   {m:'Zeynep bir pastanede çalışıyor. Her sabah saat sekizde işe gidiyor. En çok kurabiye yapmayı seviyor.',s:'Metnin konusu nedir?',o:['Zeynep\'in işi','Bir futbol maçı','Bir yolculuk'],d:0}]},
+  {ad:'Yazma',q:[
+   {s:'Bir forma adını yazarken nereye yazarsın?',o:['"Ad Soyad" kutusuna','"Tarih" kutusuna','Herhangi bir yere'],d:0},
+   {s:'Hangisi doğru yazılmış bir tarih?',o:['21.12.2026','21122026','yirmi bir'],d:0},
+   {s:'Cümle nasıl başlar?',o:['Büyük harfle','Küçük harfle','Rakamla'],d:0}]},
+  {ad:'Konuşma',q:[
+   {s:'Biriyle ilk kez tanışınca ne dersin?',o:['"Memnun oldum, benim adım …"','"Sen kimsin?"','Hiçbir şey'],d:0},
+   {s:'Telefonu açınca ne dersin?',o:['"Alo, buyurun."','Hemen kapatırım','"Ne var?"'],d:0},
+   {s:'Bir hata yaptığında ne dersin?',o:['"Özür dilerim."','"Bana ne."','Kaçarım'],d:0}]},
+  {ad:'Dinleme ve izleme',q:[
+   {s:'Bir talimatı dinlerken ne yaparsın?',o:['Dikkatle dinler, anlamadığımı sorarım','Başka şeyle uğraşırım','Dinlemem'],d:0},
+   {s:'Haberleri izledin. Neyi anlatırsın?',o:['Ne olduğunu, nerede olduğunu','Sadece rengini','Hiçbir şey'],d:0},
+   {s:'Bir film izlerken salonda nasıl davranırız?',o:['Sessiz otururuz','Yüksek sesle konuşuruz','Telefonla konuşuruz'],d:0}]},
+  {ad:'İşlevsel dil becerileri',q:[
+   {m:'SÜT · Üretim: 10.12.2026 · Son kullanma: 18.12.2026',s:'Bugün 21.12.2026. Bu süt içilebilir mi?',o:['Evet','Hayır, son kullanma tarihi geçmiş','Bilinmez'],d:1},
+   {m:'DİKKAT! ISLAK ZEMİN',s:'Bu uyarıyı görünce ne yaparsın?',o:['Koşarım','Dikkatli ve yavaş yürürüm','Yere otururum'],d:1},
+   {s:'İş yerinde izin almak için ne yaparsın?',o:['Amirime önceden haber veririm','Haber vermeden çıkarım','İşi bırakırım'],d:0},
+   {s:'Alışveriş listesine ne yazılır?',o:['Almam gereken ürünler','Arkadaşlarımın adları','Şarkı sözleri'],d:0}]}]},
+ {id:'mat',ad:'Matematik',u:[
+  {ad:'Sayılar ve işlemler',q:[
+   {s:'250 + 100 = ?',o:['350','150','260'],d:0},
+   {s:'500 - 200 = ?',o:['700','300','200'],d:1},
+   {s:'Hangisi en küçük?',o:['301','130','310'],d:1},
+   {s:'4 × 25 = ?',o:['100','29','75'],d:0}]},
+  {ad:'Geometri',q:[
+   {s:'Kutu (koli) hangi şekle benzer?',o:['Küp / dikdörtgen prizma','Küre','Üçgen'],d:0},
+   {s:'Konserve kutusu hangi şekle benzer?',o:['Küp','Silindir','Koni'],d:1},
+   {s:'Dikdörtgenin kaç köşesi vardır?',o:['3','4','5'],d:1}]},
+  {ad:'Ölçme',q:[
+   {s:'Bir kilogram kaç gramdır?',o:['100','1000','10'],d:1},
+   {s:'Mesai 09.00\'da başlıyor, 17.00\'de bitiyor. Kaç saat?',o:['6','8','9'],d:1},
+   {s:'Bir hafta kaç gündür?',o:['5','7','10'],d:1},
+   {s:'Bir litre süt, yarım litre sütten …',o:['Daha fazladır','Daha azdır','Aynıdır'],d:0}]},
+  {ad:'Veri işleme',q:[
+   {m:'Haftalık satış: Pazartesi 10 · Salı 15 · Çarşamba 8',s:'En çok satış hangi gün?',o:['Pazartesi','Salı','Çarşamba'],d:1},
+   {m:'Haftalık satış: Pazartesi 10 · Salı 15 · Çarşamba 8',s:'Üç günde toplam kaç satış var?',o:['33','25','23'],d:0},
+   {m:'Sınıfın en sevdiği meyve: Elma 6 kişi · Muz 4 kişi',s:'Elmayı seçen kaç kişi?',o:['4','6','10'],d:1}]},
+  {ad:'İşlevsel matematik: bütçe',q:[
+   {s:'Ayda 1000 lira harçlığım var. 300 lirası yol parası. Ne kadarı kalır?',o:['700','1300','300'],d:0},
+   {s:'Bir tişört 200, bir pantolon 300 lira. İkisi kaç lira?',o:['500','100','600'],d:0},
+   {s:'Ürün 80 lira, 100 lira verdim. Para üstü kaç lira?',o:['20','180','80'],d:0},
+   {s:'Hangisi önce ödenmeli?',o:['Fatura ve kira','Yeni oyun','Hediye'],d:0}]}]},
+ {id:'sos',ad:'Sosyal Hayat',u:[
+  {ad:'Toplumsal yaşam becerileri',q:[
+   {s:'Bankamatikten para çekerken şifreni kime söylersin?',o:['Kimseye','Yanımdaki yabancıya','Herkese'],d:0},
+   {s:'Toplu taşımada yaşlı biri ayakta kaldı. Ne yaparsın?',o:['Yerimi veririm','Uyur gibi yaparım','Gülerim'],d:0},
+   {s:'Bir resmi kurumda sıra varsa ne yaparsın?',o:['Sıra numarası alıp beklerim','Öne geçerim','Giderim'],d:0}]},
+  {ad:'Duygu ve davranış yönetimi',q:[
+   {s:'Çok sinirlendiğinde ne yapabilirsin?',o:['Derin nefes alıp sakinleşirim','Bir şeyi kırarım','Bağırırım'],d:0},
+   {s:'Bir arkadaşın davetini reddetti. Ne yaparsın?',o:['Saygı duyarım, başka zaman sorarım','Kızarım','Ona kötü söz söylerim'],d:0},
+   {s:'Üzgün olduğunda ne yapabilirsin?',o:['Güvendiğim birine anlatırım','Kimseye söylemem','Yemek yemem'],d:0}]},
+  {ad:'Kendini ve haklarını koruma',uzman:1,q:[
+   {s:'Biri vücudunun özel bölgelerine dokunmak isterse ne yaparsın?',o:['"Hayır" der, güvendiğim bir büyüğe anlatırım','Sessiz kalırım','Sır olarak saklarım'],d:0},
+   {s:'İnternette tanımadığın biri fotoğrafını isterse?',o:['Göndermem ve aileme söylerim','Hemen gönderirim','Adresimi de veririm'],d:0},
+   {s:'Biri seni zorla çalıştırıp parasını vermiyorsa bu nedir?',o:['İstismar, bir büyüğe söylerim','Normaldir','Benim suçumdur'],d:0}]},
+  {ad:'Güvenli hayat',uzman:1,q:[
+   {s:'Deprem sırasında evdeysen ne yaparsın?',o:['Çök, kapan, tutun','Merdivenden koşarım','Pencereye giderim'],d:0},
+   {s:'Yangın görünce hangi numarayı ararız?',o:['112','182','Hiçbirini'],d:0},
+   {s:'Prizle oynamak güvenli mi?',o:['Hayır, tehlikelidir','Evet','Bazen'],d:0}]},
+  {ad:'Sağlıklı hayat',q:[
+   {s:'Hangisi sağlıklı bir besindir?',o:['Meyve ve sebze','Sadece cips','Sadece gazlı içecek'],d:0},
+   {s:'İlacı ne zaman içeriz?',o:['Doktorun söylediği gibi','İstediğim kadar','Arkadaşım söyleyince'],d:0},
+   {s:'Günde kaç kez diş fırçalamalıyız?',o:['En az iki kez','Haftada bir','Hiç'],d:0}]},
+  {ad:'Ülkemiz ve yaşadığımız yer',q:[
+   {s:'Türkiye\'nin başkenti neresidir?',o:['Ankara','İstanbul','Bursa'],d:0},
+   {s:'Türkiye\'nin kaç tarafı denizlerle çevrilidir?',o:['Üç','Bir','Dört'],d:0},
+   {s:'Yaşadığın ilin yönetiminden kim sorumludur?',o:['Vali','Muhtar','Öğretmen'],d:0}]},
+  {ad:'Bilinçli üretim ve tüketim',q:[
+   {s:'Satın aldığın ürün bozuk çıktı. Ne yaparsın?',o:['Fişimle mağazaya götürürüm','Atarım','Hiçbir şey yapmam'],d:0},
+   {s:'Fişi neden saklarız?',o:['Değişim ve iade için','Hiçbir işe yaramaz','Süs için'],d:0},
+   {s:'Hangisi bilinçli tüketimdir?',o:['İhtiyacım kadar almak','Her şeyi almak','İndirim var diye gereksizi almak'],d:0}]},
+  {ad:'Serbest zaman',q:[
+   {s:'Boş zamanında hangisini yapabilirsin?',o:['Spor, müzik, resim','Hiçbir şey','Sadece uyumak'],d:0},
+   {s:'Kütüphaneden kitap almak için ne gerekir?',o:['Üye kartı','Para','Hiçbir şey'],d:0},
+   {s:'Arkadaşlarınla sinemaya gitmeden önce ne yaparsın?',o:['Ailene haber veririm','Kimseye söylemem','Gece giderim'],d:0}]}]},
+ {id:'din',ad:'Din Kültürü',u:[
+  {ad:'Günlük hayatta dinî ifadeler',q:[
+   {s:'Biriyle karşılaşınca ne deriz?',o:['Selamünaleyküm / Merhaba','Hiçbir şey','Git buradan'],d:0},
+   {s:'"Selamünaleyküm" diyene ne cevap verilir?',o:['Aleykümselam','Güle güle','Afiyet olsun'],d:0},
+   {s:'Yemeğe başlarken söylenen "Bismillah" ne demektir?',o:['Allah\'ın adıyla','Teşekkürler','Hoşça kal'],d:0}]},
+  {ad:'İslam\'da temizlik',q:[
+   {s:'Temizlik neden önemlidir?',o:['Sağlığımız ve ibadet için','Önemli değildir','Sadece bayramda gerekir'],d:0},
+   {s:'Namazdan önce alınan temizlik hangisidir?',o:['Abdest','Oruç','Zekât'],d:0},
+   {s:'Hangisi temizlik alışkanlığıdır?',o:['Yemekten önce el yıkamak','Kirli giysiyle gezmek','Dişleri fırçalamamak'],d:0}]},
+  {ad:'İbadet ve ibadet yerleri',q:[
+   {s:'Müslümanların ibadet yeri hangisidir?',o:['Cami','Kütüphane','Market'],d:0},
+   {s:'Ramazan ayında tutulan ibadet hangisidir?',o:['Oruç','Kurban','Hac'],d:0},
+   {s:'Camiye girerken nasıl davranırız?',o:['Ayakkabıyı çıkarır, sessiz oluruz','Koşarız','Bağırırız'],d:0}]},
+  {ad:'Güzel davranışlar',q:[
+   {s:'Hangisi dürüstlüktür?',o:['Sözünde durmak','Kopya çekmek','Yalan söylemek'],d:0},
+   {s:'Suyu neden israf etmemeliyiz?',o:['Su değerli bir nimettir','Su hiç bitmez','Önemli değil'],d:0},
+   {s:'Hangisi tasarruftur?',o:['Paramı ihtiyacıma göre harcamak','Her şeyi almak','Yemeği çöpe atmak'],d:0}]},
+  {ad:'Millî ve manevi değerler',q:[
+   {s:'Bayrağımıza nasıl davranırız?',o:['Saygıyla, yere değdirmeden','Oyuncak gibi','Umursamadan'],d:0},
+   {s:'Vatanı için hayatını kaybeden kişiye ne denir?',o:['Şehit','Gazi','Öğretmen'],d:0},
+   {s:'Kurban Bayramı\'nda ne yapılır?',o:['Kurban kesilip paylaşılır','Oruç tutulur','Hiçbir şey'],d:0}]},
+  {ad:'Toplumsal görevlerimiz',q:[
+   {s:'Anne babamıza nasıl davranırız?',o:['Saygı ve sevgiyle','Kaba','İlgisiz'],d:0},
+   {s:'Hasta bir komşumuz için ne yapabiliriz?',o:['Ziyaret eder, yardım ederiz','Görmezden geliriz','Gürültü yaparız'],d:0},
+   {s:'Bayramlarda neden akrabaları ziyaret ederiz?',o:['Sevgi ve saygıyı göstermek için','Hediye almak için','Hiçbir neden yok'],d:0}]},
+  {ad:'İş ahlakı',q:[
+   {s:'Müşteri yanlışlıkla fazla para verdi. Ne yaparsın?',o:['Fazlasını geri veririm','Saklarım','Harcarım'],d:0},
+   {s:'İşe geç kalacaksan ne yaparsın?',o:['Önceden haber veririm','Hiç gitmem','Söylemem'],d:0},
+   {s:'İş yerindeki malzemeyi nasıl kullanırız?',o:['Özenle, israf etmeden','Evime götürerek','Kırarak'],d:0}]}]}]}};
+
+/* ---------- ek sorular: anahtar = okul:ders:konu sırası ---------- */
+const EK={
+'orta:tr:0':[
+ {m:'Mert pazar günü babasıyla balık tutmaya gitti. Hava çok güzeldi. Üç balık tuttular ve akşam yemeğinde pişirdiler.',s:'Mert kiminle balık tutmaya gitti?',o:['Annesiyle','Babasıyla','Arkadaşıyla'],d:1},
+ {m:'Mert pazar günü babasıyla balık tutmaya gitti. Hava çok güzeldi. Üç balık tuttular ve akşam yemeğinde pişirdiler.',s:'Kaç balık tuttular?',o:['Bir','İki','Üç'],d:2},
+ {m:'Mert pazar günü babasıyla balık tutmaya gitti. Hava çok güzeldi. Üç balık tuttular ve akşam yemeğinde pişirdiler.',s:'Bu olay hangi gün oldu?',o:['Pazar','Pazartesi','Cuma'],d:0},
+ {m:'Kış geldi. Kar yağdı. Çocuklar bahçede kardan adam yaptı. Kardan adama havuçtan bir burun taktılar.',s:'Metin hangi mevsimi anlatıyor?',o:['Yaz','Kış','İlkbahar'],d:1},
+ {m:'Kış geldi. Kar yağdı. Çocuklar bahçede kardan adam yaptı. Kardan adama havuçtan bir burun taktılar.',s:'Kardan adamın burnu hangi yiyecekten yapıldı?',o:['Havuçtan','Patatesten','Elmadan'],d:0}],
+'orta:tr:1':[
+ {s:'"Sıcak" sözcüğünün zıt anlamlısı hangisi?',o:['Soğuk','Ilık','Güneşli'],d:0},
+ {s:'"Açık" sözcüğünün zıt anlamlısı hangisi?',o:['Geniş','Kapalı','Büyük'],d:1},
+ {s:'"Kırmızı, mavi, sarı" sözcükleri neyi anlatır?',o:['Renkleri','Meyveleri','Hayvanları'],d:0},
+ {s:'Hangisi bir hayvandır?',o:['Kalem','Kedi','Kapı'],d:1},
+ {s:'"Mutlu" sözcüğüyle en yakın anlamlı sözcük hangisi?',o:['Sevinçli','Üzgün','Kızgın'],d:0}],
+'orta:tr:2':[
+ {s:'Şehir adları nasıl yazılır?',o:['Büyük harfle başlar','Küçük harfle başlar','Rakamla yazılır'],d:0},
+ {s:'"Bugün hava çok güzel ___" cümlesinin sonuna ne gelir?',o:['Soru işareti (?)','Nokta (.)','Hiçbir şey'],d:1},
+ {s:'"Eyvah, düştüm ___" cümlesinin sonuna ne gelir?',o:['Ünlem (!)','Soru işareti (?)','Virgül (,)'],d:0},
+ {s:'Hangisi doğru yazılmış?',o:['Elma, armut ve muz aldım.','Elma armut, ve muz aldım.','elma, armut ve muz aldım.'],d:0}],
+'orta:tr:3':[
+ {s:'Biri sana bir şey verdiğinde ne dersin?',o:['"Teşekkür ederim."','Hiçbir şey','"Bu kadar mı?"'],d:0},
+ {s:'Telefonda konuşurken sesin nasıl olmalı?',o:['Çok yüksek','Duyulacak kadar, sakin','Fısıltı'],d:1},
+ {s:'Arkadaşına bir şey sormak istiyorsun. Nasıl başlarsın?',o:['"Bakar mısın, bir şey sorabilir miyim?"','Kolundan çekerim','Bağırırım'],d:0},
+ {s:'Öğretmen konuşurken ne yaparız?',o:['Dinleriz','Arkadaşımızla konuşuruz','Uyuruz'],d:0}],
+'orta:mat:0':[
+ {s:'Hangisi en küçük sayı?',o:['62','26','60'],d:1},
+ {s:'99\'dan sonra hangi sayı gelir?',o:['90','100','98'],d:1},
+ {s:'Onar sayalım: 10, 20, 30, …',o:['31','40','50'],d:1},
+ {s:'Hangisi tek sayıdır?',o:['14','20','15'],d:2},
+ {s:'"Altmış yedi" nasıl yazılır?',o:['67','76','607'],d:0}],
+'orta:mat:1':[
+ {s:'36 + 4 = ?',o:['40','32','30'],d:0},
+ {s:'100 - 50 = ?',o:['150','50','40'],d:1},
+ {s:'Sınıfta 14 kız, 12 erkek var. Toplam kaç öğrenci var?',o:['26','24','2'],d:0},
+ {s:'Tabakta 9 kurabiye vardı, 4\'ünü yedim. Kaç kurabiye kaldı?',o:['13','5','4'],d:1}],
+'orta:mat:2':[
+ {s:'5 × 2 = ?',o:['7','10','52'],d:1},
+ {s:'Bir haftada 7 gün var. 2 haftada kaç gün var?',o:['9','14','21'],d:1},
+ {s:'12 elmayı 3 tabağa eşit koydum. Her tabakta kaç elma var?',o:['4','3','9'],d:0},
+ {s:'6 × 10 = ?',o:['16','60','61'],d:1}],
+'orta:mat:3':[
+ {s:'Bir saatin yarısı kaç dakikadır?',o:['30','15','60'],d:0},
+ {s:'Bir elmayı iki kişi eşit paylaşırsa, her biri ne kadar alır?',o:['Yarım elma','Bir elma','Çeyrek elma'],d:0},
+ {s:'Çeyrek saat kaç dakikadır?',o:['15','30','45'],d:0}],
+'orta:mat:4':[
+ {s:'Bir yıl kaç aydır?',o:['10','12','7'],d:1},
+ {s:'Hangisi daha uzun?',o:['1 metre','50 santimetre','İkisi aynı'],d:0},
+ {s:'Saat 3.00\'te başlayan film 2 saat sürdü. Kaçta bitti?',o:['4.00','5.00','6.00'],d:1},
+ {s:'Hangisi uzunluk ölçmek için kullanılır?',o:['Cetvel','Terazi','Saat'],d:0}],
+'orta:mat:5':[
+ {s:'Hiç köşesi olmayan şekil hangisi?',o:['Kare','Üçgen','Daire'],d:2},
+ {s:'Kapı hangi şekle benzer?',o:['Dikdörtgen','Daire','Üçgen'],d:0},
+ {s:'Zar hangi şekle benzer?',o:['Küp','Küre','Koni'],d:0},
+ {s:'Dondurma külahı hangi şekle benzer?',o:['Silindir','Koni','Küp'],d:1}],
+'orta:sos:0':[
+ {s:'Okulda en çok kimden yardım alırız?',o:['Öğretmenimizden','Kimseden','Yabancılardan'],d:0},
+ {s:'Hangisi okul kuralıdır?',o:['Derse zamanında girmek','Koridorda koşmak','Sırayı kırmak'],d:0},
+ {s:'Ailemizde birinin doğum günü. Ne yapabiliriz?',o:['Kutlarız','Unuturuz','Kızarız'],d:0}],
+'orta:sos:1':[
+ {s:'Hangisi bir haktır?',o:['Sağlıklı yaşamak','Başkasına vurmak','Ödevi yapmamak'],d:0},
+ {s:'Çevremizi temiz tutmak bir … dır.',o:['Sorumluluk','Oyun','Ceza'],d:0},
+ {s:'Bir karar verirken herkesin fikrini almak neyi gösterir?',o:['Demokrasiyi','Kavgayı','Korkuyu'],d:0}],
+'orta:sos:2':[
+ {s:'23 Nisan hangi bayramdır?',o:['Ulusal Egemenlik ve Çocuk Bayramı','Cumhuriyet Bayramı','Zafer Bayramı'],d:0},
+ {s:'İstiklal Marşı\'nı kim yazdı?',o:['Mehmet Akif Ersoy','Yunus Emre','Nasreddin Hoca'],d:0},
+ {s:'Türkiye Büyük Millet Meclisi hangi şehirdedir?',o:['Ankara','İstanbul','Antalya'],d:0},
+ {s:'İstiklal Marşı okunurken nasıl dururuz?',o:['Hazır ol duruşunda, saygıyla','Oturarak','Konuşarak'],d:0}],
+'orta:sos:3':[
+ {s:'Mektupları kim getirir?',o:['Postacı','Aşçı','Pilot'],d:0},
+ {s:'Uçağı kim kullanır?',o:['Şoför','Pilot','Berber'],d:1},
+ {s:'İhtiyaç olan hangisi?',o:['Ekmek','Oyuncak araba','Yeni oyun'],d:0},
+ {s:'Para biriktirmek için ne kullanabiliriz?',o:['Kumbara','Çöp kutusu','Delik cep'],d:0}],
+'orta:din:0':[
+ {s:'Arkadaşın üzgün. Ne yaparsın?',o:['Ne olduğunu sorar, teselli ederim','Gülerim','Uzaklaşırım'],d:0},
+ {s:'Bir sözü tuttuğunda ne olursun?',o:['Güvenilir biri','Yalancı','Tembel'],d:0},
+ {s:'Hata yaptığımızda ne yapmalıyız?',o:['Özür dileriz','Başkasını suçlarız','Saklarız'],d:0}],
+'orta:din:1':[
+ {s:'Kurban Bayramı\'nda ne yapılır?',o:['Kurban kesilip paylaşılır','Okula gidilir','Hiçbir şey'],d:0},
+ {s:'Bayram sabahı ne giyeriz?',o:['Temiz ve güzel giysiler','Pijama','Kirli giysiler'],d:0},
+ {s:'Bayramda küçüklere ne verilir?',o:['Şeker ya da harçlık','Ceza','Ödev'],d:0}],
+'orta:din:2':[
+ {s:'Müslümanların ibadet yeri hangisidir?',o:['Cami','Stadyum','Müze'],d:0},
+ {s:'Günde beş vakit kılınan ibadet hangisidir?',o:['Namaz','Oruç','Kurban'],d:0},
+ {s:'Yemeğe başlarken çoğu kişi ne der?',o:['Bismillah','Hoşça kal','Günaydın'],d:0}],
+'orta:din:3':[
+ {s:'Sınıfa yeni bir arkadaş geldi. Ne yaparsın?',o:['Tanışır, oyuna çağırırım','Onunla konuşmam','Alay ederim'],d:0},
+ {s:'Fazla yemeğimiz var. Ne yapabiliriz?',o:['İhtiyacı olanla paylaşırız','Çöpe atarız','Saklayıp bozarız'],d:0},
+ {s:'Yaşlı komşumuz ağır poşet taşıyor. Ne yaparsın?',o:['Taşımasına yardım ederim','Bakarım','Gülerim'],d:0}],
+'meslek:tr:0':[
+ {m:'İŞ İLANI: Kafemize garson aranıyor. Çalışma saatleri 10.00-18.00. Başvuru için telefon: 0 312 000 00 00',s:'İlanda ne aranıyor?',o:['Garson','Şoför','Öğretmen'],d:0},
+ {m:'İŞ İLANI: Kafemize garson aranıyor. Çalışma saatleri 10.00-18.00. Başvuru için telefon: 0 312 000 00 00',s:'İş saat kaçta başlıyor?',o:['08.00','10.00','18.00'],d:1},
+ {m:'İŞ İLANI: Kafemize garson aranıyor. Çalışma saatleri 10.00-18.00. Başvuru için telefon: 0 312 000 00 00',s:'Başvurmak için ne yapmak gerekiyor?',o:['Telefonla aramak','Mektup yazmak','Hiçbir şey'],d:0},
+ {m:'İLAÇ: Günde 2 kez, sabah ve akşam, yemekten sonra 1 tablet.',s:'İlaç ne zaman içilir?',o:['Yemekten önce','Yemekten sonra','Gece yarısı'],d:1}],
+'meslek:tr:1':[
+ {s:'Öz geçmişe ne yazılır?',o:['Adım, okulum, becerilerim','Sevdiğim şarkılar','Arkadaşlarımın adresleri'],d:0},
+ {s:'Bir dilekçenin sonuna ne konur?',o:['Tarih, ad soyad ve imza','Resim','Hiçbir şey'],d:0},
+ {s:'Kısa mesajla işe geç kalacağını nasıl bildirirsin?',o:['"Merhaba, trafik var, 15 dakika gecikeceğim."','"Gelmiyorum."','Hiç yazmam'],d:0}],
+'meslek:tr:2':[
+ {s:'İş görüşmesinde ilk ne yaparsın?',o:['Selam verir, kendimi tanıtırım','Oturup telefona bakarım','Hiç konuşmam'],d:0},
+ {s:'Müşteri bir şey sordu, cevabı bilmiyorsun. Ne dersin?',o:['"Hemen sorup öğreneyim."','"Bilmiyorum, git."','Cevap vermem'],d:0},
+ {s:'Arkadaşını tebrik ederken ne dersin?',o:['"Tebrik ederim, çok sevindim."','"Bana ne."','Hiçbir şey'],d:0}],
+'meslek:tr:3':[
+ {s:'Anons: "Ankara otobüsü 5 numaralı perondan kalkacaktır." Otobüs nereden kalkıyor?',o:['5 numaralı perondan','3 numaralı perondan','Otoparktan'],d:0},
+ {s:'Amirin bir iş anlattı ama anlamadın. Ne yaparsın?',o:['Tekrar anlatmasını rica ederim','Rastgele yaparım','Hiç yapmam'],d:0},
+ {s:'Hava durumu "yarın yağmurlu" dedi. Ne alırsın?',o:['Şemsiye','Güneş gözlüğü','Mayo'],d:0}],
+'meslek:tr:4':[
+ {m:'ACİL ÇIKIŞ →',s:'Bu tabela neyi gösterir?',o:['Tehlikede çıkılacak yolu','Tuvaleti','Mutfağı'],d:0},
+ {m:'BARET TAKMADAN GİRMEYİNİZ',s:'Bu alana girmeden önce ne yaparsın?',o:['Baret takarım','Koşarım','Gözümü kapatırım'],d:0},
+ {s:'İş yerinin adresini neden bilmeliyiz?',o:['Yolu bulmak ve gerekirse söylemek için','Gereksizdir','Sadece patron bilir'],d:0},
+ {s:'Bir formda "T.C. Kimlik No" kutusuna ne yazılır?',o:['11 haneli kimlik numaram','Telefon numaram','Yaşım'],d:0}],
+'meslek:mat:0':[
+ {s:'1000 - 250 = ?',o:['750','850','1250'],d:0},
+ {s:'Hangisi en büyük?',o:['899','989','998'],d:2},
+ {s:'Bir koli 12 şişe alıyor. 3 koli kaç şişe alır?',o:['15','36','24'],d:1},
+ {s:'60 kalemi 6 kutuya eşit koyarsam her kutuda kaç kalem olur?',o:['10','6','54'],d:0}],
+'meslek:mat:1':[
+ {s:'Masanın üstü genelde hangi şekildedir?',o:['Dikdörtgen','Üçgen','Koni'],d:0},
+ {s:'Hangisinin dört köşesi yoktur?',o:['Kare','Dikdörtgen','Üçgen'],d:2},
+ {s:'Futbol topu hangi şekle benzer?',o:['Küre','Küp','Silindir'],d:0}],
+'meslek:mat:2':[
+ {s:'Yarım kilogram kaç gramdır?',o:['500','250','50'],d:0},
+ {s:'Saat 12.30\'da öğle arası başladı, 1 saat sürdü. Kaçta bitti?',o:['13.00','13.30','14.30'],d:1},
+ {s:'Hangisi sıvı ölçmek için kullanılır?',o:['Litre','Metre','Kilogram'],d:0},
+ {s:'Bir ay yaklaşık kaç haftadır?',o:['2','4','10'],d:1}],
+'meslek:mat:3':[
+ {m:'Mesai çizelgesi: Ali 5 gün · Ayşe 3 gün · Can 4 gün',s:'En çok kim çalıştı?',o:['Ali','Ayşe','Can'],d:0},
+ {m:'Mesai çizelgesi: Ali 5 gün · Ayşe 3 gün · Can 4 gün',s:'Ayşe ile Can toplam kaç gün çalıştı?',o:['7','8','9'],d:0},
+ {m:'Market fişi: Ekmek 15 TL · Süt 40 TL · Yumurta 60 TL',s:'En pahalı ürün hangisi?',o:['Ekmek','Süt','Yumurta'],d:2}],
+'meslek:mat:4':[
+ {s:'Ayda 15.000 lira kazanıyorum, kira 6.000 lira. Kiradan sonra ne kalır?',o:['9.000','21.000','6.000'],d:0},
+ {s:'Her ay 500 lira biriktirirsem 4 ayda ne olur?',o:['2.000','900','504'],d:0},
+ {s:'Bir ürün 100 lira, %10 indirim var. Kaç lira ödersin?',o:['90','110','10'],d:0},
+ {s:'Fatura son ödeme tarihi 20 Ocak. Ne zaman ödemeliyim?',o:['20 Ocak\'tan önce','Şubatta','Hiç'],d:0}],
+'meslek:sos:0':[
+ {s:'Otobüs kartına para nereden yüklenir?',o:['Kart dolum noktası ya da uygulamadan','Bakkaldan şeker alarak','Hiçbir yerden'],d:0},
+ {s:'Bankadan gelen bir mesajda "şifreni gönder" yazıyor. Ne yaparsın?',o:['Göndermem, bankayı ya da ailemi ararım','Hemen gönderirim','Arkadaşıma gönderirim'],d:0},
+ {s:'Nüfus müdürlüğüne ne için gidilir?',o:['Kimlik kartı işleri için','Ekmek almak için','Saç kestirmek için'],d:0}],
+'meslek:sos:1':[
+ {s:'Biri sana haksızlık etti. En iyi tepki hangisi?',o:['Sakin bir dille ne hissettiğimi söylerim','Vururum','Eşyasını kırarım'],d:0},
+ {s:'Sıkıldığında ne yapabilirsin?',o:['Kısa bir mola verir, yürüyüş yaparım','Bağırırım','Kapıyı çarparım'],d:0},
+ {s:'Arkadaşın seninle dalga geçiyor. Ne yaparsın?',o:['"Bu beni üzüyor, yapma" derim, sürerse bir büyüğe söylerim','Ben de vururum','Ağlayıp kaçarım'],d:0}],
+'meslek:sos:2':[
+ {s:'Biri senin iznin olmadan sana sarılabilir mi?',o:['Hayır, vücudum bana aittir','Evet','Sadece yabancılar'],d:0},
+ {s:'Biri "bu sırrımız, kimseye söyleme" deyip seni rahatsız ediyorsa?',o:['Güvendiğim bir büyüğe anlatırım','Saklarım','Unuturum'],d:0},
+ {s:'Sosyal medyada adresini paylaşmak güvenli mi?',o:['Hayır','Evet','Sadece gece'],d:0}],
+'meslek:sos:3':[
+ {s:'Evde gaz kokusu aldın. Ne yaparsın?',o:['Işığa dokunmadan dışarı çıkar, haber veririm','Işığı yakarım','Kibrit yakıp bakarım'],d:0},
+ {s:'Deprem çantasında ne olmalı?',o:['Su, el feneri, düdük','Oyuncaklar','Boş kutu'],d:0},
+ {s:'Yangında asansör kullanılır mı?',o:['Hayır, merdiven kullanılır','Evet','Bazen'],d:0}],
+'meslek:sos:4':[
+ {s:'Günde ne kadar su içmeliyiz?',o:['Bol su, yaklaşık 8 bardak','Hiç','Sadece 1 bardak'],d:0},
+ {s:'Gece iyi uyumak için ne yaparız?',o:['Yatmadan önce ekranı bırakırız','Gece yarısı oyun oynarız','Kahve içeriz'],d:0},
+ {s:'Hastaneye gitmek için hangi uygulamadan randevu alınır?',o:['MHRS','Bir oyun','Hesap makinesi'],d:0}],
+'meslek:sos:5':[
+ {s:'Türkiye hangi iki kıtada toprağı olan bir ülkedir?',o:['Asya ve Avrupa','Afrika ve Amerika','Sadece Asya'],d:0},
+ {s:'Türkiye\'nin en kalabalık şehri hangisidir?',o:['İstanbul','Ankara','Konya'],d:0},
+ {s:'Mahallenin yöneticisi kimdir?',o:['Muhtar','Vali','Doktor'],d:0}],
+'meslek:sos:6':[
+ {s:'Bir ürün almadan önce neye bakarız?',o:['Fiyatına ve son kullanma tarihine','Sadece rengine','Hiçbir şeye'],d:0},
+ {s:'Geri dönüşüm neden önemlidir?',o:['Doğayı korur','Önemsizdir','Çöpü artırır'],d:0},
+ {s:'Tüketici şikâyetleri hangi numaraya yapılabilir?',o:['ALO 175','112','155'],d:0}],
+'meslek:sos:7':[
+ {s:'Hangisi bir hobidir?',o:['Resim yapmak','Fatura ödemek','Kimlik çıkarmak'],d:0},
+ {s:'Spor yapmanın faydası nedir?',o:['Sağlığımızı korur','Hiçbir faydası yok','Yorar, o kadar'],d:0},
+ {s:'Müzeye girerken ne gerekir?',o:['Bilet ya da müze kartı','Hiçbir şey','Pasaport'],d:0}],
+'meslek:din:3':[
+ {s:'Biri hapşırınca ne denir?',o:['Çok yaşa','Güle güle','İyi geceler'],d:0},
+ {s:'Hasta birine ne deriz?',o:['Geçmiş olsun','Afiyet olsun','Hayırlı yolculuklar'],d:0}],
+'meslek:din:4':[
+ {s:'Kur\'an\'ın ilk suresi hangisidir?',o:['Fatiha','Kevser','İhlas'],d:0},
+ {s:'Abdestte ilk ne yıkanır?',o:['Eller','Ayaklar','Saç'],d:0}],
+'meslek:din:5':[
+ {s:'Zengin Müslümanların yılda bir kez ihtiyaç sahiplerine verdiği yardım hangisidir?',o:['Zekât','Oruç','Abdest'],d:0},
+ {s:'Cuma namazı nerede kılınır?',o:['Camide','Evde, tek başına','Okulda'],d:0}],
+'meslek:din:6':[
+ {s:'İsraf nedir?',o:['Bir şeyi gereksiz yere harcamak','Paylaşmak','Biriktirmek'],d:0},
+ {s:'Sözünde durmak neyi gösterir?',o:['Güvenilirliği','Tembelliği','Kibri'],d:0}],
+'meslek:din:7':[
+ {s:'Savaşta yaralanıp hayatta kalan kişiye ne denir?',o:['Gazi','Şehit','Esnaf'],d:0},
+ {s:'Kevser suresi kaç ayettir?',o:['3','10','100'],d:0}],
+'meslek:din:8':[
+ {s:'Toplum kurallarına uymak neden önemlidir?',o:['Birlikte huzurlu yaşamak için','Önemli değildir','Ceza almamak için sadece'],d:0},
+ {s:'Kardeşinle anlaşamadığında ne yaparsın?',o:['Konuşarak çözerim','Küserim, hiç konuşmam','Vururum'],d:0}],
+'meslek:din:9':[
+ {s:'Çalıştığın yerde bir malzemeyi kırdın. Ne yaparsın?',o:['Amirime söylerim','Saklarım','Başkasını suçlarım'],d:0},
+ {s:'Müşteriye nasıl davranırız?',o:['Güler yüzlü ve saygılı','Kaba','İlgisiz'],d:0}]};
+/* MEB 2025 Din Kültürü programının ilk üç öğrenme alanı */
+const EKU={'meslek:din':[
+ {ad:'Dünyada yaşayan büyük dinler',q:[
+  {s:'Hristiyanların ibadet yeri hangisidir?',o:['Kilise','Cami','Sinagog'],d:0},
+  {s:'Yahudilerin ibadet yeri hangisidir?',o:['Sinagog','Kilise','Cami'],d:0},
+  {s:'Hristiyanların kutsal kitabı hangisidir?',o:['İncil','Tevrat','Kur\'an-ı Kerim'],d:0},
+  {s:'Farklı dinden insanlara nasıl davranırız?',o:['Saygıyla','Alay ederek','Uzak durarak'],d:0}]},
+ {ad:'İslam\'ın ve imanın şartları',q:[
+  {s:'İslam\'ın şartları kaçtır?',o:['5','3','10'],d:0},
+  {s:'İmanın şartları kaçtır?',o:['6','5','4'],d:0},
+  {s:'Hangisi İslam\'ın şartlarından biridir?',o:['Oruç tutmak','Bayram tatili','Spor yapmak'],d:0},
+  {s:'Hacca nereye gidilir?',o:['Mekke\'ye','Ankara\'ya','Paris\'e'],d:0}]},
+ {ad:'Allah, Hz. Muhammed ve Kur\'an',q:[
+  {s:'Müslümanlar kime inanır?',o:['Tek olan Allah\'a','Birçok tanrıya','Hiçbirine'],d:0},
+  {s:'Hz. Muhammed nerede doğmuştur?',o:['Mekke','İstanbul','Kahire'],d:0},
+  {s:'Kur\'an-ı Kerim hangi dilde indirilmiştir?',o:['Arapça','Türkçe','İngilizce'],d:0},
+  {s:'Kur\'an-ı Kerim\'e nasıl davranırız?',o:['Saygıyla, temiz bir yerde tutarız','Oyuncakların arasına koyarız','Bahçede bırakırız'],d:0}]}]};
+for(const[k,v]of Object.entries(EKU)){const[l,d]=k.split(':');OKUL[l].ders.find(x=>x.id===d).u.unshift(...v)}
+for(const[k,v]of Object.entries(EK)){const[l,d,u]=k.split(':');OKUL[l].ders.find(x=>x.id===d).u[+u].q.push(...v)}
+
+const okulYuzde=(l,d,u)=>K['o:'+l+':'+d+':'+u]||0;
+function okul(){
+ ekran(`${geri('ana')}<h2>Okul dersleri</h2><p>Hangi okul?</p><div class="grid">${Object.entries(OKUL).map(([k,v])=>`<button type="button" class="tile big" data-l="${k}"><b>${h(v.ad)}</b><span>${h(v.alt)}</span></button>`).join('')}</div>
+ <div class="adult"><b>Yetişkin için:</b> Sorular ders kitabının yerine geçmez; okulda işlenen konuyu evde pekiştirmek içindir. Okuyamıyorsa "Soruyu dinle" düğmesini kullanın.</div>`);
+ app.querySelectorAll('[data-l]').forEach(t=>t.onclick=()=>dersler(t.dataset.l));
+}
+function dersler(l){
+ const L=OKUL[l];
+ ekran(`${geri('okul')}<h2>${h(L.ad)}</h2><p class="sub" style="text-align:left">${h(L.alt)}</p><div class="grid">${L.ders.map(d=>{const t=d.u.length,b=d.u.filter((u,i)=>okulYuzde(l,d.id,i)>=u.q.length).length;return `<button type="button" class="tile" data-d="${d.id}"><b>${h(d.ad)}</b><span>${t} konu · ${b} tamam</span><div class="bar"><i style="width:${Math.round(b/t*100)}%"></i></div></button>`}).join('')}</div>
+ <div class="adult">${h(L.not)}</div>`);
+ app.querySelectorAll('[data-d]').forEach(t=>t.onclick=()=>konular(l,t.dataset.d));
+}
+function konular(l,did){
+ const L=OKUL[l],D=L.ders.find(x=>x.id===did);
+ ekran(`${geri('l:'+l)}<h2>${h(D.ad)}</h2><p class="sub" style="text-align:left">${h(L.ad)}</p><div class="grid">${D.u.map((u,i)=>{const n=okulYuzde(l,did,i);return `<button type="button" class="tile" data-u="${i}"><b>${h(u.ad)}</b><span>${u.q.length} soru${n?' · ilk denemede '+n+' doğru':''}</span><div class="bar"><i style="width:${Math.round(n/u.q.length*100)}%"></i></div></button>`}).join('')}</div>`);
+ app.querySelectorAll('[data-u]').forEach(t=>t.onclick=()=>dersSoru(l,did,+t.dataset.u,0,0));
+}
+function dersSoru(l,did,ui,i,dogruSay){
+ const L=OKUL[l],D=L.ders.find(x=>x.id===did),U=D.u[ui],t0=U.q[i];
+ const sira=t0.o.map((x,j)=>j).sort(()=>Math.random()-.5),t={...t0,o:sira.map(j=>t0.o[j]),d:sira.indexOf(t0.d)};
+ const sonraki=ilk=>{const n=dogruSay+(ilk?1:0);
+  if(i<U.q.length-1)dersSoru(l,did,ui,i+1,n);
+  else{const k='o:'+l+':'+did+':'+ui;K[k]=Math.max(K[k]||0,n);kaydet();
+   ekran(`${geri('d:'+l+':'+did)}<h2>${h(U.ad)}</h2><div class="card"><div class="say" style="font-size:44px">Bitti!</div><p class="sub">${U.q.length} sorunun ${n} tanesini ilk denemede bildin.</p><div class="row"><button type="button" class="btn" id="tekrarU">Yeniden çöz</button><button type="button" class="btn alt" id="konuU">Konulara dön</button></div></div>`);
+   soyle('Bitti! Aferin.');document.getElementById('tekrarU').onclick=()=>dersSoru(l,did,ui,0,0);document.getElementById('konuU').onclick=()=>konular(l,did)}};
+ let ilk=true;
+ soru({ust:D.ad+' · '+U.ad,geriF:'d:'+l+':'+did,
+  soruM:`<p class="sub">Soru ${i+1} / ${U.q.length}</p>${t.m?`<div class="metin">${h(t.m)}</div>`:''}<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,
+  secenek:t.o,dogru:t.d,txt:t.o.some(x=>x.length>14)?1:0,sonra:(t.m?t.m+' ':'')+t.s+' '+t.o.join('. '),ileri:()=>sonraki(ilk),
+  not:U.uzman?'<b>Yetişkin için:</b> Bu konu güvenlikle ilgili; doğru cevabı birlikte canlandırın. <small>Uzman onayı bekliyor.</small>':''});
+ app.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(+b.dataset.j!==t.d)ilk=false},true));
+}
+
+/* ---------- yardımcılar ---------- */
+const h=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const vurgula=(w,s)=>{const i=w.toLocaleLowerCase('tr').indexOf(s);return i<0?h(w):h(w.slice(0,i))+'<u>'+h(w.slice(i,i+s.length))+'</u>'+h(w.slice(i+s.length))};
+const puan=id=>K[id]||0; // 0 yok, 1 tekrar, 2 yaklaştı, 3 doğru
+const yuzde=on=>{const a=Object.keys(K).filter(k=>k.startsWith(on));return a.length?Math.round(a.filter(k=>K[k]>=3).length/Math.max(a.length,1)*100):0};
+let sayfa=0;const gecikme=(f,ms)=>{const n=sayfa;setTimeout(()=>{if(n===sayfa)f()},ms)};
+const ekran=html=>{sayfa++;app.innerHTML=html;window.scrollTo(0,0)};
+const geri=(f,t='‹ Geri')=>`<button type="button" class="back" data-geri="${f}">${t}</button>`;
+let G={};
+app.addEventListener('click',e=>{const b=e.target.closest('[data-geri]');if(b){const f=b.dataset.geri;f==='ana'?ana():f==='konusma'?konusma():f==='yasam'?yasam():f==='okul'?okul():f.startsWith('l:')?dersler(f.slice(2)):f.startsWith('d:')?konular(...f.slice(2).split(':')):f.startsWith('b:')?beceri(f.slice(2)):sesSayfa(f)}});
+document.getElementById('home').onclick=()=>ana();
+/* ---------- ana ekran ---------- */
+function ana(){
+ ekran(`<h2>Bugün ne çalışalım?</h2><p class="sub" style="text-align:left">Önce konuşma, sonra istediğin bölüm.</p>
+ <div class="grid">
+ <button type="button" class="tile big" id="tK"><b>Konuşma ve sesler</b><span>Dinle, söyle, kendini dinle</span><div class="bar"><i style="width:${yuzde('k:')}%"></i></div></button>
+ <button type="button" class="tile big" id="tD"><b>Okul dersleri</b><span>Türkçe, Matematik, Sosyal, Din Kültürü · ortaokul ve meslek okulu</span></button>
+ <button type="button" class="tile" id="tO"><b>Okuma</b><span>Tabelaları oku</span></button>
+ <button type="button" class="tile" id="tY"><b>Yazma</b><span>Harflerle kelime kur</span></button>
+ <button type="button" class="tile" id="tM"><b>Para</b><span>Doğru parayı ver</span></button>
+ <button type="button" class="tile" id="tG"><b>Günlük yaşam</b><span>Adım adım yap</span></button>
+ <button type="button" class="tile" id="tS"><b>Sosyal hayat</b><span>Ne yaparsın?</span></button>
+ </div><p class="adult" style="margin-top:22px"><b>Yetişkin için:</b> İçerik bir dil ve konuşma terapisti ile özel eğitim öğretmeni tarafından henüz okunmadı. Ses çalışmalarında yanında bir yetişkin olmalı: ekran söyleneni dinleyip değerlendiremez.</p>`);
+ document.getElementById('tK').onclick=konusma;
+ document.getElementById('tO').onclick=()=>secim('oku',TABELA.length,okuSoru);
+ document.getElementById('tY').onclick=()=>yaz(0);
+ document.getElementById('tM').onclick=()=>para(0);
+ document.getElementById('tG').onclick=yasam;
+ document.getElementById('tD').onclick=okul;
+ document.getElementById('tS').onclick=()=>secim('sos',SOSYAL.length,sosSoru);
+}
+/* ---------- konuşma ---------- */
+function konusma(){
+ ekran(`${geri('ana')}<h2>Konuşma ve sesler</h2><p>Hangi sesi çalışalım? Sesi terapist ya da öğretmen seçer.</p>
+ <div class="grid">${Object.entries(SES).map(([k,v])=>`<button type="button" class="tile" data-s="${k}"><b>${v.ad}</b><span>Dinle, hece, kelime, cümle</span><div class="bar"><i style="width:${yuzde('k:'+k)}%"></i></div></button>`).join('')}</div>
+ <div class="adult"><b>Nasıl çalışılır?</b> Günde 5-10 dakika, sakin bir yerde. Önce ekran söyler, sonra genç tekrar eder. "Yavaş ve net söyle" deyin; "bağırarak söyle" demeyin. Zorlanırsa bir önceki adıma dönün. Üfleme, dil çıkarma gibi konuşmasız ağız egzersizlerinin konuşmayı düzelttiğine dair kanıt yok; burada yer almıyor.</div>`);
+ app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>sesSayfa(b.dataset.s));
+}
+const ADIM=['Dinle ve gör','Ayırt et','Heceler','Kelimeler','Cümleler'];
+function sesSayfa(k,a=0,yerSec){
+ G={k,a,yer:yerSec};const S=SES[k];
+ const tabs=`<div class="tabs">${ADIM.map((x,i)=>`<button type="button" data-a="${i}" aria-pressed="${i===a}">${i+1}. ${x}</button>`).join('')}</div>`;
+ let govde='';
+ if(a===0)govde=`<div class="card"><div class="say">${h(k.toLocaleUpperCase('tr'))}</div><p class="sub">${h(S.agiz)}</p>
+  <div class="row"><button type="button" class="btn" data-soyle="${h(S.uzat)}">Dinle</button>${mikOK?'<button type="button" class="btn alt" id="kay">Kendini kaydet</button><button type="button" class="btn alt" id="cal" hidden>Kendini dinle</button>':''}</div>
+  <div class="adult"><b>Yetişkin için:</b> Aynaya birlikte bakın; ağzın nasıl durduğunu gösterin. Sesi tek başına uzatarak söyleyin, sonra genç denesin. <small>Ağız tarifi terapist onayı bekliyor.</small></div></div>`;
+ else if(a===1){govde=`<div class="card" id="ayirt"></div>`}
+ else{const liste=a===2?S.hece:a===4?S.cumle:null;
+  const yer=G.yer||'Başta';
+  const items=liste||S.kelime[yer];
+  govde=`${a===3?`<div class="tabs">${Object.keys(S.kelime).map(y=>`<button type="button" data-yer="${y}" aria-pressed="${y===yer}">${y}</button>`).join('')}</div>`:''}<div class="card" id="tekrar"></div>`;
+  G.items=items;G.i=0;G.on='k:'+k+':'+a+':'+(a===3?yer:'')+':';
+ }
+ ekran(`${geri('konusma')}<h2>${h(S.ad)}</h2>${tabs}${govde}`);
+ app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>sesSayfa(k,+b.dataset.a));
+ app.querySelectorAll('[data-yer]').forEach(b=>b.onclick=()=>sesSayfa(k,3,b.dataset.yer));
+ baglaSes();
+ if(a===1)ayirt(0);
+ if(a>=2)tekrar();
+}
+function baglaSes(){
+ app.querySelectorAll('[data-soyle]').forEach(b=>b.onclick=()=>soyle(b.dataset.soyle));
+ const kb=document.getElementById('kay'),cb=document.getElementById('cal');
+ if(kb){kb.onclick=()=>kayit(kb,cb);cb.onclick=()=>{if(sonKayit)new Audio(sonKayit).play().catch(()=>{})}}
+}
+function tekrar(){
+ const it=G.items,i=G.i,w=it[i],id=G.on+w,p=puan(id),S=SES[G.k];
+ const pic=G.a===3?resim(w):'';
+ document.getElementById('tekrar').innerHTML=`<div class="dots">${it.map((x,j)=>`<i class="${j===i?'on':puan(G.on+x)>=3?'done':''}"></i>`).join('')}</div>
+ ${pic?`<div style="width:120px;margin:auto">${pic}</div>`:''}<div class="say" style="font-size:${G.a===4?'clamp(28px,6vw,44px)':''}">${vurgula(w,G.k)}</div>
+ <p class="sub">Önce dinle. Sonra yavaş ve net söyle.</p>
+ <div class="row"><button type="button" class="btn" data-soyle="${h(w)}">Dinle</button>${mikOK?'<button type="button" class="btn alt" id="kay">Kendini kaydet</button><button type="button" class="btn alt" id="cal" hidden>Kendini dinle</button>':''}</div>
+ <div class="adult"><b>Yetişkin işaretler:</b> Nasıl söyledi?<div class="rate">${[['3','Doğru söyledi'],['2','Yaklaştı'],['1','Tekrar deneyelim']].map(([v,t])=>`<button type="button" data-p="${v}" class="${p==v?'on':''}">${t}</button>`).join('')}</div></div>
+ <div class="row"><button type="button" class="btn alt" id="once" ${i?'':'disabled'}>‹ Önceki</button><button type="button" class="btn alt" id="sonra">${i<it.length-1?'Sonraki ›':'Bitti'}</button></div>`;
+ baglaSes();
+ document.querySelectorAll('#tekrar [data-p]').forEach(b=>b.onclick=()=>{K[id]=+b.dataset.p;kaydet();
+  if(b.dataset.p==='3'&&G.i<it.length-1){G.i++;tekrar()}else tekrar();
+  if(b.dataset.p==='1')soyle(w)});
+ document.getElementById('once').onclick=()=>{G.i--;tekrar()};
+ document.getElementById('sonra').onclick=()=>{if(G.i<it.length-1){G.i++;tekrar()}else konusma()};
+}
+function ayirt(i){
+ const kutu=document.getElementById('ayirt');if(!kutu)return;const S=SES[G.k],[w,var_]=S.ayirt[i];
+ kutu.innerHTML=`<div class="dots">${S.ayirt.map((x,j)=>`<i class="${j<i?'done':j===i?'on':''}"></i>`).join('')}</div>
+ <p class="sub">Kelimeyi dinle. İçinde <b>${h(G.k.toLocaleUpperCase('tr'))}</b> sesi var mı?</p>
+ <div style="width:130px;margin:auto">${resim(w)||''}</div>
+ <div class="row"><button type="button" class="btn" data-soyle="${h(w)}">Dinle</button></div>
+ <div class="opts" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button type="button" class="opt" data-d="${var_?1:0}">Var</button><button type="button" class="opt" data-d="${var_?0:1}">Yok</button></div>
+ <p class="msg" aria-live="polite"></p>
+ <div class="adult"><b>Neden bu adım?</b> Sesleri duyarak ayırt etmek hem okumayı hem söyleyişi destekliyor. Bazı kelimeler bilerek benzer sesle seçildi (S-Z, Ş-Ç, R-L). Resmi olmayan kelimeleri yalnız dinleyerek bulur.</div>`;
+ baglaSes();setTimeout(()=>soyle(w),300);
+ kutu.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const m=kutu.querySelector('.msg');
+  if(b.dataset.d==='1'){b.classList.add('ok');kutu.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+   m.textContent=var_?`Evet. "${w}" kelimesinde ${G.k.toLocaleUpperCase('tr')} var.`:`Doğru, "${w}" kelimesinde yok.`;
+   K['k:'+G.k+':1:'+w]=3;kaydet();setTimeout(()=>{if(!kutu.isConnected)return;i<S.ayirt.length-1?ayirt(i+1):sesSayfa(G.k,2)},1400)}
+  else{kutu.querySelector('[data-d="1"]').classList.add('ip');m.textContent='Bir daha dinleyelim.';soyle(w)}});
+}
+/* ---------- seçmeli etkinlikler (okuma, sosyal) ---------- */
+function secim(on,n,f,i=0){f(i,(ok)=>{},n)}
+function soru({ust,soruM,secenek,dogru,sonra,geriF,not,txt,ileri}){
+ ekran(`${geri(geriF||'ana')}<h2>${h(ust)}</h2><div class="card">${soruM}<div class="opts">${secenek.map((s,j)=>`<button type="button" class="opt${txt?' txt':''}" data-j="${j}">${h(s)}</button>`).join('')}</div><p class="msg" aria-live="polite"></p>${not?`<div class="adult">${not}</div>`:''}</div>`);
+ const ops=[...app.querySelectorAll('.opt')];let hata=0;
+ ops.forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
+  if(+b.dataset.j===dogru){b.classList.add('ok');ops.forEach(x=>x.disabled=true);m.textContent=hata?'Evet, bu. Birlikte bulduk.':'Doğru!';soyle(secenek[dogru]);gecikme(ileri,1500)}
+  else{hata++;ops[dogru].classList.add('ip');m.textContent='Parlayana bir bak.';soyle(secenek[dogru])}});
+ app.querySelector('.card').insertAdjacentHTML('afterbegin',`<div class="row" style="justify-content:flex-end;margin:0"><button type="button" class="btn alt" id="dinleS">Soruyu dinle</button></div>`);
+ document.getElementById('dinleS').onclick=()=>soyle(sonra);
+}
+function okuSoru(i){
+ const t=TABELA[i];
+ const sekil=t.sekiz?`<polygon points="120,10 240,10 300,60 300,120 240,170 120,170 60,120 60,60" fill="${t.r}" stroke="#fff" stroke-width="8"/>`:`<rect x="20" y="30" width="320" height="120" rx="14" fill="${t.r}" stroke="#fff" stroke-width="8"/>`;
+ soru({ust:'Okuma',soruM:`<p class="sub" style="font-size:20px;color:inherit">${h(t.s)}</p><svg class="sign" viewBox="0 0 360 180" role="img" aria-label="Tabela">${sekil}<text x="180" y="${t.sekiz?106:108}" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="${t.y.length>6?50:62}" fill="#fff">${h(t.y)}</text></svg>`,
+  secenek:t.o,dogru:t.o.indexOf(t.y),sonra:t.s,ileri:()=>i<TABELA.length-1?okuSoru(i+1):ana(),
+  not:'<b>Yetişkin için:</b> Okuyamıyorsa önce sesli okuyun, sonra seçsin. Dışarıda aynı tabelayı birlikte bulun.'});
+}
+function sosSoru(i){
+ const t=SOSYAL[i];
+ soru({ust:'Sosyal hayat',soruM:`<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,secenek:t.o,dogru:t.d,txt:1,sonra:t.s+' '+t.o.join('. '),
+  ileri:()=>i<SOSYAL.length-1?sosSoru(i+1):ana(),
+  not:'<b>Yetişkin için:</b> Doğru cevabı birlikte canlandırın: siz tanımadığı kişi olun, o "hayır" desin.'+(t.uzman?' <small>Güvenlik konuları uzman onayı bekliyor.</small>':'')});
+}
+/* ---------- yazma ---------- */
+function yaz(i,dolu=[]){
+ const w=KELIME[i],harf=[...w],gorunur=(K['y:'+w]||0)<1;
+ const karisik=[...new Set(harf)].concat(['A','M','T'].filter(x=>!harf.includes(x)).slice(0,2)).sort((a,b)=>a.localeCompare(b,'tr'));
+ ekran(`${geri('ana')}<h2>Yazma</h2><div class="card"><div style="width:130px;margin:auto">${resim(w.toLocaleLowerCase('tr'))||''}</div>
+ <p class="sub">Harflere dokunarak <b>${h(w)}</b> yaz.${gorunur?' Soluk harfler yol gösterir.':''}</p>
+ <div class="slots">${harf.map((c,j)=>`<span class="${dolu[j]?'':'hint'}">${dolu[j]?h(c):gorunur?h(c):''}</span>`).join('')}</div>
+ <div class="tiles">${karisik.map(c=>`<button type="button" data-c="${h(c)}">${h(c)}</button>`).join('')}</div>
+ <div class="row"><button type="button" class="btn" data-soyle="${h(w.toLocaleLowerCase('tr'))}">Dinle</button><button type="button" class="btn alt" id="sil">Sil</button></div><p class="msg" aria-live="polite"></p>
+ <div class="adult"><b>Yetişkin için:</b> İlk seferde soluk harfler görünür, ikinci seferde görünmez. Sonra aynı kelimeyi kâğıda kalemle yazsın.</div></div>`);
+ baglaSes();
+ document.getElementById('sil').onclick=()=>yaz(i,dolu.slice(0,-1));
+ app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
+  if(b.dataset.c===harf[dolu.length]){dolu=dolu.concat(1);soyle(b.dataset.c.toLocaleLowerCase('tr'),.9);
+   if(dolu.length===harf.length){K['y:'+w]=(K['y:'+w]||0)+1;kaydet();yaz(i,dolu);app.querySelector('.msg').textContent='Yazdın: '+w;soyle(w.toLocaleLowerCase('tr'));gecikme(()=>(K['y:'+w]===1?yaz(i):i<KELIME.length-1?yaz(i+1):ana()),1600)}
+   else yaz(i,dolu)}
+  else{m.textContent='Sıradaki harf: '+harf[dolu.length];app.querySelector(`[data-c="${harf[dolu.length]}"]`)?.classList.add('ip')}});
+}
+/* ---------- para ---------- */
+function para(i,odenen=[]){
+ const t=PARA[i],top=odenen.reduce((a,b)=>a+b,0),renk=v=>NOT.find(n=>n[0]===v)[1];
+ const tamam=top>=t.f;
+ ekran(`${geri('ana')}<h2>Para</h2><div class="card"><p style="font-size:24px;font-weight:700;text-align:center">${h(t.ad)}: <span style="font-size:40px">${t.f} TL</span></p>
+ <p class="sub">Kasaya yetecek kadar para koy.</p>
+ <div class="paid" aria-label="Kasaya konan para">${odenen.length?odenen.map((v,j)=>`<button type="button" class="note" data-geri-al="${j}" style="background:${renk(v)}">${v} TL</button>`).join(''):'<small>Kasa boş</small>'}</div>
+ <p style="text-align:center;font-size:22px">Verdiğin: <b>${top} TL</b>${tamam?(top===t.f?' — tam para!':` — para üstü ${top-t.f} TL`):''}</p>
+ <div class="wallet">${NOT.map(([v,c])=>`<button type="button" class="note" data-n="${v}" style="background:${c}" ${tamam?'disabled':''}>${v} TL</button>`).join('')}</div>
+ <div class="row">${tamam?`<button type="button" class="btn" id="ileri">${i<PARA.length-1?'Sonraki':'Bitti'}</button>`:`<button type="button" class="btn alt" data-soyle="${h(t.ad+' '+t.f+' lira')}">Fiyatı dinle</button>`}</div>
+ <div class="adult"><b>Yetişkin için:</b> Önce gerçek paralarla masada yapın. Kasaya konan paraya dokununca geri alınır. Paraların renkleri tanımaya yardım etsin diye gerçeğe benzetildi; boyutları gerçek değil.</div></div>`);
+ baglaSes();
+ app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const v=+b.dataset.n;soyle(v+' lira',.9);para(i,odenen.concat(v))});
+ app.querySelectorAll('[data-geri-al]').forEach(b=>b.onclick=()=>{const o=odenen.slice();o.splice(+b.dataset.geriAl,1);para(i,o)});
+ const il=document.getElementById('ileri');if(il){soyle(top===t.f?'Tam para':'Para üstü '+(top-t.f)+' lira');il.onclick=()=>i<PARA.length-1?para(i+1):ana()}
+}
+ana();
+}</script>
+</body></html>
