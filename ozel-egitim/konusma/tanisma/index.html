@@ -70,11 +70,13 @@ a.sonraki{display:inline-flex;align-items:center;min-height:56px;padding:8px 24p
 <p><b>El sallamak da olur.</b> Söz çıkmazsa el sallaması, eliyle kendini göstermesi de cevaptır. Sözü siz bir kez söyleyin.</p>
 <p><b>Güvenlik.</b> Yeni biriyle yanında siz varken tanışsın. Adres ve telefon yabancıya söylenmez.</p>
 <p><b>Giderken.</b> Giden "Hoşça kal", kalan "Güle güle" der. Karıştırırsa sorun değil.</p></div>
-<div><h2>Sıradaki konu</h2><p>Harf sesleri</p><a class="sonraki" href="../harf-sesleri/">Harf sesleri →</a></div></div></section>
+<div><h2>Sıradaki konu</h2><p>Nasılsın?</p><a class="sonraki" href="../nasilsin/">Nasılsın? →</a></div></div></section>
 <footer class="dip"><p>Sesler ve kişiler yapay zekâ ile yapıldı. İçeriği bir dil ve konuşma terapisti henüz incelemedi. Çalışırken gencin yanında bir yetişkin olsun.</p></footer><script>{
 const FOTO={"komsu merhaba": "../medya/8596dea0afa7.jpg", "komsu ad": "../medya/ca08af6fc5ce.jpg", "komsu iyi": "../medya/a33fba81d3b7.jpg", "komsu gule": "../medya/8b0abe109de1.jpg", "arkadas merhaba": "../medya/277791abf4ac.jpg", "arkadas ad": "../medya/38adbb8953e9.jpg", "arkadas iyi": "../medya/68d49e0bc272.jpg", "arkadas gule": "../medya/5038b9eb5c6f.jpg", "ogretmen merhaba": "../medya/942ed69883a9.jpg", "ogretmen ad": "../medya/fe0eb5b72fa3.jpg", "ogretmen iyi": "../medya/99f89654dd66.jpg", "ogretmen gule": "../medya/592ddf2ed4f8.jpg", "doktor merhaba": "../medya/e2a4294ee094.jpg", "doktor ad": "../medya/b932677aa2b9.jpg", "doktor iyi": "../medya/8b00e76e5f41.jpg", "doktor gule": "../medya/4effc6871699.jpg"};
 const SES={"merhaba": "../medya/9f95fdb7df75.mp3", "adın ne": "../medya/76491bbbd8b1.mp3", "adım can": "../medya/d006fa6f96a0.mp3", "adım": "../medya/9d94b53452de.mp3", "memnun oldum": "../medya/74e2a6118540.mp3", "nasılsın": "../medya/bc905f36ce5b.mp3", "iyiyim": "../medya/d4023e2b613a.mp3", "ne güzel": "../medya/d6aa2a37d510.mp3", "hoşça kal": "../medya/eb8c1c7b0055.mp3", "güle güle": "../medya/608022fad219.mp3", "sen söyle": "../medya/c805213468a2.mp3"};
 addEventListener('load',async()=>{for(const k in SES){if(typeof SES[k]!=='string')continue;try{const r=await fetch(SES[k]);if(r.ok)SES[k]=URL.createObjectURL(await r.blob())}catch(e){}}});
+/* resimler önceden iner, soru gelince boş kutu görünmez */
+addEventListener('load',()=>{for(const u of Object.values(FOTO))if(typeof u==='string')new Image().src=u});
 
 const $=i=>document.getElementById(i);
 const KISI=['komsu','arkadas','ogretmen','doktor'],KAD=['Komşu','Arkadaş','Öğretmen','Doktor'];
