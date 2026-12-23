@@ -92,16 +92,28 @@ const app=document.getElementById('app');
 let K={};try{K=JSON.parse(localStorage.getItem('ozel-egitim-v1')||'{}')}catch(e){}
 const kaydet=()=>{try{localStorage.setItem('ozel-egitim-v1',JSON.stringify(K))}catch(e){}};
 /* ---------- ses ---------- */
-let trv=null,hiz=.75;
+let trv=null,hiz=.75;/* konuşma hızı: telefon sesi için */
+const calar=new Audio();let okuNo=0;
+/* metnin özeti = ses dosyasının adı (ses/xxxxxxxx.mp3) */
+const ozet=s=>{let x=2166136261;for(let i=0;i<s.length;i++)x=Math.imul(x^s.charCodeAt(i),16777619);return(x>>>0).toString(16).padStart(8,'0')};
+const sus=()=>{okuNo++;calar.pause();try{speechSynthesis.cancel()}catch(e){}};
 const vo=()=>{try{trv=speechSynthesis.getVoices().find(v=>/^tr/i.test(v.lang))||trv}catch(e){}};
 vo();try{speechSynthesis.addEventListener('voiceschanged',vo)}catch(e){}
-const soyle=(s,r)=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='tr-TR';if(trv)u.voice=trv;u.rate=r||hiz;speechSynthesis.speak(u)}catch(e){}};
+const telefon=(s,r,son)=>{try{const u=new SpeechSynthesisUtterance(s);u.lang='tr-TR';if(trv)u.voice=trv;u.rate=r||hiz;u.onend=son;speechSynthesis.speak(u)}catch(e){}};
+/* iPhone: ilk dokunuşta ses açılır, sonra gecikmeli okuma çalışır */
+addEventListener('click',()=>{calar.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';const p=calar.play();if(p)p.catch(()=>{})},{once:true,capture:true});
+/* s: tek metin ya da sırayla okunacak metinler. Dosya açılmazsa telefonun sesi okur. */
+const soyle=(s,r)=>{sus();const n=okuNo,L=[].concat(s).map(String);
+ const git=()=>{if(n!==okuNo||!L.length)return;const m=L.shift();let bitti=false;
+  const son=()=>{if(bitti||n!==okuNo)return;bitti=true;setTimeout(git,350)},yok=()=>{if(bitti||n!==okuNo)return;bitti=true;telefon(m,r,()=>setTimeout(git,350))};
+  calar.onended=son;calar.onerror=yok;calar.src='ses/'+ozet(m)+'.mp3';calar.playbackRate=calar.defaultPlaybackRate=hiz<.7?.8:1;
+  const p=calar.play();if(p)p.catch(e=>{if(e.name==='NotSupportedError')yok()})};git()};
 document.getElementById('sesAyar').onclick=e=>{hiz=hiz<.7?.85:.6;e.target.textContent=hiz<.7?'Normal ses':'Yavaş ses';soyle('Böyle konuşacağım.')};
 /* ---------- kayıt (mikrofon) ---------- */
 const mikOK=!!(navigator.mediaDevices&&window.MediaRecorder&&isSecureContext);
 let kayitci=null,sonKayit=null;
 async function kayit(btn,cal){
- if(kayitci){kayitci.stop();return}
+ sus();if(kayitci){kayitci.stop();return}
  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const parca=[];kayitci=new MediaRecorder(st);
   kayitci.ondataavailable=e=>parca.push(e.data);
   kayitci.onstop=()=>{st.getTracks().forEach(t=>t.stop());kayitci=null;if(sonKayit)URL.revokeObjectURL(sonKayit);sonKayit=URL.createObjectURL(new Blob(parca));btn.textContent='Kendini kaydet';btn.classList.remove('rec');cal.hidden=false};
@@ -758,7 +770,7 @@ function dersSoru(l,did,ui,i,dogruSay){
  let ilk=true;
  soru({ust:D.ad+' · '+U.ad,geriF:'d:'+l+':'+did,
   soruM:`<p class="sub">Soru ${i+1} / ${U.q.length}</p>${t.m?`<div class="metin">${h(t.m)}</div>`:''}<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,
-  secenek:t.o,dogru:t.d,txt:t.o.some(x=>x.length>14)?1:0,sonra:(t.m?t.m+' ':'')+t.s+' '+t.o.join('. '),ileri:()=>sonraki(ilk),
+  secenek:t.o,dogru:t.d,txt:t.o.some(x=>x.length>14)?1:0,sonra:[t.m,t.s,...(/^".*" nasıl yazılır\?$/.test(t.s)?[]:t.o)].filter(Boolean),ileri:()=>sonraki(ilk),
   not:U.uzman?'<b>Yetişkin için:</b> Bu konu güvenlikle ilgili; doğru cevabı birlikte canlandırın. <small>Uzman onayı bekliyor.</small>':''});
  app.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(+b.dataset.j!==t.d)ilk=false},true));
 }
@@ -772,8 +784,8 @@ let sayfa=0;const gecikme=(f,ms)=>{const n=sayfa;setTimeout(()=>{if(n===sayfa)f(
 const ekran=html=>{sayfa++;app.innerHTML=html;window.scrollTo(0,0)};
 const geri=(f,t='‹ Geri')=>`<button type="button" class="back" data-geri="${f}">${t}</button>`;
 let G={};
-app.addEventListener('click',e=>{const b=e.target.closest('[data-geri]');if(b){const f=b.dataset.geri;f==='ana'?ana():f==='konusma'?konusma():f==='yasam'?yasam():f==='okul'?okul():f.startsWith('l:')?dersler(f.slice(2)):f.startsWith('d:')?konular(...f.slice(2).split(':')):f.startsWith('b:')?beceri(f.slice(2)):sesSayfa(f)}});
-document.getElementById('home').onclick=()=>ana();
+app.addEventListener('click',e=>{const b=e.target.closest('[data-geri]');if(b){sus();const f=b.dataset.geri;f==='ana'?ana():f==='konusma'?konusma():f==='yasam'?yasam():f==='okul'?okul():f.startsWith('l:')?dersler(f.slice(2)):f.startsWith('d:')?konular(...f.slice(2).split(':')):f.startsWith('b:')?beceri(f.slice(2)):sesSayfa(f)}});
+document.getElementById('home').onclick=()=>{sus();ana()};
 /* ---------- ana ekran ---------- */
 function ana(){
  ekran(`<h2>Bugün ne çalışalım?</h2><p class="sub" style="text-align:left">Önce konuşma, sonra istediğin bölüm.</p>
@@ -827,7 +839,7 @@ function sesSayfa(k,a=0,yerSec){
 function baglaSes(){
  app.querySelectorAll('[data-soyle]').forEach(b=>b.onclick=()=>soyle(b.dataset.soyle));
  const kb=document.getElementById('kay'),cb=document.getElementById('cal');
- if(kb){kb.onclick=()=>kayit(kb,cb);cb.onclick=()=>{if(sonKayit)new Audio(sonKayit).play().catch(()=>{})}}
+ if(kb){kb.onclick=()=>kayit(kb,cb);cb.onclick=()=>{sus();if(sonKayit)new Audio(sonKayit).play().catch(()=>{})}}
 }
 function tekrar(){
  const it=G.items,i=G.i,w=it[i],id=G.on+w,p=puan(id),S=SES[G.k];
@@ -881,7 +893,7 @@ function okuSoru(i){
 }
 function sosSoru(i){
  const t=SOSYAL[i];
- soru({ust:'Sosyal hayat',soruM:`<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,secenek:t.o,dogru:t.d,txt:1,sonra:t.s+' '+t.o.join('. '),
+ soru({ust:'Sosyal hayat',soruM:`<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,secenek:t.o,dogru:t.d,txt:1,sonra:[t.s,...t.o],
   ileri:()=>i<SOSYAL.length-1?sosSoru(i+1):ana(),
   not:'<b>Yetişkin için:</b> Doğru cevabı birlikte canlandırın: siz tanımadığı kişi olun, o "hayır" desin.'+(t.uzman?' <small>Güvenlik konuları uzman onayı bekliyor.</small>':'')});
 }
