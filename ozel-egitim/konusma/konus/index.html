@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2b2a6b">
+<title>Konuş · Özel Eğitim · Ders Arkadaşım</title><meta name="description" content="Dinle, tane tane, birlikte, sen söyle">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Ders Arkadaşım"><meta property="og:title" content="Konuş · Özel Eğitim"><meta property="og:description" content="Dinle, tane tane, birlikte, sen söyle"><meta property="og:image" content="https://eysaneliz.com/logo/onizleme.png">
+<link rel="icon" type="image/svg+xml" href="../../../logo/logo.svg"><link rel="apple-touch-icon" href="../../../logo/simge-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap">
+<link rel="stylesheet" href="../konus.css?v=1">
+</head><body><style>.ub{background:#fff;border-bottom:2px solid #dfe3f2}.ub .ic{display:flex;align-items:center;gap:12px;min-height:60px;padding:0 20px}.ub a{display:inline-flex;align-items:center;min-height:46px;font-weight:700;font-size:18px;text-decoration:none;color:#1b1f3b}.ub img{width:38px;height:38px}.ub .geri{border:2px solid #c9cfe6;border-radius:12px;padding:0 14px}.ub .konu{margin-left:auto;font-size:16px}
+a.sonraki{display:inline-flex;align-items:center;min-height:56px;padding:8px 24px;border-radius:14px;background:#ffd23f;color:#1b1f3b;font-weight:700;font-size:20px;text-decoration:none}.dip{font-size:16px;color:#4d5273;padding:20px;text-align:center}.dip p{margin:0 auto;max-width:60ch}</style>
+<style>header .ic>a,header .ic>a>img{flex:none}header .ic>a.anaev{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 13px;margin-left:auto;border:2px solid #c9cfe6;border-radius:12px;color:#1b1f3b;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}header .ic>a.anaev svg{flex:none;width:24px;height:24px}header .ic>a.anaev:focus-visible{outline:4px solid #1565d8;outline-offset:2px}@media(max-width:420px){header .geri .uz{display:none}header .ic{gap:8px}header .ic>a.anaev,header .ic>a.geri{padding:0 8px;font-size:15px}}@media(max-width:350px){header .ic>a.anaev,header .ic>a.geri{padding:0 6px;font-size:14px;gap:4px}}</style><header class="ub"><div class="ic"><a href="../../../" aria-label="Ders Arkadaşım ana sayfası"><img src="../../../logo/logo.svg" alt=""></a><a class="geri" href="../">← <span class="uz">Bütün&nbsp;</span>Konular</a><a class="anaev" href="../../../"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>Ana sayfa</a></div></header>
+<section class="mor"><div class="ic iki"><div><h1>Konuş</h1><p>Beş adımda bir söz. Dört adımda genç konuşur.</p><p>Konuyu seçin:</p><div class="kelsec kumeler" id="kume"></div></div><div class="kutu" id="t1"></div></div></section><section><div class="ic"><h2>Bilmeniz gerekenler</h2><div class="bilgi"><p><b>Zorlanırsa</b>"Zorlandı"ya dokunun. Bir adım kolayına döner.</p><p><b>Ağzını büyük açsın</b>Siz de karşısında büyük açın. Bağırmak gerekmez.</p><p><b>Az ama sık</b>Her gün birkaç söz, uzun tek dersten iyidir.</p></div></div></section><section class="mavi"><div class="ic"><h2>Ses kaydı</h2><p>Kayıt hiçbir yere gönderilmez. "Sakla" derseniz ilk ve son kayıt yalnız bu cihazda durur.</p><button class="silkay" id="sil" hidden>Saklanan ses kayıtlarını sil</button></div></section><section class="mavi"><div class="ic"><h2>Sıradaki</h2><a class="sonraki" href="../karsilikli-konus/">Karşılıklı konuş →</a></div></section>
+<footer class="dip"><p>Sesler ve kişiler yapay zekâ ile yapıldı. İçeriği bir dil ve konuşma terapisti henüz incelemedi. Çalışırken gencin yanında bir yetişkin olsun.</p></footer>
+<script src="../../../hesap.js?v=6"></script><script src="../../yildiz.js?v=1" data-konu="konus"></script><script src="../sozler.js?v=1"></script><script src="../ortak.js?v=1"></script>
+<script>{/* 5 adım: dinle → tane tane → birlikte → benden sonra → sen söyle (kaydet, kendini dinle) */
+const P=new URLSearchParams(location.search),k=$('t1'),ks=$('kume'),AD=['Dinle.','Dokun, tane tane söyle.','Ağzını büyük aç, birlikte söyle.','Benden sonra söyle.','Sen söyle.'];
+const kumeler=()=>{const b=benim();return[...(b.length?[['benim',{ad:'Benim sözlerim',l:b}]]:[]),...Object.entries(SOZ)]};
+let kume=P.get('konu'),g=0,a=0,yardim=0,kay=null,ses=null,akis=null;
+if(!kumeler().some(x=>x[0]===kume))kume='su-istiyorum';
+{const l=kumeler().find(x=>x[0]===kume)[1].l,i=l.findIndex(x=>x[0]===P.get('soz'));if(i>0)g=i}
+/* saklanan kayıtlar yalnız bu cihazda: IndexedDB */
+const db=f=>new Promise((ok,ol)=>{const r=indexedDB.open('konusma-kayit',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onerror=()=>ol(r.error);r.onsuccess=()=>{const t=r.result.transaction('s','readwrite'),q=f(t.objectStore('s'));t.oncomplete=()=>{r.result.close();ok(q&&q.result)};t.onerror=()=>{r.result.close();ol(t.error)}}});
+const cal2=b=>{sus();cal.defaultPlaybackRate=cal.playbackRate=1;const u=URL.createObjectURL(b);cal.onended=()=>URL.revokeObjectURL(u);cal.src=u;const p=cal.play();if(p)p.catch(()=>{})};
+const kapat=()=>{if(kay&&kay.state==='recording'){kay.iptal=1;kay.stop()}if(akis){akis.getTracks().forEach(t=>t.stop());akis=null}ses=null};
+const kelimeler=c=>c[0].replace(/[.?]/g,'').split(' ').map(heceBol);
+const heceler=(c,t)=>{let i=0;return`<div class="hece">${kelimeler(c).map(w=>`<span class="kl">${w.map(h=>t?`<button data-h="${i++}">${h}</button>`:`<span data-h="${i++}">${h}</span>`).join('')}</span>`).join('')}</div>`};
+/* heceler sesle birlikte yanar */
+const yurut=()=>{const h=[...k.querySelectorAll('[data-h]')],no=sira;h.forEach(x=>x.classList.remove('d'));let i=0;const f=()=>{if(no!==sira||!h[0].isConnected)return;const s=cal.duration||1.2;while(i<h.length&&cal.currentTime>=s*.86*i/h.length)h[i++].classList.add('d');if(i<h.length)requestAnimationFrame(f)};requestAnimationFrame(f)};
+function kumeCiz(){ks.innerHTML=kumeler().map(([s,v])=>`<button data-k="${s}" ${s===kume?'aria-current="true"':''}>${v.ad}</button>`).join('');const q=ks.querySelector('[aria-current]');ks.scrollLeft=q.offsetLeft-ks.offsetLeft-10;ks.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{kapat();sus();kume=b.dataset.k;g=a=yardim=0;history.replaceState(0,'','?konu='+kume);kumeCiz();ciz(1)})}
+function ciz(de){const V=kumeler().find(x=>x[0]===kume)[1],L=V.l;if(g>=L.length)g=0;const c=L[g],yavas={d:c[2],y:1};kapat();
+ const res=a===2?foto(FOTO.agiz,'Büyük açılmış ağız'):foto(c[1],a===4?'Fotoğraf':c[0]);
+ const orta=a===1||a===2?res+heceler(c,a===1):res+`<div class="soz${a===4?' gizli':''}">${c[0]}</div>`;
+ k.innerHTML=`<div class="sekme">${L.map((x,i)=>`<button data-g="${i}" aria-pressed="${i===g}" aria-label="${x[0]}">${i+1}</button>`).join('')}</div>`+nokta(a,5)+`<p class="soru">${AD[a]}</p><div class="orta gel">${orta}</div>
+ ${a===4?'<div class="alt" data-kayit><button data-x="k">● Kaydet</button></div>':''}<p class="not" aria-live="polite"></p>
+ <div class="alt">${a?`<button data-x="z">Zorlandı</button><button data-x="d">${a===4?'Yardım et':'Dinle'}</button><button class="ana" data-x="o">Oldu</button>`:'<button data-x="d">Dinle</button><button data-x="y">Yavaş dinle</button><button class="ana" data-x="o">Başla</button>'}</div><p class="say">Bugün ${kacKez()} kez konuştu</p>`;
+ const e=k.querySelector('.sekme'),q=e.querySelector('[aria-pressed=true]');e.scrollLeft=q.offsetLeft-e.offsetLeft-(e.clientWidth-q.offsetWidth)/2;
+ k.querySelectorAll('[data-g]').forEach(x=>x.onclick=()=>{sus();g=+x.dataset.g;a=yardim=0;ciz(1)});
+ const nt=k.querySelector('.not'),yav=()=>{soyle(yavas);yurut()};
+ const oku=()=>{nt.textContent='';if(a===0)soyle(c[2]);if(a===1)soyle('tane',yav);if(a===2)soyle(['buyuk','birlikte'],yav);if(a===3)soyle(['arkamdan',c[2]],()=>{nt.textContent='Sıra sende.'});if(a===4)soyle('sen söyle')};
+ bas(k,'d',()=>{if(a===4){yardim=1;k.querySelector('.soz').classList.remove('gizli');soyle(c[2])}else oku()});bas(k,'y',()=>soyle(yavas));
+ bas(k,'o',()=>{sus();if(a)soyledi(c[0]);if(a===4){Yildiz.cevap(c[0],!yardim,'konus-'+kume,'Konuş: '+V.ad);a=yardim=0;g=(g+1)%L.length;kapat();return Yildiz.ver({konu:'konus-'+kume,ad:'Konuş: '+V.ad},()=>ciz(1))}a++;ciz(1)});
+ bas(k,'z',()=>{sus();soyledi(c[0]);if(a===4)yardim=1;a=Math.max(1,a-1);ciz(1)});
+ let n=0;if(a===1){const h=[...k.querySelectorAll('[data-h]')];h.forEach(b=>b.onclick=()=>{if(+b.dataset.h!==n){h[n].classList.add('ip');return}sus();if(!n)h.forEach(x=>x.classList.remove('d'));b.classList.remove('ip');b.classList.add('d');if(++n===h.length){n=0;soyle(c[2])}})}
+ if(a===4)kayitCiz(c,nt);if(de)oku()}
+/* kayıt: "Sakla" denmezse sayfa kapanınca kaybolur */
+async function kayitCiz(c,nt){const kt=k.querySelector('[data-kayit]');let i,s;try{i=await db(t=>t.get(c[0]+'|ilk'));s=await db(t=>t.get(c[0]+'|son'))}catch(e){}
+ if(!kt.isConnected)return;kt.innerHTML=`<button data-x="k">● Kaydet</button>${ses?'<button data-x="b">Kendini dinle</button><button data-x="s">Sakla</button>':''}${i?'<button data-x="i">İlk kaydım</button>':''}${s?'<button data-x="n">Son kaydım</button>':''}`;
+ bas(kt,'b',()=>cal2(ses));bas(kt,'i',()=>cal2(i));bas(kt,'n',()=>cal2(s));
+ bas(kt,'s',async()=>{try{await db(t=>t.put(ses,c[0]+(i?'|son':'|ilk')));ses=null;nt.textContent='Saklandı. Yalnız bu cihazda durur.';silGoster();kayitCiz(c,nt)}catch(e){nt.textContent='Bu cihaz kaydı saklayamadı.'}});
+ bas(kt,'k',async b=>{if(kay&&kay.state==='recording'){kay.stop();return}sus();try{akis=await navigator.mediaDevices.getUserMedia({audio:true});if(!b.isConnected){kapat();return}
+  const p=[],r=kay=new MediaRecorder(akis);r.ondataavailable=x=>p.push(x.data);r.onstop=()=>{const al=akis;if(al)al.getTracks().forEach(t=>t.stop());akis=null;if(r.iptal||!kt.isConnected)return;ses=new Blob(p,{type:r.mimeType});nt.textContent='';kayitCiz(c,nt);cal2(ses)};
+  r.start();b.textContent='■ Bitti';b.classList.add('kayitta');nt.textContent='Dinliyorum. Söyle.';setTimeout(()=>{if(r.state==='recording')r.stop()},8000)}catch(e){akis=null;nt.textContent='Mikrofon açılmadı. Kayıt olmadan da söyleyebilirsin.'}})}
+async function silGoster(){try{const n=await db(t=>t.count());$('sil').hidden=!n}catch(e){}}
+$('sil').onclick=async()=>{const b=$('sil');if(!b.dataset.e){b.dataset.e=1;b.textContent='Emin misiniz? Bir daha dokunun';setTimeout(()=>{delete b.dataset.e;b.textContent='Saklanan ses kayıtlarını sil'},4000);return}await db(t=>t.clear());b.hidden=true;ciz()};
+addEventListener('pagehide',kapat);kumeCiz();ciz();silGoster()}
+</script></body></html>
