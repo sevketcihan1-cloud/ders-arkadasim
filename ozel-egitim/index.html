@@ -358,27 +358,78 @@ SAAT=(x,y,b,sa,dk,d=0)=>{const n=(a,r)=>{const q=(a-90)*Math.PI/180;return (x+r*
  return `<circle cx="${x}" cy="${y}" r="${b}" fill="#fff" stroke="#2b2a6b" stroke-width="5"/>${d>=1?`<circle cx="${x}" cy="${y}" r="${b-3}" fill="#ffe28a"/>`:d?`<path d="M${x} ${y}L${n(0,b-3)}A${b-3} ${b-3} 0 0 1 ${n(d*360,b-3)}Z" fill="#ffe28a"/>`:''}${Array.from({length:12},(_,k)=>{const[u,v]=n((k+1)*30,b*.79).split(' ');return `<text x="${u}" y="${+v+b*.08}" font-size="${b*.22}" style="fill:#1b1f3b">${k+1}</text>`}).join('')}${kol(sa*30+dk/2,b*.42,b*.09,'#d9442f')}${kol(dk*6,b*.62,b*.06,'#2b7fd6')}<circle cx="${x}" cy="${y}" r="${b*.07}" fill="#1b1f3b"/>`},
 SEKIL=(ic,r='#ffd23f')=>`<g fill="${r}" stroke="#b8692c" stroke-width="5" stroke-linejoin="round">${ic}</g>`,
 ESLER=n=>Array.from({length:Math.ceil(n/2)},(_,k)=>{const x=150+(k-(Math.ceil(n/2)-1)/2)*66,cift=k*2+1<n;return (cift?`<rect x="${x-22}" y="14" width="44" height="92" rx="20" fill="none" stroke="#e09a00" stroke-width="3"/>`:'')+YUVAR(x,38,14,'#2b7fd6')+(cift?YUVAR(x,82,14,'#2b7fd6'):'')}).join('');
+/* Türkçe çizimleri */
+const YAGMUR=(x1,x2)=>Array.from({length:Math.floor((x2-x1)/22)*3},(_,k)=>{const n=Math.floor((x2-x1)/22);return `<path d="M${x1+k%n*22+(k>=n&&k<2*n?11:0)} ${12+Math.floor(k/n)*46}l-5 14" stroke="#4f9fe0" stroke-width="3" stroke-linecap="round"/>`}).join(''),
+KIZ=(x,y)=>`<path d="M${x-22} ${y+100}L${x-10} ${y+42}H${x+10}L${x+22} ${y+100}Z" fill="#8a5fd1"/><path d="M${x-9} ${y+100}v24M${x+9} ${y+100}v24" stroke="#f0b98d" stroke-width="7" stroke-linecap="round"/><circle cx="${x}" cy="${y+20}" r="27" fill="#5b3420"/><rect x="${x-27}" y="${y+18}" width="54" height="30" rx="9" fill="#5b3420"/><circle cx="${x}" cy="${y+24}" r="20" fill="#f7cfa8"/><circle cx="${x-7}" cy="${y+22}" r="2.6" fill="#1b1f3b"/><circle cx="${x+7}" cy="${y+22}" r="2.6" fill="#1b1f3b"/><path d="M${x-7} ${y+31}q7 6 14 0" fill="none" stroke="#1b1f3b" stroke-width="2.5" stroke-linecap="round"/>`,
+SEMSIYE=(x,y)=>`<path d="M${x} ${y}V${y+82}" stroke="#6b4a2b" stroke-width="5" stroke-linecap="round"/><path d="M${x-62} ${y+30}A62 48 0 0 1 ${x+62} ${y+30}q-15-12-31 0q-15-12-31 0q-15-12-31 0q-15-12-31 0Z" fill="#d9442f"/>`,
+KEDI=(x,y,uzgun)=>`<path d="M${x+30} ${y+58}q34 4 26-34" fill="none" stroke="#e8993a" stroke-width="10" stroke-linecap="round"/><ellipse cx="${x}" cy="${y+52}" rx="35" ry="26" fill="#e8993a"/><path d="M${x-25} ${y+6}l-3-31l22 13zM${x+25} ${y+6}l3-31l-22 13z" fill="#e8993a" stroke="#e8993a" stroke-width="3" stroke-linejoin="round"/><circle cx="${x}" cy="${y+10}" r="28" fill="#f2ab52"/><circle cx="${x-10}" cy="${y+6}" r="3.6" fill="#1b1f3b"/><circle cx="${x+10}" cy="${y+6}" r="3.6" fill="#1b1f3b"/><path d="M${x-4} ${y+14}h8l-4 5z" fill="#b5524a"/><path d="M${x-9} ${y+(uzgun?28:22)}q9 ${uzgun?-7:8} 18 0" fill="none" stroke="#1b1f3b" stroke-width="2.6" stroke-linecap="round"/><path d="M${x-20} ${y+15}l-18-4M${x-20} ${y+20}l-18 2M${x+20} ${y+15}l18-4M${x+20} ${y+20}l18 2" stroke="#8a5a20" stroke-width="2"/>`,
+KAP=(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="30" ry="9" fill="#9c6a3c"/><path d="M${x-32} ${y}q4 28 14 28h36q10 0 14-28q-32 16-64 0" fill="#2b7fd6"/>`,
+AGAC=(x,y)=>`<rect x="${x-7}" y="${y+44}" width="14" height="50" fill="#8a5a30"/><circle cx="${x}" cy="${y+26}" r="36" fill="#2f9e5b"/>`,
+ZEMIN=y=>`<rect x="0" y="${y}" width="300" height="12" rx="6" fill="#7cc48c"/>`,
+VURGU=t=>`<tspan style="fill:light-dark(#c2321f,#ff9a7a)">${t}</tspan>`,
+SATIR=(x,y,t,b=40)=>`<text x="${x}" y="${y}" font-size="${b}" xml:space="preserve">${t}</text>`,
+ISARET=t=>`<rect x="115" y="70" width="70" height="70" rx="16" fill="#ffd23f" stroke="#e09a00" stroke-width="3"/><text x="150" y="125" font-size="56" style="fill:#1b1f3b">${t}</text>`,
+/* yön: 1 sağa, -1 sola bakar */
+KISI=(x,y,r,yon=0,agiz=0)=>`<path d="M${x-36} ${y+76}q0-38 36-38t36 38z" fill="${r}"/><circle cx="${x}" cy="${y}" r="32" fill="#f7cfa8"/><path d="M${x-32} ${y-2}a32 32 0 0 1 64 0q-32-22-64 0" fill="#5b3420"/><circle cx="${x-10+yon*8}" cy="${y+3}" r="3.6" fill="#1b1f3b"/><circle cx="${x+10+yon*8}" cy="${y+3}" r="3.6" fill="#1b1f3b"/>${agiz?`<ellipse cx="${x+yon*8}" cy="${y+17}" rx="7" ry="6" fill="#8c2f2a"/>`:`<path d="M${x-8+yon*8} ${y+15}q8 6 16 0" fill="none" stroke="#1b1f3b" stroke-width="3" stroke-linecap="round"/>`}`,
+/* uç: kuyruğun x yeri */
+BALON=(x,y,g,t,uc,b=20)=>`<path d="M${uc-9} ${y+42}l9 18l9-18z" fill="#fff" stroke="#8a8fa8" stroke-width="3" stroke-linejoin="round"/><rect x="${x}" y="${y}" width="${g}" height="44" rx="14" fill="#fff" stroke="#8a8fa8" stroke-width="3"/><path d="M${uc-7} ${y+42}h14" stroke="#fff" stroke-width="5"/><text x="${x+g/2}" y="${y+29}" font-size="${b}" style="fill:#1b1f3b">${t}</text>`,
+KALEM=(x,y,u)=>`<rect x="${x}" y="${y}" width="${u}" height="22" fill="#ffc94d" stroke="#b8692c" stroke-width="3"/><path d="M${x+u} ${y}l24 11l-24 11z" fill="#f7dcb8" stroke="#b8692c" stroke-width="3" stroke-linejoin="round"/><path d="M${x+u+16} ${y+7.5}l8 3.5l-8 3.5z" fill="#1b1f3b"/><rect x="${x-14}" y="${y}" width="14" height="22" rx="4" fill="#e05f7a"/>`,
+BARDAK=(x,y,dolu)=>`${dolu?`<path d="M${x+5} ${y+16}h60l-6 74h-48z" fill="#6fb8ee"/>`:''}<path d="M${x} ${y}l9 94h52l9-94" fill="none" stroke="#7a86a8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`,
+ARMUT=(x,y)=>`<path d="M${x} ${y-30}q12 0 12 18q18 12 14 30q-6 18-26 18t-26-18q-4-18 14-30q0-18 12-18" fill="#a9c83c"/><path d="M${x} ${y-30}q2-10 8-12" fill="none" stroke="#6b4a2b" stroke-width="4" stroke-linecap="round"/>`,
+MUZ=(x,y)=>`<path d="M${x-34} ${y-20}q4 46 60 38q6-2 4-8q-38 0-52-34q-8-4-12 4" fill="#ffd23f" stroke="#c79a10" stroke-width="3" stroke-linejoin="round"/>`,
+OKULEVI=(x,y)=>`<rect x="${x-70}" y="${y+34}" width="140" height="66" fill="#f3b27a" stroke="#b8692c" stroke-width="3"/><path d="M${x-80} ${y+34}L${x} ${y}L${x+80} ${y+34}Z" fill="#c2503a"/><rect x="${x-13}" y="${y+60}" width="26" height="40" fill="#6b4a2b"/>${[-54,28].map(k=>`<rect x="${x+k}" y="${y+52}" width="26" height="22" fill="#bfe3ff" stroke="#fff" stroke-width="3"/>`).join('')}`;
 const OKUL={
 orta:{ad:'Ortaokul',alt:'5-8. sınıf · özel eğitim sınıfı, kaynaştırma',
  not:'Hafif düzey ortaokul için ayrı bir MEB Türkçe, Matematik, Sosyal Bilgiler ya da Din Kültürü programı bulamadık; MEB ders çizelgesine göre dersler öğrencinin BEP\'ine (bireyselleştirilmiş eğitim programı) göre işlenir. Buradaki konular bu programın temel becerilerinden seçildi; hangi konunun çalışılacağına BEP ekibi karar verir.',
  ders:[
  {id:'tr',ad:'Türkçe',u:[
-  {ad:'Okuduğunu anlama',q:[
+  {ad:'Okuduğunu anlama',ev:'Birlikte kısa bir kitap sayfası okuyun. Sonra "Kim? Nerede? Ne yaptı?" diye sorun. Bulamazsa sayfaya yeniden bakın.',anlat:[
+   {c:TUVAL(184,YAGMUR(10,300)+KIZ(150,48)+SEMSIYE(180,22)+ZEMIN(172)),t:'Bir hikâye okuyalım. Yağmur yağıyordu. Ayşe kırmızı şemsiyesini açtı.'},
+   {c:TUVAL(170,AGAC(48,62)+KIZ(130,34)+KEDI(226,78,1)+ZEMIN(156)),t:'Ayşe bahçede küçük bir kedi gördü. Kedi ıslanmıştı, üzgündü.'},
+   {c:TUVAL(170,KIZ(60,34)+KAP(136,130)+KEDI(222,78)+ZEMIN(156)),t:'Ayşe kediye mama verdi. Kedi sevindi.'},
+   {c:TUVAL(170,KIZ(75,34)+YAZ(200,75,'Kim?',34)+YAZ(200,120,'Ayşe',30)+ZEMIN(158)),t:'Kim sorusunda kişiyi ararız. Kediyi kim gördü? Ayşe gördü.'},
+   {c:TUVAL(170,AGAC(80,62)+YAZ(205,75,'Nerede?',34)+YAZ(205,120,'Bahçede',30)+ZEMIN(156)),t:'Nerede sorusunda yeri ararız. Kediyi nerede gördü? Bahçede.'},
+   {c:TUVAL(130,KAP(80,60)+YAZ(200,55,'Ne?',34)+YAZ(200,100,'Mama',30)),t:'Ne sorusunda bir şeyin adını ararız. Kediye ne verdi? Mama verdi.'},
+   {c:TUVAL(150,KEDI(75,38,1)+OK(130,172,38)+KEDI(222,38)+YAZ(75,142,'üzgün',22)+YAZ(222,142,'sevinçli',22)),t:'Ne hissetti sorusunda duyguyu ararız. Kedi önce üzgündü. Sonra sevindi.'},
+   {c:TUVAL(150,YUVAR(52,46,28,'#ffd23f')+`<path d="M108 62q12-14 24 0t24 0t24 0M108 82q12-14 24 0t24 0t24 0" fill="none" stroke="#2b7fd6" stroke-width="6" stroke-linecap="round"/><path d="M228 52h44l-22 50z" fill="#d99a52"/><circle cx="250" cy="38" r="24" fill="#f59ab8"/>`+YAZ(150,140,'yaz mevsimi',26)),t:'Sözcükler ipucu verir. Güneş, deniz ve dondurma yazı anlatır.'}],q:[
    {m:'Elif sabah erkenden kalktı. Kahvaltıda peynir ve zeytin yedi. Sonra okul servisine bindi.',s:'Elif kahvaltıda ne yedi?',o:['Peynir ve zeytin','Simit ve çay','Çorba'],d:0},
    {m:'Elif sabah erkenden kalktı. Kahvaltıda peynir ve zeytin yedi. Sonra okul servisine bindi.',s:'Elif okula neyle gitti?',o:['Yürüyerek','Servisle','Bisikletle'],d:1},
    {m:'Ali parkta topunu kaybetti. Çok üzüldü. Arkadaşı Can topu ağacın altında buldu ve Ali\'ye verdi.',s:'Topu kim buldu?',o:['Ali','Öğretmen','Can'],d:2},
    {m:'Ali parkta topunu kaybetti. Çok üzüldü. Arkadaşı Can topu ağacın altında buldu ve Ali\'ye verdi.',s:'Ali topunu kaybedince ne hissetti?',o:['Üzüldü','Güldü','Uyudu'],d:0}]},
-  {ad:'Sözcük bilgisi',q:[
+  {ad:'Sözcük bilgisi',ev:'Evde eşyalarla oynayın: "Bu dolu, bu boş." Çekmeceden üç eşya çıkarıp hepsine ortak bir ad bulun.',anlat:[
+   {c:TUVAL(130,KALEM(36,20,205)+KALEM(36,80,50)+YAZ(200,102,'uzun – kısa',26)),t:'Üstteki kalem uzun. Alttaki kalem kısa. Uzun ve kısa zıt anlamlıdır.'},
+   {c:TUVAL(150,BARDAK(45,8,1)+BARDAK(185,8)+YAZ(80,140,'dolu')+YAZ(220,140,'boş')),t:'Bu bardak dolu. Bu bardak boş. Zıt anlamlı, tam tersi demektir.'},
+   {c:TUVAL(130,`<rect x="110" y="6" width="80" height="64" rx="12" fill="#111" stroke="#8a8fa8" stroke-width="3"/>`+YAZ(150,115,'siyah = kara',32)),t:'Siyah ve kara aynı renktir. İkisi aynı anlama gelir. Buna eş anlamlı denir.'},
+   {c:TUVAL(150,OKULEVI(150,4)+YAZ(150,142,'okul = mektep',30)),t:'Okulun eski adı mekteptir. Okul ve mektep aynı anlama gelir.'},
+   {c:TUVAL(130,YUVAR(50,48,26)+`<path d="M50 24q1-13 13-15q0 12-13 15" fill="#2f9e5b"/>`+ARMUT(150,44)+MUZ(250,48)+YAZ(50,112,'elma',22)+YAZ(150,112,'armut',22)+YAZ(250,112,'muz',22)),t:'Elma, armut, muz. Bunların hepsi meyvedir.'},
+   {c:TUVAL(170,KISI(52,60,'#d9442f')+`<path d="M27 40q-18-22 6-26q18-10 38 0q24 4 6 26z" fill="#fff" stroke="#8a8fa8" stroke-width="3"/>`+KISI(150,60,'#2b7fd6')+`<path d="M150 112q-14-9-30-5v24q16-4 30 5q14-9 30-5v-24q-16-4-30 5v24" fill="#fff" stroke="#1b1f3b" stroke-width="3" stroke-linejoin="round"/>`+KISI(248,60,'#2f9e5b')+`<circle cx="248" cy="120" r="18" fill="none" stroke="#1b1f3b" stroke-width="6"/><path d="M231 120h34M248 120v16" stroke="#1b1f3b" stroke-width="5"/>`+YAZ(52,163,'aşçı',22)+YAZ(150,163,'öğretmen',22)+YAZ(248,163,'şoför',22)),t:'Aşçı, öğretmen, şoför. Bunlar insanların yaptığı işlerdir. Bunlara meslek denir.'},
+   {c:TUVAL(140,`<path d="M88 46l26-20v40z" fill="#e8833a"/><ellipse cx="62" cy="46" rx="38" ry="24" fill="#f58f2a"/><circle cx="42" cy="40" r="4" fill="#1b1f3b"/><rect x="176" y="26" width="108" height="13" rx="4" fill="#b8692c"/><path d="M188 39v46M272 39v46" stroke="#8a5a30" stroke-width="9"/>`+YAZ(70,125,'hayvan',26)+YAZ(230,125,'eşya',26)),t:'Balık canlıdır, bir hayvandır. Masa canlı değildir, bir eşyadır.'}],q:[
    {s:'"Büyük" sözcüğünün zıt anlamlısı hangisi?',o:['Uzun','Küçük','Geniş'],d:1},
    {s:'"Hızlı" sözcüğünün zıt anlamlısı hangisi?',o:['Yavaş','Çabuk','Güçlü'],d:0},
    {s:'"Okul" sözcüğüyle aynı anlamdaki sözcük hangisi?',o:['Ev','Mektep','Bahçe'],d:1},
    {s:'Hangisi bir meslektir?',o:['Masa','Elma','Doktor'],d:2}]},
-  {ad:'Yazım ve noktalama',q:[
+  {ad:'Yazım ve noktalama',ev:'Çocuğun kendi adını, şehrini ve kısa bir cümleyi birlikte yazın. Büyük harfi ve noktayı renkli kalemle gösterin.',anlat:[
+   {c:TUVAL(120,SATIR(150,50,VURGU('D')+'eniz')+SATIR(150,104,VURGU('M')+'urat')),t:'Kişi adlarının ilk harfi büyüktür: Deniz, Murat.'},
+   {c:TUVAL(120,SATIR(150,50,VURGU('B')+'ursa')+SATIR(150,104,VURGU('A')+'dana')),t:'Şehir adlarının ilk harfi de büyüktür: Bursa, Adana.'},
+   {c:TUVAL(80,SATIR(150,55,VURGU('K')+'edi uyuyor.')),t:'Cümlenin ilk harfi büyük yazılır. Öteki sözcükler küçük harfle başlar.'},
+   {c:TUVAL(150,SATIR(150,48,'Kedi uyuyor'+VURGU('.'),36)+ISARET('.')),t:'Bir şey anlattık, cümle bitti. Sonuna nokta koyarız.'},
+   {c:TUVAL(150,SATIR(150,48,'Adın ne'+VURGU('?'),36)+ISARET('?')),t:'Soru sorduk. Sonuna soru işareti koyarız.'},
+   {c:TUVAL(150,SATIR(150,48,'Yaşasın, kazandık'+VURGU('!'),30)+ISARET('!')),t:'Çok sevindik. Sonuna ünlem koyarız. Korkunca ve şaşırınca da ünlem koyarız.'},
+   {c:TUVAL(150,SATIR(150,48,'Kalem'+VURGU(',')+' defter ve silgi',26)+ISARET(',')),t:'Eşyaları sıraladık. Aralarına virgül koyarız. Ve sözcüğünün yanına virgül koymayız.'},
+   {c:TUVAL(130,SATIR(150,52,'Sen '+VURGU('de')+' gel.')+`<path d="M114 66v14h12v-14" fill="none" stroke="#e09a00" stroke-width="4"/>`+YAZ(120,108,'boşluk',20)),t:'Sen de gel. Buradaki de ayrı yazılır. Araya boşluk koyarız.'}],q:[
    {s:'Hangisi doğru yazılmış?',o:['ankara güzel bir şehir.','Ankara güzel bir şehir.','Ankara Güzel bir şehir.'],d:1},
    {s:'"Saat kaç ___" cümlesinin sonuna ne gelir?',o:['Nokta (.)','Soru işareti (?)','Virgül (,)'],d:1},
    {s:'Kişi adları nasıl yazılır?',o:['Büyük harfle başlar','Hep küçük harfle','Hep büyük harfle'],d:0},
    {s:'"Ben de geliyorum." cümlesinde "de" nasıl yazılır?',o:['Bitişik: "Bende"','Ayrı: "Ben de"','"Ben-de"'],d:1}]},
-  {ad:'Konuşma ve dinleme',q:[
+  {ad:'Konuşma ve dinleme',ev:'Göz göze bakmaya zorlamayın; yüzün yakınına bakması yeter. Sırayla konuşmayı elinizde bir topla oynayın: top kimdeyse o konuşur.',anlat:[
+   {c:TUVAL(150,KISI(62,60,'#8a5fd1',1)+KISI(238,60,'#2b7fd6',-1)+`<path d="M106 62H194" stroke="#e09a00" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round"/>`),t:'Konuşurken karşımızdakine döneriz. Yüzüne bakarız. Zor gelirse yüzünün yakınına bakarız.'},
+   {c:TUVAL(190,BALON(4,6,164,'Dün parka gittim.',62,17)+KISI(62,102,'#8a5fd1',1,1)+KISI(238,102,'#2b7fd6',-1)+YAZ(238,55,'dinliyor',20)),t:'Arkadaşım konuşuyor. Ben sözünü kesmem. Bitene kadar dinlerim.'},
+   {c:TUVAL(190,BALON(142,6,150,'Ben de gittim.',238,17)+KISI(62,102,'#8a5fd1',1)+KISI(238,102,'#2b7fd6',-1,1)+YAZ(62,55,'dinliyor',20)),t:'Arkadaşım bitirdi. Şimdi sıra bende. Ben konuşuyorum, o dinliyor.'},
+   {c:TUVAL(160,`<path d="M182 128L206 62" stroke="#2b7fd6" stroke-width="17" stroke-linecap="round"/><circle cx="209" cy="52" r="12" fill="#f7cfa8"/><path d="M210 46V22" stroke="#f7cfa8" stroke-width="9" stroke-linecap="round"/>`+KISI(150,76,'#2b7fd6')),t:'Sınıfta konuşmak istiyorum. Parmağımı kaldırırım. Öğretmenim söz verince konuşurum.'},
+   {c:TUVAL(190,BALON(30,6,240,'Bir daha söyler misiniz?',150,19)+KISI(150,102,'#2b7fd6',0,1)),t:'Anlamadım. Bu ayıp değildir. Bir daha söyler misiniz, derim.'},
+   {c:TUVAL(125,KUTU(20,8,260,'Lütfen',1)+KUTU(20,68,260,'Teşekkür ederim',1)),t:'Bir şey isterken lütfen deriz. Alınca teşekkür ederiz.'},
+   {c:TUVAL(190,BALON(60,6,180,'Bakar mısın?',150,21)+KISI(150,102,'#8a5fd1',0,1)),t:'Birine soru soracağım. Önce bakar mısın, derim. Sonra sorumu sorarım.'},
+   {c:TUVAL(150,[[50,24,'fısıltı','#c3c7da'],[150,58,'orta','#2f9e5b'],[250,96,'bağırma','#c3c7da']].map(([x,y,t,r])=>`<rect x="${x-28}" y="${108-y}" width="56" height="${y}" rx="8" fill="${r}"/>`+YAZ(x,138,t,20)).join('')),t:'Telefonda fısıldamayız, bağırmayız. Orta sesle ve sakin konuşuruz.'}],q:[
    {s:'Biriyle konuşurken ne yaparız?',o:['Başka yere bakarız','Yüzüne bakarız','Sözünü keseriz'],d:1},
    {s:'Arkadaşın konuşurken sen ne yaparsın?',o:['Sözü bitene kadar dinlerim','Bağırırım','Telefona bakarım'],d:0},
    {s:'Sınıfta söz almak için ne yaparız?',o:['Bağırırız','Parmak kaldırırız','Kalkıp gideriz'],d:1},
