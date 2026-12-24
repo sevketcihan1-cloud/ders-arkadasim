@@ -20,7 +20,7 @@
   var KUTU = "ea-kutu:";      // o an çalışmayan çocuğun cihazdaki kayıtları (KUTU + takma ad)
   var VELI = "ea-veli";       // {takma ad: {var, ozel}} veli kaydı ve özel eğitim onayı (sunucudan gelir)
   var DAVET = "ea-davet";     // {takma ad ya da "": zaman} "Şimdi değil" denince bir hafta sorulmaz
-  var SURUM = "2026-12-24";   // onay metninin tarihi; metin değişirse bu da değişir
+  var SURUM = "2026-12-24b";   // onay metninin tarihi; metin değişirse bu da değişir
   var kilit = false;          // çocuk değişirken eski sayfanın kayıt yazmasını durdurur
 
   var betikYolu = new URL(".", document.currentScript.src).href;
@@ -352,7 +352,7 @@
       '<label for="ea-vi">Cep telefonunuz ya da e-postanız</label><input id="ea-vi" maxlength="120" autocomplete="username" autocapitalize="none" spellcheck="false">' +
       '<label for="ea-vs">Veli şifresi (en az 8 karakter)</label><div class="ea-goz"><input id="ea-vs" type="password" maxlength="64" autocomplete="new-password"><button type="button" data-goz aria-label="Şifreyi göster">👁️</button></div>' +
       '<p class="ea-not">Bu şifre size özeldir, çocuğun kodundan farklı olsun.</p>' +
-      '<details><summary>Bilgiler nasıl kullanılır?</summary><p>Adınız, yakınlığınız ve iletişim bilginiz çocuğunuzun velisi olduğunuzu bilmek, aile sayfasına girmenizi sağlamak ve gerektiğinde size ulaşmak için saklanır. Çocuğun takma adı, çözdüğü testler, yanlışları ve çalışma günleri gelişimini göstermek için saklanır. Reklam için kullanılmaz, satılmaz.</p><p>Kayıtlar Avrupa’daki bir sunucuda durur. Siz ve site yöneticisi görür. Aile sayfasından onayınızı geri alabilir, veli kaydınızı silebilirsiniz.</p></details>' +
+      '<details><summary>Bilgiler nasıl kullanılır?</summary><p>Bilgilerden sitenin sahibi Şevket Cihan sorumludur (veri sorumlusu).</p><p>Adınız, yakınlığınız ve iletişim bilginiz çocuğunuzun velisi olduğunuzu bilmek, aile sayfasına girmenizi sağlamak ve gerektiğinde size ulaşmak için saklanır. Çocuğun takma adı, çözdüğü testler, yanlışları ve çalışma günleri gelişimini göstermek için saklanır. Reklam için kullanılmaz, satılmaz.</p><p>Kayıtlar Avrupa’daki bir sunucuda durur. Siz ve site yöneticisi görür. Aile sayfasından onayınızı geri alabilir, veli kaydınızı silebilirsiniz. <a href="' + betikYolu + 'gizlilik.html" target="_blank" rel="noopener">Gizlilik ve KVKK sayfası</a></p></details>' +
       '<label class="ea-onay"><input type="checkbox" id="ea-o1"><span>Bu çocuğun velisiyim. Bilgilerin nasıl kullanıldığını okudum, kayıt tutulmasını onaylıyorum.</span></label>' +
       '<label class="ea-onay"><input type="checkbox" id="ea-o2"><span><b>Özel Eğitim bölümünü kullanıyorsa:</b> Bu bölümdeki çalışmalarının da kaydedilmesine açık rıza veriyorum. <small>Çocuğun özel eğitim aldığını gösterebileceği için ayrıca soruyoruz. İsteğe bağlıdır; işaretlemezseniz o bölüm yine açıktır, kaydı yalnız bu cihazda kalır. Tanı ya da rapor istemeyiz.</small></span></label>' +
       '<p class="ea-hata" role="alert"></p><button class="ea-ana" type="submit">Kaydı tamamla</button><button class="ea-ikinci" type="button" data-kapat>Şimdi değil</button></form></div>');

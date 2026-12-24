@@ -10,14 +10,15 @@ window.SITE_AYARLARI = {
   siteAdi: "Ders Arkadaşım",
   siteAdresi: "eysaneliz.com",
   programAdi: "Ders Arkadaşım",
+  sahip: "Şevket Cihan",    // sitenin altında ve gizlilik sayfasında görünür
   sirketAdi: "",            // Şirket kurulunca. Örn: "Şevket Cihan Yazılım" (henüz yok)
 
   // ---- İletişim (hepsi boş; doldurulunca görünür) ----
-  eposta: "",               // Örn: "destek@eysaneliz.com"
+  eposta: "ilkdersarkadasim@gmail.com",   // Örn: "destek@eysaneliz.com"
   whatsapp: "",             // Örn: "0545 000 00 00"
   whatsappLink: "",         // Örn: "https://wa.me/905450000000"
   calismaSaatleri: "",      // Örn: "Hafta içi 09.00 – 18.00"
-  adres: "",                // Şirket kurulunca
+  adres: "Egemenlik Mahallesi, 6123 Sokak, No 24, Işıkkent, Bornova, İzmir",                // Şirket kurulunca
 
   // ---- YouTube ----
   youtubeKanalUrl: "https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA",
@@ -33,17 +34,18 @@ window.SITE_AYARLARI = {
   hakkimizda: {
     baslik: "Hikâyemiz",
     paragraflar: [
-      "Ders Arkadaşım, okul derslerine çalışan çocuklar ve İngilizce öğrenmek isteyen herkes için hazırlanmış ücretsiz bir çalışma sitesidir. Konu anlatımı, testler ve çözümlü örnekler tek yerde.",
-      "Her şey, bir babanın kızının eğitim hayatına destek olmak için yola çıkmasıyla başladı. Ders kitaplarının yanında, çocuğun kendi hızında ilerleyebileceği bir yer aradı.",
-      "Bugünün çocukları tablet ve telefonla büyüyor. Bu yatkınlığı bir yük değil, öğrenmenin kapısı yapmak istedik. Kısa anlatımlar, sesli okumalar ve adım adım sorularla her konu kendi hızında ilerler.",
-      "Sitede reklam ve kişisel bilgi istenmez. Şimdilik tamamen ücretsizdir. İleride ücretli bir sürüm olursa bu sayfada ve fiyat bölümünde önceden açıkça duyurulacaktır."
+      "Merhaba, ben Şevket Cihan.",
+      "Bu siteyi kızımın derslerine destek olmak için yapmaya başladım. Kendi hızında çalışabileceği, anlamadığı konuyu yeniden dinleyebileceği bir yer olsun istedim.",
+      "Sonra başka çocuklar da yararlansın diye herkese açtım. Özel gereksinimli çocuklar ve gençler için de ayrı bir bölüm hazırladık. O bölüm hâlâ gelişiyor; içeriğini henüz bir uzman incelemedi.",
+      "Site ücretsizdir, reklam yoktur. Çocuğunuzun gerçek adını istemiyoruz. Gelişimini izlemek isteyen velilerden yalnız ad, yakınlık ve bir iletişim bilgisi alıyoruz.",
+      "Bir yanlış görürseniz ya da bir öneriniz olursa bana yazın: ilkdersarkadasim@gmail.com"
     ],
-    imza: ""
+    imza: "Şevket Cihan"
   },
 
   // ---- Yasal sayfalar (hazır olunca yol yazılır; boşsa bağlantı gösterilmez) ----
   yasal: {
-    gizlilik: "",           // Örn: "gizlilik.html"
+    gizlilik: "gizlilik.html",           // Örn: "gizlilik.html"
     kullanimKosullari: "",  // Örn: "kullanim.html"
     cerez: "",              // Örn: "cerez.html"
     sss: ""                 // Örn: "#sss" (ana sayfadaki SSS bölümü)

@@ -133,6 +133,7 @@ body .ea-perde,body .ea-kutu h2,body .ea-ana{font-family:"Bricolage Grotesque",s
 /* alt */
 footer{background:var(--koyu);color:#c7d2e8;padding:40px 0 30px;font-size:15px}
 footer .ic{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+footer .sahip{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:26px;padding-top:16px;border-top:1px solid #ffffff2b}footer .sahip a{display:inline;padding:0}
 footer .marka{color:#fff;margin-bottom:10px}
 footer b{color:#fff;display:block;margin-bottom:6px}
 footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-decoration:underline}
@@ -240,10 +241,10 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
   <div><b>Özel Eğitim</b><a href="ozel-egitim/">Konuşma, yaşam, okul</a></div>
   <div><b>Diğer</b><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div>
   <div><b>Aileler</b><a href="aile/">Aile girişi</a><a href="?veli=1">Veli kaydı</a></div>
-</div></footer>
-<script src="hesap.js?v=5"></script>
+</div><div class="ic sahip" id="sahip"></div></footer>
+<script src="hesap.js?v=6"></script>
 <script src="siralama.js?v=1"></script>
-<script src="site-ayarlari.js?v=2"></script>
+<script src="site-ayarlari.js?v=3"></script>
 <script>
 (function () {
   // Yeni sınıf açılınca yalnız bu satır değişir (bir de yukarıdaki açıklama ve sayılar).
@@ -294,7 +295,8 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
   var ilet = [["E-posta", A.eposta], ["WhatsApp", A.whatsapp], ["Cevap saatleri", A.calismaSaatleri], ["Adres", A.adres], ["Şirket", A.sirketAdi]].filter(function (x) { return !bos(x[1]); });
   if (ilet.length) { el("iletisim-kutu").innerHTML = ilet.map(function (x) { return "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>"; }).join(""); el("iletisim").hidden = false; }
   var y = A.yasal || {};
-  el("alt-baglanti").innerHTML = [["Gizlilik politikası", y.gizlilik], ["Kullanım koşulları", y.kullanimKosullari], ["Çerez politikası", y.cerez]].filter(function (x) { return !bos(x[1]); }).map(function (x) { return '<a href="' + esc(x[1]) + '">' + esc(x[0]) + "</a>"; }).join(" ");
+  el("sahip").innerHTML = ["<span>© 2026 " + esc(A.siteAdi) + "</span>", bos(A.sahip) ? "" : "<span>Sitenin sahibi: " + esc(A.sahip) + "</span>", bos(A.eposta) ? "" : '<span>İletişim: <a href="mailto:' + esc(A.eposta) + '">' + esc(A.eposta) + "</a></span>", bos(y.gizlilik) ? "" : '<a href="' + esc(y.gizlilik) + '">Gizlilik ve KVKK</a>'].join("");
+  el("alt-baglanti").innerHTML = [["Kullanım koşulları", y.kullanimKosullari], ["Çerez politikası", y.cerez]].filter(function (x) { return !bos(x[1]); }).map(function (x) { return '<a href="' + esc(x[1]) + '">' + esc(x[0]) + "</a>"; }).join(" ");
 })();
 </script>
 </body></html>

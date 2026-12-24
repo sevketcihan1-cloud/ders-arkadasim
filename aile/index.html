@@ -113,7 +113,7 @@ textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px sol
       <button class="d" type="submit">Giriş yap</button>
     </form>
     <p class="not" style="margin-top:14px">Veli kaydınız yok mu? <a href="../?veli=1" style="color:inherit">Veli olarak kaydolun</a>. Şifrenizi unuttuysanız site yöneticisinden yeni şifre isteyin.</p>
-    <p class="not"><a href="../" style="color:inherit">← Siteye dön</a></p>
+    <p class="not"><a href="../" style="color:inherit">← Siteye dön</a> · <a href="../gizlilik.html" style="color:inherit">Gizlilik ve KVKK</a></p>
   </section>
 
   <section id="pano" hidden>
@@ -142,7 +142,7 @@ textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px sol
   "use strict";
   var URL_ = "https://omwpvkvxxbdjgmrmlmge.supabase.co/rest/v1/rpc/";
   var KEY = "sb_publishable_aviOVQBbpROngjQZuMfWLw_8Aj8KO7N";
-  var ANAHTAR = "ea-aile-jeton", SURUM = "2026-12-24", jeton = null, veri = null, acik = null;
+  var ANAHTAR = "ea-aile-jeton", SURUM = "2026-12-24b", jeton = null, veri = null, acik = null;
   try { jeton = sessionStorage.getItem(ANAHTAR); } catch (e) {}
   function el(k) { return document.getElementById(k); }
   function rpc(ad, v) {
