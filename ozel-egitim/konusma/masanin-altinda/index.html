@@ -63,7 +63,7 @@ a.sonraki{display:inline-flex;align-items:center;min-height:56px;padding:8px 24p
 <p><b>Yanlış yok.</b> Yanlış seçimde doğru olan parlar ve ses yeniden duyulur.</p>
 </div>
 <div><h2>Sıradaki konu</h2><p>Tam cümleyle cevap</p><a class="sonraki" href="../tam-cumle/">Tam cümleyle cevap →</a></div></div></section>
-<footer class="dip"><p>Sesler ve kişiler yapay zekâ ile yapıldı. İçeriği bir dil ve konuşma terapisti henüz incelemedi. Çalışırken gencin yanında bir yetişkin olsun.</p></footer><script>{
+<footer class="dip"><p>Sesler ve kişiler yapay zekâ ile yapıldı. İçeriği bir dil ve konuşma terapisti henüz incelemedi. Çalışırken gencin yanında bir yetişkin olsun.</p></footer><script src="../../../hesap.js?v=5"></script><script src="../../yildiz.js?v=1" data-konu="masanin-altinda"></script><script>{
 const FOTO={"kedi masanın üstünde": "../medya/0a7d11a69dce.jpg", "top masanın altında": "../medya/44fbd6e09c38.jpg", "köpek kutunun içinde": "../medya/2ec58f05330e.jpg", "elma kutunun yanında": "../medya/4a79c62b857e.jpg", "kız ağacın önünde": "../medya/06e585221a92.jpg", "adam ağacın arkasında": "../medya/07da222f3346.jpg", "kedi masanın altında": "../medya/e1d6605322a2.jpg", "top masanın üstünde": "../medya/d4d2968160dc.jpg", "köpek kutunun yanında": "../medya/898197ef3d5c.jpg", "elma kutunun içinde": "../medya/aad0f12b6109.jpg", "kız ağacın arkasında": "../medya/cbdc7bd3d239.jpg", "adam ağacın önünde": "../medya/69f3e06c7428.jpg"};
 const SES={"ağacın arkasında": "../medya/23cac65b8bd8.mp3", "ağacın önünde": "../medya/8895ceb6871b.mp3", "kutunun içinde": "../medya/789c9ef73e5d.mp3", "kutunun yanında": "../medya/31b1d91b4ea5.mp3", "masanın altında": "../medya/5049f6d7ff54.mp3", "masanın üstünde": "../medya/13bfc457b3c0.mp3", "adam nerede": "../medya/3ead076f6052.mp3", "elma nerede": "../medya/1b80c8561039.mp3", "kedi nerede": "../medya/ad7fa02acfb5.mp3", "köpek nerede": "../medya/218029db9744.mp3", "kız nerede": "../medya/6b7793ce31e3.mp3", "top nerede": "../medya/9f969cfd8992.mp3", "cevabı seç": "../medya/ad0dc481e3bd.mp3", "soruyu oku": "../medya/d58ac59ea5bd.mp3", "sen söyle": "../medya/c805213468a2.mp3"};
 addEventListener('load',async()=>{for(const k in SES){if(typeof SES[k]!=='string')continue;try{const r=await fetch(SES[k]);if(r.ok)SES[k]=URL.createObjectURL(await r.blob())}catch(e){}}});
@@ -79,13 +79,13 @@ const soyle=(l,bitti)=>{const no=++sira;l=[].concat(l);const ileri=()=>{if(no!==
 const nokta=(i,n)=>`<div class="nokta" role="img" aria-label="${n} adımın ${i+1}. adımı">${Array.from({length:n},(_,k)=>`<i class="${k<=i?'d':''}"></i>`).join('')}</div>`;
 const kay=(o,n)=>o.map((_,i)=>o[(i+n)%o.length]);
 /* doğruysa yeşil, değilse doğru olan parlar ve ses yeniden duyulur; "yanlış" denmez */
-function secim(k,dogru,de,bitti){const b=[...k.querySelectorAll('[data-a]')];let son=0;b.forEach(x=>x.onclick=()=>{if(son)return;const d=b.find(y=>y.dataset.a===dogru);if(x!==d){d.classList.add('ip');soyle(de);return}son=1;b.forEach(y=>y.classList.remove('ip'));d.classList.add('ok');const t=Date.now();soyle(de,()=>setTimeout(()=>{if(d.isConnected)bitti()},Math.max(500,1200-(Date.now()-t))))})}
+function secim(k,dogru,de,bitti){const b=[...k.querySelectorAll('[data-a]')];let son=0,hy=0;b.forEach(x=>x.onclick=()=>{if(son)return;const d=b.find(y=>y.dataset.a===dogru);if(x!==d){hy=1;d.classList.add('ip');soyle(de);return}son=1;Yildiz.cevap(de,!hy);b.forEach(y=>y.classList.remove('ip'));d.classList.add('ok');const t=Date.now();soyle(de,()=>setTimeout(()=>{if(d.isConnected)bitti()},Math.max(500,1200-(Date.now()-t))))})}
 const ortala=k=>{const e=k.querySelector('.sekme'),q=e.querySelector('[aria-pressed=true]');e.scrollLeft=q.offsetLeft-e.offsetLeft-(e.clientWidth-q.offsetWidth)/2};
 /* başka kelimeden, ilk harfi farklı çeldiriciler */
 const ilk=s=>s[0];
 function celdir(dogru,havuz,n,kaydir){const o=[],g=new Set([ilk(dogru)]);for(const x of kay(havuz,kaydir)){if(o.length===n)break;if(!g.has(ilk(x))){o.push(x);g.add(ilk(x))}}return o}
 let g=0,a=0;
-function t1(de){const k=$('t1'),V=K[g],ileri=()=>{if(++a>3){a=0;g=(g+1)%K.length}t1(1)},hepsi=[V.k,V.c];
+function t1(de){const k=$('t1'),V=K[g],ileri=()=>{if(++a>3){a=0;g=(g+1)%K.length;return Yildiz.ver(()=>t1(1))}t1(1)},hepsi=[V.k,V.c];
  let ic='',ses=[],sec=null,anlat=null;const soru=`<div class="sorusu">${V.s}</div>`,o=kay([V.c,...V.y],g+a);
  if(a===0){ic=`<p class="soru">Dinle.</p><div class="orta gel">${foto(V.r,'resim')}${soru}<div class="cevap">${BUY(V.c)}</div></div><div class="alt"><button data-x="d">Dinle</button><button class="ana" data-x="i">Başla</button></div>`;ses=hepsi}
  if(a===1){ic=`<p class="soru">Cevabı seç.</p><div class="orta gel">${foto(V.r,'resim')}${soru}</div><div class="sec dik">${o.map(h=>`<button class="hc" data-a="${h}">${h}</button>`).join('')}</div>`;ses=['cevabı seç',V.k];sec=V.c;anlat=[V.c]}

@@ -1,4 +1,4 @@
-/* Yönetim: bir çocuğun konu konu başarısı. Konu adları ve sorular ders programının kendi dosyalarından okunur. */
+/* Bir çocuğun konu konu başarısı. Yönetim sayfası ve aile sayfası (../aile/) birlikte kullanır. Konu adları ve sorular ders programının kendi dosyalarından okunur. */
 (function () {
   "use strict";
   var DERS = { matematik: "🔢 Matematik", turkce: "📖 Türkçe", fen: "🔬 Fen Bilimleri", hayat: "🏡 Hayat Bilgisi", sosyal: "🌍 Sosyal Bilgiler", insanhaklari: "🤝 İnsan Hakları", trafik: "🚦 Trafik Güvenliği", din: "🕌 Din Kültürü", inkilap: "🇹🇷 İnkılap Tarihi", ingilizce: "🔤 İngilizce", bilisim: "💻 Bilişim", teknoloji: "🛠️ Teknoloji ve Tasarım", gorsel: "🎨 Görsel Sanatlar", muzik: "🎵 Müzik", beden: "🤸 Beden Eğitimi", rehberlik: "🧭 Rehberlik" };
@@ -91,7 +91,48 @@
     return h;
   }
 
-  function ciz(ic, veriler, zaman) {
+  /* Özel eğitim: yıldız = bitirdiği çalışma; kendi = ipucu görmeden buldu; destek = doğrusu parladıktan sonra buldu */
+  function ozelOku(o) {
+    var y = nesne(o.y), h = nesne(o.h), a = nesne(o.a), l = {};
+    Object.keys(y).concat(Object.keys(h)).forEach(function (id) {
+      if (l[id]) return;
+      var e = Array.isArray(y[id]) ? y[id] : [], x = l[id] = { ad: typeof a[id] === "string" ? a[id] : id, kac: sayi(e[0]) || 0, zaman: sayi(e[1]) || 0, iyi: [], eksik: [] }, g = nesne(h[id]);
+      Object.keys(g).forEach(function (k) {
+        var v = g[k]; if (!Array.isArray(v)) return;
+        x.zaman = Math.max(x.zaman, sayi(v[1]) || 0);
+        (v[3] ? x.iyi : x.eksik).push({ ad: k, kendi: sayi(v[0]) || 0, destek: sayi(v[2]) || 0 });
+      });
+    });
+    return Object.keys(l).map(function (k) { return l[k]; }).sort(function (p, q) { return q.zaman - p.zaman; });
+  }
+  function ozelHtml(o, zaman) {
+    var l = ozelOku(o), d = nesne(o.d), n = [0, 0, 0, 0]; if (!l.length && !sayi(Object.keys(d).length)) return "";
+    var yildiz = l.reduce(function (t, x) { return t + x.kac; }, 0), iyi = l.reduce(function (t, x) { return t + x.iyi.length; }, 0), eksik = l.reduce(function (t, x) { return t + x.eksik.length; }, 0);
+    Object.keys(d).forEach(function (k) { if (/^(k:.:[2-4]:|g:)/.test(k) && Array.isArray(d[k]) && n[d[k][0]] != null) n[d[k][0]]++; });
+    function et(x, s) { return '<span class="' + s + '">' + esc(x.ad) + (x.kendi + x.destek > 1 ? " <small>" + x.kendi + " kendi, " + x.destek + " yardımla</small>" : "") + "</span>"; }
+    return "<h2>Özel Eğitim</h2>" + '<div class="ozet">' + kutu(yildiz, "yıldız") + kutu(l.filter(function (x) { return x.kac; }).length, "bitirdiği konu") + kutu(iyi, "kendi başına yaptığı") + kutu(eksik, "yardımla yaptığı") + "</div>" +
+      '<p class="not">Her çalışmayı bitirince bir yıldız alır. "Yardımla": önce başka seçeneğe dokundu, doğrusu parlayınca buldu. Son denemesi esas alınır. Söyleyişi ekran değerlendiremez, onu yanındaki yetişkin işaretler.</p>' +
+      l.map(function (x) {
+        return '<details><summary><span class="kad">' + esc(x.ad) + "<small>" + (x.kac ? x.kac + " kez bitirdi" : "Başladı, henüz bitirmedi") + (x.zaman > 1 ? " · " + esc(zaman(new Date(x.zaman))) : "") + (x.eksik.length ? " · " + x.eksik.length + " yerde yardım aldı" : "") + '</small></span></summary><div class="icerik">' +
+          (x.eksik.length ? '<p style="margin:12px 0 8px">Yardımla yaptıkları (birlikte çalışın)</p><div class="kel">' + x.eksik.map(function (e) { return et(e, "e-eksik"); }).join("") + "</div>" : "") +
+          (x.iyi.length ? '<p style="margin:12px 0 8px">Kendi başına yaptıkları</p><div class="kel">' + x.iyi.map(function (e) { return et(e, "e-iyi"); }).join("") + "</div>" : "") +
+          (x.eksik.length + x.iyi.length ? "" : '<p class="not">Bu çalışmada doğru-yanlış sorusu yok ya da henüz cevaplamadı.</p>') + "</div></details>";
+      }).join("") +
+      (n[1] + n[2] + n[3] ? '<div class="kutu">Yetişkinin işaretledikleri: <b style="display:inline;font-size:inherit">' + n[3] + "</b> doğru ya da kendi başına, " + n[2] + " yaklaştı ya da ipucuyla, " + n[1] + " yeniden denenecek ya da yardımla</div>" : "");
+  }
+  // Derslere göre başarı çubukları (sınıf + ders)
+  function grafikHtml(testli) {
+    var g = {};
+    testli.forEach(function (x) { var k = x.K.sinif + "|" + x.K.ders, a = g[k] || (g[k] = { ad: x.K.sinif + ". sınıf " + (DERS[x.K.ders] || x.K.ders).replace(/^\S+ /, ""), t: 0, n: 0, konu: 0 }); a.konu++; x.testler.forEach(function (t) { if (t.en != null) { a.t += t.en; a.n++; } }); });
+    var l = Object.keys(g).map(function (k) { return g[k]; }).sort(function (a, b) { return b.t / b.n - a.t / a.n; });
+    return l.length ? '<h2>Derslere göre başarı</h2><div class="kutu grf">' + l.map(function (a) { var y = yuzde(a.t / a.n); return '<div class="grs"><span>' + esc(a.ad) + " <small>" + a.konu + ' konu</small></span><b>%' + y + '</b><i aria-hidden="true"><u style="width:' + y + '%"></u></i></div>'; }).join("") + "</div>" : "";
+  }
+  function notHtml(l, zaman) {
+    return (l || []).map(function (n) { return '<div class="ys' + (n.tur === "iyi" ? " duz" : "") + '"><p><b>' + (n.tur === "iyi" ? "İyi yaptığı" : "Zorlandığı") + "</b> · " + esc(zaman(n.zaman)) + "</p><p>" + esc(n.metin) + "</p>" + (n.id != null && l.sil ? '<button class="d ikinci kucuk" data-not="' + n.id + '">Notu sil</button>' : "") + "</div>"; }).join("");
+  }
+  // s: {notlar, aile} aile = aile sayfasında çiziliyor (notlar orada ayrı yönetilir)
+  function ciz(ic, veriler, zaman, s) {
+    s = s || {};
     var konu = nesne(nesne(veriler.ders).konu), l = [], isaret = 0;
     Object.keys(KONU).forEach(function (id) {
       if (!konu[id] || typeof konu[id] !== "object") return;
@@ -100,12 +141,16 @@
     });
     var testli = l.filter(function (x) { return x.oran != null; }), top = 0, n = 0;
     testli.forEach(function (x) { x.testler.forEach(function (t) { if (t.en != null) { top += t.en; n++; } }); });
-    var h = '<div class="ozet">' + kutu(testli.length, "test çözülen konu") + kutu(n ? "%" + yuzde(top / n) : "–", "ortalama başarı") +
+    var ozel = ozelHtml(nesne(veriler.ozel), zaman), notlar = !s.aile && s.notlar && s.notlar.length ? "<h2>Ailenin notları</h2>" + notHtml(s.notlar, zaman) : "";
+    var guclu = testli.filter(function (x) { return x.oran >= 0.9 && !x.acik; }).sort(function (a, b) { return b.oran - a.oran || b.coz - a.coz; });
+    var h = notlar + ozel + (ozel ? "<h2>Okul dersleri</h2>" : "") + '<div class="ozet">' + kutu(testli.length, "test çözülen konu") + kutu(n ? "%" + yuzde(top / n) : "–", "ortalama başarı") +
       kutu(testli.filter(function (x) { return x.oran >= 1; }).length, "hatasız konu") + kutu(l.reduce(function (a, x) { return a + x.acik; }, 0), "hâlâ yanlış soru") + "</div>" +
       '<p class="not">Başarı, her testteki en iyi sonuca göre hesaplanır. Bir konuya dokununca testleri ve yanlışları açılır.</p>';
     if (!l.length) h += '<div class="kutu bos">Henüz çözülmüş konu testi yok.</div>';
-    var eksik = l.filter(function (x) { return x.oran != null && x.oran < 1 || x.acik; }).sort(function (a, b) { return (a.oran == null ? 2 : a.oran) - (b.oran == null ? 2 : b.oran); });
-    if (l.length) h += "<h2>🎯 Eksik olduğu konular</h2>" + (eksik.length ? eksik.map(function (x) { return konuHtml(x, zaman, true); }).join("") : '<div class="kutu">Eksik yok: çözdüğü bütün testlerde tam puan almış. 🎉</div>');
+    var eksik = l.filter(function (x) { return x.oran != null && x.oran < 0.9 || x.acik; }).sort(function (a, b) { return (a.oran == null ? 2 : a.oran) - (b.oran == null ? 2 : b.oran); });
+    h += grafikHtml(testli);
+    if (guclu.length) h += "<h2>💪 İyi olduğu konular</h2>" + guclu.slice(0, 12).map(function (x) { return konuHtml(x, zaman, true); }).join("") + (guclu.length > 12 ? '<p class="not">ve ' + (guclu.length - 12) + " konu daha; hepsi aşağıda derslerin altında.</p>" : "");
+    if (l.length) h += "<h2>🎯 Eksik olduğu konular</h2>" + (eksik.length ? eksik.map(function (x) { return konuHtml(x, zaman, true); }).join("") : '<div class="kutu">Eksik yok: çözdüğü bütün konularda başarısı %90 ve üstünde. 🎉</div>');
     [3, 4, 5, 6, 7, 8].forEach(function (s) {
       Object.keys(DERS).forEach(function (d) {
         var g = l.filter(function (x) { return x.K.sinif === s && x.K.ders === d; });
@@ -117,5 +162,5 @@
     if (ing) h += '<h2>🇬🇧 İngilizce</h2><div class="kutu">' + ing + "</div>";
     ic.innerHTML = h;
   }
-  window.Detay = { veriYukle: veriYukle, ciz: ciz };
+  window.Detay = { veriYukle: veriYukle, ciz: ciz, notHtml: notHtml };
 })();

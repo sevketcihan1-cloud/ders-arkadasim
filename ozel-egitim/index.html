@@ -82,16 +82,18 @@ button:focus-visible{outline:3px solid #c2321f;outline-offset:2px}
 .back{background:none;border:0;color:var(--soft);font:700 17px Andika,Verdana,sans-serif;cursor:pointer;min-height:44px;padding:0}
 small{font-size:14px;color:var(--soft)}
 @media(prefers-reduced-motion:no-preference){.ok{transition:background .2s}}
-</style><style>header .anaev{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 13px;border:2px solid #fff;border-radius:12px;color:#fff;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}header .anaev:focus-visible{outline:4px solid #ffd24a;outline-offset:2px}@media(max-width:420px){header .anaev{padding:0 9px;font-size:15px}}</style>
+
+.anlat{display:flex;gap:16px;justify-content:center;align-items:center}.anlat svg{width:min(260px,42vw,38vh);height:auto}</style><style>header .anaev{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 13px;border:2px solid #fff;border-radius:12px;color:#fff;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}header .anaev:focus-visible{outline:4px solid #ffd24a;outline-offset:2px}@media(max-width:420px){header .anaev{padding:0 9px;font-size:15px}}</style>
 </head><body>
 <header><a class="marka" href="../" aria-label="Ders Arkadaşım ana sayfası"><img src="../logo/logo.svg" alt="" width="40" height="40"></a><h1>Özel Eğitim</h1><a class="anaev" href="../"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>Ana sayfa</a><button type="button" id="home">Bölümler</button><button type="button" id="sesAyar">Yavaş ses</button></header>
 <main id="app"></main>
-<footer><a href="../">Ders Arkadaşım ana sayfası</a><p>Buradaki ilerleme yalnız bu cihazda saklanır, sunucuya gönderilmez.</p></footer>
+<footer><a href="../">Ders Arkadaşım ana sayfası</a><p>İlerleme bu cihazda saklanır. Aile onay verirse çocuğun hesabına da kaydedilir.</p></footer>
+<script src="../hesap.js?v=5"></script><script src="yildiz.js?v=1"></script>
 <script>{
 const app=document.getElementById('app');
 /* ---------- kayıt ---------- */
-let K={};try{K=JSON.parse(localStorage.getItem('ozel-egitim-v1')||'{}')}catch(e){}
-const kaydet=()=>{try{localStorage.setItem('ozel-egitim-v1',JSON.stringify(K))}catch(e){}};
+const K=Yildiz.puanlar();
+const kaydet=()=>Yildiz.puanYaz(K);
 /* ---------- ses ---------- */
 let trv=null,hiz=.75;/* konuşma hızı: telefon sesi için */
 const calar=new Audio();let okuNo=0;
@@ -311,7 +313,7 @@ function bitti(id){
  <div class="row"><button type="button" class="btn" id="gh">Bugün gerçekte de yaptı</button><button type="button" class="btn alt" id="dn">Becerilere dön</button></div>
  <p class="msg" aria-live="polite">${K['gh:'+id]?'Son gerçek uygulama: '+h(K['gh:'+id]):''}</p>
  <div class="adult"><b>Yetişkin için:</b> Ekranda öğrenmek yetmez; aynı gün gerçek lavaboda, mutfakta ya da sokakta birlikte yapın, sonra bu düğmeye basın.</div></div>`);
- soyle('Bitti! Aferin.');
+ Yildiz.ver({konu:'yasam-'+id,ad:'Günlük yaşam: '+b.ad});
  document.getElementById('gh').onclick=()=>{K['gh:'+id]=bugun();kaydet();app.querySelector('.msg').textContent='Kaydedildi: '+K['gh:'+id]};
  document.getElementById('dn').onclick=yasam;
 }
@@ -325,7 +327,7 @@ function sirala(id,dizi){
  <div class="opts">${dizi.kar.filter(i=>!dizi.sira.includes(i)).map(i=>`<button type="button" class="opt txt" data-i="${i}">${ikon(b.st[i][1].slice(0,1))}${h(b.st[i][0])}</button>`).join('')}</div>
  <p class="msg" aria-live="polite"></p>${bitdi?'<div class="row"><button type="button" class="btn" id="tk">Yeniden karıştır</button></div>':''}
  <div class="adult"><b>Yetişkin için:</b> Okuyamıyorsa seçeneklere dokunmadan önce siz sesli okuyun.</div></div>`);
- if(bitdi){soyle('Hepsi doğru sırada!');document.getElementById('tk').onclick=()=>sirala(id);return}
+ if(bitdi){Yildiz.ver({konu:'sirala-'+id,ad:'Sıralama: '+b.ad});document.getElementById('tk').onclick=()=>sirala(id);return}
  app.querySelectorAll('[data-i]').forEach(x=>x.onclick=()=>{const i=+x.dataset.i;
   if(i===bekle){soyle(b.st[i][0]);sirala(id,{sira:dizi.sira.concat(i),kar:dizi.kar})}
   else{app.querySelector(`[data-i="${bekle}"]`).classList.add('ip');app.querySelector('.msg').textContent='Önce parlayanı yaparız.';soyle(b.st[bekle][0])}});
@@ -333,6 +335,9 @@ function sirala(id,dizi){
 
 /* ---------- okul dersleri ---------- */
 // {s:soru, o:seçenekler, d:doğru sıra, m:okuma metni (isteğe bağlı)}
+/* anlat: sorulardan önce gelen resimli, sesli kısa anlatım (isteğe bağlı) [{c:çizim, t:ekranda yazan ve okunan cümle}] */
+const PIZZA=(n,secili)=>{const uc=k=>{const a=(k/n*360-90)*Math.PI/180;return (100+80*Math.cos(a)).toFixed(1)+' '+(100+80*Math.sin(a)).toFixed(1)};
+ return `<svg viewBox="0 0 200 200" aria-hidden="true">${Array.from({length:n},(_,k)=>{const sol=secili&&k>=secili,st=`fill="${sol?'none':'#ffc94d'}" stroke="${sol?'#8a8fa8':'#b8692c'}" stroke-width="${sol?3:7}"${sol?' stroke-dasharray="7 7"':''}`;return n===1?`<circle cx="100" cy="100" r="80" ${st}/>`:`<path d="M100 100L${uc(k)}A80 80 0 0 1 ${uc(k+1)}Z" ${st} stroke-linejoin="round"/>`+''}).join('')}${[[125,60],[140,85],[128,140],[75,135],[62,75],[90,50]].map(([x,y])=>{const a=(Math.atan2(y-100,x-100)*180/Math.PI+450)%360;return secili&&a>=secili/n*360?'':`<circle cx="${x}" cy="${y}" r="9" fill="#c2321f"/>`}).join('')}</svg>`};
 const OKUL={
 orta:{ad:'Ortaokul',alt:'5-8. sınıf · özel eğitim sınıfı, kaynaştırma',
  not:'Hafif düzey ortaokul için ayrı bir MEB Türkçe, Matematik, Sosyal Bilgiler ya da Din Kültürü programı bulamadık; MEB ders çizelgesine göre dersler öğrencinin BEP\'ine (bireyselleştirilmiş eğitim programı) göre işlenir. Buradaki konular bu programın temel becerilerinden seçildi; hangi konunun çalışılacağına BEP ekibi karar verir.',
@@ -374,7 +379,13 @@ orta:{ad:'Ortaokul',alt:'5-8. sınıf · özel eğitim sınıfı, kaynaştırma'
    {s:'Bir kutuda 5 elma var. 2 kutuda kaç elma vardır?',o:['10','7','25'],d:0},
    {s:'10 şekeri 2 arkadaşa eşit paylaştırdım. Her birine kaç şeker düştü?',o:['8','5','20'],d:1},
    {s:'Hangisi 2\'nin katıdır?',o:['9','15','14'],d:2}]},
-  {ad:'Kesirler',q:[
+  {ad:'Kesirler',anlat:[
+   {c:PIZZA(1),t:'Bu bir pizza. Hiç bölünmedi. Buna bütün denir.'},
+   {c:PIZZA(2),t:'Pizzayı iki eşit parçaya böldüm.'},
+   {c:PIZZA(2,1),t:'İki eşit parçadan biri yarım.'},
+   {c:PIZZA(4),t:'Şimdi pizzayı dört eşit parçaya böldüm.'},
+   {c:PIZZA(4,1),t:'Dört eşit parçadan biri çeyrek.'},
+   {c:PIZZA(2,1)+PIZZA(4,1),t:'Yarım, çeyrekten daha büyüktür.'}],q:[
    {s:'Bir ekmeği ikiye eşit böldüm. Bir parçası ekmeğin ne kadarı?',o:['Yarısı','Çeyreği','Tamamı'],d:0},
    {s:'Bir pizzayı 4 eşit parçaya böldüm. Bir parça nedir?',o:['Yarım','Çeyrek','Bütün'],d:1},
    {s:'Hangisi daha büyük?',o:['Yarım ekmek','Çeyrek ekmek','İkisi aynı'],d:0}]},
@@ -757,8 +768,20 @@ function dersler(l){
 }
 function konular(l,did){
  const L=OKUL[l],D=L.ders.find(x=>x.id===did);
- ekran(`${geri('l:'+l)}<h2>${h(D.ad)}</h2><p class="sub" style="text-align:left">${h(L.ad)}</p><div class="grid">${D.u.map((u,i)=>{const n=okulYuzde(l,did,i);return `<button type="button" class="tile" data-u="${i}"><b>${h(u.ad)}</b><span>${u.q.length} soru${n?' · ilk denemede '+n+' doğru':''}</span><div class="bar"><i style="width:${Math.round(n/u.q.length*100)}%"></i></div></button>`}).join('')}</div>`);
- app.querySelectorAll('[data-u]').forEach(t=>t.onclick=()=>dersSoru(l,did,+t.dataset.u,0,0));
+ ekran(`${geri('l:'+l)}<h2>${h(D.ad)}</h2><p class="sub" style="text-align:left">${h(L.ad)}</p><div class="grid">${D.u.map((u,i)=>{const n=okulYuzde(l,did,i);return `<button type="button" class="tile" data-u="${i}"><b>${h(u.ad)}</b><span>${u.anlat?'Anlatım ve ':''}${u.q.length} soru${n?' · ilk denemede '+n+' doğru':''}</span><div class="bar"><i style="width:${Math.round(n/u.q.length*100)}%"></i></div></button>`}).join('')}</div>`);
+ app.querySelectorAll('[data-u]').forEach(t=>t.onclick=()=>D.u[t.dataset.u].anlat?anlat(l,did,+t.dataset.u,0):dersSoru(l,did,+t.dataset.u,0,0));
+}
+function anlat(l,did,ui,i){
+ const D=OKUL[l].ders.find(x=>x.id===did),U=D.u[ui],A=U.anlat,son=i===A.length-1;
+ ekran(`${geri('d:'+l+':'+did)}<h2>${h(U.ad)}</h2><div class="card"><div class="dots" role="img" aria-label="${A.length} adımın ${i+1}. adımı">${A.map((_,j)=>`<i class="${j===i?'on':j<i?'done':''}"></i>`).join('')}</div>
+ <div class="anlat">${A[i].c}</div><p class="step" aria-live="polite">${h(A[i].t)}</p>
+ <div class="row"><button type="button" class="btn alt" id="aG" ${i?'':'disabled'}>‹ Geri</button><button type="button" class="btn alt" id="aD">Dinle</button><button type="button" class="btn" id="aI">${son?'Sorulara geç':'İleri ›'}</button></div>
+ ${son?'<div class="row"><button type="button" class="btn alt" id="aB">Baştan izle</button></div>':''}
+ <div class="adult"><b>Yetişkin için:</b> Acele etmeyin. Aynı şeyi bir ekmekle ya da kâğıtla masada da yapın. <small>Anlatım özel eğitim öğretmeni onayı bekliyor.</small></div></div>`);
+ const b=x=>document.getElementById(x);
+ b('aD').onclick=()=>soyle(A[i].t);b('aG').onclick=()=>anlat(l,did,ui,i-1);b('aI').onclick=()=>{sus();son?dersSoru(l,did,ui,0,0):anlat(l,did,ui,i+1)};
+ if(son)b('aB').onclick=()=>anlat(l,did,ui,0);
+ gecikme(()=>soyle(A[i].t),300);
 }
 function dersSoru(l,did,ui,i,dogruSay){
  const L=OKUL[l],D=L.ders.find(x=>x.id===did),U=D.u[ui],t0=U.q[i];
@@ -767,11 +790,11 @@ function dersSoru(l,did,ui,i,dogruSay){
   if(i<U.q.length-1)dersSoru(l,did,ui,i+1,n);
   else{const k='o:'+l+':'+did+':'+ui;K[k]=Math.max(K[k]||0,n);kaydet();
    ekran(`${geri('d:'+l+':'+did)}<h2>${h(U.ad)}</h2><div class="card"><div class="say" style="font-size:44px">Bitti!</div><p class="sub">${U.q.length} sorunun ${n} tanesini ilk denemede bildin.</p><div class="row"><button type="button" class="btn" id="tekrarU">Yeniden çöz</button><button type="button" class="btn alt" id="konuU">Konulara dön</button></div></div>`);
-   soyle('Bitti! Aferin.');document.getElementById('tekrarU').onclick=()=>dersSoru(l,did,ui,0,0);document.getElementById('konuU').onclick=()=>konular(l,did)}};
+   Yildiz.ver({konu:'okul-'+l+'-'+did+'-'+ui,ad:D.ad+': '+U.ad});document.getElementById('tekrarU').onclick=()=>dersSoru(l,did,ui,0,0);document.getElementById('konuU').onclick=()=>konular(l,did)}};
  let ilk=true;
  soru({ust:D.ad+' · '+U.ad,geriF:'d:'+l+':'+did,
   soruM:`<p class="sub">Soru ${i+1} / ${U.q.length}</p>${t.m?`<div class="metin">${h(t.m)}</div>`:''}<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,
-  secenek:t.o,dogru:t.d,txt:t.o.some(x=>x.length>14)?1:0,sonra:[t.m,t.s,...(/^".*" nasıl yazılır\?$/.test(t.s)?[]:t.o)].filter(Boolean),ileri:()=>sonraki(ilk),
+  secenek:t.o,dogru:t.d,txt:t.o.some(x=>x.length>14)?1:0,sonra:[t.m,t.s,...(/^".*" nasıl yazılır\?$/.test(t.s)?[]:t.o)].filter(Boolean),ileri:()=>sonraki(ilk),kayit:['okul-'+l+'-'+did+'-'+ui,D.ad+': '+U.ad,t.s],
   not:U.uzman?'<b>Yetişkin için:</b> Bu konu güvenlikle ilgili; doğru cevabı birlikte canlandırın. <small>Uzman onayı bekliyor.</small>':''});
  app.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(+b.dataset.j!==t.d)ilk=false},true));
 }
@@ -856,10 +879,10 @@ function tekrar(){
   if(b.dataset.p==='3'&&G.i<it.length-1){G.i++;tekrar()}else tekrar();
   if(b.dataset.p==='1')soyle(w)});
  document.getElementById('once').onclick=()=>{G.i--;tekrar()};
- document.getElementById('sonra').onclick=()=>{if(G.i<it.length-1){G.i++;tekrar()}else konusma()};
+ document.getElementById('sonra').onclick=()=>{if(G.i<it.length-1){G.i++;tekrar()}else Yildiz.ver({konu:'ses-'+G.k,ad:'Ses: '+SES[G.k].ad},konusma)};
 }
 function ayirt(i){
- const kutu=document.getElementById('ayirt');if(!kutu)return;const S=SES[G.k],[w,var_]=S.ayirt[i];
+ const kutu=document.getElementById('ayirt');if(!kutu)return;let hy=0;const S=SES[G.k],[w,var_]=S.ayirt[i];
  kutu.innerHTML=`<div class="dots">${S.ayirt.map((x,j)=>`<i class="${j<i?'done':j===i?'on':''}"></i>`).join('')}</div>
  <p class="sub">Kelimeyi dinle. İçinde <b>${h(G.k.toLocaleUpperCase('tr'))}</b> sesi var mı?</p>
  <div style="width:130px;margin:auto">${resim(w)||''}</div>
@@ -871,16 +894,16 @@ function ayirt(i){
  kutu.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const m=kutu.querySelector('.msg');
   if(b.dataset.d==='1'){b.classList.add('ok');kutu.querySelectorAll('.opt').forEach(x=>x.disabled=true);
    m.textContent=var_?`Evet. "${w}" kelimesinde ${G.k.toLocaleUpperCase('tr')} var.`:`Doğru, "${w}" kelimesinde yok.`;
-   K['k:'+G.k+':1:'+w]=3;kaydet();setTimeout(()=>{if(!kutu.isConnected)return;i<S.ayirt.length-1?ayirt(i+1):sesSayfa(G.k,2)},1400)}
-  else{kutu.querySelector('[data-d="1"]').classList.add('ip');m.textContent='Bir daha dinleyelim.';soyle(w)}});
+   K['k:'+G.k+':1:'+w]=3;kaydet();Yildiz.cevap(w,!hy,'ses-'+G.k,'Ses: '+S.ad);setTimeout(()=>{if(!kutu.isConnected)return;i<S.ayirt.length-1?ayirt(i+1):Yildiz.ver({konu:'ses-'+G.k,ad:'Ses: '+S.ad},()=>sesSayfa(G.k,2))},1400)}
+  else{hy=1;kutu.querySelector('[data-d="1"]').classList.add('ip');m.textContent='Bir daha dinleyelim.';soyle(w)}});
 }
 /* ---------- seçmeli etkinlikler (okuma, sosyal) ---------- */
 function secim(on,n,f,i=0){f(i,(ok)=>{},n)}
-function soru({ust,soruM,secenek,dogru,sonra,geriF,not,txt,ileri}){
+function soru({ust,soruM,secenek,dogru,sonra,geriF,not,txt,ileri,kayit}){
  ekran(`${geri(geriF||'ana')}<h2>${h(ust)}</h2><div class="card">${soruM}<div class="opts">${secenek.map((s,j)=>`<button type="button" class="opt${txt?' txt':''}" data-j="${j}">${h(s)}</button>`).join('')}</div><p class="msg" aria-live="polite"></p>${not?`<div class="adult">${not}</div>`:''}</div>`);
  const ops=[...app.querySelectorAll('.opt')];let hata=0;
  ops.forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
-  if(+b.dataset.j===dogru){b.classList.add('ok');ops.forEach(x=>x.disabled=true);m.textContent=hata?'Evet, bu. Birlikte bulduk.':'Doğru!';soyle(secenek[dogru]);gecikme(ileri,1500)}
+  if(+b.dataset.j===dogru){b.classList.add('ok');ops.forEach(x=>x.disabled=true);m.textContent=hata?'Evet, bu. Birlikte bulduk.':'Doğru!';if(kayit)Yildiz.cevap(kayit[2],!hata,kayit[0],kayit[1]);soyle(secenek[dogru]);gecikme(ileri,1500)}
   else{hata++;ops[dogru].classList.add('ip');m.textContent='Parlayana bir bak.';soyle(secenek[dogru])}});
  app.querySelector('.card').insertAdjacentHTML('afterbegin',`<div class="row" style="justify-content:flex-end;margin:0"><button type="button" class="btn alt" id="dinleS">Soruyu dinle</button></div>`);
  document.getElementById('dinleS').onclick=()=>soyle(sonra);
@@ -889,13 +912,13 @@ function okuSoru(i){
  const t=TABELA[i];
  const sekil=t.sekiz?`<polygon points="120,10 240,10 300,60 300,120 240,170 120,170 60,120 60,60" fill="${t.r}" stroke="#fff" stroke-width="8"/>`:`<rect x="20" y="30" width="320" height="120" rx="14" fill="${t.r}" stroke="#fff" stroke-width="8"/>`;
  soru({ust:'Okuma',soruM:`<p class="sub" style="font-size:20px;color:inherit">${h(t.s)}</p><svg class="sign" viewBox="0 0 360 180" role="img" aria-label="Tabela">${sekil}<text x="180" y="${t.sekiz?106:108}" text-anchor="middle" font-family="Andika,Verdana,sans-serif" font-weight="700" font-size="${t.y.length>6?50:62}" fill="#fff">${h(t.y)}</text></svg>`,
-  secenek:t.o,dogru:t.o.indexOf(t.y),sonra:t.s,ileri:()=>i<TABELA.length-1?okuSoru(i+1):ana(),
+  secenek:t.o,dogru:t.o.indexOf(t.y),sonra:t.s,kayit:['okuma','Okuma: tabelalar',t.y],ileri:()=>i<TABELA.length-1?okuSoru(i+1):Yildiz.ver({konu:'okuma',ad:'Okuma: tabelalar'},ana),
   not:'<b>Yetişkin için:</b> Okuyamıyorsa önce sesli okuyun, sonra seçsin. Dışarıda aynı tabelayı birlikte bulun.'});
 }
 function sosSoru(i){
  const t=SOSYAL[i];
  soru({ust:'Sosyal hayat',soruM:`<p style="font-size:24px;font-weight:700">${h(t.s)}</p>`,secenek:t.o,dogru:t.d,txt:1,sonra:[t.s,...t.o],
-  ileri:()=>i<SOSYAL.length-1?sosSoru(i+1):ana(),
+  kayit:['sosyal','Sosyal hayat',t.s],ileri:()=>i<SOSYAL.length-1?sosSoru(i+1):Yildiz.ver({konu:'sosyal',ad:'Sosyal hayat'},ana),
   not:'<b>Yetişkin için:</b> Doğru cevabı birlikte canlandırın: siz tanımadığı kişi olun, o "hayır" desin.'+(t.uzman?' <small>Güvenlik konuları uzman onayı bekliyor.</small>':'')});
 }
 /* ---------- yazma ---------- */
@@ -912,7 +935,7 @@ function yaz(i,dolu=[]){
  document.getElementById('sil').onclick=()=>yaz(i,dolu.slice(0,-1));
  app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
   if(b.dataset.c===harf[dolu.length]){dolu=dolu.concat(1);soyle(b.dataset.c.toLocaleLowerCase('tr'),.9);
-   if(dolu.length===harf.length){K['y:'+w]=(K['y:'+w]||0)+1;kaydet();yaz(i,dolu);app.querySelector('.msg').textContent='Yazdın: '+w;soyle(w.toLocaleLowerCase('tr'));gecikme(()=>(K['y:'+w]===1?yaz(i):i<KELIME.length-1?yaz(i+1):ana()),1600)}
+   if(dolu.length===harf.length){K['y:'+w]=(K['y:'+w]||0)+1;kaydet();yaz(i,dolu);app.querySelector('.msg').textContent='Yazdın: '+w;soyle(w.toLocaleLowerCase('tr'));gecikme(()=>(K['y:'+w]===1?yaz(i):i<KELIME.length-1?yaz(i+1):Yildiz.ver({konu:'yazma',ad:'Yazma'},ana)),1600)}
    else yaz(i,dolu)}
   else{m.textContent='Sıradaki harf: '+harf[dolu.length];app.querySelector(`[data-c="${harf[dolu.length]}"]`)?.classList.add('ip')}});
 }
@@ -930,7 +953,7 @@ function para(i,odenen=[]){
  baglaSes();
  app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const v=+b.dataset.n;soyle(v+' lira',.9);para(i,odenen.concat(v))});
  app.querySelectorAll('[data-geri-al]').forEach(b=>b.onclick=()=>{const o=odenen.slice();o.splice(+b.dataset.geriAl,1);para(i,o)});
- const il=document.getElementById('ileri');if(il){soyle(top===t.f?'Tam para':'Para üstü '+(top-t.f)+' lira');il.onclick=()=>i<PARA.length-1?para(i+1):ana()}
+ const il=document.getElementById('ileri');if(il){soyle(top===t.f?'Tam para':'Para üstü '+(top-t.f)+' lira');il.onclick=()=>i<PARA.length-1?para(i+1):Yildiz.ver({konu:'para',ad:'Para'},ana)}
 }
 ana();
 }</script>

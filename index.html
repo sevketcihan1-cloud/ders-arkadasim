@@ -140,7 +140,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.secim a{transition:none}}
 </style></head><body>
 <header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>
-<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel Eğitim</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a></nav>
+<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel Eğitim</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a><a href="aile/">Aile girişi</a></nav>
 <div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
 <main>
 <div class="giris"><div class="ic">
@@ -165,7 +165,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
       <p class="bas">Kaçıncı sınıftasın?</p><div class="secim" id="s1"></div>
       <p class="bas">İngilizce seviyen hangisi?</p><div class="secim ing" id="s2"></div>
       <button type="button" class="tamam" id="k-kayit">Takma adla kayıt ol</button>
-      <p class="kucuk" id="k-not">E-posta, telefon ve gerçek ad sorulmaz. Kayıt olmadan da çalışabilirsin.<br><a href="ingilizce-kursu/#/seviye">Seviyemi bilmiyorum</a> · <a href="ders/">Bütün dersler</a></p>
+      <p class="kucuk" id="k-not">Çocuktan e-posta, telefon ve gerçek ad istenmez. Kayıt olmadan da çalışabilirsin.<br><a href="ingilizce-kursu/#/seviye">Seviyemi bilmiyorum</a> · <a href="ders/">Bütün dersler</a></p>
     </div>
   </div>
 </div></div>
@@ -216,7 +216,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
     <div class="fk acik"><span class="ik">✍️</span><b>3.161 adım adım çözümlü örnek</b></div>
     <div class="fk" style="background:#4f9a23"><span class="ik">💡</span><b>Yanlışın nedeni hemen açıklanır</b></div>
     <div class="fk acik"><span class="ik">🏆</span><b>Sınıfına göre başarı tablosu</b></div>
-    <div class="fk acik"><span class="ik">🔒</span><b>E-posta, telefon, gerçek ad sorulmaz</b></div>
+    <div class="fk acik"><span class="ik">🔒</span><b>Çocuktan telefon ya da gerçek ad istenmez</b></div>
     <div class="fk" style="background:#6a43c9"><span class="ik">🗣️</span><b>Sıfırdan B2’ye İngilizce kursu</b></div>
     <div class="fk acik"><span class="ik">🚫</span><b>Kullanıcılar birbirine mesaj gönderemez</b></div>
     <div class="fk" style="background:#0e8f8e"><span class="ik">📱</span><b>Telefonun ana ekranına eklenir</b></div>
@@ -239,8 +239,9 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
   <div><b>İngilizce</b><a href="ingilizce-kursu/">İngilizce kursu</a><a href="ingilizce-kursu/#/seviye">Seviyemi bul</a></div>
   <div><b>Özel Eğitim</b><a href="ozel-egitim/">Konuşma, yaşam, okul</a></div>
   <div><b>Diğer</b><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div>
+  <div><b>Aileler</b><a href="aile/">Aile girişi</a><a href="?veli=1">Veli kaydı</a></div>
 </div></footer>
-<script src="hesap.js?v=4"></script>
+<script src="hesap.js?v=5"></script>
 <script src="siralama.js?v=1"></script>
 <script src="site-ayarlari.js?v=2"></script>
 <script>
@@ -255,6 +256,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
 
   // Hesap ve başarı tablosu
   Hesap.baslat({ sayfa: null, dugme: false });
+  if (/[?&]veli=1/.test(location.search)) { history.replaceState(null, "", location.pathname); Hesap.veliAc(); }
   Siralama.yerlestir(el("basari-kutu"), { siniflar: SINIFLAR, adet: 3, kapsayici: el("basari") });
   el("u-giris").onclick = function () { Hesap.ac("giris"); };
   el("u-kayit").onclick = function () { Hesap.ac("kayit"); };
