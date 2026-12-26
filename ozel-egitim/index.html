@@ -88,7 +88,7 @@ small{font-size:14px;color:var(--soft)}
 <header><a class="marka" href="../" aria-label="Ders Arkadaşım ana sayfası"><img src="../logo/logo.svg" alt="" width="40" height="40"></a><h1>Özel Eğitim</h1><a class="anaev" href="../"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>Ana sayfa</a><button type="button" id="home">Bölümler</button><button type="button" id="sesAyar">Yavaş ses</button></header>
 <main id="app"></main>
 <footer><a href="../">Ders Arkadaşım ana sayfası</a><p>İlerleme bu cihazda saklanır. Aile onay verirse çocuğun hesabına da kaydedilir.</p><p>Sitenin sahibi: Şevket Cihan · <a href="../gizlilik.html">Gizlilik ve KVKK</a></p></footer>
-<script src="../hesap.js?v=6"></script><script src="yildiz.js?v=1"></script>
+<script src="../gunluk.js?v=1"></script><script src="../hesap.js?v=7"></script><script src="yildiz.js?v=2"></script>
 <script>{
 const app=document.getElementById('app');
 /* ---------- kayıt ---------- */
@@ -296,7 +296,7 @@ function adim(id,i){
  <div class="row"><button type="button" class="btn" id="dn">Dinle</button>${sn?`<button type="button" class="btn alt" id="sy">${sn} saniye say</button>`:''}</div>
  ${sn?'<div class="sayac" id="sc" aria-live="polite"></div>':''}
  <div class="adult"><b>Yetişkin işaretler:</b> Bu adımı nasıl yaptı?<div class="rate">${[['3','Kendi başına'],['2','İpucuyla'],['1','Yardımla']].map(([k,x])=>`<button type="button" data-p="${k}" class="${v==k?'on':''}">${x}</button>`).join('')}</div></div>
- <div class="row"><button type="button" class="btn alt" id="once" ${i?'':'disabled'}>‹ Önceki</button><button type="button" class="btn alt" id="sonra">${i<b.st.length-1?'Sonraki ›':'Bitir'}</button></div></div>`);
+ <div class="row"><button type="button" class="btn alt" id="once" ${i?'':'disabled'}>‹ Önceki</button><button type="button" class="btn alt" id="sonra">${i<b.st.length-1?'Sonraki ›':'Bitir'}</button></div></div>`);Gunluk.konu('yasam-'+id,'Günlük yaşam: '+b.ad);
  const ileri=()=>i<b.st.length-1?adim(id,i+1):bitti(id);
  document.getElementById('dn').onclick=()=>soyle(t);gecikme(()=>soyle(t),300);
  document.getElementById('once').onclick=()=>adim(id,i-1);
@@ -326,7 +326,7 @@ function sirala(id,dizi){
  <ol class="sirali">${dizi.sira.map(i=>`<li>${h(b.st[i][0])}</li>`).join('')}</ol>
  <div class="opts">${dizi.kar.filter(i=>!dizi.sira.includes(i)).map(i=>`<button type="button" class="opt txt" data-i="${i}">${ikon(b.st[i][1].slice(0,1))}${h(b.st[i][0])}</button>`).join('')}</div>
  <p class="msg" aria-live="polite"></p>${bitdi?'<div class="row"><button type="button" class="btn" id="tk">Yeniden karıştır</button></div>':''}
- <div class="adult"><b>Yetişkin için:</b> Okuyamıyorsa seçeneklere dokunmadan önce siz sesli okuyun.</div></div>`);
+ <div class="adult"><b>Yetişkin için:</b> Okuyamıyorsa seçeneklere dokunmadan önce siz sesli okuyun.</div></div>`);Gunluk.konu('sirala-'+id,'Sıralama: '+b.ad);
  if(bitdi){Yildiz.ver({konu:'sirala-'+id,ad:'Sıralama: '+b.ad});document.getElementById('tk').onclick=()=>sirala(id);return}
  app.querySelectorAll('[data-i]').forEach(x=>x.onclick=()=>{const i=+x.dataset.i;
   if(i===bekle){soyle(b.st[i][0]);sirala(id,{sira:dizi.sira.concat(i),kar:dizi.kar})}
@@ -971,7 +971,7 @@ function anlat(l,did,ui,i){
  <div class="anlat">${A[i].c}</div><p class="step" aria-live="polite">${h(A[i].t)}</p>
  <div class="row"><button type="button" class="btn alt" id="aG" ${i?'':'disabled'}>‹ Geri</button><button type="button" class="btn alt" id="aD">Dinle</button><button type="button" class="btn" id="aI">${son?'Sorulara geç':'İleri ›'}</button></div>
  ${son?'<div class="row"><button type="button" class="btn alt" id="aB">Baştan izle</button></div>':''}
- <div class="adult"><b>Yetişkin için:</b> Acele etmeyin. ${h(U.ev||'Aynı şeyi bir ekmekle ya da kâğıtla masada da yapın.')} <small>Anlatım özel eğitim öğretmeni onayı bekliyor.</small></div></div>`);
+ <div class="adult"><b>Yetişkin için:</b> Acele etmeyin. ${h(U.ev||'Aynı şeyi bir ekmekle ya da kâğıtla masada da yapın.')} <small>Anlatım özel eğitim öğretmeni onayı bekliyor.</small></div></div>`);Gunluk.konu('okul-'+l+'-'+did+'-'+ui,D.ad+': '+U.ad);
  const b=x=>document.getElementById(x);
  b('aD').onclick=()=>soyle(A[i].t);b('aG').onclick=()=>anlat(l,did,ui,i-1);b('aI').onclick=()=>{sus();son?dersSoru(l,did,ui,0,0):anlat(l,did,ui,i+1)};
  if(son)b('aB').onclick=()=>anlat(l,did,ui,0);
@@ -983,7 +983,7 @@ function dersSoru(l,did,ui,i,dogruSay){
  const sira=t0.o.map((x,j)=>j).sort(()=>Math.random()-.5),t={...t0,o:sira.map(j=>t0.o[j]),d:sira.indexOf(t0.d)};
  const sonraki=ilk=>{const n=dogruSay+(ilk?1:0);
   if(i<U.q.length-1)dersSoru(l,did,ui,i+1,n);
-  else{const k='o:'+l+':'+did+':'+ui;K[k]=Math.max(K[k]||0,n);kaydet();
+  else{const k='o:'+l+':'+did+':'+ui;K[k]=Math.max(K[k]||0,n);kaydet();Gunluk.test('Konu soruları',n,U.q.length);
    ekran(`${geri('d:'+l+':'+did)}<h2>${h(U.ad)}</h2><div class="card"><div class="say" style="font-size:44px">Bitti!</div><p class="sub">${U.q.length} sorunun ${n} tanesini ilk denemede bildin.</p><div class="row"><button type="button" class="btn" id="tekrarU">Yeniden çöz</button><button type="button" class="btn alt" id="konuU">Konulara dön</button></div></div>`);
    Yildiz.ver({konu:'okul-'+l+'-'+did+'-'+ui,ad:D.ad+': '+U.ad});document.getElementById('tekrarU').onclick=()=>dersSoru(l,did,ui,0,0);document.getElementById('konuU').onclick=()=>konular(l,did)}};
  let ilk=true;
@@ -1000,7 +1000,7 @@ const vurgula=(w,s)=>{const i=w.toLocaleLowerCase('tr').indexOf(s);return i<0?h(
 const puan=id=>K[id]||0; // 0 yok, 1 tekrar, 2 yaklaştı, 3 doğru
 const yuzde=on=>{const a=Object.keys(K).filter(k=>k.startsWith(on));return a.length?Math.round(a.filter(k=>K[k]>=3).length/Math.max(a.length,1)*100):0};
 let sayfa=0;const gecikme=(f,ms)=>{const n=sayfa;setTimeout(()=>{if(n===sayfa)f()},ms)};
-const ekran=html=>{sayfa++;app.innerHTML=html;window.scrollTo(0,0)};
+const ekran=html=>{sayfa++;Gunluk.konu(null);app.innerHTML=html;window.scrollTo(0,0)};
 const geri=(f,t='‹ Geri')=>`<button type="button" class="back" data-geri="${f}">${t}</button>`;
 let G={};
 app.addEventListener('click',e=>{const b=e.target.closest('[data-geri]');if(b){sus();const f=b.dataset.geri;f==='ana'?ana():f==='konusma'?konusma():f==='yasam'?yasam():f==='okul'?okul():f.startsWith('l:')?dersler(f.slice(2)):f.startsWith('d:')?konular(...f.slice(2).split(':')):f.startsWith('b:')?beceri(f.slice(2)):sesSayfa(f)}});
@@ -1048,7 +1048,7 @@ function sesSayfa(k,a=0,yerSec){
   govde=`${a===3?`<div class="tabs">${Object.keys(S.kelime).map(y=>`<button type="button" data-yer="${y}" aria-pressed="${y===yer}">${y}</button>`).join('')}</div>`:''}<div class="card" id="tekrar"></div>`;
   G.items=items;G.i=0;G.on='k:'+k+':'+a+':'+(a===3?yer:'')+':';
  }
- ekran(`${geri('konusma')}<h2>${h(S.ad)}</h2>${tabs}${govde}`);
+ ekran(`${geri('konusma')}<h2>${h(S.ad)}</h2>${tabs}${govde}`);Gunluk.konu('ses-'+k,'Ses: '+S.ad);
  app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>sesSayfa(k,+b.dataset.a));
  app.querySelectorAll('[data-yer]').forEach(b=>b.onclick=()=>sesSayfa(k,3,b.dataset.yer));
  baglaSes();
@@ -1095,7 +1095,7 @@ function ayirt(i){
 /* ---------- seçmeli etkinlikler (okuma, sosyal) ---------- */
 function secim(on,n,f,i=0){f(i,(ok)=>{},n)}
 function soru({ust,soruM,secenek,dogru,sonra,geriF,not,txt,ileri,kayit}){
- ekran(`${geri(geriF||'ana')}<h2>${h(ust)}</h2><div class="card">${soruM}<div class="opts">${secenek.map((s,j)=>`<button type="button" class="opt${txt?' txt':''}" data-j="${j}">${h(s)}</button>`).join('')}</div><p class="msg" aria-live="polite"></p>${not?`<div class="adult">${not}</div>`:''}</div>`);
+ ekran(`${geri(geriF||'ana')}<h2>${h(ust)}</h2><div class="card">${soruM}<div class="opts">${secenek.map((s,j)=>`<button type="button" class="opt${txt?' txt':''}" data-j="${j}">${h(s)}</button>`).join('')}</div><p class="msg" aria-live="polite"></p>${not?`<div class="adult">${not}</div>`:''}</div>`);if(kayit)Gunluk.konu(kayit[0],kayit[1]);
  const ops=[...app.querySelectorAll('.opt')];let hata=0;
  ops.forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
   if(+b.dataset.j===dogru){b.classList.add('ok');ops.forEach(x=>x.disabled=true);m.textContent=hata?'Evet, bu. Birlikte bulduk.':'Doğru!';if(kayit)Yildiz.cevap(kayit[2],!hata,kayit[0],kayit[1]);soyle(secenek[dogru]);gecikme(ileri,1500)}
@@ -1126,7 +1126,7 @@ function yaz(i,dolu=[]){
  <div class="tiles">${karisik.map(c=>`<button type="button" data-c="${h(c)}">${h(c)}</button>`).join('')}</div>
  <div class="row"><button type="button" class="btn" data-soyle="${h(w.toLocaleLowerCase('tr'))}">Dinle</button><button type="button" class="btn alt" id="sil">Sil</button></div><p class="msg" aria-live="polite"></p>
  <div class="adult"><b>Yetişkin için:</b> İlk seferde soluk harfler görünür, ikinci seferde görünmez. Sonra aynı kelimeyi kâğıda kalemle yazsın.</div></div>`);
- baglaSes();
+ baglaSes();Gunluk.konu('yazma','Yazma');
  document.getElementById('sil').onclick=()=>yaz(i,dolu.slice(0,-1));
  app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const m=app.querySelector('.msg');
   if(b.dataset.c===harf[dolu.length]){dolu=dolu.concat(1);soyle(b.dataset.c.toLocaleLowerCase('tr'),.9);
@@ -1145,7 +1145,7 @@ function para(i,odenen=[]){
  <div class="wallet">${NOT.map(([v,c])=>`<button type="button" class="note" data-n="${v}" style="background:${c}" ${tamam?'disabled':''}>${v} TL</button>`).join('')}</div>
  <div class="row">${tamam?`<button type="button" class="btn" id="ileri">${i<PARA.length-1?'Sonraki':'Bitti'}</button>`:`<button type="button" class="btn alt" data-soyle="${h(t.ad+' '+t.f+' lira')}">Fiyatı dinle</button>`}</div>
  <div class="adult"><b>Yetişkin için:</b> Önce gerçek paralarla masada yapın. Kasaya konan paraya dokununca geri alınır. Paraların renkleri tanımaya yardım etsin diye gerçeğe benzetildi; boyutları gerçek değil.</div></div>`);
- baglaSes();
+ baglaSes();Gunluk.konu('para','Para');
  app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const v=+b.dataset.n;soyle(v+' lira',.9);para(i,odenen.concat(v))});
  app.querySelectorAll('[data-geri-al]').forEach(b=>b.onclick=()=>{const o=odenen.slice();o.splice(+b.dataset.geriAl,1);para(i,o)});
  const il=document.getElementById('ileri');if(il){soyle(top===t.f?'Tam para':'Para üstü '+(top-t.f)+' lira');il.onclick=()=>i<PARA.length-1?para(i+1):Yildiz.ver({konu:'para',ad:'Para'},ana)}

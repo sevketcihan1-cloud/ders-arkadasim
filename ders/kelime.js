@@ -81,6 +81,7 @@ function kelimeYazma(id) {
   var k = KONULAR[id].konu, l = karistir(k.kelimeler).sort(function (a, b) { return kelBas(id, a.en) - kelBas(id, b.en); }).slice(0, 10), i = 0, dogru = 0;
   yolYaz(kelYol(id, "Yazarak çalış"));
   function ciz() {
+    if (i >= l.length) Gunluk.test("Yazarak çalış", dogru, l.length);
     if (i >= l.length) return kelSar('<div class="sonuc"><h1>⌨️ ' + dogru + " / " + l.length + '</h1><p>' + (dogru === l.length ? "Hepsini doğru yazdın!" : "Yanlışların sonra yine karşına çıkacak.") + '</p><div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="yeniden">Yeniden çalış</button><button type="button" class="dugme ikincil" data-git="konu-' + id + '">Konuya dön</button></div></div>');
     var x = l[i], harf = x.en.replace(/[A-Za-z]/g, function (c, j) { return j === 0 ? c : "_"; }).split("").join(" ");
     kelSar('<div class="test-ust"><span>Yazarak çalış</span><span>' + (i + 1) + " / " + l.length + '</span></div><p style="font-size:54px;margin:8px 0" aria-hidden="true">' + kac(x.s) + '</p><p class="soru">' + kac(x.tr) + '</p><p class="soluk" style="letter-spacing:.06em">İpucu: ' + kac(harf) + '</p><form id="kel-form"><input class="kel-yaz" id="kel-giris" lang="en" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Kelimenin İngilizcesi"><div class="dugmeler"><button type="submit" class="dugme">Kontrol et</button></div></form><div id="kel-sonuc" role="status"></div>');

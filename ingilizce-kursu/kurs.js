@@ -21,6 +21,7 @@
     ["t", "w", "q", "gun"].forEach(function (a) { v[a] = v[a] || {}; }); return s;
   }
   function K() { return ham().sv; }
+  Gunluk.kur(IK);
   function kaydet(fn) { var s = ham(); fn(s.sv); try { localStorage.setItem(IK, JSON.stringify(s)); } catch (e) { /* yer yoksa kayıtsız sürer */ } }
   function gun() { return Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5); }
   function kutuIsle(v, a, iyi) { var x = v[a]; v[a] = [iyi ? Math.min(5, (x ? x[0] : 0) + 1) : 0, gun()]; }
@@ -144,6 +145,7 @@
     function bitir() {
       var y = Math.round(dogru / l.length * 100);
       if (o.anahtar) enIyi(o.anahtar, y);
+      Gunluk.test(o.baslik, dogru, l.length);
       if (o.sonra) return o.sonra(dogru, l.length);
       ciz(yol(o.yol) + '<section class="kart orta"><h1>' + kac(o.baslik) + '</h1><div class="puan">' + dogru + " / " + l.length + "</div><p>" + (y === 100 ? "Hepsi doğru. Harika!" : y >= GECER ? "Geçtin! Yanlışlarına da bir göz at." : "Konuya bir kez daha bak, sonra yeniden dene.") + '</p><div class="dugmeler">' + (yanlis.length ? '<button type="button" class="d" id="yan">Yanlışları çöz (' + yanlis.length + ")</button>" : "") + '<button type="button" class="d i" id="yine">Baştan çöz</button><a class="d ' + (yanlis.length ? "i" : "") + '" href="' + o.geri + '">Devam et</a></div></section>', o.sv);
       $("#yine").onclick = function () { calis(Object.assign({}, o, { sorular: l[0].metin || l[0].satir ? l : karis(l) })); };
@@ -433,6 +435,11 @@
     clearInterval(saat); tusla = null; if (SS) SS.cancel();
     var h = location.hash, y = h.replace(/^#\/?/, "").split("/"), a = y[0], b = y[1] || "", r;
     document.title = (BIRIM[a] ? BIRIM[a].ad + " · " : AD[a] ? a.toUpperCase() + " " : "") + "İngilizce · Ders Arkadaşım";
+    if (BIRIM[a] && BIRIM[a].var) Gunluk.konu("kurs-" + a, BIRIM[a].sv.toUpperCase() + " · " + BIRIM[a].no + ". ünite: " + BIRIM[a].ad);
+    else if (a === "tekrar") Gunluk.konu("kurs-tekrar", "A1-B2 tekrar kutusu");
+    else if (a === "seviye") Gunluk.konu("kurs-seviye", "Seviyeni bul");
+    else if (AD[a] && b) Gunluk.konu("kurs-" + a + "-" + b, a.toUpperCase() + " " + (b === "kelimeler" ? "kelime defteri" : b === "hatalar" ? "sık yapılan hatalar" : b === "bitirme" ? "bitirme sınavı" : "ara sınavı"));
+    else Gunluk.konu(null);
     if (a === "seviye") r = seviyeBul(); else if (a === "tekrar") r = tekrar();
     else if (AD[a]) r = b === "kelimeler" ? defter(a) : b === "hatalar" ? defter(a, true) : b === "bitirme" ? bitirme(a) : /^ara[1-4]$/.test(b) ? araSinav(a, +b[3]) : seviyeEkrani(a);
     else if (BIRIM[a] && BIRIM[a].var) r = yukle(a).then(function (u) { if (location.hash !== h) return; if (b) etkinlik(u, b); else uniteEkrani(u); });

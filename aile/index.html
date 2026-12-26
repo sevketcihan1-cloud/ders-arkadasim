@@ -136,13 +136,13 @@ textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px sol
       <form id="s-form" hidden><label for="s-s">Silmek için veli şifrenizi yazın. Bu işlem geri alınamaz.</label><input id="s-s" type="password" autocomplete="current-password"><p class="hata" id="s-h" role="alert"></p><button class="d tehlike" type="submit">Kalıcı olarak sil</button> <button class="d ikinci" type="button" id="s-v">Vazgeç</button></form></div>
   </section>
 </main>
-<script src="../yonetim/detay.js?v=8"></script>
+<script src="../yonetim/detay.js?v=9"></script>
 <script>
 (function () {
   "use strict";
   var URL_ = "https://omwpvkvxxbdjgmrmlmge.supabase.co/rest/v1/rpc/";
   var KEY = "sb_publishable_aviOVQBbpROngjQZuMfWLw_8Aj8KO7N";
-  var ANAHTAR = "ea-aile-jeton", SURUM = "2026-12-24b", jeton = null, veri = null, acik = null;
+  var ANAHTAR = "ea-aile-jeton", SURUM = "2026-12-26", jeton = null, veri = null, acik = null;
   try { jeton = sessionStorage.getItem(ANAHTAR); } catch (e) {}
   function el(k) { return document.getElementById(k); }
   function rpc(ad, v) {
@@ -175,7 +175,7 @@ textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px sol
     Detay.veriYukle().then(function () { if (acik === ad && veri) Detay.ciz(el("ic"), c.veriler || {}, zaman, { aile: true }); }).catch(function (e) { el("ic").textContent = e.message; });
     var n = c.notlar || []; n.sil = true; el("notlar").innerHTML = Detay.notHtml(n, zaman);
     [].forEach.call(el("notlar").querySelectorAll("[data-not]"), function (b) { b.onclick = function () { if (confirm("Bu not silinsin mi?")) rpc("ea_veli_not_sil", { p_jeton: jeton, p_id: +b.dataset.not }).then(yukle).catch(hata("n-h")); }; });
-    el("o-m").textContent = c.ozel_izin ? "Özel Eğitim çalışmalarının kaydedilmesine " + new Date(c.ozel_zaman).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) + " tarihinde onay verdiniz." : "Özel Eğitim bölümündeki çalışmalar kaydedilmiyor. Bu kayıt, çocuğun özel eğitim aldığını gösterebileceği için ayrıca açık rızanızı istiyoruz. Bitirdiği çalışmalar, kendi başına ve yardımla yaptıkları ve yetişkinin işaretledikleri kaydedilir; yalnız siz ve site yöneticisi görür.";
+    el("o-m").textContent = c.ozel_izin ? "Özel Eğitim çalışmalarının kaydedilmesine " + new Date(c.ozel_zaman).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) + " tarihinde onay verdiniz." : "Özel Eğitim bölümündeki çalışmalar kaydedilmiyor. Bu kayıt, çocuğun özel eğitim aldığını gösterebileceği için ayrıca açık rızanızı istiyoruz. Bitirdiği çalışmalar, kendi başına ve yardımla yaptıkları, hangi gün ne kadar çalıştığı ve yetişkinin işaretledikleri kaydedilir; yalnız siz ve site yöneticisi görür.";
     el("o-d").textContent = c.ozel_izin ? "Onayı geri al" : "Açık rıza veriyorum";
     el("o-d").onclick = function () {
       if (c.ozel_izin && !confirm(ad + " için onay geri alınsın mı? Sunucudaki özel eğitim kaydı silinir.")) return;

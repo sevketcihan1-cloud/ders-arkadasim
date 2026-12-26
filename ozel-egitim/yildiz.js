@@ -29,6 +29,9 @@
     if (yaz(v)) ls.removeItem(ESKI);
   })();
 
+  // Gün gün kayıt aynı yerde durur; veli onayı yoksa cihazdan çıkmaz
+  Gunluk.kur(ANAHTAR);
+
   function yildizSayisi(v) { v = v || oku(); return Object.keys(v.y).reduce(function (t, k) { return t + (+dizi(v.y[k])[0] || 0); }, 0); }
   function bugunSayisi(v) { var b = new Date().toDateString(); return Object.keys(v.y).filter(function (k) { return new Date(dizi(v.y[k])[1]).toDateString() === b; }).length; }
 
@@ -78,7 +81,7 @@
   function ver(s, devam) {
     if (typeof s === "function") { devam = s; s = {}; }
     var id = s.konu || KONU, ad = s.ad || document.querySelector("h1") && document.querySelector("h1").textContent, v = oku(), e = dizi(v.y[id]);
-    v.y[id] = [(+e[0] || 0) + 1, Date.now()]; v.a[id] = ad; yaz(v); ciz();
+    v.y[id] = [(+e[0] || 0) + 1, Date.now()]; v.a[id] = ad; yaz(v); Gunluk.yildiz(id, ad); ciz();
     var n = yildizSayisi(v), p = document.createElement("div"), bitti = false; p.className = "yz-perde"; p.setAttribute("role", "status");
     p.innerHTML = '<button type="button" class="yz-kut">' + YILDIZ + "<b>Aferin!</b><span></span></button>";
     p.querySelector("span").textContent = n === 1 ? "İlk yıldızını aldın." : n + " yıldızın oldu.";
@@ -108,6 +111,7 @@
     bar = document.createElement("div"); bar.className = "yz-bar";
     var h = document.querySelector("header"); if (h) h.after(bar); else document.body.prepend(bar);
     ciz();
+    var bas = document.querySelector("h1"); if (KONU && KONU !== "liste") Gunluk.konu(KONU, bas ? bas.textContent : KONU);
     if (window.Hesap) { Hesap.degisince(ciz); Hesap.baslat({ sayfa: "ozel", dugme: false }); }
   });
 })();

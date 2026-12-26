@@ -262,7 +262,8 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 <script src="kelimeler.js?v=9"></script>
 <script src="kurallar.js?v=2"></script>
 <script src="harfler.js?v=1"></script>
-<script src="../hesap.js?v=6"></script>
+<script src="../gunluk.js?v=1"></script><script>Gunluk.kur("bizim-mahalle-ingilizce");</script>
+<script src="../hesap.js?v=7"></script>
 <script>
 "use strict";
 (function () {
@@ -606,6 +607,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // 3. Harita
   // ======================================================================
   function altMenu(secili) {
+    Gunluk.konu(null); // menü ekranı: konu süresi sayılmaz
     return `<nav class="alt-menu yazdirma">
       <button data-m="harita" class="${secili === "harita" ? "secili" : ""}"><span class="emo">🏠</span>Masam</button>
       <button data-m="kutu" class="${secili === "kutu" ? "secili" : ""}"><span class="emo">🃏</span>Kelimeler</button>
@@ -1063,8 +1065,10 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // ======================================================================
   // 4. Ders: Tanış → Cümlede gör → Resmi bul → Söyle → Harfleri diz → Tekerleme
   // ======================================================================
+  const gunlukAd = (t, ad) => t.sinif + ". sınıf · " + t.tr + (ad ? ": " + ad : "");
   function ders(d) {
     aktif = true;
+    Gunluk.konu("ing-" + d.id, gunlukAd(DERS_TEMA[d.id], d.ad));
     const ADIM = { anlat: 0, tanis: 0, cumle: 1, bul: 2, soyle: 3, diz: 4, tek: 5 };
     const adimlar = d.anlat ? [{ tip: "anlat" }] : [];
     for (const k of d.k) adimlar.push({ tip: "tanis", k }, { tip: "cumle", k });
@@ -1155,6 +1159,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     function bitir() {
       aktif = false;
       const oran = soru ? ilkDogru / soru : 1, yildiz = oran >= 0.85 ? 3 : oran >= 0.6 ? 2 : 1;
+      if (soru) Gunluk.test("Ders soruları", ilkDogru, soru);
       const once = S.d[d.id] || 0, g = gunNo();
       let altin = 0, puan = 0;
       degistir((s) => {
@@ -1252,6 +1257,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   }
   function tekrarSorular(liste, sonra) {
     aktif = true;
+    Gunluk.konu("ing-tekrar", "Kelime tekrarı");
     const g = gunNo(), havuz = [...new Set(Object.keys(S.k).concat(liste))].filter((w) => KEL[w]).map((w) => KEL[w]);
     const sira = karis(liste).map((w) => ({ w, ilk: true, eski: !S.k[w] }));
     let i = 0, ilkDogru = 0;
@@ -1303,6 +1309,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     }
     function son() {
       aktif = false;
+      Gunluk.test("Tekrar", ilkDogru, toplam);
       let puan = 0;
       degistir((s) => { if (s.tg !== g) { s.tg = g; puan = 3; } });
       if (puan) odulVer(0, puan);
@@ -1326,6 +1333,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // ======================================================================
   function testBasla(t) {
     aktif = true;
+    Gunluk.konu("ing-test-" + t.anahtar, gunlukAd(t));
     const kelimeler = temaKelime(t), secilen = karis(kelimeler).slice(0, 10);
     const tipSira = ["bul", "resim", "bosluk", "turkce"];
     const sorular = secilen.map((k, i) => ({ k, tip: tipSira[(i + Math.floor(Math.random() * 4)) % 4] }));
@@ -1345,6 +1353,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     }
     function son() {
       aktif = false;
+      Gunluk.test("Tema testi", dogru, sorular.length);
       const g = gunNo(), gecti = dogru >= GECME, onceGecti = temaGecti(t);
       let altin = 0, puan = 0;
       degistir((s) => {
@@ -2416,6 +2425,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // 1) Kısa açıklama
   function kuralAc(r, sonra) {
     aktif = true;
+    Gunluk.konu("ing-kural-" + r.id, "Kural: " + r.ad);
     goster(kuralUst(10) + `<div class="kaydir orta" style="background:#fff7ed">
       <div class="emo" style="font-size:64px;margin-top:6px">🧑‍🏫</div>
       <h1 class="baslik" style="font-size:28px">${esc(r.ad)}</h1>
@@ -2446,6 +2456,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
   // 3) Oyunlar: seçme ve cümle kurma, karışık sırada
   function kuralOyun(r, kac, sonra) {
     aktif = true;
+    Gunluk.konu("ing-kural-" + r.id, "Kural: " + r.ad);
     const nKur = Math.min(r.kur.length, Math.round(kac * 3 / 8));
     const sorular = karis(r.sec).slice(0, kac - nKur).map((s) => ({ tip: "sec", s }))
       .concat(karis(r.kur).slice(0, nKur).map((s) => ({ tip: "kur", s })));
@@ -2466,6 +2477,7 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
     }
     function sonuc() {
       aktif = false;
+      Gunluk.test("Kural soruları", ilkDogru, sira.length);
       const oran = ilkDogru / sira.length, gecti = oran >= 0.75, g = gunNo();
       const once = kuralMadalya(r.id);
       if (gecti) degistir((s) => {

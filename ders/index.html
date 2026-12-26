@@ -189,6 +189,7 @@ th{background:var(--kagit2);font-weight:800}
 </div></header>
 <main class="sayfa" id="sayfa"></main>
 
+<script src="../gunluk.js?v=1"></script>
 <script>
 "use strict";
 var VERI = {};
@@ -306,6 +307,13 @@ var ANAHTAR = "ders-arkadasim-v1";
 var kayit = { konu: {} };
 try { var ham = localStorage.getItem(ANAHTAR); if (ham) kayit = JSON.parse(ham) || kayit; if (!kayit.konu) kayit.konu = {}; } catch (e) {}
 function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)); } catch (e) {} }
+Gunluk.kur(ANAHTAR, function (gl) { kayit.gl = gl; });
+/* Adresten: gün gün çalışma kaydında hangi konu sayılacak (adları yonetim/detay.js yazar) */
+function gunlukKonu(h) {
+  var m = /^(?:konu|test|alistir|cesit|kelime|keltest|kelyaz)-([3-8][a-z]{3}-\d\d)/.exec(h);
+  return m ? m[1] : /^(?:karma|genel|islem|keltekrar|kelimelerim)-[3-8]/.test(h) ? h : null;
+}
+var GUNLUK_TEST = { alistir: "Yeni sorular", cesit: "Farklı sorular", keltest: "Kelime testi" };
 function yildizSay(oran) { return oran >= 0.9 ? 3 : oran >= 0.7 ? 2 : oran >= 0.5 ? 1 : 0; }
 function testler(k) { return TESTLERE_BOL(k.sorular || new Array(k.n)); }
 /* Yanlış yapılan soruyu saklar: y[soru] = [kaç kez yanlış, zaman, sonradan doğru yapıldı mı, son yanlış şık].
@@ -659,6 +667,7 @@ function soruCiz() {
 function sonucCiz() {
   var n = T.sorular.length, oran = T.dogru / n, y = yildizSay(oran);
   if (T.konuId) { var k = kayit.konu[T.konuId] || {}; if (!k.t) { k.t = {}; if (typeof k.en === "number") k.t[0] = k.en; } k.t[T.testNo] = Math.max(k.t[T.testNo] || 0, oran); if (!k.s) k.s = {}; k.s[T.testNo] = [oran, simdiSn()]; k.deneme = (k.deneme || 0) + 1; kayit.konu[T.konuId] = k; kaydet(); }
+  Gunluk.test(T.konuId ? T.testNo + 1 : GUNLUK_TEST[location.hash.slice(1).split("-")[0]] || "Test", T.dogru, n);
   var soz = y === 3 ? "Harikasın! Bu konuyu çok iyi öğrenmişsin." : y === 2 ? "Çok iyi! Birkaç soruya daha bakarsan tamamdır." : y === 1 ? "Fena değil. Konuyu bir daha okuyup yeniden dene." : "Konuyu birlikte bir daha okuyalım, sonra tekrar deneriz.";
   var h = '<div style="--ders:var(' + T.renk + ');display:contents"><section class="test"><div class="sonuc"><h1>' + kac(T.baslik) + '</h1><div class="yildiz">' + yildizHtml(y) + '</div><div class="puan">' + T.dogru + " / " + n + "</div><p>" + soz + '</p><div class="dugmeler" style="justify-content:center"><button type="button" class="dugme" id="yeniden">Yeniden çöz</button><button type="button" class="dugme ikincil" data-git="' + T.geri + '">Geri dön</button></div></div>';
   var dkl = Object.keys(T.dokum);
@@ -719,6 +728,7 @@ function yonlendir(yerinde) {
   var eskiSes = document.getElementById("ses"); if (eskiSes) eskiSes.pause();
   var h = location.hash.replace(/^#/, ""), m;
   T = null;
+  Gunluk.konu(gunlukKonu(h));
   window.scrollTo(0, kaydir);
   var gerek = gerekenler(h);
   if (gerek.length) {
@@ -790,8 +800,8 @@ document.addEventListener("click", function (e) {
 });
 window.addEventListener("hashchange", yonlendir);
 </script>
-<script src="kelime.js?v=1"></script>
-<script src="../hesap.js?v=6"></script>
+<script src="kelime.js?v=2"></script>
+<script src="../hesap.js?v=7"></script>
 <script src="../siralama.js?v=1"></script>
 <script>yonlendir();</script>
 <script>Hesap.baslat({ sayfa: "ders", yer: "#ea-yer" });</script>
