@@ -11,13 +11,15 @@
   var FFIZ = "fbilim ozkutle fhareket kuvvet fenerji basinc kaldirma isi estatik devre fdalga aydinlanma ayna kirilma".split(" "); // TYT Fen’in fizik konuları
   var DERSLER = [{ id: "tyt-tur", ad: "TYT Türkçe", on: "tur-", dk: 50, yil: "2018–2026 TYT Türkçe testlerinden birine" }, { id: "tyt-sos", ad: "TYT Sosyal Bilimler", on: "sos-", dk: 30, soru: 25, not: "16–20. sorular din kültürü, 21–25. sorular din dersi almayanlar için ek felsefe sorularıdır. Gerçek sınavda bu iki bölümden yalnız birini, toplam 20 soru çözersin; burada hepsine çalışabilirsin.", yil: "2018–2026 TYT Sosyal Bilimler testlerinden birine" }, { id: "tyt-mat", ad: "TYT Matematik", on: "", dk: 75, yil: "2022–2026 TYT Matematik testlerinden birine" }, { id: "tyt-fen", ad: "TYT Fen Bilimleri", on: "fen-", dk: 30, soru: 20, yil: "2018–2026 TYT Fen Bilimleri testlerinden birine" }, { id: "ayt-mat", ad: "AYT Matematik", on: "ayt-", dk: 90, yil: "2021, 2022, 2024, 2025 ve 2026 AYT Matematik testlerinden birine" }, { id: "ayt-biy", ad: "AYT Biyoloji", on: "biy-", dk: 20, soru: 13, yil: "2018–2026 AYT Biyoloji sorularından bir yıla" }, { id: "ayt-kim", ad: "AYT Kimya", on: "kim-", dk: 20, soru: 13, yil: "2018–2026 AYT Kimya sorularından bir yıla" }, { id: "ayt-fiz", ad: "AYT Fizik", on: "fiz-", dk: 25, soru: 14, yil: "2018–2026 AYT Fizik sorularından bir yıla" },
     { id: "ayt-ede", ad: "AYT Edebiyat", on: "ede-", dk: 30, soru: 24, yil: "2018–2026 AYT Türk Dili ve Edebiyatı sorularından bir yıla" }, { id: "ayt-tar", ad: "AYT Tarih", on: "tar-", dk: 24, soru: 21, not: "İlk 10 soru Tarih-1, son 11 soru Tarih-2 içindir.", yil: "2018–2026 AYT Tarih sorularından bir yıla" }, { id: "ayt-cog", ad: "AYT Coğrafya", on: "cog-", dk: 20, soru: 17, not: "İlk 6 soru Coğrafya-1, son 11 soru Coğrafya-2 içindir.", yil: "2018–2026 AYT Coğrafya sorularından bir yıla" }, { id: "ayt-fel", ad: "AYT Felsefe Grubu", on: "fel-", dk: 20, soru: 18, not: "Son 6 soru din kültürü testi yerine felsefe çözenler içindir. Gerçek sınavda bu iki bölümden yalnız birini çözersin.", yil: "2018–2026 AYT Felsefe Grubu sorularından bir yıla" }, { id: "ayt-din", ad: "AYT Din Kültürü", on: "din-", dk: 7, soru: 6, yil: "2018–2026 AYT Din Kültürü sorularından bir yıla" },
-    { id: "ydt-ing", ad: "YDT İngilizce", on: "ing-", dk: 30, soru: 20, not: "Gerçek YDT 80 soru ve 120 dakikadır. Bunlar aynı soru türlerinden kurulan kısa denemelerdir, soru başına süre gerçek sınavla aynıdır.", yil: "YDT’deki soru türlerinin yaklaşık ağırlığına" }];
+    { id: "ydt-ing", ad: "YDT İngilizce", on: "ing-", dk: 30, soru: 20, not: "Gerçek YDT 80 soru ve 120 dakikadır. Bunlar aynı soru türlerinden kurulan kısa denemelerdir, soru başına süre gerçek sınavla aynıdır. 80 soruluk tam denemeler hemen altta.", yil: "YDT’deki soru türlerinin yaklaşık ağırlığına" }];
   // eşit ağırlık öğrencisi Tarih ve Coğrafya’nın yalnız birinci bölümünü çözer: aynı denemelerin baş kısmı, ayrı kayıt ön ekiyle
   var KISA = [{ id: "ayt-tar", ad: "AYT Tarih-1", on: "tarb-", dk: 12, soru: 10, not: "Eşit ağırlıkta yalnız Tarih-1 puana girer. Denemeler bu yüzden 10 soru.", yil: "2018–2026 AYT Tarih-1 sorularından bir yıla" }, { id: "ayt-cog", ad: "AYT Coğrafya-1", on: "cogb-", dk: 7, soru: 6, not: "Eşit ağırlıkta yalnız Coğrafya-1 puana girer. Denemeler bu yüzden 6 soru.", yil: "2018–2026 AYT Coğrafya-1 sorularından bir yıla" }];
+  // gerçek sınav uzunluğunda YDT denemeleri: kurulum/sinav_ydt_tam.py üretir, kısa denemelerle ortak soru yok
+  var TAM = { id: "ydt-ing", ad: "YDT İngilizce Tam", on: "ingt-", dk: 120, soru: 80, n: 5, dosya: "ydt-ing-tam-deneme", yil: "YDT’deki soru türlerinin yaklaşık ağırlığına" };
   var TYT = ["tyt-tur", "tyt-sos", "tyt-mat", "tyt-fen"], ALAN = { say: { ad: "Sayısal", ac: "Tıp, diş hekimliği, eczacılık, mühendislik, fen", d: ["ayt-mat", "ayt-fiz", "ayt-kim", "ayt-biy"] }, ea: { ad: "Eşit ağırlık", ac: "Hukuk, psikoloji, işletme, iktisat, sınıf öğretmenliği", d: ["ayt-mat", "ayt-ede", "ayt-tar", "ayt-cog"] }, soz: { ad: "Sözel", ac: "Tarih, edebiyat, coğrafya, gazetecilik, Türkçe öğretmenliği", d: ["ayt-ede", "ayt-tar", "ayt-cog", "ayt-fel", "ayt-din"] }, dil: { ad: "Dil", ac: "İngilizce öğretmenliği, mütercim tercümanlık, filoloji", d: ["ydt-ing"] }, hepsi: { ad: "Bütün dersler", ac: "Kararsızsan hepsini gör", d: null } };
   var YDT = { 2026: "2026/YKS/TSK/ydt_ing_2026_kitapcik_Di55.pdf", 2025: "2025/YKS/TSK/yks_ydt_ing_2025_kitapcik_Si42.pdf", 2024: "2024/YKS/TSK/yks_ydt_ing_2024_kitapcik_Sp865a.pdf", 2023: "2023/YKS/TSK/yks_ydt_ing_2023_kitapcik_Sp72a.pdf", 2022: "2022/YKS/TSK/yks_2022_ydt_ingilizce.pdf", 2021: "2021/YKS/TSK/ydt_ingilizce_yks_2021.pdf", 2020: "2020/YKS/TSK/ydt_ingilizce_yks_2020.pdf", 2019: "2019/YKS/TSK/ydt_ingilizce_yks_2019_web.pdf", 2018: "2018/YKS/YDTING01072018.pdf" };
   function dersBul(id) { return DERSLER.filter(function (d) { return d.id === id; })[0]; }
-  function onDers(on) { return DERSLER.concat(KISA).filter(function (d) { return d.on === (on || ""); })[0]; }
+  function onDers(on) { return DERSLER.concat(KISA, TAM).filter(function (d) { return d.on === (on || ""); })[0]; }
   function alanDers() { var a = ALAN[kayit.alan]; return a && a.d ? TYT.concat(a.d).map(dersBul) : DERSLER; }
   function kisalt(D, alan) { return alan === "ea" && KISA.filter(function (d) { return d.id === D.id; })[0] || D; }
   function alanTest(T) { return alanDers().indexOf(dersBul(T.ders)) >= 0 && !(kayit.alan === "ea" && /-2$/.test(T.ad)); } // çıkmış sınavda yalnız seçilen alanın testleri
@@ -128,7 +130,7 @@
 
   /* ---------- sayfalar ---------- */
   function yol(l) { return '<nav class="yol" aria-label="Neredesin"><a href="#/">Üniversite Sınavı</a>' + l.map(function (x) { return "<span>›</span>" + (x[1] ? '<a href="' + x[1] + '">' + kac(x[0]) + "</a>" : "<span>" + kac(x[0]) + "</span>"); }).join("") + "</nav>"; }
-  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=12").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
+  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=13").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
   function bekle(ad, is) { // sayfa veri gelmeden değiştiyse eski sayfa yenisinin üstüne yazmasın
     var yer = location.hash; el.innerHTML = '<p class="bekle">Yükleniyor…</p>';
     veri(ad).then(function (v) { if (location.hash === yer) is(v); }, function () { if (location.hash === yer) el.innerHTML = '<p class="bekle">Sorular yüklenemedi. İnternetini kontrol edip yeniden dene.</p><div class="dugmeler" style="justify-content:center"><button type="button" class="d" onclick="location.reload()">Yeniden dene</button></div>'; });
@@ -147,6 +149,7 @@
     el.innerHTML = '<section class="giris"><h1 tabindex="-1">Çözemediğin sorunun konusunu dinle</h1><p>Çıkmış sınavı ÖSYM’nin sitesinde aç, takıldığın sorunun numarasına burada dokun. Konusunu dinle, örneklerini incele, benzerini çöz.</p></section>' +
       '<p class="alanim">' + (kayit.alan ? "Alanın: <b>" + ALAN[kayit.alan].ad + "</b> " : "") + '<a href="#/alan">' + (kayit.alan ? "Değiştir" : "Alanını seç") + "</a></p>" + '<nav class="ders-sec" aria-label="Ders seç">' + AD.map(function (d) { return '<a href="#/ders/' + d.id + '"' + (d === D ? ' aria-current="true"' : "") + ">" + d.ad + "</a>"; }).join("") + "</nav>" + '<div class="ikili">' + planKarti() + (YN ? '<a class="satir" href="#/yanlis"><span class="r" aria-hidden="true">↻</span><span><b>Yanlışlarım</b><small>Yapamadığın soruları yeniden çöz</small></span><span class="y">' + YN + " soru</span></a>" : "") + "</div>" +
       '<section class="giris"><h2>' + KD.ad + ' deneme sınavları</h2><p>Her biri ' + (D.soru && KD.soru || 40) + ' soru, ' + KD.dk + ' dakika. Bitince netini ve hangi konuya dönmen gerektiğini görürsün.' + (KD.not ? "</p><p>" + KD.not : "") + '</p><div class="yillar">' + denemeKartlari(KD) + "</div></section>" +
+      (D.id === TAM.id ? '<section class="giris"><h2>YDT tam denemeler</h2><p>Gerçek sınav gibi 80 soru, 120 dakika. Soruları kısa denemelerdekilerden farklıdır. Ara verirsen süre durur.</p><div class="yillar">' + denemeKartlari(TAM) + "</div></section>" : "") +
       '<section class="giris"><h2>Çıkmış sınavlar</h2><div class="yillar">' + YIL.yillar.map(function (y) { return '<a class="yil" href="#/yil/' + y.y + '"><b>' + y.y + "</b><small>" + (y.testler ? y.testler.filter(alanTest).length + " test eşleşti" : "ÖSYM kitapçığı") + "</small></a>"; }).join("") + "</div></section>" +
       '<section class="giris"><h2>' + D.ad + " konuları</h2>" + (D.id === "ayt-mat" ? '<p>AYT’de temel konulardan da soru gelir. Onlar <a href="#/ders/tyt-mat">TYT Matematik</a> bölümünde.</p>' : "") + konuListe(D) + "</section>" + (Object.keys(kayit.hata).length ? '<p><a href="#/hata">⚑ Hatalı bulduğun sorular (' + Object.keys(kayit.hata).length + ")</a></p>" : "");
   }
@@ -292,7 +295,7 @@
   function konuTamam(k) { var p = puan(k); return p.n === p.top; }
   function konuBitti(k) { return !!((kayit.plan || {}).ok || {})[k.id] || konuTamam(k); }
   function otKod(a) { return a.split("-"); } // "TYT-3" -> ["TYT", "3"]
-  function otDers(a, P) { return DERSLER.filter(function (d) { return d.id.slice(0, 3) === otKod(a)[0].toLowerCase() && P.ders.indexOf(d.id) >= 0; }).map(function (d) { return kisalt(d, P.alan); }); }
+  function otDers(a, P) { if (otKod(a)[0] === "TAM") return P.ders.indexOf(TAM.id) >= 0 && +otKod(a)[1] <= TAM.n ? [TAM] : []; return DERSLER.filter(function (d) { return d.id.slice(0, 3) === otKod(a)[0].toLowerCase() && P.ders.indexOf(d.id) >= 0; }).map(function (d) { return kisalt(d, P.alan); }); }
   function otBitti(a, P) { return otDers(a, P).every(function (d) { var x = kayit.deneme[d.on + otKod(a)[1]]; return x && x.bitti; }); }
   function planKur(bas, sinav, dersler, ok) {
     var W = Math.max(1, Math.ceil(gunFark(bas, sinav) / 7)), tekrar = W >= 16 ? 4 : W >= 8 ? 2 : W >= 4 ? 1 : 0, C = W - tekrar, P = { bas: bas, sinav: sinav, ders: dersler, alan: kayit.alan, ok: ok, hafta: [], tekrar: tekrar };
@@ -302,8 +305,8 @@
       var tyt = /^tyt/.test(d.id), a = iki && !tyt ? C * .2 : 0, b = iki && tyt ? C * .7 : C, L = d.konular.filter(function (k) { return !ok[k.id] && !konuTamam(k); });
       L.forEach(function (k, j) { P.hafta[Math.min(C - 1, Math.floor(a + (b - a) * (j + (.25 + s * .618) % 1) / L.length))].k.push(k.id); });
     });
-    ["TYT", "AYT", "YDT"].forEach(function (t) { // denemeler sınava yaklaştıkça sıklaşır; son hafta yeni deneme yok
-      var L = [], son = W > 3 ? W - 1 : W, a = Math.min(son - 1, t === "TYT" ? 1 : Math.round(W * .25)); if (a < 0) a = 0;
+    ["TYT", "AYT", "YDT", "TAM"].forEach(function (t) { // denemeler sınava yaklaştıkça sıklaşır; son hafta yeni deneme yok
+      var L = [], son = W > 3 ? W - 1 : W, a = Math.min(son - 1, t === "TYT" ? 1 : Math.round(W * (t === "TAM" ? .5 : .25))); if (a < 0) a = 0;
       for (var n = 1; n <= DENEME; n++) { var x = t + "-" + n; if (otDers(x, P).length && !otBitti(x, P)) L.push(x); }
       L.forEach(function (x, j) { P.hafta[Math.min(son - 1, Math.floor(a + (son - a) * Math.pow((j + .5) / L.length, 1 / 1.6)))].d.push(x); });
     });
@@ -342,7 +345,7 @@
     }
     function otSatir(a) {
       var L = otDers(a, P), b = otBitti(a, P), dk = L.reduce(function (s, d) { return s + d.dk; }, 0);
-      return '<div class="is' + (b ? " bitti" : "") + '"><span aria-hidden="true">' + (b ? "✓" : "⏱") + "</span><div><b>" + otKod(a)[0] + " denemesi " + otKod(a)[1] + "</b><small>" + dk + ' dakika</small><div class="otl">' + L.map(function (d) { var x = kayit.deneme[d.on + otKod(a)[1]]; return '<a href="#/deneme/' + d.on + otKod(a)[1] + '">' + d.ad.slice(4) + (x && x.bitti ? " ✓" : "") + "</a>"; }).join("") + "</div></div></div>";
+      return '<div class="is' + (b ? " bitti" : "") + '"><span aria-hidden="true">' + (b ? "✓" : "⏱") + "</span><div><b>" + (otKod(a)[0] === "TAM" ? "YDT tam" : otKod(a)[0]) + " denemesi " + otKod(a)[1] + "</b><small>" + dk + ' dakika</small><div class="otl">' + L.map(function (d) { var x = kayit.deneme[d.on + otKod(a)[1]]; return '<a href="#/deneme/' + d.on + otKod(a)[1] + '">' + d.ad.slice(4) + (x && x.bitti ? " ✓" : "") + "</a>"; }).join("") + "</div></div></div>";
     }
     function haftaIc(i) { var H = P.hafta[i]; return (i >= W - P.tekrar ? "<p>Tekrar haftası: yeni konu yok. Yanlışlarını çöz, zayıf konularını yeniden dinle." + (i === W - 1 ? " Son günlerde dinlenmeye de yer ayır." : "") + "</p>" : "") + H.k.map(konuSatir).join("") + H.d.map(otSatir).join("") + (H.k.length + H.d.length ? "" : P.tekrar && i >= W - P.tekrar ? "" : "<p>Bu hafta yeni konu ya da deneme yok. Yanlışlarını çöz.</p>"); }
     function aralik(i) { var a = gunEkle(P.bas, i * 7), b = gunEkle(P.bas, i * 7 + 6); if (b > P.sinav) b = P.sinav; return gunYaz(a, a.slice(0, 7) === b.slice(0, 7)) + "–" + gunYaz(b); }
@@ -378,7 +381,7 @@
     var p = yer.split("/"), i = +p[2] - 1, m, D;
     if (p[0] === "test") { m = /^(.+?)(?:-([234]))?$/.exec(p[1]); var k = KONU[m[1]], T = +(m[2] || 1); if (!k) return Promise.resolve(null); return (T > 1 ? veri(k.ders.id + "-ek").then(function (E) { return E[k.id][T - 2][i]; }) : Promise.resolve(k.soru[i])).then(function (q) { return q && { q: q, ad: k.ders.ad + ", " + k.ad + ", " + testAdi(T) + ", soru " + (i + 1) }; }); }
     m = /^([a-z]+-)?(\d+)$/.exec(p[1]); D = m && onDers(m[1]); if (!D) return Promise.resolve(null);
-    return veri(D.id + "-deneme").then(function (V) { var q = (V[+m[2] - 1] || [])[i]; return q && { q: q, ad: D.ad + ", Deneme " + m[2] + ", soru " + (i + 1) }; });
+    return veri(D.dosya || D.id + "-deneme").then(function (V) { var q = (V[+m[2] - 1] || [])[i]; return q && { q: q, ad: D.ad + ", Deneme " + m[2] + ", soru " + (i + 1) }; });
   }
   function hatalar() {
     var A = Object.keys(kayit.hata).sort(function (a, b) { return kayit.hata[b].z - kayit.hata[a].z; }), yer = location.hash;
@@ -409,11 +412,11 @@
   function sonucu(d, S) { var o = { d: 0, y: 0, b: 0 }; for (var i = 0; i < (S ? S.length : 40); i++) { var c = d.c[i]; if (c === undefined || c === null) o.b++; else if (c === 0) o.d++; else o.y++; } o.net = o.d - o.y / 4; return o; }
   function sureYaz(s) { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
   function denemeKartlari(D) {
-    var h = ""; for (var n = 1; n <= DENEME; n++) { var d = kayit.deneme[D.on + n]; h += '<a class="yil" href="#/deneme/' + D.on + n + '"><b>' + n + '</b><small>' + (!d ? "Başlamadın" : d.bitti ? "Net " + sayiYaz(sonucu(d, D.soru ? { length: D.soru } : 0).net) : "Yarım kaldı, " + sureYaz(d.kalan)) + "</small></a>"; } return h;
+    var h = ""; for (var n = 1; n <= (D.n || DENEME); n++) { var d = kayit.deneme[D.on + n]; h += '<a class="yil" href="#/deneme/' + D.on + n + '"><b>' + n + '</b><small>' + (!d ? "Başlamadın" : d.bitti ? "Net " + sayiYaz(sonucu(d, D.soru ? { length: D.soru } : 0).net) : "Yarım kaldı, " + sureYaz(d.kalan)) + "</small></a>"; } return h;
   }
   function deneme(n) {
-    var m = /^([a-z]+-)?(\d+)$/.exec(n), D = m && onDers(m[1]); n = m ? +m[2] : 0; if (!(n >= 1 && n <= DENEME)) return ana();
-    bekle(D.id + "-deneme", function (V) {
+    var m = /^([a-z]+-)?(\d+)$/.exec(n), D = m && onDers(m[1]); n = m ? +m[2] : 0; if (!(D && n >= 1 && n <= (D.n || DENEME))) return ana();
+    bekle(D.dosya || D.id + "-deneme", function (V) {
       var d = kayit.deneme[D.on + n], S = V[n - 1].slice(0, D.soru || 99);
       if (d && d.bitti) return denemeSonuc(D, n, S);
       el.innerHTML = yol([[D.ad, "#/ders/" + D.id], ["Deneme " + n, ""]]) + '<section class="kart"><h1 tabindex="-1">' + D.ad + " Deneme " + n + '</h1><ul class="kural"><li>' + S.length + ' soru, ' + D.dk + " dakika. Soruların konulara dağılımı " + D.yil + ' göre kuruldu.</li><li>4 yanlış 1 doğruyu götürür. Emin değilsen boş bırak.</li><li>Çözümler sınav bitince açılır.</li><li>Ara verirsen süre durur, kaldığın yerden sürdürürsün.</li>' + (D.soru ? "" : "<li>Denemeler ilerledikçe zorlaşır; sırayla çözmen iyi olur.</li>") + '</ul><div class="dugmeler"><button type="button" class="d" data-bas-sinav>' + (d ? "Devam et (" + sureYaz(d.kalan) + " kaldı)" : "Sınavı başlat") + '</button><a class="d i" href="#/">Vazgeç</a></div></section>';
@@ -451,7 +454,7 @@
     saatDur(); var d = kayit.deneme[D.on + n], o = sonucu(d, S), K = {}, sec = -1;
     S.forEach(function (q, i) { var x = K[q.k] = K[q.k] || { n: 0, d: 0 }; x.n++; if (d.c[i] === 0) x.d++; });
     var eksik = Object.keys(K).filter(function (k) { return K[k].d < K[k].n; }).sort(function (a, b) { return (K[b].n - K[b].d) - (K[a].n - K[a].d); });
-    el.innerHTML = yol([[D.ad, "#/ders/" + D.id], ["Deneme " + n, ""]]) + '<section class="kart"><h1 tabindex="-1">Netin ' + sayiYaz(o.net) + "</h1><p>" + (d.sureBitti ? "Süre doldu. " : "") + o.d + " doğru, " + o.y + " yanlış, " + o.b + ' boş. Kullandığın süre ' + Math.round((D.dk * 60 - d.kalan) / 60) + ' dakika.</p><div class="dugmeler">' + (n < DENEME ? '<a class="d" href="#/deneme/' + D.on + (n + 1) + '">Sıradaki deneme</a>' : "") + '<button type="button" class="d i" data-sil>Bu denemeyi yeniden çöz</button>' + (o.y ? '<a class="d i" href="#/yanlis/' + D.id + '">Yanlışlarını çöz</a>' : "") + '</div><div id="sil-kutu" aria-live="polite"></div></section>' +
+    el.innerHTML = yol([[D.ad, "#/ders/" + D.id], ["Deneme " + n, ""]]) + '<section class="kart"><h1 tabindex="-1">Netin ' + sayiYaz(o.net) + "</h1><p>" + (d.sureBitti ? "Süre doldu. " : "") + o.d + " doğru, " + o.y + " yanlış, " + o.b + ' boş. Kullandığın süre ' + Math.round((D.dk * 60 - d.kalan) / 60) + ' dakika.</p><div class="dugmeler">' + (n < (D.n || DENEME) ? '<a class="d" href="#/deneme/' + D.on + (n + 1) + '">Sıradaki deneme</a>' : "") + '<button type="button" class="d i" data-sil>Bu denemeyi yeniden çöz</button>' + (o.y ? '<a class="d i" href="#/yanlis/' + D.id + '">Yanlışlarını çöz</a>' : "") + '</div><div id="sil-kutu" aria-live="polite"></div></section>' +
       '<section class="kart"><h2>Soruları incele</h2><p>Numaraya dokun: çözümü ve konu anlatımı açılır.</p><div class="nolar">' + S.map(function (_, i) { var c = d.c[i]; return '<button type="button" data-bak="' + i + '" class="' + (c === 0 ? "iyi" : c === undefined ? "" : "kotu") + '" aria-label="Soru ' + (i + 1) + (c === 0 ? ", doğru" : c === undefined ? ", boş" : ", yanlış") + '">' + (i + 1) + (c === 0 ? " ✓" : c === undefined ? "" : " ✗") + "</button>"; }).join("") + '</div><div id="bak" aria-live="polite"></div></section>' +
       (eksik.length ? '<section class="giris"><h2>Çalışman gereken konular</h2><div class="ikili">' + eksik.map(function (k) { return '<a class="satir" href="#/konu/' + k + '"><span class="r" aria-hidden="true">' + KONU[k].sim + "</span><span><b>" + kac(KONU[k].ad) + "</b><small>Konuyu dinle, testlerini çöz</small></span><span class=\"y\">" + K[k].d + "/" + K[k].n + "</span></a>"; }).join("") + "</div></section>" : "");
     el.onclick = function (e) {
@@ -490,7 +493,7 @@
     if (h && (!m || m[1] !== "test" && m[1] !== "yanlis")) basla();
   }
   window.SINAV_OKUNUS = okunus; window.SINAV_ING = ingParca;
-  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=12").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
+  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=13").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
     YIL = v[0]; DERSLER.forEach(function (d, i) { d.konular = v[i + 1].konular; d.konular.forEach(function (k) { k.ders = d; KONU[k.id] = k; }); });
     window.addEventListener("hashchange", git); git();
   }).catch(function () { el.innerHTML = '<p class="bekle">Sayfa yüklenemedi. İnternetini kontrol edip yeniden dene.</p><div class="dugmeler" style="justify-content:center"><button type="button" class="d" onclick="location.reload()">Yeniden dene</button></div>'; });
