@@ -1,0 +1,347 @@
+U 1. Ünite: Coğrafyanın Doğası ve Mekân Teknolojileri
+# 01 | Mekânsal sorunlar ve web tabanlı CBS | 🗺️ | Yer seçimi, analiz ve çevrim içi haritalar. | charita
+P Mekânsal sorun, çözümü konuma bağlı olan sorundur: hastane nereye kurulmalı, taşkın hangi mahalleyi etkiler, hangi sokakta trafik sıkışır?
+P Coğrafi sorgulama adımları: soru sorma, veri toplama, veriyi düzenleme (harita, tablo), çözümleme, sonuç ve öneri.
+P CBS (Coğrafi Bilgi Sistemleri), konum bilgisiyle öznitelik (ad, nüfus, yükseklik) bilgisini katmanlar hâlinde birleştirir. Nokta (okul), çizgi (yol), alan (göl) vektör veri; uydu görüntüsü gibi hücreli veri rasterdir.
+P Web tabanlı CBS tarayıcıda çalışır; kurulum gerektirmez, güncel ve paylaşımlıdır, çok kişi aynı anda veri girebilir. Örnek: deprem haritaları, hava kirliliği ekranları, tapu-kadastro sorgusu, afet toplanma alanları.
+P Analizler: tampon bölge (dereye 100 m), çakıştırma (eğim + zemin + yol), en kısa yol, yoğunluk haritası, zaman karşılaştırması.
+P Dikkat: veri kaynağı, güncelliği, ölçeği ve kişisel konum gizliliği sorgulanmalıdır. Haritadaki renk ve sınıf aralığı izlenimi değiştirebilir.
+O İtfaiye istasyonu yeri seçilirken hangi katmanlar çakıştırılır? | Yol ağı, nüfus yoğunluğu, yangın kayıtları | Ulaşım süresi en az olan yer seçilir
+O Dere taşkını riski için en basit analiz hangisidir? | Dere çizgisi çevresine bant | Tampon bölge analizi
+H CBS’yi yalnız harita çizme programı sanmak. | Asıl gücü katmanları çözümleyip soru yanıtlamasıdır.
+H Çevrim içi her haritaya güvenmek. | Kaynak, tarih ve ölçek denetlenmelidir.
+S Farklı konum bilgilerinin katman hâlinde çözümlendiği sistem hangisidir? | CBS | GPS alıcısı | Pusula | Barometre | Teleskop | Coğrafi Bilgi Sistemleri’dir.
+S Web tabanlı CBS’nin masaüstüne göre üstünlüğü hangisidir? | Tarayıcıdan, çok kişiyle güncel paylaşım | İnternetsiz her zaman çalışması | Veri gerektirmemesi | Yalnız uzmanca kullanılması | Haritayı basılı vermesi | Kurulum gerekmez.
+S Yollar vektör veride hangi biçimde gösterilir? | Çizgi | Nokta | Alan | Hücre | Renk tonu | Nokta okul, alan göl için uygundur.
+S Uydu görüntüsü hangi veri türüdür? | Raster | Vektör nokta | Vektör çizgi | Sözel tablo | Anket | Hücrelerden oluşur.
+S Fay hattına 200 m’den yakın yapıları bulmak için hangi analiz kullanılır? | Tampon bölge | En kısa yol | Nüfus piramidi | Zaman çizelgesi | Yüzey boyama | Çizgi çevresinde bant oluşturulur.
+S Coğrafi sorgulamanın ilk adımı hangisidir? | Soru sormak | Sonucu yazmak | Haritayı basmak | Öneri sunmak | Tabloyu boyamak | Sorun tanımlanır.
+S Ambulansın hastaneye en hızlı varışı için hangi analiz gerekir? | En kısa yol (ağ analizi) | Tampon bölge | Yükselti basamakları | İklim grafiği | Bitki örtüsü sınıflaması | Yol ve trafik verisi kullanılır.
+S Hangisi mekânsal bir sorudur? | Yeni okul hangi mahalleye kurulmalı? | Okulun adı ne olsun? | Okulun boyası ne renk olmalı? | Ders saati kaç dakika? | Öğretmen kaç yaşında? | Konuma bağlıdır.
+S CBS’de bir okulun öğrenci sayısı hangi bilgi türüdür? | Öznitelik | Konum | Ölçek | Projeksiyon | Lejant | Konuma bağlı tanımlayıcı veridir.
+S Çevrim içi haritada konum paylaşırken öncelikle neye dikkat edilmelidir? | Kişisel gizliliğe | Renk uyumuna | Yazı tipine | Ekran parlaklığına | Dosya adına | Yaşanılan yer gizli bilgidir.
+S Güneş santrali yeri seçerken hangi katman gereksizdir? | Halkın soyadı dağılımı | Güneşlenme süresi | Eğim | Elektrik hattına uzaklık | Arazi kullanımı | Yer seçimiyle ilgisi yoktur.
+S Kentin 1985 ve 2025 uydu görüntülerini karşılaştırmak neyi gösterir? | Zamanla alan değişimini | Nüfusun adlarını | Deniz derinliğini | Gelecek depremi | Dil dağılımını | Kentleşme izlenir.
+S Haritada sınıf aralığının değiştirilmesi neye yol açabilir? | Farklı izlenim oluşmasına | Gerçek verinin değişmesine | Yerin kaymasına | Ölçeğin silinmesine | Nüfusun artmasına | Eleştirel okunmalıdır.
+S Afetten sonra gönüllülerin hasarlı yolları haritaya işlemesi neye örnektir? | Katılımcı haritalamaya | Topoğrafya yazımına | Kadastro iptaline | Uzaktan eğitime | Tarih yazımına | Yardım ekiplerine yol gösterir.
+S 1:25.000 haritada 4 cm gerçekte kaç km’dir? | 1 | 4 | 10 | 0,1 | 2,5 | 4 · 25.000 cm. | =4*25000/100000
+S Eğim, zemin ve yol katmanlarını üst üste koyup uygun alan bulmaya ne denir? | Çakıştırma | Genelleme | Ölçekleme | Kodlama | Basım | Ortak uygun alan seçilir.
+S Haritanın güncelliği hangi durumda en önemlidir? | Yangın ve deprem anında | Tarihî harita sergisinde | Duvar süsünde | Bilmece kitabında | Eski atlas koleksiyonunda | Karar anlık veriye bağlıdır.
+S Okulun engelli erişimini haritalamak neyi amaçlar? | Sorunu görünür kılıp çözüm önermeyi | Okulu büyütmeyi | Öğrenciyi sıralamayı | Nüfusu saymayı | İklimi ölçmeyi | Mekânsal soruna çözüm üretir.
+S Aşağıdakilerden hangisi web tabanlı CBS’ye örnektir? | Çevrim içi son depremler haritası | Duvardaki basılı atlas | Kâğıt kroki | Pusula | Hava durumu sözlü haberi | Tarayıcıda etkileşimlidir.
+S I. CBS’de katmanlar çakıştırılabilir. II. Göl alan verisidir. III. Her çevrim içi harita günceldir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Tarih denetlenmelidir.
+U 2. Ünite: Doğal Sistemler ve Süreçler
+# 02 | Su kaynakları, Mavi Vatan ve sınıraşan sular | 🌊 | Deniz yetki alanları ve ortak sular. | cyer
+P Dünyadaki suyun yaklaşık yüzde 97,5’i tuzlu, yüzde 2,5’i tatlıdır; tatlı suyun çoğu buzul ve yer altı suyudur. Göl ve akarsular çok küçük paydır.
+P Deniz yetki alanları: iç sular, karasuları (en çok 12 deniz mili; Ege’de 6), bitişik bölge (24), kıta sahanlığı (kara parçasının deniz altındaki doğal uzantısı; deniz tabanı hakları), münhasır ekonomik bölge (MEB; en çok 200 mil; canlı ve cansız kaynak hakları), açık deniz. 1 deniz mili 1852 m’dir.
+P Mavi Vatan, Türkiye’nin Karadeniz, Ege ve Doğu Akdeniz’deki deniz yetki alanlarını ve çıkarlarını anlatan kavramdır. Türkiye adaların doğal uzantıyı kesmemesini, hakça paylaşımı savunur; Libya ile 2019’da deniz yetki alanları mutabakatı imzalamıştır.
+P Sınıraşan su birden çok ülkeden geçer; sınır oluşturan su iki ülkeyi ayırır. Türkiye’den çıkanlar: Fırat, Dicle, Kura, Aras, Çoruh. Dışarıdan gelenler: Meriç, Asi.
+P Dünyada Nil, Tuna, Mekong, Ürdün, Ganj sınıraşan sulardır. Nüfus artışı, baraj ve kuraklık anlaşmazlık yaratabilir; havza bazında iş birliği çözümdür.
+P Türkiye’nin denizleri: enerji yolları, balıkçılık, hidrokarbon, turizm ve taşımacılık bakımından önemlidir.
+O Karasuları 12 mil olan ülkede bu kaç km’dir? | 12 · 1,852 | Yaklaşık 22,2 km
+O Meriç neden hem sınıraşan hem sınır oluşturan sudur? | Bulgaristan’dan gelir | Türkiye-Yunanistan sınırını çizer
+H Kıta sahanlığı ile karasularını aynı saymak. | Karasularında tam egemenlik, kıta sahanlığında deniz tabanı kaynak hakkı vardır.
+H Türkiye’yi su zengini ülke sanmak. | Kişi başına düşen su azdır, su stresi yaşayan ülkedir.
+S Dünyadaki suyun yaklaşık yüzde kaçı tatlıdır? | 2,5 | 25 | 97,5 | 10 | 50 | Çoğu buzuldadır.
+S MEB’in en geniş sınırı kaç deniz milidir? | 200 | 12 | 24 | 6 | 350 | Kıyıdan ölçülür. | =200
+S Türkiye’nin Ege’deki karasuları genişliği kaç mildir? | 6 | 12 | 24 | 3 | 200 | Karadeniz ve Akdeniz’de 12’dir. | =6
+S Hangisi Türkiye’den doğup Irak ve Suriye’ye ulaşan akarsudur? | Fırat | Meriç | Asi | Kızılırmak | Gediz | Dicle ile Şattülarap’ta birleşir.
+S Suriye’den Türkiye’ye giren akarsu hangisidir? | Asi | Dicle | Çoruh | Kura | Aras | Hatay’dan denize dökülür.
+S Türkiye-Yunanistan sınırını oluşturan akarsu hangisidir? | Meriç | Aras | Çoruh | Asi | Fırat | Bulgaristan’dan gelir.
+S Kara parçasının deniz altındaki doğal uzantısına ne denir? | Kıta sahanlığı | Karasuları | Açık deniz | Hendek | Bitişik bölge | Deniz tabanı hakları verir.
+S Gürcistan’a geçip Karadeniz’e dökülen akarsu hangisidir? | Çoruh | Meriç | Yeşilırmak | Sakarya | Dicle | Batum’da denize ulaşır.
+S Bir deniz mili kaç metredir? | 1852 | 1609 | 1000 | 1500 | 2000 | Kara mili 1609 m’dir. | =1852
+S Ülkenin tam egemen olduğu deniz alanı hangisidir? | Karasuları | MEB | Açık deniz | Kıta sahanlığı | Uluslararası sular | İç sularla birliktedir.
+S “Mavi Vatan” neyi anlatır? | Türkiye’nin deniz yetki alanlarını ve çıkarlarını | Türkiye’deki gölleri yalnız | Karadeniz’in rengini | Akdeniz iklimini | Balıkçı limanlarını yalnız | Üç denizi kapsar.
+S Nil havzasında anlaşmazlığa yol açan yapı hangisidir? | Etiyopya’daki Hedasi (Rönesans) Barajı | Mısır piramitleri | Süveyş Kanalı | Panama Kanalı | Atatürk Barajı | Mısır ve Sudan kaygı duyar.
+S Sınıraşan sularda kalıcı çözüm hangisidir? | Havzanın ortak ve hakça yönetimi | Suyun tümüyle kesilmesi | Yukarıdaki ülkenin tek karar vermesi | Barajların gizlenmesi | Ölçüm yapılmaması | İş birliği gerekir.
+S Türkiye’de Güneydoğu Anadolu Projesi hangi akarsulara dayanır? | Fırat ve Dicle | Kızılırmak ve Yeşilırmak | Gediz ve Büyük Menderes | Meriç ve Ergene | Seyhan ve Ceyhan | Sulama ve enerji amaçlıdır.
+S 24 deniz millik bitişik bölge yaklaşık kaç km’dir? | 44,4 | 24 | 22,2 | 38,6 | 88,8 | 24 · 1,852 ≈ 44,4.
+S MEB’in ülkeye sağladığı hak hangisidir? | Canlı ve cansız kaynakları işletme | Yabancı gemi geçişini tümüyle yasaklama | Kara sınırını değiştirme | Uçuşları durdurma | Komşu adaları alma | Ekonomik haklar tanır.
+S Aras Nehri hangi denize ulaşır? | Hazar | Karadeniz | Akdeniz | Basra Körfezi | Aral | Kura ile birleşir.
+S Türkiye’nin 2019’da deniz yetki alanları mutabakatı imzaladığı ülke hangisidir? | Libya | Mısır | İtalya | Tunus | Fransa | Doğu Akdeniz’le ilgilidir.
+S Tatlı suyun en büyük bölümü nerededir? | Buzullarda | Akarsularda | Göllerde | Atmosferde | Bitkilerde | Ardından yer altı suyu gelir.
+S I. Fırat sınıraşan sudur. II. MEB 12 mildir. III. Meriç Türkiye’de doğar. Hangileri doğrudur? | Yalnız I | Yalnız II | I ve II | I ve III | I, II ve III | MEB 200 mildir; Meriç Bulgaristan’da doğar.
+U 3. Ünite: Beşerî Sistemler ve Süreçler
+# 03 | Yerleşmelerin etki alanı ve kentsel işlevler | 🏙️ | Kademelenme, merkezî yer, kent bölgeleri. | gsehir
+P Yerleşmeler büyüklük ve işleve göre kademelenir: köy, kasaba, kent, metropol, küresel kent. Yukarı çıkıldıkça sayı azalır, sunulan hizmet çeşitlenir ve uzmanlaşır.
+P Etki alanı (hinterlant), kentin mal ve hizmetle ulaştığı alandır. İşlev, ulaşım ve nüfus büyüdükçe genişler. Ekmek gibi günlük mallar dar, üniversite hastanesi geniş etki alanı ister.
+P Merkezî yer kuramı (Christaller): mal ve hizmetin eşik nüfusu (en az müşteri) ve erişim uzaklığı vardır; yerleşmeler buna göre düzenlenir.
+P Küresel kentler (New York, Londra, Tokyo, Paris): finans, yönetim, medya, kültür merkezi. Bölgesel etki: İstanbul, Dubai, Singapur. Türkiye’de İstanbul ülke çapında ve uluslararası, Ankara yönetim, İzmir liman-ticaret; Gaziantep, Kayseri, Samsun, Erzurum bölgesel merkezlerdir.
+P Kent işlevleri: yönetim (Ankara, Brasília), liman (Rotterdam, Mersin), sanayi (Kocaeli, Detroit), dinî (Mekke, Kudüs, Vatikan), turizm (Antalya), eğitim (Oxford, Eskişehir), madencilik (Zonguldak).
+P Kent içinde merkezî iş alanı, konut, sanayi, yeşil alan ve saçak bulunur. Merkezden uzaklaştıkça arazi değeri çoğunlukla düşer; yeni alt merkezler bunu değiştirir. Uydu kent, yakın kente iş için bağlıdır.
+O Bir ilçede fırın çok, tıp fakültesi yok. Neden? | Fırının eşik nüfusu düşük | Uzmanlaşmış hizmet büyük nüfus ister
+O Singapur’un etki alanı nüfusuna göre neden çok geniştir? | Deniz yolu kavşağı, finans | Küresel işlev
+H Etki alanını yalnız nüfusla açıklamak. | İşlev ve ulaşım da belirler: Vatikan küçük ama dünya çapında etkilidir.
+H Kademelenmede üst basamakta çok kent olduğunu sanmak. | Yukarı çıkıldıkça sayı azalır.
+S Kentin mal ve hizmetle ulaştığı alana ne denir? | Etki alanı (hinterlant) | Yükselti basamağı | Havza | Saçak | Mahalle | Ulaşımla genişler.
+S Küresel kent hangisidir? | Londra | Zonguldak | Kayseri | Erzurum | Karabük | Finans merkezidir.
+S Hizmetin sürmesi için gereken en az müşteri sayısına ne denir? | Eşik nüfus | Bağımlı nüfus | Doğal nüfus | Kent saçağı | Nüfus projeksiyonu | Merkezî yer kuramındadır.
+S Etki alanı en dar olan işletme hangisidir? | Mahalle fırını | Üniversite hastanesi | Uluslararası havalimanı | Borsa | Opera binası | Günlük gereksinimdir.
+S Dinî işlevi öne çıkan kent hangisidir? | Mekke | Rotterdam | Detroit | Ankara | Antalya | Hac nedeniyle.
+S Yönetim işleviyle büyüyen kent hangisidir? | Ankara | Antalya | Zonguldak | Mersin | İskenderun | Başkenttir.
+S Avrupa’nın en büyük limanlarından biri hangisidir? | Rotterdam | Viyana | Bern | Prag | Madrid | Ren ağzındadır.
+S Kademelenmede yukarı çıkıldıkça hangisi azalır? | Yerleşme sayısı | Hizmet çeşidi | Nüfus | Etki alanı | Uzmanlaşma | Büyük kentler azdır.
+S Yeni bir otoyol kentin etki alanını nasıl etkiler? | Genişletir | Daraltır | Sıfırlar | Hiç etkilemez | Yalnız nüfusu azaltır | Erişim kolaylaşır.
+S Kentin merkezî iş alanının özelliği hangisidir? | Arazi değerinin yüksek olması | Tarımın yaygın olması | Nüfusun gece çok kalabalık olması | Yapıların tek katlı olması | Ulaşımın zor olması | İş ve ticaret yoğunlaşır.
+S Nüfusu az ama etkisi dünya çapında olan yerleşme hangisidir? | Vatikan | Karaçi | Lagos | Kalküta | Kinşasa | Dinî merkezdir.
+S Türkiye’de etki alanı en geniş kent hangisidir? | İstanbul | Ankara | Bursa | Konya | Adana | Ekonomi ve kültür merkezidir.
+S Yaşayanların çoğunun yakındaki büyük kente çalışmaya gittiği yerleşme hangisidir? | Uydu kent | Küresel kent | Köy | Mezra | Liman kenti | Banliyö ilişkisi vardır.
+S Güneydoğu Anadolu’da sanayi ve ticaretle bölgesel merkez olan kent hangisidir? | Gaziantep | Artvin | Sinop | Bilecik | Edirne | Çevre illere hizmet verir.
+S Kent işlevi ile örnek eşleşmesinden hangisi yanlıştır? | Detroit – dinî | Antalya – turizm | Oxford – eğitim | Kocaeli – sanayi | Mersin – liman | Detroit sanayi kentidir.
+S Alışveriş merkezinin kent çevresine kurulması neye yol açabilir? | Alt merkez oluşmasına | Merkezin yok olmasına kesinlikle | Nüfusun sıfırlanmasına | Yolların kaldırılmasına | Tarımın artmasına | Çok merkezli yapı oluşur.
+S Hangi hizmetin eşik nüfusu en yüksektir? | Kalp nakli merkezi | Bakkal | İlkokul | Eczane | Berber | Çok uzmanlaşmıştır.
+S Maden tükenince nüfusu azalan kentler neyi gösterir? | Tek işleve bağımlılığın riskini | Küresel kent olmayı | Kademelenmenin yokluğunu | Tarımın önemsizliğini | Limanın gereğini | İşlev çeşitliliği dayanıklılık sağlar.
+S Bir kentin etki alanını haritalamak için hangi veri yararlıdır? | Çevreden gelen hasta ve öğrencilerin yerleri | Kentteki ağaç türleri | Belediye binasının boyu | Deniz suyu tuzluluğu | Yapıların rengi | Hizmet akışını gösterir.
+S I. Christaller merkezî yer kuramını geliştirdi. II. Hinterlant yalnız nüfusa bağlıdır. III. Uzmanlaşmış hizmet büyük nüfus ister. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | İşlev ve ulaşım da etkilidir.
+U 4. Ünite: Ekonomik Faaliyetler ve Etkileri
+# 04 | Tarım, gıda güvencesi ve sürdürülebilir tarım | 🌾 | Yeterli, güvenli ve kalıcı üretim. | gtekonomi
+P Gıda güvencesi, herkesin her zaman yeterli, sağlıklı ve besleyici gıdaya ekonomik ve fiziksel olarak ulaşabilmesidir. Gıda güvenliği ise gıdanın zararsız, hijyenik olmasıdır.
+P Gıda güvencesini savaş, yoksulluk, iklim değişikliği, kuraklık, israf, fiyat artışı ve toprak kaybı zayıflatır. Üretilen gıdanın önemli bölümü (yaklaşık üçte biri) kaybolur ya da israf edilir.
+P Sürdürülebilir tarım; toprağı, suyu ve biyoçeşitliliği koruyarak üretmektir: damla sulama, nöbetleşe ekim, organik gübre, sıfır toprak işleme, iyi tarım, hassas (akıllı) tarım, yerel tohum.
+P İntansif tarım küçük alanda yüksek verim (Hollanda, Japonya); ekstansif tarım geniş alan, düşük verim, doğaya bağlılık (Kanada’da mekanize, Afrika’da ilkel biçimi) özelliği taşır.
+P Türkiye: buğday (İç Anadolu), çay (Rize), fındık (Ordu, Giresun; dünyada birinci), pamuk (Şanlıurfa, Ege, Çukurova), zeytin (Ege, Marmara), şeker pancarı (İç Anadolu), ayçiçeği (Trakya), kayısı (Malatya), muz (Mersin, Antalya).
+P Sorunlar: parçalı arazi, sulama yetersizliği, erozyon, yanlış gübre, amaç dışı arazi kullanımı, kırsal nüfusun yaşlanması. Çözümler: arazi toplulaştırma, kooperatif, sigorta, planlama.
+O Çorak alanda salma sulama neden zararlıdır? | Buharlaşma tuzu yüzeyde bırakır | Toprak tuzlanır; damla sulama önerilir
+O Toprağa bir yıl buğday, ertesi yıl nohut ekmenin yararı nedir? | Baklagil azot bağlar | Toprak dinlenir, verim korunur
+H Gıda güvencesi ile gıda güvenliğini aynı saymak. | Biri ulaşılabilirlik, öteki zararsızlıktır.
+H Yoğun gübrenin verimi hep artırdığını sanmak. | Aşırısı toprağı ve suyu kirletir, verimi düşürür.
+S Herkesin yeterli ve besleyici gıdaya ulaşabilmesine ne denir? | Gıda güvencesi | Gıda güvenliği | Gıda katkısı | Besin zinciri | Organik etiket | Erişim esastır.
+S Su tasarrufunu en çok sağlayan sulama hangisidir? | Damla sulama | Salma sulama | Karık sulama | Tava sulama | Taşırma | Su köke verilir.
+S Türkiye’nin dünya üretiminde birinci olduğu ürün hangisidir? | Fındık | Pirinç | Kahve | Muz | Kakao | Karadeniz’de yetişir.
+S Çayın Türkiye’de Doğu Karadeniz’de yoğunlaşmasının nedeni nedir? | Her mevsim yağışlı, ılık iklim ve kireçsiz toprak | Uzun yaz kuraklığı | Kışların çok soğuk geçmesi | Düz ve geniş ovalar | Tuzlu toprak | Yıl boyu nem ister.
+S Küçük alandan yüksek verim alınan tarım hangisidir? | İntansif | Ekstansif | Nadaslı | Göçebe | Kuru tarım | Hollanda örnektir.
+S GAP sulamalarıyla üretimi en çok artan ürün hangisidir? | Pamuk | Çay | Fındık | Zeytin | Muz | Harran Ovası’nda yaygındır.
+S Toprağın bir yıl boş bırakılmasına ne denir? | Nadas | Nöbetleşe ekim | Toplulaştırma | Seracılık | Organik tarım | Nem biriktirmek içindir.
+S Parçalı arazilerin birleştirilmesine ne denir? | Arazi toplulaştırma | Erozyon | Nadas | Kamulaştırma | Teraslama | Verimi artırır.
+S 120 ton ürünün üçte biri kaybolursa tüketiciye kaç ton ulaşır? | 80 | 40 | 90 | 60 | 100 | 120 − 40. | =120-120/3
+S Sürdürülebilir tarıma uymayan hangisidir? | Anız yakmak | Nöbetleşe ekim | Organik gübre | Damla sulama | Biyolojik mücadele | Toprak canlılarını öldürür.
+S Drone ve sensörle yalnız gereken yere gübre verme hangi tarımdır? | Hassas (akıllı) tarım | Ekstansif tarım | Göçebe tarım | Nadaslı tarım | Anız tarımı | Girdi azalır.
+S Kayısı üretimiyle öne çıkan il hangisidir? | Malatya | Rize | Edirne | Zonguldak | Muğla | Kuru kayısı dış satımı önemlidir.
+S Gıda israfını azaltan davranış hangisidir? | İhtiyaç kadar alıp saklama koşuluna uymak | Son tarihi bakmadan atmak | Tabağa fazla almak | Bol stok yapıp unutmak | Şekilsiz sebzeyi çöpe atmak | Hanede israf azalır.
+S Ayçiçeği üretiminin en yoğun olduğu yöre hangisidir? | Trakya (Ergene) | Doğu Karadeniz | Hakkâri | Menteşe | Teke | Yağ sanayisi de gelişmiştir.
+S Verimli ovaya fabrika kurulması hangi sorundur? | Amaç dışı arazi kullanımı | Nadas | İntansif tarım | Teraslama | Toplulaştırma | Tarım toprağı yitirilir.
+S İklim değişikliğinin tarıma etkisi hangisidir? | Kuraklık ve ürün desenindeki değişim | Her yerde verimin iki katına çıkması | Toprağın çoğalması | Suyun bitmeksizin artması | Böceklerin yok olması | Uyum gerekir.
+S Kanada ve Avustralya’da geniş alanda makineyle buğday üretimi hangi özelliktedir? | Birim alandan az, kişi başına çok üretim | Birim alandan en yüksek verim | İnsan gücüne dayalı üretim | Seracılık | Bahçe tarımı | Mekanize ekstansif tarımdır.
+S Yerel tohumun korunması neden önemlidir? | Genetik çeşitlilik ve iklime uyum sağladığı için | Hep daha ucuz olduğu için | Su istemediği için | Dışarıdan geldiği için | Hiç hastalanmadığı için | Çeşitlilik güvencedir.
+S Kooperatiflerin çiftçiye yararı hangisidir? | Ortak alım-satımla güç kazandırması | Toprağı elinden alması | Üretimi yasaklaması | Aracı sayısını artırması | Sulamayı durdurması | Maliyet düşer.
+S I. Gıda güvenliği gıdanın zararsız olmasıdır. II. Salma sulama tuzlanmaya yol açabilir. III. Türkiye’de muz Rize’de yetişir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Muz Akdeniz kıyısındadır.
+# 05 | Madenler ve kritik ham maddeler | ⛏️ | Stratejik madenler, Türkiye’nin maden varlığı. | gmaden
+P Madenler metalik (demir, bakır, krom, boksit, altın), metalik olmayan (bor, tuz, mermer, fosfat) ve enerji madenleri (linyit, taş kömürü, petrol, doğal gaz, uranyum, toryum) olarak ayrılır.
+P Stratejik maden, savunma ve sanayi için vazgeçilmez; kritik maden ise ekonomik önemi yüksek ve arz riski olandır: lityum, kobalt, nadir toprak elementleri, nikel, grafit, tungsten, bor.
+P Elektrikli araç, pil, rüzgâr türbini ve telefon bu madenlere bağlıdır. Kobaltın çoğu Kongo Demokratik Cumhuriyeti’nden, nadir toprakların büyük bölümü Çin’den gelir; lityumda Avustralya, Şili, Arjantin öne çıkar.
+P Türkiye: bor (Balıkesir, Eskişehir-Kırka, Kütahya-Emet; dünya rezervinde birinci), krom (Elazığ-Guleman, Muğla, Fethiye), demir (Sivas-Divriği, Malatya), bakır (Artvin-Murgul, Kastamonu-Küre, Elazığ-Maden), boksit (Konya-Seydişehir), mermer (Afyonkarahisar, Marmara Adası), taş kömürü (Zonguldak), linyit (Afşin-Elbistan, Soma, Tunçbilek).
+P Madenin işletilmesi; rezerv, tenör (cevherdeki metal oranı), ulaşım, enerji, teknoloji ve fiyata bağlıdır. İşlenmiş satmak ham satmaktan çok daha fazla kazandırır.
+P Çevre etkileri: orman kaybı, su kirliliği, toz, atık barajı. Geri dönüşüm (şehir madenciliği), ruhsat ve yerin düzeltilmesi zararı azaltır.
+O 1000 ton cevherde 40 ton demir varsa tenör yüzde kaçtır? | 40 / 1000 | 4
+O Eski telefonların toplanması neden “şehir madenciliği”dir? | İçinde altın, kobalt, nadir toprak vardır | Geri kazanılır
+H Tenör ile rezervi karıştırmak. | Rezerv toplam miktar, tenör metal oranıdır.
+H Kritik madeni yalnız “az bulunan” saymak. | Önem ve arz riski birlikte belirler.
+S Türkiye’nin dünya rezervinde birinci olduğu maden hangisidir? | Bor | Petrol | Kobalt | Altın | Nikel | Batı Anadolu’dadır.
+S Cevherdeki metal oranına ne denir? | Tenör | Rezerv | Yatak | Katman | Filon | İşletmeyi kârlı kılan ölçüttür.
+S Divriği hangi madenle tanınır? | Demir | Krom | Bor | Boksit | Kükürt | Sivas’tadır.
+S Alüminyumun ham maddesi olan boksit nerede çıkarılır? | Seydişehir | Murgul | Guleman | Divriği | Emet | Konya’dadır.
+S Taş kömürü havzamız hangisidir? | Zonguldak | Soma | Afşin-Elbistan | Yatağan | Tunçbilek | Birinci zaman oluşumludur.
+S Pillerde kullanılan kritik madenler hangileridir? | Lityum ve kobalt | Mermer ve tuz | Kil ve kum | Alçı ve kireç | Kömür ve granit | Elektrikli araçlar için gereklidir.
+S Kobalt üretiminde ilk sıradaki ülke hangisidir? | Kongo Demokratik Cumhuriyeti | Türkiye | Japonya | İngiltere | Brezilya | Arz riski yüksektir.
+S Nadir toprak elementlerinin işlenmesinde en büyük pay hangi ülkededir? | Çin | İtalya | Mısır | Norveç | Meksika | Kritik bağımlılık yaratır.
+S 500 ton cevherden 25 ton bakır elde ediliyorsa tenör yüzde kaçtır? | 5 | 20 | 25 | 2 | 12,5 | 25 / 500. | =100*25/500
+S Krom en çok nerede kullanılır? | Paslanmaz çelikte | Tekstilde | Kâğıtta | Gübrede | Şekerde | Elazığ ve Muğla’da çıkar.
+S Murgul ve Küre hangi madenle ilgilidir? | Bakır | Demir | Bor | Linyit | Fosfat | Artvin ve Kastamonu’dadır.
+S Madeni işlenmiş ürün olarak satmanın yararı nedir? | Katma değerin artması | Gelirin azalması | Rezervin büyümesi | Tenörün değişmesi | Ulaşımın gereksizleşmesi | Daha çok kazanç ve iş sağlar.
+S Linyitle çalışan en büyük havzamız hangisidir? | Afşin-Elbistan | Zonguldak | Batman | Divriği | Kırka | Kahramanmaraş’tadır.
+S Hangisi metalik olmayan madendir? | Bor | Demir | Bakır | Krom | Altın | Tuz, mermer de öyledir.
+S Maden sahası kapandıktan sonra yapılması gereken hangisidir? | Alanın düzeltilip ağaçlandırılması | Çukurun olduğu gibi bırakılması | Atığın dereye verilmesi | Alanın çöplük yapılması | Tabelaların kaldırılıp terk edilmesi | Çevre onarımı gerekir.
+S Bir yatağın işletmeye açılmasını zorlaştıran hangisidir? | Düşük tenör ve ulaşım güçlüğü | Yüksek tenör | Limana yakınlık | Yüksek fiyat | Gelişmiş teknoloji | Maliyet artar.
+S Eski elektronik aletlerden metal geri kazanmaya ne denir? | Şehir madenciliği | Açık ocak | Sondaj | Galeri | Arama ruhsatı | Atık azalır.
+S Petrol çıkarımıyla öne çıkan il hangisidir? | Batman | Rize | Edirne | Kütahya | Muğla | Güneydoğu Anadolu’dadır.
+S Kritik madenlerde dışa bağımlılığı azaltan hangisidir? | Kaynak çeşitliliği ve geri dönüşüm | Tek ülkeden alım | Stok tutmamak | Aramaları durdurmak | Geri dönüşümü yasaklamak | Arz güvenliği artar.
+S I. Kırka’da bor çıkar. II. Tenör toplam miktardır. III. Mermerde Afyonkarahisar öne çıkar. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Toplam miktar rezervdir.
+# 06 | Enerji kaynakları | ⚡ | Fosil, nükleer ve yenilenebilir enerji. | gmaden
+P Yenilenemeyen kaynaklar: kömür, petrol, doğal gaz (fosil) ve uranyum (nükleer). Yenilenebilir: su, güneş, rüzgâr, jeotermal, biyokütle, dalga, gelgit.
+P Petrolde Suudi Arabistan, ABD, Rusya; doğal gazda Rusya, İran, Katar; kömürde Çin, Hindistan, ABD öne çıkar. Hidroelektrikte Çin (Üç Boğaz), Brezilya, Kanada; jeotermalde ABD, Endonezya, Türkiye, İzlanda; nükleerde ABD, Fransa bilinir.
+P Türkiye: hidroelektrik (Fırat’ta Atatürk, Karakaya, Keban; Çoruh’ta Yusufeli), rüzgâr (Balıkesir, İzmir, Çanakkale), güneş (Konya-Karapınar), jeotermal (Denizli, Aydın), nükleer (Mersin-Akkuyu yapım aşamasında), doğal gaz (Karadeniz-Sakarya sahası), petrol (Batman, Şırnak-Gabar).
+P Enerji yolları: Bakü-Tiflis-Ceyhan petrol hattı, TANAP (Azerbaycan gazı), TürkAkım (Rusya), Kerkük-Yumurtalık. Türkiye geçiş ülkesidir.
+P Enerji güvenliği; kaynak ve ülke çeşitliliği, yerli üretim, depolama ve verimlilikle sağlanır.
+P Her kaynağın etkisi vardır: fosil yakıt CO₂ salar; baraj vadiyi su altında bırakır; rüzgârda kuş yolları, güneşte tarım alanı gözetilmelidir. En temiz enerji tasarruf edilendir.
+O 100 W’lık ampul 10 saat yanarsa kaç kWh harcar? | 1000 Wh | 1
+O Jeotermal enerjinin Ege’de yoğun olmasının nedeni nedir? | Kırıklı yapı, genç faylar | Sıcak su yüzeye yakındır
+H Yenilenebilir enerjiyi etkisiz saymak. | Etkisi azdır ama yer seçimi önemlidir.
+H Türkiye’nin bütün doğal gazını kendisinin ürettiğini sanmak. | Çoğunu dışarıdan alır; Karadeniz üretimi artmaktadır.
+S Hangisi yenilenemeyen kaynaktır? | Doğal gaz | Rüzgâr | Güneş | Jeotermal | Biyokütle | Fosil yakıttır.
+S Türkiye’nin yapımı süren ilk nükleer santrali nerededir? | Mersin-Akkuyu | Sinop-İnceburun | Konya-Karapınar | İzmir-Aliağa | Kırklareli-İğneada | Akdeniz kıyısındadır.
+S Azerbaycan doğal gazını Türkiye’den Avrupa’ya taşıyan hat hangisidir? | TANAP | TürkAkım | Kerkük-Yumurtalık | Mavi Akım | Baltık Hattı | 2018’de açıldı.
+S Bakü-Tiflis-Ceyhan hattı neyi taşır? | Petrol | Kömür | Su | Uranyum | Elektrik | Ceyhan’da sona erer.
+S Türkiye’de jeotermal enerjinin en yaygın olduğu bölge hangisidir? | Ege | Karadeniz | Doğu Anadolu | Güneydoğu Anadolu | Akdeniz’in doğusu | Denizli ve Aydın’dır.
+S En büyük güneş santrallerimizden biri nerededir? | Karapınar (Konya) | Rize | Zonguldak | Artvin | Trabzon | Güneşlenme yüksektir.
+S Elektriğinin büyük bölümünü nükleerden sağlayan ülke hangisidir? | Fransa | Norveç | İzlanda | Suudi Arabistan | Brezilya | Payı yüzde 60-70 dolayındadır.
+S Üç Boğaz Barajı hangi ülkededir? | Çin | Brezilya | Hindistan | Mısır | ABD | Yangtze üzerindedir.
+S 2 kW’lık ısıtıcı 3 saat çalışırsa kaç kWh harcar? | 6 | 1,5 | 5 | 0,67 | 60 | 2 · 3. | =2*3
+S Rüzgâr enerjisi üretiminde öne çıkan iller hangileridir? | Balıkesir, İzmir, Çanakkale | Rize, Artvin, Giresun | Hakkâri, Şırnak, Siirt | Kırşehir, Kırıkkale, Çankırı | Bingöl, Muş, Ağrı | Batı kıyıları rüzgârlıdır.
+S Enerji güvenliğini artıran hangisidir? | Kaynak ve ülke çeşitliliği | Tek ülkeye bağlılık | Depolama yapmamak | İsraf | Yerli üretimi durdurmak | Risk dağıtılır.
+S Fosil yakıtların temel çevre sorunu hangisidir? | CO₂ salımıyla iklim değişikliği | Gürültünün hiç olmaması | Depremi önlemesi | Ormanı çoğaltması | Suyu soğutması | Sera etkisini artırır.
+S Atatürk Barajı hangi akarsu üzerindedir? | Fırat | Dicle | Kızılırmak | Çoruh | Sakarya | GAP’ın en büyük barajıdır.
+S Hidroelektrik için en uygun koşul hangisidir? | Yüksek eğim ve düzenli debi | Düz ova ve kuru iklim | Karstik delikli zemin | Kum çölü | Düşük yağış | Düşüş ve su gerekir.
+S İzlanda’nın ısınmada en çok kullandığı kaynak hangisidir? | Jeotermal | Kömür | Petrol | Nükleer | Odun | Volkanik adadır.
+S Hayvan gübresi ve bitki atığından elde edilen enerji hangisidir? | Biyokütle (biyogaz) | Jeotermal | Gelgit | Nükleer | Hidrojenli kömür | Metan üretilir.
+S Karadeniz’de doğal gaz bulunan saha hangisidir? | Sakarya | Gabar | Keban | Soma | Raman | Filyos’ta karaya ulaşır.
+S Kuş göç yolları hangi santral için özellikle incelenir? | Rüzgâr | Jeotermal | Nükleer | Kömür | Biyogaz | Kanatlara çarpma riski vardır.
+S Evde enerji tasarrufu sağlayan hangisidir? | Yalıtım ve verimli aydınlatma | Camı açıp kaloriferi açmak | Aletleri beklemede bırakmak | Yarım makine çalıştırmak | Boş odada ışık yakmak | Talep azalır.
+S I. TürkAkım Rus gazını taşır. II. Uranyum yenilenebilir kaynaktır. III. Yusufeli Barajı Çoruh üzerindedir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Uranyum tükenir.
+# 07 | Sanayileşme ve sanayi bölgeleri | 🏭 | Kuruluş yeri, Türkiye’de sanayi, yüksek teknoloji. | gtekonomi
+P Sanayi kuruluş yerini ham madde, enerji, iş gücü, sermaye, ulaşım, pazar, teknoloji ve devlet politikası belirler.
+P Ham maddeye yakın: şeker, çay, konserve, çimento (ürün çabuk bozulur ya da ağırdır). Enerjiye yakın: demir-çelik (Karabük, Ereğli; kömür ve liman), alüminyum. Pazara yakın: otomotiv, ekmek. Limana yakın: petrokimya ve rafineri (Aliağa, İzmit, Batman’da üretim alanı).
+P Türkiye: Marmara (İstanbul, Kocaeli, Bursa-otomotiv, Tekirdağ), Ege (İzmir, Denizli-dokuma, Manisa), İç Anadolu (Ankara-savunma, Kayseri-mobilya, Eskişehir-uçak motoru ve lokomotif, Konya), Çukurova, Gaziantep (halı, gıda).
+P Dünyada: Almanya’da Ruhr, ABD’de Silikon Vadisi (yazılım), Japonya’da Tokyo-Osaka, Çin’in doğu kıyısı, Güney Kore. Japonya ham maddede fakir, teknolojide zengin ülke örneğidir.
+P Organize sanayi bölgesi altyapıyı ortaklaştırır; teknopark bilgi ve AR-GE’ye dayalı üretimi destekler. Katma değer, ham madde ile ürün değeri arasındaki farktır.
+P Etkiler: istihdam, kentleşme ve gelir artışının yanında hava-su kirliliği, tarım alanı kaybı. Dördüncü Sanayi Devrimi: yapay zekâ, robot, nesnelerin interneti.
+O Şeker fabrikası neden pancar tarlasına yakın kurulur? | Pancar ağır ve çabuk bozulur | Ham maddeye yakınlık
+O Karabük’te demir-çelik kurulmasında hangi etken belirleyiciydi? | Zonguldak kömürü | Enerjiye yakınlık
+H Sanayi için ham maddenin zorunlu olarak ülkede bulunması gerektiğini sanmak. | Japonya ve Güney Kore dışarıdan alır.
+H Her sanayiyi pazara yakınlıkla açıklamak. | Ürüne göre belirleyici etken değişir.
+S Şeker fabrikalarının dağılışını belirleyen temel etken hangisidir? | Ham maddeye yakınlık | Limana yakınlık | Turizm | Başkente yakınlık | Yer altı suyu | Pancar çabuk bozulur.
+S Otomotiv sanayisiyle öne çıkan il hangisidir? | Bursa | Rize | Batman | Kars | Muğla | Kocaeli ve Sakarya da vardır.
+S Silikon Vadisi hangi alanla tanınır? | Bilişim ve yazılım | Kömür madenciliği | Dokuma | Balıkçılık | Şeker | ABD’nin Kaliforniya eyaletindedir.
+S Ruhr sanayi bölgesi hangi ülkededir? | Almanya | Fransa | İtalya | İngiltere | Polonya | Kömür ve çelikle gelişti.
+S Ham maddece fakir ama sanayide gelişmiş ülke hangisidir? | Japonya | Rusya | Kanada | Brezilya | Kongo D.C. | Teknolojiye dayanır.
+S Karabük’te demir-çelik kurulmasının başlıca nedeni hangisidir? | Zonguldak kömürüne yakınlık | Demir yataklarının orada olması | Turizm gelirleri | Denize kıyısı olması | Nüfusunun milyonu aşması | Enerji etkilidir.
+S Türkiye’de sanayinin en yoğun olduğu bölge hangisidir? | Marmara | Doğu Anadolu | Karadeniz | Güneydoğu Anadolu | Akdeniz | Ulaşım, pazar, sermaye etkilidir.
+S Savunma sanayisinin yoğunlaştığı kent hangisidir? | Ankara | Antalya | Rize | Van | Bodrum | Yönetim ve AR-GE etkilidir.
+S Petrol rafinerilerinin kıyıda kurulmasının nedeni nedir? | Ham petrolün deniz yoluyla gelmesi | Petrolün denizden çıkması her zaman | Suyun yakıt olması | Kıyının soğuk olması | İşçi bulunmaması | Aliağa ve İzmit örnektir.
+S Üniversite ile iş birliği içinde AR-GE yapılan bölgelere ne denir? | Teknopark | Serbest liman | Açık ocak | Mera | Uydu kent | Bilgi temelli üretim yapılır.
+S 200 TL’lik ham madde 750 TL’lik ürüne dönüşürse katma değer kaç TL’dir? | 550 | 950 | 200 | 750 | 375 | 750 − 200. | =750-200
+S Denizli hangi sanayi koluyla tanınır? | Dokuma (ev tekstili) | Gemi yapımı | Çay | Petrol arıtma | Demir-çelik | Havlu ve bornoz ünlüdür.
+S Organize sanayi bölgelerinin yararı hangisidir? | Altyapının ortak kullanılması ve denetim | Tarım alanlarını çoğaltması | Nüfusu azaltması | Kirliliği görünmez yapması | Üretimi yasaklaması | Plansız yayılma önlenir.
+S Çimento fabrikalarının ülkeye dağınık olmasının nedeni nedir? | Ham maddenin yaygın, ürünün taşınmasının pahalı olması | Yalnız limanda üretilebilmesi | Çok özel maden istemesi | Turizme bağlı olması | Nüfus istememesi | Her bölgede talep vardır.
+S Eskişehir hangi sanayi koluyla öne çıkar? | Lokomotif ve uçak motoru | Çay işleme | Rafineri | Balık konservesi | Fındık | Demiryolu geleneği vardır.
+S Dördüncü Sanayi Devrimi’nin simgesi hangisidir? | Yapay zekâ ve robotlar | Buhar makinesi | Montaj hattı | Elektrik ampulü | Yel değirmeni | Dijitalleşmeye dayanır.
+S Fabrikanın atık suyunu arıtmadan dereye vermesi neye yol açar? | Su ve toprak kirliliğine | Balıkların çoğalmasına | Yağışın artmasına | Erozyonun bitmesine | Nüfus artışına | Arıtma zorunludur.
+S Sanayinin Marmara’da toplanmasının sakıncası hangisidir? | Deprem riski ve aşırı nüfuslanma | Pazarın uzaklığı | Ulaşımın olmaması | İş gücü bulunmaması | Limanın olmaması | Dağılım dengelenmelidir.
+S Mobilya sanayisiyle tanınan iç kentimiz hangisidir? | Kayseri | Mersin | Zonguldak | Samsun | Aydın | Ticaret geleneği güçlüdür.
+S I. Bursa otomotivde öndedir. II. Japonya ham madde zenginidir. III. Teknoparklar AR-GE’ye dayanır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Japonya ham maddeyi dışarıdan alır.
+U 5. Ünite: Afetler ve Sürdürülebilir Çevre
+# 08 | Gezegen sınırları ve iklim değişikliği | 🌡️ | Dünya’nın dayanma sınırları. | gcevre
+P Gezegen sınırları yaklaşımı (Rockström ve arkadaşları, 2009), insanlığın güvenle yaşayabileceği dokuz sınırı tanımlar: iklim değişikliği, biyosfer bütünlüğü, arazi kullanımı, tatlı su, azot-fosfor döngüsü, okyanus asitlenmesi, aerosoller, ozon, yeni maddeler (plastik, kimyasal).
+P Araştırmalar sınırların çoğunun (2023 değerlendirmesinde altısının) aşıldığını gösterir. Ozon tabakası, Montreal Protokolü (1987) sayesinde iyileşen alandır.
+P Küresel iklim değişikliği: sera gazları (CO₂, metan, azot oksit) fosil yakıt, ormansızlaşma, hayvancılık ve sanayiyle artar. Sanayi öncesine göre sıcaklık artışı 1 °C’yi aşmıştır.
+P Sonuçlar: buzul erimesi, deniz seviyesinin yükselmesi, kuraklık, orman yangını, aşırı yağış, tür kaybı, iklim göçü. Türkiye’nin bulunduğu Akdeniz havzası çok etkilenen bölgelerdendir.
+P Anlaşmalar: BM İklim Değişikliği Çerçeve Sözleşmesi (1992), Kyoto (1997), Paris Anlaşması (2015; artışı 2 °C’nin epey altında, olabilirse 1,5 °C’de tutma; Türkiye 2021’de onayladı, 2053 net sıfır hedefi).
+P Azaltım, salımı düşürmektir (yenilenebilir enerji, toplu taşıma); uyum, etkilere hazırlanmaktır (kuraklığa dayanıklı ürün, erken uyarı). Ekolojik ayak izi, kullandığımız alanın ölçüsüdür.
+O Kente ağaçlı gölge alan ve serinleme merkezi yapmak azaltım mı, uyum mudur? | Etkiye hazırlık | Daha çok uyum
+O Limit aşım günü neyi gösterir? | Dünya’nın bir yılda yenileyebildiği kaynağın tükendiği gün | Sonrası gelecekten borçtur
+H Ozon incelmesi ile küresel ısınmayı aynı saymak. | Farklı sorunlardır; ozon morötesi ışınla, ısınma sera gazıyla ilgilidir.
+H Hava durumu ile iklimi karıştırmak. | Bir soğuk gün iklim değişikliğini çürütmez; iklim uzun yıllar ortalamasıdır.
+S Gezegen sınırları yaklaşımında kaç sınır vardır? | 9 | 5 | 7 | 12 | 3 | 2009’da önerildi. | =9
+S Ozon tabakasını korumak için yapılan anlaşma hangisidir? | Montreal Protokolü | Paris Anlaşması | Ramsar Sözleşmesi | Kyoto Protokolü | Bern Sözleşmesi | CFC’ler yasaklandı.
+S Paris Anlaşması’nın amacı hangisidir? | Sıcaklık artışını 2 °C’nin altında tutmak | Balinaları korumak yalnız | Ozonu artırmak | Nükleer silahları yasaklamak | Ticareti artırmak | 1,5 °C hedeflenir.
+S Hangisi iklim değişikliğinde azaltım önlemidir? | Fosil yakıt yerine rüzgâr enerjisi | Kıyıya set yapmak | Erken uyarı sistemi | Kuraklığa dayanıklı tohum | Serinleme merkezi | Salımı düşürür.
+S Hangisi uyum önlemidir? | Kuraklığa dayanıklı ürün seçmek | Kömür santralini kapatmak | Bisiklet kullanmak | Ormansızlaşmayı durdurmak | Karbon vergisi | Etkiye hazırlıktır.
+S Fazla CO₂’nin okyanuslara etkisi hangisidir? | Asitlenme | Tuzun yok olması | Soğuma | Derinliğin azalması | Balığın artması | Mercan ve kabuklular zarar görür.
+S Azot ve fosfor döngüsünü bozan etken hangisidir? | Aşırı kimyasal gübre | Rüzgâr türbini | Ağaç dikimi | Damla sulama | Nadas | Göl ve denizde alg patlaması yapar.
+S Sanayi dışı metan kaynağı hangisidir? | Büyükbaş hayvancılık ve çeltik | Güneş paneli | Cam üretimi | Rüzgâr | Dağcılık | Güçlü bir sera gazıdır.
+S Türkiye’nin net sıfır salım hedef yılı hangisidir? | 2053 | 2030 | 2023 | 2100 | 2071 | 2021’de açıklandı. | =2053
+S İklim ile hava durumunun farkı hangisidir? | İklimin uzun yılların ortalaması olması | Havanın yüzyıllık ortalama olması | İkisinin aynı olması | İklimin bir günlük olması | Havanın yalnız rüzgâr olması | En az 30 yıla bakılır.
+S Deniz seviyesinin yükselmesinden en çok etkilenecek yerler hangileridir? | Alçak kıyı ovaları ve mercan adaları | Yüksek platolar | Kutup dağları | İç çöller | Volkan zirveleri | Maldivler, Bangladeş örnektir.
+S Biyolojik çeşitlilik kaybının başlıca nedeni hangisidir? | Yaşam alanlarının yok edilmesi | Koruma alanları | Ekolojik koridorlar | Geri dönüşüm | Milli parklar | Tarım ve kentleşme etkilidir.
+S Doğal kaynak tüketimini azaltan alışkanlık hangisidir? | Az ve uzun ömürlü ürün kullanmak | Sık uçak yolculuğu | Hızlı moda alışverişi | Gıda israfı | Tek başına araç kullanmak | Tüketim azalır.
+S Buzulların erimesi ısınmayı neden hızlandırır? | Yansıtma azalıp soğurma arttığı için | Su soğuduğu için | Güneş küçüldüğü için | Rüzgâr durduğu için | CO₂’yi yok ettiği için | Albedo azalır.
+S Küresel sıcaklık 1,2 °C artmış ve hedef 1,5 °C ise geriye kaç °C pay kalır? | 0,3 | 2,7 | 1,2 | 0,8 | 3 | 1,5 − 1,2. | =1.5-1.2
+S Akdeniz havzasında beklenen değişim hangisidir? | Daha sıcak ve kurak yazlar | Her mevsim kar yağışı | Muson yağmurları | Buzullaşma | Çöllerin ormana dönüşmesi | Su sıkıntısı artar.
+S İklim göçü neyi anlatır? | Kuraklık, sel gibi nedenlerle yer değiştirmeyi | Tatil için yazlığa gitmeyi | Kuşların göçünü | Kentten köye dönüşü | Öğrenci değişimini | Zorunlu göçtür.
+S Gezegen sınırları arasında bulunmayan hangisidir? | Ülke sınırlarının uzunluğu | Tatlı su kullanımı | Arazi kullanımı | Okyanus asitlenmesi | Ozon incelmesi | Siyasi sınır değildir.
+S Karbon yutağı hangisidir? | Orman | Termik santral | Çimento fabrikası | Uçak | Anız yangını | CO₂’yi depolar.
+S I. Ozon incelmesi küresel ısınmanın aynısıdır. II. Metan sera gazıdır. III. Uyum, etkilere hazırlanmaktır. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Farklı sorunlardır.
+# 09 | Türkiye’de su kullanımı ve su ayak izi | 🚰 | Su stresi, kuraklık, tasarruf. | gcevre
+P Kişi başına yıllık kullanılabilir su 1700 m³’ün altındaysa su stresi, 1000 m³’ün altındaysa su kıtlığı, 500 m³’ün altındaysa mutlak kıtlık denir (Falkenmark ölçütü).
+P Türkiye’de yıllık kullanılabilir su yaklaşık 112 milyar m³’tür; kişi başına yaklaşık 1300 m³ düşer. Su stresi yaşayan ülkedir; nüfus arttıkça miktar azalır.
+P Suyun yaklaşık dörtte üçü tarımda, geri kalanı içme-kullanma ve sanayide kullanılır. Bu yüzden en büyük tasarruf sulamada sağlanır.
+P Su ayak izi: ürünün üretiminde harcanan toplam su. Mavi (yüzey ve yer altı suyu), yeşil (yağmur), gri (kirliliği seyreltmek için gereken su). 1 kg sığır eti yaklaşık 15.000 L, 1 pamuklu tişört yaklaşık 2700 L su gerektirir. Sanal su, ürünle ticareti yapılan sudur.
+P Sorunlar: aşırı yer altı suyu çekimi (Konya’da obruk), göllerin küçülmesi (Tuz Gölü, Burdur, Akşehir), kirlilik (Ergene), kaçak kuyular, şebeke kaybı. 25 su havzası bulunur; yağış dağılışı düzensizdir.
+P Çözümler: kapalı ve damla sulama, suyu az isteyen ürün, arıtılmış suyun yeniden kullanımı, yağmur hasadı, şebeke yenileme, havza planlaması.
+O Nüfusu 90 milyon, kullanılabilir suyu 108 milyar m³ olan ülkede kişi başına su kaçtır? | 108.000 / 90 | 1200 m³; su stresi
+O Konya’da obrukların artmasının beşerî nedeni nedir? | Yer altı suyu aşırı çekilir | Boşluğun tavanı çöker
+H Musluktan akanı tek su tüketimi sanmak. | Yediğimiz ve giydiğimiz ürünlerde de su vardır (sanal su).
+H Üç yanı denizle çevrili ülkede su sıkıntısı olmayacağını düşünmek. | Deniz suyu tuzludur; arıtımı pahalıdır.
+S Türkiye’de suyun en çok kullanıldığı alan hangisidir? | Tarım | Sanayi | Evler | Turizm | Enerji soğutma | Yaklaşık dörtte üçü.
+S Kişi başına 1300 m³ su düşen ülke hangi sınıftadır? | Su stresi | Su zengini | Mutlak kıtlık | Su fazlası | Kıtlık altı | 1000 ile 1700 arasındadır.
+S Ürünün üretiminde harcanan toplam suya ne denir? | Su ayak izi | Karbon ayak izi | Debi | Taban suyu | Su buharı | Sanal suyla ilgilidir.
+S Yağmur suyuna bağlı su ayak izi hangisidir? | Yeşil | Mavi | Gri | Siyah | Beyaz | Kuru tarımda yüksektir.
+S Kirliliği seyreltmek için gereken su hangisidir? | Gri | Yeşil | Mavi | Sarı | Mor | Kirlenmeyle ilgilidir.
+S Konya Ovası’nda obruk oluşumunu hızlandıran etken hangisidir? | Yer altı suyunun aşırı çekilmesi | Ağaçlandırma | Yağışın artması | Nüfusun azalması | Rüzgâr türbinleri | Karstik boşluklar çöker.
+S 60 milyon nüfus ve 54 milyar m³ su olan ülkede kişi başına kaç m³ düşer? | 900 | 1100 | 90 | 540 | 3240 | 54.000 / 60. | =54000/60
+S Kişi başına yıllık 900 m³ su düşen ülke hangi sınıfa girer? | Su kıtlığı | Su stresi | Su zengini | Mutlak kıtlık | Yeterli su | 500 ile 1000 arasıdır.
+S Su kirliliğiyle bilinen akarsuyumuz hangisidir? | Ergene | Çoruh | Munzur | Fırtına Deresi | Köprüçay | Trakya sanayisi etkilidir.
+S Tarımda en çok su tasarrufu sağlayan hangisidir? | Kapalı sistem damla sulama | Açık kanalda salma sulama | Gündüz yağmurlama | Kuyuyu derinleştirme | Çeltik alanını artırma | Buharlaşma ve sızma azalır.
+S Kurak bölgede suyu çok isteyen ürün ekmenin sonucu nedir? | Yer altı suyunun hızla azalması | Göllerin büyümesi | Yağışın artması | Toprağın çoğalması | Obrukların kapanması | Ürün deseni suya uygun olmalıdır.
+S Dakikada 9 L su akan duşu 10 dakikadan 5 dakikaya indirmek kaç L kazandırır? | 45 | 90 | 50 | 14 | 9 | 9 · 5. | =9*5
+S Türkiye’de kaç su havzası vardır? | 25 | 7 | 81 | 12 | 50 | Fırat-Dicle en büyüğüdür. | =25
+S Ürün ticaretiyle dolaylı taşınan suya ne denir? | Sanal su | Yer altı suyu | Atık su | Maden suyu | Taban suyu | Buğday alan ülke su da almış olur.
+S Çatıdan akan yağmurun depolanmasına ne denir? | Yağmur hasadı | Artezyen | Kanalizasyon | Sızma | Baraj | Bahçe ve temizlikte kullanılır.
+S Yazın suyu çekilen ve küçülen göl örneği hangisidir? | Burdur Gölü | Karadeniz | Atatürk Baraj Gölü | Marmara Denizi | Hazar Denizi’nin tümü | Kullanım ve kuraklık etkilidir.
+S Aşağıdaki ürünlerden hangisinin su ayak izi kilogram başına en yüksektir? | Sığır eti | Patates | Domates | Buğday | Elma | Yem üretimi çok su ister.
+S Şebeke kaybı neyi anlatır? | Borularda sızan ya da kayda geçmeyen suyu | Yağmurun azlığını | Barajın dolmasını | Denize dökülen akarsuyu | Arıtılan atık suyu | Eski borular yenilenmelidir.
+S Arıtılmış atık suyun uygun kullanımı hangisidir? | Park sulama ve sanayi | Doğrudan içme | Bebek maması | İlaç yapımı | Diş fırçalama | Temiz su tasarrufu sağlar.
+S I. Türkiye su zengini ülkedir. II. Gri su ayak izi kirlilikle ilgilidir. III. Nüfus artınca kişi başına su azalır. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Türkiye su stresindedir.
+U 6. Ünite: Bölgeler, Ülkeler ve Küresel Bağlantılar
+# 10 | Türkiye’nin kültürel hinterlandı | 🌐 | Ortak tarih, dil ve inanç alanları. | gkultur
+P Kültürel hinterlant, bir ülkenin dil, tarih, inanç, gelenek ve kurumlar yoluyla etkili olduğu alandır. Siyasi sınırı aşar.
+P Türkiye için: Türk dünyası (Azerbaycan, Kazakistan, Özbekistan, Kırgızistan, Türkmenistan, KKTC), Balkanlar (Bosna-Hersek, Kosova, Kuzey Makedonya, Arnavutluk), Orta Doğu, Kuzey Afrika ve Avrupa’daki Türk nüfus.
+P Türk kültürünün yayılmasında göçler, devletler, ticaret yolları, tasavvuf ve vakıflar etkili oldu. Ortak öğeler: Türkçe ve akraba diller, Nevruz, Dede Korkut, Köroğlu, çini, halı, yemekler, mimari (Mostar Köprüsü, Gül Baba Türbesi).
+P Kurumlar: TİKA (kalkınma iş birliği, onarım), Yunus Emre Enstitüsü (dil ve kültür), TRT’nin yurt dışı yayınları, Yurtdışı Türkler Başkanlığı, Türkiye Bursları, Türk Devletleri Teşkilatı (2009 Nahçıvan; 2021’de bugünkü adı).
+P Kültür ilişkileri ticaret, turizm, eğitim ve diplomasiyi kolaylaştırır; buna yumuşak güç denir. Dizi, mutfak ve spor da etki yaratır.
+P Kültür bölgesi sınırı çizgi değil, geçiş kuşağıdır; karşılıklı etkileşim ve saygı esastır.
+O Mostar Köprüsü’nün onarımına Türkiye’nin katkı vermesi neyi gösterir? | Ortak Osmanlı mirası | Kültürel bağ ve iş birliği
+O Türk dizilerinin yurt dışında izlenmesinin etkisi nedir? | Dile ve gezilere ilgi | Yumuşak güç
+H Kültürel hinterlandı toprak isteği sanmak. | Kültürel etkileşim ve iş birliği alanıdır.
+H Türk dünyasını tek dil ve tek ülke saymak. | Akraba diller, bağımsız devletlerdir.
+S Ülkenin dil, tarih ve gelenekle etkili olduğu alana ne denir? | Kültürel hinterlant | Kıta sahanlığı | Havza | Plato | Metropol | Siyasi sınırı aşar.
+S Türk Devletleri Teşkilatı üyesi olmayan ülke hangisidir? | Yunanistan | Azerbaycan | Kazakistan | Kırgızistan | Özbekistan | Türkiye de üyedir.
+S Yurt dışında Türkçe öğreten kurum hangisidir? | Yunus Emre Enstitüsü | AFAD | TÜİK | DSİ | MTA | Kültür merkezleri açar.
+S Kalkınma iş birliği ve onarım yapan kurum hangisidir? | TİKA | TCDD | TPAO | YÖK | TMO | Türk İş Birliği ve Koordinasyon Ajansı’dır.
+S Mostar Köprüsü hangi ülkededir? | Bosna-Hersek | Macaristan | Bulgaristan | Arnavutluk | Romanya | Mimar Hayreddin yapmıştır.
+S Gül Baba Türbesi hangi kenttedir? | Budapeşte | Sofya | Üsküp | Tiran | Viyana | Osmanlı mirasıdır.
+S Kültür ve değerlerle çekim yaratma gücüne ne denir? | Yumuşak güç | Sert güç | Nükleer güç | Hidrolik güç | İş gücü | Dizi, mutfak, eğitim örnektir.
+S Türk dünyasında baharın gelişi olarak kutlanan gün hangisidir? | Nevruz | Hıdrellez yalnız Balkanlarda | Cadılar Bayramı | Noel | Oktoberfest | 21 Mart’tadır.
+S Avrupa’da Türk nüfusunun en çok olduğu ülke hangisidir? | Almanya | Portekiz | Norveç | İrlanda | Polonya | 1960’lardaki işçi göçüyle.
+S Balkanlarda Türk kültür izlerinin yaygın olmasının nedeni hangisidir? | Yüzyıllar süren Osmanlı yönetimi | Coğrafi keşifler | Sanayi Devrimi | Muson iklimi | Roma yolları | Mimari ve mutfakta görülür.
+S Türk kültürünün Orta Asya’dan yayılmasında birinci etken hangisidir? | Göçler | Turizm | İnternet | Spor | Uzay çalışmaları | Batıya doğru sürdü.
+S Türkiye Bursları’nın amacı hangisidir? | Yabancı öğrencilerle eğitim bağı kurmak | Tarım ürünü satmak | Maden aramak | Yol yapmak | Nüfus saymak | Uzun süreli bağ oluşturur.
+S Kültür bölgelerinin sınırı nasıldır? | Kesin çizgi değil geçiş kuşağı | Duvarla ayrılmış | Her zaman nehir | Her zaman siyasi sınır | Hiç değişmez | Etkileşim vardır.
+S Orta Asya’da Türkiye’ye kültürce yakın olmayan dil ailesinden ülke hangisidir? | Tacikistan | Kırgızistan | Özbekistan | Kazakistan | Türkmenistan | Tacikçe İran dilleri kolundandır.
+S Kültürel bağın ekonomiye katkısı hangisidir? | Ticaret ve turizmi kolaylaştırması | Gümrükleri artırması | Üretimi durdurması | Ulaşımı zorlaştırması | Yatırımı yasaklaması | Güven ortamı oluşur.
+S Azerbaycan ile Türkiye arasında kültür birliğini gösteren hangisidir? | Birbirine çok yakın diller | Aynı para birimi | Aynı iklim | Aynı yükselti | Aynı nüfus | Oğuz grubundandır.
+S UNESCO listesine ortak başvurulan değer hangisidir? | Dede Korkut geleneği | Eyfel Kulesi | Çin Seddi | Flamenko | Sushi | Azerbaycan, Kazakistan, Türkiye birlikte yaptı.
+S Yurt dışındaki Türklerin ana dilini koruması için hangisi yararlıdır? | Türkçe ve kültür dersleri | Ana dili yasaklamak | İletişimi kesmek | Yayınları kaldırmak | Yalnız spor yapmak | Kuşaklar arası aktarım sağlar.
+S Kültürel hinterlant hangi anlamı taşımaz? | Toprak ele geçirme hakkı | Dil yakınlığı | Ortak tarih | Eğitim iş birliği | Sanat etkileşimi | Kültürel etkileşim alanıdır.
+S I. TİKA kalkınma iş birliği yapar. II. Kültürel etki siyasi sınırla biter. III. Nevruz Türk dünyasında ortak değerdir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Kültür sınırı aşar.
+# 11 | Ekonomik faaliyetleriyle örnek ülkeler | 🌎 | Tarım, sanayi, maden ve enerjide öne çıkanlar. | gulkeler
+P Hollanda: küçük yüzölçümüne karşın sera, çiçek, süt ürünleriyle büyük tarım dış satımcısı; denizden kazanılan polderler ve Rotterdam limanı. Brezilya: kahve, soya, şeker kamışı, et. Yeni Zelanda: koyun ve süt ürünleri.
+P Almanya: otomotiv, makine, kimya; nitelikli iş gücü ve AR-GE; enerjide dışa bağımlılık. Japonya: elektronik, otomotiv; ham madde dışarıdan. Güney Kore: yarı iletken, gemi, otomotiv; eğitim yatırımıyla hızla sanayileşti. Çin: “dünyanın fabrikası”.
+P Avustralya: demir, boksit, kömür, altın, lityum. Şili: bakırda birinci, lityum. Güney Afrika: platin, altın, elmas, krom. Kongo D.C.: kobalt; zengin maden, yoksul halk.
+P Suudi Arabistan, Kuveyt, BAE: petrole dayalı gelir; ekonomiyi çeşitlendirme çabası. Norveç: petrol gelirini fonda biriktirir, elektriğini hidroelektrikten sağlar. Rusya: doğal gaz ve petrol. İzlanda: jeotermal.
+P Gelişmişlik yalnız kaynağa bağlı değildir: eğitim, teknoloji, kurumlar ve siyasi istikrar belirler. Nijerya petrole karşın gelir dağılımı sorunları yaşar.
+P Ülke incelerken: konum, doğal özellik, nüfus, ekonomi, dış ticaret ve sorunlar birlikte ele alınır.
+O Hollanda ile Konya’nın yüzölçümü yakındır; Hollanda neden çok daha fazla tarım geliri sağlar? | Sera, teknoloji, liman | Yoğun ve dış satıma dönük tarım
+O Japonya ile Kongo D.C. karşılaştırması neyi öğretir? | Biri kaynaksız zengin, öteki kaynaklı yoksul | Nitelikli insan ve kurumlar belirleyici
+H Zengin madeni olan ülkenin mutlaka gelişmiş olduğunu sanmak. | İşleme, yönetim ve eğitim belirler.
+H Polderi doğal ova saymak. | Denizden setlerle kazanılmış arazidir.
+S Denizden kazanılan tarım arazisine ne denir? | Polder | Fiyort | Atol | Lagün | Obruk | Hollanda’da yaygındır.
+S Dünya bakır üretiminde birinci ülke hangisidir? | Şili | Japonya | Hollanda | İsveç | Mısır | And Dağları’ndadır.
+S Ham maddesini dışarıdan alıp ileri teknoloji ürünü satan ülke hangisidir? | Japonya | Rusya | Suudi Arabistan | Avustralya | Brezilya | Ada ülkesidir.
+S Petrol gelirini gelecek için fonda biriktiren Avrupa ülkesi hangisidir? | Norveç | İspanya | Portekiz | Yunanistan | Polonya | Elektriği hidroelektriktendir.
+S Kahve üretiminde birinci ülke hangisidir? | Brezilya | Almanya | Japonya | Norveç | Kanada | Tropikal iklim uygundur.
+S Yarı iletken ve gemi yapımında öne çıkan ülke hangisidir? | Güney Kore | Moğolistan | Nepal | Kenya | Peru | Eğitim yatırımı etkilidir.
+S Koyun yetiştiriciliği ve süt ürünleriyle tanınan ülke hangisidir? | Yeni Zelanda | Kuveyt | Singapur | İsviçre yalnız | Mısır | Nemli çayırları vardır.
+S Kobalt zengini olmasına karşın halkı yoksul ülke hangisidir? | Kongo Demokratik Cumhuriyeti | Avustralya | Kanada | Norveç | Japonya | Çatışma ve kötü yönetim etkilidir.
+S Petrole bağımlı ülkelerin en büyük riski hangisidir? | Fiyat düşünce gelirin azalması | Nüfusun azlığı | Yağışın fazlalığı | Limanın olması | Turizmin gelişmesi | Ekonomi çeşitlendirilmelidir.
+S “Dünyanın fabrikası” olarak anılan ülke hangisidir? | Çin | Hollanda | Şili | İzlanda | Katar | Üretim ve nüfus büyüktür.
+S Hollanda’nın tarımda başarılı olmasının temel nedeni hangisidir? | Yoğun ve teknolojik üretim | Geniş çölleri | Tropikal iklimi | Yüksek dağları | Ucuz ilkel tarımı | Seracılık gelişmiştir.
+S Platin, altın ve elmasla tanınan Afrika ülkesi hangisidir? | Güney Afrika Cumhuriyeti | Mısır | Tunus | Libya | Cezayir | Krom da zengindir.
+S Almanya’nın dış satımında başta gelen ürün grubu hangisidir? | Otomobil ve makine | Kahve ve muz | Petrol | Elmas | Pirinç | Nitelikli iş gücüne dayanır.
+S Demir, boksit ve lityum dış satımıyla öne çıkan ülke hangisidir? | Avustralya | Japonya | İtalya | Hollanda | Danimarka | Asya’ya satar.
+S Gelişmişliği en iyi açıklayan hangisidir? | Eğitim, teknoloji ve kurumların birlikte gücü | Yalnız yüzölçümü | Yalnız maden zenginliği | Yalnız nüfus | Yalnız iklim | Kaynak tek başına yetmez.
+S İzlanda’nın ekonomisinde enerji üstünlüğü hangi kaynaktan gelir? | Jeotermal ve hidroelektrik | Kömür | Petrol | Uranyum | Doğal gaz | Alüminyum üretimini destekler.
+S BAE’nin (Dubai) ekonomisini çeşitlendirme yolu hangisidir? | Turizm, finans ve havacılık | Çay tarımı | Kömür madenciliği | Ormancılık | Balina avcılığı | Petrole bağımlılık azalır.
+S Nüfusu çok, tarımda çeltik ve bilişimde yazılımla öne çıkan ülke hangisidir? | Hindistan | Norveç | Kuveyt | Avustralya | İzlanda | Bengaluru yazılım merkezidir.
+S Ülke dış ticaretinde ham madde satıp mamul almanın sonucu hangisidir? | Katma değerin dışarıda kalması | Gelirin hızla artması | Teknolojinin gelişmesi | Sanayinin büyümesi | İşsizliğin bitmesi | İşleme yurt içinde yapılmalıdır.
+S I. Rotterdam Hollanda’dadır. II. Japonya petrol zenginidir. III. Norveç petrol gelirini fonda biriktirir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Japonya enerjide dışa bağımlıdır.

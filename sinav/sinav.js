@@ -62,7 +62,7 @@
       .replace(/ₙ₊₁/g, " n artı 1").replace(/ₙ/g, " n").replace(/[₀-₉]+/g, function (a) { return " " + ALTLAR(a); })
       .replace(/f⁻¹/g, "f'nin tersi").replace(/\(?f∘g\)?/g, "f bileşke g ")
       .replace(/(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, function (_, e, r) { var n = r.split("").map(function (c) { return US[c]; }).join(""); return e ? " üzeri eksi " + n + " " : n === "2" ? " kare " : n === "3" ? " küp " : " üzeri " + n + " "; })
-      .replace(/ⁿ/g, " üzeri n ")
+      .replace(/ⁿ/g, " üzeri n ").replace(/⁻?([ˣʸᵗ])/g, function (m, h) { return " üzeri " + (m[0] === "⁻" ? "eksi " : "") + { "ˣ": "x", "ʸ": "y", "ᵗ": "t" }[h] + " "; }).replace(/ₒ/g, " cisim ").replace(/ᵢ/g, " görüntü ")
       .replace(/\{([^{}\/]+)\/([^{}]+)\}/g, "$1 bölü $2")
       .replace(/\|([A-Z]′?[A-Z]′?)\|/g, " $1 uzunluğu ").replace(/∩/g, " kesişim ").replace(/∪/g, " birleşim ").replace(/∥/g, " paralel ").replace(/∞/g, " sonsuz ")
       .replace(/\|([^|]+)\|/g, "mutlak değer $1 ")
@@ -70,7 +70,7 @@
       .replace(/(\d) (?=\d{3}(?!\d))/g, "$1").replace(/(\d)°/g, "$1 derece")
       .replace(/(^|[\s(])−(?=[\dxa-z(])/g, "$1 eksi ").replace(/−/g, " eksi ").replace(/ [·×] /g, " çarpı ").replace(/ ÷ /g, " bölü ").replace(/\+/g, " artı ")
       .replace(/≤/g, " küçük eşittir ").replace(/≥/g, " büyük eşittir ").replace(/</g, " küçüktür ").replace(/>/g, " büyüktür ").replace(/=/g, " eşittir ")
-      .replace(/⇒/g, " ise ").replace(/∣/g, " koşul ").replace(/≈/g, " yaklaşık ").replace(/≠/g, " eşit değildir ").replace(/ [←→] /g, ", ").replace(/′/g, " değil ").replace(/(\d)([a-z])\b/g, "$1 $2").replace(/\s+/g, " ").trim();
+      .replace(/⇒/g, " ise ").replace(/∣/g, " koşul ").replace(/∘/g, " bileşke ").replace(/⇌/g, " denge ").replace(/Δ/g, " delta ").replace(/≈/g, " yaklaşık ").replace(/≠/g, " eşit değildir ").replace(/ [←→] /g, ", ").replace(/′/g, " değil ").replace(/(\d)([a-z])\b/g, "$1 $2").replace(/\s+/g, " ").trim();
   }
   var ses = { no: 0, durum: "dur", sira: 0, liste: [], kutu: null };
   function trSes() { return (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(function (v) { return /^tr/i.test(v.lang); })[0]; }

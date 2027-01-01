@@ -174,7 +174,7 @@ S “x < 0 ise −x, değilse x yaz.” algoritması neyi hesaplar? | Mutlak de�
 S Akış şemasında karar adımı hangi şekille gösterilir? | Eşkenar dörtgen | Elips | Dikdörtgen | Paralelkenar | Üçgen | Evet-hayır diye iki çıkışı vardır.
 S “a ← 3; b ← 7; c ← a; a ← b; b ← c” sonunda a ve b kaçtır? | a = 7, b = 3 | a = 3, b = 7 | a = 7, b = 7 | a = 3, b = 3 | a = 10, b = 0 | Değerler yer değiştirir.
 S “n ← 20; n > 5 olduğu sürece n ← n − 4; n’yi yaz.” Çıktı kaçtır? | 4 | 5 | 8 | 0 | 6 | 16, 12, 8, 4. | =20-4*4
-S Önceki algoritmada (20’den başla, n > 5 iken 4 çıkar) döngü kaç kez çalışır? | 4 | 3 | 5 | 2 | 6 | 20, 16, 12, 8 değerlerinde çalışır. | =4
+S n = 20 ile başlayıp n > 5 oldukça n’den 4 çıkaran döngü kaç kez çalışır? | 4 | 3 | 5 | 2 | 6 | 20, 16, 12, 8 değerlerinde çalışır. | =4
 S Algoritmanın özelliği olmayan hangisidir? | Adımların belirsiz olması | Sonlu olması | Sıralı olması | Başlangıcı olması | Girdiye göre çıktı üretmesi | Her adım açık olmalıdır.
 S “S ← 0; i, 1’den 12’ye kadar: 12 mod i = 0 ise S ← S + 1; S’yi yaz.” Çıktı kaçtır? | 6 | 12 | 5 | 28 | 4 | 12’nin bölen sayısıdır. | =len([i for i in range(1,13) if 12%i==0])
 S “B ← ilk sayı; her sayı için: sayı > B ise B ← sayı; B’yi yaz.” algoritması neyi bulur? | En büyük sayıyı | En küçük sayıyı | Ortalamayı | Toplamı | Sayı adedini | B her seferinde büyüyenle değişir.

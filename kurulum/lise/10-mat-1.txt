@@ -235,7 +235,7 @@ S EBOB(18, 30) kaçtır? | 6 | 3 | 90 | 2 | 15 | 18 = 2 · 3², 30 = 2 · 3 · 5
 S EKOK(12, 20) kaçtır? | 60 | 240 | 4 | 120 | 30 | 2² · 3 · 5. | =lcm(12,20)
 S EBOB’ları 4, EKOK’ları 48 olan iki sayıdan biri 16 ise öteki kaçtır? | 12 | 24 | 8 | 3 | 20 | 4 · 48 : 16. | =4*48/16
 S 42 m ve 54 m’lik iki kumaş eş uzunlukta, artmadan kesilecek. Parça en çok kaç metredir? | 6 | 3 | 9 | 12 | 378 | EBOB(42, 54). | =gcd(42,54)
-S Aynı durumda (42 m ve 54 m, 6 m’lik parçalar) toplam kaç parça elde edilir? | 16 | 15 | 14 | 96 | 7 | 7 + 9. | =42//6+54//6
+S 42 m ve 54 m’lik iki ip 6 m’lik parçalara ayrılırsa toplam kaç parça elde edilir? | 16 | 15 | 14 | 96 | 7 | 7 + 9. | =42//6+54//6
 S Biri 12, öteki 18 dakikada bir kalkan otobüsler 08.00’de birlikte kalkıyor. Yeniden ne zaman birlikte kalkarlar? | 08.36 | 08.30 | 09.00 | 08.18 | 09.12 | EKOK 36 dakika.
 S Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır? | 9 ve 16 | 6 ve 9 | 14 ve 21 | 10 ve 25 | 12 ve 15 | Ortak bölenleri yalnız 1’dir.
 S 4’er, 5’er ve 6’şar sayıldığında hep 1 artan ceviz en az kaç tanedir (1’den çok)? | 61 | 60 | 121 | 31 | 16 | EKOK 60, 60 + 1. | =lcm(4,5,6)+1
