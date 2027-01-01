@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
-<title>Ders Arkadaşım · Okul dersleri ve İngilizce</title>
+<meta name="description" content="3. sınıftan 8. sınıfa okul dersleri, üniversite sınavı, A1'den B2'ye İngilizce ve özel eğitim: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
+<title>Ders Arkadaşım · Okul dersleri, üniversite sınavı, İngilizce</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ders Arkadaşım">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:url" content="https://eysaneliz.com/">
-<meta property="og:title" content="Ders Arkadaşım · Okul dersleri ve İngilizce">
-<meta property="og:description" content="3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
+<meta property="og:title" content="Ders Arkadaşım · Okul dersleri, üniversite sınavı, İngilizce">
+<meta property="og:description" content="3. sınıftan 8. sınıfa okul dersleri, üniversite sınavı, A1'den B2'ye İngilizce ve özel eğitim: konu anlatımı ve testler. Ücretsiz ve reklamsız.">
 <meta property="og:image" content="https://eysaneliz.com/logo/onizleme.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -21,226 +21,79 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&display=swap">
 <style>
-:root{--zemin:#fbfaf7;--kart:#fff;--kagit:#fff;--yazi:#1b1f3b;--soluk:#5b6078;--cizgi:#e4e5ee;--ana:#3a38a3;--ana2:#2b2a6b;--sari:#ffd23f;--lac:#0b3b8c;--mavi:#1565d8;--yesil:#5fae2e;--kir:#d63a35;--koyu:#0f1d3a}
-*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--zemin);color:var(--yazi);font:400 17px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
-h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
-h1,h2,h3{line-height:1.1;text-wrap:balance;letter-spacing:-.02em}
-a{color:inherit}button{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--ana);outline-offset:3px;border-radius:6px}
-[hidden]{display:none!important}
-.ic{max-width:1160px;margin:0 auto;padding-inline:20px}
-section{padding-block:clamp(48px,7vw,80px)}
+:root{--ind:#2b2a6b;--ana:#3a38a3;--sari:#ffd23f;--kir:#c93832;--yazi:#1b1f3b;--soluk:#525872;--cizgi:#dfe1ec;--acik:#f4f4fb}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;color-scheme:light;background:#fff;color:var(--yazi);font:400 17px/1.55 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,56px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:750}h3{font-size:22px}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--yazi);outline-offset:3px;border-radius:6px}[hidden]{display:none!important}
+.yks :focus-visible,.ozel :focus-visible,footer :focus-visible,.k-yks :focus-visible,.k-ing :focus-visible,.k-ozel :focus-visible{outline-color:#fff}
+.band{padding-inline:max(5vw,16px)}.ic{max-width:1180px;margin:0 auto}section.band{padding-block:clamp(44px,6vw,84px)}
 /* üst */
-.ust{background:#fff;border-bottom:1px solid var(--cizgi);position:sticky;top:0;z-index:20}
-.ust .ic{display:flex;align-items:center;gap:22px;min-height:66px}
-.marka{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap;flex:none}
-.marka img{display:block;width:36px;height:36px}
-.menu{display:flex;gap:20px;font-size:15px;color:var(--soluk)}.menu a{text-decoration:none;padding:6px 0;white-space:nowrap}.menu a:hover{color:var(--yazi)}
-.hes{display:flex;gap:8px;margin-left:auto;min-width:0}
-.hes button{min-height:42px;padding:0 16px;border-radius:11px;font-weight:600;font-size:15px;white-space:nowrap;border:1.5px solid var(--ana);background:#fff;color:var(--ana)}
-.hes #u-kayit{background:var(--ana);color:#fff}
-#u-hesap{max-width:220px;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:1180px){.menu{display:none}}
-@media (max-width:460px){#u-kayit{display:none}}
-/* giriş */
-.giris{padding:clamp(32px,5vw,52px) 0 34px}
-.giris h1{text-align:center;font-size:clamp(30px,4.4vw,48px);font-weight:800}
-.giris h1 span{color:var(--ana)}
-.giris .alt{text-align:center;color:var(--soluk);margin:10px auto 30px;max-width:52ch}
-.hgrid{display:grid;gap:30px;align-items:center}
-@media (min-width:900px){.hgrid{grid-template-columns:1fr 380px}}
-.sahne{position:relative;height:430px}
-.leke{position:absolute;inset:30px 70px;background:radial-gradient(circle at 40% 40%,#ffe58a,#ffd23f 55%,#f5a524);border-radius:46% 54% 40% 60%/55% 40% 60% 45%}
-.leke2{position:absolute;inset:100px 160px 40px 200px;background:var(--ana2);border-radius:60% 40% 55% 45%/45% 60% 40% 55%;opacity:.92}
-.tel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);width:210px;height:370px;background:#fff;border-radius:30px;border:8px solid var(--yazi);box-shadow:0 20px 40px rgba(0,0,0,.2);padding:16px 13px;font-size:13px}
-.tel .ust1{font-weight:700;color:var(--ana);font-size:11px;letter-spacing:.02em}
-.tel .soru{margin:8px 0 10px;font-weight:600}
-.tel .sik{border:1.5px solid var(--cizgi);border-radius:9px;padding:6px 9px;margin-bottom:6px}
-.tel .sik.dogru{border-color:#16a34a;background:#dcfce7}
-.tel .acik{font-size:11.5px;background:#eef0ff;border-radius:8px;padding:7px;color:#2e2c8a;margin-top:8px}
-.cip{position:absolute;background:#fff;border-radius:12px;padding:9px 13px;font-size:14px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.09)}
-.cip small{display:block;font-weight:400;color:var(--soluk);font-size:12px}
-@media (max-width:899px){.sahne{height:400px}.leke{inset:20px}.leke2{inset:90px 50px 30px 90px}.cip{display:none}}
-.kart{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(27,31,59,.09);padding:26px}
-.kart h2{text-align:center;font-size:21px;margin-bottom:6px}
-.kart .bas{font-size:14px;font-weight:600;color:var(--soluk);margin:16px 0 8px}
-.secim{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
-.secim a{display:grid;place-items:center;height:50px;border-radius:11px;border:1.5px solid var(--cizgi);font-weight:700;font-size:20px;text-decoration:none;transition:transform .12s,background .12s}
-.secim a:hover{background:var(--sari);border-color:var(--sari);transform:translateY(-2px)}
-.secim.ing{grid-template-columns:repeat(4,1fr)}.secim.ing a{font-size:17px;background:var(--ana2);border-color:var(--ana2);color:#fff}.secim.ing a:hover{background:var(--ana)}
-.kart .tamam{width:100%;margin-top:18px;background:var(--ana);color:#fff;border:0;min-height:50px;border-radius:12px;font-weight:700;font-size:17px}
-.kart .kucuk{font-size:13px;color:var(--soluk);margin-top:10px;text-align:center}
-.kart .kucuk a{font-weight:600}
-/* sayılar */
-.sayilar{background:#fff;border-block:1px solid var(--cizgi)}
-.sayilar .ic{display:flex;justify-content:center;flex-wrap:wrap;gap:16px 48px;padding-block:24px}
-.sayilar div{text-align:center}.sayilar b{font-size:28px;display:block;line-height:1.1}.sayilar span{font-size:14px;color:var(--soluk)}
-.pay-serit{padding-block:22px}.pay-serit .ic{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:center}.pay-serit p{font-weight:600}
-.pay{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.pay button,.pay a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--cizgi);background:#fff;color:var(--yazi)}
-.pay #pay-ac{background:var(--yazi);color:#fff;border-color:var(--yazi)}
-/* özel eğitim bandı */
-.bant{background:var(--ana2);color:#fff;padding-block:clamp(40px,5vw,64px) 0}
-.bant .ic{display:grid;gap:24px;align-items:end}
-@media (min-width:820px){.bant .ic{grid-template-columns:1fr 1.05fr;gap:48px}.bant .yazi{padding-bottom:clamp(24px,4vw,56px)}}
-.bant h2{font-size:clamp(34px,5vw,54px);font-weight:800}
-.bant p{margin:16px 0 22px;color:#dcdcf5;max-width:52ch}
-.bant .dug{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--sari);color:var(--yazi);font-weight:700;font-size:18px;text-decoration:none}
-.bant .dug:hover{background:#ffdf73}.bant .dug:focus-visible{outline-color:#fff}
-.bant .kaynak{margin:20px 0 0;color:#c3c3ea;font-size:14px}
-.bant svg{display:block;width:100%;height:auto}
-/* başlık */
-.baslik{margin-bottom:24px}.baslik small{color:var(--kir);font-weight:700;font-size:15px}.baslik h2{font-size:clamp(28px,3.4vw,36px);color:var(--koyu)}
-.baslik p{color:var(--soluk);margin-top:6px}
-/* sınıf kartları */
-.paketler{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.paket{background:#fff;border-radius:16px;padding:22px;box-shadow:0 6px 20px rgba(15,29,58,.07);display:flex;flex-direction:column}
-.paket h3{font-size:23px;color:var(--lac)}
-.etiket{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
-.etiket span{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px}
-.e1{background:#fde2e1;color:#a8231c}.e2{background:#dcf5d0;color:#2f6b12}.e3{background:#fff3c4;color:#7a5600}
-.paket h4{color:var(--yesil);font-size:14px;margin-top:10px}
-.paket ul{font-size:15px}.paket li{padding:3px 0 3px 22px;position:relative}
-.paket li::before{content:"✓";position:absolute;left:2px;color:var(--yesil);font-weight:800}
-.paket .ucret{font-size:28px;font-weight:800;color:var(--lac);margin:16px 0 4px}
-.paket .ucret small{font-size:13px;color:#2e7d32;background:#e8f5e9;border-radius:6px;padding:3px 8px;vertical-align:middle;margin-left:6px;font-weight:600}
-.git{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:auto;padding-top:12px}
-.git a{text-align:center;padding:12px 6px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--mavi);color:#fff}
-.git a.cz{background:#fff;color:var(--lac);box-shadow:inset 0 0 0 2px var(--lac)}
-.paket.ing h3{color:var(--ana2)}.paket.ing .git a{background:var(--ana2)}
-/* fark */
-.beyaz{background:#fff}
-.fark{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
-.fk{border-radius:16px;padding:20px;min-height:132px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.fk .ik{font-size:28px;line-height:1}.fk b{font-size:17px;line-height:1.3}
-.fk.acik{background:#e6eefb;color:var(--koyu)}
-/* başarı ve video */
-#basari .sr-izgara{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
-.sr-izgara .sr{border-width:1px;border-radius:14px}
-.mavi-kutu{background:linear-gradient(120deg,var(--lac),var(--mavi));border-radius:22px;color:#fff;padding:clamp(22px,4vw,36px)}
-.mavi-kutu .baslik h2{color:#fff}.mavi-kutu .baslik p{color:#d6e4ff}
-.mavi-kutu #kanal{display:inline-block;margin-top:14px;background:#fff;color:var(--lac);font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}
-.vid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
-.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#08214f}.vid p{margin-top:8px;font-weight:600}
-/* hikâye, sorular, iletişim */
-.bilgi{display:grid;gap:36px}@media (min-width:860px){.bilgi{grid-template-columns:.9fr 1.1fr;gap:64px}}
-.bilgi h2{font-size:clamp(26px,3vw,32px)}
-.bilgi p{color:var(--soluk);margin-top:14px}.bilgi .imza{font-weight:600;color:var(--yazi)}
-details{border-bottom:1px solid var(--cizgi)}summary{padding:16px 0;font-weight:600;cursor:pointer}details p{margin:0 0 18px}
-.ilet{display:grid;gap:20px 40px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.ilet b{display:block}.ilet span{color:var(--soluk)}
+header{background:#fff;border-bottom:1px solid var(--cizgi);position:sticky;top:0;z-index:20}
+header .ic{display:flex;align-items:center;gap:20px;min-height:68px}.marka{display:flex;align-items:center;gap:10px;font-weight:750;font-size:20px;text-decoration:none;white-space:nowrap;flex:none}.marka img{display:block;width:38px;height:38px}
+nav{display:flex;gap:20px;font-size:16px}nav a{text-decoration:none;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}
+.hes{margin-left:auto;display:flex;gap:8px}#u-hesap{display:block;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dug{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--ana);color:#fff;font-weight:700;text-decoration:none;border:0;white-space:nowrap}.dug.bos{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media(max-width:1080px){nav{display:none}}@media(max-width:480px){#u-kayit{display:none}}@media(max-width:380px){header .ic{gap:10px}.marka{font-size:18px}.hes .dug{padding:0 14px}}
+/* dört kapı */
+.kapi-ust{padding-block:clamp(26px,4vw,52px)}.kapi-ust p{margin-top:10px;font-size:19px;color:var(--soluk);max-width:36em}
+.kapi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.kapi article{position:relative;overflow:hidden;min-height:350px;padding:clamp(22px,4vw,48px) max(5vw,16px);display:flex;flex-direction:column;align-items:flex-start;gap:10px;color:#fff}
+.kapi .k-okul{background:var(--sari);color:var(--yazi)}.k-yks{background:var(--ind)}.k-ing{background:var(--kir)}.k-ozel{background:#0b7675}
+.kapi h2{font-size:clamp(30px,4vw,50px)}.kapi p{max-width:21em}.kapi svg{position:absolute;right:-20px;bottom:-26px;width:min(46%,270px)}.kapi .k-ing svg,.kapi .k-ozel svg{right:12px;bottom:12px;width:min(40%,230px)}.kapi .sec{margin-top:auto;position:relative}
+.sec{display:flex;flex-wrap:wrap;gap:8px}.sec a{display:grid;place-items:center;min-width:52px;min-height:52px;padding:0 14px;border-radius:12px;background:#fff;color:var(--yazi);font-weight:750;text-decoration:none}.sec a:hover{background:var(--yazi);color:#fff}
+@media(max-width:760px){.kapi{grid-template-columns:minmax(0,1fr)}.kapi article{min-height:250px}.kapi svg{width:140px}.kapi .sec{max-width:72%}.kapi .k-ing svg{width:104px}.kapi .k-ozel svg{width:120px}}
+/* bölümler */
+.yks{background:var(--ind);color:#fff}.yks .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}.yks p{margin-top:12px;max-width:32em}.gun{font-size:clamp(70px,12vw,150px);font-weight:800;line-height:.85;color:var(--sari);letter-spacing:-.05em}.gun+span{display:block;margin-top:14px;font-size:19px}
+.alan{display:grid;margin-top:22px}.alan a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid #6a68c4;text-decoration:none}.alan b{font-size:22px}.alan a:hover b{text-decoration:underline}.alan span{text-align:right}
+.sinif{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:22px}.sinif a{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:18px 0;border-top:2px solid var(--yazi);text-decoration:none}.sinif b{font-size:58px;line-height:1;font-weight:800;color:var(--ana);min-width:.65em}.sinif a:hover b{color:var(--kir)}.ek{margin-top:18px}.ek a{font-weight:650;display:inline-block;padding:8px 0;margin-right:22px}
+.ing{background:#f7dcd2}.ing .ic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,5vw,64px);align-items:end}section.ing.band{padding-bottom:0}.ing .y{padding-bottom:clamp(30px,5vw,70px)}.ing .y p{margin:12px 0 18px}.ing .dug{background:var(--yazi)}
+.bas{display:flex;align-items:flex-end;gap:8px}.bas a{flex:1;display:flex;align-items:flex-start;padding:12px;background:var(--kir);color:#fff;text-decoration:none;font-weight:800;font-size:clamp(20px,3vw,32px);border-radius:8px 8px 0 0}.bas a:hover{background:#9e2722}
+.ozel{background:#0f1d3a;color:#fff}.ozel .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,60px);align-items:center}.ozel p{margin:14px 0 22px;max-width:32em}.ozel .kaynak{margin:20px 0 0;font-size:15px;color:#c7d2e8}.ozel svg{width:100%;height:auto;display:block}.ozel .dug{background:var(--sari);color:var(--yazi)}
+.nasil ol{margin:24px 0 30px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.nasil li{border-top:6px solid var(--sari);padding-top:14px}.nasil li p{margin-top:6px}.nasil .not{margin-top:10px;color:var(--soluk);font-size:16px}
+.acik{background:var(--acik)}.acik-p,.vid-ust p{margin-top:8px;color:var(--soluk)}#basari-kutu{margin-top:24px}#basari .sr-izgara{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.sr-izgara .sr{border-width:1px;border-radius:14px}
+.vid-ust{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between}.vid{display:grid;gap:24px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:var(--ind)}.vid p{margin-top:8px;font-weight:600}
+.pay-serit{background:var(--sari);padding-block:26px}.pay-serit .ic{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}.pay-serit .ic>p{font-weight:750;font-size:22px}.pay{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pay button,.pay a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--yazi);color:#fff;font-weight:700;text-decoration:none}
+.bilgi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,5vw,64px)}#hikaye-kutu p{margin-top:14px;overflow-wrap:anywhere}.imza{font-weight:700}
+details{border-top:1px solid #b9bdd2;padding:4px 0}#sorular h2{margin-bottom:18px}summary{cursor:pointer;font-weight:700;padding:12px 0}details p{padding-bottom:14px}
+.ilet{display:grid;gap:20px 40px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.ilet b{display:block}.ilet span{overflow-wrap:anywhere}
 body .ea-perde,body .ea-kutu h2,body .ea-ana{font-family:"Bricolage Grotesque",system-ui,sans-serif}
-/* alt */
-footer{background:var(--koyu);color:#c7d2e8;padding:40px 0 30px;font-size:15px}
-footer .ic{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
-footer .sahip{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:26px;padding-top:16px;border-top:1px solid #ffffff2b}footer .sahip a{display:inline;padding:0}
-footer .marka{color:#fff;margin-bottom:10px}
-footer b{color:#fff;display:block;margin-bottom:6px}
-footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-decoration:underline}
-#alt-baglanti a{display:block}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.secim a{transition:none}}
+footer{background:var(--yazi);color:#fff;padding-block:40px 30px;font-size:16px}footer .izgara{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}footer .marka{margin-bottom:10px}footer b{display:block;margin-bottom:6px}footer a{display:block;text-decoration:none;padding:6px 0}footer a:hover{text-decoration:underline}footer .sahip{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;margin-top:26px;padding-top:16px;border-top:1px solid #ffffff40}footer .sahip a{display:inline-block}
+@media(max-width:800px){.yks .ic,.ing .ic,.ozel .ic,.bilgi,.nasil ol{grid-template-columns:minmax(0,1fr)}.sinif{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.sinif b{font-size:44px}.sinif a{gap:10px;font-size:15px;align-items:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>
-<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="sinav/">YKS</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel Eğitim</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a><a href="aile/">Aile girişi</a></nav>
-<div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
+<header class="band"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a>
+<nav aria-label="Bölümler"><a href="#okul">Okul dersleri</a><a href="sinav/">Üniversite sınavı</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel eğitim</a><a href="#videolar">Videolar</a><a href="aile/">Aile girişi</a></nav>
+<div class="hes"><button type="button" class="dug bos" id="u-giris">Giriş yap</button><button type="button" class="dug" id="u-kayit">Kayıt ol</button><button type="button" class="dug bos" id="u-hesap" hidden></button></div></div></header>
 <main>
-<div class="giris"><div class="ic">
-  <h1>Kendi hızında çalış, <span>konuyu gerçekten anla</span></h1>
-  <p class="alt">3–8. sınıf okul dersleri ve A1’den B2’ye İngilizce. Ücretsiz, reklamsız.</p>
-  <div class="hgrid">
-    <div class="sahne" aria-hidden="true">
-      <div class="leke"></div><div class="leke2"></div>
-      <div class="tel">
-        <div class="ust1">5. SINIF · MATEMATİK · KESİRLER</div>
-        <div class="soru">3/4 ile 2/4’ün toplamı kaçtır?</div>
-        <div class="sik">A) 5/8</div><div class="sik dogru">B) 5/4 ✓</div><div class="sik">C) 6/4</div>
-        <div class="acik">💡 Paydalar aynı: yalnız payları topla. 3 + 2 = 5, payda 4 kalır.</div>
-      </div>
-      <div class="cip" style="left:0;top:40px">📖 Kısa, resimli anlatım</div>
-      <div class="cip" style="right:-6px;top:22px">✍️ Adım adım çözüm<small>3.161 çözümlü örnek</small></div>
-      <div class="cip" style="left:16px;bottom:70px">💡 Yanlışın nedeni</div>
-      <div class="cip" style="right:0;bottom:30px">🏆 Başarı tablosu<small>Puan topla, sıranı yükselt</small></div>
-    </div>
-    <div class="kart">
-      <h2>Hemen başla</h2>
-      <p class="bas">Kaçıncı sınıftasın?</p><div class="secim" id="s1"></div>
-      <p class="bas">İngilizce seviyen hangisi?</p><div class="secim ing" id="s2"></div>
-      <button type="button" class="tamam" id="k-kayit">Takma adla kayıt ol</button>
-      <p class="kucuk" id="k-not">Çocuktan e-posta, telefon ve gerçek ad istenmez. Kayıt olmadan da çalışabilirsin.<br><a href="ingilizce-kursu/#/seviye">Seviyemi bilmiyorum</a> · <a href="ders/">Bütün dersler</a></p>
-    </div>
-  </div>
-</div></div>
-<div class="sayilar" id="sayilar"><div class="ic">
-  <div><b>910</b><span>konu ve ünite</span></div>
-  <div><b>42.949</b><span>soru</span></div>
-  <div><b>3.161</b><span>çözümlü örnek</span></div>
-  <div><b>0 ₺</b><span>ücret yok, reklam yok</span></div>
-</div></div>
-<section class="bant" id="ozel-egitim"><div class="ic"><div class="yazi"><h2>Eğitim her bireyin hakkı</h2>
-  <p>Down sendromlu, zihinsel yetersizliği ya da başka bir özel gereksinimi olan gençler de bu sitenin öğrencisi. Konuşma, okuma, para ve günlük yaşam burada küçük adımlarla, sesli ve resimli çalışılır.</p>
-  <a class="dug" href="ozel-egitim/">Özel eğitime gir</a>
-  <p class="kaynak">“Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz.” Anayasa, madde 42</p></div>
-  <div><svg viewBox="0 0 560 350" role="img" aria-label="Yan yana duran üç genç ve tekerlekli sandalyede oturan bir genç"><circle cx="285" cy="215" r="205" fill="#3a38a3"/><path d="M0 338h560v12H0z" fill="#ffd23f"/>
+<div class="band kapi-ust"><div class="ic"><h1>Bugün ne çalışıyorsun?</h1><p>Kapını seç, doğrudan dersine gir. Ücretsiz, reklamsız, kayıt olmadan da açık.</p></div></div>
+<div class="kapi">
+<article class="k-okul"><svg viewBox="0 0 200 200" aria-hidden="true"><g transform="rotate(38 100 100)"><path d="M70-20h60v150l-30 52-30-52z" fill="#e8534e"/><path d="M110-20h20v150H110z" fill="#b9302b"/><path d="M70 130h60l-30 52z" fill="#f6d3a8"/><path d="M110 130h20l-30 52z" fill="#dcae78"/><path d="M90 165h20l-10 17z" fill="#1b1f3b"/></g></svg><h2>Okul dersleri</h2><p>3. sınıftan 8. sınıfa bütün temel dersler.</p><div class="sec"><a href="ders/?sinif=3" aria-label="3. sınıf dersleri">3</a><a href="ders/?sinif=4" aria-label="4. sınıf dersleri">4</a><a href="ders/?sinif=5" aria-label="5. sınıf dersleri">5</a><a href="ders/?sinif=6" aria-label="6. sınıf dersleri">6</a><a href="ders/?sinif=7" aria-label="7. sınıf dersleri">7</a><a href="ders/?sinif=8" aria-label="8. sınıf dersleri">8</a></div></article>
+<article class="k-yks"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M50 100v48q50 34 100 0v-48z" fill="#17164a"/><path d="M100 48l94 44-94 46L6 92z" fill="#5b59cf"/><path d="M100 138l94-46-94 16L6 92z" fill="#3a38a3"/><path d="M100 92q56 4 68 20v40" fill="none" stroke="#ffd23f" stroke-width="5"/><path d="M160 150h16l5 36h-26z" fill="#ffd23f"/></svg><h2>Üniversite sınavı</h2><p>TYT, AYT ve YDT. 285 deneme, 244 konu anlatımı.</p><div class="sec"><a href="sinav/?alan=say">Sayısal</a><a href="sinav/?alan=ea">Eşit ağırlık</a><a href="sinav/?alan=soz">Sözel</a><a href="sinav/?alan=dil">Dil</a></div></article>
+<article class="k-ing"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 30h120q14 0 14 14v58q0 14-14 14H74l-28 28v-28H20q-14 0-14-14V44q0-14 14-14z" fill="#fff"/><path d="M84 92h100q12 0 12 12v50q0 12-12 12h-6v26l-26-26H84q-12 0-12-12v-50q0-12 12-12z" fill="#7d1d19"/><text x="80" y="84" font-size="34" font-weight="800" text-anchor="middle" fill="#c93832">Hello</text><text x="134" y="139" font-size="23" font-weight="800" text-anchor="middle" fill="#fff">Merhaba</text></svg><h2>İngilizce</h2><p>Yetişkinler için sıfırdan B2’ye.</p><div class="sec"><a href="ingilizce-kursu/#/a1" aria-label="A1 İngilizce">A1</a><a href="ingilizce-kursu/#/a2" aria-label="A2 İngilizce">A2</a><a href="ingilizce-kursu/#/b1" aria-label="B1 İngilizce">B1</a><a href="ingilizce-kursu/#/b2" aria-label="B2 İngilizce">B2</a></div></article>
+<article class="k-ozel"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="34" y="10" width="150" height="180" rx="16" fill="#fff" transform="rotate(7 110 100)"/><g transform="rotate(7 110 100)"><path d="M76 42h68l-9 90H85z" fill="#cfeaf8"/><path d="M79 70h62l-6 62H85z" fill="#3fa5e0"/><path d="M118 70h23l-6 62h-14z" fill="#2784bd"/><text x="110" y="172" font-size="34" font-weight="800" text-anchor="middle" fill="#1b1f3b">su</text></g></svg><h2>Özel eğitim</h2><p>Konuşma, okuma ve günlük yaşam; sesli ve resimli.</p><div class="sec"><a href="ozel-egitim/" aria-label="Özel eğitimde çalışmaya başla">Çalışmaya başla</a></div></article>
+</div>
+<section class="band yks" id="yks"><div class="ic"><div><div class="gun" id="gun" hidden></div><span id="gun-yazi">YKS, 19 ve 20 Haziran 2027</span><p>285 deneme sınavı, 244 konu anlatımı, 954 test. Takıldığın sorudan konusuna geç, dinle, benzerini çöz. Kalan haftalara göre çalışma planını kur.</p></div><div><h2>Hangi alana hazırlanıyorsun?</h2><div class="alan"><a href="sinav/?alan=say"><b>Sayısal</b><span>Tıp, mühendislik</span></a><a href="sinav/?alan=ea"><b>Eşit ağırlık</b><span>Hukuk, psikoloji</span></a><a href="sinav/?alan=soz"><b>Sözel</b><span>Tarih, edebiyat</span></a><a href="sinav/?alan=dil"><b>Dil</b><span>İngilizce öğretmenliği</span></a></div></div></div></section>
+<section class="band" id="okul"><div class="ic"><h2>Okul dersleri</h2><div class="sinif"><a href="ders/?sinif=3"><b>3</b><span><strong>3. sınıf</strong><br>Matematik, Türkçe, Fen, Hayat Bilgisi</span></a><a href="ders/?sinif=4"><b>4</b><span><strong>4. sınıf</strong><br>Matematik, Türkçe, Fen, Sosyal</span></a><a href="ders/?sinif=5"><b>5</b><span><strong>5. sınıf</strong><br>Matematik, Türkçe, Fen, Bilişim</span></a><a href="ders/?sinif=6"><b>6</b><span><strong>6. sınıf</strong><br>Matematik, Türkçe, Fen, Bilişim</span></a><a href="ders/?sinif=7"><b>7</b><span><strong>7. sınıf</strong><br>Matematik, Türkçe, Fen, Sosyal</span></a><a href="ders/?sinif=8"><b>8</b><span><strong>8. sınıf</strong><br>Matematik, Türkçe, Fen, İnkılap</span></a></div><p class="ek"><a href="ders/">Bütün dersler</a><a href="carpim/">Çarpım tablosu</a></p></div></section>
+<section class="band ing" id="ing"><div class="ic"><div class="y"><h2>Sıfırdan B2’ye İngilizce</h2><p>Yetişkinler için Türkçe anlatımlı 96 ünite: okuma, dinleme, yazma ve konuşma.</p><a class="dug" href="ingilizce-kursu/#/seviye">Seviyemi bul</a></div><div class="bas"><a href="ingilizce-kursu/#/a1" style="height:90px">A1</a><a href="ingilizce-kursu/#/a2" style="height:152px">A2</a><a href="ingilizce-kursu/#/b1" style="height:214px">B1</a><a href="ingilizce-kursu/#/b2" style="height:276px">B2</a></div></div></section>
+<section class="band ozel" id="ozel-egitim"><div class="ic"><div><h2>Eğitim her bireyin hakkı</h2><p>Down sendromlu, zihinsel yetersizliği ya da başka bir özel gereksinimi olan gençler de bu sitenin öğrencisi. Konuşma, okuma, para ve günlük yaşam burada küçük adımlarla, sesli ve resimli çalışılır.</p><a class="dug" href="ozel-egitim/">Özel eğitime gir</a><p class="kaynak">“Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz.” Anayasa, madde 42</p></div><svg viewBox="0 0 560 350" role="img" aria-label="Yan yana duran üç genç ve tekerlekli sandalyede oturan bir genç"><circle cx="285" cy="215" r="205" fill="#3a38a3"/><path d="M0 338h560v12H0z" fill="#ffd23f"/>
 <g transform="translate(92 0)"><path d="M-22 250h18v78h-18zM5 250h18v78H5z" fill="#0f1d3a"/><path d="M-28 326h26v12h-32q0-10 6-12zM4 326h26q6 2 6 12H4z" fill="#fff"/><path d="M-36 262V190q0-36 36-36t36 36v72z" fill="#ffd23f"/><path d="M12 156q24 6 24 34v72H16z" fill="#000" opacity=".12"/><path d="M-9 138h18v22q-9 8-18 0z" fill="#f3c49c"/><circle cy="112" r="33" fill="#f3c49c"/><path d="M-35 116q-6-46 35-46t35 46q-8-24-26-28-20 10-44 28z" fill="#5a3825"/><circle cx="-11" cy="114" r="3.4" fill="#1b1f3b"/><circle cx="11" cy="114" r="3.4" fill="#1b1f3b"/><path d="M-10 125q10 10 20 0" fill="none" stroke="#1b1f3b" stroke-width="3.4" stroke-linecap="round"/></g>
 <g transform="translate(200 0)"><path d="M-22 250h18v78h-18zM5 250h18v78H5z" fill="#1565d8"/><path d="M-28 326h26v12h-32q0-10 6-12zM4 326h26q6 2 6 12H4z" fill="#fff"/><path d="M-36 262V190q0-36 36-36t36 36v72z" fill="#e8534e"/><path d="M12 156q24 6 24 34v72H16z" fill="#000" opacity=".12"/><path d="M-9 138h18v22q-9 8-18 0z" fill="#c98a5c"/><circle cy="112" r="33" fill="#c98a5c"/><path d="M-34 122Q-44 66 0 68t34 54q8 26-2 44-10-6-6-50Q8 104 2 92q-16 14-28 24 4 40-6 50-10-18-2-44z" fill="#2a1c14"/><circle cx="-11" cy="114" r="3.4" fill="#1b1f3b"/><circle cx="11" cy="114" r="3.4" fill="#1b1f3b"/><path d="M-10 125q10 10 20 0" fill="none" stroke="#1b1f3b" stroke-width="3.4" stroke-linecap="round"/></g>
 <g transform="translate(312 0)"><path d="M-22 250h18v78h-18zM5 250h18v78H5z" fill="#0f1d3a"/><path d="M-28 326h26v12h-32q0-10 6-12zM4 326h26q6 2 6 12H4z" fill="#fff"/><path d="M-36 262V190q0-36 36-36t36 36v72z" fill="#5fae2e"/><path d="M12 156q24 6 24 34v72H16z" fill="#000" opacity=".12"/><path d="M-9 138h18v22q-9 8-18 0z" fill="#ffd9b8"/><circle cy="112" r="33" fill="#ffd9b8"/><path d="M-34 110q-2-42 34-42t34 42q-12-18-34-18t-34 18z" fill="#c98b2e"/><path d="M-21 114a10 10 0 1 0 20 0 10 10 0 1 0-20 0M1 114a10 10 0 1 0 20 0 10 10 0 1 0-20 0" fill="none" stroke="#0f1d3a" stroke-width="2.6"/><circle cx="-11" cy="114" r="3.4" fill="#1b1f3b"/><circle cx="11" cy="114" r="3.4" fill="#1b1f3b"/><path d="M-10 125q10 10 20 0" fill="none" stroke="#1b1f3b" stroke-width="3.4" stroke-linecap="round"/></g>
-<g transform="translate(446 46)"><path d="M-46 178v78h70" fill="none" stroke="#c7d2e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 214h66v24H-22z" fill="#0f1d3a"/><path d="M26 226h18l10 52H36z" fill="#0f1d3a"/><path d="M34 276h30q6 2 6 11H34z" fill="#fff"/><path d="M-36 230v-44q0-34 34-34t34 34v44z" fill="#58b4ea"/><path d="M-9 138h18v20q-9 8-18 0z" fill="#e2a878"/><circle cy="112" r="33" fill="#e2a878"/><path d="M-34 116q-6-48 34-48t34 48q-6-20-22-26-18 14-46 26z" fill="#1b1f3b"/><circle cx="-11" cy="114" r="3.4" fill="#1b1f3b"/><circle cx="11" cy="114" r="3.4" fill="#1b1f3b"/><path d="M-10 125q10 10 20 0" fill="none" stroke="#1b1f3b" stroke-width="3.4" stroke-linecap="round"/><circle cx="-12" cy="248" r="40" fill="none" stroke="#fff" stroke-width="7"/><circle cx="-12" cy="248" r="6" fill="#fff"/><path d="M-12 208v80M-52 248h80" stroke="#fff" stroke-width="2.5"/></g></svg></div></div></section>
-<section id="siniflar"><div class="ic">
-  <div class="baslik"><small>Sınıfını seç</small><h2>Sınıflarımız</h2></div>
-  <div class="paketler">
-    <div class="paket"><h3>3. ve 4. Sınıf</h3>
-      <div class="etiket"><span class="e1">Sesli anlatım</span><span class="e2">Resimli</span><span class="e3">Videolu</span></div>
-      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>3. sınıfta Hayat Bilgisi</li><li>4. sınıfta Sosyal, Din Kültürü, İnsan Hakları, Trafik</li><li>İngilizce ve kelime çalışması</li></ul>
-      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
-      <div class="git"><a href="ders/?sinif=3">3. sınıf</a><a href="ders/?sinif=4">4. sınıf</a></div></div>
-    <div class="paket"><h3>5. ve 6. Sınıf</h3>
-      <div class="etiket"><span class="e1">Çözümlü örnek</span><span class="e2">Bilişim</span><span class="e3">Başarı tablosu</span></div>
-      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>Sosyal Bilgiler, Din Kültürü</li><li>İngilizce, Bilişim Teknolojileri</li></ul>
-      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
-      <div class="git"><a href="ders/?sinif=5">5. sınıf</a><a href="ders/?sinif=6">6. sınıf</a></div></div>
-    <div class="paket"><h3>7. ve 8. Sınıf</h3>
-      <div class="etiket"><span class="e1">Bol test</span><span class="e2">İnkılap Tarihi</span><span class="e3">Güncel program</span></div>
-      <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>7. sınıfta Sosyal Bilgiler</li><li>8. sınıfta T.C. İnkılap Tarihi</li><li>Din Kültürü, İngilizce</li></ul>
-      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
-      <div class="git"><a href="ders/?sinif=7">7. sınıf</a><a href="ders/?sinif=8">8. sınıf</a></div></div>
-    <div class="paket"><h3>Üniversite Sınavı</h3>
-      <div class="etiket"><span class="e1">Konuyu dinle</span><span class="e2">Benzer sorular</span><span class="e3">2018–2026</span></div>
-      <h4>Şimdilik</h4><ul><li>Sayısal, eşit ağırlık, sözel ve dil öğrencileri için ayrı ders listesi</li><li>285 deneme sınavı, 244 konu anlatımı, 954 konu testi</li><li>Takıldığın sorudan konusuna geçiş (2018–2026)</li><li>ÖSYM’nin kitapçıklarına bağlantı</li></ul>
-      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
-      <div class="git"><a href="sinav/">Sınava hazırlan</a></div></div>
-    <div class="paket ing"><h3>İngilizce Kursu</h3>
-      <div class="etiket"><span class="e1">Yetişkinler için</span><span class="e2">Türkçe anlatım</span><span class="e3">A1 → B2</span></div>
-      <h4>Her ünitede</h4><ul><li>Okuma, dinleme, yazma, konuşma</li><li>Türklerin sık yaptığı hatalar</li><li>Kelimeler zamanı gelince tekrar</li></ul>
-      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
-      <div class="git"><a href="ingilizce-kursu/#/a1">A1</a><a href="ingilizce-kursu/#/a2">A2</a><a href="ingilizce-kursu/#/b1">B1</a><a href="ingilizce-kursu/#/b2">B2</a></div></div>
-  </div>
-</div></section>
-<section class="beyaz"><div class="ic">
-  <div class="baslik"><small>Ders Arkadaşım’ın</small><h2>Farkı ne?</h2></div>
-  <div class="fark">
-    <div class="fk" style="background:#1565d8"><span class="ik">📖</span><b>Kısa ve resimli konu anlatımı</b></div>
-    <div class="fk acik"><span class="ik">✍️</span><b>3.161 adım adım çözümlü örnek</b></div>
-    <div class="fk" style="background:#4f9a23"><span class="ik">💡</span><b>Yanlışın nedeni hemen açıklanır</b></div>
-    <div class="fk acik"><span class="ik">🏆</span><b>Sınıfına göre başarı tablosu</b></div>
-    <div class="fk acik"><span class="ik">🔒</span><b>Çocuktan telefon ya da gerçek ad istenmez</b></div>
-    <div class="fk" style="background:#6a43c9"><span class="ik">🗣️</span><b>Sıfırdan B2’ye İngilizce kursu</b></div>
-    <div class="fk acik"><span class="ik">🚫</span><b>Kullanıcılar birbirine mesaj gönderemez</b></div>
-    <div class="fk" style="background:#0e8f8e"><span class="ik">📱</span><b>Telefonun ana ekranına eklenir</b></div>
-  </div>
-</div></section>
-<div class="pay-serit"><div class="ic"><p>İşine yarayacak birini tanıyor musun?</p><div class="pay"><button type="button" id="pay-ac">Arkadaşına gönder</button><a id="pay-wa" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a><button type="button" id="pay-kopya" hidden>Bağlantıyı kopyala</button><span id="pay-durum" role="status"></span></div></div></div>
-<section class="beyaz" id="basari" hidden><div class="ic"><div class="baslik"><small>Yarış</small><h2>Başarı tablosu</h2><p>Test çöz, puan topla, sıranı yükselt.</p></div><div id="basari-kutu"></div></div></section>
-<section id="videolar" hidden><div class="ic"><div class="mavi-kutu"><div class="baslik"><h2>Videolu anlatımlar</h2><p>Zor konular kısa videolarla.</p><a id="kanal" target="_blank" rel="noopener" hidden>YouTube kanalımıza abone ol ›</a></div><div class="vid" id="video-kutu"></div></div></div></section>
-<section class="beyaz" id="hikaye"><div class="ic bilgi"><div id="hikaye-kutu"></div>
-<div id="sorular"><h2>Sık sorulanlar</h2><details><summary>Kayıt olmak zorunda mıyım?</summary><p>Hayır. Kayıt olmadan da her şeyi kullanabilirsin. Kayıt olursan ilerlemen saklanır.</p></details><details><summary>Başka cihazdan devam edebilir miyim?</summary><p>Evet. Aynı takma ad ve kodla girince kaldığın yer karşına çıkar.</p></details><details><summary>Küçük çocuklar için İngilizce var mı?</summary><p>Var. Her sınıfın kendi İngilizce dersi ve ayrıca resimli kelime yolu bulunur.</p></details>
+<g transform="translate(446 46)"><path d="M-46 178v78h70" fill="none" stroke="#c7d2e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 214h66v24H-22z" fill="#0f1d3a"/><path d="M26 226h18l10 52H36z" fill="#0f1d3a"/><path d="M34 276h30q6 2 6 11H34z" fill="#fff"/><path d="M-36 230v-44q0-34 34-34t34 34v44z" fill="#58b4ea"/><path d="M-9 138h18v20q-9 8-18 0z" fill="#e2a878"/><circle cy="112" r="33" fill="#e2a878"/><path d="M-34 116q-6-48 34-48t34 48q-6-20-22-26-18 14-46 26z" fill="#1b1f3b"/><circle cx="-11" cy="114" r="3.4" fill="#1b1f3b"/><circle cx="11" cy="114" r="3.4" fill="#1b1f3b"/><path d="M-10 125q10 10 20 0" fill="none" stroke="#1b1f3b" stroke-width="3.4" stroke-linecap="round"/><circle cx="-12" cy="248" r="40" fill="none" stroke="#fff" stroke-width="7"/><circle cx="-12" cy="248" r="6" fill="#fff"/><path d="M-12 208v80M-52 248h80" stroke="#fff" stroke-width="2.5"/></g></svg></div></section>
+<section class="band nasil"><div class="ic"><h2>Takıldığın yerde bırakmaz</h2><ol><li><h3>Önce dinlersin</h3><p>Her konunun kısa anlatımı var; okuyabilir ya da sesli dinleyebilirsin.</p></li><li><h3>Sonra çözersin</h3><p>Yanlış yaparsan doğru cevabın nedeni hemen yazar.</p></li><li><h3>Aile izler</h3><p>Veli kaydıyla çocuğunun okul derslerinde hangi konuda desteğe ihtiyacı olduğunu görürsün.</p></li></ol><button type="button" class="dug" id="k-kayit">Takma adla kayıt ol</button><p class="not">Çocuktan e-posta, telefon ve gerçek ad istenmez.</p></div></section>
+<section class="band acik" id="basari" hidden><div class="ic"><h2>Başarı tablosu</h2><p class="acik-p">Test çöz, puan topla, sıranı yükselt.</p><div id="basari-kutu"></div></div></section>
+<section class="band" id="videolar" hidden><div class="ic"><div class="vid-ust"><div><h2>Videolu anlatımlar</h2><p>Zor konular kısa videolarla.</p></div><a id="kanal" class="dug bos" target="_blank" rel="noopener" hidden>YouTube kanalına abone ol</a></div><div class="vid" id="video-kutu"></div></div></section>
+<div class="band pay-serit"><div class="ic"><p>İşine yarayacak birini tanıyor musun?</p><div class="pay"><button type="button" id="pay-ac">Arkadaşına gönder</button><a id="pay-wa" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a><button type="button" id="pay-kopya" hidden>Bağlantıyı kopyala</button><span id="pay-durum" role="status"></span></div></div></div>
+<section class="band acik" id="hikaye"><div class="ic bilgi"><div id="hikaye-kutu"></div><div id="sorular"><h2>Sık sorulanlar</h2><details><summary>Kayıt olmak zorunda mıyım?</summary><p>Hayır. Kayıt olmadan da her şeyi kullanabilirsin. Kayıt olursan ilerlemen saklanır.</p></details><details><summary>Başka cihazdan devam edebilir miyim?</summary><p>Evet. Aynı takma ad ve kodla girince kaldığın yer karşına çıkar.</p></details><details><summary>Üniversite sınavındaki ilerlemem nerede durur?</summary><p>Şimdilik yalnız çalıştığın cihazda. Başka cihazda görünmez.</p></details><details><summary>Çocuktan hangi bilgiyi istiyorsunuz?</summary><p>Yalnız bir takma ad ve bir kod. Çocuktan gerçek ad, telefon ya da e-posta istenmez. Kullanıcılar birbirine mesaj gönderemez.</p></details><details><summary>Küçük çocuklar için İngilizce var mı?</summary><p>Var. Her sınıfın kendi İngilizce dersi ve ayrıca resimli kelime yolu bulunur.</p></details>
 <details><summary>Nasıl kayıt olurum?</summary><p>“Giriş yap” düğmesine basıp “Kayıt ol”u seç. Kendine bir takma ad ve bir kod belirle. Kodunu bir kâğıda yaz ya da velinle paylaş.</p></details>
 <details><summary>Kodumu unuttum, ne yapmalıyım?</summary><p>Seni siteye davet eden kişiye söyle; kodunu o yeniletebilir. İlerlemen silinmez.</p></details>
 <details><summary>Siteyi telefonun ana ekranına nasıl eklerim?</summary><p>Tarayıcının menüsünü aç, “Ana ekrana ekle” seçeneğine dokun. Artık uygulama gibi tek dokunuşla açılır.</p></details>
 <details><summary>Bizim Mahalle neden parola istiyor?</summary><p>Oyun yalnız arkadaş grubumuz içindir. Parolayı veli girer; parolası olmayan giremez.</p></details></div></div></section>
-<section id="iletisim" hidden><div class="ic"><div class="baslik"><h2>İletişim</h2></div><div class="ilet" id="iletisim-kutu"></div></div></section>
+<section class="band" id="iletisim" hidden><div class="ic"><h2>İletişim</h2><div class="ilet" id="iletisim-kutu"></div></div></section>
 </main>
-<footer><div class="ic">
-  <div><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>Okul dersleri ve İngilizce için ücretsiz, reklamsız çalışma sitesi.</div>
+<footer class="band"><div class="ic izgara">
+  <div><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="38" height="38">Ders Arkadaşım</a>Okul dersleri, üniversite sınavı, İngilizce ve özel eğitim için ücretsiz, reklamsız çalışma sitesi.</div>
   <div><b>Okul dersleri</b><a href="ders/">Bütün dersler</a><a href="carpim/">Çarpım tablosu</a><a href="sinav/">Üniversite sınavı</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a></div>
   <div><b>İngilizce</b><a href="ingilizce-kursu/">İngilizce kursu</a><a href="ingilizce-kursu/#/seviye">Seviyemi bul</a></div>
   <div><b>Özel Eğitim</b><a href="ozel-egitim/">Konuşma, yaşam, okul</a></div>
@@ -252,13 +105,14 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
 <script src="site-ayarlari.js?v=3"></script>
 <script>
 (function () {
-  // Yeni sınıf açılınca yalnız bu satır değişir (bir de yukarıdaki açıklama ve sayılar).
-  var SINIFLAR = [3, 4, 5, 6, 7, 8], SEVIYELER = ["A1", "A2", "B1", "B2"];
+  // Yeni sınıf açılınca bu satır ve yukarıdaki iki sınıf listesi (.k-okul, .sinif) değişir.
+  var SINIFLAR = [3, 4, 5, 6, 7, 8];
   function el(k) { return document.getElementById(k); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function bos(x) { return !x || (typeof x === "string" && !x.trim()); }
-  el("s1").innerHTML = SINIFLAR.map(function (n) { return '<a href="ders/?sinif=' + n + '" aria-label="' + n + '. sınıf dersleri">' + n + "</a>"; }).join("");
-  el("s2").innerHTML = SEVIYELER.map(function (n) { return '<a href="ingilizce-kursu/#/' + n.toLowerCase() + '" aria-label="' + n + ' İngilizce">' + n + "</a>"; }).join("");
+  // YKS’ye kalan gün; sınav geçince yalnız tarih kalır
+  var gun = Math.round((new Date(2027, 5, 19, 12) - new Date().setHours(12, 0, 0, 0)) / 864e5);
+  if (gun > 0) { el("gun").textContent = gun; el("gun").hidden = false; el("gun-yazi").textContent = "gün kaldı: YKS, 19 ve 20 Haziran 2027"; }
 
   // Hesap ve başarı tablosu
   Hesap.baslat({ sayfa: null, dugme: false });
@@ -275,7 +129,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
   });
 
   // Arkadaşına gönder: telefonda cihazın paylaşma penceresi, bilgisayarda WhatsApp ve kopyalama seçenekleri
-  var PAY_ADRES = "https://eysaneliz.com/", PAY_YAZI = "Ders Arkadaşım: 3. sınıftan 8. sınıfa okul dersleri ve A1'den B2'ye İngilizce. Ücretsiz ve reklamsız.";
+  var PAY_ADRES = "https://eysaneliz.com/", PAY_YAZI = "Ders Arkadaşım: 3. sınıftan 8. sınıfa okul dersleri, üniversite sınavı, İngilizce ve özel eğitim. Ücretsiz ve reklamsız.";
   el("pay-wa").href = "https://wa.me/?text=" + encodeURIComponent(PAY_YAZI + "\n" + PAY_ADRES);
   function paySecenek() { el("pay-ac").hidden = true; el("pay-wa").hidden = el("pay-kopya").hidden = false; el("pay-wa").focus(); }
   el("pay-ac").onclick = function () {
