@@ -1,11 +1,11 @@
-# YDT İngilizce: 5 tam deneme, 80'er soru. Kaynak: kurulum/ingilizce_tam/*.txt (hepsi özgün, kısa denemelerle ortak soru yok). Çalıştır: python -X utf8 kurulum/sinav_ydt_tam.py
+# YDT İngilizce: 10 tam deneme, 80'er soru. Kaynak: kurulum/ingilizce_tam/*.txt (1-5) ve ingilizce_tam2/*.txt (6-10) (hepsi özgün, kısa denemelerle ortak soru yok). Çalıştır: python -X utf8 kurulum/sinav_ydt_tam.py
 # sinav_ydt.py biçimine ek: L okuma parçası, & soru kökü | doğru | 4 yanlış | çözüm. Her kümeden bir denemeye bir soru düşer.
 import collections, glob, json, os, random, re, sinav_ydt as Y
 N = 5; SAYI = {"ikelime": 5, "igramer": 10, "icloze": 5, "itamam": 8, "iceviri": 12, "iparagraf": 15, "idiyalog": 5, "iyakin": 5, "iparatamam": 5, "idurum": 5, "ibutun": 5}
-KLASOR = os.path.join(Y.KOK, "kurulum", "ingilizce_tam"); CIKTI = Y.IC + "-tam-deneme.json"
-def oku():
+KLASOR = ["ingilizce_tam", "ingilizce_tam2"]; CIKTI = Y.IC + "-tam-deneme.json"
+def oku(klasor):
     K = []
-    for f in sorted(glob.glob(KLASOR + "/*.txt")):
+    for f in sorted(glob.glob(os.path.join(Y.KOK, "kurulum", klasor, "*.txt"))):
         for no, s in enumerate(open(f, encoding="utf8").read().split("\n"), 1):
             if not s: continue
             s = re.sub(r'"([^"]*)"', r"“\1”", s).replace("'", "’"); t, x = s[0], s[2:].strip(); b = [a.strip() for a in x.split(" | ")]
@@ -25,9 +25,9 @@ def kumeler(k, r):
         for b in q: assert len(b["sec"]) == 5 == len(set(b["sec"])), b
         O.append((t, q))
     return O
-def kur():
+def kur(klasor):
     den = [[] for _ in range(N)]
-    for no, k in enumerate(oku()):
+    for no, k in enumerate(oku(klasor)):
         r = random.Random(900 + no); O = kumeler(k, r); D = [[] for _ in range(N)]; tek = [q[0] for t, q in O if t in "?X"]; r.shuffle(tek)
         for s, (t, q) in enumerate((t, q) for t, q in O if t not in "?X"):
             if t in "ZL": D[s % N] += q
@@ -40,7 +40,7 @@ def kur():
         for n in range(N): assert len(D[n]) == SAYI[k["id"]], (k["id"], n, len(D[n])); den[n] += [{"k": k["id"], **q} for q in D[n]]
     return den
 if __name__ == "__main__":
-    den = kur(); json.dump(den, open(CIKTI, "w", encoding="utf8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
+    den = [d for k in KLASOR for d in kur(k)]; json.dump(den, open(CIKTI, "w", encoding="utf8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
     eski = {q["s"].split("\n")[0] for d in json.load(open(Y.IC + "-deneme.json", encoding="utf8")) for q in d} | {q["s"].split("\n")[0] for t in json.load(open(Y.IC + "-ek.json", encoding="utf8")).values() for q in t[0]} | {q["s"].split("\n")[0] for k in json.load(open(Y.IC + ".json", encoding="utf8"))["konular"] for q in k["soru"]}
     H = []; gor = set(); uz = collections.Counter(); top = collections.Counter()
     for d in den:

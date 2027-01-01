@@ -15,7 +15,7 @@
   // eşit ağırlık öğrencisi Tarih ve Coğrafya’nın yalnız birinci bölümünü çözer: aynı denemelerin baş kısmı, ayrı kayıt ön ekiyle
   var KISA = [{ id: "ayt-tar", ad: "AYT Tarih-1", on: "tarb-", dk: 12, soru: 10, not: "Eşit ağırlıkta yalnız Tarih-1 puana girer. Denemeler bu yüzden 10 soru.", yil: "2018–2026 AYT Tarih-1 sorularından bir yıla" }, { id: "ayt-cog", ad: "AYT Coğrafya-1", on: "cogb-", dk: 7, soru: 6, not: "Eşit ağırlıkta yalnız Coğrafya-1 puana girer. Denemeler bu yüzden 6 soru.", yil: "2018–2026 AYT Coğrafya-1 sorularından bir yıla" }];
   // gerçek sınav uzunluğunda YDT denemeleri: kurulum/sinav_ydt_tam.py üretir, kısa denemelerle ortak soru yok
-  var TAM = { id: "ydt-ing", ad: "YDT İngilizce Tam", on: "ingt-", dk: 120, soru: 80, n: 5, dosya: "ydt-ing-tam-deneme", yil: "YDT’deki soru türlerinin yaklaşık ağırlığına" };
+  var TAM = { id: "ydt-ing", ad: "YDT İngilizce Tam", on: "ingt-", dk: 120, soru: 80, n: 10, dosya: "ydt-ing-tam-deneme", yil: "YDT’deki soru türlerinin yaklaşık ağırlığına" };
   var TYT = ["tyt-tur", "tyt-sos", "tyt-mat", "tyt-fen"], ALAN = { say: { ad: "Sayısal", ac: "Tıp, diş hekimliği, eczacılık, mühendislik, fen", d: ["ayt-mat", "ayt-fiz", "ayt-kim", "ayt-biy"] }, ea: { ad: "Eşit ağırlık", ac: "Hukuk, psikoloji, işletme, iktisat, sınıf öğretmenliği", d: ["ayt-mat", "ayt-ede", "ayt-tar", "ayt-cog"] }, soz: { ad: "Sözel", ac: "Tarih, edebiyat, coğrafya, gazetecilik, Türkçe öğretmenliği", d: ["ayt-ede", "ayt-tar", "ayt-cog", "ayt-fel", "ayt-din"] }, dil: { ad: "Dil", ac: "İngilizce öğretmenliği, mütercim tercümanlık, filoloji", d: ["ydt-ing"] }, hepsi: { ad: "Bütün dersler", ac: "Kararsızsan hepsini gör", d: null } };
   var YDT = { 2026: "2026/YKS/TSK/ydt_ing_2026_kitapcik_Di55.pdf", 2025: "2025/YKS/TSK/yks_ydt_ing_2025_kitapcik_Si42.pdf", 2024: "2024/YKS/TSK/yks_ydt_ing_2024_kitapcik_Sp865a.pdf", 2023: "2023/YKS/TSK/yks_ydt_ing_2023_kitapcik_Sp72a.pdf", 2022: "2022/YKS/TSK/yks_2022_ydt_ingilizce.pdf", 2021: "2021/YKS/TSK/ydt_ingilizce_yks_2021.pdf", 2020: "2020/YKS/TSK/ydt_ingilizce_yks_2020.pdf", 2019: "2019/YKS/TSK/ydt_ingilizce_yks_2019_web.pdf", 2018: "2018/YKS/YDTING01072018.pdf" };
   function dersBul(id) { return DERSLER.filter(function (d) { return d.id === id; })[0]; }
@@ -130,7 +130,7 @@
 
   /* ---------- sayfalar ---------- */
   function yol(l) { return '<nav class="yol" aria-label="Neredesin"><a href="#/">Üniversite Sınavı</a>' + l.map(function (x) { return "<span>›</span>" + (x[1] ? '<a href="' + x[1] + '">' + kac(x[0]) + "</a>" : "<span>" + kac(x[0]) + "</span>"); }).join("") + "</nav>"; }
-  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=15").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
+  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=16").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
   function bekle(ad, is) { // sayfa veri gelmeden değiştiyse eski sayfa yenisinin üstüne yazmasın
     var yer = location.hash; el.innerHTML = '<p class="bekle">Yükleniyor…</p>';
     veri(ad).then(function (v) { if (location.hash === yer) is(v); }, function () { if (location.hash === yer) el.innerHTML = '<p class="bekle">Sorular yüklenemedi. İnternetini kontrol edip yeniden dene.</p><div class="dugmeler" style="justify-content:center"><button type="button" class="d" onclick="location.reload()">Yeniden dene</button></div>'; });
@@ -493,7 +493,7 @@
     if (h && (!m || m[1] !== "test" && m[1] !== "yanlis")) basla();
   }
   window.SINAV_OKUNUS = okunus; window.SINAV_ING = ingParca;
-  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=15").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
+  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=16").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
     YIL = v[0]; DERSLER.forEach(function (d, i) { d.konular = v[i + 1].konular; d.konular.forEach(function (k) { k.ders = d; KONU[k.id] = k; }); });
     var al = (/[?&]alan=([a-z]+)/.exec(location.search) || [])[1]; // ana sayfadaki alan düğmeleri: seçimi kaydet, adresi temizle
     if (al && ALAN.hasOwnProperty(al)) { kayit.alan = al; kaydet(); history.replaceState(null, "", location.pathname + location.hash); }
