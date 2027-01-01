@@ -67,7 +67,11 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
             n = [len(x) for x in sec]; uzun[kim, n[0] == max(n) and n[0] > 1.15 * sorted(n)[-2]] += 1
             k["soru"].append(dict(s=a[0], sec=sec, c=a[6]))
         else: hata(yer, "bilinmeyen satır", s[:40])
-liste = []
+liste = []; YAZ = {} # yazılı provalarının konuları: lise_yazili.txt
+for s in open(os.path.join(K, "lise_yazili.txt"), encoding="utf8").read().split("\n"):
+    if not s.strip() or s[0] == "#": continue
+    a = [x.strip() for x in s.split("|")]
+    YAZ[a[0]] = ([[n for p in x.split(",") for n in range(int(p.split("-")[0]), int(p.split("-")[-1]) + 1)] for x in a[1:5]], a[5])
 for D in dersler.values():
     EK = {}
     for k in D["konular"]:
@@ -77,6 +81,11 @@ for D in dersler.values():
     yaz = lambda ad, v: open(os.path.join(H, ad + ".json"), "w", encoding="utf8", newline="\n").write(json.dumps(v, ensure_ascii=False, separators=(",", ":")))
     yaz(D["id"], dict(ders=D["ad"], konular=[{a: k[a] for a in ("id", "anlat", "ornek", "hata", "soru")} for k in D["konular"]])); yaz(D["id"] + "-ek", EK)
     L = {a: D[a] for a in ("id", "sinif", "kisa", "ad", "not") if a in D}; L["konular"] = [dict({a: k[a] for a in ("id", "u", "ad", "sim", "ozet", "yks", "ek") if a in k}, n=len(k["soru"])) for k in D["konular"]]; liste.append(L)
+    if D["id"] not in YAZ: hata(D["id"], "lise_yazili.txt satırı yok")
+    else:
+        L["yaz"], L["yazk"] = YAZ[D["id"]]
+        for x in L["yaz"]:
+            if not x or x != sorted(set(x)) or x[0] < 1 or x[-1] > len(D["konular"]): hata(D["id"], "yazılı konu aralığı", x)
     a, b = uzun[D["id"], True], uzun[D["id"], False]
     print(D["id"], len(D["konular"]), "konu", a + b, "soru, doğru şık belirgin en uzun: %%%d" % (100 * a / max(1, a + b)))
 yaz("liste", liste)
