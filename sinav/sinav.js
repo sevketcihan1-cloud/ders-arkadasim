@@ -130,7 +130,7 @@
 
   /* ---------- sayfalar ---------- */
   function yol(l) { return '<nav class="yol" aria-label="Neredesin"><a href="#/">Üniversite Sınavı</a>' + l.map(function (x) { return "<span>›</span>" + (x[1] ? '<a href="' + x[1] + '">' + kac(x[0]) + "</a>" : "<span>" + kac(x[0]) + "</span>"); }).join("") + "</nav>"; }
-  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=14").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
+  function veri(ad) { return VERI[ad] || (VERI[ad] = fetch("icerik/" + ad + ".json?v=15").then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function (e) { delete VERI[ad]; throw e; })); }
   function bekle(ad, is) { // sayfa veri gelmeden değiştiyse eski sayfa yenisinin üstüne yazmasın
     var yer = location.hash; el.innerHTML = '<p class="bekle">Yükleniyor…</p>';
     veri(ad).then(function (v) { if (location.hash === yer) is(v); }, function () { if (location.hash === yer) el.innerHTML = '<p class="bekle">Sorular yüklenemedi. İnternetini kontrol edip yeniden dene.</p><div class="dugmeler" style="justify-content:center"><button type="button" class="d" onclick="location.reload()">Yeniden dene</button></div>'; });
@@ -493,7 +493,7 @@
     if (h && (!m || m[1] !== "test" && m[1] !== "yanlis")) basla();
   }
   window.SINAV_OKUNUS = okunus; window.SINAV_ING = ingParca;
-  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=14").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
+  Promise.all(["sinavlar"].concat(DERSLER.map(function (d) { return d.id; })).map(function (a) { return fetch("icerik/" + a + ".json?v=15").then(function (r) { if (!r.ok) throw r; return r.json(); }); })).then(function (v) {
     YIL = v[0]; DERSLER.forEach(function (d, i) { d.konular = v[i + 1].konular; d.konular.forEach(function (k) { k.ders = d; KONU[k.id] = k; }); });
     var al = (/[?&]alan=([a-z]+)/.exec(location.search) || [])[1]; // ana sayfadaki alan düğmeleri: seçimi kaydet, adresi temizle
     if (al && ALAN.hasOwnProperty(al)) { kayit.alan = al; kaydet(); history.replaceState(null, "", location.pathname + location.hash); }
