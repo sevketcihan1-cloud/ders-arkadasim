@@ -1,0 +1,227 @@
+# 01
+S Belediye, selden etkilenebilecek evleri belirlemek istiyor. Kullanılacak üç veri katmanını yaz ve tampon bölge ile çakıştırma analizlerinin burada nasıl kullanılacağını açıkla.
+C Üç katman; örneğin dere yatakları, binalar, yükselti ya da eğim | 3
+C Tampon bölge: dere çevresinde belirli uzaklıkta (örneğin 100 m) bir kuşak çizilir. | 3
+C Çakıştırma: bu kuşak bina ve yükselti katmanlarıyla üst üste konur; kuşağın içinde ve alçakta kalan evler belirlenir. | 4
+S Web tabanlı CBS’nin masaüstü CBS’ye göre üç üstünlüğünü yaz. Bir öğrencinin konumunu çevrim içi haritada paylaşmasının sakıncasını açıkla.
+C Birinci üstünlük; örneğin kurulum gerektirmeden tarayıcıda çalışması | 2
+C İkinci üstünlük; örneğin verinin güncel tutulması | 2
+C Üçüncü üstünlük; örneğin çok kişinin aynı anda veri girip paylaşabilmesi | 2
+C Kişisel konum kötü niyetli kişilerce izlenebilir; kişinin evi, okulu ve alışkanlıkları ortaya çıkar. | 4
+S Mahallenizdeki trafik sıkışıklığını coğrafi sorgulama adımlarıyla araştırmak için dört adımlı bir plan yaz.
+C Soru sorma; örneğin “Sıkışıklık hangi kavşakta ve saatte artıyor?” | 2
+C Veri toplama; örneğin belirli saatlerde araç saymak | 3
+C Veriyi düzenleyip çözümleme; örneğin yoğunluk haritası ya da tablo hazırlamak | 3
+C Sonuç ve öneri; örneğin yaya yolu ya da ışık süresi için öneri sunmak | 2
+S Aynı nüfus verisiyle hazırlanan iki haritadan biri çok, öteki az sayıda renk sınıfı kullanıyor. Okur neden farklı izlenim edinebilir? Haritaya güvenmeden önce denetleyeceğin üç noktayı yaz.
+C Sınıf aralıkları değişince aynı il farklı renkte görünür; farklar büyük ya da küçük sanılır. | 4
+C Birinci nokta; örneğin verinin kaynağı | 2
+C İkinci nokta; örneğin verinin tarihi | 2
+C Üçüncü nokta; örneğin ölçek ya da lejanttaki sınıf aralıkları | 2
+# 02
+S Karasuları, kıta sahanlığı ve münhasır ekonomik bölgeyi, kıyı devletine sağladığı haklar bakımından karşılaştır.
+C Karasuları: kıyı devletinin egemenliği altındadır, en çok 12 deniz milidir. | 4
+C Kıta sahanlığı: karanın deniz altındaki doğal uzantısıdır; deniz tabanı ve altındaki kaynaklar üzerinde hak verir. | 3
+C Münhasır ekonomik bölge: en çok 200 mile kadar uzanır; sudaki ve tabandaki canlı, cansız kaynaklar üzerinde hak verir. | 3
+S Sınıraşan su ile sınır oluşturan suyu ayırt et. Türkiye’den doğup başka ülkeye geçen iki akarsuyu, dışarıdan gelen bir akarsuyu yaz. Paylaşım sorunlarını azaltacak bir yol öner.
+C Sınıraşan su birden çok ülkeden geçer; sınır oluşturan su iki ülke arasında sınır çizer. | 3
+C Fırat, Dicle, Kura, Aras, Çoruh’tan ikisi | 3
+C Meriç ya da Asi | 2
+C Uygun bir yol; örneğin havza ülkelerinin ortak veri toplayıp anlaşma yapması | 2
+S “Dünyanın çoğu suyla kaplıyken su kıtlığından söz edilmesi çelişkidir.” görüşünü sayılarla değerlendir.
+C Görüş yanlıştır. | 2
+C Suyun yaklaşık %97,5’i tuzludur, doğrudan içme ve sulamada kullanılamaz. | 3
+C Tatlı su yaklaşık %2,5’tir ve çoğu buzullarda ya da yer altındadır. | 3
+C Kolay ulaşılan göl ve akarsu suyu çok azdır, dünyaya da eşit dağılmamıştır. | 2
+S Mavi Vatan kavramını açıkla. Türkiye için çevre denizlerin önemini üç maddeyle yaz. 12 deniz milinin kaç kilometre olduğunu hesapla. (1 deniz mili = 1852 m)
+C Türkiye’nin Karadeniz, Ege ve Akdeniz’deki deniz yetki alanlarını ve bu alanlardaki hak ve çıkarlarını anlatır. | 3
+C Birinci önem; örneğin balıkçılık; ikinci önem; örneğin deniz taşımacılığı | 2
+C Üçüncü önem; örneğin doğal gaz gibi enerji kaynakları ya da turizm | 2
+C 12 · 1852 = 22 224 m ≈ 22,2 km | 3
+V 12*1852==22224
+# 03
+S Köy, kasaba, kent ve metropol kademelenmesinde yukarı çıktıkça yerleşme sayısı ve sunulan hizmetler nasıl değişir? Nedenini eşik nüfusla açıkla.
+C Yukarı çıktıkça yerleşme sayısı azalır. | 2
+C Hizmetler çeşitlenir ve uzmanlaşır. | 3
+C Eşik nüfus, bir hizmetin sürebilmesi için gereken en az müşteri sayısıdır. | 2
+C Uzmanlaşmış hizmetler çok müşteri ister; yalnız az sayıdaki büyük merkezde bulunabilir. | 3
+S Bir ekmek fırını ile üniversite hastanesinin etki alanlarını karşılaştır. İki kent arasına hızlı tren yapılması büyük kentin etki alanını nasıl değiştirebilir?
+C Fırının etki alanı dardır; ekmek her gün ve yakından alınır. | 3
+C Üniversite hastanesinin etki alanı geniştir; seyrek gereken uzman hizmet için uzaktan gelinir. | 3
+C Ulaşım kolaylaşınca daha uzaktaki insanlar büyük kentin hizmetlerine gelebilir, etki alanı genişler. | 4
+S Merkezî iş alanında apartman dairelerinin iş yerine dönüşmesinin nedenini arazi değeriyle açıkla. Uydu kent nedir? Uydu kentte yaşayanların karşılaşabileceği bir sorunu yaz.
+C Merkez herkesin kolay ulaştığı yerdir; arazi ve kira değeri yüksektir. | 3
+C Yüksek kirayı konuttan çok ticaret ve hizmet kuruluşları karşılayabilir. | 3
+C Uydu kent, iş ve hizmet bakımından yakındaki büyük kente bağlı yerleşmedir. | 2
+C Bir sorun; örneğin işe gidip gelirken uzun süren yolculuk | 2
+S Rotterdam, Mekke, Oxford, Ankara ve Kocaeli kentlerini öne çıkan işlevleriyle eşleştir. Bir kentin birden çok işlevi olabileceğini İstanbul üzerinden göster.
+C Rotterdam: liman; Mekke: dinî | 3
+C Oxford: eğitim; Ankara: yönetim | 2
+C Kocaeli: sanayi | 2
+C İstanbul; örneğin ticaret, finans, turizm, sanayi ve kültür işlevlerini birlikte yürütür (en az iki işlev yazılır). | 3
+# 04
+S Gıda güvencesi ile gıda güvenliğini örnek vererek ayırt et. Gıda güvencesini zayıflatan iki etken yaz.
+C Gıda güvencesi, herkesin yeterli ve sağlıklı gıdaya her zaman ulaşabilmesidir; örneğin yoksul ailenin yeterli yiyecek alabilmesi | 4
+C Gıda güvenliği, gıdanın zararsız ve temiz olmasıdır; örneğin sütün bozulmadan, mikropsuz satılması | 4
+C İki etken; örneğin kuraklık ve savaş | 2
+S Hollanda’da sera tarımı ile Kanada’da geniş tarlalardaki buğday tarımını yöntem, arazi ve verim bakımından karşılaştır. Nöbetleşe ekimin toprağa yararını yaz.
+C Hollanda’da tarım intansiftir: küçük arazide çok sermaye ve teknolojiyle birim alandan yüksek verim alınır. | 4
+C Kanada’da tarım ekstansiftir: çok geniş arazide makineyle üretim yapılır, birim alandan verim daha düşüktür. | 4
+C Nöbetleşe ekim; örneğin toprağın besin maddelerini dengeler, verimini korur. | 2
+S Bir köyde araziler miras yoluyla çok küçük parçalara bölünmüştür. Bunun üretime iki zararını ve uygun iki çözümü yaz.
+C Birinci zarar; örneğin makine kullanımının güçleşmesi | 2
+C İkinci zarar; örneğin sınırlarda toprak kaybı, sulama ve yakıt giderinin artması | 2
+C Birinci çözüm; arazi toplulaştırması yapmak | 3
+C İkinci çözüm; örneğin kooperatif kurmak, ortak makine kullanmak ya da arazinin bölünmesini sınırlamak | 3
+S Üretilen gıdanın yaklaşık üçte biri kaybolur ya da israf edilir. 90 ton domates üretilen bir ovada bu oran geçerliyse kayıp kaç tondur? Tarladan sofraya üç aşamada birer önlem öner.
+C 90 ÷ 3 = 30 ton | 3
+C Tarla ya da hasat; örneğin ürünü uygun zamanda ve dikkatle toplamak | 2
+C Taşıma ya da depolama; örneğin soğuk zincir ve sağlam kasa kullanmak | 3
+C Evde; örneğin gereği kadar almak, artanı değerlendirmek | 2
+V 90/3==30
+# 05
+S Kritik maden kavramını açıkla. Lityum ve kobaltın önemini bir kullanım alanıyla belirt. Kobaltın az sayıda ülkeden sağlanmasının doğurduğu riski yaz.
+C Kritik maden, ekonomik önemi yüksek ve sağlanmasında risk bulunan madendir. | 3
+C Lityum ve kobalt; örneğin elektrikli araç ve telefon pillerinde kullanılır. | 3
+C Üretici ülkedeki savaş, siyasi karışıklık ya da satış kısıtlaması arzı keser, fiyatı yükseltir, üretimi aksatır. | 4
+S Tenörü %2 olan 5000 ton bakır cevherinden kuramsal olarak kaç ton bakır elde edilir? Bir maden yatağının işletilip işletilmeyeceğini etkileyen tenör dışındaki üç etkeni yaz.
+C 5000 · {2/100} = 100 ton | 4
+C Birinci etken; örneğin rezerv miktarı | 2
+C İkinci etken; örneğin ulaşım olanakları | 2
+C Üçüncü etken; örneğin enerji, teknoloji ya da maden fiyatı | 2
+V 5000*2/100==100
+S Türkiye’nin bor rezervinde dünyada ilk sırada olması tek başına yeterli midir? Ham bor yerine işlenmiş ürün satmanın iki yararını ve borun kullanıldığı bir alanı yaz.
+C Yeterli değildir; kazanç, madenin işlenmesine, teknolojiye ve pazara da bağlıdır. | 3
+C Birinci yarar; örneğin katma değerin ve gelirin artması | 3
+C İkinci yarar; örneğin yeni iş ve teknoloji olanağı doğması | 2
+C Bir alan; örneğin cam, seramik, temizlik ürünleri ya da gübre | 2
+S Açık maden ocağının çevreye üç zararını ve işletme kapandıktan sonra yapılması gerekeni yaz. “Şehir madenciliği”ni açıkla.
+C Birinci ve ikinci zarar; örneğin orman kaybı, su kirliliği | 3
+C Üçüncü zarar; örneğin toz ve gürültü ya da yer şeklinin bozulması | 2
+C Alan düzeltilip toprakla örtülmeli, yeniden ağaçlandırılmalıdır. | 2
+C Şehir madenciliği, eski telefon, bilgisayar gibi atıklardaki metallerin geri kazanılmasıdır. | 3
+# 06
+S Aşağıdaki kaynakları yenilenebilir ve yenilenemeyen diye ayır: uranyum, jeotermal, linyit, rüzgâr, doğal gaz, biyokütle. Nükleer enerjinin bir üstünlüğünü ve bir sakıncasını yaz.
+C Yenilenebilir: jeotermal, rüzgâr, biyokütle | 3
+C Yenilenemeyen: uranyum, linyit, doğal gaz | 3
+C Üstünlük; örneğin elektrik üretirken karbon dioksit salmaması ya da az yakıtla çok enerji vermesi | 2
+C Sakınca; örneğin radyoaktif atık ya da kaza riski | 2
+S Türkiye’de güneş, rüzgâr, jeotermal ve hidroelektrik için öne çıkan birer yer yaz. Hidroelektrik üretimi için uygun iki doğal koşulu belirt.
+C Güneş; örneğin Konya-Karapınar; rüzgâr; örneğin Balıkesir, İzmir ya da Çanakkale | 3
+C Jeotermal; örneğin Denizli ya da Aydın; hidroelektrik; örneğin Atatürk Barajı, Keban ya da Yusufeli | 3
+C Birinci koşul; örneğin akarsuyun bol ve düzenli su taşıması | 2
+C İkinci koşul; örneğin yatak eğiminin fazla, vadinin dar olması | 2
+S Türkiye’nin enerji yollarındaki konumunun önemini iki boru hattı örneğiyle açıkla. Enerji güvenliğini artıracak iki öneri yaz.
+C Türkiye, enerji üreten Orta Doğu, Hazar çevresi ve Rusya ile tüketici Avrupa arasındadır. | 3
+C İki hat; örneğin Bakü-Tiflis-Ceyhan ve TANAP | 3
+C Birinci öneri; örneğin yerli ve yenilenebilir üretimi artırmak | 2
+C İkinci öneri; örneğin kaynak ülkeleri çeşitlendirmek ya da enerji verimliliği sağlamak | 2
+S “Yenilenebilir enerjinin çevreye hiçbir zararı yoktur.” görüşünü hidroelektrik, rüzgâr ve güneş örnekleriyle değerlendir.
+C Görüş yanlıştır; zararı fosil yakıtlardan genellikle az olsa da etkisi vardır. | 4
+C Hidroelektrik; örneğin baraj vadiyi, tarım alanını ya da yerleşmeyi su altında bırakır. | 2
+C Rüzgâr; örneğin kuş göç yollarını etkileyebilir, gürültü yapabilir. | 2
+C Güneş; örneğin geniş alan kaplar, tarım arazisine kurulursa üretimi azaltır. | 2
+# 07
+S Şeker, demir-çelik ve ekmek üretiminin kuruluş yerini en çok etkileyen etkeni nedeniyle yaz.
+C Şeker ham maddeye yakın kurulur; şeker pancarı ağırdır ve çabuk bozulur. | 4
+C Demir-çelik enerji kaynağına, ham maddeye ya da limana yakın kurulur (gerekçesiyle biri yeterlidir); çok kömür ve ağır cevher taşınır. | 3
+C Ekmek pazara yakın kurulur; taze tüketilir. | 3
+S Karabük’te demir cevheri bulunmadığı hâlde demir-çelik fabrikası kurulmasını açıkla. Ereğli ve İskenderun’un kıyıda olmasının yararını yaz.
+C Karabük Zonguldak taş kömürü havzasına yakındır. | 4
+C Demir cevheri Divriği’den demiryoluyla getirilmiştir. | 3
+C Kıyı kentlerinde ham madde ve ürün deniz yoluyla ucuza taşınır. | 3
+S Marmara Bölgesi’nde sanayinin toplanmasının iki nedenini, iki olumsuz sonucunu yaz. Sanayiyi yurda dengeli dağıtmak için bir öneride bulun.
+C Birinci neden; örneğin kara, deniz ve demir yolu ulaşımının gelişmiş olması | 2
+C İkinci neden; örneğin kalabalık nüfusun iş gücü ve pazar sağlaması | 2
+C Birinci sonuç; örneğin yoğun göç ve çarpık kentleşme | 2
+C İkinci sonuç; örneğin hava ve su kirliliği ya da depremde ülke ekonomisinin büyük risk altında olması | 2
+C Öneri; örneğin az gelişmiş illerde vergi indirimi ve organize sanayi bölgesi kurmak | 2
+S Organize sanayi bölgesi ile teknoparkı karşılaştır. 200 liralık ham maddeden 950 liraya satılan bir ürün yapılıyorsa katma değeri hesapla ve yüksek teknolojinin katma değere etkisini yaz. (Başka giderleri önemseme.)
+C Organize sanayi bölgesi, fabrikaların altyapıyı ortak kullandığı planlı üretim alanıdır. | 3
+C Teknopark, AR-GE ve yazılım gibi bilgiye dayalı üretim yapan şirketlerin alanıdır. | 3
+C 950 − 200 = 750 lira | 2
+C Yüksek teknoloji, aynı ham maddeden daha değerli ürün elde ettirerek katma değeri artırır. | 2
+V 950-200==750
+# 08
+S Gezegen sınırları yaklaşımını açıkla. Dokuz sınırdan dördünü yaz ve iyileşme görülen sınırı nedeniyle belirt.
+C İnsanlığın Dünya’da güvenle yaşayabilmesi için aşılmaması gereken çevresel sınırları tanımlar. | 3
+C Birinci ve ikinci sınır; örneğin iklim değişikliği, biyosfer bütünlüğü | 2
+C Üçüncü ve dördüncü sınır; örneğin tatlı su, arazi kullanımı | 2
+C Ozon tabakası iyileşmektedir; Montreal Protokolü ile ona zarar veren maddeler sınırlanmıştır. | 3
+S İklim değişikliğine karşı “azaltım” ile “uyum”u karşılaştır. Her birine iki örnek ver.
+C Azaltım, sera gazı salımını düşürmektir. | 3
+C Azaltım örnekleri; örneğin yenilenebilir enerji, toplu taşıma | 2
+C Uyum, ortaya çıkan etkilere hazırlanmaktır. | 3
+C Uyum örnekleri; örneğin kuraklığa dayanıklı ürün, erken uyarı sistemi | 2
+S Azot ve fosfor döngüsünün aşırı bozulması bir gölü nasıl etkiler? Olayı tarımla ilişkilendir ve bir önlem yaz.
+C Aşırı gübre yağmur sularıyla göle taşınır. | 2
+C Algler hızla çoğalır, yüzeyi kaplar. | 3
+C Ölen algler ayrışırken sudaki oksijen azalır, balıklar ölür. | 3
+C Önlem; örneğin toprak tahliline göre gerektiği kadar gübre kullanmak | 2
+S Küresel ısınmanın Türkiye’de görülebilecek üç etkisini yaz. Paris Anlaşması’nın sıcaklık hedefini ve Türkiye’nin net sıfır için belirlediği yılı belirt.
+C Birinci ve ikinci etki; örneğin kuraklık, orman yangınlarının artması | 3
+C Üçüncü etki; örneğin aşırı yağış ve sel ya da tarımda verim düşmesi | 2
+C Artış, sanayi öncesine göre 2 °C’nin epey altında, olabilirse 1,5 °C’de tutulmak istenir. | 3
+C Türkiye’nin net sıfır hedefi 2053’tür. | 2
+# 09
+S Yıllık kullanılabilir suyu 112 milyar m³, nüfusu 86 milyon olan ülkede kişi başına düşen suyu yaklaşık bul. Falkenmark ölçütüne göre ülkenin durumunu yaz. Nüfus 100 milyon olursa ne değişir?
+C 112 000 000 000 ÷ 86 000 000 ≈ 1302 m³ | 4
+C 1000 ile 1700 m³ arasında olduğundan su stresi vardır. | 3
+C 100 milyonda 1120 m³ düşer; kişi başına su azalır, su kıtlığı sınırına (1000 m³) yaklaşılır. | 3
+V abs(112e9/86e6-1302)<1 and 112e9/100e6==1120
+S Türkiye’de suyun en çok hangi alanda kullanıldığını yaz. Bu alanda tasarruf sağlayacak üç uygulamayı açıkla.
+C En çok tarımda (yaklaşık dörtte üçü) kullanılır. | 3
+C Birinci uygulama; örneğin damla sulama, suyu kök bölgesine vererek kaybı azaltır. | 3
+C İkinci uygulama; örneğin suyu kapalı boruyla taşımak buharlaşma ve sızmayı azaltır. | 2
+C Üçüncü uygulama; örneğin az su isteyen ürün ekmek ya da gece sulamak | 2
+S Konya Ovası’nda obruk oluşumunu aşırı yer altı suyu çekimiyle ilişkilendir. Göllerin küçülmesinin iki sonucunu yaz.
+C Yer altında suda çözünen (karstik) kayaçlar ve boşluklar vardır. | 3
+C Su düzeyi düşünce boşluğun tavanı desteksiz kalır, çöker ve obruk oluşur. | 3
+C Birinci sonuç; örneğin kuşların ve öteki canlıların yaşam alanının yok olması | 2
+C İkinci sonuç; örneğin tarım ve balıkçılık gelirinin azalması ya da tuzlu toz fırtınaları | 2
+S Bir pamuklu tişört için yaklaşık 2700 L su gerekir. Günde 2 L su içen bir kişinin kaç günlük içme suyuna eşit olduğunu bul. Sanal suyu açıkla ve tüketici olarak su ayak izini azaltacak iki davranış yaz.
+C 2700 ÷ 2 = 1350 gün | 3
+C Sanal su, bir ürünün üretiminde kullanılan ve ürünün ticaretiyle başka yere taşınmış sayılan sudur. | 3
+C Birinci davranış; örneğin gereksiz giysi almamak | 2
+C İkinci davranış; örneğin gıda israfını azaltmak | 2
+V 2700/2==1350
+# 10
+S Kültürel hinterlandı tanımla. Türkiye’nin kültürel hinterlandındaki iki bölgeyi ve her birinden birer ülke yaz. Bu alanın sınırı neden kesin bir çizgi değildir?
+C Bir ülkenin dil, tarih, inanç ve geleneklerle etkili olduğu, siyasi sınırlarını aşan alandır. | 3
+C Birinci bölge ve ülke; örneğin Balkanlar, Bosna-Hersek | 2
+C İkinci bölge ve ülke; örneğin Orta Asya, Kazakistan | 2
+C Kültürler birbirini etkiler, etki uzaklaştıkça azalarak geçiş kuşağı oluşturur. | 3
+S TİKA, Yunus Emre Enstitüsü ve Türk Devletleri Teşkilatı’nın görevlerini karşılaştır.
+C TİKA: başka ülkelerde kalkınma yardımı, okul, hastane, onarım projeleri yürütür. | 4
+C Yunus Emre Enstitüsü: yurt dışında Türkçe öğretir, Türk kültürünü tanıtır. | 3
+C Türk Devletleri Teşkilatı: Türk devletleri arasında siyasi, ekonomik ve kültürel iş birliğini geliştirir. | 3
+S Türk kültürünün geniş bir alana yayılmasında etkili olan üç etkeni yaz. Balkanlarda bu etkiyi gösteren bir mimari eser belirt.
+C Birinci etken; örneğin göçler | 3
+C İkinci etken; örneğin kurulan devletler ve fetihler | 2
+C Üçüncü etken; örneğin ticaret yolları ya da tasavvuf ve vakıflar | 2
+C Bir eser; örneğin Mostar Köprüsü | 3
+S Yumuşak güç nedir? Dizi filmler, mutfak ve burslar yoluyla bir ülkenin elde edebileceği üç yararı yaz.
+C Bir ülkenin zor kullanmadan; kültürü, değerleri ve çekiciliğiyle başkalarını etkilemesidir. | 4
+C Birinci yarar; örneğin turist sayısının artması | 2
+C İkinci yarar; örneğin dilinin öğrenilmesi ve kültürünün tanınması | 2
+C Üçüncü yarar; örneğin ticaretin ve siyasi dostluğun gelişmesi | 2
+# 11
+S Hollanda, yüzölçümü küçük olduğu hâlde büyük tarım dış satımcılarındandır. Bunu sağlayan üç etkeni yaz ve polderin ne olduğunu açıkla.
+C Birinci etken; örneğin sera ve ileri tarım teknolojisi | 3
+C İkinci etken; örneğin nitelikli iş gücü ve araştırma | 2
+C Üçüncü etken; örneğin Rotterdam gibi gelişmiş limanlar ve Avrupa pazarına yakınlık | 2
+C Polder, setlerle çevrilip suyu boşaltılarak denizden kazanılan arazidir. | 3
+S Kongo Demokratik Cumhuriyeti zengin madenlerine karşın yoksuldur; Japonya ise ham maddesi az olduğu hâlde zengindir. Farkı açıkla.
+C Gelişmişliği yalnız doğal kaynak belirlemez. | 2
+C Kongo’da madenler çoğunlukla ham satılır; iç çatışma, zayıf kurum ve eğitim eksikliği halkın kazanç sağlamasını engeller. | 4
+C Japonya nitelikli iş gücü ve teknolojiyle ithal ham maddeyi katma değeri yüksek ürüne dönüştürür. | 4
+S Norveç ile Suudi Arabistan’ı petrol gelirini kullanma ve enerji bakımından karşılaştır. Tek ürüne dayalı ekonominin riskini yaz.
+C Norveç petrol gelirinin önemli bölümünü gelecek kuşaklar için fonda biriktirir. | 3
+C Norveç elektriğinin çoğunu hidroelektrikten sağlar. | 2
+C Suudi Arabistan’ın geliri büyük ölçüde petrole dayanır; ekonomisini çeşitlendirmeye çalışır. | 3
+C Ürünün fiyatı düşünce ya da kaynak azalınca bütün ekonomi sarsılır. | 2
+S Avustralya, Şili, Brezilya, Güney Kore ve İzlanda’nın öne çıkan birer ekonomik ürününü ya da kaynağını yaz. Bir ülkeyi tanıtırken inceleyeceğin üç başlığı belirt.
+C Avustralya; örneğin demir ya da kömür; Şili: bakır | 2
+C Brezilya; örneğin kahve ya da soya; Güney Kore; örneğin yarı iletken ya da gemi | 3
+C İzlanda; örneğin jeotermal enerji ya da balıkçılık | 2
+C Üç başlık; örneğin konum, nüfus ve ekonomi | 3

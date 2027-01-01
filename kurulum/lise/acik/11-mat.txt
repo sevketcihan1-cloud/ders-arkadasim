@@ -1,0 +1,304 @@
+# 01
+S Bir serpme diyagramındaki 40 noktanın 32’si sağ üst ve sol alt bölgelerde, öteki noktalar diğer iki bölgededir. Bölge sayım oranını bul (sağ üst ve sol alttakilerin sayısından ötekiler çıkarılır, toplam nokta sayısına bölünür) ve ilişkinin yönünü yorumla.
+C Öteki bölgelerdeki nokta sayısı 40 − 32 = 8’dir. | 2
+C Oran {32 − 8/40} biçiminde yazılır. | 3
+C Oran 0,6 bulunur. | 2
+C Oran pozitif olduğundan ilişki pozitiftir; biri artarken öteki de genellikle artar. | 3
+V (32-8)/40==0.6
+S İki araştırmada korelasyon katsayıları r₁ = −0,88 ve r₂ = 0,45 bulunmuştur. Hangi ilişkinin daha güçlü olduğunu ve iki ilişkinin yönünü gerekçesiyle açıkla.
+C İlişkinin gücü r’nin mutlak değerine bakılarak karşılaştırılır. | 3
+C 0,88 > 0,45 olduğundan birinci ilişki daha güçlüdür. | 3
+C Birinci ilişki negatiftir; biri artarken öteki azalır. | 2
+C İkinci ilişki pozitiftir; ikisi birlikte artar. | 2
+V abs(-0.88)>abs(0.45)
+S Bir kentte dondurma satışı ile güneş yanığı sayısı arasında r = 0,9 bulunuyor. Ege, “Dondurma yemek güneş yanığına neden olur.” diyor. Ege’nin yorumunu değerlendir ve birlikte artışı açıklayabilecek bir etken yaz.
+C Yorum yanlıştır. | 2
+C Güçlü korelasyon, neden-sonuç ilişkisini kanıtlamaz. | 4
+C Uygun bir ortak etken; örneğin sıcak ve güneşli hava iki sayıyı da artırır. | 4
+S Bir veri kümesinin noktaları (1, 9), (2, 7), (3, 5), (4, 3)’tür. Noktaların bir doğru üzerinde olduğunu göster, doğrunun denklemini yaz ve korelasyon katsayısını bul.
+C x her 1 arttığında y 2 azalır; değişim sabit olduğu için noktalar doğrusaldır. | 3
+C Doğrunun denklemi y = −2x + 11’dir. | 4
+C Bütün noktalar azalan bir doğru üzerinde olduğundan r = −1’dir. | 3
+V all(-2*x+11==y for x,y in [(1,9),(2,7),(3,5),(4,3)])
+# 02
+S Tabanları 10 cm ve 22 cm, yan kenarları 10 cm olan ikizkenar yamuğun yüksekliğini, orta tabanını ve alanını bul.
+C Alt tabanda her iki yanda taşan uzunluk {22 − 10/2} = 6 cm’dir. | 2
+C Yükseklik √(10² − 6²) = 8 cm | 3
+C Orta taban {10 + 22/2} = 16 cm | 2
+C Alan 16 · 8 = 128 cm² | 3
+V sqrt(100-36)==8 and (10+22)/2*8==128
+S Dışbükey bir dörtgenin köşegenleri 12 cm ve 10 cm, köşegenler arasındaki açı 30°’dir. Alanını bul. Açı 90° olsaydı alan kaç katına çıkardı?
+C Alan {1/2} · e · f · sin θ bağıntısıyla bulunur. | 2
+C Alan {1/2} · 12 · 10 · {1/2} = 30 cm² | 3
+C Açı 90° olursa alan {1/2} · 12 · 10 · 1 = 60 cm² | 3
+C Alan 2 katına çıkar. | 2
+V abs(0.5*12*10*sin(pi/6)-30)<1e-9
+S Köşegenleri dik kesişen ABCD dörtgeninde AB = 7 cm, BC = 4 cm ve CD = 1 cm’dir. AD uzunluğunu bul.
+C Köşegenler dik olduğundan karşılıklı kenarların kareleri toplamı eşittir: AB² + CD² = BC² + AD² | 4
+C 49 + 1 = 16 + AD² | 3
+C AD² = 34, AD = √34 cm | 3
+V 49+1-16==34
+S ABCD yamuğunda AB // CD’dir. A açısı D açısının 2 katı, B açısı 70°’dir. A, C ve D açılarını bul.
+C AD yan kenarına komşu açılar bütünlerdir: A + D = 180° | 3
+C 2D + D = 180°, D = 60° | 2
+C A = 120° | 2
+C B + C = 180° olduğundan C = 110° | 3
+V 120+60+70+110==360
+# 03
+S Köşegenleri 10 cm ve 24 cm olan eşkenar dörtgenin çevresini, alanını ve bir kenarına ait yüksekliğini bul.
+C Köşegenler birbirini dik ortalar; yarı uzunluklar 5 cm ve 12 cm, kenar √(25 + 144) = 13 cm | 3
+C Çevre 4 · 13 = 52 cm | 2
+C Alan {10 · 24/2} = 120 cm² | 2
+C 13 · h = 120, h = {120/13} cm | 3
+V sqrt(25+144)==13 and 10*24/2==120
+S Komşu kenarları 6 cm ve 10 cm, aralarındaki açı 60° olan paralelkenarın alanını ve kısa köşegenini bul.
+C Alan 6 · 10 · sin 60° = 30√3 cm² | 4
+C Kısa köşegen 60°’lik açının karşısındadır: d² = 6² + 10² − 2 · 6 · 10 · cos 60° | 3
+C d² = 76, d = 2√19 cm | 3
+V abs(6*10*sin(pi/3)-30*sqrt(3))<1e-9 and abs(36+100-120*cos(pi/3)-76)<1e-9
+S Alanı 80 cm² olan ABCD paralelkenarının içinde bir P noktası alınıyor. PAB üçgeninin alanı 14 cm² olduğuna göre PCD üçgeninin alanını bul ve kullandığın özelliği kanıtla.
+C P’den AB ve CD’ye inen yüksekliklerin toplamı paralelkenarın yüksekliği h’dir. | 3
+C İki üçgenin alanları toplamı {1/2} · AB · h, yani paralelkenarın alanının yarısıdır. | 4
+C 14 + A(PCD) = 40, A(PCD) = 26 cm² | 3
+V 80/2-14==26
+S Kenarları 5 cm ve 7 cm olan bir paralelkenarın köşegenlerinden biri 8 cm’dir. Öteki köşegeni bul ve bu paralelkenarın dikdörtgen olup olmadığını açıkla.
+C Paralelkenar yasası yazılır: e² + f² = 2(a² + b²) | 3
+C 64 + f² = 2(25 + 49) = 148 | 2
+C f² = 84, f = 2√21 cm | 3
+C Köşegenler eşit olmadığından dikdörtgen değildir. | 2
+V 2*(25+49)-64==84
+# 04
+S Kenarları 9 cm ve 12 cm olan dikdörtgenin köşegen uzunluğunu ve köşegenlerin kesişim noktasının bir köşeye uzaklığını bul. Dayandığın özelliği yaz.
+C Köşegen √(81 + 144) = 15 cm | 4
+C Dikdörtgenin köşegenleri eşittir ve birbirini ortalar. | 3
+C Uzaklık {15/2} = 7,5 cm | 3
+V sqrt(81+144)==15
+S ABCD karesinin dışına, AB kenarı üzerine ABE eşkenar üçgeni çiziliyor. DAE ve AED açılarını bul.
+C DAE açısı 90° + 60° = 150°’dir. | 4
+C AD = AB = AE olduğundan ADE üçgeni ikizkenardır. | 3
+C AED açısı {180° − 150°/2} = 15° | 3
+V (180-150)/2==15
+S Bir dikdörtgenin içindeki P noktası için PA = 7 cm, PB = 9 cm, PC = 6 cm’dir. Köşeler sırayla A, B, C, D olduğuna göre PD uzunluğunu bul.
+C Karşılıklı köşelere uzaklıkların kareleri toplamı eşittir: PA² + PC² = PB² + PD² | 4
+C 49 + 36 = 81 + PD² | 3
+C PD² = 4, PD = 2 cm | 3
+V 49+36-81==4
+S AB = AD = 13 cm ve CB = CD = 15 cm olan dışbükey ABCD deltoidinde BD köşegeni 24 cm’dir. AC uzunluğunu ve deltoidin alanını bul.
+C AC, BD’yi dik ortalar; yarısı 12 cm’dir. | 2
+C A köşesinden BD’ye uzaklık √(169 − 144) = 5 cm | 2
+C C köşesinden BD’ye uzaklık √(225 − 144) = 9 cm | 2
+C AC = 5 + 9 = 14 cm | 2
+C Alan {14 · 24/2} = 168 cm² | 2
+V sqrt(169-144)+sqrt(225-144)==14 and 14*24/2==168
+# 05
+S Bir düzgün çokgenin bir iç açısı 156°’dir. Kenar sayısını ve toplam köşegen sayısını bul.
+C Bir dış açı 180° − 156° = 24° | 3
+C Kenar sayısı 360 ÷ 24 = 15 | 3
+C Köşegen sayısı {15 · 12/2} = 90 | 4
+V 360/24==15 and 15*12/2==90
+S Dışbükey n kenarlı çokgenin iç açıları toplamının (n − 2) · 180° olduğunu gerekçesiyle göster. Bu toplamı 1260° olan çokgenin kenar sayısını bul.
+C Bir köşeden çizilen köşegenler çokgeni n − 2 üçgene ayırır. | 4
+C Her üçgenin iç açıları toplamı 180° olduğundan toplam (n − 2) · 180° olur. | 3
+C (n − 2) · 180 = 1260, n = 9 | 3
+V (9-2)*180==1260
+S Bir kenarı 6 cm olan düzgün altıgenin alanını, kısa köşegenini ve uzun köşegenini bul.
+C Altıgen, kenarı 6 cm olan altı eşkenar üçgenden oluşur. | 2
+C Alan 6 · {36√3/4} = 54√3 cm² | 4
+C Kısa köşegen 6√3 cm | 2
+C Uzun köşegen 2 · 6 = 12 cm | 2
+V abs(6*36*sqrt(3)/4-54*sqrt(3))<1e-9
+S Selin bir zemini yalnız eş düzgün beşgen karolarla, boşluk bırakmadan ve karoları üst üste bindirmeden kaplamak istiyor. Bunun mümkün olup olmadığını hesapla açıkla. Bu işe uygun bir düzgün çokgen öner.
+C Düzgün beşgenin bir iç açısı 180° − {360°/5} = 108° | 3
+C Bir köşede açıların toplamı 360° olmalıdır; 360 ÷ 108 tam sayı değildir, kaplanamaz. | 4
+C Eşkenar üçgen, kare ve düzgün altıgenden biri yazılır. | 3
+V 180-360/5==108 and 360%108!=0
+# 06
+S 1000° ve −400°’nin esas ölçülerini bul ve bitim kollarının hangi bölgede olduğunu yaz.
+C 1000° − 2 · 360° = 280° | 3
+C 280° dördüncü bölgededir. | 2
+C −400° + 2 · 360° = 320° | 3
+C 320° dördüncü bölgededir. | 2
+V 1000%360==280 and -400%360==320
+S 150°’yi radyana, {7π/4} radyanı dereceye çevir. Dönüşümde kullandığın bağıntıyı yaz.
+C {D/180} = {R/π} yazılır. | 4
+C 150° = {5π/6} radyan | 3
+C {7π/4} radyan = 315° | 3
+V abs(150*pi/180-5*pi/6)<1e-12 and 7*180/4==315
+S Yarıçapı 12 cm olan bir çemberde 60°’lik merkez açının gördüğü yayın uzunluğunu ve bu açıya ait daire diliminin alanını radyan kullanarak bul.
+C 60° = {π/3} radyan | 2
+C Yay uzunluğu r · α = 12 · {π/3} = 4π cm | 4
+C Alan {1/2} · r² · α = {1/2} · 144 · {π/3} = 24π cm² | 4
+V abs(12*pi/3-4*pi)<1e-9 and abs(0.5*144*pi/3-24*pi)<1e-9
+S Birim çember üzerindeki P noktasının apsisi −{3/5}’tir ve P ikinci bölgededir. P’nin ordinatını bul; OP’nin belirlediği α açısı için sin α, cos α ve tan α değerlerini yaz.
+C x² + y² = 1: {9/25} + y² = 1, y² = {16/25} | 3
+C İkinci bölgede ordinat pozitiftir: y = {4/5} | 3
+C sin α = {4/5} ve cos α = −{3/5} | 2
+C tan α = −{4/3} | 2
+V abs((3/5)**2+(4/5)**2-1)<1e-12
+# 07
+S sin 150° + cos 240° + tan 225° işleminin sonucunu, her terimin nasıl bulunduğunu göstererek hesapla.
+C sin 150° = sin 30° = {1/2} | 3
+C cos 240° = −cos 60° = −{1/2} | 3
+C tan 225° = tan 45° = 1 | 3
+C Toplam 1 | 1
+V abs(sin(radians(150))+cos(radians(240))+tan(radians(225))-1)<1e-9
+S α bir dar açı ve sin α = {5/13}’tür. cos(180° − α), sin(90° + α) ve tan(−α) değerlerini bul.
+C cos α = {12/13} bulunur. | 2
+C cos(180° − α) = −cos α = −{12/13} | 3
+C sin(90° + α) = cos α = {12/13} | 2
+C tan(−α) = −tan α = −{5/12} | 3
+V 5**2+12**2==13**2
+S Tanımlı olduğu yerlerde {cos²x/1 − sin x} ifadesini sadeleştir. x = 30° için sonucunu iki yoldan hesaplayarak denetle.
+C cos²x = 1 − sin²x = (1 − sin x)(1 + sin x) yazılır. | 4
+C İfade 1 + sin x olur. | 2
+C Sade biçimde 1 + {1/2} = {3/2} | 2
+C İlk biçimde {3/4} ÷ {1/2} = {3/2}; sonuçlar aynıdır. | 2
+V abs(cos(pi/6)**2/(1-sin(pi/6))-1.5)<1e-9
+S sin 50°, cos 50° ve sin 130° değerlerini gerekçeleriyle küçükten büyüğe sırala.
+C cos 50° = sin 40° | 3
+C sin 130° = sin 50° | 3
+C Dar açılarda açı büyüdükçe sinüs büyür; sin 40° < sin 50° | 2
+C Sıralama: cos 50° < sin 50° = sin 130° | 2
+V cos(radians(50))<sin(radians(50)) and abs(sin(radians(130))-sin(radians(50)))<1e-12
+# 08
+S f(x) = −4 · sin(3x) + 2 fonksiyonunun periyodunu, en büyük ve en küçük değerini bul.
+C Periyot {2π/3} | 4
+C sin(3x) en çok 1, en az −1 olur; genlik 4’tür. | 2
+C En büyük değer 2 + 4 = 6 | 2
+C En küçük değer 2 − 4 = −2 | 2
+V max(-4*s+2 for s in (-1,1))==6 and min(-4*s+2 for s in (-1,1))==-2
+S Bir dönme dolapta bir kabinin yerden yüksekliği t dakika sonra h(t) = 25 − 23 · cos({πt/10}) metredir. En alçak ve en yüksek konumu, bir turun süresini ve 5. dakikadaki yüksekliği bul.
+C En alçak konum 25 − 23 = 2 m | 2
+C En yüksek konum 25 + 23 = 48 m | 2
+C Bir tur 2π ÷ {π/10} = 20 dakika | 3
+C h(5) = 25 − 23 · cos({π/2}) = 25 m | 3
+V abs(25-23*cos(pi*5/10)-25)<1e-9 and abs(2*pi/(pi/10)-20)<1e-9
+S y = sin x ile y = cos x fonksiyonlarını simetri bakımından karşılaştır. Hangisinin tek, hangisinin çift olduğunu belirt ve [0, π] aralığında artan-azalan oldukları yerleri yaz.
+C sin(−x) = −sin x olduğundan sinüs tektir; grafiği başlangıç noktasına göre simetriktir. | 3
+C cos(−x) = cos x olduğundan kosinüs çifttir; grafiği y eksenine göre simetriktir. | 3
+C Sinüs [0, {π/2}] aralığında artar, [{π/2}, π] aralığında azalır. | 2
+C Kosinüs [0, π] aralığında azalır. | 2
+S a > 0 ve b > 0 olmak üzere f(x) = a · cos(bx) + d fonksiyonunun en büyük değeri 7, en küçük değeri 1, periyodu π’dir. a, b ve d değerlerini bulup fonksiyonu yaz.
+C d + a = 7 ve d − a = 1 yazılır. | 3
+C d = 4 ve a = 3 bulunur. | 3
+C {2π/b} = π, b = 2 | 3
+C f(x) = 3 · cos(2x) + 4 | 1
+V 4+3==7 and 4-3==1
+# 09
+S [0, 2π) aralığında 2cos x + 1 = 0 denklemini çöz.
+C cos x = −{1/2} | 3
+C Kosinüs ikinci ve üçüncü bölgede negatiftir; referans açı {π/3}’tür. | 3
+C x = π − {π/3} = {2π/3} | 2
+C x = π + {π/3} = {4π/3} | 2
+V abs(2*cos(2*pi/3)+1)<1e-9 and abs(2*cos(4*pi/3)+1)<1e-9
+S [0°, 360°) aralığında 2sin²x + 3cos x − 3 = 0 denklemini çöz.
+C sin²x = 1 − cos²x yazılır: 2cos²x − 3cos x + 1 = 0 | 3
+C (2cos x − 1)(cos x − 1) = 0 | 3
+C cos x = 1 için x = 0° | 2
+C cos x = {1/2} için x = 60° ve x = 300° | 2
+V all(abs(2*sin(radians(x))**2+3*cos(radians(x))-3)<1e-9 for x in (0,60,300))
+S Kerem, [0, 2π) aralığında sin x · cos x = sin x denkleminin iki yanını sin x’e bölüp cos x = 1 buluyor. Yaptığı hatayı açıkla ve denklemin bütün köklerini bul.
+C sin x sıfır olabileceği için bölme yapılamaz; sin x = 0 kökleri kaybolur. | 4
+C sin x · (cos x − 1) = 0 yazılır. | 3
+C Kökler x = 0 ve x = π’dir. | 3
+V all(abs(sin(x)*cos(x)-sin(x))<1e-9 for x in (0,pi))
+S Bir limanda suyun derinliği, gece yarısından t saat sonra d(t) = 6 + 2 · sin({πt/6}) metredir. Derinliğin 0 ≤ t < 12 için 7 m olduğu saatleri bul.
+C 6 + 2 · sin({πt/6}) = 7, sin({πt/6}) = {1/2} | 3
+C {πt/6} = {π/6} ya da {πt/6} = {5π/6} | 3
+C t = 1 ve t = 5 | 3
+C Derinlik saat 01.00’de ve 05.00’te 7 m’dir. | 1
+V all(abs(6+2*sin(pi*t/6)-7)<1e-9 for t in (1,5))
+# 10
+S 2ˣ⁺³ = 4ˣ⁻¹ denklemini çöz ve bulduğun değeri yerine koyarak denetle.
+C 4ˣ⁻¹ = 2²ˣ⁻² yazılır. | 3
+C Tabanlar eşit olduğundan x + 3 = 2x − 2 | 3
+C x = 5 | 2
+C Denetim: 2⁸ = 256 ve 4⁴ = 256 | 2
+V 2**8==4**4
+S ({1/3})ˣ⁻² > {1/27} eşitsizliğini çöz. Yönün neden değiştiğini açıkla.
+C {1/27} = ({1/3})³ yazılır. | 3
+C Taban 0 ile 1 arasında olduğundan fonksiyon azalandır; eşitsizliğin yönü değişir. | 4
+C x − 2 < 3, x < 5 | 3
+V (1/3)**(4-2)>1/27 and not (1/3)**(6-2)>1/27
+S 20 000 liraya alınan bir bilgisayarın değeri her yıl bir önceki yıla göre %20 azalıyor. t yıl sonraki değerini veren fonksiyonu yaz ve 3 yıl sonraki değerini bul.
+C Her yıl değerin %80’i kalır; çarpan 0,8’dir. | 3
+C A(t) = 20 000 · (0,8)ᵗ | 4
+C A(3) = 20 000 · 0,512 = 10 240 lira | 3
+V abs(20000*0.8**3-10240)<1e-6
+S f(x) = 2ˣ fonksiyonunun tanım ve görüntü kümesini, y eksenini kestiği noktayı ve asimptotunu yaz. Grafiğin x eksenini neden kesmediğini açıkla.
+C Tanım kümesi bütün gerçek sayılar, görüntü kümesi pozitif gerçek sayılardır. | 3
+C y eksenini (0, 1) noktasında keser. | 2
+C Yatay asimptot x eksenidir (y = 0). | 2
+C 2ˣ her x için pozitiftir, hiçbir zaman 0 olmaz; bu yüzden grafik x eksenini kesmez. | 3
+# 11
+S log₃ 54 − log₃ 2 + log₃ 1 işleminin sonucunu, kullandığın kuralları yazarak bul.
+C Çıkarma bölme olur: log₃ 54 − log₃ 2 = log₃ 27 | 4
+C log₃ 27 = 3 | 3
+C log₃ 1 = 0 | 2
+C Sonuç 3 | 1
+V abs(log(54)/log(3)-log(2)/log(3)-3)<1e-9
+S log 2 = a ve log 3 = b olduğuna göre log 12, log 5 ve log₂ 3 ifadelerini a ve b cinsinden yaz.
+C log 12 = log(2² · 3) = 2a + b | 4
+C log 5 = log({10/2}) = 1 − a | 3
+C log₂ 3 = {log 3/log 2} = {b/a} | 3
+V abs(log(12)-2*log(2)-log(3))<1e-12
+S Derya, “log(x + y) = log x + log y olur.” diyor. Bunun yanlış olduğunu bir sayı örneğiyle göster ve doğru kuralı yaz.
+C Uygun bir örnek seçilir; örneğin x = 10 ve y = 10 | 3
+C Eşitliğin iki yanı karşılaştırılır; örnekte log 20 ile log 10 + log 10 = 2 eşit değildir. | 4
+C Doğru kural: pozitif x ve y için log(x · y) = log x + log y | 3
+V abs(log(20)/log(10)-2)>0.5
+S f(x) = log₂(x − 3) fonksiyonunun tanım kümesini, f(11) değerini ve ters fonksiyonunu bul.
+C x − 3 > 0 olmalıdır; tanım kümesi (3, ∞)’dur. | 3
+C f(11) = log₂ 8 = 3 | 3
+C y = log₂(x − 3) ise x − 3 = 2ʸ, x = 2ʸ + 3 | 2
+C f⁻¹(x) = 2ˣ + 3 | 2
+V 2**3+3==11
+# 12
+S log₂ x + log₂(x − 2) = 3 denklemini çöz. Bulduğun kökleri denetle.
+C log₂(x · (x − 2)) = 3, x² − 2x = 8 | 4
+C x = 4 ya da x = −2 | 3
+C x = −2 logaritmanın içini negatif yapar, kök olamaz. | 2
+C Çözüm x = 4 | 1
+V 4*(4-2)==8 and (-2)*(-2-2)==8
+S log²x − 4 log x + 3 = 0 denklemini değişken değiştirerek çöz. (log²x, log x’in karesidir.)
+C t = log x için t² − 4t + 3 = 0 | 3
+C t = 1 ya da t = 3 | 3
+C x = 10 | 2
+C x = 1000 | 2
+V 1-4+3==0 and 9-12+3==0
+S log₃(2x − 1) < 2 eşitsizliğini çöz. Tanım koşulunu da belirt.
+C Tanım koşulu 2x − 1 > 0, x > {1/2} | 3
+C Taban 1’den büyük olduğundan yön korunur: 2x − 1 < 9 | 3
+C x < 5 | 2
+C Çözüm {1/2} < x < 5 | 2
+V log(2*4.9-1)/log(3)<2 and log(2*5.1-1)/log(3)>2
+S Bir bakteri topluluğunun sayısı her saat %50 artıyor. Topluluğun kaç saatte 10 katına çıkacağını bul. (log 2 ≈ 0,30 ve log 3 ≈ 0,48 al; sonucu bir ondalıklı yaz.)
+C (1,5)ᵗ = 10 | 3
+C İki yanın logaritması alınır: t · log 1,5 = 1 | 3
+C log 1,5 = log 3 − log 2 = 0,18 | 2
+C t = {1/0,18} ≈ 5,6 saat | 2
+V abs(1/0.18-5.6)<0.05
+# 13
+S f(x) = 3x − 1 ve g(x) = x² + 2 fonksiyonları için (f∘g)(x) ile (g∘f)(x)’i bul. Bileşke işleminin değişme özelliği hakkında ne söylersin?
+C (f∘g)(x) = 3(x² + 2) − 1 = 3x² + 5 | 4
+C (g∘f)(x) = (3x − 1)² + 2 = 9x² − 6x + 3 | 4
+C İki sonuç farklıdır; bileşkenin genelde değişme özelliği yoktur. | 2
+V all(3*(x*x+2)-1==3*x*x+5 and (3*x-1)**2+2==9*x*x-6*x+3 for x in range(-3,4))
+S g(x) = x + 4 ve (f∘g)(x) = 2x + 11 olduğuna göre f(x)’i ve f(1) değerini bul.
+C f(x + 4) = 2x + 11 yazılır. | 2
+C t = x + 4 için x = t − 4, f(t) = 2(t − 4) + 11 | 3
+C f(x) = 2x + 3 | 3
+C f(1) = 5 | 2
+V all(2*(x+4)+3==2*x+11 for x in range(5))
+S Bir mağazada önce %20 indirim uygulanıyor, sonra kasada 50 lira düşülüyor. Fiyatı x lira olan ürün için bu iki işlemi birer fonksiyonla göster. Önce indirim, sonra 50 lira düşme için bileşkeyi yaz. Sıra değişirse 500 liralık üründe ödenecek tutar nasıl değişir?
+C f(x) = 0,8x ve g(x) = x − 50 | 2
+C Önce indirim: (g∘f)(x) = 0,8x − 50 | 3
+C 500 lira için 400 − 50 = 350 lira | 2
+C Sıra değişirse 0,8 · (500 − 50) = 360 lira olur; 10 lira fazla ödenir. | 3
+V abs(0.8*500-50-350)<1e-9 and abs(0.8*450-360)<1e-9
+S f(x) = 2x − 6 ve g(x) = x + 1 fonksiyonları için (f∘g)⁻¹(x)’i bul ve g⁻¹∘f⁻¹ ile aynı olduğunu göster.
+C (f∘g)(x) = 2(x + 1) − 6 = 2x − 4 | 2
+C (f∘g)⁻¹(x) = {x + 4/2} | 3
+C f⁻¹(x) = {x + 6/2} ve g⁻¹(x) = x − 1 | 2
+C (g⁻¹∘f⁻¹)(x) = {x + 6/2} − 1 = {x + 4/2}; ikisi aynıdır. | 3
+V all((x+6)/2-1==(x+4)/2 for x in range(6))
