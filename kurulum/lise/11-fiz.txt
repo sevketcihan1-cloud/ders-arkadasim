@@ -1,0 +1,468 @@
+U 1. Ünite: Kuvvet ve Hareket
+# 01 | Serbest düşme ve limit hız | 🪂 | Hava direnci yokken ve varken düşme. | ivmeli
+P Hava direncinin önemsenmediği ortamda yalnız ağırlığın etkisiyle olan harekete serbest düşme denir. Bütün cisimler, kütleleri ne olursa olsun aynı g ivmesiyle hızlanır (g ≈ 10 m/s² alınır).
+P Durgun hâlden bırakılan cisim için v = g·t, h = {1/2}·g·t², v² = 2·g·h olur. Saniyelerde alınan yollar 5, 15, 25, 35 m biçiminde 1 : 3 : 5 : 7 oranındadır.
+P Aşağı ya da yukarı düşey atışta v = v₀ ± g·t kullanılır. Yukarı atılan cisim en yüksek noktada bir an durur ama ivmesi yine g’dir; çıkış ve iniş süresi eşittir.
+P Hava direnci, hızla (çoğunlukla hızın karesiyle) ve kesit alanıyla artar, harekete zıttır. Cisim hızlandıkça direnç ağırlığa yaklaşır.
+P Direnç ağırlığa eşitlenince net kuvvet sıfır olur, cisim sabit hızla düşer. Bu hıza limit hız denir: k·A·v² = m·g.
+P Ağır ve küçük kesitli cismin limit hızı büyüktür. Paraşüt açılınca kesit alanı büyür, limit hız küçülür. Yağmur damlaları limit hızla düştüğü için can yakmaz.
+O Durgun bırakılan cisim 3 s’de kaç metre düşer, hızı kaç olur? | h = 5 · 9 = 45 m | v = 30 m/s
+O Limit hızda düşen 80 kg’lık paraşütçüye etki eden hava direnci kaç N’dur? | Net kuvvet sıfır | 800
+H Ağır cismin havasız ortamda önce yere düşeceğini sanmak. | İkisi de aynı ivmeyle düşer ve birlikte çarpar.
+H Limit hızda hava direncinin kalktığını sanmak. | Direnç en büyük değerindedir; ağırlığı dengeler.
+S Hava direnci önemsiz ortamda durgun bırakılan cismin 4 s sonraki hızı kaç m/s’dir? | 40 | 20 | 80 | 4 | 10 | 10 · 4. | =10*4
+S Durgun bırakılan cisim 80 m yükseklikten kaç saniyede yere düşer? | 4 | 8 | 2 | 16 | 5 | 80 = 5t². | =sqrt(80/5)
+S 20 m yükseklikten bırakılan cismin yere çarpma hızı kaç m/s’dir? | 20 | 40 | 200 | 10 | 14 | √(2 · 10 · 20). | =sqrt(2*10*20)
+S Serbest düşen cismin 3. saniyede (2 ile 3 s arasında) aldığı yol kaç metredir? | 25 | 15 | 45 | 35 | 30 | 45 − 20. | =5*9-5*4
+S 30 m/s hızla düşey yukarı atılan cisim en çok kaç metre yükselir? | 45 | 30 | 90 | 60 | 15 | 900 / 20. | =30**2/20
+S 30 m/s hızla düşey yukarı atılan cisim kaç saniye havada kalır? | 6 | 3 | 9 | 12 | 5 | Çıkış 3, iniş 3. | =2*30/10
+S Yukarı atılan cismin en yüksek noktadaki ivmesi kaç m/s²’dir (büyüklük)? | 10 | 0 | 5 | 20 | 1 | Yer çekimi sürer. | =10
+S Havasız tüpte tüy ile bilye birlikte bırakılırsa ne olur? | Aynı anda düşerler | Bilye önce düşer | Tüy önce düşer | Tüy havada kalır | İkisi de düşmez | Direnç yoktur.
+S Limit hıza ulaşan cisim için hangisi doğrudur? | İvmesi sıfırdır | Hızı sıfırdır | İvmesi 10 m/s²’dir | Ağırlığı sıfırdır | Yukarı hareket eder | Net kuvvet sıfırdır.
+S 0,2 kg’lık top limit hızla düşerken hava direnci kaç N’dur? | 2 | 0,2 | 20 | 0 | 10 | m · g. | =0.2*10
+S Aynı büyüklükteki demir ve plastik topun limit hızları için hangisi doğrudur? | Demirinki daha büyüktür | Plastiğinki daha büyüktür | Eşittir | İkisi de sıfırdır | Renge bağlıdır | Ağırlığı dengelemek için daha büyük hız gerekir.
+S Paraşüt açılınca limit hız neden küçülür? | Kesit alanı büyür | Kütle azalır | Yer çekimi azalır | Hava yoğunluğu sıfırlanır | Ağırlık artar | Aynı dirence daha düşük hızda ulaşılır.
+S Hava direnci k·v² ve k = 0,5 N·s²/m², ağırlık 50 N ise limit hız kaç m/s’dir? | 10 | 100 | 25 | 5 | 20 | v² = 100. | =sqrt(50/0.5)
+S Bir cismin hızı 2 katına çıkarsa v² ile orantılı hava direnci kaç katına çıkar? | 4 | 2 | 8 | 1 | 16 | 2². | =2**2
+S 5 m/s hızla düşey aşağı atılan cismin 2 s sonraki hızı kaç m/s’dir? | 25 | 20 | 15 | 30 | 10 | 5 + 20. | =5+10*2
+S 10 m/s hızla düşey aşağı atılan cisim 3 s’de kaç metre yol alır? | 75 | 45 | 30 | 60 | 90 | 30 + 45. | =10*3+5*9
+S Ay’da g ≈ 1,6 m/s² ise durgun bırakılan cismin 5 s sonraki hızı kaç m/s’dir? | 8 | 50 | 16 | 3,2 | 5 | 1,6 · 5. | =1.6*5
+S Serbest düşen cismin hız-zaman grafiğinin eğimi neyi verir? | İvmeyi | Yolu | Kütleyi | Ağırlığı | Enerjiyi | Sabit ve g’dir.
+S Hava ortamında düşmeye başlayan cismin ivmesi zamanla nasıl değişir? | Azalarak sıfıra yaklaşır | Artarak büyür | Sabit 10 kalır | Önce sıfır sonra 10 olur | Hep sıfırdır | Direnç artar.
+S I. Limit hız kütle arttıkça artar. II. Serbest düşmede ivme kütleye bağlıdır. III. Yukarı atılan cisim tepe noktada bir an durur. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | İvme kütleden bağımsızdır.
+# 02 | İki boyutta sabit ivmeli hareket | 🏀 | Yatay ve eğik atış. | atis
+P Atış hareketinde yatayda kuvvet olmadığından hız sabittir; düşeyde ivme g’dir. İki hareket birbirinden bağımsızdır ve aynı süreyi paylaşır.
+P Yatay atış: düşeyde serbest düşme, yatayda x = v₀·t. Uçuş süresi yalnız yüksekliğe bağlıdır. Yere çarpma hızı √(v₀² + (gt)²) olur.
+P Eğik atışta hız bileşenlere ayrılır: vₓ = v₀·cos α, v_y = v₀·sin α. Çıkış süresi {v_y/g}, uçuş süresi bunun iki katı, en büyük yükseklik {v_y²/2g}, menzil vₓ · uçuş süresidir.
+P En yüksek noktada düşey hız sıfır, yatay hız vₓ’tir; yani cisim durmaz.
+P Aynı süratle atılışta menzil 45°’de en büyüktür. Toplamı 90° olan iki açıda (30° ve 60°) menziller eşittir, yükseklikler farklıdır.
+P Hava direnci olsaydı menzil ve yükseklik küçülür, yörünge simetrik olmazdı.
+O 20 m/s ile yatay atılan cisim 45 m yükseklikten yere ne kadar uzakta düşer? | t = 3 s | 20 · 3 | 60 m
+O 50 m/s ve 53° ile atılan cismin (sin 53° = 0,8) uçuş süresi ve menzili nedir? | v_y = 40, vₓ = 30 | 8 s | 240 m
+H Yatay atılanın bırakılandan geç düşeceğini sanmak. | Düşey hareketleri aynıdır; birlikte düşerler.
+H Tepe noktada hızı sıfır almak. | Eğik atışta yatay hız sürer.
+S Aynı yükseklikten biri bırakılan, öteki yatay atılan iki cisim için hangisi doğrudur? | Aynı anda yere düşerler | Bırakılan önce düşer | Atılan önce düşer | Çarpma hızları eşittir | Atılan düşmez | Düşey hareket aynıdır.
+S 80 m yükseklikten yatay 15 m/s ile atılan cisim yatayda kaç metre gider? | 60 | 40 | 120 | 80 | 75 | t = 4. | =15*4
+S 30 m/s ile yatay atılan cismin 4 s sonraki sürati kaç m/s’dir? | 50 | 70 | 40 | 30 | 35 | √(30² + 40²). | =hypot(30,40)
+S 20 m/s ve 30° ile atılan cismin uçuş süresi kaç saniyedir? | 2 | 1 | 4 | 3 | 20 | v_y = 10. | =2*20*sin(pi/6)/10
+S 40 m/s ve 30° ile eğik atılan cisim en çok kaç metre yükselir? | 20 | 80 | 40 | 10 | 60 | v_y = 20; 400 / 20. | =(40*0.5)**2/20
+S Eğik atılan cismin en yüksek noktadaki hızı hangisine eşittir? | Yatay hız bileşenine | Sıfıra | İlk sürate | Düşey bileşene | g’ye | vₓ değişmez.
+S Aynı süratle atışta menzil hangi açıda en büyüktür? | 45° | 30° | 60° | 90° | 20° | sin 2α en büyüktür.
+S 25° ile atılan cisimle aynı menzile ulaşmak için aynı süratle hangi açıyla atılmalıdır? | 65° | 45° | 50° | 75° | 35° | Toplam 90°.
+S 50 m/s ve 37° ile atılan cismin (cos 37° = 0,8; sin 37° = 0,6) menzili kaç metredir? | 240 | 120 | 300 | 150 | 200 | vₓ 40, süre 6. | =40*6
+S Yatay atışta uçuş süresi neye bağlıdır? | Atıldığı yüksekliğe | İlk hıza | Kütleye | Menzile | Renge | h = {1/2}gt².
+S Yatay atılan cismin hızı 2 katına çıkarılırsa menzili kaç katına çıkar? | 2 | 4 | 1 | {1/2} | 8 | Süre değişmez. | =2
+S Yatay atılan cismin yüksekliği 4 katına çıkarılırsa uçuş süresi kaç katına çıkar? | 2 | 4 | 1 | 16 | {1/2} | √4. | =sqrt(4)
+S Yatay giden uçaktan bırakılan yardım paketi pilota göre (hava direnci yok) nasıl görünür? | Uçağın tam altında düşer | Geride kalır | Öne geçer | Havada durur | Yana kayar | Yatay hızları eşittir.
+S 10 m/s yatay hızla masadan çıkan bilye 0,4 s sonra yere düşüyor. Masa kaç cm yüksektir? | 80 | 40 | 160 | 400 | 20 | 5 · 0,16 = 0,8 m. | =5*0.16*100
+S Eğik atışta hangi nicelik hareket boyunca değişmez? | Yatay hız | Düşey hız | Sürat | Kinetik enerji | Yükseklik | Yatayda kuvvet yoktur.
+S 100 m/s ve 53° ile atılan cismin (sin 53° = 0,8) tepeye çıkış süresi kaç s’dir? | 8 | 16 | 6 | 10 | 4 | 80 / 10. | =100*0.8/10
+S Ay’da aynı hız ve açıyla atılan topun menzili Dünya’dakine göre nasıldır? | Daha büyüktür | Daha küçüktür | Aynıdır | Sıfırdır | Belirsizdir | g küçük, süre uzundur.
+S Eğik atılan cismin yere aynı düzeyde çarpma sürati kaç m/s’dir, ilk sürati 25 ise? | 25 | 0 | 50 | 12,5 | 35 | Enerji korunur. | =25
+S Yatay 12 m/s ile atılan cismin 0,5 s sonraki sürati kaç m/s’dir? | 13 | 17 | 7 | 12 | 5 | √(144 + 25). | =hypot(12,5)
+S I. Eğik atışta ivme g’dir. II. 30° ve 60° ile atışta yükseklikler eşittir. III. Yatay atışta yatay hız sabittir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | 60°’de yükseklik daha fazladır.
+# 03 | Newton’ın hareket yasaları | 🛒 | Eylemsizlik, F = m·a, etki-tepki. | newton
+P 1. yasa (eylemsizlik): net kuvvet sıfırsa duran cisim durur, hareketli cisim sabit hızla doğrusal yoluna devam eder. Fren yapan otobüste yolcunun öne gitmesi buna örnektir.
+P 2. yasa: net kuvvet cisme kendi yönünde ivme kazandırır: F = m·a. Aynı kuvvette kütle büyüdükçe ivme küçülür.
+P 3. yasa (etki-tepki): her etkiye eşit büyüklükte ve zıt yönde tepki vardır. Bu iki kuvvet farklı cisimlere etki ettiği için birbirini götürmez.
+P Serbest cisim diyagramında cisme etki eden bütün kuvvetler (ağırlık, tepki, gerilme, sürtünme) oklarla gösterilir; her eksen için ayrı denklem yazılır.
+P Birlikte hareket eden cisimlerde önce sistemin ivmesi a = {net kuvvet/toplam kütle} bulunur, sonra ip gerilmesi için tek cisme bakılır.
+P Asansörde görünen ağırlık: yukarı ivmelenirken m(g + a), aşağı ivmelenirken m(g − a), sabit hızda m·g; ip koparsa sıfırdır.
+O 2 kg ve 3 kg’lık iki cisim sürtünmesiz yatayda 20 N ile çekiliyor; öndeki 3 kg çekiliyorsa aradaki ip gerilmesi kaç N’dur? | a = 20 / 5 = 4 | T = 2 · 4 | 8
+O 60 kg’lık kişi 2 m/s² ile yukarı hızlanan asansörde tartıda kaç N okur? | 60 · (10 + 2) | 720
+H Etki ile tepkinin birbirini dengelediğini sanmak. | Farklı cisimlere etki ederler.
+H Cismin hareket etmesi için sürekli kuvvet gerektiğini sanmak. | Hızı değiştirmek için net kuvvet gerekir; sabit hız için gerekmez.
+S 5 kg’lık cisme 30 N net kuvvet etki ederse ivmesi kaç m/s²’dir? | 6 | 150 | 35 | 3 | 25 | 30 / 5. | =30/5
+S Fren yapan otobüste yolcunun öne savrulması hangi yasayla açıklanır? | Eylemsizlik | Etki-tepki | Hooke | Ohm | Kütle çekimi | Hareketini sürdürmek ister.
+S Roketin gazı aşağı püskürtüp yukarı gitmesi hangi yasayla açıklanır? | Etki-tepki | Eylemsizlik | Enerji korunumu dışı | Archimedes | Boyle | Gaz rokete yukarı tepki uygular.
+S Yatayda sürtünmesiz 4 kg’lık cisim 2 s’de durgun hâlden 10 m/s hıza ulaşırsa net kuvvet kaç N’dur? | 20 | 40 | 5 | 80 | 8 | a = 5. | =4*5
+S 3 kg ve 2 kg’lık cisimler hafif makaradan asılıdır. İvme kaç m/s²’dir? | 2 | 10 | 5 | 1 | 4 | (30 − 20) / 5. | =(30-20)/5
+S 3 kg ve 2 kg’lık cisimlerin asılı olduğu makarada ip gerilmesi kaç N’dur? | 24 | 30 | 20 | 25 | 50 | 2 · (10 + 2). | =2*12
+S 50 kg’lık kişi 3 m/s² ile aşağı hızlanan asansörde tartıda kaç N görür? | 350 | 500 | 650 | 150 | 300 | 50 · 7. | =50*(10-3)
+S Sabit hızla yukarı çıkan asansördeki 70 kg’lık kişinin tartıda okuduğu değer kaç N’dur? | 700 | 770 | 630 | 0 | 70 | Net kuvvet sıfır. | =700
+S Sürtünmesiz 30°’lik eğik düzlemde bırakılan cismin ivmesi kaç m/s²’dir? | 5 | 10 | 8,7 | 3 | 2,5 | g · sin 30°. | =10*sin(pi/6)
+S Aynı kuvvetle 2 kg’lık cisim 12 m/s² ivme kazanıyorsa 6 kg’lık cisim kaç m/s² kazanır? | 4 | 36 | 6 | 2 | 24 | 24 / 6. | =2*12/6
+S Masanın üstündeki kitabın ağırlığının tepkisi (3. yasa) nerededir? | Kitabın Dünya’yı çekmesinde | Masanın kitabı itmesinde | Kitabın masayı itmesinde | Masanın ayaklarında | Havada | Dünya kitabı, kitap Dünya’yı çeker.
+S 8 kg’lık cisme sağa 50 N, sola 18 N etki ederse ivme kaç m/s²’dir? | 4 | 8,5 | 6,25 | 2,25 | 32 | 32 / 8. | =(50-18)/8
+S 1 ve 4 kg’lık bitişik iki bloğa 25 N’luk kuvvet 4 kg’dan uygulanırsa bloklar arası kuvvet kaç N’dur? | 5 | 25 | 20 | 10 | 4 | a = 5; 1 · 5. | =25/5*1
+S 1200 kg’lık araba 20 m/s’den 5 s’de durursa fren kuvveti kaç N’dur? | 4800 | 24.000 | 240 | 6000 | 1200 | a = 4. | =1200*20/5
+S Net kuvvet sıfırken cisim için hangisi söylenemez? | Hızlanır | Durabilir | Sabit hızla gidebilir | İvmesi sıfırdır | Dengededir | Hız değişmez.
+S Emniyet kemeri hangi etkiye karşı korur? | Yolcunun eylemsizlikle öne gitmesine | Ağırlığın artmasına | Arabanın hızlanmasına | Motor gücüne | Sürtünmeye | Durduran kuvveti sağlar.
+S Masada duran 2 kg’lık cisim, kenardaki makaradan sarkan 3 kg’lık cisme bağlıdır (sürtünmesiz). İvme kaç m/s²’dir? | 6 | 10 | 15 | 5 | 4 | 30 / 5. | =30/5
+S Aynı düzenekte ip gerilmesi kaç N’dur? | 12 | 30 | 20 | 18 | 6 | 2 · 6. | =2*6
+S Kütlesi 60 kg olan iki patenciden biri ötekini 90 N ile iterse itenin ivmesi kaç m/s²’dir? | 1,5 | 0 | 3 | 0,67 | 90 | Tepki de 90 N’dur. | =90/60
+S I. Etki ve tepki aynı cisme etki eder. II. Kütle eylemsizliğin ölçüsüdür. III. İvme net kuvvetle aynı yönlüdür. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Farklı cisimlere etki ederler.
+# 04 | Sürtünme kuvveti | 🧱 | Statik ve kinetik sürtünme, eğik düzlem. | newton
+P Sürtünme, temas eden yüzeyler arasında kaymaya ya da kayma eğilimine zıt kuvvettir. Yüzeylerin cinsine ve tepki kuvvetine bağlıdır; temas alanına bağlı değildir.
+P Statik sürtünme cisim dururken, uygulanan kuvvet kadar ortaya çıkar ve en büyük değeri f = kₛ·N’dir. Aşılırsa cisim kaymaya başlar.
+P Kinetik sürtünme kayarken etkir: f = k·N ve genelde statik sürtünmenin en büyüğünden küçüktür. Bu nedenle cismi harekete geçirmek, sürdürmekten zordur.
+P Yatay düzlemde, düşey başka kuvvet yoksa N = m·g’dir. Yukarı eğik çekilirse N azalır, aşağı bastırılırsa artar.
+P Eğik düzlemde N = m·g·cos α’dır. tan α = kₛ olduğunda cisim kaymanın eşiğindedir. Kayarken a = g(sin α − k·cos α) olur.
+P Sürtünme yararlı da olabilir: yürümek, fren, vida, yazı yazmak. Yağ, bilye ve cila sürtünmeyi azaltır; lastik dişi ve kum artırır.
+O 10 kg’lık cisim (kₛ = 0,5; k = 0,4) yatayda 30 N ile itiliyor. Sürtünme kaç N’dur? | En büyük statik 50 N | 30 < 50, cisim durur | 30
+O Aynı cisim 60 N ile itilirse ivmesi kaçtır? | 60 > 50, kayar | (60 − 40) / 10 | 2 m/s²
+H Duran cisimde sürtünmeyi hep kₛ·N almak. | Uygulanan kuvvete eşittir; kₛ·N yalnız en büyük değerdir.
+H Geniş yüzeyin sürtünmeyi artırdığını sanmak. | Kuru yüzeylerde temas alanına bağlı değildir.
+S 4 kg’lık cisim k = 0,3 olan yatay yüzeyde kayarken sürtünme kaç N’dur? | 12 | 1,2 | 40 | 13,3 | 4 | 0,3 · 40. | =0.3*40
+S Yatayda 5 kg’lık cisme 35 N uygulanıyor, k = 0,4 ise (kayarken) ivme kaç m/s²’dir? | 3 | 7 | 4 | 5 | 11 | (35 − 20) / 5. | =(35-20)/5
+S Statik sürtünme katsayısı 0,6 olan 20 kg’lık dolabı harekete geçirmek için en az kaç N’dan büyük kuvvet gerekir? | 120 | 200 | 12 | 60 | 333 | 0,6 · 200. | =0.6*200
+S En büyük statik sürtünmesi 80 N olan dolap 50 N ile itilip kımıldamıyorsa sürtünme kaç N’dur? | 50 | 80 | 30 | 0 | 130 | Uygulanan kuvvete eşittir. | =50
+S Sabit hızla giden 10 kg’lık kızak yatay 25 N ile çekiliyorsa k kaçtır? | 0,25 | 2,5 | 0,4 | 0,1 | 4 | 25 / 100. | =25/100
+S 20 m/s ile giden araç k = 0,5 olan yolda kayarak kaç metrede durur? | 40 | 20 | 80 | 10 | 100 | a = 5; 400 / 10. | =400/10
+S Aynı yolda aracın hızı 2 katına çıkarsa durma uzaklığı kaç katına çıkar? | 4 | 2 | 8 | 1 | 16 | v² ile orantılıdır. | =4
+S Sürtünmenin yararlı olduğu durum hangisidir? | Yürürken ayağın kaymaması | Motor parçasının aşınması | Kapı menteşesinin gıcırdaması | Geminin yavaşlaması | Dişlilerin ısınması | Öteki örneklerde istenmez.
+S Hangisi sürtünmeyi azaltır? | Yağ sürmek | Kum dökmek | Yüzeyi pürüzlendirmek | Lastik dişini derinleştirmek | Bastırmak | Yüzeyler ayrılır.
+S Eğik düzlemde açı artırılırken cisim 45°’de kaymaya başlıyorsa kₛ kaçtır? | 1 | 0,5 | 0,7 | 1,4 | 0 | tan 45°. | =tan(pi/4)
+S 37° eğimli düzlemde (sin 0,6; cos 0,8) k = 0,5 ise kayan cismin ivmesi kaç m/s²’dir? | 2 | 6 | 4 | 10 | 1 | 10(0,6 − 0,4). | =10*(0.6-0.5*0.8)
+S Duvara 50 N ile yatay bastırılan kitap duruyor ve ağırlığı 15 N ise sürtünme kaç N’dur? | 15 | 50 | 65 | 35 | 7,5 | Ağırlığı dengeler. | =15
+S Kutu, zeminle aynı yüzeyi üç farklı yüzüyle temas edecek biçimde çekiliyor. Sürtünme kuvvetleri için hangisi doğrudur? | Eşittir | Geniş yüzde en büyüktür | Dar yüzde en büyüktür | Geniş yüzde sıfırdır | Belirlenemez | Alana bağlı değildir.
+S Kamyon kasasındaki sandığın kamyonla birlikte hızlanmasını sağlayan kuvvet hangisidir? | Statik sürtünme | Ağırlık | Hava direnci | Kinetik sürtünme | Tepki kuvveti | İleri yönlüdür.
+S kₛ = 0,4 ise kasasındaki sandık kaymadan kamyon en çok kaç m/s² ile hızlanabilir? | 4 | 0,4 | 10 | 40 | 2,5 | kₛ · g. | =0.4*10
+S 6 kg’lık cisme 20 N düşey aşağı bastırılırsa k = 0,25 olan yüzeyde kinetik sürtünme kaç N’dur? | 20 | 15 | 5 | 10 | 25 | 0,25 · 80. | =0.25*80
+S 10 kg’lık cisim 50 N ile yatayla 37° yukarı çekilirse (sin 0,6) tepki kuvveti kaç N’dur? | 70 | 100 | 130 | 60 | 50 | 100 − 30. | =100-50*0.6
+S Kayan cisme etki eden sürtünmenin yaptığı iş neye dönüşür? | Isıya | Potansiyel enerjiye | Işığa yalnız | Kütleye | Elektrik akımına | Yüzeyler ısınır.
+S Buzlu yola kum serpilmesinin nedeni nedir? | Sürtünmeyi artırmak | Buzu soğutmak | Ağırlığı azaltmak | Yolu boyamak | Sürtünmeyi yok etmek | Tekerlekler kaymaz.
+S I. Kinetik sürtünme temas alanına bağlıdır. II. Statik sürtünme uygulanan kuvvete göre değişebilir. III. Eğik düzlemde tepki m·g·cos α’dır. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Alana bağlı değildir.
+# 05 | Düzgün çembersel hareket | 🎡 | Periyot, çizgisel ve açısal hız, merkezcil kuvvet. | cembersel
+P Cismin çember üzerinde sabit süratle dolanmasına düzgün çembersel hareket denir. Sürat sabit olsa da hızın yönü sürekli değiştiği için ivme vardır.
+P Bir tam dolanım süresi periyot T (s), saniyedeki dolanım sayısı frekans f (Hz): T · f = 1.
+P Çizgisel sürat v = {2πr/T}, açısal sürat ω = {2π/T} (rad/s), v = ω·r. Aynı tekerlekteki bütün noktaların açısal hızı eşit, dıştakilerin çizgisel hızı büyüktür.
+P Merkezcil ivme a = {v²/r} = ω²·r, merkeze yöneliktir. Merkezcil kuvvet F = {m·v²/r}’dir; ayrı bir kuvvet değil ip gerilmesi, sürtünme ya da yer çekimi gibi kuvvetlerin bileşkesidir.
+P Yatay virajda merkezcil kuvveti sürtünme sağlar: v en çok √(k·g·r) olabilir, kütleye bağlı değildir. Eğimli virajda tan α = {v²/rg} ise sürtünmeye gerek kalmaz.
+P Düşey çemberde en alt noktada ip gerilmesi m·g + {m·v²/r}, en üstte {m·v²/r} − m·g olur. En üstte ipin gevşememesi için en küçük hız √(g·r)’dir.
+O 2 kg’lık cisim 0,5 m yarıçapta 4 m/s ile dönüyorsa merkezcil kuvvet kaç N’dur? | 2 · 16 / 0,5 | 64
+O k = 0,5 olan, yarıçapı 80 m olan yatay virajda en büyük güvenli hız kaç m/s’dir? | √(0,5 · 10 · 80) | 20
+H Sabit süratle dönen cismin ivmesiz olduğunu sanmak. | Hızın yönü değişir; merkeze doğru ivme vardır.
+H İp kopunca cismin dışarı doğru fırladığını sanmak. | O andaki hız doğrultusunda, teğet boyunca gider.
+S 4 s’de 20 tur atan cismin frekansı kaç Hz’dir? | 5 | 80 | 0,2 | 4 | 20 | 20 / 4. | =20/4
+S Frekansı 0,25 Hz olan cismin periyodu kaç saniyedir? | 4 | 0,25 | 2,5 | 0,5 | 40 | 1 / 0,25. | =1/0.25
+S Periyodu 2 s olan, 3 m yarıçaplı çemberde dönen cismin sürati kaç m/s’dir (π = 3)? | 9 | 18 | 6 | 3 | 4,5 | 2 · 3 · 3 / 2. | =2*3*3/2
+S Periyodu 6 s olan cismin açısal sürati kaç rad/s’dir (π = 3)? | 1 | 2 | 6 | 0,5 | 18 | 6 / 6. | =2*3/6
+S 5 m yarıçapta 10 m/s ile dönen cismin merkezcil ivmesi kaç m/s²’dir? | 20 | 2 | 50 | 100 | 10 | 100 / 5. | =100/5
+S Merkezcil ivmenin yönü nasıldır? | Merkeze doğru | Dışa doğru | Hız yönünde | Teğet boyunca | Yukarı | Hızın yönünü değiştirir.
+S Dönen ipin ucundaki taş ip kopunca nasıl gider? | Teğet doğrultusunda | Merkeze doğru | Merkezden dışa doğru | Çemberde dönmeyi sürdürür | Durur | Eylemsizlik nedeniyle.
+S Yarıçap aynı kalıp sürat 3 katına çıkarsa merkezcil kuvvet kaç katına çıkar? | 9 | 3 | 6 | 1 | 27 | v² ile orantılı. | =9
+S Plağın merkezinden 5 cm ve 10 cm uzaktaki iki noktanın çizgisel süratleri oranı kaçtır (içteki / dıştaki)? | {1/2} | 2 | 1 | {1/4} | 4 | v = ω·r. | =5/10
+S Aynı plaktaki iki noktanın hangi niceliği eşittir? | Açısal sürati | Çizgisel sürati | Merkezcil ivmesi | Yarıçapı | Aldığı yol | Aynı sürede aynı açıyı tararlar.
+S 1000 kg’lık araba 50 m yarıçaplı virajı 10 m/s ile dönerse gereken merkezcil kuvvet kaç N’dur? | 2000 | 200 | 20.000 | 500 | 5000 | 1000 · 100 / 50. | =1000*100/50
+S Islak yolda virajda hız düşürülmesinin nedeni nedir? | Sürtünme katsayısının azalması | Ağırlığın artması | Yarıçapın küçülmesi | Kütlenin azalması | Yer çekiminin artması | Merkezcil kuvvet sınırı düşer.
+S k = 0,4 ve r = 100 m olan yatay virajda en büyük hız kaç m/s’dir? | 20 | 40 | 400 | 10 | 200 | √400. | =sqrt(0.4*10*100)
+S Düşey düzlemde 0,5 kg’lık taş 1 m’lik iple dönerken en altta 6 m/s ise ip gerilmesi kaç N’dur? | 23 | 18 | 5 | 13 | 28 | 5 + 18. | =0.5*10+0.5*36/1
+S Aynı taş en üstte 4 m/s ise ip gerilmesi kaç N’dur? | 3 | 8 | 13 | 5 | 0 | 8 − 5. | =0.5*16-5
+S 2,5 m yarıçaplı düşey çemberde en üstte ipin gevşememesi için en küçük hız kaç m/s’dir? | 5 | 25 | 2,5 | 10 | 50 | √25. | =sqrt(25)
+S Uydunun Dünya çevresinde dolanmasında merkezcil kuvveti hangisi sağlar? | Kütle çekim kuvveti | Sürtünme | İp gerilmesi | Motor itmesi | Manyetik kuvvet | Dünya çeker.
+S Dünya’nın kendi çevresindeki dönüş periyodu yaklaşık kaç saattir? | 24 | 12 | 365 | 30 | 48 | Bir gündür. | =24
+S Çamaşır makinesi 1200 devir/dakika ile dönerse frekansı kaç Hz’dir? | 20 | 1200 | 60 | 2 | 72.000 | 1200 / 60. | =1200/60
+S I. Düzgün çembersel harekette hız vektörü sabittir. II. Merkezcil kuvvet hıza diktir. III. T ile f ters orantılıdır. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Hızın yönü değişir.
+U 2. Ünite: Elektrik ve Manyetizma
+# 06 | Elektriksel kuvvet | ⚡ | Coulomb yasası ve bileşke kuvvet. | elektrik
+P Aynı işaretli yükler birbirini iter, zıt işaretliler çeker. Kuvvet iki yükün birleştiren doğru boyuncadır.
+P Coulomb yasası: F = k·{q₁·q₂/d²}; boşlukta k = 9·10⁹ N·m²/C². Kuvvet yüklerin çarpımıyla doğru, uzaklığın karesiyle ters orantılıdır.
+P İki yükün birbirine uyguladığı kuvvetler büyüklükçe eşit, yönce zıttır; yükler farklı olsa bile (3. yasa).
+P Ortam kuvveti etkiler: yalıtkan ortamda kuvvet, boşluktakinden küçüktür.
+P Birden çok yük varsa her birinin kuvveti ayrı ayrı bulunup vektörel toplanır.
+P Özdeş iletken küreler dokundurulunca toplam yük eşit paylaşılır. Elektriksel kuvvet, kütle çekiminden çok daha büyüktür ama çekim her zaman çekicidir.
+O 2 µC ile 3 µC’luk yükler 0,3 m uzaktaysa kuvvet kaç N’dur? | 9·10⁹ · 6·10⁻¹² / 0,09 | 0,6
+O Uzaklık 3 katına çıkarsa kuvvet nasıl değişir? | {1/3²} | 9’da birine iner
+H Büyük yükün daha büyük kuvvet uyguladığını sanmak. | Kuvvetler eşit büyüklüktedir.
+H Uzaklık 2 katına çıkınca kuvveti yarıya indirmek. | Karesiyle ters orantılıdır; dörtte birine iner.
+S İki yük arasındaki uzaklık yarıya inerse kuvvet kaç katına çıkar? | 4 | 2 | {1/2} | {1/4} | 8 | 1 / (1/2)². | =4
+S Yüklerden biri 3, öteki 2 katına çıkarsa kuvvet kaç katına çıkar? | 6 | 5 | 9 | 4 | 3 | 3 · 2. | =6
+S 1 µC ve 4 µC’luk yükler 0,2 m uzaktaysa kuvvet kaç N’dur? | 0,9 | 0,18 | 9 | 1,8 | 0,09 | 9·10⁹ · 4·10⁻¹² / 0,04. | =9e9*4e-12/0.04
+S +q ile +4q yükleri birbirine hangi oranda kuvvet uygular? | 1 : 1 | 1 : 4 | 4 : 1 | 1 : 16 | 1 : 2 | Etki-tepkidir.
+S Yükü +6q ve −2q olan özdeş iletken küreler dokundurulup ayrılırsa her birinin yükü ne olur? | +2q | +4q | −2q | +8q | 0 | (6 − 2) / 2.
+S +8q ve +2q yüklü özdeş küreler dokundurulup aynı uzaklığa konursa kuvvet kaç katına çıkar? | {25/16} | 1 | {5/4} | {16/25} | 2 | 16q² → 25q². | =25/16
+S Aralarında F = 12 N olan yüklerin uzaklığı 2 katına çıkarsa kuvvet kaç N olur? | 3 | 6 | 24 | 48 | 4 | 12 / 4. | =12/4
+S Birbirini iten iki yük için hangisi kesindir? | Yüklerin işareti aynıdır | İkisi de pozitiftir | İkisi de negatiftir | Yükleri eşittir | Biri nötrdür | İşaret aynıdır ama hangisi bilinmez.
+S Bir yüke 6 N doğuya, 8 N kuzeye iki elektriksel kuvvet etki ederse bileşke kaç N’dur? | 10 | 14 | 2 | 48 | 7 | √(36 + 64). | =hypot(6,8)
+S Eşit +q yüklerinin tam ortasına konan +q yüküne etki eden net kuvvet kaçtır? | 0 | 2F | F | 4F | {F/2} | Zıt yönlü ve eşittir. | =0
+S Coulomb yasasında k’nın birimi hangisidir? | N·m²/C² | N/C | C²/N | V/m | N·C | F = kqq/d²’den bulunur.
+S Yüklü balonun nötr kâğıt parçalarını çekmesinin nedeni nedir? | Kâğıtta yüklerin kutuplanması | Kâğıdın yüklü olması | Manyetizma | Kütle çekimi | Hava basıncı | Yakın uç zıt yüklenir.
+S 10⁻⁶ C’luk iki yük arası 1 m ise kuvvet kaç mN’dur? | 9 | 0,9 | 90 | 1 | 9000 | 9·10⁻³ N. | =9e9*1e-12*1000
+S Yük değişmeden ortam boşluktan suya çevrilirse aradaki kuvvet nasıl değişir? | Azalır | Artar | Değişmez | Yön değiştirir | Sonsuz olur | Ortam kuvveti zayıflatır.
+S Elektronun yükü yaklaşık kaç C’dur (büyüklük)? | 1,6·10⁻¹⁹ | 1,6·10¹⁹ | 9·10⁹ | 6·10²³ | 1 | Temel yüktür.
+S 3,2·10⁻¹⁹ C yük kaç elektronun yüküne eşittir? | 2 | 3 | 1 | 5 | 20 | 3,2 / 1,6. | =3.2/1.6
+S Eşkenar üçgenin köşelerindeki eşit üç + yükten birine etki eden iki 5 N’luk kuvvetin bileşkesi hangisidir? | 5√3 N | 10 N | 5 N | 5√2 N | 0 | Aradaki açı 60°dir.
+S Kuvvet-uzaklık grafiği nasıl bir eğridir? | Uzaklık arttıkça hızla azalan eğri | Artan doğru | Azalan doğru | Yatay doğru | Artan parabol | {1/d²} ile değişir.
+S Elektriksel kuvvet ile kütle çekim kuvvetinin ortak yanı hangisidir? | Uzaklığın karesiyle ters orantılı olmaları | Yalnız çekici olmaları | Yalnız itici olmaları | Yüke bağlı olmaları | Kütleye bağlı olmaları | Biçimce benzerler.
+S I. Zıt yükler birbirini çeker. II. Kuvvet uzaklıkla doğru orantılıdır. III. Dokunan özdeş küreler yükü eşit paylaşır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Ters karesiyle orantılıdır.
+# 07 | Elektriksel alan | 🧲 | Alan çizgileri, noktasal yük ve paralel levhalar. | elektrik
+P Yükün çevresinde, başka yüklere kuvvet uyguladığı bölgeye elektriksel alan denir. Birim pozitif yüke etki eden kuvvettir: E = {F/q}, birimi N/C (ya da V/m).
+P Noktasal yükün alanı E = k·{q/d²}’dir. Yönü pozitif yükten dışa, negatif yüke doğrudur. Alan vektördür; birden çok yükte vektörel toplanır.
+P Alan çizgileri pozitiften çıkıp negatifte biter, kesişmez; sık olduğu yerde alan güçlüdür.
+P Zıt yüklü paralel levhalar arasında alan düzgündür: E = {V/d}. Levhalar arasında her noktada aynı büyüklük ve yöndedir.
+P q yüküne etki eden kuvvet F = q·E’dir. Pozitif yük alan yönünde, negatif yük alana zıt yönde kuvvet görür.
+P Yüklü iletkenin içinde alan sıfırdır. Bu yüzden araba ve uçak yıldırımda içindekileri korur (Faraday kafesi).
+O 2·10⁻⁶ C’luk yüke 0,08 N kuvvet etki eden noktada alan kaç N/C’dur? | 0,08 / 2·10⁻⁶ | 40.000
+O 200 V gerilimli, 4 cm aralıklı levhalar arasında alan kaç V/m’dir? | 200 / 0,04 | 5000
+H Alanın deneme yüküne bağlı olduğunu sanmak. | E, kaynağa ve uzaklığa bağlıdır; deneme yükü artarsa kuvvet de artar.
+H Negatif yükün alan yönünde itildiğini düşünmek. | Alana zıt yönde kuvvet görür.
+S E = 300 N/C olan noktadaki 2 C yüke etki eden kuvvet kaç N’dur? | 600 | 150 | 302 | 300 | 1200 | q · E. | =2*300
+S Noktasal yükten uzaklık 2 katına çıkarsa alan kaçta birine iner? | 4 | 2 | 8 | 1 | 16 | 2². | =4
+S 1 µC’luk yükün 0,3 m uzağında alan kaç N/C’dur? | 100.000 | 30.000 | 10.000 | 3000 | 900.000 | 9·10⁹ · 10⁻⁶ / 0,09.
+S 12 V’luk pile bağlı, 2 mm aralıklı levhalar arasında alan kaç V/m’dir? | 6000 | 24 | 600 | 6 | 2400 | 12 / 0,002. | =12/0.002
+S Alan çizgilerinin sık olması neyi gösterir? | Alanın güçlü olduğunu | Alanın sıfır olduğunu | Yükün negatif olduğunu | Alanın zayıf olduğunu | Yük olmadığını | Yoğunluk büyüklüğü anlatır.
+S Elektriksel alan çizgileri hangi özelliği taşımaz? | Birbirini keser | Pozitif yükten çıkar | Negatif yükte biter | Alan yönünü gösterir | Sıklığı gücü gösterir | Kesişselerdi bir noktada iki yön olurdu.
+S Yüklü iletken kürenin içinde elektriksel alan kaçtır? | 0 | En büyük değer | {k·q/r} | 9·10⁹ | 1 | Yükler dış yüzeydedir. | =0
+S Yıldırımlı havada arabanın içinin güvenli olmasının nedeni nedir? | Metal gövdenin içinde alanın sıfır olması | Lastiklerin ısıtması | Camın iletken olması | Motorun çalışması | Arabanın hızlı olması | Faraday kafesidir.
+S Elektron, düzgün alanda hangi yönde kuvvet görür? | Alana zıt | Alan yönünde | Alana dik | Kuvvet görmez | Dairesel | Yükü negatiftir.
+S Levhalar arası gerilim sabitken uzaklık yarıya inerse alan kaç katına çıkar? | 2 | {1/2} | 4 | 1 | {1/4} | V / d. | =2
+S Birim yüke 3 N/C doğuya, 4 N/C kuzeye alan etki ederse bileşke kaç N/C’dur? | 5 | 7 | 1 | 12 | 25 | √(9 + 16). | =hypot(3,4)
+S Eşit ve zıt iki yükün tam ortasında alan için hangisi doğrudur? | Negatif yüke yönelik ve iki alanın toplamıdır | Sıfırdır | Pozitif yüke yöneliktir | Doğrultusu belirsizdir | Yalnız birinin alanıdır | İki alan aynı yöndedir.
+S Eşit ve aynı işaretli iki yükün tam ortasında alan kaçtır? | 0 | 2E | E | 4E | {E/2} | Zıt yönlü eşittir. | =0
+S Yağ damlasının yükü 3,2·10⁻¹⁹ C, alan 10⁵ N/C ise kuvvet kaç N’dur? | 3,2·10⁻¹⁴ | 3,2·10⁻²⁴ | 1,6·10⁻¹⁴ | 3,2 | 10⁻¹⁹ | q · E.
+S N/C birimi hangisine eşittir? | V/m | V·m | C/N | J/C | A/m | E = V / d.
+S 0,01 kg’lık yüklü cisim düşey alanda havada asılı kalıyor. q = 10⁻⁵ C ise alan kaç N/C’dur? | 10.000 | 1000 | 100 | 100.000 | 10 | qE = mg = 0,1 N. 
+S Fotokopi makinesinde toner kâğıda nasıl çekilir? | Elektriksel çekimle | Mıknatısla | Su ile | Hava basıncıyla | Yer çekimiyle yalnız | Zıt yükler çeker.
+S Pozitif yük düzgün alanda serbest bırakılırsa nasıl hareket eder? | Alan yönünde sabit ivmeyle hızlanır | Sabit hızla gider | Durur | Alana zıt gider | Çember çizer | Kuvvet sabittir.
+S Alanın büyüklüğünü artıran hangisidir? | Kaynak yükün artması | Uzaklığın artması | Deneme yükünün artması | Deneme yükünün azalması | Zamanın geçmesi | E = kq / d².
+S I. Levhalar arasında alan düzgündür. II. Alan skalerdir. III. İletken içinde alan sıfırdır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Alan vektördür.
+# 08 | Manyetik alan ve manyetik kuvvet | 🧭 | Mıknatıs, akımın alanı, yüke ve tele etki eden kuvvet. | manyet
+P Mıknatısın N ve S kutupları ayrılamaz; bölünen her parça yine iki kutupludur. Alan çizgileri dışarıda N’den S’ye gider, kapalı eğrilerdir. Birimi tesladır (T).
+P Akım geçen tel çevresinde manyetik alan oluşturur (Oersted). Düz telde B = {2·K·i/d} (K = 10⁻⁷ N/A²); yön sağ elle bulunur: başparmak akım, bükülen parmaklar alan.
+P Akım makarasında (bobin) iç alan düzgündür; sarım yoğunluğu ve akımla artar. Demir çekirdek alanı güçlendirir: elektromıknatıs, kapı zili, vinç, MR cihazı.
+P Alana dik duran, akım geçen tele kuvvet etkir: F = B·i·L·sin θ. Tel alana paralelse kuvvet sıfırdır. Elektrik motoru bu etkiyle döner.
+P Hareketli yüke etki eden kuvvet F = q·v·B·sin θ’dır; hıza ve alana diktir, iş yapmaz, yalnız yönü değiştirir. Alana dik giren yük çember çizer: r = {m·v/q·B}.
+P Aynı yönlü akım taşıyan paralel teller birbirini çeker, zıt yönlüler iter. Dünya’nın manyetik alanı Güneş rüzgârından korur; kutup ışıkları bununla ilgilidir.
+O 0,4 T’lık alana dik 2 m telden 5 A geçerse kuvvet kaç N’dur? | 0,4 · 5 · 2 | 4
+O Alana dik giren protonun hızı 2 katına çıkarsa yarıçap nasıl değişir? | r = mv / qB | 2 katına çıkar
+H Duran yüke manyetik kuvvet etki ettiğini sanmak. | Manyetik kuvvet yalnız hareketli yüke etkir.
+H Mıknatısı bölünce tek kutup elde edileceğini düşünmek. | Her parçada N ve S oluşur.
+S 0,5 T alana dik 3 m telden 4 A geçerse kuvvet kaç N’dur? | 6 | 12 | 1,5 | 2 | 24 | 0,5 · 4 · 3. | =0.5*4*3
+S Tel manyetik alana paralelse kuvvet kaç N’dur? | 0 | B·i·L | 2·B·i·L | B·i | En büyük | sin 0 = 0. | =0
+S Akım geçen telin yanındaki pusulanın sapması neyi gösterir? | Akımın manyetik alan oluşturduğunu | Telin ısındığını | Telin mıknatıs taşı olduğunu | Dünya’nın döndüğünü | Pilin bittiğini | Oersted deneyidir.
+S Düz telden uzaklık 2 katına çıkarsa alan nasıl değişir? | Yarıya iner | Dörtte birine iner | 2 katına çıkar | Değişmez | Sıfırlanır | {1/d} ile değişir.
+S 10 A akım taşıyan telden 0,1 m uzakta alan kaç T’dır? | 2·10⁻⁵ | 2·10⁻⁶ | 10⁻⁵ | 2·10⁻⁴ | 10⁻⁷ | 2 · 10⁻⁷ · 10 / 0,1.
+S Elektromıknatısın gücünü hangisi artırmaz? | Sarım sayısını azaltmak | Akımı artırmak | Demir çekirdek koymak | Sarımları sıklaştırmak | Pil sayısını artırmak | Sarım sayısı artırılmalıdır.
+S Aynı yönlü akım geçen iki paralel tel ne yapar? | Birbirini çeker | Birbirini iter | Döner | Etkileşmez | Kopar | Zıt akımda iterler.
+S Alana dik giren yüklü parçacığın yörüngesi nasıldır? | Çember | Doğru | Parabol | Elips | Zikzak | Kuvvet hıza diktir.
+S Manyetik kuvvet yüklü parçacığın hangi niceliğini değiştirmez? | Kinetik enerjisini | Hız yönünü | Hareket doğrultusunu | Yörüngesini | Momentum yönünü | İş yapmaz.
+S Nötron manyetik alana dik girerse nasıl hareket eder? | Doğrusal devam eder | Çember çizer | Durur | Geri döner | Hızlanır | Yükü yoktur.
+S Elektrik motorunda enerji nasıl dönüşür? | Elektrikten harekete | Hareketten elektriğe | Isıdan ışığa | Işıktan elektriğe | Kimyasaldan ısıya | Üretecin tersidir.
+S q = 2·10⁻⁶ C, v = 10⁵ m/s, B = 0,5 T (dik) ise kuvvet kaç N’dur? | 0,1 | 0,2 | 1 | 0,01 | 10 | 2·10⁻⁶ · 10⁵ · 0,5. | =2e-6*1e5*0.5
+S Dik alanda dönen yükün alanı 2 katına çıkarılırsa yarıçapı ne olur? | Yarıya iner | 2 katına çıkar | 4 katına çıkar | Değişmez | Dörtte birine iner | r = mv / qB.
+S Mıknatısın alan çizgileri dışarıda hangi yöndedir? | N’den S’ye | S’den N’ye | Rastgele | Yalnız yukarı | Merkeze | İçeride S’den N’ye tamamlanır.
+S Pusulanın kuzeyi göstermesinin nedeni nedir? | Dünya’nın manyetik alanı | Ay’ın çekimi | Rüzgâr | Yer çekimi | Elektrik hatları | Dünya büyük bir mıknatıs gibidir.
+S Hangisi manyetik alanla çalışmaz? | Cam termometre | Hoparlör | Elektrik motoru | MR cihazı | Kapı zili | Sıvı genleşmesiyle çalışır.
+S Kutup ışıklarının oluşumunda hangisi etkilidir? | Güneş’ten gelen yüklü parçacıkların manyetik alanda yönlenmesi | Buzun ışık üretmesi | Ay’ın yansıması | Volkanik küller | Bulutların sürtünmesi | Atmosferdeki gazları uyarırlar.
+S Hangi madde mıknatısla güçlü çekilir? | Demir | Bakır | Alüminyum | Cam | Plastik | Ferromanyetiktir.
+S Alanla 30° açı yapan, 2 m’lik, 6 A akımlı tele 1 T’lık alanda etki eden kuvvet kaç N’dur? | 6 | 12 | 3 | 10,4 | 24 | 1 · 6 · 2 · {1/2}. | =12*sin(pi/6)
+S I. Manyetik kutuplar tek başına bulunmaz. II. Duran yüke manyetik kuvvet etkir. III. Bobinin içinde alan düzgündür. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Yük hareketli olmalıdır.
+# 09 | Elektromanyetik indüksiyon | 🔄 | Manyetik akı, Faraday ve Lenz yasası, üreteç. | induksiyon
+P Manyetik akı, yüzeyden geçen alan çizgilerinin ölçüsüdür: Φ = B·A·cos θ (θ: alan ile yüzey normali arasındaki açı). Birimi weberdir (Wb).
+P Kapalı devreden geçen akı değişirse devrede indüksiyon gerilimi ve akımı oluşur. Faraday yasası: ε = −N·{ΔΦ/Δt}.
+P Akı; alan, yüzey ya da açı değiştirilerek değiştirilebilir. Akı büyük olsa bile değişmiyorsa akım oluşmaz.
+P Lenz yasası: indüksiyon akımı, kendisini oluşturan değişime karşı koyacak yönde olur. Mıknatıs yaklaşırken iten, uzaklaşırken çeken kutup oluşur.
+P Alana dik v hızıyla hareket eden L uzunluğundaki iletkende ε = B·L·v oluşur.
+P Üreteç (jeneratör) bobini manyetik alanda döndürerek hareket enerjisini elektriğe çevirir. Uygulamalar: bisiklet dinamosu, indüksiyonlu ocak, kablosuz şarj, kart okuyucu, metal dedektörü.
+O 50 sarımlı bobinde akı 0,2 s’de 0,04 Wb’den 0’a inerse gerilim kaç V’tur? | 50 · 0,04 / 0,2 | 10
+O 0,5 T alanda 0,4 m’lik çubuk 5 m/s ile dik çekilirse gerilim kaç V’tur? | 0,5 · 0,4 · 5 | 1
+H Mıknatıs bobinin içinde dururken akım oluşacağını sanmak. | Akım için akının değişmesi gerekir.
+H Θ açısını yüzeyle alan arasında almak. | Açı, yüzeyin normali ile alan arasındadır.
+S 0,3 T alana dik 2 m² yüzeyden geçen akı kaç Wb’dir? | 0,6 | 0,15 | 2,3 | 6 | 0,06 | B · A. | =0.3*2
+S Yüzey alana paralelse akı kaç Wb’dir? | 0 | B·A | 2·B·A | {B·A/2} | En büyük | cos 90 = 0. | =0
+S Hangi durumda bobinde indüksiyon akımı oluşmaz? | Mıknatıs bobinin içinde hareketsizken | Mıknatıs yaklaşırken | Mıknatıs uzaklaşırken | Bobin mıknatısa yaklaşırken | Bobin alanda dönerken | Akı değişmez.
+S 100 sarımlı bobinde akı 0,5 s’de 0,02 Wb değişirse gerilim kaç V’tur? | 4 | 1 | 0,04 | 2 | 10 | 100 · 0,02 / 0,5. | =100*0.02/0.5
+S Mıknatıs bobine daha hızlı yaklaştırılırsa ne olur? | Gerilim artar | Gerilim azalır | Akım oluşmaz | Akı sıfırlanır | Sarım sayısı değişir | Akı daha hızlı değişir.
+S Lenz yasasına göre mıknatısın N kutbu bobine yaklaşırken bobinin yakın ucu hangi kutup gibi davranır? | N | S | Kutupsuz | Sırayla N ve S | Belirsiz | Yaklaşmaya karşı koyar.
+S Üreteçte enerji dönüşümü hangisidir? | Hareketten elektriğe | Elektrikten harekete | Işıktan ısıya | Kimyasaldan elektriğe | Elektrikten ısıya | Motorun tersidir.
+S Hangisi indüksiyonla çalışmaz? | Kuru pil | Bisiklet dinamosu | Kablosuz şarj | İndüksiyonlu ocak | Jeneratör | Pil kimyasaldır.
+S 0,2 T alanda 0,5 m çubuk 10 m/s ile dik hareket ederse gerilim kaç V’tur? | 1 | 10 | 0,1 | 2 | 5 | 0,2 · 0,5 · 10. | =0.2*0.5*10
+S Bu çubuk 4 Ω’luk devreye bağlanırsa akım kaç A olur? | 0,25 | 4 | 0,4 | 1 | 2,5 | 1 / 4. | =1/4
+S Sarım sayısı 3 katına çıkarılırsa aynı akı değişiminde gerilim kaç katına çıkar? | 3 | 9 | {1/3} | 1 | 6 | N ile orantılı. | =3
+S Akının birimi hangisidir? | Weber | Tesla | Henry | Volt | Newton | T·m²’dir.
+S Yüzey normali alanla 60° açı yapıyorsa B = 2 T, A = 3 m² için akı kaç Wb’dir? | 3 | 6 | 5,2 | 1 | 1,5 | 6 · {1/2}. | =6*cos(pi/3)
+S İndüksiyonlu ocakta tencere nasıl ısınır? | Tabanında oluşan indüksiyon akımlarıyla | Alevle | Camın ısısıyla | Mikrodalgayla | Kimyasal tepkimeyle | Metal tabanlı tencere gerekir.
+S Bakır borudan düşen mıknatısın yavaş inmesinin nedeni hangisidir? | İndüksiyon akımlarının harekete karşı koyması | Bakırın mıknatısı çekmesi | Hava basıncı | Sürtünmenin olmaması | Yer çekiminin azalması | Lenz yasasıdır.
+S Akı-zaman grafiğinde eğimin mutlak değeri neyle orantılıdır? | İndüksiyon gerilimiyle | Dirençle | Yüzeyle | Sarım telinin rengiyle | Kütleyle | ε = N·ΔΦ/Δt.
+S Akı 0,1 s’de −0,03 Wb’den 0,03 Wb’ye değişirse tek sarımda gerilim kaç V’tur (büyüklük)? | 0,6 | 0,3 | 0 | 0,06 | 6 | 0,06 / 0,1. | =0.06/0.1
+S İndüksiyon akımının yönünü veren yasa hangisidir? | Lenz | Coulomb | Ohm | Hooke | Snell | Değişime karşı koyar.
+S Metal dedektörü neyi algılar? | Metalde oluşan akımların manyetik etkisini | Metalin kokusunu | Metalin rengini | Metalin ağırlığını | Metalin sıcaklığını | İndüksiyon kullanılır.
+S I. Akı değişmezse akım oluşmaz. II. Lenz yasası enerjinin korunumuyla uyumludur. III. Bobin alanda dönerse akı sabittir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Dönen bobinde açı değişir.
+# 10 | Alternatif akım ve transformatörler | 🔌 | Etkin değer, gerilim yükseltme, enerji iletimi. | trafo
+P Yönü ve büyüklüğü zamanla düzenli değişen akıma alternatif akım (AA) denir. Türkiye’de şebeke 220 V, 50 Hz’dir: akım saniyede 50 kez aynı duruma gelir.
+P Pil ve güneş paneli doğru akım (DA) verir. AA’nın üstünlüğü, gerilimin transformatörle kolayca değiştirilebilmesidir.
+P Etkin değer, aynı dirençte aynı ısıyı veren doğru akım değeridir: etkin = {en büyük/√2}. 220 V etkin değerdir; en büyük değer yaklaşık 311 V’tur.
+P Transformatör, demir çekirdeğe sarılı iki bobinden oluşur ve indüksiyonla çalışır; yalnız değişen akımla işler. {V₁/V₂} = {N₁/N₂}.
+P İdeal trafoda güç korunur: V₁·i₁ = V₂·i₂. Gerilimi yükselten trafo akımı düşürür. Verim = {çıkış gücü/giriş gücü}.
+P Uzak iletimde gerilim yükseltilip akım küçültülür; telde yitirilen güç i²·R olduğundan akım 10 kat azalırsa kayıp 100 kat azalır.
+O Birincil 1000, ikincil 50 sarımlı trafoya 220 V verilirse çıkış kaç V’tur? | 220 · 50 / 1000 | 11
+O Aynı güç 10 kat büyük gerilimle iletilirse ısı kaybı kaçta birine iner? | Akım 10’da 1 | i² | 100’de birine
+H Trafonun doğru akımla da çalışacağını sanmak. | Akı değişmediği için ikincilde gerilim oluşmaz.
+H Gerilimi yükselten trafonun enerji ürettiğini düşünmek. | Akım aynı oranda düşer; güç artmaz.
+S 200 ve 800 sarımlı trafonun birinciline 50 V verilirse ikincil gerilim kaç V’tur? | 200 | 12,5 | 400 | 100 | 250 | 50 · 4. | =50*800/200
+S İdeal trafoda 220 V ve 2 A giriyorsa 44 V çıkışta akım kaç A’dır? | 10 | 2 | 0,4 | 5 | 20 | 440 / 44. | =440/44
+S Türkiye’de şebeke frekansı kaç Hz’dir? | 50 | 60 | 220 | 100 | 25 | Periyodu 0,02 s’dir. | =50
+S 50 Hz’lik akımın periyodu kaç saniyedir? | 0,02 | 50 | 0,2 | 0,05 | 2 | 1 / 50. | =1/50
+S En büyük değeri 10√2 A olan alternatif akımın etkin değeri kaç A’dır? | 10 | 20 | 10√2 | 5 | 14 | √2’ye bölünür. | =10
+S Trafoya pil bağlanırsa ikincilde ne olur? | Sürekli gerilim oluşmaz | Gerilim 10 katına çıkar | Akım sonsuz olur | Gerilim değişmeden geçer | Pil dolar | Akı sabittir.
+S Enerji iletiminde gerilimin yükseltilmesinin nedeni nedir? | Akımı küçültüp ısı kaybını azaltmak | Akımı büyütmek | Direnci artırmak | Frekansı yükseltmek | Enerji üretmek | Kayıp i²R’dir.
+S İletim telinde akım 5 A’den 1 A’ya inerse güç kaybı kaçta birine iner? | 25 | 5 | 10 | 125 | 1 | 5². | =25
+S Giriş gücü 500 W, çıkış gücü 450 W olan trafonun verimi yüzde kaçtır? | 90 | 50 | 95 | 111 | 45 | 450 / 500. | =100*450/500
+S Hangisi doğru akım kaynağıdır? | Pil | Ev prizi | Hidroelektrik üreteci | Rüzgâr türbini üreteci | Trafo çıkışı | Yönü değişmez.
+S Şarj aletinin görevi hangisidir? | Gerilimi düşürüp doğru akıma çevirmek | Gerilimi 1000 V yapmak | Pili ısıtmak | Frekansı artırmak | Doğru akımı alternatife çevirmek | Trafo ve doğrultucu içerir.
+S Gerilimi düşüren trafoda hangisi doğrudur? | İkincil sarım sayısı azdır | İkincil sarım sayısı çoktur | Akım azalır | Güç artar | Frekans düşer | V ile N doğru orantılıdır.
+S 220 V’luk prizden 2200 W’lık ısıtıcı kaç A akım çeker? | 10 | 100 | 1 | 22 | 5 | 2200 / 220. | =2200/220
+S Trafo çekirdeğinin ince, yalıtılmış levhalardan yapılmasının nedeni nedir? | Girdap akımlarının ısı kaybını azaltmak | Ağırlığı artırmak | Sesi artırmak | Direnci sıfırlamak | Frekansı yükseltmek | Çekirdekte oluşan akımlar engellenir.
+S 10 kW güç 1000 V ile iletilirse hat akımı kaç A’dır? | 10 | 100 | 1 | 0,1 | 1000 | 10.000 / 1000. | =10000/1000
+S Hat direnci 2 Ω, akım 10 A ise hatta yitirilen güç kaç W’tır? | 200 | 20 | 40 | 100 | 5 | i²R. | =100*2
+S 220 V etkin gerilimin en büyük değeri yaklaşık kaç V’tur? | 311 | 220 | 156 | 440 | 380 | 220 · 1,41. | =round(220*sqrt(2))
+S Alternatif akımın doğru akımdan ayrılan yanı hangisidir? | Yönünün sürekli değişmesi | Hiç ısı üretmemesi | Yalnız pillerde bulunması | Lamba yakamaması | Kablodan geçememesi | Dönemli değişir.
+S Trafonun birincil gerilimi 6 V, ikincil gerilimi 240 V ise sarım oranı N₂ / N₁ kaçtır? | 40 | 4 | 60 | {1/40} | 234 | 240 / 6. | =240/6
+S I. Trafo indüksiyonla çalışır. II. İdeal trafoda giriş ve çıkış gücü eşittir. III. Gerilim yükselince akım da yükselir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Akım azalır.
+U 3. Ünite: Optik
+# 11 | Işık şiddeti, ışık akısı ve aydınlanma | 💡 | Fotometri ve günlük yaşam. | aydinlanma
+P Işık şiddeti (I), kaynağın belli yöndeki gücünün ölçüsüdür; birimi kandeladır (cd). SI temel birimidir.
+P Işık akısı (Φ), kaynağın yaydığı toplam ışığın ölçüsüdür; birimi lümendir (lm). Her yöne eşit yayan noktasal kaynakta Φ = 4π·I olur.
+P Aydınlanma (E), birim yüzeye düşen ışık akısıdır: E = {Φ/A}, birimi lükstür (lx).
+P Noktasal kaynakta E = {I·cos α/d²}; α ışının yüzey normaliyle açısıdır. Uzaklık 2 katına çıkarsa aydınlanma dörtte birine iner.
+P Lambanın verimliliği lümen/watt ile karşılaştırılır. LED aynı ışığı akkor lambadan çok daha az güçle verir.
+P Çalışma masasında yaklaşık 500 lx önerilir. Gereksiz ve yukarı yönelen ışık, ışık kirliliğidir; gökyüzü gözlemini ve canlıların düzenini bozar.
+O 100 cd’lik lambanın 2 m altındaki noktada aydınlanma kaç lx’tür? | 100 / 4 | 25
+O 800 lümen veren 10 W’lık LED’in verimliliği kaç lm/W’tır? | 800 / 10 | 80
+H Işık akısı ile aydınlanmayı aynı saymak. | Akı kaynağın yaydığı ışık, aydınlanma yüzeye düşen ışıktır.
+H Uzaklık iki katına çıkınca aydınlanmayı yarıya indirmek. | Karesiyle ters orantılıdır.
+S Işık şiddetinin birimi hangisidir? | Kandela | Lümen | Lüks | Watt | Joule | cd ile gösterilir.
+S 400 cd’lik lambanın 4 m altında aydınlanma kaç lx’tür? | 25 | 100 | 1600 | 50 | 6,25 | 400 / 16. | =400/16
+S Uzaklık 3 katına çıkarsa aydınlanma kaçta birine iner? | 9 | 3 | 6 | 27 | 1 | 3². | =9
+S 600 lm akı 3 m² yüzeye düzgün düşerse aydınlanma kaç lx’tür? | 200 | 1800 | 603 | 20 | 300 | 600 / 3. | =600/3
+S Işık şiddeti 50 cd olan noktasal kaynağın toplam akısı kaç lm’dir (π = 3)? | 600 | 150 | 200 | 50 | 300 | 4 · 3 · 50. | =4*3*50
+S Işınlar yüzey normaliyle 60° açı yapıyorsa aydınlanma dik geldiği duruma göre kaç katıdır? | {1/2} | 2 | {√3/2} | 1 | {1/4} | cos 60°. | =cos(pi/3)
+S 1500 lm’lik lambalardan 15 W LED ve 100 W akkor karşılaştırılırsa LED kaç kat verimlidir? | {20/3} | 15 | 100 | 10 | {3/20} | 100 / 15. | =100/15
+S Masada 9 lx ölçülürken lamba yarı uzaklığa indirilirse aydınlanma kaç lx olur? | 36 | 18 | 4,5 | 27 | 81 | 9 · 4. | =9*4
+S Lüksmetre neyi ölçer? | Aydınlanmayı | Işık hızını | Frekansı | Sıcaklığı | Gücü | Birimi lükstür.
+S 2 m yükseklikte 50 lx aydınlanma sağlayan lambanın ışık şiddeti kaç cd’dir? | 200 | 100 | 25 | 12,5 | 400 | 50 · 4. | =50*4
+S Işık kirliliğini azaltan hangisidir? | Lambanın yalnız yere yönlendirilmesi | Gece boyu reklam ışığı | Yukarı bakan projektör | Gereksiz lamba eklemek | Işık şiddetini artırmak | Gökyüzüne ışık gitmez.
+S Aydınlanma hangisine bağlı değildir? | Yüzeyin rengine | Işık şiddetine | Uzaklığa | Geliş açısına | Işık akısına | Renk yansımayı etkiler, düşen ışığı değil.
+S Kutuplarda güneş ışığının az ısıtmasının nedeni hangi etkenle ilgilidir? | Işınların eğik gelmesiyle | Güneş’in küçülmesiyle | Işık hızının düşmesiyle | Uzaklığın iki katına çıkmasıyla | Gecenin olmamasıyla | cos α küçülür.
+S İki lamba bir noktayı 30 lx ve 20 lx aydınlatıyorsa birlikte kaç lx olur? | 50 | 25 | 10 | 600 | 36 | Toplanır. | =30+20
+S 64 cd’lik lambanın 16 lx aydınlanma sağladığı uzaklık kaç metredir (dik)? | 2 | 4 | 8 | 1 | 48 | d² = 4. | =sqrt(64/16)
+S Ekranı 1 m uzakta 80 lx aydınlatan projektör 2 m uzağa çekilirse kaç lx olur? | 20 | 40 | 160 | 10 | 80 | 80 / 4. | =80/4
+S Işık akısının birimi hangisidir? | Lümen | Lüks | Kandela | Newton | Hertz | lm.
+S Lüks hangisine eşittir? | lm/m² | lm·m² | cd·m | W/m | cd/lm | Birim yüzeye düşen akıdır.
+S Aynı lamba tavana 2 m yerine 1 m’den tutulursa tavandaki aydınlanma kaç katına çıkar? | 4 | 2 | 1 | 8 | {1/4} | Uzaklık yarıya inmiştir. | =4
+S I. Kandela SI temel birimidir. II. Aydınlanma uzaklığın karesiyle ters orantılıdır. III. Lümen ile lüks aynı şeydir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Lüks, lm/m²’dir.
+# 12 | Düzlem aynalar | 🪞 | Yansıma yasaları, görüntü, görüş alanı. | ayna
+P Yansıma yasaları: gelen ışın, yansıyan ışın ve normal aynı düzlemdedir; gelme açısı yansıma açısına eşittir. Açılar yüzeyle değil normalle ölçülür.
+P Düzgün yansıma parlak yüzeyde, dağınık yansıma pürüzlü yüzeyde olur; her ikisinde de yansıma yasaları geçerlidir. Kitabı dağınık yansımayla okuruz.
+P Düzlem aynada görüntü sanal, düz, cisimle aynı boyda ve aynaya eşit uzaklıktadır; sağ-sol (ön-arka) ters görünür.
+P Ayna θ kadar döndürülürse yansıyan ışın 2θ döner. Cisim aynaya v hızıyla yaklaşırsa görüntüye 2v ile yaklaşır.
+P Aralarında α açısı bulunan iki ayna arasında oluşan görüntü sayısı, {360/α} çift sayı olduğunda {360/α} − 1’dir. Paralel aynalarda sonsuz görüntü oluşur.
+P Boyu h olan kişinin kendini tam görmesi için en az {h/2} boyunda ayna gerekir; uzaklık önemli değildir.
+O Gelen ışın aynayla 30° açı yapıyorsa yansıma açısı kaç derecedir? | Normalle 60° | 60
+O 60° açılı iki ayna arasındaki cismin kaç görüntüsü oluşur? | 360 / 60 − 1 | 5
+H Gelme açısını ayna yüzeyiyle ölçmek. | Açı normal ile ışın arasındadır.
+H Aynadan uzaklaşınca vücudun daha çok göründüğünü sanmak. | Düzlem aynada gerekli boy uzaklığa bağlı değildir.
+S Gelme açısı 35° ise gelen ışın ile yansıyan ışın arasındaki açı kaç derecedir? | 70 | 35 | 55 | 110 | 145 | 2 · 35. | =2*35
+S Aynaya dik gelen ışının yansıma açısı kaç derecedir? | 0 | 90 | 180 | 45 | 60 | Kendi üzerinden döner. | =0
+S Işın aynayla 25° açı yapıyorsa gelme açısı kaç derecedir? | 65 | 25 | 50 | 155 | 115 | 90 − 25. | =90-25
+S Ayna 10° döndürülürse yansıyan ışın kaç derece döner? | 20 | 10 | 5 | 40 | 30 | 2θ. | =20
+S Aynadan 1,5 m uzaktaki kişinin görüntüsüyle arası kaç metredir? | 3 | 1,5 | 0,75 | 4,5 | 6 | 2 · 1,5. | =2*1.5
+S Aynaya 2 m/s ile yaklaşan kişi görüntüsüne kaç m/s ile yaklaşır? | 4 | 2 | 1 | 0 | 8 | 2v. | =4
+S 90° açılı iki ayna arasında kaç görüntü oluşur? | 3 | 4 | 2 | 1 | 5 | 360 / 90 − 1. | =360/90-1
+S 1,80 m boyundaki kişinin kendini tam görmesi için ayna en az kaç cm olmalıdır? | 90 | 180 | 60 | 45 | 120 | Boyun yarısı. | =180/2
+S Düzlem aynadaki görüntü hangi özelliği taşımaz? | Gerçek olma | Düz olma | Sanal olma | Cisimle eşit boyda olma | Aynaya eşit uzaklıkta olma | Görüntü sanaldır.
+S Sayfayı her yönden okuyabilmemizin nedeni nedir? | Dağınık yansıma | Düzgün yansıma | Kırılma | Tam yansıma | Soğurma | Işık her yöne yansır.
+S Ambulansın önünde yazının ters yazılmasının nedeni nedir? | Öndeki sürücünün aynada düz okuması | Yazının büyük görünmesi | Işığı soğurması | Arkadan okunması | Boyadan kazanç | Ayna sağ-sol çevirir.
+S Paralel iki ayna arasında kaç görüntü oluşur? | Sonsuz | 2 | 1 | 0 | 4 | Işık sürekli yansır.
+S Aynada saat 3.00 görünüyorsa gerçek saat kaçtır? | 9.00 | 3.00 | 6.00 | 12.00 | 8.00 | Sağ-sol terstir.
+S Birbirine dik iki aynanın birine 40° gelme açısıyla gelen ışın ikincide kaç derece yansıma açısı yapar? | 50 | 40 | 80 | 90 | 10 | 90 − 40. | =90-40
+S Periskopta ışığın yönü hangi olayla değiştirilir? | Yansıma | Kırınım | Girişim | Kutuplanma | Soğurma | Düzlem aynalar kullanılır.
+S Duvarın ışığı dağınık yansıtmasının nedeni nedir? | Yüzeyinin pürüzlü olması | Yansıma yasasına uymaması | Işığı hızlandırması | Çok soğuk olması | Saydam olması | Normaller farklı yönlüdür.
+S Cisim aynadan 10 cm daha uzaklaştırılırsa cisim-görüntü uzaklığı kaç cm artar? | 20 | 10 | 5 | 40 | 0 | Görüntü de uzaklaşır. | =20
+S 120°’lik açı yapan iki ayna için {360/α} − 1 hesabı kaç verir? | 2 | 3 | 1 | 4 | 5 | 3 − 1. | =360/120-1
+S Aynanın gözden görülen bölgesi (görüş alanı) ne zaman genişler? | Göz aynaya yaklaşınca | Göz aynadan uzaklaşınca | Göz kapanınca | Ayna kararınca | Cisim büyüyünce | Kenar ışınların açısı büyür.
+S I. Dağınık yansımada yansıma yasası geçerlidir. II. Düzlem aynada görüntü cisimden küçüktür. III. Gelme açısı normalle ölçülür. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Boylar eşittir.
+# 13 | Küresel aynalar | 🥄 | Çukur ve tümsek aynada görüntü, ayna bağıntısı. | ayna
+P Küre kapağının iç yüzü parlaksa çukur, dış yüzü parlaksa tümsek aynadır. Merkez M, tepe noktası T, odak F; f = {R/2}’dir. Merkez ve tepeden geçen doğru asal eksendir.
+P Özel ışınlar: eksene paralel gelen odaktan (tümsekte odaktan geliyormuş gibi) yansır; odaktan gelen paralel yansır; merkezden gelen kendi üzerinden döner; tepeye gelen eşit açıyla yansır.
+P Çukur aynada görüntü: cisim merkezin dışındaysa F ile M arasında, ters, küçük, gerçek; merkezdeyse merkezde, ters, eşit; M ile F arasındaysa merkezin dışında, ters, büyük; odaktaysa sonsuzda; F ile T arasındaysa aynanın arkasında düz, büyük, sanal.
+P Tümsek aynada görüntü her zaman düz, küçük ve sanaldır; odak ile tepe arasındadır. Görüş alanı geniştir.
+P Ayna bağıntısı: {1/f} = {1/dₒ} + {1/dᵢ}. Büyütme m = {görüntü boyu/cisim boyu} = {dᵢ/dₒ}. Sanal görüntü ve tümsek aynanın odağı eksi alınır.
+P Kullanım: çukur ayna – makyaj ve diş hekimi aynası, araba farı, güneş ocağı, teleskop; tümsek ayna – viraj ve mağaza güvenlik aynası, yan aynalar.
+O f = 20 cm olan çukur aynanın 60 cm önündeki cismin görüntüsü nerededir? | 1/20 − 1/60 = 2/60 | 30 cm
+O Aynı aynada 10 cm öndeki cismin görüntüsü nasıldır? | 1/20 − 1/10 = −1/20 | 20 cm arkada, sanal, 2 kat büyük
+H Odak uzaklığını yarıçapa eşit almak. | Yarıçapın yarısıdır.
+H Tümsek aynada gerçek görüntü beklemek. | Önündeki gerçek cisim için görüntü hep sanaldır.
+S Yarıçapı 40 cm olan çukur aynanın odak uzaklığı kaç cm’dir? | 20 | 40 | 80 | 10 | 30 | 40 / 2. | =40/2
+S Çukur aynada asal eksene paralel gelen ışın nasıl yansır? | Odaktan geçerek | Merkezden geçerek | Kendi üzerinden | Paralel kalarak | Tepeden geçerek | Özel ışındır.
+S Cisim çukur aynanın merkezindeyse görüntü nasıldır? | Ters, eşit boyda ve merkezde | Düz ve büyük | Sonsuzda | Ters ve büyük | Sanal ve küçük | dₒ = dᵢ = 2f.
+S f = 10 cm olan çukur aynanın 15 cm önündeki cismin görüntüsü kaç cm uzaktadır? | 30 | 6 | 25 | 20 | 15 | 1/10 − 1/15 = 1/30. | =1/(1/10-1/15)
+S Aynı durumda (dₒ = 15, dᵢ = 30) büyütme kaçtır? | 2 | {1/2} | 3 | 1 | 15 | 30 / 15. | =30/15
+S Virajlara tümsek ayna konmasının nedeni nedir? | Görüş alanının geniş olması | Görüntünün büyük olması | Gerçek görüntü vermesi | Işığı toplaması | Görüntünün ters olması | Küçük ama geniş görüntü verir.
+S Diş hekiminin aynası hangi türdür? | Çukur | Tümsek | Düzlem | Yarı geçirgen | Silindirik mercek | Yakındaki dişi büyütür.
+S Araba farında ampul çukur aynanın neresine konur? | Odağına | Merkezine | Tepesine | Arkasına | Sonsuzuna | Işınlar paralel çıkar.
+S Görüntüsü sonsuzda oluşan cisim çukur aynanın neresindedir? | Odağında | Merkezinde | Tepesinde | Merkezin dışında | Arkasında | Yansıyanlar paraleldir.
+S Tümsek aynada f = 30 cm, cisim 60 cm öndeyse görüntü tepeden kaç cm arkadadır? | 20 | 60 | 30 | 15 | 90 | 1/dᵢ = −1/30 − 1/60 = −1/20. | =1/(1/30+1/60)
+S Kaşığın iç yüzüne uzaktan bakan yüzünü nasıl görür? | Ters ve küçük | Düz ve büyük | Düz ve eşit | Görmez | Ters ve çok büyük | Çukur aynada merkezin dışıdır.
+S Güneş ocağında tencere nereye konur? | Çukur aynanın odağına | Tümsek aynanın odağına | Aynanın arkasına | Merkezin dışına | Aynanın tepesine | Işınlar odakta toplanır.
+S Cisim çukur aynanın merkeziyle odağı arasındaysa görüntü nasıldır? | Gerçek, ters, büyük | Sanal, düz, büyük | Gerçek, ters, küçük | Sanal, düz, küçük | Oluşmaz | Merkezin dışında oluşur.
+S Ekrana düşürülebilen görüntü nasıldır? | Gerçek | Sanal | Düz | Zahiri | Her zaman küçük | Işınlar gerçekten kesişir.
+S f = 12 cm olan çukur aynada sanal, düz ve 3 kat büyük görüntü için cisim kaç cm önde olmalıdır? | 8 | 16 | 4 | 12 | 36 | dᵢ = −3dₒ; 1/dₒ − 1/(3dₒ) = 1/12. | =12*2/3
+S Merkezden geçen ışın çukur aynada nasıl yansır? | Kendi üzerinden geri döner | Odaktan geçer | Eksene paralel gider | Sönümlenir | Kırılarak geçer | Yüzeye dik gelir.
+S Arabanın yan aynasında “göründüğünden daha yakındır” yazmasının nedeni nedir? | Tümsek aynanın görüntüyü küçültmesi | Çukur aynanın büyütmesi | Camın kalınlığı | Düzlem aynanın tersliği | Işığın hızlanması | Cisim uzak sanılır.
+S Boyu 6 cm olan cismin görüntüsü 2 cm ise büyütme kaçtır? | {1/3} | 3 | 12 | 4 | 8 | 2 / 6. | =2/6
+S Cisim çukur aynada sonsuzdan merkeze yaklaşırken görüntüsü nasıl hareket eder? | Odaktan merkeze doğru gider | Merkezden odağa gider | Aynanın arkasına geçer | Yerinde kalır | Sonsuza gider | Boyu da büyür.
+S I. Tümsek aynada görüntü hep sanaldır. II. Çukur ayna her zaman büyütür. III. f = R / 2’dir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Merkezin dışındaki cisim küçük görünür.
+# 14 | Kırılma, tam yansıma ve görünür derinlik | 🌈 | Snell yasası, sınır açısı, fiber optik. | kirilma
+P Işık saydam ortam değiştirirken hızı değişir ve (dik gelmedikçe) doğrultusu değişir; buna kırılma denir. Kırma indisi n = {c/v}; boşlukta 1, suda 1,33, camda yaklaşık 1,5’tir.
+P Snell yasası: n₁·sin i = n₂·sin r. Az yoğundan çok yoğuna geçen ışın normale yaklaşır, çok yoğundan az yoğuna geçen normalden uzaklaşır.
+P Kırılmada hız ve dalga boyu değişir, frekans değişmez.
+P Çok yoğundan az yoğuna geçişte kırılma açısını 90° yapan gelme açısına sınır açısı denir: sin s = {n₂/n₁}. Daha büyük açıyla gelen ışın tam yansır.
+P Fiber optik, serap, elmasın parlaması ve tam yansımalı prizma bu olaya dayanır. Fiber kabloda çekirdeğin indisi, kılıfınkinden büyüktür.
+P Havadan suya bakan cismi gerçekte olduğundan yakın görür: görünür derinlik h′ = h · {n gözlemci/n cisim}. Sudan havaya bakan ise cismi daha yüksekte görür.
+O 1,2 m derinlikteki havuzun (n = {4/3}) tabanı kaç metre görünür? | 1,2 · {3/4} | 0,9
+O n = 2 olan ortamdan havaya geçişte sınır açısı kaç derecedir? | sin s = {1/2} | 30
+H Işığın camda havadakinden hızlı gittiğini sanmak. | İndis büyüdükçe hız azalır.
+H Tam yansımanın havadan suya geçerken olabileceğini düşünmek. | Yalnız çok yoğundan az yoğuna geçerken olur.
+S Işığın hızı 2·10⁸ m/s olan ortamın kırma indisi kaçtır (c = 3·10⁸)? | 1,5 | 0,67 | 2 | 6 | 1 | 3 / 2. | =3/2
+S Havadan cama geçen ışın nasıl kırılır? | Normale yaklaşır | Normalden uzaklaşır | Doğrultusu hiç değişmez | Geri döner | Yüzeye paralel gider | Cam daha yoğundur.
+S Yüzeye dik gelen ışın ortam değiştirince ne olur? | Hızı değişir, doğrultusu değişmez | Doğrultusu değişir | Tam yansır | Frekansı değişir | Hiçbir şeyi değişmez | i = 0 ise r = 0.
+S Kırılmada hangisi değişmez? | Frekans | Hız | Dalga boyu | Doğrultu | Hepsi değişir | Kaynağa bağlıdır.
+S Havadan 30° gelme açısıyla gelen ışın 0,5 / sin r = n bağıntısına uyar. sin r = {1/3} ise n kaçtır? | 1,5 | 3 | 0,67 | 2 | 1,33 | 0,5 · 3. | =0.5*3
+S Kırma indisi 1,6 olan ortamdaki cisim 32 cm derindeyse havadan kaç cm görünür? | 20 | 32 | 51,2 | 16 | 25 | 32 / 1,6. | =32/1.6
+S Sudaki çubuğun kırık görünmesinin nedeni nedir? | Kırılma | Yansıma | Girişim | Kutuplanma | Soğurma | Işığın doğrultusu değişir.
+S Fiber optik kabloda ışık nasıl ilerler? | Tam yansımalarla | Dağınık yansımayla | Kırılıp dışarı çıkarak | Soğurularak | Kırınımla | Çekirdekte hapsolur.
+S Fiberin çekirdeği ile kılıfı için hangisi doğrudur? | Çekirdeğin indisi büyüktür | Kılıfın indisi büyüktür | İndisler eşittir | Çekirdek metaldir | Kılıf aynadır | Tam yansıma için gereklidir.
+S Sınır açısı 42° olan camdan havaya 50° ile gelen ışın ne yapar? | Tam yansır | Normale yaklaşarak çıkar | 42° ile çıkar | Yüzeye paralel gider | Soğurulur | 50 > 42.
+S Sınır açısıyla gelen ışın ikinci ortamda nasıl gider? | Ayırma yüzeyine paralel | Normal boyunca | Geri döner | 45° ile | 30° ile | Kırılma açısı 90°dir.
+S Yazın asfaltta su varmış gibi görünmesi (serap) hangi olaylarla ilgilidir? | Kırılma ve tam yansıma | Girişim | Buharlaşma | Kutuplanma | Gölge | Sıcak hava katmanlarının indisi küçüktür.
+S Balığın gözüyle kıyıdaki ağaç nasıl görünür? | Olduğundan yüksek | Olduğundan alçak | Görünmez | Aynı yükseklikte | Ters | Işın normale yaklaşır.
+S Işığın sudaki hızı yaklaşık kaç m/s’dir (n = {4/3})? | 2,25·10⁸ | 3·10⁸ | 4·10⁸ | 1,33·10⁸ | 2·10⁸ | 3·10⁸ · {3/4}.
+S Işığın havadaki dalga boyu 600 nm ise n = 1,5 olan camda kaç nm olur? | 400 | 900 | 600 | 300 | 450 | 600 / 1,5. | =600/1.5
+S Paralel kenarlı cam levhadan çıkan ışın gelen ışına göre nasıldır? | Paralel ama kaymıştır | Dik olur | Geri döner | Aynı doğru üzerindedir (eğik gelişte) | Odakta toplanır | Giriş ve çıkış açıları eşittir.
+S n = √2 olan camdan havaya geçişte sınır açısı kaç derecedir? | 45 | 30 | 60 | 90 | 42 | sin s = {1/√2}. | =degrees(acos(1/sqrt(2)))
+S Elmasın çok parlamasının nedeni nedir? | Sınır açısının küçük olması | Işık üretmesi | İndisinin küçük olması | Yüzeyinin pürüzlü olması | Siyah olması | Çok sayıda tam yansıma olur.
+S Endoskopun çalışma ilkesi hangisidir? | Tam yansıma | Girişim | Fotoelektrik olay | İndüksiyon | Kırınım | Fiber kullanılır.
+S I. İndisi büyük ortamda ışık yavaştır. II. Tam yansıma az yoğundan çok yoğuna geçerken olur. III. Havuz olduğundan sığ görünür. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Çok yoğundan aza geçerken olur.
+# 15 | Prizmalar ve mercekler | 🔍 | Renklerin ayrılması, mercekte görüntü, göz kusurları. | kirilma
+P Beyaz ışık prizmada renklere ayrılır; en az kırmızı, en çok mor kırılır. Gökkuşağı, su damlalarında kırılma ve yansımayla oluşur. Tam yansımalı (45-90-45) prizma ışığı 90° ya da 180° döndürür.
+P İnce kenarlı (yakınsak) mercek paralel ışınları odakta toplar; kalın kenarlı (ıraksak) mercek dağıtır.
+P İnce kenarlı mercekte görüntüler çukur aynadaki gibidir ama gerçek görüntü merceğin öteki yanında oluşur. Cisim odak ile mercek arasındaysa görüntü düz, büyük, sanaldır (büyüteç).
+P Kalın kenarlı mercekte görüntü her zaman düz, küçük ve sanaldır.
+P Mercek bağıntısı {1/f} = {1/dₒ} + {1/dᵢ}; gücü (yakınsaması) D = {1/f} (f metre), birimi diyoptridir. Kalın kenarlıda f eksidir.
+P Miyop uzağı göremez; görüntü retinanın önünde oluşur, kalın kenarlı mercekle düzeltilir. Hipermetrop yakını göremez; ince kenarlı mercek kullanılır. Astigmat kornea eğriliğinden doğar, silindirik mercekle düzeltilir.
+O f = 20 cm olan ince kenarlı merceğin 30 cm önündeki cismin görüntüsü nerededir? | 1/20 − 1/30 = 1/60 | 60 cm, ters ve 2 kat büyük
+O −2 diyoptri gözlük camının odak uzaklığı ve türü nedir? | 1 / 2 = 0,5 m | 50 cm, kalın kenarlı (miyop)
+H En çok kırmızının kırıldığını sanmak. | En çok mor, en az kırmızı kırılır.
+H Miyopta ince kenarlı mercek kullanmak. | Görüntüyü geriye atmak için kalın kenarlı gerekir.
+S Prizmada en çok kırılan renk hangisidir? | Mor | Kırmızı | Sarı | Yeşil | Turuncu | Dalga boyu en küçüktür.
+S Paralel ışınları bir noktada toplayan hangisidir? | İnce kenarlı mercek | Kalın kenarlı mercek | Düzlem ayna | Tümsek ayna | Cam levha | Yakınsaktır.
+S Odak uzaklığı 25 cm olan ince kenarlı merceğin gücü kaç diyoptridir? | 4 | 25 | 0,25 | 2,5 | 0,04 | 1 / 0,25. | =1/0.25
+S +5 diyoptri merceğin odak uzaklığı kaç cm’dir? | 20 | 5 | 50 | 2 | 25 | 100 / 5. | =100/5
+S Büyüteç olarak hangisi kullanılır? | İnce kenarlı mercek | Kalın kenarlı mercek | Tümsek ayna | Düzlem ayna | Prizma | Cisim odak içine konur.
+S f = 10 cm ince kenarlı mercekte cisim 20 cm öndeyse görüntü kaç cm uzaktadır? | 20 | 10 | 40 | 5 | 30 | 1/10 − 1/20. | =1/(1/10-1/20)
+S f = 12 cm ince kenarlı mercekte cisim 36 cm öndeyse görüntü kaç cm uzaktadır? | 18 | 24 | 9 | 48 | 12 | 1/12 − 1/36 = 1/18. | =1/(1/12-1/36)
+S Uzağı net göremeyen gözün kusuru hangisidir? | Miyop | Hipermetrop | Astigmat | Renk körlüğü | Katarakt | Görüntü retinanın önündedir.
+S Hipermetrop göz hangi mercekle düzeltilir? | İnce kenarlı | Kalın kenarlı | Silindirik kalın | Düz cam | Tümsek ayna | Görüntü öne alınır.
+S Kalın kenarlı mercekte görüntü nasıldır? | Düz, küçük, sanal | Ters, büyük, gerçek | Düz, büyük, sanal | Ters, küçük, gerçek | Oluşmaz | Her uzaklıkta böyledir.
+S Gökkuşağı hangi olayların sonucudur? | Kırılma ve yansıma | İndüksiyon | Yalnız soğurma | Girişim ve kutuplanma | Gölge ve yarı gölge | Renkler damlada ayrılır.
+S Fotoğraf makinesinde görüntü nasıldır? | Gerçek, ters, küçük | Sanal, düz, büyük | Sanal, ters, küçük | Gerçek, düz, büyük | Sanal, düz, eşit | Cisim 2f’nin dışındadır.
+S Dürbünde ışığı döndürmek için hangisi kullanılır? | Tam yansımalı prizma | Kalın kenarlı mercek | Tümsek ayna | Renk süzgeci | Cam levha | Işık yitmeden yansır.
+S Kalın kenarlı merceğin f = 30 cm, cisim 60 cm önde ise görüntü mercekten kaç cm uzaktadır? | 20 | 60 | 30 | 15 | 90 | −1/30 − 1/60 = −1/20. | =1/(1/30+1/60)
+S +3 ve +2 diyoptri iki mercek bitiştirilirse toplam güç kaç diyoptri olur? | 5 | 6 | 1 | 1,2 | 2,5 | Güçler toplanır. | =3+2
+S +6 ve −2 diyoptri mercekler bitiştirilirse odak uzaklığı kaç cm olur? | 25 | 12,5 | 50 | 40 | 400 | Toplam 4; 100 / 4. | =100/(6-2)
+S Astigmatın nedeni hangisidir? | Kornea eğriliğinin düzgün olmaması | Göz merceğinin saydamlığını yitirmesi | Retinanın yırtılması | Göz renginin açık olması | Gözyaşının azlığı | Çizgiler bulanık görünür.
+S Yaşlılıkta yakını görememe (presbitlik) neden olur? | Merceğin esnekliğini yitirmesi | Gözün büyümesi | Retinanın çoğalması | Korneanın renklenmesi | Göz kapağının kalınlaşması | Uyum yeteneği azalır.
+S İnce kenarlı merceğin odak uzaklığı suya konunca nasıl değişir? | Büyür | Küçülür | Değişmez | Sıfır olur | Eksi olur | Camla ortamın indis farkı azalır.
+S I. Mor ışık camda kırmızıdan çok kırılır. II. Miyop ince kenarlı mercekle düzeltilir. III. Diyoptri f’nin (metre) tersidir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Miyopta kalın kenarlı kullanılır.

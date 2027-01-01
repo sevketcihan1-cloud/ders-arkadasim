@@ -1,0 +1,282 @@
+U 1. Tema: İstatistiksel Araştırma Süreci
+# 01 | Serpme diyagramı ve korelasyon | 📉 | İki nicel değişken, ilişkinin yönü ve gücü. | istatistik
+P Aynı kişi ya da nesneden elde edilen iki sayısal özellik (boy-kütle, çalışma süresi-puan) iki nicel değişkenli veridir. Her gözlem (x, y) noktası olarak işaretlenince serpme (saçılım) diyagramı oluşur.
+P Noktalar soldan sağa yükseliyorsa ilişki pozitif, alçalıyorsa negatiftir. Belirgin bir eğilim yoksa doğrusal ilişki yoktur.
+P Korelasyon katsayısı r, doğrusal ilişkinin yönünü ve gücünü gösterir ve −1 ≤ r ≤ 1 arasındadır. r = 1 ya da r = −1 ise bütün noktalar bir doğru üzerindedir; r = 0 doğrusal ilişki olmadığını gösterir.
+P İlişkinin gücü r’nin mutlak değeriyle ölçülür. r = −0,9 olan ilişki, r = 0,5 olandan daha güçlüdür.
+P Bölgelere göre sayım oranı: diyagram, x ve y’nin ortancalarından çizilen doğrularla dört bölgeye ayrılır. Sağ üst ile sol alttaki nokta sayısı p, öteki ikisindeki n ise oran (p − n) / (p + n) olur; 1’e yakınsa pozitif, −1’e yakınsa negatif ilişki vardır.
+P İlişki, neden-sonuç demek değildir. Dondurma satışı ile boğulma sayısı birlikte artabilir; ikisini de sıcak hava artırır. Uç değerler de r’yi çok değiştirebilir.
+O 20 noktanın 16’sı sağ üst ve sol altta, 4’ü öteki bölgelerdeyse bölge sayım oranı kaçtır? | (16 − 4) / 20 | 0,6 | Pozitif ilişki vardır
+O r = −0,85 ne anlatır? | İşaret negatif, değer 1’e yakın | Biri artarken öteki azalır; ilişki güçlüdür
+H r = −0,9’u r = 0,2’den zayıf sanmak. | Güç mutlak değere bakılarak karşılaştırılır: 0,9 > 0,2.
+H Korelasyonu neden-sonuç kanıtı saymak. | Üçüncü bir değişken ikisini birden etkileyebilir; nedensellik için deney gerekir.
+S Korelasyon katsayısı hangisi olamaz? | 1,2 | −1 | 0 | 0,75 | −0,4 | r, −1 ile 1 arasındadır.
+S En güçlü doğrusal ilişki hangisidir? | r = −0,92 | r = 0,80 | r = 0,15 | r = −0,50 | r = 0 | Mutlak değeri en büyük olandır.
+S Bir aracın yaşı arttıkça satış fiyatının düşmesi hangi ilişkidir? | Negatif | Pozitif | İlişki yok | Tam pozitif | Nedensiz | Biri artarken öteki azalır.
+S Bütün noktaları artan bir doğru üzerinde olan veride r kaçtır? | 1 | 0 | −1 | 0,5 | 100 | Tam pozitif ilişkidir.
+S 30 noktanın 24’ü sağ üst ve sol alt bölgelerdeyse bölge sayım oranı kaçtır? | 0,6 | 0,8 | 0,2 | 0,24 | −0,6 | (24 − 6) / 30. | =(24-6)/30
+S 40 noktanın 10’u sağ üst ve sol altta, 30’u öteki bölgelerdeyse oran kaçtır? | −0,5 | 0,5 | 0,25 | −0,25 | 0,75 | (10 − 30) / 40. | =(10-30)/40
+S Kişilerin ayakkabı numarası ile sınav puanı arasında r ≈ 0 çıkması neyi gösterir? | Doğrusal ilişki görülmediğini | Güçlü ilişkiyi | Numaranın puanı düşürdüğünü | Hesabın yanlış olduğunu | Tam negatif ilişkiyi | Değişkenler ilişkisizdir.
+S “Kitap sayısı çok olan evlerde çocuklar daha başarılı; demek kitap almak tek başına başarıyı artırır.” çıkarımının hatası nedir? | İlişkiyi nedensellik saymak | Grafik çizmemek | r’yi negatif almak | Veriyi sıralamak | Ortalamayı bulmak | Ailenin eğitimi gibi etkenler olabilir.
+S Serpme diyagramında her nokta neyi gösterir? | Bir gözlem biriminin iki değerini | Ortalamayı | Yalnız x değerini | Sınıfın tamamını | Korelasyonu | (x, y) ikilisidir.
+S Öğrencilerin haftalık çalışma süresi ile puanı arasında r = 0,7 bulunmuştur. Hangisi söylenebilir? | Çok çalışanların puanı genelde daha yüksektir | Herkesin puanı 70’tir | Çalışma puanı düşürür | Süre arttıkça puan hep 7 artar | İlişki yoktur | Pozitif, güçlüye yakın ilişkidir.
+S Veriye, öteki noktalardan çok uzak bir nokta eklenirse ne olabilir? | r belirgin biçimde değişebilir | r hiç değişmez | r 1’den büyük olur | Diyagram çizilemez | Değişkenler yer değiştirir | Uç değer etkisidir.
+S Noktaları bir U eğrisi üzerinde olan veride r yaklaşık 0 ise hangisi doğrudur? | Doğrusal olmayan bir ilişki olabilir | Hiçbir ilişki olamaz | İlişki tam pozitiftir | Veri yanlıştır | r −1 olmalıdır | r yalnız doğrusal ilişkiyi ölçer.
+S Hangi iki değişken nicel değildir? | Göz rengi ve cinsiyet | Boy ve kütle | Yaş ve gelir | Sıcaklık ve satış | Süre ve yol | Kategoriktir.
+S Veri: (1, 2), (2, 4), (3, 6), (4, 8). r kaçtır? | 1 | 2 | 0,5 | 0 | −1 | Noktalar y = 2x üzerindedir.
+S Dışarıdaki sıcaklık ile doğal gaz tüketimi arasında hangi ilişki beklenir? | Negatif | Pozitif | Hiç | Tam pozitif | r = 2 | Hava ısındıkça tüketim azalır.
+S Bir araştırmada r = 0,3 iken başka araştırmada r = −0,6 çıkmıştır. Hangisi doğrudur? | İkincisinde ilişki daha güçlüdür | Birincisinde ilişki daha güçlüdür | İkisi eşittir | İkincisi olanaksızdır | Birincisi negatiftir | 0,6 > 0,3.
+S Uzun boylu kişilerin genelde daha ağır olması hangi işaretli r ile anlatılır? | Pozitif | Negatif | Sıfır | İşaretsiz | 1’den büyük | İkisi birlikte artar.
+S 50 noktanın bölge sayım oranı 0,2 ise sağ üst ve sol alttaki nokta sayısı kaçtır? | 30 | 20 | 10 | 25 | 35 | p − n = 10, p + n = 50. | =(50+10)/2
+S İki değişkenin birimini metreden santimetreye çevirmek r’yi nasıl etkiler? | Değiştirmez | 100 katına çıkarır | 100’e böler | İşaretini değiştirir | Sıfırlar | r birimsizdir.
+S I. r = 0 doğrusal ilişki olmadığını gösterir. II. r = −1 tam negatif ilişkidir. III. r = 0,9 nedensellik kanıtıdır. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | İlişki nedensellik değildir.
+U 2. Tema: Geometrik Şekiller
+# 02 | Dörtgenler ve yamuk | 🔷 | Açı, çevre, orta taban ve alan. | cokgen
+P Dörtgenin iç açıları toplamı 360°, dış açıları toplamı da 360°dir. Komşu iki iç açının açıortayları arasındaki açı, öteki iki açının toplamının yarısıdır.
+P Dışbükey dörtgende köşegenler e ve f, aralarındaki açı θ ise alan {1/2} · e · f · sin θ olur. Köşegenler dikse alan {ef/2}’dir.
+P Köşegenleri dik olan dörtgende karşılıklı kenarların kareleri toplamı eşittir: a² + c² = b² + d².
+P Yamuk, en az bir çift karşılıklı kenarı paralel olan dörtgendir. Paralel kenarlara taban denir. Yan kenara komşu iki açının toplamı 180°dir.
+P Tabanları a ve c, yüksekliği h olan yamuğun orta tabanı {a + c/2}, alanı orta taban · h’dir. Orta tabanın köşegenler arasında kalan parçası {a − c/2} (a > c) olur.
+P İkizkenar yamukta taban açıları ve köşegenler eşittir. Dik yamukta yan kenarlardan biri tabanlara diktir.
+O Tabanları 6 ve 14 cm, yüksekliği 5 cm olan yamuğun alanı kaç cm²’dir? | Orta taban 10 | 10 · 5 | 50
+O Tabanları 8 ve 20, yan kenarları 10 olan ikizkenar yamuğun yüksekliği kaçtır? | Alttaki taşma (20 − 8) / 2 = 6 | √(100 − 36) | 8
+H Yamuğun alanını (a + c) · h almak. | Yarısı alınır: orta taban · yükseklik.
+H Yamukta karşılıklı açıların toplamını 180° sanmak. | 180° olan, aynı yan kenara komşu açılardır. Karşılıklı açılar yalnız ikizkenar yamukta 180° eder.
+S Üç açısı 80°, 100° ve 75° olan dörtgenin dördüncü açısı kaç derecedir? | 105 | 95 | 115 | 85 | 125 | 360 − 255. | =360-80-100-75
+S Tabanları 7 ve 13 cm olan yamuğun orta tabanı kaç cm’dir? | 10 | 20 | 6 | 3 | 12 | (7 + 13) / 2. | =(7+13)/2
+S Tabanları 9 ve 15, yüksekliği 6 olan yamuğun alanı kaç birimkaredir? | 72 | 144 | 54 | 90 | 36 | 12 · 6. | =(9+15)/2*6
+S Köşegenleri dik ve 10 ile 12 cm olan dörtgenin alanı kaç cm²’dir? | 60 | 120 | 22 | 30 | 240 | 10 · 12 / 2. | =10*12/2
+S Köşegenleri 8 ve 14, aralarındaki açı 30° olan dörtgenin alanı kaçtır? | 28 | 56 | 112 | 14 | 28√3 | {1/2} · 8 · 14 · {1/2}. | =0.5*8*14*sin(pi/6)
+S ABCD yamuğunda AB // DC ve A açısı 65° ise D açısı kaç derecedir? | 115 | 65 | 125 | 105 | 25 | 180 − 65. | =180-65
+S Orta tabanı 11, tabanlarından biri 8 olan yamuğun öteki tabanı kaçtır? | 14 | 3 | 19 | 9,5 | 12 | 22 − 8. | =2*11-8
+S Tabanları 6 ve 16 olan yamukta orta tabanın köşegenler arasında kalan parçası kaçtır? | 5 | 11 | 10 | 3 | 8 | (16 − 6) / 2. | =(16-6)/2
+S Alanı 84 cm², yüksekliği 7 cm olan yamuğun tabanları toplamı kaç cm’dir? | 24 | 12 | 48 | 21 | 42 | 2 · 84 / 7. | =2*84/7
+S İkizkenar yamuğun tabanları 10 ve 16, yan kenarları 5 cm ise alanı kaç cm²’dir? | 52 | 65 | 26 | 104 | 80 | Yükseklik 4; 13 · 4. | =(10+16)/2*sqrt(25-9)
+S Köşegenleri dik dörtgende sırasıyla a = 7, b = 1, c = 1 ise d² kaçtır? | 49 | 50 | 51 | 7 | 48 | 49 + 1 = 1 + d². | =49+1-1
+S Dörtgenin komşu iki açısı 70° ve 110° ise öteki iki açının açıortayları arasındaki açı kaç derecedir? | 90 | 180 | 70 | 110 | 45 | (70 + 110) / 2. | =(70+110)/2
+S İkizkenar yamuğun taban açılarından biri 70° ise üst açılarından biri kaç derecedir? | 110 | 70 | 20 | 140 | 90 | 180 − 70. | =180-70
+S Dik yamuğun tabanları 5 ve 9, dik yan kenarı 3 cm ise öteki yan kenarı kaç cm’dir? | 5 | 4 | 7 | 3 | √7 | √(4² + 3²). | =hypot(4,3)
+S Tabanları 4 ve 12 cm olan yamuk biçimli tarlanın yüksekliği 10 cm çizilmiştir. Çizimin alanı kaç cm²’dir? | 80 | 160 | 40 | 120 | 48 | 8 · 10. | =(4+12)/2*10
+S İç açıları 2, 3, 3 ve 4 ile orantılı dörtgenin en büyük açısı kaç derecedir? | 120 | 90 | 60 | 150 | 144 | 360 / 12 = 30; 4 · 30. | =360/12*4
+S İkizkenar yamuğun köşegenlerinden biri 13 cm ise öteki kaç cm’dir? | 13 | 6,5 | 26 | 12 | 5 | Köşegenler eşittir. | =13
+S Yamukta köşegenlerin tabanları 6 ve 9 ise küçük üst üçgen ile büyük alt üçgenin alanları oranı kaçtır? | {4/9} | {2/3} | {1/3} | {9/4} | {4/5} | Benzerlik oranı {2/3}, karesi alınır. | =(6/9)**2
+S Bir yol kesitinin üst genişliği 12 m, alt genişliği 18 m, derinliği 2 m’dir. Kesit alanı kaç m²’dir? | 30 | 60 | 36 | 24 | 32 | 15 · 2. | =(12+18)/2*2
+S I. Yamuğun alanı orta taban ile yüksekliğin çarpımıdır. II. Her yamuk ikizkenardır. III. Dörtgenin dış açıları toplamı 360°dir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | İkizkenar yamuk özel durumdur.
+# 03 | Paralelkenar ve eşkenar dörtgen | 🔶 | Köşegen, açı ve alan özellikleri. | cokgen
+P Paralelkenarın karşılıklı kenarları paralel ve eşit, karşılıklı açıları eşittir; komşu açılar 180° eder. Köşegenler birbirini ortalar.
+P Alan taban · yükseklik ya da a · b · sin α’dır. Köşegenler paralelkenarı eşit alanlı dört üçgene ayırır.
+P İçteki herhangi bir P noktası köşelere birleştirilince karşılıklı üçgenlerin alanları toplamı, bütün alanın yarısı olur.
+P Paralelkenar yasası: e² + f² = 2(a² + b²); köşegenlerin kareleri toplamı, kenarların kareleri toplamına eşittir.
+P Eşkenar dörtgen, bütün kenarları eşit paralelkenardır. Köşegenler dik kesişir ve aynı zamanda açıortaydır. Alanı {ef/2} ya da a · h’dir.
+P Her eşkenar dörtgen paralelkenardır, her paralelkenar eşkenar dörtgen değildir. Özel dörtgenler böyle iç içedir.
+O Köşegenleri 12 ve 16 olan eşkenar dörtgenin kenarı ve alanı kaçtır? | Yarı köşegenler 6 ve 8 | Kenar 10 | Alan 12 · 16 / 2 = 96
+O Kenarları 5 ve 8, aradaki açı 30° olan paralelkenarın alanı kaçtır? | 5 · 8 · sin 30° | 20
+H Paralelkenarın köşegenlerini her zaman eşit ya da dik sanmak. | Yalnız birbirini ortalar. Eşitlik dikdörtgende, diklik eşkenar dörtgende görülür.
+H Alanı iki kenarın çarpımı almak. | Taban ile o tabana ait yükseklik çarpılır.
+S Bir açısı 48° olan paralelkenarın geniş açısı kaç derecedir? | 132 | 48 | 142 | 42 | 96 | 180 − 48. | =180-48
+S Çevresi 46 cm olan paralelkenarın bir kenarı 9 cm ise komşu kenarı kaç cm’dir? | 14 | 37 | 28 | 23 | 5 | 23 − 9. | =46/2-9
+S Tabanı 12, yüksekliği 7 olan paralelkenarın alanı kaçtır? | 84 | 42 | 38 | 19 | 168 | 12 · 7. | =12*7
+S Kenarları 6 ve 10, aralarındaki açı 60° olan paralelkenarın alanı kaçtır? | 30√3 | 60 | 30 | 15√3 | 60√3 | 6 · 10 · {√3/2}.
+S Köşegenleri 10 ve 24 cm olan eşkenar dörtgenin kenarı kaç cm’dir? | 13 | 17 | 34 | 12 | 26 | √(5² + 12²). | =hypot(5,12)
+S Köşegenleri 10 ve 24 cm olan eşkenar dörtgenin alanı kaç cm²’dir? | 120 | 240 | 60 | 34 | 169 | 10 · 24 / 2. | =10*24/2
+S Paralelkenarda köşegenlerin kesişim noktası O, AC = 18 ise AO kaçtır? | 9 | 18 | 6 | 36 | 12 | Köşegenler ortalanır. | =18/2
+S Alanı 64 cm² olan paralelkenarda köşegenlerin oluşturduğu dört üçgenden birinin alanı kaç cm²’dir? | 16 | 32 | 8 | 64 | 4 | 64 / 4. | =64/4
+S Kenarları 7 ve 9, köşegenlerinden biri 8 olan paralelkenarın öteki köşegeninin karesi kaçtır? | 196 | 260 | 130 | 64 | 180 | 2(49 + 81) − 64. | =2*(49+81)-64
+S Paralelkenarın içindeki P noktasıyla oluşan karşılıklı iki üçgenin alanları 11 ve 17 ise paralelkenarın alanı kaçtır? | 56 | 28 | 34 | 45 | 22 | 2 · 28. | =2*(11+17)
+S Bir kenarı 10, bir açısı 30° olan eşkenar dörtgenin alanı kaçtır? | 50 | 100 | 25 | 50√3 | 40 | 10 · 10 · {1/2}. | =100*sin(pi/6)
+S Eşkenar dörtgenin bir köşegeni ile kenarı arasındaki açı 35° ise köşegenin geçtiği açı kaç derecedir? | 70 | 35 | 110 | 55 | 145 | Köşegen açıortaydır. | =2*35
+S Paralelkenarda ardışık iki açı x + 20 ve 3x ise x kaçtır? | 40 | 50 | 10 | 45 | 60 | 4x + 20 = 180. | =(180-20)/4
+S Paralelkenarın kenarları 8 ve 12, 12’ye ait yükseklik 6 ise 8’e ait yükseklik kaçtır? | 9 | 4 | 6 | 12 | 8 | 72 / 8. | =12*6/8
+S Çevresi 52 cm olan eşkenar dörtgenin bir köşegeni 10 cm ise öteki köşegeni kaç cm’dir? | 24 | 12 | 26 | 13 | 20 | Kenar 13, yarı köşegen 12. | =2*sqrt(169-25)
+S Hangi dörtgenin köşegenleri dik kesişmek zorundadır? | Eşkenar dörtgen | Paralelkenar | Dikdörtgen | İkizkenar yamuk | Dik yamuk | Eşkenar dörtgenin özelliğidir.
+S A(1, 2), B(6, 2), C(8, 5) noktaları sırasıyla paralelkenarın köşeleriyse D hangisidir? | (3, 5) | (5, 3) | (13, 5) | (3, 2) | (−1, 1) | D = A + C − B.
+S Bir asansör paravanındaki eşkenar dörtgenin köşegenleri 6 ve 8 iken köşegenlerden biri 9,6 olursa öteki kaç olur (kenarlar 5)? | 2,8 | 4,8 | 6 | 3,6 | 1,4 | Yarı köşegen √(25 − 4,8²) = 1,4. | =2*sqrt(25-4.8**2)
+S ABCD paralelkenarında A açısının açıortayı BC kenarını P’de kesiyor. BP = 5 cm, PC = 3 cm ise çevre kaç cm’dir? | 26 | 16 | 21 | 24 | 32 | ABP ikizkenar olduğundan AB = 5, BC = 8. | =2*(8+5)
+S I. Her eşkenar dörtgen paralelkenardır. II. Paralelkenarın köşegenleri eşittir. III. Paralelkenarda karşılıklı açılar eşittir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Köşegen eşitliği dikdörtgende vardır.
+# 04 | Dikdörtgen, kare ve deltoid | ⬜ | Köşegen, simetri ve özel dörtgen ilişkileri. | cokgen
+P Dikdörtgen, açıları 90° olan paralelkenardır. Köşegenleri eşittir ve birbirini ortalar; köşegen √(a² + b²) olur.
+P Dikdörtgenin içindeki ya da dışındaki bir P noktası için karşılıklı köşelere uzaklıkların kareleri toplamı eşittir: PA² + PC² = PB² + PD².
+P Kare, hem dikdörtgen hem eşkenar dörtgendir. Köşegeni a√2, alanı a² ya da {e²/2}’dir. Köşegen kenarla 45° açı yapar.
+P Deltoid, iki çift komşu kenarı eşit dörtgendir. Köşegenleri dik kesişir, simetri ekseni olan köşegen ötekini ortalar. Alanı {ef/2}’dir; eşit kenar çiftleri arasında kalan iki açı eşittir.
+P Simetri eksenleri: dikdörtgende 2, eşkenar dörtgende 2, karede 4, deltoidde 1, ikizkenar yamukta 1, genel paralelkenarda 0’dır.
+P Kare ve içine ya da dışına çizilen eşkenar üçgen sorularında oluşan ikizkenar üçgenlere dikkat edilir: dışa çizilen üçgende açı 90 + 60 = 150° olur.
+O Kenarları 6 ve 8 olan dikdörtgenin köşegenlerinin kesişiminden köşeye uzaklık kaçtır? | Köşegen 10 | Yarısı 5
+O Köşegeni 8 cm olan karenin alanı kaç cm²’dir? | 8² / 2 | 32
+H Deltoidin iki köşegeninin de birbirini ortaladığını sanmak. | Yalnız simetri ekseni olan köşegen ötekini ortalar.
+H Kareyi dikdörtgen saymamak. | Bütün açıları 90° olduğu için özel bir dikdörtgendir.
+S Kenarları 9 ve 12 olan dikdörtgenin köşegeni kaçtır? | 15 | 21 | 10,5 | 108 | √63 | √(81 + 144). | =hypot(9,12)
+S Köşegeni 10√2 cm olan karenin çevresi kaç cm’dir? | 40 | 20√2 | 100 | 80 | 20 | Kenar 10. | =4*10
+S Köşegeni 12 cm olan karenin alanı kaç cm²’dir? | 72 | 144 | 36 | 24 | 48 | 144 / 2. | =144/2
+S Köşegenleri 7 ve 16 olan deltoidin alanı kaçtır? | 56 | 112 | 23 | 28 | 46 | 7 · 16 / 2. | =7*16/2
+S Kenarları 5 ve 9 cm olan deltoidin çevresi kaç cm’dir? | 28 | 14 | 45 | 19 | 23 | 2(5 + 9). | =2*(5+9)
+S Karenin kaç simetri ekseni vardır? | 4 | 2 | 1 | 8 | 0 | İki köşegen, iki orta dikme. | =4
+S Genel bir paralelkenarın (dikdörtgen ve eşkenar dörtgen değil) kaç simetri ekseni vardır? | 0 | 1 | 2 | 4 | 3 | Yalnız noktaya göre simetriktir. | =0
+S Dikdörtgenin içindeki P için PA = 3, PC = 6, PB = 2 ise PD² kaçtır? | 41 | 45 | 49 | 36 | 31 | 9 + 36 = 4 + PD². | =9+36-4
+S ABCD karesinin dışına ABE eşkenar üçgeni çizilirse EBC açısı kaç derecedir? | 150 | 120 | 90 | 30 | 105 | 90 + 60. | =90+60
+S ABCD karesinin dışına ABE eşkenar üçgeni çizilirse BEC açısı kaç derecedir? | 15 | 30 | 45 | 75 | 20 | (180 − 150) / 2. | =(180-150)/2
+S ABCD karesinin içine ABE eşkenar üçgeni çizilirse EBC açısı kaç derecedir? | 30 | 60 | 15 | 45 | 75 | 90 − 60. | =90-60
+S Alanı 48, kenarları oranı 3 olan dikdörtgenin kısa kenarı kaçtır? | 4 | 16 | 12 | 8 | 3 | 3k² = 48. | =sqrt(16)
+S Deltoidin simetri ekseni 21, öteki köşegen 16, kısa kenar 10 ise uzun kenar kaçtır? | 17 | 15 | 25 | 13 | 19 | Parçalar 6 ve 15; √(8² + 15²). | =hypot(8,21-sqrt(100-64))
+S Köşegeni kenarlarından biriyle 30° yapan dikdörtgenin köşegeni 12 ise kısa kenarı kaçtır? | 6 | 6√3 | 4 | 12√3 | 3 | 12 · sin 30°. | =12*sin(pi/6)
+S 20 m × 15 m dikdörtgen bahçenin köşesinden karşı köşesine gidiş, kenarlardan gitmeye göre kaç metre kısadır? | 10 | 25 | 35 | 5 | 15 | 35 − 25. | =35-hypot(20,15)
+S Hangi dörtgenin köşegenleri hem eşit hem diktir ve birbirini ortalar? | Kare | Deltoid | Dikdörtgen | Eşkenar dörtgen | İkizkenar yamuk | Hem dikdörtgen hem eşkenar dörtgendir.
+S Deltoidin iki eşit açısı 110°, tepe açılarından biri 60° ise öteki kaç derecedir? | 80 | 70 | 100 | 120 | 60 | 360 − 220 − 60. | =360-220-60
+S Karenin kenarı yüzde 10 artırılırsa alanı yüzde kaç artar? | 21 | 10 | 20 | 11 | 100 | 1,1² = 1,21. | =(1.1**2-1)*100
+S Çevresi 34, köşegeni 13 olan dikdörtgenin alanı kaçtır? | 60 | 65 | 120 | 30 | 85 | a + b = 17; 289 − 169 = 2ab. | =(17**2-13**2)/2
+S I. Her kare eşkenar dörtgendir. II. Her dikdörtgen karedir. III. Deltoidin köşegenleri dik kesişir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Dikdörtgenin kenarları eşit olmayabilir.
+# 05 | Çokgenler | 🔯 | İç ve dış açı, köşegen sayısı, düzgün çokgenler. | cokgen
+P n kenarlı dışbükey çokgen, bir köşeden çizilen köşegenlerle n − 2 üçgene ayrılır. İç açıları toplamı (n − 2) · 180°, dış açıları toplamı her zaman 360°dir.
+P Bir köşeden n − 3, toplam {n(n − 3)/2} köşegen çizilir.
+P Düzgün çokgenin bütün kenarları ve açıları eşittir. Bir dış açısı {360°/n}, bir iç açısı 180° − {360°/n} olur.
+P Düzgün altıgen, kenarı a olan altı eşkenar üçgenden oluşur: alanı {3√3a²/2}. Kısa köşegeni a√3, uzun köşegeni 2a’dır.
+P Düzgün n-genin n simetri ekseni vardır ve {360°/n} döndürülünce kendisiyle çakışır.
+P Aynı düzgün çokgenle düzlemi boşluksuz kaplamak için iç açı 360°yi bölmelidir: yalnız eşkenar üçgen, kare ve düzgün altıgen uygundur.
+O Düzgün ongenin bir iç açısı kaç derecedir? | Dış açı 360 / 10 = 36 | 180 − 36 | 144
+O Köşegen sayısı 20 olan çokgen kaç kenarlıdır? | n(n − 3) = 40 | n = 8
+H Dış açılar toplamının kenar sayısıyla arttığını sanmak. | Her dışbükey çokgende 360°dir.
+H Köşegen sayısını n(n − 3) almak. | Her köşegen iki kez sayıldığı için ikiye bölünür.
+S Dokuzgenin iç açıları toplamı kaç derecedir? | 1260 | 1620 | 1440 | 1080 | 900 | 7 · 180. | =7*180
+S Düzgün sekizgenin bir dış açısı kaç derecedir? | 45 | 135 | 40 | 60 | 36 | 360 / 8. | =360/8
+S Bir iç açısı 150° olan düzgün çokgen kaç kenarlıdır? | 12 | 10 | 15 | 6 | 9 | 360 / 30. | =360/(180-150)
+S Yedigenin köşegen sayısı kaçtır? | 14 | 28 | 7 | 21 | 4 | 7 · 4 / 2. | =7*4/2
+S İç açıları toplamı 1800° olan çokgen kaç kenarlıdır? | 12 | 10 | 14 | 8 | 11 | 1800 / 180 + 2. | =1800/180+2
+S Bir köşesinden 9 köşegen çizilen çokgen kaç kenarlıdır? | 12 | 9 | 11 | 6 | 10 | n − 3 = 9. | =9+3
+S Kenarı 4 cm olan düzgün altıgenin alanı kaç cm²’dir? | 24√3 | 16√3 | 48√3 | 12√3 | 96 | 6 · 4√3.
+S Kenarı 6 cm olan düzgün altıgenin en uzun köşegeni kaç cm’dir? | 12 | 6√3 | 18 | 6 | 6√2 | 2a. | =2*6
+S Kenarı 5 cm olan düzgün altıgenin kısa köşegeni kaç cm’dir? | 5√3 | 10 | 5√2 | 5 | 10√3 | a√3.
+S Dış açısı iç açısının {1/4}’ü olan düzgün çokgen kaç kenarlıdır? | 10 | 8 | 12 | 5 | 9 | Dış açı 36°. | =360/(180/5)
+S Düzgün beşgenin bir iç açısı kaç derecedir? | 108 | 72 | 120 | 100 | 540 | 540 / 5. | =540/5
+S Düzgün beşgenin bir köşesinden çizilen iki köşegen arasındaki açı kaç derecedir? | 36 | 72 | 54 | 108 | 60 | 108 açısı üç eşit parçaya ayrılır. | =108/3
+S Düzgün dokuzgenin kaç simetri ekseni vardır? | 9 | 18 | 3 | 27 | 1 | n-gende n tanedir. | =9
+S Düzgün onikigen en az kaç derece döndürülünce kendisiyle çakışır? | 30 | 60 | 12 | 15 | 150 | 360 / 12. | =360/12
+S Hangi düzgün çokgen tek başına düzlemi kaplayamaz? | Beşgen | Üçgen | Kare | Altıgen | Hiçbiri, hepsi kaplar | 108, 360’ı bölmez.
+S 8 kişi tokalaşırken komşu oturanlar tokalaşmazsa (yuvarlak masa) kaç tokalaşma olur? | 20 | 28 | 8 | 40 | 16 | Sekizgenin köşegen sayısıdır. | =8*5/2
+S Altıgenin beş iç açısı 120°, 110°, 130°, 100° ve 140° ise altıncısı kaç derecedir? | 120 | 130 | 110 | 100 | 140 | 720 − 600. | =720-(120+110+130+100+140)
+S Kenar sayısı 2 artınca iç açıları toplamı kaç derece artar? | 360 | 180 | 720 | 90 | 0 | 2 · 180. | =2*180
+S Köşegen sayısı kenar sayısına eşit olan çokgen kaç kenarlıdır? | 5 | 4 | 6 | 7 | 8 | (n − 3) / 2 = 1. | =5
+S I. Çokgenin dış açıları toplamı 360°dir. II. Düzgün altıgenin iç açısı 120°dir. III. Üçgenin 3 köşegeni vardır. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Üçgenin köşegeni yoktur.
+U 3. Tema: Trigonometrik Fonksiyonlar
+# 06 | Yönlü açı, radyan ve esas ölçü | 🧭 | Derece-radyan dönüşümü, birim çemberde nokta. | trig
+P Saat yönünün tersine dönen açı pozitif, saat yönünde dönen negatiftir. Yarıçap uzunluğunda yayı gören merkez açı 1 radyandır.
+P Tam tur 360° = 2π radyan, yarım tur 180° = π radyandır. Dönüşüm: {D/180} = {R/π}. 30° = {π/6}, 45° = {π/4}, 60° = {π/3}, 90° = {π/2}.
+P Esas ölçü, açının 0° ≤ α < 360° (0 ≤ α < 2π) aralığındaki eşidir. 360’ın katı eklenip çıkarılarak bulunur: 800° → 800 − 720 = 80°.
+P Birim çemberde açının bitim kolunun çemberi kestiği nokta (cos α, sin α)’dır.
+P Bölgelerde işaretler: 1. bölge hepsi +; 2. bölge sin +; 3. bölge tan ve cot +; 4. bölge cos +.
+P Yarıçapı r olan çemberde α radyanlık açının gördüğü yay r · α, daire diliminin alanı {1/2} · r² · α’dır.
+O −500°’nin esas ölçüsü kaçtır? | −500 + 720 | 220°
+O {17π/5} radyanın esas ölçüsü kaçtır? | {17π/5} − 2π | {7π/5}
+H Negatif açıda kalanı negatif bırakmak. | Esas ölçü 0° ile 360° arasındadır; 360’ın uygun katı eklenir.
+H π’yi her zaman 180 yazmak. | π radyan 180°dir; π sayısı ise yaklaşık 3,14’tür.
+S 150° kaç radyandır? | {5π/6} | {2π/3} | {3π/4} | {5π/3} | {7π/6} | 150 / 180. 
+S {7π/4} radyan kaç derecedir? | 315 | 225 | 300 | 330 | 270 | 7 · 45. | =7*45
+S 1000°’nin esas ölçüsü kaç derecedir? | 280 | 80 | 100 | 640 | 260 | 1000 − 720. | =1000%360
+S −110°’nin esas ölçüsü kaç derecedir? | 250 | 110 | 70 | 290 | 200 | 360 − 110. | =-110%360
+S −1200°’nin esas ölçüsü kaç derecedir? | 240 | 120 | 60 | 300 | 200 | −1200 + 1440. | =-1200%360
+S {25π/6} radyanın esas ölçüsü hangisidir? | {π/6} | {5π/6} | {7π/6} | π | {11π/6} | {25π/6} − 4π.
+S −{3π/4} radyanın esas ölçüsü hangisidir? | {5π/4} | {3π/4} | {π/4} | {7π/4} | {5π/2} | 2π eklenir.
+S Yarıçapı 6 cm olan çemberde {π/3} radyanlık açının gördüğü yay kaç cm’dir? | 2π | 6π | 3π | 12π | π | 6 · {π/3}.
+S Yarıçapı 4 cm, açısı {π/2} olan daire diliminin alanı kaç cm²’dir? | 4π | 8π | 2π | 16π | π | {1/2} · 16 · {π/2}.
+S Birim çemberde 90°’ye karşılık gelen nokta hangisidir? | (0, 1) | (1, 0) | (−1, 0) | (0, −1) | (1, 1) | cos 90° = 0, sin 90° = 1.
+S 200°’lik açı hangi bölgededir? | 3. | 1. | 2. | 4. | Eksen üzerinde | 180 ile 270 arasındadır.
+S Hangi bölgede sinüs pozitif, kosinüs negatiftir? | 2. | 1. | 3. | 4. | Hiçbirinde | Nokta sol üsttedir.
+S Hangi açının tanjantı pozitiftir? | 220° | 100° | 170° | 300° | 350° | 3. bölgededir.
+S Saat 15.00’ten 15.20’ye kadar yelkovan kaç derece döner (yönü dikkate alma)? | 120 | 20 | 60 | 240 | 100 | 20 · 6. | =20*6
+S Bir tekerlek 2,5 tur dönerse kaç radyan döner? | 5π | 2,5π | 10π | π | 7,5π | 2,5 · 2π.
+S Birim çember üzerindeki P({3/5}, y) noktası 1. bölgedeyse y kaçtır? | {4/5} | {2/5} | {3/4} | {5/4} | {16/25} | x² + y² = 1. | =sqrt(1-9/25)
+S 765° ile aynı bitim koluna sahip açı hangisidir? | 45° | 65° | 135° | 225° | 315° | 765 − 720. 
+S Yay uzunluğu 10 cm, yarıçapı 4 cm olan merkez açı kaç radyandır? | 2,5 | 0,4 | 40 | 6 | 14 | 10 / 4. | =10/4
+S Dönme dolapta 12 kabin eşit aralıklıdır. Ardışık iki kabin arasındaki açı kaç radyandır? | {π/6} | {π/12} | {π/3} | {π/4} | 12π | 2π / 12.
+S I. 2π radyan 360°dir. II. −90° ile 270° aynı bitim koluna sahiptir. III. 3. bölgede kosinüs pozitiftir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | 3. bölgede sinüs ve kosinüs negatiftir.
+# 07 | Trigonometrik değerler ve indirgeme | 🎯 | Geniş açıların değeri, özdeşliklerle sadeleştirme. | trig
+P Bir açı, x eksenine göre 180° ± α ya da 360° ± α biçiminde yazılırsa fonksiyonun adı değişmez; yalnız işaret bölgeye göre belirlenir: sin 150° = sin 30°, cos 120° = −cos 60°.
+P y eksenine göre 90° ± α ya da 270° ± α yazılırsa sin ile cos, tan ile cot yer değiştirir: cos(90° + α) = −sin α.
+P Negatif açılar: sin(−α) = −sin α, tan(−α) = −tan α, cos(−α) = cos α.
+P Temel özdeşlikler: sin²α + cos²α = 1, tan α = {sin α/cos α}, tan α · cot α = 1, 1 + tan²α = {1/cos²α}.
+P sec α = {1/cos α}, cosec α = {1/sin α} olarak tanımlanır.
+P Sıralama için bütün açılar aynı fonksiyonun dar açısına çevrilir: cos 40° = sin 50° gibi.
+O cos 210° + sin 330° kaçtır? | −cos 30° = −{√3/2}, −sin 30° = −{1/2} | −{√3 + 1/2}
+O {sin²x/1 − cos x} ifadesinin sade hâli nedir? | sin²x = (1 − cos x)(1 + cos x) | 1 + cos x
+H sin(−30°) = {1/2} yazmak. | Sinüs tek fonksiyondur: −{1/2}.
+H 180° − α’da fonksiyonu değiştirmek. | Ad yalnız 90° ve 270°’ye göre yazılınca değişir.
+S sin 210° kaçtır? | −{1/2} | {1/2} | {√3/2} | −{√3/2} | −1 | −sin 30°. | =sin(radians(210))
+S cos 240° kaçtır? | −{1/2} | {1/2} | −{√3/2} | {√3/2} | 0 | −cos 60°. | =cos(radians(240))
+S tan 315° kaçtır? | −1 | 1 | √3 | 0 | −√3 | −tan 45°. | =tan(radians(315))
+S sin 270° + cos 180° kaçtır? | −2 | 0 | −1 | 1 | 2 | −1 − 1. | =sin(radians(270))+cos(pi)
+S sin(−210°) kaçtır? | {1/2} | −{1/2} | {√3/2} | −{√3/2} | 0 | Esas ölçü 150°. | =sin(radians(-210))
+S cos(90° + x) hangisine eşittir? | −sin x | sin x | cos x | −cos x | tan x | 2. bölgede kosinüs negatiftir.
+S sin(180° + x) hangisine eşittir? | −sin x | sin x | −cos x | cos x | tan x | 3. bölge.
+S 90° < x < 180° ve sin x = {3/5} ise cos x kaçtır? | −{4/5} | {4/5} | −{3/4} | {3/4} | −{3/5} | 2. bölgede kosinüs negatiftir. | =-4/5
+S 180° < x < 270° ve tan x = {5/12} ise sin x kaçtır? | −{5/13} | {5/13} | −{12/13} | {12/13} | −{5/12} | 3. bölgede sinüs negatiftir. | =-5/13
+S (sin x + cos x)² − 2 sin x cos x kaçtır? | 1 | 0 | 2 | sin 2x | −1 | Özdeşlik. | =(sin(1)+cos(1))**2-2*sin(1)*cos(1)
+S {1 − cos²x/sin x} ifadesi hangisine eşittir? | sin x | cos x | tan x | 1 | {1/sin x} | sin²x / sin x.
+S tan x + cot x ifadesi hangisine eşittir? | {1/sin x · cos x} | 1 | sin x · cos x | 2 | {1/sin x} | Payda eşitlenir.
+S sin 20° = a ise cos 110° hangisidir? | −a | a | 1 − a | √(1 − a²) | 2a | cos(90 + 20) = −sin 20.
+S Hangisi en büyüktür? | sin 80° | sin 40° | cos 60° | cos 80° | sin 15° | Sinüsler: 80, 40, 30, 10, 15.
+S cos 20° + cos 160° kaçtır? | 0 | 1 | 2cos 20° | −1 | 2 | cos 160 = −cos 20.
+S tan 225° · sin 30° kaçtır? | {1/2} | −{1/2} | 1 | −1 | {√2/2} | tan 225 = 1. | =tan(radians(225))*sin(radians(30))
+S sec 60° kaçtır? | 2 | {1/2} | {2√3/3} | √3 | 1 | 1 / cos 60. | =1/cos(radians(60))
+S cosec 30° + cot 45° kaçtır? | 3 | {3/2} | 1 | 2 | {1/2} | 2 + 1. | =1/sin(radians(30))+1
+S sin x + cos x = {6/5} ise sin x · cos x kaçtır? | {11/50} | {36/25} | {11/25} | {1/5} | {3/5} | (36/25 − 1) / 2. | =(36/25-1)/2
+S I. cos(−x) = cos x. II. sin(90° − x) = cos x. III. tan(180° − x) = tan x. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | tan(180 − x) = −tan x.
+# 08 | Trigonometrik fonksiyonların grafikleri | 〰️ | Periyot, en büyük-en küçük değer, artma-azalma. | trig
+P y = sin x ve y = cos x her gerçek sayıda tanımlıdır; görüntü kümesi [−1, 1], periyodu 2π’dir. y = tan x, {π/2} + kπ’de tanımsızdır; görüntüsü bütün gerçek sayılar, periyodu π’dir.
+P y = a · sin(bx + c) + d fonksiyonunda periyot {2π/|b|}, genlik |a|, en büyük değer d + |a|, en küçük değer d − |a|’dır. tan(bx)’in periyodu {π/|b|}’dir.
+P d grafiği düşey, c ise yatay öteler. a negatifse grafik x eksenine göre yansır.
+P sin x [0, {π/2}]’de artar, [{π/2}, {3π/2}]’de azalır. cos x [0, π]’de azalır, [π, 2π]’de artar.
+P sin x tek fonksiyondur ve grafiği başlangıç noktasına göre, cos x çift fonksiyondur ve grafiği y eksenine göre simetriktir.
+P Gelgit, günlük sıcaklık, dönme dolap yüksekliği gibi yinelenen olaylar sinüs ya da kosinüsle modellenir.
+O f(x) = 3sin(2x) + 1’in periyodu, en büyük ve en küçük değeri nedir? | 2π / 2 = π | 3 + 1 = 4 | −3 + 1 = −2
+O Dönme dolapta yükseklik h(t) = 20 − 18cos({πt/6}) metre ise (t dakika) bir tur kaç dakikadır? | 2π : {π/6} | 12 dakika
+H sin 2x’in periyodunu 4π sanmak. | Periyot b’ye bölünür: 2π / 2 = π.
+H En büyük değeri a saymak. | d kadar öteleme eklenir: d + |a|.
+S f(x) = 5cos x − 2 fonksiyonunun en büyük değeri kaçtır? | 3 | 5 | 7 | −2 | −7 | 5 − 2. | =5-2
+S f(x) = 4 − 3sin x fonksiyonunun en küçük değeri kaçtır? | 1 | 4 | 7 | −3 | −7 | 4 − 3. | =4-3
+S y = sin 4x’in periyodu hangisidir? | {π/2} | {π/4} | 2π | 4π | 8π | 2π / 4.
+S y = cos({x/3})’ün periyodu hangisidir? | 6π | {2π/3} | 3π | 2π | {π/3} | 2π · 3.
+S y = tan 3x’in periyodu hangisidir? | {π/3} | {2π/3} | 3π | π | 6π | π / 3.
+S y = 2sin(3x) + 5 fonksiyonunun görüntü kümesi hangisidir? | [3, 7] | [−2, 2] | [5, 7] | [−3, 7] | [2, 5] | 5 ± 2.
+S Hangisi çift fonksiyondur? | cos x | sin x | tan x | cot x | sin x + tan x | cos(−x) = cos x.
+S cos x hangi aralıkta artandır? | [π, 2π] | [0, π] | [0, {π/2}] | [{π/2}, π] | [0, {3π/4}] | −1’den 1’e çıkar.
+S En büyük değeri 9, en küçük değeri 1 olan y = a sin x + d (a > 0) için a kaçtır? | 4 | 5 | 8 | 10 | 9 | (9 − 1) / 2. | =(9-1)/2
+S En büyük değeri 9, en küçük değeri 1 olan y = a sin x + d için d kaçtır? | 5 | 4 | 8 | 10 | 1 | (9 + 1) / 2. | =(9+1)/2
+S y = tan x hangi x değerinde tanımsızdır? | {π/2} | 0 | π | {π/4} | 2π | cos x = 0.
+S [0, 2π]’de y = sin x kaç noktada x eksenini keser? | 3 | 2 | 1 | 4 | 0 | 0, π ve 2π. | =3
+S Bir kentin sıcaklığı T(t) = 15 + 6sin({πt/12}) °C ise en yüksek sıcaklık kaç °C’dir? | 21 | 15 | 9 | 6 | 27 | 15 + 6. | =15+6
+S Aynı kentte (t saat) sıcaklığın periyodu kaç saattir? | 24 | 12 | 6 | 48 | 2 | 2π : {π/12}. | =2*pi/(pi/12)
+S y = sin x’in grafiği {π/2} sola ötelenirse hangisi oluşur? | y = cos x | y = −cos x | y = −sin x | y = tan x | y = sin 2x | sin(x + π/2) = cos x.
+S f(x) = −2cos x için f(0) kaçtır? | −2 | 2 | 0 | −1 | 1 | −2 · 1. | =-2*cos(0)
+S sin 1 (radyan), hangi aralıktadır? | {1/2} ile 1 arasında | 0 ile {1/10} arasında | −1 ile 0 arasında | 1 ile 2 arasında | tam 1 | 1 radyan yaklaşık 57°dir.
+S Dolabın yüksekliği h = 12 − 10cos({πt/8}) ise t = 8’de yükseklik kaç metredir? | 22 | 2 | 12 | 10 | 20 | cos π = −1. | =12-10*cos(pi)
+S Bir sesin y = sin(400πt) denkleminde frekansı kaç Hz’dir? | 200 | 400 | 100 | 800 | 2 | Periyot 2π / 400π = 1/200 s. | =400*pi/(2*pi)
+S I. sin x’in periyodu 2π’dir. II. tan x’in en büyük değeri 1’dir. III. sin x tek fonksiyondur. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | tan x sınırsızdır.
+# 09 | Trigonometrik denklemler ve problemler | 🎡 | sin x = a, cos x = a, tan x = a türü denklemler. | trig
+P sin x = sin α denkleminin çözümü x = α + 2kπ ya da x = π − α + 2kπ’dir.
+P cos x = cos α denkleminin çözümü x = ±α + 2kπ’dir. tan x = tan α denkleminde x = α + kπ olur. Hepsinde k tam sayıdır.
+P |a| > 1 ise sin x = a ve cos x = a denklemlerinin gerçek çözümü yoktur.
+P İkinci dereceye dönüşen denklemler çarpanlara ayrılır: 2sin²x − sin x = 0 → sin x = 0 ya da sin x = {1/2}.
+P Denklem sin²x ve cos x’i birlikte içeriyorsa sin²x = 1 − cos²x yazılarak tek fonksiyona çevrilir.
+P Modellemede önce denklem yazılır, istenen aralıktaki kökler seçilir, birim ve gerçek duruma uygunluk denetlenir.
+O [0, 2π)’de 2sin x − 1 = 0 denkleminin kökleri nelerdir? | sin x = {1/2} | {π/6} ve {5π/6}
+O [0°, 360°)’de tan x = √3’ün kökleri nelerdir? | 60° ve 60 + 180 | 60° ve 240°
+H sin x = {1/2}’de yalnız 30°’yi yazmak. | 2. bölgedeki 150° de köktür.
+H Her iki yanı sin x’e bölüp sadeleştirmek. | sin x = 0 kökleri kaybolur; ortak çarpan parantezine alınır.
+S [0°, 360°)’de cos x = {1/2} denkleminin köklerinin toplamı kaç derecedir? | 360 | 120 | 300 | 60 | 180 | 60 + 300. | =60+300
+S [0°, 360°)’de sin x = −1’in kökü kaç derecedir? | 270 | 90 | 180 | 0 | 360 | Birim çemberin en alt noktası. | =270
+S [0°, 360°)’de sin x = {√3/2} denkleminin kaç kökü vardır? | 2 | 1 | 3 | 4 | 0 | 60 ve 120. | =2
+S sin x = {3/2} denkleminin kaç gerçek kökü vardır? | 0 | 1 | 2 | 4 | Sonsuz | Sinüs 1’i aşamaz. | =0
+S [0°, 180°)’de tan x = 1’in kökü kaç derecedir? | 45 | 135 | 90 | 60 | 30 | tan 45 = 1. | =45
+S [0°, 360°)’de 2cos x + √3 = 0’ın küçük kökü kaç derecedir? | 150 | 30 | 210 | 120 | 330 | cos x = −√3/2. | =degrees(acos(-sqrt(3)/2))
+S [0, 2π)’de sin x · (cos x − 2) = 0 denkleminin kaç kökü vardır? | 2 | 1 | 3 | 4 | 0 | sin x = 0: 0 ve π. | =2
+S [0, 2π)’de 2sin²x − sin x = 0 denkleminin kaç kökü vardır? | 4 | 2 | 3 | 1 | 5 | 0, π, {π/6}, {5π/6}. | =4
+S [0°, 360°)’de cos²x = 1 denkleminin kökleri hangileridir? | 0° ve 180° | 90° ve 270° | Yalnız 0° | 45° ve 135° | 0°, 90° ve 180° | cos x = ±1.
+S [0°, 90°)’de sin 2x = 1’in kökü kaç derecedir? | 45 | 90 | 30 | 60 | 22,5 | 2x = 90. | =45
+S [0°, 360°)’de sin x = cos x denkleminin kökleri toplamı kaç derecedir? | 270 | 45 | 180 | 225 | 360 | 45 + 225. | =45+225
+S [0°, 360°)’de 2cos²x − 3cos x + 1 = 0’ın kaç kökü vardır? | 3 | 2 | 4 | 1 | 0 | cos x = 1: 0; cos x = 1/2: 60, 300. | =3
+S sin²x + 3cos x − 3 = 0 denklemi için cos x kaçtır? | 1 | 2 | {1/2} | 0 | −1 | cos²x − 3cos x + 2 = 0; 2 olamaz. | =1
+S tan x = −1 denkleminin 90° ile 180° arasındaki kökü kaç derecedir? | 135 | 120 | 150 | 145 | 100 | 180 − 45. | =180-45
+S Yüksekliği h = 10 + 8sin({πt/6}) olan dolapta (t dakika) yükseklik ilk kez 14 m olduğunda t kaçtır? | 1 | 2 | 3 | 6 | 5 | sin = 1/2; {πt/6} = {π/6}. | =1
+S Su derinliği d = 5 + 2cos({πt/6}) metre ise (t saat) ilk en sığ an kaçıncı saattir? | 6 | 3 | 12 | 4 | 9 | cos = −1; {πt/6} = π. | =6
+S cos x = cos 40° denkleminin [0°, 360°)’deki öteki kökü kaç derecedir? | 320 | 140 | 220 | 50 | 310 | 360 − 40. | =360-40
+S sin x = sin 25° denkleminin 90° ile 180° arasındaki kökü kaç derecedir? | 155 | 115 | 125 | 165 | 145 | 180 − 25. | =180-25
+S [0°, 360°)’de sin 3x = 0 denkleminin kaç kökü vardır? | 6 | 3 | 2 | 4 | 1 | 3x = 180k, k = 0..5. | =6
+S I. cos x = 0’ın [0, 2π)’de iki kökü vardır. II. tan x = 5’in kökü yoktur. III. sin x = 1’in [0, 2π)’de bir kökü vardır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | tan x her değeri alır.

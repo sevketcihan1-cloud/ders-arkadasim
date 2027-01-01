@@ -1,0 +1,126 @@
+U 4. Tema: Üstel ve Logaritmik Fonksiyonlar
+# 10 | Üstel fonksiyon | 🚀 | Üstel artma-azalma, grafik ve e sayısı. | log
+P a > 0 ve a ≠ 1 olmak üzere f(x) = aˣ üstel fonksiyondur. Tanım kümesi bütün gerçek sayılar, görüntüsü pozitif gerçek sayılardır.
+P a > 1 ise artan, 0 < a < 1 ise azalandır. Her grafik (0, 1) noktasından geçer; x ekseni yatay asimptottur (yaklaşır ama kesmez).
+P Üstel fonksiyon bire birdir: aˣ = aʸ ise x = y. Bu özellik denklem çözmede kullanılır.
+P Eşitsizlikte taban 1’den büyükse yön korunur, 0 ile 1 arasındaysa yön değişir: ({1/2})ˣ < ({1/2})³ → x > 3.
+P Her dönemde aynı oranda artan büyüklük A = A₀ · (1 + r)ᵗ, azalan A = A₀ · (1 − r)ᵗ olur. Bakteri çoğalması, bileşik faiz ve radyoaktif bozunma böyledir.
+P e ≈ 2,718 sayısı sürekli büyümenin doğal tabanıdır; f(x) = eˣ doğal üstel fonksiyondur.
+O 3ˣ⁺¹ = 81 ise x kaçtır? | 81 = 3⁴ | x + 1 = 4 | 3
+O Yarı ömrü 5 yıl olan 80 g madde 15 yıl sonra kaç gramdır? | 3 yarı ömür | 80 / 8 | 10
+H x² ile 2ˣ’i aynı tür sanmak. | x² karesel (değişken tabanda), 2ˣ üsteldir (değişken üste).
+H Taban 1’den küçükken eşitsizliğin yönünü korumak. | Fonksiyon azalan olduğundan yön değişir.
+S f(x) = 2ˣ için f(5) kaçtır? | 32 | 10 | 25 | 16 | 64 | 2⁵. | =2**5
+S 5ˣ = {1/25} ise x kaçtır? | −2 | 2 | {1/2} | −5 | −{1/2} | 5⁻². | =-2
+S 4ˣ = 32 ise x kaçtır? | {5/2} | 8 | 2 | {2/5} | 3 | 2²ˣ = 2⁵. | =5/2
+S Hangisi azalan fonksiyondur? | y = (0,4)ˣ | y = 3ˣ | y = eˣ | y = ({5/2})ˣ | y = 10ˣ | Taban 0 ile 1 arasındadır.
+S y = 7ˣ grafiği y eksenini hangi noktada keser? | (0, 1) | (0, 7) | (1, 0) | (0, 0) | (7, 0) | 7⁰ = 1.
+S 100 bakteri her saat iki katına çıkarsa 4 saat sonra kaç bakteri olur? | 1600 | 800 | 400 | 3200 | 1000 | 100 · 2⁴. | =100*2**4
+S Yarı ömrü 8 gün olan 64 g maddeden 24 gün sonra kaç gram kalır? | 8 | 16 | 4 | 32 | 21 | 64 / 2³. | =64/8
+S 1000 TL yıllık yüzde 20 bileşik faizle 2 yılda kaç TL olur? | 1440 | 1400 | 1200 | 1728 | 1420 | 1000 · 1,2². | =1000*1.2**2
+S Değeri her yıl yüzde 10 azalan 50.000 TL’lik makine 2 yıl sonra kaç TL eder? | 40.500 | 40.000 | 45.000 | 41.000 | 39.500 | 50.000 · 0,9².
+S 2ˣ > 8 eşitsizliğinin çözümü hangisidir? | x > 3 | x < 3 | x > 4 | x < 4 | x > 8 | Artan fonksiyondur.
+S ({1/3})ˣ > {1/9} eşitsizliğinin çözümü hangisidir? | x < 2 | x > 2 | x < 9 | x > −2 | x < {1/2} | Azalan fonksiyon; yön değişir.
+S f(x) = 3ˣ + 2 fonksiyonunun yatay asimptotu hangisidir? | y = 2 | y = 0 | y = 3 | x = 2 | y = 5 | 2 birim yukarı ötelenmiştir.
+S 9ˣ − 10 · 3ˣ + 9 = 0 denkleminin kökleri toplamı kaçtır? | 2 | 10 | 9 | 3 | 1 | 3ˣ = 1 ya da 9: x = 0, 2. | =0+2
+S f(x) = aˣ ve f(3) = 64 ise a kaçtır? | 4 | 8 | 16 | 3 | 21 | 4³ = 64. | =64**(1/3)
+S f(x) = 2ˣ için {f(x + 3)/f(x)} kaçtır? | 8 | 3 | 6 | 2ˣ | 9 | 2³. | =2**3
+S 8ˣ⁻¹ = 4ˣ ise x kaçtır? | 3 | 2 | 1 | 4 | −3 | 3x − 3 = 2x. | =3
+S e sayısı hangi iki tam sayı arasındadır? | 2 ile 3 | 1 ile 2 | 3 ile 4 | 0 ile 1 | 4 ile 5 | Yaklaşık 2,718.
+S Kâğıt her katlanışta 2 kat kalınlaşır. 0,1 mm’lik kâğıt 10 kez katlanırsa yaklaşık kaç mm olur? | 102,4 | 1 | 10 | 20 | 1024 | 0,1 · 2¹⁰. | =0.1*2**10
+S 2ˣ + 2ˣ⁺¹ = 24 ise x kaçtır? | 3 | 4 | 8 | 2 | 12 | 3 · 2ˣ = 24. | =3
+S I. aˣ her zaman pozitiftir. II. y = 1ˣ üstel fonksiyondur. III. y = 2ˣ bire birdir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Taban 1 olamaz.
+# 11 | Logaritma fonksiyonu ve özellikleri | 🔭 | Üstelin tersi, kurallar, log ve ln. | log
+P aʸ = x ise y = logₐ x’tir (a > 0, a ≠ 1, x > 0). Logaritma “a’nın kaçıncı kuvveti x’tir?” sorusunun yanıtıdır ve üstel fonksiyonun tersidir.
+P Taban 10 ise yazılmaz: log 1000 = 3. Taban e ise doğal logaritmadır: ln e = 1.
+P Kurallar: logₐ(xy) = logₐ x + logₐ y; logₐ({x/y}) = logₐ x − logₐ y; logₐ xⁿ = n · logₐ x. Ayrıca logₐ 1 = 0, logₐ a = 1.
+P Taban değiştirme: logₐ b = {log b/log a}; logₐ b · log_b a = 1. Taban üssü: taban aⁿ olursa değer n’ye bölünür.
+P a > 1 ise logaritma artan, 0 < a < 1 ise azalandır. Grafiği (1, 0)’dan geçer; y ekseni düşey asimptottur. Grafik, üstelin y = x doğrusuna göre yansımasıdır.
+P Logaritma ölçekleri: pH = −log[H⁺], deprem büyüklüğü (1 birim artış genlikte 10 kat), ses düzeyi (desibel).
+O log₂ 24 − log₂ 3 kaçtır? | log₂({24/3}) = log₂ 8 | 3
+O log 2 = a ise log 5 nedir? | log 5 = log({10/2}) | 1 − a
+H log(x + y) = log x + log y yazmak. | Toplama kuralı çarpım içindir: log(xy).
+H Negatif sayının logaritmasını almak. | Logaritması alınan sayı pozitif olmalıdır.
+S log₃ 81 kaçtır? | 4 | 27 | 3 | 9 | 5 | 3⁴ = 81. | =log(81)/log(3)
+S log 0,01 kaçtır? | −2 | 2 | 0,1 | −1 | −100 | 10⁻². | =log10(0.01)
+S log₅ 1 kaçtır? | 0 | 1 | 5 | −1 | {1/5} | 5⁰ = 1. | =0
+S log₂ {1/16} kaçtır? | −4 | 4 | {1/4} | −8 | −{1/4} | 2⁻⁴. | =log2(1/16)
+S log₆ 4 + log₆ 9 kaçtır? | 2 | 13 | 36 | 6 | 1 | log₆ 36. | =log(36)/log(6)
+S log₂ 40 − log₂ 5 kaçtır? | 3 | 35 | 8 | 2 | 5 | log₂ 8. | =log2(40)-log2(5)
+S log₄ 8 kaçtır? | {3/2} | 2 | {2/3} | 3 | 4 | 2²ˣ = 2³. | =log(8)/log(4)
+S ln e³ kaçtır? | 3 | e | 3e | 1 | e³ | 3 · ln e. | =3
+S log 2 = a, log 3 = b ise log 12 hangisidir? | 2a + b | a + 2b | 2ab | a²b | a + b | 12 = 2² · 3.
+S log₃ 5 · log₅ 9 kaçtır? | 2 | 9 | 3 | 5 | 45 | log₃ 9. | =log(5)/log(3)*log(9)/log(5)
+S f(x) = log₂(x − 3) fonksiyonunun tanım kümesi hangisidir? | x > 3 | x ≥ 3 | x > 0 | x < 3 | x ≠ 3 | x − 3 > 0.
+S 2 üzeri log₂ 7 kaçtır? | 7 | 2 | 14 | 49 | log 7 | Ters fonksiyonlar. | =7
+S f(x) = 3ˣ’in ters fonksiyonu hangisidir? | log₃ x | 3x | {x/3} | x³ | log x | Logaritma üstelin tersidir.
+S [H⁺] = 10⁻⁵ M olan çözeltinin pH’ı kaçtır? | 5 | −5 | 9 | 10 | 0,5 | −log 10⁻⁵. | =5
+S Büyüklüğü 7 olan depremin genliği, 5 olanınkinin kaç katıdır? | 100 | 2 | 10 | 20 | 1000 | 10². | =10**2
+S log 2 ≈ 0,301 ise log 8 yaklaşık kaçtır? | 0,903 | 2,408 | 0,602 | 1,301 | 3,301 | 3 · 0,301. | =3*0.301
+S log 20 + log 5 kaçtır? | 2 | 25 | 100 | 1 | 4 | log 100. | =2
+S log₂ 5 sayısı hangi iki tam sayı arasındadır? | 2 ile 3 | 1 ile 2 | 3 ile 4 | 0 ile 1 | 4 ile 5 | 4 < 5 < 8.
+S log 3⁵⁰ için log 3 ≈ 0,477 alınırsa 3⁵⁰ kaç basamaklıdır? | 24 | 23 | 50 | 25 | 48 | 23,85 → 24 basamak. | =24
+S I. log(ab) = log a + log b (a, b > 0). II. log₂ (−4) = −2. III. y = log₂ x artandır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Negatifin logaritması tanımsızdır.
+# 12 | Üstel ve logaritmik denklemler | 🧮 | Denklem, eşitsizlik ve gerçek yaşam problemleri. | log
+P Logaritmik denklemde iki yan aynı tabana getirilir ya da üstel biçime çevrilir: log₂(x − 1) = 3 → x − 1 = 8.
+P Bulunan kökler yerine konup logaritmanın içi pozitif mi diye denetlenir; uymayan kök atılır.
+P Tabanları eşitlenemeyen üstel denklemde iki yanın logaritması alınır: 2ˣ = 7 → x = log₂ 7 = {log 7/log 2}.
+P log²x gibi ifadelerde t = log x değişkeni kullanılır: log²x − 3 log x + 2 = 0 → t = 1 ya da 2 → x = 10 ya da 100.
+P Eşitsizlikte taban 1’den büyükse yön korunur, 0 ile 1 arasındaysa değişir; her iki durumda da logaritmanın içi pozitif olmalıdır.
+P Kaç yılda iki katına çıkar sorusu (1 + r)ᵗ = 2 ile çözülür: t = {log 2/log(1 + r)}.
+O log x + log(x − 3) = 1 ise x kaçtır? | x(x − 3) = 10 | x = 5 ya da −2 | −2 olmaz; 5
+O log₂(x + 1) < 3 eşitsizliğinin çözümü nedir? | 0 < x + 1 < 8 | −1 < x < 7
+H Kökü denetlemeden almak. | log’un içini negatif ya da sıfır yapan kök geçersizdir.
+H log x² = 4 ise yalnız x = 100 almak. | x = ±100; x’in karesi pozitiftir.
+S log₂(x + 3) = 4 ise x kaçtır? | 13 | 16 | 5 | 11 | 1 | x + 3 = 16. | =2**4-3
+S log x = 2 ise x kaçtır? | 100 | 20 | 2 | 1000 | 10 | 10². | =100
+S log₃(2x − 1) = 2 ise x kaçtır? | 5 | 4 | 9 | 3,5 | 10 | 2x − 1 = 9. | =(9+1)/2
+S log₅ x + log₅ 4 = log₅ 20 ise x kaçtır? | 5 | 16 | 80 | 4 | 24 | 4x = 20. | =20/4
+S log₂ x + log₂(x − 2) = 3 ise x kaçtır? | 4 | −2 | 5 | 8 | 6 | x² − 2x − 8 = 0; −2 atılır. | =4
+S log²x − 5 log x + 6 = 0 denkleminin kökler çarpımı hangisidir? | 10⁵ | 10⁶ | 5 | 6 | 1100 | 10² · 10³.
+S 3ˣ = 10 ise x hangisidir? | {1/log 3} | log 3 | 3 log 10 | {10/3} | log 30 | log₃ 10 = 1 / log 3.
+S log₃ x > 2 eşitsizliğinin çözümü hangisidir? | x > 9 | x > 6 | 0 < x < 9 | x < 9 | x > 8 | Artan fonksiyon.
+S Tabanı {1/2} olan logaritmada log x > −3 eşitsizliğinin çözümü hangisidir? | 0 < x < 8 | x > 8 | x < 8 | x > {1/8} | 0 < x < {1/8} | Yön değişir, x > 0.
+S log₂(log₃ x) = 1 ise x kaçtır? | 9 | 6 | 8 | 27 | 3 | log₃ x = 2. | =9
+S Nüfusu her yıl yüzde 2 artan kentin nüfusu kaç yılda iki katına çıkar (log 2 ≈ 0,301; log 1,02 ≈ 0,0086)? | 35 | 50 | 20 | 70 | 100 | 0,301 / 0,0086.
+S ln x = 0 ise x kaçtır? | 1 | 0 | e | −1 | 10 | e⁰. | =1
+S eˣ = 5 ise x hangisidir? | ln 5 | 5e | {5/e} | e⁵ | log 5 | Doğal logaritma.
+S log(x² − 9) = log 16 denkleminin kökleri hangileridir? | ±5 | 5 | ±4 | 25 | ±7 | x² = 25; ikisi de uygundur.
+S Ses düzeyi L = 10 log({I/I₀}) ise I, I₀’ın 1000 katıyken L kaç dB’dir? | 30 | 1000 | 3 | 100 | 10 | 10 · 3. | =10*3
+S Asit çözeltisinin pH’ı 3’ten 5’e çıkarsa [H⁺] nasıl değişir? | 100 kat azalır | 2 kat artar | 100 kat artar | 2 kat azalır | 20 kat azalır | 10⁻³ → 10⁻⁵.
+S 500 bakteri saatte 3 katına çıkarsa kaç saat sonra 40.500 olur? | 4 | 3 | 5 | 81 | 27 | 3ᵗ = 81. | =4
+S log₄(x + 7) = log₂(x + 1) denkleminin kökü kaçtır? | 2 | 3 | −3 | 1 | 9 | x + 7 = (x + 1)²; 2 uygundur. | =2
+S log x + 2 log 3 = log 45 ise x kaçtır? | 5 | 15 | 39 | 9 | 7,5 | 9x = 45. | =45/9
+S I. log x = −1 ise x = {1/10}. II. Her logaritmik denklemin kökü vardır. III. 2ˣ = −4’ün çözümü yoktur. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Tanım koşulu kökü yok edebilir.
+U 5. Tema: Fonksiyonlarda İşlemler
+# 13 | Bileşke fonksiyon ve dört işlem | 🔗 | (f∘g)(x), fonksiyonların toplamı, çarpımı ve tersi. | fonksiyon
+P İki fonksiyon ortak tanım kümesinde toplanır, çıkarılır, çarpılır: (f + g)(x) = f(x) + g(x). Bölümde ayrıca g(x) ≠ 0 olmalıdır.
+P Bileşke: (f∘g)(x) = f(g(x)). Önce g uygulanır, sonucu f’ye girer. g’nin görüntüsü f’nin tanım kümesinde olmalıdır.
+P Bileşkenin değişme özelliği genelde yoktur, birleşme özelliği vardır: f∘(g∘h) = (f∘g)∘h.
+P Birim fonksiyon I(x) = x etkisizdir: f∘I = f. f ile tersi bileşke alınınca birim fonksiyon elde edilir.
+P (f∘g)⁻¹ = g⁻¹∘f⁻¹ olur; sıra ters döner (önce çorap sonra ayakkabı giyilir, çıkarırken önce ayakkabı).
+P f ve f∘g biliniyorsa g, f(g(x)) denkleminden; g ve f∘g biliniyorsa f, t = g(x) dönüşümüyle bulunur.
+O f(x) = 2x + 1, g(x) = x² ise (f∘g)(3) ve (g∘f)(3) kaçtır? | f(9) = 19 | g(7) = 49
+O f(x) = 3x − 2 ve (f∘g)(x) = 6x + 4 ise g(x) nedir? | 3g(x) − 2 = 6x + 4 | g(x) = 2x + 2
+H (f∘g)(x)’te önce f’yi uygulamak. | İçteki g önce uygulanır.
+H Bileşkeyi çarpma sanmak. | f(g(x)) ile f(x) · g(x) farklıdır.
+S f(x) = x + 4, g(x) = 3x ise (f∘g)(2) kaçtır? | 10 | 18 | 12 | 6 | 24 | g(2) = 6; 6 + 4. | =3*2+4
+S f(x) = x + 4, g(x) = 3x ise (g∘f)(2) kaçtır? | 18 | 10 | 12 | 24 | 9 | f(2) = 6; 3 · 6. | =3*(2+4)
+S f(x) = x² − 1, g(x) = 2x ise (f · g)(3) kaçtır? | 48 | 14 | 35 | 42 | 24 | 8 · 6. | =(9-1)*6
+S f(x) = 5x, g(x) = x − 2 ise (f − g)(4) kaçtır? | 18 | 22 | 10 | 20 | 16 | 20 − 2. | =20-2
+S f(x) = 2x − 3 ise (f∘f)(5) kaçtır? | 11 | 7 | 14 | 17 | 9 | f(5) = 7, f(7) = 11. | =2*(2*5-3)-3
+S f(x) = 4x + 1 ise f⁻¹(13) kaçtır? | 3 | 53 | 4 | {13/4} | 12 | 4x + 1 = 13. | =(13-1)/4
+S f(x) = √x, g(x) = x − 5 ise f∘g’nin tanım kümesi hangisidir? | x ≥ 5 | x > 5 | x ≥ 0 | x ≤ 5 | x ≠ 5 | x − 5 ≥ 0.
+S f(x) = {1/x}, g(x) = x + 2 ise (f∘g)(x) hangisidir? | {1/x + 2} | {1/x} + 2 | x + {1/2} | {2/x} | {x + 2/x} | f(x + 2).
+S (f∘g)(x) = 4x + 3 ve g(x) = 2x ise f(x) hangisidir? | 2x + 3 | 4x + 3 | 8x + 3 | 2x + 1 | x + 3 | x yerine {x/2} yazılır.
+S f(x) = 2x + 5 ve (f∘g)(x) = 2x² + 5 ise g(x) hangisidir? | x² | 2x² | x² + 5 | x | x² − 5 | 2g(x) + 5 = 2x² + 5.
+S (f∘g)⁻¹ hangisine eşittir? | g⁻¹∘f⁻¹ | f⁻¹∘g⁻¹ | f∘g | g∘f | f⁻¹ · g⁻¹ | Sıra ters döner.
+S (f∘f⁻¹)(7) kaçtır? | 7 | 1 | 0 | {1/7} | 49 | Birim fonksiyondur. | =7
+S Mağazada önce yüzde 20 indirim, sonra 50 TL kupon uygulanıyor. x TL’lik ürün için ödenen hangisidir? | 0,8x − 50 | 0,8(x − 50) | 0,2x − 50 | x − 70 | 0,8x + 50 | Önce çarpma, sonra çıkarma.
+S 500 TL’lik üründe önce kupon (50 TL), sonra yüzde 20 indirim uygulanırsa kaç TL ödenir? | 360 | 350 | 400 | 410 | 380 | 0,8 · 450. | =0.8*450
+S f tek, g çift fonksiyon ise f · g nasıldır? | Tek | Çift | Birim | Sabit | Ne tek ne çift olmak zorunda | f(−x)g(−x) = −f(x)g(x).
+S f(x) = 3x, g(x) = x − 6 ise ({f/g}) fonksiyonu hangi x için tanımsızdır? | 6 | 0 | 3 | −6 | 2 | g(x) = 0. | =6
+S f = {(1, 2), (2, 3), (3, 1)} ise (f∘f)(1) kaçtır? | 3 | 2 | 1 | 4 | 6 | f(2) = 3. | =3
+S f = {(1, 2), (2, 3), (3, 1)} ise f⁻¹(1) kaçtır? | 3 | 2 | 1 | 0 | 4 | 3’ün görüntüsü 1’dir. | =3
+S Balonun yarıçapı r = 2t cm, yüzey alanı 4πr² ise t = 3’te alan kaç cm²’dir? | 144π | 36π | 48π | 72π | 24π | r = 6; 4π · 36.
+S I. Bileşkenin birleşme özelliği vardır. II. f∘g her zaman g∘f’ye eşittir. III. f∘I = f. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Değişme özelliği yoktur.
