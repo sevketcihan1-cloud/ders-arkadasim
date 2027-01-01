@@ -1,0 +1,318 @@
+# kuantum | Modern atom teorisi | ⚛️ | Kuantum sayıları, orbitaller ve elektron dizilimi.
+P Bohr modelinde elektron çekirdekten belirli uzaklıktaki dairesel yörüngelerde dolanır. Modern atom teorisinde ise elektronun yeri kesin bilinemez; elektronun bulunma olasılığının yüksek olduğu bölgelerden söz edilir. Bu bölgelere orbital denir.
+P Her elektron dört kuantum sayısıyla tanımlanır. Baş kuantum sayısı n katmanı gösterir ve 1, 2, 3 gibi değerler alır. Açısal momentum kuantum sayısı ℓ orbitalin türünü gösterir ve 0’dan n eksi 1’e kadar değer alır. ℓ değeri 0 ise s, 1 ise p, 2 ise d, 3 ise f orbitalidir.
+P Manyetik kuantum sayısı mℓ orbitalin uzaydaki yönelişini gösterir. Eksi ℓ ile artı ℓ arasındaki bütün tam sayıları alır. Bu yüzden s’de 1, p’de 3, d’de 5, f’de 7 orbital vardır. Spin kuantum sayısı ms ise artı yarım ya da eksi yarım olur.
+P Elektronlar üç kurala göre yerleşir. Aufbau kuralına göre önce enerjisi düşük orbital dolar; sıra 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p diye gider. Pauli ilkesine göre bir orbitalde en çok iki elektron bulunur ve spinleri zıttır. Hund kuralına göre eş enerjili orbitallere elektronlar önce birer birer, aynı spinle yerleşir.
+P Orbitalin enerjisi n ile ℓ’nin toplamına bağlıdır. Toplamı küçük olanın enerjisi düşüktür. Toplamlar eşitse n’si küçük olanın enerjisi düşüktür. Örneğin 4s için toplam 4, 3d için toplam 5’tir; bu yüzden 4s önce dolar.
+P Krom ve bakır gibi bazı atomlarda 4s’den 3d’ye bir elektron geçer, çünkü yarı dolu ve tam dolu d orbitalleri küresel simetri sağlar. Krom 4s¹ 3d⁵, bakır 4s¹ 3d¹⁰ ile biter. Katyon oluşurken elektron önce en büyük n değerli orbitalden, yani 3d’den değil 4s’den ayrılır.
+O Temel hâldeki ₂₁Sc atomunda açısal momentum kuantum sayısı 1 olan kaç elektron vardır? | Dizilim 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹ biçimindedir. | ℓ değeri 1 olan orbitaller p orbitalleridir: 2p’de 6, 3p’de 6 elektron vardır. | 12
+O Baş kuantum sayısı 3 olan katmanda en çok kaç elektron bulunur? | n = 3 için ℓ değeri 0, 1 ve 2 olabilir; orbital sayısı 1 + 3 + 5 = 9’dur. | Her orbital iki elektron alır: 9 · 2 = 18. | 18
+H Katyon yazarken elektronu 3d’den almak. | Önce en büyük baş kuantum sayılı orbital boşalır. ₂₆Fe²⁺ iyonunun dizilimi 3d⁶ ile biter, 4s boştur.
+H ℓ değerinin n’ye eşit olabileceğini sanmak. | ℓ en çok n eksi 1 olur. Bu yüzden 2d ya da 3f orbitali yoktur.
+G Kuantum sayıları
++ Baş kuantum sayısı 2 olan katmanda d orbitali bulunmaz | Baş kuantum sayısı 2 olan katmanda d orbitali bulunur
++ Açısal momentum kuantum sayısı orbitalin türünü belirler | Açısal momentum kuantum sayısı elektronun dönme yönünü belirler
++ Manyetik kuantum sayısı orbitalin uzaydaki yönelişini belirtir | Manyetik kuantum sayısı orbitalin çekirdeğe uzaklığını belirtir
++ Spin kuantum sayısı yalnız +1/2 ve −1/2 değerlerini alabilir | Spin kuantum sayısı 0 ile n − 1 arasındaki değerleri alabilir
++ Açısal momentum kuantum sayısı 2 olan alt katmanda 5 orbital vardır | Açısal momentum kuantum sayısı 2 olan alt katmanda 3 orbital vardır
++ p orbitallerinde manyetik kuantum sayısı −1, 0 ve +1 değerlerini alır | p orbitallerinde manyetik kuantum sayısı yalnız 0 değerini alır
++ Baş kuantum sayısı n olan katmanda toplam n² orbital bulunur | Baş kuantum sayısı n olan katmanda toplam 2n orbital bulunur
+G Modern atom teorisi ve elektron dizilimi
++ Modern atom teorisine göre elektronun yeri ve hızı aynı anda kesin olarak bilinemez | Modern atom teorisine göre elektronun yeri ve hızı aynı anda kesin olarak bilinir
++ Orbital, elektronun bulunma olasılığının yüksek olduğu bölgedir | Orbital, elektronun izlediği dairesel yoldur
++ Aynı orbitaldeki iki elektronun spin kuantum sayıları farklıdır | Aynı orbitaldeki iki elektronun spin kuantum sayıları aynıdır
++ Eş enerjili orbitallere elektronlar önce birer birer yerleşir | Eş enerjili orbitallere elektronlar önce ikişer ikişer yerleşir
++ Çok elektronlu bir atomda 4s orbitali 3d orbitallerinden önce dolar | Çok elektronlu bir atomda 4s orbitali 3d orbitallerinden sonra dolar
++ Nötr bir geçiş metali atomu katyona dönüşürken elektron önce 4s orbitalinden ayrılır | Nötr bir geçiş metali atomu katyona dönüşürken elektron önce 3d orbitalinden ayrılır
++ s orbitalleri küre biçimindedir | s orbitalleri iki loblu, halter biçimindedir
+? Aşağıdaki kuantum sayısı takımlarından hangisi bir elektrona ait olamaz?
+= n = 3, ℓ = 3, mℓ = 0, ms = +1/2
+- n = 3, ℓ = 2, mℓ = −2, ms = +1/2
+- n = 4, ℓ = 3, mℓ = +3, ms = −1/2
+- n = 2, ℓ = 1, mℓ = −1, ms = −1/2
+- n = 5, ℓ = 0, mℓ = 0, ms = +1/2
+> ℓ en çok n − 1 olabilir. n = 3 iken ℓ değeri 3 olamaz.
+? Aşağıdaki orbitallerden hangisi çok elektronlu bir atomda en yüksek enerjiye sahiptir?
+= 4d
+- 5s
+- 4p
+- 3d
+- 4s
+> n + ℓ toplamları: 4d için 6, 5s için 5, 4p için 5, 3d için 5, 4s için 4. Toplamı en büyük olan 4d’dir.
+! Temel hâldeki ₂₄Cr atomuyla ilgili,
+1 Elektron dizilimi 4s¹ 3d⁵ ile biter.
+2 Yarı dolu 6 orbitali vardır.
+3 Baş kuantum sayısı 4 olan 2 elektronu vardır.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> 4s’de 1, 3d’de 5 yarı dolu orbital vardır; toplam 6 eder. n = 4’te yalnız bir elektron bulunur.
+! ₂₆Fe²⁺ iyonuyla ilgili,
+1 Dizilimi 3d⁶ ile biter.
+2 4s orbitalinde 2 elektron vardır.
+3 4 tane yarı dolu orbitali vardır.
+~ ifadelerinden hangileri doğrudur?
+= 13
+> Nötr atom 4s² 3d⁶’dır. İki elektron 4s’den ayrılır, 4s boşalır. 3d⁶’da bir dolu, dört yarı dolu orbital vardır.
+? Temel hâldeki X atomunda en yüksek enerjili elektronun baş kuantum sayısı 3, açısal momentum kuantum sayısı 1’dir ve atomda 2 tane yarı dolu orbital vardır. X’in atom numarası aşağıdakilerden hangisi olabilir?
+= 16
+- 15
+- 17
+- 13
+- 12
+> Son orbital 3p’dir. İki yarı dolu orbital 3p² ya da 3p⁴ demektir; atom numarası 14 ya da 16 olur. Şıklarda 16 vardır.
+? Hangi açıklama yalnız modern atom teorisine aittir, Bohr atom modelinde yoktur?
+= Elektron, bulunma olasılığıyla tanımlanan orbitallerdedir
+- Elektron, enerjisi belirli olan katmanlarda bulunur
+- Elektron, enerji alarak üst enerji düzeyine geçer
+- Atomun merkezinde artı yüklü bir çekirdek bulunur
+- Uyarılmış atom temel hâle dönerken ışık yayar
+> Enerji katmanları, uyarılma ve ışıma Bohr modelinde de vardır. Orbital kavramı modern atom teorisiyle gelmiştir.
+# periyot | Periyodik sistem ve özellikler | 🧱 | Bloklar, periyodik özellikler, yükseltgenme basamağı.
+P Periyodik sistemde elementler artan atom numarasına göre dizilir. Yatay sıralar periyot, düşey sütunlar gruptur. Elektron dizilimindeki en büyük baş kuantum sayısı periyodu verir.
+P Dizilimi s ya da p ile biten elementler A grubundadır ve grup numarası son katmandaki elektron sayısıdır. Dizilimi d ile bitenler B grubundadır; grup numarası son s ve d elektronlarının toplamıyla bulunur. Toplam 8, 9 ve 10 ise 8B, 11 ise 1B, 12 ise 2B grubudur.
+P Aynı periyotta soldan sağa doğru çekirdek yükü artar, katman sayısı değişmez. Bu yüzden atom yarıçapı küçülür; iyonlaşma enerjisi, elektronegatiflik ve ametallik genellikle artar. Aynı grupta yukarıdan aşağıya katman sayısı artar; atom yarıçapı ve metallik artar, iyonlaşma enerjisi ve elektronegatiflik azalır.
+P Birinci iyonlaşma enerjisi, gaz hâldeki nötr bir atomdan bir elektron koparmak için gereken enerjidir. 2A grubu 3A’dan, 5A grubu 6A’dan büyüktür, çünkü dolu s ve yarı dolu p küresel simetriktir. Ardışık iyonlaşma enerjilerinde büyük sıçrama, değerlik elektronlarının bittiğini gösterir.
+P Elektron sayısı aynı olan tanecikler izoelektroniktir. Bunlarda proton sayısı arttıkça yarıçap küçülür. Bir atom elektron verip katyon olursa küçülür, elektron alıp anyon olursa büyür.
+P Yükseltgenme basamağı bulunurken bileşikteki toplam sıfır, iyondaki toplam iyon yükü alınır. Bileşiklerinde 1A metalleri artı 1, 2A metalleri artı 2, flor eksi 1’dir. Hidrojen ametallerle artı 1, metallerle eksi 1 olur. Oksijen çoğunlukla eksi 2, peroksitlerde eksi 1’dir.
+O Atom numarası 25 olan elementin periyodu ve grubu nedir? | Dizilim 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵ biçimindedir. En büyük n değeri 4’tür. | d ile bittiği için B grubundadır: 2 + 5 = 7. | 4. periyot, 7B grubu
+O K₂Cr₂O₇ bileşiğinde kromun yükseltgenme basamağı kaçtır? | Potasyum +1, oksijen −2’dir. Toplam sıfır olmalıdır. | 2 · 1 + 2x + 7 · (−2) = 0 ise 2x = 12. | +6
+H İzoelektronik taneciklerde elektronu çok olanı aramak. | Elektron sayıları aynıdır. Protonu çok olan elektronları daha çok çeker ve daha küçük olur.
+H Oksijeni her bileşikte −2 almak. | H₂O₂ ve Na₂O₂ gibi peroksitlerde −1, OF₂’de +2’dir.
+G Periyodik özellikler
++ Aynı periyotta soldan sağa gidildikçe atom yarıçapı genellikle küçülür | Aynı periyotta soldan sağa gidildikçe atom yarıçapı genellikle büyür
++ Aynı grupta yukarıdan aşağıya inildikçe elektronegatiflik genellikle azalır | Aynı grupta yukarıdan aşağıya inildikçe elektronegatiflik genellikle artar
++ Aynı periyotta 2A grubu elementinin birinci iyonlaşma enerjisi 3A grubu elementininkinden büyüktür | Aynı periyotta 2A grubu elementinin birinci iyonlaşma enerjisi 3A grubu elementininkinden küçüktür
++ Aynı periyotta 5A grubu elementinin birinci iyonlaşma enerjisi 6A grubu elementininkinden büyüktür | Aynı periyotta 5A grubu elementinin birinci iyonlaşma enerjisi 6A grubu elementininkinden küçüktür
++ Bir atomun ikinci iyonlaşma enerjisi birinci iyonlaşma enerjisinden büyüktür | Bir atomun ikinci iyonlaşma enerjisi birinci iyonlaşma enerjisinden küçüktür
++ Nötr bir atom katyona dönüştüğünde yarıçapı küçülür | Nötr bir atom katyona dönüştüğünde yarıçapı büyür
++ İzoelektronik taneciklerden proton sayısı büyük olanın yarıçapı küçüktür | İzoelektronik taneciklerden proton sayısı büyük olanın yarıçapı büyüktür
+G Periyodik sistemin düzeni ve element türleri
++ Günümüzdeki periyodik sistemde elementler atom numarasına göre sıralanır | Günümüzdeki periyodik sistemde elementler atom kütlesine göre sıralanır
++ Elektron dizilimi d ile biten elementler B grubundadır | Elektron dizilimi d ile biten elementler A grubundadır
++ Helyum s bloğunda yer aldığı hâlde soygazdır | Helyum p bloğunda yer alan bir soygazdır
++ Halojenler 7A grubunda bulunur | Halojenler 1A grubunda bulunur
++ Alkali metaller bileşiklerinde +1 yükseltgenme basamağında bulunur | Alkali metaller bileşiklerinde +2 yükseltgenme basamağında bulunur
++ Flor bileşiklerinde yalnız −1 yükseltgenme basamağında bulunur | Flor bileşiklerinde +7’ye kadar değişen yükseltgenme basamaklarında bulunur
++ Lantanit ve aktinitler f bloğunda yer alır | Lantanit ve aktinitler d bloğunda yer alır
+? Bir X elementinin ardışık iyonlaşma enerjileri kJ/mol cinsinden 738, 1451, 7733 ve 10 540’tır. X hangi gruptadır?
+= 2A
+- 1A
+- 3A
+- 4A
+- 7A
+> Büyük sıçrama ikinciden üçüncüye geçerken olur. Değerlik elektronu sayısı 2’dir, element 2A grubundadır.
+? ₁₆S²⁻, ₁₇Cl⁻, ₁₉K⁺ ve ₂₀Ca²⁺ taneciklerinden yarıçapı en büyük ve en küçük olanlar sırasıyla hangileridir?
+= S²⁻ ve Ca²⁺
+- Ca²⁺ ve S²⁻
+- Cl⁻ ve K⁺
+- K⁺ ve Cl⁻
+- S²⁻ ve K⁺
+> Dördünün de 18 elektronu vardır. Proton sayısı en az olan S²⁻ en büyük, en çok olan Ca²⁺ en küçüktür.
+! ₁₁Na, ₁₂Mg ve ₁₃Al elementleriyle ilgili,
+1 Atom yarıçapı en büyük olan Na’dır.
+2 Birinci iyonlaşma enerjisi en büyük olan Al’dir.
+3 Üçü de 3. periyottadır.
+~ ifadelerinden hangileri doğrudur?
+= 13
+> Aynı periyotta sağa doğru yarıçap küçülür, en büyüğü Na’dır. Mg’nin 3s orbitali dolu olduğu için birinci iyonlaşma enerjisi Al’ninkinden büyüktür.
+! Elektron dizilimi [Ar] 4s² 3d¹⁰ 4p⁵ olan element için,
+1 7A grubundadır.
+2 4. periyottadır.
+3 Bileşiklerinde yalnız −1 yükseltgenme basamağında bulunur.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Son katmanda 2 + 5 = 7 elektron vardır. Bu element bromdur; oksijenli bileşiklerinde +1, +5, +7 gibi değerler de alır.
+? Aşağıdaki oksitlerden hangisinin sulu çözeltisi baziktir?
+= Na₂O
+- CO₂
+- SO₃
+- N₂O₅
+- P₂O₅
+> Alkali metal oksitleri suyla baz oluşturur: Na₂O + H₂O → 2NaOH. Diğerleri ametal oksididir ve asit oluşturur.
+? Aynı periyottaki X, Y ve Z elementlerinden X metal, Y soygaz, Z halojendir. Atom yarıçaplarının büyükten küçüğe sıralanışı için hangisi beklenir?
+= X, Z, Y
+- Y, Z, X
+- Z, X, Y
+- X, Y, Z
+- Y, X, Z
+> Periyotta soldan sağa metal, halojen ve soygaz gelir; yarıçap bu yönde küçülür.
+# gaz | Gazlar | 🎈 | Gaz yasaları, ideal gaz, difüzyon, kısmi basınç, gerçek gaz.
+P Gaz tanecikleri sürekli ve gelişigüzel hareket eder, kabın çeperine çarparak basınç oluşturur. Gazı dört nicelik tanımlar: basınç P, hacim V, mol sayısı n ve mutlak sıcaklık T. Sıcaklık her zaman kelvin alınır: kelvin, santigrat dereceye 273 eklenerek bulunur.
+P Sıcaklık ve mol sabitken basınç ile hacim ters orantılıdır; bu Boyle yasasıdır. Basınç sabitken hacim ile sıcaklık doğru orantılıdır; bu Charles yasasıdır. Hacim sabitken basınç ile sıcaklık doğru orantılıdır; bu Gay-Lussac yasasıdır. Basınç ve sıcaklık sabitken hacim ile mol doğru orantılıdır; bu Avogadro yasasıdır.
+P Bunların tamamı ideal gaz denkleminde birleşir: basınç çarpı hacim, mol çarpı R çarpı sıcaklığa eşittir, yani P · V = n · R · T. R sabiti 0,082 ya da {22,4/273} L · atm / mol · K alınır. Normal koşullarda, yani 0 derece ve 1 atmosferde 1 mol ideal gaz 22,4 litredir. Yoğunluk d = {P · M/R · T} bağıntısıyla bulunur.
+P Aynı sıcaklıktaki bütün ideal gazların ortalama kinetik enerjisi eşittir. Mol kütlesi küçük olan daha hızlıdır. Graham yasasına göre iki gazın difüzyon hızlarının oranı, mol kütlelerinin oranının tersinin kareköküne eşittir. Mol kütlesi 4 kat büyük olan gaz 2 kat yavaş yayılır.
+P Dalton yasasına göre karışımdaki her gaz, kapta tek başınaymış gibi basınç yapar. Kısmi basınç, toplam basınç ile mol kesrinin çarpımıdır. Su üzerinde toplanan gazda ölçülen toplam basınç, gazın basıncı ile su buharı basıncının toplamıdır.
+P Gerçek gazlar yüksek sıcaklıkta ve düşük basınçta ideale yaklaşır, çünkü tanecikler birbirinden uzaklaşır ve çekim önemsizleşir. Tanecikleri arasındaki çekim zayıf olan helyum gibi gazlar ideale en yakındır. Gazlar kritik sıcaklığın altında basınçla sıvılaştırılabilir.
+O 8,2 litrelik kapta 27 °C’de 0,5 mol gaz vardır. Basıncı kaç atmosferdir? | Sıcaklık 27 + 273 = 300 K’dir. | P = {0,5 · 0,082 · 300/8,2} = {12,3/8,2} | 1,5 atm
+O 2 atm basınçtaki 3 L’lik gaz ile 1 atm basınçtaki 2 L’lik gazın arasındaki musluk sabit sıcaklıkta açılıyor. Son basınç kaç atmosferdir? | Toplam hacim 3 + 2 = 5 L’dir. | P · V değerleri toplanır: 2 · 3 + 1 · 2 = 8; 8 : 5 = 1,6. | 1,6 atm
+H Sıcaklığı santigrat derece olarak yerine koymak. | Önce 273 eklenir. 27 °C’den 54 °C’ye çıkan gazın mutlak sıcaklığı iki katına çıkmaz, 300 K’den 327 K’ye çıkar.
+H Difüzyon hızını mol kütlesiyle doğrudan ters orantılı sanmak. | Oran kareköklüdür. Mol kütlesi 16 kat büyükse hız 4 kat küçüktür.
+G İdeal gazlar
++ Sıcaklığı ve miktarı sabit bir gazın hacmi yarıya inerse basıncı iki katına çıkar | Sıcaklığı ve miktarı sabit bir gazın hacmi yarıya inerse basıncı yarıya iner
++ Aynı sıcaklıktaki bütün ideal gazların ortalama kinetik enerjileri eşittir | Aynı sıcaklıktaki ideal gazlardan mol kütlesi büyük olanın ortalama kinetik enerjisi büyüktür
++ Aynı sıcaklıkta mol kütlesi küçük olan gazın taneciklerinin ortalama hızı daha büyüktür | Aynı sıcaklıkta mol kütlesi küçük olan gazın taneciklerinin ortalama hızı daha küçüktür
++ Aynı basınç ve sıcaklıkta eşit hacimli gazların mol sayıları eşittir | Aynı basınç ve sıcaklıkta eşit hacimli gazların kütleleri eşittir
++ Aynı basınç ve sıcaklıkta mol kütlesi büyük olan gazın yoğunluğu daha büyüktür | Aynı basınç ve sıcaklıkta mol kütlesi büyük olan gazın yoğunluğu daha küçüktür
++ Bir gaz karışımında mol sayısı büyük olan gazın kısmi basıncı da büyüktür | Bir gaz karışımında mol kütlesi büyük olan gazın kısmi basıncı daha büyüktür
++ Sabit hacimli kapta ısıtılan belirli miktardaki gazın yoğunluğu değişmez | Sabit hacimli kapta ısıtılan belirli miktardaki gazın yoğunluğu azalır
+G Gerçek gazlar ve gazların davranışı
++ Gerçek gazlar yüksek sıcaklık ve düşük basınçta ideale yaklaşır | Gerçek gazlar düşük sıcaklık ve yüksek basınçta ideale yaklaşır
++ Tanecikleri arasındaki çekim kuvveti zayıf olan gaz ideale daha yakındır | Tanecikleri arasındaki çekim kuvveti güçlü olan gaz ideale daha yakındır
++ İdeal gaz taneciklerinin öz hacmi, kabın hacmi yanında önemsenmez | İdeal gaz taneciklerinin öz hacmi kabın hacmine eşit alınır
++ Kritik sıcaklığının üstündeki bir gaz basınç uygulanarak sıvılaştırılamaz | Kritik sıcaklığının üstündeki bir gaz basınç uygulanarak sıvılaştırılabilir
++ Su üzerinde toplanan gazın kısmi basıncı, toplam basınçtan su buharı basıncı çıkarılarak bulunur | Su üzerinde toplanan gazın kısmi basıncı, toplam basınca su buharı basıncı eklenerek bulunur
++ Normal koşullarda 1 mol ideal gaz 22,4 L hacim kaplar | Normal koşullarda 1 mol ideal gaz 24,5 L hacim kaplar
+? Sabit sıcaklıkta, sürtünmesiz pistonlu bir kaptaki ideal gaza aynı sıcaklıkta bir miktar daha gaz ekleniyor. Dış basınç değişmediğine göre hangisi değişmez?
+= Gazın basıncı
+- Gazın hacmi
+- Gazın mol sayısı
+- Gazın kütlesi
+- Kaptaki tanecik sayısı
+> Piston serbest olduğu için iç basınç dış basınca eşit kalır; eklenen gaz hacmi büyütür.
+? Aşağıdaki gazlardan hangisi 0 °C ve 1 atm basınçta ideale en yakın davranır?
+= He
+- NH₃
+- SO₂
+- CO₂
+- H₂O
+> Helyum apolar ve küçüktür, tanecikleri arasında yalnız çok zayıf London kuvveti vardır.
+! Sabit hacimli kapalı bir kaptaki ideal gazın sıcaklığı 200 K’den 400 K’ye çıkarılıyor. Buna göre,
+1 Basıncı iki katına çıkar.
+2 Taneciklerin ortalama kinetik enerjisi iki katına çıkar.
+3 Taneciklerin ortalama hızı iki katına çıkar.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Basınç ve ortalama kinetik enerji mutlak sıcaklıkla doğru orantılıdır. Hız ise sıcaklığın kareköküyle artar, 2 kat değil √2 kat olur.
+! Eşit kütledeki H₂ ve He gazları aynı sıcaklıkta özdeş iki kaptadır. (H₂ = 2 g/mol, He = 4 g/mol) Buna göre,
+1 H₂’nin basıncı He’ninkinin 2 katıdır.
+2 Yoğunlukları eşittir.
+3 Ortalama kinetik enerjileri eşittir.
+~ ifadelerinden hangileri doğrudur?
+= 123
+> Eşit kütlede H₂’nin molü 2 katıdır, basıncı da 2 katıdır. Kütle ve hacim eşit olduğundan yoğunluk eşittir. Sıcaklık aynı olduğu için kinetik enerjiler eşittir.
+? Bir gazın sabit sıcaklıkta basıncına (P) karşı P · V çarpımının grafiği ideal gaz için nasıl olur?
+= P eksenine paralel bir doğru olur
+- Başlangıçtan geçen artan bir doğru olur
+- P arttıkça azalan bir eğri olur
+- P arttıkça artan bir eğri olur
+- P · V eksenine paralel bir doğru olur
+> Sıcaklık ve mol sabitken P · V değişmez, grafik yatay bir doğrudur.
+# derisim | Sıvı çözeltiler ve derişim | 🧪 | Molarite, molalite, yüzde, karıştırma ve seyreltme.
+P Çözelti, çözücü ve çözünenden oluşan homojen karışımdır. Benzer benzeri çözer: su gibi polar çözücüler iyonik ve polar maddeleri, benzen gibi apolar çözücüler apolar maddeleri iyi çözer. Çözünürken çözücü tanecikleri çözüneni sarar; çözücü su ise bu olaya hidratasyon denir.
+P Molarite, bir litre çözeltideki çözünenin mol sayısıdır: M = {n/V}. Hacim litre alınır. Molalite, bir kilogram çözücüdeki çözünenin mol sayısıdır. Molarite sıcaklıkla değişir, çünkü hacim değişir; molalite sıcaklıktan etkilenmez.
+P Kütlece yüzde, 100 gram çözeltideki çözünenin gramıdır. Yoğunluğu d ve kütlece yüzdesi bilinen çözeltinin molaritesi M = {10 · d · yüzde/Mol kütlesi} ile bulunur; burada d gram bölü mililitredir. Milyonda bir kısım, yani ppm, seyreltik sulu çözeltilerde litredeki miligram sayısıdır.
+P Çözeltiye su eklemek ya da suyu buharlaştırmak çözünenin molünü değiştirmez: M₁ · V₁ = M₂ · V₂. Aynı maddenin iki çözeltisi karıştırılırsa moller toplanır, toplam hacme bölünür.
+P İyonik bileşikler suda iyonlarına ayrılır. 0,1 M CaCl₂ çözeltisinde 0,1 M Ca²⁺ ve 0,2 M Cl⁻ bulunur. Ortak iyonlu çözeltiler karıştırılınca iyonun toplam molü hesaplanır. Çözeltideki artı yüklerin toplamı eksi yüklerin toplamına eşittir.
+O 20 gram NaOH ile 400 mL çözelti hazırlanıyor. Molaritesi kaçtır? (NaOH = 40 g/mol) | 20 : 40 = 0,5 mol vardır. | 400 mL = 0,4 L; 0,5 : 0,4 = 1,25. | 1,25 M
+O 200 mL 3 M çözeltiye kaç mL su eklenirse derişim 1 M olur? | Mol değişmez: 3 · 200 = 1 · V₂ ise V₂ = 600 mL. | Eklenen su 600 − 200 = 400 mL’dir. | 400 mL
+H Molaliteyi hesaplarken çözeltinin kütlesini almak. | Molalitede payda çözücünün kilogramıdır, çözeltinin değil.
+H Seyreltmede son hacmi eklenen su sanmak. | M₁ · V₁ = M₂ · V₂ son hacmi verir. Eklenen su, son hacimden ilk hacim çıkarılarak bulunur.
+G Çözeltiler ve çözünme
++ İyot, apolar olan karbon tetraklorürde sudan daha iyi çözünür | İyot, apolar olan karbon tetraklorürde sudan daha az çözünür
++ Çözünen taneciklerin su molekülleriyle sarılmasına hidratasyon denir | Çözünen taneciklerin su molekülleriyle sarılmasına elektroliz denir
++ Sodyum klorürün sulu çözeltisi elektrik akımını iletir | Sodyum klorürün sulu çözeltisi elektrik akımını iletmez
++ Şeker suda moleküller hâlinde çözünür | Şeker suda iyonlarına ayrışarak çözünür
++ Etil alkolün suda iyi çözünmesinde hidrojen bağları etkilidir | Etil alkolün suda iyi çözünmesinde iyonik bağlar etkilidir
++ Benzen ile su karıştırıldığında heterojen bir karışım oluşur | Benzen ile su karıştırıldığında homojen bir karışım oluşur
+G Derişim
++ Molarite, 1 litre çözeltide çözünen maddenin mol sayısıdır | Molarite, 1 litre çözücüde çözünen maddenin mol sayısıdır
++ Molalite, 1 kilogram çözücüde çözünen maddenin mol sayısıdır | Molalite, 1 kilogram çözeltide çözünen maddenin mol sayısıdır
++ Bir çözeltinin molalitesi sıcaklık değişiminden etkilenmez | Bir çözeltinin molalitesi sıcaklık arttıkça azalır
++ Çözeltiye su eklendiğinde çözünenin mol sayısı değişmez | Çözeltiye su eklendiğinde çözünenin mol sayısı azalır
++ 1 M MgCl₂ çözeltisinde klorür iyonu derişimi 2 M’dir | 1 M MgCl₂ çözeltisinde klorür iyonu derişimi 1 M’dir
++ Kütlece %10’luk çözeltinin 100 gramında 90 gram çözücü vardır | Kütlece %10’luk çözeltinin 100 gramında 100 gram çözücü vardır
+? Bir tuzun doymamış sulu çözeltisinden sabit sıcaklıkta, tuz çökmeyecek kadar su buharlaştırılıyor. Çözeltinin hangi niceliği değişmez?
+= Çözünenin mol sayısı
+- Molaritesi
+- Kütlece yüzdesi
+- Çözücünün kütlesi
+- Kaynamaya başlama sıcaklığı
+> Yalnız çözücü azalır. Çözünen miktarı aynı kalır, derişimle ilgili nicelikler artar.
+? Aşağıdaki çiftlerden hangisinin birbiri içinde çözünmesi beklenmez?
+= Su ve benzen
+- Su ve metanol
+- Su ve amonyak
+- Benzen ve iyot
+- Su ve hidrojen klorür
+> Su polar, benzen apolardır. Diğer çiftlerin ikisi de polar ya da ikisi de apolardır.
+! 0,2 M 500 mL Na₂SO₄ sulu çözeltisiyle ilgili,
+1 0,1 mol Na₂SO₄ çözünmüştür.
+2 Na⁺ iyonu derişimi 0,4 M’dir.
+3 Çözeltide toplam 0,2 mol iyon vardır.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> 0,2 · 0,5 = 0,1 mol tuz vardır. Her birimden 2 Na⁺ ve 1 SO₄²⁻ gelir; toplam iyon 0,3 moldür.
+? 1 M 1 L glikoz çözeltisi hazırlamak için hangisi yapılmalıdır?
+= 1 mol glikoz az suda çözülüp hacim suyla 1 L’ye tamamlanmalıdır
+- 1 mol glikozun üzerine ölçülmüş 1 L su eklenmelidir
+- 1 mol glikoz 1 kg suda çözülmeli, hacim ölçülmemelidir
+- 1 g glikoz az suda çözülüp hacim suyla 1 L’ye tamamlanmalıdır
+- 1 mol glikoz 999 mL suda çözülüp 1 mL su eklenmelidir
+> Molarite çözelti hacmine göredir. 1 L su eklenirse çözelti hacmi 1 L’yi aşar.
+! Aynı maddenin 1 M ve 3 M çözeltileri karıştırılıyor. Son çözeltinin derişimi için,
+1 2 M olabilir.
+2 1,5 M olabilir.
+3 3,5 M olabilir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Karışımın derişimi 1 M ile 3 M arasında kalır. Eşit hacimlerde 2 M, seyreltik olan fazlaysa 2 M’den küçük olur.
+# koligatif | Koligatif özellikler ve çözünürlük | 🧂 | Kaynama yükselmesi, donma alçalması, ozmotik basınç, çözünürlük.
+P Çözeltinin yalnız çözünen tanecik derişimine bağlı, çözünenin türüne bağlı olmayan özelliklerine koligatif özellikler denir. Bunlar buhar basıncı düşmesi, kaynama noktası yükselmesi, donma noktası alçalması ve ozmotik basınçtır.
+P Uçucu olmayan bir katı suda çözününce suyun buhar basıncı düşer. Bu yüzden çözelti aynı dış basınçta daha yüksek sıcaklıkta kaynar. Çözelti saf sudan daha düşük sıcaklıkta donar. Kışın yola tuz atılması ve arabalara antifriz konması bu özelliğe dayanır.
+P Kaynama noktasındaki yükselme, sabit ile molalitenin ve tanecik sayısının çarpımıdır. Donma noktasındaki alçalma da aynı biçimde bulunur. Tanecik sayısı şekerde 1, NaCl’de 2, CaCl₂’de 3, AlCl₃’te 4 alınır.
+P Ozmoz, suyun yarı geçirgen zardan derişimi az olan taraftan çok olan tarafa geçmesidir. Bu geçişi durdurmak için çözeltiye uygulanması gereken basınca ozmotik basınç denir. Derişik tarafa ozmotik basınçtan büyük basınç uygulanırsa su ters yönde geçer; buna ters ozmoz denir ve deniz suyundan içme suyu elde etmekte kullanılır.
+P Çözünürlük, belirli sıcaklık ve basınçta 100 gram suda çözünebilen en çok madde miktarıdır. Katıların çoğunda sıcaklık artınca çözünürlük artar. Gazlarda sıcaklık artınca çözünürlük azalır, basınç artınca artar. Basınç katı ve sıvıların çözünürlüğünü pek değiştirmez.
+P Çözünürlüğü kadar çözünen içeren çözelti doymuştur, daha azını içeren doymamıştır. Çözünmesi ısı alan bir katının doymuş çözeltisi soğutulursa katının bir bölümü çöker. Bu yöntemle yapılan ayırmaya kristallendirme denir.
+O 1 kg suda 0,5 mol NaCl çözünüyor. 1 atm’de çözelti kaç °C’de kaynamaya başlar? (Kₖ = 0,52 °C/m) | Molalite 0,5, tanecik sayısı 2’dir. | 0,52 · 0,5 · 2 = 0,52 derece yükselir. | 100,52 °C
+O Bir tuzun çözünürlüğü 60 °C’de 110 g, 20 °C’de 35 g / 100 g su’dur. 60 °C’de 200 g suyla hazırlanan doymuş çözelti 20 °C’ye soğutulursa kaç gram tuz çöker? | 200 g suda 60 °C’de 220 g, 20 °C’de 70 g çözünür. | Aradaki fark çöker: 220 − 70 = 150. | 150 g
+H Koligatif özellikte yalnız mol sayısına bakmak. | İyonlaşan maddede tanecik sayısı artar. 1 mol CaCl₂, 1 mol şekerin üç katı etki yapar.
+H Doymuş tuz çözeltisi soğuyunca derişimin aynı kaldığını sanmak. | Çözünmesi ısı alan tuz çöker, çözünen azalır, derişim düşer.
+G Koligatif özellikler
++ Uçucu olmayan bir katı suda çözününce suyun buhar basıncı düşer | Uçucu olmayan bir katı suda çözününce suyun buhar basıncı yükselir
++ Tuzlu su, aynı dış basınçta saf sudan daha yüksek sıcaklıkta kaynamaya başlar | Tuzlu su, aynı dış basınçta saf sudan daha düşük sıcaklıkta kaynamaya başlar
++ Tuzlu suyun donmaya başlama sıcaklığı saf suyunkinden düşüktür | Tuzlu suyun donmaya başlama sıcaklığı saf suyunkinden yüksektir
++ Ozmozda su, derişimi az olan çözeltiden çok olana geçer | Ozmozda su, derişimi çok olan çözeltiden az olana geçer
++ Ters ozmozla deniz suyundan içme suyu elde edilebilir | Ters ozmozla deniz suyundan içme suyu elde edilemez
++ Eşit molalitedeki CaCl₂ çözeltisi, NaCl çözeltisinden daha yüksek sıcaklıkta kaynamaya başlar | Eşit molalitedeki CaCl₂ çözeltisi, NaCl çözeltisinden daha düşük sıcaklıkta kaynamaya başlar
+G Çözünürlük
++ Sıcaklık yükseldikçe gazların sudaki çözünürlüğü azalır | Sıcaklık yükseldikçe gazların sudaki çözünürlüğü artar
++ Basınç arttıkça gazların sudaki çözünürlüğü artar | Basınç arttıkça gazların sudaki çözünürlüğü azalır
++ Basınç değişimi katıların sudaki çözünürlüğünü pek değiştirmez | Basınç artışı katıların sudaki çözünürlüğünü büyük ölçüde artırır
++ Çözünmesi endotermik olan bir katının çözünürlüğü sıcaklıkla artar | Çözünmesi endotermik olan bir katının çözünürlüğü sıcaklıkla azalır
++ Katıyı toz hâline getirmek çözünürlüğünü değiştirmez, çözünmeyi hızlandırır | Katıyı toz hâline getirmek çözünürlüğünü artırır
++ Doymamış bir çözelti, aynı sıcaklıkta biraz daha çözünen çözebilir | Doymamış bir çözelti, aynı sıcaklıkta daha fazla çözünen çözemez
+? Kışın arabaların soğutma suyuna antifriz eklenmesinin nedeni hangisidir?
+= Suyun donma noktasını düşürmesi
+- Suyun buhar basıncını artırması
+- Suyun kaynama noktasını düşürmesi
+- Suyun yoğunluğunu azaltması
+- Suyun iletkenliğini artırması
+> Antifriz çözünerek donma noktasını düşürür, kaynama noktasını da yükseltir.
+? Aşağıdaki sulu çözeltilerin molaliteleri eşittir. 1 atm’de hangisi en yüksek sıcaklıkta kaynamaya başlar?
+= AlCl₃
+- CaCl₂
+- NaCl
+- Glikoz
+- KNO₃
+> Tanecik sayısı en çok olan kazanır: AlCl₃ 4, CaCl₂ 3, NaCl ve KNO₃ 2, glikoz 1 tanecik verir.
+! Dibinde katısı bulunan doymuş bir tuz çözeltisine aynı sıcaklıkta, katının tamamını çözmeyecek kadar su ekleniyor. Buna göre çözeltinin,
+1 derişimi azalır.
+2 çözünen tuz kütlesi artar.
+3 kaynamaya başlama sıcaklığı değişmez.
+~ ifadelerinden hangileri doğrudur?
+= 23
+> Katı tükenmediği için çözelti yine doymuştur, derişimi ve kaynama noktası aynıdır. Eklenen suda bir miktar daha tuz çözünür.
+? Açık bir gazlı içecek yaz günü sıcakta bırakıldığında gazını daha çabuk kaybeder. Bu olay hangisiyle açıklanır?
+= Sıcaklık artınca gazın sudaki çözünürlüğünün azalmasıyla
+- Sıcaklık artınca gazın sudaki çözünürlüğünün artmasıyla
+- Sıcaklık artınca suyun buhar basıncının düşmesiyle
+- Basınç artınca gazın çözünürlüğünün azalmasıyla
+- Gazın suda iyonlaşarak çözünmesiyle
+> Gazların çözünmesi ısı verir. Sıcaklık artınca çözünürlük azalır ve gaz çözeltiden ayrılır.
+! Yarı geçirgen bir zarın bir yanında saf su, öteki yanında şekerli su vardır. Başlangıçta sıvı düzeyleri eşit olduğuna göre zamanla,
+1 şekerli su tarafında düzey yükselir.
+2 şekerli suyun derişimi azalır.
+3 şeker molekülleri saf su tarafına geçer.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Su, derişik tarafa geçer; orada düzey yükselir ve derişim azalır. Yarı geçirgen zar şekeri geçirmez.

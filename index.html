@@ -41,7 +41,7 @@ section{padding-block:clamp(48px,7vw,80px)}
 .hes button{min-height:42px;padding:0 16px;border-radius:11px;font-weight:600;font-size:15px;white-space:nowrap;border:1.5px solid var(--ana);background:#fff;color:var(--ana)}
 .hes #u-kayit{background:var(--ana);color:#fff}
 #u-hesap{max-width:220px;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:1080px){.menu{display:none}}
+@media (max-width:1180px){.menu{display:none}}
 @media (max-width:460px){#u-kayit{display:none}}
 /* giriş */
 .giris{padding:clamp(32px,5vw,52px) 0 34px}
@@ -94,7 +94,7 @@ section{padding-block:clamp(48px,7vw,80px)}
 .baslik{margin-bottom:24px}.baslik small{color:var(--kir);font-weight:700;font-size:15px}.baslik h2{font-size:clamp(28px,3.4vw,36px);color:var(--koyu)}
 .baslik p{color:var(--soluk);margin-top:6px}
 /* sınıf kartları */
-.paketler{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.paketler{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .paket{background:#fff;border-radius:16px;padding:22px;box-shadow:0 6px 20px rgba(15,29,58,.07);display:flex;flex-direction:column}
 .paket h3{font-size:23px;color:var(--lac)}
 .etiket{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
@@ -141,7 +141,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.secim a{transition:none}}
 </style></head><body>
 <header class="ust"><div class="ic"><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>
-<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel Eğitim</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a><a href="aile/">Aile girişi</a></nav>
+<nav class="menu" aria-label="Bölümler"><a href="#siniflar">Okul dersleri</a><a href="sinav/">YKS</a><a href="ingilizce-kursu/">İngilizce</a><a href="ozel-egitim/">Özel Eğitim</a><a href="#basari">Başarı tablosu</a><a href="#videolar">Videolar</a><a href="#hikaye">Hikâyemiz</a><a href="aile/">Aile girişi</a></nav>
 <div class="hes"><button type="button" id="u-giris">Giriş yap</button><button type="button" id="u-kayit">Kayıt ol</button><button type="button" id="u-hesap" hidden></button></div></div></header>
 <main>
 <div class="giris"><div class="ic">
@@ -203,6 +203,11 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
       <h4>Dersler</h4><ul><li>Matematik, Türkçe, Fen Bilimleri</li><li>7. sınıfta Sosyal Bilgiler</li><li>8. sınıfta T.C. İnkılap Tarihi</li><li>Din Kültürü, İngilizce</li></ul>
       <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
       <div class="git"><a href="ders/?sinif=7">7. sınıf</a><a href="ders/?sinif=8">8. sınıf</a></div></div>
+    <div class="paket"><h3>Üniversite Sınavı</h3>
+      <div class="etiket"><span class="e1">Konuyu dinle</span><span class="e2">Benzer sorular</span><span class="e3">2018–2026</span></div>
+      <h4>Şimdilik</h4><ul><li>Sayısal, eşit ağırlık, sözel ve dil öğrencileri için ayrı ders listesi</li><li>280 deneme sınavı, 244 konu anlatımı, 954 konu testi</li><li>Takıldığın sorudan konusuna geçiş (2018–2026)</li><li>ÖSYM’nin kitapçıklarına bağlantı</li></ul>
+      <div class="ucret">0 ₺ <small>Ücretsiz</small></div>
+      <div class="git"><a href="sinav/">Sınava hazırlan</a></div></div>
     <div class="paket ing"><h3>İngilizce Kursu</h3>
       <div class="etiket"><span class="e1">Yetişkinler için</span><span class="e2">Türkçe anlatım</span><span class="e3">A1 → B2</span></div>
       <h4>Her ünitede</h4><ul><li>Okuma, dinleme, yazma, konuşma</li><li>Türklerin sık yaptığı hatalar</li><li>Kelimeler zamanı gelince tekrar</li></ul>
@@ -236,7 +241,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{text-de
 </main>
 <footer><div class="ic">
   <div><a class="marka" href="./"><img src="logo/logo.svg" alt="" width="36" height="36">Ders Arkadaşım</a>Okul dersleri ve İngilizce için ücretsiz, reklamsız çalışma sitesi.</div>
-  <div><b>Okul dersleri</b><a href="ders/">Bütün dersler</a><a href="carpim/">Çarpım tablosu</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a></div>
+  <div><b>Okul dersleri</b><a href="ders/">Bütün dersler</a><a href="carpim/">Çarpım tablosu</a><a href="sinav/">Üniversite sınavı</a><a href="https://www.youtube.com/channel/UCjmvVkezlQnERYvcIfsg7IA" target="_blank" rel="noopener">YouTube</a></div>
   <div><b>İngilizce</b><a href="ingilizce-kursu/">İngilizce kursu</a><a href="ingilizce-kursu/#/seviye">Seviyemi bul</a></div>
   <div><b>Özel Eğitim</b><a href="ozel-egitim/">Konuşma, yaşam, okul</a></div>
   <div><b>Diğer</b><a href="https://bizim-mahalle.onrender.com/" id="oyun">Bizim Mahalle</a><span id="alt-baglanti"></span></div>

@@ -1,0 +1,405 @@
+# vektor | Vektörler | ↗️ | Bileşenlere ayırma, toplama ve bileşke.
+P Büyüklüğünün yanında yönü de olan niceliklere vektörel nicelik denir. Kuvvet, hız, ivme, yer değiştirme ve momentum vektöreldir. Kütle, zaman, sıcaklık, enerji ve sürat ise skalerdir; yalnız sayı ve birimle anlatılır.
+P Vektörler uç uca eklenerek toplanır. Birincinin başlangıcından sonuncunun bitişine çizilen ok bileşkedir. İki vektör aynı başlangıç noktasındaysa paralelkenarın köşegeni bileşkeyi verir. Bir vektörü çıkarmak, onun tersini eklemek demektir.
+P Aynı yönlü iki vektörün bileşkesi en büyük, zıt yönlülerinki en küçük değeri alır. Aradaki açı büyüdükçe bileşke küçülür. Bileşke her zaman farkları ile toplamları arasında kalır.
+P Bir vektör, birbirine dik iki bileşene ayrılabilir. Açının komşusundaki bileşen kosinüsle, karşısındaki bileşen sinüsle bulunur. Dik iki vektörün bileşkesi Pisagor bağıntısıyla hesaplanır.
+P Eşit büyüklükte iki vektör arasındaki açı 60 dereceyse bileşke karekök 3 katı, 90 dereceyse karekök 2 katı, 120 dereceyse kendisi kadar olur. Aralarında 120 derece bulunan üç eşit vektörün bileşkesi sıfırdır.
+O Doğuya 6 N ve kuzeye 8 N’luk iki kuvvetin bileşkesi kaç N’dur? | Kuvvetler birbirine diktir. | Karelerinin toplamı 36 + 64 = 100 | 100’ün karekökü alınır | 10 N
+O Yatayla 37° açı yapan 50 N’luk kuvvetin yatay bileşeni kaç N’dur? (cos37° = 0,8) | Yatay bileşen açının komşusudur. | 50 · 0,8 | 40 N
+H Vektörlerin büyüklüklerini doğrudan toplamak. | Yalnız aynı yönlü vektörlerde büyüklükler toplanır. Öteki durumlarda yön hesaba katılır.
+H Açının karşısındaki bileşende kosinüs kullanmak. | Karşıdaki bileşen sinüsle, komşudaki bileşen kosinüsle bulunur.
+G Vektörel ve skaler nicelikler
++ Kuvvet vektörel bir niceliktir | Kuvvet skaler bir niceliktir
++ Kütle skaler bir niceliktir | Kütle vektörel bir niceliktir
++ Momentum vektörel bir niceliktir | Momentum skaler bir niceliktir
++ Enerji skaler bir niceliktir | Enerji vektörel bir niceliktir
++ Yer değiştirme vektörel bir niceliktir | Yer değiştirme skaler bir niceliktir
++ Sürat skaler bir niceliktir | Sürat vektörel bir niceliktir
+G Vektörlerin toplanması
++ Aynı yönlü iki vektörün bileşkesi büyüklüklerinin toplamına eşittir | Aynı yönlü iki vektörün bileşkesi büyüklüklerinin farkına eşittir
++ Zıt yönlü iki vektörün bileşkesi büyüklüklerinin farkına eşittir | Zıt yönlü iki vektörün bileşkesi büyüklüklerinin toplamına eşittir
++ İki vektörün arasındaki açı 0 dereceden 180 dereceye doğru büyüdükçe bileşke küçülür | İki vektörün arasındaki açı 0 dereceden 180 dereceye doğru büyüdükçe bileşke büyür
++ Bir vektör −1 ile çarpılırsa yalnız yönü tersine döner | Bir vektör −1 ile çarpılırsa büyüklüğü yarıya iner
++ Aralarında 120° olan eşit büyüklükteki üç vektörün bileşkesi sıfırdır | Aralarında 120° olan eşit büyüklükteki üç vektörün bileşkesi birinin üç katıdır
++ Dik iki vektörün bileşkesi Pisagor bağıntısıyla bulunur | Dik iki vektörün bileşkesi büyüklükleri toplanarak bulunur
+? 5 N ve 8 N büyüklüğündeki iki kuvvetin bileşkesi aşağıdakilerden hangisi olamaz?
+= 2 N
+- 3 N
+- 7 N
+- 10 N
+- 13 N
+> Bileşke en az 8 − 5 = 3 N, en çok 8 + 5 = 13 N olabilir. 2 N bu aralığın dışındadır.
+! Eşit büyüklükteki iki kuvvetin bileşkesi R’dir. Kuvvetlerin büyüklüğü değişmeden,
+1 aralarındaki açı 60°’den 90°’ye çıkarılırsa R küçülür.
+2 aralarındaki açı 120° yapılırsa R, kuvvetlerden birine eşit olur.
+3 aralarındaki açı 180° yapılırsa R en büyük değerini alır.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Açı büyüdükçe bileşke küçülür. 120°’de bileşke kuvvetlerden birine eşittir, 180°’de ise sıfırdır.
+? Bir cisme aynı düzlemde etki eden üç kuvvetin bileşkesi sıfırdır. Kuvvetlerden 6 N’luk olanı kaldırılırsa kalan iki kuvvetin bileşkesi için hangisi doğrudur?
+= 6 N’dur ve kaldırılan kuvvete zıt yönlüdür
+- 6 N’dur ve kaldırılan kuvvetle aynı yönlüdür
+- 12 N’dur ve kaldırılan kuvvete zıt yönlüdür
+- 3 N’dur ve kaldırılan kuvvetle aynı yönlüdür
+- Sıfırdır, çünkü kalan kuvvetler dengelenmiştir
+> Üçünün toplamı sıfır olduğuna göre iki kuvvetin toplamı, üçüncünün tersidir.
+# bagil | Bağıl hareket | 🚤 | Gözlemciye göre hız, nehir problemleri.
+P Bir cismin hızı, kime göre ölçüldüğüne bağlıdır. Cismin gözlemciye göre hızı, cismin yere göre hızından gözlemcinin yere göre hızı çıkarılarak bulunur. Çıkarma vektörel yapılır: gözlemcinin hızı ters çevrilir ve cismin hızına eklenir.
+P Aynı yönde giden iki araçtan birine göre ötekinin hızı, hızların farkıdır. Zıt yönde gidiyorlarsa bağıl hız, hızların toplamıdır. Hızları ve yönleri aynı olan iki araç birbirini duruyor görür.
+P Birbirine dik yönlerde giden iki araçta bağıl hız Pisagor bağıntısıyla bulunur. A’nın B’ye göre hızı ile B’nin A’ya göre hızı eşit büyüklükte ve zıt yönlüdür.
+P Nehirde giden teknenin yere göre hızı, suya göre hızı ile akıntı hızının vektörel toplamıdır. Tekne akıntı yönünde giderse hızlar toplanır, akıntıya karşı giderse çıkarılır.
+P Karşı kıyıya geçiş süresini yalnız kıyıya dik hız bileşeni belirler. Akıntı bu süreyi değiştirmez; tekneyi yalnız aşağıya sürükler. Sürüklenme, akıntı hızı ile geçiş süresinin çarpımıdır.
+O Doğuya 20 m/s ile giden araçtan, batıya 15 m/s ile giden araca bakan kişi onu hangi hızla görür? | Gözlemcinin hızı ters çevrilir: batıya 20 m/s. | Batıya 15 ile batıya 20 toplanır | Batıya 35 m/s
+O Suya göre hızı 4 m/s olan tekne, 80 m genişliğindeki nehirde kıyıya dik yöneliyor. Akıntı 3 m/s ise kaç metre sürüklenir? | Geçiş süresi 80 : 4 = 20 s. | Sürüklenme 3 · 20 | 60 m
+H Geçiş süresini bulurken akıntı hızını da katmak. | Kıyıya dik olmayan akıntı geçiş süresini etkilemez. Süre, genişliğin dik hıza bölümüdür.
+H Gözlemcinin hızını ters çevirmeden eklemek. | Bağıl hız, cismin hızı eksi gözlemcinin hızıdır. Gözlemcinin hızı önce ters çevrilir.
+G Bağıl hız
++ Aynı yönde eşit hızlarla giden iki araç birbirini duruyor görür | Aynı yönde eşit hızlarla giden iki araç birbirini uzaklaşıyor görür
++ Zıt yönlerde giden iki aracın birbirine göre hızı, süratlerinin toplamıdır | Zıt yönlerde giden iki aracın birbirine göre hızı, süratlerinin farkıdır
++ A’nın B’ye göre hızı ile B’nin A’ya göre hızı zıt yönlüdür | A’nın B’ye göre hızı ile B’nin A’ya göre hızı aynı yönlüdür
++ Bağıl hız bulunurken cismin hızından gözlemcinin hızı çıkarılır | Bağıl hız bulunurken cismin hızına gözlemcinin hızı eklenir
++ Duran gözlemci, cismi yere göre hızıyla görür | Duran gözlemci, cismi yere göre hızının iki katıyla görür
++ Bir cismin hızı, farklı gözlemcilere göre farklı olabilir | Bir cismin hızı, bütün gözlemcilere göre aynıdır
+G Akıntılı nehirde kıyıya dik yönelen teknenin hareketi
++ Akıntının hızı teknenin karşıya geçme süresini değiştirmez | Akıntının hızı arttıkça teknenin karşıya geçme süresi artar
++ Akıntı hızı arttıkça teknenin sürüklenme miktarı artar | Akıntı hızı arttıkça teknenin sürüklenme miktarı azalır
++ Teknenin suya göre hızı artırılırsa karşıya geçme süresi kısalır | Teknenin suya göre hızı artırılırsa karşıya geçme süresi uzar
++ Teknenin yere göre hızı, suya göre hızı ile akıntı hızının vektörel toplamıdır | Teknenin yere göre hızı, akıntı hızından bağımsızdır
++ Nehrin genişliği artarsa sürüklenme miktarı artar | Nehrin genişliği artarsa sürüklenme miktarı azalır
++ Tekne, yöneldiği noktanın akıntı yönünde ilerisine varır | Tekne, tam yöneldiği noktaya varır
+? Akıntı hızının her yerde aynı olduğu nehirde bir tekne, kıyıya dik yönelip karşıya t sürede geçiyor. Akıntı hızı iki katına çıkarılırsa geçiş süresi ne olur?
+= t
+- 2t
+- {t/2}
+- 4t
+- {t/4}
+> Süreyi kıyıya dik hız belirler; akıntı kıyıya paralel olduğu için etkisizdir.
+! Doğrusal bir yolda K aracı doğuya 30 m/s, L aracı doğuya 20 m/s hızla gidiyor. Buna göre,
+1 L’deki gözlemci K’yi doğuya 10 m/s ile gider görür.
+2 K’deki gözlemci L’yi batıya 10 m/s ile gider görür.
+3 K’deki gözlemci yol kenarındaki ağacı doğuya gider görür.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> K, L’ye göre 30 − 20 = 10 m/s ile doğuya gider; L, K’ye göre bunun tersidir. K’deki gözlemciye göre ağaç batıya gider.
+? Kuzeye giden araçtaki gözlemci, yere göre aynı süratle doğuya giden bir aracı hangi yöne gidiyor görür?
+= Güneydoğu
+- Kuzeydoğu
+- Güneybatı
+- Kuzeybatı
+- Doğu
+> Gözlemcinin hızı ters çevrilince güneye döner. Doğuya olan hızla toplanınca güneydoğu elde edilir.
+# newton | Newton’ın hareket yasaları | 🧲 | Net kuvvet, ivme, sürtünme, eğik düzlem.
+P Bir cisme etki eden net kuvvet sıfırsa cisim durumunu korur: duruyorsa durur, hareketliyse sabit hızla gider. Buna eylemsizlik yasası denir. Net kuvvet sıfır değilse cisim, kuvvet yönünde ivme kazanır: F = m · a.
+P İvme, net kuvvetle doğru, kütleyle ters orantılıdır. İvmenin yönü her zaman net kuvvetin yönüdür; hızın yönüyle aynı olmak zorunda değildir. Etki ve tepki kuvvetleri eşit büyüklükte, zıt yönlüdür ve farklı cisimlere uygulanır; bu yüzden birbirini dengelemez.
+P Sürtünme kuvveti harekete karşı koyar. Kinetik sürtünme kuvveti, sürtünme katsayısı ile yüzeyin tepki kuvvetinin çarpımıdır; temas alanına bağlı değildir. Duran cisimde statik sürtünme, uygulanan kuvvet kadar olur ve belli bir en büyük değere kadar çıkar.
+P Eğik düzlemde ağırlığın yüzeye paralel bileşeni m · g · sinα, dik bileşeni m · g · cosα’dır. Sürtünmesiz eğik düzlemde cismin ivmesi g · sinα olur ve kütleye bağlı değildir.
+P İple bağlı cisimlerde önce bütün sistemin ivmesi bulunur: net dış kuvvet toplam kütleye bölünür. Sonra tek bir cisim ele alınıp ip gerilmesi hesaplanır. Yukarı ivmelenen asansörde tartı ağırlıktan büyük, aşağı ivmelenen asansörde küçük değer gösterir.
+O Sürtünmesiz yatay düzlemde 4 kg’lık cisme yatay 20 N kuvvet uygulanıyor. İvme kaç m/s²’dir? | Net kuvvet 20 N’dur. | a = 20 : 4 | 5 m/s²
+O 2 kg ve 3 kg’lık cisimler iple bağlı, 3 kg’lık olan sürtünmesiz yatay düzlemde 30 N ile çekiliyor. İp gerilmesi kaç N’dur? | Sistemin ivmesi 30 : 5 = 6 m/s². | İp yalnız 2 kg’lık cismi çeker: 2 · 6 | 12 N
+H Etki ile tepkinin birbirini dengelediğini sanmak. | Bu kuvvetler farklı cisimlere uygulanır. Dengelenme için kuvvetlerin aynı cisme uygulanması gerekir.
+H Net kuvvet sıfırken cismin mutlaka durduğunu sanmak. | Net kuvvet sıfırsa ivme sıfırdır. Hareketli cisim sabit hızla gitmeyi sürdürür.
+G Newton yasaları
++ Net kuvvet sıfırsa cismin ivmesi sıfırdır | Net kuvvet sıfırsa cismin hızı kesinlikle sıfırdır
++ İvmenin yönü net kuvvetin yönüyle aynıdır | İvmenin yönü her zaman hızın yönüyle aynıdır
++ Aynı net kuvvet, kütlesi büyük olan cisme daha küçük ivme kazandırır | Aynı net kuvvet, kütlesi büyük olan cisme daha büyük ivme kazandırır
++ Etki ve tepki kuvvetleri farklı cisimlere uygulanır | Etki ve tepki kuvvetleri aynı cisme uygulanır
++ Etki ve tepki kuvvetlerinin büyüklükleri eşittir | Etki kuvveti her zaman tepki kuvvetinden büyüktür
++ Kütlesi büyük olan cismin eylemsizliği daha büyüktür | Kütlesi büyük olan cismin eylemsizliği daha küçüktür
+G Sürtünme kuvveti ve eğik düzlem
++ Kinetik sürtünme kuvveti temas yüzeyinin alanına bağlı değildir | Kinetik sürtünme kuvveti temas yüzeyinin alanıyla doğru orantılıdır
++ Yüzeyin tepki kuvveti artarsa kinetik sürtünme kuvveti artar | Yüzeyin tepki kuvveti artarsa kinetik sürtünme kuvveti azalır
++ Duran cisme etki eden statik sürtünme kuvveti, uygulanan kuvvete göre değişir | Duran cisme etki eden statik sürtünme kuvveti her zaman sabittir
++ Sürtünmesiz eğik düzlemde kayan cismin ivmesi kütlesine bağlı değildir | Sürtünmesiz eğik düzlemde kayan cismin ivmesi kütlesiyle doğru orantılıdır
++ Eğik düzlemin eğim açısı artarsa yüzeyin cisme uyguladığı tepki kuvveti azalır | Eğik düzlemin eğim açısı artarsa yüzeyin cisme uyguladığı tepki kuvveti artar
++ Kinetik sürtünme kuvveti kayan cismin yüzeye göre hareketine zıt yönlüdür | Kinetik sürtünme kuvveti kayan cismin yüzeye göre hareketiyle aynı yönlüdür
+? Masanın üzerinde duran kitaba Dünya’nın uyguladığı yer çekimi kuvvetinin tepkisi hangisidir?
+= Kitabın Dünya’ya uyguladığı çekim kuvveti
+- Masanın kitaba uyguladığı dik kuvvet
+- Kitabın masaya uyguladığı dik kuvvet
+- Masanın yere uyguladığı kuvvet
+- Kitap ile masa arasındaki sürtünme kuvveti
+> Etkiyi Dünya kitaba uygular, tepkiyi kitap Dünya’ya uygular. Masanın kuvveti bu çiftin üyesi değildir.
+! Yatay düzlemde sabit hızla çekilen bir kutuyla ilgili,
+1 Kutuya etki eden net kuvvet sıfırdır.
+2 Çekme kuvveti yataysa sürtünme kuvvetine eşit büyüklüktedir.
+3 Kutunun ivmesi hareket yönündedir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Hız sabit olduğu için ivme ve net kuvvet sıfırdır; yatay kuvvetler birbirini dengeler.
+? Bir asansörün tavanına asılı dinamometrede duran cismin ağırlığı, cismin gerçek ağırlığından büyük okunuyor. Asansör hangisini yapıyor olabilir?
+= Yukarı yönde hızlanıyor
+- Aşağı yönde hızlanıyor
+- Yukarı yönde yavaşlıyor
+- Sabit hızla yükseliyor
+- Sabit hızla alçalıyor
+> Gerilme ağırlıktan büyükse ivme yukarı yönlüdür. Yukarı hızlanmada ya da aşağı inerken yavaşlamada bu olur.
+# ivmeli | Sabit ivmeli hareket | 🏎️ | Hız, konum ve ivme grafikleri; serbest düşme.
+P İvme, birim zamandaki hız değişimidir. Sabit ivmeyle hızlanan cismin hızı her saniye aynı miktarda artar. Son hız, ilk hıza ivme ile zamanın çarpımı eklenerek bulunur.
+P Yer değiştirme, ilk ve son hızın ortalaması ile zamanın çarpımıdır. İlk hızı sıfır olan cisimde yol, ivmenin yarısı ile zamanın karesinin çarpımına eşittir. Bu yüzden eşit zaman aralıklarında alınan yollar 1, 3, 5, 7 oranında artar.
+P Hız zaman grafiğinin eğimi ivmeyi, altında kalan alan yer değiştirmeyi verir. Konum zaman grafiğinin eğimi hızı verir. İvme zaman grafiğinin altındaki alan hız değişimidir.
+P Hız ile ivme aynı yönlüyse cisim hızlanır, zıt yönlüyse yavaşlar. Hızın işaretinin değişmesi cismin yön değiştirdiğini gösterir. İvmenin eksi olması tek başına yavaşlama demek değildir.
+P Havasız ortamda serbest bırakılan bütün cisimler aynı ivmeyle düşer; bu ivme yaklaşık 10 m/s²’dir. Düşme süresi yalnız yüksekliğe bağlıdır. Hava ortamında düşen cisim, direnç ağırlığa eşit olunca sabit limit hıza ulaşır.
+O Durgun hâlden 3 m/s² ivmeyle hızlanan araç 4 saniyede kaç metre yol alır? | Son hız 3 · 4 = 12 m/s. | Ortalama hız 6 m/s. | 6 · 4 | 24 m
+O 20 m/s hızla giden araç 5 m/s² ivmeyle yavaşlıyor. Kaç metre sonra durur? | Durma süresi 20 : 5 = 4 s. | Ortalama hız 10 m/s, yol 10 · 4 | 40 m
+H Hız zaman grafiğinde eğimi hız sanmak. | Bu grafikte eğim ivmedir. Hız, dikey eksenden okunur.
+H Ağır cismin havasız ortamda önce düşeceğini sanmak. | Hava direnci yoksa ivme kütleye bağlı değildir; aynı yükseklikten bırakılan cisimler birlikte düşer.
+G Hareket grafikleri
++ Hız-zaman grafiğinin eğimi ivmeyi verir | Hız-zaman grafiğinin eğimi yer değiştirmeyi verir
++ Hız-zaman grafiğinde grafik ile zaman ekseni arasındaki alan yer değiştirmeyi verir | Hız-zaman grafiğinde grafik ile zaman ekseni arasındaki alan ivmeyi verir
++ Konum-zaman grafiğinin eğimi hızı verir | Konum-zaman grafiğinin eğimi ivmeyi verir
++ İvme-zaman grafiğinde grafik ile zaman ekseni arasındaki alan hız değişimini verir | İvme-zaman grafiğinde grafik ile zaman ekseni arasındaki alan konumu verir
++ Sabit hızlı harekette ivme-zaman grafiği zaman ekseniyle çakışır | Sabit hızlı harekette ivme-zaman grafiği eğik bir doğrudur
++ Hız-zaman grafiği zaman eksenini kesip öbür yanına geçerse cisim yön değiştirmiştir | Hız-zaman grafiği zaman eksenini kesip öbür yanına geçerse cisim hareketsiz kalmıştır
+G Sabit ivmeli hareket ve serbest düşme
++ Hız ile ivme zıt yönlüyse cisim yavaşlar | Hız ile ivme zıt yönlüyse cisim hızlanır
++ Havasız ortamda serbest düşen cisimlerin ivmesi kütlelerine bağlı değildir | Havasız ortamda serbest düşen cisimlerin ivmesi kütleleriyle doğru orantılıdır
++ Durgun hâlden sabit ivmeyle hızlanan cismin aldığı yol zamanın karesiyle orantılıdır | Durgun hâlden sabit ivmeyle hızlanan cismin aldığı yol zamanla doğru orantılıdır
++ Limit hıza ulaşan cisme etki eden net kuvvet sıfırdır | Limit hıza ulaşan cisme etki eden hava direnci sıfırdır
++ Sabit ivmeli harekette hız eşit sürelerde eşit miktarda değişir | Sabit ivmeli harekette hız eşit sürelerde farklı miktarlarda değişir
++ Havasız ortamda serbest düşme süresi yükseklik arttıkça uzar | Havasız ortamda serbest düşme süresi yüksekliğe bağlı değildir
+? Durgun hâlden sabit ivmeyle harekete geçen araç ilk saniyede x kadar yol alıyor. Aynı araç üçüncü saniye içinde ne kadar yol alır?
+= 5x
+- 3x
+- 9x
+- 4x
+- 6x
+> Birer saniyelik aralıklarda yollar 1, 3, 5 oranındadır. Üçüncü saniye içindeki yol 5x’tir.
+! Doğrusal bir yolda ilerleyen aracın hızı +8 m/s’den düzgün olarak azalıp 4 saniyede −8 m/s oluyor. Bu sürede,
+1 araç bir kez yön değiştirmiştir.
+2 aracın yer değiştirmesi sıfırdır.
+3 aracın ivmesi 2. saniyede sıfırdır.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Hız 2. saniyede sıfırlanıp işaret değiştirir. Gidilen ve dönülen yol eşittir. İvme süre boyunca −4 m/s²’dir, hiçbir an sıfır olmaz.
+? Hava direncinin olduğu ortamda yüksekten bırakılan bir cisim limit hıza ulaşıncaya kadar ivmesi ve hızı nasıl değişir?
+= İvmesi azalır, hızı artar
+- İvmesi artar, hızı artar
+- İvmesi sabit kalır, hızı artar
+- İvmesi azalır, hızı azalır
+- İvmesi sabit kalır, hızı azalır
+> Hız arttıkça direnç büyür, net kuvvet küçülür. İvme azalsa da hareket yönünde olduğu için hız artmayı sürdürür.
+# atis | Atış hareketleri | 🏀 | Düşey, yatay ve eğik atış.
+P Atış hareketlerinde yatay ve düşey hareket birbirinden bağımsızdır. Hava direnci yoksa yatayda kuvvet yoktur, yatay hız sabit kalır. Düşeyde ise yer çekimi ivmesiyle hareket edilir.
+P Yukarı düşey atışta hız her saniye 10 m/s azalır. En üst noktada hız bir an sıfırdır ama ivme yine aşağı yönlüdür. Çıkış süresi, ilk hızın yer çekimi ivmesine bölümüdür; aynı düzeye iniş süresi de buna eşittir.
+P Yatay atışta düşeyde ilk hız sıfırdır. Havada kalma süresi yalnız yüksekliğe bağlıdır, yatay hıza bağlı değildir. Yatay uzaklık, yatay hız ile bu sürenin çarpımıdır.
+P Eğik atışta ilk hız yatay ve düşey bileşenlere ayrılır. Düşey bileşen uçuş süresini ve en büyük yüksekliği, ikisi birlikte menzili belirler. Tepe noktasında düşey hız sıfırdır, cismin hızı yatay bileşene eşittir.
+P Aynı süratle atılan cisimlerde menzil en çok 45 derecede olur. Birbirini 90 dereceye tamamlayan açılarda, örneğin 30 ve 60 derecede menziller eşittir; açısı büyük olan daha yükseğe çıkar ve havada daha uzun kalır.
+O 80 m yükseklikten 15 m/s yatay hızla atılan cisim kaç metre uzağa düşer? | 80 = 5 · t², t = 4 s. | Yatay yol 15 · 4 | 60 m
+O 50 m/s hızla, yatayla 53° açı yapacak biçimde atılan cisim kaç saniye havada kalır? (sin53° = 0,8) | Düşey hız 50 · 0,8 = 40 m/s. | Çıkış 40 : 10 = 4 s, iniş de 4 s | 8 s
+H Tepe noktasında ivmeyi sıfır sanmak. | Yer çekimi her an etkilidir. Tepe noktasında sıfır olan, hızın düşey bileşenidir.
+H Yatay hızı büyük olanın havada daha uzun kalacağını sanmak. | Yatay atışta süre yalnız yükseklikle belirlenir.
+G Hava direncinin olmadığı ortamda yapılan atışlar
++ Yatay atılan cismin yatay hızı hareket boyunca sabit kalır | Yatay atılan cismin yatay hızı hareket boyunca artar
++ Yatay atışta uçuş süresi atış hızına bağlı değildir | Yatay atışta uçuş süresi atış hızı arttıkça uzar
++ Eğik atılan cismin ivmesi tepe noktasında da yer çekimi ivmesine eşittir | Eğik atılan cismin ivmesi tepe noktasında sıfırdır
++ Eğik atılan cismin sürati tepe noktasında en küçüktür | Eğik atılan cismin sürati tepe noktasında en büyüktür
++ Yatay atılan cismin sürati zamanla artar | Yatay atılan cismin sürati zamanla azalır
++ Eğik atılan cismin mekanik enerjisi hareket boyunca değişmez | Eğik atılan cismin mekanik enerjisi yükselirken azalır
+G Hava direncinin olmadığı ortamda yatay düzlemden aynı süratle yapılan eğik atışlar
++ 30° ve 60° açıyla atılan cisimlerin menzilleri eşittir | 60° açıyla atılan cismin menzili 30° ile atılanınkinden büyüktür
++ Menzil 45° açıyla yapılan atışta en büyüktür | Menzil 60° açıyla yapılan atışta en büyüktür
++ Atış açısı 30°’den 60°’ye çıkarılırsa uçuş süresi uzar | Atış açısı 30°’den 60°’ye çıkarılırsa uçuş süresi kısalır
++ Atış açısı 30°’den 60°’ye çıkarılırsa en büyük yükseklik artar | Atış açısı 30°’den 60°’ye çıkarılırsa en büyük yükseklik azalır
++ Cisimlerin yere çarpma süratleri eşittir | Açısı büyük olan cismin yere çarpma sürati daha büyüktür
++ Atış açısı 30°’den 60°’ye çıkarılırsa tepe noktasındaki sürat azalır | Atış açısı 30°’den 60°’ye çıkarılırsa tepe noktasındaki sürat artar
+? Hava direncinin olmadığı ortamda aynı yükseklikten K cismi serbest bırakılırken L cismi yatay olarak atılıyor. Hangisi doğrudur?
+= K ve L yere aynı anda düşer
+- K yere L’den önce düşer
+- L yere K’den önce düşer
+- K ve L’nin yere çarpma süratleri eşittir
+- L’nin ivmesi K’ninkinden büyüktür
+> Düşeyde ikisi de ilk hızsız düşer, süreleri aynıdır. L’nin yatay hızı da olduğu için çarpma sürati daha büyüktür.
+! Hava direncinin olmadığı ortamda yatay düzlemden eğik atılan bir cismin hareketi boyunca,
+1 yatay hız bileşeni
+2 düşey hız bileşeni
+3 ivme
+~ niceliklerinden hangileri sabit kalır?
+= 13
+> Yatayda kuvvet yoktur. Düşey hız her an değişir. İvme hep aşağı yönlü g’dir.
+? Yukarı doğru sabit hızla yükselen bir balondan, balona göre serbest bırakılan taş için yerdeki gözlemci ne görür?
+= Taş önce biraz yükselir, sonra düşer
+- Taş bırakıldığı anda düşmeye başlar
+- Taş balonla birlikte yükselmeyi sürdürür
+- Taş bırakıldığı yerde asılı kalır
+- Taş sabit hızla aşağıya iner
+> Taş bırakıldığında balonun hızına sahiptir; yukarı düşey atış yapmış gibi hareket eder.
+# enerji | İş, güç ve enerji | 🔋 | İş-enerji teoremi, yay enerjisi, enerjinin korunumu.
+P Kuvvet, cismi kendi doğrultusunda yer değiştirirse iş yapar. İş, kuvvetin yol doğrultusundaki bileşeni ile yolun çarpımıdır. Harekete dik olan kuvvet iş yapmaz. Hareket yönüne zıt kuvvetin yaptığı iş negatiftir.
+P Net kuvvetin yaptığı iş, kinetik enerjideki değişmeye eşittir. Kinetik enerji, kütlenin yarısı ile hızın karesinin çarpımıdır. Hız iki katına çıkarsa kinetik enerji dört katına çıkar.
+P Yerden yüksekliği olan cismin yer çekimi potansiyel enerjisi m · g · h’dir. Gerilen ya da sıkıştırılan yayın esneklik potansiyel enerjisi, yay sabitinin yarısı ile uzama miktarının karesinin çarpımıdır.
+P Sürtünme yoksa kinetik ve potansiyel enerjinin toplamı olan mekanik enerji korunur. Sürtünme varsa kaybolan mekanik enerji ısıya dönüşür ve kinetik sürtünme kuvveti ile yolun çarpımı kadardır.
+P Kuvvet yol grafiğinin altındaki alan işi verir. Yayın kuvvet uzama grafiğinde eğim yay sabitidir, alan ise depolanan enerjidir. Güç, birim zamanda yapılan iştir; birimi watt’tır.
+O 2 kg’lık cisim 5 m yükseklikten sürtünmesiz kayıyor. Yere ulaştığında hızı kaç m/s’dir? | m · g · h = 2 · 10 · 5 = 100 J. | 100 = {1/2} · 2 · v² | 10 m/s
+O Yay sabiti 400 N/m olan yay 0,1 m sıkıştırılıyor. Yayda kaç joule enerji depolanır? | 0,1’in karesi 0,01’dir. | {1/2} · 400 · 0,01 | 2 J
+H Hız iki katına çıkınca kinetik enerjiyi de iki katına çıkarmak. | Kinetik enerji hızın karesiyle orantılıdır; dört katına çıkar.
+H Yükü yatayda taşırken yer çekimine karşı iş yapıldığını sanmak. | Yer çekimi kuvveti yatay yola diktir, yaptığı iş sıfırdır.
+G İş ve enerji
++ Yer değiştirmeye dik olan kuvvet iş yapmaz | Yer değiştirmeye dik olan kuvvetin yaptığı iş en büyüktür
++ Net kuvvetin yaptığı iş kinetik enerji değişimine eşittir | Net kuvvetin yaptığı iş potansiyel enerji değişimine eşittir
++ Cismin sürati iki katına çıkarsa kinetik enerjisi dört katına çıkar | Cismin sürati iki katına çıkarsa kinetik enerjisi iki katına çıkar
++ Hareketli cisme etki eden kinetik sürtünme mekanik enerjiyi azaltır | Hareketli cisme etki eden kinetik sürtünme mekanik enerjiyi artırır
++ Kuvvet-yol grafiğinin altındaki alan yapılan işi verir | Kuvvet-yol grafiğinin altındaki alan gücü verir
++ Aynı işi daha kısa sürede yapan makinenin gücü daha büyüktür | Aynı işi daha kısa sürede yapan makinenin gücü daha küçüktür
+G Esnek yaylar ve mekanik enerji
++ Yayın uzaması iki katına çıkarsa esneklik potansiyel enerjisi dört katına çıkar | Yayın uzaması iki katına çıkarsa esneklik potansiyel enerjisi iki katına çıkar
++ Yayın kuvvet-uzama grafiğinin eğimi yay sabitini verir | Yayın kuvvet-uzama grafiğinin eğimi depolanan enerjiyi verir
++ Yay sıkıştırıldığında da esneklik potansiyel enerjisi artar | Yay sıkıştırıldığında esneklik potansiyel enerjisi negatif olur
++ Sürtünmesiz ortamda düşen cismin mekanik enerjisi sabit kalır | Sürtünmesiz ortamda düşen cismin mekanik enerjisi artar
++ Aynı kuvvetle çekildiğinde yay sabiti küçük olan yay daha çok uzar | Aynı kuvvetle çekildiğinde yay sabiti küçük olan yay daha az uzar
++ Serbest düşen cismin potansiyel enerjisi azalırken kinetik enerjisi artar | Serbest düşen cismin potansiyel ve kinetik enerjisi birlikte azalır
+? Sürtünmesiz ortamda h yüksekliğinden serbest bırakılan cismin kinetik enerjisi, hangi yükseklikte potansiyel enerjisinin 3 katı olur?
+= {h/4}
+- {h/3}
+- {h/2}
+- {2h/3}
+- {3h/4}
+> Toplam enerji 4 pay olur: 3 pay kinetik, 1 pay potansiyel. Potansiyel enerji yükseklikle orantılı olduğu için yükseklik {h/4}’tür.
+! Sürtünmeli yatay düzlemde ilk hızla fırlatılan bir cisim kayarak duruyor. Bu sürede,
+1 sürtünme kuvvetinin yaptığı iş negatiftir.
+2 yüzeyin tepki kuvveti iş yapmaz.
+3 cismin mekanik enerjisi korunur.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Sürtünme harekete zıttır, işi negatiftir. Tepki kuvveti yola diktir. Kinetik enerji ısıya dönüştüğü için mekanik enerji korunmaz.
+? Sürtünmesiz eğik düzlemlerden K’nin eğimi L’ninkinden büyüktür. Özdeş cisimler aynı yükseklikten bırakılırsa aşağıya ulaştıklarında hangisi doğrudur?
+= Süratleri eşittir, K’deki daha kısa sürede iner
+- Süratleri eşittir, L’deki daha kısa sürede iner
+- K’dekinin sürati büyüktür, süreler eşittir
+- L’dekinin sürati büyüktür, süreler eşittir
+- Süratleri ve iniş süreleri eşittir
+> Aynı potansiyel enerji kinetik enerjiye dönüşür, süratler eşit olur. Dik düzlemde ivme büyük, yol kısa olduğu için süre kısalır.
+# itme | İtme ve momentum | 🎱 | İtme-momentum ilişkisi, çarpışmalar, korunum.
+P Momentum, kütle ile hızın çarpımıdır ve hızla aynı yönlüdür. İtme, kuvvet ile etki süresinin çarpımıdır. Bir cisme uygulanan net itme, cismin momentum değişimine eşittir.
+P Kuvvet zaman grafiğinin altındaki alan itmeyi, momentum zaman grafiğinin eğimi net kuvveti verir. Aynı momentum değişimi daha uzun sürede gerçekleşirse kuvvet küçülür. Hava yastığı ve kaskın koruması buna dayanır.
+P Dışarıdan net kuvvet etki etmeyen sistemde toplam momentum korunur. Momentum vektörel olduğu için yönler artı ve eksi ile gösterilir. Çarpışmada ve patlamada iç kuvvetler toplam momentumu değiştirmez.
+P Esnek çarpışmada hem momentum hem kinetik enerji korunur. Esnek olmayan çarpışmada momentum korunur ama kinetik enerji korunmaz. Cisimler yapışıp birlikte giderse kinetik enerji kaybı en çok olur.
+P Eşit kütleli iki cisim merkezi ve esnek çarpışırsa hızlarını değiş tokuş eder. Durgun bir cisim iç patlamayla iki parçaya ayrılırsa parçaların momentumları eşit büyüklükte ve zıt yönlü olur; küçük kütleli parça daha hızlı gider.
+O 2 kg’lık cismin hızı aynı yönde 3 m/s’den 8 m/s’ye çıkıyor. Cisme uygulanan itme kaç N · s’dir? | Hız değişimi 5 m/s. | Momentum değişimi 2 · 5 | 10 N · s
+O 3 kg’lık cisim 4 m/s ile giderken duran 1 kg’lık cisme çarpıp yapışıyor. Ortak hız kaç m/s olur? | İlk momentum 3 · 4 = 12. | Toplam kütle 4 kg: 12 : 4 | 3 m/s
+H Duvardan geri sıçrayan cisimde hız değişimini fark alarak bulmak. | Yön değiştiği için hızların büyüklükleri toplanır. 5 m/s ile gelip 3 m/s ile dönen cismin hız değişimi 8 m/s’dir.
+H Esnek olmayan çarpışmada momentumun da korunmadığını sanmak. | Dış kuvvet yoksa momentum her çarpışmada korunur. Korunmayan, kinetik enerjidir.
+G İtme ve momentum
++ Net itme momentum değişimine eşittir | Net itme kinetik enerji değişimine eşittir
++ Kuvvet-zaman grafiğinin altındaki alan itmeyi verir | Kuvvet-zaman grafiğinin altındaki alan işi verir
++ Momentum-zaman grafiğinin eğimi net kuvveti verir | Momentum-zaman grafiğinin eğimi hızı verir
++ Aynı momentum değişiminde çarpma süresi uzarsa ortalama kuvvet küçülür | Aynı momentum değişiminde çarpma süresi uzarsa ortalama kuvvet büyür
++ Net kuvvet sıfırsa cismin momentumu sabit kalır | Net kuvvet sıfırsa cismin momentumu kesinlikle sıfırdır
++ Momentumları eşit iki cisimden kütlesi küçük olanın sürati büyüktür | Momentumları eşit iki cisimden kütlesi küçük olanın sürati küçüktür
+G Dış kuvvetlerin etkisiz olduğu çarpışma ve patlamalar
++ Esnek olmayan çarpışmada toplam momentum korunur | Esnek olmayan çarpışmada toplam momentum korunmaz
++ Esnek çarpışmada toplam kinetik enerji korunur | Esnek çarpışmada toplam kinetik enerji azalır
++ Cisimlerin yapıştığı çarpışmada toplam kinetik enerji azalır | Cisimlerin yapıştığı çarpışmada toplam kinetik enerji artar
++ Durgun cisim ikiye parçalanırsa parçaların momentumları zıt yönlüdür | Durgun cisim ikiye parçalanırsa parçaların momentumları aynı yönlüdür
++ Eşit kütleli iki cisim merkezi esnek çarpışınca hızlarını değiş tokuş eder | Eşit kütleli iki cisim merkezi esnek çarpışınca hızlarını aynen korur
++ Durgun cismin iç patlamasında toplam kinetik enerji artar | Durgun cismin iç patlamasında toplam kinetik enerji sıfır kalır
+? Hava yastığının çarpışmada sürücüyü korumasının nedeni hangisidir?
+= Durma süresini uzatarak etki eden ortalama kuvveti azaltması
+- Momentum değişimini azaltarak itmeyi sıfıra indirmesi
+- Durma süresini kısaltarak etki eden itmeyi azaltması
+- Sürücünün kütlesini azaltarak momentumu küçültmesi
+- Sürücünün ilk hızını azaltarak itmeyi artırması
+> Momentum değişimi her iki durumda aynıdır. Süre uzayınca kuvvet küçülür.
+! Sürtünmesiz yatay düzlemde, aralarında sıkıştırılmış yay bulunan K ve L cisimleri duruyor. K’nin kütlesi L’ninkinin 2 katıdır. Yay serbest bırakılınca,
+1 cisimlerin momentum büyüklükleri eşit olur.
+2 L’nin sürati K’ninkinin 2 katı olur.
+3 cisimlerin kinetik enerjileri eşit olur.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Toplam momentum sıfır kalır. Momentumlar eşit olduğundan hız kütleyle ters orantılıdır. L’nin kinetik enerjisi 2 kat büyüktür.
+? Eşit kütleli, aynı hızla gelen iki toptan K duvara yapışıyor, L aynı süratle geri dönüyor. Duvarın toplara uyguladığı itmelerin oranı, K’ninki L’ninkine bölünürse kaçtır?
+= {1/2}
+- 1
+- 2
+- {1/4}
+- 4
+> K’nin hız değişimi v, L’ninki 2v’dir. Kütleler eşit olduğu için itmeler 1’e 2 oranındadır.
+# tork | Tork ve denge | ⚖️ | Kuvvetin döndürme etkisi, denge koşulları, ağırlık merkezi.
+P Kuvvetin döndürme etkisine tork denir. Tork, kuvvet ile kuvvetin doğrultusunun dönme noktasına dik uzaklığının çarpımıdır. Birimi N · m’dir. Doğrultusu dönme noktasından geçen kuvvetin torku sıfırdır.
+P Bir cismin dengede kalması için iki koşul gerekir: cisme etki eden net kuvvet sıfır olmalı ve herhangi bir noktaya göre net tork sıfır olmalıdır. Dönme noktası istenen yere seçilebilir; bilinmeyen kuvvetin üzerine seçmek işlemi kısaltır.
+P Düzgün ve türdeş çubuğun ağırlığı tam ortasından etki eder. Destek üzerindeki çubukta saat yönündeki torklar, ters yöndeki torklara eşitlenir.
+P Kütle merkezi, cismin bütün kütlesinin toplandığı varsayılan noktadır. İki parçalı sistemde bu nokta, kütlesi büyük olana daha yakındır. Ağırlık merkezi asılan cisimde asma noktasından geçen düşey doğrunun üzerinde bulunur.
+P Ağırlık merkezinden inen düşey çizgi taban alanının dışına çıkarsa cisim devrilir. Ağırlık merkezi alçak, tabanı geniş olan cisim daha kararlıdır. Dünya’ya yakın küçük cisimlerde ağırlık merkezi ile kütle merkezi aynı noktadadır.
+O 2 m uzunluğundaki kolun ucuna dik olarak 30 N uygulanıyor. Öteki uca göre tork kaç N · m’dir? | Dik uzaklık 2 m’dir. | 30 · 2 | 60 N · m
+O Ağırlıksız çubuğun desteğinin 3 m soluna 40 N’luk yük asılı. Dengelemek için 2 m sağına kaç N asılmalıdır? | Soldaki tork 40 · 3 = 120. | 120 = F · 2 | 60 N
+H Eğik kuvvette kolun tamamını dik uzaklık sanmak. | Kuvvetin dik bileşeni alınır ya da doğrultusuna dik uzaklık kullanılır.
+H Çubuğun kendi ağırlığını unutmak. | Türdeş çubuğun ağırlığı ortasından etki eder; destek ortada değilse torku hesaba katılır.
+G Kuvvetin torku
++ Doğrultusu dönme noktasından geçen kuvvetin torku sıfırdır | Doğrultusu dönme noktasından geçen kuvvetin torku en büyüktür
++ Kuvvetin dönme noktasına dik uzaklığı artarsa torku artar | Kuvvetin dönme noktasına dik uzaklığı artarsa torku azalır
++ Torkun birimi N · m’dir | Torkun birimi N/m’dir
++ Tork vektörel bir niceliktir | Tork skaler bir niceliktir
++ Kapı, menteşeden uzak noktadan itilince daha kolay açılır | Kapı, menteşeye yakın noktadan itilince daha kolay açılır
++ Büyüklüğü aynı olan kuvvet kola dik uygulandığında torku en büyüktür | Büyüklüğü aynı olan kuvvet kola paralel uygulandığında torku en büyüktür
+G Denge ve ağırlık merkezi
++ Dengedeki cisme etki eden net tork sıfırdır | Dengedeki cisme etki eden net tork sıfırdan büyüktür
++ Türdeş çubuğun ağırlık merkezi tam ortasındadır | Türdeş çubuğun ağırlık merkezi uçlarından birindedir
++ Ağırlık merkezinin alçalması cismin kararlılığını artırır | Ağırlık merkezinin alçalması cismin kararlılığını azaltır
++ İki cismin ortak kütle merkezi, kütlesi büyük olana daha yakındır | İki cismin ortak kütle merkezi, kütlesi küçük olana daha yakındır
++ Taban alanı genişleyince cismin devrilmesi zorlaşır | Taban alanı genişleyince cismin devrilmesi kolaylaşır
++ Bir noktasından asılı duran cismin ağırlık merkezi, o noktadan geçen düşey doğru üzerindedir | Bir noktasından asılı duran cismin ağırlık merkezi, o noktadan geçen yatay doğru üzerindedir
+? Ağırlığı önemsiz bir anahtarla somunu gevşetmek için uygulanan kuvveti azaltmanın yolu hangisidir?
+= Anahtarın kolunu uzatmak
+- Anahtarın kolunu kısaltmak
+- Kuvveti kola paralel uygulamak
+- Kuvveti somuna yakın uygulamak
+- Kuvveti somunun merkezinden geçirmek
+> Gereken tork aynıdır. Dik uzaklık büyüyünce kuvvet küçülür.
+! İki ucundan birer iple yatay asılmış türdeş bir çubuğun tam ortasında duran çocuk sağ uca doğru yürüyor. Buna göre,
+1 sağdaki ipin gerilmesi artar.
+2 soldaki ipin gerilmesi azalır.
+3 iplerdeki gerilmelerin toplamı artar.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Gerilmelerin toplamı her zaman toplam ağırlığa eşittir. Çocuk yaklaştıkça sağ ip daha çok yük taşır.
+? Yatay düzlemde duran bir kutu yavaşça eğiliyor. Kutunun devrilmeye başladığı an için hangisi doğrudur?
+= Ağırlık merkezinden inen düşey çizgi taban kenarından geçer
+- Ağırlık merkezi taban yüzeyinin içine iner
+- Kutunun ağırlığı sıfır olur
+- Ağırlık merkezinden inen düşey çizgi tabanın ortasından geçer
+- Ağırlık merkezi kutunun en üst noktasına çıkar
+> Bu andan sonra ağırlığın torku kutuyu devirecek yönde olur.
+# basitmak | Basit makineler | 🛠️ | Kaldıraç, makara, palanga, eğik düzlem, çıkrık, dişli.
+P Basit makineler kuvvetin büyüklüğünü ya da yönünü değiştirerek iş yapmayı kolaylaştırır. Hiçbir basit makine işten ya da enerjiden kazanç sağlamaz. Kuvvetten kazanılan oranda yoldan kaybedilir.
+P Kaldıraçta kuvvet ile kuvvet kolunun çarpımı, yük ile yük kolunun çarpımına eşittir. Destek ortadaysa tahterevalli, yük ortadaysa el arabası, kuvvet ortadaysa cımbız örneği verilir.
+P Sabit makara yalnız kuvvetin yönünü değiştirir, kuvvet kazancı 1’dir. Ağırlığı önemsiz hareketli makarada yükü iki ip taşır; kuvvet yükün yarısıdır, çekilen ip yükün yükselme miktarının iki katıdır.
+P Palangada yükü taşıyan ip sayısı kuvvet kazancını verir. Eğik düzlemde kazanç, yolun yüksekliğe oranıdır. Çıkrıkta kol uzunluğunun silindir yarıçapına oranıdır. Vida bir tur döndüğünde bir adım ilerler.
+P Dişli çarklarda tur sayısı diş sayısıyla ters orantılıdır. Birbirine değen dişliler zıt yönde, düz kayışla bağlı kasnaklar aynı yönde döner. Verim, makineden alınan işin makineye verilen işe oranıdır; sürtünme yüzünden gerçekte yüzde yüzden küçüktür.
+O Ağırlığı önemsiz tek hareketli makarayla 80 N’luk yük dengede tutuluyor. Uygulanan kuvvet kaç N’dur? | Yükü iki ip taşır. | 80 : 2 | 40 N
+O 20 dişli çark 6 tur atarsa ona değen 30 dişli çark kaç tur atar? | Geçen diş sayısı 20 · 6 = 120. | 120 : 30 | 4 tur
+H Basit makinenin enerjiden kazandırdığını sanmak. | Kuvvet azalırken yol artar; yapılan iş azalmaz.
+H Sabit makarada kuvvetin yarıya indiğini sanmak. | Sabit makara yalnız yönü değiştirir. Kuvveti azaltan, hareketli makaradır.
+G Sürtünmenin önemsiz olduğu basit makineler
++ Basit makineler işten kazanç sağlamaz | Basit makineler işten kazanç sağlar
++ Sabit makarada kuvvet, dengelenen yüke eşittir | Sabit makarada kuvvet, dengelenen yükün yarısıdır
++ Kuvvetten kazanç sağlayan makinede yoldan kayıp vardır | Kuvvetten kazanç sağlayan makinede yoldan da kazanç vardır
++ Eğik düzlemin eğimi azaldıkça aynı yükü çıkarmak için gereken kuvvet azalır | Eğik düzlemin eğimi azaldıkça aynı yükü çıkarmak için gereken kuvvet artar
++ Çıkrıkta kol uzadıkça gereken kuvvet azalır | Çıkrıkta kol uzadıkça gereken kuvvet artar
++ Kaldıraçta kuvvet kolu yük kolundan uzunsa kuvvetten kazanç vardır | Kaldıraçta kuvvet kolu yük kolundan uzunsa kuvvetten kayıp vardır
+G Dişliler, kasnaklar ve verim
++ Birbirine değen iki dişli zıt yönlerde döner | Birbirine değen iki dişli aynı yönde döner
++ Düz kayışla bağlı iki kasnak aynı yönde döner | Düz kayışla bağlı iki kasnak zıt yönlerde döner
++ Çapraz kayışla bağlı iki kasnak zıt yönlerde döner | Çapraz kayışla bağlı iki kasnak aynı yönde döner
++ Birbirine değen dişlilerden diş sayısı az olan daha çok tur atar | Birbirine değen dişlilerden diş sayısı az olan daha az tur atar
++ Eş merkezli perçinlenmiş iki çarkın tur sayıları eşittir | Eş merkezli perçinlenmiş iki çarktan büyüğü daha çok tur atar
++ Sürtünme, basit makinenin verimini düşürür | Sürtünme, basit makinenin verimini yükseltir
+? El arabasında yük, destek ve kuvvetin yeri için hangisi doğrudur?
+= Yük, destek ile kuvvet arasındadır
+- Destek, yük ile kuvvet arasındadır
+- Kuvvet, destek ile yük arasındadır
+- Destek ile kuvvet aynı noktadadır
+- Yük ile kuvvet aynı noktadadır
+> Tekerlek destek, eller kuvvettir; yük ikisinin arasında durur. Bu yüzden kuvvetten kazanç vardır.
+! Ağırlığı önemsiz tek hareketli makarayla bir yük h kadar yükseltiliyor. Sürtünme yoksa,
+1 ip 2h kadar çekilir.
+2 uygulanan kuvvet yükün yarısıdır.
+3 yapılan iş, yükün doğrudan kaldırılmasında yapılan işin yarısıdır.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Kuvvet yarıya inerken yol iki katına çıkar, iş değişmez.
+? Cımbız ve maşa gibi araçların kullanılma amacı hangisidir?
+= Kuvvetten kaybedip yoldan kazanmak
+- Kuvvetten kazanıp yoldan kaybetmek
+- Hem kuvvetten hem yoldan kazanmak
+- İşten kazanıp zamandan kaybetmek
+- Enerjiden kazanıp yoldan kaybetmek
+> Kuvvet, destek ile yük arasındadır. Kuvvet kolu kısa olduğundan kuvvet yükten büyüktür, uç ise daha çok yer değiştirir.

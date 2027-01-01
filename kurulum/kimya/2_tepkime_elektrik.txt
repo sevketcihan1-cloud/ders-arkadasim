@@ -1,0 +1,426 @@
+# entalpi | Tepkimelerde enerji | 🔥 | Entalpi, oluşum ısısı, bağ enerjisi, Hess yasası.
+P Sabit basınçta bir tepkimede alınan ya da verilen ısıya entalpi değişimi denir ve ΔH ile gösterilir. Isı veren tepkimeler ekzotermiktir, ΔH eksi işaretlidir. Isı alan tepkimeler endotermiktir, ΔH artı işaretlidir.
+P Yanma, nötrleşme, yoğuşma, donma ve bağ oluşumu ısı verir. Erime, buharlaşma, iyonlaşma ve bağ kırılması ısı alır. Yanma tepkimeleri genellikle ekzotermiktir; azotun yanması ısı alan bir istisnadır.
+P Standart oluşum entalpisi, bir mol bileşiğin elementlerinin en kararlı hâllerinden oluşması sırasındaki entalpi değişimidir. Elementlerin en kararlı hâlinin oluşum entalpisi sıfır kabul edilir; örneğin O₂ gazı ile grafit için bu değer sıfırdır, ozon ile elmas için sıfır değildir.
+P Tepkime entalpisi, ürünlerin oluşum entalpileri toplamından girenlerinkinin çıkarılmasıyla bulunur. Bağ enerjisiyle hesapta ise sıra terstir: kırılan bağların toplamından oluşan bağların toplamı çıkarılır. İki hesapta da katsayılarla çarpmak unutulmamalıdır.
+P Hess yasasına göre bir tepkime başka tepkimelerin toplamıysa entalpisi de onların toplamıdır. Tepkime ters çevrilirse ΔH’nin işareti değişir. Tepkime bir sayıyla çarpılırsa ΔH de aynı sayıyla çarpılır.
+P Isı alışverişi q = m · c · Δt bağıntısıyla hesaplanır. Potansiyel enerji ve tepkime koordinatı grafiğinde ürünlerin enerjisi girenlerinkinden düşükse tepkime ekzotermiktir. Ekzotermik tepkimede düşük enerjili olan ürünler daha kararlıdır.
+O C₂H₄ + H₂ → C₂H₆ tepkimesinin entalpisi kaçtır? (Oluşum entalpileri: C₂H₄ +52, C₂H₆ −85 kJ/mol) | H₂ elementtir, oluşum entalpisi 0’dır. | ΔH = (−85) − (52 + 0) | −137 kJ
+O N₂ + 3H₂ → 2NH₃ tepkimesinin entalpisini bağ enerjilerinden bulalım. (N≡N 945, H–H 436, N–H 391 kJ/mol) | Kırılan: 945 + 3 · 436 = 2253. | Oluşan: 6 · 391 = 2346. Fark: 2253 − 2346. | −93 kJ
+H Bağ enerjisiyle hesapta ürünlerden girenleri çıkarmak. | Bağ enerjisinde kırılanlardan oluşanlar çıkarılır. Oluşum entalpisinde ise ürünlerden girenler çıkarılır.
+H Katsayıyı unutmak. | Oluşum entalpileri 1 mol içindir. Denklemde 2H₂O varsa değeri 2 ile çarpılır.
+G Tepkime entalpisi
++ Ekzotermik tepkimelerde ürünlerin potansiyel enerjisi girenlerinkinden düşüktür | Ekzotermik tepkimelerde ürünlerin potansiyel enerjisi girenlerinkinden yüksektir
++ Endotermik tepkimelerin entalpi değişimi pozitif işaretlidir | Endotermik tepkimelerin entalpi değişimi negatif işaretlidir
++ Bir tepkime ters çevrildiğinde entalpi değişiminin işareti değişir | Bir tepkime ters çevrildiğinde entalpi değişimi aynı kalır
++ Bir tepkimenin katsayıları 2 ile çarpılırsa entalpi değişimi de 2 ile çarpılır | Bir tepkimenin katsayıları 2 ile çarpılırsa entalpi değişimi değişmez
++ Tepkime entalpisi izlenen yola değil, başlangıç ve bitiş hâline bağlıdır | Tepkime entalpisi başlangıç ve bitiş hâline değil, izlenen yola bağlıdır
++ Kimyasal bağlar oluşurken enerji açığa çıkar | Kimyasal bağlar oluşurken enerji alınır
+G Olayların ve maddelerin enerjisi
++ Suyun buharlaşması endotermik bir olaydır | Suyun buharlaşması ekzotermik bir olaydır
++ Metan gazının yanması ekzotermik bir tepkimedir | Metan gazının yanması endotermik bir tepkimedir
++ O₂ gazının standart oluşum entalpisi sıfırdır | O₂ gazının standart oluşum entalpisi sıfırdan büyüktür
++ Grafitin standart oluşum entalpisi sıfırdır | Grafitin standart oluşum entalpisi sıfırdan küçüktür
++ Kuvvetli asit ile kuvvetli bazın nötrleşmesi ısı açığa çıkarır | Kuvvetli asit ile kuvvetli bazın nötrleşmesi ısı alır
++ Gaz hâldeki bir atomdan elektron koparmak enerji gerektirir | Gaz hâldeki bir atomdan elektron koparılırken enerji açığa çıkar
+? Aşağıdaki tepkimelerden hangisinin entalpi değişimi, oluşan bileşiğin standart oluşum entalpisine eşittir?
+= C(grafit) + O₂(g) → CO₂(g)
+- CO(g) + {1/2}O₂(g) → CO₂(g)
+- 2H₂(g) + O₂(g) → 2H₂O(s)
+- N₂(g) + 3H₂(g) → 2NH₃(g)
+- C(elmas) + O₂(g) → CO₂(g)
+> Bileşik elementlerinin en kararlı hâlinden ve 1 mol olarak oluşmalıdır. CO element değildir, elmas karbonun en kararlı hâli değildir, 2 mol ürün veren denklemlerde değer iki katıdır.
+? Aşağıdaki olaylardan hangisi ekzotermiktir?
+= Su buharının yoğuşması
+- Buzun erimesi
+- H₂ molekülünün atomlarına ayrılması
+- Naftalinin süblimleşmesi
+- Kireç taşının ısıtılarak ayrışması
+> Yoğuşmada gaz tanecikleri birbirine yaklaşır, ısı verilir. Diğerlerinin hepsi ısı alır.
+! Bir tepkimede kırılan bağların enerjileri toplamı, oluşan bağlarınkinden küçüktür. Bu tepkimeyle ilgili,
+1 Ekzotermiktir.
+2 Ürünler girenlerden daha kararlıdır.
+3 Entalpi değişimi pozitiftir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> ΔH = kırılan − oluşan, sonuç negatiftir. Tepkime ısı verir, düşük enerjili ürünler daha kararlıdır.
+! CO₂(g) + 2H₂O(s) → CH₄(g) + 2O₂(g) ΔH = +890 kJ tepkimesine göre,
+1 CH₄’ün yanma entalpisi −890 kJ/mol’dür.
+2 Tepkime ısı alır.
+3 CH₄’ün standart oluşum entalpisi +890 kJ/mol’dür.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Ters çevrilince CH₄’ün yanma denklemi elde edilir, işaret değişir. CH₄ burada elementlerinden oluşmadığı için üçüncü ifade yanlıştır.
+# hiz | Tepkime hızı | ⏱️ | Ortalama hız, hız bağıntısı, aktivasyon enerjisi, katalizör.
+P Tepkime hızı, birim zamanda derişimdeki değişmedir. Girenlerin derişimi azaldığı için hız ifadesinde önlerine eksi konur. Her maddenin hızı katsayısına bölünürse tepkimenin hızı bulunur: N₂ + 3H₂ → 2NH₃ tepkimesinde H₂’nin harcanma hızı N₂’ninkinin 3 katıdır.
+P Çarpışma teorisine göre tepkime olabilmesi için tanecikler yeterli enerjiyle ve uygun yönde çarpışmalıdır. Gereken en az enerjiye aktivasyon enerjisi denir. Bu anda oluşan kararsız yapı aktifleşmiş komplekstir. İleri ve geri aktivasyon enerjilerinin farkı ΔH’yi verir.
+P Hız bağıntısı, hız sabiti k ile girenlerin derişimlerinin çarpımıdır. Tek basamaklı tepkimede üsler katsayılardır. Çok basamaklı tepkimede bağıntı en yavaş basamağa göre yazılır. Üslerin toplamı tepkimenin derecesidir. Katı ve sıvılar bağıntıya yazılmaz.
+P Deney tablosundan bağıntı bulunurken yalnız bir maddenin derişimi değişen iki deney karşılaştırılır. Derişim 2 katına çıkınca hız değişmiyorsa derece 0, 2 katına çıkıyorsa 1, 4 katına çıkıyorsa 2’dir.
+P Sıcaklık artınca eşik enerjisini aşan tanecik sayısı ve hız sabiti artar, aktivasyon enerjisi değişmez. Katalizör aktivasyon enerjisini düşürür, hız sabitini artırır; ΔH’yi ve ürün miktarını değiştirmez. Temas yüzeyini artırmak da tepkimeyi hızlandırır.
+P Mekanizmada ilk basamaktan giren, son basamaktan aynen çıkan madde katalizördür. Bir basamakta oluşup sonrakinde harcanan madde ise ara üründür. İkisi de net denklemde görünmez. Aktivasyon enerjisi en büyük olan basamak en yavaştır.
+O 2X + Y → Z tepkimesinde [X] iki katına çıkınca hız 4 katına, [Y] iki katına çıkınca hız 2 katına çıkıyor. Hız bağıntısını yazalım. | X’in derecesi 2, Y’nin derecesi 1’dir. | Dereceler üs olarak yazılır. | Hız = k · [X]² · [Y]
+O 2NO(g) + O₂(g) → 2NO₂(g) tek basamaklıdır. Kabın hacmi yarıya inerse hız kaç katına çıkar? | Hız = k · [NO]² · [O₂]. Hacim yarıya inince derişimler 2 katına çıkar. | 2² · 2 = 8 | 8 katına
+H Çok basamaklı tepkimede net denklemin katsayılarını üs yapmak. | Bağıntı yavaş basamaktaki girenlere göre yazılır.
+H Katalizörün ürün miktarını artırdığını düşünmek. | Aynı miktar ürün daha kısa sürede oluşur.
+G Tepkime hızını etkileyen etmenler
++ Sıcaklık yükseldiğinde hız sabitinin değeri büyür | Sıcaklık yükseldiğinde hız sabitinin değeri değişmez
++ Katalizör tepkimenin aktivasyon enerjisini düşürür | Katalizör tepkimenin aktivasyon enerjisini yükseltir
++ Katalizör tepkime entalpisini değiştirmez | Katalizör tepkime entalpisini düşürür
++ Derişimin artması birim zamandaki etkin çarpışma sayısını artırır | Derişimin artması aktivasyon enerjisini düşürür
++ Sıcaklık artışı ekzotermik tepkimeleri de hızlandırır | Sıcaklık artışı ekzotermik tepkimeleri yavaşlatır
++ Katı bir maddeyi toz hâline getirmek tepkimesini hızlandırır | Katı bir maddeyi toz hâline getirmek tepkimesini yavaşlatır
++ Hız sabiti k, girenlerin derişimi değişince değişmez | Hız sabiti k, girenlerin derişimi artınca büyür
+G Hız bağıntısı ve tepkime mekanizması
++ Çok basamaklı tepkimede hızı en yavaş basamak belirler | Çok basamaklı tepkimede hızı en hızlı basamak belirler
++ En yavaş basamağın aktivasyon enerjisi diğer basamaklarınkinden büyüktür | En yavaş basamağın aktivasyon enerjisi diğer basamaklarınkinden küçüktür
++ Ara ürün bir basamakta oluşur, sonraki bir basamakta harcanır | Ara ürün ilk basamakta harcanır, son basamakta yeniden oluşur
++ Heterojen tepkimelerin hız bağıntısına katı maddeler yazılmaz | Heterojen tepkimelerin hız bağıntısına katı maddelerin derişimi de yazılır
++ Aktifleşmiş kompleks yüksek enerjili ve kararsızdır | Aktifleşmiş kompleks düşük enerjili ve kararlıdır
++ Çarpışan tanecikler yeterli enerjiye sahip olsa da uygun yönde çarpışmazsa ürün oluşmaz | Çarpışan tanecikler yeterli enerjiye sahipse hangi yönde çarpışırsa çarpışsın ürün oluşur
+? Zn(k) + 2HCl(suda) → ZnCl₂(suda) + H₂(g) tepkimesinin hızını aşağıdakilerden hangisi azaltır?
+= Asit çözeltisine su eklemek
+- Çözeltiyi ısıtmak
+- Çinkoyu toz hâline getirmek
+- Asidin derişimini artırmak
+- Uygun bir katalizör eklemek
+> Su eklenince asidin derişimi düşer, etkin çarpışma sayısı azalır.
+? İki basamaklı bir tepkimede 1. basamak 2NO → N₂O₂ (hızlı), 2. basamak N₂O₂ + O₂ → 2NO₂ (yavaş) biçimindedir. N₂O₂ için hangisi söylenir?
+= Ara üründür, net denklemde yer almaz
+- Katalizördür, net denklemde yer almaz
+- Girendir, net denklemde solda yer alır
+- Üründür, net denklemde sağda yer alır
+- Aktifleşmiş komplekstir, enerjisi en düşüktür
+> N₂O₂ ilk basamakta oluşmuş, ikincide harcanmıştır.
+! Katalizör kullanılan bir tepkimede, kullanılmayana göre,
+1 ileri aktivasyon enerjisi azalır.
+2 geri aktivasyon enerjisi azalır.
+3 tepkime entalpisi azalır.
+~ yargılarından hangileri doğrudur?
+= 12
+> Katalizör tepenin yüksekliğini düşürür; iki yönün aktivasyon enerjisi de aynı miktarda azalır, farkları olan ΔH değişmez.
+! Tek basamakta gerçekleşen 2X(g) + Y(g) → 3Z(g) tepkimesiyle ilgili,
+1 Hız bağıntısı k · [X]² · [Y] biçimindedir.
+2 Z’nin oluşma hızı Y’nin harcanma hızının 3 katıdır.
+3 Derecesi 2’dir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Derece üslerin toplamıdır: 2 + 1 = 3. Hızlar katsayılarla orantılıdır.
+? Bir tepkimenin moleküllerinin kinetik enerji dağılımı grafiğinde sıcaklık artırılırsa hangisi gerçekleşir?
+= Eşik enerjisini aşan tanecik sayısı artar
+- Eşik enerjisinin değeri küçülür
+- Toplam tanecik sayısı artar
+- Eşik enerjisini aşan tanecik sayısı azalır
+- Taneciklerin ortalama kinetik enerjisi azalır
+> Sıcaklık eşik enerjisini değiştirmez. Dağılım sağa kayar, eşiği aşanlar çoğalır.
+# denge | Kimyasal denge | ⚖️ | Denge sabiti, Le Chatelier ilkesi, Kc ve Kp.
+P Tersinir bir tepkimede ileri ve geri hızlar eşit olduğunda denge kurulur. Dengede tepkime durmaz; iki yönde eşit hızla sürer. Bu yüzden derişimler ve gözlenen özellikler sabit kalır. Denge için sistem kapalı ve sıcaklık sabit olmalıdır.
+P Denge sabiti, ürünlerin derişimleri çarpımının girenlerinkine bölümüdür; katsayılar üs yapılır. Saf katı ve sıvılar yazılmaz. Derişimle yazılan sabite Kc, kısmi basınçla yazılana Kp denir. Kp = Kc · (RT)^Δn bağıntısında Δn, gaz ürünlerin mol sayısından gaz girenlerinkinin farkıdır.
+P Tepkime ters çevrilirse yeni sabit, eskinin tersidir. Katsayılar n ile çarpılırsa sabitin n’inci kuvveti alınır. Tepkimeler toplanırsa sabitleri çarpılır. Denge sabitini yalnız sıcaklık değiştirir.
+P Herhangi bir andaki derişimlerle aynı işlem yapılırsa denge kesri Q bulunur. Q, K’den küçükse tepkime ürünler yönünde, büyükse girenler yönünde ilerler. Eşitse sistem dengededir.
+P Le Chatelier ilkesine göre dengedeki sisteme bir etki yapılırsa sistem bu etkiyi azaltacak yöne kayar. Madde eklenirse onu harcayan yöne, hacim küçültülürse gaz molü az olan yöne, sıcaklık artırılırsa ısı alan yöne kayar.
+P Sıcaklık artınca endotermik tepkimede K büyür, ekzotermik tepkimede K küçülür. Katalizör dengeye ulaşma süresini kısaltır ama dengeyi kaydırmaz. Sabit hacimde tepkimeye girmeyen bir gaz eklemek dengeyi bozmaz.
+O 1 litrelik kapta N₂O₄ ⇌ 2NO₂ dengesinde 0,2 mol N₂O₄ ve 0,4 mol NO₂ vardır. Kc kaçtır? | Kc = {[NO₂]²/[N₂O₄]} | 0,4² : 0,2 = 0,16 : 0,2 | 0,8
+O X ⇌ 2Y için Kc = 4 ise Y ⇌ {1/2}X için kaçtır? | Ters çevirince {1/4} olur. | Yarıya bölünce karekök alınır. | {1/2}
+H Dengede girenlerle ürünlerin derişimlerinin eşit olduğunu sanmak. | Eşit olan derişimler değil, ileri ve geri tepkime hızlarıdır.
+H Madde ekleyince K’nin değiştiğini düşünmek. | Derişim, basınç ve hacim dengeyi kaydırabilir ama K’yi yalnız sıcaklık değiştirir.
+G Denge ve denge sabiti
++ Dengede ileri ve geri tepkime hızları eşittir | Dengede ileri ve geri tepkime durmuştur
++ Denge sabitinin değerini yalnız sıcaklık değiştirir | Denge sabitinin değerini derişim değişimi de değiştirir
++ Saf katıların derişimi denge bağıntısına yazılmaz | Saf katıların derişimi denge bağıntısına yazılır
++ Ters çevrilen tepkimenin denge sabiti, ilk sabitin çarpma işlemine göre tersidir | Ters çevrilen tepkimenin denge sabiti, ilk sabitin eksi işaretlisidir
++ Denge kesri Q, K’den küçükse tepkime ürünler yönünde ilerler | Denge kesri Q, K’den küçükse tepkime girenler yönünde ilerler
++ Gaz ürün ve giren mol sayıları eşit olan tepkimede Kp, Kc’ye eşittir | Gaz ürün ve giren mol sayıları eşit olan tepkimede Kp, Kc’den büyüktür
+G Dengeye etki eden etmenler
++ Katalizör dengeye ulaşma süresini kısaltır | Katalizör dengeyi ürünler yönüne kaydırır
++ Kabın hacmi küçültülürse denge gaz molü az olan yöne kayar | Kabın hacmi küçültülürse denge gaz molü çok olan yöne kayar
++ Endotermik bir tepkimede sıcaklık artırılırsa denge sabiti büyür | Endotermik bir tepkimede sıcaklık artırılırsa denge sabiti küçülür
++ Ekzotermik bir tepkimede sıcaklık artırılırsa denge girenler yönüne kayar | Ekzotermik bir tepkimede sıcaklık artırılırsa denge ürünler yönüne kayar
++ Sabit hacimde tepkimeye girmeyen bir gaz eklemek dengeyi kaydırmaz | Sabit hacimde tepkimeye girmeyen bir gaz eklemek dengeyi gaz molü az olan yöne kaydırır
++ Dengedeki sistemden ürün uzaklaştırılırsa denge ürünler yönüne kayar | Dengedeki sistemden ürün uzaklaştırılırsa denge girenler yönüne kayar
+? N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH < 0 dengesinde NH₃ verimini artırmak için hangisi yapılmalıdır?
+= Sıcaklık düşürülmeli, basınç artırılmalıdır
+- Sıcaklık artırılmalı, basınç düşürülmelidir
+- Sıcaklık artırılmalı, basınç artırılmalıdır
+- Sıcaklık düşürülmeli, kabın hacmi büyütülmelidir
+- Sıcaklık değiştirilmeden katalizör eklenmelidir
+> Tepkime ısı verir, soğutmak ürün yönüne kaydırır. Ürün tarafında gaz molü az olduğundan yüksek basınç da ürünü artırır.
+? Aşağıdaki dengelerden hangisinde kabın hacminin değiştirilmesi dengeyi kaydırmaz?
+= H₂(g) + I₂(g) ⇌ 2HI(g)
+- N₂O₄(g) ⇌ 2NO₂(g)
+- 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)
+- CaCO₃(k) ⇌ CaO(k) + CO₂(g)
+- N₂(g) + 3H₂(g) ⇌ 2NH₃(g)
+> Hacim değişiminden etkilenmemesi için iki yandaki gaz mol sayıları eşit olmalıdır: 2 ve 2.
+! CaCO₃(k) ⇌ CaO(k) + CO₂(g), ΔH > 0 dengesine göre,
+1 Denge bağıntısı Kp = P(CO₂) biçimindedir.
+2 Aynı sıcaklıkta kaba CaCO₃ eklenirse CO₂ basıncı artar.
+3 Sıcaklık artırılırsa CO₂ basıncı artar.
+~ ifadelerinden hangileri doğrudur?
+= 13
+> Katılar bağıntıda yer almaz, katı eklemek dengeyi değiştirmez. Tepkime ısı aldığı için ısıtınca ürün artar.
+! Sabit hacimli kapta 2NO₂(g) ⇌ N₂O₄(g) dengesi kuruluyken aynı sıcaklıkta kaba NO₂ ekleniyor. Yeni dengede ilk dengeye göre,
+1 N₂O₄ derişimi artar.
+2 NO₂ derişimi artar.
+3 Denge sabiti artar.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Eklenen NO₂’nin bir bölümü harcanır ama tamamı değil. N₂O₄ artar. Sıcaklık değişmediği için K aynıdır.
+? Bir tepkimenin sıcaklığı artırıldığında denge sabiti küçülüyor. Bu tepkime için hangisi kesinlikle doğrudur?
+= Ekzotermiktir
+- Endotermiktir
+- Gaz mol sayısı azalır
+- Gaz mol sayısı artar
+- Katalizörlüdür
+> Isıtınca K küçülüyorsa denge girenlere kaymıştır, ileri tepkime ısı verir.
+# asit | Asit ve baz dengesi | 🍋 | pH, Ka ve Kb, nötrleşme, titrasyon, tampon çözelti.
+P Arrhenius’a göre suya H⁺ veren madde asit, OH⁻ veren madde bazdır. Brønsted ve Lowry’ye göre proton veren asit, proton alan bazdır. Aralarında bir proton fark olan çiftlere eşlenik, yani konjuge asit baz çifti denir; NH₄⁺ ile NH₃ böyledir. Su hem proton verip hem proton alabilir; böyle maddelere amfiprotik denir.
+P Su çok az iyonlaşır. 25 derecede H⁺ ile OH⁻ derişimlerinin çarpımı 10⁻¹⁴’tür. pH, H⁺ derişiminin 10 tabanında logaritmasının eksi işaretlisidir. pH ile pOH’nin toplamı 14’tür. pH 7’den küçükse çözelti asidik, 7 ise nötr, büyükse baziktir.
+P Kuvvetli asit ve bazlar suda tamamen iyonlaşır. HCl, HNO₃, H₂SO₄, NaOH ve KOH kuvvetlidir. CH₃COOH, HF ve NH₃ zayıftır, az iyonlaşır. Zayıf asitte H⁺ derişimi, Ka ile asit derişiminin çarpımının karekökü alınarak yaklaşık bulunur. Ka büyüdükçe asit kuvvetlenir.
+P Asit ile baz tepkimesi nötrleşmedir. Hesapta H⁺ molü ile OH⁻ molü karşılaştırılır; artan taraf pH’yi belirler. Eş değerlik noktasında asidin H⁺ molü, bazın OH⁻ molüne eşittir. H₂SO₄’ün 1 molü 2 mol, Ba(OH)₂’nin 1 molü 2 mol iyon verir.
+P Titrasyonda eş değerlik noktasının pH’si türe bağlıdır. Kuvvetli asit ile kuvvetli bazda 7’dir. Zayıf asit ile kuvvetli bazda 7’den büyük, kuvvetli asit ile zayıf bazda 7’den küçüktür. Dönüm noktasını görmek için uygun renk değiştiren bir indikatör kullanılır.
+P Zayıf bir asit ile onun tuzunu ya da zayıf bir baz ile onun tuzunu içeren çözeltilere tampon denir. Az miktarda asit ya da baz eklenince pH’leri pek değişmez. Kandaki karbonik asit ve bikarbonat tamponu buna örnektir. Zayıf asidin tuzu suda bazik, zayıf bazın tuzu asidik çözelti oluşturur; buna hidroliz denir.
+O 0,1 M zayıf HX asidinin Ka değeri 10⁻⁵’tir. pH’si kaçtır? | [H⁺]² = Ka · derişim = 10⁻⁵ · 10⁻¹ = 10⁻⁶ | Karekökü 10⁻³ M’dir. | 3
+O 100 mL 0,3 M HCl ile 200 mL 0,1 M NaOH karıştırılıyor. pH kaçtır? | H⁺: 0,03 mol; OH⁻: 0,02 mol. Artan H⁺ 0,01 moldür. | Toplam hacim 0,3 L; 0,01 : 0,3 ≈ 0,033 M. | Yaklaşık 1,5
+H Zayıf asidin pH’sini derişimden doğrudan bulmak. | Zayıf asit az iyonlaşır. Önce Ka’dan H⁺ derişimi bulunur.
+H Her titrasyonda eş değerlik noktasını pH 7 sanmak. | Bu yalnız kuvvetli asit ile kuvvetli bazda geçerlidir.
+G Asitler, bazlar ve pH
++ 25 °C’de bir sulu çözeltide H⁺ ve OH⁻ derişimlerinin çarpımı 10⁻¹⁴’tür | 25 °C’de bir sulu çözeltide H⁺ ve OH⁻ derişimlerinin toplamı 10⁻¹⁴’tür
++ H⁺ derişimi 10 katına çıkan çözeltinin pH’si 1 azalır | H⁺ derişimi 10 katına çıkan çözeltinin pH’si 1 artar
++ Aynı sıcaklıkta asitlik sabiti büyük olan asit daha kuvvetlidir | Aynı sıcaklıkta asitlik sabiti büyük olan asit daha zayıftır
++ NH₃ molekülünün konjuge asidi NH₄⁺ iyonudur | NH₃ molekülünün konjuge asidi NH₂⁻ iyonudur
++ Kuvvetli bir asidin konjuge bazı zayıftır | Kuvvetli bir asidin konjuge bazı da kuvvetlidir
++ Aynı derişimdeki HCl çözeltisinin pH’si CH₃COOH çözeltisininkinden küçüktür | Aynı derişimdeki HCl çözeltisinin pH’si CH₃COOH çözeltisininkinden büyüktür
++ Zayıf bir asit çözeltisi seyreltilirse iyonlaşma yüzdesi artar | Zayıf bir asit çözeltisi seyreltilirse iyonlaşma yüzdesi azalır
+G Titrasyon, tuzlar ve tampon çözeltiler
++ Kuvvetli asit ile kuvvetli bazın titrasyonunda eş değerlik noktasında 25 °C’de pH 7’dir | Kuvvetli asit ile kuvvetli bazın titrasyonunda eş değerlik noktasında 25 °C’de pH 7’den büyüktür
++ Zayıf asidin kuvvetli bazla titrasyonunda eş değerlik noktasında çözelti baziktir | Zayıf asidin kuvvetli bazla titrasyonunda eş değerlik noktasında çözelti asidiktir
++ Tampon çözeltiye az miktarda asit eklendiğinde pH pek değişmez | Tampon çözeltiye az miktarda asit eklendiğinde pH büyük ölçüde düşer
++ CH₃COONa tuzunun sulu çözeltisi baziktir | CH₃COONa tuzunun sulu çözeltisi asidiktir
++ NH₄Cl tuzunun sulu çözeltisi asidiktir | NH₄Cl tuzunun sulu çözeltisi baziktir
++ NaCl tuzunun sulu çözeltisi 25 °C’de nötrdür | NaCl tuzunun sulu çözeltisi 25 °C’de baziktir
+? Aşağıdaki çiftlerden hangisinin sulu çözeltisi tampon çözelti oluşturur?
+= CH₃COOH ve CH₃COONa
+- HCl ve NaCl
+- NaOH ve NaCl
+- HNO₃ ve KNO₃
+- HCl ve CH₃COOH
+> Tampon için zayıf bir asit ile onun tuzu gerekir. Diğerlerinde zayıf asit ile tuzu birlikte yoktur.
+? HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ tepkimesinde su hangi görevi yapar?
+= Brønsted-Lowry asidi
+- Brønsted-Lowry bazı
+- Çökelti oluşturucu
+- Tampon çözelti
+- İndirgen madde
+> Su proton vererek OH⁻ olmuştur, proton veren asittir.
+! 25 °C’de aynı hacim ve derişimdeki HCl ve CH₃COOH çözeltileriyle ilgili,
+1 HCl çözeltisinin pH’si daha küçüktür.
+2 Tam nötrleşmeleri için gereken NaOH mol sayıları eşittir.
+3 Elektrik iletkenlikleri eşittir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Asitlerin molleri eşit olduğu için aynı miktar baz gerekir. HCl tamamen iyonlaştığından iletkenliği daha yüksektir.
+! Zayıf bir HX asidi NaOH çözeltisiyle titre ediliyor. Eş değerlik noktasında,
+1 asit ile bazın mol sayıları eşittir.
+2 çözeltinin pH’si 7’den büyüktür.
+3 ortamda Na⁺ iyonu bulunmaz.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Oluşan X⁻ iyonu suyla OH⁻ üretir, çözelti bazik olur. Na⁺ tepkimeye girmez, çözeltide kalır.
+? Aşağıdaki 0,1 M sulu çözeltilerden hangisinin 25 °C’de pH’si en büyüktür?
+= NaOH
+- NH₃
+- NaCl
+- NH₄Cl
+- HCl
+> NaOH kuvvetli bazdır, pH’si 13’tür. NH₃ zayıf baz olduğu için pH’si daha küçüktür.
+# kcc | Çözünürlük dengesi | 🧊 | Kçç, ortak iyon etkisi, çökelme.
+P Suda az çözünen bir tuzun doymuş çözeltisinde katı ile iyonlar arasında denge vardır. Örneğin AgCl katısı ile Ag⁺ ve Cl⁻ iyonları dengededir. Bu dengenin sabitine çözünürlük çarpımı denir, Kçç ile gösterilir ve katı yazılmaz.
+P Çözünürlük s ise, AgCl gibi bire bir tuzlarda Kçç = s² olur. PbI₂ gibi bire iki tuzlarda Kçç = s · (2s)², yani 4s³ olur. Al(OH)₃ gibi bire üç olanlarda ise 27s⁴’tür.
+P Kçç yalnız sıcaklıkla değişir. Türü aynı olan tuzlardan Kçç’si büyük olan daha çok çözünür. Türü farklı tuzlarda doğrudan Kçç’ye bakılmaz, s hesaplanır.
+P Çözeltide tuzun iyonlarından biri önceden varsa tuz daha az çözünür. Buna ortak iyon etkisi denir. Ortak iyon Kçç’yi değiştirmez, yalnız çözünürlüğü azaltır.
+P İki çözelti karıştırıldığında iyon derişimlerinin çarpımı Q hesaplanır. Q, Kçç’den büyükse çökelme olur. Eşitse çözelti doymuştur. Küçükse çökelme olmaz. Karıştırınca hacim arttığı için önce yeni derişimler bulunmalıdır.
+P Hidroksit ve karbonat gibi tuzlar asitli ortamda daha çok çözünür, çünkü H⁺ iyonu OH⁻ ya da CO₃²⁻ iyonunu harcar ve denge çözünme yönüne kayar.
+O Kçç’si 4 · 10⁻¹² olan XY₂ tuzunun sudaki çözünürlüğü kaç mol/L’dir? | Kçç = 4s³ | 4s³ = 4 · 10⁻¹² ise s³ = 10⁻¹² | 10⁻⁴
+O Kçç’si 10⁻¹⁰ olan XY tuzu, 0,01 M NaY çözeltisinde kaç mol/L çözünür? | Y⁻ derişimi yaklaşık 10⁻² M’dir. | s · 10⁻² = 10⁻¹⁰ | 10⁻⁸
+H Karıştırmadan önceki derişimlerle çökelmeye bakmak. | Eşit hacimler karıştırılınca derişimler yarıya iner. Q yeni derişimlerle hesaplanır.
+H 1’e 2 tuzlarda Kçç = s² almak. | İki iyondan birinin derişimi 2s’dir: s · (2s)² = 4s³.
+G Çözünürlük çarpımı
++ Kçç bağıntısına çözünmeyen katı yazılmaz | Kçç bağıntısına çözünmeyen katının derişimi yazılır
++ Kçç’nin değeri sıcaklıkla değişir | Kçç’nin değeri sıcaklıkla değişmez
++ XY türündeki bir tuz için Kçç, çözünürlüğün karesine eşittir | XY türündeki bir tuz için Kçç, çözünürlüğün küpüne eşittir
++ Aynı türdeki tuzlardan Kçç’si büyük olanın çözünürlüğü daha büyüktür | Aynı türdeki tuzlardan Kçç’si büyük olanın çözünürlüğü daha küçüktür
++ Doymuş çözeltide çözünme ve çökelme hızları eşittir | Doymuş çözeltide çözünme ve çökelme durmuştur
++ Aynı sıcaklıkta doymuş çözeltiye su eklemek Kçç’yi değiştirmez | Aynı sıcaklıkta doymuş çözeltiye su eklemek Kçç’yi küçültür
+G Çözünürlüğe etki ve çökelme
++ Ortak iyon bulunması tuzun çözünürlüğünü azaltır | Ortak iyon bulunması tuzun çözünürlüğünü artırır
++ Ortak iyon bulunması Kçç’nin değerini değiştirmez | Ortak iyon bulunması Kçç’nin değerini küçültür
++ İyon derişimleri çarpımı Kçç’den büyükse çökelme olur | İyon derişimleri çarpımı Kçç’den küçükse çökelme olur
++ Mg(OH)₂ asidik çözeltide saf sudakinden daha çok çözünür | Mg(OH)₂ asidik çözeltide saf sudakinden daha az çözünür
++ Çözünmesi endotermik olan bir tuzun Kçç’si sıcaklık artınca büyür | Çözünmesi endotermik olan bir tuzun Kçç’si sıcaklık artınca küçülür
++ AgCl, NaCl çözeltisinde saf sudakinden daha az çözünür | AgCl, NaCl çözeltisinde saf sudakinden daha çok çözünür
+? AgCl katısı aynı sıcaklıkta aşağıdaki sıvılardan hangisinde en az çözünür?
+= 0,1 M CaCl₂ çözeltisi
+- 0,1 M NaCl çözeltisi
+- 0,1 M KNO₃ çözeltisi
+- 0,01 M AgNO₃ çözeltisi
+- Saf su
+> Ortak iyonun derişimi en yüksek olanda en az çözünür. 0,1 M CaCl₂’de Cl⁻ derişimi 0,2 M’dir.
+? BaSO₄(k) ⇌ Ba²⁺(suda) + SO₄²⁻(suda) dengesine aynı sıcaklıkta Na₂SO₄ katısı eklenip çözülürse hangisi gerçekleşir?
+= Ba²⁺ derişimi azalır, Kçç değişmez
+- Ba²⁺ derişimi artar, Kçç değişmez
+- Ba²⁺ derişimi azalır, Kçç küçülür
+- Ba²⁺ derişimi artar, Kçç büyür
+- Ba²⁺ derişimi ve Kçç değişmez
+> SO₄²⁻ artınca denge katı yönüne kayar, Ba²⁺ azalır. Kçç yalnız sıcaklıkla değişir.
+! Dibinde katısı bulunan doymuş PbI₂ çözeltisiyle ilgili,
+1 I⁻ derişimi Pb²⁺ derişiminin 2 katıdır.
+2 Kçç = [Pb²⁺] · [I⁻]² biçimindedir.
+3 Sabit sıcaklıkta biraz PbI₂ katısı eklenirse Pb²⁺ derişimi artar.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Çözelti doymuş olduğu için eklenen katı çözünmez, derişimler değişmez.
+! Mg(OH)₂’nin doymuş çözeltisine aynı sıcaklıkta aşağıdakiler ayrı ayrı ekleniyor:
+1 HCl çözeltisi
+2 NaOH katısı
+3 MgCl₂ katısı
+~ Bunlardan hangileri Mg(OH)₂’nin çözünürlüğünü azaltır?
+= 23
+> NaOH ve MgCl₂ ortak iyon getirir. HCl’nin H⁺ iyonu OH⁻’yi harcadığı için çözünürlüğü artırır.
+? Saf suda XY tuzunun çözünürlüğü s₁, XZ₂ tuzununki s₂’dir. Kçç değerleri sırasıyla 10⁻¹⁰ ve 4 · 10⁻¹² ise hangisi doğrudur?
+= s₂ daha büyüktür, çünkü s₁ = 10⁻⁵, s₂ = 10⁻⁴ mol/L’dir
+- s₁ daha büyüktür, çünkü Kçç’si daha büyüktür
+- s₁ ile s₂ eşittir, çünkü ikisi de az çözünen tuzdur
+- s₁ daha büyüktür, çünkü s₁ = 10⁻⁴, s₂ = 10⁻⁵ mol/L’dir
+- s₂ daha büyüktür, çünkü Kçç’si daha büyüktür
+> XY için s² = 10⁻¹⁰, s = 10⁻⁵. XZ₂ için 4s³ = 4 · 10⁻¹², s = 10⁻⁴. Türler farklı olduğundan Kçç’ler doğrudan karşılaştırılmaz.
+# pil | Redoks ve elektrokimyasal hücreler | 🔋 | İndirgenme, yükseltgenme, galvanik hücre, Nernst eşitliği.
+P Elektron vermek yükseltgenme, elektron almak indirgenmedir. Elektron veren madde karşısındakini indirger, bu yüzden indirgendir. Elektron alan madde yükseltgendir. Redoks denkleştirilirken verilen ve alınan elektron sayıları eşitlenir.
+P Galvanik hücrede kendiliğinden gerçekleşen redoks tepkimesi elektrik enerjisi üretir. Yükseltgenmenin olduğu elektrot anot, indirgenmenin olduğu elektrot katottur. Galvanik hücrede anot eksi, katot artı kutuptur. Elektronlar dış devrede anottan katoda gider.
+P Tuz köprüsü yarı hücrelerdeki yük dengesini korur: anyonlar anot hücresine, katyonlar katot hücresine geçer. Çalışma sırasında anotun kütlesi genellikle azalır, katotunki artar; anot çözeltisinde katyon derişimi artar, katotunkinde azalır.
+P Standart hücre potansiyeli, katodun indirgenme potansiyelinden anodunkinin çıkarılmasıyla bulunur. Sonuç artı ise tepkime istemlidir. Standart hidrojen elektrodunun potansiyeli sıfır kabul edilir. Yarı tepkimeyi bir sayıyla çarpmak potansiyeli değiştirmez.
+P Derişim 1 molardan farklıysa Nernst eşitliği kullanılır: hücre potansiyeli, standart potansiyelden {0,059/n} çarpı logaritma Q çıkarılarak bulunur. Katot çözeltisinin derişimi artarsa potansiyel büyür, anot çözeltisininki artarsa küçülür. Dengeye ulaşan pilin potansiyeli sıfırdır.
+P Hücre şeması anottan başlanarak yazılır: anot, anot iyonu, çift çizgi, katot iyonu, katot. Derişim pilinde iki elektrot aynı metaldir; derişimi küçük olan taraf anottur. Aktif bir metal, kendinden daha az aktif metalin iyonunu çözeltiden açığa çıkarır. Lityum iyon pil gibi ikincil piller yeniden doldurulabilir.
+O Zn ve Cu elektrotlarıyla kurulan pilin standart potansiyeli kaç volttur? (Zn²⁺/Zn −0,76 V; Cu²⁺/Cu +0,34 V) | İndirgenme potansiyeli büyük olan bakır katottur. | 0,34 − (−0,76) = 1,10 | 1,10 V
+O Aynı pilde 25 °C’de Zn²⁺ 1 M, Cu²⁺ 0,01 M olursa potansiyel kaç volt olur? | n = 2, Q = {1/0,01} = 100, log Q = 2 | 1,10 − {0,059/2} · 2 = 1,10 − 0,059 | 1,041 V
+H Potansiyeli elektron sayısıyla çarpmak. | Hücre potansiyeli madde miktarına bağlı değildir. Yarı tepkime 2 ile çarpılsa da potansiyeli aynı kalır.
+H İndirgeni, indirgenen madde sanmak. | İndirgen, karşısındakini indirger; kendisi elektron vererek yükseltgenir.
+G Redoks tepkimeleri
++ Yükseltgenen madde elektron verir | Yükseltgenen madde elektron alır
++ İndirgen madde tepkimede kendisi yükseltgenir | İndirgen madde tepkimede kendisi indirgenir
++ Redoks tepkimesinde alınan ve verilen elektron sayıları eşittir | Redoks tepkimesinde verilen elektron sayısı alınandan büyüktür
++ Çinko metali CuSO₄ çözeltisine daldırılırsa yüzeyinde bakır toplanır | Çinko metali CuSO₄ çözeltisine daldırılırsa hiçbir değişim gözlenmez
++ Bakır metali HCl çözeltisiyle H₂ gazı çıkarmaz | Bakır metali HCl çözeltisiyle H₂ gazı çıkarır
++ Yükseltgenme basamağı büyüyen element yükseltgenmiştir | Yükseltgenme basamağı büyüyen element indirgenmiştir
++ Aktif metallerin elektron verme eğilimi fazladır | Aktif metallerin elektron alma eğilimi fazladır
+G Çalışan bir galvanik hücre
++ Yükseltgenme anotta gerçekleşir | Yükseltgenme katotta gerçekleşir
++ Elektronlar dış devrede anottan katoda doğru hareket eder | Elektronlar dış devrede katottan anoda doğru hareket eder
++ Tuz köprüsündeki anyonlar anot yarı hücresine doğru hareket eder | Tuz köprüsündeki anyonlar katot yarı hücresine doğru hareket eder
++ Katot, hücrenin pozitif kutbudur | Katot, hücrenin negatif kutbudur
++ Hücre dengeye ulaştığında potansiyeli sıfır olur | Hücre dengeye ulaştığında potansiyeli en büyük değerini alır
++ Aynı sıcaklıkta katottaki iyon derişimi artırılırsa hücre potansiyeli büyür | Aynı sıcaklıkta katottaki iyon derişimi artırılırsa hücre potansiyeli küçülür
++ Elektrotların kütlesini değiştirmek hücre potansiyelini etkilemez | Elektrotların kütlesini artırmak hücre potansiyelini büyütür
++ Kimyasal enerji elektrik enerjisine dönüşür | Elektrik enerjisi kimyasal enerjiye dönüşür
+? X metali Y²⁺ çözeltisinde çözünüyor, Z²⁺ çözeltisinde çözünmüyor. Aktiflik sıralaması hangisidir?
+= Z > X > Y
+- X > Y > Z
+- Y > X > Z
+- X > Z > Y
+- Y > Z > X
+> X, Y²⁺’ye elektron verebildiği için Y’den aktiftir. Z²⁺’ye veremediği için Z, X’ten aktiftir.
+? 25 °C’de Ag⁺ derişimleri 0,01 M ve 1 M olan iki yarı hücreyle bir derişim pili kuruluyor. Hangisi doğrudur?
+= 0,01 M çözeltideki elektrot anottur
+- 1 M çözeltideki elektrot anottur
+- Standart hücre potansiyeli 0,80 V’tur
+- Potansiyel zamanla büyür
+- Elektronlar 1 M’lik hücreden 0,01 M’lik hücreye gider
+> Derişimler eşitlenme yönünde değişir: seyreltik tarafta metal çözünür, orası anottur. Standart potansiyel 0’dır ve hücre potansiyeli zamanla azalır.
+! Mg(k) | Mg²⁺(1 M) || Ag⁺(1 M) | Ag(k) hücresiyle ilgili,
+1 Mg elektrodu anottur.
+2 Ag elektrodunun kütlesi zamanla artar.
+3 1 mol Mg harcandığında 1 mol Ag birikir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Şemada anot solda yazılır. Mg 2 elektron verir, her Ag⁺ 1 elektron alır; 1 mol Mg’ye karşılık 2 mol Ag birikir.
+! Zn(k) + Cu²⁺(suda) → Zn²⁺(suda) + Cu(k) tepkimesine dayalı pilin potansiyelini sabit sıcaklıkta,
+1 Cu²⁺ çözeltisine su eklemek
+2 Zn²⁺ çözeltisine su eklemek
+3 Zn elektrodunu büyütmek
+~ işlemlerinden hangileri artırır?
+= 2
+> Zn²⁺ seyrelince Q küçülür, potansiyel artar. Cu²⁺ seyrelirse potansiyel azalır. Elektrot büyüklüğü etkisizdir.
+? Zn + 2HCl → ZnCl₂ + H₂ tepkimesinde indirgen madde hangisidir?
+= Zn
+- H⁺
+- Cl⁻
+- H₂
+- Zn²⁺
+> Zn, 0’dan +2’ye yükseltgenir; elektron verdiği için indirgendir.
+? Standart hidrojen elektroduna bağlandığında X elektrodunun kütlesi artmaktadır. X için hangisi doğrudur?
+= Standart indirgenme potansiyeli sıfırdan büyüktür
+- Standart indirgenme potansiyeli sıfırdan küçüktür
+- Hidrojenden daha aktif bir metaldir
+- Hücrede anot olarak görev yapar
+- HCl çözeltisinde H₂ gazı çıkararak çözünür
+> Kütlesi artan elektrot katottur, indirgenir. İndirgenme potansiyeli hidrojeninkinden, yani sıfırdan büyüktür.
+# elektroliz | Elektroliz ve korozyon | ⚡ | Faraday yasaları, kaplama, korozyondan korunma.
+P Elektrolizde elektrik enerjisiyle kendiliğinden olmayan bir redoks tepkimesi gerçekleştirilir. Anotta yine yükseltgenme, katotta indirgenme olur. Fark şudur: elektrolizde anot, üretecin artı kutbuna; katot, eksi kutbuna bağlıdır. Anyonlar anoda, katyonlar katoda gider.
+P Erimiş NaCl elektroliz edilirse katotta sodyum, anotta klor gazı oluşur. Saf suyun elektrolizinde katotta hidrojen, anotta oksijen çıkar; hidrojenin hacmi oksijenin iki katıdır. NaCl’nin derişik sulu çözeltisinde ise katotta sodyum yerine hidrojen çıkar, çünkü su daha kolay indirgenir.
+P Faraday yasasına göre devreden geçen yük, akım ile saniye cinsinden sürenin çarpımıdır: Q = I · t. 1 mol elektronun yükü yaklaşık 96 500 kulondur. Devreden geçen elektron molü, yükün 96 500’e bölümüdür.
+P Biriken madde molü, elektron molünün iyonun yüküne bölünmesiyle bulunur. 1 mol elektron 1 mol Ag, yarım mol Cu ya da üçte bir mol Al biriktirir. Seri bağlı elektroliz kaplarından aynı miktar elektron geçer.
+P Metal kaplamacılığında kaplanacak cisim katoda, kaplama metali anoda bağlanır; çözeltide kaplama metalinin iyonu bulunur. Gümüş kaşık, krom tampon ve galvanizli sac bu yolla üretilebilir.
+P Korozyon, metalin çevresiyle tepkimeye girerek aşınmasıdır. Demirin paslanması için oksijen ve su gerekir; tuz bunu hızlandırır. Boyama ve kaplama metalin havayla temasını keser. Katodik korumada demire çinko ya da magnezyum gibi daha aktif bir metal bağlanır; bu kurban elektrot demirin yerine yükseltgenir.
+O CuSO₄ çözeltisinden 2 A akım 9650 saniye geçiriliyor. Katotta kaç gram Cu birikir? (Cu = 64 g/mol, 1 F = 96 500 C) | Q = 2 · 9650 = 19 300 C; 19 300 : 96 500 = 0,2 mol elektron. | Cu²⁺ için 0,2 : 2 = 0,1 mol; 0,1 · 64 = 6,4. | 6,4 g
+O Seri bağlı AgNO₃ ve AlCl₃ kaplarında 0,3 mol Ag birikince kaç mol Al birikir? (AlCl₃ eriyiktir.) | Ag⁺ 1 elektron alır: 0,3 mol elektron geçmiştir. | Al³⁺ 3 elektron alır: 0,3 : 3 = 0,1. | 0,1 mol
+H Elektrolizde anodu eksi kutup sanmak. | Anot her zaman yükseltgenmenin yeridir. Galvanik hücrede eksi, elektrolizde artı kutuptur.
+H Süreyi dakika ya da saat olarak bırakmak. | Q = I · t bağıntısında süre saniyedir. 1 saat 3600 saniyedir.
+G Elektroliz
++ Elektrolizde elektrik enerjisi kimyasal enerjiye dönüşür | Elektrolizde kimyasal enerji elektrik enerjisine dönüşür
++ Elektrolizde indirgenme katotta gerçekleşir | Elektrolizde indirgenme anotta gerçekleşir
++ Elektrolizde anot, üretecin pozitif kutbuna bağlıdır | Elektrolizde anot, üretecin negatif kutbuna bağlıdır
++ Suyun elektrolizinde katotta hidrojen gazı toplanır | Suyun elektrolizinde katotta oksijen gazı toplanır
++ Erimiş NaCl’nin elektrolizinde anotta klor gazı oluşur | Erimiş NaCl’nin elektrolizinde anotta sodyum metali oluşur
++ Katotta biriken metalin kütlesi devreden geçen yükle doğru orantılıdır | Katotta biriken metalin kütlesi devreden geçen yükle ters orantılıdır
++ Seri bağlı elektroliz kaplarından geçen elektron mol sayıları eşittir | Seri bağlı elektroliz kaplarında biriken metal kütleleri eşittir
+G Kaplama ve korozyon
++ Kaplanacak cisim katoda bağlanır | Kaplanacak cisim anoda bağlanır
++ Demirin paslanması için oksijen ve su gerekir | Demirin paslanması için karbondioksit ve kuru hava gerekir
++ Katodik korumada demire kendinden daha aktif bir metal bağlanır | Katodik korumada demire kendinden daha az aktif bir metal bağlanır
++ Kurban elektrot yükseltgenerek korunan metalin yerine aşınır | Kurban elektrot indirgenerek korunan metalin üzerinde birikir
++ Tuzlu su demirin paslanmasını hızlandırır | Tuzlu su demirin paslanmasını durdurur
++ Alüminyumun yüzeyindeki oksit tabakası metali aşınmaya karşı korur | Alüminyumun yüzeyindeki oksit tabakası metalin aşınmasını hızlandırır
+? Demir bir kaşığı gümüşle kaplamak için hangi düzenek kurulmalıdır?
+= Kaşık katot, gümüş anot, çözelti AgNO₃ olmalıdır
+- Kaşık anot, gümüş katot, çözelti AgNO₃ olmalıdır
+- Kaşık katot, gümüş anot, çözelti FeSO₄ olmalıdır
+- Kaşık anot, gümüş katot, çözelti FeSO₄ olmalıdır
+- Kaşık katot, demir anot, çözelti NaCl olmalıdır
+> Ag⁺ iyonları katotta, yani kaşığın üzerinde indirgenir. Anottaki gümüş çözünerek iyonu tamamlar.
+? Yer altındaki demir bir boruyu katodik korumayla paslanmadan korumak için hangi metal bağlanmalıdır?
+= Magnezyum
+- Bakır
+- Gümüş
+- Altın
+- Platin
+> Demirden aktif olan metal gerekir. Diğerleri demirden daha az aktiftir, paslanmayı hızlandırır.
+! Erimiş MgCl₂ elektroliz ediliyor. Buna göre,
+1 Katotta Mg birikir.
+2 Anotta Cl₂ gazı çıkar.
+3 2 mol elektron geçtiğinde 2 mol Mg birikir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Mg²⁺ iki elektron alır. 2 mol elektron 1 mol Mg biriktirir.
+! Bir elektroliz kabında katotta biriken metal kütlesini artırmak için,
+1 akım şiddeti artırılabilir.
+2 süre uzatılabilir.
+3 elektrotların yeri değiştirilebilir.
+~ işlemlerinden hangileri yapılmalıdır?
+= 12
+> Kütle, I · t çarpımıyla doğru orantılıdır. Elektrotların yerini değiştirmek kütleyi artırmaz.
+? Galvanik hücre ile elektroliz hücresinde ortak olan hangisidir?
+= Anotta yükseltgenme gerçekleşmesi
+- Anodun negatif kutup olması
+- Dışarıdan enerji verilmesi
+- Tepkimenin istemli olması
+- Hücre potansiyelinin pozitif olması
+> Anot tanımı gereği yükseltgenmenin olduğu elektrottur. Diğerleri hücre türüne göre değişir.

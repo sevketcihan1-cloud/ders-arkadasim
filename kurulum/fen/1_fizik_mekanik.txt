@@ -1,0 +1,348 @@
+# fbilim | Fizik bilimine giriş | 📏 | Fiziğin alt dalları, büyüklükler, birimler ve bilimsel yöntem.
+P Fizik; madde ile enerjiyi, bunların birbirine etkisini inceler. Mekanik hareketi ve kuvveti, termodinamik ısıyı ve sıcaklığı, optik ışığı, elektromanyetizma elektriği ve mıknatıslığı, atom fiziği atomu, nükleer fizik çekirdeği, katıhâl fiziği kristalleri ve yarı iletkenleri inceler.
+P Ölçülebilen özelliklere büyüklük denir. Uluslararası birim sisteminde yedi temel büyüklük vardır: uzunluk (metre), kütle (kilogram), zaman (saniye), sıcaklık (kelvin), akım şiddeti (amper), ışık şiddeti (kandela), madde miktarı (mol).
+P Temel büyüklüklerden yola çıkarak tanımlananlara türetilmiş büyüklük denir. Hız, kuvvet, enerji, hacim, özkütle ve basınç böyledir. Örneğin hız, uzunluk ile zamandan türetilir.
+P Yalnız sayı ve birimle anlatılan büyüklükler skalerdir: kütle, zaman, sıcaklık, enerji, sürat. Yönü de belirtilmesi gerekenler vektöreldir: kuvvet, hız, ivme, yer değiştirme, ağırlık.
+P Bilimsel bilgi gözlem, deney ve akıl yürütmeyle elde edilir. Kesin ve değişmez değildir; yeni kanıtlarla değişebilir. Ölçme aracına, ölçene ve ortama bağlı olarak her ölçmede az da olsa hata bulunur.
+O Kuvvet hangi temel büyüklüklerden türetilir? | Kuvvet, kütle ile ivmenin çarpımıdır. | İvme de uzunluk ve zamandan gelir. | Kütle, uzunluk ve zaman
+O 2 dakika 30 saniye, birim sistemindeki temel birimle kaçtır? | Zamanın temel birimi saniyedir. | 2 · 60 + 30 = 150 | 150 saniye
+H Ağırlığı temel büyüklük sanmak. | Temel büyüklük kütledir; ağırlık bir kuvvettir ve türetilmiştir.
+H Sıcaklığın birim sistemindeki birimini santigrat derece sanmak. | Birim sistemindeki temel sıcaklık birimi kelvindir.
+G Temel ve türetilmiş büyüklükler
++ Kütle temel bir büyüklüktür | Kütle türetilmiş bir büyüklüktür
++ Işık şiddeti temel bir büyüklüktür | Işık şiddeti türetilmiş bir büyüklüktür
++ Kuvvet türetilmiş bir büyüklüktür | Kuvvet temel bir büyüklüktür
++ Hacim türetilmiş bir büyüklüktür | Hacim temel bir büyüklüktür
++ Sıcaklığın temel birimi kelvindir | Sıcaklığın temel birimi santigrat derecedir
++ Elektrik akımının temel birimi amperdir | Elektrik akımının temel birimi volttur
++ Enerjinin birim sistemindeki birimi jouledür | Enerjinin birim sistemindeki birimi watttır
+G Skaler ve vektörel büyüklükler
++ Kuvvet vektörel bir büyüklüktür | Kuvvet skaler bir büyüklüktür
++ Sürat skaler bir büyüklüktür | Sürat vektörel bir büyüklüktür
++ Yer değiştirme vektörel bir büyüklüktür | Yer değiştirme skaler bir büyüklüktür
++ Enerji skaler bir büyüklüktür | Enerji vektörel bir büyüklüktür
++ İvme vektörel bir büyüklüktür | İvme skaler bir büyüklüktür
++ Sıcaklık skaler bir büyüklüktür | Sıcaklık vektörel bir büyüklüktür
++ Ağırlık vektörel bir büyüklüktür | Ağırlık skaler bir büyüklüktür
+? Yarı iletkenlerin yapısını ve kristallerin özelliklerini inceleyen fizik alt dalı hangisidir?
+= Katıhâl fiziği
+- Nükleer fizik
+- Termodinamik
+- Optik
+- Mekanik
+> Kristal yapılı katılar ve yarı iletkenler katıhâl fiziğinin konusudur.
+? Gözlük camlarının tasarımı fiziğin hangi alt dalıyla doğrudan ilgilidir?
+= Optik
+- Mekanik
+- Atom fiziği
+- Termodinamik
+- Nükleer fizik
+> Mercekler ışığı kırar; ışığın davranışını optik inceler.
+! Bir araştırmacı bir sarkacın salınım süresini ölçüyor.
+1 Aynı ölçümü birçok kez yapıp ortalamasını almak
+2 Daha duyarlı bir kronometre kullanmak
+3 Ölçümü yalnızca bir kez yapmak
+~ eylemlerinden hangileri ölçme hatasını azaltır?
+= 12
+> Tekrarlanan ölçümlerin ortalaması ve duyarlı araç hatayı azaltır. Tek ölçüm azaltmaz.
+! Bilimsel bilgiyle ilgili,
+1 Yeni kanıtlar bulununca değişebilir.
+2 Deney ve gözlemle sınanabilir.
+3 Bir kez kabul edilince kesinleşir ve tartışılmaz.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Bilimsel bilgi kesin değildir, yeni kanıtlarla değişebilir.
+# ozkutle | Madde ve özellikleri | ⚖️ | Kütle, hacim, özkütle, dayanıklılık, adezyon ve kohezyon.
+P Birim hacimdeki madde miktarına özkütle denir ve kütlenin hacme bölümüyle bulunur. Birimi g/cm³ ya da kg/m³’tür. Aynı sıcaklık ve basınçta bir maddenin özkütlesi, miktarına bağlı değildir.
+P Kütle-hacim grafiğinde saf maddenin doğrusu başlangıç noktasından geçer. Doğrunun eğimi özkütleyi verir; kütle eksenine yakın olan doğrunun özkütlesi büyüktür. Özkütle-hacim grafiği ise hacim eksenine paraleldir.
+P Birbiriyle karışan sıvılardan elde edilen homojen karışımın özkütlesi toplam kütlenin toplam hacme bölümüdür ve karıştırılanların özkütleleri arasında bir değerdir. Eşit hacimde karıştırılırsa iki özkütlenin ortalaması bulunur.
+P Aynı tür tanecikler arasındaki çekime kohezyon, farklı tür tanecikler arasındaki çekime adezyon denir. Su cama yapışır çünkü adezyon kohezyondan büyüktür; cıva camı ıslatmaz çünkü kohezyonu büyüktür. İnce borularda suyun yükselmesine kılcallık denir.
+P Sıvı yüzeyi, kohezyon nedeniyle gergin bir zar gibi davranır. Buna yüzey gerilimi denir. Sıcaklık artarsa ya da suya sabun katılırsa yüzey gerilimi azalır. Aynı maddeden yapılmış benzer cisimler büyüdükçe kesit alanının hacme oranı, yani dayanıklılık azalır.
+O Kütlesi 60 g, hacmi 20 cm³ olan cismin özkütlesi nedir? | Özkütle = kütle : hacim | 60 : 20 = 3 | 3 g/cm³
+O Bir küpün ayrıtı 2 katına çıkarsa dayanıklılığı nasıl değişir? | Kesit alanı 4, hacim 8 katına çıkar. | 4 : 8 = {1/2} | Yarıya iner
+H Bir demir parçası ikiye bölününce özkütlesinin yarıya ineceğini sanmak. | Kütle de hacim de yarıya iner, oranları değişmez.
+H Özkütlesi büyük olanın kütlesinin de büyük olduğunu sanmak. | Kütle hacme de bağlıdır; karşılaştırma eşit hacimde yapılır.
+G Özkütle
++ Sabit sıcaklıkta bir maddenin miktarı artarsa özkütlesi değişmez | Sabit sıcaklıkta bir maddenin miktarı artarsa özkütlesi artar
++ Kütle-hacim grafiğinin eğimi özkütleyi verir | Kütle-hacim grafiğinin eğimi ağırlığı verir
++ Eşit hacimli iki cisimden kütlesi büyük olanın özkütlesi büyüktür | Eşit hacimli iki cisimden kütlesi büyük olanın özkütlesi küçüktür
++ Eşit kütleli iki cisimden hacmi büyük olanın özkütlesi küçüktür | Eşit kütleli iki cisimden hacmi büyük olanın özkütlesi büyüktür
++ Homojen karışımın özkütlesi, karışan sıvıların özkütleleri arasındadır | Homojen karışımın özkütlesi, karışan sıvıların özkütlelerinin toplamıdır
++ Saf bir katı ısınıp genleşirse özkütlesi azalır | Saf bir katı ısınıp genleşirse özkütlesi artar
+G Adezyon, kohezyon ve yüzey gerilimi
++ Kohezyon aynı tür tanecikler arasındaki çekimdir | Kohezyon farklı tür tanecikler arasındaki çekimdir
++ Su damlasının camda yayılması adezyonun büyük olmasındandır | Su damlasının camda yayılması kohezyonun büyük olmasındandır
++ Suya sabun katmak yüzey gerilimini azaltır | Suya sabun katmak yüzey gerilimini artırır
++ Sıcaklık artarsa suyun yüzey gerilimi azalır | Sıcaklık artarsa suyun yüzey gerilimi artar
++ Cam boru inceldikçe su daha çok yükselir | Cam boru inceldikçe su daha az yükselir
++ Küçük yağmur damlalarının küreye benzemesi yüzey gerilimiyle açıklanır | Küçük yağmur damlalarının küreye benzemesi kılcallıkla açıklanır
+G Dayanıklılık
++ Dayanıklılık, kesit alanının hacme oranıyla ilgilidir | Dayanıklılık, hacmin kesit alanına oranıyla doğru orantılıdır
++ Aynı maddeden iki küpten küçük olanın dayanıklılığı büyüktür | Aynı maddeden iki küpten küçük olanın dayanıklılığı küçüktür
++ Bir kürenin yarıçapı artarsa dayanıklılığı azalır | Bir kürenin yarıçapı artarsa dayanıklılığı artar
++ Dik silindirin kendi ağırlığına karşı dayanıklılığı yarıçapına bağlı değildir | Dik silindirin kendi ağırlığına karşı dayanıklılığı yarıçapıyla ters orantılıdır
++ Karıncanın ağırlığının katlarca fazlasını taşıması boyutunun küçük olmasıyla ilgilidir | Karıncanın ağırlığının katlarca fazlasını taşıması özkütlesinin büyük olmasıyla ilgilidir
+! Kâğıt havlunun ucu suya değince suyun havluda yukarı ilerlediği görülüyor.
+1 Su ile havlu arasındaki adezyon etkilidir.
+2 Olay kılcallıkla açıklanır.
+3 Suyun kohezyonu adezyondan büyüktür.
+~ yorumlarından hangileri doğrudur?
+= 12
+> Suyun yayılıp yükselmesi için adezyonun kohezyondan büyük olması gerekir. Kılcallık budur.
+! Aynı sıcaklıkta K, L ve M maddelerinin kütle-hacim doğruları çiziliyor. K’nin doğrusu kütle eksenine en yakın, M’ninki hacim eksenine en yakındır.
+1 Özkütlesi en büyük olan K’dir.
+2 Eşit kütlede hacmi en büyük olan M’dir.
+3 L’nin özkütlesi K’ninkinden büyüktür.
+~ yargılarından hangileri doğrudur?
+= 12
+> Eğim özkütledir: K > L > M. Eşit kütlede özkütlesi küçük olanın hacmi büyüktür.
+? Su böceğinin su yüzeyinde batmadan yürüyebilmesi en çok hangisiyle açıklanır?
+= Suyun yüzey gerilimiyle
+- Böceğin özkütlesinin sıfır olmasıyla
+- Suyun kılcallığıyla
+- Böceğin bacaklarının suyu ısıtmasıyla
+- Havanın kaldırma kuvvetiyle
+> Yüzeydeki su tanecikleri birbirini çekip gergin bir tabaka oluşturur; hafif böcek bu tabakayı yırtmaz.
+# fhareket | Hareket | 🏃 | Konum, yer değiştirme, hız, sürat ve grafikler.
+P Hareket, seçilen referans noktasına göre konumun zamanla değişmesidir. Referans değişirse hareket farklı görünebilir: yolcuya göre duran koltuk, yoldaki kişiye göre hareketlidir.
+P Yer değiştirme, ilk konumdan son konuma çizilen vektördür. Alınan yol ise gidilen bütün uzunluktur ve skalerdir. Başladığı yere dönen hareketlinin yer değiştirmesi sıfırdır, aldığı yol sıfır değildir.
+P Sürat, alınan yolun zamana bölümüdür. Hız, yer değiştirmenin zamana bölümüdür ve yönlüdür. Yön değiştirmeden düz bir yolda gidenin hızının büyüklüğü süratine eşittir. 1 m/s, 3,6 km/h’ye eşittir.
+P Düzgün doğrusal harekette hız sabittir. Konum-zaman grafiği eğik bir doğrudur ve eğimi hızı verir. Hız-zaman grafiği zaman eksenine paraleldir ve altındaki alan yer değiştirmeyi verir.
+P Hızın birim zamandaki değişimine ivme denir. Hız-zaman grafiğinin eğimi ivmedir. Hız ile ivme aynı yönlüyse cisim hızlanır, zıt yönlüyse yavaşlar. Yön değişmesi de hızı değiştirdiği için ivme gerektirir.
+O Bir koşucu 400 m’lik pistte bir turu 80 saniyede bitiriyor. Ortalama sürati ve ortalama hızı nedir? | Sürat 400 : 80 = 5 m/s | Başladığı yere döndüğü için yer değiştirme sıfırdır. | Sürat 5 m/s, hız sıfır
+O 72 km/h kaç m/s’dir? | 72 : 3,6 = 20 | 20 m/s
+H Alınan yol ile yer değiştirmeyi her zaman eşit sanmak. | Yalnız yön değiştirmeden düz yolda gidilirse eşit büyüklükte olurlar.
+H Konum-zaman grafiğindeki yatay çizgiyi sabit hızlı hareket sanmak. | Konum değişmiyorsa cisim duruyordur.
+G Hareketle ilgili kavramlar
++ Yer değiştirme vektörel bir niceliktir | Yer değiştirme skaler bir niceliktir
++ Başladığı yere dönen hareketlinin yer değiştirmesi sıfırdır | Başladığı yere dönen hareketlinin aldığı yol sıfırdır
++ Alınan yol, yer değiştirmenin büyüklüğünden küçük olamaz | Alınan yol, yer değiştirmenin büyüklüğünden küçük olabilir
++ Bir cismin hareketli olup olmadığı seçilen referans noktasına bağlıdır | Bir cismin hareketli olup olmadığı seçilen referans noktasına bağlı değildir
++ Hız, birim zamandaki yer değiştirmedir | Hız, birim zamanda alınan yoldur
++ Sabit süratle viraj alan aracın hızı değişir | Sabit süratle viraj alan aracın hızı sabittir
+G Hareket grafikleri
++ Konum-zaman grafiğinin eğimi hızı verir | Konum-zaman grafiğinin eğimi ivmeyi verir
++ Hız-zaman grafiğinin eğimi ivmeyi verir | Hız-zaman grafiğinin eğimi yer değiştirmeyi verir
++ Hız-zaman grafiğinin altındaki alan yer değiştirmeyi verir | Hız-zaman grafiğinin altındaki alan ivmeyi verir
++ Konum-zaman grafiği zaman eksenine paralelse cisim durmaktadır | Konum-zaman grafiği zaman eksenine paralelse cisim hızlanmaktadır
++ Hız-zaman grafiği zaman eksenine paralelse ivme sıfırdır | Hız-zaman grafiği zaman eksenine paralelse ivme düzgün artar
++ Konum-zaman grafiği eğik bir doğruysa hız sabittir | Konum-zaman grafiği eğik bir doğruysa hız düzgün artar
+G Düz bir yolda ilerleyen aracın hızlanması ve yavaşlaması
++ Hız ile ivme aynı yönlüyse araç hızlanır | Hız ile ivme aynı yönlüyse araç yavaşlar
++ Hız ile ivme zıt yönlüyse araç yavaşlar | Hız ile ivme zıt yönlüyse araç sabit hızla gider
++ Düzgün hızlanan aracın hızı eşit sürelerde eşit miktarda artar | Düzgün hızlanan aracın konumu eşit sürelerde eşit miktarda değişir
++ Sabit hızla giden araca etki eden net kuvvet sıfırdır | Sabit hızla giden araca hareket yönünde net kuvvet etki eder
++ Duran aracın hızlanması için ivmesi sıfırdan farklı olmalıdır | Duran aracın hızlanması için ivmesi sıfır olmalıdır
+! Düz bir yolda giden bir aracın konum-zaman grafiğinde doğrunun eğimi önce pozitif ve sabit, sonra sıfır, en sonunda negatif ve sabittir.
+1 Araç bir süre durmuştur.
+2 Araç son bölümde geri dönmüştür.
+3 Araç ilk bölümde hızlanmıştır.
+~ yargılarından hangileri doğrudur?
+= 12
+> Sıfır eğim durmayı, negatif eğim geri gitmeyi gösterir. Sabit eğimde hız değişmez.
+! Aynı noktadan aynı anda yola çıkan iki bisikletli, farklı yollardan giderek aynı anda aynı parka varıyor. Yollardan biri daha uzundur.
+1 Yer değiştirmeleri eşittir.
+2 Ortalama hızları eşittir.
+3 Ortalama süratleri eşittir.
+~ yargılarından hangileri doğrudur?
+= 12
+> Başlangıç, varış ve süre aynıdır: yer değiştirme ve ortalama hız eşittir. Uzun yoldan gidenin sürati büyüktür.
+? Otobüste oturan Ela yanındaki Can’ı hareketsiz, kaldırımdaki Ada ise Can’ı hareketli görüyor. Bu durum neyi gösterir?
+= Hareketin gözlemciye göre değiştiğini
+- Ela’nın yanlış gözlem yaptığını
+- Otobüsün hızlandığını
+- Can’ın koltuğunda yürüdüğünü
+- Otobüsün durduğunu
+> Ela’ya göre Can’ın konumu değişmez, Ada’ya göre değişir. Hareket referansa bağlıdır.
+# kuvvet | Kuvvet ve Newton’ın hareket yasaları | 💪 | Net kuvvet, eylemsizlik, ivme, etki-tepki ve sürtünme.
+P Cisimlerin hareketini ya da biçimini değiştirebilen etkiye kuvvet denir. Birimi newtondur ve vektöreldir. Aynı yönlü kuvvetler toplanır, zıt yönlülerin farkı alınır; net kuvvet büyük olanın yönündedir.
+P Eylemsizlik yasası: net kuvvet sıfırsa duran cisim durmayı, hareketli cisim sabit hızla gitmeyi sürdürür. Fren yapan otobüste yolcuların öne savrulması bundandır. Kütle büyüdükçe eylemsizlik artar.
+P İvme yasası: net kuvvet cisme kendi yönünde ivme kazandırır. Net kuvvet, kütle ile ivmenin çarpımıdır. Aynı kuvvet büyük kütleye küçük ivme kazandırır.
+P Etki-tepki yasası: bir cisim ötekine kuvvet uygularsa ondan eşit büyüklükte ve zıt yönlü kuvvet görür. Bu iki kuvvet farklı cisimlere etki ettiği için birbirini dengelemez.
+P Sürtünme kuvveti kaymaya karşı koyar. Duran cisimde statik sürtünme, uygulanan kuvvete eşit büyüklüktedir ve bir üst sınırı vardır. Kayan cisimde kinetik sürtünme; yüzeyin cinsine ve yüzeye dik tepki kuvvetine bağlıdır, temas alanına bağlı değildir.
+O 5 kg’lık cisme net 20 N kuvvet etki ederse ivmesi ne olur? | Net kuvvet = kütle · ivme | 20 : 5 = 4 | 4 m/s²
+O Yatayda 8 N ile itilen cisim hareket etmiyor. Sürtünme kuvveti kaç N’dur? | Cisim duruyor, net kuvvet sıfırdır. | Sürtünme itme kuvvetini dengeler. | 8 N
+H Sabit hızla giden cisme hareket yönünde net kuvvet etki ettiğini sanmak. | Hız sabitse net kuvvet sıfırdır.
+H Etki ve tepkinin birbirini yok ettiğini sanmak. | Farklı cisimlere etki ettikleri için birbirini dengelemezler.
+G Newton’ın hareket yasaları
++ Net kuvvet sıfırsa cisim sabit hızla gidebilir | Net kuvvet sıfırsa cisim mutlaka durur
++ İvme, net kuvvetle aynı yöndedir | İvme, net kuvvete zıt yöndedir
++ Aynı net kuvvet, kütlesi büyük olana daha küçük ivme kazandırır | Aynı net kuvvet, kütlesi büyük olana daha büyük ivme kazandırır
++ Etki ve tepki kuvvetlerinin büyüklükleri eşittir | Etki kuvveti tepki kuvvetinden büyüktür
++ Etki ve tepki kuvvetleri farklı cisimlere etki eder | Etki ve tepki kuvvetleri aynı cisme etki eder
++ Kütle arttıkça eylemsizlik artar | Kütle arttıkça eylemsizlik azalır
++ Otobüs aniden durunca yolcuların öne savrulması eylemsizlikle açıklanır | Otobüs aniden durunca yolcuların öne savrulması etki-tepki yasasıyla açıklanır
+G Sürtünme kuvveti
++ Kinetik sürtünme kuvveti temas alanının büyüklüğüne bağlı değildir | Kinetik sürtünme kuvveti temas alanı büyüdükçe artar
++ Yüzeye dik tepki kuvveti artarsa kinetik sürtünme kuvveti artar | Yüzeye dik tepki kuvveti artarsa kinetik sürtünme kuvveti azalır
++ Sürtünme kuvveti yüzeylerin cinsine bağlıdır | Sürtünme kuvveti yüzeylerin cinsine bağlı değildir
++ İtildiği hâlde duran cisimde sürtünme, itme kuvvetine eşit büyüklüktedir | İtildiği hâlde duran cisimde sürtünme, itme kuvvetinden büyüktür
++ Yürürken ayağımızı ileri iten, yerin uyguladığı statik sürtünmedir | Yürürken ayağımızı ileri iten, havanın uyguladığı dirençtir
++ Yağlama, yüzeyler arasındaki sürtünmeyi azaltır | Yağlama, yüzeyler arasındaki sürtünmeyi artırır
++ Kayan cisme etki eden kinetik sürtünme, kaymaya zıt yöndedir | Kayan cisme etki eden kinetik sürtünme, kaymayla aynı yöndedir
+! Yatay yolda sabit hızla giden bir kamyon ile ilgili,
+1 Net kuvvet sıfırdır.
+2 Motorun sağladığı ilerletici kuvvet, sürtünme ve hava direncinin toplamına eşit büyüklüktedir.
+3 İvmesi hareket yönündedir.
+~ ifadelerinden hangileri doğrudur?
+= 12
+> Hız sabitse ivme ve net kuvvet sıfırdır; ileri ve geri kuvvetler dengelenir.
+? Bir yüzücü havuz duvarını ayaklarıyla geriye iterek ileri fırlıyor. Yüzücüyü ileri hareket ettiren kuvveti uygulayan hangisidir?
+= Havuz duvarı
+- Yüzücünün bacak kasları
+- Yüzücünün ağırlığı
+- Suyun sürtünmesi
+- Yerin çekimi
+> Yüzücü duvarı iter, duvar da yüzücüyü eşit büyüklükte ve zıt yönde iter.
+? Masa örtüsünün hızla çekilmesiyle tabakların yerinde kalması en çok hangi kavramla açıklanır?
+= Eylemsizlik
+- Kaldırma kuvveti
+- Etki-tepki
+- Genleşme
+- Adezyon
+> Tabaklar durma durumunu korumak ister; örtü kısa sürede çekildiği için hızları çok az değişir.
+! Yatay düzlemde duran bir kutu, artan yatay bir kuvvetle itiliyor. Kutu bir süre kıpırdamıyor, sonra kaymaya başlıyor.
+1 Kutu dururken sürtünme kuvveti sabit kalmıştır.
+2 Kutu dururken net kuvvet sıfırdır.
+3 Kutunun harekete geçtiği ana kadar statik sürtünme artmıştır.
+~ yargılarından hangileri doğrudur?
+= 23
+> Duran kutuda sürtünme itme kuvvetine eşittir, kuvvet arttıkça o da artar.
+# fenerji | İş, güç ve enerji | 🔋 | İş, güç, enerji türleri, korunum, verim ve enerji kaynakları.
+P Kuvvet cisme kendi doğrultusunda yol aldırırsa iş yapılır. İş, kuvvet ile yolun çarpımıdır ve birimi jouledür. Kuvvet harekete dikse o kuvvet iş yapmaz: çantayı yatayda taşıyan kişinin yukarı yönlü kuvveti fiziksel iş yapmaz.
+P Birim zamanda yapılan işe güç denir. Birimi watttır. Aynı işi daha kısa sürede yapanın gücü büyüktür. Elektrik faturasındaki kilowatt saat güç birimi değil, enerji birimidir.
+P Kinetik enerji kütleyle ve süratin karesiyle orantılıdır. Yer çekimi potansiyel enerjisi kütle, çekim ivmesi ve yüksekliğin çarpımıdır. Gerilmiş ya da sıkışmış yayda esneklik potansiyel enerjisi depolanır.
+P Sürtünme yoksa kinetik ve potansiyel enerjinin toplamı değişmez. Sürtünme varsa mekanik enerjinin bir bölümü ısıya dönüşür; toplam enerji yine korunur. Yararlı enerjinin harcanan enerjiye oranına verim denir ve birden büyük olamaz.
+P Kömür, petrol, doğal gaz ve nükleer yakıtlar yenilenemez kaynaklardır. Güneş, rüzgâr, su, jeotermal, dalga ve biyokütle yenilenebilir kaynaklardır.
+O 20 N kuvvet cisme kendi yönünde 3 m yol aldırırsa yapılan iş nedir? | İş = kuvvet · yol | 20 · 3 = 60 | 60 J
+O 200 J harcayıp 150 J yararlı iş yapan makinenin verimi nedir? | 150 : 200 = 0,75 | %75
+H Ağır bir çantayı hareketsiz tutarken fiziksel iş yapıldığını sanmak. | Yol alınmadığı için fiziksel anlamda iş yapılmaz.
+H Gücü büyük olan makinenin her zaman daha çok iş yaptığını sanmak. | Yapılan iş süreye de bağlıdır.
+G İş, güç ve enerji
++ Hareket doğrultusuna dik kuvvet iş yapmaz | Hareket doğrultusuna dik kuvvet en büyük işi yapar
++ Güç, birim zamanda yapılan iştir | Güç, birim yolda yapılan iştir
++ Kilowatt saat bir enerji birimidir | Kilowatt saat bir güç birimidir
++ Sürat 2 katına çıkarsa kinetik enerji 4 katına çıkar | Sürat 2 katına çıkarsa kinetik enerji 2 katına çıkar
++ Aynı işi daha kısa sürede yapanın gücü daha büyüktür | Aynı işi daha kısa sürede yapanın gücü daha küçüktür
++ Sürtünmesiz ortamda serbest düşen cismin mekanik enerjisi değişmez | Sürtünmesiz ortamda serbest düşen cismin mekanik enerjisi artar
++ Yer seviyesine göre yükseklik artarsa çekim potansiyel enerjisi artar | Yer seviyesine göre yükseklik artarsa çekim potansiyel enerjisi azalır
+G Enerji kaynakları ve verim
++ Rüzgâr enerjisi yenilenebilir bir kaynaktır | Rüzgâr enerjisi yenilenemez bir kaynaktır
++ Doğal gaz yenilenemez bir kaynaktır | Doğal gaz yenilenebilir bir kaynaktır
++ Jeotermal enerji yenilenebilir bir kaynaktır | Jeotermal enerji yenilenemez bir kaynaktır
++ Bir makinenin verimi yüzde yüzden büyük olamaz | Bir makinenin verimi yüzde yüzden büyük olabilir
++ Aynı aydınlığı daha az enerjiyle sağlayan lambanın verimi büyüktür | Aynı aydınlığı daha az enerjiyle sağlayan lambanın verimi küçüktür
++ Sürtünme, mekanik enerjinin bir bölümünü ısıya dönüştürür | Sürtünme, mekanik enerjinin bir bölümünü yok eder
++ Nükleer santraller uranyum gibi yenilenemez yakıtlarla çalışır | Nükleer santraller uranyum gibi yenilenebilir yakıtlarla çalışır
+! Bir sporcu yerden aldığı halteri başının üstüne kaldırıyor, üç saniye tutuyor ve indirmeden bekliyor.
+1 Halteri kaldırırken sporcunun uyguladığı kuvvet iş yapmıştır.
+2 Halter havada hareketsiz tutulurken fiziksel anlamda iş yapılmamıştır.
+3 Halterin potansiyel enerjisi bekleme süresince artmıştır.
+~ yargılarından hangileri doğrudur?
+= 12
+> Kuvvet yolu varken iş yapılır. Beklerken yükseklik değişmez, potansiyel enerji sabittir.
+? Yaylı oyuncak araba kurulup bırakılıyor ve hızlanıyor. Bu sırada temel enerji dönüşümü hangisidir?
+= Esneklik potansiyel enerjisi kinetik enerjiye
+- Kinetik enerji esneklik potansiyel enerjisine
+- Isı enerjisi çekim potansiyel enerjisine
+- Kimyasal enerji ışık enerjisine
+- Çekim potansiyel enerjisi elektrik enerjisine
+> Kurulan yayda depolanan enerji arabanın hareket enerjisine dönüşür.
+# basinc | Basınç | 🎈 | Katı, sıvı ve gaz basıncı; açık hava basıncı; akışkanlarda basınç.
+P Birim yüzeye dik etki eden kuvvete basınç denir. Basınç, dik kuvvetin yüzey alanına bölümüdür ve birimi pascaldır. Alan küçülürse basınç artar; bıçağın bilenmesi bundandır. Kar ayakkabısı alanı büyütüp basıncı azaltır.
+P Durgun sıvının bir noktadaki basıncı; derinlik, sıvının özkütlesi ve çekim ivmesiyle doğru orantılıdır. Kabın biçimine ve sıvının toplam miktarına bağlı değildir. Aynı sıvıda aynı derinlikteki noktaların basıncı eşittir.
+P Kapalı kaptaki durgun sıvıya uygulanan basınç her noktaya aynen iletilir. Su cenderesi ve hidrolik fren bu ilkeyle çalışır: küçük pistona uygulanan kuvvet, büyük pistonda alan oranı kadar büyür.
+P Atmosferdeki gazların uyguladığı basınca açık hava basıncı denir. Yükseldikçe azalır. Deniz düzeyinde 0 °C’de yaklaşık 76 cm yüksekliğindeki cıva sütununun basıncına eşittir. Barometreyle ölçülür. Kapalı kaplardaki gazın basıncı manometreyle ölçülür.
+P Akışkanın kesiti daraldıkça hızı artar, hızın arttığı yerde basınç azalır. Uçağın kanadı, hızlı trenin yanında durmanın tehlikeli olması ve fırtınada çatıların uçması buna bağlanır.
+O 40 N ağırlığındaki küpün taban alanı 0,1 m² ise zemine basıncı nedir? | Basınç = kuvvet : alan | 40 : 0,1 = 400 | 400 Pa
+O Aynı sıvıda derinlik 2 katına çıkarsa sıvı basıncı nasıl değişir? | Basınç derinlikle doğru orantılıdır. | 2 katına çıkar
+H Geniş kaptaki suyun tabana daha büyük basınç yaptığını sanmak. | Aynı derinlikte aynı sıvının basıncı kabın genişliğine bağlı değildir.
+H Hızlı akan akışkanın basıncının büyük olduğunu sanmak. | Yatay boruda hız arttıkça basınç azalır.
+G Katı ve sıvı basıncı
++ Bıçağı bilemek temas alanını küçülterek basıncı artırır | Bıçağı bilemek temas alanını büyüterek basıncı artırır
++ Durgun sıvı basıncı derinlikle artar | Durgun sıvı basıncı derinlikle azalır
++ Sıvı basıncı kabın biçimine bağlı değildir | Sıvı basıncı kap daraldıkça artar
++ Aynı derinlikte özkütlesi büyük olan sıvının basıncı büyüktür | Aynı derinlikte özkütlesi büyük olan sıvının basıncı küçüktür
++ Su cenderesinde basınç iki pistona eşit iletilir | Su cenderesinde basınç büyük pistona daha çok iletilir
++ Aynı küp tek bir kum havuzunda yan yüzüne çevrilirse basıncı değişmez | Aynı küp tek bir kum havuzunda yan yüzüne çevrilirse basıncı artar
++ Baraj duvarlarının alta doğru kalınlaşması derinlikle artan basınçla açıklanır | Baraj duvarlarının alta doğru kalınlaşması derinlikle artan sıcaklıkla açıklanır
+G Açık hava basıncı ve akışkanlar
++ Deniz düzeyinden yükseldikçe açık hava basıncı azalır | Deniz düzeyinden yükseldikçe açık hava basıncı artar
++ Açık hava basıncı barometreyle ölçülür | Açık hava basıncı dinamometreyle ölçülür
++ Yatay boruda kesit daralırsa akışkanın hızı artar | Yatay boruda kesit daralırsa akışkanın hızı azalır
++ Yatay boruda akışkanın hızının arttığı yerde basıncı azalır | Yatay boruda akışkanın hızının arttığı yerde basıncı artar
++ Pipetle içmede sıvıyı yukarı iten açık hava basıncıdır | Pipetle içmede sıvıyı yukarı iten sıvının yüzey gerilimidir
++ Vantuzun cama tutunması açık hava basıncıyla açıklanır | Vantuzun cama tutunması kaldırma kuvvetiyle açıklanır
++ Barometrede cıva yerine su kullanılırsa sütun daha yüksek olur | Barometrede cıva yerine su kullanılırsa sütun daha alçak olur
+! Ağzı kapalı, içi hava dolu bir plastik şişe dağın tepesinde sıkıca kapatılıp deniz kıyısına indiriliyor. Şişenin büzüştüğü görülüyor. Sıcaklık değişimi önemsizdir.
+1 Açık hava basıncı kıyıda tepeye göre büyüktür.
+2 Kıyıya inince şişedeki havanın hacmi küçülmüştür.
+3 Şişedeki hava taneciklerinin sayısı azalmıştır.
+~ yargılarından hangileri doğrudur?
+= 12
+> Dış basınç artınca şişe sıkışır. Kapak kapalı olduğu için tanecik sayısı değişmez.
+? İki kâğıt yaprak düşey tutulup aralarına hava üfleniyor ve yapraklar birbirine yaklaşıyor. Bunun nedeni hangisidir?
+= Yaprakların arasında hız artınca basıncın azalması
+- Yaprakların arasında basıncın artması
+- Üflenen havanın yaprakları soğutması
+- Yaprakların elektrikle yüklenmesi
+- Yaprakların kütlesinin azalması
+> Hızlı akan havanın basıncı düşer; dıştaki daha büyük basınç yaprakları içe iter.
+! Karda yürürken geniş tabanlı ayakkabı giyen bir kişi, normal ayakkabıya göre daha az batıyor.
+1 Temas alanı artmıştır.
+2 Kişinin ağırlığı azalmıştır.
+3 Kara yapılan basınç azalmıştır.
+~ yargılarından hangileri doğrudur?
+= 13
+> Ağırlık değişmez, alan büyüdüğü için basınç azalır.
+# kaldirma | Kaldırma kuvveti | 🚢 | Batma, askıda kalma, yüzme ve Arşimet ilkesi.
+P Sıvı ya da gaz, içindeki cisme yukarı yönlü kaldırma kuvveti uygular. Bu kuvvetin büyüklüğü, cismin yerini değiştirdiği akışkanın ağırlığına eşittir: batan hacim, sıvının özkütlesi ve çekim ivmesinin çarpımıdır.
+P Cismin özkütlesi sıvınınkinden küçükse cisim yüzer, eşitse askıda kalır, büyükse batar. Yüzen ve askıda kalan cisimlerde kaldırma kuvveti ağırlığa eşittir. Dibe batan cisimde kaldırma kuvveti ağırlıktan küçüktür.
+P Yüzen cismin batan hacminin tüm hacmine oranı, özkütlesinin sıvının özkütlesine oranına eşittir. Sıvının özkütlesi artarsa yüzen cismin batan hacmi azalır, ama kaldırma kuvveti değişmez; çünkü hâlâ ağırlığa eşittir.
+P Tamamen batmış cisme etki eden kaldırma kuvveti derinliğe bağlı değildir. Ağırlığı havada ölçülen cisim sıvıda daha hafif görünür; azalma kaldırma kuvveti kadardır.
+P Taşma düzeyine kadar dolu kaba bırakılan cisim, batan hacmi kadar sıvı taşırır. Yüzen ya da askıda kalan cisimde taşan sıvının ağırlığı cismin ağırlığına eşit olduğundan kap ağırlaşmaz. Hava da kaldırma kuvveti uygular; helyum dolu balon bu yüzden yükselir.
+O Hacmi 100 cm³, özkütlesi 0,6 g/cm³ olan cisim suda (1 g/cm³) yüzerken kaç cm³’ü batar? | Batan oran 0,6 : 1 = 0,6 | 100 · 0,6 = 60 | 60 cm³
+O Havada 50 N, suda 30 N ölçülen cisme etki eden kaldırma kuvveti nedir? | 50 − 30 = 20 | 20 N
+H Derine batan cisme daha büyük kaldırma kuvveti etki ettiğini sanmak. | Cisim tamamen battıktan sonra kaldırma kuvveti derinlikle değişmez.
+H Suya tuz katılınca yüzen cisme etki eden kaldırma kuvvetinin artacağını sanmak. | Cisim yüzdüğü sürece kaldırma kuvveti ağırlığına eşittir; yalnız batan hacim azalır.
+G Sıvıların kaldırma kuvveti
++ Yüzen cisme etki eden kaldırma kuvveti cismin ağırlığına eşittir | Yüzen cisme etki eden kaldırma kuvveti cismin ağırlığından büyüktür
++ Dibe batan cisme etki eden kaldırma kuvveti ağırlığından küçüktür | Dibe batan cisme etki eden kaldırma kuvveti sıfırdır
++ Askıda kalan cismin özkütlesi sıvınınkine eşittir | Askıda kalan cismin özkütlesi sıvınınkinden büyüktür
++ Tamamen batmış cisme etki eden kaldırma kuvveti derinliğe bağlı değildir | Tamamen batmış cisme etki eden kaldırma kuvveti derinlikle artar
++ Kaldırma kuvveti, yeri değiştirilen sıvının ağırlığına eşittir | Kaldırma kuvveti, kaptaki tüm sıvının ağırlığına eşittir
++ Aynı sıvıya tamamen batan cisimlerden hacmi büyük olana daha büyük kaldırma kuvveti etki eder | Aynı sıvıya tamamen batan cisimlerden kütlesi büyük olana her zaman daha büyük kaldırma kuvveti etki eder
+G Suda yüzen bir tahta blok
++ Suya tuz eklenip çözülürse bloğun batan hacmi azalır | Suya tuz eklenip çözülürse bloğun batan hacmi artar
++ Suya tuz eklenip çözülürse bloğa etki eden kaldırma kuvveti değişmez | Suya tuz eklenip çözülürse bloğa etki eden kaldırma kuvveti artar
++ Bloğun özkütlesi suyunkinden küçüktür | Bloğun özkütlesi suyunkinden büyüktür
++ Bloğun üstüne konan küçük yük batan hacmi artırır | Bloğun üstüne konan küçük yük batan hacmi azaltır
++ Blok ikiye bölünüp suya bırakılırsa parçalar da yüzer | Blok ikiye bölünüp suya bırakılırsa parçalar dibe batar
++ Bloğa etki eden net kuvvet sıfırdır | Bloğa yukarı yönde net bir kuvvet etki eder
+G Gemiler, denizaltılar ve balonlar
++ Çelik gemi, ortalama özkütlesi sudan küçük olduğu için yüzer | Çelik gemi, çeliğin özkütlesi sudan küçük olduğu için yüzer
++ Denizaltı dalmak için tanklarına su alır | Denizaltı dalmak için tanklarındaki suyu boşaltır
++ Helyum balonu, ortalama özkütlesi havanınkinden küçük olduğu için yükselir | Helyum balonu, helyumun kütlesi olmadığı için yükselir
++ Irmaktan denize geçen geminin batan hacmi azalır | Irmaktan denize geçen geminin batan hacmi artar
++ Sıcak hava balonunda ısınan havanın özkütlesi azalır | Sıcak hava balonunda ısınan havanın özkütlesi artar
+! Taze yumurta çeşme suyunda batıyor, suya yeterince tuz atılıp karıştırılınca yüzmeye başlıyor.
+1 Suyun özkütlesi artmıştır.
+2 Yumurtaya etki eden kaldırma kuvveti artmıştır.
+3 Yumurtanın özkütlesi azalmıştır.
+~ yargılarından hangileri doğrudur?
+= 12
+> Batarken kaldırma kuvveti ağırlıktan küçüktü, yüzerken ağırlığa eşittir; yani artmıştır. Yumurtanın özkütlesi değişmez.
+! Eşit hacimli K, L ve M cisimleri aynı suya bırakılıyor. K yüzüyor, L askıda kalıyor, M dibe batıyor.
+1 L ve M’ye etki eden kaldırma kuvvetleri eşittir.
+2 K’ye etki eden kaldırma kuvveti L’ninkinden küçüktür.
+3 K’nin kütlesi L’ninkinden büyüktür.
+~ yargılarından hangileri doğrudur?
+= 12
+> L ve M’nin batan hacimleri eşittir, K’ninki küçüktür. Eşit hacimde özkütlesi küçük olan K’nin kütlesi de küçüktür.
+? Bir buz parçası bardaktaki suda yüzüyor ve tamamen eriyor. Sıcaklık değişimi önemsizse bardaktaki su düzeyi için hangisi doğrudur?
+= Değişmez
+- Buzun tüm hacmi kadar yükselir
+- Buzun su üstündeki hacmi kadar yükselir
+- Buzun batan hacmi kadar alçalır
+- Önce yükselir, sonra ilk düzeyin altına iner
+> Buz kendi ağırlığı kadar suyun yerini tutar. Eriyince oluşan su tam o boşluğu doldurur.
