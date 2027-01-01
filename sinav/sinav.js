@@ -70,7 +70,7 @@
       .replace(/(\d) (?=\d{3}(?!\d))/g, "$1").replace(/(\d)°/g, "$1 derece")
       .replace(/(^|[\s(])−(?=[\dxa-z(])/g, "$1 eksi ").replace(/−/g, " eksi ").replace(/ [·×] /g, " çarpı ").replace(/ ÷ /g, " bölü ").replace(/\+/g, " artı ")
       .replace(/≤/g, " küçük eşittir ").replace(/≥/g, " büyük eşittir ").replace(/</g, " küçüktür ").replace(/>/g, " büyüktür ").replace(/=/g, " eşittir ")
-      .replace(/⇒/g, " ise ").replace(/′/g, " değil ").replace(/(\d)([a-z])\b/g, "$1 $2").replace(/\s+/g, " ").trim();
+      .replace(/⇒/g, " ise ").replace(/∣/g, " koşul ").replace(/≈/g, " yaklaşık ").replace(/≠/g, " eşit değildir ").replace(/ [←→] /g, ", ").replace(/′/g, " değil ").replace(/(\d)([a-z])\b/g, "$1 $2").replace(/\s+/g, " ").trim();
   }
   var ses = { no: 0, durum: "dur", sira: 0, liste: [], kutu: null };
   function trSes() { return (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(function (v) { return /^tr/i.test(v.lang); })[0]; }
