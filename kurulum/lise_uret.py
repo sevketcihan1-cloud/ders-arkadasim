@@ -54,11 +54,11 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
             dg = [deger(x) for x in sec]
             for i in range(5):
                 for j in range(i):
-                    if dg[i] is not None and dg[j] is not None and abs(dg[i] - dg[j]) < 1e-9 * max(1, abs(dg[i])) and "bilimsel" not in a[0] + a[6]: hata(yer, "eşit değerli şık", sec[i], sec[j], a[0][:50])
+                    if dg[i] is not None and dg[j] is not None and abs(dg[i] - dg[j]) <= 1e-9 * max(abs(dg[i]), abs(dg[j])) and "bilimsel" not in a[0] + a[6]: hata(yer, "eşit değerli şık", sec[i], sec[j], a[0][:50])
             if h is not None:
                 v = float(eval(h)); hesap += 1
                 if dg[0] is None: hata(yer, "hesap var, şık sayı değil", sec[0])
-                elif abs(v - dg[0]) > 1e-6 * max(1, abs(v)): hata(yer, "HESAP TUTMUYOR", v, sec[0], a[0][:60])
+                elif abs(v - dg[0]) > 1e-6 * abs(v) + 1e-12: hata(yer, "HESAP TUTMUYOR", v, sec[0], a[0][:60])
             an = re.sub(r"\W+", " ", a[0].lower()) + ("" if len(a[0]) > 45 else "|" + "|".join(sorted(sec)))
             if an in gorulen: hata(yer, "yinelenen soru:", gorulen[an], a[0][:60])
             gorulen[an] = yer
