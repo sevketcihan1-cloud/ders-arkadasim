@@ -1,0 +1,253 @@
+U 1. Tema: Geometrik Şekiller
+# 01 | Dik üçgende trigonometrik oranlar | 📐 | Sinüs, kosinüs, tanjant, kotanjant ve özel açılar. | dik-ucgen
+P Bir dik üçgende dar açının karşısındaki kenara karşı dik kenar, açıyı oluşturan dik kenara komşu dik kenar, 90 derecenin karşısındakine hipotenüs denir.
+P sin = karşı / hipotenüs, cos = komşu / hipotenüs, tan = karşı / komşu, cot = komşu / karşı. Bu oranlar üçgenin büyüklüğüne değil yalnız açıya bağlıdır; benzer üçgenlerde aynı kalır.
+P Özel açılar: sin 30° = {1/2}, cos 30° = {√3/2}, tan 30° = {√3/3}; sin 45° = cos 45° = {√2/2}, tan 45° = 1; sin 60° = {√3/2}, cos 60° = {1/2}, tan 60° = √3.
+P Toplamı 90° olan açılardan birinin sinüsü ötekinin kosinüsüne eşittir: sin 20° = cos 70°. Aynı biçimde tan 20° = cot 70° olur.
+P Dar açı büyüdükçe sinüs ve tanjant artar, kosinüs ve kotanjant azalır. Dar açıda sinüs ve kosinüs 0 ile 1 arasındadır; tanjant her pozitif değeri alabilir.
+P Yalnız bir oran biliniyorsa üçgen çizilir, eksik kenar Pisagor bağıntısıyla bulunur ve öteki oranlar yazılır.
+O Dik kenarları 5 ve 12 olan üçgende, 5’in karşısındaki açının sinüsü ve kosinüsü kaçtır? | Hipotenüs: √(25 + 144) = 13 | sin = {5/13} | cos = {12/13}
+O Yerden 30° açıyla bakan biri 10 m uzunluğundaki ipin ucundaki uçurtmayı görüyor. Uçurtmanın göz hizasından yüksekliği kaç metredir? | sin 30° = yükseklik / 10 | {1/2} · 10 | 5
+H sin 60° = 2 · sin 30° sanmak. | sin 60° = {√3/2}, 2 · sin 30° = 1’dir; oran açıyla doğru orantılı değildir.
+H Karşı ve komşu kenarı açıya bakmadan sabit sanmak. | Öteki dar açıya geçince karşı ile komşu yer değiştirir.
+S Dik kenarları 3 ve 4 olan üçgende 3’ün karşısındaki açının sinüsü kaçtır? | {3/5} | {4/5} | {3/4} | {4/3} | {5/3} | Hipotenüs 5’tir. | =3/5
+S Dik kenarları 8 ve 15 olan üçgende 8’in karşısındaki açının kosinüsü kaçtır? | {15/17} | {8/17} | {8/15} | {15/8} | {17/15} | Hipotenüs 17, komşu 15’tir. | =15/17
+S sin 30° + tan 45° işleminin sonucu kaçtır? | {3/2} | 1 | {1/2} | 2 | {√3/2} | {1/2} + 1. | =sin(pi/6)+tan(pi/4)
+S sin 25° hangisine eşittir? | cos 65° | cos 25° | sin 65° | tan 65° | cot 25° | 25 + 65 = 90.
+S x dar açı ve sin x = {5/13} ise tan x kaçtır? | {5/12} | {12/13} | {12/5} | {13/5} | {5/18} | Komşu kenar 12’dir. | =5/12
+S Hipotenüsü 20 cm olan dik üçgende 30°’nin karşısındaki kenar kaç cm’dir? | 10 | 10√3 | 20√3 | 5 | 15 | 20 · sin 30°. | =20*sin(pi/6)
+S 6 m uzunluğundaki merdiven yerle 60° açı yapıyor. Merdivenin ayağı duvardan kaç metre uzaktadır? | 3 | 3√3 | 6√3 | 2 | 4 | 6 · cos 60°. | =6*cos(pi/3)
+S tan x = {3/4} olan dar açı için sin x + cos x kaçtır? | {7/5} | {7/4} | 1 | {5/7} | {12/25} | Kenarlar 3, 4, 5: {3/5} + {4/5}. | =3/5+4/5
+S cos 60° · tan 45° + sin 30° kaçtır? | 1 | {1/2} | {3/2} | 2 | {3/4} | {1/2} + {1/2}. | =cos(pi/3)*tan(pi/4)+sin(pi/6)
+S Dar açı 30°’den 60°’ye çıkarsa hangisi azalır? | Kosinüs | Sinüs | Tanjant | Karşı kenarın hipotenüse oranı | Hiçbiri | Kosinüs açı büyüdükçe küçülür.
+S tan 50° · tan 40° kaçtır? | 1 | 0 | 2 | {1/2} | 90 | tan 40° = cot 50° olduğundan çarpım 1’dir. | =tan(radians(50))*tan(radians(40))
+S Bir ağacın gölgesi 12 m, güneş ışınları yerle 45° açı yapıyor. Ağacın boyu kaç metredir? | 12 | 6 | 24 | 12√2 | 6√2 | tan 45° = 1. | =12*tan(pi/4)
+S Dik üçgende dik kenarlardan biri 9, hipotenüs 15 ise 9’un karşısındaki açının tanjantı kaçtır? | {3/4} | {4/3} | {3/5} | {4/5} | {5/3} | Öteki kenar 12: {9/12}. | =9/12
+S sin² 60° kaçtır? | {3/4} | {1/4} | {√3/4} | {1/2} | 1 | ({√3/2})² = {3/4}. | =sin(pi/3)**2
+S Hipotenüsü 6√2 cm olan dik üçgende 45°’nin karşısındaki kenar kaç cm’dir? | 6 | 3 | 12 | 3√2 | 6√3 | 6√2 · sin 45°. | =6*sqrt(2)*sin(pi/4)
+S Bir rampa 13 m uzunluğunda ve 5 m yüksekliğe çıkıyor. Rampanın yerle yaptığı açının kosinüsü kaçtır? | {12/13} | {5/13} | {5/12} | {13/12} | {12/5} | Yatay uzaklık 12 m’dir. | =12/13
+S cos x = 0,6 olan dar açı için tan x kaçtır? | {4/3} | {3/4} | {3/5} | {4/5} | {5/3} | Kenarlar 3, 4, 5; tan = {4/3}. | =4/3
+S Aşağıdakilerden hangisi bir dar açının sinüsü olamaz? | {5/4} | {1/3} | {√2/2} | 0,99 | {3/5} | Sinüs 1’den büyük olamaz.
+S Bir kenarı 8 cm olan eşkenar üçgenin yüksekliği kaç cm’dir? | 4√3 | 8√3 | 4 | 4√2 | 2√3 | 8 · sin 60° = 4√3.
+S 100 m uzaktan bir kulenin tepesi 60° açıyla görülüyor. Göz yüksekliği sayılmazsa kule kaç metredir? | 100√3 | 50√3 | 50 | 200 | 100√2 | 100 · tan 60°.
+# 02 | Birim çember ve trigonometrik özdeşlikler | 🎯 | Yönlü açı, işaretler, sin² + cos² = 1. | dik-ucgen
+P Başlangıç kolundan bitiş koluna saat yönünün tersine dönen açı pozitif, saat yönünde dönen açı negatif yönlüdür.
+P Merkezi başlangıç noktası, yarıçapı 1 olan çembere birim çember denir. Açının bitiş kolunun çemberi kestiği noktanın apsisi kosinüs, ordinatı sinüstür: P(cos x, sin x).
+P Bu yüzden her açı için −1 ≤ sin x ≤ 1 ve −1 ≤ cos x ≤ 1’dir. Ayrıca cos 0° = 1, sin 90° = 1, cos 180° = −1, sin 270° = −1 olur.
+P İşaretler: I. bölgede hepsi pozitif, II. bölgede yalnız sinüs, III. bölgede yalnız tanjant ve kotanjant, IV. bölgede yalnız kosinüs pozitiftir.
+P Temel özdeşlik: sin² x + cos² x = 1. Ayrıca tan x = {sin x/cos x}, cot x = {cos x/sin x}, tan x · cot x = 1.
+P Özdeşlikten sin² x = 1 − cos² x = (1 − cos x)(1 + cos x) yazılabilir; sadeleştirmede çok kullanılır.
+O sin x = {3/5} ve x II. bölgede ise cos x kaçtır? | cos² x = 1 − {9/25} = {16/25} | II. bölgede kosinüs negatiftir. | −{4/5}
+O {1 − cos² x/sin x} ifadesini sadeleştirin (sin x ≠ 0). | 1 − cos² x = sin² x | sin² x : sin x | sin x
+H sin² x + cos² x = 1’den sin x + cos x = 1 sonucunu çıkarmak. | Karelerin toplamı 1’dir; kendilerinin toplamı genelde 1 değildir.
+H II. bölgedeki açının kosinüsünü pozitif almak. | Kosinüs apsistir; II. bölgede apsis negatiftir.
+S sin² 35° + cos² 35° kaçtır? | 1 | 0 | 2 | 35 | {1/2} | Temel özdeşlik. | =1
+S 150°’lik açı hangi bölgededir? | II | I | III | IV | Eksen üzerinde | 90° ile 180° arasıdır.
+S cos 180° kaçtır? | −1 | 1 | 0 | {1/2} | −{1/2} | Nokta (−1, 0)’dır. | =cos(pi)
+S sin 150° kaçtır? | {1/2} | −{1/2} | {√3/2} | −{√3/2} | 1 | sin 150° = sin 30°. | =sin(radians(150))
+S cos 120° kaçtır? | −{1/2} | {1/2} | {√3/2} | −{√3/2} | −1 | cos 120° = −cos 60°. | =cos(radians(120))
+S x III. bölgedeyse hangisi pozitiftir? | tan x | sin x | cos x | sin x + cos x | Hiçbiri | İki negatifin bölümü pozitiftir.
+S cos x = {5/13} ve x IV. bölgede ise sin x kaçtır? | −{12/13} | {12/13} | −{5/12} | {5/12} | −{8/13} | IV. bölgede sinüs negatiftir. | =-12/13
+S tan x · cos x ifadesi hangisine eşittir? | sin x | cos x | tan x | cot x | 1 | {sin x/cos x} · cos x.
+S (sin x + cos x)² − 2 · sin x · cos x kaçtır? | 1 | 0 | 2 | −1 | 4 | Açılınca sin² x + cos² x kalır. | =1
+S sin 270° + cos 0° kaçtır? | 0 | 1 | −1 | 2 | −2 | −1 + 1. | =0
+S Birim çember üzerindeki P({3/5}, y) noktası I. bölgedeyse y kaçtır? | {4/5} | {2/5} | {3/4} | {5/4} | {1/5} | x² + y² = 1. | =4/5
+S {1 − sin² x/cos x} ifadesinin en sade biçimi hangisidir (cos x ≠ 0)? | cos x | sin x | tan x | 1 | cot x | cos² x : cos x.
+S Aşağıdakilerden hangisi cos x’in değeri olabilir? | −0,9 | 1,2 | −{3/2} | 2 | √3 | Kosinüs −1 ile 1 arasındadır.
+S −60°’lik yönlü açının bitiş kolu hangi bölgededir? | IV | I | II | III | Eksen üzerinde | Saat yönünde 60° dönülür.
+S sin x = {1/3} ise cos² x kaçtır? | {8/9} | {1/9} | {2/3} | {2√2/3} | {9/8} | 1 − {1/9}. | =1-1/9
+S 3 sin x − 2 ifadesinin en büyük değeri kaçtır? | 1 | 3 | −2 | −5 | 5 | sin x en çok 1’dir: 3 − 2. | =3*1-2
+S 3 sin x − 2 ifadesinin en küçük değeri kaçtır? | −5 | −2 | 1 | −1 | −3 | sin x en az −1’dir: −3 − 2. | =3*(-1)-2
+S tan 135° kaçtır? | −1 | 1 | 0 | √3 | −√3 | sin 135° ile cos 135° ters işaretli ve mutlakça eşittir. | =tan(radians(135))
+S {sin x/1 + cos x} · {1 + cos x/cos x} çarpımı hangisine eşittir? | tan x | sin x | cot x | 1 | cos x | 1 + cos x sadeleşir.
+S sin x + cos x = {7/5} ise sin x · cos x kaçtır? | {12/25} | {24/25} | {49/25} | {7/10} | {1/5} | {49/25} = 1 + 2 sin x cos x. | =(49/25-1)/2
+# 03 | Üçgenin yardımcı elemanları | 🔺 | Kenarortay, açıortay, yükseklik, kenar orta dikme ve merkezler. | ucgen
+P Kenarortay, köşeyi karşı kenarın orta noktasına birleştirir. Üç kenarortay ağırlık merkezinde kesişir. Ağırlık merkezi kenarortayı köşeye 2, kenara 1 birim olacak biçimde böler.
+P Dik üçgende hipotenüse ait kenarortay hipotenüsün yarısıdır.
+P Açıortay açıyı iki eşit parçaya böler; üzerindeki nokta açının kollarına eşit uzaklıktadır. Üç iç açıortay, iç teğet çemberin merkezinde kesişir.
+P İç açıortay teoremi: A köşesinden çizilen iç açıortay karşı kenarı komşu kenarlarla orantılı böler: {|BD|/|DC|} = {|AB|/|AC|}.
+P Kenar orta dikme, kenarın orta noktasından geçen dik doğrudur. Üzerindeki her nokta kenarın uçlarına eşit uzaklıktadır. Üç kenar orta dikme çevrel çemberin merkezinde kesişir.
+P Yükseklik köşeden karşı kenara inen dikmedir. Dar açılı üçgende yüksekliklerin kesişimi içeride, dik üçgende dik köşede, geniş açılı üçgende dışarıdadır.
+P İkizkenar üçgende tepe açısından çizilen yükseklik, açıortay ve kenarortay aynı doğru parçasıdır.
+O ABC üçgeninde |AB| = 6, |AC| = 9, |BC| = 10, AD iç açıortay ise |BD| kaçtır? | {|BD|/|DC|} = {6/9} = {2/3} | 10 birim 5 parçaya bölünür: 2 parça | 4
+O 12 cm’lik kenarortayda ağırlık merkezinin köşeye uzaklığı kaç cm’dir? | 2 : 1 oranında bölünür. | 12 · {2/3} | 8
+H Ağırlık merkezinin kenarortayı ortadan böldüğünü sanmak. | Oran köşeden kenara 2 : 1’dir.
+H Açıortayın karşı kenarı hep iki eşit parçaya böldüğünü düşünmek. | Bu yalnız komşu kenarlar eşitse olur.
+S Kenarortayların kesiştiği noktaya ne denir? | Ağırlık merkezi | İç teğet çemberin merkezi | Çevrel çemberin merkezi | Diklik merkezi | Köşe | G ile gösterilir.
+S 15 cm’lik kenarortayda ağırlık merkezinin kenara uzaklığı kaç cm’dir? | 5 | 10 | 7,5 | 3 | 12 | 15 : 3. | =15/3
+S Hipotenüsü 26 cm olan dik üçgende hipotenüse ait kenarortay kaç cm’dir? | 13 | 26 | 52 | 6,5 | 10 | Hipotenüsün yarısıdır. | =26/2
+S |AB| = 8, |AC| = 12, |BC| = 10 olan üçgende AD iç açıortaysa |DC| kaçtır? | 6 | 4 | 5 | 8 | 2 | Oran 2 : 3; 10 · {3/5}. | =10*3/5
+S Çevrel çemberin merkezi hangilerinin kesişimidir? | Kenar orta dikmeler | Kenarortaylar | İç açıortaylar | Yükseklikler | Dış açıortaylar | Köşelere eşit uzaklıktadır.
+S Üçgenin üç kenarına eşit uzaklıktaki iç nokta hangisidir? | İç açıortayların kesişimi | Kenarortayların kesişimi | Yüksekliklerin kesişimi | Kenar orta dikmelerin kesişimi | En uzun kenarın ortası | İç teğet çemberin merkezidir.
+S Üç köye eşit uzaklıkta bir sağlık ocağı yapılacak. Köyler üçgenin köşeleriyse yer nasıl bulunur? | Kenar orta dikmeler kesiştirilir | Açıortaylar kesiştirilir | Kenarortaylar kesiştirilir | Yükseklikler kesiştirilir | En kısa kenarın ortası alınır | Çevrel çember merkezidir.
+S Dik üçgende yüksekliklerin kesiştiği nokta nerededir? | Dik açının köşesinde | Hipotenüsün ortasında | Üçgenin dışında | İç teğet merkezinde | Ağırlık merkezinde | Dik kenarlar da birer yüksekliktir.
+S |AB| = |AC| = 13, |BC| = 10 olan üçgende A’dan inen yükseklik kaçtır? | 12 | 11 | 5 | 8 | 10 | Taban ikiye bölünür: √(169 − 25). | =sqrt(169-25)
+S Ağırlık merkezinin köşeye uzaklığı 14 cm ise kenarortay kaç cm’dir? | 21 | 28 | 7 | 18 | 42 | 14 = 2k, kenarortay 3k. | =14*3/2
+S Dik üçgende hipotenüse ait kenarortay 7 cm ise çevrel çemberin yarıçapı kaç cm’dir? | 7 | 14 | 3,5 | 21 | 10 | Merkez hipotenüsün ortasıdır. | =7
+S İç açıortay AD için |BD| = 3, |DC| = 5, |AB| = 9 ise |AC| kaçtır? | 15 | 12 | 27 | 10 | {27/5} | {3/5} = {9/|AC|}. | =9*5/3
+S İç açıortay üzerindeki bir noktanın bir kola uzaklığı 6 cm ise öteki kola uzaklığı kaç cm’dir? | 6 | 3 | 12 | 9 | Bilinemez | Kollara uzaklıklar eşittir. | =6
+S Geniş açılı üçgende hangi merkez her zaman dışarıdadır? | Çevrel çemberin merkezi | Ağırlık merkezi | İç teğet çemberin merkezi | Açıortayların kesişimi | Kenarortayların kesişimi | Diklik merkezi de dışarıdadır.
+S Dik kenarları 6 ve 8 olan üçgenin çevrel çember yarıçapı kaçtır? | 5 | 10 | 7 | 4 | 2 | Hipotenüs 10, yarısı 5. | =hypot(6,8)/2
+S Dik kenarları 6 ve 8 olan üçgenin iç teğet çember yarıçapı kaçtır? | 2 | 5 | 4 | 1 | 2,4 | (6 + 8 − 10) : 2. | =(6+8-hypot(6,8))/2
+S Eşkenar üçgenin yüksekliği 9 cm ise iç teğet çemberinin yarıçapı kaç cm’dir? | 3 | 6 | 4,5 | 9 | 2 | Merkezler çakışır; yüksekliğin {1/3}’ü. | =9/3
+S Dik kenarları 9 ve 12 olan üçgende ağırlık merkezinin dik köşeye uzaklığı kaçtır? | 5 | 7,5 | 2,5 | 10 | 4 | Hipotenüs 15, kenarortay 7,5; {2/3}’ü 5. | =hypot(9,12)/2*2/3
+S Kenar orta dikme üzerindeki P noktası için |PA| = 2x + 1, |PB| = 15 (kenar AB) ise x kaçtır? | 7 | 8 | 6 | 15 | 14 | 2x + 1 = 15. | =(15-1)/2
+S Aşağıdakilerden hangisi ikizkenar üçgende tepe açısından çizilen yükseklik için yanlıştır? | Tabanı 2 : 1 oranında böler | Açıortaydır | Kenarortaydır | Tabana diktir | Üçgeni iki eş üçgene ayırır | Taban iki eşit parçaya bölünür.
+# 04 | Üçgenin alanı | 📏 | Taban-yükseklik, sinüslü alan, u formülü ve alan oranları. | ucgen
+P Üçgenin alanı taban ile yüksekliğin çarpımının yarısıdır. Hangi kenar seçilirse seçilsin alan aynı çıkar.
+P İki kenar ve aralarındaki açı biliniyorsa Alan = {1/2} · b · c · sin A’dır.
+P Üç kenarı bilinen üçgende u yarı çevre olmak üzere Alan = √(u(u − a)(u − b)(u − c)) bağıntısı kullanılır. Buna Heron formülü denir.
+P İç teğet çemberin yarıçapı r ise Alan = u · r’dir. Çevrel çemberin yarıçapı R ise Alan = {abc/4R}’dir.
+P Yükseklikleri aynı olan üçgenlerin alanları tabanlarıyla orantılıdır. Kenarortay, üçgeni alanları eşit iki parçaya böler; üç kenarortay altı eş alan oluşturur.
+P Benzer iki üçgenin alanları oranı, benzerlik oranının karesidir.
+O Kenarları 13, 14, 15 olan üçgenin alanı kaçtır? | u = 21 | √(21 · 8 · 7 · 6) = √7056 | 84
+O Alanı 30 cm² olan üçgende D noktası BC’yi |BD| = 2, |DC| = 3 olacak biçimde bölüyor. ABD’nin alanı nedir? | Yükseklikler aynı, alan tabanla orantılı. | 30 · {2/5} | 12 cm²
+H Alan = {1/2} · b · c · sin A’da açının iki kenar arasında olmasına bakmamak. | Açı, kullanılan iki kenarın arasındaki açı olmalıdır.
+H Benzerlik oranı 2 ise alanın 2 katına çıktığını sanmak. | Alan 2² = 4 katına çıkar.
+S Tabanı 12, yüksekliği 7 olan üçgenin alanı kaçtır? | 42 | 84 | 38 | 19 | 21 | 12 · 7 : 2. | =12*7/2
+S Kenarları 8 ve 10, aralarındaki açı 30° olan üçgenin alanı kaçtır? | 20 | 40 | 80 | 20√3 | 10 | {1/2} · 8 · 10 · {1/2}. | =8*10*sin(pi/6)/2
+S Kenarları 5, 6, 7 olan üçgenin yarı çevresi kaçtır? | 9 | 18 | 6 | 12 | 4,5 | (5 + 6 + 7) : 2. | =(5+6+7)/2
+S Kenarları 9, 10, 17 olan üçgenin alanı kaçtır? | 36 | 45 | 72 | 18 | 90 | u = 18: √(18 · 9 · 8 · 1). | =sqrt(18*9*8*1)
+S Çevresi 30, iç teğet çember yarıçapı 2 olan üçgenin alanı kaçtır? | 30 | 60 | 15 | 32 | 120 | u · r = 15 · 2. | =15*2
+S Alanı 48 cm² olan üçgen bir kenarortayla bölünüyor. Parçalardan birinin alanı kaç cm²’dir? | 24 | 16 | 12 | 8 | 32 | Kenarortay alanı ikiye böler. | =48/2
+S Alanı 60 cm² olan üçgende üç kenarortay çiziliyor. Oluşan küçük üçgenlerden birinin alanı kaç cm²’dir? | 10 | 20 | 15 | 12 | 30 | Altı eş alan oluşur. | =60/6
+S Benzerlik oranı {2/3} olan iki üçgenden küçüğünün alanı 16 cm² ise büyüğünün alanı kaç cm²’dir? | 36 | 24 | 54 | 32 | 18 | Alan oranı {4/9}. | =16*9/4
+S Bir kenarı 6 cm olan eşkenar üçgenin alanı kaç cm²’dir? | 9√3 | 18√3 | 36 | 9 | 18 | {36√3/4}.
+S Alanı 24, bir kenarı 8 olan üçgende bu kenara ait yükseklik kaçtır? | 6 | 3 | 12 | 4 | 16 | 2 · 24 : 8. | =2*24/8
+S Dik kenarları 9 ve 12 olan üçgende hipotenüse ait yükseklik kaçtır? | 7,2 | 7,5 | 6 | 10,8 | 5,4 | 9 · 12 : 15. | =9*12/15
+S İki kenarı 6 ve 9 olan üçgenin alanı en çok kaç olabilir? | 27 | 54 | 13,5 | 15 | 36 | sin en çok 1’dir: 54 : 2. | =6*9/2
+S ABC’de D, BC üzerinde |BD| = 3|DC|. ABC’nin alanı 40 ise ADC’nin alanı kaçtır? | 10 | 30 | 20 | 8 | 12 | DC tabanın dörtte biridir. | =40/4
+S Kenarları 13, 13, 10 olan üçgenin alanı kaçtır? | 60 | 65 | 120 | 30 | 130 | Yükseklik 12: 10 · 12 : 2. | =10*12/2
+S Kenarları 3, 4, 5 olan üçgen için çevrel çember yarıçapı hangi değerdir? | 2,5 | 5 | 1 | 2 | 3 | {abc/4R} = 6: R = {60/24}. | =3*4*5/(4*6)
+S Alanı 84, kenarları 13, 14, 15 olan üçgenin iç teğet çember yarıçapı kaçtır? | 4 | 6 | 8 | 2 | 5 | 84 : 21. | =84/21
+S Üçgenin tabanı 2 katına, yüksekliği 3 katına çıkarılırsa alanı kaç katına çıkar? | 6 | 5 | 3 | 2 | 12 | 2 · 3. | =2*3
+S Kenarları 4 ve 7, aralarındaki açı 150° olan üçgenin alanı kaçtır? | 7 | 14 | 28 | 7√3 | 14√3 | sin 150° = {1/2}. | =4*7*sin(radians(150))/2
+S Bir üçgenin orta noktalarını birleştiren küçük üçgenin alanı 7 cm² ise büyük üçgenin alanı kaç cm²’dir? | 28 | 14 | 21 | 49 | 35 | Benzerlik oranı {1/2}, alan oranı {1/4}. | =7*4
+S Üçgen tarlanın iki kenarı 40 m ve 60 m, aralarındaki açı 30°’dir. Tarla kaç m²’dir? | 600 | 1200 | 2400 | 300 | 600√3 | {1/2} · 40 · 60 · {1/2}. | =40*60/4
+# 05 | Sinüs ve kosinüs teoremleri | 🧭 | Her üçgende kenar ve açı bulma. | ucgen
+P Kosinüs teoremi: a² = b² + c² − 2bc · cos A. İki kenar ve aralarındaki açı ya da üç kenar bilindiğinde kullanılır. A = 90° olursa Pisagor bağıntısına dönüşür.
+P Açıyı bulmak için cos A = {b² + c² − a²/2bc} yazılır. Sonuç pozitifse açı dar, sıfırsa dik, negatifse geniştir.
+P Sinüs teoremi: {a/sin A} = {b/sin B} = {c/sin C} = 2R. Bir kenar ile karşısındaki açı bilindiğinde kullanılır. R çevrel çemberin yarıçapıdır.
+P Üçgende kenarlar karşılarındaki açıların kendileriyle değil, sinüsleriyle orantılıdır.
+P cos 120° = −{1/2} olduğundan geniş açıda son terim artıya döner ve karşı kenar uzar.
+P Doğrudan ölçülemeyen uzaklıklar (ırmak genişliği, iki tepe arası) bu teoremlerle hesaplanır.
+O Kenarları 5 ve 8, aralarındaki açı 60° olan üçgende üçüncü kenar kaçtır? | a² = 25 + 64 − 2 · 5 · 8 · {1/2} | 89 − 40 = 49 | 7
+O a = 10, A = 30°, B = 90° ise b kaçtır? | {10/sin 30°} = {b/sin 90°} | 10 : {1/2} | 20
+H Kosinüs teoreminde geniş açının işaretini unutmak. | cos 120° = −{1/2}: − 2bc · (−{1/2}) = + bc olur.
+H Kenarların açılarla doğru orantılı olduğunu sanmak. | Açı iki katına çıkınca karşı kenar iki katına çıkmaz; oran sinüslerdedir.
+S Kenarları 3 ve 8, aralarındaki açı 60° olan üçgende üçüncü kenar kaçtır? | 7 | 8 | √73 | 5 | 11 | 9 + 64 − 24 = 49. | =sqrt(9+64-24)
+S Kenarları 3 ve 5, aralarındaki açı 120° olan üçgende üçüncü kenar kaçtır? | 7 | 8 | √19 | √34 | 6 | 9 + 25 + 15 = 49. | =sqrt(9+25+15)
+S a = 6, A = 30° olan üçgende çevrel çemberin yarıçapı kaçtır? | 6 | 12 | 3 | 6√3 | 2 | 6 : {1/2} = 12 = 2R. | =6/sin(pi/6)/2
+S a = 8, A = 30°, B = 45° ise b kaçtır? | 8√2 | 4√2 | 8√3 | 16 | 8 | 16 · {√2/2}.
+S Kenarları 4, 5, 6 olan üçgende 6’nın karşısındaki açının kosinüsü kaçtır? | {1/8} | {3/4} | {9/16} | −{1/8} | {1/4} | (16 + 25 − 36) : 40. | =(16+25-36)/40
+S Kenarları 2, 3, 4 olan üçgenin en büyük açısı nasıldır? | Geniş | Dar | Dik | 60° | 45° | 4 + 9 − 16 = −3, kosinüs negatiftir.
+S Kosinüs teoreminde A = 90° alınırsa hangi bağıntı elde edilir? | a² = b² + c² | a = b + c | a² = b² − c² | a² = 2bc | a = bc | cos 90° = 0.
+S a = 7, b = 7, aralarındaki C açısı 60° ise c kaçtır? | 7 | 7√2 | 7√3 | 14 | 3,5 | Üçgen eşkenardır. | =sqrt(49+49-49)
+S sin A : sin B : sin C = 2 : 3 : 4 ve en kısa kenar 6 ise çevre kaçtır? | 27 | 18 | 24 | 36 | 30 | Kenarlar 6, 9, 12. | =6+9+12
+S Bir gemi 10 km gittikten sonra yönünü değiştirip 6 km daha gidiyor; iki yol arasındaki açı 120°’dir. Başlangıca uzaklığı kaç km’dir? | 14 | 16 | 4 | 2√19 | 12 | 100 + 36 + 60 = 196. | =sqrt(100+36+60)
+S a = 5√2, b = 5, A = 45° ise sin B kaçtır? | {1/2} | {√2/2} | 1 | {√3/2} | {1/4} | sin B = 5 · sin 45° : 5√2. | =5*sin(pi/4)/(5*sqrt(2))
+S Kenarları 7, 8, 13 olan üçgende en büyük açı kaç derecedir? | 120 | 90 | 60 | 150 | 135 | (49 + 64 − 169) : 112 = −{1/2}. | =degrees(acos((49+64-169)/112))
+S Kenarları 5, 7, 8 olan üçgende 7’nin karşısındaki açı kaç derecedir? | 60 | 30 | 45 | 90 | 120 | (25 + 64 − 49) : 80 = {1/2}. | =degrees(acos((25+64-49)/80))
+S Çevrel çember yarıçapı 10 olan üçgende 30°’nin karşısındaki kenar kaçtır? | 10 | 20 | 5 | 10√3 | 15 | 2R · sin 30°. | =20*sin(pi/6)
+S Bir üçgenin iki kenarı 4 ve 6, aralarındaki açının kosinüsü {1/4} ise üçüncü kenar kaçtır? | 2√10 | 8 | 2√13 | 10 | √46 | 16 + 36 − 12 = 40.
+S Üç kenarı bilinen üçgende açı bulmak için hangisi kullanılır? | Kosinüs teoremi | Sinüs teoremi | Açıortay teoremi | Thales teoremi | Öklid bağıntısı | Açı bilinmediği için sinüs teoremiyle başlanamaz.
+S Bir kenar ve karşısındaki açı ile ikinci bir açı biliniyorsa öteki kenar nasıl bulunur? | Sinüs teoremiyle | Pisagor bağıntısıyla | Heron formülüyle | Kenarortay teoremiyle | Bulunamaz | Oran kurulur.
+S a² = b² + c² + bc eşitliğini sağlayan üçgende A açısı kaç derecedir? | 120 | 60 | 90 | 150 | 30 | −2 cos A = 1. | =degrees(acos(-0.5))
+S Eş kenarları 10, tepe açısı 120° olan ikizkenar üçgenin tabanı kaçtır? | 10√3 | 10 | 20 | 10√2 | 5√3 | 100 + 100 + 100 = 300.
+S Dik üçgende hipotenüs 12 ise çevrel çember yarıçapı sinüs teoremine göre kaçtır? | 6 | 12 | 24 | 6√2 | 3 | 12 : sin 90° = 2R. | =12/2
+U 2. Tema: İstatistiksel Araştırma Süreci
+# 06 | İki kategorik değişken ve iki yönlü tablo | 📊 | Koşullu göreli sıklık ve ilişki yorumlama. | istatistik
+P Kategorik değişken sayıyla değil gruplarla ifade edilir: cinsiyet, ulaşım türü, kan grubu. Aynı kişilerden iki kategorik değişken toplanırsa iki yönlü tablo kurulur.
+P İki yönlü tabloda satırlar bir değişkenin, sütunlar öteki değişkenin gruplarıdır. Hücrelerde iki özelliği birden taşıyanların sayısı, kenarlarda toplamlar yer alır.
+P Göreli sıklık, sayının toplama oranıdır. Koşullu göreli sıklıkta bütün, toplam değil yalnız ilgili satır ya da sütundur.
+P Gruplar büyüklükçe farklıysa sayılar değil koşullu yüzdeler karşılaştırılır. Yüzdeler gruplar arasında belirgin farklıysa değişkenler ilişkilidir; birbirine yakınsa ilişki görünmez.
+P İlişki, neden-sonuç demek değildir. Dondurma satışı ile boğulma olayları birlikte artar; ikisinin de nedeni sıcak havadır.
+P Veriler kümeli sütun grafiğiyle gösterilir: her grup için yan yana sütunlar çizilir. Başkasının verisini okurken örneklemin nasıl seçildiğine ve eksenin sıfırdan başlayıp başlamadığına bakılır.
+O 40 kızdan 30’u, 60 erkekten 30’u kitap kulübüne üye. Hangi grupta üyelik daha yaygındır? | Kızlarda {30/40} = %75 | Erkeklerde {30/60} = %50 | Kızlarda
+O Aynı tabloda kulüp üyelerinin yüzde kaçı kızdır? | Bütün: üyeler, 60 kişi | {30/60} | %50
+H Koşullu yüzdede yanlış bütünü kullanmak. | “Kızların yüzde kaçı üye?” ile “Üyelerin yüzde kaçı kız?” farklı sorulardır.
+H İlişkiyi neden saymak. | Birlikte değişim başka bir etkenden ya da rastlantıdan doğabilir.
+S Aşağıdakilerden hangisi kategorik değişkendir? | Göz rengi | Boy | Yaş | Kütle | Sıcaklık | Gruplarla ifade edilir.
+S 50 öğrencinin 20’si yürüyerek geliyor. Göreli sıklık yüzde kaçtır? | 40 | 20 | 50 | 30 | 60 | {20/50}. | =100*20/50
+S 80 kişinin 30’u sigara içiyor; içenlerin 12’si öksürüyor. İçenler içinde öksürenlerin oranı yüzde kaçtır? | 40 | 15 | 30 | 12 | 25 | {12/30}. | =100*12/30
+S 9. sınıftan 120 kişinin 60’ı, 10. sınıftan 80 kişinin 48’i spor yapıyor. 10. sınıfta spor yapma yüzdesi kaçtır? | 60 | 50 | 48 | 24 | 40 | {48/80}. | =100*48/80
+S Aynı veride (9. sınıf 60/120, 10. sınıf 48/80) spor hangi sınıfta daha yaygındır? | 10. sınıf | 9. sınıf | İkisi eşit | Karşılaştırılamaz | Hiçbiri | %60, %50’den büyüktür.
+S İki yönlü tabloda satır toplamı 45, hücrelerden biri 18 ise satırın öteki hücresi (iki sütun varsa) kaçtır? | 27 | 18 | 63 | 45 | 9 | 45 − 18. | =45-18
+S “Ayakkabı numarası büyük çocuklar daha iyi okuyor.” verisinin en olası açıklaması hangisidir? | İkisi de yaşla artar | Ayak okumayı geliştirir | Okumak ayağı büyütür | Veri yanlıştır | Hiç ilişki yoktur | Ortak neden yaştır.
+S 200 kişilik ankette 90 kadın, 110 erkek var. Kadınların 54’ü çay seviyor. Kadınlarda çay sevme yüzdesi kaçtır? | 60 | 27 | 54 | 45 | 49 | {54/90}. | =100*54/90
+S İki kategorik değişkeni karşılaştırmak için en uygun grafik hangisidir? | Kümeli sütun grafiği | Saçılım grafiği | Kutu grafiği | Histogram | Gövde-yaprak | Gruplar yan yana gösterilir.
+S Anketi yalnız spor salonu çıkışında yapan kişi kentteki spor yapma oranını nasıl bulur? | Gerçekten yüksek | Gerçekten düşük | Tam doğru | Sıfır | Yüzde elli | Örneklem yanlıdır.
+S Aşı olan 500 kişiden 10’u, olmayan 100 kişiden 10’u hastalanıyor. Aşısızlarda hastalanma oranı aşılılardakinin kaç katıdır? | 5 | 1 | 2 | 10 | 50 | %10 : %2. | =(10/100)/(10/500)
+S Aynı veride “Hastaların yarısı aşılı, demek ki aşı etkisiz.” diyen kişi hangi hatayı yapmıştır? | Grup büyüklüklerini göz ardı etmiştir | Toplama hatası yapmıştır | Grafik çizmemiştir | Anket yapmamıştır | Oranları doğru kullanmıştır | Aşılı grup beş kat büyüktür.
+S İki grupta koşullu yüzdeler %48 ve %49 ise hangisi söylenir? | Belirgin bir ilişki görünmüyor | Kesin neden-sonuç var | Güçlü ilişki var | Veri geçersiz | Toplam 97 kişi var | Fark çok küçüktür.
+S 300 öğrencinin 120’si gözlüklü; gözlüklülerin 90’ı çok kitap okuyor. Gözlüksüz 180 kişinin 90’ı çok okuyor. Gözlüklülerde çok okuma yüzdesi kaçtır? | 75 | 50 | 30 | 90 | 40 | {90/120}. | =100*90/120
+S Aynı okulda çok okuyan 180 kişinin yüzde kaçı gözlüklüdür? | 50 | 75 | 40 | 30 | 90 | {90/180}. | =100*90/180
+S Dikey ekseni 90’dan başlayan sütun grafiği ne yapar? | Farkı olduğundan büyük gösterir | Farkı gizler | Veriyi siler | Yüzdeleri değiştirir | Hiç etkilemez | Eksen sıfırdan başlamayınca sütun boyları yanıltır.
+S 60 kişinin 24’ü kedi, 30’u köpek, 9’u ikisini de seviyor. Hiçbirini sevmeyen kaç kişidir? | 15 | 6 | 9 | 24 | 21 | 60 − (24 + 30 − 9). | =60-(24+30-9)
+S Aynı kişilerde (24 kedi, 9 ikisi) kedi sevenlerin yüzde kaçı köpek de sever? | 37,5 | 30 | 15 | 40 | 9 | {9/24}. | =100*9/24
+S Bir okulda servisle gelenlerin %30’u, yürüyenlerin %10’u geç kalıyor. 100 servisli, 200 yürüyen varsa toplam kaç kişi geç kalır? | 50 | 40 | 30 | 60 | 120 | 30 + 20. | =100*0.3+200*0.1
+S I. İki yönlü tabloda kenar toplamlar bulunur. II. Koşullu yüzdede bütün değişebilir. III. İlişkili iki değişkenden biri ötekinin nedenidir. Hangileri kesin doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | İlişki nedensellik göstermez.
+U 3. Tema: Sayılar
+# 07 | Asal çarpanlar, bölenler ve bölünebilme | 🔢 | Bölen sayısı, bölünebilme kuralları, kalan. | bolunebilme
+P 1’den büyük, yalnız 1’e ve kendisine bölünebilen sayıya asal denir: 2, 3, 5, 7, 11, 13… 2 tek çift asaldır. 1 asal değildir.
+P 1’den büyük her doğal sayı asal çarpanlara tek biçimde ayrılır: 360 = 2³ · 3² · 5.
+P Sayı a^m · b^n biçimindeyse pozitif bölen sayısı (m + 1)(n + 1)’dir. 360 için 4 · 3 · 2 = 24 pozitif bölen vardır. Negatiflerle birlikte 48 tam sayı böleni olur.
+P Bölünebilme: 2 için son rakam çift; 3 için rakamlar toplamı 3’ün katı; 4 için son iki basamak 4’ün katı; 5 için son rakam 0 ya da 5; 9 için rakamlar toplamı 9’un katı; 10 için son rakam 0.
+P 11 için birler basamağından başlayarak rakamlar + − + − diye işaretlenip toplanır; sonuç 11’in katıysa bölünür. 8 için son üç basamağa bakılır.
+P Aralarında asal iki sayıya bölünebilen sayı, çarpımlarına da bölünür: 2 ve 3’e bölünen 6’ya bölünür. 2 ve 4 aralarında asal olmadığı için 8 güvence altında değildir.
+P Bölme: bölünen = bölen · bölüm + kalan ve 0 ≤ kalan < bölen.
+O 72’nin kaç pozitif böleni vardır? | 72 = 2³ · 3² | (3 + 1)(2 + 1) | 12
+O 5a2 üç basamaklı sayısı 3 ile bölünüyorsa a hangi değerleri alır? | 5 + a + 2 = 7 + a, 3’ün katı olmalı | a = 2, 5, 8 | 2, 5, 8
+H 1’i asal saymak. | Asal sayının tam iki pozitif böleni vardır; 1’in tek böleni vardır.
+H 6’ya ve 4’e bölünen sayının 24’e bölündüğünü sanmak. | 6 ile 4 aralarında asal değildir; yalnız 12’ye bölünme kesindir.
+S 84 sayısının asal çarpanları hangileridir? | 2, 3, 7 | 2, 7 | 3, 4, 7 | 2, 3, 5 | 4, 21 | 84 = 2² · 3 · 7.
+S 2³ · 5² sayısının kaç pozitif böleni vardır? | 12 | 6 | 10 | 5 | 24 | 4 · 3. | =4*3
+S 100’ün kaç tam sayı böleni vardır? | 18 | 9 | 10 | 8 | 4 | 2² · 5²: 9 pozitif, 9 negatif. | =2*len([d for d in range(1,101) if 100%d==0])
+S 47a üç basamaklı sayısı 9 ile bölünüyorsa a kaçtır? | 7 | 2 | 5 | 9 | 0 | 4 + 7 + a = 18. | =18-11
+S 3a4 sayısı 4 ile bölünüyorsa a kaç farklı değer alır? | 5 | 4 | 3 | 10 | 2 | 04, 24, 44, 64, 84. | =len([a for a in range(10) if (300+10*a+4)%4==0])
+S 7 ile bölündüğünde bölümü 12, kalanı 5 olan sayı kaçtır? | 89 | 84 | 79 | 67 | 96 | 7 · 12 + 5. | =7*12+5
+S 5 ile bölümünden kalan 3, 2 ile bölümünden kalan 1 olan sayının birler basamağı kaçtır? | 3 | 8 | 5 | 1 | 0 | Birler 3 ya da 8; tek olduğu için 3. | =3
+S Aşağıdaki sayılardan hangisi 11 ile bölünür? | 2728 | 1234 | 5010 | 3331 | 7002 | 8 − 2 + 7 − 2 = 11.
+S 20’den küçük kaç asal sayı vardır? | 8 | 7 | 9 | 10 | 6 | 2, 3, 5, 7, 11, 13, 17, 19. | =len([p for p in range(2,20) if min([d for d in range(2,p+1) if p%d==0])==p])
+S Hem 3’e hem 5’e bölünebilen sayı kesinlikle hangisine bölünür? | 15 | 30 | 8 | 45 | 10 | 3 ve 5 aralarında asaldır. | =15
+S 4a5b dört basamaklı sayısı 10 ve 9 ile bölünüyorsa a kaçtır? | 0 ya da 9 | Yalnız 0 | Yalnız 9 | 3 | 6 | b = 0, 4 + a + 5 = 9 + a; a = 0 ya da 9.
+S 48’in en büyük asal böleni kaçtır? | 3 | 2 | 5 | 24 | 16 | 48 = 2⁴ · 3. | =3
+S Bir bölme işleminde bölen 9 ise kalan en çok kaçtır? | 8 | 9 | 10 | 7 | 1 | Kalan bölenden küçüktür. | =9-1
+S 2⁴ · 3ⁿ sayısının 20 pozitif böleni varsa n kaçtır? | 3 | 4 | 2 | 5 | 1 | 5(n + 1) = 20. | =20/5-1
+S 1’den 100’e kadar (100 dâhil) 3 ile bölünebilen kaç sayı vardır? | 33 | 34 | 30 | 32 | 31 | 99 : 3. | =100//3
+S 123456 sayısının 9 ile bölümünden kalan kaçtır? | 3 | 0 | 6 | 1 | 2 | Rakam toplamı 21, 21 − 18. | =123456%9
+S 1’den 60’a kadar hem 4’e hem 6’ya bölünebilen kaç sayı vardır (60 dâhil)? | 5 | 10 | 2 | 4 | 6 | 12’nin katları. | =60//12
+S a sayısı 8 ile bölününce 5 kalıyor. a + 7’nin 8 ile bölümünden kalan kaçtır? | 4 | 5 | 7 | 12 | 0 | 5 + 7 = 12, 12 − 8. | =(5+7)%8
+S 360’ın tek olan pozitif bölenlerinin sayısı kaçtır? | 6 | 24 | 3 | 12 | 4 | 3² · 5’in bölenleri: 3 · 2. | =len([d for d in range(1,361) if 360%d==0 and d%2==1])
+S I. Ardışık iki sayı aralarında asaldır. II. Bütün asal sayılar tektir. III. 91 asaldır. Hangileri doğrudur? | Yalnız I | I ve II | II ve III | I ve III | I, II ve III | 2 çift asaldır; 91 = 7 · 13.
+# 08 | EBOB ve EKOK | 🧮 | Ortak bölen, ortak kat ve problemler. | bolunebilme
+P İki ya da daha çok sayının ortak bölenlerinin en büyüğüne EBOB, pozitif ortak katlarının en küçüğüne EKOK denir.
+P Asal çarpanlara ayrılmış sayılarda EBOB için ortak asalların küçük üslüleri, EKOK için bütün asalların büyük üslüleri çarpılır.
+P İki doğal sayı için EBOB · EKOK = sayıların çarpımıdır. Bu kural üç sayı için genelde geçerli değildir.
+P EBOB’u 1 olan sayılara aralarında asal denir. Kendilerinin asal olması gerekmez: 8 ile 15 aralarında asaldır.
+P Büyük parçayı eş küçük parçalara ayırma, artmadan paylaştırma EBOB; küçük parçaları birleştirme, yeniden buluşma, birlikte tekrar etme EKOK problemidir.
+P Biri ötekinin katıysa EBOB küçük sayı, EKOK büyük sayıdır: 6 ve 18 için 6 ve 18.
+O 24 ve 36’nın EBOB ve EKOK’u nedir? | 24 = 2³ · 3, 36 = 2² · 3² | EBOB = 2² · 3 = 12 | EKOK = 2³ · 3² = 72
+O 6 ve 8 günde bir nöbet tutan iki kişi bugün birlikte nöbetçi. Kaç gün sonra yeniden birlikte olurlar? | EKOK(6, 8) | 24
+H Eş parçalara ayırmada EKOK almak. | Parça uzunluğu sayıların böleni olmalıdır: EBOB.
+H “Kalan 3” problemlerinde EKOK’a 3 eklemeyi unutmak. | Aranan sayı EKOK + kalan biçimindedir.
+S EBOB(18, 30) kaçtır? | 6 | 3 | 90 | 2 | 15 | 18 = 2 · 3², 30 = 2 · 3 · 5. | =gcd(18,30)
+S EKOK(12, 20) kaçtır? | 60 | 240 | 4 | 120 | 30 | 2² · 3 · 5. | =lcm(12,20)
+S EBOB’ları 4, EKOK’ları 48 olan iki sayıdan biri 16 ise öteki kaçtır? | 12 | 24 | 8 | 3 | 20 | 4 · 48 : 16. | =4*48/16
+S 42 m ve 54 m’lik iki kumaş eş uzunlukta, artmadan kesilecek. Parça en çok kaç metredir? | 6 | 3 | 9 | 12 | 378 | EBOB(42, 54). | =gcd(42,54)
+S Aynı durumda (42 m ve 54 m, 6 m’lik parçalar) toplam kaç parça elde edilir? | 16 | 15 | 14 | 96 | 7 | 7 + 9. | =42//6+54//6
+S Biri 12, öteki 18 dakikada bir kalkan otobüsler 08.00’de birlikte kalkıyor. Yeniden ne zaman birlikte kalkarlar? | 08.36 | 08.30 | 09.00 | 08.18 | 09.12 | EKOK 36 dakika.
+S Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır? | 9 ve 16 | 6 ve 9 | 14 ve 21 | 10 ve 25 | 12 ve 15 | Ortak bölenleri yalnız 1’dir.
+S 4’er, 5’er ve 6’şar sayıldığında hep 1 artan ceviz en az kaç tanedir (1’den çok)? | 61 | 60 | 121 | 31 | 16 | EKOK 60, 60 + 1. | =lcm(4,5,6)+1
+S 72 m ve 96 m kenarlı dikdörtgen bahçenin çevresine, köşelere de gelecek biçimde eşit aralıkla en az kaç ağaç dikilir? | 14 | 24 | 336 | 7 | 12 | Aralık 24 m; çevre 336 : 24. | =2*(72+96)/gcd(72,96)
+S EBOB(a, b) = 1 ve a · b = 35 ise EKOK(a, b) kaçtır? | 35 | 1 | 7 | 5 | 70 | Çarpım : EBOB. | =35
+S 8 cm ve 12 cm kenarlı dikdörtgen fayanslarla en küçük kare kaç fayansla döşenir? | 6 | 24 | 12 | 4 | 96 | Kenar 24; 3 · 2. | =(24//8)*(24//12)
+S 7 ve 28 sayılarının EKOK’u kaçtır? | 28 | 7 | 196 | 35 | 14 | 28, 7’nin katıdır. | =lcm(7,28)
+S 60 kırmızı, 84 mavi boncuk, her birinde aynı sayıda kırmızı ve aynı sayıda mavi olacak biçimde en çok kaç pakete konur? | 12 | 6 | 24 | 4 | 420 | EBOB(60, 84). | =gcd(60,84)
+S EBOB(2³ · 3², 2² · 3⁴) kaçtır? | 36 | 72 | 108 | 648 | 12 | 2² · 3². | =4*9
+S İki sayının EBOB’u 5, EKOK’u 60 ise çarpımları kaçtır? | 300 | 65 | 12 | 120 | 3600 | 5 · 60. | =5*60
+S 6, 8 ve 9 ile bölünebilen en küçük üç basamaklı sayı kaçtır? | 144 | 72 | 216 | 108 | 432 | EKOK 72; 72 · 2. | =lcm(6,8,9)*2
+S 50 ve 74 sayıları aynı sayıya bölününce sırasıyla 2 ve 2 kalıyor. Bölen en çok kaçtır? | 24 | 12 | 48 | 8 | 36 | EBOB(48, 72). | =gcd(48,72)
+S Üç zil 10, 15 ve 20 saniyede bir çalıyor. Birlikte çaldıktan kaç saniye sonra yeniden birlikte çalarlar? | 60 | 30 | 45 | 300 | 120 | EKOK(10, 15, 20). | =lcm(10,15,20)
+S Oranları 3 : 4, EKOK’ları 60 olan iki sayının toplamı kaçtır? | 35 | 7 | 60 | 12 | 25 | 3k, 4k; EKOK 12k = 60, k = 5. | =7*5
+S I. EBOB, sayıların her birini böler. II. EKOK, sayıların her birinden küçüktür. III. İki asal sayı aralarında asal olabilir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | EKOK, sayıların büyüğünden küçük olamaz.

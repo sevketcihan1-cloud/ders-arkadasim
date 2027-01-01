@@ -1,0 +1,253 @@
+U 4. Tema: Nicelikler ve Değişimler
+# 09 | Fonksiyon kavramı ve nitelikleri | 🔁 | Tanım, görüntü, bire bir, örten, tek-çift, artan-azalan. | fonksiyon
+P A’dan B’ye bir fonksiyon, A’nın her elemanını B’nin yalnız bir elemanıyla eşler. A tanım kümesi, B değer kümesi, eşlenen elemanların kümesi görüntü kümesidir.
+P Tanım kümesinde boşta eleman kalamaz ve bir eleman iki elemana gidemez. Grafikte dikey doğru, eğriyi en çok bir noktada kesiyorsa grafik fonksiyondur.
+P Farklı elemanların görüntüleri de farklıysa fonksiyon bire birdir; yatay doğru grafiği en çok bir noktada keser. Görüntü kümesi değer kümesine eşitse örtendir.
+P f(−x) = f(x) ise çift fonksiyondur, grafiği y eksenine göre simetriktir: x² gibi. f(−x) = −f(x) ise tek fonksiyondur, grafiği başlangıç noktasına göre simetriktir: x³ gibi.
+P x büyüdükçe f(x) büyüyorsa fonksiyon artan, küçülüyorsa azalandır. f(x) = 0 yapan x değerleri fonksiyonun sıfırlarıdır; grafiğin x eksenini kestiği noktalardır.
+P A’nın m, B’nin n elemanı varsa A’dan B’ye nᵐ fonksiyon yazılabilir.
+O f(x) = 3x − 2 ise f(4) + f(0) kaçtır? | f(4) = 10 | f(0) = −2 | 8
+O f(x) = x² + 1 fonksiyonu çift midir? | f(−x) = (−x)² + 1 = x² + 1 | f(x)’e eşittir. | Evet, çifttir.
+H f(x + 1)’i f(x) + 1 sanmak. | f(x + 1), x yerine x + 1 yazılarak bulunur.
+H Değer kümesiyle görüntü kümesini aynı saymak. | Görüntü kümesi değer kümesinin alt kümesidir; eşitse fonksiyon örtendir.
+S f(x) = 2x + 5 ise f(−3) kaçtır? | −1 | 11 | 1 | −11 | 2 | −6 + 5. | =2*(-3)+5
+S f(x) = x² − 4x ise f(5) kaçtır? | 5 | 45 | −5 | 25 | 20 | 25 − 20. | =25-20
+S f(x) = 5x − 35 fonksiyonunun sıfırı kaçtır? | 7 | −7 | 35 | 5 | −35 | 5x = 35. | =35/5
+S 3 elemanlı kümeden 2 elemanlı kümeye kaç fonksiyon yazılabilir? | 8 | 9 | 6 | 5 | 4 | 2³. | =2**3
+S Aşağıdakilerden hangisi çift fonksiyondur? | f(x) = x⁴ − 2 | f(x) = x³ | f(x) = 2x | f(x) = x + 1 | f(x) = x² + x | f(−x) = f(x) olur.
+S Aşağıdakilerden hangisi tek fonksiyondur? | f(x) = x³ − x | f(x) = x² | f(x) = x + 3 | f(x) = 5 | f(x) = x³ + 1 | f(−x) = −f(x) olur.
+S f(x + 2) = 3x + 1 ise f(5) kaçtır? | 10 | 16 | 22 | 7 | 13 | x = 3 alınır. | =3*3+1
+S Grafiği dikey doğruyla iki noktada kesişen bağıntı için hangisi doğrudur? | Fonksiyon değildir | Bire birdir | Örtendir | Çift fonksiyondur | Azalandır | Bir x’e iki y gelmiştir.
+S f(x) = −2x + 7 fonksiyonu için hangisi doğrudur? | Azalandır | Artandır | Sabittir | Çifttir | Sıfırı yoktur | Eğimi negatiftir.
+S f doğrusal, f(1) = 5 ve f(3) = 11 ise f(5) kaçtır? | 17 | 16 | 15 | 14 | 22 | Her 2 birimde 6 artar. | =11+6
+S Gerçek sayılardan gerçek sayılara f(x) = x² için hangisi doğrudur? | Ne bire bir ne örtendir | Bire bir ve örtendir | Yalnız bire birdir | Yalnız örtendir | Tek fonksiyondur | f(2) = f(−2); negatif değerler alınmaz.
+S A = {1, 2, 3} için f(x) = 2x − 1 fonksiyonunun görüntü kümesi hangisidir? | {1, 3, 5} | {2, 4, 6} | {1, 2, 3} | {0, 2, 4} | {3, 5, 7} | 1, 3, 5 bulunur.
+S f(x) = ax + 3 ve f(2) = 11 ise a kaçtır? | 4 | 8 | 7 | 5,5 | 3 | 2a = 8. | =(11-3)/2
+S f tek fonksiyon ve f(4) = −9 ise f(−4) kaçtır? | 9 | −9 | 4 | −4 | 0 | f(−4) = −f(4). | =9
+S f(x) = (m − 2)x + 6 sabit fonksiyonsa m kaçtır? | 2 | −2 | 6 | 0 | 8 | x’in katsayısı 0 olmalıdır. | =2
+S Taksi açılışı 30 TL, kilometresi 20 TL’dir. x km için ücret fonksiyonu hangisidir? | f(x) = 20x + 30 | f(x) = 30x + 20 | f(x) = 50x | f(x) = 20x − 30 | f(x) = 600x | Sabit ücret ve değişken ücret toplanır.
+S Aynı takside (20x + 30) 230 TL ödeyen kaç km gitmiştir? | 10 | 11 | 12 | 8 | 7 | 20x = 200. | =(230-30)/20
+S f(x) = {x + 1/x − 3} fonksiyonu hangi x için tanımsızdır? | 3 | −1 | 0 | 1 | −3 | Payda sıfır olur. | =3
+S f bire bir, f(2a − 1) = f(a + 4) ise a kaçtır? | 5 | 3 | 4 | 1 | −5 | 2a − 1 = a + 4. | =5
+S I. Her fonksiyon bire birdir. II. Çift fonksiyonun grafiği y eksenine göre simetriktir. III. Tanım kümesinde boşta eleman kalamaz. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | x² bire bir değildir.
+# 10 | Karesel fonksiyon ve parabol | 🏀 | Tepe noktası, simetri ekseni, en büyük ve en küçük değer. | fonksiyon
+P f(x) = ax² + bx + c (a ≠ 0) fonksiyonuna karesel fonksiyon, grafiğine parabol denir. a > 0 ise kollar yukarı, a < 0 ise aşağı bakar.
+P Tepe noktasının apsisi r = −{b/2a}, ordinatı k = f(r)’dir. Simetri doğrusu x = r’dir.
+P f(x) = a(x − r)² + k biçiminde tepe noktası (r, k) doğrudan okunur. a > 0 ise en küçük değer, a < 0 ise en büyük değer k’dir.
+P Parabol y eksenini (0, c) noktasında keser. x eksenini kestiği noktalar ax² + bx + c = 0 denkleminin kökleridir. Köklerin ortası simetri eksenidir.
+P Δ = b² − 4ac > 0 ise parabol x eksenini iki noktada keser, Δ = 0 ise teğettir, Δ < 0 ise kesmez.
+P |a| büyüdükçe parabol daralır. y = x² grafiği sağa r, yukarı k ötelenirse y = (x − r)² + k olur.
+P Atılan topun yolu, en çok kâr ve en büyük alan problemleri parabolle çözülür.
+O f(x) = x² − 6x + 5 parabolünün tepe noktası nedir? | r = {6/2} = 3 | k = 9 − 18 + 5 = −4 | (3, −4)
+O Çevresi 20 m olan dikdörtgenlerden alanı en büyük olanın alanı kaç m²’dir? | Kenarlar x ve 10 − x | A = −x² + 10x, r = 5 | 25
+H Tepe noktasında (x + 2)² görünce r = 2 yazmak. | x + 2 = x − (−2); r = −2’dir.
+H a < 0 iken tepe noktasını en küçük değer sanmak. | Kollar aşağı baktığında tepe en yüksek noktadır.
+S f(x) = x² − 8x + 3 parabolünün simetri doğrusu hangisidir? | x = 4 | x = −4 | x = 8 | x = 3 | y = 4 | r = {8/2}.
+S f(x) = (x − 2)² + 5 fonksiyonunun en küçük değeri kaçtır? | 5 | 2 | −2 | 9 | 7 | a > 0, k = 5. | =5
+S f(x) = −x² + 4x + 1 fonksiyonunun en büyük değeri kaçtır? | 5 | 1 | 4 | 2 | 13 | r = 2; −4 + 8 + 1. | =-4+8+1
+S f(x) = x² − 5x + 6 parabolünün x eksenini kestiği noktaların apsisleri toplamı kaçtır? | 5 | 6 | −5 | 1 | 11 | Kökler 2 ve 3. | =2+3
+S f(x) = 2x² − 3x + 7 parabolü y eksenini hangi ordinatta keser? | 7 | 2 | −3 | 6 | 0 | x = 0 alınır. | =7
+S Aşağıdakilerden hangisinin kolları aşağı bakar? | f(x) = 3 − x² | f(x) = x² − 3 | f(x) = (x − 1)² | f(x) = 2x² + x | f(x) = x² | x²’nin katsayısı negatiftir.
+S f(x) = x² + 2x + m parabolü x eksenine teğetse m kaçtır? | 1 | 4 | 2 | −1 | 0 | 4 − 4m = 0. | =4/4
+S f(x) = x² − 4x + 7 parabolü x eksenini kaç noktada keser? | 0 | 1 | 2 | 3 | 4 | Δ = 16 − 28 < 0. | =0
+S Kökleri −1 ve 5 olan parabolün simetri ekseni hangisidir? | x = 2 | x = 3 | x = 4 | x = −2 | x = 6 | Köklerin ortası: (−1 + 5) : 2.
+S Bir topun yüksekliği h(t) = −5t² + 20t metredir. En çok kaç metreye çıkar? | 20 | 10 | 40 | 15 | 25 | t = 2: −20 + 40. | =-5*4+20*2
+S Aynı top (h = −5t² + 20t) kaç saniye sonra yere düşer? | 4 | 2 | 5 | 20 | 10 | −5t(t − 4) = 0. | =4
+S y = x² grafiği 3 birim sağa, 2 birim aşağı ötelenirse hangi denklem elde edilir? | y = (x − 3)² − 2 | y = (x + 3)² − 2 | y = (x − 3)² + 2 | y = (x + 2)² − 3 | y = x² − 5 | Sağa 3: x − 3; aşağı 2: −2.
+S Toplamları 14 olan iki sayının çarpımı en çok kaçtır? | 49 | 48 | 45 | 56 | 28 | 7 · 7. | =7*7
+S Tepe noktası (1, −3) ve (0, −1) noktasından geçen parabolde a kaçtır? | 2 | 1 | −2 | 4 | −4 | −1 = a · 1 − 3. | =-1+3
+S f(x) = x² − 2x − 8 parabolünün tepe noktasının ordinatı kaçtır? | −9 | −8 | 1 | −7 | 9 | r = 1; 1 − 2 − 8. | =1-2-8
+S f(x) = −2(x + 1)² + 8 fonksiyonu hangi aralıkta artandır? | x < −1 | x > −1 | x < 1 | x > 8 | Her yerde | Kollar aşağı, tepe apsisi −1’dir.
+S Satış fiyatı x TL iken günlük kâr K(x) = −x² + 60x − 500 TL ise en çok kâr kaç TL’dir? | 400 | 500 | 900 | 300 | 600 | x = 30: −900 + 1800 − 500. | =-900+1800-500
+S Aynı işletmede (K = −x² + 60x − 500) kârın sıfır olduğu fiyatlar hangileridir? | 10 ve 50 | 20 ve 40 | 5 ve 100 | 30 ve 60 | 15 ve 45 | (x − 10)(x − 50) = 0.
+S Aşağıdaki parabollerden en dar olanı hangisidir? | y = 4x² | y = x² | y = 0,5x² | y = −2x² | y = {1/3}x² | Katsayının mutlak değeri en büyüktür.
+S I. Parabol simetri eksenine göre simetriktir. II. Her parabol x eksenini keser. III. Her parabol y eksenini keser. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | y = x² + 1 x eksenini kesmez.
+# 11 | Karekök ve rasyonel fonksiyonlar, ters fonksiyon | 🔄 | Tanım kümesi, grafik özellikleri, tersini bulma. | fonksiyon
+P Karekök fonksiyonu f(x) = √x, x ≥ 0 için tanımlıdır; değerleri de sıfır ya da pozitiftir ve artandır. √(x − 3) için x ≥ 3 olmalıdır.
+P Rasyonel fonksiyon f(x) = {1/x} için x ≠ 0’dır. Grafik eksenlere yaklaşır ama değmez; başlangıç noktasına göre simetriktir, tek fonksiyondur. f(x) = {ax + b/cx + d} fonksiyonunda payda sıfır olamaz.
+P Bire bir ve örten fonksiyonun tersi vardır. f(a) = b ise f⁻¹(b) = a olur. f ile tersinin grafikleri y = x doğrusuna göre simetriktir.
+P Tersini bulmak için y = f(x) yazılır, x yalnız bırakılır, sonra x ile y yer değiştirilir: y = 2x + 3 için f⁻¹(x) = {x − 3/2}.
+P f(x) = {ax + b/cx + d} fonksiyonunun tersi f⁻¹(x) = {−dx + b/cx − a}’dır.
+P f(x) = x² bütün gerçek sayılarda bire bir değildir; x ≥ 0 alınırsa tersi f⁻¹(x) = √x olur.
+O f(x) = √(2x − 6) fonksiyonunun tanım kümesi nedir? | 2x − 6 ≥ 0 | x ≥ 3
+O f(x) = {2x + 1/x − 3} ise f⁻¹(x) nedir? | y(x − 3) = 2x + 1 | x(y − 2) = 3y + 1 | {3x + 1/x − 2}
+H f⁻¹(x)’i {1/f(x)} sanmak. | −1 burada üs değil, ters fonksiyon gösterimidir.
+H √(x²) = x yazmak. | √(x²) = |x|’tir; x negatifse sonuç −x olur.
+S f(x) = √(x − 5) hangi x değerleri için tanımlıdır? | x ≥ 5 | x ≤ 5 | x > 0 | x ≥ −5 | Her x | Kök içi negatif olamaz.
+S f(x) = 3x − 6 ise f⁻¹(9) kaçtır? | 5 | 21 | 3 | 1 | 15 | 3x − 6 = 9. | =(9+6)/3
+S f(x) = {x + 4/x − 1} fonksiyonu hangi x için tanımsızdır? | 1 | −4 | 4 | 0 | −1 | Payda sıfır. | =1
+S f(x) = 2x + 8 fonksiyonunun tersi hangisidir? | {x − 8/2} | {x + 8/2} | {1/2x + 8} | 2x − 8 | {x/2} − 8 | x = {y − 8/2}.
+S f(7) = 3 ise f⁻¹(3) kaçtır? | 7 | 3 | {1/3} | {1/7} | −3 | Ters eşleme. | =7
+S √(x + 1) = 4 denkleminin çözümü kaçtır? | 15 | 3 | 17 | 7 | 16 | x + 1 = 16. | =16-1
+S f ile f⁻¹ grafikleri hangi doğruya göre simetriktir? | y = x | y = −x | x ekseni | y ekseni | x = 1 | (a, b) ile (b, a) noktaları yer değiştirir.
+S f(x) = {3x + 2/x + 1} ise f(1) kaçtır? | {5/2} | 5 | {2/5} | 3 | {3/2} | 5 : 2. | =5/2
+S f(x) = {3x + 2/x + 1} ise f⁻¹(x) hangisidir? | {−x + 2/x − 3} | {x − 2/x + 3} | {x + 1/3x + 2} | {−3x + 2/x − 1} | {x + 2/x − 3} | a = 3, b = 2, c = 1, d = 1 için {−x + 2/x − 3}.
+S x ≥ 0 için f(x) = x² + 1 ise f⁻¹(10) kaçtır? | 3 | 101 | 9 | 10 | √11 | x² = 9. | =sqrt(9)
+S f(x) = √x fonksiyonu için hangisi yanlıştır? | Negatif değer alabilir | Artandır | x = 0’da değeri 0’dır | Bire birdir | Tanım kümesi x ≥ 0’dır | Karekök negatif olamaz.
+S 120 km yolu x km/sa hızla alma süresi f(x) = {120/x} saattir. f(80) kaçtır? | 1,5 | 2 | 40 | 0,66 | 1,2 | 120 : 80. | =120/80
+S Aynı fonksiyonda ({120/x}) hız iki katına çıkarsa süre nasıl değişir? | Yarıya iner | İki katına çıkar | Değişmez | Dörtte bire iner | 120 azalır | Ters orantı vardır.
+S √(2x + 3) = x denkleminin çözümü kaçtır? | 3 | −1 | 1 | 2 | 6 | x² − 2x − 3 = 0; x = −1 kökü sağlamaz. | =3
+S f(x) = √(4 − x) fonksiyonunun tanım kümesindeki en büyük tam sayı kaçtır? | 4 | 3 | 5 | 0 | −4 | x ≤ 4. | =4
+S f doğrusal, f(2) = 7, f⁻¹(1) = 0 ise f(5) kaçtır? | 16 | 15 | 10 | 13 | 22 | f(0) = 1, eğim 3: 15 + 1. | =3*5+1
+S Alanı x olan karenin kenarını veren fonksiyon hangisidir? | f(x) = √x | f(x) = x² | f(x) = 4x | f(x) = {x/4} | f(x) = 2√x | Kenarın karesi alandır.
+S f(x) = {1/x − 2} + 3 grafiği, y = {1/x} grafiğinin nasıl ötelenmiş biçimidir? | 2 sağa, 3 yukarı | 2 sola, 3 yukarı | 3 sağa, 2 yukarı | 2 sağa, 3 aşağı | 3 sola, 2 aşağı | x yerine x − 2 yazılmış, 3 eklenmiştir.
+S f(x) = {ax + 4/2x − 3} fonksiyonu tersine eşitse a kaçtır? | 3 | −3 | 2 | 4 | −2 | Ters: {3x + 4/2x − a}; a = 3. | =3
+S I. Bire bir ve örten olmayan fonksiyonun tersi fonksiyon değildir. II. {1/x} tek fonksiyondur. III. √(x²) her zaman x’e eşittir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | √(x²) = |x|.
+# 12 | Fonksiyonlarla denklem ve eşitsizlik | ⚖️ | İkinci derece denklem, işaret tablosu ve grafikle çözüm. | esitsizlik
+P f(x) = g(x) denkleminin çözümleri iki grafiğin kesişme noktalarının apsisleridir.
+P ax² + bx + c = 0 denklemi çarpanlara ayırarak ya da x = {−b ± √Δ/2a} bağıntısıyla çözülür; Δ = b² − 4ac’dir. Kökler toplamı −{b/a}, çarpımı {c/a}’dır.
+P f(x) > 0 eşitsizliği, grafiğin x ekseninin üstünde kaldığı yerleri sorar. Karesel fonksiyonda önce kökler bulunur, sonra işaret tablosu yapılır.
+P a > 0 ve iki farklı kök varsa kökler arasında fonksiyon negatif, dışında pozitiftir. a < 0 ise tersi olur.
+P Eşitsizlik negatif sayıyla çarpılır ya da bölünürse yön değişir.
+P Köklü denklemde iki yanın karesi alınınca yabancı kök oluşabilir; sonuçlar mutlaka denenir. Rasyonel denklemde paydayı sıfır yapan değer çözüm olamaz.
+O x² − 5x + 6 < 0 eşitsizliğinin çözümü nedir? | Kökler 2 ve 3 | Kökler arası negatif | 2 < x < 3
+O Alanı 48 m², uzun kenarı kısasından 2 m fazla olan dikdörtgenin kısa kenarı kaç metredir? | x(x + 2) = 48 | x² + 2x − 48 = 0, (x + 8)(x − 6) = 0 | 6
+H x² = 9’dan yalnız x = 3 bulmak. | x = −3 de çözümdür.
+H x² > 4’ten x > 2 yazıp bırakmak. | x < −2 de çözümdür.
+S x² − 7x + 10 = 0 denkleminin kökleri hangileridir? | 2 ve 5 | −2 ve −5 | 1 ve 10 | 3 ve 4 | −2 ve 5 | (x − 2)(x − 5) = 0.
+S 2x² − 8x + 3 = 0 denkleminin kökler toplamı kaçtır? | 4 | −4 | {3/2} | 8 | {3/8} | −{b/a} = {8/2}. | =8/2
+S x² + 6x + 2 = 0 denkleminin kökler çarpımı kaçtır? | 2 | 6 | −6 | 3 | −2 | {c/a}. | =2
+S x² − 4x + k = 0 denkleminin kökleri eşitse k kaçtır? | 4 | 2 | 16 | −4 | 8 | 16 − 4k = 0. | =16/4
+S x² − 9 > 0 eşitsizliğinin çözümü hangisidir? | x < −3 ya da x > 3 | −3 < x < 3 | x > 3 | x < 3 | Her x | Köklerin dışı pozitiftir.
+S x² − x − 6 ≤ 0 eşitsizliğini sağlayan kaç tam sayı vardır? | 6 | 5 | 4 | 7 | 3 | −2 ≤ x ≤ 3. | =len([x for x in range(-50,50) if x*x-x-6<=0])
+S y = x² ile y = x + 6 grafiklerinin kesişim apsislerinin toplamı kaçtır? | 1 | −1 | 6 | 5 | −6 | x² − x − 6 = 0. | =1
+S −2x + 5 < 11 eşitsizliğinin çözümü hangisidir? | x > −3 | x < −3 | x > 3 | x < 3 | x > −8 | −2x < 6; yön değişir.
+S Ardışık iki pozitif tam sayının çarpımı 72 ise küçüğü kaçtır? | 8 | 9 | 7 | 6 | 12 | 8 · 9. | =8
+S {6/x} = x − 1 denkleminin pozitif kökü kaçtır? | 3 | 2 | 6 | 1 | 5 | x² − x − 6 = 0. | =3
+S −x² + 5x − 4 > 0 eşitsizliğinin çözümü hangisidir? | 1 < x < 4 | x < 1 ya da x > 4 | −4 < x < −1 | x > 4 | Çözüm yok | a < 0, kökler arası pozitiftir.
+S x² + 4 = 0 denklemi için hangisi doğrudur? | Gerçek kökü yoktur | Kökü 2’dir | Kökleri −2 ve 2’dir | Kökü 0’dır | Tek kökü −4’tür | x² = −4 olamaz.
+S √(x + 6) = x denkleminin çözümü kaçtır? | 3 | −2 | 6 | 2 | 10 | x² − x − 6 = 0; −2 sağlamaz. | =3
+S Bir tüccarın günlük kârı K(x) = −x² + 12x − 20’dir. Hangi aralıkta kâr eder? | 2 < x < 10 | x < 2 | x > 10 | 0 < x < 12 | 6 < x < 20 | Kökler 2 ve 10.
+S x² − 6x + 9 > 0 eşitsizliğini sağlamayan tek değer kaçtır? | 3 | −3 | 0 | 9 | 6 | (x − 3)² yalnız x = 3’te sıfırdır. | =3
+S Kökleri 2 ve −5 olan ikinci derece denklem hangisidir? | x² + 3x − 10 = 0 | x² − 3x − 10 = 0 | x² + 3x + 10 = 0 | x² − 10x + 3 = 0 | x² − 7x + 10 = 0 | Toplam −3, çarpım −10.
+S Kenarı x cm olan karenin kenarı 3 cm uzatılınca alanı 49 cm² oluyor. x kaçtır? | 4 | 7 | 10 | 46 | 5 | x + 3 = 7. | =7-3
+S (x − 1)(x + 4) ≥ 0 eşitsizliğini sağlayan en büyük negatif tam sayı kaçtır? | −4 | −1 | −5 | −3 | −2 | x ≤ −4 ya da x ≥ 1. | =max([x for x in range(-50,0) if (x-1)*(x+4)>=0])
+S x² − 8x + 12 = 0 kökleri bir dikdörtgenin kenarlarıdır. Çevresi kaçtır? | 16 | 8 | 12 | 24 | 20 | Kökler toplamı 8; 2 · 8. | =2*8
+S I. Δ < 0 ise gerçek kök yoktur. II. a > 0 ise kökler arasında ifade negatiftir (iki farklı kök varken). III. x² ≤ 0 eşitsizliğinin çözümü yoktur. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | x = 0, x² ≤ 0’ı sağlar.
+U 5. Tema: Sayma, Algoritma ve Bilişim
+# 13 | Sayma: çarpma kuralı, sıralama, seçme | 🎰 | Faktöriyel, permütasyon ve kombinasyon. | olasilik
+P Ayrık durumlar “ya da” ile bağlıysa toplanır, art arda yapılan seçimler “ve” ile bağlıysa çarpılır. 3 gömlek ve 4 pantolonla 12 farklı giyim olur.
+P n! = n · (n − 1) · … · 1 ve 0! = 1’dir. n farklı nesne yan yana n! biçimde sıralanır.
+P n nesneden r tanesinin sıralanışı (permütasyon) P(n, r) = {n!/(n − r)!}’dir. Sıra önemlidir: başkan ve yardımcı seçmek gibi.
+P n nesneden r tanesinin seçimi (kombinasyon) C(n, r) = {n!/r!(n − r)!}’dir. Sıra önemli değildir: iki kişilik ekip kurmak gibi.
+P C(n, r) = C(n, n − r)’dir: 10 kişiden 8 seçmek, gelmeyecek 2 kişiyi seçmekle aynıdır.
+P Aynı olan nesneler varsa toplam sıralama, aynı olanların faktöriyellerine bölünür: “ANANAS” için {6!/3!2!}. “En az bir” sorularında bütün durumlardan hiç olmayan durum çıkarılır.
+O 5 kişiden 3’ü yan yana kaç biçimde sıralanır? | 5 · 4 · 3 | 60
+O 6 erkek ve 4 kadından 2 erkek, 1 kadın kaç biçimde seçilir? | C(6, 2) = 15 | 4 kadından 1: 4 | 60
+H Ekip seçiminde sırayı saymak. | Ali-Ayşe ekibi ile Ayşe-Ali ekibi aynıdır: kombinasyon.
+H 0! = 0 sanmak. | 0! = 1’dir.
+S 5! kaçtır? | 120 | 25 | 60 | 24 | 720 | 5 · 4 · 3 · 2 · 1. | =factorial(5)
+S 4 çorba, 6 ana yemek ve 3 tatlıdan birer tane kaç biçimde seçilir? | 72 | 13 | 24 | 18 | 36 | 4 · 6 · 3. | =4*6*3
+S {8!/6!} kaçtır? | 56 | 48 | 2 | 14 | 64 | 8 · 7. | =factorial(8)/factorial(6)
+S 6 kişi yan yana kaç biçimde dizilir? | 720 | 36 | 120 | 6 | 360 | 6!. | =factorial(6)
+S C(7, 2) kaçtır? | 21 | 42 | 14 | 35 | 49 | 7 · 6 : 2. | =comb(7,2)
+S 8 kişilik gruptan başkan ve yardımcı kaç biçimde seçilir? | 56 | 28 | 16 | 64 | 15 | 8 · 7. | =perm(8,2)
+S 1, 2, 3, 4, 5 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılır? | 60 | 125 | 10 | 20 | 120 | 5 · 4 · 3. | =perm(5,3)
+S 0, 1, 2, 3 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılır? | 18 | 24 | 27 | 48 | 12 | 3 · 3 · 2. | =3*3*2
+S 10 kişi birbiriyle birer kez tokalaşıyor. Kaç tokalaşma olur? | 45 | 90 | 100 | 20 | 55 | C(10, 2). | =comb(10,2)
+S Aynı düzlemde, herhangi üçü doğrusal olmayan 6 noktayla kaç üçgen çizilir? | 20 | 18 | 120 | 15 | 30 | C(6, 3). | =comb(6,3)
+S “KALEM” sözcüğünün harfleriyle kaç farklı beş harfli diziliş yapılır? | 120 | 60 | 25 | 24 | 720 | Harfler farklıdır: 5!. | =factorial(5)
+S “KARAR” sözcüğünün harfleriyle kaç farklı beş harfli diziliş yapılır? | 30 | 120 | 60 | 20 | 24 | {5!/2!2!}. | =factorial(5)/4
+S C(9, 7) hangisine eşittir? | C(9, 2) | C(7, 9) | C(9, 1) | C(8, 7) | C(2, 9) | C(n, r) = C(n, n − r).
+S 5 erkek ve 3 kızdan en az biri kız olan 2 kişi kaç biçimde seçilir? | 18 | 28 | 15 | 10 | 13 | C(8, 2) − C(5, 2). | =comb(8,2)-comb(5,2)
+S Ali ile Veli yan yana olmak koşuluyla 5 kişi kaç biçimde sıralanır? | 48 | 24 | 120 | 60 | 96 | 4! · 2!. | =factorial(4)*2
+S Her biri 0-9 rakamlarından oluşan 3 haneli kaç şifre vardır (yinelenebilir)? | 1000 | 720 | 900 | 30 | 729 | 10³. | =10**3
+S n! = 24 ise n kaçtır? | 4 | 6 | 3 | 12 | 5 | 4 · 3 · 2 · 1. | =4
+S 10 soruluk sınavda 8 soru yanıtlanacak. Öğrenci soruları kaç biçimde seçer? | 45 | 80 | 90 | 18 | 720 | C(10, 8) = C(10, 2). | =comb(10,8)
+S A’dan B’ye 3, B’den C’ye 4 yol vardır. Gidilen yol dönüşte kullanılmadan A’dan C’ye kaç biçimde gidip dönülür? | 72 | 144 | 12 | 24 | 84 | 3 · 4 · 3 · 2. | =3*4*3*2
+S I. Sıra önemliyse permütasyon kullanılır. II. C(5, 0) = 0’dır. III. C(5, 5) = 1’dir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | C(5, 0) = 1’dir.
+# 14 | Algoritma ve akış | 🤖 | Adım adım çözüm, koşul, döngü ve değişken izleme. | fonksiyon
+P Algoritma, bir problemi çözen, sonlu sayıda, sıralı ve açık adımlar dizisidir. Başı ve sonu bellidir; aynı girdiye aynı çıktıyı verir.
+P Değişken, değeri değişebilen bir kutudur. “a ← a + 2” adımı, a’nın eski değerine 2 ekleyip yeni değeri a’ya yazar.
+P Koşul yapısı “eğer … ise … değilse …” biçimindedir. Parçalı fonksiyonlar koşulla yazılır: Eğer x ≥ 0 ise |x| = x, değilse |x| = −x.
+P Döngü, adımları yineler. “i, 1’den 5’e kadar” döngüsü beş kez çalışır. “Sürece” döngüsü koşul doğru oldukça çalışır; koşul hiç bozulmazsa sonsuz döngü olur.
+P Akış şemasında elips başlangıç ve bitişi, paralelkenar girdi-çıktıyı, dikdörtgen işlemi, eşkenar dörtgen kararı gösterir.
+P Algoritmayı denemek için değişkenlerin her adımdaki değerleri tabloya yazılır. Bu, yanlışı bulmanın en kolay yoludur.
+O “T ← 0; i, 1’den 4’e kadar: T ← T + i; T’yi yaz.” Çıktı nedir? | T: 1, 3, 6, 10 | 10
+O “n çift ise n ← n : 2, değilse n ← 3n + 1.” n = 7 için iki adım sonra n kaçtır? | 7 tek: 22 | 22 çift: 11 | 11
+H “a ← a + 1” ifadesini denklem sanmak. | Atamadır: a’nın değeri 1 artırılır.
+H Döngüden sonraki adımı döngünün içinde saymak. | Yalnız döngü gövdesindeki adımlar yinelenir.
+S “a ← 5; a ← a + 3; a ← 2 · a; a’yı yaz.” Çıktı kaçtır? | 16 | 13 | 11 | 10 | 8 | 5, 8, 16. | =(5+3)*2
+S “T ← 1; i, 1’den 5’e kadar: T ← T · i; T’yi yaz.” Çıktı kaçtır? | 120 | 15 | 24 | 5 | 720 | 5! hesaplanır. | =factorial(5)
+S “T ← 0; i, 1’den 10’a kadar: T ← T + i; T’yi yaz.” Çıktı kaçtır? | 55 | 45 | 10 | 100 | 50 | 1’den 10’a toplam. | =sum(range(1,11))
+S “x < 0 ise −x, değilse x yaz.” algoritması neyi hesaplar? | Mutlak değeri | Karekökü | Kareyi | Tersini | Yarısını | Parçalı tanımın aynısıdır.
+S Akış şemasında karar adımı hangi şekille gösterilir? | Eşkenar dörtgen | Elips | Dikdörtgen | Paralelkenar | Üçgen | Evet-hayır diye iki çıkışı vardır.
+S “a ← 3; b ← 7; c ← a; a ← b; b ← c” sonunda a ve b kaçtır? | a = 7, b = 3 | a = 3, b = 7 | a = 7, b = 7 | a = 3, b = 3 | a = 10, b = 0 | Değerler yer değiştirir.
+S “n ← 20; n > 5 olduğu sürece n ← n − 4; n’yi yaz.” Çıktı kaçtır? | 4 | 5 | 8 | 0 | 6 | 16, 12, 8, 4. | =20-4*4
+S Önceki algoritmada (20’den başla, n > 5 iken 4 çıkar) döngü kaç kez çalışır? | 4 | 3 | 5 | 2 | 6 | 20, 16, 12, 8 değerlerinde çalışır. | =4
+S Algoritmanın özelliği olmayan hangisidir? | Adımların belirsiz olması | Sonlu olması | Sıralı olması | Başlangıcı olması | Girdiye göre çıktı üretmesi | Her adım açık olmalıdır.
+S “S ← 0; i, 1’den 12’ye kadar: 12 mod i = 0 ise S ← S + 1; S’yi yaz.” Çıktı kaçtır? | 6 | 12 | 5 | 28 | 4 | 12’nin bölen sayısıdır. | =len([i for i in range(1,13) if 12%i==0])
+S “B ← ilk sayı; her sayı için: sayı > B ise B ← sayı; B’yi yaz.” algoritması neyi bulur? | En büyük sayıyı | En küçük sayıyı | Ortalamayı | Toplamı | Sayı adedini | B her seferinde büyüyenle değişir.
+S 3, 9, 4, 12, 7 sayıları için bu “en büyük” algoritmasında B kaç kez değişir (ilk atama sayılmaz)? | 2 | 1 | 3 | 4 | 0 | 3 → 9 → 12. | =2
+S “n ← 1; n < 100 olduğu sürece n ← 2 · n; n’yi yaz.” Çıktı kaçtır? | 128 | 64 | 100 | 256 | 99 | 64 < 100 olduğu için bir kez daha çalışır. | =2**7
+S “k ← 1; k > 0 olduğu sürece k ← k + 1” algoritmasının sorunu nedir? | Sonsuz döngüye girer | Hiç çalışmaz | k negatif olur | k hep 1 kalır | Sıfıra bölünür | Koşul hiçbir zaman yanlış olmaz.
+S Öklid algoritmasında a = 48, b = 18 için “b ≠ 0 sürece (a, b) ← (b, a mod b)” sonucunda a kaçtır? | 6 | 12 | 18 | 3 | 2 | (48,18), (18,12), (12,6), (6,0). | =gcd(48,18)
+S f(x) = 2x + 1 için “x ← 1; 3 kez: x ← f(x); x’i yaz.” Çıktı kaçtır? | 15 | 7 | 9 | 31 | 13 | 3, 7, 15. | =15
+S “puan ≥ 50 ise Geçti, değilse Kaldı” koşulunda puan = 50 için ne yazılır? | Geçti | Kaldı | İkisi de | Hiçbiri | Hata | ≥ eşitliği de içerir.
+S “T ← 0; i, 1’den 6’ya kadar: i çift ise T ← T + i; T’yi yaz.” Çıktı kaçtır? | 12 | 21 | 9 | 6 | 10 | 2 + 4 + 6. | =2+4+6
+S 1000 sıralı ad arasından ortadakine bakıp yarıya indirerek arama yapan algoritma en çok kaç adımda bulur? | 10 | 500 | 1000 | 100 | 50 | 2¹⁰ = 1024 > 1000. | =ceil(log2(1001))
+S I. Akış şeması algoritmayı şekille gösterir. II. Aynı problemin yalnız bir algoritması vardır. III. Değişkenin değeri değişebilir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Bir problem farklı algoritmalarla çözülebilir.
+U 6. Tema: Analitik İnceleme
+# 15 | Noktanın ve doğrunun analitik incelenmesi | 📈 | Uzaklık, orta nokta, eğim, doğru denklemi, paralellik ve diklik. | fonksiyon
+P A(x₁, y₁) ile B(x₂, y₂) arasındaki uzaklık √((x₂ − x₁)² + (y₂ − y₁)²)’dir; Pisagor bağıntısından gelir.
+P Orta noktanın koordinatları uçların koordinatlarının ortalamasıdır.
+P Eğim m = {y₂ − y₁/x₂ − x₁}’dir ve doğrunun x ekseniyle pozitif yönde yaptığı açının tanjantına eşittir. Yatay doğrunun eğimi 0’dır, dikey doğrunun eğimi tanımsızdır.
+P Eğimi m olan ve (x₁, y₁)’den geçen doğru: y − y₁ = m(x − x₁). y = mx + n biçiminde n, y eksenini kestiği ordinattır. ax + by + c = 0 doğrusunun eğimi −{a/b}’dir.
+P Paralel doğruların eğimleri eşittir. Dik doğruların eğimleri çarpımı −1’dir (biri dikey, öteki yatay değilse).
+P İki doğrunun kesişme noktası, denklemlerin ortak çözümüdür. Eğimler farklıysa tek noktada kesişirler; eğimler ve n’ler aynıysa çakışırlar.
+O A(1, 2) ve B(4, 6) arası kaç birimdir? | Farklar 3 ve 4 | √(9 + 16) | 5
+O (2, 3) noktasından geçen ve y = 2x + 1’e dik olan doğrunun denklemi nedir? | Eğim −{1/2} | y − 3 = −{1/2}(x − 2) | y = −{1/2}x + 4
+H Eğimde koordinat sırasını karıştırmak. | Payda ve payda aynı noktadan başlanır; y farkı paydır.
+H 3x + 2y = 6 doğrusunun eğimini 3 sanmak. | y yalnız bırakılır: eğim −{3/2}’dir.
+S A(−1, 3) ve B(5, 11) arası kaç birimdir? | 10 | 14 | 8 | 100 | 6 | √(36 + 64). | =hypot(6,8)
+S (2, −4) ve (6, 8) noktalarının orta noktası hangisidir? | (4, 2) | (8, 4) | (4, 6) | (2, 6) | (3, 2) | Ortalamalar alınır.
+S (1, 2) ve (4, 11) noktalarından geçen doğrunun eğimi kaçtır? | 3 | {1/3} | 9 | −3 | {13/5} | 9 : 3. | =9/3
+S y = −2x + 7 doğrusuna paralel doğrunun eğimi kaçtır? | −2 | 2 | {1/2} | −{1/2} | 7 | Eğimler eşittir. | =-2
+S y = 4x − 1 doğrusuna dik doğrunun eğimi kaçtır? | −{1/4} | {1/4} | 4 | −4 | 1 | Çarpım −1. | =-1/4
+S 3x + 2y − 12 = 0 doğrusunun eğimi kaçtır? | −{3/2} | {3/2} | {2/3} | −{2/3} | 6 | −{a/b}. | =-3/2
+S 3x + 2y − 12 = 0 doğrusunun eksenlerle oluşturduğu üçgenin alanı kaç birimkaredir? | 12 | 24 | 6 | 10 | 36 | (4, 0), (0, 6): 4 · 6 : 2. | =4*6/2
+S Eğimi 2 olan ve (1, 5)’ten geçen doğru hangisidir? | y = 2x + 3 | y = 2x + 5 | y = 2x − 3 | y = 5x + 2 | y = 2x + 1 | 5 = 2 + n.
+S y = x + 1 ile y = −x + 7 doğrularının kesişme noktası hangisidir? | (3, 4) | (4, 3) | (1, 7) | (2, 5) | (6, 1) | 2x = 6.
+S x ekseniyle 45°’lik açı yapan (pozitif yönde) doğrunun eğimi kaçtır? | 1 | −1 | 0 | √3 | {√3/3} | tan 45°. | =tan(pi/4)
+S (3, 5) ve (3, −2) noktalarından geçen doğru için hangisi doğrudur? | Denklemi x = 3’tür | Denklemi y = 3’tür | Eğimi 0’dır | Eğimi 7’dir | x eksenine paraleldir | Dikey doğrudur, eğimi tanımsızdır.
+S A(1, 1), B(3, 5), C(k, 9) noktaları doğrusalsa k kaçtır? | 5 | 4 | 6 | 7 | 9 | Eğim 2; 9 − 5 = 2(k − 3). | =3+4/2
+S Köşeleri (0, 0), (6, 0), (0, 8) olan üçgenin çevresi kaçtır? | 24 | 14 | 48 | 28 | 20 | 6 + 8 + 10. | =6+8+hypot(6,8)
+S kx + 2y = 5 ile 3x + y = 4 doğruları paralelse k kaçtır? | 6 | 3 | {3/2} | −6 | 2 | {k/3} = {2/1}. | =6
+S A(2, a) noktası y = 3x − 4 doğrusu üzerindeyse a kaçtır? | 2 | 10 | −2 | 6 | 3 | 6 − 4. | =3*2-4
+S Bir ucu (1, 4), orta noktası (3, 7) olan doğru parçasının öteki ucu hangisidir? | (5, 10) | (4, 11) | (2, 5,5) | (2, 3) | (7, 18) | 2 · 3 − 1, 2 · 7 − 4.
+S (0, 0) noktasına en yakın olan nokta hangisidir? | (2, 3) | (4, 0) | (0, −5) | (3, 3) | (−4, 1) | √13 en küçüktür.
+S Rampanın 12 m yatay uzaklıkta 1 m yükselmesi istenir. Eğimi kaçtır? | {1/12} | 12 | {1/13} | 1 | {11/12} | Dikey : yatay. | =1/12
+S (1, 2) ve (5, 4) noktalarına eşit uzaklıktaki x ekseni üzerindeki noktanın apsisi kaçtır? | {9/2} | 3 | 4 | {5/2} | 6 | (x − 1)² + 4 = (x − 5)² + 16; 8x = 36. | =36/8
+S I. Yatay doğrunun eğimi 0’dır. II. Eğimleri 2 ve −2 olan doğrular diktir. III. Eğimleri farklı iki doğru kesişir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | 2 · (−2) = −4, −1 değildir.
+U 7. Tema: Veriden Olasılığa
+# 16 | Koşullu olasılık ve Bayes teoremi | 🎲 | Bağımlı-bağımsız olaylar, ağaç şeması, ters koşul. | olasilik
+P Bir A olayının olasılığı, B’nin gerçekleştiği biliniyorken P(A∣B) ile gösterilir: P(A∣B) = {P(A ∩ B)/P(B)}. Örnek uzay B’ye daralır.
+P Buradan P(A ∩ B) = P(B) · P(A∣B) yazılır. Ağaç şemasında dallar boyunca çarpılır, farklı yollar toplanır.
+P Birinin gerçekleşmesi ötekinin olasılığını değiştirmiyorsa olaylar bağımsızdır: P(A ∩ B) = P(A) · P(B). İki zar atışı bağımsızdır. Torbadan çekilen top geri konmazsa olaylar bağımlıdır.
+P Ayrık olaylar birlikte gerçekleşmez; bağımsız olaylar başka bir kavramdır. Olasılıkları sıfırdan büyük ayrık iki olay bağımsız olamaz.
+P Bayes teoremi sonuçtan nedene gider: P(A∣B) = {P(A) · P(B∣A)/P(B)}. P(B), B’ye götüren bütün yolların toplamıdır.
+P Seyrek görülen hastalıkta test güvenilir olsa bile pozitif çıkanların çoğu sağlam olabilir; çünkü sağlam kişi sayısı çok fazladır. Kişi sayısıyla düşünmek işi kolaylaştırır.
+O Zar atılıyor ve çift geldiği biliniyor. 4’ten büyük olma olasılığı nedir? | Çiftler: 2, 4, 6 | 4’ten büyük: 6 | {1/3}
+O 1000 kişinin 10’u hasta. Test hastaların 9’unu, sağlamların 99’unu pozitif gösteriyor. Pozitif çıkan birinin hasta olma olasılığı nedir? | Pozitifler: 9 + 99 = 108 | {9/108} | {1/12}
+H P(A∣B) ile P(B∣A)’yı aynı sanmak. | Hastanın pozitif çıkma olasılığı ile pozitif çıkanın hasta olma olasılığı farklıdır.
+H Geri koymadan çekilişte ikinci paydayı azaltmamak. | İlk çekilişten sonra torbada bir top eksilir.
+S P(A ∩ B) = 0,2 ve P(B) = 0,5 ise P(A∣B) kaçtır? | 0,4 | 0,1 | 0,7 | 0,3 | 2,5 | 0,2 : 0,5. | =0.2/0.5
+S Bir zar atılıyor, asal geldiği biliniyor. Tek gelme olasılığı kaçtır? | {2/3} | {1/2} | {1/3} | {1/6} | 1 | Asallar 2, 3, 5. | =2/3
+S 3 kırmızı, 5 mavi toptan geri koymadan art arda 2 top çekiliyor. İkisinin de kırmızı olma olasılığı kaçtır? | {3/28} | {9/64} | {3/8} | {1/4} | {5/14} | {3/8} · {2/7}. | =3/8*2/7
+S Aynı torbada (3 kırmızı, 5 mavi) top geri konursa ikisinin de kırmızı olma olasılığı kaçtır? | {9/64} | {3/28} | {3/8} | {6/64} | {3/4} | {3/8} · {3/8}. | =9/64
+S A ve B bağımsız, P(A) = 0,6, P(B) = 0,5 ise P(A ∩ B) kaçtır? | 0,3 | 1,1 | 0,1 | 0,8 | 0,6 | Çarpılır. | =0.6*0.5
+S Aynı olaylarda (bağımsız, 0,6 ve 0,5) en az birinin gerçekleşme olasılığı kaçtır? | 0,8 | 0,3 | 1,1 | 0,2 | 0,5 | 0,6 + 0,5 − 0,3. | =0.6+0.5-0.3
+S İki çocuklu ailede büyüğün kız olduğu biliniyor. İkisinin de kız olma olasılığı kaçtır? | {1/2} | {1/3} | {1/4} | {2/3} | {3/4} | Yalnız küçük belirsizdir. | =1/2
+S İki çocuklu ailede en az birinin kız olduğu biliniyor. İkisinin de kız olma olasılığı kaçtır? | {1/3} | {1/2} | {1/4} | {2/3} | {3/4} | KK, KE, EK içinden KK. | =1/3
+S İki zar atılıyor, toplamın 8 olduğu biliniyor. Zarların eşit olma olasılığı kaçtır? | {1/5} | {1/6} | {1/36} | {5/36} | {2/5} | (2,6), (3,5), (4,4), (5,3), (6,2). | =1/5
+S 20 kişinin 12’si kız; kızların 9’u, erkeklerin 4’ü gözlüklü. Seçilen kişi gözlüklüyse kız olma olasılığı kaçtır? | {9/13} | {9/12} | {9/20} | {13/20} | {4/13} | Gözlüklü 13 kişi. | =9/13
+S I. torbada 2 beyaz 3 siyah, II. torbada 4 beyaz 1 siyah top var. Rastgele torbadan top çekiliyor. Beyaz gelme olasılığı kaçtır? | {3/5} | {2/5} | {4/5} | {6/5} | {1/2} | {1/2} · {2/5} + {1/2} · {4/5}. | =0.5*2/5+0.5*4/5
+S Aynı deneyde (I: 2B 3S, II: 4B 1S) beyaz geldiyse II. torbadan olma olasılığı kaçtır? | {2/3} | {1/2} | {4/5} | {1/3} | {2/5} | {2/5} : {3/5}. | =(0.5*4/5)/(0.5*2/5+0.5*4/5)
+S Üretimin %60’ını A, %40’ını B makinesi yapıyor. Bozuk oranları %2 ve %3’tür. Bir ürünün bozuk olma olasılığı yüzde kaçtır? | 2,4 | 5 | 2,5 | 1,2 | 6 | 1,2 + 1,2. | =100*(0.6*0.02+0.4*0.03)
+S Aynı fabrikada bozuk çıkan ürünün A’da üretilmiş olma olasılığı kaçtır? | {1/2} | {3/5} | {2/5} | {1/50} | {2/3} | 1,2 : 2,4. | =0.012/0.024
+S Madenî para 3 kez atılıyor. İlk atışın tura geldiği biliniyorken üçünün de tura olma olasılığı kaçtır? | {1/4} | {1/8} | {1/2} | {3/8} | {1/3} | Kalan iki atış. | =1/4
+S Aşağıdaki olay çiftlerinden hangisi bağımlıdır? | Desteden geri koymadan iki kart çekmek | İki farklı zar atmak | Para ve zar atmak | Parayı iki kez atmak | Topu geri koyarak iki kez çekmek | İlk çekiliş ikincinin örnek uzayını değiştirir.
+S Yağmur olasılığı 0,3’tür. Yağmurda geç kalma olasılığı 0,5, yağmur yokken 0,1 ise geç kalma olasılığı kaçtır? | 0,22 | 0,6 | 0,15 | 0,05 | 0,3 | 0,15 + 0,07. | =0.3*0.5+0.7*0.1
+S 1000 kişinin 20’si hasta. Test hastaların 19’unu, sağlamların 49’unu pozitif gösteriyor. Pozitif çıkan kişinin hasta olma olasılığı kaçtır? | {19/68} | {19/20} | {49/980} | {20/1000} | {1/2} | 19 : (19 + 49). | =19/68
+S P(A) = 0,4, P(B) = 0,5, P(A ∪ B) = 0,7 ise A ve B için hangisi doğrudur? | Bağımsızdırlar | Ayrıktırlar | Bağımlıdırlar | Birbirinin tümleyenidir | P(A ∩ B) = 0’dır | P(A ∩ B) = 0,2 = 0,4 · 0,5.
+S I. P(A∣B) ile P(B∣A) her zaman eşittir. II. Bağımsız olaylarda P(A∣B) = P(A)’dır. III. Bayes teoremi sonuçtan nedene olasılık verir. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Koşulun yönü değişince olasılık değişebilir.

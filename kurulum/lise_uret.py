@@ -6,7 +6,8 @@ Satırlar (alanlar " | " ile ayrılır):
   S soru | doğru şık | 4 yanlış şık | çözüm [| =hesap]      (soruda \\n satır başıdır)
   N not                  dersin üstünde görünen not
 =hesap verilen sorularda doğru şık hesapla karşılaştırılır. Son 10 soru 2. testtir."""
-import glob, json, os, re, collections
+import glob, json, math, os, re, collections
+M = {a: getattr(math, a) for a in dir(math) if a[0] != "_"}
 K = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(K, "..", "lise", "icerik")
 AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük")
 SIRA = list(AD); hatalar = []; YKS = set()
@@ -56,7 +57,7 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
                 for j in range(i):
                     if dg[i] is not None and dg[j] is not None and abs(dg[i] - dg[j]) <= 1e-9 * max(abs(dg[i]), abs(dg[j])) and "bilimsel" not in a[0] + a[6]: hata(yer, "eşit değerli şık", sec[i], sec[j], a[0][:50])
             if h is not None:
-                v = float(eval(h)); hesap += 1
+                v = float(eval(h, dict(M))); hesap += 1
                 if dg[0] is None: hata(yer, "hesap var, şık sayı değil", sec[0])
                 elif abs(v - dg[0]) > 1e-6 * abs(v) + 1e-12: hata(yer, "HESAP TUTMUYOR", v, sec[0], a[0][:60])
             an = re.sub(r"\W+", " ", a[0].lower()) + ("" if len(a[0]) > 45 else "|" + "|".join(sorted(sec)))
