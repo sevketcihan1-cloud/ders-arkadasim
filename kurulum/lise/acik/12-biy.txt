@@ -1,0 +1,215 @@
+# 01
+S 1000 nükleotitlik bir DNA molekülünde 200 adenin bulunmaktadır. Öteki bazların sayısını ve molekülün hidrojen bağı sayısını bul.
+C A = T olduğundan timin 200’dür. | 2
+C Kalan 600 nükleotidin yarısı guanin, yarısı sitozindir: 300 ve 300. | 3
+C Hidrojen bağı 200 · 2 + 300 · 3 biçiminde hesaplanır. | 3
+C Toplam 1300 hidrojen bağı vardır. | 2
+V 200*2+300*3==1300 and 2*200+2*300==1000
+S DNA ve RNA’yı; zincir sayısı, şeker ve bazlar bakımından karşılaştır.
+C DNA çift zincirli, RNA genellikle tek zincirlidir. | 4
+C DNA’nın şekeri deoksiriboz, RNA’nınki ribozdur. | 3
+C DNA’da timin, RNA’da urasil bulunur; A, G ve S ortaktır. | 3
+S mRNA, tRNA ve rRNA’nın görevlerini yaz ve hücrede en çok bulunanı belirt.
+C mRNA, DNA’daki bilgiyi ribozoma taşır. | 3
+C tRNA, amino asitleri ribozoma taşır. | 3
+C rRNA, ribozomun yapısına katılır. | 2
+C En çok bulunan rRNA’dır. | 2
+S Bir DNA zincirinin baz dizisi 5′-ATG SSA GTA-3′ biçimindedir. Karşı zincirin dizisini uçlarıyla birlikte yaz; iki DNA örneğinden G-S oranı yüksek olanın neden daha yüksek sıcaklıkta ayrıldığını açıkla.
+C Karşı zincirin bazları 3′-TAS GGT SAT-5′ dizisidir. | 4
+C Zincirlerin uçları zıt yönlü yazılır. | 2
+C G ile S arasında 3, A ile T arasında 2 hidrojen bağı vardır. | 2
+C G-S oranı yüksek DNA’da hidrojen bağı daha çok olduğundan zincirleri ayırmak daha fazla enerji ister. | 2
+# 02
+S DNA eşlenmesinde helikaz, DNA polimeraz ve DNA ligaz enzimlerinin görevlerini yaz.
+C Helikaz hidrojen bağlarını koparıp zincirleri ayırır. | 3
+C DNA polimeraz, kalıp zincire uygun nükleotitleri 5′ → 3′ yönünde ekler. | 4
+C DNA ligaz, kesintili sentezlenen parçaları (Okazaki parçalarını) birleştirir. | 3
+S ¹⁵N’li ortamda uzun süre çoğaltılmış bir bakteri ¹⁴N’li ortama alınıyor ve 3 kez bölünüyor. Oluşan bakteri sayısını, melez DNA taşıyanların sayısını ve yalnız ¹⁴N içeren DNA taşıyanların oranını bul.
+C 3 bölünme sonunda 2³ = 8 bakteri oluşur. | 3
+C Başlangıçtaki iki ağır zincir iki ayrı DNA’da bulunur; 2 bakteri melez DNA taşır. | 4
+C Yalnız ¹⁴N içerenler 6 bakteridir; oran {6/8} = {3/4}’tür. | 3
+V 2**3-2==6
+S DNA eşlenmesinin yarı korunumlu olduğunu açıkla ve Meselson-Stahl deneyinin 1. kuşak sonucunun korunumlu eşlenme görüşünü nasıl çürüttüğünü belirt.
+C Yarı korunumlu eşlenmede her yeni DNA’nın bir zinciri eski, bir zinciri yenidir. | 4
+C Deneyde 1. kuşakta bütün DNA’lar melez (tek bant) çıktı. | 3
+C Korunumlu eşlenme olsaydı 1. kuşakta bir ağır, bir hafif olmak üzere iki ayrı bant görülürdü. | 3
+S DNA eşlenmesinin hücre döngüsünün hangi evresinde olduğunu, neden gerekli olduğunu ve eşlenme hatası onarılmazsa ne olacağını açıkla.
+C İnterfazın S evresinde gerçekleşir. | 3
+C Yavru hücrelere genetik bilginin eksiksiz aktarılması için gereklidir. | 4
+C Onarılmayan hata mutasyon olarak kalır. | 3
+# 03
+S DNA’nın kalıp zincirinin dizisi 3′-TAS GGA ASA ATT-5′ biçimindedir. Oluşan mRNA dizisini, kodon sayısını ve sentezlenen zincirdeki amino asit sayısını bul. (UAA, UAG, UGA durdurucu; AUG başlatıcıdır.)
+C mRNA dizisi 5′-AUG SSU UGU UAA-3′ olur. | 4
+C Dizide 4 kodon vardır. | 2
+C Son kodon UAA durdurucudur, amino asit karşılığı yoktur. | 2
+C Zincirde 3 amino asit bulunur. | 2
+V ''.join({'T':'A','A':'U','S':'G','G':'S'}[c] for c in 'TASGGAASAATT')=='AUGSSUUGUUAA'
+S Transkripsiyon ile translasyonu; gerçekleştiği yer (ökaryot hücre), kalıp olarak kullanılan molekül ve oluşan ürün bakımından karşılaştır.
+C Transkripsiyon çekirdekte, translasyon ribozomda gerçekleşir. | 4
+C Transkripsiyonda DNA, translasyonda mRNA kalıp olarak kullanılır. | 3
+C Transkripsiyonun ürünü RNA, translasyonun ürünü polipeptittir (protein). | 3
+S Tek bir baz değişikliği, sentezlenen proteinin amino asit dizisini her zaman değiştirir mi? Genetik şifrenin özelliğiyle açıkla.
+C Hayır, her zaman değiştirmez. | 3
+C Bir amino asidi birden çok kodon şifreleyebilir. | 4
+C Değişiklik sonucu oluşan kodon aynı amino asidi şifreliyorsa protein değişmez. | 3
+S 120 amino asitlik bir polipeptidin sentezinde oluşan peptit bağı ve su sayısını, durdurucu kodon dâhil mRNA’da bu bölüm için gereken en az nükleotit sayısını bul.
+C Peptit bağı sayısı 120 − 1 = 119’dur. | 3
+C Her bağda bir su açığa çıktığından 119 su oluşur. | 2
+C 120 kodona bir durdurucu eklenir: 121 kodon. | 2
+C En az 121 · 3 = 363 nükleotit gerekir. | 3
+V (120+1)*3==363
+# 04
+S İnsan insülininin bakterilere ürettirilmesindeki temel basamakları sırasıyla yaz; restriksiyon enzimi ile ligazın görevini belirt.
+C İnsülin geni ve plazmit restriksiyon enzimiyle kesilir. | 3
+C Gen, ligaz enzimiyle plazmide yapıştırılır (rekombinant DNA). | 3
+C Rekombinant plazmit bakteriye aktarılır. | 2
+C Bakteri çoğaltılır, ürettiği insülin ayrılıp saflaştırılır. | 2
+S PZR (PCR) yönteminin amacını yaz. Tek bir DNA molekülünden başlayıp 10 döngü sonunda kuramsal olarak kaç kopya oluşacağını bul ve yöntemin iki kullanım alanını belirt.
+C Amaç, DNA’nın belirli bir bölümünü laboratuvarda çoğaltmaktır. | 3
+C Kopya sayısı 2¹⁰ = 1024’tür. | 4
+C İki kullanım alanı; örneğin adli tıp, hastalık etkeninin belirlenmesi, akrabalık testi, kalıtsal hastalık tanısı. | 3
+V 2**10==1024
+S Dolly’nin klonlanmasında kullanılan üç koyunun katkısını açıkla; Dolly’nin hangi koyuna neden benzediğini belirt.
+C Birinci koyundan vücut (meme) hücresinin çekirdeği alındı. | 2
+C İkinci koyundan çekirdeği çıkarılmış yumurta hücresi alındı. | 2
+C Üçüncü koyun taşıyıcı anne oldu. | 2
+C Dolly çekirdeği veren koyuna benzer; çünkü çekirdek DNA’sının tümü ondan gelmiştir. | 4
+S GDO’lu ürünlerle ilgili iki olası yararı, iki kaygıyı ve tüketicinin bilinçli karar verebilmesi için gerekli bir uygulamayı yaz.
+C İki yarar; örneğin böceklere direnç, verim artışı, besin değerinin yükseltilmesi, ilaç kullanımının azalması. | 4
+C İki kaygı; örneğin yabani türlere gen kaçışı, alerji olasılığı, tohumda dışa bağımlılık, biyoçeşitliliğin azalması. | 4
+C Uygulama; örneğin ürünlerin etiketlenmesi ya da bağımsız güvenlik denetimi. | 2
+# 05
+S ATP molekülünün yapısındaki bileşenleri yaz; ATP hidrolizi ile ATP sentezini enerji bakımından karşılaştır.
+C ATP; adenin bazı, riboz şekeri ve üç fosfattan oluşur. | 4
+C Hidrolizde ATP, su kullanılarak ADP ve fosfata ayrılır; enerji açığa çıkar (ekzergonik). | 3
+C Sentezde ADP ile fosfat birleşir; enerji harcanır (endergonik). | 3
+S Substrat düzeyinde, oksidatif ve fotofosforilasyonu kullanılan enerji kaynağı ya da işleyiş bakımından açıkla; bütün canlı hücrelerde ortak olanı belirt.
+C Substrat düzeyinde: fosfat, bir maddeden enzimle doğrudan ADP’ye aktarılır. | 3
+C Oksidatif: besin maddelerinden gelen elektronların ETS’de aktarılmasıyla açığa çıkan enerji kullanılır. | 3
+C Fotofosforilasyon: ışık enerjisi kullanılır. | 2
+C Bütün canlı hücrelerde ortak olan substrat düzeyinde fosforilasyondur. | 2
+S Kas kasılması, oksijenin hücreye difüzyonu, aktif taşıma, osmoz ve protein sentezi olaylarını ATP harcanan ve harcanmayan olarak ayır. Difüzyonda neden ATP harcanmadığını açıkla.
+C ATP harcananlar: kas kasılması, aktif taşıma, protein sentezi. | 4
+C ATP harcanmayanlar: difüzyon ve osmoz. | 3
+C Difüzyonda maddeler derişimi çok olan yerden az olan yere kendi kinetik enerjileriyle geçer. | 3
+S ATP’nin hücreden hücreye aktarılmaması ve depolanmaması hücreler için ne gibi bir zorunluluk doğurur? Hücrelerin enerjiyi hangi moleküllerde depoladığına iki örnek ver.
+C Her hücre kendi ATP’sini kendisi üretmek zorundadır. | 3
+C ATP gereksinime göre sürekli yeniden üretilmelidir. | 3
+C İki örnek; örneğin glikojen (hayvan), nişasta (bitki), yağ. | 4
+# 06
+S Fotosentezin ışığa bağımlı ve ışıktan bağımsız tepkimelerini; kloroplasttaki yeri, kullanılan ve oluşan maddeler bakımından karşılaştır.
+C Işığa bağımlı tepkimeler tilakoit zarlarda, ışıktan bağımsız tepkimeler stromada gerçekleşir. | 3
+C Işığa bağımlı evrede su kullanılır; O₂, ATP ve NADPH oluşur. | 4
+C Işıktan bağımsız evrede CO₂, ATP ve NADPH kullanılır; organik madde (PGAL, glikoz) oluşur. | 3
+S Ağır oksijen (¹⁸O) ile işaretli su verilen bir bitkide işaretli oksijen hangi üründe görülür? Aynı deneyde su yerine CO₂ işaretlenirse işaretli oksijen hangi ürünlerde bulunur? Sonuç neyi gösterir?
+C İşaretli su verilirse işaretli oksijen, açığa çıkan O₂ gazında görülür. | 4
+C CO₂ işaretlenirse işaretli oksijen glikozda (organik maddede) ve oluşan suda bulunur. | 3
+C Fotosentezde açığa çıkan oksijenin kaynağının su olduğunu gösterir. | 3
+S Karanlıktaki bir bitkide ışıktan bağımsız tepkimelerin de kısa süre sonra durmasının nedenini ve ışık şiddeti sürekli artırıldığında fotosentez hızının neden bir noktadan sonra artmadığını açıkla.
+C Işıktan bağımsız tepkimeler, ışığa bağımlı evrede üretilen ATP ve NADPH’ye gereksinim duyar. | 4
+C Karanlıkta bunlar üretilmediği için Calvin döngüsü durur. | 2
+C Işık şiddeti artsa da CO₂, sıcaklık ya da enzim miktarı gibi başka bir etken hızı sınırlar. | 4
+S Fotosentez ile kemosentezi; enerji kaynağı, klorofil gereksinimi ve ortak yönleri bakımından karşılaştır. Kemosentez yapan bir canlı grubuna örnek ver.
+C Fotosentezde ışık enerjisi, kemosentezde inorganik maddelerin oksitlenmesiyle açığa çıkan enerji kullanılır. | 4
+C Fotosentezde klorofil gerekir, kemosentezde gerekmez. | 2
+C Ortak yön: ikisinde de CO₂’den organik madde sentezlenir. | 2
+C Örnek: nitrit ya da nitrat bakterileri (nitrifikasyon bakterileri), kükürt ya da demir bakterileri. | 2
+# 07
+S Glikolizin gerçekleştiği yeri, başlangıç ve son ürünlerini, harcanan ve üretilen ATP sayılarını yaz.
+C Sitoplazmada gerçekleşir. | 2
+C 1 glikozdan 2 pirüvat oluşur. | 3
+C 2 ATP harcanır, 4 ATP üretilir; net kazanç 2 ATP’dir. | 3
+C 2 NADH oluşur. | 2
+S Laktik asit ve etil alkol fermantasyonunu; son ürün, CO₂ çıkışı ve görüldüğü canlı ya da hücre bakımından karşılaştır. Fermantasyonda ATP kazancının neden az olduğunu açıkla.
+C Laktik asit fermantasyonunun ürünü laktik asit, ötekinin ürünü etil alkol ve CO₂’dir. | 3
+C Laktik asit fermantasyonunda CO₂ çıkmaz. | 2
+C Laktik asit: yoğurt bakterileri ya da çizgili kas hücreleri; etil alkol: maya mantarı. | 2
+C Glikoz tam parçalanmaz ve ETS kullanılmaz; enerjinin çoğu son üründe kalır, yalnız 2 ATP kazanılır. | 3
+S Oksijenli solunumda ETS’nin yerini, elektronların kaynağını, son elektron alıcısını ve oksijen yokluğunda ETS’nin durumunu açıkla.
+C ETS mitokondrinin iç zarındadır. | 2
+C Elektronlar NADH ve FADH₂’den gelir. | 3
+C Son elektron alıcısı oksijendir, su oluşur. | 3
+C Oksijen yoksa elektron akışı durur, ETS çalışmaz ve burada ATP üretilemez. | 2
+S Mayalı hamurun ılık yerde kabarmasının ve fırında pişen ekmekte alkol kalmamasının nedenini açıkla. Hamur buzdolabında neden daha yavaş kabarır?
+C Maya mantarı etil alkol fermantasyonu yapar; çıkan CO₂ hamuru kabartır. | 4
+C Etil alkol pişme sırasında buharlaşır. | 3
+C Düşük sıcaklıkta enzimler yavaş çalışır, fermantasyon yavaşlar. | 3
+# 08
+S Parankima, kollenkima ve sklerenkima dokularını canlılık ve görev bakımından karşılaştır.
+C Parankima canlıdır; fotosentez, depolama gibi görevler yapar. | 4
+C Kollenkima canlıdır; genç gövde ve yaprak sapında esnek destek sağlar. | 3
+C Sklerenkima olgunlaştığında ölüdür; sert destek sağlar (lif ve taş hücreleri). | 3
+S Ksilem ile floemi; taşıdığı madde, hücrelerinin canlılığı ve taşıma yönü bakımından karşılaştır.
+C Ksilem su ve mineral, floem organik madde taşır. | 4
+C Ksilemin taşıyıcı hücreleri ölü, floeminkiler canlıdır. | 3
+C Ksilemde taşıma kökten yapraklara tek yönlü, floemde iki yönlüdür. | 3
+S Stomanın açılma düzeneğini bekçi hücrelerindeki değişimlerle açıkla; kurak havada stomanın kapanmasında etkili hormonu yaz.
+C Bekçi hücrelerine K⁺ iyonları girer, hücrelerin osmotik basıncı artar. | 3
+C Bekçi hücreleri su alır, turgor basıncı artar. | 3
+C Hücrelerin çeperleri bükülür, gözenek açılır. | 2
+C Kapanmada etkili hormon absisik asittir. | 2
+S Kurak bölgede yaşayan bir bitkinin yaprağında görülebilecek üç uyarlanımı yaz ve her birinin su kaybını nasıl azalttığını açıkla.
+C Birinci uyarlanım ve açıklaması; örneğin kalın kutikula buharlaşmayı azaltır. | 4
+C İkinci uyarlanım ve açıklaması; örneğin çukurda ya da az sayıda stoma terlemeyi azaltır. | 3
+C Üçüncü uyarlanım ve açıklaması; örneğin küçük ya da diken biçimli yaprak yüzeyi küçültür; tüyler nemli hava tutar. | 3
+# 09
+S Suyun kökten yüksek bir ağacın yapraklarına çıkmasını sağlayan etkenleri açıkla ve en etkili olanı belirt. Bu taşımada ATP harcanıp harcanmadığını yaz.
+C Terleme çekimi: yapraklardan su buharlaştıkça ksilemdeki su yukarı çekilir; en etkili olan budur. | 4
+C Kohezyon ve adhezyon: su molekülleri birbirini ve ksilem çeperini çekerek su sütununun kopmamasını sağlar. | 3
+C Kök basıncı suyu aşağıdan iter (etkisi sınırlıdır). | 2
+C Ksilemdeki taşımada ATP harcanmaz. | 1
+S Bir saksı bitkisi pencere önünde bir yandan ışık aldığında gövdesinin ışığa doğru yönelmesini oksin hormonuyla açıkla ve hareketin adını yaz.
+C Oksin, ışık almayan (gölgede kalan) yanda daha çok birikir. | 4
+C Gölgedeki yanın hücreleri daha çok uzar, gövde ışığa doğru bükülür. | 4
+C Hareket pozitif fototropizmadır. | 2
+S Tropizma ile nasti hareketini uyaranın yönü bakımından karşılaştır ve her birine bir örnek ver.
+C Tropizma uyaranın yönüne bağlıdır. | 3
+C Nasti uyaranın yönüne bağlı değildir. | 3
+C Tropizmaya örnek; örneğin kökün yer çekimine ya da suya doğru yönelmesi. | 2
+C Nastiye örnek; örneğin küstüm otunun dokununca kapanması. | 2
+S Azotça yoksul bir toprakta baklagillerin iyi gelişebilmesinin nedenini açıkla. Aynı toprağa bol potasyum verilmesine karşın buğdayın gelişmemesini hangi yasayla yorumlarsın?
+C Baklagillerin kök yumrularında yaşayan Rhizobium bakterileri havadaki azotu bağlar. | 4
+C Bitki bağlanan azotu kullanır, bakteri bitkiden besin alır (karşılıklı yarar). | 2
+C Liebig’in minimum yasası: büyümeyi en az bulunan element sınırlar. | 2
+C Buğdayda sınırlayan element azot olduğundan potasyum eklemek gelişmeyi artırmaz. | 2
+# 10
+S Kapalı tohumlu bitkilerde çift döllenmeyi açıkla; oluşan yapıların kromozom sayısını (n, 2n, 3n) ve görevini yaz.
+C Birinci sperm (n) yumurtayla (n) birleşir, zigot (2n) oluşur. | 3
+C Zigot embriyoyu oluşturur. | 2
+C İkinci sperm (n) iki polar çekirdekle birleşir, endosperm (3n) oluşur. | 3
+C Endosperm embriyoya besin sağlar. | 2
+S Vücut hücrelerinde 2n = 24 kromozom bulunan kapalı tohumlu bir bitkinin yumurta hücresinde, polen ana hücresinde, endosperminde ve embriyosunda kaç kromozom bulunur?
+C Yumurta hücresi n = 12 kromozomludur. | 3
+C Polen (mikrospor) ana hücresi 2n = 24 kromozomludur. | 2
+C Endosperm 3n = 36 kromozomludur. | 3
+C Embriyo 2n = 24 kromozomludur. | 2
+V 3*12==36
+S Rüzgârla ve böcekle tozlaşan çiçeklerin özelliklerini karşılaştır. Çapraz tozlaşmanın bitki türüne sağladığı yararı belirt.
+C Rüzgârla tozlaşanlarda polen bol ve hafiftir; taç yapraklar genellikle gösterişsizdir. | 4
+C Böcekle tozlaşanlarda çiçek renkli ve kokuludur, nektar bulunur. | 4
+C Çapraz tozlaşma kalıtsal çeşitliliği artırır. | 2
+S Çimlenme için gerekli üç koşulu yaz; tohum su aldıktan sonra embriyonun büyümeye başlamasına kadar olan olayları sırala.
+C Gerekli koşullar su, oksijen ve uygun sıcaklıktır. | 3
+C Tohum su alınca giberellin hormonu artar. | 2
+C Giberellinin etkisiyle sindirim enzimleri üretilir, depo besinler parçalanır. | 3
+C Embriyo bu besinleri kullanarak büyür; ilk olarak kökçük çıkar. | 2
+# 11
+S Mutasyon ile modifikasyonu; gen yapısı ve kalıtsallık bakımından karşılaştır, her birine bir örnek ver.
+C Mutasyonda DNA’nın yapısı değişir, modifikasyonda değişmez; genin işleyişi etkilenir. | 4
+C Modifikasyon kalıtsal değildir; mutasyon üreme hücrelerinde (ya da onları veren hücrelerde) olursa yavrulara geçebilir. | 3
+C Mutasyona örnek; örneğin orak hücreli anemiye yol açan gen değişikliği. | 1
+C Modifikasyona örnek; örneğin ortanca çiçeğinin renginin toprağa göre değişmesi ya da arı larvasının besine göre kraliçe olması. | 2
+S Antibiyotiğin gereksiz kullanılması sonucunda dirençli bakterilerin artmasını doğal seçilimle açıkla. “Antibiyotik bakterileri dirençli yapar.” ifadesindeki yanlışı düzelt.
+C Bakteri topluluğunda mutasyonlarla oluşmuş kalıtsal farklılıklar vardır; kimi bakteriler dirençlidir. | 3
+C Antibiyotik duyarlı bakterileri öldürür, dirençliler yaşayıp çoğalır. | 3
+C Dirençlilerin oranı kuşaklar içinde artar. | 2
+C Düzeltme: antibiyotik direnci oluşturmaz, var olan dirençli bakterilerin seçilmesine yol açar. | 2
+S Eşeyli üreyen canlılarda kalıtsal çeşitliliği sağlayan üç etkeni yaz ve çeşitliliğin değişen çevre koşullarında türe sağladığı yararı açıkla.
+C Üç etken; örneğin mutasyon, krossing over, homolog kromozomların bağımsız dağılımı, döllenme. | 6
+C Çevre değiştiğinde topluluktaki kimi bireylerin yeni koşullara uygun olma olasılığı artar. | 2
+C Böylece türün sürme şansı yükselir. | 2
+S Doğal seçilim ile yapay seçilimi, seçimi yapan etken ve sonuç bakımından karşılaştır; her birine bir örnek ver.
+C Doğal seçilimde çevre koşulları, yapay seçilimde insan etkilidir. | 4
+C Doğal seçilimde çevreye uygun özellikler, yapay seçilimde insanın istediği özellikler yaygınlaşır. | 3
+C Doğal seçilime örnek; örneğin böceklerde ilaca dirençli bireylerin artması. | 1
+C Yapay seçilime örnek; örneğin köpek ırkları ya da verimli buğday çeşitlerinin geliştirilmesi. | 2

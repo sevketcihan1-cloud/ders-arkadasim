@@ -1,0 +1,364 @@
+# 01
+S 3²ˣ⁻¹ = 243 denklemini çöz ve bulduğun değeri denklemde yerine koyarak doğrula.
+C 243 = 3⁵ biçiminde yazılır. | 3
+C Üstel fonksiyon birebir olduğundan 2x − 1 = 5’tir. | 3
+C x = 3 bulunur. | 2
+C Doğrulama: x = 3 için üs 2 · 3 − 1 = 5, 3⁵ = 243’tür. | 2
+V 3**(2*3-1)==243
+S f(x) = 2ˣ − 4 fonksiyonunun eksenleri kestiği noktaları, yatay asimptotunu ve görüntü kümesini bul.
+C x = 0 için f(0) = 1 − 4 = −3; y eksenini (0, −3) noktasında keser. | 3
+C 2ˣ = 4 eşitliğinden x = 2; x eksenini (2, 0) noktasında keser. | 3
+C Yatay asimptot y = −4 doğrusudur. | 2
+C Görüntü kümesi (−4, ∞) aralığıdır. | 2
+V 2**0-4==-3 and 2**2-4==0
+S Bir bakteri kültüründe başlangıçta 500 bakteri vardır ve sayı her 3 saatte 2 katına çıkmaktadır. t saat sonraki bakteri sayısını veren bağıntıyı yaz ve 12 saat sonraki sayıyı bul.
+C t saatte {t/3} kez iki katına çıkar. | 3
+C Bağıntı: N(t), 500 ile 2’nin {t/3} kuvvetinin çarpımıdır. | 3
+C t = 12 için kuvvet 4 olur, 2⁴ = 16’dır. | 2
+C Bakteri sayısı 8000’dir. | 2
+V 500*2**(12/3)==8000
+S ({1/2})ˣ > 8 eşitsizliğini çöz ve eşitsizlik yönünün neden değiştiğini açıkla.
+C 8 = ({1/2})⁻³ biçiminde yazılır ya da eşitsizlik 2⁻ˣ > 2³ biçimine getirilir. | 3
+C Çözüm x < −3 bulunur. | 4
+C Gerekçe: taban 0 ile 1 arasında olduğundan fonksiyon azalandır, üsler karşılaştırılırken yön değişir (2 tabanında çalışıldıysa −x > 3 eşitsizliği −1 ile çarpılırken yön değişir). | 3
+V 0.5**-4>8 and not 0.5**-2>8
+# 02
+S log₂48 + log₂6 − log₂9 işleminin sonucunu logaritma kurallarını kullanarak bul.
+C Toplam tek logaritmada yazılır: log₂(48 · 6) − log₂9. | 3
+C Fark bölüme çevrilir: log₂({288/9}) = log₂32. | 4
+C 32 = 2⁵ olduğundan sonuç 5’tir. | 3
+V abs(log(48)/log(2)+log(6)/log(2)-log(9)/log(2)-5)<1e-9
+S log 2 = a ve log 3 = b olduğuna göre log 72 ve log 15 ifadelerini a ve b türünden yaz.
+C 72 = 2³ · 3² biçiminde çarpanlarına ayrılır. | 2
+C log 72 = 3a + 2b bulunur. | 3
+C 15 = {30/2} ya da 3 · 5 biçiminde yazılıp log 5 = 1 − a kullanılır. | 2
+C log 15 = 1 − a + b bulunur. | 3
+V abs(log(72)/log(10)-3*log(2)/log(10)-2*log(3)/log(10))<1e-9 and abs(log(15)/log(10)-(1-log(2)/log(10)+log(3)/log(10)))<1e-9
+S f(x) = log₃(x − 2) fonksiyonunun tanım kümesini, x eksenini kestiği noktayı ve f(11) değerini bul.
+C Logaritmanın içi pozitif olmalıdır: x − 2 > 0. | 2
+C Tanım kümesi (2, ∞) aralığıdır. | 2
+C f(x) = 0 için x − 2 = 1, x = 3; kesme noktası (3, 0)’dır. | 3
+C f(11) = log₃9 = 2’dir. | 3
+V 3**2==11-2
+S log₂5 · log₅7 · log₇16 çarpımını taban değiştirme kuralıyla hesapla.
+C Her çarpan ortak tabanda yazılır: {log 5/log 2} · {log 7/log 5} · {log 16/log 7}. | 4
+C Sadeleştirince {log 16/log 2} = log₂16 kalır. | 3
+C 16 = 2⁴ olduğundan sonuç 4’tür. | 3
+V abs(log(5)/log(2)*log(7)/log(5)*log(16)/log(7)-4)<1e-9
+# 03
+S log₃(x + 6) + log₃x = 3 denklemini çöz ve köklerin tanım koşuluna uygunluğunu denetle.
+C Tanım koşulu: x + 6 > 0 ve x > 0, yani x > 0’dır. | 2
+C Tek logaritmada yazılır: x(x + 6) = 27. | 3
+C x² + 6x − 27 = 0 denkleminin kökleri 3 ve −9’dur. | 3
+C −9 koşula uymaz; çözüm x = 3’tür. | 2
+V 3*(3+6)==27 and (-9)*(-9+6)==27
+S 4ˣ − 6 · 2ˣ + 8 = 0 denklemini uygun bir değişken kullanarak çöz.
+C t = 2ˣ (t > 0) denirse 4ˣ = t² olur. | 2
+C t² − 6t + 8 = 0 denklemi yazılır. | 2
+C t = 2 ve t = 4 bulunur. | 3
+C 2ˣ = 2 için x = 1, 2ˣ = 4 için x = 2’dir. | 3
+V all(4**x-6*2**x+8==0 for x in (1,2))
+S Bir çözeltinin hidrojen iyonu derişimi 10⁻³ mol/L, ikinci çözeltininki 10⁻⁵ mol/L’dir. İki çözeltinin pH değerini bul ve birincinin hidrojen iyonu derişiminin ikincininkinin kaç katı olduğunu hesapla. (pH = −log[H⁺])
+C Birinci çözeltide pH = −log 10⁻³ = 3’tür. | 3
+C İkinci çözeltide pH = −log 10⁻⁵ = 5’tir. | 3
+C Derişimler oranlanır: {10⁻³/10⁻⁵}. | 2
+C Birincinin derişimi ikincininkinin 100 katıdır. | 2
+V round(1e-3/1e-5)==100
+S log₂(x − 1) < 3 eşitsizliğini sağlayan kaç tam sayı olduğunu bul.
+C Tanım koşulu x − 1 > 0, yani x > 1’dir. | 3
+C Taban 1’den büyük olduğundan x − 1 < 8, yani x < 9’dur. | 3
+C Çözüm aralığı 1 < x < 9’dur. | 2
+C Tam sayılar 2, 3, 4, 5, 6, 7, 8’dir; 7 tam sayı vardır. | 2
+V sum(1 for x in range(2,50) if log(x-1)/log(2)<3-1e-9)==7
+# 04
+S Bir aritmetik dizide a₃ = 11 ve a₈ = 31’dir. Ortak farkı, ilk terimi ve a₂₀ terimini bul.
+C a₈ − a₃ = 5d, yani 20 = 5d yazılır. | 3
+C Ortak fark d = 4’tür. | 2
+C a₁ = 11 − 2 · 4 = 3’tür. | 2
+C a₂₀ = 3 + 19 · 4 = 79’dur. | 3
+V 3+2*4==11 and 3+7*4==31 and 3+19*4==79
+S Bir tiyatro salonunda ilk sırada 18 koltuk vardır; her sırada bir öncekinden 2 koltuk fazladır. 15 sıralı salondaki toplam koltuk sayısını bul.
+C Sıralardaki koltuk sayıları a₁ = 18, d = 2 olan aritmetik dizidir. | 2
+C a₁₅ = 18 + 14 · 2 = 46’dır. | 3
+C S₁₅ = {15/2} · (18 + 46) yazılır. | 3
+C Toplam 480 koltuktur. | 2
+V sum(18+2*i for i in range(15))==480
+S Genel terimi aₙ = n² − 6n + 5 olan dizinin ilk üç terimini, sıfıra eşit olan terimlerinin sıra numaralarını ve en küçük terimini bul.
+C İlk üç terim 0, −3, −4’tür. | 3
+C (n − 1)(n − 5) = 0 eşitliğinden 1. ve 5. terimler sıfırdır. | 3
+C aₙ = (n − 3)² − 4 yazılarak ya da terimler karşılaştırılarak en küçüğün n = 3’te olduğu görülür. | 2
+C En küçük terim a₃ = −4’tür. | 2
+V [n*n-6*n+5 for n in (1,2,3)]==[0,-3,-4] and min(n*n-6*n+5 for n in range(1,50))==-4
+S İlk n teriminin toplamı Sₙ = 2n² + 3n olan dizinin ilk terimini ve 6. terimini bul; dizinin aritmetik olduğunu göster.
+C a₁ = S₁ = 5’tir. | 2
+C a₆ = S₆ − S₅ = 90 − 65 = 25’tir. | 3
+C Genel terim Sₙ − Sₙ₋₁ = 4n + 1 bulunur. | 3
+C Ardışık terimlerin farkı hep 4 olduğundan dizi aritmetiktir. | 2
+V (2*36+18)-(2*25+15)==25 and all((2*n*n+3*n)-(2*(n-1)**2+3*(n-1))==4*n+1 for n in range(1,9))
+# 05
+S Terimleri pozitif olan bir geometrik dizide a₂ = 6 ve a₄ = 54’tür. Ortak çarpanı, ilk terimi ve ilk beş terimin toplamını bul.
+C a₄ = a₂ · r² eşitliğinden r² = 9 bulunur. | 3
+C Terimler pozitif olduğundan r = 3’tür. | 2
+C a₁ = {6/3} = 2’dir. | 2
+C Toplam 2 + 6 + 18 + 54 + 162 = 242’dir. | 3
+V sum(2*3**i for i in range(5))==242
+S Bir top 81 cm yükseklikten bırakılıyor ve her sekmede bir önceki yüksekliğinin {2/3}’üne çıkıyor. 4. sekmeden sonra çıktığı yüksekliği bul ve yüksekliklerin nasıl bir dizi oluşturduğunu açıkla.
+C Her yükseklik bir öncekinin {2/3} ile çarpımıdır; ortak çarpanı {2/3} olan geometrik dizidir. | 4
+C 4. sekmeden sonraki yükseklik 81 · ({2/3})⁴ biçiminde yazılır. | 3
+C 81 · {16/81} = 16 cm bulunur. | 3
+V abs(81*(2/3)**4-16)<1e-9
+S Fiyatı 1000 TL olan bir ürüne önce yüzde 20 zam, ardından yüzde 20 indirim yapılıyor. Son fiyatı bul ve başlangıca göre yüzde kaç değiştiğini açıkla.
+C Zamlı fiyat 1000 · 1,2 = 1200 TL’dir. | 3
+C İndirimli fiyat 1200 · 0,8 = 960 TL’dir. | 3
+C Başlangıca göre 40 TL, yani yüzde 4 azalmıştır. | 2
+C Gerekçe: indirim, zamlı (daha büyük) fiyat üzerinden hesaplanır. | 2
+V abs(1000*1.2*0.8-960)<1e-9
+S x − 2, x + 1 ve x + 7 sayıları sırasıyla bir geometrik dizinin ardışık üç terimidir. x’i ve ortak çarpanı bul.
+C Ortadaki terimin karesi ötekilerin çarpımına eşittir: (x + 1)² = (x − 2)(x + 7). | 3
+C x² + 2x + 1 = x² + 5x − 14 yazılır. | 2
+C x = 5 bulunur. | 2
+C Terimler 3, 6, 12 olduğundan ortak çarpan 2’dir. | 3
+V (5+1)**2==(5-2)*(5+7)
+# 06
+S a ve b dar açılar, sin a = {3/5} ve cos b = {5/13} olduğuna göre sin(a + b) değerini bul.
+C cos a = {4/5} bulunur. | 2
+C sin b = {12/13} bulunur. | 2
+C sin(a + b) = sin a · cos b + cos a · sin b = {3/5} · {5/13} + {4/5} · {12/13} yazılır. | 3
+C Sonuç {63/65}’tir. | 3
+V abs(3/5*5/13+4/5*12/13-63/65)<1e-12
+S sin a + cos a = {4/3} olduğuna göre sin 2a değerini bul.
+C Eşitliğin iki yanının karesi alınır: (sin a + cos a)² = {16/9}. | 3
+C sin²a + cos²a = 1 ve 2 · sin a · cos a = sin 2a olduğundan 1 + sin 2a = {16/9} yazılır. | 4
+C sin 2a = {7/9} bulunur. | 3
+V abs((4/3)**2-1-7/9)<1e-12
+S tan a = 2 ve tan b = 3 olduğuna göre tan(a + b) değerini bul; a ve b dar açı ise a + b’nin kaç derece olduğunu açıkla.
+C tan(a + b) = {(2 + 3)/(1 − 2 · 3)} yazılır. | 3
+C Sonuç −1’dir. | 3
+C a ve b dar açı olduğundan a + b, 0° ile 180° arasındadır. | 2
+C Bu aralıkta tanjantı −1 olan açı 135°’dir. | 2
+V abs((2+3)/(1-6)+1)<1e-12 and abs(atan(2)+atan(3)-3*pi/4)<1e-9
+S {(1 − cos 2x)/sin 2x} ifadesinin tan x’e eşit olduğunu göster (sin 2x ≠ 0).
+C cos 2x = 1 − 2sin²x olduğundan pay 1 − cos 2x = 2sin²x olur. | 4
+C sin 2x = 2 · sin x · cos x yazılır. | 3
+C Sadeleştirince {sin x/cos x} = tan x elde edilir. | 3
+V abs((1-cos(1.4))/sin(1.4)-tan(0.7))<1e-9
+# 07
+S 2sin x − √3 = 0 denkleminin [0, 2π) aralığındaki çözümlerini bul.
+C sin x = {√3/2} yazılır. | 3
+C Birinci çözüm x = {π/3}’tür (60°). | 3
+C Sinüs ikinci bölgede de pozitif olduğundan x = π − {π/3} alınır. | 2
+C İkinci çözüm x = {2π/3}’tür (120°). | 2
+V abs(2*sin(pi/3)-sqrt(3))<1e-9 and abs(2*sin(2*pi/3)-sqrt(3))<1e-9
+S 2sin²x + sin x − 1 = 0 denkleminin [0°, 360°) aralığındaki bütün köklerini bul.
+C t = sin x denirse 2t² + t − 1 = 0, yani (2t − 1)(t + 1) = 0 olur. | 3
+C sin x = {1/2} ya da sin x = −1 bulunur. | 2
+C sin x = {1/2} için x = 30° ve x = 150°’dir. | 3
+C sin x = −1 için x = 270°’dir. | 2
+V all(abs(2*sin(radians(d))**2+sin(radians(d))-1)<1e-9 for d in (30,150,270))
+S Arda, sin 2x = sin x denkleminin iki yanını sin x’e bölüp yalnız cos x = {1/2} denklemini çözüyor. Arda’nın hatasını açıkla ve denklemin [0°, 360°) aralığındaki bütün köklerini bul.
+C Hata: sin x sıfır olabilir; sin x’e bölünce sin x = 0’dan gelen kökler yitirilir. | 3
+C Doğrusu: 2 · sin x · cos x − sin x = sin x · (2cos x − 1) = 0 biçiminde çarpanlara ayrılır. | 3
+C sin x = 0’dan x = 0° ve 180° bulunur. | 2
+C cos x = {1/2}’den x = 60° ve 300° bulunur. | 2
+V all(abs(sin(2*radians(d))-sin(radians(d)))<1e-9 for d in (0,60,180,300))
+S f(x) = 5sin x + 12cos x + 2 fonksiyonunun alabileceği en büyük ve en küçük değeri bul.
+C 5sin x + 12cos x ifadesinin sınırı √(5² + 12²) ile bulunur. | 3
+C √169 = 13 olduğundan ifade −13 ile 13 arasında değişir. | 3
+C En büyük değer 13 + 2 = 15’tir. | 2
+C En küçük değer −13 + 2 = −11’dir. | 2
+V abs(max(5*sin(i/5000)+12*cos(i/5000)+2 for i in range(32000))-15)<1e-4
+# 08
+S A(4, −1) noktası önce 3 birim sola ve 5 birim yukarı öteleniyor, sonra x eksenine göre yansıtılıyor. Son noktayı bul; işlemler ters sırada yapılsaydı sonuç değişir miydi, göster.
+C Öteleme sonunda (1, 4) bulunur. | 3
+C x eksenine göre yansıma sonunda (1, −4) bulunur. | 3
+C Ters sırada önce (4, 1), sonra (1, 6) bulunur. | 3
+C (1, −4) ile (1, 6) farklı olduğundan sıra sonucu değiştirir. | 1
+V (4-3,-(-1+5))==(1,-4) and (4-3,1+5)==(1,6)
+S B(2, 5) noktasının orijin çevresinde pozitif yönde 90° döndürülmesiyle oluşan B′ noktasını bul ve B ile B′ noktalarının orijine uzaklıklarının eşit olduğunu göster.
+C 90° dönmede (x, y) noktası (−y, x) olur. | 3
+C B′(−5, 2) bulunur. | 3
+C B’nin orijine uzaklığı √(4 + 25) = √29’dur. | 2
+C B′’nün orijine uzaklığı √(25 + 4) = √29’dur; uzaklıklar eşittir. | 2
+V 2**2+5**2==(-5)**2+2**2
+S C(7, 3) noktasının x = 2 doğrusuna göre yansımasını ve D(1, 4) noktasının M(3, −1) noktasına göre yansımasını bul.
+C x = 2 doğrusuna göre yansımada apsis 2 · 2 − 7 = −3 olur, ordinat değişmez. | 3
+C C′(−3, 3) bulunur. | 2
+C Noktaya göre yansımada M orta noktadır: (2 · 3 − 1, 2 · (−1) − 4). | 3
+C D′(5, −6) bulunur. | 2
+V (2*2-7,3)==(-3,3) and (6-1,-2-4)==(5,-6)
+S y = x² parabolü 2 birim sola, 3 birim yukarı öteleniyor; sonra x eksenine göre yansıtılıyor. Oluşan parabolün denklemini ve tepe noktasını yaz.
+C 2 birim sola öteleme: y = (x + 2)². | 2
+C 3 birim yukarı öteleme: y = (x + 2)² + 3. | 2
+C x eksenine göre yansıma: y = −(x + 2)² − 3. | 3
+C Tepe noktası (−2, −3)’tür. | 3
+V -((-2+2)**2)-3==-3
+# 09
+S x → 2 için {(x² + 3x − 10)/(x − 2)} ifadesinin limitini bul. Doğrudan yerine yazmanın neden yetmediğini belirt.
+C x = 2 yazılınca {0/0} belirsizliği oluşur. | 3
+C Pay çarpanlara ayrılır: (x − 2)(x + 5). | 3
+C Sadeleşince x + 5 kalır. | 2
+C Limit 7’dir. | 2
+V abs(((2.000001)**2+3*2.000001-10)/0.000001-7)<1e-3
+S x → 5 için {(√(x + 4) − 3)/(x − 5)} ifadesinin limitini eşlenikle çarparak bul.
+C Pay ve payda √(x + 4) + 3 ile çarpılır. | 3
+C Pay (x + 4) − 9 = x − 5 olur. | 3
+C Sadeleşince {1/(√(x + 4) + 3)} kalır. | 2
+C x = 5 için limit {1/6}’dır. | 2
+V abs((sqrt(9.00001)-3)/0.00001-1/6)<1e-4
+S f(x) fonksiyonu x < 1 iken 2x + 3, x > 1 iken x² + 1, x = 1 iken 7’dir. x → 1 için soldan ve sağdan limitleri bul; limitin var olup olmadığını ve f(1) değerinin bu karara etkisini açıkla.
+C Soldan limit 2 · 1 + 3 = 5’tir. | 3
+C Sağdan limit 1 + 1 = 2’dir. | 3
+C Soldan ve sağdan limitler eşit olmadığından limit yoktur. | 2
+C f(1) = 7 değeri limitin varlığını etkilemez; limit noktaya yaklaşırken alınan değerlerle ilgilidir. | 2
+V 2*1+3==5 and 1+1==2
+S x → 3 için {(x² + ax − 6)/(x − 3)} ifadesinin limiti gerçek bir sayı olduğuna göre a’yı ve limiti bul.
+C Payda sıfıra gittiğinden payın da x = 3’te sıfır olması gerekir. | 3
+C 9 + 3a − 6 = 0 eşitliğinden a = −1 bulunur. | 3
+C Pay x² − x − 6 = (x − 3)(x + 2) biçiminde ayrılır. | 2
+C Limit 3 + 2 = 5’tir. | 2
+V 9-3-6==0 and abs((3.00001**2-3.00001-6)/0.00001-5)<1e-3
+# 10
+S x < 3 iken f(x) = ax + 1, x ≥ 3 iken f(x) = x² − 2 olan fonksiyonun x = 3’te sürekli olması için a kaç olmalıdır?
+C Süreklilik için soldan limit, sağdan limit ve f(3) eşit olmalıdır. | 3
+C Soldan limit 3a + 1’dir. | 2
+C Sağdan limit ve f(3) = 9 − 2 = 7’dir. | 2
+C 3a + 1 = 7 eşitliğinden a = 2 bulunur. | 3
+V 3*2+1==9-2
+S f(x) = {(x² − 4)/(x − 2)} fonksiyonu x = 2’de neden süreksizdir? Fonksiyonu x = 2’de sürekli yapmak için f(2) değeri nasıl tanımlanmalıdır?
+C x = 2’de payda sıfır olduğundan f(2) tanımlı değildir; süreklilik koşulu sağlanmaz. | 4
+C x ≠ 2 için ifade x + 2’ye sadeleşir ve limit 4’tür. | 3
+C f(2) = 4 olarak tanımlanırsa limit ile değer eşitlenir, fonksiyon sürekli olur. | 3
+V abs((2.00001**2-4)/0.00001-4)<1e-3
+S f(x) = {(x + 5)/(x² − 3x − 10)} fonksiyonunun süreksiz olduğu x değerlerini bul.
+C Rasyonel fonksiyon, paydayı sıfır yapan değerlerde süreksizdir. | 3
+C x² − 3x − 10 = (x − 5)(x + 2) biçiminde ayrılır. | 4
+C x = 5 ve x = −2’de süreksizdir. | 3
+V 25-15-10==0 and 4+6-10==0
+S f(x) = x³ + x − 5 fonksiyonunun (1, 2) aralığında en az bir kökü olduğunu göster.
+C f bir polinom olduğundan [1, 2] aralığında süreklidir. | 3
+C f(1) = −3 bulunur. | 2
+C f(2) = 5 bulunur. | 2
+C f(1) ile f(2) zıt işaretli olduğundan ara değer teoremine göre aralıkta en az bir kök vardır. | 3
+V 1+1-5==-3 and 8+2-5==5
+# 11
+S Türevin limit tanımını kullanarak f(x) = x² + 3x fonksiyonunun x = 2’deki türevini bul.
+C Tanım yazılır: h → 0 için {(f(2 + h) − f(2))/h} limiti. | 3
+C f(2 + h) = h² + 7h + 10 ve f(2) = 10 bulunur. | 3
+C Oran h + 7’ye sadeleşir. | 2
+C Limit, yani f′(2) 7’dir. | 2
+V (2.5)**2+3*2.5==0.25+3.5+10
+S f(x) = (2x + 1)(x² − 3) fonksiyonunun türevini çarpım kuralıyla bul ve f′(1) değerini hesapla.
+C Çarpım kuralı uygulanır: f′(x) = 2(x² − 3) + (2x + 1) · 2x. | 4
+C Düzenlenince f′(x) = 6x² + 2x − 6 olur. | 3
+C f′(1) = 2’dir. | 3
+V abs(((2*1.00001+1)*(1.00001**2-3)-(3*(-2)))/0.00001-2)<1e-3
+S Bir doğru üzerinde hareket eden cismin konumu s(t) = t³ − 6t² + 9t (metre, saniye) ile veriliyor. Hız ve ivme fonksiyonlarını yaz; cismin hızının sıfır olduğu anları bul.
+C Hız konumun türevidir: v(t) = 3t² − 12t + 9. | 3
+C İvme hızın türevidir: a(t) = 6t − 12. | 3
+C v(t) = 3(t − 1)(t − 3) = 0 yazılır. | 2
+C Hız t = 1 s ve t = 3 s anlarında sıfırdır. | 2
+V 3-12+9==0 and 27-36+9==0
+S f(x) = (x² + 1)³ ve g(x) = {x/(x + 1)} fonksiyonlarının türevlerini bul; f′(1) ve g′(1) değerlerini hesapla.
+C Zincir kuralıyla f′(x) = 3(x² + 1)² · 2x = 6x(x² + 1)² bulunur. | 3
+C f′(1) = 24’tür. | 2
+C Bölüm kuralıyla g′(x) = {((x + 1) − x)/(x + 1)²} = {1/(x + 1)²} bulunur. | 3
+C g′(1) = {1/4}’tür. | 2
+V abs(((1.00001**2+1)**3-8)/0.00001-24)<1e-2 and abs((1.00001/2.00001-0.5)/0.00001-0.25)<1e-3
+# 12
+S f(x) = x² − 4x + 1 eğrisinin x = 3 apsisli noktasındaki teğetinin denklemini bul.
+C Değme noktası f(3) = −2 olduğundan (3, −2)’dir. | 3
+C f′(x) = 2x − 4’tür. | 2
+C Teğetin eğimi f′(3) = 2’dir. | 2
+C Teğet y + 2 = 2(x − 3), yani y = 2x − 8’dir. | 3
+V 9-12+1==-2 and 2*3-8==-2
+S f(x) = x³ − 3x² − 9x + 5 fonksiyonunun artan ve azalan olduğu aralıkları ve yerel ekstremum değerlerini bul.
+C f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1) bulunur. | 3
+C Fonksiyon (−∞, −1) ve (3, ∞) aralıklarında artan, (−1, 3) aralığında azalandır. | 3
+C Yerel maksimum değeri f(−1) = 10’dur. | 2
+C Yerel minimum değeri f(3) = −22’dir. | 2
+V -1-3+9+5==10 and 27-27-27+5==-22
+S Bir kenarı duvara dayalı dikdörtgen bir bahçenin öteki üç kenarı 60 m telle çevrilecektir. Bahçenin alanı en çok kaç m² olabilir? Duvarın yeterince uzun olduğunu kabul et.
+C Duvara dik kenar x ise duvara paralel kenar 60 − 2x’tir. | 3
+C Alan A(x) = x(60 − 2x) = 60x − 2x²’dir. | 2
+C A′(x) = 60 − 4x = 0 eşitliğinden x = 15 bulunur. | 3
+C En büyük alan 15 · 30 = 450 m²’dir. | 2
+V max(x*(60-2*x) for x in range(31))==450
+S f(x) = x³ − 12x fonksiyonunun [−3, 3] kapalı aralığındaki en büyük ve en küçük değerini bul.
+C f′(x) = 3x² − 12 = 0 eşitliğinden x = −2 ve x = 2 bulunur. | 3
+C Kritik noktalarda f(−2) = 16 ve f(2) = −16’dır. | 2
+C Uçlarda f(−3) = 9 ve f(3) = −9’dur. | 2
+C En büyük değer 16, en küçük değer −16’dır. | 3
+V (-2)**3+24==16 and (-3)**3+36==9
+# 13
+S ∫(8x³ − 6x + 5)dx integralini hesapla ve sonucu türev alarak doğrula.
+C 8x³ ve −6x terimlerinin integrali 2x⁴ ve −3x²’dir. | 4
+C Sonuç 2x⁴ − 3x² + 5x + C’dir (C integral sabiti). | 3
+C Türev alınınca 8x³ − 6x + 5 elde edilir; sonuç doğrudur. | 3
+V abs(((2*1.00001**4-3*1.00001**2+5*1.00001)-4)/0.00001-7)<1e-2
+S f′(x) = 6x² − 4 ve f(1) = 3 olduğuna göre f(x) fonksiyonunu ve f(2) değerini bul.
+C İntegral alınır: f(x) = 2x³ − 4x + C. | 4
+C f(1) = 2 − 4 + C = 3 eşitliğinden C = 5 bulunur. | 3
+C f(x) = 2x³ − 4x + 5’tir. | 1
+C f(2) = 13’tür. | 2
+V 2-4+5==3 and 16-8+5==13
+S ∫6x(x² + 2)²dx integralini değişken değiştirerek hesapla.
+C u = x² + 2 seçilir, du = 2x dx olur. | 3
+C İntegral ∫3u²du biçimine dönüşür. | 3
+C İntegral u³ + C’dir. | 2
+C Sonuç (x² + 2)³ + C’dir. | 2
+V abs(((1.00001**2+2)**3-27)/0.00001-54)<1e-2
+S Durgun hâlden harekete başlayan bir aracın ivmesi a(t) = 6t (m/s²) ile veriliyor. Başlangıç konumu sıfır olduğuna göre hız ve konum fonksiyonlarını yaz; 4. saniyedeki hızı ve konumu bul.
+C Hız ivmenin integralidir; başlangıç hızı sıfır olduğundan v(t) = 3t²’dir. | 3
+C Konum hızın integralidir; başlangıç konumu sıfır olduğundan s(t) = t³’tür. | 3
+C 4. saniyede hız 48 m/s’dir. | 2
+C 4. saniyede konum 64 m’dir. | 2
+V 3*16==48 and 4**3==64
+# 14
+S 1’den 3’e ∫(3x² − 2x)dx belirli integralini hesapla.
+C Ters türev F(x) = x³ − x²’dir. | 4
+C F(3) = 27 − 9 = 18 bulunur. | 2
+C F(1) = 0 bulunur. | 2
+C İntegralin değeri 18 − 0 = 18’dir. | 2
+V 27-9-(1-1)==18
+S y = x² − 4x eğrisi ile x ekseni arasında kalan sınırlı bölgenin alanını bul.
+C Eğri x eksenini x = 0 ve x = 4’te keser. | 3
+C Bu aralıkta eğri x ekseninin altında olduğundan alan, 0’dan 4’e ∫(4x − x²)dx ile bulunur (ya da integralin mutlak değeri alınır). | 3
+C Ters türev 2x² − {x³/3}’tür; 4’te 32 − {64/3} olur. | 2
+C Alan {32/3} birimkaredir. | 2
+V abs(2*16-64/3-32/3)<1e-9
+S y = x² ile y = 2x eğrileri arasında kalan bölgenin alanını bul.
+C x² = 2x eşitliğinden kesim noktaları x = 0 ve x = 2’dir. | 3
+C Bu aralıkta 2x ≥ x² olduğundan üstteki fonksiyon 2x’tir. | 2
+C Alan 0’dan 2’ye ∫(2x − x²)dx = 4 − {8/3} ile bulunur. | 3
+C Alan {4/3} birimkaredir. | 2
+V abs(4-8/3-4/3)<1e-9
+S 0’dan 2’ye ∫f(x)dx = 5 ve 0’dan 6’ya ∫f(x)dx = 12 olduğuna göre 2’den 6’ya ∫f(x)dx ile 2’den 6’ya ∫(2f(x) + 1)dx değerlerini bul.
+C Aralıkların toplanması özelliğiyle 12 = 5 + (2’den 6’ya ∫f(x)dx) yazılır. | 3
+C 2’den 6’ya ∫f(x)dx = 7’dir. | 2
+C İkinci integral 2 · 7 + (2’den 6’ya ∫1dx) biçiminde ayrılır. | 3
+C Sonuç 14 + 4 = 18’dir. | 2
+V 2*(12-5)+(6-2)==18
+# 15
+S x² + y² + 4x − 10y + 13 = 0 çemberinin merkezini ve yarıçapını bul; A(2, 5) noktasının çembere göre konumunu belirle.
+C Tam kareye tamamlanır: (x + 2)² + (y − 5)² = 16 (ya da genel denklem formülleri kullanılır). | 3
+C Merkez (−2, 5)’tir. | 2
+C Yarıçap 4’tür. | 2
+C A’nın merkeze uzaklığı 4 olduğundan, yani yarıçapa eşit olduğundan A çemberin üzerindedir. | 3
+V 4+25-13==16 and (2+2)**2+0==16
+S Merkezi M(3, −4) olan ve x eksenine teğet olan çemberin standart ve genel denklemini yaz.
+C x eksenine teğet olduğundan r = |−4| = 4’tür. | 3
+C Standart denklem (x − 3)² + (y + 4)² = 16’dır. | 4
+C Genel denklem x² + y² − 6x + 8y + 9 = 0’dır. | 3
+V 9+16-16==9
+S 3x − 4y + 10 = 0 doğrusunun (x − 1)² + (y − 2)² = 4 çemberine göre konumunu bul.
+C Çemberin merkezi (1, 2), yarıçapı 2’dir. | 2
+C Merkezin doğruya uzaklığı d = {|3 · 1 − 4 · 2 + 10|/√(3² + 4²)} ile yazılır. | 3
+C d = {5/5} = 1 bulunur. | 2
+C d < r olduğundan doğru çemberi iki noktada keser. | 3
+V abs(3-8+10)/5==1
+S P(7, 1) noktasından (x − 1)² + (y + 1)² = 15 çemberine çizilen teğetin uzunluğunu bul.
+C Merkez M(1, −1) ve r² = 15’tir. | 2
+C |PM|² = 6² + 2² = 40 bulunur. | 3
+C Teğet yarıçapa dik olduğundan Pisagor bağıntısıyla uzunluğun karesi 40 − 15 = 25’tir. | 3
+C Teğet uzunluğu 5 birimdir. | 2
+V 36+4-15==25

@@ -1,0 +1,257 @@
+# 01
+S Yarıçapı 2 m olan çemberde düzgün dolanan 0,5 kg kütleli cisim bir turunu 4 s’de tamamlıyor. Cismin çizgisel hızını, merkezcil ivmesini ve merkezcil kuvveti bul. (π = 3)
+C v = {2πr/T} = {2 · 3 · 2/4} = 3 m/s’dir. | 4
+C a = {v²/r} = {9/2} = 4,5 m/s²’dir. | 3
+C F = m · a = 0,5 · 4,5 = 2,25 N’dur. | 3
+V 2*3*2/4==3 and 9/2*0.5==2.25
+S Yarıçapı 50 m olan yatay virajda lastiklerle yol arasındaki statik sürtünme katsayısı 0,8’dir. Aracın kaymadan dönebileceği en büyük hızı bul; araca yük konunca bu hızın değişip değişmeyeceğini açıkla. (g = 10 m/s²)
+C Merkezcil kuvveti sürtünme sağlar: k · m · g = m · {v²/r}. | 3
+C v = √(0,8 · 10 · 50) = 20 m/s bulunur. | 4
+C Kütle iki yanda sadeleştiği için en büyük hız yükle değişmez. | 3
+V abs(sqrt(0.8*10*50)-20)<1e-9
+S Sabit süratle çembersel yolda ilerleyen bir araç için Elif, “Sürati değişmediğine göre ivmesi yoktur.” diyor. Elif’in yorumunu değerlendir; hız ve ivme vektörlerinin yönünü belirt.
+C Yorum yanlıştır; hızın yönü sürekli değiştiği için ivme vardır. | 4
+C Hız vektörü çembere teğettir (yarıçapa diktir). | 3
+C İvme vektörü çemberin merkezine doğrudur. | 3
+S İpe bağlı 1 kg’lık cisim düşey düzlemde 0,5 m yarıçaplı çember çiziyor. Cismin en alt noktadaki hızı 6 m/s, en üst noktadaki hızı 4 m/s’dir. İki noktadaki ip gerilmelerini bul. (g = 10 m/s²)
+C Alt noktada T − mg = m · {v²/r} yazılır. | 3
+C Alt noktada T = 10 + {36/0,5} = 82 N’dur. | 2
+C Üst noktada T + mg = m · {v²/r} yazılır. | 3
+C Üst noktada T = {16/0,5} − 10 = 22 N’dur. | 2
+V 10+36/0.5==82 and 16/0.5-10==22 and 36-16==4*10*0.5
+# 02
+S Kaymadan yuvarlanan bir tekerleğin merkezinin hızı 5 m/s, yarıçapı 0,25 m’dir. Yere değen noktanın ve en üst noktanın yere göre hızını, tekerleğin açısal hızını bul.
+C Yere değen noktanın hızı sıfırdır. | 3
+C En üst noktanın hızı 2v = 10 m/s’dir. | 3
+C ω = {v/r} = {5/0,25} = 20 rad/s’dir. | 4
+V 5/0.25==20
+S Kütlesi 4 kg olan dolu silindir, merkezinin hızı 6 m/s olacak biçimde kaymadan yuvarlanıyor. Öteleme, dönme ve toplam kinetik enerjisini bul. (I = {1/2}mr²)
+C Öteleme kinetik enerjisi {1/2} · 4 · 36 = 72 J’dür. | 3
+C Dönme kinetik enerjisi {1/2}Iω² = {1/4}mv² biçiminde yazılır. | 3
+C Dönme kinetik enerjisi 36 J’dür. | 2
+C Toplam kinetik enerji 108 J’dür. | 2
+V 0.5*4*36+0.25*4*36==108
+S Kütle ve yarıçapları eşit olan bir halka ile dolu küre, aynı eğik düzlemin tepesinden aynı anda durgun bırakılıp kaymadan yuvarlanıyor. Hangisi önce iner? Gerekçesini enerjiyle açıkla.
+C Dolu küre önce iner. | 3
+C Halkanın kütlesi eksenden uzakta toplandığı için eylemsizlik momenti daha büyüktür. | 3
+C Başlangıçtaki potansiyel enerjiler eşittir; halkada bu enerjinin daha büyük payı dönmeye ayrılır. | 2
+C Kürede öteleme payı daha büyük olduğundan merkezinin hızı daha büyük olur. | 2
+S Eylemsizlik momenti 0,5 kg·m² olan bir tekerleğe, merkezinden 0,4 m uzakta ve yarıçapa dik 10 N’luk kuvvet uygulanıyor. Torku, açısal ivmeyi ve durgun başlayan tekerleğin 3 s sonraki açısal hızını bul.
+C Tork τ = F · r = 10 · 0,4 = 4 N·m’dir. | 3
+C τ = I · α bağıntısından α = {4/0,5} = 8 rad/s²’dir. | 4
+C ω = α · t = 8 · 3 = 24 rad/s’dir. | 3
+V 10*0.4/0.5==8
+# 03
+S Kollarını açmış dönen bir buz patencisinin eylemsizlik momenti 4 kg·m², açısal hızı 3 rad/s’dir. Kollarını kapatınca eylemsizlik momenti 2 kg·m² oluyor. Yeni açısal hızı ve dönme kinetik enerjisindeki değişimi bul; enerji artışının kaynağını açıkla.
+C Net dış tork sıfır sayıldığından I₁ω₁ = I₂ω₂, 4 · 3 = 2 · ω₂ yazılır. | 2
+C ω₂ = 6 rad/s’dir. | 2
+C İlk enerji {1/2} · 4 · 9 = 18 J, son enerji {1/2} · 2 · 36 = 36 J’dür. | 2
+C Enerji 18 J artmıştır. | 2
+C Artışın kaynağı, patencinin kollarını kapatırken kaslarının yaptığı iştir. | 2
+V 4*3/2==6 and 0.5*2*36-0.5*4*9==18
+S Yarıçapı 0,5 m olan çemberde 8 m/s hızla dolanan 0,2 kg’lık cismin açısal momentumunun büyüklüğünü bul ve yönünün nasıl belirlendiğini açıkla.
+C L = m · v · r bağıntısı yazılır. | 3
+C L = 0,2 · 8 · 0,5 = 0,8 kg·m²/s’dir. | 3
+C Yön sağ el kuralıyla bulunur: dört parmak dönme yönünü gösterirken başparmak L’nin yönünü gösterir (dönme düzlemine diktir). | 4
+V abs(0.2*8*0.5-0.8)<1e-12
+S Eylemsizlik momenti 2 kg·m² olan durgun bir diske 5 N·m’lik sabit net tork 4 s boyunca uygulanıyor. Diskin açısal momentumundaki değişimi ve son açısal hızını bul.
+C ΔL = τ · Δt bağıntısı yazılır. | 3
+C ΔL = 5 · 4 = 20 kg·m²/s’dir. | 3
+C Başlangıçta disk durgun olduğundan L = 20 = 2 · ω yazılır. | 2
+C ω = 10 rad/s’dir. | 2
+V 5*4/2==10
+S Helikopterlerde neden kuyruk pervanesi bulunduğunu açısal momentumun korunumu ile açıkla.
+C Ana pervane bir yönde dönmeye başlayınca bu yönde açısal momentum kazanır. | 3
+C Açısal momentumun korunması (tepki torku) nedeniyle gövde ters yönde dönmeye zorlanır. | 4
+C Kuyruk pervanesi gövdeye karşı yönde tork uygulayarak bu dönmeyi önler. | 3
+# 04
+S Dünya yüzeyinde çekim ivmesi 10 m/s² alınırsa yerin yüzeyinden bir Dünya yarıçapı kadar yukarıda çekim ivmesi kaç m/s² olur? Aynı noktada 60 kg’lık astronota etki eden çekim kuvvetini bul.
+C Merkeze uzaklık 2R olur. | 2
+C Çekim ivmesi uzaklığın karesiyle ters orantılıdır: {10/4}. | 3
+C Çekim ivmesi 2,5 m/s²’dir. | 2
+C Çekim kuvveti 60 · 2,5 = 150 N’dur. | 3
+V 60*10/4==150
+S Kepler’in üç yasasını birer cümleyle açıkla.
+C Yörüngeler: gezegenler, odaklarından birinde Güneş bulunan elips yörüngelerde dolanır. | 3
+C Alanlar: Güneş’i gezegene birleştiren doğru parçası eşit sürelerde eşit alanlar tarar. | 3
+C Periyotlar: aynı merkez çevresinde dolananlar için periyodun karesinin ortalama yarıçapın küpüne oranı sabittir. | 4
+S Aynı gezegenin çevresinde dolanan K uydusunun yörünge yarıçapı R, periyodu 3 gündür. L uydusunun yörünge yarıçapı 4R olduğuna göre L’nin periyodunu bul ve iki uydunun çizgisel hızlarını karşılaştır.
+C Kepler’in üçüncü yasası yazılır: {3²/R³} = {T²/(4R)³}. | 3
+C T² = 9 · 64 eşitliğinden T = 24 gün bulunur. | 4
+C v = √(G·M/r) olduğundan K’nin hızı L’nin hızının 2 katıdır. | 3
+V abs(sqrt(9*64)-24)<1e-9 and sqrt(4)==2
+S Bir gezegen Güneş çevresindeki elips yörüngesinde dolanırken Güneş’e en yakın ve en uzak olduğu konumlarda hızını, kinetik enerjisini ve çekim kuvvetini karşılaştır.
+C En yakın konumda hız en büyük, en uzak konumda en küçüktür. | 4
+C Kinetik enerji de yakın konumda büyük, uzak konumda küçüktür. | 3
+C Çekim kuvveti uzaklığın karesiyle ters orantılı olduğundan yakın konumda daha büyüktür. | 3
+# 05
+S Yay sabiti 200 N/m olan yaya bağlı 2 kg’lık cisim, sürtünmesiz yatay düzlemde 0,3 m genlikle salınıyor. Periyodu, en büyük hızı ve toplam enerjiyi bul. (π = 3)
+C T = 2π√(m/k) = 2 · 3 · √(2/200) = 0,6 s’dir. | 3
+C ω = √(k/m) = 10 rad/s olduğundan en büyük hız ω · A = 3 m/s’dir. | 4
+C Toplam enerji {1/2}kA² = {1/2} · 200 · 0,09 = 9 J’dür. | 3
+V abs(6*sqrt(0.01)-0.6)<1e-9 and abs(0.5*200*0.09-9)<1e-9
+S Basit harmonik hareket yapan bir cismin denge noktasında ve uç noktalarda hızının, ivmesinin ve geri çağırıcı kuvvetin durumunu karşılaştır.
+C Denge noktasında hız en büyüktür. | 2
+C Denge noktasında ivme ve geri çağırıcı kuvvet sıfırdır. | 3
+C Uçlarda hız sıfırdır. | 2
+C Uçlarda ivme ve kuvvetin büyüklüğü en büyüktür; yönleri denge noktasına doğrudur. | 3
+S Boyu 0,9 m olan basit sarkacın periyodunu bul. Sarkacın boyu 4 katına çıkarılırsa ve kütlesi 2 katına çıkarılırsa periyot nasıl değişir? (g = 10 m/s², π = 3)
+C T = 2π√(L/g) = 2 · 3 · √0,09 = 1,8 s’dir. | 4
+C Boy 4 katına çıkınca periyot 2 katına çıkar. | 2
+C Kütlenin değişmesi periyodu etkilemez. | 2
+C Yeni periyot 3,6 s’dir. | 2
+V abs(6*sqrt(0.09)-1.8)<1e-9 and abs(6*sqrt(0.36)-3.6)<1e-9
+S Genliği 10 cm, açısal hızı 5 rad/s olan basit harmonik harekette cismin en büyük ivmesini ve denge noktasından 6 cm uzaktaki hızının büyüklüğünü bul.
+C En büyük ivme ω² · A = 25 · 0,1 = 2,5 m/s²’dir. | 4
+C v = ω√(A² − x²) bağıntısı yazılır. | 2
+C √(10² − 6²) = 8 cm = 0,08 m bulunur. | 2
+C v = 5 · 0,08 = 0,4 m/s (40 cm/s)’dir. | 2
+V abs(5*sqrt(0.01-0.0036)-0.4)<1e-9 and 25*0.1==2.5
+# 06
+S Havada yapılan Young deneyinde 600 nm dalga boylu ışık, aralarında 0,3 mm bulunan iki yarıktan geçip 2 m uzaktaki perdeye düşüyor. Saçak aralığını bul. Deney kırılma indisi {4/3} olan suda yapılırsa saçak aralığı ne olur?
+C Δx = {λ · L/(d · n)} bağıntısı yazılır. | 2
+C Birimler çevrilir: λ = 6 · 10⁻⁷ m, d = 3 · 10⁻⁴ m. | 2
+C Havada Δx = 4 · 10⁻³ m = 4 mm’dir. | 3
+C Suda saçak aralığı {4/(4/3)} = 3 mm’ye düşer. | 3
+V abs(6e-7*2/3e-4-4e-3)<1e-12 and abs(4/(4/3)-3)<1e-9
+S Su dalgalarının geniş bir aralıktan ve dar bir aralıktan geçişinde gözlenen farkı açıkla. Kırınımı belirginleştirmek için dalga kaynağının frekansı nasıl değiştirilmelidir? (Su derinliği sabittir.)
+C Geniş aralıkta dalgalar büyük ölçüde doğrultusunu korur, kırınım azdır. | 3
+C Dalga boyuna yakın ya da ondan küçük genişlikteki aralıkta dalgalar bükülüp yarıktan dairesel yayılır, kırınım belirgindir. | 3
+C Kırınımı artırmak için dalga boyu büyütülmelidir. | 2
+C Hız sabit olduğundan frekans azaltılmalıdır. | 2
+S Bir ambulans sireni sabit frekansla çalarken duran bir gözlemciye yaklaşıp sonra uzaklaşıyor. Gözlemcinin işittiği frekansın nasıl değiştiğini ve sirenin ürettiği frekansın değişip değişmediğini açıkla. Aynı olayın ışıktaki bir örneğini ver.
+C Ambulans yaklaşırken işitilen frekans kaynağınkinden büyüktür (ses daha tizdir). | 3
+C Uzaklaşırken işitilen frekans kaynağınkinden küçüktür (ses daha pestir). | 3
+C Sirenin ürettiği frekans değişmez. | 2
+C Örnek: uzaklaşan gökadaların ışığındaki kırmızıya kayma (ya da bir yıldızın yaklaşırken maviye kayması). | 2
+S Çift yarıkla girişim deneyinde; yarıklar arası uzaklık artırılırsa, perde uzaklaştırılırsa, kırmızı ışık yerine mavi ışık kullanılırsa ve ışık şiddeti artırılırsa saçak aralığı nasıl değişir?
+C Yarıklar arası uzaklık artırılırsa saçak aralığı azalır. | 3
+C Perde uzaklaştırılırsa saçak aralığı artar. | 2
+C Mavi ışığın dalga boyu daha küçük olduğundan saçak aralığı azalır. | 3
+C Işık şiddetinin artması saçak aralığını değiştirmez, saçaklar daha parlak olur. | 2
+# 07
+S Frekansı 100 MHz olan bir radyo dalgasının boşluktaki dalga boyunu bul. Bu dalganın hızı aynı ortamdaki X ışınının hızıyla nasıl karşılaştırılır? (c = 3 · 10⁸ m/s)
+C λ = {c/f} bağıntısı yazılır. | 3
+C 100 MHz = 10⁸ Hz olduğu belirtilir. | 2
+C λ = 3 m’dir. | 3
+C Boşlukta bütün elektromanyetik dalgaların hızı aynıdır; hızlar eşittir. | 2
+V 3e8/1e8==3
+S Mikrodalga, gama, görünür ışık, radyo, X ışını, kızılötesi ve morötesi ışınlarını dalga boyu büyükten küçüğe sırala. Bu sıralamada frekansın ve foton enerjisinin nasıl değiştiğini açıkla.
+C Sıralama: radyo, mikrodalga, kızılötesi, görünür ışık, morötesi, X ışını, gama. | 6
+C Dalga boyu küçüldükçe frekans artar. | 2
+C Frekans arttıkça foton enerjisi de artar. | 2
+S Ses dalgası ile radyo dalgasını; türü, boşlukta yayılma ve hız bakımından karşılaştır.
+C Ses mekanik dalgadır, radyo dalgası elektromanyetik dalgadır. | 4
+C Ses boşlukta yayılmaz, radyo dalgası boşlukta yayılır. | 3
+C Radyo dalgası boşlukta ışık hızıyla (3 · 10⁸ m/s) yayılır; sesin hızı çok daha küçüktür (havada yaklaşık 340 m/s). | 3
+S Elektromanyetik dalgaların nasıl oluştuğunu, elektrik ve manyetik alanların yayılma yönüyle ilişkisini ve bu dalgaların elektrik alanda neden sapmadığını açıkla.
+C İvmeli hareket eden elektrik yükleri elektromanyetik dalga yayar. | 3
+C Elektrik alan, manyetik alan ve yayılma yönü birbirine diktir. | 4
+C Elektromanyetik dalgalar yüksüz olduğundan elektrik alanda sapmaz. | 3
+# 08
+S Hidrojen atomunda n = 3 düzeyindeki elektronun enerjisini ve n = 3’ten n = 2’ye geçerken yayılan fotonun enerjisini bul. (Eₙ = −{13,6/n²} eV; sonuçları yüzde birler basamağına yuvarla.)
+C E₃ = −{13,6/9} ≈ −1,51 eV’tur. | 3
+C E₂ = −{13,6/4} = −3,40 eV’tur. | 3
+C Fotonun enerjisi düzeyler arasındaki farktır: E₃ − E₂. | 2
+C Foton enerjisi yaklaşık 1,89 eV’tur. | 2
+V abs(13.6/4-13.6/9-1.89)<0.005
+S Rutherford’un altın levha deneyinde gözlenenleri ve bunlardan atomun yapısına ilişkin çıkarılan sonuçları yaz. Modelin açıklayamadığı bir durumu belirt.
+C Alfa taneciklerinin çoğu levhadan sapmadan geçti; atomun büyük bölümü boştur. | 3
+C Az bir bölümü büyük açılarla saptı ya da geri döndü; pozitif yük ve kütlenin büyük bölümü çok küçük çekirdektedir. | 4
+C Açıklayamadığı bir durum; örneğin elektronların neden çekirdeğe düşmediği ya da atomların çizgi spektrumu. | 3
+S Temel hâldeki hidrojen atomlarının n = 4 düzeyine uyarıldığını düşün. Atomlar temel hâle dönerken en çok kaç farklı enerjili foton yayılabilir? Geçişleri yaz ve en büyük enerjili fotonun hangi geçişte yayıldığını belirt.
+C Farklı ışıma sayısı {n(n − 1)/2} = {4 · 3/2} = 6’dır. | 3
+C Geçişler: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1. | 4
+C En büyük enerjili foton, düzey farkı en büyük olan 4→1 geçişinde yayılır. | 3
+V 4*3//2==6
+S Hidrojen atomunda temel hâl ile n = 2 arasındaki enerji farkı 10,2 eV, n = 3 arasındaki fark 12,1 eV’tur. Temel hâldeki atomlara a) 11 eV enerjili foton, b) 11 eV enerjili elektron gönderilirse ne olur? Gerekçesiyle açıkla.
+C Foton yalnız enerjisi bir düzey farkına tam eşitse soğurulur (ya da atomu iyonlaştıracak kadar büyükse). | 3
+C 11 eV hiçbir düzey farkına eşit olmadığından foton atomu uyaramaz. | 2
+C Elektron, enerjisinin 10,2 eV’luk bölümünü atoma aktarıp onu n = 2 düzeyine uyarabilir. | 3
+C Kalan 0,8 eV elektronda kinetik enerji olarak kalır. | 2
+V abs(11-10.2-0.8)<1e-9
+# 09
+S Yarı ömrü 6 gün olan radyoaktif maddenin 80 gramı, 24 gün sonra kaç gram kalır? Kaç gramı bozunmuştur? Sıcaklığın artırılması sonucu değiştirir mi?
+C 24 günde {24/6} = 4 yarı ömür geçer. | 3
+C Kalan kütle 80 · ({1/2})⁴ = 5 g’dır. | 3
+C Bozunan kütle 75 g’dır. | 2
+C Yarı ömür sıcaklığa bağlı olmadığından sonuç değişmez. | 2
+V 80/2**4==5
+S ²³⁸₉₂U çekirdeği önce bir alfa, sonra iki beta eksi ışıması yapıyor. Oluşan çekirdeğin kütle ve atom numarasını adım adım bul. Son çekirdeğin uranyumla ilişkisini belirt.
+C Alfa ışımasında kütle numarası 4, atom numarası 2 azalır: 234 ve 90. | 3
+C Her beta eksi ışımasında atom numarası 1 artar, kütle numarası değişmez. | 3
+C Son çekirdeğin kütle numarası 234, atom numarası 92’dir. | 2
+C Atom numarası aynı olduğundan uranyumun izotopudur. | 2
+V 92-2+2==92 and 238-4==234
+S Alfa, beta ve gama ışınlarını yük, giricilik ve elektrik alanda sapma bakımından karşılaştır.
+C Yük: alfa pozitif, beta (beta eksi) negatif, gama yüksüzdür. | 4
+C Giricilik: gama > beta > alfa. | 3
+C Alfa ve beta elektrik alanda zıt yönlerde sapar, gama sapmaz. | 3
+S Büyük Patlama kuramını destekleyen iki kanıt yaz ve her birinin kuramı nasıl desteklediğini açıkla.
+C Birinci kanıt; örneğin gökadaların ışığındaki kırmızıya kayma. | 2
+C Açıklaması: gökadalar birbirinden uzaklaşmakta, evren genişlemektedir (seçilen kanıta uygun açıklama). | 3
+C İkinci kanıt; örneğin kozmik arka plan ışıması ya da hafif element (hidrojen, helyum) oranları. | 2
+C Açıklaması: ışıma, evrenin sıcak ve yoğun ilk döneminden kalmadır ya da gözlenen oranlar kuramın öngörüsüyle uyuşur. | 3
+# 10
+S Özel göreliliğin iki varsayımını yaz ve Michelson-Morley deneyinin sonucunu belirt.
+C Fizik yasaları bütün eylemsiz gözlem çerçevelerinde aynıdır. | 4
+C Işığın boşluktaki hızı, kaynağın ve gözlemcinin hareketinden bağımsız olarak aynıdır (c). | 4
+C Michelson-Morley deneyinde esir ortamının varlığına ilişkin bir iz bulunamadı. | 2
+S Yere göre 0,6c hızla giden bir uzay aracındaki saate göre iki olay arasında 8 saat geçiyor. Olaylar araçta aynı yerde gerçekleştiğine göre yerdeki gözlemci bu süreyi kaç saat ölçer?
+C γ = {1/√(1 − v²/c²)} bağıntısı yazılır. | 3
+C γ = {1/√(1 − 0,36)} = {1/0,8} = 1,25 bulunur. | 3
+C t = γ · t₀ = 1,25 · 8 yazılır. | 2
+C Yerdeki gözlemci 10 saat ölçer. | 2
+V abs(8/sqrt(1-0.36)-10)<1e-9
+S Durgun boyu 100 m, çapı 10 m olan silindir biçimli uzay aracı, boyu doğrultusunda 0,8c hızla yerin yanından geçiyor. Yerdeki gözlemcinin ölçtüğü boyu ve çapı bul; araçtaki yolcunun ölçtüğü boyu belirt.
+C √(1 − 0,64) = 0,6 bulunur. | 3
+C Yerdeki gözlemciye göre boy 100 · 0,6 = 60 m’dir. | 3
+C Çap harekete dik olduğundan 10 m ölçülür. | 2
+C Yolcu araca göre durgun olduğundan boyu 100 m ölçer. | 2
+V abs(100*sqrt(1-0.64)-60)<1e-9
+S Durgun enerjisi 0,5 MeV olan elektronun hızı 0,6c’dir. Toplam enerjisini ve kinetik enerjisini bul. Elektronun neden ışık hızına ulaşamayacağını açıkla.
+C γ = 1,25 bulunur. | 2
+C Toplam enerji γmc² = 1,25 · 0,5 = 0,625 MeV’dir. | 3
+C Kinetik enerji 0,625 − 0,5 = 0,125 MeV’dir. | 2
+C Hız c’ye yaklaştıkça γ ve gereken enerji sınırsız büyür; kütleli bir cisme sonsuz enerji verilemez. | 3
+V 1.25*0.5-0.5==0.125
+# 11
+S Bağlanma enerjisi 2,1 eV olan metale dalga boyu 3100 Å olan ışık düşürülüyor. Foton enerjisini, kopan elektronların en büyük kinetik enerjisini ve durdurma gerilimini bul. (E(eV) = {12400/λ(Å)})
+C Foton enerjisi {12400/3100} = 4 eV’tur. | 4
+C En büyük kinetik enerji 4 − 2,1 = 1,9 eV’tur. | 3
+C Durdurma geriliminin büyüklüğü 1,9 V’tur. | 3
+V 12400/3100==4 and abs(4-2.1-1.9)<1e-9
+S Kırmızı ışık bir metalden elektron koparamıyor. Işığın şiddeti artırılırsa elektron kopar mı? Elektron koparabilmek için ne yapılmalıdır? Elektron koparan bir ışığın şiddeti artırılırsa ne değişir, açıkla.
+C Şiddet artırılsa da elektron kopmaz; her fotonun enerjisi bağlanma enerjisinden küçük kalır. | 4
+C Frekansı daha büyük (dalga boyu daha küçük) ışık ya da bağlanma enerjisi daha küçük metal kullanılmalıdır. | 3
+C Elektron koparan ışıkta şiddet artınca kopan elektron sayısı (akım) artar, en büyük kinetik enerji değişmez. | 3
+S Compton saçılmasında fotonun enerjisinin, dalga boyunun ve hızının nasıl değiştiğini açıkla. Olay ışığın hangi özelliğini gösterir?
+C Foton enerjisinin bir bölümünü elektrona aktarır, enerjisi azalır. | 3
+C Dalga boyu uzar. | 2
+C Hızı değişmez, ışık hızında kalır. | 2
+C Işığın tanecik özelliğini gösterir. | 3
+S Kütlesi 9 · 10⁻³¹ kg olan elektron 2 · 10⁶ m/s hızla hareket ediyor. de Broglie dalga boyunu yaklaşık bul. Aynı hızdaki bir protonun dalga boyu neden daha küçüktür? (h = 6,6 · 10⁻³⁴ J·s)
+C λ = {h/(m · v)} bağıntısı yazılır. | 2
+C Momentum 9 · 10⁻³¹ · 2 · 10⁶ = 1,8 · 10⁻²⁴ kg·m/s’dir. | 3
+C λ ≈ 3,7 · 10⁻¹⁰ m’dir. | 3
+C Protonun kütlesi daha büyük olduğundan aynı hızda momentumu büyük, dalga boyu küçüktür. | 2
+V abs(6.6e-34/(9e-31*2e6)-3.7e-10)<0.05e-10
+# 12
+S Röntgen, MR, ultrason ve termal kamera ile görüntülemede kullanılan dalga ya da ışın türünü yaz. Gebelikte izlem için ultrasonun yeğlenmesinin nedenini açıkla.
+C Röntgen X ışını kullanır. | 2
+C MR güçlü manyetik alan ve radyo dalgası kullanır. | 2
+C Ultrason ses ötesi dalga, termal kamera kızılötesi ışın kullanır. | 3
+C Ultrason iyonlaştırıcı ışın içermediği için yeğlenir. | 3
+S Silisyumdan n tipi ve p tipi yarı iletkenin nasıl elde edildiğini ve bu iki tip birleştirilerek yapılan diyotun görevini açıkla.
+C n tipi: silisyuma değerlik elektronu sayısı 5 olan atom (örneğin fosfor) katılır, fazladan elektron oluşur. | 4
+C p tipi: değerlik elektronu sayısı 3 olan atom (örneğin bor) katılır, elektron boşluğu oluşur. | 4
+C Diyot akımı tek yönde geçirir. | 2
+S Süper iletkenin iki temel özelliğini, bu durumun hangi koşulda ortaya çıktığını ve iki kullanım alanını yaz.
+C Elektrik direnci sıfırdır. | 3
+C Manyetik alanı dışlar (Meissner etkisi). | 2
+C Madde kritik sıcaklığının altına soğutulduğunda ortaya çıkar. | 3
+C İki kullanım alanı; örneğin maglev trenleri, MR aygıtının mıknatısları, parçacık hızlandırıcıları. | 2
+S Lazer ışığını bir ampulün ışığından ayıran üç özelliği ve lazerin iki kullanım alanını yaz. Kullanırken uyulması gereken bir güvenlik kuralını belirt.
+C Üç özellik; örneğin tek renkli (tek dalga boylu) olması, dalgalarının aynı fazda olması, az dağılması, yoğun olması. | 5
+C İki kullanım alanı; örneğin ameliyat, barkod okuma, metal kesme, iletişim. | 3
+C Güvenlik kuralı; örneğin göze doğrudan tutulmaması. | 2
