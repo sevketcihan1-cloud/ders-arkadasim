@@ -30,7 +30,7 @@
   try { var h = JSON.parse(localStorage.getItem(ANAHTAR)); if (h) kayit = { soru: h.soru || {}, cikmis: h.cikmis || {}, deneme: h.deneme || {}, hata: h.hata || {}, tekrar: h.tekrar || {}, plan: h.plan, ders: h.ders, alan: h.alan, sinif: h.sinif }; } catch (e) {}
   function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)); } catch (e) {} }
   function kac(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function metin(s) { return kac(s).replace(/\{([^{}\/]+)\/([^{}]+)\}/g, '<span class="kesir"><span>$1</span><span class="gizli">bölü</span><span>$2</span></span>').replace(/\|[^|\n]{1,14}\|/g, '<span style="white-space:nowrap">$&</span>'); }
+  function metin(s) { return kac(s).replace(/\{([^{}\/]+)\/([^{}]+)\}/g, '<span class="kesir"><span>$1</span><span class="gizli">bölü</span><span>$2</span></span>').replace(/ ([·×÷]) (?=\S)/g, "\u00a0$1\u00a0").replace(/ =(?= )/g, "\u00a0=").replace(/\|[^|\n]{1,14}\|/g, '<span style="white-space:nowrap">$&</span>'); }
   function sor(q) { return el.querySelector(q); }
 
   /* ---------- sesli okuma: cihazın ücretsiz Türkçe sesi ---------- */

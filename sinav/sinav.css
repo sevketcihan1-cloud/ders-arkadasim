@@ -32,6 +32,8 @@ main :is(h1,h2,h3)[tabindex]{outline:0}
 .tb{border-collapse:collapse;font-variant-numeric:tabular-nums}.tb th,.tb td{border:1px solid var(--cizgi);padding:8px 9px;text-align:center;white-space:nowrap}.tb th{background:var(--acik)}
 .ders-sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;max-width:860px;text-align:center}
 .ders-sec a{display:grid;place-items:center;min-height:52px;padding:6px 10px;border:2px solid var(--cizgi);border-radius:14px;background:var(--kart);color:inherit;font-weight:800;text-decoration:none}
+.ders-sec.dort{grid-template-columns:repeat(4,minmax(0,1fr))}.ders-sec.dort a{padding:6px 0}@media (max-width:640px){.ders-sec.dort{gap:6px}.ders-sec.dort a{font-size:16px}}
+.ders-sec.kay{display:flex;flex-wrap:wrap}.ders-sec.kay a{flex:none;white-space:nowrap;padding:6px 16px}@media (max-width:640px){.ders-sec.kay{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}}
 .ders-sec a[aria-current]{background:var(--ana);border-color:var(--ana);color:var(--ust-yazi)}
 .hata-b{display:grid;gap:12px;border-top:1px solid var(--cizgi);padding-top:14px;justify-items:start}.hata-b fieldset{border:0;margin:0;padding:0;display:grid}.hata-b legend{font-weight:800}
 .hata-b fieldset label{display:flex;gap:10px;align-items:center;min-height:44px}.hata-b input{width:20px;height:20px;margin:0}.hata-b>label,#kopya label{display:grid;gap:6px;width:100%}
