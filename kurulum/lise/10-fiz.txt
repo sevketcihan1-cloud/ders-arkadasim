@@ -1,0 +1,415 @@
+U 1. Ünite: Kuvvet ve Hareket
+# 01 | Konum, yer değiştirme, sürat ve hız | 🚶 | Hareketin temel kavramları ve ortalama değerler. | fhareket
+P Konum, bir cismin seçilen başlangıç noktasına göre yeridir ve yönüyle birlikte söylenir. Başlangıç noktası değişirse konum da değişir; hareket bu yüzden gözlemciye bağlıdır.
+P Alınan yol, gidilen bütün yolun uzunluğudur; skalerdir, azalmaz. Yer değiştirme, son konumdan ilk konumun çıkarılmasıyla bulunur: Δx = x₂ − x₁. Vektörel bir büyüklüktür; sıfır ya da negatif olabilir.
+P Ortalama sürat = alınan yol / geçen süre. Ortalama hız = yer değiştirme / geçen süre. Birimleri m/s ya da km/h’dir.
+P Birim çevirme: 1 m/s = 3,6 km/h. m/s’den km/h’ye geçerken 3,6 ile çarpılır, km/h’den m/s’ye geçerken 3,6’ya bölünür.
+P Taşıtın göstergesindeki değer anlık sürattir. Anlık hız, o andaki sürati yönüyle birlikte verir.
+P Cisim yön değiştirmeden doğrusal giderse alınan yol, yer değiştirmenin büyüklüğüne eşittir. Geri dönerse alınan yol daha büyük olur.
+O Bir koşucu doğuya 80 m, sonra batıya 20 m gidiyor; hareket 20 s sürüyor. Ortalama sürat ve ortalama hız nedir? | Yol 100 m, yer değiştirme 60 m doğu | Sürat 100 / 20 = 5 m/s | Hız 60 / 20 = 3 m/s doğu
+O 90 km/h kaç m/s’dir? | 90 / 3,6 | 25
+H Yer değiştirme ile alınan yolu aynı saymak. | Başladığı yere dönen cismin yer değiştirmesi 0’dır ama yol almıştır.
+H Ortalama sürati, süratlerin ortalaması sanmak. | Toplam yol toplam süreye bölünür; süreler eşit değilse sonuç farklı çıkar.
+S Konumu 15 m’den −5 m’ye değişen cismin yer değiştirmesi kaç metredir? | −20 | 20 | 10 | −10 | 5 | −5 − 15. | =-5-15
+S 400 m’lik pistte bir tam tur atan atletin yer değiştirmesi kaç metredir? | 0 | 400 | 200 | 800 | 100 | Başladığı yere döner. | =0
+S 72 km/h kaç m/s’dir? | 20 | 25 | 72 | 7,2 | 259,2 | 72 / 3,6. | =72/3.6
+S 15 m/s kaç km/h’dir? | 54 | 4,2 | 45 | 150 | 60 | 15 · 3,6. | =15*3.6
+S 180 km yolu 2,5 saatte alan aracın ortalama sürati kaç km/h’dir? | 72 | 90 | 60 | 450 | 80 | 180 / 2,5. | =180/2.5
+S Bir araç yolun 60 km’sini 1 saatte, 120 km’sini 3 saatte alıyor. Ortalama sürati kaç km/h’dir? | 45 | 50 | 60 | 40 | 90 | 180 / 4. | =180/4
+S Kuzeye 30 m, sonra doğuya 40 m yürüyen kişinin yer değiştirmesinin büyüklüğü kaç metredir? | 50 | 70 | 10 | 35 | 1200 | Dik üçgenin hipotenüsüdür. | =hypot(30,40)
+S Aynı yürüyüşte alınan yol kaç metredir? | 70 | 50 | 10 | 120 | 35 | 30 + 40. | =30+40
+S Aşağıdakilerden hangisi vektörel büyüklüktür? | Yer değiştirme | Alınan yol | Sürat | Süre | Kütle | Yönü de vardır.
+S Otomobil göstergesi neyi gösterir? | Anlık sürati | Ortalama hızı | Yer değiştirmeyi | Ortalama sürati | İvmeyi | O andaki sürattir.
+S Alınan yol ile yer değiştirmenin büyüklüğü ne zaman eşittir? | Tek yönde doğrusal harekette | Her harekette | Çember üzerinde tam turda | Geri dönüşlü harekette | Yalnız duran cisimde | Yön değişmemelidir.
+S Bir yolcu trende koltuğunda oturuyor. Hangisine göre hareketlidir? | İstasyondaki kişiye | Yanındaki yolcuya | Koltuğuna | Trenin penceresine | Bavuluna | Hareket gözlemciye bağlıdır.
+S Ortalama sürati 4 m/s olan kişi 10 dakikada kaç metre yol alır? | 2400 | 40 | 240 | 400 | 4000 | 4 · 600. | =4*600
+S Gidişte 60 km/h, aynı yoldan dönüşte 40 km/h süratle giden aracın ortalama sürati kaç km/h’dir? | 48 | 50 | 52 | 45 | 100 | 120 km’lik yol için 2 + 3 = 5 saat; 240 / 5. | =240/5
+S Aynı gidiş dönüşte ortalama hız kaç km/h’dir? | 0 | 48 | 50 | 20 | 100 | Yer değiştirme sıfırdır. | =0
+S Çapı 20 m olan dairesel yolun yarısını dolaşan kişinin yer değiştirmesinin büyüklüğü kaç metredir? | 20 | 10π | 20π | 10 | 40 | Uçlar çapın iki ucudur. | =20
+S Konum-zaman tablosunda t = 0’da 4 m, t = 3 s’de 19 m okunuyor. Ortalama hız kaç m/s’dir? | 5 | 19 | 6,3 | 15 | 7,6 | 15 / 3. | =(19-4)/3
+S Ses havada yaklaşık 340 m/s yayılır. Şimşekten 3 s sonra gök gürültüsü duyan kişi olaydan kaç metre uzaktadır? | 1020 | 113 | 340 | 343 | 3400 | 340 · 3; ışığın süresi önemsizdir. | =340*3
+S Başlangıç noktası değiştirilince hangisi değişmez? | Yer değiştirme | İlk konum | Son konum | Her iki konum | Konumun işareti | İki konum aynı miktarda kayar, farkları değişmez.
+S I. Alınan yol negatif olamaz. II. Ortalama hız sıfırken cisim hareket etmiş olabilir. III. Sürat vektöreldir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Sürat skalerdir.
+# 02 | Sabit hızlı hareket ve grafikleri | 📉 | x = v·t, konum-zaman ve hız-zaman grafikleri. | fhareket
+P Cisim eşit sürelerde eşit yer değiştirmeler yapıyorsa hızı sabittir. Buna düzgün doğrusal hareket denir; ivmesi sıfırdır.
+P Yer değiştirme Δx = v · t, konum x = x₀ + v · t ile bulunur.
+P Konum-zaman grafiği eğik bir doğrudur ve eğimi hızı verir. Dik doğru daha büyük hızı gösterir; yatay doğru cismin durduğunu anlatır; aşağı inen doğru negatif yöndeki hareketi gösterir.
+P Hız-zaman grafiği zaman eksenine paraleldir. Grafiğin altında kalan alan yer değiştirmeyi verir.
+P Birbirine doğru giden iki cisim, aralarındaki uzaklığı hızlarının toplamıyla kapatır; aynı yönde gidenlerde hızların farkı kullanılır.
+P Uzun cisimlerde alınan yol dikkatle yazılır: trenin köprüyü tam geçmesi için köprünün ve kendisinin boyu kadar yol alması gerekir.
+O 300 m uzaklıktaki iki araç 20 m/s ve 10 m/s hızlarla birbirine doğru gidiyor. Kaç saniyede karşılaşırlar? | Yaklaşma: 30 m/s | 300 / 30 | 10
+O Konum-zaman grafiği (0 s, 6 m) ve (4 s, 26 m) noktalarından geçen cismin hızı kaç m/s’dir? | Eğim = (26 − 6) / 4 | 5
+H Konum-zaman grafiğindeki yatay çizgiyi sabit hızlı hareket sanmak. | Konum değişmiyorsa cisim durmaktadır.
+H Trenin tüneli geçişinde yalnız tünelin boyunu almak. | Yol = tünelin boyu + trenin boyu.
+S 12 m/s sabit hızla giden araç 25 s’de kaç metre yol alır? | 300 | 37 | 2,1 | 250 | 150 | 12 · 25. | =12*25
+S 450 m’yi 30 s’de sabit hızla alan cismin hızı kaç m/s’dir? | 15 | 13500 | 12 | 20 | 480 | 450 / 30. | =450/30
+S Konum-zaman grafiğinin eğimi neyi verir? | Hızı | İvmeyi | Alınan yolu | Kuvveti | Süreyi | Δx / Δt’dir.
+S Hız-zaman grafiğinin altındaki alan neyi verir? | Yer değiştirmeyi | İvmeyi | Kuvveti | Konumu | Hız değişimini | v · t’dir.
+S 200 m uzunluğundaki tren 20 m/s hızla 400 m’lik köprüyü kaç saniyede tamamen geçer? | 30 | 20 | 10 | 40 | 600 | (200 + 400) / 20. | =600/20
+S Aynı yönde 25 m/s ve 15 m/s hızla giden iki araçtan arkadaki hızlıdır, aralarında 200 m vardır. Kaç saniyede yetişir? | 20 | 5 | 8 | 13 | 10 | 200 / (25 − 15). | =200/10
+S Konumu x = 5 + 3t (metre, saniye) olan cismin hızı kaç m/s’dir? | 3 | 5 | 8 | 15 | {5/3} | t’nin katsayısıdır. | =3
+S Aynı cisim (x = 5 + 3t) 4. saniyede hangi konumdadır (metre)? | 17 | 12 | 20 | 32 | 23 | 5 + 12. | =5+3*4
+S Sabit hızlı harekette ivme kaçtır? | 0 | 1 | 10 | Hıza eşittir | Artar | Hız değişmez. | =0
+S Konum-zaman grafiği aşağı eğimli doğruysa cisim nasıl hareket eder? | Negatif yönde sabit hızla | Yavaşlayarak | Hızlanarak | Durarak | Pozitif yönde sabit hızla | Eğim sabit ve negatiftir.
+S Hızı önce 4 s boyunca 10 m/s, sonra 6 s boyunca 5 m/s olan cisim kaç metre yol alır? | 70 | 75 | 150 | 100 | 50 | 40 + 30. | =4*10+6*5
+S Aynı cismin ortalama hızı kaç m/s’dir? | 7 | 7,5 | 15 | 5 | 10 | 70 / 10. | =70/10
+S Işık Güneş’ten Dünya’ya 500 s’de gelir. Işığın sürati 300.000 km/s ise uzaklık kaç milyon km’dir? | 150 | 600 | 1,5 | 15 | 60 | 300.000 · 500 = 150 milyon km. | =300000*500/1e6
+S 72 km/h sabit hızla giden araç 5 s’de kaç metre gider? | 100 | 360 | 14,4 | 72 | 200 | 20 m/s · 5. | =72/3.6*5
+S 120 m’lik tren bir direğin önünden 6 s’de geçiyor. Hızı kaç m/s’dir? | 20 | 720 | 12 | 40 | 10 | Yol trenin boyudur. | =120/6
+S Aynı yerden zıt yönde 6 m/s ve 8 m/s hızla ayrılan iki kişinin arası 10 s sonra kaç metre olur? | 140 | 20 | 48 | 100 | 70 | (6 + 8) · 10. | =14*10
+S Konum-zaman grafiğinde A’nın doğrusu B’ninkinden daha diktir, ikisi de yukarı eğimlidir. Hangisi kesindir? | A daha hızlıdır | B daha hızlıdır | A’nın ivmesi vardır | A daha önce başlamıştır | B durmaktadır | Büyük eğim büyük hızdır.
+S İki koşucunun konum-zaman grafikleri bir noktada kesişiyorsa o anda ne olur? | Yan yanadırlar | Hızları eşittir | İkisi de durur | İvmeleri eşittir | Aldıkları yollar eşittir | Aynı anda aynı konumdadırlar.
+S Sesin yankısı 2 s sonra duyuluyor. Ses 340 m/s ise engel kaç metre uzaktadır? | 340 | 680 | 170 | 1020 | 85 | Ses gidip gelir: 340 · 2 / 2. | =340*2/2
+S I. Sabit hızda eşit sürede eşit yol alınır. II. Hız-zaman grafiği eğik doğrudur. III. Net kuvvet sıfırdır. Hangileri sabit hızlı hareket için doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Hız-zaman grafiği yatay doğrudur.
+# 03 | Sabit ivmeli hareket | 🏎️ | İvme, hız ve yol bağıntıları, serbest düşme. | fhareket
+P İvme, hızın birim zamandaki değişimidir: a = {Δv/Δt}. Birimi m/s²’dir. 3 m/s² ivme, hızın her saniye 3 m/s değişmesi demektir.
+P İvme ile hız aynı yönlüyse cisim hızlanır, zıt yönlüyse yavaşlar. İvmenin negatif olması tek başına yavaşlama demek değildir; seçilen yöne bağlıdır.
+P Sabit ivmeli harekette: v = v₀ + a · t, Δx = v₀ · t + {1/2} a · t² ve v² = v₀² + 2a · Δx. Ortalama hız (v₀ + v) / 2’dir.
+P Hız-zaman grafiği eğik doğrudur: eğimi ivmeyi, altındaki alan yer değiştirmeyi verir. Konum-zaman grafiği eğri bir çizgidir.
+P Durgun hâlden sabit ivmeyle hızlanan cismin aldığı yol sürenin karesiyle artar: süre 2 katına çıkarsa yol 4 katına çıkar.
+P Hava direnci önemsenmezse Dünya’da bırakılan cisimler yaklaşık 10 m/s² ivmeyle düşer. Bu ivme kütleye bağlı değildir.
+P Aracın durma yolu hızın karesiyle artar; bu yüzden hız sınırı ve takip uzaklığı güvenlik için önemlidir.
+O Durgun hâlden 4 m/s² ivmeyle hızlanan araç 5 s sonra hangi hızdadır ve kaç metre yol almıştır? | v = 4 · 5 = 20 m/s | Δx = {1/2} · 4 · 25 | 50 m
+O 20 m/s hızla giden araç 5 m/s² ivmeyle yavaşlayarak kaç metrede durur? | 0 = 400 − 2 · 5 · Δx | 40
+H İvme sıfırsa cismin durduğunu sanmak. | İvme sıfırken hız sabittir; cisim hareket ediyor olabilir.
+H Ağır cismin boşlukta daha hızlı düştüğünü sanmak. | Hava yoksa bütün cisimler aynı ivmeyle düşer.
+S Hızı 5 s’de 10 m/s’den 30 m/s’ye çıkan aracın ivmesi kaç m/s²’dir? | 4 | 6 | 8 | 2 | 20 | 20 / 5. | =(30-10)/5
+S 6 m/s ilk hızla 2 m/s² ivmeyle hızlanan cismin 4 s sonraki hızı kaç m/s’dir? | 14 | 8 | 12 | 48 | 24 | 6 + 8. | =6+2*4
+S Aynı cisim bu 4 s’de kaç metre yol alır? | 40 | 24 | 56 | 16 | 32 | 24 + 16. | =6*4+0.5*2*16
+S Durgun hâlden 3 m/s² ivmeyle hızlanan cisim 6 s’de kaç metre yol alır? | 54 | 18 | 108 | 36 | 9 | {1/2} · 3 · 36. | =0.5*3*36
+S 30 m/s hızla giden araç 6 s’de düzgün yavaşlayıp duruyor. Durma yolu kaç metredir? | 90 | 180 | 30 | 45 | 120 | Ortalama 15 m/s · 6. | =15*6
+S Serbest bırakılan taş 3 s sonra hangi hızdadır (m/s, g = 10 m/s²)? | 30 | 45 | 10 | 3 | 15 | 10 · 3. | =10*3
+S Serbest bırakılan taş 3 s’de kaç metre düşer (g = 10 m/s²)? | 45 | 30 | 90 | 15 | 9 | {1/2} · 10 · 9. | =0.5*10*9
+S 80 m yükseklikten bırakılan cisim kaç saniyede yere düşer (g = 10 m/s²)? | 4 | 8 | 16 | 2 | 40 | 80 = 5t². | =sqrt(80/5)
+S Hız-zaman grafiğinin eğimi neyi verir? | İvmeyi | Konumu | Yolu | Kuvvetin yaptığı işi | Ortalama hızı | Δv / Δt’dir.
+S Durgun hâlden sabit ivmeyle 1 s’de 2 m giden cisim toplam 3 s’de kaç metre gider? | 18 | 6 | 9 | 12 | 8 | Yol süre karesiyle artar: 2 · 9. | =2*9
+S 54 km/h hızla giden araç 3 s’de duruyor. İvmenin büyüklüğü kaç m/s²’dir? | 5 | 18 | 15 | 3 | 45 | 15 / 3. | =54/3.6/3
+S Hız iki katına çıkarsa aynı frenle durma yolu kaç katına çıkar? | 4 | 2 | 8 | 1 | 3 | v² ile orantılıdır. | =2**2
+S Hangisinde ivme yoktur? | Düz yolda sabit 90 km/h ile giden araç | Virajı dönen araç | Kalkan uçak | Duran otobüsün hareket etmesi | Yere düşen elma | Hızın büyüklüğü ve yönü değişmiyor.
+S İlk hızı 10 m/s, son hızı 20 m/s olan cisim sabit ivmeyle 75 m yol alıyor. Süre kaç saniyedir? | 5 | 7,5 | 3,75 | 10 | 2,5 | Ortalama 15 m/s. | =75/15
+S Aynı cismin ivmesi kaç m/s²’dir? | 2 | 4 | 1 | 3 | 5 | (20 − 10) / 5. | =10/5
+S Havasız tüpte tüy ile demir bilye birlikte bırakılıyor. Ne olur? | Aynı anda düşerler | Bilye önce düşer | Tüy önce düşer | Tüy havada kalır | İkisi de düşmez | İvme kütleye bağlı değildir.
+S Yukarı atılan top en yüksek noktadayken hangisi doğrudur? | Hızı 0, ivmesi 10 m/s² | Hızı ve ivmesi 0 | Hızı en büyük | İvmesi 0, hızı 10 m/s | İvmesi yukarı yönlü | Yer çekimi her an etkir.
+S 20 m/s hızla yukarı atılan top en çok kaç metre yükselir (g = 10 m/s²)? | 20 | 40 | 10 | 2 | 400 | 400 / 20. | =20*20/(2*10)
+S Sürücünün tepki süresi 1 s, hızı 20 m/s’dir. Frene basana kadar araç kaç metre gider? | 20 | 1 | 10 | 40 | 200 | Bu sürede hız sabittir. | =20*1
+S I. İvme hız değişimidir, süreye bağlı değildir. II. İvme ile hız zıt yönlüyse cisim yavaşlar. III. Serbest düşmede hız her saniye yaklaşık 10 m/s artar. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | İvme birim zamandaki değişimdir.
+U 2. Ünite: Enerji
+# 04 | İş, güç ve verim | 🏋️ | Kuvvetin yaptığı iş, güç ve enerji aktarımı. | fenerji
+P Fizikte iş, kuvvetin cisme hareket doğrultusunda yol aldırmasıdır: W = F · Δx. Birimi joule (J) = N · m’dir.
+P Kuvvet harekete dikse iş yapmaz. Yatayda yürürken elde taşınan çantaya uygulanan yukarı kuvvet iş yapmaz. Cisim hareket etmiyorsa da iş yoktur.
+P Harekete ters kuvvet negatif iş yapar: sürtünme kuvveti cismin enerjisini azaltır, ısıya dönüştürür.
+P Kuvvet-yol grafiğinin altındaki alan yapılan işi verir. Net iş, cismin hareket enerjisindeki değişime eşittir.
+P Güç, birim zamanda yapılan iş ya da aktarılan enerjidir: P = {W/t}. Birimi watt (W) = J/s’dir. 1 kW = 1000 W’tır.
+P Kilowatt-saat güç değil enerji birimidir: 1 kWh = 1000 W · 3600 s = 3.600.000 J.
+P Verim = alınan yararlı enerji / verilen enerji. Gerçek makinelerde verim yüzde 100’den küçüktür; enerjinin bir bölümü ısı ve sese dönüşür.
+O 50 N’luk kuvvetle bir sandık kuvvet yönünde 6 m itiliyor. Yapılan iş kaç J’dür? | 50 · 6 | 300
+O 600 J’lük işi 20 s’de yapan motorun gücü kaç W’tır? | 600 / 20 | 30
+H Yorulduysak iş yapmışızdır demek. | Duvarı itip yerinden oynatamayan kişi duvara iş yapmaz.
+H kWh’yi güç birimi sanmak. | Güç ile sürenin çarpımıdır, enerjidir.
+S 20 N kuvvetle kuvvet yönünde 15 m çekilen arabaya yapılan iş kaç J’dür? | 300 | 35 | 150 | 1,3 | 600 | 20 · 15. | =20*15
+S 5 kg’lık çanta 2 m yukarı sabit hızla kaldırılıyor. Yapılan iş kaç J’dür (g = 10 m/s²)? | 100 | 10 | 50 | 20 | 200 | 50 N · 2 m. | =5*10*2
+S Hangisinde çantaya uygulanan kaldırma kuvveti iş yapar? | Çantayı yerden masaya kaldırırken | Çantayı sabit yükseklikte yatay taşırken | Çantayı hareketsiz tutarken | Çanta askıdayken | Çanta masada dururken | Kuvvet ile hareket aynı doğrultudadır.
+S 1200 J’lük iş 1 dakikada yapılıyor. Güç kaç W’tır? | 20 | 1200 | 72000 | 12 | 60 | 1200 / 60. | =1200/60
+S 2 kW gücündeki ısıtıcı 3 saatte kaç kWh enerji harcar? | 6 | 1,5 | 5 | 6000 | 0,67 | 2 · 3. | =2*3
+S 100 W’lık lamba 10 saat yanıyor. Kaç kWh enerji harcar? | 1 | 10 | 1000 | 0,1 | 100 | 1000 Wh. | =100*10/1000
+S 500 J enerji verilen makineden 400 J yararlı enerji alınıyor. Verim yüzde kaçtır? | 80 | 20 | 125 | 90 | 100 | 400 / 500. | =100*400/500
+S Yatay zeminde 40 N ile itilen kutuya 10 N sürtünme etkiyor. 5 m’de net iş kaç J’dür? | 150 | 200 | 50 | 250 | 30 | 30 · 5. | =(40-10)*5
+S Aynı durumda sürtünmenin yaptığı iş kaç J’dür? | −50 | 50 | 200 | −200 | 0 | Yol ile zıt yönlüdür. | =-10*5
+S Hangisi enerji birimi değildir? | Watt | Joule | Kilowatt-saat | Kalori | Newton-metre | Watt güç birimidir.
+S Aynı merdiveni aynı kütleli iki kişiden biri 10 s’de, öteki 20 s’de çıkıyor. Hangisi doğrudur? | İşler eşit, hızlı çıkanın gücü 2 katı | Hızlı çıkan 2 kat iş yapar | Güçler eşittir | Yavaş çıkanın gücü daha büyüktür | İkisi de iş yapmaz | İş kütle ve yüksekliğe bağlıdır.
+S Kuvvet-yol grafiğinde kuvvet 0’dan 6 m’ye kadar sabit 15 N’dur. Yapılan iş kaç J’dür? | 90 | 45 | 21 | 2,5 | 180 | Dikdörtgen alanı. | =15*6
+S Kuvveti 4 m boyunca düzgün artarak 0’dan 20 N’a çıkan cisme yapılan iş kaç J’dür? | 40 | 80 | 20 | 5 | 160 | Üçgen alanı: 4 · 20 / 2. | =4*20/2
+S 60 kg’lık kişi 5 m’lik merdiveni 10 s’de çıkıyor. Gücü kaç W’tır (g = 10 m/s²)? | 300 | 3000 | 30 | 600 | 120 | 3000 / 10. | =60*10*5/10
+S Verimi yüzde 25 olan motor 2000 J yakıt enerjisinden kaç J yararlı iş üretir? | 500 | 1500 | 8000 | 250 | 50 | 2000 · 0,25. | =2000*0.25
+S 1 kWh kaç joule’dür? | 3.600.000 | 1000 | 3600 | 60.000 | 360.000 | 1000 · 3600.
+S Halter şampiyonu halteri başının üstünde 3 s hareketsiz tutuyor. Bu sürede halter üzerine yaptığı iş kaç J’dür? | 0 | 3 | 30 | Ağırlığın 3 katı | Ağırlığa eşit | Yer değiştirme yoktur. | =0
+S 800 N çekiş kuvvetiyle 20 m/s sabit hızla giden aracın motor gücü kaç kW’tır? | 16 | 40 | 1,6 | 820 | 160 | P = F · v = 16.000 W. | =800*20/1000
+S Hangisi verimi artırır? | Hareketli parçaları yağlamak | Sürtünmeyi artırmak | Yalıtımı kaldırmak | Sesi yükseltmek | Parçaları paslandırmak | Isıya dönüşen enerji azalır.
+S I. Harekete dik kuvvet iş yapmaz. II. Güç, iş ile sürenin çarpımıdır. III. Net iş hareket enerjisindeki değişime eşittir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Güç, işin süreye bölümüdür.
+# 05 | Mekanik enerji ve korunumu | 🎢 | Kinetik, potansiyel ve esneklik enerjisi. | fenerji
+P Hareketinden dolayı cismin sahip olduğu enerjiye kinetik enerji denir: Ek = {1/2} m · v². Hız 2 katına çıkarsa kinetik enerji 4 katına çıkar.
+P Yükseklikten kaynaklanan çekim potansiyel enerjisi: Ep = m · g · h. Yükseklik seçilen referans düzeyine göre ölçülür.
+P Sıkıştırılan ya da gerilen yayda esneklik potansiyel enerjisi depolanır: E = {1/2} k · x². Yay sabiti k ve uzama x büyüdükçe enerji artar.
+P Mekanik enerji, kinetik ve potansiyel enerjilerin toplamıdır. Sürtünme ve hava direnci yoksa mekanik enerji korunur: potansiyel azalırken kinetik aynı miktarda artar.
+P Sürtünme varsa mekanik enerjinin bir bölümü ısıya dönüşür. Mekanik enerji azalır ama toplam enerji yine korunur.
+P Sürtünmesiz yüzeyde h yüksekliğinden bırakılan cismin alttaki hızı v = √(2gh)’dir; kütleye ve yolun biçimine bağlı değildir.
+O 2 kg’lık cisim 5 m yükseklikten bırakılıyor. Yere çarpma hızı kaç m/s’dir (g = 10 m/s²)? | mgh = 100 J | {1/2} · 2 · v² = 100 | 10
+O 200 N/m sabitli yay 0,1 m sıkıştırılıyor. Depolanan enerji kaç J’dür? | {1/2} · 200 · 0,01 | 1
+H Kinetik enerjinin hızla doğru orantılı olduğunu sanmak. | Hızın karesiyle orantılıdır.
+H Sürtünmede enerjinin yok olduğunu söylemek. | Enerji ısı ve sese dönüşür, yok olmaz.
+S 4 kg kütleli, 3 m/s hızlı cismin kinetik enerjisi kaç J’dür? | 18 | 12 | 36 | 6 | 24 | {1/2} · 4 · 9. | =0.5*4*9
+S 3 kg’lık cismin 8 m yükseklikteki potansiyel enerjisi kaç J’dür (g = 10 m/s²)? | 240 | 24 | 110 | 80 | 30 | 3 · 10 · 8. | =3*10*8
+S Hızı 3 katına çıkan cismin kinetik enerjisi kaç katına çıkar? | 9 | 3 | 6 | 27 | 1,5 | Hızın karesi. | =3**2
+S 45 m yükseklikten bırakılan cisim yere hangi hızla çarpar (m/s, g = 10 m/s²)? | 30 | 45 | 15 | 90 | 450 | √900. | =sqrt(2*10*45)
+S Salıncak en alt noktadan geçerken hangisi en büyüktür (sürtünmesiz)? | Kinetik enerji | Potansiyel enerji | Mekanik enerji | Yükseklik | Isı | Yükseklik en az, hız en çoktur.
+S 400 N/m sabitli yay 0,2 m geriliyor. Enerjisi kaç J’dür? | 8 | 16 | 80 | 40 | 4 | {1/2} · 400 · 0,04. | =0.5*400*0.04
+S Yayın uzaması 2 katına çıkarsa depoladığı enerji kaç katına çıkar? | 4 | 2 | 8 | 1 | {1/2} | x² ile orantılıdır. | =4
+S 100 J mekanik enerjiyle bırakılan cisim yere 80 J kinetik enerjiyle çarpıyor. Isıya dönüşen enerji kaç J’dür? | 20 | 80 | 180 | 100 | 0 | 100 − 80. | =100-80
+S 2 kg’lık cisim 10 m yükseklikten bırakılıyor. 4 m yükseklikteyken kinetik enerjisi kaç J’dür (g = 10 m/s²)? | 120 | 80 | 200 | 60 | 40 | 20 · 6. | =2*10*(10-4)
+S Aynı yükseklikten sürtünmesiz dik ve yatık iki rampadan bırakılan özdeş cisimlerin alttaki süratleri için hangisi doğrudur? | Eşittir | Dik rampadaki büyüktür | Yatık rampadaki büyüktür | İkisi de sıfırdır | Yolun uzunluğuna bağlıdır | Yükseklik farkı aynıdır.
+S 20 m/s hızla düşey yukarı atılan cismin kinetik enerjisi ilk değerinin yarısına indiğinde yüksekliği kaç metredir (g = 10 m/s²)? | 10 | 20 | 5 | 15 | 40 | En çok 20 m çıkar; yarısı 10 m. | =10
+S Kütlesi 2 katına, hızı yarıya inen cismin kinetik enerjisi kaç katı olur? | {1/2} | 1 | 2 | {1/4} | 4 | 2 · {1/4}. | =2*0.25
+S Lunapark treninin ikinci tepesi neden ilkinden alçak yapılır? | Sürtünmede mekanik enerji azaldığı için | Kütle arttığı için | Yer çekimi azaldığı için | Enerji yok olduğu için | Yolcular korkmasın diye | Başlangıç yüksekliğine yeniden ulaşamaz.
+S 1000 kg’lık aracın hızı 10 m/s’den 20 m/s’ye çıkıyor. Net iş kaç kJ’dür? | 150 | 200 | 50 | 100 | 10 | 200 − 50. | =(0.5*1000*400-0.5*1000*100)/1000
+S Sıkıştırılmış oyuncak tabancadan çıkan mermide enerji dönüşümü hangisidir? | Esneklik → kinetik | Kinetik → esneklik | Isı → kinetik | Çekim potansiyeli → ısı | Kimyasal → ısı | Yay serbest kalınca mermiyi iter.
+S Düşen cismin hava direnciyle sabit hıza ulaştığı bölümde hangisi doğrudur? | Potansiyel enerji ısıya dönüşür | Kinetik enerji artar | Mekanik enerji korunur | Potansiyel enerji artar | Enerji yok olur | Hız sabitken yükseklik azalır.
+S Kinetik enerjisi 50 J, hızı 5 m/s olan cismin kütlesi kaç kg’dır? | 4 | 10 | 2 | 20 | 250 | 50 = {1/2} · m · 25. | =2*50/25
+S Yere göre 3 m yükseklikteki masada 2 kg’lık kitabın masaya göre potansiyel enerjisi kaç J’dür? | 0 | 60 | 6 | 30 | 20 | Referans masadır. | =0
+S 0,5 kg’lık top 4 m yükseklikten bırakılıp 3 m yükseliyor. Kaybedilen mekanik enerji kaç J’dür (g = 10 m/s²)? | 5 | 15 | 20 | 1 | 35 | 0,5 · 10 · 1. | =0.5*10*(4-3)
+S I. Mekanik enerji sürtünmeli ortamda azalır. II. Kinetik enerji negatif olabilir. III. Toplam enerji korunur. Hangileri doğrudur? | I ve III | Yalnız III | I ve II | II ve III | I, II ve III | m ve v² negatif olamaz.
+# 06 | Enerji biçimleri ve enerji kaynakları | 🌬️ | Dönüşümler, yenilenebilir ve yenilenemez kaynaklar. | fenerji
+P Enerji, iş yapabilme yeteneğidir. Kinetik, potansiyel, ısı, ışık, ses, elektrik, kimyasal ve nükleer biçimleri vardır ve birbirine dönüşür.
+P Pilde kimyasal enerji elektriğe, elektrik motorunda elektrik hareket enerjisine, güneş panelinde ışık elektriğe, fotosentezde ışık kimyasal enerjiye dönüşür.
+P Her dönüşümde enerjinin bir bölümü, yararlanılması zor olan ısıya gider. Bu nedenle enerji korunur ama kullanılabilirliği azalır.
+P Yenilenebilir kaynaklar doğada kısa sürede tazelenir: güneş, rüzgâr, hidroelektrik, jeotermal, biyokütle, dalga ve gelgit. Yenilenemez kaynaklar oluşma hızından çok daha hızlı tükenir: kömür, petrol, doğal gaz ve uranyum gibi nükleer yakıtlar.
+P Fosil yakıtlar karbondioksit ve hava kirleticileri salar. Nükleer santral çalışırken karbondioksit salmaz ama radyoaktif atığın uzun süre güvenle saklanması gerekir.
+P Yenilenebilir kaynakların da etkileri vardır: barajlar su altında alan bırakır, rüzgâr ve güneş üretimi havaya bağlıdır, depolama gerekir. Kaynak seçilirken maliyet, süreklilik, çevre ve yer birlikte değerlendirilir.
+P Enerji tasarrufu en temiz kaynaktır: ısı yalıtımı, verimli aygıt ve toplu taşıma tüketimi azaltır.
+O Hidroelektrik santralinde enerji dönüşüm sırası nedir? | Yüksekteki suyun potansiyel enerjisi | Akan suyun kinetik enerjisi | Türbin ve jeneratörle elektrik enerjisi
+O 2000 W’lık klimanın yerine 1200 W’lık verimli klima günde 5 saat çalışıyor. 30 günde kaç kWh tasarruf edilir? | 800 W · 150 saat | 120
+H Yenilenebilir kaynağın çevreye hiç etkisi olmadığını sanmak. | Etkisi azdır ama arazi, üretim ve atık yönetimi hesaba katılır.
+H Nükleer enerjiyi yenilenebilir saymak. | Uranyum sınırlıdır; kaynak yenilenemezdir.
+S Hangisi yenilenemez enerji kaynağıdır? | Doğal gaz | Rüzgâr | Jeotermal | Güneş | Biyokütle | Fosil yakıttır.
+S Güneş panelinde hangi dönüşüm olur? | Işık → elektrik | Elektrik → ışık | Kimyasal → elektrik | Isı → kimyasal | Hareket → elektrik | Fotovoltaik dönüşümdür.
+S Rüzgâr türbininde hangi dönüşüm olur? | Kinetik → elektrik | Potansiyel → ısı | Kimyasal → kinetik | Elektrik → kinetik | Işık → elektrik | Hareketli hava kanatları döndürür.
+S Fosil yakıtların kökeni nedir? | Milyonlarca yıl önceki canlı kalıntıları | Volkan külleri | Deniz tuzları | Güneş rüzgârı | Radyoaktif kayaçlar | Basınç ve sıcaklık altında dönüşmüştür.
+S Elektrikli ütüde yararlı enerji dönüşümü hangisidir? | Elektrik → ısı | Isı → elektrik | Elektrik → ses | Kimyasal → ısı | Elektrik → ışık | Direnç ısınır.
+S Nükleer santralin en önemli çevre sorunu hangisidir? | Radyoaktif atıkların saklanması | Yüksek kükürt salımı | Rüzgâra bağlı olması | Çok ses çıkarması | Geceleri çalışmaması | Atıklar çok uzun süre ışıma yapar.
+S Hangisi güneş ve rüzgâr santrallerinin ortak güçlüğüdür? | Üretimin hava koşullarına bağlı olması | Yakıt bulmanın zor olması | Radyoaktif atık | Yüksek karbondioksit salımı | Suyu kirletmesi | Depolama ya da destek gerekir.
+S Jeotermal enerji neyden yararlanır? | Yerin içindeki ısıdan | Gelgitten | Bitki atıklarından | Yüksekteki sudan | Uranyumdan | Sıcak su ve buhar kullanılır.
+S Hayvan gübresinden elde edilen biyogaz hangi gruba girer? | Biyokütle | Fosil yakıt | Jeotermal | Nükleer | Hidrolik | Organik atıktan üretilir.
+S Verimi yüzde 20 olan panel, üzerine 1000 W güneş gücü düşerken kaç W elektrik üretir? | 200 | 20 | 800 | 50 | 2000 | 1000 · 0,2. | =1000*0.2
+S 60 W’lık lamba yerine 10 W’lık LED günde 6 saat yanıyor. 30 günde kaç kWh tasarruf edilir? | 9 | 10,8 | 1,8 | 90 | 0,3 | 50 · 180 = 9000 Wh. | =50*6*30/1000
+S Termik santralde enerji dönüşüm sırası hangisidir? | Kimyasal → ısı → hareket → elektrik | Elektrik → ısı → kimyasal → hareket | Isı → kimyasal → elektrik → hareket | Hareket → ısı → elektrik → kimyasal | Nükleer → ışık → elektrik → ısı | Yakıt yanar, buhar türbini döndürür.
+S “Enerji tükeniyorsa nasıl korunuyor?” sorusunun doğru yanıtı hangisidir? | Kullanışlı biçim azalır, toplam enerji değişmez | Enerji yok olur | Enerji yoktan var edilir | Yalnız güneş enerjisi korunur | Korunum yalnız boşlukta geçerlidir | Yakıtlar tükenir, enerji ısı olarak dağılır.
+S Binada tasarruf için en etkili önlem hangisidir? | Dış cephe ısı yalıtımı | Pencereyi açıp ısıtıcıyı yükseltmek | Aygıtları beklemede bırakmak | Ampul sayısını artırmak | Radyatörün önünü kapatmak | Isı kaybı azalır.
+S Bir otomobilde yakıttan alınan 1000 J’nin 300 J’ü harekete gidiyor. Gerisi en çok neye dönüşür? | Isıya | Işığa | Elektriğe | Nükleer enerjiye | Potansiyel enerjiye | Motor ve egzoz ısınır.
+S Hangi kaynağın kökeni Güneş değildir? | Jeotermal enerji | Rüzgâr | Hidrolik enerji | Biyokütle | Fosil yakıt | Yerin iç ısısından gelir.
+S Gelgit santralinde temel etken hangisidir? | Ay’ın ve Güneş’in çekimi | Rüzgârın hızı | Deniz suyunun tuzu | Deniz dibi depremleri | Suyun sıcaklığı | Su düzeyi düzenli değişir.
+S Barajın olumsuz etkilerinden biri hangisidir? | Tarım ve yerleşim alanlarını su altında bırakması | Radyoaktif atık üretmesi | Kömür tüketmesi | Yağışı durdurması | Yalnız gece çalışması | Habitatlar da etkilenir.
+S Fotosentezde enerji dönüşümü hangisidir? | Işık → kimyasal | Kimyasal → ışık | Isı → elektrik | Işık → elektrik | Kimyasal → ısı | Enerji glikozda depolanır.
+S I. Uranyum yenilenemez kaynaktır. II. Enerji dönüşümlerinde ısı açığa çıkabilir. III. Yenilenebilir kaynaklar hiç arazi kullanmaz. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Paneller ve barajlar yer kaplar.
+U 3. Ünite: Elektrik
+# 07 | Elektrik akımı, gerilim ve direnç | 🔌 | Akım, potansiyel fark, Ohm yasası, iletken direnci. | devre
+P Elektrik akımı, iletkenin kesitinden birim zamanda geçen yük miktarıdır: I = {q/t}. Birimi amperdir (A). Metallerde yükü serbest elektronlar, sıvılarda iyonlar taşır.
+P Akımın yönü, pozitif uçtan negatif uca doğru kabul edilir; elektronlar ters yönde ilerler.
+P Akımın oluşması için iletkenin uçları arasında potansiyel fark (gerilim) bulunmalıdır. Birimi volttur (V). Pil bu farkı sağlar.
+P Direnç, iletkenin akıma karşı gösterdiği zorluktur. Birimi ohm’dur (Ω). Ohm yasası: V = I · R. Sabit sıcaklıkta gerilim ile akım doğru orantılıdır.
+P İletkenin direnci boyuyla doğru, kesit alanıyla ters orantılıdır ve cinsine bağlıdır: R = ρ · {L/A}. Metallerde sıcaklık arttıkça direnç artar.
+P Ampermetre devreye seri bağlanır, iç direnci çok küçüktür. Voltmetre paralel bağlanır, iç direnci çok büyüktür.
+P Aygıtın harcadığı güç P = V · I = I² · R = {V²/R}, enerji E = P · t’dir.
+O 12 V’luk pile 4 Ω’luk direnç bağlanıyor. Akım kaç A’dır? | I = {12/4} | 3
+O Bir telin boyu 2 katına, kesiti 2 katına çıkarılırsa direnci nasıl değişir? | Boy direnci 2 katına, kesit yarıya indirir. | Değişmez
+H Akımın direnci geçince azaldığını sanmak. | Tek kollu devrede akım her yerde aynıdır; azalan, yükün taşıdığı enerjidir.
+H Ampermetreyi paralel bağlamak. | İç direnci çok küçük olduğu için kısa devre yapar ve bozulur.
+S Bir iletkenin kesitinden 10 s’de 30 C yük geçiyor. Akım kaç A’dır? | 3 | 300 | 0,33 | 20 | 40 | 30 / 10. | =30/10
+S 6 Ω’luk dirençten 2 A akım geçiyor. Uçları arasındaki gerilim kaç V’tur? | 12 | 3 | 8 | 4 | 24 | 2 · 6. | =2*6
+S 220 V’ta 2 A akım çeken aygıtın direnci kaç Ω’dur? | 110 | 440 | 222 | 55 | 218 | 220 / 2. | =220/2
+S Gerilim-akım grafiğinin (gerilim düşey) eğimi neyi verir? | Direnci | Gücü | Yükü | Enerjiyi | Zamanı | {V/I} = R.
+S Boyu 3 katına çıkarılan telin direnci kaç katına çıkar (kesit aynı)? | 3 | {1/3} | 9 | 1 | 6 | Boyla doğru orantılıdır. | =3
+S Kesit alanı 4 katına çıkarılan telin direnci ne olur (boy aynı)? | Dörtte birine iner | 4 katına çıkar | 2 katına çıkar | Değişmez | Yarıya iner | Kesitle ters orantılıdır.
+S Telin yarıçapı 2 katına çıkarsa direnci kaç katı olur? | {1/4} | {1/2} | 2 | 4 | 1 | Kesit 4 katına çıkar. | =1/4
+S Ampermetre devreye nasıl bağlanır? | Seri | Paralel | Pilin iki ucuna | Voltmetrenin uçlarına | Topraklamaya | Ölçülecek akım içinden geçmelidir.
+S 12 V gerilimle 2 A çeken lambanın gücü kaç W’tır? | 24 | 6 | 14 | 10 | 48 | 12 · 2. | =12*2
+S 5 Ω’luk dirençten 2 A akım 10 s geçiyor. Harcanan enerji kaç J’dür? | 200 | 100 | 20 | 50 | 400 | 4 · 5 · 10. | =2**2*5*10
+S Metallerde akımı hangi tanecikler taşır? | Serbest elektronlar | Protonlar | Nötronlar | Negatif iyonlar | Atom çekirdekleri | Elektronlar atomdan atoma ilerler.
+S Tuzlu suda akımı neler taşır? | Pozitif ve negatif iyonlar | Yalnız serbest elektronlar | Nötronlar | Su molekülleri | Protonlar ve nötronlar | Çözeltide iyonlar hareket eder.
+S Sabit dirençte gerilim 3 katına çıkarsa harcanan güç kaç katına çıkar? | 9 | 3 | 6 | 1 | 27 | {V²/R}. | =9
+S Metal telin sıcaklığı artarsa direnci genellikle nasıl değişir? | Artar | Azalır | Sıfır olur | Değişmez | Negatif olur | Atom titreşimleri elektronları daha çok engeller.
+S 0,5 A akım 2 dakika geçerse taşınan yük kaç C’dur? | 60 | 1 | 240 | 0,25 | 30 | 0,5 · 120. | =0.5*120
+S 2200 W’lık su ısıtıcısı 220 V’ta kaç A akım çeker? | 10 | 0,1 | 2420 | 100 | 20 | 2200 / 220. | =2200/220
+S Akımın kabul edilen yönü hangisidir? | Pozitif uçtan negatif uca | Negatif uçtan pozitif uca | Elektronların gittiği yön | Yalnız yukarı | Dirençten pile rastgele | Elektronlar ters yönde ilerler.
+S İç direnci ideal voltmetrenin özelliği hangisidir? | Çok büyük olması | Sıfır olması | Devre direncine eşit olması | Çok küçük olması | Sıcaklıkla yok olması | Üzerinden akım geçmemelidir.
+S 1500 W’lık ısıtıcı günde 2 saat, 10 gün çalışıyor. Kaç kWh harcar? | 30 | 3 | 15 | 300 | 20 | 1,5 · 20. | =1.5*2*10
+S I. Direnç telin cinsine bağlıdır. II. Tek kollu devrede akım direnç geçtikçe azalır. III. Gerilim sıfırsa akım oluşmaz. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Tek kolda akım her yerde aynıdır.
+# 08 | Dirençlerin bağlanması | 🔗 | Seri, paralel ve karışık devreler. | devre
+P Seri bağlı dirençlerden aynı akım geçer; gerilim paylaşılır. Eşdeğer direnç toplamdır: R = R₁ + R₂ + … ve her dirençten büyüktür.
+P Paralel bağlı dirençlerin uçları arasındaki gerilim aynıdır; akım paylaşılır. {1/R} = {1/R₁} + {1/R₂} + … Eşdeğer direnç en küçük dirençten de küçüktür.
+P İki paralel direnç için R = {R₁ · R₂/R₁ + R₂}. n tane özdeş paralel direnç için R = {r/n}.
+P Seride büyük direnç büyük gerilimi alır. Paralelde küçük dirençten büyük akım geçer.
+P Lambanın parlaklığı harcadığı güce bağlıdır. Seri bağlı lambalardan biri sökülürse devre kesilir; paralel bağlıda ötekiler yanmayı sürdürür. Ev tesisatı bu yüzden paraleldir.
+P Direncin iki ucu dirençsiz telle birleştirilirse akım telden geçer; direnç kısa devre olur ve devre dışı kalır.
+P Karışık devrede önce içteki seri ve paralel gruplar tek dirence indirilir, toplam akım bulunur, sonra geriye doğru kollar çözülür.
+O 6 Ω ve 3 Ω paralel bağlı, buna 4 Ω seri ekleniyor. Eşdeğer direnç kaç Ω’dur? | {6 · 3/6 + 3} = 2 | 2 + 4 | 6
+O 2 Ω ve 4 Ω seri, pil 12 V. 4 Ω’un gerilimi kaç V’tur? | I = {12/6} = 2 A | 2 · 4 | 8
+H Paralel bağlamada dirençleri toplamak. | Terslerinin toplamı alınır; yeni kol eklendikçe eşdeğer direnç küçülür.
+H Pil sabitken paralel eklenen lambanın ötekileri söndürdüğünü sanmak. | İdeal pilde gerilim aynı kalır, ötekilerin parlaklığı değişmez.
+S 3 Ω, 5 Ω ve 7 Ω seri bağlı. Eşdeğer direnç kaç Ω’dur? | 15 | 5 | 1,5 | 105 | 12 | Toplanır. | =3+5+7
+S 10 Ω ve 10 Ω paralel bağlı. Eşdeğer direnç kaç Ω’dur? | 5 | 20 | 10 | 1 | 100 | r / 2. | =10/2
+S 12 Ω ve 4 Ω paralel bağlı. Eşdeğer direnç kaç Ω’dur? | 3 | 16 | 8 | 48 | 4 | 48 / 16. | =12*4/16
+S 3 tane 9 Ω’luk direnç paralel bağlı. Eşdeğer direnç kaç Ω’dur? | 3 | 27 | 9 | 1 | 6 | 9 / 3. | =9/3
+S 5 Ω ve 10 Ω seri, pil 30 V. Devre akımı kaç A’dır? | 2 | 3 | 6 | 9 | 0,5 | 30 / 15. | =30/15
+S Aynı devrede (5 Ω ve 10 Ω seri, 30 V) 10 Ω’un gerilimi kaç V’tur? | 20 | 10 | 30 | 15 | 2 | 2 · 10. | =2*10
+S 6 Ω ve 12 Ω paralel, uçlarında 24 V var. Ana kol akımı kaç A’dır? | 6 | 4 | 2 | 1,33 | 18 | 4 + 2. | =24/6+24/12
+S Paralel bağlı 2 Ω ve 8 Ω’luk dirençlerden geçen akımların oranı (2 Ω’unki / 8 Ω’unki) kaçtır? | 4 | {1/4} | 1 | 2 | 16 | Akım dirençle ters orantılıdır. | =8/2
+S Seri bağlı 2 Ω ve 6 Ω için güçlerin oranı (6 Ω’unki / 2 Ω’unki) kaçtır? | 3 | {1/3} | 9 | 1 | 4 | Akım aynı: I²R. | =6/2
+S Evde aygıtlar neden paralel bağlanır? | Her aygıt aynı gerilimle, ötekilerden bağımsız çalışsın diye | Akım hiç artmasın diye | Toplam direnç büyüsün diye | Tek anahtar hepsini açsın diye | Kablo kullanılmasın diye | Biri kapanınca ötekiler çalışır.
+S Seri bağlı üç lambadan biri patlarsa ne olur? | Hepsi söner | Öteki ikisi daha parlak yanar | Öteki ikisi aynı yanar | Yalnız biri söner | Pil biter | Tek akım yolu kesilir.
+S 20 Ω’luk direncin uçları dirençsiz telle birleştirilirse üzerinden geçen akım ne olur? | Sıfır | İki katına çıkar | Değişmez | Yarıya iner | 20 A | Akım dirençsiz yolu izler.
+S 8 Ω ile 8 Ω paralel, buna 6 Ω seri. Uçlara 20 V uygulanırsa ana akım kaç A’dır? | 2 | 0,9 | 3,3 | 5 | 10 | Eşdeğer 10 Ω. | =20/(4+6)
+S Aynı devrede 8 Ω’luk dirençlerin birinden kaç A akım geçer? | 1 | 2 | 0,5 | 4 | 8 | 2 A ikiye bölünür. | =1
+S Devreye paralel yeni bir direnç eklenirse eşdeğer direnç nasıl değişir? | Azalır | Artar | Değişmez | Sıfır olur | Sonsuz olur | Akım için yeni yol açılır.
+S Elinde yalnız 6 Ω’luk iki direnç olan kişi hangi eşdeğer direnci elde edemez? | 9 Ω | 12 Ω | 3 Ω | 6 Ω | Hepsini edebilir | Tek 6, seri 12, paralel 3 olur.
+S Özdeş iki lamba aynı pile önce seri, sonra paralel bağlanıyor. Bir lambanın gücü paralelde kaç katı olur? | 4 | 2 | 1 | {1/4} | 8 | Gerilim 2 katına çıkar. | =4
+S 4 Ω ve R seri; pil 18 V, akım 2 A. R kaç Ω’dur? | 5 | 9 | 4 | 14 | 13 | 18 / 2 − 4. | =18/2-4
+S Reosta devrede ne işe yarar? | Direnci değiştirip akımı ayarlar | Gerilimi ölçer | Yük depolar | Devreyi topraklar | Akımın yönünü gösterir | Lambanın parlaklığı ayarlanır.
+S I. Seri dirençlerde akım eşittir. II. Paralelde eşdeğer direnç en küçük dirençten küçüktür. III. Paralelde akımlar her zaman eşittir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Akımlar dirençler eşitse eşit olur.
+# 09 | Üreteçlerin bağlanması ve elektrik güvenliği | ⚡ | Pillerin bağlanması, topraklama, yıldırım ve korunma. | devre
+P Üreteç, elektrik devresine enerji veren araçtır. Birim yüke verdiği enerjiye elektromotor kuvveti (emk, ε) denir; birimi volttur.
+P Seri düz bağlamada pillerin artı ucu ötekinin eksi ucuna gelir; emk’ler toplanır. Ters bağlanan pilin emk’si çıkarılır.
+P Özdeş piller paralel bağlanırsa toplam emk tek pilinki kadar olur ama akım paylaşıldığı için piller daha uzun süre dayanır.
+P Gerçek pilin iç direnci r vardır. Devre akımı I = {ε/R + r}, pilin uçlarındaki gerilim V = ε − I · r olur.
+P Sigorta, akım belirlenen değeri aşınca devreyi keser ve yangını önler. Kaçak akım rölesi insanın çarpılmasını önlemek için küçük kaçaklarda devreyi açar.
+P Topraklama, metal gövdeye kaçan yükün direnci küçük bir yoldan toprağa gitmesini sağlar. Yükler büyük toprağa dağılır.
+P Islak elle prize dokunulmaz, bir prize çok aygıt takılmaz, yıpranmış kablo kullanılmaz. Çarpılan kişiye dokunmadan önce akım kesilir. Yıldırımda ağaç altına sığınılmaz; yıldırımsavar yükü güvenle toprağa iletir.
+O Üç tane 1,5 V’luk pil seri bağlı, biri ters. Toplam emk kaç V’tur? | 1,5 + 1,5 − 1,5 | 1,5
+O Emk’si 12 V, iç direnci 1 Ω olan pile 5 Ω bağlanıyor. Pilin uç gerilimi kaç V’tur? | I = {12/6} = 2 A | 12 − 2 · 1 | 10
+H Paralel pillerde emk’lerin toplandığını sanmak. | Özdeş paralel pillerde emk değişmez, kullanım süresi uzar.
+H Atan sigortayı kalın telle değiştirmek. | Aşırı akım kesilmez; kablolar ısınır ve yangın çıkabilir.
+S 4 tane 1,5 V’luk pil seri düz bağlı. Toplam emk kaç V’tur? | 6 | 1,5 | 4 | 3 | 5,5 | 4 · 1,5. | =4*1.5
+S 3 tane 1,5 V’luk özdeş pil paralel bağlı. Toplam emk kaç V’tur? | 1,5 | 4,5 | 0,5 | 3 | 2 | Tek pilinki kadardır. | =1.5
+S 9 V ve 6 V’luk piller seri ters bağlı. Toplam emk kaç V’tur? | 3 | 15 | 54 | 7,5 | 1,5 | 9 − 6. | =9-6
+S Pilleri paralel bağlamanın yararı hangisidir? | Daha uzun süre kullanılırlar | Gerilim artar | Lamba çok daha parlak yanar | Direnç sonsuz olur | Akım hiç geçmez | Her pil akımın bir bölümünü verir.
+S 1,5 V’luk 4 pil seri, 3 Ω’luk lambaya bağlı (iç direnç yok). Akım kaç A’dır? | 2 | 0,5 | 4,5 | 18 | 3 | 6 / 3. | =6/3
+S Emk’si 9 V, iç direnci 0,5 Ω olan pil 4 Ω’luk dirençle bağlanıyor. Akım kaç A’dır? | 2 | 2,25 | 18 | 4,5 | 1 | 9 / 4,5. | =9/4.5
+S Aynı pilin uç gerilimi kaç V’tur? | 8 | 9 | 1 | 8,5 | 10 | 9 − 2 · 0,5. | =9-2*0.5
+S Sigorta ne işe yarar? | Aşırı akımda devreyi keser | Gerilimi yükseltir | Enerji depolar | Akımı ölçer | Elektriği ucuzlatır | Aşırı ısınmayı önler.
+S Çamaşır makinesi neden topraklanır? | Gövdeye kaçan akım toprağa gitsin diye | Daha hızlı dönsün diye | Daha az su harcasın diye | Gerilim artsın diye | Ses çıkarmasın diye | İnsan çarpılmaktan korunur.
+S Elektrik çarpan birini görünce ilk ne yapılır? | Akım kesilir ya da sigorta kapatılır | Hemen elinden tutulup çekilir | Üzerine su dökülür | Metal çubukla itilir | Beklenir | Dokunan kişi de çarpılır.
+S Bir prize çoklayıcıyla birçok güçlü aygıt takmanın tehlikesi nedir? | Toplam akım artar, kablo aşırı ısınır | Gerilim sıfıra düşer | Aygıtlar hiç çalışmaz | Direnç sonsuz olur | Elektrik üretilir | Paralel bağlı aygıtların akımları toplanır.
+S Yıldırım sırasında hangisi güvenlidir? | Kapalı aracın içinde kalmak | Tek ağacın altında durmak | Açık alanda şemsiye tutmak | Denizde yüzmek | Direğe yaslanmak | Metal gövde yükü dışarıdan iletir.
+S Yıldırımsavar nasıl çalışır? | Yükü iletken telle toprağa iletir | Bulutu dağıtır | Yıldırımı geri gönderir | Yükü çatıda depolar | Yağmuru durdurur | Sivri uç ve kalın iletken kullanılır.
+S Islak elle elektrikli aygıta dokunmak neden tehlikelidir? | Derinin direnci azalır, akım artar | Su gerilimi yükseltir | Aygıt soğur | Sigorta çalışmaz | El kayar | Ohm yasasına göre küçük direnç büyük akım demektir.
+S Vücut direnci 1000 Ω olan kişi 220 V’a dokunursa akım kaç A olur? | 0,22 | 4,5 | 220 | 0,022 | 1,22 | 220 / 1000. | =220/1000
+S 220 V’luk hatta 10 A’lik sigorta var. En çok kaç W’lık aygıt çalışabilir? | 2200 | 22 | 230 | 210 | 1100 | 220 · 10. | =220*10
+S Aynı hatta 1500 W’lık ütü çalışırken hangisi açılırsa sigorta atar? | 1000 W’lık fırın | 100 W’lık televizyon | 500 W’lık blender | 60 W’lık lamba | 300 W’lık bilgisayar | Toplam 2200 W’ı aşar.
+S Yakıt tankeri dolum sırasında neden topraklanır? | Durgun yük kıvılcım çıkarmasın diye | Yakıt soğusun diye | Tanker kaymasın diye | Yakıt artsın diye | Motor çalışsın diye | Sürtünmeyle yük birikebilir.
+S El fenerinde pillerden biri ters takılırsa (iki özdeş pil seri) ne olur? | Lamba yanmaz | Lamba iki kat parlak yanar | Lamba patlar | Piller dolar | Hiçbir şey değişmez | Emk’ler birbirini götürür.
+S I. İç direnç pilin uç gerilimini düşürür. II. Topraklama gereksiz bir önlemdir. III. Seri düz bağlamada emk’ler toplanır. Hangileri doğrudur? | I ve III | Yalnız III | I ve II | II ve III | I, II ve III | Topraklama yaşam kurtarır.
+U 4. Ünite: Dalgalar
+# 10 | Periyodik hareket ve dalganın temel kavramları | 〰️ | Periyot, frekans, dalga boyu, genlik ve sürat. | fdalga
+P Eşit zaman aralıklarında yinelenen harekete periyodik hareket denir: salıncak, yay ucundaki cisim, Dünya’nın dönmesi.
+P Periyot (T) bir tam salınımın süresidir, birimi saniyedir. Frekans (f) bir saniyedeki salınım sayısıdır, birimi hertzdir (Hz). T · f = 1.
+P Dalga, titreşimin ortamda ilerlemesidir. Enerji taşır ama maddeyi taşımaz: su dalgasındaki mantar tıpa yerinde inip çıkar.
+P Dalga boyu (λ) iki ardışık tepe ya da iki ardışık çukur arası uzaklıktır. Genlik, denge konumundan en büyük uzanımdır ve dalganın enerjisini belirler.
+P Dalganın sürati v = λ · f = {λ/T}’dir. Sürat ortama bağlıdır, frekans kaynağa bağlıdır. Aynı ortamda frekans artarsa dalga boyu kısalır.
+P Dalga ortam değiştirirse frekansı değişmez; sürati ve dalga boyu değişir.
+O Frekansı 5 Hz, dalga boyu 2 m olan dalganın sürati kaç m/s’dir? | 5 · 2 | 10
+O Salıncak 20 s’de 10 tam salınım yapıyor. Periyot ve frekans nedir? | T = 20 / 10 = 2 s | f = 1 / 2 | 0,5 Hz
+H Dalganın maddeyi taşıdığını sanmak. | Ortam tanecikleri denge çevresinde titreşir; ilerleyen enerjidir.
+H Genlik artınca dalganın hızlandığını düşünmek. | Sürat ortama bağlıdır; genlik enerjiyi artırır.
+S Periyodu 0,2 s olan dalganın frekansı kaç Hz’dir? | 5 | 0,2 | 2 | 20 | 0,5 | 1 / 0,2. | =1/0.2
+S 1 dakikada 120 titreşim yapan kaynağın frekansı kaç Hz’dir? | 2 | 120 | 0,5 | 60 | 7200 | 120 / 60. | =120/60
+S Dalga boyu 4 m, periyodu 2 s olan dalganın sürati kaç m/s’dir? | 2 | 8 | 0,5 | 6 | 4 | 4 / 2. | =4/2
+S Sürati 340 m/s, frekansı 170 Hz olan sesin dalga boyu kaç metredir? | 2 | 0,5 | 57800 | 510 | 170 | 340 / 170. | =340/170
+S İki ardışık tepe arası neye eşittir? | Dalga boyuna | Genliğe | Periyoda | Yarım dalga boyuna | Frekansa | λ ile gösterilir.
+S Art arda bir tepe ile çukur arası yatay uzaklık 3 cm ise dalga boyu kaç cm’dir? | 6 | 3 | 1,5 | 12 | 9 | Yarım dalga boyudur. | =2*3
+S Dalganın sürati neye bağlıdır? | Ortamın özelliklerine | Kaynağın frekansına | Genliğe | Kaynağın rengine | Dalga sayısına | Gergin telde dalga hızlanır.
+S Aynı ortamda frekans 2 katına çıkarılırsa dalga boyu ne olur? | Yarıya iner | 2 katına çıkar | Değişmez | 4 katına çıkar | Dörtte bire iner | Sürat sabittir.
+S Dalga bir ortamdan başka ortama geçerken hangisi değişmez? | Frekans | Sürat | Dalga boyu | Genlik | İlerleme yönü her durumda | Frekans kaynağa bağlıdır.
+S Denge konumundan tepeye kadar olan düşey uzaklık neyi verir? | Genliği | Dalga boyunu | Periyodu | Sürati | Frekansı | En büyük uzanımdır.
+S En yüksek ve en alçak noktası arası 10 cm olan dalganın genliği kaç cm’dir? | 5 | 10 | 20 | 2,5 | 15 | Yarısıdır. | =10/2
+S Durgun suya atılan taşın dalgası yaprağa ulaşınca yaprak ne yapar? | Yerinde inip çıkar | Dalgayla kıyıya gider | Taşın yanına gelir | Batıp kalır | Hiç hareket etmez | Dalga madde taşımaz.
+S Dalga 6 s’de 18 m ilerliyor, frekansı 1,5 Hz. Dalga boyu kaç metredir? | 2 | 3 | 4,5 | 12 | 0,5 | Sürat 3 m/s; 3 / 1,5. | =3/1.5
+S Periyodik hareket olmayan hangisidir? | Düz yolda sabit hızla giden araç | Saat sarkacı | Dönme dolap | Nabız atışı | Yay ucunda salınan cisim | Aynı konumdan düzenli geçmez.
+S Kalbi dakikada 75 kez atan kişinin kalp atış periyodu kaç saniyedir? | 0,8 | 1,25 | 75 | 0,75 | 8 | 60 / 75. | =60/75
+S Genliği artırılan dalgada hangisi artar? | Taşınan enerji | Frekans | Sürat | Dalga boyu | Periyot | Öteki nicelikler genliğe bağlı değildir.
+S 10 dalga 4 s’de oluşuyor ve ilk tepe ile on birinci tepe arası 20 m. Dalganın sürati kaç m/s’dir? | 5 | 2 | 2,5 | 8 | 50 | λ = 2 m, f = 2,5 Hz. | =(20/10)*(10/4)
+S Frekansı 50 Hz olan kaynağın 3 saniyede ürettiği dalga sayısı kaçtır? | 150 | 50 | 16,7 | 53 | 0,06 | 50 · 3. | =50*3
+S Sıkı gerilen ipte dalga sürati neden artar? | Gerilme kuvveti büyür | Frekans büyür | Genlik büyür | İpin kütlesi artar | Dalga boyu sıfırlanır | Sürat gerilme ve birim boy kütlesine bağlıdır.
+S I. Dalga enerji taşır. II. Periyot ile frekansın çarpımı 1’dir. III. Sürat yalnız frekansa bağlıdır. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Sürati ortam belirler.
+# 11 | Dalgaların sınıflandırılması ve yay dalgaları | 🎸 | Mekanik-elektromanyetik, enine-boyuna, atmaların yansıması. | fdalga
+P Mekanik dalgalar yayılmak için madde ortamı ister: ses, su, yay ve deprem dalgaları. Elektromanyetik dalgalar boşlukta da yayılır: ışık, radyo dalgası, mikrodalga, X ışını.
+P Enine dalgada titreşim yönü yayılma yönüne diktir: gergin ipte dalga, ışık. Boyuna dalgada titreşim yayılma yönüne paraleldir: ses, yayın sıkışıp gevşemesi. Su yüzeyi dalgalarında iki hareket birliktedir.
+P Dalgalar yayıldıkları boyuta göre de ayrılır: ipte bir, su yüzeyinde iki, seste ve ışıkta üç boyutlu.
+P Kısa süreli tek titreşime atma denir. Sabit uca gelen atma ters dönerek, serbest uca gelen atma ters dönmeden yansır. Sürati değişmez.
+P İnce yaydan kalın yaya geçen atmanın bir bölümü ters dönerek yansır, bir bölümü düz iletilir; kalın yayda sürat azalır. Kalından inceye geçişte yansıyan da iletilen de düzdür.
+P Karşılaşan atmalar üst üste biner: aynı yönlüler genliği artırır, ters yönlüler azaltır. Sonra biçimlerini bozmadan yollarına devam ederler.
+O Uzay aracının dışındaki patlama neden duyulmaz? | Ses mekanik dalgadır. | Boşlukta taneciklerin titreşimi aktarılamaz. | Ortam olmadığı için
+O Genlikleri 4 cm ve 3 cm olan baş yukarı iki atma üst üste gelince en büyük genlik kaç cm olur? | Aynı yönlü: toplanır. | 7
+H Işığın yayılması için hava gerektiğini sanmak. | Işık boşlukta yayılır, hatta en hızlı boşlukta yayılır.
+H Çarpışan atmaların birbirini yok ettiğini düşünmek. | Yalnız üst üste geldikleri anda birleşirler, sonra aynen sürerler.
+S Hangisi mekanik dalgadır? | Ses | Radyo dalgası | Işık | X ışını | Mikrodalga | Ortam ister.
+S Hangisi boşlukta yayılabilir? | Işık | Ses | Su dalgası | Deprem dalgası | Yay dalgası | Elektromanyetiktir.
+S Titreşim yönü yayılma yönüne dik olan dalgaya ne denir? | Enine dalga | Boyuna dalga | Mekanik dalga | Durgun dalga | Atma | İpteki dalga örnektir.
+S Havada ses hangi tür dalgadır? | Boyuna ve mekanik | Enine ve mekanik | Boyuna ve elektromanyetik | Enine ve elektromanyetik | İki boyutlu ve enine | Hava sıkışıp gevşer.
+S Duvara bağlı ipin duvara gelen atması nasıl yansır? | Ters dönerek | Düz olarak | Hiç yansımaz | Daha hızlı | İki kat genlikle | Sabit uçtur.
+S Direğe sürtünmesiz halkayla bağlı uçtan atma nasıl yansır? | Ters dönmeden | Ters dönerek | Yansımadan | Yavaşlayarak | Dalga boyu değişerek | Serbest uçtur.
+S İnce yaydan kalın yaya geçen atmada iletilen atmanın sürati nasıl değişir? | Azalır | Artar | Değişmez | Sıfır olur | İki katına çıkar | Birim boy kütlesi büyüktür.
+S İnce yaydan kalın yaya gelen baş yukarı atmanın yansıyan bölümü nasıldır? | Baş aşağı | Baş yukarı | Yoktur | Gelen atmadan büyük | Daha hızlı | Kalın yay sabit uç gibi davranır.
+S Genlikleri 5 cm (baş yukarı) ve 2 cm (baş aşağı) olan atmalar üst üste gelince genlik kaç cm olur? | 3 | 7 | 10 | 2,5 | 5 | 5 − 2. | =5-2
+S Eşit genlikli, zıt yönlü ve aynı biçimli iki atma üst üste geldiği anda ne görülür? | Yay o anda düz görünür | Genlik iki katına çıkar | Atmalar durur | Atmalar geri döner | Yay kopar | Sonra yollarına devam ederler.
+S Su yüzeyindeki dalgalar yayılma boyutuna göre nasıldır? | İki boyutlu | Bir boyutlu | Üç boyutlu | Boyutsuz | Dört boyutlu | Yüzeyde yayılır.
+S Hangisi elektromanyetik dalgaların ortak özelliğidir? | Boşlukta aynı süratle yayılırlar | Boyuna dalgadırlar | Ortam olmadan yayılamazlar | Dalga boyları eşittir | Frekansları eşittir | Yaklaşık 300.000 km/s.
+S Yansıyan atmanın hangi özelliği gelen atmayla aynıdır (aynı yayda)? | Sürati | Yönü | İlerleme yönü | Baş yukarı oluşu her durumda | Konumu | Ortam değişmemiştir.
+S Gergin yayda 2 m’yi 0,5 s’de alan atmanın sürati kaç m/s’dir? | 4 | 1 | 2,5 | 0,25 | 8 | 2 / 0,5. | =2/0.5
+S 6 m’lik yayın bir ucundan gönderilen atma uçtan yansıyıp 3 s’de geri geliyor. Sürati kaç m/s’dir? | 4 | 2 | 18 | 6 | 1 | 12 / 3. | =12/3
+S Boyuna dalgada sıkışma bölgesi neye karşılık gelir? | Taneciklerin yakın olduğu yere | Dalganın bittiği yere | Genliğin sıfır olduğu yere | Boşluğa | Dalganın geri döndüğü yere | Gevşemede tanecikler seyrektir.
+S Hangisi elektromanyetik dalgayla çalışır? | Uzaktan kumanda | Stetoskop | Sonar | Kulak zarı | Flüt | Kızılötesi ışık kullanır.
+S Gece gökyüzünde yıldızı görmemiz ama sesini duymamamız neyi gösterir? | Işık boşlukta yayılır, ses yayılamaz | Ses ışıktan hızlıdır | Yıldızlar sessizdir | Işık mekaniktir | Ses elektromanyetiktir | Aradaki ortam çok boştur.
+S Kalın yaydan ince yaya geçen baş yukarı atma için hangisi doğrudur? | Yansıyan ve iletilen baş yukarıdır | Yansıyan baş aşağıdır | İletilen baş aşağıdır | Hiç iletilmez | Hiç yansımaz | İnce yay serbest uç gibi davranır.
+S I. Ses boyuna dalgadır. II. Işık mekanik dalgadır. III. Serbest uçtan atma düz yansır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Işık elektromanyetiktir.
+# 12 | Su dalgaları | 🌊 | Yansıma, kırılma, derinlik ve tsunami. | fdalga
+P Dalga leğeninde noktasal kaynak dairesel, düz çubuk doğrusal dalga üretir. Dalga tepelerini birleştiren çizgilere dalga cephesi, cepheye dik çizgiye ışın denir; dalga ışın yönünde ilerler.
+P Su dalgalarının sürati derinliğe bağlıdır: derin yerde hızlı, sığ yerde yavaştır.
+P Engele gelen dalgada gelme açısı yansıma açısına eşittir; açılar normal ile ölçülür. Yansımada sürat, frekans ve dalga boyu değişmez.
+P Derinlik değişince dalganın sürati ve dalga boyu değişir, frekans değişmez. Sınıra eğik gelirse doğrultu da değişir; buna kırılma denir.
+P Derinden sığa geçen dalga yavaşlar, dalga boyu kısalır ve normale yaklaşır. Sığdan derine geçen hızlanır ve normalden uzaklaşır. Sınıra dik gelirse yön değişmez.
+P Parabolik engele, eksene paralel gelen doğrusal dalgalar odakta toplanır; odaktan çıkan dairesel dalgalar doğrusal yansır.
+P Tsunami, deniz tabanındaki ani değişimle oluşur. Derin denizde çok hızlı ve alçaktır; kıyıda yavaşlar, dalga boyu kısalır ve yükselir. Deniz aniden çekilirse hemen yükseğe çıkılır.
+O Derinde 40 cm/s süratle giden 8 cm dalga boylu dalga, sığda 20 cm/s’ye düşüyor. Yeni dalga boyu kaç cm’dir? | f = {40/8} = 5 Hz değişmez. | {20/5} | 4
+O Yüzeyle 30° açı yaparak gelen ışının gelme açısı kaç derecedir? | Normal yüzeye diktir: 90 − 30 | 60
+H Sığa geçen dalganın frekansının azaldığını sanmak. | Frekansı kaynak belirler; değişmez.
+H Her dalganın derinlik değişince yön değiştirdiğini düşünmek. | Sınıra dik gelen dalga yön değiştirmeden hız değiştirir.
+S Su dalgasının sürati neye bağlıdır? | Suyun derinliğine | Kaynağın frekansına | Genliğe | Dalga sayısına | Kaynağın rengine | Derin yerde hızlıdır.
+S Derinden sığa geçen dalgada hangisi değişmez? | Frekans | Sürat | Dalga boyu | Normalle yaptığı açı (eğik gelişte) | Dalga cephelerinin aralığı | Kaynağa bağlıdır.
+S Gelme açısı 35° olan dalganın yansıma açısı kaç derecedir? | 35 | 55 | 70 | 90 | 145 | Açılar eşittir. | =35
+S Engelle 25° açı yaparak gelen ışının yansıma açısı kaç derecedir? | 65 | 25 | 50 | 155 | 90 | 90 − 25. | =90-25
+S Düz çubuk dalga leğeninde nasıl dalga üretir? | Doğrusal | Dairesel | Küresel | Elips biçimli | Hiç üretmez | Cepheler çubuğa paraleldir.
+S Sığdan derine eğik geçen dalga nasıl kırılır? | Normalden uzaklaşır | Normale yaklaşır | Yön değiştirmez | Tamamen geri döner | Yok olur | Hızlanır.
+S Sığ yerde sürat 15 cm/s, dalga boyu 3 cm ise frekans kaç Hz’dir? | 5 | 45 | 0,2 | 12 | 18 | 15 / 3. | =15/3
+S Aynı dalga (5 Hz) derin yerde 25 cm/s giderse dalga boyu kaç cm olur? | 5 | 3 | 125 | 20 | 0,2 | 25 / 5. | =25/5
+S Kıyıya yaklaşan dalgaların kıyıya paralel hâle gelmesinin nedeni nedir? | Derinlik azaldıkça kırılmaları | Rüzgârın durması | Suyun ısınması | Frekansın artması | Yansımaları | Sığ bölümdeki kısım yavaşlar.
+S Tsunami kıyıya yaklaşırken ne olur? | Yavaşlar ve yükselir | Hızlanır ve alçalır | Yavaşlar ve alçalır | Değişmez | Hızlanır ve kaybolur | Derinlik azalır.
+S Deniz aniden metrelerce çekilirse ne yapılmalıdır? | Hemen yüksek yere çıkılmalı | Denize yaklaşıp bakılmalı | Kıyıda beklenmeli | Balık toplanmalı | Tekneyle açılmalı | Tsunami habercisi olabilir.
+S Parabolik engele eksene paralel gelen doğrusal dalgalar yansıyınca ne olur? | Odakta toplanır | Doğrusal kalır | Yok olur | Her yöne dağılır | Engelin içinden geçer | Çanak anten de böyle çalışır.
+S Parabolik engelin odağındaki noktasal kaynaktan çıkan dalgalar nasıl yansır? | Doğrusal | Dairesel | Küresel | Odakta toplanarak | Yansımaz | Işınlar eksene paralel döner.
+S Dalga cephesi ile ışın arasındaki açı kaç derecedir? | 90 | 0 | 45 | 180 | 60 | Işın cepheye diktir. | =90
+S Sınıra dik gelen dalga derinden sığa geçince hangisi olur? | Yön değişmez, dalga boyu kısalır | Yön değişir, dalga boyu uzar | Frekans azalır | Hiçbir şey değişmez | Dalga geri döner | Yalnız sürat ve dalga boyu değişir.
+S Derin yerdeki dalga boyu sığdakinin 2 katıysa derin yerdeki sürat sığdakinin kaç katıdır? | 2 | {1/2} | 4 | 1 | 8 | Frekans aynı: v ile λ doğru orantılıdır. | =2
+S Periyodu 0,5 s, dalga boyu 6 cm olan su dalgasının sürati kaç cm/s’dir? | 12 | 3 | 6,5 | 0,08 | 24 | 6 / 0,5. | =6/0.5
+S Dairesel su dalgaları düz engelden yansıyınca nasıl görünür? | Engelin arkasındaki görüntü kaynaktan çıkmış gibi | Doğrusal | Odakta toplanmış | Kaybolmuş | Kare biçimli | Düz aynadaki görüntü gibidir.
+S Ardışık 5 dalga tepesi arası 20 cm (ilk tepeden beşinciye) ise dalga boyu kaç cm’dir? | 5 | 4 | 20 | 100 | 10 | Arada 4 dalga boyu vardır. | =20/4
+S I. Yansımada sürat değişmez. II. Kırılmada frekans değişir. III. Sığda dalga boyu kısalır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Frekans kaynağa bağlıdır.
+# 13 | Ses, rezonans ve deprem dalgaları | 🎵 | Sesin özellikleri, rezonans, depremde güvenlik. | fdalga
+P Ses titreşen cisimlerden çıkar ve maddesel ortamda yayılır. Genellikle katıda en hızlı, gazda en yavaştır; sıcak havada soğuktakinden hızlıdır.
+P Yükseklik, sesin ince ya da kalın oluşudur ve frekansla belirlenir. Şiddet genliğe bağlıdır; düzeyi desibelle (dB) ölçülür. Tını, aynı notayı çalan keman ile neyi ayırt ettiren özelliktir.
+P İnsan kulağı yaklaşık 20 Hz ile 20.000 Hz arasını duyar. Altı infrases, üstü ultrasestir. Ultrason görüntüleme, sonar ve yarasanın yön bulması yansıyan sesten yararlanır.
+P Her cismin doğal frekansı vardır. Dış etkinin frekansı doğal frekansa eşit olursa genlik çok büyür; buna rezonans denir. Salıncağı doğru anlarda itmek, telin gövdede güçlenmesi örnektir.
+P Rezonans yıkıcı da olabilir: depremde zeminin salınım frekansı binanınkine yakınsa bina daha çok sarsılır. Mühendisler bunu hesaba katar.
+P Deprem, fayda biriken enerjinin dalgalarla yayılmasıdır. P dalgası boyunadır, en hızlıdır ve ilk ulaşır. S dalgası eninedir, sıvıda yayılmaz. Yüzey dalgaları en yavaş ama en yıkıcıdır.
+P Büyüklük açığa çıkan enerjinin ölçüsüdür, tek değerdir. Şiddet bir yerdeki etkidir; uzaklığa, zemine ve yapıya göre değişir.
+O Denizaltına gönderilen ses 4 s’de geri dönüyor. Suda ses 1500 m/s ise uzaklık kaç metredir? | Gidiş 2 s | 1500 · 2 | 3000
+O P dalgası 6 km/s, S dalgası 4 km/s ile yayılıyor. 120 km uzakta kaç saniye arayla hissedilir? | 120 / 6 = 20 s, 120 / 4 = 30 s | 10
+H Sesin yüksekliğini şiddetiyle karıştırmak. | Yükseklik incelik-kalınlıktır (frekans), şiddet güçlülüktür (genlik).
+H Depremin şiddetiyle büyüklüğünü aynı saymak. | Büyüklük tektir; şiddet yerden yere değişir.
+S Ses genellikle hangi ortamda en hızlı yayılır? | Çelikte | Havada | Suda | Boşlukta | Helyumda | Katılarda tanecikler sıkı bağlıdır.
+S Sesin ince ya da kalın oluşunu hangisi belirler? | Frekans | Genlik | Tını | Ortam sıcaklığı | Uzaklık | Büyük frekans ince sestir.
+S Aynı notayı çalan iki çalgıyı ayırt etmemizi sağlayan özellik hangisidir? | Tını | Şiddet | Yükseklik | Sürat | Yankı | Dalga biçimleri farklıdır.
+S 25.000 Hz frekanslı ses nedir? | Ultrases | İnfrases | İnsanın rahatça duyduğu ses | Elektromanyetik dalga | Yankı | 20.000 Hz’nin üstündedir.
+S Rezonansın koşulu hangisidir? | Dış etkinin frekansının doğal frekansa eşit olması | Genliğin sıfır olması | Ortamın boş olması | Cismin çok ağır olması | Dalganın durması | Genlik hızla büyür.
+S Askerlerin köprüden uygun adım geçmemesinin nedeni nedir? | Rezonans tehlikesi | Yankı oluşması | Ses kirliliği | Köprünün ısınması | Sürtünmenin azalması | Adım frekansı köprününkine uyabilir.
+S Depremde bir istasyona ilk ulaşan dalga hangisidir? | P dalgası | S dalgası | Love dalgası | Rayleigh dalgası | Hepsi aynı anda | En hızlı dalgadır.
+S S dalgaları neden Dünya’nın dış çekirdeğinden geçemez? | Dış çekirdek sıvıdır | Çekirdek çok sıcaktır | Çekirdek boştur | Dalga çok hızlıdır | Çekirdek çok küçüktür | Enine dalga sıvıda yayılmaz.
+S 450 m uzaktaki kayaya bağıran kişi yankıyı kaç saniye sonra duyar (ses 300 m/s alınsın)? | 3 | 1,5 | 6 | 2 | 4,5 | 900 / 300. | =900/300
+S Sonar 0,8 s’de yansıma alıyor, suda ses 1500 m/s. Derinlik kaç metredir? | 600 | 1200 | 1875 | 300 | 750 | 1500 · 0,4. | =1500*0.4
+S P ve S dalgaları 8 km/s ve 5 km/s hızla yayılıyor. 200 km uzakta varış süreleri farkı kaç saniyedir? | 15 | 25 | 40 | 3 | 65 | 40 − 25. | =200/5-200/8
+S Depremin şiddeti hangisine bağlı değildir? | Ölçüm yapan aygıtın markasına | Zeminin türüne | Merkeze uzaklığa | Yapıların dayanıklılığına | Büyüklüğe | Şiddet yerdeki etkiyle belirlenir.
+S Gevşek alüvyon zeminde deprem etkisi kayaya göre genellikle nasıldır? | Daha büyük | Daha küçük | Aynı | Sıfır | Yalnız gece büyük | Dalga genliği büyüyebilir.
+S Konser salonlarında duvarların yumuşak malzemeyle kaplanmasının amacı nedir? | Yankıyı azaltmak | Sesi hızlandırmak | Frekansı artırmak | Isıyı artırmak | Sesi elektriğe çevirmek | Ses soğurulur.
+S Sesin düzeyi hangi birimle söylenir? | Desibel | Hertz | Metre | Newton | Volt | dB ile gösterilir.
+S Hamilelikte bebeği görüntülemede kullanılan dalga hangisidir? | Ultrases | X ışını | Radyo dalgası | İnfrases | Gama ışını | Dokulardan yansıyan ses kullanılır.
+S Sarsıntı başladığında üçüncü kattaki bir öğrenci ne yapmalıdır? | Çök, kapan, tutun | Asansöre binmek | Balkona çıkmak | Merdivene koşmak | Pencereden atlamak | Baş ve boyun korunur.
+S Opera sanatçısının sesiyle bardağın kırılması neyle açıklanır? | Rezonansla | Kırılmayla | Yankıyla | Topraklamayla | Sürtünmeyle | Ses, bardağın doğal frekansındadır.
+S Frekansı 680 Hz olan sesin havadaki dalga boyu kaç metredir (ses 340 m/s)? | 0,5 | 2 | 1020 | 0,2 | 5 | 340 / 680. | =340/680
+S I. Ses boşlukta yayılmaz. II. Bir depremin büyüklüğü her şehirde farklıdır. III. Yüzey dalgaları en yıkıcı dalgalardır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Büyüklük tek değerdir.
