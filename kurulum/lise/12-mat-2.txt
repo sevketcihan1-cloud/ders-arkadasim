@@ -1,0 +1,252 @@
+U 4. Ünite: Dönüşümler
+# 08 | Analitik düzlemde dönüşümler | 🔀 | Öteleme, yansıma, dönme ve bileşkeleri. | analitik
+P Öteleme: A(x, y) noktası (a, b) kadar ötelenince A′(x + a, y + b) olur. Biçim, boyut ve yön değişmez.
+P Yansıma: x eksenine göre (x, −y); y eksenine göre (−x, y); orijine göre (−x, −y); y = x doğrusuna göre (y, x); y = −x doğrusuna göre (−y, −x).
+P x = a doğrusuna göre yansıma (2a − x, y); y = b’ye göre (x, 2b − y); (a, b) noktasına göre (2a − x, 2b − y) olur.
+P Orijin çevresinde pozitif (saatin tersi) yönde dönme: 90° için (−y, x); 180° için (−x, −y); 270° için (y, −x). Genel: (x·cos θ − y·sin θ, x·sin θ + y·cos θ).
+P Öteleme, yansıma ve dönme uzunluk, açı ve alanı korur. Yansımada yön (saat yönü) terslenir.
+P Grafikte f(x) + k yukarı, f(x − h) sağa kaydırır; −f(x) x eksenine, f(−x) y eksenine göre yansıtır. Dönüşümlerin sırası sonucu değiştirebilir.
+O A(3, −2) noktası 90° pozitif yönde döndürülürse ne olur? | (−y, x) | (2, 3)
+O y = x² parabolü 3 birim sağa, 2 birim aşağı ötelenirse denklemi nedir? | x yerine x − 3 | y = (x − 3)² − 2
+H f(x − 3)’ü sola kaydırma sanmak. | Sağa 3 birim kaydırır.
+H 90° dönmede (y, −x) yazmak. | O, 270° (ya da saat yönünde 90°) içindir.
+S A(2, 5) noktası (3, −4) kadar ötelenirse hangi nokta olur? | (5, 1) | (−1, 9) | (5, 9) | (1, 5) | (6, −20) | Toplanır.
+S A(−4, 7) noktasının y eksenine göre yansıması hangisidir? | (4, 7) | (−4, −7) | (4, −7) | (7, −4) | (−7, 4) | x’in işareti değişir.
+S A(6, −1) noktasının y = x doğrusuna göre yansıması hangisidir? | (−1, 6) | (1, −6) | (−6, 1) | (6, 1) | (−1, −6) | Yer değişir.
+S A(4, 1) noktası orijin çevresinde 90° pozitif yönde döndürülürse hangi nokta olur? | (−1, 4) | (1, −4) | (−4, −1) | (1, 4) | (4, −1) | (−y, x).
+S A(3, 8) noktasının orijine göre yansıması hangisidir? | (−3, −8) | (8, 3) | (3, −8) | (−3, 8) | (−8, −3) | İki işaret değişir.
+S A(1, 4) noktasının x = 5 doğrusuna göre yansımasının apsisi kaçtır? | 9 | 6 | 4 | −1 | 11 | 2 · 5 − 1. | =2*5-1
+S A(2, −3) noktasının y = 1 doğrusuna göre yansımasının ordinatı kaçtır? | 5 | 3 | 4 | −1 | 2 | 2 + 3. | =2*1+3
+S A(7, 2) noktasının B(4, 4) noktasına göre yansıması hangisidir? | (1, 6) | (11, 6) | (3, −2) | (−7, −2) | (6, 1) | 2·4 − 7, 2·4 − 2.
+S y = 2x + 1 doğrusu 3 birim yukarı ötelenirse hangisi olur? | y = 2x + 4 | y = 2x − 2 | y = 5x + 1 | y = 2x + 3 | y = 2x + 7 | Sabite eklenir.
+S y = 2x + 1 doğrusu 3 birim sağa ötelenirse hangisi olur? | y = 2x − 5 | y = 2x + 7 | y = 2x + 4 | y = 2x − 2 | y = 2x − 3 | 2(x − 3) + 1.
+S y = 3x − 2 doğrusunun x eksenine göre yansıması hangisidir? | y = −3x + 2 | y = 3x + 2 | y = −3x − 2 | x = 3y − 2 | y = 3x − 2 | y yerine −y.
+S y = 2x + 6 doğrusunun y = x’e göre yansıması hangisidir? | x = 2y + 6 | y = −2x − 6 | y = −2x + 6 | x = −2y + 6 | y = 2x − 6 | x ile y yer değişir.
+S A(1, 0) noktası 30° pozitif yönde dönerse apsisi hangisi olur? | {√3/2} | {1/2} | {√2/2} | 1 | 0 | cos 30°.
+S A(0, 2) noktası 30° pozitif yönde döndürülürse apsisi kaç olur? | −1 | 1 | −√3 | √3 | −2 | −2·sin 30°. | =-2*sin(pi/6)
+S Hangi dönüşüm alanı değiştirebilir? | Ölçek değiştirme (büyütme) | Öteleme | Dönme | Eksene göre yansıma | Noktaya göre yansıma | Öteki dönüşümler alanı korur.
+S Köşeleri 6 cm² alanlı üçgen oluşturan şekil 90° döndürülüp ötelenirse alanı kaç cm² olur? | 6 | 12 | 3 | 24 | 36 | Alan korunur. | =6
+S f(x) = x² grafiği 2 birim sola ötelenirse hangisi olur? | (x + 2)² | (x − 2)² | x² + 2 | x² − 2 | 2x² | x yerine x + 2.
+S f(x) = √x grafiğinin y eksenine göre yansıması hangisidir? | √(−x) | −√x | √x | x² | −√(−x) | x yerine −x.
+S A(5, 3) önce x eksenine, sonra y eksenine göre yansıtılırsa hangi nokta olur? | (−5, −3) | (5, −3) | (−5, 3) | (3, 5) | (5, 3) | Orijine göre yansımaya denktir.
+S I. Öteleme uzunluğu korur. II. Dönüşümlerin sırası sonucu hiç etkilemez. III. 180° dönme orijine göre yansımadır. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Sıra genelde önemlidir.
+U 5. Ünite: Limit, Süreklilik ve Türev
+# 09 | Limit | 🎯 | Yaklaşma, sağdan-soldan limit, belirsizlik. | limit
+P x, a’ya yaklaşırken f(x)’in yaklaştığı değere limit denir. Fonksiyonun a’daki değeri ile limit farklı olabilir; a noktasında tanımlı olması bile gerekmez.
+P Soldan (x → a⁻) ve sağdan (x → a⁺) limitler eşitse limit vardır.
+P Kurallar: toplamın, farkın, çarpımın limiti limitlerin toplamı, farkı, çarpımıdır; bölümde paydanın limiti sıfırdan farklı olmalıdır. Polinomda doğrudan yerine yazılır.
+P {0/0} belirsizliğinde çarpanlara ayırma, eşlenikle çarpma ya da sadeleştirme yapılır.
+P Parçalı ve mutlak değerli fonksiyonlarda kritik noktada iki yandan bakılır: {|x|/x} için sıfırda limit yoktur.
+P Pay sıfırdan farklı, payda sıfıra giderse gerçek sayı olan bir limit yoktur.
+O x → 3 için {(x² − 9)/(x − 3)} limiti kaçtır? | (x − 3)(x + 3) | x + 3 | 6
+O x → 0 için {(√(x + 4) − 2)/x} limiti kaçtır? | Eşlenikle çarp | {1/(√(x + 4) + 2)} | {1/4}
+H {0/0}’ı 0 ya da 1 saymak. | Belirsizliktir; sadeleştirip yeniden bakılır.
+H Limit için fonksiyonun o noktadaki değerine bakmak. | Çevresindeki davranışa bakılır.
+S x → 2 için 3x² − 5 ifadesinin limiti kaçtır? | 7 | 12 | 1 | 31 | −5 | 12 − 5. | =3*4-5
+S x → 4 için {(x² − 16)/(x − 4)} limiti kaçtır? | 8 | 0 | 4 | 16 | 12 | x + 4. | =4+4
+S x → 1 için {(x² + 2x − 3)/(x − 1)} limiti kaçtır? | 4 | 3 | 2 | 0 | −3 | x + 3. | =1+3
+S x → 2 için {(x³ − 8)/(x − 2)} limiti kaçtır? | 12 | 8 | 4 | 6 | 16 | x² + 2x + 4. | =4+4+4
+S x → 9 için {(√x − 3)/(x − 9)} limiti kaçtır? | {1/6} | {1/3} | 6 | {1/9} | 0 | 1 / (√x + 3). | =1/(3+3)
+S x → 0 için {(x² + 5x)/x} limiti kaçtır? | 5 | 0 | 1 | 6 | 10 | x + 5. | =5
+S x < 1 iken f(x) = 2x + 1, x ≥ 1 iken f(x) = ax − 1 ve x = 1’de limit varsa a kaçtır? | 4 | 3 | 2 | 1 | 5 | 3 = a − 1. | =3+1
+S x → 0⁺ için {|x|/x} limiti kaçtır? | 1 | −1 | 0 | 2 | Yoktur | x pozitif. | =1
+S x → 0 için {|x|/x} limiti için hangisi doğrudur? | Yoktur | 1’dir | −1’dir | 0’dır | 2’dir | Sağ 1, sol −1.
+S f(x) = 4 (x ≠ 2) ve f(2) = 9 ise x → 2 için limit kaçtır? | 4 | 9 | 13 | 0 | 2 | Değer limiti etkilemez. | =4
+S x → 1 için lim f = 3, lim g = 5 ise lim (2f − g) kaçtır? | 1 | −1 | 11 | 8 | 4 | 6 − 5. | =2*3-5
+S x → 3 için {(x² − ax + 6)/(x − 3)} limitinin gerçek sayı olması için a kaç olmalıdır? | 5 | 3 | 6 | −5 | 2 | 9 − 3a + 6 = 0. | =15/3
+S a = 5 iken x → 3 için {(x² − ax + 6)/(x − 3)} limiti kaçtır? | 1 | 5 | 0 | 3 | −1 | x − 2. | =3-2
+S x → {π/2} için sin x + cos x limiti kaçtır? | 1 | 0 | 2 | −1 | {1/2} | 1 + 0. | =1
+S x → 5 için {(x − 5)/(√(x + 4) − 3)} limiti kaçtır? | 6 | 3 | {1/6} | 5 | 9 | √(x + 4) + 3. | =3+3
+S x → 0 için {((1 + x)² − 1)/x} limiti kaçtır? | 2 | 1 | 0 | 3 | 4 | x + 2. | =2
+S x → 2⁻ için f(x) = 3 (x < 2), f(x) = 7 (x ≥ 2) fonksiyonunun soldan limiti kaçtır? | 3 | 7 | 5 | 10 | 4 | Soldan yaklaşılır. | =3
+S x → 2 için {(x + 1)/(x − 2)} limiti için hangisi doğrudur? | Gerçek sayı olarak yoktur | 3’tür | 0’dır | 1’dir | −{1/2}’dir | Pay 3’e, payda 0’a gider.
+S x → −1 için {(x² − 1)/(x² + x)} limiti kaçtır? | 2 | 0 | 1 | −2 | {1/2} | (x − 1) / x. | =(-2)/(-1)
+S I. Limit için f(a) tanımlı olmak zorundadır. II. Sağ ve sol limit eşitse limit vardır. III. {0/0} belirsizliktir. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | Tanımlı olması gerekmez.
+# 10 | Süreklilik | 〰️ | Kopmayan grafik, parçalı fonksiyonda koşul. | limit
+P f fonksiyonu x = a’da sürekliyse: f(a) tanımlıdır, x → a için limit vardır ve limit f(a)’ya eşittir. Üç koşuldan biri sağlanmazsa süreksizdir.
+P Grafikte süreklilik, kalemi kaldırmadan çizebilmek gibidir; delik, sıçrama ve sonsuza gidiş süreksizliktir.
+P Polinomlar, sinüs, kosinüs, üstel fonksiyon her yerde süreklidir. Rasyonel fonksiyon paydayı sıfır yapan noktalarda, logaritma içi pozitif olmayan yerlerde tanımsızdır.
+P Parçalı fonksiyonda yalnız bağlantı noktaları (ve parçaların kendi sorunlu noktaları) denetlenir.
+P Sürekli fonksiyonların toplamı, farkı, çarpımı süreklidir; bölümü paydanın sıfır olmadığı yerde süreklidir.
+P Ara değer: [a, b]’de sürekli f için f(a) ile f(b) zıt işaretliyse aralıkta en az bir kök vardır.
+O x < 2 iken x² + 1, x ≥ 2 iken 3x + k sürekli ise k kaçtır? | 5 = 6 + k | −1
+O {(x + 1)/(x² − 4)} fonksiyonu nerede süreksizdir? | Payda sıfır | x = 2 ve x = −2
+H Limitin olmasını süreklilik için yeterli sanmak. | Limit f(a)’ya eşit de olmalıdır.
+H Parçalı fonksiyonu her zaman süreksiz saymak. | Bağlantıda değerler eşitse süreklidir.
+S x < 1 iken 2x + 3, x ≥ 1 iken x + m fonksiyonu sürekli ise m kaçtır? | 4 | 5 | 3 | 2 | 6 | 5 = 1 + m. | =5-1
+S x ≠ 3 iken {(x² − 9)/(x − 3)}, f(3) = k sürekli ise k kaçtır? | 6 | 3 | 9 | 0 | 12 | Limit 6’dır. | =6
+S f(x) = {5/(x² − 5x + 6)} kaç noktada süreksizdir? | 2 | 1 | 0 | 3 | 5 | x = 2 ve 3. | =2
+S Hangisi bütün gerçek sayılarda süreklidir? | x³ − 2x | {1/x} | tan x | log x | {x/(x − 1)} | Polinomdur.
+S f(x) = {x/(x² + 1)} fonksiyonu kaç noktada süreksizdir? | 0 | 1 | 2 | 3 | Sonsuz | Payda hiç sıfır olmaz. | =0
+S x ≤ 2 iken ax + 1, x > 2 iken x² + 3 sürekli ise a kaçtır? | 3 | 2 | 4 | 6 | 7 | 2a + 1 = 7. | =(7-1)/2
+S Süreklilik koşullarından biri olmayan hangisidir? | f’nin artan olması | f(a)’nın tanımlı olması | Limitin var olması | Limitin f(a)’ya eşit olması | Sağ ve sol limitin eşit olması | Artanlık gerekmez.
+S f sürekli, f(1) = −3, f(4) = 5 ise (1, 4) için hangisi kesindir? | En az bir kök vardır | Kök yoktur | Tam iki kök vardır | f hep artandır | f(2) = 0’dır | Ara değer teoremi.
+S f(x) = {(x − 1)/(x² − mx + 4)} her yerde sürekli ise m’nin alabileceği kaç tam sayı değeri vardır? | 7 | 8 | 9 | 3 | 5 | m² < 16. | =sum(1 for m in range(-20,21) if m*m<16)
+S Grafiğinde x = 2’de delik olan fonksiyon için hangisi doğrudur? | Limit olabilir ama süreksizdir | Süreklidir | Limiti kesinlikle yoktur | Türevlidir | Sabittir | Değer ya yok ya limitten farklıdır.
+S x < 0 iken x + a, 0 ≤ x < 1 iken 3, x ≥ 1 iken bx + 1 sürekli ise a + b kaçtır? | 5 | 3 | 2 | 6 | 4 | a = 3, b = 2. | =3+2
+S f(x) = √(x − 4) fonksiyonu hangi aralıkta süreklidir? | [4, ∞) | (−∞, 4] | ℝ | (0, ∞) | [−4, 4] | Tanım kümesinde süreklidir.
+S Otopark ücreti saat başına sıçrayarak artıyorsa ücret fonksiyonu için ne söylenir? | Sıçrama noktalarında süreksizdir | Her yerde süreklidir | Hiçbir yerde tanımlı değildir | Azalandır | Doğrusaldır | Basamak fonksiyonudur.
+S f ve g, x = a’da sürekliyse hangisi a’da sürekli olmayabilir? | {f/g} | f + g | f − g | f · g | 3f | g(a) = 0 olabilir.
+S f(x) = |x − 2| fonksiyonu x = 2’de nasıldır? | Süreklidir | Limiti yoktur | Tanımsızdır | Sıçrama yapar | Sonsuza gider | Kırıktır ama kopmaz.
+S x ≠ 0 iken {(√(x + 1) − 1)/x} ve f(0) = k sürekli ise k kaçtır? | {1/2} | 1 | 0 | 2 | {1/4} | 1 / (√1 + 1). | =1/2
+S f(x) = {(x² − 4)/(x − 2)} fonksiyonunun x = 2’deki süreksizliği hangi değerle giderilir? | 4 | 2 | 0 | −4 | 8 | x + 2. | =4
+S f(x) = tan x fonksiyonu (0, 2π) aralığında kaç noktada süreksizdir? | 2 | 1 | 3 | 4 | 0 | {π/2} ve {3π/2}. | =2
+S x³ + x − 1 = 0 denkleminin bir kökü hangi aralıktadır? | (0, 1) | (1, 2) | (2, 3) | (−1, 0) | (−2, −1) | f(0) = −1, f(1) = 1.
+S I. Her polinom süreklidir. II. Limit varsa fonksiyon süreklidir. III. {1/(x − 5)} x = 5’te süreksizdir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | f(a)’ya eşitlik de gerekir.
+# 11 | Türev ve türev alma kuralları | ⚙️ | Anlık değişim oranı, kurallar, zincir kuralı. | turev
+P Ortalama değişim oranı {(f(b) − f(a))/(b − a)}’dır. Aralık sıfıra yaklaşınca anlık değişim oranı, yani türev bulunur: f′(a) = h → 0 için {(f(a + h) − f(a))/h} limiti.
+P Geometrik anlamı teğetin eğimi, fiziksel anlamı anlık hızdır: konumun türevi hız, hızın türevi ivmedir.
+P Kurallar: (c)′ = 0; (xⁿ)′ = n·xⁿ⁻¹; (c·f)′ = c·f′; (f ± g)′ = f′ ± g′.
+P Çarpım: (f·g)′ = f′g + fg′. Bölüm: ({f/g})′ = {(f′g − fg′)/g²}.
+P Zincir kuralı: (f(g(x)))′ = f′(g(x))·g′(x). Özel olarak (uⁿ)′ = n·uⁿ⁻¹·u′.
+P Türevli fonksiyon süreklidir; ama sürekli her fonksiyon türevli değildir: |x|, sıfırda türevsizdir (sivri uç).
+O f(x) = 2x³ − 5x + 1 ise f′(2) kaçtır? | 6x² − 5 | 24 − 5 | 19
+O f(x) = (3x − 1)⁴ ise f′(x) nedir? | 4(3x − 1)³ · 3 | 12(3x − 1)³
+H (f·g)′ = f′·g′ sanmak. | Çarpım kuralı f′g + fg′’dir.
+H Zincirde içerinin türevini unutmak. | (3x − 1)⁴’te 3 çarpanı gelir.
+S f(x) = x⁵ ise f′(1) kaçtır? | 5 | 1 | 4 | 0 | 20 | 5x⁴. | =5
+S f(x) = 4x² − 3x + 7 ise f′(2) kaçtır? | 13 | 16 | 17 | 10 | 20 | 8x − 3. | =8*2-3
+S f(x) = 9 ise f′(5) kaçtır? | 0 | 9 | 45 | 5 | 1 | Sabitin türevi. | =0
+S f(x) = x² fonksiyonunun [1, 4] aralığındaki ortalama değişim oranı kaçtır? | 5 | 15 | 3 | 4 | 8 | (16 − 1) / 3. | =(16-1)/3
+S f(x) = {1/x} ise f′(2) kaçtır? | −{1/4} | {1/4} | {1/2} | −{1/2} | −4 | −x⁻². | =-1/4
+S f(x) = √x ise f′(9) kaçtır? | {1/6} | {1/3} | 3 | 6 | {1/9} | 1 / (2√x). | =1/6
+S f(x) = (x + 1)(x² − 2) ise f′(1) kaçtır? | 3 | 2 | 4 | −1 | 5 | 1·(−1) + 2·2. | =-1+4
+S f(x) = {(x + 3)/(x − 1)} ise f′(2) kaçtır? | −4 | 4 | 5 | 1 | −5 | (1 − 5) / 1. | =(1*1-5*1)/1
+S f(x) = (2x + 1)³ ise f′(0) kaçtır? | 6 | 3 | 1 | 2 | 12 | 3 · 1 · 2. | =3*2
+S f(x) = √(x² + 9) ise f′(4) kaçtır? | {4/5} | {5/4} | {3/5} | 4 | {1/10} | x / √(x² + 9). | =4/5
+S Konumu x(t) = t³ − 6t (m) olan cismin t = 3 s’deki hızı kaç m/s’dir? | 21 | 9 | 27 | 18 | 15 | 3t² − 6. | =3*9-6
+S Konumu x(t) = t³ − 6t olan cismin t = 3 s’deki ivmesi kaç m/s²’dir? | 18 | 21 | 27 | 6 | 9 | 6t. | =6*3
+S f(x) = x³ + ax ve f′(1) = 7 ise a kaçtır? | 4 | 7 | 3 | 10 | 6 | 3 + a = 7. | =7-3
+S h → 0 için {(f(2 + h) − f(2))/h} limiti, f(x) = x² için kaçtır? | 4 | 2 | 0 | 8 | 1 | f′(2). | =4
+S x < 1 iken x² + 1, x ≥ 1 iken 2x fonksiyonunun x = 1’deki türevi kaçtır? | 2 | 1 | 0 | 4 | Yoktur | Sürekli; iki yan 2. | =2
+S f(x) = |x − 3| fonksiyonu hangi noktada türevsizdir? | x = 3 | x = 0 | x = −3 | Her yerde türevlidir | x = 1 | Sivri uçtur.
+S f(3) = 2, f′(3) = 5, g(3) = 4, g′(3) = −1 ise (f·g)′(3) kaçtır? | 18 | −5 | 22 | 20 | 8 | 20 − 2. | =5*4+2*(-1)
+S g(1) = 2, g′(1) = 3, f′(2) = 4 ise (f∘g)′(1) kaçtır? | 12 | 7 | 8 | 6 | 24 | f′(2) · g′(1). | =4*3
+S f(x) = x⁴ − 2x² ise f″(1) kaçtır? | 8 | 0 | 12 | 4 | −2 | 12x² − 4. | =12-4
+S I. Türevli fonksiyon süreklidir. II. (x³)′ = 3x²’dir. III. Sürekli her fonksiyon türevlidir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | |x| karşı örnektir.
+# 12 | Türevin uygulamaları | 🏔️ | Teğet, artan-azalan, ekstremum, en büyük-en küçük problemleri. | turev-uyg
+P f eğrisinin (a, f(a)) noktasındaki teğetinin eğimi f′(a)’dır: y − f(a) = f′(a)(x − a). Normal teğete diktir, eğimleri çarpımı −1’dir.
+P f′ > 0 ise fonksiyon artan, f′ < 0 ise azalandır. f′ işaret değiştiriyorsa yerel ekstremum vardır: artıdan eksiye yerel maksimum, eksiden artıya yerel minimum.
+P f′(a) = 0 tek başına yetmez: x³’te sıfırda türev 0’dır ama ekstremum yoktur.
+P Kapalı aralıkta mutlak en büyük ve en küçük değer için uçlar ve kritik noktalar karşılaştırılır.
+P Optimizasyon: istenen büyüklük tek değişkenle yazılır, türevi sıfıra eşitlenir, sonucun uygun aralıkta olduğu denetlenir.
+P Grafik çizerken kökler, işaret tablosu, ekstremumlar ve uçlardaki davranış kullanılır.
+O Çevresi 40 m olan dikdörtgenin en büyük alanı kaç m²’dir? | A = x(20 − x), A′ = 20 − 2x | x = 10 | 100
+O f(x) = x³ − 3x için yerel maksimum değeri nedir? | 3x² − 3 = 0, x = ±1 | x = −1’de + → − | 2
+H Her f′(x) = 0 noktasını ekstremum saymak. | İşaret değişimi gerekir.
+H Kapalı aralıkta uçları unutmak. | En büyük değer uçta olabilir.
+S f(x) = x² − 4x eğrisinin x = 3’teki teğetinin eğimi kaçtır? | 2 | −3 | 6 | 3 | −4 | 2x − 4. | =2*3-4
+S f(x) = x² eğrisinin x = 2’deki teğeti y eksenini hangi ordinatta keser? | −4 | 4 | 0 | −2 | 2 | y = 4x − 4. | =4-4*2
+S f(x) = x² + 1 eğrisinin x = 1’deki normalinin eğimi kaçtır? | −{1/2} | 2 | {1/2} | −2 | 1 | Teğet eğimi 2. | =-1/2
+S f(x) = x² − 6x + 1 fonksiyonu hangi aralıkta azalandır? | (−∞, 3) | (3, ∞) | (0, 6) | ℝ | (−∞, 6) | 2x − 6 < 0.
+S f(x) = x³ − 12x fonksiyonunun yerel minimum noktasının apsisi kaçtır? | 2 | −2 | 0 | 4 | 12 | 3x² = 12. | =sqrt(4)
+S f(x) = x³ − 12x fonksiyonunun yerel minimum değeri kaçtır? | −16 | 16 | −12 | −24 | 0 | 8 − 24. | =8-24
+S f(x) = −x² + 8x fonksiyonunun en büyük değeri kaçtır? | 16 | 8 | 4 | 32 | 64 | x = 4. | =-16+32
+S [0, 3] aralığında f(x) = x² − 2x fonksiyonunun en büyük değeri kaçtır? | 3 | 0 | −1 | 9 | 6 | Uçta f(3). | =9-6
+S [0, 3] aralığında f(x) = x² − 2x fonksiyonunun en küçük değeri kaçtır? | −1 | 0 | 3 | −2 | 1 | f(1). | =1-2
+S Toplamları 20 olan iki sayının çarpımı en çok kaçtır? | 100 | 96 | 20 | 200 | 75 | 10 · 10. | =10*10
+S Bir kenarı duvar olan dikdörtgen bahçe 40 m telle çevrilecek. En büyük alan kaç m²’dir? | 200 | 100 | 400 | 150 | 180 | x(40 − 2x), x = 10. | =10*20
+S Günlük kâr K(x) = −2x² + 40x − 50 (TL) ise en çok kâr kaç adette olur? | 10 | 20 | 5 | 40 | 15 | −4x + 40 = 0. | =40/4
+S f(x) = x³ − 3x² + k fonksiyonunun yerel maksimum değeri 7 ise k kaçtır? | 7 | 4 | 11 | 3 | 0 | x = 0’da maksimum. | =7
+S Kenarı 12 cm olan karenin köşelerinden x’lik kareler kesilip kutu yapılırsa hacim hangi x’te en büyüktür? | 2 | 3 | 4 | 6 | 1 | (12 − 2x)(12 − 6x) = 0. | =12/6
+S Kenarı 12 cm olan kartonun köşelerinden 2 cm’lik kareler kesilerek yapılan açık kutunun hacmi kaç cm³’tür? | 128 | 108 | 144 | 96 | 64 | 8 · 8 · 2. | =8*8*2
+S f(x) = x² + ax + 5 fonksiyonu x = 2’de yerel minimum alıyorsa a kaçtır? | −4 | 4 | 2 | −2 | 5 | 4 + a = 0. | =-4
+S Düşey atılan topun yüksekliği h(t) = 20t − 5t² ise en büyük yükseklik kaç metredir? | 20 | 40 | 10 | 15 | 25 | t = 2. | =40-20
+S f′ grafiği x = 1’de artıdan eksiye geçiyorsa f için ne söylenir? | x = 1’de yerel maksimumu vardır | x = 1’de yerel minimumu vardır | x = 1’de süreksizdir | Her yerde azalandır | Kökü 1’dir | Artandan azalana döner.
+S y = x² eğrisinin hangi noktasındaki teğeti y = 6x + 1 doğrusuna paraleldir? | (3, 9) | (6, 36) | (2, 4) | (1, 1) | (−3, 9) | 2x = 6.
+S I. f′ > 0 ise f artandır. II. f′(a) = 0 ise a’da kesin ekstremum vardır. III. Teğetin eğimi türevdir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | x³ karşı örnektir.
+U 6. Ünite: İntegral
+# 13 | Belirsiz integral | 🧮 | Ters türev, kurallar, değişken değiştirme. | integral
+P Türevi f(x) olan fonksiyonlara f’nin ters türevi denir: ∫f(x)dx = F(x) + C. C integral sabitidir, çünkü sabitin türevi sıfırdır.
+P Kuvvet kuralı: ∫xⁿdx = {xⁿ⁺¹/(n + 1)} + C (n ≠ −1). Sabit dışarı çıkar; toplam ve fark ayrı ayrı alınır.
+P Çarpımın integrali, integrallerin çarpımı değildir; önce çarpılıp açılır.
+P Değişken değiştirme: içteki ifade u seçilir, du = u′dx yazılır. ∫2x(x² + 1)³dx için u = x² + 1, du = 2xdx.
+P C, bilinen bir noktayla bulunur: F′(x) = 2x ve F(1) = 5 ise F(x) = x² + 4.
+P Hızın integrali konumu, ivmenin integrali hızı verir; başlangıç koşulu gerekir.
+O ∫(6x² − 4x + 3)dx nedir? | Terim terim | 2x³ − 2x² + 3x + C
+O ∫2x(x² + 1)³dx nedir? | u = x² + 1, ∫u³du | {(x² + 1)⁴/4} + C
+H C’yi unutmak. | Belirsiz integralde sonsuz ters türev vardır.
+H ∫x³dx = 3x² yazmak. | O türevdir; integral {x⁴/4} + C’dir.
+S ∫4x³dx hangisidir? | x⁴ + C | 12x² + C | 4x⁴ + C | {x⁴/4} + C | x³ + C | Üs artar, yeni üsse bölünür.
+S ∫5dx hangisidir? | 5x + C | C | 5 + C | {5x²/2} + C | x + C | Sabitin integrali.
+S ∫(2x + 3)dx hangisidir? | x² + 3x + C | 2x² + 3x + C | 2 + C | x² + 3 + C | {x²/2} + 3x + C | Terim terim.
+S F′(x) = 2x ve F(0) = 3 ise F(2) kaçtır? | 7 | 4 | 3 | 5 | 11 | x² + 3. | =4+3
+S F′(x) = 3x² − 1 ve F(1) = 4 ise F(2) kaçtır? | 10 | 6 | 11 | 8 | 12 | x³ − x + 4. | =8-2+4
+S ∫{1/x²}dx hangisidir? | −{1/x} + C | {1/x} + C | −{2/x³} + C | ln x² + C | {1/(3x³)} + C | x⁻² → −x⁻¹.
+S ∫(x + 1)²dx hangisidir? | {(x + 1)³/3} + C | 2(x + 1) + C | (x + 1)³ + C | {x³/3} + C | {(x + 1)²/2} + C | u = x + 1.
+S ∫(2x + 1)⁴dx hangisidir? | {(2x + 1)⁵/10} + C | {(2x + 1)⁵/5} + C | 8(2x + 1)³ + C | (2x + 1)⁵ + C | {(2x + 1)⁵/2} + C | 5 · 2 ile bölünür.
+S ∫3x²(x³ + 2)⁴dx hangisidir? | {(x³ + 2)⁵/5} + C | (x³ + 2)⁵ + C | {(x³ + 2)⁵/15} + C | 12x(x³ + 2)³ + C | {x³(x³ + 2)⁵/5} + C | u = x³ + 2.
+S Hızı v(t) = 6t + 2 olan cisim t = 0’da x = 1 m’deyse t = 2 s’deki konumu kaç metredir? | 17 | 16 | 14 | 13 | 15 | 3t² + 2t + 1. | =12+4+1
+S f′(x) = 4 ve f(1) = 6 ise f(3) kaçtır? | 14 | 12 | 10 | 18 | 8 | 4x + 2. | =4*3+2
+S ∫√x dx hangisidir? | {2/3}·x√x + C | {1/(2√x)} + C | {3/2}·x√x + C | x√x + C | 2√x + C | Üs {3/2} olur.
+S d/dx(∫(x² + 5)dx) ifadesi hangisine eşittir? | x² + 5 | 2x | {x³/3} + 5x | x² + C | 2x + 5 | Türev integrali geri alır.
+S ∫f(x)dx = x³ − 2x + C ise f(2) kaçtır? | 10 | 4 | 12 | 8 | 14 | 3x² − 2. | =12-2
+S ∫x(x + 2)dx hangisidir? | {x³/3} + x² + C | {x²/2}·({x²/2} + 2x) + C | x³ + 2x² + C | 2x + 2 + C | {x³/3} + 2x + C | Önce açılır.
+S Eğimi her noktada 2x − 4 olan eğri (0, 1)’den geçiyorsa x = 3’teki ordinatı kaçtır? | −2 | 2 | −3 | 1 | 4 | x² − 4x + 1. | =9-12+1
+S ∫(x³ + {1/2})dx hangisidir? | {x⁴/4} + {x/2} + C | 3x² + C | {x⁴/4} + C | x⁴ + x + C | {x⁴/3} + {x/2} + C | Terim terim.
+S İvmesi a(t) = 4 m/s², ilk hızı 3 m/s olan cismin 5 s sonraki hızı kaç m/s’dir? | 23 | 20 | 17 | 15 | 35 | 4t + 3. | =4*5+3
+S İki ters türevin farkı için hangisi doğrudur? | Sabittir | Her zaman sıfırdır | x’e bağlıdır | f(x)’tir | Negatiftir | Yalnız C değişir.
+S I. ∫0dx = C’dir. II. ∫(f·g)dx = ∫f dx·∫g dx’tir. III. ∫k·f dx = k·∫f dx’tir. Hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | Çarpım ayrılamaz.
+# 14 | Belirli integral ve alan | 🟦 | Temel teorem, alan hesabı, Riemann toplamı. | integral
+P Eğri altındaki alan, ince dikdörtgenlerin alanları toplanarak (Riemann toplamı) yaklaşık bulunur; şerit sayısı arttıkça gerçek değere yaklaşır.
+P Temel teorem: a’dan b’ye ∫f(x)dx = F(b) − F(a). C sadeleşir.
+P Özellikler: sınırlar yer değişirse işaret değişir; a’dan a’ya integral 0’dır; a’dan b’ye ve b’den c’ye toplanınca a’dan c’ye olur.
+P f ≥ 0 ise integral alandır. f ≤ 0 ise integral negatiftir, alan mutlak değeridir. İşaret değişiyorsa parçalara ayrılır.
+P İki eğri arasındaki alan: üstteki − alttaki fonksiyonun integralidir; sınırlar kesim noktalarıdır.
+P Tek fonksiyonun −a’dan a’ya integrali 0, çift fonksiyonun integrali 0’dan a’ya olanın iki katıdır. Hız-zaman grafiğinin altındaki alan yer değiştirmedir.
+O 0’dan 3’e ∫x²dx kaçtır? | {27/3} | 9
+O y = x² ile y = 4 arasındaki alan kaç br²’dir? | −2’den 2’ye ∫(4 − x²)dx | 16 − {16/3} | {32/3}
+H Negatif bölgede integrali doğrudan alan saymak. | Alan için mutlak değer alınır.
+H F(a) − F(b) hesaplamak. | Üst sınırdan alt sınır çıkarılır.
+S 0’dan 2’ye ∫3x²dx kaçtır? | 8 | 12 | 6 | 4 | 24 | x³. | =8
+S 1’den 4’e ∫2x dx kaçtır? | 15 | 16 | 12 | 6 | 17 | 16 − 1. | =16-1
+S 0’dan 5’e ∫4dx kaçtır? | 20 | 4 | 9 | 5 | 0 | 4 · 5. | =20
+S −1’den 1’e ∫x³dx kaçtır? | 0 | {1/2} | 2 | {1/4} | 1 | Tek fonksiyon. | =0
+S 1’den 2’ye ∫(6x² − 2)dx kaçtır? | 12 | 14 | 10 | 16 | 8 | 2x³ − 2x: 12 − 0. | =(16-4)-(2-2)
+S y = x doğrusu, x ekseni ve x = 6 arasındaki alan kaç br²’dir? | 18 | 36 | 12 | 6 | 9 | 6 · 6 / 2. | =18
+S y = x² eğrisi ile x ekseni arasında [0, 3] aralığındaki alan kaç br²’dir? | 9 | 27 | 3 | 18 | 6 | 27 / 3. | =27/3
+S y = x² ile y = x arasında kalan alan kaç br²’dir? | {1/6} | {1/3} | {1/2} | 1 | {5/6} | 1/2 − 1/3. | =1/2-1/3
+S y = 4 − x² eğrisi ile x ekseni arasındaki alan kaç br²’dir? | {32/3} | {16/3} | 16 | 8 | {8/3} | 2(8 − 8/3). | =2*(8-8/3)
+S y = x² − 2x eğrisinin x ekseni altında kalan alanı kaç br²’dir? | {4/3} | −{4/3} | {2/3} | 4 | {8/3} | |8/3 − 4|. | =4-8/3
+S 1’den 3’e ∫f dx = 5 ve 3’ten 7’ye ∫f dx = −2 ise 1’den 7’ye kaçtır? | 3 | 7 | −10 | 5 | −3 | Toplanır. | =5-2
+S 2’den 6’ya ∫f dx = 9 ise 6’dan 2’ye ∫f dx kaçtır? | −9 | 9 | 0 | {1/9} | 18 | Sınır değişir. | =-9
+S 0’dan 4’e ∫f dx = 10 ise 0’dan 4’e ∫(2f + 3)dx kaçtır? | 32 | 23 | 20 | 29 | 26 | 20 + 12. | =20+12
+S 0’dan a’ya ∫2x dx = 49 ve a > 0 ise a kaçtır? | 7 | 24,5 | 14 | 49 | 5 | a² = 49. | =sqrt(49)
+S Hızı v(t) = 2t + 1 m/s olan cisim ilk 4 s’de kaç metre yol alır? | 20 | 9 | 36 | 16 | 24 | t² + t. | =16+4
+S 0’dan 1’e ∫2x(x² + 1)³dx kaçtır? | {15/4} | 4 | 15 | {1/4} | {7/2} | (16 − 1) / 4. | =15/4
+S −3’ten 3’e çift f için ∫f dx = 14 ise 0’dan 3’e kaçtır? | 7 | 14 | 28 | 0 | 3,5 | Yarısı. | =14/2
+S 0’dan 4’e ∫|x − 2|dx kaçtır? | 4 | 0 | 8 | 2 | 6 | İki üçgen 2 + 2. | =2+2
+S Musluktan t dakikada 6t L/dk hızla su akıyorsa ilk 5 dakikada kaç litre su akar? | 75 | 30 | 150 | 60 | 90 | 3t². | =3*25
+S I. a’dan a’ya integral 0’dır. II. f < 0 ise integral negatiftir. III. Belirli integralde C yazılır. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | C sadeleşir.
+U 7. Ünite: Çemberin Analitik İncelenmesi
+# 15 | Çemberin denklemi, doğru ve çember | ⭕ | Merkez-yarıçap, genel denklem, teğet. | cember-an
+P Merkezi M(a, b), yarıçapı r olan çember: (x − a)² + (y − b)² = r². Merkez orijinse x² + y² = r².
+P Genel denklem x² + y² + Dx + Ey + F = 0 için merkez (−{D/2}, −{E/2}), r = {1/2}√(D² + E² − 4F)’dir. D² + E² − 4F > 0 ise çember, 0 ise nokta, < 0 ise boş kümedir.
+P x eksenine teğet çemberde r = |b|, y eksenine teğette r = |a|, her iki eksene teğette r = |a| = |b|’dir.
+P Noktanın konumu: merkeze uzaklık r’den küçükse içinde, eşitse üzerinde, büyükse dışındadır.
+P Doğru ile çember: merkezin doğruya uzaklığı d; d < r iki noktada keser, d = r teğet, d > r kesişmez. Ortak çözümde Δ’nın işaretiyle de bakılır.
+P Üzerindeki noktadan çizilen teğet yarıçapa diktir. Dıştaki P noktasından teğet uzunluğu √(|PM|² − r²)’dir.
+O x² + y² − 6x + 4y − 12 = 0 çemberinin merkezi ve yarıçapı nedir? | (3, −2) | √(9 + 4 + 12) | 5
+O 3x + 4y = 25 doğrusu x² + y² = 25 çemberine göre nasıldır? | d = {25/5} = 5 | Teğet
+H (x − 3)² + (y + 2)² = 25’te merkezi (−3, 2) almak. | İşaretler terstir: (3, −2).
+H r² yerine r yazmak. | Sağ taraf yarıçapın karesidir.
+S (x − 2)² + (y + 5)² = 49 çemberinin yarıçapı kaçtır? | 7 | 49 | 14 | 24,5 | 5 | √49. | =sqrt(49)
+S (x + 1)² + (y − 4)² = 9 çemberinin merkezi hangisidir? | (−1, 4) | (1, −4) | (−1, −4) | (1, 4) | (4, −1) | İşaretler terstir.
+S Merkezi orijin, (6, 8)’den geçen çemberin yarıçapı kaçtır? | 10 | 14 | 7 | 100 | 48 | √(36 + 64). | =hypot(6,8)
+S x² + y² − 4x − 2y − 4 = 0 çemberinin yarıçapı kaçtır? | 3 | 9 | 2 | 4 | 5 | √(4 + 1 + 4). | =sqrt(9)
+S x² + y² + 8x − 6y = 0 çemberinin merkezi hangisidir? | (−4, 3) | (4, −3) | (8, −6) | (−8, 6) | (3, −4) | −D/2, −E/2.
+S x² + y² − 2x + 6y + k = 0 bir nokta belirtiyorsa k kaçtır? | 10 | 9 | 1 | −10 | 40 | 1 + 9 − k = 0. | =1+9
+S Merkezi (3, 5) olan ve x eksenine teğet çemberin yarıçapı kaçtır? | 5 | 3 | 8 | 4 | 2 | |b|. | =5
+S Merkezi (3, 5) olan ve y eksenine teğet çemberin yarıçapı kaçtır? | 3 | 5 | 8 | 2 | 15 | |a|. | =3
+S A(1, 1) noktası x² + y² = 4 çemberine göre nerededir? | İçinde | Üzerinde | Dışında | Merkezinde | Teğet üzerinde | 2 < 4.
+S x² + y² = 9 çemberine P(5, 0)’dan çizilen teğetin uzunluğu kaçtır? | 4 | 5 | 2 | 3 | 16 | √(25 − 9). | =sqrt(25-9)
+S 4x + 3y = 20 doğrusunun orijine uzaklığı kaçtır? | 4 | 20 | 5 | 2 | {20/7} | 20 / 5. | =20/5
+S 4x + 3y = 20 doğrusu x² + y² = 25 çemberini kaç noktada keser? | 2 | 1 | 0 | 3 | 4 | 4 < 5. | =2
+S 4x + 3y = 20 doğrusunun x² + y² = 25 çemberinde ayırdığı kirişin uzunluğu kaçtır? | 6 | 3 | 8 | 10 | 5 | 2√(25 − 16). | =2*sqrt(25-16)
+S y = x + k doğrusu x² + y² = 8 çemberine teğet ise k’nin pozitif değeri kaçtır? | 4 | 8 | 2 | 16 | 1 | k / √2 = 2√2. | =sqrt(2)*sqrt(8)
+S x² + y² = 25 çemberine (3, 4) noktasından çizilen teğetin eğimi kaçtır? | −{3/4} | {4/3} | {3/4} | −{4/3} | −1 | Yarıçapın eğimi {4/3}. | =-3/4
+S Çapının uçları A(2, 1) ve B(8, 9) olan çemberin yarıçapı kaçtır? | 5 | 10 | 7 | 4 | 25 | |AB| = 10. | =hypot(6,8)/2
+S Çapının uçları A(2, 1) ve B(8, 9) olan çemberin merkezi hangisidir? | (5, 5) | (3, 4) | (10, 10) | (6, 8) | (4, 5) | Orta nokta.
+S (x − 1)² + (y − 2)² = 16 çemberinin alanı kaç π br²’dir? | 16 | 8 | 4 | 32 | 256 | πr². | =16
+S I. bölgede iki eksene de teğet ve yarıçapı 3 olan çemberin denklemi hangisidir? | (x − 3)² + (y − 3)² = 9 | (x + 3)² + (y + 3)² = 9 | x² + y² = 9 | (x − 3)² + (y − 3)² = 3 | (x − 9)² + (y − 9)² = 9 | Merkez (3, 3).
+S I. Çember denkleminde x² ve y² katsayıları eşittir. II. d = r ise doğru teğettir. III. Merkez (D, E)’dir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Merkez (−{D/2}, −{E/2})’dir.

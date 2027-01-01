@@ -10,6 +10,7 @@ import glob, json, math, os, re, collections
 M = {a: getattr(math, a) for a in dir(math) if a[0] != "_"}
 K = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(K, "..", "lise", "icerik")
 AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük")
+OZEL = {"12-fel": "Psikoloji, Sosyoloji, Mantık"}
 SIRA = list(AD); hatalar = []; YKS = set()
 for y in glob.glob(os.path.join(K, "..", "sinav", "icerik", "*.json")):
     j = json.load(open(y, encoding="utf8"))
@@ -27,7 +28,7 @@ dersler = collections.OrderedDict(); gorulen = {}; uzun = collections.Counter();
 def sirala(y): a = os.path.basename(y)[:-4].split("-"); return (int(a[0]), SIRA.index(a[1]), a[2:])
 for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
     sinif, kod = os.path.basename(y)[:-4].split("-")[:2]; kim = sinif + "-" + kod
-    D = dersler.setdefault(kim, dict(id=kim, sinif=int(sinif), kisa=AD[kod], ad=sinif + ". sınıf " + AD[kod], konular=[])); u = D["konular"][-1]["u"] if D["konular"] else ""
+    D = dersler.setdefault(kim, dict(id=kim, sinif=int(sinif), kisa=OZEL.get(kim, AD[kod]), ad=sinif + ". sınıf " + OZEL.get(kim, AD[kod]), konular=[])); u = D["konular"][-1]["u"] if D["konular"] else ""
     for no, s in enumerate(open(y, encoding="utf8").read().split("\n"), 1):
         if not s.strip(): continue
         t, a = s[0], [x.strip().replace("\\n", "\n") for x in s[2:].split(" | ")]; yer = os.path.basename(y) + ":" + str(no)
