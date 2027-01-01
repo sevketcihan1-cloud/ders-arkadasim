@@ -1,0 +1,534 @@
+W 2 4 4 5 6 6 7 8 8
+# 01
+S {(2⁵ · 4³)/8²} işleminin sonucunu 2’nin kuvveti olarak yaz ve değerini bul. İşlem adımlarını göster.
+C 4³ = (2²)³ = 2⁶ yazılır. | 3
+C 8² = (2³)² = 2⁶ yazılır. | 3
+C 2⁵ · 2⁶ ÷ 2⁶ = 2⁵ bulunur. | 3
+C Sonuç 32’dir. | 1
+V 2**5*4**3/8**2==32
+S Işık saniyede yaklaşık 3 · 10⁵ km yol alır. Güneş ile Dünya arası yaklaşık 1,5 · 10⁸ km’dir. Güneş’ten çıkan ışık Dünya’ya kaç saniyede ulaşır? Sonucu bilimsel gösterimle yaz.
+C Süre, yolun hıza bölümüdür: (1,5 · 10⁸) ÷ (3 · 10⁵) | 3
+C 1,5 ÷ 3 = 0,5 ve 10⁸ ÷ 10⁵ = 10³ bulunur. | 3
+C 0,5 · 10³ = 500 saniyedir. | 2
+C Bilimsel gösterimi 5 · 10² saniyedir. | 2
+V 1.5e8/3e5==500
+S 3ˣ = 5 olduğuna göre 3ˣ⁺² + 9ˣ toplamının değerini bul.
+C 3ˣ⁺² = 3ˣ · 3² olarak ayrılır. | 3
+C 3ˣ⁺² = 5 · 9 = 45 bulunur. | 2
+C 9ˣ = (3²)ˣ = (3ˣ)² = 25 bulunur. | 3
+C Toplam 45 + 25 = 70’tir. | 2
+V 5*9+5**2==70
+S Mert, −2⁴ ile (−2)⁴ ifadelerinin eşit olduğunu söylüyor. Mert haklı mı? İki ifadenin değerini bulup farkın nedenini açıkla.
+C −2⁴ = −16 bulunur. | 3
+C (−2)⁴ = 16 bulunur. | 3
+C Birinci ifadede üs yalnız 2’ye, ikincisinde parantezin tamamına aittir. | 3
+C Mert haklı değildir. | 1
+V -2**4==-16 and (-2)**4==16
+# 02
+S √75 + √27 − √12 işleminin sonucunu en sade biçimde yaz.
+C √75 = 5√3 yazılır. | 3
+C √27 = 3√3 yazılır. | 2
+C √12 = 2√3 yazılır. | 2
+C 5√3 + 3√3 − 2√3 = 6√3 bulunur. | 3
+V abs(sqrt(75)+sqrt(27)-sqrt(12)-6*sqrt(3))<1e-9
+S Dikdörtgen biçimli bir bahçenin kenarları √20 m ve √45 m’dir. Bahçenin çevresini ve alanını bul.
+C √20 = 2√5 ve √45 = 3√5 yazılır. | 4
+C Çevre 2 · (2√5 + 3√5) = 10√5 m bulunur. | 3
+C Alan 2√5 · 3√5 = 30 m² bulunur. | 3
+V abs(2*(sqrt(20)+sqrt(45))-10*sqrt(5))<1e-9 and abs(sqrt(20)*sqrt(45)-30)<1e-9
+S {4/(√6 − √2)} ifadesinin paydasını kökten kurtar ve en sade biçimini yaz.
+C Pay ve payda, paydanın eşleniği olan √6 + √2 ile çarpılır. | 4
+C Payda (√6)² − (√2)² = 6 − 2 = 4 olur. | 3
+C 4’ler sadeleşir, sonuç √6 + √2 bulunur. | 3
+V abs(4/(sqrt(6)-sqrt(2))-sqrt(6)-sqrt(2))<1e-9
+S 2√7 ile 3√3 sayılarından hangisi daha büyüktür? Hesap makinesi kullanmadan, gerekçesini yazarak göster.
+C 2√7 = √4 · √7 = √28 yazılır. | 4
+C 3√3 = √9 · √3 = √27 yazılır. | 4
+C 28 > 27 olduğundan 2√7 daha büyüktür. | 2
+V 2*sqrt(7)>3*sqrt(3)
+# 03
+S A = [−3, 5) ve B = (2, 8] aralıkları veriliyor. A ∪ B, A ∩ B ve A \ B kümelerini aralık biçiminde yaz.
+C A ∪ B = [−3, 8] bulunur. | 3
+C A ∩ B = (2, 5) bulunur. | 3
+C A \ B = [−3, 2] bulunur. | 3
+C 2 sayısı B’de olmadığı için farkta 2’nin yanında köşeli ayraç kullanılır. | 1
+S −4 ≤ 2x < 7 eşitsizliğini sağlayan gerçek sayıların kümesini aralık olarak yaz. Bu aralıkta kaç tam sayı olduğunu bul.
+C Her yan 2’ye bölünür: −2 ≤ x < {7/2} | 3
+C Aralık [−2, {7/2}) biçiminde yazılır. | 3
+C Tam sayılar −2, −1, 0, 1, 2, 3’tür. | 3
+C 6 tam sayı vardır. | 1
+V len([x for x in range(-9,9) if -4<=2*x<7])==6
+S 40 kişilik bir sınıfta 24 öğrenci satranç, 19 öğrenci tiyatro kulübüne katılıyor. 6 öğrenci iki kulübe de katılmıyor. Yalnız satranç kulübüne katılan kaç öğrenci vardır?
+C En az bir kulübe katılan 40 − 6 = 34 öğrencidir. | 3
+C İki kulübe de katılan 24 + 19 − 34 = 9 öğrencidir. | 4
+C Yalnız satranca katılan 24 − 9 = 15 öğrencidir. | 3
+V 24-(24+19-(40-6))==15
+S Evrensel küme gerçek sayılar olmak üzere A = (−∞, 4) ve B = [1, ∞) veriliyor. A′ ve B′ kümelerini yaz, sonra A′ ∪ B′ kümesini bul.
+C A′ = [4, ∞) bulunur. | 3
+C B′ = (−∞, 1) bulunur. | 3
+C A′ ∪ B′ = (−∞, 1) ∪ [4, ∞) bulunur. | 4
+# 04
+S “İki tek sayının çarpımı her zaman tektir.” önermesini ispatla.
+C Tek sayılar 2m + 1 ve 2n + 1 biçiminde yazılır (m, n tam sayı). | 3
+C Çarpım açılır: (2m + 1)(2n + 1) = 4mn + 2m + 2n + 1 | 3
+C 2 ortak çarpanına alınır: 2(2mn + m + n) + 1 | 2
+C Sonuç 2k + 1 biçiminde olduğundan çarpım tektir. | 2
+V all((a*b)%2==1 for a in range(1,40,2) for b in range(1,40,2))
+S “İki irrasyonel sayının toplamı her zaman irrasyoneldir.” önermesi doğru mu, yanlış mı? Gerekçeni yaz.
+C Önermenin yanlış olduğu belirtilir. | 3
+C İki irrasyonel sayıdan oluşan bir ters örnek verilir; örneğin √2 ve −√2. | 4
+C Toplamın 0 olduğu, 0’ın rasyonel olduğu gösterilir. Bir ters örnek önermeyi çürütmeye yeter. | 3
+S 103² işlemini özdeşlik kullanarak hesapla. Kullandığın özdeşliği yaz.
+C (a + b)² = a² + 2ab + b² özdeşliği yazılır. | 3
+C 103 = 100 + 3 olarak ayrılır. | 2
+C 100² + 2 · 100 · 3 + 3² = 10 000 + 600 + 9 | 3
+C Sonuç 10 609’dur. | 2
+V 103**2==10609
+S x + y = 9 ve x² + y² = 53 olduğuna göre x · y çarpımını bul.
+C (x + y)² = x² + 2xy + y² özdeşliği yazılır. | 3
+C 81 = 53 + 2xy eşitliği kurulur. | 3
+C 2xy = 28 bulunur. | 2
+C xy = 14 bulunur. | 2
+V 2+7==9 and 4+49==53 and 2*7==14
+S Tam sayılar kümesi çıkarma ve bölme işlemlerine göre kapalı mıdır? İki işlem için ayrı ayrı karar ver ve gerekçeni yaz.
+C Çıkarmaya göre kapalıdır. | 2
+C İki tam sayının farkı her zaman bir tam sayıdır. | 3
+C Bölmeye göre kapalı değildir. | 2
+C Ters örnek verilir: 3 ÷ 2 = 1,5 tam sayı değildir. | 3
+S Ardışık iki tam sayının kareleri farkının her zaman tek sayı olduğunu göster.
+C Sayılar n ve n + 1 olarak yazılır. | 2
+C (n + 1)² − n² farkı kurulur. | 3
+C n² + 2n + 1 − n² = 2n + 1 bulunur. | 3
+C 2n + 1, n tam sayı olduğundan her zaman tektir. | 2
+V all(((n+1)**2-n**2)%2==1 for n in range(-20,20))
+S 37 · 64 + 37 · 36 işlemini dağılma özelliğini kullanarak kısa yoldan hesapla. Özelliğin nasıl kullanıldığını açıkla.
+C 37 ortak çarpan olarak görülür. | 3
+C 37 · (64 + 36) yazılır. | 3
+C Çarpmanın toplama üzerine dağılma özelliğinin tersten kullanıldığı belirtilir. | 2
+C 37 · 100 = 3700 bulunur. | 2
+V 37*64+37*36==3700
+S a² − b² = 48 ve a − b = 4 olduğuna göre a ve b sayılarını bul.
+C a² − b² = (a − b)(a + b) özdeşliği yazılır. | 3
+C 48 = 4 · (a + b) olduğundan a + b = 12 bulunur. | 3
+C İki eşitlik toplanır: 2a = 16, a = 8 | 2
+C b = 4 bulunur. | 2
+V 8*8-4*4==48 and 8-4==4
+# 05
+S Bir su deposunda başlangıçta 200 litre su vardır. Musluk açılınca depoya dakikada 15 litre su doluyor. x dakika sonra depodaki su miktarını veren fonksiyonu yaz. 12 dakika sonra depoda kaç litre su olur?
+C Başlangıç miktarı 200, dakikadaki artış 15 olarak belirlenir. | 3
+C f(x) = 15x + 200 yazılır. | 4
+C f(12) = 15 · 12 + 200 hesaplanır. | 2
+C 380 litre bulunur. | 1
+V 15*12+200==380
+S f doğrusal bir fonksiyondur. f(2) = 1 ve f(5) = 10 olduğuna göre f(x) kuralını ve f(0) değerini bul.
+C Eğim (10 − 1) ÷ (5 − 2) = 3 bulunur. | 3
+C f(x) = 3x + b yazılır, f(2) = 6 + b = 1 kurulur. | 3
+C b = −5 ve f(x) = 3x − 5 bulunur. | 2
+C f(0) = −5 bulunur. | 2
+V 3*2-5==1 and 3*5-5==10
+S Tanım kümesi {−1, 0, 2, 3} olan f(x) = 4 − 2x fonksiyonunun görüntü kümesini bul. Fonksiyonun bire bir olup olmadığını gerekçesiyle yaz.
+C f(−1) = 6, f(0) = 4, f(2) = 0, f(3) = −2 hesaplanır. | 4
+C Görüntü kümesi {−2, 0, 4, 6} yazılır. | 2
+C Fonksiyon bire birdir. | 2
+C Farklı girdiler farklı çıktılara gittiği için bire birdir. | 2
+V sorted(4-2*x for x in(-1,0,2,3))==[-2,0,4,6]
+S Gerçek sayılarda tanımlı f(x) = (a − 3)x + 2a fonksiyonu sabit fonksiyon olduğuna göre a sayısını ve f(2027) değerini bul.
+C Sabit fonksiyonda x’in katsayısı 0’dır. | 3
+C a − 3 = 0, a = 3 bulunur. | 3
+C f(x) = 2 · 3 = 6 yazılır. | 2
+C f(2027) = 6 bulunur. | 2
+V (3-3)*2027+2*3==6
+S Bir öğrenci, her yaşa o yaştaki bütün öğrencileri eşleyen kuralın fonksiyon olduğunu söylüyor. Bir okul için bu kural neden fonksiyon olmaz? Girdi ile çıktının yerini değiştirerek fonksiyon olan bir kural yaz.
+C Fonksiyonda her girdiye tam olarak bir çıktı karşılık gelmelidir. | 3
+C Okulda aynı yaşta birden çok öğrenci olduğu için bir yaşa birden çok çıktı düşer. Kural fonksiyon değildir. | 4
+C Her öğrenciye yaşını eşleyen kural yazılır; her öğrencinin tek bir yaşı olduğundan bu bir fonksiyondur. | 3
+S f(x) = 2x − 3 ve f(k + 1) = 11 olduğuna göre k sayısını bul.
+C x yerine k + 1 yazılır: f(k + 1) = 2(k + 1) − 3 | 4
+C 2k − 1 = 11 eşitliği kurulur. | 3
+C 2k = 12, k = 6 bulunur. | 3
+V 2*(6+1)-3==11
+# 06
+S f(x) = −3x + 12 fonksiyonu veriliyor. Fonksiyonun sıfırını, y eksenini kestiği noktayı, artan mı azalan mı olduğunu ve pozitif olduğu aralığı bul.
+C −3x + 12 = 0 denkleminden sıfırı 4 bulunur. | 3
+C f(0) = 12 olduğundan y eksenini (0, 12) noktasında keser. | 2
+C Eğim −3 negatif olduğundan fonksiyon azalandır. | 2
+C Fonksiyon (−∞, 4) aralığında pozitiftir. | 3
+V -3*4+12==0 and -3*3+12>0
+S f(x) = x fonksiyonunun grafiği 2 birim sağa ve 5 birim yukarı öteleniyor. Elde edilen g fonksiyonunun kuralını yaz ve g’nin eksenleri kestiği noktaları bul.
+C 2 birim sağa öteleme x yerine x − 2 yazılarak yapılır. | 3
+C g(x) = (x − 2) + 5 = x + 3 bulunur. | 3
+C y eksenini (0, 3) noktasında keser. | 2
+C x eksenini (−3, 0) noktasında keser. | 2
+V (0-2)+5==3 and (-3-2)+5==0
+S [−2, 4] aralığında tanımlı f(x) = 2x − 1 fonksiyonunun en küçük ve en büyük değerini bul. Görüntü kümesini aralık olarak yaz.
+C Eğim 2 pozitif olduğundan fonksiyon artandır; en küçük ve en büyük değer uçlardadır. | 3
+C En küçük değer f(−2) = −5 bulunur. | 3
+C En büyük değer f(4) = 7 bulunur. | 2
+C Görüntü kümesi [−5, 7] yazılır. | 2
+V 2*-2-1==-5 and 2*4-1==7
+S f(x) = 2x + 1 ve g(x) = −x + 7 fonksiyonlarının grafiklerinin kesiştiği noktayı bul. Hangi x değerleri için f(x) > g(x) olur?
+C 2x + 1 = −x + 7 eşitliği kurulur. | 3
+C 3x = 6, x = 2 bulunur. | 2
+C Kesişim noktası (2, 5) yazılır. | 2
+C 2x + 1 > −x + 7 eşitsizliğinden x > 2 bulunur. | 3
+V 2*2+1==5 and -2+7==5 and 2*3+1>-3+7
+S (1, −2) ve (4, 7) noktalarından geçen doğrusal fonksiyonun kuralını yaz. (10, 25) noktasının bu doğru üzerinde olup olmadığını göster.
+C Eğim (7 − (−2)) ÷ (4 − 1) = 3 bulunur. | 3
+C f(1) = 3 + b = −2 eşitliğinden b = −5 bulunur. | 2
+C f(x) = 3x − 5 yazılır. | 2
+C f(10) = 25 olduğundan nokta doğru üzerindedir. | 3
+V 3*1-5==-2 and 3*4-5==7 and 3*10-5==25
+S f(x) = (m − 2)x + 6 fonksiyonu azalandır ve m bir doğal sayıdır. m’nin alabileceği değerleri bul. Bu değerlerin en büyüğü için fonksiyonun sıfırını hesapla.
+C Azalan fonksiyonda eğim negatiftir: m − 2 < 0 | 3
+C m < 2 olduğundan m, 0 ya da 1 olur. | 3
+C m = 1 için f(x) = −x + 6 yazılır. | 2
+C Sıfırı x = 6 bulunur. | 2
+V (1-2)*6+6==0
+S f(x) = x, g(x) = 3x ve h(x) = x − 4 fonksiyonlarının grafiklerini karşılaştır. g ile h, f’nin grafiğinden nasıl elde edilir? Hangi iki doğru paraleldir?
+C g’nin eğimi 3’tür; f’ye göre daha dik bir doğrudur. | 3
+C h, f’nin 4 birim aşağı ötelenmişidir (4 birim sağa da denebilir). | 3
+C f ile h paraleldir. | 2
+C Nedeni, eğimlerinin eşit (1) olmasıdır. | 2
+S Bir mumun boyu 24 cm’dir ve mum saatte 3 cm kısalıyor. Mumun x saat sonraki boyunu veren fonksiyonu yaz. Mum kaç saatte tükenir ve bu problem için tanım kümesi hangi aralıktır?
+C f(x) = 24 − 3x yazılır. | 3
+C Tükenme anında 24 − 3x = 0 olur, x = 8 saat bulunur. | 3
+C Tanım kümesi [0, 8] yazılır. | 2
+C Süre negatif olamaz ve mum bittikten sonra kural geçerli değildir. | 2
+V 24-3*8==0
+# 07
+S |2x − 5| = 9 denkleminin çözüm kümesini bul.
+C 2x − 5 = 9 ya da 2x − 5 = −9 durumları yazılır. | 4
+C Birinci durumdan x = 7 bulunur. | 2
+C İkinci durumdan x = −2 bulunur. | 2
+C Çözüm kümesi {−2, 7} yazılır. | 2
+V abs(2*7-5)==9 and abs(2*-2-5)==9
+S f(x) = |x − 3| − 2 fonksiyonunun grafiğinin köşesini, en küçük değerini ve sıfırlarını bul.
+C Köşe (3, −2) noktasıdır. | 3
+C En küçük değer −2’dir. | 2
+C |x − 3| = 2 denklemi kurulur. | 2
+C Sıfırları 1 ve 5 bulunur. | 3
+V abs(1-3)-2==0 and abs(5-3)-2==0
+S f(x) = |x + 4| fonksiyonunu parçalı biçimde yaz. f(−6) ve f(1) değerlerini hesapla.
+C İçini sıfır yapan değer x = −4 bulunur. | 2
+C x ≥ −4 iken f(x) = x + 4 yazılır. | 2
+C x < −4 iken f(x) = −x − 4 yazılır. | 3
+C f(−6) = 2 ve f(1) = 5 bulunur. | 3
+V abs(-6+4)==2 and abs(1+4)==5
+S Bir fabrikada üretilen çubukların boyu 50 cm’dir. En çok 0,4 cm sapmaya izin veriliyor. Kabul edilen x boylarını mutlak değerli bir eşitsizlikle yaz ve aralığını bul.
+C Sapma, x’in 50’ye uzaklığıdır: |x − 50| | 3
+C |x − 50| ≤ 0,4 yazılır. | 3
+C −0,4 ≤ x − 50 ≤ 0,4 açılır. | 2
+C 49,6 ≤ x ≤ 50,4 bulunur. | 2
+V abs(50-0.4-49.6)<1e-9
+S |x − 1| < 4 eşitsizliğini sağlayan tam sayıların toplamını bul.
+C −4 < x − 1 < 4 yazılır. | 3
+C −3 < x < 5 bulunur. | 3
+C Tam sayılar −2, −1, 0, 1, 2, 3, 4’tür. | 2
+C Toplam 7’dir. | 2
+V sum(x for x in range(-20,20) if abs(x-1)<4)==7
+S g(x) = −|x| + 3 fonksiyonunun grafiği f(x) = |x| grafiğinden nasıl elde edilir? g’nin en büyük değerini ve görüntü kümesini yaz.
+C f’nin grafiği x eksenine göre yansıtılır, V ters döner. | 3
+C Sonra 3 birim yukarı ötelenir. | 2
+C En büyük değer x = 0 için 3’tür. | 3
+C Görüntü kümesi (−∞, 3] yazılır. | 2
+V max(-abs(x)+3 for x in range(-9,9))==3
+# 08
+S A firması araç kiralamada günlük 900 TL sabit ücret ve km başına 4 TL alıyor. B firması günlük 600 TL ve km başına 7 TL alıyor. Bir günlük kiralamada kaç km’den sonra A firması daha ucuz olur?
+C A(x) = 4x + 900 ve B(x) = 7x + 600 yazılır. | 3
+C 4x + 900 < 7x + 600 eşitsizliği kurulur. | 3
+C 300 < 3x, x > 100 bulunur. | 3
+C 100 km’den fazla yol gidilirse A daha ucuzdur. | 1
+V 4*100+900==7*100+600 and 4*101+900<7*101+600
+S Bir baba 42, kızı 12 yaşındadır. Kaç yıl sonra babanın yaşı kızının yaşının 2 katı olur?
+C x yıl sonra yaşlar 42 + x ve 12 + x olur. | 3
+C 42 + x = 2(12 + x) denklemi kurulur. | 3
+C 42 + x = 24 + 2x, x = 18 bulunur. | 3
+C Kontrol: 60 = 2 · 30. Cevap 18 yıldır. | 1
+V 42+18==2*(12+18)
+S Zeynep’in 500 TL’si var. Tanesi 35 TL olan defterlerden ve bir tane 120 TL’lik çanta alacak. En çok kaç defter alabilir? Kaç TL’si artar?
+C x defter için 35x + 120 ≤ 500 yazılır. | 4
+C 35x ≤ 380, x ≤ 10,85… bulunur. | 2
+C Defter sayısı tam sayı olduğundan en çok 10 defter alınır. | 2
+C Harcanan 470 TL, artan 30 TL’dir. | 2
+V 500-120-35*10==30 and 35*11+120>500
+S −3x + 5 ≤ 17 eşitsizliğini çöz. Çözüm kümesini aralık olarak yaz ve eşitsizliğin yönünün neden değiştiğini açıkla.
+C −3x ≤ 12 yazılır. | 2
+C −3’e bölününce yön değişir: x ≥ −4 | 3
+C Çözüm kümesi [−4, ∞) yazılır. | 2
+C Negatif sayıyla çarpmak ya da bölmek sayıların sırasını ters çevirir; örneğin 2 < 3 iken −2 > −3’tür. | 3
+V -3*-4+5==17 and -3*-5+5>17
+S Bir sinemada tam bilet 150 TL, öğrenci bileti 100 TL’dir. 80 bilet satılıp 9500 TL toplandığına göre kaç öğrenci bileti satılmıştır?
+C Öğrenci bileti x ise tam bilet 80 − x olur. | 3
+C 100x + 150(80 − x) = 9500 denklemi kurulur. | 3
+C 12 000 − 50x = 9500, 50x = 2500 | 2
+C x = 50 öğrenci bileti satılmıştır. | 2
+V 100*50+150*30==9500
+S Çevresi en çok 60 cm olacak bir dikdörtgenin uzun kenarı, kısa kenarından 6 cm fazladır. Kısa kenar cm türünden en çok hangi tam sayı olabilir?
+C Kısa kenar x, uzun kenar x + 6 yazılır. | 3
+C 2(x + x + 6) ≤ 60 eşitsizliği kurulur. | 3
+C 4x + 12 ≤ 60, x ≤ 12 bulunur. | 3
+C En büyük tam sayı 12’dir. | 1
+V 2*(12+18)==60
+S Ali günde 40 sayfa, Ece günde 25 sayfa okuyor. Ece kitaba Ali’den 6 gün önce başladı. Ali başladıktan kaç gün sonra ikisinin okuduğu sayfa sayısı eşit olur? O gün her biri kaç sayfa okumuş olur?
+C Ali’nin x günde okuduğu 40x, Ece’ninki 25(x + 6) yazılır. | 4
+C 40x = 25x + 150 eşitliği kurulur. | 3
+C 15x = 150, x = 10 gün bulunur. | 2
+C Her biri 400 sayfa okumuştur. | 1
+V 40*10==25*16==400
+S Bir telefon tarifesi aylık 180 TL sabit ücret ve paketi aşan her GB için 25 TL alıyor. Aylık bütçesi 300 TL olan biri paketini en çok kaç tam GB aşabilir?
+C Aşılan miktar x olmak üzere 25x + 180 ≤ 300 yazılır. | 4
+C 25x ≤ 120, x ≤ 4,8 bulunur. | 3
+C En çok 4 GB aşabilir. | 2
+C 5 GB için ücret 305 TL olur, bütçeyi geçer. | 1
+V 25*4+180<=300 and 25*5+180==305
+# 09
+S Bir ABC üçgeninde A açısı B açısının 2 katı, C açısı B açısından 20° fazladır. Üç açıyı bul ve üçgenin açılarına göre çeşidini yaz.
+C B = x, A = 2x, C = x + 20° yazılır. | 3
+C x + 2x + x + 20 = 180 denklemi kurulur. | 2
+C x = 40 bulunur; B = 40°, A = 80°, C = 60° | 3
+C Bütün açılar 90°’den küçük olduğundan dar açılı üçgendir. | 2
+V 40+80+60==180
+S Üçgenin iç açılarının toplamının 180° olduğunu, bir köşeden karşı kenara paralel çizerek ispatla.
+C A köşesinden BC kenarına paralel bir doğru çizilir. | 3
+C Paralel doğrulardan dolayı B açısı, A’nın bir yanındaki açıya eşittir (iç ters açılar). | 3
+C Aynı nedenle C açısı, A’nın öteki yanındaki açıya eşittir. | 2
+C A köşesindeki üç açı bir doğru açı oluşturur; A + B + C = 180° | 2
+S ABC üçgeninde |AB| = |AC|’dir. BC kenarının C’den sonraki uzantısı üzerinde D noktası alınıyor ve ACD açısı 115° ölçülüyor. A açısını bul.
+C ACD açısı ile C iç açısı bütünlerdir: C = 180° − 115° = 65° | 4
+C İkizkenar üçgende B = C = 65° olur. | 3
+C A = 180° − 130° = 50° bulunur. | 3
+V 180-2*(180-115)==50
+S Bir üçgende hem geniş hem dik açı bulunabilir mi? Gerekçeni yaz.
+C Bulunamaz. | 3
+C Geniş açı 90°’den büyük, dik açı 90° olduğundan ikisinin toplamı 180°’yi geçer. | 4
+C İç açıların toplamı 180° olduğundan üçüncü açıya yer kalmaz. | 3
+# 10
+S Kenar uzunlukları 7 cm, 11 cm ve x cm olan bir üçgen çiziliyor. x’in alabileceği tam sayı değerlerinin sayısını bul.
+C Üçgen eşitsizliği yazılır: 11 − 7 < x < 11 + 7 | 4
+C 4 < x < 18 bulunur. | 2
+C x; 5’ten 17’ye kadar tam sayı değerleri alır. | 2
+C 13 değer vardır. | 2
+V len([x for x in range(1,40) if 4<x<18])==13
+S Bir ABC üçgeninde A = 48° ve C = 73°’dir. Kenar uzunluklarını küçükten büyüğe sırala ve gerekçeni yaz.
+C B = 180° − 121° = 59° bulunur. | 3
+C Açılar sıralanır: A < B < C | 2
+C Büyük açının karşısında uzun kenar bulunur. | 3
+C Sıralama a < b < c’dir. | 2
+V 180-48-73==59
+S Elif’in 4 cm, 6 cm ve 10 cm uzunluğunda üç çubuğu var. Bu çubuklarla üçgen yapabilir mi? Yapamazsa 10 cm’lik çubuk yerine en çok kaç cm’lik (tam sayı) çubuk kullanmalıdır?
+C 4 + 6 = 10 olduğu görülür. | 3
+C En uzun kenar öteki ikisinin toplamından küçük olmalıdır; üçgen yapılamaz. | 3
+C Üçüncü çubuk x ise 2 < x < 10 olmalıdır. | 2
+C En çok 9 cm’lik çubuk kullanılır. | 2
+V 4+6==10 and 4+6>9
+S İkizkenar bir üçgenin iki kenarı 5 cm ve 12 cm’dir. Çevresi kaç cm olabilir? Bütün durumları incele.
+C İki durum yazılır: 5, 5, 12 ve 5, 12, 12 | 3
+C 5 + 5 = 10 < 12 olduğundan birinci durumda üçgen oluşmaz. | 3
+C 5 + 12 > 12 olduğundan ikinci durumda üçgen oluşur. | 2
+C Çevre 29 cm’dir. | 2
+V 5+5<12 and 5+12+12==29
+# 11
+S A(−2, 3) noktası önce 5 birim sağa ve 1 birim aşağı öteleniyor, sonra y eksenine göre yansıtılıyor. Son noktanın koordinatlarını bul.
+C Öteleme sonunda x koordinatı −2 + 5 = 3 olur. | 3
+C y koordinatı 3 − 1 = 2 olur. Nokta (3, 2)’dir. | 3
+C y eksenine göre yansımada x’in işareti değişir. | 2
+C Sonuç (−3, 2) noktasıdır. | 2
+V (-(-2+5),3-1)==(-3,2)
+S Köşeleri A(1, 1), B(4, 1) ve C(4, 3) olan üçgen, orijin çevresinde pozitif yönde 90° döndürülüyor. Yeni köşeleri bul. Alanın değişip değişmediğini açıkla.
+C Kural yazılır: (x, y) → (−y, x) | 3
+C A′(−1, 1), B′(−1, 4), C′(−3, 4) bulunur. | 4
+C Dönme uzunlukları ve açıları korur; şekil ile görüntüsü eştir. Alan değişmez. | 3
+V [(-y,x) for x,y in((1,1),(4,1),(4,3))]==[(-1,1),(-1,4),(-3,4)]
+S P(2, 5) noktasının x eksenine göre yansıması Q, orijine göre 180° dönmesi R’dir. Q ve R noktalarını bul. R, Q’dan hangi yansımayla elde edilir?
+C Q(2, −5) bulunur. | 3
+C R(−2, −5) bulunur. | 3
+C Q’dan R’ye geçerken yalnız x’in işareti değişmiştir. | 2
+C Bu, y eksenine göre yansımadır. | 2
+S Bir nokta önce 3 birim sağa öteleniyor, sonra y eksenine göre yansıtılıyor. İşlemlerin sırası değişirse sonuç aynı olur mu? K(1, 2) noktası üzerinde göster.
+C Önce öteleme: (4, 2), sonra yansıma: (−4, 2) | 3
+C Önce yansıma: (−1, 2), sonra öteleme: (2, 2) | 3
+C Sonuçlar farklıdır. | 2
+C Dönüşümlerde sıranın önemli olabileceği belirtilir. | 2
+V (-(1+3),2)==(-4,2) and (-1+3,2)==(2,2)
+# 12
+S ABC ve DEF üçgenlerinde A = D = 50°, B = E = 70°’dir. |AB| = 6 cm, |BC| = 8 cm ve |DE| = 9 cm olduğuna göre üçgenlerin benzer olduğunu göster ve |EF| uzunluğunu bul.
+C İkişer açı eşit olduğundan üçgenler açı açı benzerliğiyle benzerdir. | 3
+C Kenar eşlemesi yazılır: {|AB|/|DE|} = {|BC|/|EF|} | 3
+C {6/9} = {8/|EF|} kurulur. | 2
+C |EF| = 12 cm bulunur. | 2
+V 9*8/6==12
+S 1,8 m boyundaki bir kişinin gölgesi 2,4 m iken aynı anda bir direğin gölgesi 10 m ölçülüyor. Direğin boyunu bul. Neden benzerlik kullanılabildiğini açıkla.
+C Güneş ışınları paralel geldiği için iki dik üçgenin açıları eşittir, üçgenler benzerdir. | 4
+C {1,8/2,4} = {x/10} orantısı kurulur. | 3
+C x = 7,5 m bulunur. | 3
+V abs(1.8/2.4*10-7.5)<1e-9
+S Benzer iki üçgenin çevreleri 15 cm ve 25 cm’dir. Küçük üçgenin alanı 18 cm² olduğuna göre büyük üçgenin alanını bul.
+C Benzerlik oranı {15/25} = {3/5} bulunur. | 3
+C Alanların oranı benzerlik oranının karesidir: {9/25} | 4
+C Büyük alan 18 · 25 ÷ 9 = 50 cm² bulunur. | 3
+V 18*25/9==50
+S ABC üçgeninde D noktası AB, E noktası AC üzerindedir ve DE // BC’dir. |AD| = 4 cm, |DB| = 6 cm ve |DE| = 5 cm olduğuna göre |BC| uzunluğunu bul.
+C DE // BC olduğundan ADE ve ABC üçgenleri benzerdir (yöndeş açılar eşit). | 3
+C |AB| = 4 + 6 = 10 cm bulunur. | 2
+C {4/10} = {5/|BC|} kurulur. | 3
+C |BC| = 12,5 cm bulunur. | 2
+V 5*10/4==12.5
+S İki üçgenin üç açısı da karşılıklı eşitse bu üçgenler eş olmak zorunda mıdır? Bir örnekle açıkla.
+C Zorunda değildir. | 3
+C Açıların eşitliği yalnız benzerliği gösterir, kenar uzunlukları farklı olabilir. | 4
+C Örnek verilir: kenarı 3 cm ve 5 cm olan iki eşkenar üçgenin açıları 60°’dir ama üçgenler eş değildir. | 3
+# 13
+S Dik kenarları 9 cm ve 12 cm olan bir dik üçgenin hipotenüsünü ve hipotenüse ait yüksekliğini bul.
+C Pisagor teoremi yazılır: c² = 9² + 12² = 225 | 3
+C Hipotenüs 15 cm bulunur. | 2
+C Alan iki yolla yazılır: 9 · 12 = 15 · h | 3
+C h = 7,2 cm bulunur. | 2
+V 9**2+12**2==15**2 and abs(9*12/15-7.2)<1e-9
+S Dik üçgende dik açıdan inen yükseklik hipotenüsü 3 cm ve 12 cm’lik iki parçaya ayırıyor. Yüksekliği ve kısa dik kenarı bul.
+C Öklid bağıntısı yazılır: h² = 3 · 12 = 36 | 3
+C h = 6 cm bulunur. | 2
+C Kısa dik kenar için b² = 3 · 15 = 45 yazılır. | 3
+C b = 3√5 cm bulunur. | 2
+V 3*12==36 and abs(sqrt(45)-3*sqrt(5))<1e-9 and 3**2+6**2==45
+S Birbirine paralel üç doğru, bir keseni 6 cm ve 9 cm’lik parçalara ayırıyor. Aynı doğrular ikinci kesen üzerinde toplam 20 cm’lik bir parça ayırıyor. İkinci kesendeki parçaları bul.
+C Tales teoremine göre parçaların oranı {6/9} = {2/3}’tür. | 4
+C Parçalar 2k ve 3k yazılır: 5k = 20 | 3
+C k = 4 bulunur; parçalar 8 cm ve 12 cm’dir. | 3
+V 8+12==20 and 8*9==12*6
+S 13 m uzunluğundaki bir merdiven, ayağı duvardan 5 m uzakta olacak biçimde duvara dayanıyor. Merdivenin üst ucu 7 m aşağı kayarsa ayağı duvardan kaç metre uzaklaşmış olur?
+C İlk yükseklik: h² = 13² − 5² = 144, h = 12 m | 3
+C Kaydıktan sonra yükseklik 12 − 7 = 5 m olur. | 2
+C Yeni uzaklık: d² = 13² − 5² = 144, d = 12 m | 3
+C Ayak 12 − 5 = 7 m kaymıştır. | 2
+V 13**2-5**2==144 and 12-5==7
+S Kenar uzunlukları 8 cm, 15 cm ve 17 cm olan bir üçgenin dik üçgen olup olmadığını göster ve alanını bul.
+C En uzun kenarın karesi 17² = 289 bulunur. | 2
+C 8² + 15² = 64 + 225 = 289 bulunur. | 3
+C Eşitlik sağlandığından üçgen diktir; dik kenarlar 8 ve 15’tir. | 3
+C Alan 8 · 15 ÷ 2 = 60 cm² bulunur. | 2
+V 8**2+15**2==17**2 and 8*15/2==60
+S Pisagor teoremini, dik üçgende hipotenüse inen yüksekliğin oluşturduğu bağıntıları kullanarak ispatla. (Hipotenüs c, dik kenarlar a ve b, hipotenüsün parçaları p ve k olsun.)
+C Hipotenüsün parçaları için p + k = c yazılır. | 2
+C Öklid bağıntıları yazılır: a² = p · c ve b² = k · c | 4
+C Taraf tarafa toplanır: a² + b² = c · (p + k) | 2
+C p + k = c olduğundan a² + b² = c² bulunur. | 2
+# 14
+S Bir algoritma şöyledir:\n1. adım: N sayısını al.\n2. adım: N çiftse 2’ye böl, tekse 3 ekle.\n3. adım: Sonuç 1 ise dur, değilse 2. adıma dön.\nN = 5 için her adımda elde edilen sayıları yaz ve algoritmanın durduğunu göster.
+C 5 tek olduğundan 5 + 3 = 8 bulunur. | 3
+C 8 → 4 → 2 elde edilir. | 3
+C 2 → 1 elde edilir. | 2
+C Sonuç 1 olduğu için algoritma durur. Dizi 5, 8, 4, 2, 1’dir. | 2
+V 5+3==8 and 8//2==4 and 4//2==2 and 2//2==1
+S 1’den 50’ye kadar olan sayılardan 7’ye bölünenlerin toplamını bulan bir algoritmayı adım adım yaz. Algoritmanın vereceği sonucu hesapla.
+C Başlangıç değerleri verilir: T = 0, S = 1 | 2
+C Karar yazılır: S, 7’ye bölünüyorsa T’ye S eklenir. | 3
+C Döngü yazılır: S 1 artırılır, S ≤ 50 ise karar adımına dönülür, değilse T yazılır. | 3
+C 7 + 14 + 21 + 28 + 35 + 42 + 49 = 196 bulunur. | 2
+V sum(range(7,51,7))==196
+S Bir otopark ilk 2 saat için 60 TL, sonraki her saat için 20 TL alıyor. Girilen tam saat sayısına göre ücreti hesaplayan algoritmayı yaz. 5 saat için adımları uygulayarak ücreti bul.
+C Saat sayısı s girdi olarak alınır. | 2
+C Karar yazılır: s ≤ 2 ise ücret 60’tır. | 3
+C Değilse ücret 60 + 20 · (s − 2) hesaplanır ve yazılır. | 3
+C s = 5 için 60 + 20 · 3 = 120 TL bulunur. | 2
+V 60+20*(5-2)==120
+S 6 takımın katıldığı bir turnuvada her takım öteki takımların her biriyle bir kez oynuyor. Takımları nokta, maçları çizgi alan bir çizge düşün. Her noktanın derecesini ve toplam maç sayısını bul.
+C Her takım 5 maç yapar; her noktanın derecesi 5’tir. | 3
+C Derecelerin toplamı 6 · 5 = 30 bulunur. | 3
+C Her çizgi iki noktada sayıldığı için toplam 2’ye bölünür. | 2
+C 15 maç oynanır. | 2
+V 6*5//2==15
+# 15
+S p: “3 asal sayıdır.”, q: “8 tek sayıdır.” önermeleri veriliyor. p ve q, p veya q, p ise q, q ise p önermelerinin doğruluk değerlerini bul.
+C p doğru, q yanlıştır. | 2
+C p ve q yanlış; p veya q doğrudur. | 3
+C p ise q yanlıştır, çünkü p doğru iken q yanlıştır. | 3
+C q ise p doğrudur, çünkü koşul olan q yanlıştır. | 2
+S “Bir dörtgen kare ise dört kenarı eşittir.” önermesinin karşıtını ve karşıt tersini yaz. Her birinin doğru olup olmadığını belirt.
+C Karşıtı: “Bir dörtgenin dört kenarı eşitse o dörtgen karedir.” | 3
+C Karşıtı yanlıştır; karenin dışında eşkenar dörtgen de olabilir. | 2
+C Karşıt tersi: “Bir dörtgenin dört kenarı eşit değilse o dörtgen kare değildir.” | 3
+C Karşıt tersi doğrudur, çünkü ilk önermeyle aynı doğruluk değerini alır. | 2
+S “Her doğal sayının karesi kendisinden büyüktür.” önermesinin değilini yaz. Önermenin doğru olup olmadığını bir örnekle göster.
+C Değili “Bazı doğal sayıların karesi kendisinden büyük değildir.” biçiminde yazılır. | 4
+C Örnek verilir: 1² = 1 (ya da 0² = 0). | 3
+C Önerme yanlıştır; değili doğrudur. | 3
+V not 1**2>1 and not 0**2>0
+S Bir güvenlik sistemi, kart okutulmuşsa ve (şifre doğru ya da yüz tanınmış) ise kapıyı açıyor. Burada “ya da” en az birinin doğru olması anlamındadır. Kartı okutulan, şifresi yanlış, yüzü tanınan biri için kapı açılır mı? Kart okutulmazsa ne olur?
+C Parantezin içi incelenir: şifre yanlış, yüz doğru; en az biri doğru olduğundan parantez doğrudur. | 3
+C Kart doğru ve parantez doğru olduğundan “ve” sonucu doğrudur; kapı açılır. | 3
+C Kart okutulmazsa “ve” bağlacının bir yanı yanlış olur. | 2
+C Öteki koşullar ne olursa olsun kapı açılmaz. | 2
+# 16
+S 4, 8, 6, 10, 6, 12, 3 verisinin aritmetik ortalamasını, ortancasını, tepe değerini ve açıklığını bul.
+C Toplam 49, ortalama 49 ÷ 7 = 7 bulunur. | 3
+C Veri sıralanır: 3, 4, 6, 6, 8, 10, 12. Ortanca 6’dır. | 3
+C Tepe değer 6’dır. | 2
+C Açıklık 12 − 3 = 9’dur. | 2
+V sum([4,8,6,10,6,12,3])/7==7 and sorted([4,8,6,10,6,12,3])[3]==6
+S 2, 4, 4, 6, 9 verisinin standart sapmasını adım adım hesapla. (Kareler toplamını veri sayısının bir eksiğine böl.)
+C Ortalama 25 ÷ 5 = 5 bulunur. | 2
+C Farkların kareleri 9, 1, 1, 1, 16 yazılır. | 3
+C Kareler toplamı 28, 28 ÷ 4 = 7 bulunur. | 3
+C Standart sapma √7 ≈ 2,65’tir. | 2
+V sum((x-5)**2 for x in(2,4,4,6,9))/4==7 and abs(sqrt(7)-2.65)<0.01
+S Bir iş yerindeki 5 kişinin aylık maaşı bin TL olarak 30, 32, 33, 35 ve 120’dir. Ortalama ile ortancayı bul. Bu iş yerindeki tipik maaşı hangisi daha iyi anlatır? Gerekçeni yaz.
+C Ortalama 250 ÷ 5 = 50 bin TL bulunur. | 3
+C Ortanca 33 bin TL bulunur. | 2
+C Tipik maaşı ortanca daha iyi anlatır. | 2
+C 120 bir uç değerdir ve ortalamayı yükseltir; dört kişinin maaşı ortalamanın altındadır. | 3
+V (30+32+33+35+120)/5==50
+S İki sporcunun son beş maçtaki sayıları şöyledir. Ayşe: 14, 15, 15, 16, 15. Derya: 5, 25, 10, 20, 15. Ortalamaları ve açıklıkları karşılaştır. Hangi sporcu daha tutarlıdır?
+C Ayşe’nin ortalaması 75 ÷ 5 = 15’tir. | 2
+C Derya’nın ortalaması da 75 ÷ 5 = 15’tir. | 2
+C Açıklıklar Ayşe’de 2, Derya’da 20’dir. | 3
+C Ortalamalar eşit, Ayşe’nin sayıları birbirine daha yakın olduğundan Ayşe daha tutarlıdır. | 3
+V sum([14,15,15,16,15])==sum([5,25,10,20,15])==75
+# 17
+S 11 öğrencinin okuduğu kitap sayıları küçükten büyüğe sıralanmıştır: 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 15. Kutu grafiği için gereken beş sayıyı ve çeyrekler açıklığını bul.
+C En küçük 1, en büyük 15’tir. | 2
+C Ortanca 6. değer olan 6’dır. | 2
+C Alt çeyrek, 1, 2, 3, 4, 5’in ortancası olan 3’tür. | 2
+C Üst çeyrek, 7, 9, 10, 12, 15’in ortancası olan 10’dur. | 2
+C Çeyrekler açıklığı 10 − 3 = 7’dir. | 2
+V 10-3==7 and len([1,2,3,4,5,6,7,9,10,12,15])==11
+S Bir histogramda öğrencilerin okula geliş süreleri şöyle gruplanmıştır: 0-10 dakika 6 kişi, 10-20 dakika 12 kişi, 20-30 dakika 8 kişi, 30-40 dakika 4 kişi. Toplam kişi sayısını, 20 dakika ve daha uzun sürede gelenlerin yüzdesini bul. (Her grup alt sınırını içerir.) Sütunlar neden bitişik çizilir?
+C Toplam 6 + 12 + 8 + 4 = 30 kişidir. | 2
+C 20 dakika ve üstü 8 + 4 = 12 kişidir. | 2
+C Yüzdesi 12 ÷ 30 = %40’tır. | 3
+C Süre sürekli bir nicelik olduğu ve gruplar art arda geldiği için sütunlar bitişiktir. | 3
+V (8+4)/(6+12+8+4)==0.4
+S Bir belediye, ilçedeki insanların toplu taşımadan memnun olup olmadığını öğrenmek istiyor. Anket yalnız otobüs durağında sabah 8’de bekleyen 50 kişiye yapılıyor. Evreni ve örneklemi yaz. Örneklemin neden sorunlu olduğunu açıkla ve daha iyi bir yöntem öner.
+C Evren, ilçede yaşayan bütün insanlardır. | 2
+C Örneklem, sabah durakta bekleyen 50 kişidir. | 2
+C Yalnız o saatte otobüs kullananlar seçildiği için örneklem yanlıdır; evreni temsil etmez. | 3
+C Daha iyi yöntem önerilir: ilçe sakinleri arasından, her mahalleden ve rastgele seçim yapılması gibi. | 3
+S İki sınıfın sınav puanları kutu grafiğiyle gösteriliyor. 9-A: en küçük 40, alt çeyrek 60, ortanca 70, üst çeyrek 75, en büyük 90. 9-B: en küçük 20, alt çeyrek 45, ortanca 70, üst çeyrek 85, en büyük 100. Ortancaları ve yayılımları karşılaştır.
+C İki sınıfın ortancası eşittir: 70 | 2
+C Açıklık 9-A’da 50, 9-B’de 80’dir. | 3
+C Çeyrekler açıklığı 9-A’da 15, 9-B’de 40’tır. | 3
+C 9-B’nin puanları daha yayılmış, 9-A’nınkiler birbirine daha yakındır. | 2
+V 90-40==50 and 100-20==80 and 75-60==15 and 85-45==40
+# 18
+S Bir torbada 4 kırmızı, 5 mavi ve 3 yeşil bilye vardır. Rastgele çekilen bir bilyenin mavi olma ve kırmızı olmama olasılıklarını bul.
+C Toplam 12 bilye vardır. | 2
+C Mavi olma olasılığı {5/12}’dir. | 3
+C Kırmızı olma olasılığı {4/12} = {1/3} bulunur. | 2
+C Kırmızı olmama olasılığı 1 − {1/3} = {2/3}’tür. | 3
+V abs(1-4/12-2/3)<1e-9
+S İki zar birlikte atılıyor. Üst yüze gelen sayıların toplamının 7 olma olasılığını bul. Uygun çıktıları yaz.
+C Örnek uzayda 6 · 6 = 36 çıktı vardır. | 3
+C Uygun çıktılar yazılır: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) | 4
+C Olasılık {6/36} = {1/6} bulunur. | 3
+V len([1 for a in range(1,7) for b in range(1,7) if a+b==7])==6
+S Bir para 200 kez atılıyor ve 92 kez tura geliyor. Turanın deneysel olasılığını bul ve teorik olasılıkla karşılaştır. Para 20 000 kez atılsaydı deneysel olasılığın nasıl değişmesini beklerdin?
+C Deneysel olasılık {92/200} = 0,46 bulunur. | 3
+C Teorik olasılık {1/2} = 0,5’tir. | 2
+C İki değer yakındır, fark 0,04’tür. | 2
+C Deney sayısı arttıkça deneysel olasılığın 0,5’e yaklaşması beklenir. | 3
+V abs(92/200-0.46)<1e-9
+S 1’den 20’ye kadar numaralanmış 20 karttan biri çekiliyor. Kartın numarasının 3’e ya da 5’e bölünme olasılığını bul. Bu iki olay ayrık mıdır?
+C 3’e bölünenler 3, 6, 9, 12, 15, 18 olmak üzere 6 tanedir. | 2
+C 5’e bölünenler 5, 10, 15, 20 olmak üzere 4 tanedir. | 2
+C 15 iki grupta da bulunduğu için olaylar ayrık değildir. | 3
+C 6 + 4 − 1 = 9 uygun kart vardır; olasılık {9/20}’dir. | 3
+V len([n for n in range(1,21) if n%3==0 or n%5==0])==9

@@ -47,3 +47,9 @@ details.kart{display:block;padding:4px 16px}details.kart summary .y{float:right}
 button.satir{width:100%;font:inherit;color:inherit;text-align:left;cursor:pointer}
 button.satir[aria-current]{border-color:var(--ana)}
 .alanim a{display:inline-block;padding:10px 6px}
+.acik h2{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.acik h2 .y{font-size:17px;color:var(--ana);white-space:nowrap}
+.adimlar{border:0;padding:0;margin:0;display:grid;gap:8px;min-width:0}.adimlar legend{font-weight:800;margin-bottom:8px;padding:0}
+.adimlar label{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--cizgi);border-radius:12px;cursor:pointer;overflow-wrap:anywhere}
+.adimlar label:has(input:checked){background:var(--iyi-z);border-color:var(--iyi)}.adimlar input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--iyi)}.adimlar label b{white-space:nowrap}
+.acik details>summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;color:var(--ana)}.acik details>summary::before{content:"▸";margin-right:8px}.acik details[open]>summary::before{content:"▾"}.adimlar+.dugmeler{margin-top:12px}
+@media print{header,footer,.sinav-ust,.dugmeler,.yol{display:none!important}.kart{border:0;box-shadow:none;padding:0;break-inside:avoid}.yaz-yer{height:42mm}body{background:#fff}}

@@ -26,8 +26,8 @@
   function alanDers() { var a = ALAN[kayit.alan]; return a && a.d ? TYT.concat(a.d).map(dersBul) : DERSLER; }
   function kisalt(D, alan) { return alan === "ea" && KISA.filter(function (d) { return d.id === D.id; })[0] || D; }
   function alanTest(T) { return alanDers().indexOf(dersBul(T.ders)) >= 0 && !(kayit.alan === "ea" && /-2$/.test(T.ad)); } // çıkmış sınavda yalnız seçilen alanın testleri
-  var YIL = null, KONU = {}, kayit = { soru: {}, cikmis: {}, deneme: {}, hata: {}, tekrar: {}, yaz: {} }, EK = [10, 10, 8], DENEME = 20, VERI = {};
-  try { var h = JSON.parse(localStorage.getItem(ANAHTAR)); if (h) kayit = { soru: h.soru || {}, cikmis: h.cikmis || {}, deneme: h.deneme || {}, hata: h.hata || {}, tekrar: h.tekrar || {}, yaz: h.yaz || {}, plan: h.plan, ders: h.ders, alan: h.alan, sinif: h.sinif }; } catch (e) {}
+  var YIL = null, KONU = {}, kayit = { soru: {}, cikmis: {}, deneme: {}, hata: {}, tekrar: {}, yaz: {}, acik: {}, acikg: {} }, EK = [10, 10, 8], DENEME = 20, VERI = {};
+  try { var h = JSON.parse(localStorage.getItem(ANAHTAR)); if (h) kayit = { soru: h.soru || {}, cikmis: h.cikmis || {}, deneme: h.deneme || {}, hata: h.hata || {}, tekrar: h.tekrar || {}, yaz: h.yaz || {}, acik: h.acik || {}, acikg: h.acikg || {}, plan: h.plan, ders: h.ders, alan: h.alan, sinif: h.sinif }; } catch (e) {}
   function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)); } catch (e) {} }
   function kac(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function metin(s) { return kac(s).replace(/\{([^{}\/]+)\/([^{}]+)\}/g, '<span class="kesir"><span>$1</span><span class="gizli">bölü</span><span>$2</span></span>').replace(/ ([·×÷]) (?=\S)/g, "\u00a0$1\u00a0").replace(/ =(?= )/g, "\u00a0=").replace(/\|[^|\n]{1,14}\|/g, '<span style="white-space:nowrap">$&</span>'); }
@@ -387,6 +387,7 @@
   function hataForm(yer) { return '<fieldset><legend>Sorun ne?</legend>' + NEDEN.map(function (n, i) { return '<label><input type="radio" name="neden" value="' + i + '"' + (i ? "" : " checked") + "> " + n + "</label>"; }).join("") + '</fieldset><label>Notun (istersen)<textarea rows="3" maxlength="400"></textarea></label><div class="dugmeler"><button type="button" class="d" data-hata-yaz>Listeye ekle</button><button type="button" class="d i" data-hata-vaz>Vazgeç</button></div>'; }
   function hataSoru(yer) { // "test/tturk-2/5" ya da "deneme/sos-2/7" -> sorunun kendisi
     var p = yer.split("/"), i = +p[2] - 1, m, D;
+    if (p[0] === "acik") { var ka = KONU[p[1]]; if (!ka) return Promise.resolve(null); return veri(ka.ders.id + "-acik").then(function (E) { var q = (E[ka.id] || [])[i]; return q && { q: { s: q.s, sec: [q.c[q.c.length - 1][0]], c: q.c.map(function (x) { return x[0]; }).join(" ") }, ad: ka.ders.ad + ", " + ka.ad + ", açık uçlu soru " + (i + 1) }; }); }
     if (p[0] === "test") { m = /^(.+?)(?:-([234]))?$/.exec(p[1]); var k = KONU[m[1]], T = +(m[2] || 1); if (!k) return Promise.resolve(null); return tam(k.ders).then(function () { return T > 1 ? veri(k.ders.id + "-ek").then(function (E) { return E[k.id][T - 2][i]; }) : k.soru[i]; }).then(function (q) { return q && { q: q, ad: k.ders.ad + ", " + k.ad + ", " + testAdi(T) + ", soru " + (i + 1) }; }); }
     m = /^([a-z]+-)?(\d+)$/.exec(p[1]); D = m && onDers(m[1]); if (!D) return Promise.resolve(null);
     return veri(D.dosya || D.id + "-deneme").then(function (V) { var q = (V[+m[2] - 1] || [])[i]; return q && { q: q, ad: D.ad + ", Deneme " + m[2] + ", soru " + (i + 1) }; });
@@ -507,7 +508,10 @@
     var D = { id: B.id, ad: B.ad, on: "y-" + B.id + "-", dk: 40, soru: YAZ_SORU, yaz: true }, yer = location.hash;
     kayit.sinif = B.sinif;
     if (!n) {
-      el.innerHTML = yol([[B.ad, "#/ders/" + B.id], ["Yazılı provaları", ""]]) + '<section class="giris"><h1 tabindex="-1">' + B.ad + " yazılı provaları</h1><p>Her prova 20 soru, 40 dakika ve 100 puan. Bitirdiğin provayı yeni sorularla bir daha çözebilirsin.</p><div class=\"ikili\">" + YAZILI.map(function (a, i) {
+      el.innerHTML = yol([[B.ad, "#/ders/" + B.id], ["Yazılı provaları", ""]]) + '<section class="giris"><h1 tabindex="-1">' + B.ad + " yazılı provaları</h1><p>Her prova 100 puan. Bitirdiğin provayı yeni sorularla bir daha çözebilirsin.</p></section>" + (B.ac ? '<section class="giris"><h2>Açık uçlu provalar</h2><p>Okul yazılısı gibidir: cevabını kâğıda yazarsın, sonra örnek çözümle karşılaştırıp kendine puan verirsin. 8 soru, 40 dakika.</p><div class="ikili">' + YAZILI.map(function (a, i) {
+        var y = B.id + "-" + (i + 1), d = kayit.acik[y];
+        return '<a class="satir" href="#/acik/' + y + '"><span class="r" aria-hidden="true">✍️</span><span><b>' + a + "</b><small>" + yaziliAralik(B.yaz[i]) + (d && !d.bit ? ", yarım kaldı" : "") + '</small></span><span class="y">' + (d && d.bit ? acikPuan(d) + " puan" : "") + "</span></a>";
+      }).join("") + "</div></section>" : "") + '<section class="giris"><h2>Test provaları</h2><p>20 soru, 40 dakika. Puanı site hesaplar.</p><div class="ikili">' + YAZILI.map(function (a, i) {
         var d = kayit.deneme[D.on + (i + 1)], P = kayit.yaz[D.on + (i + 1)];
         return '<a class="satir" href="#/yazili/' + B.id + "-" + (i + 1) + '"><span class="r" aria-hidden="true">📝</span><span><b>' + a + "</b><small>" + yaziliAralik(B.yaz[i]) + (d && !d.bitti ? ", yarım kaldı" : "") + '</small></span><span class="y">' + (P ? P[P.length - 1] + " puan" : "") + "</span></a>";
       }).join("") + "</div></section>"; return;
@@ -525,6 +529,66 @@
       basla();
     }).catch(function () { if (location.hash === yer) el.innerHTML = YUKLENMEDI; });
   }
+
+  /* ---------- açık uçlu sorular: cevap kâğıda yazılır, öğrenci puanlama anahtarındaki adımları işaretleyerek kendine puan verir. #/acik/9-mat-2 sınav, #/acik/9-mat-04 konu ---------- */
+  var ACIK_N = 8;
+  function acikPuan(d) { var t = 0; d.q.forEach(function (y) { t += (d.p[y] || [0]).reduce(function (a, b) { return a + b; }, 0); }); return Math.round(t * 10 / d.q.length); } // p[yer]: kazanılan adım puanları
+  function acikSec(B, n) { // konu ağırlığı verilmişse ona göre, yoksa eşit pay; önce en az görülen sorular
+    var K = (B.acw || {})[n], H = {}, S = []; if (!K) for (K = []; K.length < ACIK_N;) K = K.concat(karistir(B.yaz[n - 1].slice())).slice(0, ACIK_N);
+    K.slice().sort(function (a, b) { return a - b; }).forEach(function (i) {
+      var k = B.konular[i - 1]; if (!H[i]) { H[i] = []; for (var j = 1; j <= B.ac[i - 1]; j++) H[i].push("acik/" + k.id + "/" + j); karistir(H[i]).sort(function (a, b) { return (kayit.acikg[a] || 0) - (kayit.acikg[b] || 0); }); }
+      if (H[i].length) S.push(H[i].shift());
+    });
+    return S;
+  }
+  function acik(id) {
+    var m = /^(\d+-[a-z]+)-(\d\d?)$/.exec(id || ""), B = LISE && m && dersBul(m[1]), k = m && m[2].length === 2 ? KONU[id] : null, n = k ? 0 : m ? +m[2] : 0, yer = location.hash;
+    if (!B || !B.ac || !k && !(n >= 1 && n <= 4)) return ana();
+    kayit.sinif = B.sinif; el.innerHTML = '<p class="bekle">Yükleniyor…</p>';
+    veri(B.id + "-acik").then(function (V) {
+      if (location.hash !== yer) return;
+      var ad = k ? "Açık uçlu sorular" : YAZILI[n - 1], Y = k ? [[B.ad, "#/ders/" + B.id], [k.ad, "#/konu/" + k.id], [ad, ""]] : [[B.ad, "#/ders/" + B.id], ["Yazılı provaları", "#/yazili/" + B.id], ["Açık uçlu " + ad, ""]], d = kayit.acik[id];
+      function soru(y) { var p = y.split("/"); return (V[p[1]] || [])[p[2] - 1]; }
+      if (d && !d.q.every(soru)) { delete kayit.acik[id]; d = null; } // kayıttaki soru kaldırılmışsa baştan
+      document.title = ad + " · " + (k ? k.ad : B.ad) + " · Ders Arkadaşım";
+      function gecti(y, i) { return ((d.p[y] || [])[i] || 0) > 0; }
+      function cozum(y, no) {
+        var q = soru(y), t = (d.p[y] || [0]).reduce(function (a, b) { return a + b; }, 0);
+        return '<section class="kart acik" data-acik="' + y + '"><h2>Soru ' + no + ' <span class="y">' + t + " / 10</span></h2>" + (k ? "" : "<p><small>" + kac(KONU[y.split("/")[1]].ad) + "</small></p>") + '<p class="soru">' + metin(q.s) + "</p>" + (k ? "<details" + (d.p[y] ? " open" : "") + "><summary>Örnek cevabı ve puanlamayı göster</summary>" : "") + '<fieldset class="adimlar"><legend>Örnek cevap: yaptığın adımları işaretle</legend>' + q.c.map(function (c, i) { return '<label><input type="checkbox" data-adim="' + i + '"' + (gecti(y, i) ? " checked" : "") + "><span>" + metin(c[0]) + "</span><b>" + c[1] + " puan</b></label>"; }).join("") + '</fieldset><div class="dugmeler"><button type="button" class="d i" data-hepsi>Hepsini yaptım</button>' + (k ? "" : '<a class="d i" href="#/konu/' + y.split("/")[1] + '">Konuyu aç</a>') + "</div>" + hataDugme(y) + (k ? "</details>" : "") + "</section>";
+      }
+      function puanla(odak) {
+        saatDur();
+        el.innerHTML = yol(Y) + '<section class="kart"><h1 tabindex="-1">' + (k ? ad : "Puanın <span data-puan>" + acikPuan(d) + "</span>") + "</h1><p>" + (k ? kac(k.ad) + ". Önce cevabını kâğıda yaz, sonra örnek cevabı aç. Yaptığın adımları işaretleyince puanın çıkar." : "Cevaplarını örnek çözümle karşılaştır ve yaptığın adımları işaretle; puanın kendiliğinden hesaplanır. Başka bir doğru yol kullandıysan o adımın puanını da al.") + '</p><div class="dugmeler">' + (k ? '<a class="d i" href="#/konu/' + k.id + '">Konuya dön</a>' : '<button type="button" class="d i" data-yeni>Yeni sorularla bir daha çöz</button><a class="d i" href="#/yazili/' + B.id + '">Bütün provalar</a>') + "</div></section>" + d.q.map(function (y, i) { return cozum(y, i + 1); }).join("");
+        el.onclick = function (e) {
+          var s = e.target.closest("[data-acik]");
+          if (e.target.closest("[data-yeni]")) { delete kayit.acik[id]; kaydet(); return acik(id); }
+          if (!s || !e.target.closest("[data-hepsi],[data-adim]")) return;
+          var y = s.dataset.acik, C = s.querySelectorAll("[data-adim]"); if (e.target.closest("[data-hepsi]")) C.forEach(function (c) { c.checked = true; });
+          d.p[y] = soru(y).c.map(function (c, i) { return C[i].checked ? c[1] : 0; }); kaydet();
+          s.querySelector("h2 .y").textContent = d.p[y].reduce(function (a, b) { return a + b; }, 0) + " / 10"; var pu = sor("[data-puan]"); if (pu) pu.textContent = acikPuan(d);
+        };
+        if (odak !== false) basla();
+      }
+      function kagit() {
+        var son = Date.now();
+        el.innerHTML = '<div class="sinav-ust"><b>' + ad + '</b><span class="sure" role="timer" aria-label="Kalan süre"></span><button type="button" class="d" data-bitti>Cevaplara bak</button></div><section class="kart"><h1 tabindex="-1">' + B.ad + " " + ad + '</h1><p>Cevaplarını kâğıda yaz; işlemlerini ve gerekçeni göster. Her soru eşit puandır.</p><div class="dugmeler"><button type="button" class="d i" data-yazdir>Soruları yazdır</button></div></section>' + d.q.map(function (y, i) { return '<section class="kart acik"><h2>Soru ' + (i + 1) + '</h2><p class="soru">' + metin(soru(y).s) + '</p><div class="yaz-yer"></div></section>'; }).join("") + '<div class="dugmeler"><button type="button" class="d" data-bitti>Bitirdim, cevaplara bak</button></div>';
+        function tik() {
+          var t = Date.now(), g = (t - son) / 1000; son = t; if (document.hidden || g > 5) g = 0;
+          d.kalan = Math.max(0, d.kalan - g); var x = sor(".sure"); x.textContent = d.kalan > 0 ? "⏱ " + sureYaz(d.kalan) : "Süre doldu"; x.classList.toggle("az", d.kalan < 300); kaydet(); if (d.kalan <= 0) saatDur();
+        }
+        el.onclick = function (e) {
+          if (e.target.closest("[data-yazdir]")) return window.print();
+          if (!e.target.closest("[data-bitti]")) return; d.bit = 1; d.q.forEach(function (y) { kayit.acikg[y] = (kayit.acikg[y] || 0) + 1; }); kaydet(); puanla();
+        };
+        saatDur(); tik(); if (d.kalan > 0) saat = setInterval(tik, 1000); basla();
+      }
+      if (k) { var L = V[k.id].map(function (_, i) { return "acik/" + k.id + "/" + (i + 1); }); d = d || { p: {} }; d.q = L; d.bit = 1; kayit.acik[id] = d; return puanla(); }
+      if (d && d.bit) return puanla();
+      el.innerHTML = yol(Y) + '<section class="kart"><h1 tabindex="-1">Açık uçlu ' + ad + '</h1><ul class="kural"><li>8 soru, 40 dakika. Kâğıt ve kalem hazırla.</li><li>İşlemlerini ve gerekçeni yaz; okul yazılısında doğru adımlar da puan getirir.</li><li>Bitirince örnek cevapları açıp kendi cevabını adım adım puanlarsın.</li><li>Ara verirsen süre durur, kaldığın yerden sürdürürsün.</li></ul><div class="dugmeler"><button type="button" class="d" data-bas-sinav>' + (d ? "Devam et (" + sureYaz(d.kalan) + " kaldı)" : "Provayı başlat") + '</button><a class="d i" href="#/yazili/' + B.id + '">Vazgeç</a></div></section><section class="giris"><h2>Sorular bu konulardan</h2><p>' + yaziliKaynak(B, n) + '</p><div class="ikili">' + yaziliKonu(B, n).map(function (a) { return '<a class="satir" href="#/konu/' + a.id + '"><span class="r" aria-hidden="true">' + a.sim + "</span><span><b>" + kac(a.ad) + '</b></span><span class="y"></span></a>'; }).join("") + "</div></section>";
+      el.onclick = function (e) { if (!e.target.closest("[data-bas-sinav]")) return; if (!d) { d = kayit.acik[id] = { q: acikSec(B, n), p: {}, kalan: 2400 }; kaydet(); } kagit(); };
+      basla();
+    }).catch(function () { if (location.hash === yer) el.innerHTML = YUKLENMEDI; });
+  }
   function basla() { scrollTo(0, 0); var b = sor("h1"); if (b && basla.oldu) b.focus({ preventScroll: true }); basla.oldu = true; }
   el.addEventListener("click", function (e) {
     var ayni = e.target.closest('a[href^="#/"]'); if (ayni && ayni.getAttribute("href") === location.hash) { e.preventDefault(); return git(); } // adres değişmediğinde sayfa yine baştan açılsın
@@ -538,7 +602,7 @@
     h.innerHTML = hataIc(yer); h.querySelector("a,button").focus();
   });
   function git() {
-    sesDur(); saatDur(); el.onclick = null; var m = /^#\/(ders|yil|konu|test|deneme|yazili)\/([a-z0-9-]+)$/.exec(location.hash);
+    sesDur(); saatDur(); el.onclick = null; var m = /^#\/(ders|yil|konu|test|deneme|yazili|acik)\/([a-z0-9-]+)$/.exec(location.hash);
     if (location.hash === "#/hata") { document.title = "Hatalı sorular · " + BOLUM + " · Ders Arkadaşım"; return hatalar(); }
     if (LISE) {
       var hl = /^#\/(konu|test)\/([a-z0-9-]+)$/.exec(location.hash), kl = hl && (KONU[hl[2]] || KONU[hl[2].replace(/-[234]$/, "")]), yerl = location.hash;
@@ -551,7 +615,7 @@
     if (location.hash === "#/plan") { document.title = "Çalışma planım · " + BOLUM + " · Ders Arkadaşım"; return planSayfa(); }
     if (!LISE && location.hash === "#/alan") { document.title = "Alan seç · " + BOLUM + " · Ders Arkadaşım"; alanSayfa(); return basla(); }
     m = m || /^#\/(yanlis)(?:\/([a-z0-9-]+))?$/.exec(location.hash);
-    ({ ders: ana, yil: yil, konu: konu, test: test, deneme: deneme, yanlis: yanlis, yazili: yazili }[m && m[1]] || ana)(m && m[2]);
+    ({ ders: ana, yil: yil, konu: konu, test: test, deneme: deneme, yanlis: yanlis, yazili: yazili, acik: acik }[m && m[1]] || ana)(m && m[2]);
     var h = sor("h1"); document.title = (m && m[1] === "deneme" ? (onDers(m[2].replace(/\d+$/, "")) || DERSLER[0]).ad + " Deneme " + m[2].replace(/^\D+/, "") + " · " : m && m[1] === "yanlis" ? "Yanlışlarım · " : m && m[1] !== "ders" && h ? h.textContent + " · " : "") + BOLUM + " · Ders Arkadaşım";
     if (h && (!m || m[1] !== "test" && m[1] !== "yanlis")) basla();
   }

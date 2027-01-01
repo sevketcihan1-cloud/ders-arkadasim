@@ -2,7 +2,7 @@
    İçerik: kurulum/lise/*.txt -> kurulum/lise_uret.py -> icerik/. */
 window.LISE = (function () {
   "use strict";
-  var S, SIM = { mat: "📐", fiz: "🧲", kim: "⚗️", biy: "🧬", ede: "📖", tar: "🏛️", cog: "🌍", ing: "🇬🇧", fel: "💭", ink: "⭐" }, L = { surum: 8 };
+  var S, SIM = { mat: "📐", fiz: "🧲", kim: "⚗️", biy: "🧬", ede: "📖", tar: "🏛️", cog: "🌍", ing: "🇬🇧", fel: "💭", ink: "⭐" }, L = { surum: 9 };
   function siniflar() { return [9, 10, 11, 12].filter(function (n) { return S.dersler.some(function (d) { return d.sinif === n; }); }); }
   function toplam(d) { return d.konular.reduce(function (a, k) { var p = S.puan(k); return { d: a.d + p.d, n: a.n + p.n, top: a.top + p.top }; }, { d: 0, n: 0, top: 0 }); }
   L.kur = function (o) {
@@ -31,7 +31,7 @@ window.LISE = (function () {
   };
   L.konuAlti = function (k) {
     var K = k.ders.konular, s = K[K.indexOf(k) + 1];
-    return '<div class="dugmeler">' + (s ? '<a class="d" href="#/konu/' + s.id + '">Sıradaki konu: ' + S.kac(s.ad) + "</a>" : "") + (k.yks ? '<a class="d i" href="../sinav/#/konu/' + k.yks + '">Üniversite sınavı düzeyinde çalış</a>' : "") + "</div>";
+    return '<div class="dugmeler">' + (s ? '<a class="d" href="#/konu/' + s.id + '">Sıradaki konu: ' + S.kac(s.ad) + "</a>" : "") + (k.ders.ac ? '<a class="d i" href="#/acik/' + k.id + '">Açık uçlu sorular</a>' : "") + (k.yks ? '<a class="d i" href="../sinav/#/konu/' + k.yks + '">Üniversite sınavı düzeyinde çalış</a>' : "") + "</div>";
   };
   return L;
 })();

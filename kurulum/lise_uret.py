@@ -67,6 +67,27 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
             n = [len(x) for x in sec]; uzun[kim, n[0] == max(n) and n[0] > 1.15 * sorted(n)[-2]] += 1
             k["soru"].append(dict(s=a[0], sec=sec, c=a[6]))
         else: hata(yer, "bilinmeyen satır", s[:40])
+AC = {}; AW = {}; acn = vn = 0 # açık uçlu sorular: kurulum/lise/acik/<ders>.txt  (# konu, S soru, C puanlama adımı | puan, V python denetimi, W sınav no ve konu ağırlıkları)
+for y in sorted(glob.glob(os.path.join(K, "lise", "acik", "*.txt"))):
+    kim = os.path.basename(y)[:-4]; A = AC[kim] = {}; AW[kim] = {}; gor = set()
+    for no, s in enumerate(open(y, encoding="utf8").read().split("\n"), 1):
+        if not s.strip(): continue
+        t, x = s[0], s[2:].strip(); yer = os.path.basename(y) + ":" + str(no)
+        if t == "#": L = A.setdefault(kim + "-" + x, [])
+        elif t == "W": x = x.split(); AW[kim][x[0]] = [int(n) for n in x[1:]]
+        elif t == "S":
+            if x in gor: hata(yer, "yinelenen açık uçlu soru")
+            gor.add(x); L.append(dict(s=x.replace("\\n", "\n"), c=[])); acn += 1
+        elif t == "C": a, b = x.rsplit(" | ", 1); L[-1]["c"].append([a.strip(), int(b)])
+        elif t == "V":
+            vn += 1
+            if eval(x, dict(M)) is not True: hata(yer, "AÇIK UÇLU DENETİM TUTMUYOR", x[:70])
+        else: hata(yer, "bilinmeyen satır", s[:40])
+    for k, L in A.items():
+        if len(L) < 4: hata(k, "açık uçlu soru az", len(L))
+        for q in L:
+            if sum(p for _, p in q["c"]) != 10 or not 3 <= len(q["c"]) <= 6: hata(k, "puan toplamı 10 değil ya da adım sayısı", q["s"][:50])
+print("açık uçlu", acn, "soru,", vn, "denetim")
 liste = []; YAZ = {} # yazılı provalarının konuları: lise_yazili.txt
 for s in open(os.path.join(K, "lise_yazili.txt"), encoding="utf8").read().split("\n"):
     if not s.strip() or s[0] == "#": continue
@@ -81,6 +102,10 @@ for D in dersler.values():
     yaz = lambda ad, v: open(os.path.join(H, ad + ".json"), "w", encoding="utf8", newline="\n").write(json.dumps(v, ensure_ascii=False, separators=(",", ":")))
     yaz(D["id"], dict(ders=D["ad"], konular=[{a: k[a] for a in ("id", "anlat", "ornek", "hata", "soru")} for k in D["konular"]])); yaz(D["id"] + "-ek", EK)
     L = {a: D[a] for a in ("id", "sinif", "kisa", "ad", "not") if a in D}; L["konular"] = [dict({a: k[a] for a in ("id", "u", "ad", "sim", "ozet", "yks", "ek") if a in k}, n=len(k["soru"])) for k in D["konular"]]; liste.append(L)
+    if D["id"] in AC:
+        if set(AC[D["id"]]) != {k["id"] for k in D["konular"]}: hata(D["id"], "açık uçlu konu eksiği")
+        yaz(D["id"] + "-acik", AC[D["id"]]); L["ac"] = [len(AC[D["id"]].get(k["id"], [])) for k in D["konular"]]
+        if AW[D["id"]]: L["acw"] = AW[D["id"]]
     if D["id"] not in YAZ: hata(D["id"], "lise_yazili.txt satırı yok")
     else:
         L["yaz"], L["yazk"] = YAZ[D["id"]]
