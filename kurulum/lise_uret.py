@@ -50,7 +50,7 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
             h = a.pop()[1:] if a[-1].startswith("=") else None
             if len(a) != 7: hata(yer, "alan sayısı", len(a), a[0][:60]); continue
             sec = a[1:6]; top += 1
-            if len({x.lower() for x in sec}) < 5: hata(yer, "aynı şık", a[0][:60])
+            if len({x if "yazı" in a[0] else x.lower() for x in sec}) < 5: hata(yer, "aynı şık", a[0][:60])
             dg = [deger(x) for x in sec]
             for i in range(5):
                 for j in range(i):
