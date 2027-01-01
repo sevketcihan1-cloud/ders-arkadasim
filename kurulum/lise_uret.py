@@ -1,0 +1,81 @@
+"""Lise dersleri üretici ve denetçi.  python -X utf8 kurulum/lise_uret.py
+kurulum/lise/<sınıf>-<ders>[-parça].txt -> lise/icerik/<sınıf>-<ders>.json, -ek.json ve liste.json
+Satırlar (alanlar " | " ile ayrılır):
+  U ünite adı            # no | ad | simge | özet [| üniversite konusu]
+  P paragraf             O soru | adım | ... | cevap        H yanlış | doğru
+  S soru | doğru şık | 4 yanlış şık | çözüm [| =hesap]      (soruda \\n satır başıdır)
+  N not                  dersin üstünde görünen not
+=hesap verilen sorularda doğru şık hesapla karşılaştırılır. Son 10 soru 2. testtir."""
+import glob, json, os, re, collections
+K = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(K, "..", "lise", "icerik")
+AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük")
+SIRA = list(AD); hatalar = []; YKS = set()
+for y in glob.glob(os.path.join(K, "..", "sinav", "icerik", "*.json")):
+    j = json.load(open(y, encoding="utf8"))
+    if isinstance(j, dict) and "konular" in j: YKS |= {k["id"] for k in j["konular"]}
+def hata(*a): hatalar.append(" ".join(map(str, a)))
+def deger(s):
+    s = s.strip().replace("−", "-").replace(" ", "")
+    m = re.fullmatch(r"(-?)\{(-?\d+(?:,\d+)?)/(\d+(?:,\d+)?)\}", s)
+    if m: return (-1 if m[1] else 1) * float(m[2].replace(",", ".")) / float(m[3].replace(",", "."))
+    m = re.fullmatch(r"-?\d+(,\d+)?", s)
+    if m: return float(s.replace(",", "."))
+    m = re.fullmatch(r"(?:(\d+(?:,\d+)?)·)?10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)", s)
+    if m: return float((m[1] or "1").replace(",", ".")) * 10.0 ** int("".join("-" if c == "⁻" else str("⁰¹²³⁴⁵⁶⁷⁸⁹".index(c)) for c in m[2]))
+dersler = collections.OrderedDict(); gorulen = {}; uzun = collections.Counter(); hesap = top = 0
+def sirala(y): a = os.path.basename(y)[:-4].split("-"); return (int(a[0]), SIRA.index(a[1]), a[2:])
+for y in sorted(glob.glob(os.path.join(K, "lise", "*.txt")), key=sirala):
+    sinif, kod = os.path.basename(y)[:-4].split("-")[:2]; kim = sinif + "-" + kod
+    D = dersler.setdefault(kim, dict(id=kim, sinif=int(sinif), kisa=AD[kod], ad=sinif + ". sınıf " + AD[kod], konular=[])); u = D["konular"][-1]["u"] if D["konular"] else ""
+    for no, s in enumerate(open(y, encoding="utf8").read().split("\n"), 1):
+        if not s.strip(): continue
+        t, a = s[0], [x.strip().replace("\\n", "\n") for x in s[2:].split(" | ")]; yer = os.path.basename(y) + ":" + str(no)
+        if t == "U": u = a[0]
+        elif t == "N": D["not"] = a[0]
+        elif t == "#":
+            if len(a) not in (4, 5) or not re.fullmatch(r"\d\d", a[0]): hata(yer, "konu başlığı"); continue
+            if len(a) == 5 and a[4] not in YKS: hata(yer, "üniversite konusu yok:", a[4])
+            k = dict(id=kim + "-" + a[0], u=u, ad=a[1], sim=a[2], ozet=a[3], anlat=[], ornek=[], hata=[], soru=[])
+            if len(a) == 5: k["yks"] = a[4]
+            if any(x["id"] == k["id"] for x in D["konular"]): hata(yer, "aynı numara")
+            D["konular"].append(k)
+        elif t == "P": k["anlat"].append(s[2:].strip())
+        elif t == "O":
+            if len(a) < 3: hata(yer, "örnekte adım yok"); continue
+            k["ornek"].append(dict(s=a[0], a=a[1:-1], c=a[-1]))
+        elif t == "H":
+            if len(a) != 2: hata(yer, "hata satırı", len(a)); continue
+            k["hata"].append(a)
+        elif t == "S":
+            h = a.pop()[1:] if a[-1].startswith("=") else None
+            if len(a) != 7: hata(yer, "alan sayısı", len(a), a[0][:60]); continue
+            sec = a[1:6]; top += 1
+            if len({x.lower() for x in sec}) < 5: hata(yer, "aynı şık", a[0][:60])
+            dg = [deger(x) for x in sec]
+            for i in range(5):
+                for j in range(i):
+                    if dg[i] is not None and dg[j] is not None and abs(dg[i] - dg[j]) < 1e-9 * max(1, abs(dg[i])) and "bilimsel" not in a[0] + a[6]: hata(yer, "eşit değerli şık", sec[i], sec[j], a[0][:50])
+            if h is not None:
+                v = float(eval(h)); hesap += 1
+                if dg[0] is None: hata(yer, "hesap var, şık sayı değil", sec[0])
+                elif abs(v - dg[0]) > 1e-6 * max(1, abs(v)): hata(yer, "HESAP TUTMUYOR", v, sec[0], a[0][:60])
+            an = re.sub(r"\W+", " ", a[0].lower()) + ("" if len(a[0]) > 45 else "|" + "|".join(sorted(sec)))
+            if an in gorulen: hata(yer, "yinelenen soru:", gorulen[an], a[0][:60])
+            gorulen[an] = yer
+            n = [len(x) for x in sec]; uzun[kim, n[0] == max(n) and n[0] > 1.15 * sorted(n)[-2]] += 1
+            k["soru"].append(dict(s=a[0], sec=sec, c=a[6]))
+        else: hata(yer, "bilinmeyen satır", s[:40])
+liste = []
+for D in dersler.values():
+    EK = {}
+    for k in D["konular"]:
+        if len(k["soru"]) != 20: hata(k["id"], k["ad"], len(k["soru"]), "soru (20 olmalı)")
+        if not (5 <= len(k["anlat"]) <= 9 and len(k["ornek"]) >= 2 and len(k["hata"]) >= 2): hata(k["id"], "anlatım/örnek/hata sayısı", len(k["anlat"]), len(k["ornek"]), len(k["hata"]))
+        EK[k["id"]] = [k["soru"][10:]]; k["soru"] = k["soru"][:10]; k["ek"] = [10]
+    yaz = lambda ad, v: open(os.path.join(H, ad + ".json"), "w", encoding="utf8", newline="\n").write(json.dumps(v, ensure_ascii=False, separators=(",", ":")))
+    yaz(D["id"], dict(ders=D["ad"], konular=[{a: k[a] for a in ("id", "anlat", "ornek", "hata", "soru")} for k in D["konular"]])); yaz(D["id"] + "-ek", EK)
+    L = {a: D[a] for a in ("id", "sinif", "kisa", "ad", "not") if a in D}; L["konular"] = [dict({a: k[a] for a in ("id", "u", "ad", "sim", "ozet", "yks", "ek") if a in k}, n=len(k["soru"])) for k in D["konular"]]; liste.append(L)
+    a, b = uzun[D["id"], True], uzun[D["id"], False]
+    print(D["id"], len(D["konular"]), "konu", a + b, "soru, doğru şık belirgin en uzun: %%%d" % (100 * a / max(1, a + b)))
+yaz("liste", liste)
+print("toplam", top, "soru,", hesap, "hesapla doğrulandı"); print("\n".join(hatalar[:60]) or "TAMAM"); raise SystemExit(bool(hatalar))

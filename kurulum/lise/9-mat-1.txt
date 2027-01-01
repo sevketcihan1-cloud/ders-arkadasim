@@ -1,0 +1,191 @@
+U 1. Tema: Sayılar
+# 01 | Üslü ifadeler ve bilimsel gösterim | ⚡ | Üs kuralları, negatif üs, çok büyük ve çok küçük sayılar. | uslu-koklu
+P Bir sayının kendisiyle kaç kez çarpıldığını üs gösterir. 2⁵, beş tane 2’nin çarpımıdır ve 32’ye eşittir. Burada 2 taban, 5 ise üstür.
+P Tabanlar aynıysa çarpmada üsler toplanır, bölmede üsler çıkarılır. Örneğin 3⁴ · 3² = 3⁶ ve 3⁷ ÷ 3⁵ = 3² olur. Üssün üssü alınırken üsler çarpılır: (5²)³ = 5⁶.
+P Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir. Negatif üs, sayının çarpmaya göre tersini aldırır: 2⁻³, 1 bölü 2³ yani {1/8} demektir. Negatif üs sayıyı negatif yapmaz.
+P Üsler aynıysa tabanlar çarpılabilir ya da bölünebilir: 2⁴ · 5⁴ = 10⁴. Bu kural sonunda çok sıfır bulunan sayıları hesaplarken işe yarar.
+P Negatif bir sayının çift kuvveti pozitif, tek kuvveti negatiftir. Parantez önemlidir: (−3)² = 9 iken −3² = −9 olur, çünkü ikincisinde üs yalnız 3’e aittir.
+P Bilimsel gösterimde sayı, 1 ile 10 arasında bir sayı ile 10’un bir kuvvetinin çarpımı olarak yazılır. 1 alınabilir, 10 alınamaz. 45 000 000 sayısı 4,5 · 10⁷, 0,00032 sayısı 3,2 · 10⁻⁴ biçiminde yazılır.
+O 2⁷ · 2⁻³ ÷ 2² işleminin sonucu kaçtır? | Tabanlar aynı olduğundan üsler üzerinde çalışılır. | 7 + (−3) − 2 = 2 | Sonuç 2² olur. | 4
+O Bir virüsün boyu 0,00000012 metredir. Bu uzunluğun bilimsel gösterimi nedir? | Virgül, 1 ile 10 arasında bir sayı kalana kadar sağa kaydırılır: 1,2 | Virgül 7 basamak kaydı. | Sayı 1’den küçük olduğu için üs negatiftir. | 1,2 · 10⁻⁷
+H 2³ · 2⁴ işleminde üsleri çarpıp 2¹² yazmak. | Aynı tabanla çarpmada üsler toplanır: 2⁷. Üsler yalnız üssün üssünde çarpılır.
+H 2⁻³ sayısını −8 sanmak. | Negatif üs ters aldırır: 2⁻³ = {1/8}. Sonuç pozitiftir.
+S 3² · 3³ işleminin sonucu kaçtır? | 243 | 729 | 81 | 54 | 36 | Üsler toplanır: 3⁵ = 243. | =3**5
+S 5⁰ + 5⁻¹ toplamı kaçtır? | {6/5} | {1/5} | −4 | 5 | {4/5} | 5⁰ = 1 ve 5⁻¹ = {1/5} olduğundan toplam {6/5}’tir. | =6/5
+S (−2)⁴ − 2⁴ işleminin sonucu kaçtır? | 0 | 32 | −32 | 16 | −16 | (−2)⁴ = 16 ve 2⁴ = 16’dır; fark 0’dır. | =(-2)**4-2**4
+S −3² + (−3)² işleminin sonucu kaçtır? | 0 | 18 | −18 | 9 | −9 | −3² = −9, (−3)² = 9 olur; toplam 0’dır. | =-9+9
+S (2³)² ÷ 2⁴ işleminin sonucu kaçtır? | 4 | 2 | 8 | 16 | 1 | (2³)² = 2⁶ ve 2⁶ ÷ 2⁴ = 2² = 4. | =2**6/2**4
+S 0,000078 sayısının bilimsel gösterimi aşağıdakilerden hangisidir? | 7,8 · 10⁻⁵ | 78 · 10⁻⁶ | 7,8 · 10⁻⁴ | 0,78 · 10⁻⁴ | 7,8 · 10⁵ | Virgül 5 basamak sağa kayar ve sayı 1’den küçük olduğu için üs −5’tir. 78 · 10⁻⁶ eşit olsa da bilimsel gösterim değildir.
+S Işık bir saniyede yaklaşık 300 000 km yol alır. Bu sayının bilimsel gösterimi hangisidir? | 3 · 10⁵ | 30 · 10⁴ | 3 · 10⁶ | 3 · 10⁴ | 0,3 · 10⁶ | 3’ten sonra 5 basamak vardır: 3 · 10⁵.
+S 2⁵ · 5⁵ işleminin sonucu kaç basamaklıdır? | 6 | 5 | 7 | 10 | 4 | Üsler aynı: (2 · 5)⁵ = 10⁵ = 100 000, 6 basamaklıdır. | =len(str(10**5))
+S 4³ sayısının 2’nin kuvveti olarak yazılışı hangisidir? | 2⁶ | 2⁵ | 2³ | 2⁷ | 2¹² | 4 = 2² olduğundan 4³ = (2²)³ = 2⁶.
+S 2ˣ = 64 olduğuna göre x kaçtır? | 6 | 5 | 8 | 7 | 32 | 64 = 2⁶ olduğundan x = 6.
+S 3ᵃ = 5 olduğuna göre 3ᵃ⁺² kaçtır? | 45 | 25 | 14 | 30 | 15 | 3ᵃ⁺² = 3ᵃ · 3² = 5 · 9 = 45. | =5*9
+S 2ˣ = 3 olduğuna göre 8ˣ kaçtır? | 27 | 24 | 9 | 11 | 12 | 8ˣ = (2³)ˣ = (2ˣ)³ = 3³ = 27. | =3**3
+S (1,5 · 10⁴) · (4 · 10³) işleminin sonucu hangisidir? | 6 · 10⁷ | 6 · 10¹² | 5,5 · 10⁷ | 6 · 10⁸ | 6 · 10⁶ | 1,5 · 4 = 6 ve 10⁴ · 10³ = 10⁷. | =6e7
+S 10⁶ + 10⁵ toplamı hangisine eşittir? | 1,1 · 10⁶ | 10¹¹ | 2 · 10¹¹ | 1,1 · 10⁵ | 2 · 10⁶ | 1 000 000 + 100 000 = 1 100 000 = 1,1 · 10⁶. Toplamada üsler toplanmaz. | =1.1e6
+S Bir bakteri türü her saatte ikiye bölünerek çoğalıyor. Başlangıçta 2³ bakteri varsa 7 saat sonra kaç bakteri olur? | 2¹⁰ | 2²¹ | 2⁷ | 4¹⁰ | 2⁸ | Her saatte sayı 2 ile çarpılır: 2³ · 2⁷ = 2¹⁰.
+S {2⁸/2⁵} + {6²/3²} işleminin sonucu kaçtır? | 12 | 10 | 7 | 16 | 20 | 2³ = 8 ve (6 ÷ 3)² = 4; toplam 12. | =8+4
+S I. 2⁻² < 2⁻³ II. (−1)¹⁰⁰ = 1 III. 3⁴ = 9² Yukarıdaki ifadelerden hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | 2⁻² = {1/4}, 2⁻³ = {1/8}’den büyüktür; I yanlıştır. II ve III doğrudur.
+S a = 2³⁰, b = 3²⁰, c = 5¹⁰ sayılarının sıralanışı hangisidir? | c < a < b | a < b < c | c < b < a | b < a < c | a < c < b | Üsler 10’da eşitlenir: a = 8¹⁰, b = 9¹⁰, c = 5¹⁰. Tabanı büyük olan büyüktür.
+S Kalınlığı 0,1 mm olan bir kâğıt üst üste 6 kez ikiye katlanıyor. Oluşan kalınlık kaç mm olur? | 6,4 | 0,6 | 1,2 | 3,2 | 12,8 | Her katlamada kalınlık 2 katına çıkar: 0,1 · 2⁶ = 6,4. | =0.1*64
+S 9 · 10⁻³ sayısı 3 · 10⁻⁵ sayısının kaç katıdır? | 300 | 30 | 3000 | 3 | 600 | 9 ÷ 3 = 3 ve 10⁻³ ÷ 10⁻⁵ = 10²; sonuç 300. | =300
+# 02 | Köklü ifadeler ve eşlenik | √ | Sadeleştirme, toplama, çarpma ve paydayı kökten kurtarma. | uslu-koklu
+P Karesi verilen sayıya eşit olan pozitif sayıya karekök denir. √49 = 7’dir. Karekök hiçbir zaman negatif olmaz; x² = 49 denkleminin ise 7 ve −7 olmak üzere iki çözümü vardır.
+P Kök içindeki tam kare çarpan dışarı çıkar. √72 = √36 · √2 = 6√2 olur. İçeri alırken sayının karesi alınır: 3√5 = √45.
+P Köklü ifadeler ancak kök içleri aynıysa toplanıp çıkarılır. 5√3 + 2√3 = 7√3 olur ama √2 + √3 tek kökte toplanamaz.
+P Çarpma ve bölmede kök içleri çarpılıp bölünebilir: √2 · √8 = √16 = 4. Aynı kökün kendisiyle çarpımı kök içini verir: √5 · √5 = 5.
+P Paydada kök bırakılmaz. Paydada tek kök varsa pay ve payda o kökle çarpılır. Paydada iki terim varsa eşlenikle çarpılır: √5 − 2’nin eşleniği √5 + 2’dir ve çarpımları 5 − 4 = 1 eder.
+P Köklü sayı üslü de yazılabilir: √a = a’nın {1/2}. kuvvetidir. Küp kökte aynı düşünce üçlü çarpanlarla kurulur; 8’in küp kökü 2’dir. Karekökün içi negatif olamaz, küp kökün içi olabilir.
+O √50 − √18 + √8 işleminin sonucu kaçtır? | √50 = 5√2, √18 = 3√2, √8 = 2√2 | 5√2 − 3√2 + 2√2 | 4√2
+O {6/(√7 − 1)} ifadesinin en sade biçimi nedir? | Pay ve payda √7 + 1 ile çarpılır. | Payda 7 − 1 = 6 olur. | 6’lar sadeleşir. | √7 + 1
+H √9 + √16 toplamını √25 = 5 bulmak. | Kök içleri toplanmaz: 3 + 4 = 7.
+H √(−5)² sonucunu −5 yazmak. | Karekök negatif olmaz. √25 = 5’tir; yani √x² = |x|.
+S √75 sayısının a√b biçimindeki en sade yazılışı hangisidir? | 5√3 | 3√5 | 25√3 | 15√5 | 5√15 | 75 = 25 · 3 olduğundan 5√3.
+S √12 + √27 işleminin sonucu kaçtır? | 5√3 | √39 | 13√3 | 5√6 | 6√3 | 2√3 + 3√3 = 5√3.
+S √6 · √24 işleminin sonucu kaçtır? | 12 | √30 | 24 | 6 | 144 | √144 = 12. | =144**0.5
+S {10/√5} ifadesinin en sade biçimi hangisidir? | 2√5 | √5 | 5√2 | 10√5 | √2 | Pay ve payda √5 ile çarpılır: 10√5 ÷ 5 = 2√5.
+S (√7 − √3) · (√7 + √3) işleminin sonucu kaçtır? | 4 | 10 | 2 | 21 | 40 | İki kare farkı: 7 − 3 = 4. | =7-3
+S √(−6)² + √36 işleminin sonucu kaçtır? | 12 | 0 | −12 | 6 | 36 | √36 + √36 = 6 + 6 = 12. | =12
+S (√5 + 1)² ifadesinin eşiti hangisidir? | 6 + 2√5 | 6 | 26 | 6 + √5 | 5 + 2√5 | 5 + 2√5 + 1 = 6 + 2√5.
+S √0,09 + √0,16 işleminin sonucu kaçtır? | 0,7 | 0,5 | 0,07 | 0,25 | 7 | 0,3 + 0,4 = 0,7. | =0.7
+S Aşağıdakilerden hangisi √40 sayısına en yakın tam sayıdır? | 6 | 7 | 5 | 20 | 8 | 6² = 36, 7² = 49; 6,5² = 42,25 olduğundan √40 < 6,5’tir ve en yakın tam sayı 6’dır. | =round(40**0.5)
+S Alanı 48 cm² olan karenin çevresi kaç cm’dir? | 16√3 | 4√3 | 12√4 | 24 | 8√3 | Kenar √48 = 4√3, çevre 4 · 4√3 = 16√3.
+S 2√3, 3√2 ve √15 sayılarının küçükten büyüğe sıralanışı hangisidir? | 2√3 < √15 < 3√2 | √15 < 2√3 < 3√2 | 3√2 < √15 < 2√3 | 2√3 < 3√2 < √15 | √15 < 3√2 < 2√3 | Kök içine alınır: √12, √18 ve √15.
+S {1/(√3 + √2)} ifadesinin eşiti hangisidir? | √3 − √2 | √3 + √2 | 1 | √2 − √3 | {(√3 − √2)/5} | Eşleniği ile çarpılır; payda 3 − 2 = 1 olur.
+S √20 · √45 işleminin sonucu kaçtır? | 30 | 15 | 65 | 6√5 | 900 | √900 = 30. | =30
+S √(3x − 6) ifadesinin gerçek sayı olması için x hangi koşulu sağlamalıdır? | x ≥ 2 | x > 2 | x ≤ 2 | x ≥ 0 | x ≥ 6 | Kök içi negatif olamaz: 3x − 6 ≥ 0, x ≥ 2.
+S Dikdörtgen biçimli bir bahçenin kenarları √32 m ve √18 m’dir. Bahçenin alanı kaç m²’dir? | 24 | 7√2 | 50 | 12 | 14√2 | 4√2 · 3√2 = 12 · 2 = 24. | =24
+S √28 + √63 − √7 işleminin sonucu kaçtır? | 4√7 | 5√7 | √84 | 6√7 | 4√21 | 2√7 + 3√7 − √7 = 4√7.
+S √2 ≈ 1,4 alınırsa √200 yaklaşık kaç bulunur? | 14 | 140 | 28 | 1,4 | 20 | √200 = 10√2 ≈ 14. | =14
+S a = √5 + 2 ve b = √5 − 2 olduğuna göre a² + b² kaçtır? | 18 | 10 | 20 | 16 | 9 | a + b = 2√5, ab = 1. a² + b² = 20 − 2 = 18. | =18
+S I. √2 + √2 = 2 II. √3 · √3 = 3 III. √16 = −4 Yukarıdaki ifadelerden hangileri doğrudur? | Yalnız II | Yalnız I | II ve III | I ve II | I, II ve III | √2 + √2 = 2√2’dir; karekök negatif olmaz. Yalnız II doğrudur.
+S Bir TV ekranının eni √12 dm, boyu √27 dm olsun. Ekranın çevresi kaç dm’dir? | 10√3 | 5√3 | 18 | 2√39 | 20√3 | En + boy = 2√3 + 3√3 = 5√3; çevre bunun 2 katı.
+# 03 | Gerçek sayı aralıkları ve kümeler | 📏 | Açık ve kapalı aralık, birleşim, kesişim, fark ve tümleyen. | kume-mantik
+P Sayı doğrusunda iki sayı arasında kalan bütün gerçek sayıların oluşturduğu kümeye aralık denir. Uç nokta kümeye girerse köşeli ayraç, girmezse yay ayraç kullanılır. [2, 5) aralığında 2 vardır, 5 yoktur.
+P Aralığı eşitsizlikle de yazabilirsin: −1 < x ≤ 4, (−1, 4] aralığıdır. Sayı doğrusunda uç nokta kümedeyse içi dolu, değilse içi boş daire çizilir.
+P Ucu olmayan aralıklarda sonsuz sembolü kullanılır: x ≥ 3, [3, ∞) demektir. Sonsuz bir sayı olmadığı için o tarafta her zaman yay ayraç yazılır.
+P İki aralığın kesişimi, ikisinde de bulunan sayılardır. Birleşimi, en az birinde bulunan sayılardır. Fark ise A’da olup B’de olmayan sayılardır.
+P Tümleyen, evrensel kümede olup A’da olmayan elemanlardır ve A′ ile gösterilir. Evrensel küme gerçek sayılarsa (−∞, 2] aralığının tümleyeni (2, ∞) olur.
+P Bir aralıkta sonsuz çoklukta gerçek sayı vardır ama tam sayıların sayısı sonlu olabilir. Bu yüzden soruda tam sayı mı gerçek sayı mı istendiğine dikkat et.
+P Sonlu kümelerde birleşimin eleman sayısı, iki kümenin eleman sayıları toplamından kesişimin eleman sayısı çıkarılarak bulunur. Ortak elemanlar iki kez sayılmış olur.
+O A = [−2, 4) ve B = (1, 6] ise A ∩ B nedir? | Ortak bölge 1 ile 4 arasındadır. | 1, B’de olmadığı için alınmaz. | 4, A’da olmadığı için alınmaz. | (1, 4)
+O 30 kişilik sınıfta 18 kişi basketbol, 15 kişi voleybol oynuyor; 5 kişi ikisini de oynamıyor. İkisini de oynayan kaç kişidir? | En az birini oynayan 30 − 5 = 25 kişidir. | 18 + 15 − 25 = 8 | 8
+H (2, 5) aralığında yalnız 3 ve 4’ün bulunduğunu sanmak. | Aralıkta bütün gerçek sayılar vardır: 2,1 de √5 de bu aralıktadır. Yalnız tam sayılar 3 ve 4’tür.
+H Sonsuzun yanına köşeli ayraç koymak. | Sonsuz bir uç nokta değildir; her zaman yay ayraç kullanılır: [3, ∞).
+S −3 ≤ x < 2 eşitsizliğinin aralık gösterimi hangisidir? | [−3, 2) | (−3, 2] | [−3, 2] | (−3, 2) | (−∞, 2) | −3 dâhil, 2 dâhil değildir.
+S (−2, 3] aralığında kaç tam sayı vardır? | 5 | 6 | 4 | 7 | 3 | −1, 0, 1, 2, 3 olmak üzere 5 tanedir. | =5
+S A = [0, 5] ve B = [3, 8] ise A ∪ B nedir? | [0, 8] | [3, 5] | [0, 3] | [5, 8] | (0, 8) | En az birinde bulunan sayılar 0’dan 8’e kadardır.
+S A = [0, 5] ve B = [3, 8] ise A − B nedir? | [0, 3) | [0, 3] | (3, 5] | [5, 8] | (0, 3) | A’da olup B’de olmayanlar; 3, B’de olduğu için alınmaz.
+S Evrensel küme gerçek sayılar ise (−1, ∞) aralığının tümleyeni nedir? | (−∞, −1] | (−∞, −1) | [−1, ∞) | (−∞, 1] | (−1, 1) | −1 aralıkta olmadığı için tümleyende bulunur.
+S Aşağıdaki sayılardan hangisi (√2, √10) aralığında değildir? | 1,4 | 1,5 | 2 | 3 | 3,1 | √2 ≈ 1,414’tür; 1,4 bundan küçüktür.
+S (−4, 1) ∩ [1, 6] kümesi aşağıdakilerden hangisidir? | ∅ | {1} | [1, 1] | (−4, 6] | [1, 6] | 1 ilk aralıkta yoktur; ortak eleman bulunmaz.
+S A = [−4, 1] ve B = [1, 6) olduğuna göre A ∩ B kümesi hangisidir? | {1} | ∅ | (−4, 6) | [−4, 6) | (1, 6) | Yalnız 1 iki aralıkta da vardır.
+S A kümesinin 7, B kümesinin 9 elemanı vardır. A ∩ B 4 elemanlı olduğuna göre A ∪ B kaç elemanlıdır? | 12 | 16 | 20 | 8 | 13 | 7 + 9 − 4 = 12. | =7+9-4
+S 4 elemanlı bir kümenin kaç alt kümesi vardır? | 16 | 8 | 4 | 15 | 12 | Alt küme sayısı 2⁴ = 16’dır. | =2**4
+S x gerçek sayı olmak üzere 2 < x ≤ 7 ise 3x − 1 hangi aralıktadır? | (5, 20] | [5, 20) | (6, 21] | (2, 7] | (5, 20) | 3 ile çarpılır, 1 çıkarılır: 5 < 3x − 1 ≤ 20.
+S Bir buzdolabının sıcaklığı 2 °C ile 6 °C arasında olmalıdır; uçlar da uygundur. Uygun sıcaklıkların aralık gösterimi hangisidir? | [2, 6] | (2, 6) | (2, 6] | [2, 6) | [2, ∞) | Uçlar uygun olduğu için iki yanda da köşeli ayraç kullanılır.
+S A = {x tam sayı: −2 < x < 4} kümesinin eleman sayısı kaçtır? | 5 | 6 | 7 | 4 | 3 | −1, 0, 1, 2, 3: 5 eleman. | =5
+S s(A − B) = 5, s(B − A) = 3 ve s(A ∪ B) = 12 olduğuna göre s(A ∩ B) kaçtır? | 4 | 8 | 2 | 20 | 7 | 12 − 5 − 3 = 4. | =12-5-3
+S Ayakkabı numarası 36’dan büyük ve 40’tan büyük olmayan öğrencilerin numara aralığı hangisidir? | (36, 40] | [36, 40] | (36, 40) | [36, 40) | (40, ∞) | “40’tan büyük olmayan” 40’ı da kapsar.
+S −2 ≤ x ≤ 3 olduğuna göre x² en çok kaç olabilir? | 9 | 4 | 6 | 1 | 25 | En büyük kare, sıfırdan en uzak uçta oluşur: 3² = 9. | =9
+S −2 ≤ x ≤ 3 olduğuna göre x² hangi aralıkta değer alır? | [0, 9] | [4, 9] | [−4, 9] | (0, 9] | [0, 4] | x = 0 bu aralıkta olduğu için en küçük kare 0’dır.
+S 40 kişilik grupta herkes İngilizce ya da Almanca biliyor. 28 kişi İngilizce, 20 kişi Almanca bildiğine göre yalnız İngilizce bilen kaç kişidir? | 20 | 8 | 12 | 28 | 16 | İkisini de bilen 28 + 20 − 40 = 8’dir. Yalnız İngilizce bilen 28 − 8 = 20. | =28-(28+20-40)
+S I. ℕ ⊂ ℤ II. [1, 2] kümesi 2 elemanlıdır. III. ∅ her kümenin alt kümesidir. Yukarıdaki ifadelerden hangileri doğrudur? | I ve III | Yalnız I | I ve II | II ve III | I, II ve III | [1, 2] aralığında sonsuz çoklukta gerçek sayı vardır; II yanlıştır.
+S (A ∪ B)′ kümesi aşağıdakilerden hangisine eşittir? | A′ ∩ B′ | A′ ∪ B′ | A ∩ B | A′ ∩ B | A − B | De Morgan kuralı: birleşimin tümleyeni, tümleyenlerin kesişimidir.
+# 04 | Sayı kümeleri, işlem özellikleri ve özdeşlikler | 🧮 | Kapalılık, değişme, dağılma; önerme ve kısa ispatlar. | temel
+P Doğal sayılar 0, 1, 2 diye gider. Negatifler eklenince tam sayılar, iki tam sayının bölümü olarak yazılabilenler eklenince rasyonel sayılar oluşur. √2 ve π gibi böyle yazılamayanlar irrasyoneldir. Rasyonellerle irrasyonellerin birleşimi gerçek sayılardır.
+P Bir kümede iki elemanın işlem sonucu hep o kümede kalıyorsa küme o işleme göre kapalıdır. Doğal sayılar toplamaya göre kapalıdır, çıkarmaya göre değildir: 3 − 5 bir doğal sayı değildir.
+P Toplama ve çarpmanın değişme ve birleşme özelliği vardır; çıkarma ve bölmenin yoktur. Çarpma toplama üzerine dağılır: a · (b + c) = a · b + a · c.
+P Toplamada etkisiz eleman 0, çarpmada 1’dir. Bir sayının toplamaya göre tersi zıt işaretlisidir. Çarpmaya göre tersi ise 1 bölü o sayıdır; 0’ın çarpmaya göre tersi yoktur.
+P Değişkenin her değeri için doğru olan eşitliğe özdeşlik denir. En çok kullanılanlar: (a + b)² = a² + 2ab + b² ve a² − b² = (a − b) · (a + b).
+P Doğru ya da yanlış olduğu kesin olan cümleye önerme denir. “Her” ile başlayan bir önermeyi çürütmek için tek bir ters örnek yeter. Doğru olduğunu göstermek için ise örnek yetmez, genel bir ispat gerekir.
+P İspatta çift sayı 2n, tek sayı 2n + 1 biçiminde yazılır. İki tek sayının toplamı (2m + 1) + (2n + 1) = 2(m + n + 1) olduğundan her zaman çifttir.
+O 99 · 101 işlemini özdeşlikle hesapla. | 99 · 101 = (100 − 1) · (100 + 1) | İki kare farkı: 100² − 1² | 10 000 − 1 | 9999
+O “Her asal sayı tektir.” önermesi doğru mudur? | Ters örnek aranır. | 2 hem asaldır hem çifttir. | Yanlış
+H (a + b)² = a² + b² yazmak. | Ortadaki 2ab unutulmamalı: (3 + 4)² = 49, 9 + 16 ise 25’tir.
+H İki irrasyonel sayının toplamının hep irrasyonel olduğunu sanmak. | √2 + (−√2) = 0 rasyoneldir. İrrasyonel sayılar toplamaya göre kapalı değildir.
+S Aşağıdaki sayılardan hangisi irrasyoneldir? | √8 | √9 | 0,25 | −{7/3} | 2,333… | √8 = 2√2 iki tam sayının bölümü olarak yazılamaz.
+S Aşağıdaki kümelerden hangisi çıkarma işlemine göre kapalıdır? | Tam sayılar | Doğal sayılar | Pozitif tam sayılar | Tek sayılar | Asal sayılar | İki tam sayının farkı her zaman tam sayıdır.
+S 17 · 23 + 17 · 77 işlemini kolaylaştıran özellik hangisidir? | Çarpmanın toplama üzerine dağılması | Çarpmanın değişme özelliği | Toplamanın birleşme özelliği | Etkisiz eleman | Ters eleman | 17 · (23 + 77) = 17 · 100 = 1700 olur.
+S x² − 9 ifadesinin çarpanlara ayrılmış biçimi hangisidir? | (x − 3) · (x + 3) | (x − 3)² | (x + 3)² | x · (x − 9) | (x − 9) · (x + 1) | İki kare farkı: x² − 3².
+S (x + 5)² ifadesinin açılımı hangisidir? | x² + 10x + 25 | x² + 25 | x² + 5x + 25 | x² + 10x + 5 | 2x + 25 | Ortadaki terim 2 · x · 5 = 10x’tir.
+S 53² − 47² işleminin sonucu kaçtır? | 600 | 36 | 100 | 6000 | 300 | (53 − 47) · (53 + 47) = 6 · 100. | =53**2-47**2
+S a + b = 7 ve a · b = 10 olduğuna göre a² + b² kaçtır? | 29 | 49 | 39 | 69 | 19 | 49 − 2 · 10 = 29. | =49-20
+S “Her n doğal sayısı için n² > n.” önermesini çürüten ters örnek hangisidir? | n = 1 | n = 2 | n = 3 | n = 5 | n = 10 | 1² = 1 olduğundan 1 > 1 yanlış olur.
+S {3/4} sayısının çarpmaya göre tersi ile toplamaya göre tersinin toplamı kaçtır? | {7/12} | −{7/12} | {25/12} | 0 | 1 | {4/3} − {3/4} = {16/12} − {9/12} = {7/12}. | =4/3-3/4
+S n bir tam sayı olmak üzere aşağıdakilerden hangisi her zaman çifttir? | n · (n + 1) | n + 1 | 3n | n² + 1 | 2n + 1 | Ardışık iki sayıdan biri çifttir; çarpım da çift olur.
+S Ardışık üç tam sayının toplamı her zaman hangi sayıya bölünür? | 3 | 2 | 4 | 6 | 9 | n + (n + 1) + (n + 2) = 3(n + 1). | =3
+S Aşağıdakilerden hangisi bir önermedir? | 7 sayısı 2’ye tam bölünür. | Bugün hava çok güzel! | Ödevini yaptın mı? | Kapıyı kapat. | x + 3 = 8 | Yanlış bile olsa kesin hüküm bildiren tek cümle budur. x + 3 = 8 ifadesinin doğruluğu x’e bağlıdır.
+S a ★ b = a + b − 2 işlemi için 3 ★ 5 ile 5 ★ 3 sonuçları hakkında ne söylenebilir? | Eşittir, ikisi de 6’dır. | Eşittir, ikisi de 8’dir. | Farklıdır, farkları 2’dir. | Farklıdır, farkları 4’tür. | Eşittir, ikisi de 0’dır. | 3 + 5 − 2 = 6 ve 5 + 3 − 2 = 6; işlem değişmelidir.
+S (x − 2)² = x² + ax + b eşitliği bir özdeşlik olduğuna göre a + b kaçtır? | 0 | 8 | −4 | 4 | −8 | x² − 4x + 4; a = −4, b = 4, toplam 0. | =0
+S I. Rasyonel bir sayı ile irrasyonel bir sayının toplamı irrasyoneldir. II. Her tam sayı rasyoneldir. III. Bölme işleminin değişme özelliği vardır. Hangileri doğrudur? | I ve II | Yalnız II | II ve III | Yalnız I | I, II ve III | 6 ÷ 3 ile 3 ÷ 6 farklıdır; III yanlıştır.
+S Kenarı a olan kareden, kenarı b olan kare kesilip çıkarılıyor. Kalan alan hangisiyle ifade edilir? | (a − b) · (a + b) | (a − b)² | (a + b)² | 2(a − b) | a² + b² | Kalan alan a² − b²’dir ve çarpanlara ayrılır.
+S İki tek sayının çarpımı için hangisi her zaman doğrudur? | Tektir | Çifttir | Asaldır | 3’e bölünür | 10’dan büyüktür | (2m + 1)(2n + 1) = 2(2mn + m + n) + 1 tek sayıdır.
+S x − {1/x} = 3 olduğuna göre x² + {1/x²} kaçtır? | 11 | 9 | 7 | 13 | 6 | İki yanın karesi: x² − 2 + {1/x²} = 9; sonuç 11. | =11
+S Aşağıdaki eşitliklerden hangisi özdeşliktir? | 2(x + 1) = 2x + 2 | 2x = 6 | x² = 4x | x + 1 = 5 | 3x + 1 = x | Yalnız ilki x’in her değeri için doğrudur.
+S Bir mağaza 25 kişiye 48 TL’lik hediye verecektir. 25 · 48 işlemini akıldan yapmak için 25 · 4 · 12 yazan kişi hangi özelliği kullanır? | Çarpmanın birleşme özelliği | Çarpmanın toplama üzerine dağılması | Toplamanın değişme özelliği | Çarpmanın etkisiz elemanı | Kapalılık özelliği | 25 · (4 · 12) = (25 · 4) · 12 = 1200 yazımı birleşme özelliğidir.
+U 2. Tema: Nicelikler ve Değişimler
+# 05 | Fonksiyon kavramı ve doğrusal fonksiyon | 📈 | Bağımlı ve bağımsız değişken, tablo, kural, grafik. | fonksiyon
+P Fonksiyon, her girdiye tam olarak bir çıktı veren bir eşlemedir. Girdiye bağımsız değişken, ona göre belirlenen çıktıya bağımlı değişken denir. Taksimetrede yol girdi, ücret çıktıdır.
+P f(x) = 2x + 1 yazımı, x yerine konan sayının 2 katının 1 fazlasının alınacağını söyler. f(3) = 7 olur. f(3), f ile 3’ün çarpımı değildir.
+P Girdilerin kümesine tanım kümesi, çıktıların gerçekten aldığı değerlerin kümesine görüntü kümesi denir. Çıktıların içinden seçildiği daha geniş küme değer kümesidir.
+P Bir grafiğin fonksiyon olup olmadığını dikey doğrularla anlarsın. Her dikey doğru grafiği en çok bir noktada kesiyorsa grafik bir fonksiyona aittir.
+P f(x) = ax + b biçimindeki fonksiyona doğrusal fonksiyon denir; grafiği bir doğrudur. b sayısı, grafiğin y eksenini kestiği yerdir. Girdi eşit miktarda arttıkça çıktı da hep eşit miktarda değişir.
+P Farklı girdiler hep farklı çıktılara gidiyorsa fonksiyon bire birdir. a sıfırdan farklıysa doğrusal fonksiyon bire birdir. Her girdiye aynı çıktıyı veren fonksiyona ise sabit fonksiyon denir.
+O Açılış ücreti 30 TL, kilometre ücreti 20 TL olan bir takside ücret fonksiyonu nedir ve 6 km için kaç TL ödenir? | x km için f(x) = 20x + 30 | f(6) = 20 · 6 + 30 | 150 TL
+O f doğrusal, f(1) = 5 ve f(3) = 11 ise f(x) nedir? | Girdi 2 artınca çıktı 6 artmış; 1 artınca 3 artar. | a = 3 | f(1) = 3 + b = 5, b = 2 | f(x) = 3x + 2
+H f(2x) ile 2 · f(x)’in aynı olduğunu sanmak. | f(x) = x + 1 ise f(2x) = 2x + 1, 2 · f(x) = 2x + 2 olur.
+H İki farklı girdinin aynı çıktıya gitmesini fonksiyona engel sanmak. | Engel olan, bir girdinin iki farklı çıktıya gitmesidir. f(x) = x² için 2 ve −2 aynı çıktıyı verir.
+S f(x) = 3x − 4 ise f(5) kaçtır? | 11 | 15 | 19 | 1 | 9 | 3 · 5 − 4 = 11. | =3*5-4
+S f(x) = 2x + 7 fonksiyonunda f(a) = 15 olduğuna göre a kaçtır? | 4 | 37 | 8 | 11 | 3 | 2a + 7 = 15, a = 4. | =(15-7)/2
+S Aşağıdaki sıralı ikili kümelerinden hangisi bir fonksiyon belirtir? | {(1, 2), (2, 2), (3, 2)} | {(1, 2), (1, 3), (2, 4)} | {(1, 1), (2, 3), (2, 5)} | {(3, 1), (3, 2), (3, 3)} | {(4, 1), (5, 2), (4, 3)} | Diğerlerinde bir girdi iki farklı çıktıya gitmiştir.
+S f(x) = x² + 1 fonksiyonu için f(−3) kaçtır? | 10 | −8 | −5 | 7 | 8 | (−3)² + 1 = 10. | =10
+S f(x) = 4x + b ve f(2) = 5 olduğuna göre b kaçtır? | −3 | 3 | 13 | 8 | −8 | 8 + b = 5, b = −3. | =5-8
+S Tanım kümesi {−1, 0, 2} olan f(x) = 2x + 3 fonksiyonunun görüntü kümesi hangisidir? | {1, 3, 7} | {1, 3, 4} | {−1, 3, 7} | {2, 3, 5} | {1, 0, 7} | f(−1) = 1, f(0) = 3, f(2) = 7.
+S Başlangıçta 40 litre su bulunan depoya dakikada 5 litre su akıyor. x dakika sonra depodaki su miktarını veren fonksiyon hangisidir? | f(x) = 5x + 40 | f(x) = 40x + 5 | f(x) = 45x | f(x) = 40 − 5x | f(x) = 5x − 40 | Başlangıç değeri 40, değişim hızı 5’tir.
+S f doğrusal fonksiyonu için f(0) = 2 ve f(4) = 14 olduğuna göre f(10) kaçtır? | 32 | 35 | 30 | 28 | 24 | Eğim 12 ÷ 4 = 3; f(x) = 3x + 2, f(10) = 32. | =32
+S f(x) = 7 sabit fonksiyonu için f(1) + f(100) kaçtır? | 14 | 707 | 101 | 7 | 108 | Her girdide çıktı 7’dir. | =14
+S f(x) = 2x − 1 ve g(x) = x + 5 ise f(3) + g(3) kaçtır? | 13 | 8 | 5 | 11 | 14 | 5 + 8 = 13. | =13
+S Aşağıdaki fonksiyonlardan hangisi gerçek sayılarda bire birdir? | f(x) = 5x − 2 | f(x) = x² | f(x) = 4 | f(x) = |x| | f(x) = x² − 1 | Eğimi sıfırdan farklı doğrusal fonksiyon bire birdir; diğerlerinde farklı girdiler aynı çıktıyı verebilir.
+S x: 1, 2, 3, 4 iken y: 5, 8, 11, 14 olan tablodaki kural hangisidir? | y = 3x + 2 | y = 5x | y = x + 4 | y = 2x + 3 | y = 4x + 1 | y her adımda 3 artar; x = 1 için 3 + 2 = 5.
+S f(x + 1) = 2x + 5 olduğuna göre f(4) kaçtır? | 11 | 13 | 9 | 15 | 7 | x = 3 alınır: 2 · 3 + 5 = 11. | =11
+S Uzunluğu 24 cm olan bir mum her saat 3 cm kısalıyor. Mumun boyunu veren fonksiyon ve mumun biteceği saat hangisidir? | 24 − 3x, 8 saat | 24 + 3x, 8 saat | 24 − 3x, 6 saat | 3x − 24, 8 saat | 24x − 3, 21 saat | 24 − 3x = 0 için x = 8.
+S Bir grafiğin fonksiyon belirtmesi için hangisi gerekir? | Her dikey doğrunun grafiği en çok bir noktada kesmesi | Her yatay doğrunun grafiği en çok bir noktada kesmesi | Grafiğin bir doğru olması | Grafiğin orijinden geçmesi | Grafiğin artan olması | Bir girdinin iki çıktısı olamaz; bu dikey doğru testiyle görülür.
+S f(x) = ax + 3 fonksiyonunda f(2) = f(5) olduğuna göre a kaçtır? | 0 | 3 | 1 | −1 | 2 | 2a + 3 = 5a + 3 olduğundan a = 0’dır. | =0
+S Fahrenheit sıcaklığı F = 1,8 · C + 32 ile bulunur. 25 °C kaç °F’tır? | 77 | 45 | 57 | 82 | 102,6 | 1,8 · 25 = 45; 45 + 32 = 77. | =1.8*25+32
+S Bir doğrusal fonksiyonda x 2 arttığında y 8 azalıyor. x 5 arttığında y nasıl değişir? | 20 azalır | 20 artar | 8 azalır | 40 azalır | 10 azalır | x 1 arttığında y 4 azalır; 5 · 4 = 20 azalır.
+S f(x) = 3x + k fonksiyonunun grafiği (2, 10) noktasından geçtiğine göre k kaçtır? | 4 | 16 | 8 | −4 | 5 | 6 + k = 10, k = 4. | =4
+S Bir internet paketi aylık 200 TL’dir ve aşılan her GB için 15 TL alınır. 275 TL ödeyen kişi kaç GB aşmıştır? | 5 | 15 | 18 | 4 | 75 | 200 + 15x = 275, x = 5. | =75/15
+# 06 | Doğrusal fonksiyonun özellikleri | 📐 | Eğim, sıfır, işaret, artan ve azalan olma; öteleme. | fonksiyon
+P Doğrunun eğimi, yatayda 1 birim ilerleyince düşeyde kaç birim değiştiğini söyler. f(x) = ax + b fonksiyonunda eğim a sayısıdır. İki noktası bilinen doğruda eğim, y’lerin farkının x’lerin farkına bölümüdür.
+P Eğim pozitifse fonksiyon artandır: x büyüdükçe y büyür. Eğim negatifse azalandır. Eğim sıfırsa fonksiyon sabittir ve grafik yataydır.
+P Fonksiyonu sıfır yapan x değerine fonksiyonun sıfırı denir. Grafiğin x eksenini kestiği yerdir. f(x) = 2x − 6 için sıfır 3’tür.
+P Fonksiyonun işareti, grafiğin x ekseninin üstünde mi altında mı olduğunu anlatır. Artan bir doğruda sıfırın sağında değerler pozitif, solunda negatiftir. Azalan doğruda bunun tersidir.
+P f(x) = x doğrusu referans alınır. f(x) = x + 3, bu doğrunun 3 birim yukarı ötelenmişidir. f(x) = 2x ise daha dik bir doğrudur. f(x) = −x, x eksenine göre yansımasıdır.
+P Eğimleri eşit iki farklı doğru paraleldir, kesişmez. Eğimleri farklı iki doğru tek noktada kesişir; kesişim noktası iki kuralın eşitlenmesiyle bulunur.
+P Tanım kümesi kapalı bir aralıksa doğrusal fonksiyon en büyük ve en küçük değerini uçlarda alır. Artan fonksiyonda en küçük değer soldaki uçtadır.
+O (1, 4) ve (3, 10) noktalarından geçen doğrunun eğimi kaçtır? | y farkı 10 − 4 = 6 | x farkı 3 − 1 = 2 | 6 ÷ 2 | 3
+O f(x) = −2x + 8 fonksiyonu hangi x değerlerinde pozitiftir? | Sıfırı: −2x + 8 = 0, x = 4 | Eğim negatif olduğundan sıfırın solunda pozitiftir. | x < 4
+H Eğimi x farkını y farkına bölerek bulmak. | Eğim düşey değişimin yatay değişime bölümüdür: y farkı bölü x farkı.
+H Fonksiyonun sıfırını f(0) sanmak. | f(0), y eksenini kestiği yerdir. Sıfır ise f(x) = 0 yapan x değeridir.
+S f(x) = −3x + 5 fonksiyonunun eğimi kaçtır? | −3 | 5 | 3 | 2 | −5 | ax + b’de eğim a’dır. | =-3
+S f(x) = 4x − 12 fonksiyonunun sıfırı kaçtır? | 3 | −12 | 4 | −3 | 12 | 4x = 12, x = 3. | =3
+S (2, 1) ve (6, 9) noktalarından geçen doğrunun eğimi kaçtır? | 2 | {1/2} | 4 | 8 | {5/4} | 8 ÷ 4 = 2. | =8/4
+S Aşağıdaki fonksiyonlardan hangisi azalandır? | f(x) = 3 − x | f(x) = x − 3 | f(x) = 2x | f(x) = 5 | f(x) = 0,1x | Eğimi −1 olan azalandır.
+S f(x) = 2x + 6 fonksiyonu hangi x değerlerinde negatiftir? | x < −3 | x > −3 | x < 3 | x > 3 | x < 6 | Sıfırı −3’tür; artan olduğundan solunda negatiftir.
+S f(x) = x doğrusu 4 birim aşağı ötelenirse hangi fonksiyon elde edilir? | f(x) = x − 4 | f(x) = x + 4 | f(x) = 4x | f(x) = −4x | f(x) = 4 − x | Aşağı öteleme çıktıyı azaltır.
+S y = 3x + 1 doğrusuna paralel doğru hangisidir? | y = 3x − 7 | y = −3x + 1 | y = x + 3 | y = {1/3}x + 1 | y = 2x + 1 | Eğimleri eşit ve farklı doğrular paraleldir.
+S y = 2x + 1 ve y = −x + 7 doğrularının kesişim noktası hangisidir? | (2, 5) | (5, 2) | (2, 7) | (3, 7) | (1, 6) | 2x + 1 = −x + 7, x = 2, y = 5.
+S Tanım kümesi [−1, 4] olan f(x) = 2x + 3 fonksiyonunun en büyük değeri kaçtır? | 11 | 1 | 8 | 5 | 14 | Artan olduğundan f(4) = 11. | =11
+S Tanım kümesi [−1, 4] olan f(x) = −3x + 2 fonksiyonunun en büyük değeri kaçtır? | 5 | −10 | 14 | 2 | −1 | Azalan olduğundan en büyük değer sol uçtadır: f(−1) = 5. | =5
+S (k, 7) noktası y = 2x − 1 doğrusu üzerindeyse k kaçtır? | 4 | 13 | 3 | 8 | 15 | 2k − 1 = 7, k = 4. | =4
+S f(x) = (m − 2)x + 5 fonksiyonunun artan olması için m hangi koşulu sağlamalıdır? | m > 2 | m < 2 | m > 0 | m = 2 | m > 5 | Eğim pozitif olmalı: m − 2 > 0.
+S y = ax + 6 doğrusu x eksenini x = 2’de kestiğine göre a kaçtır? | −3 | 3 | 12 | −12 | {1/3} | 2a + 6 = 0, a = −3. | =-3
+S Bir rampanın tabanı 10 m, yüksekliği 0,8 m’dir. Rampanın eğimi yüzde kaçtır? | 8 | 80 | 0,8 | 12,5 | 18 | 0,8 ÷ 10 = 0,08 = %8. | =8
+S İki telefon tarifesinden birincisi 50 + 2x TL, ikincisi 80 + x TL’dir; x konuşulan dakikadır. Kaç dakikada iki tarife eşitlenir? | 30 | 15 | 130 | 10 | 40 | 50 + 2x = 80 + x, x = 30. | =30
+S Aynı tarifelerde (50 + 2x ve 80 + x) 20 dakika konuşan kişi için ucuz olan tarife ve aradaki fark hangisidir? | Birinci, 10 TL | İkinci, 10 TL | Birinci, 30 TL | İkinci, 20 TL | İkisi eşit | Birinci 90 TL, ikinci 100 TL’dir.
+S y = −2x + 4 doğrusunun eksenlerle oluşturduğu üçgenin alanı kaç birimkaredir? | 4 | 8 | 2 | 6 | 16 | Kesim noktaları (2, 0) ve (0, 4): 2 · 4 ÷ 2 = 4. | =4
+S f(x) = ax + b azalan ve b > 0 ise f’nin sıfırı için hangisi doğrudur? | Pozitiftir | Negatiftir | 0’dır | b’ye eşittir | Yoktur | Sıfır −{b/a}’dır; a negatif, b pozitif olduğundan pozitiftir.
+S I. f(x) = x ile g(x) = 3x grafikleri orijinde kesişir. II. Eğimi büyük olan pozitif eğimli doğru daha diktir. III. Sabit fonksiyonun eğimi 1’dir. Hangileri doğrudur? | I ve II | Yalnız I | II ve III | I ve III | I, II ve III | Sabit fonksiyonun eğimi 0’dır.
+S Bir aracın deposunda 50 L yakıt var ve 100 km’de 8 L harcıyor. 300 km sonra depoda kaç litre kalır? | 26 | 24 | 42 | 34 | 18 | 3 · 8 = 24 L harcanır; 50 − 24 = 26. | =26

@@ -1,0 +1,377 @@
+# 07 | Mutlak değer fonksiyonu | 🔻 | Uzaklık anlamı, V biçimli grafik, denklem ve eşitsizlik. | esitsizlik
+P Bir sayının mutlak değeri, sayı doğrusunda sıfıra olan uzaklığıdır. Uzaklık negatif olmaz: |−5| = 5 ve |5| = 5. |x − 3| ise x’in 3’e olan uzaklığını anlatır.
+P Mutlak değerin içi sıfır ya da pozitifse aynen çıkar, negatifse işareti değişerek çıkar. Bu yüzden |x| fonksiyonu iki parçalı yazılabilir: x ≥ 0 iken x, x < 0 iken −x.
+P f(x) = |x| grafiği V biçimindedir ve köşesi orijindedir. f(x) = |x − a| + b grafiğinde köşe (a, b) noktasına taşınır. Başındaki işaret negatifse V ters döner.
+P Kolları yukarı bakan grafikte en küçük değer köşededir. Örneğin f(x) = |x − 2| + 5 fonksiyonu en küçük değerini x = 2’de alır ve bu değer 5’tir.
+P |x| = a denkleminde a pozitifse iki çözüm vardır: a ve −a. a sıfırsa tek çözüm 0’dır. a negatifse çözüm yoktur.
+P |x| < a eşitsizliği, sıfıra uzaklığı a’dan küçük sayıları ister: −a < x < a. |x| > a ise x < −a ya da x > a demektir.
+O |2x − 1| = 7 denkleminin çözümlerinin toplamı kaçtır? | 2x − 1 = 7 ise x = 4 | 2x − 1 = −7 ise x = −3 | 4 + (−3) | 1
+O |x − 3| ≤ 2 eşitsizliğini sağlayan tam sayılar hangileridir? | −2 ≤ x − 3 ≤ 2 | Her yana 3 eklenir: 1 ≤ x ≤ 5 | 1, 2, 3, 4, 5
+H |x| = −4 denklemini çözüp x = ±4 bulmak. | Mutlak değer negatif olamaz; bu denklemin çözümü yoktur.
+H |x − 2| ifadesini hep x − 2 diye açmak. | x, 2’den küçükse içi negatiftir ve 2 − x olarak çıkar.
+S |−8| + |3| − |−2| işleminin sonucu kaçtır? | 9 | 13 | −7 | 7 | 3 | 8 + 3 − 2 = 9. | =9
+S |x − 4| = 6 denkleminin çözüm kümesi hangisidir? | {−2, 10} | {2, 10} | {−10, 2} | {10} | {−2, 2} | x − 4 = 6 ya da x − 4 = −6.
+S |3 − 7| ÷ |−2| işleminin sonucu kaçtır? | 2 | −2 | 4 | 5 | 8 | 4 ÷ 2 = 2. | =2
+S x < 0 olduğuna göre |x| + x ifadesinin eşiti hangisidir? | 0 | 2x | −2x | x | −x | x negatifken |x| = −x; toplam 0 olur.
+S 2 < x < 5 olduğuna göre |x − 2| + |x − 5| kaçtır? | 3 | 7 | 2x − 7 | −3 | 2x | (x − 2) + (5 − x) = 3. | =3
+S f(x) = |x − 1| + 4 fonksiyonunun en küçük değeri kaçtır? | 4 | 1 | 5 | 0 | 3 | Mutlak değer en az 0 olur. | =4
+S f(x) = −|x + 2| + 6 fonksiyonunun grafiğinin tepe noktası hangisidir? | (−2, 6) | (2, 6) | (−2, −6) | (6, −2) | (2, −6) | İçini sıfır yapan x = −2, oradaki değer 6’dır.
+S |x| < 4 eşitsizliğini sağlayan kaç tam sayı vardır? | 7 | 8 | 9 | 3 | 4 | −3’ten 3’e kadar 7 tam sayı. | =7
+S |x + 1| ≥ 3 eşitsizliğinin çözümü hangisidir? | x ≤ −4 ya da x ≥ 2 | −4 ≤ x ≤ 2 | x ≥ 2 | x ≤ −2 ya da x ≥ 4 | −2 ≤ x ≤ 4 | x + 1 ≥ 3 ya da x + 1 ≤ −3.
+S |2x − 6| = 0 denkleminin kaç çözümü vardır? | 1 | 2 | 0 | 3 | Sonsuz çoklukta | Yalnız x = 3.
+S |x − 5| = −1 denkleminin çözüm kümesi hangisidir? | ∅ | {4, 6} | {4} | {6} | {−4, −6} | Mutlak değer negatif olamaz.
+S Bir vidanın boyu 20 mm olmalı, en çok 0,5 mm sapabilir. Uygun boylar hangi eşitsizlikle verilir? | |x − 20| ≤ 0,5 | |x + 20| ≤ 0,5 | |x − 0,5| ≤ 20 | |x − 20| ≥ 0,5 | |x| ≤ 20,5 | x’in 20’ye uzaklığı en çok 0,5 olmalıdır.
+S Sayı doğrusunda −3 ile 9 noktaları arasındaki uzaklık kaç birimdir? | 12 | 6 | −12 | 9 | 3 | |9 − (−3)| = 12. | =12
+S Sayı doğrusunda 2 ve 8’e eşit uzaklıktaki noktanın 8’e uzaklığı kaç birimdir? | 3 | 5 | 6 | 4 | 2 | Orta nokta 5’tir; 8 − 5 = 3. | =3
+S f(x) = |x| grafiği 3 birim sağa, 2 birim aşağı ötelenirse hangi fonksiyon elde edilir? | |x − 3| − 2 | |x + 3| − 2 | |x − 3| + 2 | |x − 2| − 3 | |x + 2| + 3 | Sağa öteleme x − 3, aşağı öteleme −2 yazılarak yapılır.
+S |x − 2| = |x + 6| denkleminin çözümü kaçtır? | −2 | 2 | 4 | −4 | 0 | x, 2 ile −6’ya eşit uzaklıktadır: orta nokta −2. | =(2-6)/2
+S a < 0 < b olduğuna göre |a| + |b| ifadesi hangisine eşittir? | b − a | a + b | a − b | −a − b | 0 | |a| = −a, |b| = b.
+S |2x + 1| < 5 eşitsizliğini sağlayan tam sayıların toplamı kaçtır? | −2 | 0 | 2 | −3 | 3 | −3 < x < 2; −2 − 1 + 0 + 1 = −2. | =-2
+S f(x) = |x − 3| fonksiyonu hangi aralıkta azalandır? | (−∞, 3) | (3, ∞) | (−3, ∞) | (−∞, −3) | (0, 3) ∪ (3, ∞) | Köşenin solunda grafik aşağı iner.
+S |x − 1| + |y + 4| = 0 olduğuna göre x + y kaçtır? | −3 | 5 | 3 | −5 | 4 | İki uzaklığın toplamı 0 ise ikisi de 0’dır: x = 1, y = −4. | =-3
+# 08 | Denklem ve eşitsizlik problemleri | ⚖️ | Problemi değişkenle yazma, çözme ve yorumlama. | problem
+P Problem çözerken önce bilinmeyene bir harf ver ve neyi gösterdiğini yaz. Sonra cümleleri tek tek matematik diline çevir. En sonda bulduğun sayının soruda isteneni gösterip göstermediğine bak.
+P Birinci dereceden denklemde bilinmeyenler bir yana, sayılar öteki yana toplanır. Bir terim karşıya geçerken işaret değiştirir, çünkü aslında iki yana aynı işlem uygulanır.
+P Eşitsizlikte iki yana aynı sayı eklenebilir ya da iki yan pozitif sayıyla çarpılabilir. Negatif bir sayıyla çarpar ya da bölersen eşitsizliğin yönü değişir: −2x < 6 ise x > −3.
+P “En az 50” sözü ≥ 50, “en çok 50” sözü ≤ 50 demektir. “50’den fazla” ise 50’yi içermez, > 50 yazılır.
+P İki seçeneği karşılaştırırken her biri için bir doğrusal fonksiyon yaz. Fonksiyonların eşit olduğu nokta, kararın değiştiği yerdir. Grafikte bu nokta iki doğrunun kesişimidir.
+P Bulunan sonuç problemin gerçeğine uymalıdır. 7,3 otobüs kiralanamaz; taşıma problemlerinde yukarı yuvarlamak, parayla alınabilecek adet problemlerinde aşağı yuvarlamak gerekir.
+O Bir sayının 3 katının 7 eksiği, aynı sayının 9 fazlasına eşittir. Bu sayı kaçtır? | 3x − 7 = x + 9 | 2x = 16 | 8
+O 180 kişilik okul gezisi için 42 kişilik otobüsler kiralanacaktır. En az kaç otobüs gerekir? | 42x ≥ 180 | x ≥ 4,28… | Otobüs sayısı tam sayı olduğundan yukarı yuvarlanır. | 5
+H −3x > 12 eşitsizliğini x > −4 diye çözmek. | Negatif sayıya bölününce yön değişir: x < −4.
+H “Ali’nin parası Ece’ninkinden 20 TL fazla” cümlesini E = A + 20 yazmak. | Fazla olan Ali’dir: A = E + 20.
+S 5x − 3 = 2x + 12 denkleminin çözümü kaçtır? | 5 | 3 | 9 | 15 | 4 | 3x = 15, x = 5. | =5
+S 2(x − 3) = 10 − 2x denkleminin çözümü kaçtır? | 4 | 1 | 16 | 8 | 2 | 2x − 6 = 10 − 2x, 4x = 16. | =4
+S 7 − 2x ≤ 1 eşitsizliğinin çözümü hangisidir? | x ≥ 3 | x ≤ 3 | x ≥ −3 | x ≤ −3 | x ≥ 4 | −2x ≤ −6; −2’ye bölününce yön değişir.
+S −1 < 2x + 3 ≤ 9 eşitsizliğini sağlayan kaç tam sayı vardır? | 5 | 4 | 6 | 3 | 7 | −2 < x ≤ 3: −1, 0, 1, 2, 3. | =5
+S Bir çiftlikte tavuk ve koyunların toplamı 30, ayak sayıları toplamı 84’tür. Kaç koyun vardır? | 12 | 18 | 15 | 14 | 10 | 4k + 2(30 − k) = 84, 2k = 24. | =(84-60)/2
+S Annesi 36, kızı 8 yaşındadır. Kaç yıl sonra annenin yaşı kızının yaşının 3 katı olur? | 6 | 4 | 12 | 8 | 28 | 36 + x = 3(8 + x), 2x = 12. | =6
+S Ardışık üç tek sayının toplamı 57’dir. En büyüğü kaçtır? | 21 | 19 | 17 | 23 | 25 | Ortadaki 57 ÷ 3 = 19, en büyüğü 21. | =57/3+2
+S 400 TL’si olan Deniz, tanesi 35 TL olan defterlerden en çok kaç tane alabilir? | 11 | 12 | 10 | 14 | 13 | 400 ÷ 35 ≈ 11,4; aşağı yuvarlanır. | =400//35
+S Bir spor salonunda üyelik 300 TL giriş ve ayda 250 TL, diğerinde girişsiz ayda 310 TL’dir. Kaçıncı ayın sonunda toplam ücretler eşitlenir? | 5 | 6 | 4 | 10 | 3 | 300 + 250x = 310x, 60x = 300. | =5
+S Dikdörtgenin boyu eninin 2 katından 3 cm fazladır. Çevresi 48 cm olduğuna göre eni kaç cm’dir? | 7 | 17 | 9 | 8 | 15 | x + 2x + 3 = 24, x = 7. | =7
+S Bir sayının {2/3}’ünün 5 fazlası 17’dir. Bu sayı kaçtır? | 18 | 12 | 33 | 8 | 24 | {2/3}x = 12, x = 18. | =18
+S Öğrencinin üç sınavından ikisi 65 ve 72’dir. Ortalamasının en az 70 olması için üçüncü sınavdan en az kaç almalıdır? | 73 | 70 | 72 | 75 | 77 | 137 + x ≥ 210, x ≥ 73. | =210-137
+S x pozitif bir tam sayı ve 3x + 4 < 20 ise x’in alabileceği kaç değer vardır? | 5 | 6 | 4 | 3 | 16 | x < 5,33…: 1, 2, 3, 4, 5. | =5
+S Bir işçi günde 24 parça üretir. 500 parçalık siparişi kaçıncı günde tamamlar? | 21 | 20 | 22 | 25 | 24 | 500 ÷ 24 ≈ 20,8; yukarı yuvarlanır. | =-(-500//24)
+S Aslı’nın 120 TL’si, Mert’in 40 TL’si var. Aslı Mert’e kaç TL verirse paraları eşit olur? | 40 | 80 | 60 | 20 | 50 | 120 − x = 40 + x, x = 40. | =40
+S a + b = 20 ve a − b = 6 olduğuna göre a kaçtır? | 13 | 7 | 14 | 26 | 10 | Toplanırsa 2a = 26. | =13
+S Asansör en çok 600 kg taşıyor. 80 kg’lık bir görevli, her biri 45 kg olan kolilerle bir seferde en çok kaç koli taşıyabilir? | 11 | 12 | 13 | 10 | 15 | 80 + 45x ≤ 600, x ≤ 11,5… | =(600-80)//45
+S 2x + 5 > 3x − 1 eşitsizliğini sağlayan en büyük tam sayı kaçtır? | 5 | 6 | 4 | 7 | 3 | x < 6; en büyük tam sayı 5. | =5
+S Bir sınıfta öğrenciler sıralara ikişer oturunca 6 kişi ayakta kalıyor, üçer oturunca 3 sıra boş kalıyor. Sınıfta kaç öğrenci vardır? | 36 | 30 | 15 | 42 | 27 | 2s + 6 = 3(s − 3), s = 15; 2 · 15 + 6 = 36. | =36
+S −4 ≤ x < 3 ise −2x + 1 hangi aralıktadır? | (−5, 9] | [−5, 9) | (−9, 5] | [−7, 7) | (−7, 9] | −2 ile çarpınca yön değişir: −6 < −2x ≤ 8; 1 eklenir.
+U 3. Tema: Geometrik Şekiller
+# 09 | Üçgende açılar | 🔺 | İç açı, dış açı, ikizkenar ve eşkenar üçgen. | ucgen
+P Üçgenin iç açılarının toplamı 180 derecedir. Bunu ispatlamak için bir köşeden karşı kenara paralel çizilir; paralel doğruların oluşturduğu iç ters açılar üç açıyı bir doğru açıda toplar.
+P Bir kenarın uzatılmasıyla oluşan açıya dış açı denir. Dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir. Üç dış açının toplamı 360 derecedir.
+P İkizkenar üçgende eşit kenarların karşısındaki açılar da eşittir. Tersi de doğrudur: iki açısı eşit olan üçgen ikizkenardır. Eşkenar üçgende her açı 60 derecedir.
+P Açılarına göre üçgenler dar açılı, dik açılı ve geniş açılı diye ayrılır. Bir üçgende en çok bir dik ya da geniş açı bulunabilir, çünkü üç açının toplamı 180 derecedir.
+P İkizkenar üçgende tepeden tabana inen dikme tabanı ve tepe açısını iki eş parçaya böler. Yani aynı doğru parçası hem yükseklik, hem kenarortay, hem açıortaydır.
+P Soruda bilinmeyen açıya x de, üçgenlerin her biri için ayrı ayrı toplamı yaz. Şekil ölçekli çizilmemiş olabilir; göz kararı değil verilen bilgiyle ilerle.
+O Açıları x, 2x ve 3x olan üçgenin en büyük açısı kaç derecedir? | x + 2x + 3x = 180 | x = 30 | 3 · 30 | 90°
+O ABC üçgeninde |AB| = |AC| ve A açısı 40° ise B köşesindeki dış açı kaç derecedir? | Taban açıları (180 − 40) ÷ 2 = 70 | Dış açı 180 − 70 | 110°
+H Dış açıyı üç iç açının toplamı sanmak. | Dış açı, yalnız kendisine komşu olmayan iki iç açının toplamıdır.
+H İkizkenar üçgende eşit açıları eşit kenarların arasında aramak. | Eşit açılar, eşit kenarların karşısındadır; aradaki açı tepe açısıdır.
+S İki iç açısı 47° ve 68° olan üçgenin üçüncü açısı kaç derecedir? | 65° | 55° | 75° | 115° | 21° | 180 − 115 = 65.
+S Bir dış açısı 125° olan üçgende bu açıya komşu olmayan iç açılardan biri 50° ise diğeri kaç derecedir? | 75° | 55° | 65° | 130° | 85° | 125 − 50 = 75.
+S Tepe açısı 50° olan ikizkenar üçgenin taban açılarından biri kaç derecedir? | 65° | 50° | 80° | 130° | 60° | (180 − 50) ÷ 2 = 65.
+S Taban açılarından biri 38° olan ikizkenar üçgenin tepe açısı kaç derecedir? | 104° | 142° | 71° | 76° | 114° | 180 − 2 · 38 = 104.
+S İç açıları 2, 3 ve 4 ile orantılı olan üçgenin en küçük açısı kaç derecedir? | 40° | 20° | 60° | 80° | 45° | 180 ÷ 9 = 20; 2 · 20 = 40.
+S Bir dik üçgende dar açılardan biri diğerinin 4 katıdır. Küçük açı kaç derecedir? | 18° | 36° | 22,5° | 72° | 45° | x + 4x = 90, x = 18.
+S Dış açılarından ikisi 110° ve 130° olan üçgenin üçüncü dış açısı kaç derecedir? | 120° | 60° | 100° | 240° | 90° | 360 − 240 = 120.
+S ABC üçgeninde A açısı 80°’dir. B ve C’nin iç açıortayları I’da kesişiyor. BIC açısı kaç derecedir? | 130° | 100° | 140° | 120° | 50° | B + C = 100; yarılarının toplamı 50; 180 − 50 = 130.
+S Aşağıdakilerden hangisi bir üçgenin iç açıları olamaz? | 60°, 70°, 60° | 90°, 45°, 45° | 20°, 30°, 130° | 60°, 60°, 60° | 100°, 40°, 40° | Toplamları 190° olur.
+S Eşkenar üçgenin bir dış açısı kaç derecedir? | 120° | 60° | 90° | 150° | 180° | 180 − 60 = 120.
+S Açıları x + 10, x + 20 ve x + 30 derece olan üçgenin en büyük açısı kaç derecedir? | 70° | 60° | 50° | 80° | 40° | 3x + 60 = 180, x = 40; 40 + 30 = 70.
+S Bir üçgende iki açının toplamı üçüncü açıya eşitse üçgen hangi türdendir? | Dik açılı | Dar açılı | Geniş açılı | Eşkenar | Belirlenemez | Üçüncü açı 180’in yarısı, 90° olur.
+S ABC üçgeninde D, [BC] üzerinde; |AD| = |BD| ve B açısı 35°’dir. ADC açısı kaç derecedir? | 70° | 35° | 110° | 145° | 55° | BAD de 35°’dir; ADC, ABD üçgeninin dış açısıdır: 35 + 35.
+S ABC üçgeninde |AB| = |AC|, D noktası [AC] üzerinde, |BD| = |BC| ve A açısı 36° ise DBC açısı kaç derecedir? | 36° | 72° | 54° | 18° | 108° | C açısı 72°’dir; BDC de 72° olur; 180 − 144 = 36.
+S Bir merdiven duvara yaslanınca yerle 65°’lik açı yapıyor. Duvarla yaptığı açı kaç derecedir? | 25° | 35° | 115° | 65° | 45° | Dik üçgende 90 − 65 = 25.
+S I. Bir üçgende iki geniş açı bulunabilir. II. Eşkenar üçgen aynı zamanda ikizkenardır. III. Dik üçgenin dar açıları toplamı 90°’dir. Hangileri doğrudur? | II ve III | Yalnız II | I ve II | I ve III | I, II ve III | İki geniş açının toplamı 180°’yi aşar; I yanlıştır.
+S İkizkenar üçgenin açılarından biri 100° ise diğer iki açı için hangisi doğrudur? | 40° ve 40° | 100° ve −20° | 60° ve 20° | 50° ve 30° | 80° ve 80° | 100° taban açısı olamaz, çünkü iki tanesi 180°’yi aşar.
+S Bir üçgenin en küçük açısı 50° ise en büyük açısı en çok kaç derece olabilir? | 80° | 60° | 130° | 70° | 90° | Diğer küçük açı da en az 50° olur: 180 − 100 = 80.
+S Birbirine paralel iki doğru bir kesenle kesiliyor. Kesenin aynı yanındaki iç açılardan biri 3x, öteki 2x ise x kaçtır? | 36 | 18 | 72 | 30 | 45 | Karşı durumlu iç açıların toplamı 180°’dir: 5x = 180. | =36
+S ABC üçgeninde B’nin iç açısı 70°, A’nın dış açısı 130° ise C açısı kaç derecedir? | 60° | 50° | 110° | 70° | 40° | A = 50; C = 180 − 120 = 60.
+# 10 | Üçgende kenarlar ve üçgen eşitsizliği | 📏 | Hangi uzunluklarla üçgen olur, büyük açı büyük kenar. | ucgen
+P Üç uzunluğun üçgen oluşturabilmesi için her kenar, öteki ikisinin toplamından küçük, farkından büyük olmalıdır. Buna üçgen eşitsizliği denir. İki nokta arasındaki en kısa yol doğru parçası olduğu için bu kural geçerlidir.
+P Denemek için en kolay yol, en uzun kenarı diğer ikisinin toplamıyla karşılaştırmaktır. Toplam daha büyükse üçgen çizilebilir. Eşitse üç nokta bir doğru üzerinde kalır, üçgen oluşmaz.
+P Bir üçgende en büyük açının karşısında en uzun kenar, en küçük açının karşısında en kısa kenar bulunur. Açıları sıralayabiliyorsan kenarları da sıralayabilirsin.
+P Dik üçgende en uzun kenar hipotenüstür, çünkü 90 derece en büyük açıdır. Geniş açılı üçgende geniş açının karşısındaki kenar en uzundur.
+P İkizkenar üçgende iki kenar verildiğinde hangisinin tekrar edeceğini dene. Bazı durumlarda iki olasılığın ikisi de üçgen verir, bazen yalnız biri.
+P Bir üçgenin tek olarak çizilebilmesi için üç kenarı, iki kenarı ile aradaki açısı ya da bir kenarı ile iki açısı bilinmelidir. Yalnız üç açının bilinmesi yetmez; boyutu belirsiz kalır.
+O İki kenarı 5 cm ve 9 cm olan üçgenin üçüncü kenarı kaç farklı tam sayı olabilir? | 9 − 5 < x < 9 + 5 | 4 < x < 14 | 5’ten 13’e kadar | 9
+O ABC üçgeninde A = 50°, B = 70° ise kenarlar nasıl sıralanır? | C = 60° | Açı sırası A < C < B | a < c < b
+H 4, 6 ve 10 cm ile üçgen çizilebileceğini sanmak. | 4 + 6 = 10 olduğu için kenarlar üst üste yatar; üçgen oluşmaz.
+H Büyük kenarı büyük açının yanında aramak. | En uzun kenar en büyük açının yanında değil, karşısındadır.
+S Aşağıdaki uzunluklardan hangisiyle bir üçgen çizilebilir? | 5, 7, 11 | 3, 4, 8 | 2, 5, 7 | 1, 6, 9 | 4, 4, 8 | 5 + 7 = 12 > 11. Diğerlerinde toplam en uzun kenarı aşmaz.
+S İki kenarı 6 cm ve 10 cm olan üçgenin üçüncü kenarı en çok kaç tam cm olabilir? | 15 | 16 | 4 | 5 | 17 | x < 16 olmalıdır. | =15
+S İki kenarı 6 cm ve 10 cm olan üçgenin üçüncü kenarı en az kaç tam cm olabilir? | 5 | 4 | 3 | 6 | 1 | x > 4 olmalıdır. | =5
+S Kenarları 7 cm ve 12 cm olan üçgenin üçüncü kenarı kaç farklı tam sayı olabilir? | 13 | 12 | 14 | 19 | 5 | 5 < x < 19: 6’dan 18’e 13 değer. | =13
+S ABC üçgeninde A = 80°, B = 60° ise en kısa kenar hangisidir? | c | a | b | a ve b eşittir | Belirlenemez | C = 40° en küçük açıdır; karşısındaki kenar c’dir.
+S Kenarları 4 cm ve 9 cm olan ikizkenar üçgenin çevresi kaç cm’dir? | 22 | 17 | 13 | 26 | 18 | 4, 4, 9 üçgen olmaz; 9, 9, 4 olur: 22. | =22
+S Kenarları 5 cm ve 8 cm olan ikizkenar üçgenin çevresi kaç cm olabilir? | 18 ya da 21 | Yalnız 18 | Yalnız 21 | Yalnız 13 | 13 ya da 26 | 5, 5, 8 ve 8, 8, 5’in ikisi de üçgendir.
+S Kenar uzunlukları tam sayı ve çevresi 7 cm olan kaç farklı üçgen çizilebilir? | 2 | 3 | 4 | 1 | 7 | 3, 3, 1 ve 3, 2, 2 olur. | =2
+S ABC üçgeninde |AB| = 7, |BC| = 9, |AC| = 5 ise en büyük açı hangisidir? | A | B | C | A ve C eşittir | Belirlenemez | En uzun kenar BC’dir; karşısındaki açı A’dır.
+S Evden okula 800 m, okuldan kütüphaneye 300 m’dir. Üçü bir doğru üzerinde değilse ev ile kütüphane arası kaç metre olabilir? | 700 | 1100 | 500 | 400 | 1200 | 500 < x < 1100 olmalıdır.
+S Çevresi 20 cm olan üçgenin bir kenarı en çok kaç tam cm olabilir? | 9 | 10 | 11 | 8 | 19 | Bir kenar çevrenin yarısından küçük olmalıdır: x < 10. | =9
+S Aşağıdakilerden hangisi bilinirse tek bir üçgen çizilemez? | Üç açısı | Üç kenarı | İki kenarı ve aradaki açısı | Bir kenarı ve iki açısı | İki dik kenarı (dik üçgende) | Açıları aynı, boyutu farklı sonsuz üçgen vardır.
+S ABC üçgeninde C açısı 95° ise hangisi kesinlikle doğrudur? | En uzun kenar c’dir | En uzun kenar a’dır | a = b’dir | En kısa kenar c’dir | a > c’dir | Geniş açı en büyük açıdır; karşısındaki kenar en uzundur.
+S Üçgenin kenarları x, x + 2 ve 10 ise x en az hangi tam sayı olabilir? | 5 | 4 | 6 | 8 | 3 | x + x + 2 > 10, x > 4. | =5
+S Dik kenarları 3 cm ve 4 cm olan üçgenin hipotenüsü için hangisi söylenebilir? | 4 cm’den uzun, 7 cm’den kısadır | 7 cm’dir | 7 cm’den uzundur | 4 cm’den kısadır | 3 cm ile 4 cm arasındadır | Hipotenüs en uzun kenardır ve toplamdan kısadır.
+S ABC ve ACD üçgenlerinde |AB| = 3, |BC| = 6, |CD| = 2, |AD| = 8 ve [AC] ortak kenardır. |AC| kaç farklı tam sayı olabilir? | 2 | 3 | 5 | 1 | 4 | 3 < x < 9 ve 6 < x < 10 birlikte: 7 ve 8. | =2
+S ABC üçgeninde |AB| = |AC| ve A = 70° ise hangisi doğrudur? | a > b | a < b | a = b | b > c | a < c | Taban açıları 55°’dir; en büyük açı A’nın karşısındaki a en uzundur.
+S Elinde 30 cm’lik bir tel var. Teli üç parçaya bölüp üçgen yapacaksın. Parçalardan biri kaç cm olamaz? | 15 | 14 | 10 | 12 | 2 | Bir kenar 15 cm olursa diğer ikisinin toplamı da 15 cm olur ve üçgen oluşmaz.
+S Kenarları 8, 15 ve x olan üçgende x çift tam sayıysa kaç değer alır? | 8 | 7 | 15 | 9 | 14 | 7 < x < 23: 8, 10, …, 22: 8 değer. | =8
+S Bir üçgende iki açı 30° ve 110°’dir. En uzun kenar 12 cm ise en kısa kenar hangi açının karşısındadır? | 30°’nin | 40°’nin | 110°’nin | 60°’nin | Belirlenemez | Üçüncü açı 40°’dir; en küçük açı 30° olduğundan en kısa kenar onun karşısındadır.
+U 4. Tema: Eşlik ve Benzerlik
+# 11 | Geometrik dönüşümler | 🔄 | Öteleme, yansıma ve dönme; koordinatlarla gösterim. | daire
+P Ötelemede şeklin her noktası aynı yönde ve aynı miktarda kayar. (x, y) noktası a birim sağa ve b birim yukarı ötelenirse (x + a, y + b) olur. Sola kaymada x, aşağı kaymada y azalır.
+P Yansımada bir doğru ayna görevi görür. Her nokta ile görüntüsü aynaya eşit uzaklıktadır. x eksenine göre yansımada y’nin, y eksenine göre yansımada x’in işareti değişir. y = x doğrusuna göre yansımada koordinatlar yer değiştirir.
+P Dönmede şekil sabit bir nokta çevresinde belli bir açıyla döner. Saat yönünün tersi pozitif yöndür. Orijin çevresinde 90 derece pozitif yönde dönen (x, y) noktası (−y, x) olur. 180 derecede (−x, −y) elde edilir.
+P Bu üç dönüşümde uzunluklar ve açılar değişmez. Bu yüzden şekil ile görüntüsü eştir; yalnız yeri ya da yönü değişir.
+P Yansıma şeklin yönünü ters çevirir: sağ elin aynadaki görüntüsü sol el gibi durur. Öteleme ve dönme yönü ters çevirmez.
+P Dönüşümler art arda uygulanabilir. Sıra önemli olabilir: önce yansıtıp sonra ötelemek ile önce öteleyip sonra yansıtmak farklı sonuç verebilir.
+O A(3, −2) noktası 4 birim sola, 5 birim yukarı öteleniyor. Görüntüsü nedir? | x: 3 − 4 = −1 | y: −2 + 5 = 3 | (−1, 3)
+O B(2, 5) noktası önce x eksenine göre yansıtılıyor, sonra orijin çevresinde 180° döndürülüyor. Sonuç nedir? | Yansıma: (2, −5) | 180° dönme iki işareti de değiştirir. | (−2, 5)
+H x eksenine göre yansımada x’in işaretini değiştirmek. | x ekseni aynaysa nokta yukarı aşağı yer değiştirir; y’nin işareti değişir.
+H Öteleme sonrasında şeklin büyüyebileceğini düşünmek. | Öteleme, yansıma ve dönmede uzunluk ve açı değişmez; şekil eş kalır.
+S A(−1, 4) noktasının y eksenine göre yansıması hangisidir? | (1, 4) | (−1, −4) | (1, −4) | (4, −1) | (−4, 1) | x’in işareti değişir.
+S B(5, −3) noktasının x eksenine göre yansıması hangisidir? | (5, 3) | (−5, −3) | (−5, 3) | (−3, 5) | (3, −5) | y’nin işareti değişir.
+S C(2, 7) noktası orijin çevresinde 90° pozitif yönde döndürülürse hangi nokta elde edilir? | (−7, 2) | (7, −2) | (−2, −7) | (7, 2) | (−2, 7) | (x, y) → (−y, x).
+S D(−3, 6) noktasının orijine göre simetriği hangisidir? | (3, −6) | (−3, −6) | (3, 6) | (6, −3) | (−6, 3) | İki koordinatın da işareti değişir.
+S E(1, 1) noktası 3 birim sağa, 4 birim aşağı ötelenirse hangi noktaya gelir? | (4, −3) | (−2, 5) | (4, 5) | (−2, −3) | (5, −2) | x: 1 + 3, y: 1 − 4.
+S Bir öteleme (2, 3) noktasını (6, 1) noktasına taşıyor. Aynı öteleme (0, 5) noktasını nereye taşır? | (4, 3) | (4, 7) | (−4, 3) | (6, 6) | (−4, 7) | Öteleme 4 sağ, 2 aşağıdır.
+S F(4, 9) noktasının y = x doğrusuna göre yansıması hangisidir? | (9, 4) | (−4, −9) | (−9, −4) | (4, −9) | (−9, 4) | Koordinatlar yer değiştirir.
+S Aşağıdaki özelliklerden hangisi yansımada değişebilir? | Şeklin yönü | Kenar uzunlukları | Açı ölçüleri | Alan | Çevre | Yansıma uzunluk ve açıları korur, yönü ters çevirir.
+S G(3, 2) noktası orijin çevresinde pozitif yönde 270° döndürülürse hangi nokta elde edilir? | (2, −3) | (−2, 3) | (−3, −2) | (2, 3) | (−3, 2) | 270° pozitif, 90° negatif dönmeyle aynıdır: (x, y) → (y, −x).
+S Alanı 24 cm² olan üçgen önce yansıtılıp sonra döndürülüyor. Görüntünün alanı kaç cm²’dir? | 24 | 48 | 12 | 96 | Açıya bağlıdır | Dönüşümler alanı değiştirmez.
+S H(a, 5) noktasının y eksenine göre yansıması (4, b) ise a + b kaçtır? | 1 | 9 | −1 | −9 | 20 | a = −4, b = 5. | =1
+S K(6, −1) noktası x = 2 doğrusuna göre yansıtılırsa hangi nokta elde edilir? | (−2, −1) | (2, −1) | (−6, −1) | (4, −1) | (6, 5) | Doğruya uzaklığı 4’tür; 2 − 4 = −2.
+S Aşağıdaki harflerden hangisi dikey bir doğruya göre yansıtıldığında aynı görünür? | A | B | N | F | S | A’nın sol ve sağ yarısı birbirinin aynadaki görüntüsüdür.
+S Saat 3.00’ten 7.00’ye gelen akrep kaç derece döner? | 120° | 90° | 150° | 210° | 60° | Her saat 30°: 4 · 30 = 120.
+S Bir karenin merkezi çevresinde döndürüldüğünde kendisiyle çakıştığı en küçük açı kaç derecedir? | 90° | 45° | 180° | 60° | 360° | 360 ÷ 4 = 90.
+S L(1, 3) noktası önce x eksenine göre yansıtılıp sonra 2 birim yukarı ötelenirse sonuç nedir? | (1, −1) | (1, −5) | (1, 5) | (−1, 5) | (1, 1) | (1, −3) → (1, −1).
+S L(1, 3) noktası önce 2 birim yukarı ötelenip sonra x eksenine göre yansıtılırsa sonuç nedir? | (1, −5) | (1, −1) | (1, 5) | (−1, −5) | (1, 1) | (1, 5) → (1, −5). Sıra değişince sonuç da değişti.
+S Art arda iki kez aynı doğruya göre yansıtılan şekil nasıl olur? | Başlangıçtaki yerine döner | 180° dönmüş olur | İki kat uzağa gider | Boyu iki katına çıkar | Ters çevrilmiş kalır | İkinci yansıma birincisini geri alır.
+S M(2, 1) ve N(5, 5) noktaları aynı ötelemeyle M′ ve N′ noktalarına taşınıyor. |M′N′| kaç birimdir? | 5 | 7 | 25 | 3 | 4 | Öteleme uzunluğu korur: √(3² + 4²) = 5. | =5
+S Kilimdeki bir desen sağa doğru hep aynı aralıkla yineleniyor. Bu yinelemeyi en iyi hangi dönüşüm anlatır? | Öteleme | Yansıma | Dönme | Büyütme | Küçültme | Aynı yönde eşit kayma ötelemedir.
+# 12 | Eşlik ve benzerlik | 🔍 | KKK, KAK, AKA eşliği; AA, KAK, KKK benzerliği ve oran. | dik-ucgen
+P Karşılıklı bütün kenarları ve açıları eşit olan üçgenlere eş üçgenler denir. Altı eşitliğin hepsini göstermek gerekmez. Üç kenar, iki kenar ile aradaki açı ya da bir kenar ile iki açı eşitliği yeter.
+P Açıları karşılıklı eşit, kenarları orantılı olan üçgenler benzerdir. Kenarların oranına benzerlik oranı denir ve k ile gösterilir. k = 1 ise üçgenler eştir.
+P İki açının eşit olması benzerlik için yeter, çünkü üçüncü açı da eşit çıkar. Buna açı açı benzerliği denir. İki kenarın orantılı ve aradaki açının eşit olması ya da üç kenarın orantılı olması da yeterlidir.
+P Benzerlik yazarken köşe sırası önemlidir. ABC ile DEF benzerse A ile D, B ile E, C ile F eşlenir ve |AB| bölü |DE|, |BC| bölü |EF|’ye eşittir.
+P Benzerlik oranı k ise çevrelerin, yüksekliklerin ve kenarortayların oranı da k’dir. Alanların oranı ise k’nin karesidir. Kenarları 3 katına çıkan üçgenin alanı 9 katına çıkar.
+P Gölge, harita ve maket problemlerinde benzerlik kullanılır. Aynı anda güneş ışınları paralel geldiği için cisim ile gölgesi benzer dik üçgenler oluşturur.
+O Boyu 1,6 m olan kişinin gölgesi 2 m iken bir ağacın gölgesi 15 m’dir. Ağaç kaç metredir? | 1,6 bölü 2 = x bölü 15 | x = 0,8 · 15 | 12
+O Benzerlik oranı {2/3} olan iki üçgenden küçüğünün alanı 20 cm² ise büyüğünün alanı kaç cm²’dir? | Alan oranı {4/9} | 20 ÷ 4 · 9 | 45
+H Alanların oranını da k almak. | Alan iki boyutludur; oranı k² olur.
+H Kenar kenar açı bilgisini eşlik için yeterli sanmak. | Açı, verilen iki kenarın arasında değilse iki farklı üçgen çizilebilir.
+S ABC ile DEF benzer, |AB| = 6, |DE| = 9 ve |BC| = 8 ise |EF| kaçtır? | 12 | 11 | {16/3} | 10 | 14 | Oran {2/3}: 8 · {3/2} = 12. | =12
+S Kenarları 3, 4, 5 olan üçgene benzer bir üçgenin en uzun kenarı 20 ise çevresi kaçtır? | 48 | 36 | 24 | 60 | 32 | Oran 4; 12 · 4 = 48. | =48
+S Aşağıdaki bilgilerden hangisi iki üçgenin eş olduğunu kesin gösterir? | Üç kenarın eşitliği | Üç açının eşitliği | Alanların eşitliği | Çevrelerin eşitliği | Bir kenar ve bir açının eşitliği | Üç kenar verilince tek üçgen çizilir.
+S Benzerlik oranı {1/3} olan iki üçgenin çevreleri oranı kaçtır? | {1/3} | {1/9} | {1/6} | 3 | {2/3} | Çevre uzunluktur; oran aynı kalır. | =1/3
+S Benzerlik oranı {3/5} olan iki üçgenin alanları oranı kaçtır? | {9/25} | {3/5} | {6/5} | {9/5} | {3/25} | Alan oranı benzerlik oranının karesidir. | =9/25
+S Alanları 16 cm² ve 49 cm² olan benzer iki üçgenin benzerlik oranı hangisidir? | {4/7} | {16/49} | {8/7} | {2/7} | {4/49} | √16 bölü √49. | =4/7
+S Bir fotoğraf 10 cm × 15 cm’dir. Oranı bozulmadan kısa kenarı 24 cm yapılırsa uzun kenarı kaç cm olur? | 36 | 29 | 39 | 30 | 40 | 24 ÷ 10 = 2,4; 15 · 2,4 = 36. | =36
+S 2 m’lik direğin gölgesi 3 m iken, gölgesi 21 m olan binanın yüksekliği kaç metredir? | 14 | 31,5 | 20 | 7 | 12 | {2/3} · 21 = 14. | =14
+S ABC üçgeninde D, [AB] üzerinde, E, [AC] üzerinde ve DE ∥ BC’dir. |AD| = 4, |DB| = 6, |DE| = 6 ise |BC| kaçtır? | 15 | 9 | 10 | 12 | 24 | Oran 4 ÷ 10; |BC| = 6 · {10/4} = 15. | =15
+S Aynı şekilde DE ∥ BC, |AD| = 4, |DB| = 6 ise ADE’nin alanının ABC’nin alanına oranı kaçtır? | {4/25} | {2/5} | {2/3} | {4/9} | {4/21} | Oran {2/5}, alan oranı {4/25}. | =4/25
+S İki ikizkenar üçgenin hangisi eşitse bu üçgenler kesinlikle benzerdir? | Tepe açıları | Tabanları | Eşit kenarları | Çevreleri | Alanları | Tepe açısı eşitse taban açıları da eşit olur.
+S Aşağıdaki şekillerden hangileri her zaman kendi aralarında benzerdir? | Eşkenar üçgenler | Dikdörtgenler | İkizkenar üçgenler | Eşkenar dörtgenler | Dik üçgenler | Bütün eşkenar üçgenlerin açıları 60°’dir.
+S ABC ile KLM eş, |AB| = 2x + 1 ve |KL| = 13 ise x kaçtır? | 6 | 7 | 12 | 5 | 14 | 2x + 1 = 13. | =6
+S 1/200 ölçekli makette 4 cm görünen duvar gerçekte kaç metredir? | 8 | 80 | 0,8 | 50 | 2 | 4 · 200 = 800 cm = 8 m. | =8
+S Kenarları 6, 8, 12 olan üçgen ile kenarları 9, 12, 18 olan üçgen için hangisi doğrudur? | Benzerdir, oran {2/3} | Eştir | Benzer değildir | Benzerdir, oran {1/2} | Benzerdir, oran {3/4} | {6/9} = {8/12} = {12/18} = {2/3}.
+S Kenarı 2 katına çıkarılan karenin alanı kaç katına çıkar? | 4 | 2 | 8 | 3 | 16 | k = 2, k² = 4. | =4
+S ABC üçgeninde D ve E kenarların orta noktalarıdır. |BC| = 18 ise orta taban |DE| kaçtır? | 9 | 6 | 12 | 18 | 36 | Orta taban, paralel olduğu kenarın yarısıdır. | =9
+S ABC üçgeninde D ve E, [AB] ve [AC]’nin orta noktalarıdır. ABC’nin alanı 40 cm² ise BCED dörtgeninin alanı kaç cm²’dir? | 30 | 20 | 10 | 25 | 32 | ADE alanı {1/4} · 40 = 10; kalan 30. | =30
+S [AB] ile [CD] E’de kesişiyor ve AC ∥ DB’dir. |AE| = 3, |EB| = 9, |AC| = 4 ise |DB| kaçtır? | 12 | 6 | 10 | {4/3} | 36 | Kelebek benzerliği: oran {3/9}; 4 · 3 = 12. | =12
+S Boyu 180 cm olan Kaan, yere konan aynaya 2 m uzaktayken 10 m ötedeki direğin tepesini aynada görüyor. Ayna direğe 10 m uzaksa direk kaç metredir? | 9 | 3,6 | 18 | 10,8 | 5 | Açılar eşit olduğu için üçgenler benzerdir: 1,8 · {10/2} = 9. | =9
+# 13 | Tales, Öklid ve Pisagor | 📐 | Paralellerle oran, dik üçgende yükseklik ve üç kenar ilişkisi. | dik-ucgen
+P Tales teoremi, birbirine paralel en az üç doğrunun kesenler üzerinde orantılı parçalar ayırdığını söyler. Paralellerin arası bir kesende 2 ve 3 ise öteki kesende de 2 bölü 3 oranı vardır.
+P Pisagor teoremi yalnız dik üçgende geçerlidir. Dik kenarların kareleri toplamı hipotenüsün karesine eşittir: a² + b² = c². Hipotenüs dik açının karşısındaki en uzun kenardır.
+P Sık karşılaşılan dik üçgenler 3-4-5, 5-12-13, 8-15-17 ve 7-24-25’tir. Bunların katları da dik üçgendir: 6-8-10 gibi.
+P Dik açıdan hipotenüse inen yükseklik üçgeni, birbirine ve büyük üçgene benzer iki dik üçgene ayırır. Öklid bağıntıları bu benzerlikten çıkar.
+P Yükseklik h, hipotenüsün parçaları p ve k ise h² = p · k olur. Bir dik kenarın karesi, hipotenüste kendisine komşu olan parça ile hipotenüsün tamamının çarpımıdır.
+P 45-45-90 üçgeninde hipotenüs dik kenarın √2 katıdır. 30-60-90 üçgeninde 30 derecenin karşısı hipotenüsün yarısı, 60 derecenin karşısı onun √3 katıdır.
+O Dik üçgende hipotenüsü 4 ve 9 cm’ye bölen yükseklik kaç cm’dir? | h² = 4 · 9 = 36 | h = √36 | 6
+O 5 m’lik merdivenin ayağı duvardan 3 m uzaktadır. Merdiven duvarda kaç metre yükseğe ulaşır? | 3² + h² = 5² | h² = 16 | 4
+H Pisagor bağıntısını her üçgende kullanmak. | Bağıntı yalnız bir açısı 90° olan üçgende geçerlidir.
+H Öklid bağıntısında dik kenarın karesini iki parçanın çarpımı almak. | p · k yüksekliğin karesidir. Dik kenarın karesi, komşu parça ile tüm hipotenüsün çarpımıdır.
+S Dik kenarları 6 cm ve 8 cm olan üçgenin hipotenüsü kaç cm’dir? | 10 | 14 | 12 | 48 | √28 | 36 + 64 = 100. | =10
+S Hipotenüsü 13, bir dik kenarı 5 olan dik üçgenin diğer dik kenarı kaçtır? | 12 | 8 | √194 | 18 | 10 | 169 − 25 = 144. | =12
+S Paralel üç doğru birinci kesende 4 ve 6, ikinci kesende x ve 9 uzunluklarını ayırıyor. x kaçtır? | 6 | 7 | 13,5 | 5 | 4,5 | {4/6} = {x/9}, x = 6. | =6
+S Dik üçgende yükseklik hipotenüsü 2 ve 8 olarak ayırıyor. Yükseklik kaçtır? | 4 | 16 | 5 | 10 | 6 | h² = 2 · 8 = 16. | =4
+S Hipotenüsü 10 olan dik üçgende yüksekliğin ayırdığı parçalardan biri 2’dir. Bu parçaya komşu dik kenar kaçtır? | 2√5 | 4 | 4√5 | 20 | √10 | b² = 2 · 10 = 20.
+S Aşağıdaki uzunluklardan hangisi bir dik üçgenin kenarlarıdır? | 9, 12, 15 | 4, 5, 6 | 6, 7, 8 | 5, 10, 12 | 2, 3, 4 | 81 + 144 = 225 = 15².
+S Köşegeni 10√2 cm olan karenin kenarı kaç cm’dir? | 10 | 20 | 5√2 | 5 | 100 | Köşegen kenarın √2 katıdır. | =10
+S Boyutları 9 m ve 12 m olan dikdörtgen bahçenin köşesinden karşı köşesine kaç metrede gidilir? | 15 | 21 | 10,5 | 18 | 13 | 81 + 144 = 225. | =15
+S 30-60-90 üçgeninde hipotenüs 12 cm ise 60°’nin karşısındaki kenar kaç cm’dir? | 6√3 | 6 | 6√2 | 12√3 | 4√3 | 30°’nin karşısı 6, 60°’nin karşısı 6√3.
+S Dik kenarları 3 ve 4 olan üçgende hipotenüse ait yükseklik kaçtır? | 2,4 | 2,5 | 5 | 3,5 | 1,2 | Alan iki yoldan: 3 · 4 = 5 · h. | =12/5
+S Bir gemi 8 km doğuya, sonra 15 km kuzeye gidiyor. Başlangıç noktasına uzaklığı kaç km’dir? | 17 | 23 | 7 | 19 | 120 | 64 + 225 = 289 = 17². | =17
+S İkizkenar üçgenin eşit kenarları 13, tabanı 10 cm’dir. Tabana ait yükseklik kaç cm’dir? | 12 | 11 | 8 | √69 | 5 | Yükseklik tabanı 5’er ayırır: 169 − 25 = 144. | =12
+S Kenarları 13, 13, 10 cm olan ikizkenar üçgenin alanı kaç cm²’dir? | 60 | 120 | 65 | 30 | 130 | Yükseklik 12: 10 · 12 ÷ 2 = 60. | =60
+S (1, 2) ve (4, 6) noktaları arasındaki uzaklık kaç birimdir? | 5 | 7 | 25 | √7 | 3 | Farklar 3 ve 4’tür. | =5
+S Dik üçgende dik kenarlar 6 ve 8’dir. Hipotenüsün, 6’lık kenara komşu parçası kaçtır? | 3,6 | 6,4 | 4,8 | 5 | 3 | 6² = p · 10, p = 3,6. | =3.6
+S Kenarları 5, 6 ve 8 olan üçgen için hangisi doğrudur? | Geniş açılıdır | Dik açılıdır | Dar açılıdır | İkizkenardır | Çizilemez | 25 + 36 = 61 < 64 olduğundan en büyük açı 90°’den büyüktür.
+S 45-45-90 üçgeninin dik kenarı 7 cm ise hipotenüsü kaç cm’dir? | 7√2 | 14 | 7√3 | 7 | {7/2} | Hipotenüs dik kenarın √2 katıdır.
+S 25 m uzunluğundaki ip, yerden 24 m yükseklikteki uçurtmaya gergin biçimde bağlıdır. Uçurtmanın yerdeki izi ip ucundan kaç metre uzaktadır? | 7 | 1 | 49 | 12 | 5 | 625 − 576 = 49. | =7
+S Eşkenar üçgenin bir kenarı 4 cm ise yüksekliği kaç cm’dir? | 2√3 | 2 | 4√3 | 2√2 | √12 + 2 | Yükseklik tabanı 2’şer ayırır: √(16 − 4) = 2√3.
+S Üçgenin içinde tabana paralel çizilen doğru yan kenarı 3 ve 5 olarak ayırıyor. Öteki yan kenar 24 ise üstteki parçası kaçtır? Üstteki parçalar 3’e karşılıktır. | 9 | 15 | 14,4 | 8 | 12 | Oran 3 : 5; 24 · {3/8} = 9. | =9
+U 5. Tema: Algoritma ve Bilişim
+# 14 | Algoritma, akış şeması ve şifreleme | 🤖 | Adım adım çözüm, döngü, çizge ve basit şifreler. | tekrar
+P Algoritma, bir işi bitirmek için izlenen sıralı ve kesin adımlardır. Adımlar açık olmalı, belli bir yerde bitmeli ve aynı girdiyle hep aynı sonucu vermelidir. Yemek tarifi buna yakın bir örnektir.
+P Algoritma sözle, sözde kodla ya da akış şemasıyla gösterilir. Akış şemasında elips başlangıç ve bitişi, paralelkenar veri giriş çıkışını, dikdörtgen işlemi, baklava karar sorusunu anlatır.
+P Karar adımında yol ikiye ayrılır: koşul doğruysa bir adıma, yanlışsa başka adıma gidilir. Döngüde ise aynı adımlar koşul bozulana kadar yinelenir.
+P Bir algoritmayı anlamanın en iyi yolu, değişkenlerin her adımdaki değerini bir tabloya yazarak elle yürütmektir. Sayaç ve toplam ayrı sütunlarda izlenir.
+P Çizge, noktalar ve onları birleştiren çizgilerden oluşur. Yolları, dostlukları ya da bilgisayar ağlarını gösterir. Bir noktaya gelen çizgi sayısına o noktanın derecesi denir. Derecelerin toplamı, çizgi sayısının iki katıdır.
+P Kaydırmalı şifrede her harf alfabede belli sayıda ileri kaydırılır. Çözmek için aynı sayıda geri gidilir. Bu kaydırma sayısına anahtar denir. Anahtar az sayıda olduğu için böyle bir şifre kolay çözülür.
+O T = 0 ile başla. S = 1’den 4’e kadar her adımda T’ye S ekle. Sonda T kaçtır? | S = 1: T = 1 | S = 2: T = 3 | S = 3: T = 6 | S = 4: T = 10 | 10
+O Türk alfabesinde her harf 2 ileri kaydırılırsa KAR sözcüğü ne olur? | K → L → M | A → B → C | R → S → Ş | MCŞ
+H Döngü bitince sayacın hep son değerde kaldığını düşünmek. | Koşul bozulana kadar sayaç artar; döngü sayaç sınırı geçince biter. Adımları tabloya yaz.
+H Akış şemasında kararı dikdörtgenle göstermek. | Karar baklava biçimindedir ve iki çıkışı vardır. Dikdörtgen yalnız işlem içindir.
+S Akış şemasında “Sayı çift mi?” sorusu hangi şekille gösterilir? | Baklava | Dikdörtgen | Elips | Paralelkenar | Daire | Karar adımı baklava ile gösterilir.
+S A = 5, B = 3 iken “A ← A + B, B ← A − B” adımları uygulanırsa B kaç olur? | 5 | 3 | 8 | 2 | −3 | A = 8, B = 8 − 3 = 5. | =5
+S T = 1 ile başlanıp S = 1’den 5’e kadar T, S ile çarpılıyor. Sonda T kaçtır? | 120 | 15 | 24 | 25 | 720 | 1 · 2 · 3 · 4 · 5 = 120. | =120
+S Sayı 20 iken “Sayı 1’den büyük olduğu sürece 2’ye böl, kalanı at” döngüsü kaç kez çalışır? | 4 | 5 | 3 | 10 | 2 | 20 → 10 → 5 → 2 → 1: 4 kez. | =4
+S Türk alfabesinde 1 ileri kaydırmayla şifrelenen söz “ÇBŞ” olduğuna göre asıl söz nedir? | CAS | ÇAŞ | DCT | BAR | CAR | Her harf 1 geri alınır: Ç → C, B → A, Ş → S.
+S 5 kişinin her biri diğerleriyle bir kez tokalaşıyor. Bunu gösteren çizgede kaç çizgi vardır? | 10 | 20 | 25 | 5 | 15 | 5 · 4 ÷ 2 = 10. | =10
+S Derecelerinin toplamı 18 olan çizgede kaç çizgi vardır? | 9 | 18 | 36 | 6 | 3 | Her çizgi iki noktanın derecesine sayılır. | =9
+S “Girilen üç sayıdan büyüğünü bul” algoritmasında hangi adım zorunludur? | Karşılaştırma | Çarpma | Karekök alma | Sayıları toplama | Ortalama alma | En büyüğü bulmak için sayılar karşılaştırılır.
+S x = 10 iken “x > 5 ise x ← x − 3, değilse x ← x + 3” adımı iki kez uygulanırsa x kaç olur? | 4 | 7 | 10 | 13 | 1 | 10 → 7 → 4. | =4
+S Aşağıdakilerden hangisi iyi bir algoritmanın özelliği değildir? | Adımların belirsiz olması | Sonlu sayıda adımda bitmesi | Adımların sıralı olması | Aynı girdide aynı sonucu vermesi | Girdi ve çıktısının belli olması | Algoritmanın her adımı kesin olmalıdır.
+S 1’den 100’e kadar 7’nin katlarını sayan döngü sayacı kaç bulur? | 14 | 15 | 13 | 7 | 93 | 100 ÷ 7 = 14 (kalan 2). | =100//7
+S Bir şifrede A = 1, B = 2, C = 3, Ç = 4, D = 5 … diye gidiyor. “BAD” sözcüğünün sayı toplamı kaçtır? | 8 | 7 | 10 | 6 | 9 | 2 + 1 + 5 = 8. | =8
+S Dört şehir A, B, C, D arasında AB = 5, BD = 4, AC = 2, CD = 6, CB = 1 km yollar var. A’dan D’ye en kısa yol kaç km’dir? | 7 | 8 | 9 | 6 | 11 | A-C-B-D: 2 + 1 + 4 = 7. | =7
+S Sayaç 1’den başlayıp 3’er artarak 20’yi geçmeden kaç değer alır? | 7 | 6 | 8 | 20 | 5 | 1, 4, 7, 10, 13, 16, 19. | =7
+S Kapı kilidi 3 yanlış denemeden sonra kapanıyor. Bu kuralı anlatan algoritmada hangisi bulunmalıdır? | Yanlış sayısını tutan bir sayaç | Rastgele sayı üretme | Karekök işlemi | Alfabe tablosu | Saat bilgisi | Kaç yanlış yapıldığını bilmek için sayaç gerekir.
+S “N sayısını 2’ye böl; kalan 0 ise ‘çift’, değilse ‘tek’ yaz.” N = 37 için çıktı nedir? | tek | çift | 18 | 1 | 0 | 37 = 2 · 18 + 1; kalan 1’dir ve algoritma “tek” yazar.
+S a = 48, b = 18 iken “b 0 olana kadar (a, b) yerine (b, a’nın b’ye bölümünden kalan) yaz” algoritması sonunda a kaç olur? | 6 | 18 | 12 | 2 | 0 | (48, 18) → (18, 12) → (12, 6) → (6, 0). Bu, EBOB’u bulur. | =6
+S 29 harfli alfabede kaydırmalı şifrenin metni değiştiren kaç farklı anahtarı vardır? | 28 | 29 | 30 | 58 | 14 | 29 kaydırma metni aynı bırakır; 1’den 28’e kadar 28 anahtar kalır. | =28
+S Kartlar 7, 3, 9, 1 sırasında. Soldan sağa yan yana olanlar karşılaştırılıp büyük olan sağa alınıyor. Bir tur sonunda sıra nasıl olur? | 3, 7, 1, 9 | 1, 3, 7, 9 | 3, 7, 9, 1 | 7, 3, 1, 9 | 9, 7, 3, 1 | 7-3 yer değişir, 7-9 kalır, 9-1 yer değişir.
+S İki algoritma aynı sonucu veriyor; birincisi 1000 adımda, ikincisi 20 adımda bitiyor. Hangisi söylenebilir? | İkincisi daha verimlidir | Birincisi daha doğrudur | İkisi de yanlıştır | Birincisi daha kesindir | İkincisi algoritma sayılmaz | Aynı işi daha az adımla yapan daha verimlidir.
+# 15 | Mantık bağlaçları ve niceleyiciler | 🧠 | Ve, veya, ya da, ise, ancak ve ancak; her ve bazı. | kume-mantik
+P Doğru ya da yanlış olan cümlelere önerme denir; p, q gibi harflerle gösterilir. Önermenin değili doğruluk değerini ters çevirir. “Bugün pazartesi” önermesinin değili “Bugün pazartesi değil” olur.
+P “Ve” bağlacıyla kurulan önerme yalnız ikisi de doğruysa doğrudur. “Veya” bağlacında en az birinin doğru olması yeter. “Ya da” bağlacında ise yalnız birinin doğru olması gerekir.
+P “p ise q” önermesi yalnız p doğru, q yanlış olduğunda yanlıştır. Söz verip tutmamak gibi düşün: koşul gerçekleşmediyse söz bozulmuş olmaz.
+P “p ise q” önermesinin karşıt tersi “q değil ise p değil”dir ve ikisi aynı doğruluk değerini alır. Karşıtı olan “q ise p” ise aynı anlama gelmez.
+P “Ancak ve ancak” bağlacında iki önermenin doğruluk değeri aynıysa önerme doğrudur. Bir tanımı iki yönlü kurmak için kullanılır.
+P “Her” niceleyicisi istisnasız hepsini, “bazı” ise en az birini anlatır. “Her kuş uçar” önermesinin değili “Hiçbir kuş uçmaz” değil, “Bazı kuşlar uçmaz” biçimindedir.
+O p doğru, q yanlış ise (p veya q) ve (p ise q) önermesinin değeri nedir? | p veya q: doğru | p ise q: yanlış | doğru ve yanlış | Yanlış
+O “Bir sayı 6’ya bölünüyorsa 3’e de bölünür.” önermesinin karşıt tersi nedir? | q’nun değili: 3’e bölünmez | p’nin değili: 6’ya bölünmez | Sıra değişir. | Bir sayı 3’e bölünmüyorsa 6’ya da bölünmez.
+H “Her öğrenci geldi” önermesinin değilini “Hiçbir öğrenci gelmedi” sanmak. | Tek bir öğrencinin gelmemesi yeter: “Bazı öğrenciler gelmedi.”
+H “p ise q” doğruysa “q ise p”nin de doğru olduğunu sanmak. | Yağmur yağınca yer ıslanır, ama yer ıslaksa yağmur yağmış olması gerekmez.
+S p: “5 tek sayıdır.” q: “2 > 7” ise hangisi doğrudur? | p veya q | p ve q | p ise q | q ancak ve ancak p | p değil | p doğru, q yanlıştır; “veya” için bir doğru yeter.
+S “Kapı açık ve ışık yanıyor.” önermesi yanlışsa hangisi kesindir? | En az biri yanlıştır | İkisi de yanlıştır | Kapı kapalıdır | Işık sönüktür | Yalnız biri yanlıştır | “Ve” önermesi en az bir parçası yanlışsa yanlıştır.
+S “p ise q” önermesi yanlış olduğuna göre hangisi doğrudur? | p doğru, q yanlış | p yanlış, q doğru | p ve q doğru | p ve q yanlış | Belirlenemez | Koşullu önermenin yanlış olduğu tek durum budur.
+S “Her asal sayı tektir.” önermesinin değili hangisidir? | Bazı asal sayılar tek değildir. | Hiçbir asal sayı tek değildir. | Her asal sayı çifttir. | Bazı asal sayılar tektir. | Tek sayılar asaldır. | “Her”in değili “bazı … değil”dir.
+S “Bazı öğrenciler gözlüklüdür.” önermesinin değili hangisidir? | Hiçbir öğrenci gözlüklü değildir. | Bazı öğrenciler gözlüksüzdür. | Her öğrenci gözlüklüdür. | Bir öğrenci gözlüklüdür. | Öğrencilerin çoğu gözlüksüzdür. | “En az bir tane var” önermesi, hiç olmamasıyla yanlış olur.
+S “Kare ise dikdörtgendir.” önermesinin karşıt tersi hangisidir? | Dikdörtgen değilse kare değildir. | Kare değilse dikdörtgen değildir. | Dikdörtgen ise karedir. | Kare ise dikdörtgen değildir. | Kare ya da dikdörtgendir. | Parçaların değili alınır ve sıra değişir.
+S p yanlış, q doğru ise hangisi yanlıştır? | p ve q | p veya q | p ise q | p değil | p ya da q | “Ve” için ikisi de doğru olmalıdır.
+S “p ya da q” önermesi hangi durumda yanlıştır? | p ve q aynı değerdeyken | Yalnız p doğruyken | Yalnız q doğruyken | p yanlış, q doğruyken | p doğru, q yanlışken | “Ya da” yalnız birinin doğru olmasını ister.
+S “p ve q” önermesinin değili hangisidir? | p değil veya q değil | p değil ve q değil | p veya q | p ise q | p ve q değil | De Morgan kuralı: “ve”nin değilinde bağlaç “veya” olur.
+S Bir üyelik ekranı “18 yaşında ya da büyük VE e-posta onaylı” koşulunu arıyor. Hangisi kayıt olabilir? | 20 yaşında, e-postası onaylı | 17 yaşında, e-postası onaylı | 25 yaşında, e-postası onaysız | 16 yaşında, e-postası onaysız | 18 yaşında, e-postası onaysız | İki koşul birlikte sağlanmalıdır.
+S Bir indirim “öğrenci VEYA 65 yaş üstü” olanlara yapılıyor. Kim yararlanamaz? | 40 yaşında, öğrenci değil | 20 yaşında öğrenci | 70 yaşında, öğrenci değil | 67 yaşında öğrenci | 15 yaşında öğrenci | İki koşuldan hiçbirini sağlamıyor.
+S “x² = 9 ancak ve ancak x = 3” önermesi neden yanlıştır? | x = −3 de x² = 9 yapar | 3² = 6’dır | x² hiç 9 olmaz | x = 3 için x² = 9 olmaz | 9 asal değildir | İki yönlü önermede sağdan sola da, soldan sağa da doğru olmalıdır.
+S Değeri “doğru” olan önerme hangisidir? | 2 > 5 ise 3 çifttir. | 2 < 5 ise 3 çifttir. | 2 > 5 ve 3 tektir. | 2 > 5 veya 3 çifttir. | 2 < 5 ve 3 çifttir. | Koşul yanlışsa “ise” önermesi doğrudur.
+S p ve q önermelerinin doğruluk tablosunda kaç satır bulunur? | 4 | 2 | 3 | 8 | 6 | Her önerme 2 değer alır: 2 · 2. | =4
+S Üç farklı önermenin doğruluk tablosunda kaç satır bulunur? | 8 | 6 | 9 | 4 | 3 | 2³ = 8. | =8
+S “Her x gerçek sayısı için x² ≥ 0” önermesi için hangisi doğrudur? | Doğrudur | x = −1 için yanlıştır | x = 0 için yanlıştır | Yalnız pozitifler için doğrudur | Önerme değildir | Hiçbir gerçek sayının karesi negatif olmaz.
+S “Bazı x tam sayıları için 2x = 7” önermesi için hangisi doğrudur? | Yanlıştır, çünkü x = 3,5 tam sayı değildir | Doğrudur, x = 3 | Doğrudur, x = 4 | Doğrudur, x = 3,5 | Önerme değildir | Koşulu sağlayan tam sayı yoktur.
+S “Çalışırsam geçerim.” diyen Ece geçememiştir. Sözü doğruysa hangisi çıkarılır? | Çalışmamıştır | Çalışmıştır | Sınav zordur | Sınava girmemiştir | Hiçbir sonuç çıkarılamaz | Karşıt ters: geçmediyse çalışmamıştır.
+S Bir arama motorunda “kedi VE mama DEĞİL kuru” yazılıyor. Hangi sayfa listelenir? | Kedi için yaş mama | Kedi için kuru mama | Köpek için yaş mama | Kedi oyuncakları | Kuru kedi maması tarifleri | Kedi ve mama geçmeli, kuru geçmemelidir.
+S p: “a çifttir.” q: “b çifttir.” olsun. “a · b tektir” önermesi hangisine denktir? | p değil ve q değil | p değil veya q değil | p ve q | p veya q | p ise q | Çarpımın tek olması için iki sayı da tek olmalıdır.
+U 6. Tema: İstatistiksel Araştırma Süreci
+# 16 | Merkez ve yayılım ölçüleri | 📊 | Ortalama, ortanca, tepe değer, açıklık, çeyrekler ve standart sapma. | istatistik
+P Aritmetik ortalama, verilerin toplamının veri sayısına bölümüdür. Ortanca, sıralanmış veride ortadaki değerdir; veri sayısı çiftse ortadaki iki değerin ortalaması alınır. Tepe değer en çok yinelenen değerdir.
+P Ortalama uç değerlerden çok etkilenir, ortanca az etkilenir. Bir sınıfta herkesin harçlığı 100 lira iken birinin 5000 lira olması ortalamayı yükseltir ama ortancayı değiştirmez.
+P Açıklık, en büyük ile en küçük değerin farkıdır. Hesabı kolaydır ama yalnız iki uca baktığı için veri hakkında az şey söyler.
+P Alt çeyrek, sıralı verinin alt yarısının ortancasıdır; üst çeyrek ise üst yarının ortancasıdır. İkisinin farkına çeyrekler açıklığı denir ve ortadaki yüzde 50’nin ne kadar yayıldığını gösterir.
+P Standart sapma, verilerin ortalamadan genel olarak ne kadar uzak olduğunu anlatır. Hesaplarken her değerin ortalamadan farkının karesi alınır, toplanır, veri sayısının bir eksiğine bölünür ve karekökü alınır.
+P Standart sapması küçük olan grup daha tutarlıdır. Ortalaması aynı iki basketbolcudan standart sapması küçük olanın her maçta attığı sayı birbirine yakındır.
+O 3, 7, 7, 8, 10 verisinin ortalaması ve ortancası kaçtır? | Toplam 35, ortalama 35 ÷ 5 = 7 | Ortadaki değer 7 | Ortalama 7, ortanca 7
+O 2, 4, 6 verisinin standart sapması kaçtır? | Ortalama 4 | Farkların kareleri: 4, 0, 4; toplam 8 | 8 ÷ (3 − 1) = 4 | √4 | 2
+H Ortancayı sıralamadan bulmak. | Önce verileri küçükten büyüğe sırala, sonra ortadakini al.
+H İki grubun ortalaması aynıysa dağılımlarının da aynı olduğunu düşünmek. | 5, 5, 5 ile 0, 5, 10’un ortalaması aynıdır ama yayılımları çok farklıdır.
+S 4, 9, 6, 1, 5 verisinin ortalaması kaçtır? | 5 | 6 | 25 | 4 | 9 | 25 ÷ 5 = 5. | =5
+S 12, 3, 8, 15, 7 verisinin ortancası kaçtır? | 8 | 9 | 7 | 12 | 15 | Sıralı: 3, 7, 8, 12, 15. | =8
+S 2, 5, 9, 10 verisinin ortancası kaçtır? | 7 | 5 | 9 | 6,5 | 8 | (5 + 9) ÷ 2 = 7. | =7
+S 3, 5, 5, 8, 9, 5, 3 verisinin tepe değeri kaçtır? | 5 | 3 | 8 | 9 | 38 | 5 değeri üç kez yinelenir. | =5
+S En yüksek sıcaklığın 31 °C, en düşüğün 12 °C olduğu haftanın sıcaklık açıklığı kaç °C’dir? | 19 | 43 | 21,5 | 21 | 9 | 31 − 12 = 19. | =19
+S 5 sayının ortalaması 12’dir. Bu sayılara 24 eklenirse yeni ortalama kaç olur? | 14 | 18 | 16,8 | 36 | 12 | (60 + 24) ÷ 6 = 14. | =14
+S 2, 4, 5, 7, 8, 10, 13 verisinde çeyrekler açıklığı kaçtır? | 6 | 11 | 7 | 4 | 10 | Alt yarı 2, 4, 5: 4; üst yarı 8, 10, 13: 10; fark 6. | =6
+S 7, 7, 7, 7 verisinin standart sapması kaçtır? | 0 | 7 | 1 | 28 | 4 | Hiçbir değer ortalamadan uzak değildir. | =0
+S 1, 3, 5 verisinin standart sapması kaçtır? | 2 | 4 | 3 | 8 | 1 | Ortalama 3; kareler 4, 0, 4; 8 ÷ 2 = 4; √4. | =2
+S Bir verideki her değere 10 eklenirse hangisi değişmez? | Standart sapma | Ortalama | Ortanca | Tepe değer | En büyük değer | Bütün değerler birlikte kayar; aralarındaki uzaklık aynı kalır.
+S Bir verideki her değer 2 ile çarpılırsa açıklık nasıl değişir? | 2 katına çıkar | Değişmez | 2 artar | 4 katına çıkar | Yarıya iner | (2b − 2k) = 2(b − k).
+S Beş evin fiyatı 2, 2, 3, 3 ve 40 milyon liradır. Tipik fiyatı en iyi hangisi anlatır? | Ortanca | Ortalama | Açıklık | En büyük değer | Standart sapma | 40 milyon uç değeri ortalamayı 10’a çıkarır; ortanca 3’tür.
+S A ve B okçularının ortalaması 8 puandır. Standart sapmaları A için 0,5, B için 2,1’dir. Hangisi söylenebilir? | A daha tutarlıdır | B daha tutarlıdır | A daha yüksek ortalamalıdır | B her atışta daha iyidir | İkisi aynı atışları yapmıştır | Standart sapma küçükse sonuçlar birbirine yakındır.
+S 4, x, 10, 14 verisinin ortalaması 9 olduğuna göre x kaçtır? | 8 | 9 | 7 | 36 | 6 | 28 + x = 36. | =8
+S Sıralı 3, 5, a, 11, 12 verisinin ortalaması ortancasına eşitse a kaçtır? | 7,75 | 8 | 7 | 6,2 | 9 | (31 + a) ÷ 5 = a; 4a = 31. | =31/4
+S 20 kişilik grubun ortalaması 60, 30 kişilik grubun ortalaması 70 ise birlikte ortalama kaçtır? | 66 | 65 | 64 | 67 | 68 | (1200 + 2100) ÷ 50 = 66. | =66
+S Bir sınıfta en düşük not yanlışlıkla 45 yerine 4 girilmiştir. Hangisi bundan en az etkilenir? | Ortanca | Ortalama | Açıklık | Standart sapma | Toplam | 4 de 45 de en küçük değer olarak kalır; ortanca değişmez.
+S 6, 8, 8, 9, 14 verisi için hangisi doğrudur? | Ortalama ortancadan büyüktür | Ortalama ortancaya eşittir | Ortanca tepe değerden büyüktür | Açıklık 6’dır | Ortalama 8’dir | Ortalama 45 ÷ 5 = 9, ortanca 8’dir.
+S Standart sapma hesabında farkların karesinin alınmasının nedeni hangisidir? | Artı ve eksi farkların birbirini götürmesini önlemek | Sonucu küçültmek | Ortancayı bulmak | Veriyi sıralamak | Uç değerleri silmek | Ortalamadan farkların toplamı her zaman 0’dır.
+S 10 günlük satışın ortalaması 15 ekmektir. İlk 9 günün toplamı 132 ise 10. gün kaç ekmek satılmıştır? | 18 | 15 | 12 | 14,7 | 28 | 150 − 132 = 18. | =18
+# 17 | Histogram, kutu grafiği ve örneklem | 📦 | Dağılımı okuma, evrenden örneklem seçme, yorum hataları. | istatistik
+P Nicel veriler çok sayıdaysa eşit genişlikte gruplara ayrılır ve histogramla gösterilir. Histogramda sütunlar bitişiktir, çünkü gruplar sayı doğrusunda art arda gelir. Sütunun yüksekliği o gruptaki veri sayısıdır.
+P Kutu grafiği beş sayıyla çizilir: en küçük değer, alt çeyrek, ortanca, üst çeyrek ve en büyük değer. Kutunun uzunluğu çeyrekler açıklığıdır. Her bölmede verilerin yaklaşık dörtte biri bulunur.
+P Kutu grafiğinde uzun bölme daha çok veri değil, verilerin daha çok yayıldığını gösterir. Dört bölmenin veri sayısı yaklaşık eşittir.
+P Dağılımın sağa doğru uzun kuyruğu varsa sağa çarpık denir; genellikle ortalama ortancadan büyüktür. İki yarısı birbirine benzeyen dağılım simetriktir; ortalama ile ortanca yakın çıkar.
+P Hakkında bilgi edinmek istediğimiz tüm gruba evren, ondan seçilen parçaya örneklem denir. Örneklem evreni temsil etmelidir. En güvenilir yol, herkesin seçilme şansının eşit olduğu rastgele seçimdir.
+P Grafik okurken eksenin sıfırdan başlayıp başlamadığına, örneklemin kimlerden seçildiğine ve veri sayısına bak. Küçük ya da yanlı bir örneklem yanlış sonuca götürür.
+O Kutu grafiğinde en küçük 10, alt çeyrek 20, ortanca 25, üst çeyrek 32, en büyük 50 ise açıklık ve çeyrekler açıklığı kaçtır? | Açıklık 50 − 10 = 40 | Çeyrekler açıklığı 32 − 20 = 12 | 40 ve 12
+O Okulun ne kadar spor yaptığını öğrenmek için yalnız basketbol takımına soruluyor. Sorun nedir? | Evren bütün okuldur. | Takım, okuldan daha çok spor yapar. | Örneklem yanlıdır, evreni temsil etmez.
+H Kutu grafiğinde uzun bölmede daha çok veri olduğunu sanmak. | Her bölmede verilerin yaklaşık dörtte biri vardır; uzunluk yayılımı gösterir.
+H Histogram ile sütun grafiğini aynı sanmak. | Histogram nicel verinin gruplarını bitişik sütunlarla gösterir. Sütun grafiği kategoriler içindir ve aralıklıdır.
+S Histogramda sütunların bitişik olmasının nedeni hangisidir? | Grupların sayı doğrusunda art arda gelmesi | Daha az yer kaplaması | Verilerin kategorik olması | Sütunların eşit yükseklikte olması | Ortalamayı göstermesi | Gruplar sürekli bir ölçeği parçalar.
+S Kutu grafiğinde kutunun içindeki çizgi neyi gösterir? | Ortancayı | Ortalamayı | Tepe değeri | Açıklığı | En büyük değeri | Kutunun içindeki çizgi ortancadır.
+S Kutu grafiğinde verilerin yaklaşık yüzde kaçı kutunun içindedir? | 50 | 25 | 75 | 100 | 40 | Alt ve üst çeyrek arasında verinin yarısı bulunur. | =50
+S En küçük değer 4, alt çeyrek 9, ortanca 12, üst çeyrek 20, en büyük 35 olan kutu grafiğinde çeyrekler açıklığı kaçtır? | 11 | 31 | 8 | 15 | 5 | 20 − 9 = 11. | =11
+S Aynı kutu grafiğinde (4, 9, 12, 20, 35) verilerin yaklaşık yüzde kaçı 20’den büyüktür? | 25 | 50 | 75 | 20 | 15 | Üst çeyreğin üstünde verinin dörtte biri vardır. | =25
+S Boyları ölçülen öğrencilerde 150-159: 6, 160-169: 14, 170-179: 8, 180-189: 2 kişi vardır. 170 cm ve üzerinde kaç kişi vardır? | 10 | 8 | 2 | 24 | 14 | 8 + 2 = 10. | =10
+S Aynı verilerde (6, 14, 8, 2 kişi) 160-169 grubunun tüm öğrencilere oranı yaklaşık yüzde kaçtır? | 47 | 14 | 30 | 53 | 40 | 14 ÷ 30 ≈ 0,467. | =round(1400/30)
+S Türkiye’deki lise öğrencilerinin uyku süresi araştırılıyor ve 81 ilden rastgele 4000 öğrenciye soruluyor. Evren hangisidir? | Türkiye’deki bütün lise öğrencileri | Seçilen 4000 öğrenci | 81 il | Bütün öğrenciler ve öğretmenler | Araştırmacılar | Evren, hakkında sonuç çıkarılmak istenen gruptur.
+S Bir şehrin en sevdiği yemeği öğrenmek için en uygun örneklem hangisidir? | Farklı mahallelerden rastgele seçilen kişiler | Bir pizzacının müşterileri | Araştırmacının akrabaları | Bir okulun 9. sınıfları | İnternette kendiliğinden yanıtlayanlar | Rastgele seçim yanlılığı azaltır.
+S Gelir dağılımında birkaç kişinin geliri çok yüksekse dağılım nasıldır? | Sağa çarpıktır, ortalama ortancadan büyüktür | Sola çarpıktır, ortalama ortancadan küçüktür | Simetriktir | Her değer eşittir | Açıklığı sıfırdır | Yüksek uç değerler sağda uzun kuyruk oluşturur.
+S İki sınıfın not ortancaları 70’tir. A’nın kutusu 65-75, B’nin kutusu 50-90 arasındadır. Hangisi doğrudur? | A’nın ortadaki notları birbirine daha yakındır | B’nin ortalaması kesinlikle daha yüksektir | A’da daha çok öğrenci vardır | B’de herkes 50’den yüksek almıştır | A’nın en yüksek notu 75’tir | Kutunun kısa olması ortadaki yarının sıkışık olduğunu gösterir.
+S Bir grafikte düşey eksen 95’ten başlıyor; 96 ve 98 değerlerinin sütunları biri ötekinin 3 katı görünüyor. Hangisi söylenir? | Fark olduğundan büyük görünür | Veriler yanlıştır | Değerler gerçekten 3 kattır | Ortalama 3’tür | Grafik kutu grafiğidir | Sıfırdan başlamayan eksen farkı abartır.
+S Örneklem büyüklüğü artınca genellikle ne olur? | Sonuç evrene daha yakın çıkar | Yanlı seçim kendiliğinden düzelir | Evren küçülür | Ortalama büyür | Açıklık sıfırlanır | Rastgele seçilen büyük örneklem daha güvenilirdir; yanlı seçimi ise büyüklük düzeltmez.
+S Histogramda 0-10 grubunda 5, 10-20 grubunda 12, 20-30 grubunda 3 veri var. Ortanca hangi gruptadır? | 10-20 | 0-10 | 20-30 | 30-40 | Belirlenemez | 20 verinin 10. ve 11.’si ikinci gruptadır.
+S Aşağıdaki sorulardan hangisi değişebilirlik içeren istatistiksel bir sorudur? | 9. sınıflar günde kaç dakika kitap okuyor? | Bir saat kaç dakikadır? | Okulun adı nedir? | 7 çarpı 8 kaçtır? | Ayşe kaç yaşındadır? | Yanıtı kişiden kişiye değişen veri gerektirir.
+S Kutu grafiğinde sağdaki bölme soldakinden çok daha uzunsa hangisi söylenebilir? | En büyük çeyrekteki değerler daha çok yayılmıştır | Sağda daha çok veri vardır | Ortanca yanlış çizilmiştir | Veri sayısı tektir | En küçük değer sıfırdır | Bölme uzunluğu yayılımı gösterir.
+S 1, 2, 2, 3, 4, 6, 7, 9 verisinin üst çeyreği kaçtır? | 6,5 | 7 | 6 | 3,5 | 8 | Üst yarı 4, 6, 7, 9; ortancası (6 + 7) ÷ 2. | =6.5
+S Bir haberde “10 kişiden 9’u bu kremi seviyor” deniyor; denek sayısı 10’dur. En doğru eleştiri hangisidir? | Örneklem genelleme için çok küçüktür | Yüzde yanlış hesaplanmıştır | Ortalama verilmemiştir | Histogram çizilmemiştir | Krem pahalıdır | 10 kişiyle bütün kullanıcılar hakkında sonuç çıkarılamaz.
+S 12 yaşındaki çocukların kütleleri simetrik dağılmıştır ve ortalaması 42 kg’dır. Ortanca için en uygun tahmin hangisidir? | 42 kg dolayında | 21 kg dolayında | 84 kg dolayında | 30 kg dolayında | 60 kg dolayında | Simetrik dağılımda ortalama ile ortanca yakındır.
+S Başkasının yayımladığı bir grafiği değerlendirirken ilk bakılması gerekenlerden biri hangisi değildir? | Grafiğin renginin güzelliği | Verinin kimlerden toplandığı | Örneklemin büyüklüğü | Eksenlerin nereden başladığı | Verinin ne zaman toplandığı | Renk, sonucun güvenilirliğini belirlemez.
+U 7. Tema: Veriden Olasılığa
+# 18 | Deneysel ve teorik olasılık | 🎲 | Örnek uzay, göreli sıklık, ayrık olan ve olmayan olaylar. | olasilik
+P Bir deneyde olabilecek bütün sonuçların kümesine örnek uzay denir. Zar atmanın örnek uzayı 1’den 6’ya kadar altı çıktıdır. Örnek uzayın her alt kümesi bir olaydır.
+P Çıktılar eş olasılıklıysa teorik olasılık, istenen çıktı sayısının bütün çıktı sayısına bölümüdür. Olasılık 0 ile 1 arasındadır; 0 imkânsız, 1 kesin olaydır.
+P Deneysel olasılık, deneyi gerçekten yapıp olayın kaç kez gerçekleştiğine bakarak bulunur. 50 atışta 29 tura geldiyse turanın deneysel olasılığı {29/50}’dir.
+P Deney sayısı arttıkça deneysel olasılık teorik değere yaklaşır ve daha az dalgalanır. Ama önceki sonuçlar sonraki atışı etkilemez: beş kez tura gelen paranın altıncı atışta yazı gelme olasılığı yine {1/2}’dir.
+P Ortak çıktısı olmayan olaylara ayrık olay denir; birinin ya da ötekinin olma olasılığı toplanarak bulunur. Ortak çıktı varsa toplamdan ortak kısmın olasılığı bir kez çıkarılır.
+P Bir olayın olmama olasılığı, 1’den olma olasılığı çıkarılarak bulunur. “En az bir” sorularında bu yol işi çok kısaltır.
+O Bir zar atılıyor. Üst yüze çift ya da 3’ten büyük sayı gelme olasılığı kaçtır? | Çift: 2, 4, 6. 3’ten büyük: 4, 5, 6. | Ortak: 4 ve 6 | 2, 4, 5, 6 istenir. | {2/3}
+O İki para birlikte atılıyor. En az bir tura gelme olasılığı kaçtır? | Hiç tura gelmemesi: YY, {1/4} | 1 − {1/4} | {3/4}
+H İki para atışında “iki tura, iki yazı, biri yazı biri tura” diye üç çıktı sayıp her birine {1/3} vermek. | Örnek uzay TT, TY, YT, YY’dir. Biri yazı biri tura olasılığı {2/4}’tür.
+H Art arda gelen turalardan sonra yazı gelmesinin daha olası olduğunu düşünmek. | Para geçmişi hatırlamaz; her atışta olasılık {1/2}’dir.
+S Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır? | {1/2} | {1/3} | {2/3} | {1/6} | {5/6} | Asallar 2, 3, 5: {3/6}. | =1/2
+S 3 kırmızı, 5 mavi, 2 yeşil topun bulunduğu torbadan rastgele çekilen topun mavi olma olasılığı kaçtır? | {1/2} | {3/10} | {1/5} | {5/7} | {1/3} | {5/10} = {1/2}. | =1/2
+S Aynı torbadan (3 kırmızı, 5 mavi, 2 yeşil) çekilen topun kırmızı olmama olasılığı kaçtır? | {7/10} | {3/10} | {3/7} | {1/2} | {2/10} | 1 − {3/10}. | =7/10
+S Bir para 200 kez atılmış, 112 kez tura gelmiştir. Turanın deneysel olasılığı kaçtır? | 0,56 | 0,5 | 0,44 | 1,12 | 0,88 | 112 ÷ 200 = 0,56. | =0.56
+S İki zar atıldığında örnek uzayın eleman sayısı kaçtır? | 36 | 12 | 6 | 18 | 72 | 6 · 6 = 36. | =36
+S İki zar atıldığında toplamın 7 olma olasılığı kaçtır? | {1/6} | {7/36} | {1/12} | {1/7} | {5/36} | (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): {6/36}. | =1/6
+S İki zar atıldığında toplamın 2 olma olasılığı kaçtır? | {1/36} | {1/18} | {1/9} | {1/6} | {1/12} | Yalnız (1, 1). | =1/36
+S Üç para atıldığında üçünün de tura gelme olasılığı kaçtır? | {1/8} | {1/6} | {3/8} | {1/3} | {1/4} | 2 · 2 · 2 = 8 çıktıdan biri. | =1/8
+S Üç para atıldığında en az bir yazı gelme olasılığı kaçtır? | {7/8} | {1/8} | {3/8} | {1/2} | {2/3} | 1 − {1/8}. | =7/8
+S 1’den 20’ye kadar numaralı kartlardan çekilen kartın 3’ün katı olma olasılığı kaçtır? | {3/10} | {1/3} | {7/20} | {3/20} | {1/4} | 3, 6, 9, 12, 15, 18: {6/20}. | =6/20
+S 1’den 20’ye kadar numaralı kartlardan çekilen kartın 2’nin ya da 5’in katı olma olasılığı kaçtır? | {3/5} | {7/10} | {1/2} | {2/3} | {4/5} | 10 + 4 − 2 = 12; {12/20}. | =12/20
+S A ve B ayrık olaylardır. P(A) = 0,3 ve P(B) = 0,45 ise A ya da B’nin olma olasılığı kaçtır? | 0,75 | 0,15 | 0,135 | 0,25 | 0,8 | Ayrık olaylarda olasılıklar toplanır. | =0.75
+S P(A) = 0,6, P(B) = 0,5 ve ikisinin birlikte olma olasılığı 0,3 ise en az birinin olma olasılığı kaçtır? | 0,8 | 1,1 | 0,3 | 0,2 | 1 | 0,6 + 0,5 − 0,3 = 0,8. | =0.8
+S Aşağıdaki olay çiftlerinden hangisi tek zar atışında ayrıktır? | Tek gelmesi ile 4 gelmesi | Çift gelmesi ile 4 gelmesi | Asal gelmesi ile tek gelmesi | 3’ten büyük ile çift gelmesi | 5 gelmesi ile tek gelmesi | 4 tek değildir; ortak çıktı yoktur.
+S Bir basketbolcu 80 serbest atışın 60’ını sokmuştur. Aynı başarıyla 120 atışta kaç isabet beklenir? | 90 | 100 | 80 | 60 | 110 | 60 ÷ 80 = 0,75; 120 · 0,75 = 90. | =90
+S Zar 10 kez atılıp 4 kez 6 geliyor, 6000 kez atılıp 1010 kez 6 geliyor. Hangisi söylenebilir? | Deney sayısı artınca oran {1/6}’ya yaklaşmıştır | Zar hilelidir | İlk sonuç imkânsızdır | 6 gelme olasılığı {4/10}’dur | Teorik olasılık değişmiştir | 1010 ÷ 6000 ≈ 0,168 ve {1/6} ≈ 0,167.
+S Bir sınıfta 12 kız, 18 erkek vardır. Kızların 4’ü, erkeklerin 6’sı gözlüklüdür. Rastgele seçilen öğrencinin kız ya da gözlüklü olma olasılığı kaçtır? | {3/5} | {11/15} | {2/5} | {1/3} | {2/15} | 12 + 10 − 4 = 18; {18/30}. | =18/30
+S Hava durumu yağmur olasılığını %35 vermiştir. Yağmama olasılığı yüzde kaçtır? | 65 | 35 | 50 | 75 | 100 | 100 − 35 = 65. | =65
+S Aşağıdakilerden hangisi bir olasılık değeri olamaz? | 1,2 | 0 | 1 | {3/4} | 0,05 | Olasılık 1’den büyük olamaz.
+S Bir çark 8 eş dilime ayrılmış; 3’ü sarı, 2’si mavi, kalanı beyazdır. Beyaz gelme olasılığı kaçtır? | {3/8} | {5/8} | {1/4} | {1/3} | {1/2} | 8 − 5 = 3 beyaz dilim vardır. | =3/8
