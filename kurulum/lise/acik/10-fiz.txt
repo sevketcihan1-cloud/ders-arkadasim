@@ -1,0 +1,289 @@
+# 01
+S Bir bisikletli doğuya 120 m, sonra batıya 40 m gidiyor. Hareketin tamamı 20 saniye sürüyor. Alınan yolu, yer değiştirmeyi, ortalama sürati ve ortalama hızı bul.
+C Alınan yol 120 + 40 = 160 m | 2
+C Yer değiştirme 120 − 40 = 80 m, doğuya | 3
+C Ortalama sürat 160 ÷ 20 = 8 m/s | 2
+C Ortalama hız 80 ÷ 20 = 4 m/s, doğuya | 3
+V (120+40)/20==8 and (120-40)/20==4
+S Bir araç 60 km’lik yolun ilk 30 km’sini 30 km/h, kalan 30 km’sini 60 km/h süratle gidiyor. Ali ortalama süratin 45 km/h olduğunu söylüyor. Ali’nin yanlışını açıkla ve doğru sonucu bul.
+C İlk bölüm 1 saat, ikinci bölüm 0,5 saat sürer. | 3
+C Ortalama sürat toplam yolun toplam süreye bölümüdür. | 2
+C 60 ÷ 1,5 = 40 km/h bulunur. | 3
+C Ali süratlerin ortalamasını almıştır; süreler eşit olmadığı için bu yanlıştır. | 2
+V 60/(30/30+30/60)==40
+S 72 km/h’yi m/s’ye, 15 m/s’yi km/h’ye çevir. Hangisi daha hızlıdır?
+C 1 m/s = 3,6 km/h bağıntısı kullanılır. | 3
+C 72 ÷ 3,6 = 20 m/s | 3
+C 15 · 3,6 = 54 km/h | 3
+C 72 km/h daha hızlıdır. | 1
+V abs(72/3.6-20)<1e-9 and abs(15*3.6-54)<1e-9
+S Konum ile yer değiştirmeyi açıkla. Konumu x₁ = 5 m’den x₂ = −3 m’ye değişen cismin yer değiştirmesini bul ve işaretini yorumla.
+C Konum, cismin seçilen başlangıç noktasına göre yeridir. | 3
+C Yer değiştirme, son konumdan ilk konumun çıkarılmasıdır. | 2
+C Δx = −3 − 5 = −8 m | 3
+C Eksi işareti cismin negatif yönde yer değiştirdiğini gösterir. | 2
+V -3-5==-8
+# 02
+S Aralarında 600 m bulunan iki koşucu birbirine doğru 4 m/s ve 6 m/s sabit hızlarla koşuyor. Kaç saniye sonra karşılaşırlar? Her biri kaç metre koşmuş olur?
+C Yaklaşma hızı 4 + 6 = 10 m/s | 3
+C Süre 600 ÷ 10 = 60 s | 3
+C Yavaş olan 4 · 60 = 240 m koşar. | 2
+C Hızlı olan 6 · 60 = 360 m koşar. | 2
+V 600/(4+6)==60 and 4*60+6*60==600
+S Boyu 150 m olan bir tren 20 m/s sabit hızla ilerliyor. 450 m uzunluğundaki köprüyü tam olarak kaç saniyede geçer? Alınan yolu nasıl bulduğunu açıkla.
+C Tren köprüyü, arka ucu da çıkınca tam geçmiş olur. | 3
+C Alınan yol 450 + 150 = 600 m | 4
+C Süre 600 ÷ 20 = 30 s | 3
+V (450+150)/20==30
+S Bir cismin konum-zaman grafiği (0 s, 10 m) ve (5 s, 40 m) noktalarından geçen bir doğrudur. Cismin hızını ve 8. saniyedeki konumunu bul.
+C Konum-zaman grafiğinde eğim hızı verir. | 3
+C Hız (40 − 10) ÷ 5 = 6 m/s | 3
+C Konum x = 10 + 6 · 8 yazılır. | 2
+C x = 58 m | 2
+V (40-10)/5==6 and 10+6*8==58
+S Konum-zaman grafiğinde yatay, yukarı eğimli ve aşağı eğimli doğruların anlamını açıkla. Hız-zaman grafiğinde yatay doğru ne anlatır?
+C Yatay konum-zaman doğrusu: cisim duruyor. | 3
+C Yukarı eğimli doğru: cisim pozitif yönde sabit hızla gidiyor. | 2
+C Aşağı eğimli doğru: cisim negatif yönde sabit hızla gidiyor. | 2
+C Hız-zaman grafiğinde yatay doğru, hızın değişmediğini (sabit hızı) anlatır. | 3
+# 03
+S Durgun hâlden harekete geçen bir araç 3 m/s² sabit ivmeyle 6 saniye hızlanıyor. Son hızını ve aldığı yolu bul.
+C v = a · t = 3 · 6 | 3
+C v = 18 m/s | 2
+C Δx = {1/2} · 3 · 6² | 3
+C Δx = 54 m | 2
+V 3*6==18 and .5*3*36==54
+S 20 m/s hızla giden bir sürücü frene basıyor ve araç 4 m/s² ivmeyle yavaşlıyor. Aracın durma süresini ve durma yolunu bul. Hız iki katı olsaydı durma yolu nasıl değişirdi?
+C Durma süresi 20 ÷ 4 = 5 s | 3
+C 0 = 20² − 2 · 4 · Δx ya da ortalama hız bağıntısı yazılır. | 2
+C Durma yolu 50 m | 2
+C Durma yolu hızın karesiyle arttığından 4 katına, 200 m’ye çıkar. | 3
+V 20/4==5 and 400/8==50 and 1600/8==200
+S Bir taş yüksek bir köprüden serbest bırakılıyor ve 3 saniye sonra suya düşüyor. Köprünün yüksekliğini ve taşın suya çarpma hızını bul. (g = 10 m/s², hava direnci önemsiz)
+C Yükseklik h = {1/2} · g · t² yazılır. | 3
+C h = {1/2} · 10 · 9 = 45 m | 3
+C Hız v = g · t = 10 · 3 yazılır. | 2
+C v = 30 m/s | 2
+V .5*10*9==45
+S Hız-zaman grafiği (0 s, 4 m/s) ve (5 s, 14 m/s) noktalarından geçen doğru olan cismin ivmesini ve 5 saniyedeki yer değiştirmesini bul.
+C Grafiğin eğimi ivmeyi verir. | 2
+C a = (14 − 4) ÷ 5 = 2 m/s² | 3
+C Grafiğin altındaki alan yer değiştirmeyi verir. | 2
+C {4 + 14/2} · 5 = 45 m | 3
+V (14-4)/5==2 and (4+14)/2*5==45
+# 04
+S Bir işçi 80 N’luk yatay kuvvetle bir kutuyu kuvvet yönünde 15 m itiyor. İş 60 saniye sürüyor. İşçinin yaptığı işi ve gücünü bul.
+C W = F · Δx yazılır. | 2
+C W = 80 · 15 = 1200 J | 3
+C P = W ÷ t yazılır. | 2
+C P = 1200 ÷ 60 = 20 W | 3
+V 80*15/60==20
+S Duvarı iten ama yerinden oynatamayan Can ile çantasını elinde taşıyarak yatay yolda sabit hızla yürüyen Ece fizik anlamında iş yapmış mıdır? Gerekçelerini yaz.
+C İş için kuvvetin cisme hareket doğrultusunda yol aldırması gerekir. | 4
+C Duvar yer değiştirmediği için Can duvara iş yapmaz. | 3
+C Ece’nin çantaya uyguladığı yukarı kuvvet harekete diktir, bu kuvvet iş yapmaz. | 3
+S 1500 W gücündeki bir ısıtıcı günde 4 saat çalışıyor. 30 günde harcadığı enerjiyi kWh cinsinden bul. kWh neden güç birimi değildir?
+C 1500 W = 1,5 kW | 2
+C Toplam süre 4 · 30 = 120 saat | 2
+C Enerji 1,5 · 120 = 180 kWh | 3
+C kWh, güç ile sürenin çarpımıdır; enerjiyi ölçer. | 3
+V 1.5*4*30==180
+S Bir motora 5000 J enerji veriliyor, motor 3500 J’lük yararlı iş yapıyor. Verimi bul. Kalan enerjiye ne olduğunu açıkla.
+C Verim = alınan yararlı enerji ÷ verilen enerji | 3
+C 3500 ÷ 5000 = 0,70, yani %70 | 4
+C Kalan 1500 J ısı ve ses gibi biçimlere dönüşür, yok olmaz. | 3
+V 3500/5000==.7
+# 05
+S Kütlesi 2 kg olan bir top 20 m yükseklikten bırakılıyor. Hava direnci önemsizdir. Topun yere çarpma hızını enerji korunumuyla bul. (g = 10 m/s²)
+C Başlangıçtaki potansiyel enerji 2 · 10 · 20 = 400 J | 3
+C Sürtünme olmadığından bu enerji yerde kinetik enerjiye dönüşür. | 3
+C {1/2} · 2 · v² = 400 yazılır. | 2
+C v = 20 m/s | 2
+V sqrt(2*10*20)==20
+S Kütlesi 1000 kg olan bir otomobilin hızı 10 m/s’den 30 m/s’ye çıkıyor. Kinetik enerjisi kaç katına çıkar? İki değeri de hesapla.
+C İlk değer {1/2} · 1000 · 100 = 50 000 J | 3
+C Son değer {1/2} · 1000 · 900 = 450 000 J | 3
+C Kinetik enerji 9 katına çıkar. | 2
+C Hız 3 katına çıkınca enerji, hızın karesiyle arttığı için 3² kat olur. | 2
+V 500*900/(500*100)==9
+S Bir kaykaycı 5 m yükseklikteki rampanın tepesinden durgun hâlden iniyor. Kaykaycının kütlesi 60 kg’dır ve aşağıda 2400 J kinetik enerjisi vardır. Sürtünmeyle ısıya dönüşen enerjiyi bul ve enerjinin korunup korunmadığını açıkla. (g = 10 m/s²)
+C Tepedeki potansiyel enerji 60 · 10 · 5 = 3000 J | 3
+C Isıya dönüşen enerji 3000 − 2400 = 600 J | 3
+C Mekanik enerji korunmamış, azalmıştır. | 2
+C Toplam enerji korunur; kaybolan mekanik enerji ısıya dönüşmüştür. | 2
+V 60*10*5-2400==600
+S Yay sabiti 400 N/m olan bir yay 0,2 m sıkıştırılıyor. Yayda depolanan enerjiyi bul. Sıkıştırma 0,1 m olsaydı enerji nasıl değişirdi?
+C E = {1/2} · k · x² yazılır. | 2
+C E = {1/2} · 400 · 0,04 = 8 J | 3
+C 0,1 m için E = {1/2} · 400 · 0,01 = 2 J | 3
+C Sıkıştırma yarıya inince enerji dörtte birine iner. | 2
+V abs(.5*400*.04-8)<1e-9 and abs(.5*400*.01-2)<1e-9
+# 06
+S Yenilenebilir ve yenilenemez enerji kaynaklarını karşılaştır. Her birine iki örnek ver. Nükleer enerji hangi gruptadır, neden?
+C Yenilenebilir kaynak doğada kısa sürede tazelenir, yenilenemez kaynak oluşmasından çok daha hızlı tükenir. | 3
+C Yenilenebilir: güneş, rüzgâr, hidroelektrik, jeotermal, biyokütle gibi iki örnek | 2
+C Yenilenemez: kömür, petrol, doğal gaz gibi iki örnek | 2
+C Nükleer yakıt olan uranyum sınırlı olduğu için nükleer enerji yenilenemez gruptadır. | 3
+S Hidroelektrik santralde suyun yüksekte durmasından evdeki lambanın yanmasına kadar enerji dönüşümlerini sırasıyla yaz. Her dönüşümde neden bir miktar enerji kullanılamaz hâle gelir?
+C Yüksekteki suyun potansiyel enerjisi, akarken kinetik enerjiye dönüşür. | 3
+C Türbin ve jeneratörde hareket enerjisi elektrik enerjisine dönüşür. | 2
+C Lambada elektrik enerjisi ışık ve ısıya dönüşür. | 2
+C Sürtünme ve direnç yüzünden enerjinin bir bölümü çevreye ısı olarak yayılır; bu ısıdan yararlanmak zordur. | 3
+S Rüzgâr enerjisinin iki üstünlüğünü ve iki sınırlılığını yaz.
+C Birinci üstünlük; örneğin kaynağı tükenmez. | 3
+C İkinci üstünlük; örneğin çalışırken karbon dioksit ve hava kirleticisi salmaz. | 2
+C Birinci sınırlılık; örneğin üretim rüzgâra bağlıdır, depolama gerekebilir. | 3
+C İkinci sınırlılık; örneğin geniş alan gerekir, gürültü ya da kuşlara zarar olabilir. | 2
+S Evdeki 100 W’lık 5 lamba yerine aynı ışığı veren 15 W’lık 5 lamba takılıyor. Lambalar günde 6 saat yanıyor. 30 günde kaç kWh tasarruf edilir? Evde enerji tasarrufu için bir öneri daha yaz.
+C Güç farkı 5 · (100 − 15) = 425 W | 3
+C Süre 6 · 30 = 180 saat | 2
+C Tasarruf 0,425 · 180 = 76,5 kWh | 3
+C Uygun bir öneri; örneğin ısı yalıtımı yaptırmak ya da verimli aygıt kullanmak | 2
+V abs(5*85*180/1000-76.5)<1e-9
+# 07
+S Uçlarına 12 V gerilim uygulanan bir dirençten 3 A akım geçiyor. Direnci bul. Gerilim 20 V yapılırsa akım kaç amper olur? (Direnç değişmiyor.)
+C Ohm yasası: V = I · R | 2
+C R = 12 ÷ 3 = 4 Ω | 3
+C Yeni akım I = 20 ÷ 4 yazılır. | 3
+C I = 5 A | 2
+V 12/3==4 and 20/4==5
+S Aynı maddeden yapılmış iki telden birincinin boyu L, kesit alanı A; ikincinin boyu 3L, kesit alanı {A/2}’dir. İkinci telin direnci birincinin kaç katıdır? Açıkla.
+C Direnç boyla doğru, kesit alanıyla ters orantılıdır: R = ρ · {L/A} | 4
+C Boyun 3 katına çıkması direnci 3 katına çıkarır. | 2
+C Kesitin yarıya inmesi direnci 2 katına çıkarır. | 2
+C İkinci telin direnci 6 katıdır. | 2
+V 3/.5==6
+S 220 V ile çalışan bir su ısıtıcısından 10 A akım geçiyor. Isıtıcının gücünü ve 3 dakikada harcadığı enerjiyi joule cinsinden bul.
+C P = V · I yazılır. | 2
+C P = 220 · 10 = 2200 W | 3
+C 3 dakika = 180 s | 2
+C E = 2200 · 180 = 396 000 J | 3
+V 220*10*180==396000
+S Ampermetre ve voltmetre devreye nasıl bağlanır? İç dirençlerinin nasıl olduğunu ve ampermetre yanlış bağlanırsa ne olacağını yaz.
+C Ampermetre devreye seri bağlanır, iç direnci çok küçüktür. | 3
+C Voltmetre ölçülecek elemana paralel bağlanır, iç direnci çok büyüktür. | 3
+C Ampermetre paralel bağlanırsa üzerinden çok büyük akım geçer, kısa devre olur ve aygıt bozulabilir. | 4
+# 08
+S 6 Ω ve 12 Ω’luk iki direnç paralel bağlanıp 24 V’luk üretece bağlanıyor. Eşdeğer direnci, her koldaki akımı ve ana kol akımını bul.
+C Eşdeğer direnç {6 · 12/6 + 12} = 4 Ω | 3
+C Paralel kollarda gerilim aynıdır: 24 V | 2
+C 6 Ω’dan 4 A, 12 Ω’dan 2 A geçer. | 3
+C Ana kol akımı 4 + 2 = 6 A | 2
+V 6*12/18==4 and 24/6+24/12==24/4
+S 3 Ω, 5 Ω ve 4 Ω’luk dirençler seri bağlanıp uçlarına 24 V uygulanıyor. Devre akımını ve 5 Ω’luk direncin uçlarındaki gerilimi bul.
+C Eşdeğer direnç 3 + 5 + 4 = 12 Ω | 3
+C Akım 24 ÷ 12 = 2 A | 3
+C 5 Ω’luk dirençten de 2 A geçer; gerilimi V = I · R ile bulunur. | 2
+C V = 2 · 5 = 10 V | 2
+V 24/(3+5+4)*5==10
+S Evlerdeki lambalar neden seri değil paralel bağlanır? İki nedenini yaz ve açıkla.
+C Paralel bağlamada bir lamba sökülürse ya da bozulursa ötekiler yanmayı sürdürür. | 4
+C Paralel bağlamada her aygıta aynı gerilim (220 V) uygulanır, aygıtlar tam gücüyle çalışır. | 4
+C Seri bağlamada gerilim paylaşılır ve bir yerde kopma bütün devreyi keser. | 2
+S 6 Ω ve 3 Ω’luk paralel dirençlere 8 Ω’luk direnç seri bağlanıyor. Devre 30 V’luk üretece bağlı olduğuna göre eşdeğer direnci ve 6 Ω’luk dirençten geçen akımı bul.
+C Paralel bölümün eşdeğeri {6 · 3/6 + 3} = 2 Ω | 2
+C Eşdeğer direnç 2 + 8 = 10 Ω, ana kol akımı 30 ÷ 10 = 3 A | 3
+C Paralel bölümün gerilimi 3 · 2 = 6 V | 3
+C 6 Ω’dan geçen akım 6 ÷ 6 = 1 A | 2
+V 30/(6*3/9+8)*2/6==1
+# 09
+S Her biri 1,5 V olan 4 özdeş pil önce seri, sonra paralel bağlanıyor. İki durumda toplam emk’yi bul. Hangisi aynı lambayı daha uzun süre yakar, neden? (İç dirençler önemsizdir.)
+C Seri bağlamada 4 · 1,5 = 6 V | 3
+C Paralel bağlamada 1,5 V | 3
+C Paralel bağlı piller daha uzun süre dayanır. | 2
+C Paralel bağlamada lambanın akımı küçüktür ve bu akım piller arasında paylaşılır. | 2
+V 4*1.5==6
+S Emk’si 12 V, iç direnci 2 Ω olan bir üretece 4 Ω’luk direnç bağlanıyor. Devre akımını ve üretecin uçları arasındaki gerilimi bul. Bu gerilim neden 12 V’tan küçüktür?
+C I = {12/4 + 2} = 2 A | 4
+C Uç gerilimi 12 − 2 · 2 = 8 V (ya da 2 · 4 = 8 V) | 3
+C Enerjinin bir bölümü üretecin iç direncinde ısıya dönüşür. | 3
+V 12/(4+2)==2 and 12-2*2==8
+S Sigorta, kaçak akım rölesi ve topraklamanın görevlerini yaz.
+C Sigorta, akım belirli değeri aşınca devreyi keser; aşırı ısınmayı ve yangını önler. | 4
+C Kaçak akım rölesi, küçük bir kaçakta devreyi açarak çarpılmayı önler. | 3
+C Topraklama, metal gövdeye kaçan akımın toprağa gitmesini sağlar. | 3
+S Elektrik çarpan birini gördün. İlk yapman gerekeni ve nedenini yaz. Evde elektrik kazalarını önlemek için iki kural ekle.
+C Kişiye dokunmadan önce akım kesilir (sigorta ya da fiş), sonra yardım çağrılır. | 4
+C Nedeni: akım kesilmeden dokunulursa akım yardım edenden de geçer. | 2
+C Birinci kural; örneğin ıslak elle prize dokunmamak | 2
+C İkinci kural; örneğin yıpranmış kablo kullanmamak ya da bir prize çok aygıt takmamak | 2
+# 10
+S Bir salıncak 30 saniyede 12 tam salınım yapıyor. Periyodunu ve frekansını bul. İkisi arasındaki ilişkiyi yaz.
+C Periyot 30 ÷ 12 = 2,5 s | 4
+C Frekans 12 ÷ 30 = 0,4 Hz | 4
+C Periyot ile frekansın çarpımı 1’dir; biri artarsa öteki azalır. | 2
+V 30/12==2.5 and 12/30==.4
+S Bir dalganın ardışık iki tepesi arasındaki uzaklık 0,5 m’dir ve kaynağı saniyede 8 titreşim yapıyor. Dalganın süratini bul. Dalga 20 m’yi kaç saniyede alır?
+C Dalga boyu 0,5 m, frekans 8 Hz’dir. | 3
+C v = λ · f = 0,5 · 8 = 4 m/s | 4
+C Süre 20 ÷ 4 = 5 s | 3
+V .5*8==4 and 20/4==5
+S Durgun suya atılan taşın oluşturduğu dalgalar su üzerindeki bir yaprağı kıyıya taşır mı? Dalganın neyi taşıdığını belirterek açıkla.
+C Dalga yaprağı kıyıya taşımaz. | 3
+C Dalga maddeyi değil enerjiyi taşır. | 4
+C Su tanecikleri denge konumu çevresinde titreşir; yaprak bulunduğu yerde inip çıkar. | 3
+S Aynı ortamda ilerleyen iki dalgadan A’nın genliği, B’nin frekansı daha büyüktür. Dalgaların süratlerini karşılaştır. Genliğin ve frekansın neyi etkilediğini yaz. (Dalgalar aynı türdendir.)
+C Süratler eşittir, çünkü sürat ortama bağlıdır. | 4
+C Genlik dalganın taşıdığı enerjiyi belirler; büyük genlik daha çok enerji demektir. | 3
+C Aynı ortamda frekansı büyük olanın dalga boyu kısadır. | 3
+# 11
+S Mekanik dalga ile elektromanyetik dalgayı karşılaştır. Her birine iki örnek ver.
+C Mekanik dalga yayılmak için maddesel ortam ister. | 3
+C Elektromanyetik dalga boşlukta da yayılır. | 3
+C Mekanik: ses, su, yay ya da deprem dalgalarından ikisi | 2
+C Elektromanyetik: ışık, radyo dalgası, mikrodalga ya da X ışınından ikisi | 2
+S Enine dalga ile boyuna dalgayı titreşim yönü bakımından karşılaştır. Ses, gergin ipteki dalga ve ışığın türünü yaz.
+C Enine dalgada titreşim yönü yayılma yönüne diktir. | 3
+C Boyuna dalgada titreşim yönü yayılma yönüne paraleldir. | 3
+C Gergin ipteki dalga ve ışık eninedir. | 2
+C Ses (havada) boyunadır. | 2
+S Bir yaydaki baş yukarı atma önce sabit uca, sonra serbest uca gönderiliyor. Yansıyan atmaların biçimini ve süratini karşılaştır.
+C Sabit uçtan ters dönerek (baş aşağı) yansır. | 4
+C Serbest uçtan ters dönmeden (baş yukarı) yansır. | 3
+C Ortam değişmediği için iki durumda da sürat değişmez. | 3
+S Genliği 5 cm olan baş yukarı atma ile genliği 2 cm olan baş aşağı atma aynı yayda karşılaşıyor. Tam üst üste geldiklerinde bileşke genliği ve yönünü bul. Karşılaşmadan sonra ne olur?
+C Ters yönlü atmaların genlikleri birbirinden çıkarılır: 5 − 2 = 3 cm | 4
+C Bileşke baş yukarıdır. | 2
+C Atmalar sonra biçimlerini ve genliklerini koruyarak yollarına devam eder. | 4
+V 5-2==3
+# 12
+S Derin bölgede dalga boyu 12 cm, sürati 60 cm/s olan su dalgaları sığ bölgeye geçince süratleri 40 cm/s oluyor. Frekansı ve sığ bölgedeki dalga boyunu bul.
+C f = 60 ÷ 12 = 5 Hz | 4
+C Ortam derinliği değişince frekans değişmez. | 3
+C λ = 40 ÷ 5 = 8 cm | 3
+V 60/12==5 and 40/5==8
+S Derin sudan sığ suya eğik gelen doğrusal su dalgasının sürati, dalga boyu, frekansı ve doğrultusu nasıl değişir?
+C Sürati azalır. | 2
+C Dalga boyu kısalır. | 2
+C Frekansı değişmez. | 3
+C Kırılır ve normale yaklaşır. | 3
+S Bir engele gelen su dalgasının ışını engel yüzeyiyle 35° açı yapıyor. Gelme ve yansıma açılarını bul, nedenini açıkla.
+C Açılar yüzeyin normaliyle ölçülür. | 3
+C Gelme açısı 90 − 35 = 55° | 4
+C Yansıma açısı gelme açısına eşittir: 55° | 3
+V 90-35==55
+S Tsunami açık denizde fark edilmezken kıyıda neden yıkıcı olur? Kıyıdayken denizin aniden çekildiğini görürsen ne yapmalısın?
+C Açık denizde dalga çok hızlı ama alçaktır. | 3
+C Kıyıda derinlik azalınca yavaşlar, dalga boyu kısalır ve yüksekliği artar. | 4
+C Denizin çekilmesi tsunami belirtisi olabilir; hemen kıyıdan uzaklaşıp yüksek bir yere çıkılmalıdır. | 3
+# 13
+S Bir gemi deniz tabanına ses gönderiyor ve yankıyı 3 saniye sonra alıyor. Sesin sudaki sürati 1500 m/s olduğuna göre derinliği bul. Süreyi neden ikiye böldüğünü açıkla.
+C Ses tabana gidip geri döner; 3 saniye gidiş ve dönüşün toplamıdır. | 3
+C Tek yön süresi 1,5 s’dir. | 3
+C Derinlik 1500 · 1,5 = 2250 m | 4
+V 1500*3/2==2250
+S Sesin yüksekliği, şiddeti ve tınısı arasındaki farkı açıkla. Her biri için günlük yaşamdan bir örnek ver.
+C Yükseklik sesin ince ya da kalın oluşudur, frekansa bağlıdır. | 3
+C Şiddet sesin güçlü ya da zayıf oluşudur, genliğe bağlıdır. | 3
+C Tını, aynı notayı çalan iki çalgıyı ayırt ettiren özelliktir. | 2
+C Uygun örnekler; örneğin sivrisinek sesi yüksektir, fısıltı az şiddetlidir, keman ile neyin tınısı farklıdır. | 2
+S Rezonansı açıkla. Depremde bazı binaların yanındakilerden daha çok sallanmasını rezonansla ilişkilendir.
+C Her cismin doğal bir titreşim frekansı vardır. | 3
+C Dış etkinin frekansı doğal frekansa eşit ya da çok yakın olursa genlik çok büyür; buna rezonans denir. | 4
+C Zeminin salınım frekansı hangi binanın doğal frekansına yakınsa o bina daha çok sallanır. | 3
+S P dalgası 8 km/s, S dalgası 5 km/s süratle yayılıyor. Deprem merkezine 200 km uzaktaki istasyona iki dalga kaç saniye arayla ulaşır? Erken uyarı sistemi bu farktan nasıl yararlanır?
+C P dalgası 200 ÷ 8 = 25 s’de ulaşır. | 3
+C S dalgası 200 ÷ 5 = 40 s’de ulaşır. | 3
+C Aradaki fark 15 s’dir. | 2
+C Hızlı ve az yıkıcı P dalgası algılanınca, yıkıcı dalgalar gelmeden uyarı verilir. | 2
+V 200/5-200/8==15
