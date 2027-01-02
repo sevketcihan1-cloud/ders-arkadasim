@@ -1,8 +1,8 @@
 /* LGS denemeleri. Sorular lgs/icerik/d<n>.json (kurulum/lgs_uret.py üretir). Kayıt yalnız bu cihazda tutulur. */
 (function () {
   "use strict";
-  var SURUM = 1, ANAHTAR = "ders-arkadasim-lgs-v1", HARF = "ABCD", el = document.getElementById("sayfa"), VERI = {}, KONU = null, saat = 0;
-  var DENEME = [0, "1. dönem konuları", "1. dönem konuları", "Bütün yıl", "Bütün yıl", "Bütün yıl"];
+  var SURUM = 2, ANAHTAR = "ders-arkadasim-lgs-v1", HARF = "ABCD", el = document.getElementById("sayfa"), VERI = {}, KONU = null, saat = 0;
+  var DENEME = [0, "1. dönem konuları", "1. dönem konuları"].concat(Array(8).fill("Bütün yıl"));
   var DERS = { tur: ["Türkçe", 20], ink: ["T.C. İnkılap Tarihi ve Atatürkçülük", 10], din: ["Din Kültürü ve Ahlak Bilgisi", 10], ing: ["İngilizce", 10], mat: ["Matematik", 20], fen: ["Fen Bilimleri", 20] };
   var OTURUM = { sozel: { ad: "Sözel", dk: 75, soru: 50, ders: ["tur", "ink", "din", "ing"] }, sayisal: { ad: "Sayısal", dk: 80, soru: 40, ders: ["mat", "fen"] } };
   var kayit = {};
@@ -106,7 +106,7 @@
 
   function ac() {
     saatDur(); el.onclick = null;
-    var m = /^#\/(\d)-(sozel|sayisal)$/.exec(location.hash), yer = location.hash;
+    var m = /^#\/(\d+)-(sozel|sayisal)$/.exec(location.hash), yer = location.hash;
     if (!m || !DENEME[+m[1]]) { ana(); scrollTo(0, 0); return; }
     el.innerHTML = '<p class="bekle">Yükleniyor…</p>';
     Promise.all([al("icerik/d" + m[1] + ".json"), al("icerik/konular.json")]).then(function (v) {
