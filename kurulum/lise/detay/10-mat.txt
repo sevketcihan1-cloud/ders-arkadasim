@@ -64,7 +64,7 @@ D Koşullu yüzdeler gruplarda birbirine yakınsa değişkenler arasında ilişk
 Y Pastayı ayrı dilimle | A sınıfında 20 kişinin 10’u, B’de 50 kişinin 15’i gözlüklü. Sayıca B önde. Ama her sınıfın pastasını kendi içinde kesersen A’nın yarısı, B’nin yalnız %30’u gözlüklüdür.
 W ist | Soru: Kahvaltı yapanlar ilk derste daha mı dikkatli? Topla: 60 öğrenciye kısa anket. Çözümle: iki yönlü tablo ve koşullu yüzdeler. Yorumla: fark 15 puan olsa bile “kahvaltı dikkat artırır” diyebilir misin? Uyku süresi de etkili olabilir.
 Q 30 erkekten 12’si, 20 kızdan 10’u spor yapıyor. Hangi grupta oran yüksektir? | Kızlarda | Erkeklerde | Eşit | %50, %40’tan büyüktür.
-O Yukarıdaki grupta spor yapanların yüzde kaçı erkektir (yaklaşık)? | Spor yapan 22 kişi | 12 ÷ 22 | Yaklaşık %55
+O 30 erkekten 12’si, 20 kızdan 10’u spor yapıyor. Spor yapanların yüzde kaçı erkektir (yaklaşık)? | Spor yapan 22 kişi | 12 ÷ 22 | Yaklaşık %55
 O 100 kişilik tabloda satır toplamları 60 ve 40, “evet” toplamı 30’dur. İlişki yoksa ilk satırda kaç “evet” beklenir? | Evet oranı %30 | 60 · 0,30 | 18
 H Toplamı küçük olan grubu “daha az ilgili” saymak. | Küçük grup az kişi verir; ilgi yüzdeyle ölçülür.
 H Alt gruplardaki yönün birleşince de aynı kalacağını sanmak. | Gruplar farklı büyüklükteyse birleşik tablo yönü tersine çevirebilir; buna Simpson paradoksu denir.
@@ -120,11 +120,11 @@ H Tepe noktasını hep x = 0’da aramak. | Yalnız b = 0 iken eksen y eksenidir
 H Köklerin ortalamasını alırken işaretleri atmak. | −1 ve 5’in ortalaması 3 değil 2’dir.
 # 11
 D Karekök yalnız negatif olmayan sayıdan alınır ve sonucu negatif olamaz. Bu yüzden √ içeren fonksiyonda tanım kümesini bulmak bir **eşitsizlik** çözmektir.
-D Rasyonel fonksiyonda paydayı sıfır yapan değer yasaktır. Grafik o değere yaklaşırken yükselir ya da alçalır ama doğruya değmez; bu doğru **düşey asimptottur**.
+D Rasyonel fonksiyonda paydayı sıfır yapan değer yasaktır. Grafik o değere yaklaşırken sınırsız yükselir ya da alçalırsa orada **düşey asimptot** vardır; çarpan sadeleşiyorsa yalnız bir boşluk kalır.
 D **Ters fonksiyon** işlemi geri alır. f “2 ile çarp, 3 ekle” ise f⁻¹ “3 çıkar, 2’ye böl”dür. Grafikleri y = x doğrusuna göre simetriktir. Tersinin olması için bire bir ve örten olmalıdır.
 Y Ayakkabı ve çorap | Önce çorap, sonra ayakkabı giyersin. Çıkarırken önce ayakkabı, sonra çorap. Ters fonksiyonda da son yapılan işlem ilk geri alınır: (f o g)⁻¹ = g⁻¹ o f⁻¹.
 W gos | f(x) = √x için tablo yap: 0, 1, 4, 9 → 0, 1, 2, 3. Sütunları yer değiştir: 0, 1, 2, 3 → 0, 1, 4, 9. Yeni tablo x² kuralıdır, ama yalnız x ≥ 0 için. Grafikte y = x aynasını çiz ve ikisini karşılaştır.
-Q f(x) = {1/x − 4} hangi değerde tanımsızdır? | 4 | 0 | −4 | Payda sıfır olur.
+Q f(x) = {1/(x − 4)} hangi değerde tanımsızdır? | 4 | 0 | −4 | Payda sıfır olur.
 O f(x) = 3x − 7 ise f⁻¹(5) kaçtır? | 3x − 7 = 5 | 3x = 12 | 4
 V 3*4-7==5
 O f(x) = √(x + 5) + 2’nin görüntü kümesi nedir? | √ kısmı en az 0 | 0 + 2 = 2 | [2, ∞)

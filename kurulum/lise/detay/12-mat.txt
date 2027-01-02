@@ -1,6 +1,6 @@
 # 01
 D Üstel fonksiyonda değişken **üsttedir**: f(x) = aˣ. Taban pozitif ve 1’den farklı seçilir; negatif taban her gerçek üste izin vermez, 1 ise sabit sonuç verir.
-D Grafik her zaman x ekseninin üstündedir, bire birdir ve (0, 1)’den geçer. a > 1 ise artar, 0 < a < 1 ise **azalır**. İki grafik y eksenine göre birbirinin aynadaki görüntüsüdür.
+D Grafik her zaman x ekseninin üstündedir, bire birdir ve (0, 1)’den geçer. a > 1 ise artar, 0 < a < 1 ise **azalır**. aˣ ile ({1/a})ˣ grafikleri y eksenine göre birbirinin aynadaki görüntüsüdür.
 D Doğal büyümede taban olarak **e sayısı** (yaklaşık 2,718) öne çıkar. Faizi yılda bir yerine her an işletmeyi denersen (1 + {1/n})ⁿ ifadesi bu sayıya yaklaşır.
 Y Satranç tahtası | İlk kareye 1, sonrakine 2, sonra 4 buğday koy. 11. kareye geldiğinde 1024 tane var; 64. karede dünyanın hasadı yetmez. Başlangıç küçüktür, çarpma sabırlıdır.
 W gos | 2ˣ için dört gösterim yap. Tablo: −1→0,5, 0→1, 1→2, 2→4, 3→8. Grafik: sola doğru eksene yaklaşan eğri. Kural: 2ˣ. Söz: “her adımda ikiye katlanır.” Şimdi 2⁻ˣ için yalnız hangi gösterimin yönü değişir?
@@ -51,7 +51,7 @@ H Her sayı örüntüsünü aritmetik saymak. | 1, 4, 9, 16’da farklar 3, 5, 7
 D Geometrik dizide ardışık **oran** sabittir: aₙ = a₁ · rⁿ⁻¹. Oran negatifse işaretler sırayla değişir. Orta terimin karesi, iki komşusunun çarpımıdır.
 D İlk n terimin toplamını bulmanın hilesi, toplamı r ile çarpıp çıkarmaktır: ortadaki terimler **yok olur**. Geriye ilk ve son parça kalır: Sₙ = a₁ · {(1 − rⁿ)/(1 − r)}.
 D Özyineli dizide terim önceki terimle tanımlanır; Fibonacci’de iki önceki toplanır. Kredi, ilaç, nüfus gibi süreçler “**öncekinin katı** artı sabit” kuralıyla yürür.
-Y Zıplayan top | Top her seferinde önceki yüksekliğin yarısına çıkar: 8, 4, 2, 1. Farklara bakarsan örüntü görünmez, oranlara bakınca hemen çıkar. Dizi görünce iki soruyu da sor.
+Y Zıplayan top | Top her seferinde önceki yüksekliğin yarısına çıkar: 8, 4, 2, 1. Farklar hep değişir, oran ise aynı kalır. Dizi görünce iki soruyu da sor.
 W mod | Günde 100 mg ilaç alan kişide kalan miktar her gün yarıya iniyor: 100, 150, 175, 187,5… Kural: yeni = eskinin yarısı + 100. Dizi kaça yaklaşıyor? 200’ü denkleme koyup sına. Unutulan bir doz modeli nasıl değiştirir?
 Q 2, −6, 18 dizisinin sıradaki terimi kaçtır? | −54 | 54 | −36 | Oran −3’tür.
 O a₂ = 6, a₅ = 48 ise r kaçtır? | r³ = 8 | 2
@@ -168,7 +168,7 @@ D Çember, merkeze **eşit uzaklıktaki** noktalardır; denklemi uzaklık formü
 D Doğru ile çemberin durumunu merkezin doğruya uzaklığı söyler: d < r ise **iki noktada**, d = r ise teğet, d > r ise kesişmez. Denklemi çözmeden karar verebilirsin.
 D Teğet, değme noktasındaki **yarıçapa diktir**. Merkez orijindeyse (m, n) noktasındaki teğet mx + ny = r²’dir. Eğimlerin çarpımının −1 olmasıyla da aynı sonuca varılır.
 Y Tasmalı köpek | Köpek direğe 5 m ipi gergin dolaşıyor. Kaldırım direğe 3 m uzaksa iki noktada keser, 5 m’de bir kez değer, 7 m’de hiç varamaz. Karşılaştırdığın iki sayı: ip ve uzaklık.
-W mod | Baz istasyonu (2, 3)’te, menzil 5 km. Yol y = 0 boyunca hangi aralıkta kapsanır? (x − 2)² + 9 = 25 → x = −2 ve 6: 8 km. Tepe ve bina engelini model saymıyor. Yol kaçıncı kilometrede kesinlikle kapsanmaz (y = 8’in üstü)?
+W mod | Baz istasyonu (2, 3)’te, menzil 5 km. Yol y = 0 boyunca hangi aralıkta kapsanır? (x − 2)² + 9 = 25 → x = −2 ve 6: 8 km. Tepe ve bina engelini model saymıyor. Yol y = 9 boyunca gitseydi neden hiç kapsanmazdı?
 Q x² + y² = 49 çemberinin yarıçapı kaçtır? | 7 | 49 | 24,5 | r² = 49.
 O Merkezi (1, −2) olan ve (4, 2)’den geçen çemberin denklemi nedir? | r² = 9 + 16 | 25 | (x − 1)² + (y + 2)² = 25
 O (0, 0) merkezli, 5 yarıçaplı çembere (3, 4)’teki teğet nedir? | 3x + 4y = r² | 3x + 4y = 25

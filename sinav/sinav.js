@@ -58,9 +58,10 @@
     return kimya(fiz ? fizik(String(s)) : String(s))
       .replace(/∫([₋₀-₉]+)([⁰¹²³⁴-⁹]+)/g, function (_, a, b) { return ALTLAR(a) + "'den " + b.split("").map(function (c) { return US[c]; }).join("") + "'e integral "; }).replace(/∫/g, " integral ")
       .replace(/\(f∘g\)′/g, "f bileşke g'nin türevi ").replace(/([fg])″/g, "$1'nin ikinci türevi ").replace(/([fg])′/g, "$1'nin türevi ")
-      .replace(/log([₀-₉]+)/g, function (_, a) { return ALTLAR(a) + " tabanında logaritma "; }).replace(/\blog\b/g, "logaritma").replace(/\bsin(?=[²\s(])/g, "sinüs").replace(/\bcos(?=[²\s(])/g, "kosinüs").replace(/\btan(?=[²\s(])/g, "tanjant").replace(/\bcot(?=[²\s(])/g, "kotanjant")
+      .replace(/log([₀-₉]+)/g, function (_, a) { return ALTLAR(a) + " tabanında logaritma "; }).replace(/logₐ/g, "a tabanında logaritma ").replace(/\blog\b/g, "logaritma").replace(/\bsin(?=[²\s(])/g, "sinüs").replace(/\bcos(?=[²\s(])/g, "kosinüs").replace(/\btan(?=[²\s(])/g, "tanjant").replace(/\bcot(?=[²\s(])/g, "kotanjant")
       .replace(/ₙ₊₁/g, " n artı 1").replace(/ₙ/g, " n").replace(/[₀-₉]+/g, function (a) { return " " + ALTLAR(a); })
       .replace(/f⁻¹/g, "f'nin tersi").replace(/\(?f∘g\)?/g, "f bileşke g ")
+      .replace(/([ˣʸᵗⁿ])([⁺⁻])([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, function (_, h, i, r) { return " üzeri " + { "ˣ": "x", "ʸ": "y", "ᵗ": "t", "ⁿ": "n" }[h] + (i === "⁺" ? " artı " : " eksi ") + r.split("").map(function (c) { return US[c]; }).join("") + " "; })
       .replace(/(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, function (_, e, r) { var n = r.split("").map(function (c) { return US[c]; }).join(""); return e ? " üzeri eksi " + n + " " : n === "2" ? " kare " : n === "3" ? " küp " : " üzeri " + n + " "; })
       .replace(/ⁿ/g, " üzeri n ").replace(/⁻?([ˣʸᵗ])/g, function (m, h) { return " üzeri " + (m[0] === "⁻" ? "eksi " : "") + { "ˣ": "x", "ʸ": "y", "ᵗ": "t" }[h] + " "; }).replace(/ₒ/g, " cisim ").replace(/ᵢ/g, " görüntü ")
       .replace(/\{([^{}\/]+)\/([^{}]+)\}/g, "$1 bölü $2")
@@ -129,7 +130,7 @@
     if (!d) return "";
     return "<" + H + ">Daha ayrıntılı anlatım</" + H + '><div class="anlat">' + d.d.map(function (p) { return '<p data-oku="' + oku(p) + '">' + koyu(p) + "</p>"; }).join("") + "</div><" + H + ">Başka bir yoldan düşün</" + H + '><div class="yollar">' +
       d.y.map(function (y) { return '<div class="yolk" data-oku="' + oku(y[0] + ". " + y[1]) + '"><b>🧩 ' + metin(y[0]) + "</b><p>" + koyu(y[1]) + "</p></div>"; }).join("") +
-      d.w.map(function (w) { var Y = LISE.yaklasim(w[0]); return '<div class="yolk dunya" data-oku="' + oku(Y[0] + ". " + Y[1] + " " + w[1]) + '"><b>🌍 ' + kac(Y[0]) + "</b><small>" + kac(Y[1]) + "</small><p>" + koyu(w[1]) + "</p></div>"; }).join("") + "</div>" +
+      d.w.map(function (w) { var Y = LISE.yaklasim(w[0]); return '<div class="yolk dunya" data-oku="' + oku(Y[0].replace(" · ", ", ") + ". " + Y[1] + " " + w[1]) + '"><b>🌍 ' + kac(Y[0]) + "</b><small>" + kac(Y[1]) + "</small><p>" + koyu(w[1]) + "</p></div>"; }).join("") + "</div>" +
       '<div class="yolsoru"><b>Kendini dene: ' + metin(d.q.s) + '</b><div class="siklar">' + siraYap({ s: d.q.s, sec: d.q.sec }).map(function (x) { return '<button type="button" data-yolsec="' + (x.i ? 0 : 1) + '"><span>' + metin(x.s) + "</span></button>"; }).join("") + '</div><p aria-live="polite" data-yolcvp="' + kac(d.q.c) + '"></p></div>';
   }
   document.addEventListener("click", function (e) {
