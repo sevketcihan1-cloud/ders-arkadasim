@@ -1,0 +1,135 @@
+# 01
+D Coğrafi bakış bir gözlüktür: takınca olaylara **mekân** sorusuyla bakarsın. Kahve fiyatı haberi yalnız ekonomi değildir; yağış, liman, gemi yolu ve tüketen kent bir haritada birleşir.
+D Ölçek değişince açıklama değişir. Bir sel, sokak ölçeğinde tıkalı ızgaraya, havza ölçeğinde orman kaybına, küresel ölçekte **iklime** bağlanabilir. İyi açıklama en az iki ölçek kullanır.
+D Ana yöntem; soru, gözlem, veri, harita ve **yorum** sırasıdır. Harita bir sonuç değil, yeni sorular doğuran bir araçtır: “Neden hep vadide toplanmış?”
+Y Yakınlaştır, uzaklaştır | Telefon haritasını iyice yakınlaştır: bakkal görünür. Uzaklaştır: kent, yol, dağ. Aynı yerde iki farklı soru sorarsın. Coğrafyacı bu iki hareketi kafasında yapar.
+W mek | Bir kenti seç: Adapazarı. Konumu (İstanbul-Ankara arası, ova, fay hattı) hangi üstünlük ve riskleri veriyor? Aynı fabrika Hakkâri’de kurulsaydı hangi gider artardı? Yerin özelliği ile konumunu ayrı yaz.
+Q “Yağış arttıkça orman gürleşir, orman da nemi artırır.” hangi ilkedir? | Karşılıklı ilgi | Dağılış | Adlandırma | İki olay birbirini etkilemektedir.
+O Bir kentte trafik sıkışıklığını coğrafi sorularla incele. | Nerede, hangi saatte? | İş ve konut nerede ayrı? | Yol ağı ve toplu taşıma | Dağılış, neden ve bağ aranır
+O Aynı afet haberini yerel ve küresel ölçekte nasıl okursun? | Yerel: yapı ve zemin | Küresel: levha sınırı | Ölçeğe göre farklı neden görünür
+H Haritayı tarafsız sanmak. | Seçilen renk, sınıf aralığı ve projeksiyon okurun algısını değiştirir.
+H Tek örnekten bütün dünya için sonuç çıkarmak. | Bir vadide doğru olan başka iklimde yanlış olabilir; karşılaştırma gerekir.
+# 02
+D CBS’de veri iki biçimdedir: **vektör** nokta, çizgi ve alan; raster ise karelerden (piksel) oluşan görüntüdür. Yol ve sınır için vektör, sıcaklık ve uydu görüntüsü için raster uygundur.
+D Uzamsal çözünürlük bir pikselin yerde kapladığı alandır. 10 m’lik pikselde tek ağaç seçilmez ama orman seçilir. Yüksek çözünürlük her zaman iyi değildir; **veri boyutu** ve maliyet artar.
+D Analiz, katmanları sorguyla birleştirir: “fay hattına 1 km’den uzak **ve** eğimi %10’dan az”. Ağırlık verirken ölçütlerin önemini sen belirlersin; sonuç bu seçime bağlıdır.
+Y Mozaik resim | Uzaktan bakınca yüz görürsün, yaklaşınca renkli kareler. Kareler küçüldükçe yüz netleşir ama kare sayısı artar. Uydu görüntüsünün çözünürlüğü de kare büyüklüğüdür.
+W oru | Son on yılın gece ışığı görüntülerinde hangi kıyı şeridi parlıyor? Örüntüyü sözle yaz: kıyı, yol boyu, turizm. Eğilimi öngör: on yıl sonra nerede parlar? Parlaklığın nüfus dışındaki nedenini de düşün.
+Q Akarsu ağını göstermek için en uygun vektör biçimi hangisidir? | Çizgi | Nokta | Piksel | Uzunluğu olan, dar bir ögedir.
+O 30 m çözünürlükte 200 pikselin alanı kaç hektardır? | Bir piksel 900 m² | 180 000 m² | 18 ha
+V 200*900/10000==18
+O Okula yer seçerken “ve” ile “ya da” sorgusu sonucu nasıl değiştirir? | “Ve” bütün koşulları ister, yer azalır | “Ya da” birini yeterli sayar, yer çoğalır | “Ve” daha seçicidir
+H Eski tarihli uydu görüntüsünü bugünün durumu sanmak. | Görüntünün çekim tarihi mutlaka okunur.
+H Modelin gösterdiği riski kesin olacak olay saymak. | Risk haritası olasılık gösterir, tarih vermez.
+# 03
+D Veri türü yöntemi belirler: miktar için **nokta ya da simge**, oran için alansal renklendirme, hareket için akış çizgisi, sürekli değişen değerler için eş değer eğrileri kullanılır.
+D Alansal renklendirmede (koroplet) **oran** gösterilir: yoğunluk, yüzde. Toplam gösterilirse büyük il hep koyu çıkar ve okur yanılır. Sınıf aralıkları da sonucu değiştirir.
+D İzohips üzerinde her nokta aynı yükseltidedir. **Profil çıkarmak**, haritaya çizilen doğru boyunca yükseltileri grafiğe taşımaktır; yürüyüş yolunun zorluğunu böyle görürsün.
+Y Basamaklı pasta | Yuvarlak katları olan bir pastaya tepeden bak: iç içe halkalar. Halkalar sıksa kat diktir. Yandan bakınca profil çıkar. Aynı pasta, iki görünüş.
+W oru | Bir nokta haritasında noktalar yol boyunca dizilmiş, bir köşede ise yumak olmuş. İki örüntüyü adlandır: çizgisel, toplu. Her biri için birer neden öner. Noktanın değerini 500’den 5000’e çıkarırsan örüntü nasıl değişir?
+Q Göç yönünü ve miktarını göstermek için hangi yöntem uygundur? | Akış (hareket) çizgisi | İzohips | Nokta yöntemi | Ok yönü, kalınlık miktarı verir.
+O İl A: 3000 km², 600 bin; il B: 15 000 km², 900 bin nüfuslu. Yoğunluk haritasında hangisi koyudur? | A: 200 | B: 60 | A
+V 600000/3000==200 and 900000/15000==60
+O Eğrileri kıyıda sık, içeride seyrek olan yerde profil nasıldır? | Kıyıda dik | İçeride az eğimli | Dik kıyı, düz plato
+H Renk koyuluğunu “kötü” diye okumak. | Koyu renk yalnız değerin yüksekliğini gösterir; anlamı lejanda yazılıdır.
+H Lejanda bakmadan harita yorumlamak. | Aynı renk bir haritada yağışı, ötekinde yükseltiyi gösterebilir.
+# 04
+D Levhalar, akıcı özellik gösteren **manto** üzerinde yılda birkaç santimetre hareket eder. Sınırlar üç türlüdür: uzaklaşan, yaklaşan, yanal kayan. Depremler ve yanardağların çoğu bu sınırlardadır.
+D Uzaklaşmada yeni kabuk oluşur (okyanus sırtı); yaklaşmada yoğun levha dalar ya da **dağ kuşağı** yükselir; yanal kaymada kabuk ne oluşur ne yok olur, gerilim birikir ve deprem olur.
+D Kayaçlar birbirine dönüşür: magma soğur (**püskürük**), aşınıp birikir (tortul), basınç ve ısıyla değişir (başkalaşım), yeniden erir. Fosil çoğunlukla tortul kayaçta bulunur.
+Y Mum ve tırnak | Levhalar tırnağının uzama hızıyla ilerler. Bir ömürde iki metreyi biraz geçer. Ama 100 milyon yılda bu, bir okyanus açar. Yavaşlık etkisizlik değildir.
+W oru | Dünya deprem haritasına bak: noktalar rastgele mi? Büyük Okyanus’un çevresindeki halkayı ve Akdeniz-Himalaya kuşağını işaretle. Şimdi yanardağ haritasını üste koy. Örtüşme hangi açıklamayı destekliyor?
+Q Kuzey Anadolu Fay Hattı hangi hareket türünü gösterir? | Yanal kayma (doğrultu atımlı) | Uzaklaşma | Dalma | İki blok yan yana kayar.
+O Bazalt ile granit aynı magmadan gelse neden farklı görünür? | Bazalt yüzeyde hızlı soğur, kristal küçük | Granit derinde yavaş, kristal iri | Soğuma hızı farklıdır
+O Yılda 2,5 cm uzaklaşan iki kıta 40 milyon yılda kaç km açılır? | 2,5 · 40 000 000 cm = 100 000 000 cm | 1000 km
+V 2.5*40e6/100000==1000
+H Dünya’nın içinin tümüyle sıvı olduğunu sanmak. | Mantonun büyük bölümü katıdır, çok yavaş akar; sıvı olan dış çekirdektir.
+H Türkiye’de yanardağ bulunmadığını düşünmek. | Ağrı, Nemrut, Erciyes, Hasandağı gibi volkanik dağlar vardır.
+# 05
+D Dış kuvvetler yüksek yeri **aşındırır**, alçağa taşır ve biriktirir. Enerjisini Güneş’ten ve yer çekiminden alır. Nerede hangisinin etkili olacağını iklim ve kayaç belirler.
+D Akarsu yukarı çığırda dikine kazar: V vadi, **dev kazanı**. Aşağıda yana kazar ve biriktirir: menderes, delta. Eğim azalınca gücü düşer, yükünü bırakır.
+D Buzul U biçimli vadi, rüzgâr kurak yerde mantarkaya ve kumul, dalga falez, yer altı suyu **karstik** şekiller (dolin, polye, mağara) oluşturur. Karst için çözünebilen kayaç gerekir.
+Y Yokuşta koşan çocuk | Elinde kum kovasıyla yokuş aşağı koşarken yerden kum da toplar. Düzlüğe gelince yorulur, kovayı boşaltır. Akarsu da eğimde alır, düzlükte bırakır; delta boşalan kovadır.
+W bag | Baraj yapılınca deltaya gelen kum azalır, kıyı geriler, tuzlu su tarlaya girer. İnsan kararı → akarsu → kıyı → çiftçi zincirini çiz. Zincirin hangi halkasında önlem alınabilir, kime ne yükler?
+Q Karstik şekillerden hangisi en büyüktür? | Polye (gölova) | Lapya | Dolin | Birden çok uvalanın birleşmesiyle oluşabilir.
+O Kızılırmak ve Yeşilırmak’ın delta oluşturabilmesinin iki nedeni nedir? | Bol alüvyon taşırlar | Kıyı sığ, gelgit ve akıntı zayıf | Yük bol, kıyı uygun
+O Peribacasının üstündeki sert taş ne işe yarar? | Alttaki tüfü yağmurdan korur | Çevresi aşınır, sütun kalır | Koruyucu şapka görevi
+H Fiziksel ve kimyasal çözünmeyi aynı sanmak. | Fizikselde taş parçalanır, bileşimi aynı kalır; kimyasalda yapısı değişir.
+H Menderesi yalnız aşınım saymak. | Dış kıyı aşınır, iç kıyıda birikim olur.
+# 06
+D Türkiye’nin ortalama yükseltisi fazladır ve **doğuya doğru artar**. Dağlar kuzeyde ve güneyde kıyıya paralel, Ege’de diktir. Bu doğrultu iklimi, yolu ve limanların art bölgesini belirler.
+D Ege’deki dağlar **kırıklı** yapıdadır: yükselen bloklar horst, çöken yerler graben. Gediz ve Menderes ovaları graben tabanındadır; verimli ama deprem riski taşır.
+D Platolar geniş yer kaplar: kuru tarım ve küçükbaş hayvancılık yapılır. Karst platolarında su azdır, nüfus seyrektir. Yer şekli tek başına değil, **su ve toprakla** birlikte yaşamı etkiler.
+Y Tarak | Ege dağlarını dişleri denize bakan bir tarak say: deniz havası dişlerin arasından içeri girer. Karadeniz ve Toroslar ise tarağın sırtıdır; hava çarpar, yağmurunu bırakır ve geri kalır.
+W mek | İskenderun ve Samsun’a demir yolu varken Sinop’un doğal limanı neden az kullanılır? Limanın özelliği iyi, konumu sorunlu: arkası dağ. Bir yerin değerini yalnız kendisiyle değil, bağlantısıyla ölç.
+Q Türkiye’de delta ovası hangisidir? | Çukurova | Konya Ovası | Muş Ovası | Seyhan ve Ceyhan’ın biriktirmesiyle oluşmuştur.
+O Kıyıya paralel dağların üç sonucunu söyle. | Kıyı az girintili | Deniz etkisi içeri giremez | Ulaşım geçitlere bağlı | Kıyı, iklim ve ulaşım etkilenir
+O Zigana ve Gülek hangi sorunu çözer? | Dağlar kıyı ile içi ayırır | Geçitler bağlantı sağlar | Kıyı-iç bölge ulaşımı
+H Ovayı yalnız deniz kıyısında sanmak. | Muş, Erzurum, Konya gibi yüksekte ovalar vardır.
+H Platoyu dağ sanmak. | Plato, akarsularla yarılmış, çevresine göre yüksekte kalan düzlüktür.
+# 07
+D İlk yerleşmeler **suya**, düz ve verimli toprağa, savunulabilir yere kuruldu. Zamanla ticaret yolu, maden, sanayi ve yönetim de çekici oldu. Yer seçimi kentin hikâyesinin ilk cümlesidir.
+D Kır yerleşmesi toplu ya da dağınık olabilir. Su azsa ve arazi düzse evler toplanır; su bolsa ve arazi **engebeliyse** dağılır. Konut malzemesi de çevrenin izidir: kerpiç, taş, ahşap.
+D Kent, nüfustan fazlasıdır: **işlev çeşitliliği**, iş bölümü, çevresine hizmet. Göçle hızlı büyüyen kentte plan geride kalırsa konut, ulaşım ve altyapı sorunu doğar.
+Y Oyun haritası | Strateji oyununda ilk köyünü nehir kıyısına, ormana ve taş ocağına yakın kurarsın. Oyun sana kimsenin anlatmadığı bir coğrafya dersi verir; Çatalhöyüklüler de aynı hesabı yaptı.
+W bag | Bir köyün ormanı kesilip yazlık yapılırsa neler değişir? Su → tarla → iş → göç zincirini çiz. Her oka “artırır” ya da “azaltır” yaz. Zincirin başa dönüp kendini besleyen bir halkası var mı?
+Q İç Anadolu kırsalında yerleşmelerin toplu olmasının ana nedeni nedir? | Su kaynaklarının sınırlı olması | Arazinin çok engebeli olması | Ormanların gürlüğü | Evler su çevresinde toplanır.
+O Kerpiç evin İç Anadolu ve Güneydoğu’da yaygın olmasını açıkla. | Yağış az | Killi toprak bol, ağaç az | Sıcağı ve soğuğu iyi yalıtır | İklim ve malzemeye uygundur
+O Bir maden tükenince kent küçülüyor. Bu ne gösterir? | Tek işleve bağlı | İşlev bitti, göç verdi | Tek işlevli kent kırılgandır
+H Mahalle ile köyü aynı sanmak. | Mahalle bir yerleşmenin parçasıdır; köy kendi başına yönetim birimidir.
+H Yayla yerleşmesini kalıcı saymak. | Yayla, çoğunlukla yazın kullanılan dönemlik yerleşmedir.
+# 08
+D Kentin işlevi, çalışanların çoğunun **ne yaptığıyla** anlaşılır: sanayi, liman, turizm, üniversite, yönetim, tarım. İşlevler zamanla değişebilir ve birkaçı bir arada bulunabilir.
+D Etki alanı, kentten hizmet almaya gelinen çevredir. Basit hizmet (ekmek) küçük, seyrek gereksinilen hizmet (kalp ameliyatı) **büyük etki alanı** ister. Kentler böylece kademelenir.
+D **Küresel kent**, kararlarıyla başka ülkeleri etkiler: borsa, şirket merkezi, medya. New York, Londra, Tokyo gibi. Nüfusun en çok olması bu etkiyi kendiliğinden getirmez.
+Y Taş ve su halkası | Küçük çakıl küçük halka, büyük taş büyük halka yapar. Köy bakkalı çakıldır; üniversite hastanesi büyük taştır ve halkası yüzlerce kilometreye ulaşır. Halkalar üst üste biner.
+W mek | Gebze’nin yeri (iki kıta yolu, limanlar, İstanbul’a yakınlık) hangi işlevi doğurdu? Aynı özellikler hangi sorunu getirdi? Haritada bir kent seç ve yalnız konumuna bakıp işlevini tahmin et, sonra denetle.
+Q Mekke ve Kudüs hangi işleviyle öne çıkan kentlerdir? | Dinî | Sanayi | Liman | İnanç merkezi olarak ziyaret edilir.
+O Zonguldak’ın kuruluş ve gelişmesinde hangi işlev belirleyicidir? | Taş kömürü | İş ve göç | Madencilik
+O Bir üniversite açılan ilçede hangi değişmeler beklenir? | Genç nüfus artar | Kira, yurt, kafe çoğalır | Hizmet sektörü büyür
+H Etki alanını yönetim sınırıyla bir tutmak. | Komşu ilin ilçesi, daha yakın büyük kente gidebilir.
+H Bir kentin işlevinin hiç değişmediğini sanmak. | Sanayi kenti zamanla kültür ve hizmet kentine dönüşebilir.
+# 09
+D Ekonomi zincirdir: üretim, **dağıtım**, tüketim. Zincirin her halkasında değer eklenir. Ham maddeyi satan az, işleyip markalayan çok kazanır. Gelişmişlik farkının bir bölümü buradadır.
+D Gelişmişlik tek sayıyla ölçülmez. **İnsani Gelişme Endeksi** gelirle birlikte sağlık (yaşam süresi) ve eğitimi de katar. Geliri yüksek ama eğitimi düşük ülke bu ölçekte geriler.
+D Sektör payları gelişmeyi gösterir: gelişmiş ülkede **hizmet** çok, tarım az çalıştırır; ama tarımda verim yüksektir. Bu yüzden “az çiftçi, çok ürün” olabilir.
+Y Fındıktan çikolataya | Bir kilo fındık 1 birim, kavrulmuş 2, ezmesi 4, markalı çikolata 10 birim. Fındık aynı fındık. Aradaki farkı bilgi, makine, tasarım ve pazarlama kazanır.
+W cok | Bir ülke ormanını kesip kereste satmak istiyor. Dört gözle bak: ekonomik (gelir), çevresel (erozyon), siyasal (izin, denetim), toplumsal (orman köylüsü). Her gözden bir soru yaz; karar için en eksik bilgi hangisi?
+Q İnsani Gelişme Endeksi’nde hangisi yer almaz? | Yüzölçümü | Eğitim | Beklenen yaşam süresi | Gelir, eğitim ve sağlık ölçülür.
+O Dünya gelirinin %60’ını nüfusun %15’i alıyorsa bu neyi gösterir? | Pay eşit değil | Az kişi çok gelir | Gelir dağılımı dengesizliği
+O Petrol zengini bir ülkede gelir yüksek, okuryazarlık düşükse nasıl yorumlarsın? | Gelir doğal kaynaktan | İnsani göstergeler geride | Gelişme dengesiz
+H Kişi başı geliri herkesin cebindeki para sanmak. | Ortalamadır; dağılımı göstermez.
+H Sanayi ürünü satan her ülkeyi bağımsız saymak. | Ara malı ve enerjiyi dışarıdan alıyorsa dışa bağımlıdır.
+# 10
+D Türkiye ekonomisinde çalışanların en büyük bölümü **hizmettedir**, ardından sanayi ve tarım gelir. Tarımın payı azalsa da fındık, kayısı, incir, kiraz gibi ürünlerde dünyada öne çıkar.
+D Sanayi Marmara’da toplanmıştır: pazar, liman, iş gücü ve sermaye bir aradadır. Bu **yoğunlaşma**, kazanç getirir ama deprem riski, trafik ve bölgesel farkı da büyütür.
+D Enerjide dışa bağımlılık **cari açığın** ana nedenlerindendir. Güneş, rüzgâr, jeotermal ve hidroelektrik payının artması hem açığı hem salımı azaltabilir.
+Y Aile bütçesi | Eve 250 girip 340 çıkıyorsa aradaki 90 borçtur. Faturanın büyük bölümü ısınma ise önce pencereye yalıtım yaparsın. Ülkenin dış ticaret açığında enerji faturası da böyledir.
+W cok | “Sanayi Marmara’dan Anadolu’ya taşınsın” önerisini dört yönüyle tart: ekonomik (taşıma gideri), çevresel (temiz havza), toplumsal (iş ve göç), siyasal (teşvik). Kararını bir koşula bağla: “… olursa desteklerim.”
+Q Türkiye’nin dünya üretiminde ilk sıralarda olduğu ürün hangisidir? | Fındık | Kahve | Muz | Doğu Karadeniz ve Batı Karadeniz’de yetişir.
+O İthalat 300, ihracat 240 milyar dolarsa karşılama oranı yüzde kaçtır? | 240 ÷ 300 | 0,80 | %80
+O Batman, Karabük ve Seydişehir hangi sanayi koluyla anılır? | Batman: petrol rafinerisi | Karabük: demir-çelik | Seydişehir: alüminyum | Petrol, demir-çelik, alüminyum
+H Cumhuriyet’in ilk yıllarında sanayinin hep özel sektörce kurulduğunu sanmak. | 1930’larda devletçilikle Sümerbank, Etibank fabrikaları kuruldu.
+H Turizm gelirini her yere eşit yayılmış düşünmek. | Büyük bölümü kıyı ve İstanbul’dadır; mevsimliktir.
+# 11
+D **Dirençlilik**, sarsıntıdan sonra çabuk toparlanabilmektir. Sağlam yapı kadar bilgi, dayanışma, yedek iletişim ve kaynak ister. İki kente aynı deprem gelir, biri bir ayda, öteki on yılda toparlanır.
+D Afetler doğal, teknolojik ya da insan kaynaklı olabilir ve **birbirini tetikler**: deprem → yangın → gaz kaçağı; sağanak → heyelan → yol kapanması. Plan zinciri düşünerek yapılır.
+D Zarar azaltma en ucuz evredir: bir liralık önlem, sonrasında birkaç lira kurtarır. **Erken uyarı**, yapı denetimi, ağaçlandırma ve eğitim bu evrenin araçlarıdır.
+Y Emniyet kemeri | Kazayı önlemez ama sonucu değiştirir. Her yolculukta takarsın, çünkü hangisinde gerekeceğini bilemezsin. Afet çantası, sabitlenen dolap ve tatbikat evin emniyet kemeridir.
+W cok | Dere yatağındaki 200 ev taşınmalı mı? Çevresel: taşkın yatağı. Ekonomik: taşıma maliyeti. Toplumsal: komşuluk, iş yeri. Siyasal: mülkiyet ve karar. Orada yaşayan birinin sözünü de ekleyip adil bir plan yaz.
+Q Kuraklık hangi tür afettir? | Yavaş gelişen doğal afet | Ani teknolojik afet | Jeolojik afet | Aylar ve yıllar içinde belirir.
+O Çığ riskini azaltan iki önlem söyle. | Ağaçlandırma | Çığ perdesi ve erken uyarı | Orman ve engel yapıları
+O Toplanma alanına otopark yapılmasının sakıncası nedir? | Afette açık alan gerekir | Kent içinde yer bulunmaz | Müdahale ve barınma zorlaşır
+H Deprem sigortasını gereksiz görmek. | Zararı önlemez ama toparlanmayı hızlandırır; direncin parçasıdır.
+H Söylentiyle hareket etmek. | Bilgi AFAD gibi resmî kaynaktan alınır.
+# 12
+D Kültür **mekânda iz** bırakır: kümbet, kervansaray, avlulu ev, yayla, mezar taşı, yer adı. Bu izleri haritaya koyunca bir topluluğun yürüdüğü yol görünür.
+D Türk dünyası Balkanlardan Orta Asya’ya uzanır. Ortak yanlar (dil kökü, Nevruz, destan, konukseverlik) ile farklar (alfabe, lehçe, yaşam biçimi) yan yanadır. Farkların çoğu **coğrafya ve tarihin** ürünüdür.
+D Kültür yayılır ve değişir: göç, ticaret, yönetim, bugün internet. Türk Devletleri Teşkilatı, ulaşım ve enerji hatları bu bağı **iş birliğine** dönüştürür; Orta Koridor bunun örneğidir.
+Y Aynı yemeğin yolculuğu | Mantıyı izle: Kayseri’de küçücük, Özbekistan’da iri ve buharda, Kazakistan’da başka baharatla. Kök aynı, biçim iklime ve malzemeye göre değişmiş. Kültür haritasını mutfaktan bile çizebilirsin.
+W bag | Bozkırın geniş otlağı → hayvancılık → keçe ve yurt → taşınabilir sanat. Doğa kültürü böyle etkiledi. Şimdi tersini bul: sulama kanalı ve pamuk, Aral Gölü’nü nasıl etkiledi? İki yönlü oku tek şemada çiz.
+Q Nevruz en genel anlamıyla neyi karşılar? | Baharın gelişini | Hasadı | Yılın en uzun gecesini | 21 Mart dolayında kutlanır.
+O Anadolu’daki Kayı, Bayat, Avşar gibi köy adları neyi gösterir? | Oğuz boyu adları | Yerleşenler boy adını verdi | Oğuz yerleşmesinin izleri
+O Yerleşik yaşama geçince halı ve çadır sanatı ne oldu? | Gereksinim değişti | Desen evde, camide sürdü | Kültür dönüşerek yaşadı
+H Kültürel mirası yalnız eski binalar sanmak. | Türkü, el sanatı, yemek ve tören de somut olmayan mirastır.
+H Bütün Türk topluluklarını aynı ülkede ya da aynı dinde düşünmek. | Hristiyan Gagauzlar, Musevi Karaylar gibi topluluklar da vardır.

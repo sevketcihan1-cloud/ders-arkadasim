@@ -8,6 +8,7 @@ Satırlar (alanlar " | " ile ayrılır):
 =hesap verilen sorularda doğru şık hesapla karşılaştırılır. Son 10 soru 2. testtir."""
 import glob, json, math, os, re, collections
 M = {a: getattr(math, a) for a in dir(math) if a[0] != "_"}
+M["F"] = __import__("fractions").Fraction
 K = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(K, "..", "lise", "icerik")
 AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük", din="Din Kültürü ve Ahlak Bilgisi")
 OZEL = {"12-fel": "Psikoloji, Sosyoloji, Mantık"}
@@ -87,6 +88,35 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "acik", "*.txt"))):
         if len(L) < 4: hata(k, "açık uçlu soru az", len(L))
         for q in L:
             if sum(p for _, p in q["c"]) != 10 or not 3 <= len(q["c"]) <= 6: hata(k, "puan toplamı 10 değil ya da adım sayısı", q["s"][:50])
+DT = {}; dn = 0 # zengin anlatım: kurulum/lise/detay/<ders>.txt  (# konu, D ayrıntılı paragraf, Y başlık | başka yol, W yaklaşım kodu | uygulama, Q soru | doğru | yanlış | yanlış | açıklama, O, H)
+YAK = set(re.findall(r'^    ([a-z]{3}): \["', open(os.path.join(K, "..", "lise", "lise.js"), encoding="utf8").read(), re.M)); gord = {}
+for y in sorted(glob.glob(os.path.join(K, "lise", "detay", "*.txt"))):
+    kim = os.path.basename(y)[:-4]; A = DT[kim] = {}
+    for no, s in enumerate(open(y, encoding="utf8").read().split("\n"), 1):
+        if not s.strip(): continue
+        t, a = s[0], [x.strip() for x in s[2:].split(" | ")]; yer = "detay/" + os.path.basename(y) + ":" + str(no)
+        if t == "#": X = A[kim + "-" + a[0]] = dict(d=[], y=[], w=[], q=None, o=[], h=[]); dn += 1; continue
+        if s[2:] in gord: hata(yer, "yinelenen satır", gord[s[2:]])
+        gord[s[2:]] = yer
+        if s.count("**") % 2: hata(yer, "kalın yazı kapanmamış")
+        if "" in a: hata(yer, "boş alan")
+        if t == "D" and len(a) == 1: X["d"].append(a[0])
+        elif t == "Y" and len(a) == 2: X["y"].append(a)
+        elif t == "W" and len(a) == 2:
+            X["w"].append(a)
+            if a[0] not in YAK: hata(yer, "bilinmeyen yaklaşım", a[0])
+        elif t == "Q" and len(a) == 5 and not X["q"]:
+            X["q"] = dict(s=a[0], sec=a[1:4], c=a[4])
+            if len({x.lower() for x in a[1:4]}) < 3: hata(yer, "aynı şık")
+        elif t == "O" and len(a) >= 3: X["o"].append(dict(s=a[0], a=a[1:-1], c=a[-1]))
+        elif t == "H" and len(a) == 2: X["h"].append(a)
+        elif t == "V":
+            if eval(s[2:], dict(M)) is not True: hata(yer, "DETAY HESABI TUTMUYOR", s[2:80])
+        else: hata(yer, "satır biçimi", s[:60])
+    for k, X in A.items():
+        if not (2 <= len(X["d"]) <= 5 and X["y"] and X["w"] and X["q"] and X["o"] and len(X["h"]) >= 2): hata(k, "detay eksik", len(X["d"]), len(X["y"]), len(X["w"]), bool(X["q"]), len(X["o"]), len(X["h"]))
+        if sum(map(len, X["d"])) < 350 or not any("**" in p for p in X["d"]): hata(k, "detay kısa ya da kalın kavram yok", sum(map(len, X["d"])))
+print("zengin anlatım", dn, "konu")
 print("açık uçlu", acn, "soru,", vn, "denetim")
 liste = []; YAZ = {} # yazılı provalarının konuları: lise_yazili.txt
 for s in open(os.path.join(K, "lise_yazili.txt"), encoding="utf8").read().split("\n"):
@@ -106,6 +136,9 @@ for D in dersler.values():
         if set(AC[D["id"]]) != {k["id"] for k in D["konular"]}: hata(D["id"], "açık uçlu konu eksiği")
         yaz(D["id"] + "-acik", AC[D["id"]]); L["ac"] = [len(AC[D["id"]].get(k["id"], [])) for k in D["konular"]]
         if AW[D["id"]]: L["acw"] = AW[D["id"]]
+    if D["id"] in DT:
+        if set(DT[D["id"]]) != {k["id"] for k in D["konular"]}: hata(D["id"], "detay konu eksiği", sorted({k["id"] for k in D["konular"]} ^ set(DT[D["id"]])))
+        yaz(D["id"] + "-detay", DT[D["id"]]); L["det"] = 1
     if D["id"] not in YAZ: hata(D["id"], "lise_yazili.txt satırı yok")
     else:
         L["yaz"], L["yazk"] = YAZ[D["id"]]

@@ -1,0 +1,198 @@
+# 01
+D Üs kuralları ezberlenecek ayrı kurallar değildir, hepsi sayma işinden çıkar. 2³ · 2⁴ yazınca üç tane 2 ile dört tane 2 yan yana gelir; toplam yedi **çarpan** olur. Bölmede ortak çarpanlar sadeleşir, bu yüzden üsler çıkarılır.
+D Üs birer birer azalırken sayı her adımda tabana bölünür: 2³ = 8, 2² = 4, 2¹ = 2. Düzen bozulmasın dersek 2⁰ = 1 ve 2⁻¹ = {1/2} olmak zorundadır. Negatif üs sayıyı negatif yapmaz, **çarpmaya göre ters** alır.
+D Çok büyük ve çok küçük sayıları karşılaştırırken önce 10’un üssüne bakılır. Üsler arasındaki fark, sayıların yaklaşık kaç basamak ayrıldığını söyler. Bu kaba karşılaştırmaya **büyüklük mertebesi** denir.
+Y Kâğıdı katla | Bir kâğıdı ikiye katladığında 2 kat, bir daha katladığında 4 kat olur. 5 katlamada 2⁵ = 32 kat elde edersin. Katlamayı geri açmak üssü bir azaltır. Hiç katlanmamış kâğıt 1 kattır; demek ki 2⁰ = 1.
+W gos | 2ˣ için üç gösterim yap. Tablo: x = −1, 0, 1, 2 için {1/2}, 1, 2, 4. Söz: “her adımda iki katına çıkar.” Grafik: sola gittikçe x eksenine yaklaşır ama ona değmez. Üçü de 2ˣ’in hiçbir zaman 0 olmayacağını anlatır.
+Q 3⁻² neye eşittir? | {1/9} | −9 | −6 | Negatif üs tersini aldırır: {1/3²} = {1/9}.
+O (2³)² · 4⁻¹ işleminin sonucunu 2’nin kuvveti olarak yaz. | (2³)² = 2⁶ | 4⁻¹ = (2²)⁻¹ = 2⁻² | 2⁶ · 2⁻² = 2⁴ | 16
+O 3 · 10⁵ ile 6 · 10⁻² sayılarının çarpımı nedir? | Katsayılar: 3 · 6 = 18 | Üsler: 5 + (−2) = 3 | 18 · 10³ = 1,8 · 10⁴ | 1,8 · 10⁴
+H −3² ile (−3)²’yi aynı sanmak. | −3² işleminde yalnız 3’ün karesi alınır, sonuç −9’dur. (−3)² ise 9’dur.
+H 2³ + 2³ toplamını 2⁶ bulmak. | Toplamada üsler toplanmaz. İki tane 2³, 2 · 2³ = 2⁴ = 16 eder.
+# 02
+D √a, karesi a olan negatif olmayan sayıdır. x² = 9 denkleminin iki çözümü vardır, ama √9 yalnız 3’tür. Simgeye tek bir değer verilmeseydi √9 + 1 işleminin sonucu belirsiz kalırdı.
+D Köklü sayı sadeleştirilirken içindeki **tam kare çarpan** dışarı alınır: √72 = √(36 · 2) = 6√2. Çarpmada kökler birleşir ama toplamada birleşmez; √2 ile √3 farklı türden sayılar gibi düşünülür, 2 elma 3 armut gibi.
+D Paydası √7 − 1 olan kesri **eşlenik** ile, yani √7 + 1 ile genişletiriz. Çünkü (a − b)(a + b) = a² − b² özdeşliği karekökleri yok eder. Değer değişmez, çünkü pay ve payda aynı sayıyla çarpılır.
+Y Karenin kenarını ölç | Alanı 50 birimkare olan karenin kenarı √50’dir. Bu kare, alanı 2 olan 25 küçük kareye bölünebilir; kenarına 5 tane √2 sığar. Böylece √50 = 5√2 olduğunu çizimde görürsün.
+W kan | “√(a + b) = √a + √b her zaman doğrudur” savını sına. Çürütmek için tek örnek yeter: a = 9, b = 16 alınca sol taraf 5, sağ taraf 7 olur. Bir örnek savı yıkar, ama bir örnek bir kuralı kanıtlamaz.
+Q √45 + √20 toplamı kaçtır? | 5√5 | √65 | 13√5 | √45 = 3√5 ve √20 = 2√5; toplam 5√5.
+O √12 · √27 kaçtır? | Kökler çarpılır: √(12 · 27) | √324 | 18
+O √10 hangi ardışık iki tam sayının arasındadır? | 9 < 10 < 16 | √9 < √10 < √16 | 3 ile 4
+H √(x²) sonucunu hep x yazmak. | x negatif olabilir. Doğrusu |x|’tir.
+H {1/√3} ifadesini “yanlış” sanmak. | Değeri doğrudur. {√3/3} biçimi hesap ve karşılaştırma kolaylığı sağlar.
+# 03
+D Bir aralık, sayı doğrusunun kesintisiz parçasıdır. (2, 3) aralığında hiç tam sayı yoktur, ama 2,1; 2,01; 2,001 gibi sonsuz sayıda gerçek sayı vardır. İki gerçek sayı arasında hep yenisi bulunur; bu özelliğe **yoğunluk** denir.
+D Köşeli ayraç uç noktanın aralığa girdiğini, yuvarlak ayraç girmediğini söyler. Kesişim iki koşulun **birlikte** sağlandığı, birleşim **en az birinin** sağlandığı yerdir. Uç noktalarda iki kümeye de ayrı ayrı bakmak gerekir.
+D İki kümenin eleman sayısı toplanınca ortadaki elemanlar iki kez sayılmış olur. Bu yüzden s(A ∪ B) = s(A) + s(B) − s(A ∩ B) yazılır. Çıkarılan terim, fazladan sayılanları düzeltir.
+Y İki renk kalemle boya | Sayı doğrusunda A’yı maviye, B’yi sarıya boya. Yeşil görünen yer kesişim, herhangi bir renk olan yer birleşimdir. Yalnız mavi kalan yer A’nın B’den farkıdır.
+W mod | Bir kargo firması 2 kg’dan ağır, en çok 10 kg olan paketi orta boy sayıyor. Model: (2, 10]. Tam 2 kg’lık paket girmez, tam 10 kg’lık girer. Şimdi yorumla: uçlar yanlış yazılsaydı hangi müşteri fazla öderdi?
+Q (−1, 3] kümesindeki tam sayılar hangileridir? | 0, 1, 2, 3 | −1, 0, 1, 2, 3 | 0, 1, 2 | −1 alınmaz, 3 alınır.
+O A = (−∞, 5) ve B = [2, ∞) ise A ∩ B nedir? | Ortak bölge 2’den başlar | 5’e kadar sürer, 5 girmez | [2, 5)
+O 40 kişiden 25’i çay, 20’si kahve içiyor, 5’i ikisini de içmiyor. İkisini de içen kaç kişidir? | En az birini içen: 40 − 5 = 35 | 25 + 20 − x = 35 | x = 10 | 10
+H A \ B ile B \ A’yı aynı sanmak. | Birincisi yalnız A’da, ikincisi yalnız B’de olanlardır. Sıra önemlidir.
+H Birleşim alırken ortak elemanı iki kez yazmak. | Kümede her eleman bir kez yazılır. Tekrar yeni eleman oluşturmaz.
+# 04
+D Sayı kümeleri gereksinimle büyüdü: 3 − 5 için tam sayılar, 3 ÷ 5 için rasyonel sayılar, kenarı 1 olan karenin köşegeni için **irrasyonel sayılar** gerekti. Hepsi birlikte gerçek sayıları oluşturur.
+D Rasyonel sayının ondalık yazımı ya biter ya da tekrar eder. Çünkü bölme yaparken kalanlar sınırlı sayıdadır ve sonunda biri yinelenir. İrrasyonel sayının ondalık yazımında böyle bir **devir** görülmez.
+D Özdeşlik her değer için doğru olan eşitliktir, denklem ise yalnız bazı değerler için. (x + 2)² = x² + 4x + 4 **özdeşlik**, x + 2 = 5 ise denklemdir. Özdeşliği bir yöne açar, öteki yöne çarpanlara ayırırız.
+Y Kareyi parçala | Kenarı a + b olan bir kare çiz. İçinde alanı a² ve b² olan iki kare ile alanı ab olan iki dikdörtgen çıkar. Toplam a² + 2ab + b² eder. Unutulan 2ab, o iki dikdörtgendir.
+W kan | “İki tek sayının çarpımı tektir” savını kanıtla. Tek sayılar 2m + 1 ve 2n + 1 biçimindedir. Çarpım 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1 olur; bu da tektir. Örnek vermek yetmezdi, harfler bütün tek sayıları kapsadı.
+Q x² − 49 ifadesi nasıl çarpanlarına ayrılır? | (x − 7)(x + 7) | (x − 7)² | (x − 49)(x + 1) | İki kare farkı özdeşliği kullanılır.
+O x + y = 7 ve xy = 10 ise x² + y² kaçtır? | (x + y)² = x² + 2xy + y² | 49 = x² + y² + 20 | 29
+O 0,333… sayısını kesir olarak yaz. | x = 0,333… | 10x = 3,333… | 9x = 3 | {1/3}
+H π’yi 3,14’e eşit sanıp rasyonel saymak. | 3,14 yaklaşık değerdir. π irrasyoneldir, ondalık yazımı devretmez.
+H (a − b)² açılımında son terimi −b² yazmak. | (−b) · (−b) = +b² olur: a² − 2ab + b².
+# 05
+D Fonksiyon, her girdiye tek bir çıktı veren kuraldır. **Tanım kümesi** izin verilen girdiler, **görüntü kümesi** gerçekten elde edilen çıktılardır. Aynı kural farklı tanım kümesiyle farklı bir fonksiyon olur.
+D Grafikte bu kural **düşey doğru testi** ile görülür: düşey bir doğru grafiği iki yerde keserse aynı x’e iki y karşılık gelir ve fonksiyon olmaz. Yatay doğrunun iki yerde kesmesi ise sorun değildir.
+D f(x) = ax + b doğrusal fonksiyonunda x her 1 arttığında sonuç a kadar değişir. Bu sabit değişime **değişim oranı** denir. b ise x = 0 iken başlangıç değeridir.
+Y Makine gibi düşün | Fonksiyonu girişi ve çıkışı olan bir makine say. 3 koyunca her seferinde 11 çıkmalıdır; bir gün 11, ertesi gün 12 çıkıyorsa makine bozuktur. Farklı iki sayıdan aynı sonucun çıkması ise bozukluk değildir.
+W gos | f(x) = 2x + 3 için tablo yap: 0 → 3, 1 → 5, 2 → 7. Grafikte noktalar bir doğruda sıralanır. Sözle: “3’ten başla, her adımda 2 ekle.” Formüldeki 2 ile tablodaki artış aynı sayıdır.
+Q f(x) = 4x − 1 ise f(3) kaçtır? | 11 | 12 | 42 | 4 · 3 − 1 = 11.
+O f(x) = 3x + k ve f(2) = 10 ise f(−1) kaçtır? | 6 + k = 10, k = 4 | f(−1) = −3 + 4 | 1
+O Bir mum 20 cm’dir ve saatte 2 cm kısalır. Boyunu veren fonksiyon ve tanım kümesi nedir? | Başlangıç 20, değişim −2 | f(t) = 20 − 2t | Mum 10 saatte biter | 0 ≤ t ≤ 10
+H f(a + b) = f(a) + f(b) yazmak. | Bu genel olarak doğru değildir. f(x) = x + 1 için f(2 + 3) = 6, f(2) + f(3) = 7’dir.
+H Grafiği çizilen her eğriyi fonksiyon sanmak. | Çember çizilebilir ama aynı x’e iki y verdiği için fonksiyon değildir.
+# 06
+D Eğim, yatayda 1 birim ilerleyince düşeyde ne kadar çıktığını söyler. Doğrunun neresinden ölçersen ölç aynı sonucu bulursun, çünkü çizdiğin dik üçgenlerin hepsi **benzerdir**. Doğruyu eğriden ayıran budur.
+D Eğim pozitifse fonksiyon **artandır**, negatifse **azalandır**, sıfırsa sabittir. Fonksiyonun sıfırı grafiğin x eksenini kestiği yerdir. Doğrusal fonksiyon işaretini yalnız bu noktada değiştirir.
+D Paralel doğruların eğimleri eşittir. Fiyat tarifelerini karşılaştırırken eğim birim ücreti, kesişim noktası iki tarifenin eşit olduğu miktarı gösterir.
+Y Merdiven çık | Her basamağı 30 cm derin, 15 cm yüksek bir merdiven düşün. Eğim {15/30} = {1/2} olur. Basamaklar 20 cm yüksek olsaydı merdiven dikleşirdi, çünkü oran büyürdü.
+W mod | A tarifesi: 50 TL sabit, dakika 1 TL. B tarifesi: sabit yok, dakika 1,5 TL. Model: 50 + x ve 1,5x. Eşitlik x = 100’de olur. Yorum: 100 dakikadan az konuşan B’yi, çok konuşan A’yı seçmelidir.
+Q (0, 5) ve (2, 1) noktalarından geçen doğrunun eğimi kaçtır? | −2 | 2 | −{1/2} | (1 − 5) ÷ (2 − 0) = −2.
+O Eğimi 3 olan ve (2, 1) noktasından geçen doğrunun kuralı nedir? | f(x) = 3x + b | 1 = 6 + b, b = −5 | f(x) = 3x − 5
+O f(x) = 2x − 6 fonksiyonunun sıfırı ve negatif olduğu aralık nedir? | 2x − 6 = 0, x = 3 | Eğim pozitif, solda negatif | x = 3; (−∞, 3)
+H Daha yukarıda duran doğrunun eğimini daha büyük sanmak. | Eğim yükseklik değil dikliktir. Yüksekte yatay duran doğrunun eğimi 0’dır.
+H Azalan fonksiyonun değerlerinin hep negatif olduğunu düşünmek. | 100 − x fonksiyonu azalır ama x = 10 için değeri 90’dır.
+# 07
+D |a|, a’nın sıfıra **uzaklığıdır**. |x − 3| ise x’in 3’e uzaklığıdır. Denklem ve eşitsizlikleri bu cümleyle okursan işaret kurallarını ezberlemen gerekmez.
+D |x − 3| < 2 “3’e uzaklığı 2’den az” demektir; çözüm 1 ile 5 arasıdır. |x − 3| > 2 ise “3’e uzaklığı 2’den çok” demektir; çözüm **iki ayrı parçadır**: x < 1 ya da x > 5.
+D f(x) = |x| grafiği V biçimindedir. |x − 3| bu V’yi 3 birim sağa, |x| + 2 ise 2 birim yukarı taşır. V’nin ucu, mutlak değerin içini sıfır yapan **kritik noktadır**.
+Y Yol üstünde düşün | Evin 3. kilometrede. Evine 2 km uzaklıkta olan arkadaşın nerede oturur? 1. ya da 5. kilometrede. İşte |x − 3| = 2 denkleminin iki çözümü olmasının nedeni budur: yolun iki yönü vardır.
+W mod | Bir vida 8 mm olmalı, 0,1 mm sapma kabul ediliyor. Model: |x − 8| ≤ 0,1. Çözüm 7,9 ile 8,1 arasıdır. Tek eşitsizlik hem çok ince hem çok kalın vidayı eler.
+Q |x + 1| = 4 denkleminin çözümleri hangileridir? | 3 ve −5 | 3 ve −3 | 5 ve −5 | x + 1 = 4 ya da x + 1 = −4.
+O |x| > 5 eşitsizliğini sözle ve aralıkla yaz. | Sıfıra uzaklığı 5’ten çok | Sağda 5’ten büyük, solda −5’ten küçük | (−∞, −5) ∪ (5, ∞)
+O |x − 1| + |x − 5| toplamının en küçük değeri kaçtır? | 1 ile 5’e uzaklıkların toplamı | x bu ikisinin arasındayken toplam 5 − 1 | 4
+H |x| > 3 çözümünü −3 < x < 3 yazmak. | Bu |x| < 3’ün çözümüdür. Büyüktür sorusunda iki ayrı parça çıkar.
+H |a + b| = |a| + |b| sanmak. | a = 5, b = −3 için sol 2, sağ 8’dir. Genel kural |a + b| ≤ |a| + |b|’dir.
+# 08
+D Problem çözmenin en zor adımı denklemi çözmek değil, kurmaktır. Önce neyin sorulduğunu bul ve ona x de. Sonra metindeki her cümleyi bir **eşitliğe** çevir. En sonda bulduğun sayıyı metne geri koyup dene.
+D Eşitsizliğin iki yanı **negatif sayıyla** çarpılınca yön değişir. 2 < 5 doğrudur, iki yan −1 ile çarpılınca −2 ve −5 olur; −2 daha büyüktür. Sayı doğrusunda sıra ters döndüğü için işaret de döner.
+D “En az”, “en çok”, “yeter” gibi sözler eşitsizlik kurdurur. Yanıt bir sayı değil, bir **çözüm kümesidir**. Kişi ya da otobüs sayılıyorsa bu kümeden yalnız tam sayılar alınır.
+Y Terazi kur | 2x + 3 = 11 denklemini terazi say. Sol kefede iki kutu ve 3 bilye, sağda 11 bilye var. Her iki kefeden 3 bilye al, sonra kalanı ikiye böl. Denge hiç bozulmadı: bir kutuda 4 bilye var.
+W mod | 500 TL’n var. Giriş 80 TL, her oyun 35 TL. Model: 80 + 35n ≤ 500, n ≤ 12. Varsayım: fiyat değişmiyor ve başka harcama yok. Su almak istersen modele yeni terim eklemen gerekir.
+Q “Bir sayının yarısının 4 fazlası 10’dur.” cümlesinin denklemi hangisidir? | {x/2} + 4 = 10 | {(x + 4)/2} = 10 | 2x + 4 = 10 | Önce yarısı alınır, sonra 4 eklenir.
+O Bir baba 40, oğlu 10 yaşındadır. Kaç yıl sonra babanın yaşı oğlunun 3 katı olur? | 40 + x = 3(10 + x) | 40 + x = 30 + 3x | 2x = 10 | 5 yıl
+O Notları 60 ve 75 olan öğrencinin üç sınav ortalaması en az 70 olmalı. Üçüncü sınavdan en az kaç almalı? | {(60 + 75 + x)/3} ≥ 70 | 135 + x ≥ 210 | 75
+H Yaş problemlerinde yalnız bir kişinin yaşını artırmak. | Geçen yıl herkese eklenir. Yaş farkı hiç değişmez.
+H Bulunan sonucu metne koymadan bırakmak. | Sonuç eksi kişi ya da 3,5 otobüs çıkabilir. Yanıt durumla uyumlu olmalıdır.
+# 09
+D Üçgenin bir köşesinden karşı kenara paralel çizersen iç açıların ikisi **iç ters açılar** yardımıyla o köşeye taşınır. Üç açı yan yana bir doğru açı oluşturur. Toplamın 180° olması buradan gelir.
+D Dış açı ile yanındaki iç açı 180° eder. Öteki iki iç açı da aynı iç açıyı 180°’ye tamamlar. Öyleyse dış açı, **komşu olmayan** iki iç açının toplamına eşittir.
+D İkizkenar üçgende tepeden tabana inen dikme üçgeni iki eş parçaya böler. Bu yüzden aynı doğru hem **yükseklik** hem kenarortay hem açıortaydır. Çoğu soruda ilk yapılacak iş bu çizgiyi çizmektir.
+Y Köşeleri kopar | Kâğıttan bir üçgen kes, üç köşesini yırt ve uçlarını yan yana getir. Düz bir çizgi oluşur. Hangi üçgeni kesersen kes sonuç değişmez. Bu bir gösterimdir; kesin kanıt paralel doğruyla yapılır.
+W kan | “Bir üçgende iki dik açı olabilir mi?” Olduğunu varsay: 90 + 90 = 180 eder, üçüncü açıya 0° kalır. Açı 0° olamayacağı için varsayım çöker. Buna çelişkiyle kanıt denir.
+Q İki iç açısı 50° ve 60° olan üçgende üçüncü köşenin dış açısı kaç derecedir? | 110° | 70° | 130° | Komşu olmayan iki iç açının toplamı 50 + 60.
+O İkizkenar üçgenin taban açısı, tepe açısının 2 katıdır. Açılar kaçtır? | Tepe x, tabanlar 2x ve 2x | 5x = 180 | x = 36 | 36°, 72°, 72°
+O Bir üçgenin dış açılarından biri 120°, komşu olmayan iç açılardan biri 45° ise öteki kaçtır? | 120 = 45 + x | 75°
+H Büyük üçgenin açıları toplamının da büyük olduğunu sanmak. | Boy değişir, açı değişmez. Toplam her üçgende 180°’dir.
+H Çizimde eşit görünen kenarları eşit kabul etmek. | Yalnız soruda verilen ya da kanıtlanan eşitlik kullanılır. Çizim ölçekli olmayabilir.
+# 10
+D İki nokta arasındaki en kısa yol doğru parçasıdır. A’dan C’ye B’ye uğrayarak gitmek daha uzun sürer; bu yüzden iki kenarın toplamı üçüncüden büyüktür. **Üçgen eşitsizliği** bu basit düşüncedir.
+D Üç kenarı denerken üç eşitsizliği de yazmaya gerek yoktur. En uzun kenar öteki ikisinin **toplamından küçükse** üçgen çizilir. Toplama eşitse üç nokta aynı doğru üzerinde kalır.
+D Bir açı açıldıkça karşısındaki kenar uzar. Makası düşün: kollar sabitken açı büyüdükçe uçlar birbirinden uzaklaşır. Büyük açı karşısında **büyük kenar** bulunmasının nedeni budur.
+Y Çubuklarla dene | 3, 4 ve 9 cm’lik üç çubuk al. 9’luğun iki ucuna ötekileri bağla; 3 ile 4’ün uçları ortada buluşmaz, arada 2 cm boşluk kalır. 9’luk yerine 6’lık koyarsan uçlar buluşur.
+W mod | Üç köy arasında A-B 12 km, B-C 7 km’dir. A-C uzaklığı 5 ile 19 km arasındadır. Haritaya bakmadan bile “A-C 25 km” diyen birinin yanıldığını söyleyebilirsin. Uçlar, köyler aynı yol üstündeyse olur.
+Q Kenarları 7 ve 10 olan üçgenin üçüncü kenarı hangisi olabilir? | 12 | 3 | 17 | 10 − 7 < x < 10 + 7 olmalıdır.
+O Kenarları tam sayı ve çevresi 12 olan üçgende en uzun kenar en çok kaç olabilir? | En uzun kenar x, ötekiler 12 − x | x < 12 − x | x < 6 | 5
+O Dik üçgende en uzun kenar hangisidir, neden? | En büyük açı 90°’dir | Öteki iki açının toplamı 90° | Dik açının karşısı | Hipotenüs
+H Üçüncü kenar aralığının uçlarını da almak. | Uçlarda üçgen düzleşir. Eşitsizlik kesindir, uçlar alınmaz.
+H İki kat büyük açının karşısında iki kat uzun kenar olduğunu düşünmek. | Sıralama korunur ama oran korunmaz. 30°-60°-90° üçgeninde kenarlar 1 : √3 : 2’dir.
+# 11
+D Öteleme, yansıma ve dönme uzunlukları ve açıları korur; şekil ile görüntüsü **eştir**. Bu üçüne katı hareket denir. Değişen yalnız konum ya da yöndür.
+D Yansımada her nokta, ayna doğrusuna dik olarak ve **eşit uzaklıkta** karşıya geçer. y eksenine göre yansımada y aynı kalır, x işaret değiştirir. Ayna üstündeki nokta yerinden oynamaz.
+D İki dönüşüm art arda yapıldığında sıra önemli olabilir. Önce 3 birim sağa öteleyip sonra y eksenine göre yansıtmak ile tersini yapmak farklı yerlere götürür. **Orijin etrafında** 180° dönme, iki eksene göre art arda yansımaya eşittir.
+Y Aynada bak | Elini aynaya tut. Sağ elin aynada sol el gibi görünür. Parmak boyları aynı kaldı, yön ters döndü. Öteleme ve dönmede ise sağ el hep sağ el kalır.
+W sgp | Somut: saydam kâğıda üçgen çizip kâğıdı kaydır, çevir, döndür. Resim: kareli kâğıda başlangıcı ve görüntüyü çiz. Soyut: kaydırmayı (x, y) → (x + 4, y − 2) diye yaz. Kuralı ezberden değil çizimden çıkar.
+Q (2, 7) noktasının y eksenine göre yansıması hangisidir? | (−2, 7) | (2, −7) | (7, 2) | y aynı kalır, x işaret değiştirir.
+O (4, 1) noktası orijin çevresinde saat yönünün tersine 90° dönerse nereye gider? | Kural: (x, y) → (−y, x) | (−1, 4)
+O Bir nokta 3 birim sağa, 2 birim aşağı ötelenip (5, 5)’e geldi. Başta neredeydi? | Ters yöne git: 3 sola, 2 yukarı | (5 − 3, 5 + 2) | (2, 7)
+H Dönmenin şeklin merkezinde olmak zorunda olduğunu sanmak. | Dönme merkezi şeklin dışında da olabilir. Merkez söylenmeden dönme belirli değildir.
+H 180° dönme ile tek yansımayı aynı saymak. | Dönme yönü korur, yansıma sağ-sol yönünü değiştirir. Harf F ile dene.
+# 12
+D Eş üçgenlerde bütün kenar ve açılar aynıdır; **benzer** üçgenlerde açılar aynı, kenarlar orantılıdır. Eşlik, oranı 1 olan benzerliktir.
+D Benzerlik için iki açının eşit olması yeter, çünkü üçüncü açı kendiliğinden eşit çıkar. Eşlik için en az bir kenar bilgisi gerekir; açılar yalnız biçimi belirler, **büyüklüğü** belirlemez.
+D Kenarlar k katına çıkınca alan k² katına çıkar. Kenarı 3 katına çıkan karenin içine 9 küçük kare sığar. Çevre ise bir uzunluk olduğu için yalnız **k katına** çıkar.
+Y Fotoğrafı büyüt | 10 × 15’lik fotoğrafı 20 × 30 bastırırsan yüzler bozulmaz; kenarlar aynı oranda büyüdü. 20 × 20 bastırırsan yüzler enine yayılır. Benzerlik, bozmadan büyütmektir. Kâğıt ise 4 kat gider.
+W mod | Okul binasının boyunu ölçmek için gölgeyi kullan. Model: Güneş ışınları paraleldir, zemin düzdür. 1 m’lik çubuğun gölgesi 0,8 m, binanınki 12 m ise boy 15 m’dir. Zemin eğimliyse model yanıltır.
+Q Benzerlik oranı 3 olan iki karenin alanları oranı kaçtır? | 9 | 3 | 6 | Alan oranı k² = 3².
+O Haritada 1 cm, 2 km’yi gösteriyor. Haritada 3 cm² olan göl kaç km²’dir? | 1 cm² yerine 2 · 2 = 4 km² | 3 · 4 | 12 km²
+O ABC üçgeninde DE, BC’ye paralel; |AD| = 4, |DB| = 2, |BC| = 9 ise |DE| kaçtır? | Oran {4/6} = {2/3} | 9 · {2/3} | 6
+H Oranı {4/2} alıp parçaları karıştırmak. | Küçük üçgenin kenarı AD, büyüğünki AB’dir. Oran AD ÷ AB olur, AD ÷ DB değil.
+H İki dikdörtgeni, açıları eşit diye benzer saymak. | Dört açı da 90° olabilir ama kenarlar orantılı olmayabilir. 2 × 3 ile 2 × 9 benzer değildir.
+# 13
+D Tales teoremi, paralel doğruların iki keseni **aynı oranda** böldüğünü söyler. Kâğıdı paralel çizgili defter sayfası gibi düşün: eğik duran kalem de çizgiler arasında eşit parçalara ayrılır.
+D Dik üçgende hipotenüse inen yükseklik, üçgeni kendisine benzeyen iki küçük dik üçgene böler. Öklid bağıntıları bu **benzerliğin** orantılarıdır: h² = p · k. Ezberlemek yerine üçgenleri yan yana çizmek yeter.
+D Pisagor bağıntısı alanlardan söz eder: dik kenarların üzerine kurulan iki karenin alanı, **hipotenüs** üzerindeki karenin alanına eşittir. Tersi de doğrudur; a² + b² = c² ise üçgen diktir.
+Y İple dik açı yap | 12 eşit düğümlü bir ipi 3, 4 ve 5 aralıklı üçgen biçiminde ger. Köşelerden biri tam dik olur. Duvar ustaları temelin köşesini aynı sayılarla denetler: 3 m, 4 m ve çaprazı 5 m.
+W kan | Kenarı a + b olan karenin içine, kenarı c olan bir kare ve dört dik üçgen yerleştir. (a + b)² = c² + 4 · {ab/2} olur. Açınca a² + b² = c² kalır. Kanıtın her adımı bir alanı sayar.
+Q Dik kenarları 6 ve 8 olan üçgenin hipotenüsü kaçtır? | 10 | 14 | 100 | 36 + 64 = 100, karekökü 10.
+O Kenarları 5, 6 ve 7 olan üçgen dik midir? | 25 + 36 = 61 | 7² = 49 | 61 ≠ 49 | Dik değildir
+O Hipotenüsü 13, bir dik kenarı 5 olan üçgenin alanı kaçtır? | Öteki kenar √(169 − 25) = 12 | {5 · 12/2} | 30
+H Hipotenüs bilinirken de kareleri toplamak. | Dik kenar aranıyorsa çıkarılır: b² = c² − a².
+H a² + b² = c²’den a + b = c bulmak. | Toplamın karekökü terim terim alınmaz. 3 + 4 = 7’dir, hipotenüs 5’tir.
+# 14
+D Algoritma, aynı girdiye her zaman aynı sonucu veren, **sonlu** ve açık adımlar dizisidir. “Biraz bekle” algoritma adımı değildir; “5 dakika bekle” adımdır. Belirsiz sözü bilgisayar uygulayamaz.
+D Değişken, değeri değişebilen bir kutudur. T = T + 3 satırı matematikte çelişki gibi görünür, ama programda “T’nin eski değerine 3 ekle, sonucu yine **T kutusuna** koy” demektir.
+D Algoritmayı denetlemenin yolu **izleme tablosu** yapmaktır: her adımda değişkenlerin değerini bir satıra yazarsın. Hata, beklediğin değerle tablodaki değerin ayrıldığı ilk satırdadır.
+Y Tarif yaz | Hiç çay yapmamış birine yalnız yazıyla çay tarif et. “Suyu koy” deyince nereye koyacağını sorar. Her boşluğu kapattığında elinde bir algoritma olur. “Su kaynadı mı?” sorusu karar, “hayırsa bekle” döngüdür.
+W kan | 1’den 100’e kadar sayıları toplayan iki yol karşılaştır: tek tek toplayan döngü 100 adım atar; n(n + 1) ÷ 2 kuralı tek işlemle 5050 bulur. İkisi de doğrudur. Gerekçen artık “hangisi daha az iş yapıyor?” olmalıdır.
+Q A = 5 iken “A = A · 2, sonra A = A − 1” adımları sonunda A kaç olur? | 9 | 8 | 10 | Önce 10, sonra 9 olur.
+O N = 20 ile başla; N tek olana kadar 2’ye böl. Sonuç ve adım sayısı nedir? | 20 → 10 | 10 → 5 | 5 tektir, dur | 5, iki adım
+O 3 kaydırmalı şifrede gelen harf nasıl çözülür? | Şifrelerken 3 ileri gidildi | Çözerken ters işlem yapılır | 3 harf geri gidilir
+H Döngünün bitiş koşulunu yazmamak. | Koşul yoksa adımlar sonsuza dek sürer. Her döngünün duracağı yer belli olmalıdır.
+H Adımların sırasını önemsiz görmek. | “İki katını al, 3 ekle” ile “3 ekle, iki katını al” farklı sonuç verir.
+# 15
+D **Önerme**, doğru ya da yanlış olduğu kesin söylenebilen cümledir. “Kapıyı kapat” ve “Matematik güzeldir” önerme değildir. Mantık, önermenin içeriğine değil doğruluk değerine bakar.
+D “p ise q” yalnız bir durumda yanlıştır: p doğru, q yanlışsa. Bunu bir **söz verme** gibi düşün: “Yağmur yağarsa şemsiye getiririm.” Yağmur yağmadıysa söz bozulmuş olmaz, şemsiye getirsen de getirmesen de.
+D “Her” niceleyicisini çürütmek için bir **karşıt örnek** yeter. “Bazı” niceleyicisini doğrulamak için de bir örnek yeter. Değil alırken “her” “bazı”ya, “bazı” “her”e döner.
+Y Kafede sipariş | Günlük dilde “çay veya kahve” çoğu zaman “birini seç” demektir. Matematikteki “veya” ise ikisine de izin verir. Günlük “ya çay ya kahve” sözü, matematikte “ya da” bağlacıdır.
+W kan | “n² çiftse n çifttir” savını doğrudan göstermek zordur. Karşıt tersi kolaydır: n tekse n² tektir, çünkü (2k + 1)² = 2(2k² + 2k) + 1. İkisi aynı anlama geldiği için ilk sav da kanıtlandı.
+Q “p ve q” önermesi ne zaman doğrudur? | Yalnız ikisi de doğruyken | En az biri doğruyken | İkisi aynı değerdeyken | Ve bağlacı iki koşulu birlikte ister.
+O “Bazı kuşlar uçamaz.” önermesinin değili nedir? | “Bazı” değilde “her” olur | “uçamaz” “uçar” olur | Her kuş uçar.
+O p yanlış ise “p ise q” önermesinin değeri nedir? | Yanlışlık yalnız p doğruyken olur | p yanlış olduğundan söz bozulmaz | Doğru
+H “p ise q”nun karşıt tersini “p değil ise q değil” sanmak. | Karşıt ters “q değil ise p değil”dir. Yer de değişir.
+H “p veya q”nun değilini “p değil veya q değil” yazmak. | De Morgan kuralıyla “p değil ve q değil” olur.
+# 16
+D Ortalama, bütün değerleri eşit paylaştırınca herkese düşen miktardır. Uç değerlerden çok etkilenir. Maaşlar 20, 20, 20, 20 ve 200 bin iken ortalama 56 bindir; hiç kimse bu parayı almaz. Bu durumda **ortanca** daha iyi temsil eder.
+D Yayılım ölçüleri verinin merkezden ne kadar dağıldığını söyler. **Açıklık** yalnız iki uca bakar; standart sapma bütün değerlerin ortalamaya uzaklığını hesaba katar.
+D Her değere 5 eklenince ortalama 5 artar, standart sapma değişmez; veri topluca kaymıştır. Her değer 2 ile çarpılınca **standart sapma** da 2 katına çıkar.
+Y Tahterevalli kur | Sayı doğrusunu bir tahterevalli say, her veriye bir ağırlık koy. Dengede duran nokta ortalamadır. Uzağa konan tek ağırlık bile destek noktasını kendine çeker; ortadaki kişi ise yerinden oynamaz.
+W ist | Soru: “Hangi otobüs hattı daha güvenilir?” Veri: iki hattın 10 günlük gecikmeleri. Çözümleme: ikisinin ortalaması 5 dakika, sapmaları 1 ve 6. Yorum: ortalama aynı, ama sapması 1 olan hat seni şaşırtmaz.
+Q 4, 6, 8, 50 verisinde tipik değeri hangisi daha iyi gösterir? | Ortanca | Ortalama | Açıklık | 50 ortalamayı 17’ye çeker; ortanca 7’dir.
+O Beş sayının ortalaması 12’dir. Dördü 10, 11, 12, 13 ise beşincisi kaçtır? | Toplam 5 · 12 = 60 | 10 + 11 + 12 + 13 = 46 | 14
+O 2, 3, 3, 5, 7, 9 verisinin ortancası ve tepe değeri nedir? | Ortadaki iki değer 3 ve 5 | Ortalamaları 4 | En çok yinelenen 3 | Ortanca 4, tepe değer 3
+H Standart sapması küçük olan grubun daha başarılı olduğunu sanmak. | Küçük sapma, sonuçların birbirine yakın olduğunu söyler. Herkes düşük de almış olabilir.
+H İki sınıfın ortalamalarının ortasını genel ortalama sanmak. | Mevcutlar farklıysa olmaz. Toplam puan, toplam kişi sayısına bölünür.
+# 17
+D Histogram sürekli veriyi **eşit genişlikte** aralıklara böler; sütunlar bitişiktir. Aralık çok genişse ayrıntı kaybolur, çok darsa düzen görünmez. Aynı veriden farklı izlenimler bu seçimle doğar.
+D Kutu grafiği veriyi her birinde yaklaşık dörtte bir veri olan dört bölüme ayırır. Kutunun uzunluğuna **çeyrekler açıklığı** denir ve ortadaki yarının ne kadar yayıldığını gösterir.
+D Örneklem bütün topluluğu temsil etmelidir. Büyük ama yanlı örneklem, küçük ama **rastgele** örneklemden kötü olabilir. Yalnız internet anketine katılanlar, internete girmeyenleri anlatmaz.
+Y Sınıfı sıraya diz | Sınıfı boya göre diz ve sırayı dört eşit gruba böl. Grup sınırlarında duran kişilerin boyu çeyreklerdir. Bir gruptakiler birbirine çok yakınsa kutu grafiğinde o bölüm kısa çıkar, ama kişi sayısı aynıdır.
+W ist | Soru: “Okulumuz kaç saat uyuyor?” Topla: her sınıftan kurayla 5 kişi seç. Çözümle: histogram ve kutu grafiği çiz. Yorumla: sonucu yalnız kendi okulun için söyle, başka okullara genelleme.
+Q Kutu grafiğinde kutunun içinde verinin yaklaşık ne kadarı bulunur? | Yarısı | Tamamı | Dörtte biri | Alt çeyrekle üst çeyrek arası %50’dir.
+O 1, 2, 4, 6, 8, 9, 11 verisinin çeyrekler açıklığı kaçtır? | Ortanca 6 | Alt yarı 1, 2, 4: alt çeyrek 2 | Üst yarı 8, 9, 11: üst çeyrek 9 | 7
+O 600 kız, 400 erkek olan okuldan 50 kişilik tabakalı örneklemde kaç kız bulunur? | Kız oranı {600/1000} | 50 · {3/5} | 30
+H Örneklem ne kadar büyükse sonucun o kadar doğru olacağını sanmak. | Seçim yanlıysa büyüklük düzeltmez. Önce seçim yöntemi sorgulanır.
+H Histogramda sütun yüksekliğini veri değeri sanmak. | Yükseklik sıklıktır. Değerler yatay eksendeki aralıklardır.
+# 18
+D Teorik olasılık, çıktılar **eş olası** ise istenen durum sayısını bütün durumlara böler. Raptiye attığında iki sonuç vardır, ama eşit olasılıklı değildir; burada deney yapmak gerekir.
+D Deney sayısı arttıkça deneysel olasılık teorik değere yaklaşma eğilimi gösterir. Buna **büyük sayılar yasası** denir. Yaklaşan orandır; kısa dizilerde büyük sapmalar olağandır.
+D “En az bir” sorularında **tümleyen** çoğu zaman kısa yoldur. Üç parada en az bir tura olasılığı 1 − {1/8} = {7/8} olur; tek tek saymaya gerek kalmaz.
+Y Ağaç çiz | İki para için önce T ve Y dallarını, sonra her daldan yine T ve Y’yi çiz. Dört uç çıkar: TT, TY, YT, YY. Karışık sonucun iki yolu olduğunu çizim kendisi gösterir.
+W ist | Soru: “Bu zar hileli mi?” Veri: 60 atış yap. Hilesiz zarda her yüz için 10 dolayında beklersin. 6’nın 13 gelmesi şaşırtıcı değildir, 30 gelmesi şüphelidir. Karar için önce neyin olağan olduğunu bilmelisin.
+Q İki zar atılınca toplamın 2 gelme olasılığı kaçtır? | {1/36} | {1/12} | {1/6} | Yalnız (1, 1) olur.
+O Torbada 3 kırmızı, 5 mavi bilye var. Çekilenin kırmızı olmama olasılığı kaçtır? | Kırmızı: {3/8} | 1 − {3/8} | {5/8}
+O Bir basketçi 80 atışın 60’ını soktu. Deneysel olasılık ve 20 atışta beklenen isabet kaçtır? | {60/80} = {3/4} | 20 · {3/4} | 15 isabet
+H Olasılığı {1/2} bulmanın iki sonuç olmasından geldiğini sanmak. | “Ya olur ya olmaz” eşit olasılık demek değildir. Sonuçlar eş olası olmalıdır.
+H Olasılığı 1’den büyük bulup fark etmemek. | Olasılık 0 ile 1 arasındadır. Aşıyorsa ortak durumlar iki kez sayılmıştır.

@@ -1,0 +1,143 @@
+# 01
+D Konum, seçilen başlangıç noktasına göre yerdir; eksi olabilir. Yer değiştirme son konumdan ilk konumun çıkarılmasıdır. **Başlangıç noktasını** değiştirirsen konumlar değişir, yer değiştirme değişmez.
+D Sürat ne kadar hızlı, hız ise ne kadar hızlı ve **hangi yöne** sorusunu yanıtlar. Virajı 40 km/h ile dönen otomobilin sürati sabittir, hızı değişir; çünkü yönü değişmektedir.
+D Ortalama hız yer değiştirmeyi, **ortalama sürat** yolu zamana böler. Dönüp dolaşıp başladığın yere gelirsen ortalama hızın sıfır, ortalama süratin sıfırdan büyüktür.
+Y Navigasyon ekranı | Ekrandaki “kat edilen yol” hep artar, asla azalmaz. “Varışa uzaklık” ise geri dönersen artabilir. Birincisi alınan yola, ikincisi konuma benzer.
+W gos | Konumları tabloya yaz: t = 0, 2, 4, 6 s; x = 0, 10, 10, 4 m. Söz: ilerledi, durdu, geri döndü. Grafikte eğim artı, sıfır, eksi. Yol 16 m, yer değiştirme 4 m. Aynı tablodan iki farklı sayı çıkar.
+Q Konumu −3 m’den +5 m’ye geçen cismin yer değiştirmesi kaç m’dir? | 8 | 2 | −8 | 5 − (−3) = 8.
+O Çevresi 400 m olan pistte 2,5 tur koşan atletin yolu ve yer değiştirmesi (pist dairesel, π = 3) nedir? | Yol: 2,5 · 400 = 1000 m | Yarım tur fazlası: çap | 400 ÷ 3 ≈ 133 m | 1000 m ve yaklaşık 133 m
+O 6 m/s ile 10 s doğuya, 4 m/s ile 10 s batıya gidenin ortalama hızı kaçtır? | 60 − 40 = 20 m doğu | 20 s | 1 m/s doğu
+H Eksi hızı yavaşlama sanmak. | Eksi işaret yönü gösterir. −20 m/s ile giden araç çok hızlı olabilir.
+H Hız göstergesinin hızı (vektörü) verdiğini düşünmek. | Gösterge yalnız anlık sürati gösterir, yönü göstermez.
+# 02
+D Sabit hızda eşit sürelerde eşit yer değiştirme olur. Konum-zaman grafiği doğrudur ve **eğimi hızdır**. Dik doğru hızlı, yatay doğru duran cismi anlatır.
+D Hız-zaman grafiğinde çizginin altındaki **alan** yer değiştirmedir. Eksenin altında kalan alan ters yöndeki harekettir; yer değiştirmede çıkarılır, yolda toplanır.
+D İki cismin karşılaştırılmasında **bağıl hız** işi kolaylaştırır: birbirine yaklaşanlarda süratler toplanır, aynı yöndekilerde çıkarılır. Birini durmuş sayıp ötekini ona göre düşünürsün.
+Y Yürüyen bant | Havaalanında bant 1 m/s, sen üzerinde 1 m/s yürüyorsun. Duran kişi seni 2 m/s görür. Ters yöne yürürsen yerinde sayarsın. Bağıl hız ayağının altındadır.
+W gos | Hız-zaman grafiği: 0-4 s arası 5 m/s, 4-6 s arası −5 m/s. Önce sözle anlat: gidip geri döndü. Sonra konum grafiğini çiz: 20 m’ye çık, 10 m’ye in. Alan ile eğimin iki grafik arasındaki köprü olduğunu gör.
+Q Hız-zaman grafiğinin altındaki alan neyi verir? | Yer değiştirmeyi | İvmeyi | Sürati | Hız ile zamanın çarpımıdır.
+O 25 m/s’lik araç, 200 m önündeki 15 m/s’lik aracı kaç s’de yakalar? | Bağıl hız 10 m/s | 200 ÷ 10 | 20 s
+O 150 m’lik tren, 350 m’lik köprüyü 20 m/s ile kaç s’de tümüyle geçer? | Yol: 150 + 350 = 500 m | 500 ÷ 20 | 25 s
+H İki konum-zaman çizgisinin kesiştiği yerde hızların eşit olduğunu sanmak. | Orada konumlar eşittir, yani yan yanadırlar. Hızlar eğimle karşılaştırılır.
+H Grafiği yolun resmi gibi okumak. | Yükselen çizgi yokuş değil, artan konumdur.
+# 03
+D İvme, hızın **her saniye ne kadar değiştiğidir**. 3 m/s² ivme, her saniye hıza 3 m/s eklemektir. Hız büyük ama sabitse ivme sıfırdır.
+D Hız-zaman grafiğinin eğimi ivme, altındaki alan yer değiştirmedir. Sabit ivmede alan bir yamuktur; bu yüzden yer değiştirme **ortalama hız** ile sürenin çarpımıdır.
+D Hava direnci yoksa bütün cisimler aynı ivmeyle düşer. Yukarı atılan cisim tepede bir an durur ama ivmesi sıfırlanmaz; **yer çekimi ivmesi** orada da 10 m/s² kadardır.
+Y Kumbara | Hız kumbaradaki para, ivme her gün attığın liradır. Çok paran olup hiç atmıyorsan ivme 0’dır. Her gün 3 lira çekiyorsan ivme eksidir. Para bitince çekmeye devam edersen borca girersin: cisim geri gider.
+W den | AQA’nın A düzeyi fizik deneylerinden biri serbest düşmeyle g’yi ölçer. Yüksekliği değiştirip süreyi ölç, h ile t² grafiği çiz. Doğrunun eğimi g’nin yarısıdır. 0,80 m için 0,40 s ölçtüysen g = 2 · 0,80 ÷ 0,16 = 10 m/s². Tek ölçüm yerine grafik neden daha güvenlidir?
+Q Hız +12 m/s’den 3 s’de 0’a inerse ivme kaç m/s²’dir? | −4 | 4 | −36 | (0 − 12) ÷ 3 = −4.
+O Durgun hâlden düşen taş 3 s’de kaç m düşer? (g = 10) | h = {1/2} · 10 · 3² | 45 m
+O 10 m/s hızla giden bisikletli 2 m/s² ivmeyle 4 s hızlanırsa kaç m gider? | Son hız 18 m/s | Ortalama 14 m/s | 14 · 4 | 56 m
+H Yukarı atılan cismin tepede ivmesinin sıfır olduğunu söylemek. | Hız bir an sıfırdır, ivme değildir; sıfır olsaydı cisim orada kalırdı.
+H Eksi ivmenin her zaman yavaşlatma olduğunu düşünmek. | Hız da eksiyse cisim hızlanır. Yavaşlama için işaretler ters olmalıdır.
+# 04
+D Fizikte iş, kuvvetin **yer değiştirme yönündeki** bölümüyle yapılır. Çantayı elinde tutarak yatay yürürken çantaya taşıma kuvvetin iş yapmaz; kuvvet yukarı, hareket yataydır.
+D Güç işin yapılma hızıdır: 1 W saniyede 1 J’dür. Aynı merdiveni koşarak çıkmak işi değiştirmez, **gücü** artırır. kWh ise güç çarpı zaman, yani enerjidir.
+D Verim yararlı enerjinin alınan enerjiye oranıdır ve %100’ü geçemez. Kaybolan enerji yok olmaz; çoğunlukla **ısıya** dönüşür. LED lambanın serin kalması yüksek verimin işaretidir.
+Y İki market arabası | Aynı arabayı aynı uzaklığa iten iki kişiden biri 10 s, öteki 20 s’de götürüyor. İşleri eşit, birincinin gücü iki katıdır. “Daha çok yoruldum” demek iş ölçüsü değildir.
+W mod | Merdiven çıkma gücünü bul: kütle 60 kg, yükseklik 6 m, süre 10 s. Güç ≈ 60 · 10 · 6 ÷ 10 = 360 W. Varsayım: bütün enerji yükselmeye gitti. Gerçekte vücudun %25 verimle çalışıyorsa harcadığın güç kaç W olur?
+Q 2 kW’lık ısıtıcı 3 saatte kaç kWh harcar? | 6 | 1,5 | 5 | 2 · 3 = 6.
+O Yatayla 60° açı yapan 40 N’luk kuvvet, kutuyu yatayda 5 m çekiyor. İş kaç J’dür? | F · cos 60° = 20 N | 20 · 5 | 100 J
+O Verimi %80 olan motor 1000 J elektrik alıyor. Yararlı iş ve kayıp kaç J’dür? | 0,80 · 1000 = 800 | 1000 − 800 | 800 J ve 200 J
+H Sürtünmenin yaptığı işi artı almak. | Kuvvet harekete ters olduğundan iş eksidir; cismin enerjisini azaltır.
+H Makaranın işten kazandırdığını sanmak. | Kuvvetten kazandırır, yoldan kaybettirir; iş aynı kalır.
+# 05
+D Enerji biçim değiştirir ama toplamı **korunur**. Düşen cisimde yükseklik azaldıkça potansiyel enerji, sürat arttıkça kinetik enerjiye dönüşür. Sürtünme varsa bir bölümü ısı olur.
+D Kinetik enerji süratin **karesiyle** artar. Sürati 2 katına çıkan aracın enerjisi 4 katına, yaklaşık duruş uzaklığı da 4 katına çıkar. Hız sınırlarının gerekçesi budur.
+D Korunum yöntemi yolun biçimini umursamaz; yalnız başlangıç ve sonu karşılaştırır. Eğri kaydırakta kuvvet hesabı zordur, **enerji denklemi** ise tek satırdır: mgh = {1/2}mv².
+Y Para bozdurma | 100 liranı bozdurursun: 50’lik ve 50’lik. Toplam değişmez. Komisyon ödersen elinde azalır ama o para kasadadır. Sürtünme, doğanın komisyonudur.
+W gos | Salıncağı çubuk grafikle anlat: en üstte potansiyel çubuğu tam, kinetik sıfır; en altta tersi; ortada ikisi yarım. Toplamın boyu hep aynı. Hava direnci eklersen üçüncü çubuk (ısı) her salınımda biraz uzar.
+Q Kütlesi 4 kg, sürati 3 m/s olan cismin kinetik enerjisi kaç J’dür? | 18 | 12 | 36 | {1/2} · 4 · 9 = 18.
+O Sürtünmesiz rampadan 20 m/s ile yukarı çıkan cisim en çok kaç m yükselir? (g = 10) | v² = 2gh | 400 ÷ 20 | 20 m
+O 2 kg’lık cisim 10 m’den kayıp 12 m/s ile yere varıyor. Isıya dönüşen kaç J’dür? | Başta 200 J | Sonda {1/2} · 2 · 144 = 144 J | 56 J
+H Potansiyel enerjinin mutlak bir değeri olduğunu sanmak. | Sıfır düzeyini biz seçeriz; önemli olan farktır.
+H Yayın sıkışması 2 katına çıkınca enerjinin 2 katı olacağını düşünmek. | Enerji sıkışmanın karesiyle artar, 4 katı olur.
+# 06
+D Kaynaklar **yenilenebilir** ve yenilenemez diye ayrılır. Ölçü, insan ömrü içinde yerine gelip gelmediğidir. Güneş, rüzgâr, su yenilenir; kömür, petrol, doğal gaz ve uranyum yenilenmez.
+D Çoğu santral son adımda bir türbini döndürür ve jeneratör elektrik üretir. Kömür, nükleer, jeotermal farkı **buharın nasıl elde edildiğidir**. Güneş pili ise türbinsiz, doğrudan dönüştürür.
+D Kaynak seçimi tek ölçütle yapılmaz: süreklilik, maliyet, alan, atık, **sera gazı**. Güneş gece yoktur, bu yüzden depolama ya da başka kaynakla destek gerekir.
+Y Elektriğin soy ağacı | Ampulden geriye git: elektrik ← jeneratör ← türbin ← akan su ← bulut ← buharlaşma ← Güneş. Hidroelektriğin de rüzgârın da büyükannesi Güneş’tir. Jeotermal ve nükleer ise bu ağacın dışındadır.
+W cev | Bir okulun çatısı 200 m², panel verimi %20, günlük ışınım 4,5 kWh/m². Günlük üretim ≈ 180 kWh. Okul 150 kWh harcıyor. Yeter mi? Bulutlu hafta ve gece için hangi çözümü önerirsin? Maliyet verisi olmadan karar verebilir misin?
+Q Hangisi yenilenemez kaynaktır? | Uranyum | Jeotermal | Biyokütle | Yerkabuğunda sınırlıdır ve yerine gelmez.
+O 9 W’lık LED, 60 W’lık ampul yerine günde 5 saat, 30 gün kullanılırsa kaç kWh kazanılır? | Fark 51 W | 51 · 150 = 7650 Wh | 7,65 kWh
+O Rüzgâr türbinlerinin çevreye iki olumsuz etkisini söyle. | Kuşların göç yolunda risk | Gürültü ve görüntü | Yer seçimi önemlidir
+H Elektriği bir enerji kaynağı saymak. | Elektrik taşıyıcıdır; başka kaynaktan üretilir.
+H Enerjiyi verimli kullanmayı yalnız ışık söndürmek sanmak. | Yalıtım, verimli cihaz ve toplu taşıma çok daha büyük pay tutar.
+# 07
+D Akım, bir kesitten **saniyede geçen yük** miktarıdır. Gerilim yükleri harekete geçiren enerji farkı, direnç ise bu harekete gösterilen zorluktur. Üçünü Ohm yasası bağlar: V = I · R.
+D Telin direnci boyuyla artar, **kesitiyle azalır** ve maddeye bağlıdır. Uzatma kablosunun uzun ve ince olanı daha çok ısınır. Metal ısındıkça direnci büyür.
+D Devrede akım harcanmaz, **enerji** aktarılır. Pilden çıkan akım kadarı geri döner. Lambada azalan şey yükün taşıdığı enerjidir; bu yüzden gerilim düşer.
+Y Su kaydırağı | Pompa (pil) suyu yukarı çıkarır, yükseklik gerilimdir. Borudan saniyede geçen su akımdır, dar boru dirençtir. Su azalmaz, döner durur; kaybolan, yüksekliğidir.
+W den | AQA’nın GCSE fizik deneyleri arasında telin direncini boyuna göre ölçmek vardır. 20, 40, 60 cm için 1,0, 2,0, 3,1 Ω çıktı. Grafik başlangıçtan geçen doğruya yakındır. Son değerdeki küçük fazlalığın nedeni ne olabilir? Isınan telin direnci artar.
+Q Direnci 20 Ω olan lambadan 0,5 A geçiyorsa gerilim kaç V’tur? | 10 | 40 | 20,5 | 0,5 · 20 = 10.
+O 2 dakikada 60 C yük geçen telde akım kaç A’dır? | 120 s | 60 ÷ 120 | 0,5 A
+O Kesiti aynı kalıp boyu 3 katına çıkan telin direnci ve aynı pilde akımı nasıl değişir? | R boy ile orantılı: 3 katı | I = V ÷ R | Direnç 3 katı, akım {1/3}
+H Voltmetreyi seri bağlamak. | Direnci çok büyüktür, devreyi neredeyse keser. Uçlara paralel bağlanır.
+H Elektronların ışık hızıyla aktığını sanmak. | Elektronlar çok yavaş sürüklenir; devrede hızlı yayılan elektrik alanıdır.
+# 08
+D Seri bağlamada tek yol vardır: **akım aynı**, gerilim paylaşılır. Büyük direnç büyük pay alır. Bir lamba sökülünce hepsi söner.
+D Paralel bağlamada her kol pilin iki ucuna bağlıdır: **gerilim aynı**, akım paylaşılır. Küçük dirençten çok akım geçer. Yeni kol eklemek yeni yol açmaktır, eşdeğer direnç azalır.
+D Karışık devreyi içeriden dışarıya sadeleştir. Her adımda devreyi **yeniden çiz**. Eşdeğeri bulunca ana akımı hesapla, sonra geriye açarak her direncin payını bul.
+Y Gişe kuyruğu | Art arda iki gişeden geçmek zorundaysan süre uzar: seri. Yan yana iki gişe açılırsa kuyruk hızlanır: paralel. İkinci gişe yavaş olsa bile hiç olmamasından iyidir; paralelde eşdeğer en küçükten de küçüktür.
+W den | AQA’nın GCSE fizik deneylerinden biri dirençlerin seri ve paralel bağlandığında toplam direncini inceletir. İki 10 Ω için önce tahmin yaz: seri 20, paralel 5. Ölçüm 20,3 ve 5,1 çıktıysa fazlalık nereden? Bağlantı telleri ve temas noktaları.
+Q Üç tane 6 Ω paralel bağlanınca eşdeğer kaç Ω olur? | 2 | 18 | 3 | 6 ÷ 3 = 2.
+O 12 V’a paralel bağlı 4 Ω ve 6 Ω’dan geçen akımlar ve ana akım kaç A’dır? | 12 ÷ 4 = 3 | 12 ÷ 6 = 2 | 3, 2 ve 5 A
+O Özdeş iki lamba seri yerine paralel bağlanırsa aynı pilde parlaklık nasıl değişir? | Seri: her biri yarım gerilim | Paralel: tam gerilim | Güç V² ile orantılı | Her biri 4 katı güç harcar
+H Kısa devreyi görmemek. | Direncin iki ucu düz telle bağlıysa akım telden geçer, o direnç devre dışı kalır.
+H Çizimde yan yana duran dirençleri paralel sanmak. | Önemli olan görünüş değil, uçlarının aynı iki noktaya bağlanmasıdır.
+# 09
+D Seri bağlı pillerde emk’ler toplanır, paralel özdeş pillerde emk değişmez ama **ömür** uzar. Kumandada iki pil seri, uzun süre çalışması istenen kimi sistemlerde paralel bağlanır.
+D Gerçek pilin iç direnci vardır. Akım geçerken bir bölüm gerilim içeride harcanır: V = ε − I · r. Eskiyen pilin **iç direnci** büyür; bu yüzden boşta 1,5 V gösterip lambayı yakamayabilir.
+D Ev tesisatında sigorta aşırı akımda devreyi açar, **toprak hattı** kaçak akıma güvenli yol verir, kaçak akım rölesi küçük farkı sezip keser. Islak el, deri direncini düşürdüğü için tehlikelidir.
+Y Zayıflayan pompa | Yaşlı pompanın borusu içeriden kireçlenmiş. Musluk kapalıyken basınç iyi görünür, açınca su cılız akar. Eski pilin iç direnci de böyledir; yük altında ölçmeden durumu anlaşılmaz.
+W den | AQA’nın A düzeyi fizik deneylerinde pilin emk’si ve iç direnci bulunur. Akımı değiştir, uç gerilimini ölç: 0,2 A → 1,40 V; 0,4 A → 1,30 V. Eğim −0,5: iç direnç 0,5 Ω. I = 0 için uzat: emk 1,50 V.
+Q Özdeş 1,5 V’luk iki pil paralel bağlanırsa emk kaç V olur? | 1,5 | 3 | 0,75 | Paralelde gerilim aynı kalır.
+O Emk’si 9 V, iç direnci 0,5 Ω olan pil 2 A veriyorsa uç gerilimi kaç V’tur? | 9 − 2 · 0,5 | 8 V
+O 220 V, 16 A’lik sigortaya 2200 W ısıtıcı ve 1800 W ütü birlikte bağlanabilir mi? | Toplam 4000 W | 4000 ÷ 220 ≈ 18,2 A | 16 A’i geçer; sigorta atar
+H Çarpılan kişiye hemen dokunmak. | Önce akım kesilir ya da yalıtkanla ayrılır, sonra 112 aranır.
+H Topraklamayı yedek nötr hattı gibi kullanmak. | Toprak hattı normalde akım taşımaz; koruma içindir.
+# 10
+D Periyot bir tam titreşimin süresi, frekans saniyedeki titreşim sayısıdır; biri ötekinin **çarpmaya göre tersidir**. Dalgada bunlara dalga boyu ve genlik eklenir.
+D Dalga maddeyi değil **enerjiyi** taşır. Suyun üstündeki yaprak yukarı aşağı oynar, kıyıya doğru sürekli yol almaz. Stadyumdaki Meksika dalgasında da kimse yerini değiştirmez.
+D Sürati ortam, frekansı **kaynak** belirler; dalga boyu ikisine uyar: v = λ · f. Aynı ortamda frekans artarsa dalga boyu kısalır, sürat değişmez.
+Y Yürüyen çocuk ile baba | Aynı hızla yürüyorlar. Çocuğun adımı kısa, bu yüzden daha sık adım atar. Dalga boyu adım boyu, frekans adım sıklığıdır. Hız eşitse kısa adım çok adım demektir.
+W den | AQA’nın A düzeyi fizik deneylerinden biri sarkaçla basit harmonik hareketi inceler. 1 m’lik ipte 10 salınımı 20 s ölçtün: T = 2 s. Kütleyi değiştir, periyot değişmez; boyu 4 katına çıkar, 2 katına çıkar. Neden tek salınım değil on salınım ölçülür?
+Q Frekansı 4 Hz olan kaynağın periyodu kaç s’dir? | 0,25 | 4 | 2,5 | 1 ÷ 4 = 0,25.
+O Ardışık iki tepe arası 3 m, 12 s’de 6 dalga geçiyor. Sürat kaç m/s’dir? | f = 6 ÷ 12 = 0,5 Hz | 3 · 0,5 | 1,5 m/s
+O 340 m/s süratli ses için 170 Hz’in dalga boyu kaç m’dir? | 340 ÷ 170 | 2 m
+H Genliği tepe ile çukur arası uzaklık sanmak. | Genlik denge konumundan tepeye uzaklıktır; tepe-çukur arası bunun 2 katıdır.
+H Frekansı artırınca dalganın hızlanacağını düşünmek. | Aynı ortamda sürat değişmez, dalga boyu kısalır.
+# 11
+D Dalgalar taşıdıkları enerjiye göre **mekanik** ve elektromanyetik, titreşim yönüne göre enine ve boyuna ayrılır. Ses mekanik ve havada boyuna, ışık elektromanyetik ve eninedir.
+D Yay sabit uçtan **ters dönerek**, serbest uçtan aynı yönde yansır. Duvara bağlı uç yukarı çekilince duvar aşağı tepki verir; ters dönmenin nedeni bu tepkidir.
+D İki atma karşılaşınca yer değiştirmeler toplanır (**girişim**), sonra her biri hiçbir şey olmamış gibi yoluna gider. Gerilimi büyük, ince yayda atma daha hızlı ilerler.
+Y Koridorda iki kişi | Dar koridorda karşılaşan iki kişi çarpışır ve durur. İki atma ise birbirinin içinden geçen iki hayalet gibidir: karşılaştıkları an üst üste biner, sonra aynı biçimle sürer.
+W den | AQA’nın A düzeyi fizik deneyleri arasında ip üzerinde duran dalga incelemesi vardır. İpin boyu 1,2 m, iki ucu sabit ve ortasında tek bir düğüm varsa boy bir dalga boyudur. f = 50 Hz ise sürat 60 m/s. Gerilimi artırınca aynı desen için frekansı büyütmen gerekir; neden?
+Q Serbest uçtan yansıyan baş yukarı atma nasıl döner? | Baş yukarı | Baş aşağı | Yansımaz | Serbest uçta ters dönme olmaz.
+O Genliği 5 cm baş yukarı ile 3 cm baş aşağı atma tam çakışınca bileşke ne olur? | 5 − 3 | 2 cm baş yukarı
+O Kalın yaydan ince yaya geçen atmanın süratine ve frekansına ne olur? | İnce yayda sürat artar | Frekans kaynağa bağlı | Sürat artar, frekans değişmez
+H Boyuna dalgada parçacıkların dalgayla birlikte gittiğini sanmak. | İleri geri titreşir; ilerleyen sıkışmadır.
+H Yayı daha sert sallayınca atmanın daha hızlı gideceğini düşünmek. | Genlik artar; sürat gerilim ve yayın kalınlığına bağlıdır.
+# 12
+D Su dalgalarında sürat **derinliğe** bağlıdır: sığda yavaşlar. Frekansı kaynak belirlediği için değişmez; bu yüzden dalga boyu kısalır ve tepeler sıklaşır.
+D Dalga sığ bölgeye eğik girerse önce giren bölümü yavaşlar, cephe **kırılır**. Dik girerse yavaşlar ama yönü değişmez. Kıyıya dalgaların hep neredeyse paralel gelmesi bundandır.
+D Doğrusal engelden yansımada gelme açısı yansıma açısına eşittir. **Çukur (parabolik) engel** dalgaları odakta toplar, tümsek engel dağıtır. Uydu anteni aynı ilkeyle çalışır.
+Y Kumda yürüyen sıra | Kol kola yürüyen askerlerin sağ ucu kuma girince yavaşlar, sol uç asfaltta hızlıdır. Sıra sağa döner. Dalga cephesi de sığa eğik girerken böyle bükülür.
+W den | AQA’nın GCSE fizik deneylerinden biri dalga leğeninde frekans, dalga boyu ve sürati ölçer. 10 dalga boyunu birden ölç: 30 cm → λ = 3 cm. f = 8 Hz ise v = 24 cm/s. Tek dalga boyu yerine on tanesini ölçmek hatayı neden azaltır?
+Q Dalga sığdan derine geçerse dalga boyu ne olur? | Artar | Azalır | Değişmez | Sürat artar, frekans sabittir.
+O Derinde λ = 6 cm, v = 30 cm/s olan dalganın sığda λ’sı 4 cm’dir. Sığdaki sürat kaç cm/s’dir? | f = 30 ÷ 6 = 5 Hz | 4 · 5 | 20 cm/s
+O Stroboskopta saniyede 6 yarık göz önünden geçerken dalgalar duruyor görünüyor. En küçük frekans kaçtır? | İki bakış arası bir dalga boyu ilerler | f = 6 Hz | 6 Hz
+H Gelme açısını dalganın yüzeyle yaptığı açı sanmak. | Gelme açısı ışın ile normal arasındadır.
+H Dalga boyu değişince kaynağın frekansının da değiştiğini düşünmek. | Değişen ortamdır; frekans kaynağındır.
+# 13
+D Sesin **yüksekliği** (ince-kalın) frekansa, şiddeti (gür-kısık) genliğe, tınısı dalganın biçimine bağlıdır. Aynı notayı çalan keman ve flütü tınıdan ayırırız.
+D Her cismin kendine özgü doğal frekansı vardır. Dışarıdan aynı frekansla zorlanırsa genlik büyür: **rezonans**. Salıncağı doğru anda itmek rezonanstır; binanın deprem dalgasıyla uyuşması ise yıkıcıdır.
+D Ses katıda en hızlı, gazda en yavaştır; boşlukta yayılmaz. Depremde P dalgası boyuna ve **hızlıdır**, S dalgası enine ve yavaştır. İkisinin varış farkı, odağın uzaklığını verir ve erken uyarıya birkaç saniye kazandırır.
+Y Salıncak itme | Kardeşini her gelişinde hafifçe itersen yükselir. Rastgele itersen bazen yavaşlatırsın. Küçük ama zamanı doğru itişler büyük salınım yapar; rezonansın bütün sırrı budur.
+W mod | Erken uyarı hesabı: odak 60 km uzakta, P 6 km/s, S 3 km/s. Varışlar 10 s ve 20 s. İstasyon odağa çok yakınsa ve işleme 4 s sürerse sana yaklaşık 16 s kalır. Bu sürede ne yapılabilir? Model hangi gecikmeleri görmezden geldi?
+Q Sesin inceliği neye bağlıdır? | Frekansa | Genliğe | Yayıldığı odaya | Yüksek frekans ince sestir.
+O Şimşekten 6 s sonra gök gürültüsü duyuluyor. Uzaklık kaç m’dir? (ses 340 m/s) | Işık hemen gelir | 340 · 6 | 2040 m
+O Yankı için duvar en az kaç m uzakta olmalıdır? (0,1 s, 340 m/s) | Gidiş-dönüş: 34 m | 34 ÷ 2 | 17 m
+H Sesin havada da boşlukta da aynı hızla yayıldığını sanmak. | Ses tanecik ister; boşlukta hiç yayılmaz.
+H Büyüklüğü 7 olan depremin 6’dan biraz büyük olduğunu düşünmek. | Her birim artışta açığa çıkan enerji yaklaşık 32 kat artar.

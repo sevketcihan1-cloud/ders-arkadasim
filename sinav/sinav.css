@@ -53,3 +53,5 @@ button.satir[aria-current]{border-color:var(--ana)}
 .adimlar label:has(input:checked){background:var(--iyi-z);border-color:var(--iyi)}.adimlar input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--iyi)}.adimlar label b{white-space:nowrap}
 .acik details>summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;color:var(--ana)}.acik details>summary::before{content:"▸";margin-right:8px}.acik details[open]>summary::before{content:"▾"}.adimlar+.dugmeler{margin-top:12px}
 @media print{header,footer,.sinav-ust,.dugmeler,.yol{display:none!important}.kart{border:0;box-shadow:none;padding:0;break-inside:avoid}.yaz-yer{height:42mm}body{background:#fff}}
+.yollar{display:grid;gap:12px}.yolk{display:grid;gap:6px;border-radius:14px;padding:14px;background:#fff6df;color:#3b2c05}.yolk.dunya{background:#e4f4ef;color:#0c3a30}.yolk small{font-size:14px}.yolk p{margin:0}.yolsoru{display:grid;gap:10px}.yolsoru p{margin:0;font-weight:700}.yolsoru p:empty{display:none}
+.yolsoru .siklar button{display:block}
