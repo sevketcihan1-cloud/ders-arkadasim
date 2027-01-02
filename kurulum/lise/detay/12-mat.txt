@@ -1,0 +1,176 @@
+# 01
+D Üstel fonksiyonda değişken **üsttedir**: f(x) = aˣ. Taban pozitif ve 1’den farklı seçilir; negatif taban her gerçek üste izin vermez, 1 ise sabit sonuç verir.
+D Grafik her zaman x ekseninin üstündedir, bire birdir ve (0, 1)’den geçer. a > 1 ise artar, 0 < a < 1 ise **azalır**. İki grafik y eksenine göre birbirinin aynadaki görüntüsüdür.
+D Doğal büyümede taban olarak **e sayısı** (yaklaşık 2,718) öne çıkar. Faizi yılda bir yerine her an işletmeyi denersen (1 + {1/n})ⁿ ifadesi bu sayıya yaklaşır.
+Y Satranç tahtası | İlk kareye 1, sonrakine 2, sonra 4 buğday koy. 11. kareye geldiğinde 1024 tane var; 64. karede dünyanın hasadı yetmez. Başlangıç küçüktür, çarpma sabırlıdır.
+W gos | 2ˣ için dört gösterim yap. Tablo: −1→0,5, 0→1, 1→2, 2→4, 3→8. Grafik: sola doğru eksene yaklaşan eğri. Kural: 2ˣ. Söz: “her adımda ikiye katlanır.” Şimdi 2⁻ˣ için yalnız hangi gösterimin yönü değişir?
+Q Hangisi artan üstel fonksiyondur? | 5ˣ | x⁵ | (0,5)ˣ | x⁵ kuvvet fonksiyonudur, tabanı 1’den küçük olan azalır.
+O 3²ˣ⁻¹ = 27 ise x kaçtır? | 2x − 1 = 3 | 2
+V 3**(2*2-1)==27
+O Değeri her yıl %10 azalan 50 000 TL’lik alet 2 yıl sonra kaç TL eder? | 50 000 · 0,9² | 40 500 TL
+V abs(50000*0.9**2-40500)<1e-6
+H Yılda %50 artışın iki yılda %100 yaptığını sanmak. | 1,5² = 2,25; artış %125’tir.
+H f(x) = 2ˣ + 3’ün görüntü kümesini (0, ∞) yazmak. | Grafik 3 birim yukarı kalkar; görüntü (3, ∞) olur.
+# 02
+D logₐ x, a’nın **hangi kuvvetinin** x verdiğini söyler. Üstel ile logaritma birbirinin tersidir; grafikleri y = x doğrusuna göre simetriktir. Birinin tanım kümesi ötekinin görüntü kümesidir.
+D Kurallar üs kurallarının çevirisidir: çarpım toplama, bölüm farka, kuvvet **katsayıya** döner. Taban değiştirmede iki logaritmanın oranı alınır; bu, farklı tabanları ortak dile çevirir.
+D Bir sayının logaritması hangi iki tam sayı arasındadır? 2³ = 8 < 10 < 16 = 2⁴ olduğundan log₂ 10 üç ile dört arasındadır. Bu **kaba tahmin**, hesap yanlışını hemen ele verir.
+Y Çevirmen | “Üç kez ikiyle çarptım, sekiz oldu.” Üstel dil sonucu, logaritma dili “üç” sözünü öne alır. Aynı olay, iki dil. Takıldığında cümleyi öteki dile çevir.
+W kan | İddia: logₐ b · log_b a = 1. Kanıtla: logₐ b = x ise aˣ = b; iki yanın {1/x} kuvvetini al, a = b^{1/x}. Her adımda hangi koşulu kullandığını yaz. b = 1 olsaydı hangi adım çökerdi?
+Q log₃ 30 hangi iki tam sayı arasındadır? | 3 ile 4 | 2 ile 3 | 9 ile 10 | 27 < 30 < 81.
+O log₂ 5 · log₅ 16 kaçtır? | log₂ 16’ya iner | 4
+V abs(log(5)/log(2)*log(16)/log(5)-4)<1e-9
+O log₄ 8 kaçtır? | 4ˣ = 8 | 2x = 3 | {3/2}
+H log₂(−8) için −3 yazmak. | Pozitif taban hiçbir kuvvette negatif sonuç vermez; tanımsızdır.
+H logₐ x’in hep pozitif olduğunu sanmak. | a > 1 iken x, 0 ile 1 arasındaysa logaritma negatiftir.
+# 03
+D Çözüm planı: tabanları eşitle; olmuyorsa logaritma al; ifade kareliyse **yeni değişken** kullan. Logaritmik denklemde önce tanım koşulunu yaz, sonra çöz, en son kökü sına.
+D Eşitsizlikte iki süzgeç vardır: **tanım koşulu** ve yön. log₂ x < 3’te x < 8 bulunur ama x > 0 da gerekir; yanıt iki koşulun kesişimidir.
+D Logaritmik ölçekte eşit adım, eşit **çarpan** demektir. Depremde 1 birim genlikte 10 kat, enerjide yaklaşık 32 kattır. pH ve desibel de aynı mantıkla okunur.
+Y Çift kontrol noktası | Sınırdan geçen aracın hem ehliyeti hem ruhsatı sorulur. Denklem çözümü ehliyet, tanım kümesi ruhsattır. Birine sahip olmak geçmeye yetmez.
+W mod | Bir ilaç kanda her saat %20 azalıyor; başta 50 mg. 10 mg’ın altına ne zaman iner? 0,8ᵗ < 0,2 → t > log 0,2 ÷ log 0,8 ≈ 7,2 saat. Yön neden değişti? Gerçek hastada model hangi bilgiyi atlıyor? Doz kararı neden hekimindir?
+Q 2ˣ = 7 denkleminin çözümü hangisidir? | log₂ 7 | log₇ 2 | {7/2} | Üs sorusunun yanıtı logaritmadır.
+O log₃(x − 2) ≤ 2 eşitsizliğini çöz. | x − 2 > 0 | x − 2 ≤ 9 | (2, 11]
+O 4ˣ − 2ˣ⁺¹ − 8 = 0 ise x kaçtır? | t² − 2t − 8 = 0 | t = 4 ya da −2 | t > 0 | 2
+V 4**2-2**3-8==0
+H 2ˣ · 3ˣ = 36’da üsleri toplamak. | Üs ortak: 6ˣ = 36, x = 2.
+H ln x = 2 ise x = 2e yazmak. | x = e² olur.
+# 04
+D Dizi, tanım kümesi **pozitif tam sayılar** olan fonksiyondur. aₙ “n. sıradaki terim” demektir; n sırayı, aₙ değeri gösterir. İkisini karıştırmak en yaygın hatadır.
+D Aritmetik dizide ardışık farklar eşittir: aₙ = a₁ + (n − 1)d. Uzaktaki iki terimin farkı, aradaki **adım sayısı** ile d’nin çarpımıdır: a₉ − a₄ = 5d.
+D Toplamda baştaki ile sondaki terimi eşle: her çift aynı toplamı verir. Bu yüzden Sₙ = {n/2} · (a₁ + aₙ). Eşit aralıklı terimlerde **ortadaki**, uçların ortalamasıdır.
+Y Çit ve direk | 10 direk arasında 9 aralık vardır. a₁₀’a gitmek için 9 adım atarsın. (n − 1)’in nedeni budur: direkleri değil aralıkları sayarsın.
+W kan | 1 + 3 + 5 + … + (2n − 1) = n² neden doğru? Resimle: her tek sayıyı L biçiminde kareye ekle. Cebirle: {n/2} · (1 + 2n − 1). İki kanıttan hangisi “neden” sorusuna daha iyi yanıt veriyor? 50 terim için değeri söyle.
+Q aₙ = 4n − 3 dizisinin ortak farkı kaçtır? | 4 | −3 | 1 | n’nin katsayısıdır.
+O a₃ = 11, a₇ = 27 ise a₁ kaçtır? | 4d = 16, d = 4 | 11 − 8 | 3
+V 3+2*4==11 and 3+6*4==27
+O 5 ile 29 arasına aritmetik dizi olacak 5 terim konursa ortak fark kaçtır? | 6 adım | 24 ÷ 6 | 4
+H Sₙ verilince aₙ = Sₙ almak. | aₙ = Sₙ − Sₙ₋₁’dir (n ≥ 2).
+H Her sayı örüntüsünü aritmetik saymak. | 1, 4, 9, 16’da farklar 3, 5, 7’dir; dizi aritmetik değildir.
+# 05
+D Geometrik dizide ardışık **oran** sabittir: aₙ = a₁ · rⁿ⁻¹. Oran negatifse işaretler sırayla değişir. Orta terimin karesi, iki komşusunun çarpımıdır.
+D İlk n terimin toplamını bulmanın hilesi, toplamı r ile çarpıp çıkarmaktır: ortadaki terimler **yok olur**. Geriye ilk ve son parça kalır: Sₙ = a₁ · {(1 − rⁿ)/(1 − r)}.
+D Özyineli dizide terim önceki terimle tanımlanır; Fibonacci’de iki önceki toplanır. Kredi, ilaç, nüfus gibi süreçler “**öncekinin katı** artı sabit” kuralıyla yürür.
+Y Zıplayan top | Top her seferinde önceki yüksekliğin yarısına çıkar: 8, 4, 2, 1. Farklara bakarsan örüntü görünmez, oranlara bakınca hemen çıkar. Dizi görünce iki soruyu da sor.
+W mod | Günde 100 mg ilaç alan kişide kalan miktar her gün yarıya iniyor: 100, 150, 175, 187,5… Kural: yeni = eskinin yarısı + 100. Dizi kaça yaklaşıyor? 200’ü denkleme koyup sına. Unutulan bir doz modeli nasıl değiştirir?
+Q 2, −6, 18 dizisinin sıradaki terimi kaçtır? | −54 | 54 | −36 | Oran −3’tür.
+O a₂ = 6, a₅ = 48 ise r kaçtır? | r³ = 8 | 2
+O 4 ile 36 arasındaki pozitif geometrik orta terim kaçtır? | √(4 · 36) | 12
+H Geometrik dizide terim farkını sabit sanmak. | Fark büyür ya da küçülür; sabit olan orandır.
+H r = 1 iken toplam formülünü kullanmak. | Payda sıfır olur; bütün terimler eşittir, toplam n · a₁’dir.
+# 06
+D Toplam formülleri, bilinen iki açıdan **yeni açı** üretir: 75° = 45° + 30°. Kosinüste ortadaki işaret ters çevrilir; sinüste aynı kalır.
+D İki kat açı, toplam formülünde b = a almaktır: sin 2a = 2 sin a cos a. cos 2a’nın üç yazımı vardır; elindeki **bilgiye uyanı** seç: yalnız sin biliniyorsa 1 − 2sin² a.
+D Kosinüs formülünü kare için çözersen cos² a = {(1 + cos 2a)/2} olur. Kareyi **birinci dereceye** indiren bu yol, integralde ve periyot bulmada çok işe yarar.
+Y Dansın iki adımı | 30° dönüp sonra 45° dönmek, tek hamlede 75° dönmektir. Ama yüksekliğin, iki yüksekliğin toplamı olmaz; çünkü ikinci dönüş yeni yerden başlar. Formüldeki karışık terimler bunu anlatır.
+W kan | Hatalı çözüm: “sin 60° = sin 30° + sin 30° = 1.” Hatayı sayıyla göster, sonra doğru formülle düzelt: 2 · {1/2} · {√3/2}. Hangi açılar için sin(a + b) = sin a + sin b yine de doğru olur? Bir örnek bul.
+Q cos 2a hangisine eşittir? | 2cos² a − 1 | 2cos a | cos² a + sin² a | Son ifade 1’dir.
+O sin 15° · cos 15° kaçtır? | {1/2} · sin 30° | {1/4}
+V abs(sin(pi/12)*cos(pi/12)-0.25)<1e-12
+O tan a = {1/2}, tan b = {1/3} ise tan(a + b) kaçtır? | {(1/2 + 1/3)/(1 − 1/6)} | Pay {5/6}, payda {5/6} | 1
+V (F(1,2)+F(1,3))/(1-F(1,6))==1
+H cos(a − b)’de eksi yazmak. | cos(a − b) = cos a cos b + sin a sin b’dir.
+H sin a’yı bilip cos a’yı hep pozitif almak. | İşaret, açının bölgesine bağlıdır.
+# 07
+D Önce denklemi **tek fonksiyona** indir: özdeşlik kullan, iki kat açıyı aç, sonra çarpanlara ayır. Ardından birim çemberde o değeri alan bütün noktaları işaretle.
+D Genel çözümde tam turlar eklenir: sin ve cos için 360°k, tan için 180°k. Aralık verildiğinde k’ya değer verip **içeride kalanları** seç.
+D a sin x + b cos x ifadesi tek dalgaya çevrilebilir; en büyük değeri √(a² + b²)’dir. Sağ yan bundan büyükse denklemin **çözümü yoktur**.
+Y Saat ve alarm | “Ne zaman 3’ü gösterir?” sorusunun yanıtı bir saat değil, her gün iki kezdir. Aralık, “bugün öğleden sonra” demektir. Önce bütün zamanları, sonra bugünü düşün.
+W gos | sin x = {1/2}’yi dört yolla göster: çemberde iki nokta; grafikte yatay çizginin dalgayı kesişi; tablo 30, 150, 390, 510; kural 30° + 360°k ya da 150° + 360°k. Çizgiyi 1’e çıkarınca kesişim sayısı neden yarıya iner?
+Q [0°, 360°) aralığında tan x = 1’in kökleri hangileridir? | 45° ve 225° | 45° ve 135° | Yalnız 45° | Tanjantın periyodu 180°’dir.
+O [0°, 360°)’de sin 2x = cos x’in kökleri nelerdir? | cos x(2 sin x − 1) = 0 | cos x = 0: 90°, 270° | sin x = {1/2}: 30°, 150° | 30°, 90°, 150°, 270°
+O 3 sin x + 4 cos x en çok kaç olabilir? | √(9 + 16) | 5
+H sin x = sin 40° için yalnız 40° yazmak. | 140° de aynı sinüse sahiptir.
+H Derece ile radyanı aynı yanıtta karıştırmak. | Sorudaki aralık hangi birimdeyse yanıt da onunla yazılır.
+# 08
+D Öteleme, yansıma ve dönme uzunluk ile açıyı **korur**; yalnız yer ya da yön değişir. Bunun için dönüşen şekil ilkiyle eştir. Ölçekleme ise boyu değiştirir.
+D Noktada kurallar: x eksenine göre (x, −y), y = x’e göre (y, x), orijine göre (−x, −y), 90° pozitif dönmede (−y, x). Ezberini **(1, 0)** noktasıyla sına: 90° dönünce (0, 1) olmalı.
+D Grafikte içerideki değişim yatay ve **ters** etkilidir: f(x − 3) sağa kayar. Dışarıdaki değişim düşey ve doğrudandır: f(x) + 2 yukarı çıkar. −f(x) x eksenine, f(−x) y eksenine göre yansıtır.
+Y Gecikmiş tren | f tarifedir; f(x − 3) aynı tarifenin üç saat gecikmiş hâlidir. Olaylar daha geç olur, grafik sağa kayar. Eksi işareti “erken” değil “gecikme” demektir.
+W sgp | Somut: saydam kâğıda bir ok çiz, köşesinden iğnele, 90° çevir. Resim: eski ve yeni ucu kareli kâğıda işle: (3, 1) → (−1, 3). Soyut: (x, y) → (−y, x). İki kez çevirince kuralın ne olduğunu kâğıda bakmadan bul.
+Q (2, 5) noktasının y = x doğrusuna göre yansıması hangisidir? | (5, 2) | (−2, 5) | (−5, −2) | Koordinatlar yer değiştirir.
+O A(4, 1)’i orijin çevresinde 180° döndürüp 3 birim yukarı ötele. | (−4, −1) | y’ye 3 ekle | (−4, 2)
+O A(1, 2)’nin M(3, −1) noktasına göre simetriği nedir? | 2 · 3 − 1, 2 · (−1) − 2 | (5, −4)
+H Dönüşümlerin sırasının önemsiz olduğunu sanmak. | Önce ötele sonra döndür ile tersi genelde farklı yere götürür.
+H f(2x)’i yatayda iki kat uzamak diye düşünmek. | Grafik yatayda yarıya sıkışır.
+# 09
+D Limit, x bir sayıya yaklaşırken değerin **nereye gittiğini** sorar. O noktadaki değer farklı, hatta tanımsız olabilir. Soldan ve sağdan aynı yere gidiliyorsa limit vardır.
+D İlk iş yerine koymaktır. Sonuç bir sayıysa biter. {0/0} çıkarsa “yok” değil **belirsiz** demektir: çarpanlara ayır, eşlenikle çarp, sadeleştir; gizli yanıt ortaya çıkar.
+D Payda 0’a giderken pay gitmiyorsa değer sınırsız büyür ya da küçülür. Burada sonsuz bir **sayı değildir**; gidişi anlatan bir işarettir. Limit gerçek sayı olarak yoktur.
+Y Köprünün eksik tahtası | İki yakadan yürüyorsun, ortadaki tahta yok. Yine de tahtanın nerede olması gerektiğini bilirsin: iki yandan da aynı yüksekliğe geliyorsun. Limit, eksik tahtanın yüksekliğidir.
+W gos | {(x² − 9)/(x − 3)} için tablo: 2,9→5,9; 2,99→5,99; 3,01→6,01; 3,1→6,1. Grafik: x + 3 doğrusunda bir boşluk. Cebir: sadeleşince 6. Söz: “3’te değeri yok, ama hedefi 6.” Dört gösterim birbirini nasıl destekliyor?
+Q x → 2 için 3x + 1’in limiti kaçtır? | 7 | 6 | 3 | Polinomda değer yerine konur.
+O x → 1 için {(x² + x − 2)/(x − 1)} limiti kaçtır? | (x − 1)(x + 2) | x + 2 → 3 | 3
+O x → 0 için {|x|/x} limiti var mıdır? | Sağdan 1 | Soldan −1 | Yoktur
+H Sadeleştirirken x = 3’te fonksiyonun tanımlı olduğunu sanmak. | Limit için x, 3’e yaklaşır ama 3 olmaz; sadeleştirme bu yüzden geçerlidir.
+H Yalnız sağdan bakıp limit bulmak. | Parçalı fonksiyonda iki yan ayrı denetlenir.
+# 10
+D Bir noktada süreklilik için üç koşul: değer **tanımlı**, limit var ve ikisi eşit. Birinin eksikliği süreksizliktir. Kalemi kaldırmadan çizme benzetmesi bu üç koşulun resmidir.
+D Polinomlar her yerde, rasyonel fonksiyonlar **paydanın sıfır** olmadığı her yerde süreklidir. Parçalı fonksiyonda yalnız birleşme noktalarını denetlemek çoğu zaman yeter.
+D Kapalı aralıkta sürekli fonksiyon ara değerleri **atlayamaz**. f(1) < 0 ve f(2) > 0 ise arada en az bir kök vardır. Kökü bulamasan da varlığını kanıtlamış olursun.
+Y Sıcaklık | Sabah 8, öğlen 20 °C. Gün içinde bir an mutlaka 15 °C olmuştur; sıcaklık sıçramaz. Ama cebindeki para 8 liradan 20 liraya sıçrayabilir. İlki sürekli, ikincisi değildir.
+W kan | x³ + x − 1 = 0’ın 0 ile 1 arasında kökü olduğunu kanıtla: polinom süreklidir, f(0) = −1, f(1) = 1. Sonra aralığı ikiye böl: f(0,5) < 0; kök 0,5 ile 1 arasında. {1/x} için aynı akıl yürütme −1 ile 1 arasında neden çöker?
+Q f(x) = {1/(x − 4)} nerede süreksizdir? | x = 4 | x = 0 | x = −4 | Payda sıfır olur.
+O x ≠ 1 için {(x² − 1)/(x − 1)}, x = 1 için k olan fonksiyon sürekli ise k kaçtır? | Limit 2 | 2
+O x < 0 için 2x + a, x ≥ 0 için x² + 5 sürekli ise a kaçtır? | Soldan a, sağdan 5 | 5
+H Tanımlı olan her noktada süreklilik olduğunu sanmak. | Değer, limitten farklı olabilir.
+H İşaret değişmiyorsa kök olmadığını söylemek. | x² grafiği 0’da eksene değer ama işaret değiştirmez; kök vardır.
+# 11
+D Türev, bir andaki **değişim hızıdır**; grafikte teğetin eğimidir. İki nokta arasındaki ortalama eğimden başlar, noktaları birbirine yaklaştırıp limit alırsın.
+D Temel kurallar: xⁿ → n · xⁿ⁻¹, toplam ayrı ayrı; çarpımda (f · g)′ = f′g + fg′. Bileşkede **dıştan içe** git: dışın türevi çarpı içinin türevi.
+D Bir noktada türev için süreklilik gerekir ama yetmez: |x|, 0’da süreklidir fakat **köşesi** vardır. Soldan eğim −1, sağdan 1 olduğundan türev yoktur.
+Y Hız göstergesi | Yolculuğun ortalaması 80 km/h olabilir; gösterge o anda 110 der. Ortalama, iki nokta arası eğimdir. Gösterge türevdir. Kaza anında sorulan hangisidir?
+W gos | f(x) = x² için x = 3’te eğimi bul. Tablo: aralık 1 → 7; 0,1 → 6,1; 0,01 → 6,01. Grafik: kesen doğru teğete döner. Cebir: 2x = 6. Söz: “3’te, x bir birim artsa y yaklaşık 6 artar.”
+Q f(x) = 5x³’ün türevi nedir? | 15x² | 5x² | 15x³ | 3 · 5 = 15, üs bir azalır.
+O y = x² eğrisinin x = 1’deki teğet denklemi nedir? | Eğim 2 | (1, 1)’den geçer | y = 2x − 1
+O f(x) = x²(x + 3) ise f′(1) kaçtır? | x³ + 3x² | 3 + 6 | 9
+V 3*1+6*1==9
+H Sabit sayının türevini kendisi yazmak. | Değişmeyenin hızı sıfırdır.
+H f′(2) için önce 2 koyup sonra türev almak. | Önce türev alınır, sonra değer konur; tersi hep 0 verir.
+# 12
+D f′ > 0 ise fonksiyon artar, f′ < 0 ise azalır. İşaret **değiştiği** yerde ekstremum vardır: artıdan eksiye geçerse yerel maksimum, tersi yerel minimumdur.
+D En iyileme sorusunda sıra: çiz, büyüklüğü yaz, koşulla **tek değişkene** indir, aralığı belirle, türevi sıfırla, uçlarla karşılaştır. Türevden önceki dört adım sorunun asıl zorluğudur.
+D f′ sıfır olduğu hâlde işaret değişmeyebilir: x³’te x = 0 böyledir. Orada teğet yataydır ama eğri **çıkmayı sürdürür**. İşaret tablosu kurmadan karar verme.
+Y Dağ yürüyüşü | Zirvede yol bir an düzdür; ama düzlük her zaman zirve değildir, yamaçta dinlenme yeri de olabilir. Önünün ve arkanın eğimine bak: çıkıştan inişe geçtiysen zirvedesin.
+W mod | 12 cm’lik kare kartonun köşelerinden x’lik kareler kesilip kutu yapılıyor. V = x(12 − 2x)². V′ = 0 → x = 2 ya da 6. 6 neden olmaz? En büyük hacim 128 cm³. Kartonun kalınlığını model saymadı; x yine 2 mi kalır?
+Q Bir noktada f′ eksiden artıya geçiyorsa orada ne vardır? | Yerel minimum | Yerel maksimum | Kök | Azalan fonksiyon artmaya başlar.
+O Toplamı 20 olan iki sayının çarpımı en çok kaçtır? | x(20 − x), 20 − 2x = 0 | x = 10 | 100
+O s(t) = t³ − 6t² + 9t ise cisim hangi anlarda durur? | 3t² − 12t + 9 = 0 | (t − 1)(t − 3) = 0 | 1 ve 3
+V all(3*t*t-12*t+9==0 for t in (1,3))
+H Yerel maksimumu en büyük değer saymak. | Aralığın ucundaki değer daha büyük olabilir.
+H Ekstremum soruluyorsa x’i yazıp bırakmak. | “Değer” isteniyorsa f(x) hesaplanır.
+# 13
+D Belirsiz integral, “türevi bu olan fonksiyon hangisiydi?” sorusudur. Sabit türevde kaybolduğu için yanıt bir fonksiyon değil **bir ailedir**: + C yazılır.
+D Kuvvet kuralı türevin tersidir: üssü bir artır, yeni üsse **böl**. Bulduğunu türevleyerek sınamak on saniye sürer ve hatayı hemen gösterir. n = −1’de bu kural çalışmaz.
+D Değişken değiştirmede içerideki ifadeye u de ve onun türevini **yanında ara**. ∫2x(x² + 1)³dx’te 2x dx, u’nun diferansiyelidir; yerine koyunca soru ∫u³du kadar yalın olur.
+Y Filmi geri oynat | Türev yumurtayı kırar, integral filmi geri sarar. Ama yumurtanın masanın neresinde durduğunu film göstermiyorsa bilemezsin. Eksik bilgi C’dir; bir kare fotoğraf (başlangıç koşulu) onu belirler.
+W kan | Öğrenci yazmış: ∫x · x² dx = {x²/2} · {x³/3}. Türevini alıp yanlışlığını göster. Doğrusu {x⁴/4} + C. “İntegral toplamda dağılır, çarpımda dağılmaz” cümlesinin ikinci yarısını bu örnekle kanıtlamış oldun mu? Gerekçelendir.
+Q ∫4x³dx hangisidir? | x⁴ + C | 12x² + C | 4x⁴ + C | Türevi 4x³’tür.
+O f′(x) = 2x + 1 ve f(0) = 3 ise f(2) kaçtır? | x² + x + C, C = 3 | 4 + 2 + 3 | 9
+O ∫(2x + 3)²dx nedir? | 4x² + 12x + 9 | {4x³/3} + 6x² + 9x + C
+H ∫(3x + 1)⁴dx’te 3’e bölmeyi unutmak. | u = 3x + 1, du = 3dx; sonuç {(3x + 1)⁵/15} + C’dir.
+H ∫5dx = 5 yazmak. | 5x + C’dir.
+# 14
+D Belirli integral, çok ince dikdörtgenlerin **işaretli** toplamının limitidir. Eksen üstü artı, eksen altı eksi sayılır. Sonuç bir sayıdır; C gerekmez, çünkü farkta yok olur.
+D Temel teorem iki dünyayı bağlar: alanı bulmak için ters türevi bul, **üst eksi alt** hesapla. Binlerce dikdörtgen toplamanın yerine iki değer yetiyor.
+D İki eğri arasındaki alanda önce kesişimleri bul, sonra **üstteki eksi alttaki** farkı integralle. Hangisinin üstte olduğunu aralıktan bir sayı deneyerek anla.
+Y Su sayacı | Musluğun debisi her an değişiyor. Kovadaki su, debi grafiğinin altındaki alandır. Sayaçtaki son değerden ilkini çıkarırsın; aradaki her anı ayrıca toplamazsın. Temel teorem bu sayaçtır.
+W mod | Aracın hızı v = 20 − 4t m/s. Duruncaya kadar yolu bul: t = 5, ∫(20 − 4t)dt = 50 m. Üçgen alanıyla sına: {5 · 20/2}. t = 7’ye kadar integral alırsan 42 çıkar; eksi bölüm ne anlatıyor? Frenli araç geri gider mi?
+Q ∫ 1’den 3’e 2x dx kaçtır? | 8 | 9 | 6 | 9 − 1 = 8.
+O y = x ile y = x² arasındaki alan kaç br²’dir? | Kesişim 0 ve 1 | {1/2} − {1/3} | {1/6}
+V F(1,2)-F(1,3)==F(1,6)
+O 0’dan 2’ye ∫(x² − 2x)dx kaçtır, alan kaçtır? | {8/3} − 4 = −{4/3} | Bölge eksenin altında | −{4/3}; alan {4/3}
+V F(8,3)-4==-F(4,3)
+H İşaret değiştiren fonksiyonda tek integralle alan bulmak. | Kökten böl, parçaların mutlak değerlerini topla.
+H Değişken değiştirince sınırları aynı bırakmak. | Sınırlar u’ya çevrilir ya da x’e geri dönülür.
+# 15
+D Çember, merkeze **eşit uzaklıktaki** noktalardır; denklemi uzaklık formülünün karesidir: (x − a)² + (y − b)² = r². Genel denklem verilirse kareye tamamla.
+D Doğru ile çemberin durumunu merkezin doğruya uzaklığı söyler: d < r ise **iki noktada**, d = r ise teğet, d > r ise kesişmez. Denklemi çözmeden karar verebilirsin.
+D Teğet, değme noktasındaki **yarıçapa diktir**. Merkez orijindeyse (m, n) noktasındaki teğet mx + ny = r²’dir. Eğimlerin çarpımının −1 olmasıyla da aynı sonuca varılır.
+Y Tasmalı köpek | Köpek direğe 5 m ipi gergin dolaşıyor. Kaldırım direğe 3 m uzaksa iki noktada keser, 5 m’de bir kez değer, 7 m’de hiç varamaz. Karşılaştırdığın iki sayı: ip ve uzaklık.
+W mod | Baz istasyonu (2, 3)’te, menzil 5 km. Yol y = 0 boyunca hangi aralıkta kapsanır? (x − 2)² + 9 = 25 → x = −2 ve 6: 8 km. Tepe ve bina engelini model saymıyor. Yol kaçıncı kilometrede kesinlikle kapsanmaz (y = 8’in üstü)?
+Q x² + y² = 49 çemberinin yarıçapı kaçtır? | 7 | 49 | 24,5 | r² = 49.
+O Merkezi (1, −2) olan ve (4, 2)’den geçen çemberin denklemi nedir? | r² = 9 + 16 | 25 | (x − 1)² + (y + 2)² = 25
+O (0, 0) merkezli, 5 yarıçaplı çembere (3, 4)’teki teğet nedir? | 3x + 4y = r² | 3x + 4y = 25
+H x² + y² + 4x − 2y + 9 = 0’ı çember saymak. | Kareye tamamlanınca r² = −4 çıkar; hiçbir nokta sağlamaz.
+H Teğet uzunluğunda merkez uzaklığını yazmak. | Pisagor’la √(d² − r²) alınır.

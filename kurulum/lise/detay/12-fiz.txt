@@ -1,0 +1,138 @@
+# 01
+D Düzgün çembersel harekette süratin sabit, **hız vektörünün** değişken olduğunu söyle. Hızın ucunu aynı noktadan çizersen o da çember çizer; değişimin yönü merkeze bakar.
+D Açısal hız ω = {2π/T}, çizgisel hız v = ωr’dir. Merkezcil ivme **v² ÷ r** ya da ω²r yazılabilir. Hangisini seçeceğini sabit kalan nicelik belirler: aynı diskte ω ortaktır.
+D Düşey çemberde ağırlık işe karışır: üstte ağırlık merkeze, altta merkezden **dışarı** bakar. Bu nedenle ipteki gerilme en altta en büyüktür; ip kopacaksa orada kopar.
+Y Anahtarlık | Anahtarlığı ipte çevir. Parmağın hep içeri çekiyor. Bırakınca dışarı değil, o andaki doğrultuda uçar. Gözünle çizdiğin iz, kuvvetin neyi değiştirdiğini anlatır.
+W mod | Lunapark halkasında yarıçap 9 m. Tepede yolcunun koltuktan kopmaması için v² ≥ g · r = 90, v ≥ 9,5 m/s. Tasarımcı neden 12 seçer? Ağır ve hafif yolcu için sonuç değişir mi? Modelin saymadığı iki etkiyi yaz.
+Q Aynı diskte merkeze uzaklığı 2 katı olan noktanın merkezcil ivmesi kaç katıdır? | 2 | 4 | {1/2} | ω ortaktır, a = ω²r.
+O 0,5 kg’lık taş 2 m’lik iple düşeyde en altta 6 m/s ile geçiyor. İp kaç N çeker? (g = 10) | T − 5 = {0,5 · 36/2} | 9 + 5 | 14 N
+V 0.5*36/2+5==14
+O Periyodu 4 s olan cismin frekansı ve açısal hızı nedir? | 1 ÷ 4 | 2π ÷ 4 | 0,25 Hz; {π/2} rad/s
+H Merkezcil kuvveti öteki kuvvetlere ek olarak çizmek. | Çizilen kuvvetlerin merkeze doğru bileşkesidir, ayrıca eklenmez.
+H Virajda ağır aracın daha güvenli olduğunu sanmak. | Yatay yolda kütle sadeleşir; sınırı k, g ve r belirler.
+# 02
+D Eylemsizlik momenti, dönmeye karşı **direnç** ölçüsüdür. Yalnız kütleye değil, kütlenin eksenden ne kadar uzakta olduğuna bağlıdır; uzaklık karesiyle girer.
+D Kaymadan yuvarlanan cisimde enerji ikiye bölünür: öteleme ve **dönme**. Halkada kütle dışta olduğu için dönmeye çok pay gider, öteleme yavaş kalır. Dolu küre bu yüzden önde iner.
+D Yuvarlanan tekerde yere değen nokta o an **durgundur**, tepe noktası 2v ile gider. Sürtünme burada kaymayı önler; kayma yoksa enerji harcamaz.
+Y Kalem ve çekirdek | Uzun bir çubuğu ortasından çevir, sonra ucundan tutup çevir. Aynı çubuk ucundan çok daha zor döner. Kütleyi eksenden uzağa taşıdın; I bunun sayısıdır.
+W fen | Aynı kütle ve yarıçapta halka, silindir ve küreyi eğik düzlemden bırak: önce küre, sonra silindir, en son halka iner. Kütleyi değiştirince sıra değişmiyor. Modelinle açıkla: hangi cisim enerjisinin kaçta kaçını dönmeye verdi?
+Q Aynı kütle ve yarıçapta hangisinin eylemsizlik momenti en büyüktür? | İnce halka | Dolu silindir | Dolu küre | Bütün kütlesi eksenden r uzaktadır.
+O Momenti 2 kg·m² olan tekere 6 N·m tork uygulanırsa açısal ivme kaçtır? | τ = Iα | 6 ÷ 2 | 3 rad/s²
+O v = 4 m/s ile yuvarlanan 2 kg’lık halkanın toplam kinetik enerjisi kaç J’dür? (I = mr²) | Öteleme 16 | Dönme 16 | 32 J
+V 0.5*2*16*2==32
+H I’nın cisme özgü tek bir sayı olduğunu sanmak. | Dönme ekseni değişince değişir.
+H Kaymadan yuvarlanmada sürtünmenin enerjiyi ısıya çevirdiğini düşünmek. | Değme noktası kaymadığı için iş yapmaz.
+# 03
+D Açısal momentum L = Iω ya da nokta cisim için **mvr**’dir. Dışarıdan net tork yoksa değişmez. Patenci kolunu çekince I küçülür, ω büyür; çarpım aynı kalır.
+D L korunurken kinetik enerji **artabilir**: kolunu içeri çeken patenci iş yapar. Korunan ile artan niceliği ayrı ayrı yaz; sınavda en çok bu karışır.
+D Kepler’in alanlar yasası da aynı ilkedir: çekim kuvveti **merkezden geçtiği** için tork yapmaz. Gezegen Güneş’e yaklaşınca r küçülür, hız artar.
+Y Döner sandalye | Sandalyede kollarını aç, hafifçe dön, sonra kitapları göğsüne çek. Kimse itmedi, ama hızlandın. Bedeninle bir korunum yasasını duydun. (Yanında biri olsun.)
+W fen | Patenci dönerken kol açıkken I = 5, ω = 2; kapalıyken ω = 5 ölçüldü. I’yı tahmin et: 2. Enerjiyi karşılaştır: 10 J → 25 J. Artan 15 J nereden geldi? Savını kas ve iş kavramlarıyla kanıtlandır.
+Q Dış tork sıfırken I üçte bire inerse ω nasıl değişir? | 3 katına çıkar | Üçte bire iner | 9 katına çıkar | Iω sabittir.
+O Uydu Dünya’ya r iken hızı v, 2r iken (yörüngeye dik) kaçtır? | mvr sabit | {v/2}
+O Helikopterin kuyruk pervanesi neden gerekir? | Ana pervane bir yöne döner | Gövde tersine dönmek ister | Dengeleyen tork üretir
+H Açısal momentum sıfır değilse torkun da olması gerektiğini sanmak. | Tork yalnız değişim için gerekir.
+H Yere düşen kedinin dönmesini korunuma aykırı bulmak. | Bedeninin bölümlerini ters yönlerde döndürür; toplam sıfır kalabilir.
+# 04
+D Her iki kütle birbirini çeker; kuvvet kütlelerin çarpımıyla artar, **merkezler arası** uzaklığın karesiyle azalır. Yüzeyde uzaklık R, h yükseklikte R + h’dir.
+D Uydu sürekli düşer ama yatay hızı sayesinde yeri ıskalar. Yörüngede çekim merkezcil kuvvettir: v = √(GM ÷ r). Uydunun **kütlesi** sadeleşir; ağır ve hafif uydu aynı yörüngede aynı hızladır.
+D Kepler: yörüngeler elips, eşit sürede eşit **alan**, T² ÷ r³ sabit. Üçüncü yasa oranla çözülür: uzaklık 4 katıysa periyot √64 = 8 katıdır.
+Y Newton’ın topu | Dağdan yatay top at: 1 km gider. Hızlandır: 1000 km. Daha da: zemin kıvrıldıkça top düşer, hiç çarpmaz. Yörünge, yere bir türlü varamayan düşüştür.
+W gos | Tablo: uzaklık 1, 4, 9 birim; periyot 1, 8, 27 yıl. Grafik: eğri. T² ile r³ çizilince doğru. Formül: T² = r³. Sözle söyle. Jüpiter 5,2 birimde; yaklaşık periyodunu (11,9 yıl) üç gösterimden hangisiyle daha kolay bulursun?
+Q Yer durağan (coğrafi sabit) uydunun periyodu yaklaşık kaçtır? | 24 saat | 90 dakika | 30 gün | Dünya ile birlikte döner.
+O Kütlesi Dünya’nın 2 katı, yarıçapı 2 katı gezegende g kaç m/s²’dir? (Dünya 10) | {2/4} katı | 5
+O Uydu daha yüksek yörüngeye çıkarsa hızı ve periyodu nasıl değişir? | v = √(GM ÷ r) azalır | T artar | Yavaşlar, periyodu uzar
+H Ağırlıksızlığı çekimin yokluğu sanmak. | 400 km’de g yüzeydekinin %90’ı kadardır; birlikte düşüldüğü için ağırlık duyulmaz.
+H Ay’ın Dünya’yı daha az kuvvetle çektiğini düşünmek. | Kuvvetler eşittir; kütleler farklı olduğu için ivmeler farklıdır.
+# 05
+D Basit harmonik harekette geri çağırıcı kuvvet, uzanımla **doğru orantılı** ve ona terstir. Uçlarda kuvvet ve ivme en büyük, hız sıfır; dengede tersidir.
+D Yayda T = 2π√(m ÷ k), sarkaçta T = 2π√(L ÷ g). Yayda kütle, sarkaçta boy önemlidir; ikisinde de **genlik** periyodu değiştirmez (sarkaçta küçük açı koşuluyla).
+D Düzgün çembersel hareketin duvardaki **gölgesi** basit harmoniktir. Bu bağ sayesinde konum x = A cos ωt, en büyük hız Aω, en büyük ivme Aω² yazılır.
+Y Salıncak | Küçük de sallansan büyük de, gidiş geliş süresi hemen hemen aynıdır. Çünkü büyük sallanan daha uzun yolu daha hızlı geçer. Zinciri kısaltırsan süre değişir.
+W den | AQA’nın A düzeyi fizik deneylerinden biri kütle-yay ve sarkaçla basit harmonik hareketi inceler. 20 salınım: 50 cm’de 28,4 s, 100 cm’de 40,1 s. Periyotların oranı ≈ 1,41 = √2. Neden tek salınım değil 20 salınım ölçülür? g’yi bul (≈ 9,8).
+Q Yay sarkacı Ay’a götürülürse periyodu ne olur? | Değişmez | Artar | Azalır | T yalnız m ve k’ye bağlıdır.
+O Kütle 4 katına çıkarsa yay sarkacının periyodu kaç katına çıkar? | √4 | 2
+O Genliği 0,1 m, ω = 20 rad/s olan harekette en büyük hız kaç m/s’dir? | 0,1 · 20 | 2 m/s
+H Dengeden geçerken cismin durduğunu sanmak. | Net kuvvet sıfırdır ama hız en büyüktür.
+H Yukarı çıkan asansörde sarkacın periyodunun hep değiştiğini düşünmek. | Sabit hızda değişmez; ivmelenirken etkin g değiştiği için değişir.
+# 06
+D Kırınım, dalganın dar aralıktan geçince **yayılmasıdır**; aralık dalga boyuna yaklaştıkça belirginleşir. Girişim ise iki dalganın üst üste binmesidir; aydınlık ve karanlık saçaklar bunun izidir.
+D Yol farkı tam dalga boyuysa tepe tepeyle buluşur: aydınlık. Yarım kadar kayıksa **karanlık**. Saçak aralığı λL ÷ d’dir: dalga boyu ve ekran uzaklığı artınca açılır, yarık aralığı artınca sıkışır.
+D Doppler olayında kaynak yaklaşırken algılanan frekans artar, uzaklaşırken azalır; **yayılan** frekans aynıdır. Yıldız ışığının kırmızıya kayması uzaklaşmayı gösterir.
+Y İki çocuk, bir havuz | Havuzun iki köşesinde çocuklar aynı ritimle suya vuruyor. Bazı yerlerde su çok zıplıyor, bazı yerlerde kıpırdamıyor. Sakin çizgiler karanlık saçaklardır; iki hareket orada birbirini siler.
+W den | AQA’nın A düzeyi deneylerinden biri Young yarığı ve kırınım ağıyla girişimi inceler. Ölçüm: L = 2,0 m, d = 0,4 mm, 10 saçak 32 mm. Aralık 3,2 mm; λ = 640 nm. Hangi renk? Neden tek saçak yerine on tanesi ölçülür? Lazere bakılmaz!
+Q Deneyde kırmızı yerine mavi ışık kullanılırsa saçak aralığı ne olur? | Azalır | Artar | Değişmez | Mavinin dalga boyu daha kısadır.
+O Yarık aralığı 2 katına çıkarsa saçak aralığı kaç katına iner? | λL ÷ d | {1/2}
+O Ambulans uzaklaşırken sirenin sesi neden kalınlaşır? | Dalgalar seyrekleşir | Frekans düşer | Doppler olayı
+H Karanlık saçakta ışığın yok edildiğini sanmak. | Enerji yok olmaz; aydınlık saçaklara yeniden dağılır.
+H Ses ile ışığın ikisinde de kutuplanma beklemek. | Kutuplanma enine dalgada olur; havadaki ses boyunadır.
+# 07
+D Elektromanyetik dalga, birbirini doğuran elektrik ve manyetik alanların yayılmasıdır; **ortam gerekmez**. Alanlar birbirine ve ilerleme yönüne diktir; dalga eninedir.
+D Tayf tek ailedir: radyo, mikrodalga, kızılötesi, görünür, morötesi, X, gama. Boşlukta hepsinin hızı **aynıdır**; değişen frekans ve dalga boyudur. Frekans arttıkça foton enerjisi artar.
+D Dalgayı **ivmelenen yük** üretir: antende gidip gelen elektronlar radyo dalgası, çabuk duran elektronlar X ışını verir. Duran ya da sabit hızla giden yük ışıma yapmaz.
+Y Aynı yolda yedi araç | Otoyolda kamyon ve motosiklet aynı hızla gidiyor; boyları ve taşıdıkları farklı. Radyo uzun kamyon, gama küçük ama enerjisi büyük motosiklettir. Hız levhası tek: c.
+W fen | Cep telefonu, mikrodalga fırın ve röntgen için “ışın” denir. Savı değerlendir: “Hepsi aynı ölçüde DNA’ya zarar verir.” Kanıt: 2 GHz fotonu ≈ 0,00001 eV, X ışını 10 000 eV, bağ koparmak birkaç eV. Model kur ve savı düzelt.
+Q Boşlukta hızı en büyük olan hangisidir? | Hepsi eşit | Gama ışını | Radyo dalgası | c ortak değerdir.
+O Dalga boyu 3 cm olan mikrodalganın frekansı kaç Hz’dir? | 3·10⁸ ÷ 0,03 | 10¹⁰ Hz
+O Güneş’ten ışık 1,5·10¹¹ m’yi kaç s’de alır? | 1,5·10¹¹ ÷ 3·10⁸ | 500 s
+V 1.5e11/3e8==500
+H Kızılötesini yalnız sıcak cisimlerin yaydığını sanmak. | Mutlak sıfırın üstündeki her cisim yayar; sıcaklık miktarı ve türü değiştirir.
+H Radyo dalgasını ses dalgası saymak. | Anten elektromanyetik dalgayı alır, hoparlör onu sese çevirir.
+# 08
+D Her model bir soruna yanıt verdi: Thomson elektronu, Rutherford **çekirdeği**, Bohr çizgi tayfını açıkladı. Modern model ise elektronun yerini olasılıkla verir. Eski model “aptalca” değil, sınırlıdır.
+D Bohr’da elektron belli düzeylerde ışıma yapmadan bulunur; düzey değiştirince **fark kadar** enerjili foton alır ya da verir. Hidrojende düzeyler −13,6 ÷ n² eV’tur.
+D Fotonla uyarmada enerji tam eşit olmalıdır; elektronla çarpışmada ise **yeterli** olması yeter, kalanı elektronda kalır. İyonlaşma enerjisini aşan foton da soğurulabilir.
+Y Merdiven ve rampa | Merdivende 1. ya da 2. basamakta durursun, 1,5’te duramazsın. Rampada her yükseklik olanaklıdır. Atom merdivendir; yaydığı ışık yüzünden gökkuşağı değil ayrı çizgiler görürüz.
+W fen | Bir yıldız tayfında hidrojenin karanlık çizgileri var. Model çiz: içten gelen sürekli ışık, dıştaki gaz, eksilen fotonlar. Kanıt: çizgilerin yeri laboratuvarla aynı. Helyumun neden Güneş’te bulunup sonra Dünya’da bulunduğunu bu modelle açıkla.
+Q Rutherford’un altın levha deneyinde alfaların çoğunun sapmadan geçmesi neyi gösterir? | Atomun çoğu boşluktur | Atom artı yüklü küredir | Elektron ağırdır | Çok azı geri döndüğünden çekirdek küçüktür.
+O Hidrojende n = 3’ten n = 2’ye geçişte foton kaç eV’tur? | −1,51 − (−3,40) | 1,89 eV
+V abs(13.6/4-13.6/9-1.89)<0.01
+O 12 eV’lik elektron, temel durumdaki hidrojeni 10,2 eV düzeyine uyarırsa kaç eV ile çıkar? | 12 − 10,2 | 1,8 eV
+H Elektronun düzeyler arasında yavaş yavaş kaydığını sanmak. | Ara enerji bulunmaz; geçiş bir kesikli olaydır.
+H Elektron bulutunu elektronun parçalara dağılması saymak. | Bulut, bulunma olasılığını gösterir; ölçümde tek elektron bulunur.
+# 09
+D Evrenin genişlediğini galaksilerin **kırmızıya kayması**, sıcak bir başlangıcı ise kozmik mikrodalga arka alan ışıması destekler. Büyük Patlama bir yerdeki patlama değil, uzayın her yerde genişlemesidir.
+D Maddenin temel parçacıkları kuarklar ve leptonlardır. Proton uud, nötron udd; dört temel kuvveti **ayar bozonları** taşır. Her parçacığın zıt yüklü bir karşı parçacığı vardır.
+D Alfa: kütle −4, yük −2. Beta eksi: kütle aynı, yük +1. Gama: ikisi de aynı. Yarı ömür, çekirdeklerin **yarısının** bozunma süresidir; tek çekirdeğin ne zaman bozunacağı bilinemez.
+Y Patlamış mısır | Hangi tanenin ne zaman patlayacağını bilemezsin, ama bir dakikada yarısının patlayacağını söyleyebilirsin. Radyoaktivite de böyledir: tek tek rastgele, topluca düzenli.
+W gos | 80 g madde, yarı ömür 3 saat. Tablo: 0→80, 3→40, 6→20, 9→10. Grafik: eksene değmeyen eğri. Formül: 80 · ({1/2})^(t/3). Söz: “kalanın yarısı gider.” 7,5 saat için grafikten tahmin yap, formülle sına (≈14,1 g).
+Q Beta eksi bozunmasında çekirdekte hangi değişim olur? | Nötron protona döner | Proton nötrona döner | İki proton çıkar | Atom numarası bir artar.
+O ²³²₉₀Th bir alfa, iki beta eksi yayarsa ne olur? | 228, 88 | Yük +2 | ²²⁸₉₀Th
+O Füzyon ile fisyonun farkı nedir, Güneş’te hangisi vardır? | Birleşme ve bölünme | Hafif ve ağır çekirdek | Güneş’te füzyon
+H Işınlanan her yiyeceğin radyoaktif olduğunu sanmak. | Gama ile mikrop öldürülür; gıdada uygulanan enerjide kalıcı radyoaktiflik oluşmaz.
+H Kütlenin nükleer tepkimede yok olduğunu söylemek. | Kütle farkı enerjiye karşılık gelir: E = mc².
+# 10
+D Einstein iki ilkeden başlar: fizik yasaları bütün **eylemsiz sistemlerde** aynıdır ve ışığın boşluktaki hızı herkese göre c’dir. Zaman ile uzunluk, bu iki ilkeyi korumak için görelidir.
+D Hareketli saat yavaş işler, hareketli çubuk **hareket yönünde** kısalır. İkisini de γ belirler; v, c’ye yaklaştıkça büyür. Günlük hızlarda γ hemen hemen 1’dir.
+D Kütleli cisim c’ye ulaşamaz, çünkü gereken enerji **sınırsız** artar. Durgun cismin de enerjisi vardır: mc². Küçük kütle farkı nükleer santralde büyük enerji verir.
+Y Işık saati | İki ayna arasında zıplayan ışığı düşün. Saat yanından geçerken ışık sana göre çapraz, daha uzun yol alır. Hızı aynı olduğuna göre “tik” daha uzun sürer. Zaman genişlemesi bir üçgenden çıkar.
+W fen | Müonlar 15 km yukarıda oluşur, ömürleri 2,2 µs; c hızıyla bile ≈ 660 m gitmeliydi. Ama yere varıyorlar. Savı kur: bize göre saatleri yavaş; onlara göre yol kısa. İki açıklama da aynı ölçümü veriyor mu?
+Q Gemidekiler kendi saatlerini nasıl görür? | Olağan hızda | Yavaş | Hızlı | Yavaşlama dışarıdaki gözlemciye göredir.
+O γ = 2 olan gemide 3 yıl geçerse Dünya’da kaç yıl geçer? | 2 · 3 | 6 yıl
+O 1 g maddenin tümü enerjiye çevrilse kaç J eder? | 10⁻³ · 9·10¹⁶ | 9·10¹³ J
+V abs(1e-3*(3e8)**2-9e13)<1e3
+H “Her şey görelidir” demek. | Işık hızı ve yasaların biçimi görelilikte değişmezdir.
+H Göreliliği yalnız kuram sanmak. | GPS saatleri görelilik düzeltmesi yapmazsa konum hızla kayar.
+# 11
+D Fotoelektrik olay, ışığın **enerji paketleri** (foton) hâlinde davrandığını gösterir: bir foton bir elektronla etkileşir. Foton enerjisi eşik enerjisini aşarsa elektron kopar, artan kinetik enerji olur.
+D Şiddet foton **sayısını**, frekans foton enerjisini belirler. Şiddet artınca çok elektron, frekans artınca hızlı elektron çıkar. Kırmızı ışığı ne kadar güçlendirirsen güçlendir eşiği aşmaz.
+D Compton’da foton elektrona enerji verir, **dalga boyu uzar**. De Broglie ise maddeye dalga eşler: λ = h ÷ mv. Top için ölçülemeyecek kadar küçük, elektron için belirgindir.
+Y Otomat | Otomat tek 5 liralık ister. Yüz tane 1 liralık atsan vermez; fotonlar da birikmez. 10 liralık atarsan ürünü verir, 5 lira da üstünü: kinetik enerji.
+W gos | Kinetik enerji–frekans grafiği çiz: 5·10¹⁴ Hz’e kadar sıfır, sonra düz doğru. Kesim noktası eşik, eğim h. Metal değişince doğru paralel kayar. Aynı bilgiyi Ek = hf − φ ile yaz. Grafikte hangi özellik bütün metallerde ortaktır, neden?
+Q Yeşil ışıkta elektron kopmuyor. Hangisi koparabilir? | Morötesi ışık | Daha parlak yeşil | Kırmızı ışık | Foton enerjisi daha büyük olmalıdır.
+O Eşik enerjisi 3 eV olan metalden 2 eV’lik elektron çıkaran foton kaç eV’tur? | 3 + 2 | 5 eV
+O 400 nm’lik fotonun enerjisi kaç eV’tur? (hc = 1240 eV·nm) | 1240 ÷ 400 | 3,1 eV
+V 1240/400==3.1
+H Durdurma geriliminin ışığın şiddetiyle arttığını sanmak. | Yalnız frekansa ve metale bağlıdır.
+H Işığın ya dalga ya parçacık olduğunu düşünmek. | Deneye göre iki davranış da görülür: girişimde dalga, fotoelektrikte parçacık.
+# 12
+D Görüntüleme yöntemini **neyle çalıştığıyla** ayır: röntgen ve BT X ışını, ultrason ses, MR manyetik alan ve radyo dalgası, PET karşı elektron yok olması, termal kamera kızılötesi.
+D Yarı iletkene az miktarda yabancı atom katılır: fazla elektron n tipi, eksik elektron (boşluk) **p tipi** yapar. p-n eklemi akımı tek yönde geçirir; LED, güneş pili ve transistör bu eklemden doğar.
+D Süper iletken, kritik sıcaklığın altında direnci **sıfıra** düşen maddedir ve manyetik alanı dışlar. Lazerde uyarılmış atomlar eş fazlı, tek renkli, ince demet verir.
+Y Sahne koltukları | n tipi, koltuktan çok seyirci: fazlalar koridorda gezer. p tipi, boş koltuk: seyirciler yana kaydıkça boşluk ters yöne gider. İki salon arasındaki kapı tek yönlüdür: diyot.
+W fen | Hastada diz bağı, kırık kemik, bebek, tümör etkinliği sorunları var. Her biri için bir yöntem seç ve fizik gerekçesini yaz: MR, röntgen, ultrason, PET. Hangi seçimin iyonlaştırıcı ışın riski var? Karar neden hekim ve fizikçinin ortak işidir?
+Q Hangisi iyonlaştırıcı ışın kullanır? | Bilgisayarlı tomografi | MR | Ultrason | X ışınıyla kesit alır.
+O Silisyuma bor (3A) katılırsa hangi tip yarı iletken oluşur? | Bir elektron eksik | Boşluk | p tipi
+O MR odasına metal eşyayla neden girilmez? | Çok güçlü manyetik alan | Metali çeker, ısıtabilir | Güvenlik için
+H Lazerin her zaman çok güçlü olduğunu sanmak. | Barkod okuyucu zayıftır; yine de göze tutulmaz, çünkü demet dağılmaz.
+H LED’i küçük bir ampul teli saymak. | Tel ısınmaz; elektronlar boşlukları doldururken ışık çıkar.
