@@ -9,7 +9,7 @@ Satırlar (alanlar " | " ile ayrılır):
 import glob, json, math, os, re, collections
 M = {a: getattr(math, a) for a in dir(math) if a[0] != "_"}
 K = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(K, "..", "lise", "icerik")
-AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük")
+AD = dict(mat="Matematik", fiz="Fizik", kim="Kimya", biy="Biyoloji", ede="Türk Dili ve Edebiyatı", tar="Tarih", cog="Coğrafya", ing="İngilizce", fel="Felsefe", ink="İnkılap Tarihi ve Atatürkçülük", din="Din Kültürü ve Ahlak Bilgisi")
 OZEL = {"12-fel": "Psikoloji, Sosyoloji, Mantık"}
 SIRA = list(AD); hatalar = []; YKS = set()
 for y in glob.glob(os.path.join(K, "..", "sinav", "icerik", "*.json")):

@@ -2,7 +2,7 @@
    İçerik: kurulum/lise/*.txt -> kurulum/lise_uret.py -> icerik/. */
 window.LISE = (function () {
   "use strict";
-  var S, SIM = { mat: "📐", fiz: "🧲", kim: "⚗️", biy: "🧬", ede: "📖", tar: "🏛️", cog: "🌍", ing: "🇬🇧", fel: "💭", ink: "⭐" }, L = { surum: 17 };
+  var S, SIM = { mat: "📐", fiz: "🧲", kim: "⚗️", biy: "🧬", ede: "📖", tar: "🏛️", cog: "🌍", ing: "🇬🇧", fel: "💭", ink: "⭐", din: "📗" }, L = { surum: 18 };
   function siniflar() { return [9, 10, 11, 12].filter(function (n) { return S.dersler.some(function (d) { return d.sinif === n; }); }); }
   function toplam(d) { return d.konular.reduce(function (a, k) { var p = S.puan(k); return { d: a.d + p.d, n: a.n + p.n, top: a.top + p.top }; }, { d: 0, n: 0, top: 0 }); }
   function eskiIngilizce() { // 2 Oca 2027: 11-12 İngilizcenin üniteleri değişti; eski ünitelere ait kayıtlar bir kez silinir
