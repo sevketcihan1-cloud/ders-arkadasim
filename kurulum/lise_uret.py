@@ -98,7 +98,7 @@ for y in sorted(glob.glob(os.path.join(K, "lise", "detay", "*.txt"))):
         if t == "#": X = A[kim + "-" + a[0]] = dict(d=[], y=[], w=[], q=None, o=[], h=[]); dn += 1; continue
         if s[2:] in gord: hata(yer, "yinelenen satır", gord[s[2:]])
         gord[s[2:]] = yer
-        if s.count("**") % 2: hata(yer, "kalın yazı kapanmamış")
+        if s[:2] != "V " and s.count("**") % 2: hata(yer, "kalın yazı kapanmamış")
         if "" in a: hata(yer, "boş alan")
         if t == "D" and len(a) == 1: X["d"].append(a[0])
         elif t == "Y" and len(a) == 2: X["y"].append(a)

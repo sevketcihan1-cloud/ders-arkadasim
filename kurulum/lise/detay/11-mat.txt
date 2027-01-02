@@ -1,0 +1,152 @@
+# 01
+D **Serpme diyagramı**, iki sayısal özelliği aynı noktada buluşturur. Noktaların bulutuna bak: yön (artan-azalan), biçim (doğru-eğri), sıkılık ve aykırı nokta. Hesap yapmadan önce bu dördünü söyle.
+D **Korelasyon katsayısı** −1 ile 1 arasındadır. İşaret yönü, mutlak değer doğrusal ilişkinin gücünü verir. Sıfıra yakın olması “ilişki yok” değil, “doğrusal ilişki yok” demektir; bulut U biçiminde olabilir.
+D İki özellik birlikte değişiyorsa üç olasılık vardır: biri ötekini etkiler, tersi olur ya da **ortak bir neden** ikisini de etkiler. Ayırmak için kontrollü deney gerekir.
+Y Kuş sürüsü | Yüz kuş aynı yöne uçuyorsa sürünün yönünü bir çizgiyle çizebilirsin: güçlü ilişki. Dağınık uçuyorlarsa çizgi bir şey anlatmaz. Sürüden kopan tek kuş ise çizgiyi kendine doğru çeker: aykırı değer.
+W ist | Soru: Telefonda geçen süre uykuyu azaltıyor mu? Topla: 30 öğrenciden iki sayı. Çözümle: diyagram ve r = −0,6. Yorumla: ters ve orta güçte ilişki. “Azaltıyor” yerine “birlikte azalıyor” demek neden daha dürüsttür?
+Q r = 0 çıkan bir veri için kesin olarak ne söylenir? | Doğrusal ilişki görünmüyor | Hiçbir ilişki yok | Veri yanlıştır | Eğrisel bir ilişki bulunabilir.
+O Bir veride her y değeri 10 artırılırsa r nasıl değişir? | Bulut yukarı kayar | Biçimi ve sıkılığı aynı | r değişmez
+O Dondurma satışı ile güneş yanığı arasında r = 0,8. Dondurma yanık yapar mı? | İkisi de yazın artar | Ortak etken sıcak ve güneş | Hayır; ortak neden vardır
+H Tek bir aykırı noktanın önemsiz olduğunu sanmak. | Küçük veride r’yi çok değiştirebilir; ayrıca incelenir.
+H Eğilim çizgisini verinin çok dışına uzatmak. | Ölçülen aralığın dışında ilişki değişebilir.
+# 02
+D Bir dörtgenin iç açıları toplamı 360°’dir, çünkü bir köşegen onu iki üçgene ayırır. Yeni bir kural gerektiğinde **üçgene bölmek** hep işe yarar.
+D Yamukta en az iki kenar paraleldir. Yan kenarlara bitişik açılar bütünlerdir. **Orta taban**, tabanların ortalamasıdır; alan da orta taban çarpı yükseklik olarak okunabilir.
+D İkizkenar yamukta köşegenler eşittir ve yükseklikler indirilince iki yanda **eş dik üçgenler** oluşur. Uzun tabandan kısa tabanı çıkarıp ikiye bölmek bu üçgenin tabanını verir.
+Y Kâğıdı ikizle | Bir yamuğun aynısından bir tane daha kes, ters çevirip yanına koy. Tabanı a + c olan bir paralelkenar çıkar. Alanı (a + c) · h; senin yamuğun yarısıdır. Formül böyle görünür oldu.
+W kan | İddia: “Yamukta köşegenlerin ayırdığı yan üçgenlerin alanları eşittir.” Kanıtla: aynı tabana ve aynı yüksekliğe sahip iki büyük üçgen eşit alanlıdır; ortak parçayı çıkar. Her adımın gerekçesini yaz.
+Q Tabanları 9 ve 15 olan yamuğun orta tabanı kaçtır? | 12 | 24 | 6 | (9 + 15) ÷ 2 = 12.
+O Bir dörtgenin köşegenleri 10 ve 12, aralarındaki açı 30°. Alanı kaçtır? | {1/2} · 10 · 12 · sin 30° | 30
+V F(1,2)*120*F(1,2)==30
+O Dik yamukta tabanlar 4 ve 10, yükseklik 8 ise eğik kenar kaçtır? | Taban farkı 6 | √(36 + 64) | 10
+H Orta tabanın yamuğun alanını ikiye böldüğünü sanmak. | Yükseklik yarıya bölünür ama üstteki parçanın tabanı kısadır; alanlar eşit olmaz.
+H Her dörtgende köşegenlerin içeride kesiştiğini düşünmek. | İç bükey dörtgende bir köşegen dışarıdan geçer.
+# 03
+D Paralelkenarda karşılıklı kenar ve açılar eşit, komşu açılar **bütünlerdir**. Köşegenler birbirini ortalar. Bu dört özellikten biri verilirse ötekiler zincirleme gelir.
+D Eşkenar dörtgen, bütün kenarları eşit paralelkenardır. Köşegenleri **dik kesişir** ve açıortaydır; bu yüzden dört eş dik üçgene bölünür. Alan köşegenler çarpımının yarısıdır.
+D Paralelkenarda bir kenar üzerinde alınan noktayı karşı kenarın uçlarına birleştirirsen oluşan üçgenin alanı **yarısıdır**. Nokta nerede olursa olsun sonuç değişmez, çünkü taban ve yükseklik aynıdır.
+Y Yatan kitaplık | Dikdörtgen kutuyu yandan it, paralelkenara döner. Kenarlar aynı kaldı, yükseklik ve alan azaldı. Kenar çarpımının neden alan vermediğini itilen kutuda görürsün.
+W kan | “Köşegenleri birbirini ortalayan dörtgen paralelkenardır.” Kanıtla: kesişimdeki dört üçgene bak. Karşılıklı ikisi K.A.K. ile eştir; iç ters açılar eşit çıkar; kenarlar paraleldir. Tersini de ayrıca kanıtlaman gerektiğini not et.
+Q Bir iç açısı 70° olan paralelkenarın komşu açısı kaç derecedir? | 110 | 70 | 20 | Komşu açılar bütünlerdir.
+O Alanı 60 olan paralelkenarda 12’lik kenara ait yükseklik kaçtır? | 60 ÷ 12 | 5
+O Kenarı 10, bir köşegeni 12 olan eşkenar dörtgenin alanı kaçtır? | Yarım köşegen 6 | Öteki yarım √(100 − 36) = 8 | {12 · 16/2} | 96
+V 12*16/2==96
+H Dik kesişen köşegenli her dörtgeni eşkenar dörtgen saymak. | Deltoidde de dik kesişir; ayrıca birbirini ortalamalıdır.
+H Paralelkenarda köşegenin açıortay olduğunu sanmak. | Yalnız eşkenar dörtgende (ve karede) böyledir.
+# 04
+D Aile ağacını kur: kare hem dikdörtgen hem eşkenar dörtgendir. Dikdörtgenden **eşit köşegenleri**, eşkenar dörtgenden dik köşegenleri alır. Bir şekil, üstündeki ailenin bütün özelliklerini taşır.
+D Deltoid, tabanları ortak iki **ikizkenar üçgenin** birleşmesidir. Simetri ekseni olan köşegen öteki köşegeni dik ve ortadan keser; tersi doğru değildir.
+D Dikdörtgende içerideki herhangi bir P noktası için karşılıklı köşelere uzaklıkların **kareleri toplamı** eşittir: |PA|² + |PC|² = |PB|² + |PD|². Dört küçük Pisagor toplanınca çıkar.
+Y Uçurtma | Uçurtmanın çıtaları iki köşegendir. Uzun çıta kısayı ortasından tutar ve diktir. Uzun çıtanın bağlandığı yer ise onun ortası değildir. Uçurtma, deltoidin adının ta kendisidir.
+W mod | Çevresi 40 m olan dikdörtgen bahçenin alanı en çok kaç olur? x(20 − x); tepe x = 10, alan 100 m²: kare. Bir kenar duvar olsaydı 40 m çitle x(40 − 2x) en çok 200 m² verirdi. Varsayım değişince en iyi biçim de değişti.
+Q Köşegenleri dik ve eşit olan paralelkenar hangisidir? | Kare | Dikdörtgen | Deltoid | İki ailenin özelliğini birlikte taşır.
+O P, dikdörtgenin içinde; |PA| = 7, |PB| = 4, |PC| = 1 ve A ile C karşılıklı ise |PD| kaçtır? | 49 + 1 = 16 + |PD|² | 34 | √34
+V 49+1-16==34
+O Köşegenleri 10 ve 24 olan deltoidin alanı kaçtır? | {10 · 24/2} | 120
+H Kareyi deltoid saymamak. | Tanımı (iki komşu kenar çifti eşit) sağladığı için karenin deltoid özellikleri vardır.
+H Dikdörtgenin köşegeninin açıyı 45° böldüğünü sanmak. | Bu yalnız karede olur.
+# 05
+D n kenarlı çokgen bir köşeden **n − 2 üçgene** ayrılır; iç açılar toplamı (n − 2) · 180°’dir. Dış açılar toplamı ise kenar sayısından bağımsız, hep 360°’dir.
+D Düzgün çokgende tek dış açıyı bulmak daha kolaydır: 360° ÷ n. İç açı bunun **bütünleridir**. Kenar sayısı soruluyorsa hemen dış açıya geç.
+D Bir köşeden n − 3 köşegen çıkar. n köşe için çarpıp **ikiye bölersin**, çünkü her köşegeni iki ucundan da saydın.
+Y Bahçe turu | Çokgen biçimli bahçenin çevresini yürü. Her köşede dış açı kadar dönersin. Başladığın yöne döndüğünde tam bir tur (360°) dönmüşsündür. Köşe sayısı kaç olursa olsun!
+W kan | Zemini hangi düzgün çokgenle boşluksuz döşersin? Bir noktada birleşen iç açıların toplamı 360° olmalı. 60, 90, 120 böler; 108 bölmez. Demek ki yalnız üçgen, kare, altıgen. 7 ve üstü için neden olamayacağını da gerekçelendir.
+Q Bir dış açısı 24° olan düzgün çokgen kaç kenarlıdır? | 15 | 12 | 24 | 360 ÷ 24 = 15.
+O Düzgün altıgenin kenarı 4 ise alanı kaçtır? | 6 eşkenar üçgen | Her biri 4√3 | 24√3
+O İç açıları toplamı 1260° olan çokgen kaç kenarlıdır? | n − 2 = 1260 ÷ 180 = 7 | 9
+V (9-2)*180==1260
+H Kenarları eşit her çokgeni düzgün saymak. | Açılar da eşit olmalıdır; eşkenar dörtgen düzgün değildir.
+H Düzgün beşgenin merkez açısını iç açısı sanmak. | Merkez açı 72°, iç açı 108°’dir.
+# 06
+D **Yönlü açıda** başlangıç kolu ve dönme yönü önemlidir: saatin tersi artı, saat yönü eksidir. Bir turdan fazla dönülebilir; açı 360°’yi geçebilir.
+D **Radyan**, yarıçap kadar yay gören açıdır. Bu yüzden yay uzunluğu r · α gibi yalın bir çarpıma iner. Tam tur 2π radyandır; 180° ile π aynı açıdır.
+D **Esas ölçü**, aynı yerde biten açılardan [0, 360) aralığında olanıdır. Tam turları at, kalanı al. Negatif açıda yeterince tur ekle; yön aynı yere getirilir.
+Y Saat kadranı | Yelkovan 15 dakikada −90° döner. 75 dakika sonra −450° dönmüştür ama yine 3’ü gösterir. Nerede durduğu esas ölçü, ne kadar döndüğü ise açının kendisidir.
+W sgp | Somut: konserve kapağının yarıçapı kadar ip kes, kapağın kenarına sar. Resim: ipin iki ucunu merkeze birleştir; 1 radyanı çizdin. Soyut: çevreye kaç ip sığdığını say, altıdan biraz fazla: 2π ≈ 6,28.
+Q {3π/4} radyan kaç derecedir? | 135 | 120 | 270 | 3 · 180 ÷ 4.
+O Yarıçapı 6 cm olan çemberde {π/3} radyanlık açının gördüğü yay kaç cm’dir? | r · α | 6 · {π/3} | 2π
+O 1000°’nin esas ölçüsü kaçtır? | 1000 = 2 · 360 + 280 | 280°
+V 1000%360==280
+H Radyanda esas ölçüyü π’ye bölerek bulmak. | Tam tur 2π’dir; kalan 2π’ye göre alınır.
+H Dakika ve saniyeyi onluk kesir sanmak. | 1° = 60′, 1′ = 60″’dir; 30,5° = 30° 30′ olur.
+# 07
+D Birim çemberde bir açı, bir noktaya karşılık gelir. Aynı noktanın x eksenine göre açısı (**referans açı**) bulununca değer dar açıdan okunur, işaret bölgeden eklenir.
+D İndirgemede iki soru sor: 180° ya da 360° mi kullanıldı (ad **aynı kalır**), 90° ya da 270° mi (sin ↔ cos, tan ↔ cot)? Sonra verilen fonksiyonun o bölgedeki işaretini koy.
+D Kosinüs çift, sinüs tek fonksiyondur: cos(−x) = cos x, sin(−x) = −sin x. Çember üzerinde **aşağı-yukarı yansıma** yatay koordinatı değiştirmez, dikey koordinatı ters çevirir.
+Y Gölge oyunu | 30°, 150°, 210°, 330° açılarının uçları bir dikdörtgenin köşeleridir. Yükseklikleri aynı büyüklükte, yalnız aşağıda ya da yukarıdadır. Dört açıyı değil tek dikdörtgeni öğren.
+W gos | sin 120° değerini dört yoldan göster: çemberde nokta, grafikte yükseklik, 180° − 60° indirgemesi, hesap makinesi 0,866. Hepsi {√3/2}’de buluşuyor. Biri farklı çıksaydı hangi yanlıştan kuşkulanırdın?
+Q cos 120° kaçtır? | −{1/2} | {1/2} | −{√3/2} | II. bölgede cos eksidir, referans açı 60°.
+O sin 70° = a ise cos 160° nedir? | cos 160° = −cos 20° | cos 20° = sin 70° | −a
+O tan 225° + cot 315° kaçtır? | tan 225° = 1 | cot 315° = −1 | 0
+H {sin 2x/sin x} ifadesini 2 diye sadeleştirmek. | Açının içindeki çarpan dışarı çıkmaz; x = 30° için oran √3’tür.
+H 90° + α’da yalnız adı değiştirip işareti atlamak. | cos(90° + α) = −sin α; II. bölgede cos eksidir.
+# 08
+D y = a · sin(bx) + d’de a **genliği**, b yinelenme sıklığını, d orta çizgiyi belirler. Periyot {2π/|b|}’dir: b büyüdükçe dalga sıkışır.
+D En büyük değer d + |a|, en küçük d − |a|’dır. Grafik okurken tersinden git: tepe ve çukurun **ortalaması** d, farkının yarısı |a|, iki tepe arası periyottur.
+D Tanjantın genliği yoktur, periyodu π’dir ve cos x = 0 olan yerlerde **düşey asimptotu** bulunur. Sinüs ile kosinüs aynı dalganın yana kaymış hâlleridir.
+Y Ses düğmeleri | a ses düğmesidir (dalga yükselir), b ton düğmesidir (dalga sıklaşır), d masanın yüksekliğidir (bütün grafik kalkar). Her seferinde tek düğme çevir ve neyin değiştiğini söyle.
+W mod | Bir limanda su 06.00’da 5 m ile en yüksek, 12.00’de 1 m ile en düşük. Orta 3, genlik 2, periyot 12 saat: 3 + 2cos({πt/6}), t 06.00’dan sonra. 2 m su isteyen tekne kaç saat bekler? Ayın ve havanın etkisini model görmüyor.
+Q y = 4cos(3x) − 1’in en küçük değeri kaçtır? | −5 | −4 | 3 | −1 − 4 = −5.
+O En büyük değeri 7, en küçük değeri −1 olan sinüs dalgasının genliği ve orta çizgisi nedir? | (7 + 1) ÷ 2 = 4 | (7 − 1) ÷ 2 = 3 | Genlik 4, orta çizgi y = 3
+O y = tan(2x)’in periyodu kaçtır? | π ÷ 2 | {π/2}
+H y = sin(x + 30°)’un sağa kaydığını sanmak. | Sola 30° kayar; x = −30°’de iç kısım sıfır olur.
+H Negatif a’da genliği negatif yazmak. | Genlik uzaklıktır, |a| alınır; grafik ters döner.
+# 09
+D Bir trigonometrik denklemin genellikle **sonsuz çözümü** vardır; aralık verilirse içindekiler seçilir. Çember üzerinde o değeri alan noktaları işaretlemek kaçan kökü önler.
+D sin x = k için x ve 180° − x, cos x = k için x ve −x, tan x = k için x ve **180° sonrası**. Her birine tam tur (tan için yarım tur) eklenir.
+D Çarpanlara ayırma ilk araçtır: 2sin x · cos x = cos x’i cos x’e bölersen kök kaybolur. Bir yana topla, **ortak çarpan** al, her çarpanı sıfıra eşitle.
+Y Dönme dolap durağı | “20 m yükseklikte misin?” sorusuna bir turda iki kez “evet” dersin: çıkarken ve inerken. Denklemde ikinci kökü unutan, inişte uyuyan yolcudur.
+W kan | Çözüm: sin x = cos x → kareleri al → sin²x = cos²x → x = 45°, 135°, 225°, 315°. 135° denklemi sağlar mı? Hayır. Hata kare almada doğdu. Doğru yol: tan x = 1. Kare almanın neden fazla kök ürettiğini açıkla.
+Q [0°, 360°) aralığında cos x = −1’in kaç kökü vardır? | 1 | 2 | 0 | Yalnız 180°.
+O [0°, 360°)’de sin x · (2cos x − 1) = 0’ın kökleri nelerdir? | sin x = 0: 0°, 180° | cos x = {1/2}: 60°, 300° | 0°, 60°, 180°, 300°
+O [0, 2π)’de sin²x − sin x = 0’ın kaç kökü vardır? | sin x = 0: 0, π | sin x = 1: {π/2} | 3
+H sin x = 2 için hesap makinesinde çözüm aramak. | Sinüs 1’i geçemez, çözüm kümesi boştur.
+H sin 2x = {1/2}’de aralığı genişletmemek. | 2x iki tur döner; [0, 2π) içinde dört kök vardır.
+# 10
+D Üstel değişimde eşit aralıklarda eşit **oran** vardır; doğrusal değişimde eşit fark. Tabloda ardışık değerleri böl: oran sabitse üsteldir.
+D y = aˣ grafiği hep x ekseninin üstündedir ve (0, 1)’den geçer. a > 1 ise artar, **0 < a < 1** ise azalır. x ekseni yatay asimptottur; değere yaklaşır, ulaşmaz.
+D Üstel denklemde amaç tabanları **eşitlemektir**. Eşitsizlikte taban 1’den küçükse yön değişir, çünkü fonksiyon azalandır.
+Y Kâğıt katlama | 0,1 mm’lik kâğıdı 10 kez katlarsan 10 cm, 27 kez katlayabilseydin Everest’i aşardı. Her katlama az önceki kalınlığı ikiye katlar. Üstel büyüme başta sıkıcı, sonra inanılmazdır.
+W mod | Kaynar çay 90 °C, oda 20 °C. Fark her 10 dakikada yarıya iniyor: 70, 35, 17,5. T = 20 + 70 · ({1/2})^(t/10). 30 dakika sonra 28,75 °C. Model rüzgârı ve bardağı görmüyor. Ölçümün 31 çıkarsa neyi değiştirirsin?
+Q f(x) = ({1/3})ˣ için hangisi doğrudur? | Azalandır | Artandır | Negatif değer alır | Taban 0 ile 1 arasındadır.
+O 4ˣ = 8 ise x kaçtır? | 2²ˣ = 2³ | 2x = 3 | {3/2}
+V abs(4**1.5-8)<1e-9
+O Her yıl %20 artan 1000 kişilik üyelik 3 yıl sonra kaç olur? | 1000 · 1,2³ | 1,728 | 1728
+H %10 artıp %10 azalan sayının başa döndüğünü sanmak. | 1,1 · 0,9 = 0,99; %1 azalır.
+H 2ˣ + 2ˣ’i 4ˣ yazmak. | 2 · 2ˣ = 2ˣ⁺¹’dir.
+# 11
+D Logaritma bir **üs sorusudur**: log₂ 8 = “2’yi kaçıncı kuvvete yükseltirsem 8 olur?” Yanıt 3. Zor görünen ifadede sözle bu soruyu sor.
+D Çarpma üslerin toplanmasına döndüğü için log(xy) = log x + log y olur. Bölme çıkarma, kuvvet **başa çarpan** olur. Toplamanın logaritması için kural yoktur.
+D Taban değiştirme, hesap makinesindeki log ile her tabanı bulmanı sağlar: log₃ 5 = {log 5/log 3}. Logaritmanın içi **pozitif**, taban pozitif ve 1’den farklı olmalıdır.
+Y Basamak sayacı | log₁₀ 1000 = 3, log₁₀ 10 000 = 4. 10 tabanında logaritma, yaklaşık olarak “kaç basamak?” sorusudur. 7 büyüklüğündeki depremle 6 arasındaki fark bir birim ama genlik on kattır.
+W gos | Ses düzeyi 10 kat güçlenince 10 dB artıyor. Tablo: 1→0, 10→10, 100→20, 1000→30. Grafikte güç hızla büyür, desibel yavaş çıkar. Formül: 10 · log(güç oranı). Güç 2 katına çıkınca kaç dB artar? (log 2 ≈ 0,3)
+Q log₅ 1 kaçtır? | 0 | 1 | 5 | 5⁰ = 1.
+O log₃ 2 = a ise log₃ 18 nedir? | 18 = 2 · 3² | a + 2
+O f(x) = log₂(6 − 2x)’in tanım kümesi nedir? | 6 − 2x > 0 | x < 3 | (−∞, 3)
+H {log 8/log 2} yerine log 4 yazmak. | Bölümün logaritması başka, logaritmaların bölümü başkadır; değer 3’tür.
+H log² x ile log x²’yi aynı saymak. | İlki (log x)², ikincisi 2log x’tir (x > 0).
+# 12
+D Üstel denklemde taban eşitlenemiyorsa iki yanın **logaritmasını al**: 2ˣ = 5 → x = log₂ 5. Logaritmik denklemde ise tersine üstel yazıma geç.
+D Logaritmik denklemde bulduğun kök, içleri pozitif yapmalıdır. Birleştirme işlemi tanım kümesini genişletebilir; bu yüzden her kökü **ilk denklemde** sına.
+D Kareli üstel denklemler yeni değişkenle çözülür: 4ˣ − 5 · 2ˣ + 4 = 0’da 2ˣ = t dersen t² − 5t + 4 = 0 olur. t **pozitif** olmak zorundadır.
+Y Kilidi aç | Bilinmeyen üstte kilitliyse anahtar logaritmadır; logaritmanın içinde kilitliyse anahtar üstür. Birbirinin anahtarı olan iki kilit düşün; hangisinin kapalı olduğuna bakıp ötekini kullan.
+W mod | Bir bakteri sayısı saatte 3 katına çıkıyor, başta 200. Ne zaman 16 200 olur? 3ᵗ = 81, t = 4. Ne zaman 10 000? t = log₃ 50 ≈ 3,56 saat. Besin sınırlıysa model kaçıncı saatten sonra güvenilmez olur?
+Q log₂ x = −3 ise x kaçtır? | {1/8} | −8 | −6 | 2⁻³ = {1/8}.
+O 9ˣ − 4 · 3ˣ + 3 = 0’ın kökleri nelerdir? | t = 3ˣ: t² − 4t + 3 = 0 | t = 1 ya da 3 | 0 ve 1
+V all(9**x-4*3**x+3==0 for x in (0,1))
+O log₂(x − 1) + log₂(x + 1) = 3 ise x kaçtır? | x² − 1 = 8 | x = ±3 | x > 1 olmalı | 3
+V log2(2)+log2(4)==3
+H t = 2ˣ dönüşümünde negatif t’yi de çözmek. | 2ˣ negatif olamaz, o kök atılır.
+H Taban 1’den küçük logaritmik eşitsizlikte yönü korumak. | Azalan fonksiyonda yön değişir.
+# 13
+D Bileşke, bir fonksiyonun çıktısını ötekine girdi yapmaktır. (f∘g)(x)’te **içteki g önce** çalışır. Sıra değişince sonuç genelde değişir.
+D Dört işlemde fonksiyonlar aynı x’te toplanır, çarpılır; tanım kümesi **ortak bölgedir**. Bölmede ayrıca payda sıfır olmamalıdır. Bileşkede ise g’nin çıktısı f’nin tanım kümesine girmelidir.
+D f ile tersinin bileşkesi **birim fonksiyondur**: yaptığını geri al, başladığın yerdesin. (f∘g)(x) ve f verilirse g’yi bulmak için f⁻¹’i soldan uygula.
+Y Döviz ve vergi | g: doları liraya çevir, f: %20 vergi ekle. Önce çevirip sonra vergi eklemek ile tersi burada aynı sonucu verir. Ama f “50 lira kargo ekle” olsaydı sıra sonucu değiştirirdi. Dene!
+W gos | f ve g’yi yalnız tabloyla ver: g: 1→3, 2→1, 3→2; f: 1→5, 2→4, 3→6. (f∘g)(1) = f(3) = 6. Formül yok, yine de bileşke var. Aynısını ok şemasıyla çiz ve iki okun tek oka indiğini göster.
+Q f(x) = x + 4, g(x) = 2x ise (g∘f)(1) kaçtır? | 10 | 6 | 8 | f(1) = 5, g(5) = 10.
+O f(x) = √x, g(x) = x − 5 ise (f∘g)’nin tanım kümesi nedir? | x − 5 ≥ 0 | [5, ∞)
+O f(x) = 2x − 3 ise (f∘f)(x) nedir? | 2(2x − 3) − 3 | 4x − 9
+V 2*(2*5-3)-3==4*5-9
+H (f∘f)(x)’i f(x)² sanmak. | f’yi iki kez uygulamak ile sonucun karesini almak farklıdır.
+H (f∘g)⁻¹’i f⁻¹∘g⁻¹ yazmak. | Sıra tersine döner: g⁻¹∘f⁻¹.

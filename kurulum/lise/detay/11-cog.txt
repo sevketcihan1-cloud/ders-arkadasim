@@ -1,0 +1,124 @@
+# 01
+D CBS, yeri belli veriyi **katmanlar** hâlinde tutar: yol, nüfus, eğim, fay. Katmanlar çakışınca tek tek görünmeyen ilişki ortaya çıkar. Haritadan farkı, soru sorup yanıt alabilmendir.
+D Mekânsal soru “nerede?” ile başlar ama orada bitmez: **neden orada**, orada olması doğru mu? Tampon bölge, en kısa yol ve çakıştırma en sık kullanılan çözümlemelerdir.
+D Çevrim içi haritada üç şeyi denetle: **kaynak**, tarih, ölçek. Herkesin katkı verdiği haritalar afette çok hızlıdır, ama doğrulanmamış bilgi de taşıyabilir.
+Y Saydam dosyalar | Aynı mahalleyi dört saydam kâğıda çiz: okullar, yollar, dere, parklar. Üst üste koyup ışığa tut. Dereye yakın okul hemen göze çarpar. CBS, ışığa tutulmuş saydamlardır.
+W ara | Haritada ölç: dereye 100 m tampon çizdin, içinde 240 ev çıktı. Yağış %20 artarsa tampon kaç metre olmalı? Evleri taşımak, set yapmak, dere yatağını açmak: her katmanın kimi koruduğunu yaz.
+Q Bir hastanenin 5 km çevresini gösteren çözümleme hangisidir? | Tampon bölge | Zaman serisi | İzohips çizimi | Belirli uzaklıktaki alanı belirler.
+O Yeni kütüphane için üç katman seç ve nedenini söyle. | Nüfus, toplu taşıma, mevcut kütüphaneler | Kalabalık, ulaşılır, boş alan | Üçünün kesişimi
+O Uydu görüntüsünden 10 yıllık orman kaybı nasıl bulunur? | Aynı ayın iki görüntüsü | Katmanlar çıkarılır | Değişim çözümlemesi
+H Haritada görünmeyen şeyin yerde de olmadığını sanmak. | Harita seçer; veri toplanmamış olabilir.
+H Konum verisini paylaşmanın hep zararsız olduğunu düşünmek. | Ev ve gidiş saatlerini ele verebilir; izinleri sınırla.
+# 02
+D Karasuları kıyı devletinin egemenlik alanıdır; **münhasır ekonomik bölge** 200 deniz miline kadar kaynak kullanma hakkı verir; kıta sahanlığı deniz tabanını ilgilendirir. Üçünü üç ayrı kuşak olarak çiz.
+D **Mavi Vatan**, Türkiye’nin deniz yetki alanlarını anlatan bir kavramdır. Kapalı ve dar denizlerde alanlar çakışır; bu yüzden hakça ilkeler ve anlaşma önem kazanır.
+D Sınıraşan suyun bir ülkede yapılan kullanımı ötekini etkiler. Fırat-Dicle’de Türkiye **yukarı kıyıdaş**, Meriç’te aşağı kıyıdaştır; konuma göre beklenti değişir.
+Y Apartman tesisatı | Üst kattaki çok su çekerse alttakinin basıncı düşer; alttaki boruyu onarmazsa su üsttekine zarar vermez ama herkesi ilgilendirir. Havza, ülkelerin ortak apartmanıdır.
+W cok | Yukarı ülke baraj yaptı: 12 milyar m³ su tutuyor. Aşağı ülke kuraklıktan yakınıyor. Enerji, tarım, iklim ve balıklar için kazanç-kayıp tablosu kur. Her iki ülkenin de kabul edebileceği bir su bırakma kuralı öner.
+Q 1 deniz mili yaklaşık kaç metredir? | 1852 | 1609 | 1000 | Kara mili 1609 m’dir.
+O 200 deniz mili kaç km’dir? | 200 · 1,852 | 370,4 km
+V abs(200*1.852-370.4)<1e-9
+O Türkiye neden “su stresi yaşayan” ülkelerdendir? | Kişi başı su 1700 m³’ün altında | Nüfus ve kuraklık artıyor | Kişi başına düşen su sınırın altında
+H Yıllık yağışın tamamını kullanılabilir su saymak. | Çoğu buharlaşır, sızar ya da denize gider.
+H Karadeniz Bölgesi yağışlı diye ülkenin her yerinde su bol sanmak. | Su ile nüfus ve tarım alanı aynı yerde değildir.
+# 03
+D Bir kentin **etki alanı**, sunduğu hizmet için insanların gelmeye razı olduğu çevredir. Ekmek için 500 m, tıp fakültesi için 300 km yürünür gibi düşün; hizmet seyrekleştikçe alan büyür.
+D Kademelenme piramide benzer: altta çok sayıda küçük yerleşme, üstte az sayıda **büyük kent**. İstanbul küresel bağlarıyla ülke sınırını aşan bir etki taşır.
+D İşlev, kentin geçimine bakılarak bulunur: liman, sanayi, tarım, turizm, yönetim, üniversite. Çoğu kentte birkaç işlev vardır; **baskın olanı** söyleriz.
+Y Mıknatısın boyu | Küçük mıknatıs yakındaki iğneleri, büyük mıknatıs uzaktakileri çeker. Aralarındaki iğne hangisine gider? İki kent arasındaki köy de böyle karar verir: uzaklık ile çekim yarışır.
+W oru | Örüntüyü oku: “İlçede 14 fırın, 3 eczane, 0 tiyatro.” Bul: sayılar. Açıkla: eşik nüfus. Çözümle: tiyatro neden yok? Değerlendir: gezici tiyatro bu örüntüyü değiştirir mi? Yanıtını sayıya dayandır.
+Q Zonguldak’ın gelişmesinde etkili olan başlıca işlev hangisidir? | Madencilik | Dinî turizm | Üniversite | Taş kömürü havzasıdır.
+O Ankara’nın nüfusça hızlı büyümesinde ilk etken neydi? | 1923’te başkent oldu | Kurumlar ve memurlar geldi | Yönetim işlevi
+O Hızlı tren iki kentin etki alanını nasıl değiştirir? | Süre kısalır | Uzaktan gidip gelmek kolaylaşır | Büyük kentin alanı genişleyebilir
+H Nüfusu büyük her kentin küresel kent olduğunu sanmak. | Finans, ulaşım, yönetim ve kültür bağları gerekir.
+H İnternetin etki alanını yok ettiğini düşünmek. | Alışverişi değiştirir; hastane, üniversite ve iş için yer hâlâ önemlidir.
+# 04
+D Gıda güvencesi yeterli gıdaya **sürekli ulaşabilmek**, gıda güvenliği ise gıdanın sağlığa zararsız olmasıdır. Rafta ürün olup alım gücü yoksa güvence yoktur.
+D Tarımsal verimi yağış, toprak, sulama, tohum, makine ve bilgi belirler. **Nadas** suyu toprakta biriktirir; sulama yapılabilen yerde gereği azalır ve yılda birden çok ürün alınabilir.
+D Sürdürülebilir tarım bugünü beslerken toprağı yarına bırakır: damla sulama, ürün nöbeti, **organik madde**, az toprak işleme, yerel tohum. Kazancı bazen birkaç yıl sonra görünür.
+Y Banka hesabı | Toprak bir hesaptır: her hasat para çeker, kök ve gübre yatırır. Hep çekip hiç yatırmazsan hesap boşalır. Yapay gübre ise kredi gibidir; işe yarar, ama faturası vardır.
+W cok | 100 dekar tarla: salma sulama 90 000, damla 50 000 m³ su istiyor; damlanın kurulumu pahalı. Çevre, gelir ve toplum açısından 10 yıllık karar ver. Devlet desteği olmazsa küçük çiftçi ne yapar? Adil bir destek kuralı yaz.
+Q Baklagillerin toprağa yararı hangisidir? | Azot kazandırır | Tuz kazandırır | Suyu tüketir | Kökteki bakteriler havanın azotunu bağlar.
+O Seracılığın Antalya’da yaygın olmasının nedeni nedir? | Kış ılık | Isıtma gideri az | Akdeniz iklimi
+O Dünyada yeterli gıda üretilirken açlık neden sürer? | Dağılım ve yoksulluk | Savaş ve israf | Sorun yalnız üretim değildir
+H Yerli tohumun her koşulda düşük verimli olduğunu sanmak. | Kuraklığa ve yerel hastalığa dayanıklılıkta üstün olabilir.
+H Organik etiketi olmayan her ürünü zararlı saymak. | Kurallara uygun yetiştirilen ürün de denetlenir; belge üretim yöntemini gösterir.
+# 05
+D **Tenör** cevherdeki metal oranı, rezerv ise işletilebilecek miktardır. Yüksek rezerv düşük tenörlüyse işletmek kazançlı olmayabilir. Teknoloji ve fiyat değişince “işe yaramaz” maden değer kazanabilir.
+D **Kritik ham madde**, ekonomi için önemli ve sağlanması riskli olandır: lityum, kobalt, nadir toprak elementleri. Batarya ve rüzgâr türbini bunlara bağlıdır.
+D Türkiye **bor** rezervinde dünyada ilk sıradadır; krom, mermer ve linyit de önemlidir. Ham satmak yerine işleyip satmak katma değeri kat kat artırır.
+Y Kurabiye ve çikolata parçası | Kurabiyede 10 parça varsa tenör yüksek, 1 parça varsa düşük. Parçaları kırıntı bırakmadan çıkar: yıkım, zaman ve atık. Maden işletmek budur; kurabiyeyi de eski hâline getirmen istenir.
+W cok | Bir vadide lityum bulundu: 300 iş, 20 yıl; ama yeraltı suyu kullanılacak. Su, iklim (elektrikli araç) ve yerel tarım arasında terazi kur. “Nerede olursa olsun ama burada olmasın” tutumunu tartış. İki koşul öner.
+Q Türkiye’nin dünya rezervinde ilk sırada olduğu maden hangisidir? | Bor | Petrol | Elmas | Kütahya, Eskişehir, Balıkesir çevresindedir.
+O 500 ton cevherin tenörü %2 ise kaç ton metal çıkar? | 500 · 0,02 | 10 ton
+O Madenin kapanmasından sonra alan için ne yapılmalıdır? | Toprak örtülür, su denetlenir | Bitkilendirilir | Doğaya yeniden kazandırma
+H Madenlerin yenilenebilir olduğunu düşünmek. | Oluşumu milyonlarca yıl sürer; geri dönüşüm kullanım ömrünü uzatır.
+H Borun hazır yakıt olduğunu sanmak. | Cam, deterjan, ısıya dayanıklı malzeme gibi alanlarda kullanılır.
+# 06
+D Enerji kaynakları yenilenme hızına göre ayrılır: fosil ve nükleer yakıt tükenir, güneş, rüzgâr, su, jeotermal, biyokütle **yenilenir**. Her birinin çevreye bir etkisi vardır; büyüklüğü ve türü değişir.
+D Kurulu güç ile üretim farklıdır. Güneş gece, rüzgâr durgun havada üretmez; **depolama**, güçlü şebeke ve çeşitlilik gerekir. Ülkeler bu yüzden tek kaynağa yaslanmaz.
+D Türkiye petrol ve doğal gazın büyük bölümünü dışarıdan alır; **dışa bağımlılık** hem bütçeyi hem güvenliği etkiler. Karadeniz gazı ve yenilenebilir kaynaklar bağı azaltmaya yöneliktir.
+Y Mutfak dolabı | Dolapta yalnız makarna varsa market kapanınca zor durumdasın. Fosil yakıt bitecek paket, güneş bahçedeki ağaçtır: kışın meyve vermez ama her yıl yeniden verir. Akıllı dolap çeşitlidir.
+W mek | 1 MW güneş: yılda 1600 MWh; 1 MW rüzgâr: 3000 MWh. 48 000 MWh isteyen kent için kaçar MW gerekir (30 ve 16)? Hangisini nereye kurarsın? Kışın ve gece için ne eklersin? Kuşları ve tarım toprağını hesaba kat.
+Q Türkiye’nin ilk nükleer güç santralinin yapıldığı yer hangisidir? | Akkuyu (Mersin) | Afşin (Kahramanmaraş) | Keban (Elazığ) | Ötekilerden biri linyit, biri su gücüyle bilinir.
+O 2000 W’lık ısıtıcı günde 3 saatten 30 gün çalışırsa kaç kWh harcar? | 2 · 3 · 30 | 180 kWh
+V 2*3*30==180
+O Çanakkale’de rüzgâr santrallerinin çok olmasının nedeni nedir? | Boğaz rüzgârı yönlendirir | Hız yüksek ve sürekli | Kuvvetli, düzenli rüzgâr
+H Hidroelektriği etkisiz enerji sanmak. | Yerleşim, tarım alanı ve akarsu yaşamı değişebilir.
+H kW ile kWh’yi aynı saymak. | kW güç, kWh harcanan enerjidir.
+# 07
+D Fabrikanın yeri bir **denge hesabıdır**: ham madde, enerji, iş gücü, pazar, ulaşım, sermaye. Ağır ve çabuk bozulan ham madde fabrikayı kendine çeker; hafif ve değerli ürün uzakta da üretilebilir.
+D Türkiye’de sanayi **Marmara**’da yoğunlaşır; pazar, liman ve iş gücü oradadır. Organize sanayi bölgeleri altyapıyı paylaştırır, Gaziantep, Kayseri, Denizli gibi merkezleri güçlendirir.
+D Sanayileşme basamaklıdır: ham madde → işlenmiş ürün → teknoloji ve tasarım. **Katma değer** yukarı çıktıkça büyür; eğitim ve araştırma bu yüzden sanayi yatırımıdır.
+Y Limonata tezgâhı | Nereye kurarsın: limon bahçesine mi, parka mı? Limon taşıması kolaydır, müşteri parktadır. Ama ürün “taze balık” olsaydı limana yakın olmak isterdin. Ürün, yeri söyler.
+W mek | Yeri oku: “Karabük: kömüre yakın, demire uzak, limana 90 km.” Bul, açıkla, çözümle: 1937’de hangi etken ağır bastı? Değerlendir: bugün kurulsaydı aynı yer seçilir miydi? Yanıtı İskenderun ve Ereğli ile karşılaştır.
+Q Çimento fabrikalarının ülkeye dağılmış olmasının temel nedeni nedir? | Ham maddesi yaygın, ürünü ağır | Az enerji kullanması | Yalnız ihraç edilmesi | Taşıma gideri yüksektir.
+O Japonya ham maddesi azken nasıl sanayileşti? | Dışarıdan aldı | Eğitim ve teknoloji | Yüksek katma değerli üretim
+O Bir ton pamuk 2000, ondan dokunan giysi 12 000 dolar ise katma değer kaçtır? | 12 000 − 2000 | 10 000 dolar
+H Sanayi bölgesi kurmanın işsizliği kendiliğinden bitireceğini sanmak. | Nitelikli iş gücü, pazar ve altyapı da gerekir.
+H Ham madde satan ülkenin sanayi ülkesi olduğunu düşünmek. | Sanayi, maddeyi işleyip değer katmaktır.
+# 08
+D Gezegen sınırları, Dünya’nın güvenli çalışma alanını dokuz başlıkta gösterir: iklim, biyolojik çeşitlilik, azot-fosfor, tatlı su ve ötekiler. Birini aşmak ötekileri de zorlar; **eşik** geçilirse dönüş güçleşir.
+D İklim değişikliğiyle mücadelede iki yol vardır: nedeni küçültmek (**azaltım**) ve sonuca hazırlanmak (uyum). Ağaçlı sokak serinletir, güneş paneli salımı düşürür. İkisi birbirinin yerine geçmez.
+D Hava durumu bugünü, **iklim** en az 30 yıllık ortalamayı anlatır. Soğuk bir hafta ısınmayı çürütmez; eğilime bakılır. Ozon incelmesi ise başka gazların yol açtığı başka bir sorundur.
+Y Küvet | Musluk salım, gider okyanus ve ormandır. Su taşmaya yakınken musluğu biraz kısmak yetmez; gider hızından az akmalı. Yere havlu sermek ise uyumdur. İkisini de yaparsın.
+W cev | Çözüm öner: Okul çatısı 500 m². Seçenek A güneş paneli, B yeşil çatı, C beyaz boya. Azaltım mı, uyum mu? Maliyet, yarar, ölçülecek gösterge yaz. Birini savun ve bir yıl sonra başarıyı hangi sayıyla ölçeceğini söyle.
+Q Hangisi uyum önlemidir? | Taşkın erken uyarı sistemi | Kömür santralini kapatmak | Elektrikli otobüs | Ötekiler salımı azaltır.
+O Limit aşım günü 2 Ağustos ise yılın kalanı ne anlama gelir? | Yıllık yenilenme bitti | Birikimden harcanıyor | Ekolojik borç
+O Buzun erimesi ısınmayı neden hızlandırır? | Beyaz yüzey yansıtır | Koyu su soğurur | Albedo azalır, ısınma artar
+H Sera etkisini tümüyle zararlı sanmak. | Doğal sera etkisi olmasa Dünya çok soğuk olurdu; sorun güçlenmesidir.
+H Tek kişinin davranışının ya yeterli ya da anlamsız olduğunu düşünmek. | Birey, kurum ve devlet adımları birlikte etkilidir.
+# 09
+D Türkiye’de suyun yaklaşık dörtte üçü **tarımda** kullanılır. Bu yüzden diş fırçalarken musluğu kapatmak iyidir, ama büyük kazanç sulama yöntemindedir.
+D Su ayak izi üç renktir: **yeşil** yağmur, mavi akarsu ve yeraltı suyu, gri ise kirliliği seyreltmek için gereken sudur. Ürünün içinde görünmeyen suya sanal su denir.
+D Aşırı yeraltı suyu çekimi düzeyi düşürür, tuzlanmaya ve karstik yerlerde **obruğa** yol açabilir. Kaçak kuyu, yanlış ürün seçimi ve kuraklık birleşince Konya Ovası zorlanır.
+Y Görünmez kova | Bir fincan kahveyi masaya koy, yanına 130 litrelik 13 kova su diz. Kahve çekirdeği büyürken onu içti. Hamburgerin arkasında yüzlerce kova vardır. Gördüğün değil, arkasındaki çoktur.
+W cev | 1 kg şeker pancarı 130, 1 kg buğday 1800 litre ister; ama pancar dekardan 6 ton, buğday 300 kg verir. Dekar başına suyu hesapla (780 ve 540 m³). Hangisi kuru ovada uygun? Gelir ve iklimi de ekleyip karar ver.
+Q Bir fabrikanın kirlettiği suyu temiz düzeye seyreltmek için gereken su hangi ayak izidir? | Gri | Yeşil | Mavi | Kirlilik yüküyle ilgilidir.
+O Dakikada 9 L akan duş 10’dan 6 dakikaya inerse 30 günde kaç L kazanılır? | 9 · 4 · 30 | 1080 L
+V 9*4*30==1080
+O Kişi başı su 1500 m³’ken nüfus 85’ten 100 milyona çıkarsa kişi başı kaç olur? | 1500 · 85 ÷ 100 | 1275 m³
+H Yeraltı suyunun tükenmez olduğunu sanmak. | Beslenmesi yıllar, bazen yüzyıllar alır.
+H Ürün satın alırken su harcamadığını düşünmek. | Her üründe sanal su vardır; israf su israfıdır.
+# 10
+D Kültürel hinterlant, bir kültürün ülke sınırının ötesinde **paylaşıldığı** alandır: dil, mimari, mutfak, müzik, inanç. Siyasal sınırla çakışması gerekmez, kimsenin toprağında hak doğurmaz.
+D Türkiye’nin bağı Balkanlardan Orta Asya’ya, Kafkasya’dan Orta Doğu’ya uzanır. Göçler, Osmanlı geçmişi ve ortak dil **izler** bırakmıştır; izler karşılıklıdır.
+D TİKA, Yunus Emre Enstitüsü, YTB, öğrenci bursları ve diziler **yumuşak güç** araçlarıdır: zorlamadan, ilgi ve güven uyandırarak etki kurarlar. Etkinin kalıcılığı karşılıklı saygıya bağlıdır.
+Y Dolma haritası | “Dolma” ya da “sarma” adının kullanıldığı ülkeleri işaretle. Harita, sınır çizgilerine aldırmadan yayılır. Yemeğin tek sahibi yoktur, ortak masası vardır. Kültürel hinterlant bir masa haritasıdır.
+W cok | “Bu köprü kimin?” diye sor: Mostar’ı Mimar Hayreddin yaptı, Boşnak ve Hırvat kent paylaştı, savaşta yıkıldı, uluslararası katkıyla onarıldı. Dört kişinin gözünden birer cümle yaz. Mirasın ortak olması ne demektir?
+Q Yurt dışında Türkçe ve kültür öğretimi yapan kurum hangisidir? | Yunus Emre Enstitüsü | TİKA | AFAD | TİKA kalkınma projeleri yürütür.
+O Gagavuzların yaşadığı ülke ve konuştukları dil nedir? | Moldova | Türkçe kolundan Gagavuzca | Türk kültür alanının örneği
+O Kültürel yakınlık ekonomiye nasıl yansır? | Güven ve tanıdıklık | Turizm, öğrenci, ticaret | İlişkileri kolaylaştırır
+H Kültürel etkiyi tek yönlü sanmak. | Türkiye de komşularından sözcük, yemek ve müzik almıştır.
+H Ortak mirası bir ülkenin özel malı gibi anlatmak. | Yaşayan halkların payı ve emeği birlikte anılır.
+# 11
+D Ülkeleri karşılaştırırken doğal kaynağa, **insana**, kuruma ve konuma birlikte bak. Zengin maden tek başına gelişmişlik getirmez; gelirin eğitime ve üretime dönmesi gerekir.
+D Hollanda denizden toprak kazanıp (**polder**) seracılık ve bilgiyle çok az alandan büyük tarım geliri elde eder. Japonya ham madde alıp teknoloji satar. İkisi de eksiğini bilgiyle kapatır.
+D Tek ürüne dayanan ekonomi, fiyat düşünce sarsılır. Petrol ülkelerinin turizm ve finansa yönelmesi **çeşitlendirme** çabasıdır. Norveç geliri gelecek kuşaklar için fonda biriktirir.
+Y Yetenek ve malzeme | İki aşçıya bak: birinin dolabı dolu ama tarifi yok; ötekinin üç malzemesi var ama ustalığı büyük. Hangi masadan doyarak kalkarsın? Ülkeleri de dolabına değil sofrasına göre değerlendir.
+W ist | Tablo: A ülkesi kişi başı gelir 50 000, maden az; B 600, maden çok; C 90 000, petrol çok. “Maden yoksullaştırır” sonucu çıkar mı? C neyi gösterir? Üç ülkeyle genelleme yapmanın sakıncasını ve hangi verinin gerektiğini yaz.
+Q Denizden set ve pompayla kazanılan toprağa ne denir? | Polder | Delta | Lagün | Hollanda’da yaygındır.
+O Norveç’in petrol gelirini fonda biriktirmesinin yararı nedir? | Petrol tükenir | Gelecek kuşağa pay kalır | Ekonomiyi dalgalanmadan korur
+O Brezilya’da kahve fiyatı düşerse yalnız kahve satan bölge ne yaşar? | Gelir birden azalır | Seçenek yok | Tek ürüne bağlılık riski
+H Kişi başı geliri yüksek ülkede herkesin varlıklı olduğunu sanmak. | Ortalama, dağılımdaki eşitsizliği göstermez.
+H Az gelişmişliği çalışkanlık eksikliğine bağlamak. | Sömürge geçmişi, savaş, kurumlar ve ticaret koşulları etkilidir.
